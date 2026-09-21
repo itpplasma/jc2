@@ -471,12 +471,14 @@ generic infinity (C/145--146).
    only at the fixed-degree, fixed-infinity exact-profile scope, with the
    full affine closure and corrected C/122--125 interfaces. It does not
    supply universal group cyclicity.
-   Astra's additive `C/jet-weight-repair-20260921.md` is an AUTHOR candidate
-   for that remaining universal cyclicity input at finite-jet scope: using the
-   incoming `D<=s-2` certificate, it supplies explicit fibre-surjection and
-   irreducible-support meridian arguments for `pi_1(Y_L)=Z`. Fresh review is
-   pending; member transfer still uses only C/243's reviewed fixed-profile
-   scope. `C/r2-example-rigidity-repair-20260921.md` is an AUTHOR exact
+   TEMPLATE-REPAIR/03 with C/264--266 now independently closes the canonical
+   conductor-space member bridge: if the total nonnodal finite delta is
+   `delta_bad` and `2*delta_bad<=s-2`, the universal complement and the
+   actual fixed-profile member both have `pi_1=Z`. Hence an actual complete
+   irreducible Keller divisor with nonabelian complement must satisfy the
+   uniform floor `2*delta_bad>=s-1`. This does not classify high-delta rigid
+   profiles, noncoprime/special infinity, or nonlinear joint strata.
+   `C/r2-example-rigidity-repair-20260921.md` is an AUTHOR exact
    control on torsion/39 section 8: both advertised R2 examples have
    `L0=span(1,p,p^2)` and are rigid R1. Their group computations are not
    retracted, but they are not evidence for genuine R2 until this repair is

@@ -691,6 +691,22 @@ nodes:
   - research/frontier-global-20260920/C/jet-weight-repair-20260921.md
   - research/frontier-global-20260920/C/check_jet_weight_repair_20260921.py
 
+- id: C_20260921_CONDUCTOR_DELTA_SOURCE_FLOOR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/266-luna-review-conductor-member-composition.md
+  depends_on:
+  - C_20260921_NONORDINARY_FIXED_PROFILE_MEMBER_ADAPTER
+  - UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM
+  statement: For coprime monic degrees r<s in the canonical full affine conductor space, if twice the total delta of the prescribed nonnodal finite singularities is at most s-2, then the actual fixed-profile curve complement has pi1=Z. Thus a complete irreducible nonabelian Keller divisor in this scope must satisfy 2*delta_bad>=s-1.
+  result: Conductor duality identifies the full homogeneous jet kernel and its weight. A two-spare-degree line certificate makes the universal incidence complement cyclic; the reviewed directional profile adapter transfers its group to the actual member without the old universal-to-member shortcut.
+  boundary: Fixed coprime degrees, monic birational polynomial member, canonical conductor space, exact fixed infinity/profile and otherwise nodes. No noncoprime or special-infinity claim, nonlinear/joint stratum, arbitrary minimal-jet space, high-delta classification or universal JC2 closure.
+  files:
+  - research/frontier-parallel-20260921/TEMPLATE-REPAIR/01-two-spare-degree-certificate.md
+  - research/frontier-parallel-20260921/TEMPLATE-REPAIR/03-conductor-member-adapter-and-uniform-delta-bound.md
+  - research/frontier-global-20260920/C/264-luna-review-two-spare-degree-certificate.md
+  - research/frontier-global-20260920/C/265-luna-review-conductor-local-profile.md
+  - research/frontier-global-20260920/C/266-luna-review-conductor-member-composition.md
+
 - id: C_20260921_R2_EXAMPLE_RIGIDITY_CONTROL
   status: AUTHOR-PROOF
   review: pending
@@ -11065,6 +11081,7 @@ nodes:
   - C_20260921_CUSP_A4_QUINTIC_EXCLUSION
   - C_20260921_BALANCED_TRIGONAL_EXCLUSION
   - C_20260921_ADJACENT_TRIGONAL_EXCLUSION
+  - C_20260921_CONDUCTOR_DELTA_SOURCE_FLOOR
   statement: >-
     Exclude every remaining primitive irreducible component with higher,
     multiple or otherwise nonstandard nonordinary intrinsic singularities,
@@ -11079,7 +11096,9 @@ nodes:
     exact criterion to require pair separation as well as triple rank.
     Theorem M's new independent audit passes evaluation surjectivity but
     requires repairs to the universal fibre/H1 and member-identification
-    interfaces. The full affine (3,7) two-finite-A4 stratum and the finite
+    interfaces. C/264--266 supplies the uniform canonical-conductor floor
+    2*delta_bad>=s-1 for every nonabelian survivor at its fixed-profile
+    scope. The full affine (3,7) two-finite-A4 stratum and the finite
     A2+A4 degree-(3,5) stratum are now excluded for nontrivial Keller sources
     by C203--210/C213 using polynomial normal forms and original-source
     Euler. C214--223 extends this to the whole balanced (3,3k+1),
