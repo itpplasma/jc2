@@ -78,11 +78,14 @@ Q1 has the shortest isolated geometric adapter; Q2 now has a specific global coe
 Treat all 84 contracts as Astra-level proposals until a distinct Luna audit
 passes the exact claim and source applicability. Current order:
 
-1. **Finish the CI chart-integrality review first.** It is the only incoming
-   packet claiming an all-degree source exclusion. Reconstruct its corrected
-   affine-frame coefficient, descent, monic integrality and retained-line
-   normality argument; review the weighted-homogeneous sequel separately if
-   its hypotheses differ. Do not start a duplicate chart proof meanwhile.
+1. **Apply the reviewed restricted CI/WH chart exclusions first.** Fresh
+   reconstruction passes the affine-deformation integrality theorem, retained-
+   reciprocal contradiction, exact same-weight homogeneous theorem and legal
+   divisibility descent at their stated scopes, with the recorded wording
+   repairs. They do not supply universal chart coverage: the terminal
+   nondividing degrees and multiple-prime/singular-normalizer adapters remain
+   open. Do not launch another finite chart enumeration in place of that
+   source-global theorem.
 2. **CT-01/02 is the next geometric author task.** Freeze one simultaneous-
    contact model and require one proper smooth full labelled boundary family,
    one common isotopy, literal covering restrictions and a commuting overlap
@@ -92,10 +95,12 @@ passes the exact claim and source applicability. Current order:
    prove extension across singular points and compute the infinity order in
    the source-volume frame. The numerical integral-normalizer recurrence is a
    calibration, not the theorem.
-4. **AT-01/02 proceeds only past the reviewed CI boundary.** Linear coframe
-   rank tests are retired by the two-bracket control. A successor must impose
-   nonlinear decomposability/Pluecker rank one and the actual one-prime,
-   globally etale plane data.
+4. **AT-01/02 proceeds only past the reviewed CI boundary.** Independent
+   replay now passes the all-parameter two-bracket collar identity and every
+   bounded rank certificate. This kills the proposed linear functional, not
+   the single-bracket problem. A successor must impose nonlinear
+   decomposability/Pluecker rank one and the actual one-prime, globally etale
+   plane data; no larger linear rank table is admissible.
 5. **CC gets one actual-carrier augmentation, not a larger permutation run.**
    Add paired source intersections, boundary equations or one complete
    complement word to the `mu=7` counterpassport and test whether that single
