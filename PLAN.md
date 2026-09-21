@@ -498,12 +498,14 @@ generic infinity (C/145--146).
    complement: special infinity, nonordinary strata, the r=1 wall, and
    nonbirational interactions. Preserve C/119--125 scope repairs; do not
    resurrect unrestricted fixed-b Lemma-S/member claims.
-   Codex supplies a bounded source-side candidate for every birational
-   parametrization (t^r,q(t)): the totally ramified vertical fibre puts all
-   global meridians in one local group; smooth-branch retained counts would
-   make source Euler equal that fibre's source-point count. Fresh review
-   must check the missing singleton orbits. No universal special-infinity
-   coordinate reduction is asserted; Fable keeps that geometric obligation.
+   C/251--252 independently passes the actual-source unibranch saturation
+   obstruction: every unibranch value of a complete irreducible A1-normalized
+   nonproper curve has an actual source preimage, so its local action cannot
+   be transitive for mu>1. This uses only the retained-intersection upper
+   bound, not exact missing-singleton counts. It excludes every complete
+   curve with finite birational parametrization (t^r,q(t)), r>=2, regardless
+   of gcd, reality or other finite singularities. No universal special-
+   infinity coordinate reduction is asserted; Fable keeps that obligation.
 
 3. **Reducible nongraph contact-tree / source-action — Codex primary.**
    C/168--185 closes ordinary/cubic/exact-first-E6 graph-dual mixtures even

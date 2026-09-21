@@ -695,6 +695,20 @@ nodes:
   - research/frontier-parallel-20260921/UNIFORM/parity-spectral/05-discriminant-regularity-and-full-monodromy.md
   - research/frontier-global-20260920/C/234-luna-review-full-nodal-monodromy.md
 
+- id: C_20260921_UNIBRANCH_LOCAL_SATURATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/252-luna-review-unibranch-local-saturation.md
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: For an actual plane Keller source whose complete nonproper divisor is irreducible and normalized by A1, every unibranch value has a source preimage; its local complement action cannot be transitive when mu>1.
+  result: The retained-intersection upper bound makes every singular Euler defect nonpositive. Keeping the selected unibranch term gives 1<=n_y. Consequently every complete curve finitely birationally parametrized by (t^r,q(t)), r>=2, is excluded, since one local vertical disk carries all global meridians.
+  boundary: Conditional on the reviewed actual-source interfaces, not on freely chosen sheet labels. No exact missing-singleton count is used. No claim that every special-infinity curve has a pure-power coordinate; not a componentwise exclusion inside a larger divisor or universal JC2 closure.
+  files:
+  - research/frontier-global-20260920/C/251-unibranch-local-saturation-euler.md
+  - research/frontier-global-20260920/C/252-luna-review-unibranch-local-saturation.md
+
 - id: C_20260921_CONNECTED_DISJOINT_ADE_TEMPLATE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/250-luna-final-disjoint-ade-template.md
@@ -11028,6 +11042,7 @@ nodes:
   depends_on:
   - C_20260921_GENERIC_INFINITY_NONPRIMITIVE_EXCLUSION
   - C_20260921_NONBIRATIONAL_LOCUS_CLOSED
+  - C_20260921_UNIBRANCH_LOCAL_SATURATION
   statement: >-
     Exclude nonprimitive m'>1 components outside the reviewed ordinary
     birational generic-infinity locus, including special-infinity,
@@ -11038,7 +11053,9 @@ nodes:
     reduced coprime 2<=r<s and m>=2. The explicit r=1 control shows that a
     broader automatic cyclicity statement is false. Torsion/35 supplies new
     author level-stratum certificates; no reviewed all-member special-
-    infinity exclusion is inferred from them.
+    infinity exclusion is inferred from them. C/251--252 now excludes every
+    complete irreducible curve finitely birationally parametrized by
+    (t^r,q(t)), r>=2, through actual local saturation and source Euler.
   boundary: >-
     Special infinity, nonordinary m'>1, nonbirational interactions and the
     r=1 wall remain open. C/119--125 scope repairs are mandatory.
