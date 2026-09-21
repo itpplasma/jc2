@@ -3,7 +3,7 @@
 21 September 2026. **AUTHOR-PROOF; fresh independent review pending.**
 Universal special infinity and unrestricted JC2 remain **OPEN**.
 
-Authoring provenance: mathematical packet developed in the preceding Astra frontier session; reconciled and integrated against live `main@0e85fd7b132ec74ed9771440dfa1a0aec2e06f3a` by GPT-5.6 Sol through the GitHub connector. This file does not promote any theorem to independent-PASS status.
+Authoring provenance: mathematical packet developed in the preceding Astra frontier session; reconciled and integrated through the GitHub connector. This file does not promote any theorem to independent-PASS status.
 
 ## EXACT TARGET
 
@@ -14,197 +14,248 @@ This removes a genuine obstruction left by C/303 (no simple smooth tangencies in
 ## 1. The family and quantified parameter domain
 
 Put
-[
-P(s)=s^4-s^6,
-]
-[
-Q_0(s)=s^9-rac32s^7+rac38s^5+rac{19}{64}s^3-rac3{32}s,
-qquad R(s)=s^3-2s,
-]
-and
-[
-Q_delta(s)=Q_0(s)+delta R(s).
-]
+
+```text
+P(s)     = s^4 - s^6
+Q0(s)    = s^9 - (3/2)s^7 + (3/8)s^5 + (19/64)s^3 - (3/32)s
+R(s)     = s^3 - 2s
+Q_delta  = Q0 + delta R
+```
 
 Let
-[
-mathcal D=
-{Redeltale-	frac12}
-cup
-{Redeltale0, |Imdelta|le	frac{31}{1728}}
-cup
-{|delta|le2^{-20}}.
-]
 
-**Theorem A (author).** For every (deltainmathcal D), the map
-[
-slongmapsto (P(s),Q_delta(s))
-]
-is finite and birational onto its reduced image (C_delta). If (C_delta) were the **complete reduced nonproper divisor** of an actual polynomial Keller map of function-field degree (mu>1), the original (mu)-sheet complement action would contradict the reviewed source-Euler retained-sheet inequalities. Hence no such Keller map exists.
+```text
+D =
+  { Re(delta) <= -1/2 }
+  union { Re(delta) <= 0 and |Im(delta)| <= 31/1728 }
+  union { |delta| <= 2^(-20) }.
+```
 
-The target projection degree is (N=6). It is never identified with the original source degree (mu).
+**Theorem A (author).** For every `delta in D`, the map
 
-For (delta
-e0), after the inverse lawful target/parameter change back to
-[
-p(t)=t^6+t^4,
-]
+```text
+s -> (P(s), Q_delta(s))
+```
+
+is finite and birational onto its reduced image `C_delta`. If `C_delta` were the **complete reduced nonproper divisor** of an actual polynomial Keller map of function-field degree `mu > 1`, the original `mu`-sheet complement action would contradict the reviewed source-Euler retained-sheet inequalities. Hence no such Keller map exists.
+
+The target projection degree is `N = 6`. It is never identified with the original source degree `mu`.
+
+For `delta != 0`, after the inverse lawful target/parameter change back to
+
+```text
+p(t) = t^6 + t^4
+```
+
 the second coordinate is
-[
-q_delta(t)=t^9+rac32t^7+rac38t^5-rac{19}{64}t^3-rac3{32}t-delta(t^3+2t).
-]
-These are penultimate positive-coefficient special-infinity members; (delta=0) is the deepest six-sheet seed. The family includes the singular-hub wall (delta=-3/64).
+
+```text
+q_delta(t) =
+  t^9 + (3/2)t^7 + (3/8)t^5
+  - (19/64)t^3 - (3/32)t
+  - delta (t^3 + 2t).
+```
+
+These are penultimate positive-coefficient special-infinity members; `delta = 0` is the deepest six-sheet seed. The family includes the singular-hub wall `delta = -3/64`.
 
 ## 2. Source consumer used at exact reviewed scope
 
-Let an actual Keller source have complete irreducible A1-normalized nonproper divisor (C), generic retained degree (d), and finite stratification set (S). For (yin S), write
-[
-b_y=#{	ext{analytic branches of }C	ext{ at }y},qquad
-n_y=#F^{-1}(y),
-]
-[
-Delta_y=b_y d-(b_y-1)mu-n_y.
-]
+Let an actual Keller source have complete irreducible A1-normalized nonproper divisor `C`, generic retained degree `d`, and finite stratification set `S`. For `y in S`, write
+
+```text
+b_y     = number of analytic branches of C at y
+n_y     = # F^(-1)(y)
+Delta_y = b_y d - (b_y - 1) mu - n_y.
+```
 
 The reviewed C/31, C/126 and C/201--202 interfaces, as consumed by C/251--252 and C/300, give
-[
-Delta_yge0,qquad sum_{yin S}Delta_y=d-1. 	ag{1}
-]
 
-Select finitely many distinct **unibranch** points (y_i). Choose their local groups (K_i) with connectors in one actual normal-circle tube over (C_{m reg}). C/284--285 identifies all branch retained sets with one actual subset (R), (|R|=d). Their actual source-fibre sets (A_isubset R) satisfy
-[
-|A_i|=d-Delta_{y_i},qquad K_i	ext{ fixes }A_i	ext{ pointwise}.
-]
+```text
+Delta_y >= 0,
+sum_(y in S) Delta_y = d - 1.                         (1)
+```
+
+Select finitely many distinct **unibranch** points `y_i`. Choose their local groups `K_i` with connectors in one actual normal-circle tube over the smooth curve. C/284--285 identifies all branch retained sets with one actual subset `R`, `|R| = d`. Their actual source-fibre sets `A_i subset R` satisfy
+
+```text
+|A_i| = d - Delta_(y_i),
+K_i fixes A_i pointwise.
+```
+
 Therefore
-[
-left|igcap_i A_iight|
-ge d-sum_iDelta_{y_i}
-=1+sum_{y
-otin{y_i}}Delta_yge1. 	ag{2}
-]
-Consequently these same-frame local groups cannot jointly generate a transitive action on (mu>1) sheets.
+
+```text
+| intersection_i A_i |
+  >= d - sum_i Delta_(y_i)
+   = 1 + sum_(unselected y) Delta_y
+  >= 1.                                                   (2)
+```
+
+Consequently these same-frame local groups cannot jointly generate a transitive action on `mu > 1` sheets.
 
 Other finite singularities are allowed; their defects only occur in the nonnegative remainder in (2).
 
 ## 3. Group-valued hub lemma
 
-Let a fixed reduced plane curve (C) be finite under a coordinate projection. Let (E	o W) be a vertical disk bundle over a simply connected bounded planar domain, with curve-free boundary collar and proper central multisection of degree (k). Assume that over one interior base value all (k) central sheets belong to one unibranch point (y_0), and a sufficiently small local ball (B_0) around that germ lies in (E). Let (K_0) be the image of (pi_1(B_0-C)) in the global complement group.
+Let a fixed reduced plane curve `C` be finite under a coordinate projection. Let `E -> W` be a vertical disk bundle over a simply connected bounded planar domain, with curve-free boundary collar and proper central multisection of degree `k`. Assume that over one interior base value all `k` central sheets belong to one unibranch point `y0`, and a sufficiently small local ball `B0` around that germ lies in `E`. Let `K0` be the image of `pi_1(B0 - C)` in the global complement group.
 
 **Hub lemma.**
-[
-operatorname{im}pi_1(E-C)=K_0. 	ag{3}
-]
 
-Proof. Remove the finitely many exceptional base values. The complement is a punctured-disk bundle, generated by one regular fibre group plus lifts of punctured-base generators. A section in the curve-free boundary collar exists over all (W); restoring each exceptional fibre contracts the corresponding base generator through that section. Hence one regular (k)-puncture fibre surjects onto (pi_1(E-C)). Choosing that fibre close to (y_0) places all (k) punctures in (B_0), so its image lies in (K_0). Conversely (B_0-Csubset E-C). This proves (3).
+```text
+image pi_1(E - C) = K0.                                  (3)
+```
 
-Smoothness and cyclicity of (K_0) are unnecessary.
+Proof. Remove the finitely many exceptional base values. The complement is a punctured-disk bundle, generated by one regular fibre group plus lifts of punctured-base generators. A section in the curve-free boundary collar exists over all of `W`; restoring each exceptional fibre contracts the corresponding base generator through that section. Hence one regular `k`-puncture fibre surjects onto `pi_1(E - C)`. Choosing that fibre close to `y0` places all `k` punctures in `B0`, so its image lies in `K0`. Conversely `B0 - C` lies inside `E - C`. This proves (3).
+
+Smoothness and cyclicity of `K0` are unnecessary.
 
 ## 4. Marked assembly and the connector issue
 
-Attach actual local punctured disks (E_j) at unibranch points (y_j) to a regular hub fibre disk (D_*), with connected disk overlaps, such that successive unions are disks and eventually contain all (N) projection punctures. Let (sigma_j) be the stems used in the disk-union van Kampen calculation. Let (	au_j) be the actual normal-tube connectors required by the source consumer, and assume both stay inside (E-C) to the same endpoint.
+Attach actual local punctured disks `E_j` at unibranch points `y_j` to a regular hub fibre disk `D_*`, with connected disk overlaps, such that successive unions are disks and eventually contain all `N` projection punctures. Let `sigma_j` be the stems used in the disk-union van Kampen calculation. Let `tau_j` be the actual normal-tube connectors required by the source consumer, and assume both stay inside `E - C` to the same endpoint.
 
 Then
-[
-h_j=	au_jsigma_j^{-1}in K_0
-]
-by (3). Therefore
-[
-langle K_0,K_j(sigma_j)angle_j
-=
-langle K_0,h_jK_j(sigma_j)h_j^{-1}angle_j
-=
-langle K_0,K_j(	au_j)angle_j. 	ag{4}
-]
 
-This is exactly the repair forbidden by the C/285 wrong-frame control: the conjugating elements already lie in the acquired subgroup (K_0). No arbitrary independent rewhiskering is used.
+```text
+h_j = tau_j sigma_j^(-1) belongs to K0
+```
+
+by (3). Therefore
+
+```text
+< K0, K_j(sigma_j) >_j
+  = < K0, h_j K_j(sigma_j) h_j^(-1) >_j
+  = < K0, K_j(tau_j) >_j.                               (4)
+```
+
+This is exactly the repair allowed by the C/285 wrong-frame control: the conjugating elements already lie in the acquired subgroup `K0`. No arbitrary independent rewhiskering is used.
 
 Once all projection punctures have been acquired, the standard monic affine fibre-surjection argument gives the entire affine complement group.
 
 ## 5. Critical points and the singular-hub wall
 
 The projection derivative is
-[
-P'(s)=-2s^3(3s^2-2).
-]
-The two parameters (s=pmsqrt{2/3}) remain unibranch cusp points throughout the parameter domain except at the explicitly controlled cusp-determinant wall; the family construction keeps the two-puncture local end regions and their separation from the other four sheets.
 
-At (s=0),
-[
-Q_delta'(0)=-rac3{32}-2delta.
-]
+```text
+P'(s) = -2 s^3 (3 s^2 - 2).
+```
+
+The two parameters `s = +/- sqrt(2/3)` remain the selected unibranch endpoint points throughout the stated domain under the explicit nonvanishing conditions checked in the packet; the family construction keeps the two-puncture local end regions separated from the other four sheets.
+
+At `s = 0`,
+
+```text
+Q_delta'(0) = -3/32 - 2 delta.
+```
+
 Thus the central point is smooth except at
-[
-delta=-rac3{64}.
-]
-At that parameter the central germ has primitive leading orders ((3,4)), hence is still unibranch but its local complement group need not be cyclic. This is why the group-valued hub lemma is needed.
+
+```text
+delta = -3/64.
+```
+
+At that parameter the central germ has primitive leading orders `(3,4)`, hence is still unibranch but its local complement group need not be cyclic. This is why the group-valued hub lemma is needed.
 
 ## 6. Exact complex separation mechanism
 
-For real (0<x<4/27), the six roots of (P(s)=x) split into four central roots and two outer real roots. Eliminating the two positive real roots with their ratio (rin(0,1)) gives exact rational identities for
-[
-Q_delta(v)-Q_delta(u),qquad Q_delta(v)+Q_delta(u),
-]
+For real `0 < x < 4/27`, the six roots of `P(s) = x` split into four central roots and two outer real roots. Eliminating the two positive real roots with their ratio `r in (0,1)` gives exact rational identities for
+
+```text
+Q_delta(v) - Q_delta(u),
+Q_delta(v) + Q_delta(u),
+```
+
 whose cleared numerators are positive in the domains used below.
 
-For the left half-plane (Redeltale-1/2), the real part of the perturbation increases the outer/inner separation uniformly.
+For the left half-plane
+
+```text
+Re(delta) <= -1/2
+```
+
+the real part of the perturbation increases the outer/inner separation uniformly.
 
 For the left half-strip
-[
-Redeltale0,qquad |Imdelta|leeta,qquad eta=rac{31}{1728},
-]
+
+```text
+Re(delta) <= 0,
+|Im(delta)| <= beta,
+beta = 31/1728,
+```
+
 the literal vertical strip fails at the exact test point
-[
-delta_*=eta i.
-]
-At the endpoint one normalized puncture has real part (81sqrt2/62>1), so an untilted-strip proof is false.
+
+```text
+delta_* = beta i.
+```
+
+At the endpoint one normalized puncture has real part
+
+```text
+81 sqrt(2) / 62 > 1,
+```
+
+so an untilted-strip proof is false.
 
 The repair uses the real-linear fibre functional
-[
-ell(y)=Re y+rac{Imdelta}{4eta}Im y. 	ag{5}
-]
+
+```text
+ell(y) = Re(y) + [Im(delta)/(4 beta)] Im(y).              (5)
+```
+
 This is used only to choose geometric disks inside each complex vertical fibre; it is **not** used as a nonholomorphic target coordinate change.
 
 The exact estimates reduce the real-root separation to the real polynomial with effective parameter
-[
-e=Redelta+rac{(Imdelta)^2}{4eta}lerac{eta}{4}<rac1{128},
-]
-and give a uniform positive width. The off-real pair is bounded inside the tilted strip with strict margin
-[
-rac{7}{8640}+rac{|Redelta|}{2}>0. 	ag{6}
-]
-Hence throughout the whole half-strip the four central punctures lie strictly between the two outer punctures in the (ell)-direction.
 
-The small disk (|delta|le2^{-20}) is retained as an independent compact-margin neighborhood control.
+```text
+e = Re(delta) + Im(delta)^2/(4 beta)
+  <= beta/4
+   < 1/128,
+```
+
+and give a uniform positive width. The off-real pair is bounded inside the tilted strip with strict margin
+
+```text
+7/8640 + |Re(delta)|/2 > 0.                              (6)
+```
+
+Hence throughout the whole half-strip the four central punctures lie strictly between the two outer punctures in the `ell` direction.
+
+The small disk `|delta| <= 2^(-20)` is retained as an independent compact-margin neighborhood control.
 
 ## 7. Actual six-puncture core
 
-Fix (deltainmathcal D). Choose a regular fibre (x_*<4/27) sufficiently close to the endpoint value. The separation estimates construct a four-puncture central rounded rectangle (D_0), varying over a thin simply connected base neighborhood, and two actual two-puncture cusp disks (E_+), (E_-). Each cusp disk overlaps (D_0) in exactly one inner-puncture disk, the two cusp disks are disjoint, and
-[
-D_0cup E_+cup E_-
-]
+Fix `delta in D`. Choose a regular fibre `x_* < 4/27` sufficiently close to the endpoint value. The separation estimates construct a four-puncture central rounded rectangle `D0`, varying over a thin simply connected base neighborhood, and two actual two-puncture endpoint disks `E_+` and `E_-`. Each endpoint disk overlaps `D0` in exactly one inner-puncture disk, the two attachments are disjoint, and
+
+```text
+D0 union E_+ union E_-
+```
+
 is a disk containing all six projection punctures.
 
-The central disk bundle has image group (K_0) by the hub lemma. Actual normal-tube paths from the central unibranch point to the two cusp regions can be chosen inside the hub, detouring around the finitely many singular preimages on the normalization. Formula (4) converts the fibre-stem generation into generation by exactly those source-compatible tube connectors.
+The central disk bundle has image group `K0` by the hub lemma. Actual normal-tube paths from the central unibranch point to the two endpoint regions can be chosen inside the hub, detouring around the finitely many singular preimages on the normalization. Formula (4) converts the fibre-stem generation into generation by exactly those source-compatible tube connectors.
 
 Thus
-[
-G=pi_1(mathbf C^2-C_delta)
-=
-langle K_0,K_+,K_-angle 	ag{7}
-]
-in the same source frame used by (2). Equations (2) and (7) contradict transitivity of the original connected (mu>1) complement cover. This proves Theorem A at the imported source scope.
+
+```text
+G = pi_1(C^2 - C_delta) = < K0, K_+, K_- >.             (7)
+```
+
+in the same source frame used by (2). Equations (2) and (7) contradict transitivity of the original connected `mu > 1` complement cover. This proves Theorem A at the imported source scope.
 
 ## 8. Exact infinity bookkeeping
 
-With (w=p^{1/6}) on the monic formal branch,
-[
-q_delta=
-operatorname{Pol}_{>0}left(
-w^9+left(-rac{15}{64}-deltaight)w^3-rac32delta,w
-ight). 	ag{8}
-]
-For (delta
-e0), the first five positive exponents not divisible by (m'=3) vanish and the exponent-1 coefficient is nonzero, so these are exact penultimate-level members in the torsion/35 convention. At (delta=0) the family reaches the deepest seed.
+With `w = p^(1/6)` on the monic formal branch,
+
+```text
+q_delta =
+  Pol_>0 [
+      w^9
+    + (-15/64 - delta) w^3
+    - (3/2) delta w
+  ].                                                       (8)
+```
+
+For `delta != 0`, the first five positive exponents not divisible by `m' = 3` vanish and the exponent-1 coefficient is nonzero, so these are exact penultimate-level members in the torsion/35 convention. At `delta = 0` the family reaches the deepest seed.
 
 This bookkeeping uses the actual six-sheet projection; no reduced two-direction shadow is substituted.
 
@@ -212,17 +263,18 @@ This bookkeeping uses the actual six-sheet projection; no reduced two-direction 
 
 Two exact failures are part of the theorem package:
 
-1. the untilted-strip claim fails at (delta=(31/1728)i), but the tilted construction proves the required disks there;
-2. the smooth/cyclic-hub premise fails at (delta=-3/64), but the group-valued hub construction still works.
+1. the untilted-strip claim fails at `delta = (31/1728)i`, but the tilted construction proves the required disks there;
+2. the smooth/cyclic-hub premise fails at `delta = -3/64`, but the group-valued hub construction still works.
 
 These are geometric controls, not Keller counterexamples.
 
-**Residual.** No reduction is proved from an arbitrary special-infinity member to this projection shape or parameter domain. General (N=m'r), arbitrary complex wiring, the heavy finite-singularity residual
-[
-delta_{m bad}ge s-2-lfloor(s-1)/rfloor,
-]
-and the (
-u_1=0) tail residual from torsion/48 remain open outside the families already covered by the repository's other author/reviewed packets.
+**Residual.** No reduction is proved from an arbitrary special-infinity member to this projection shape or parameter domain. General `N = m' r`, arbitrary complex wiring, the heavy finite-singularity residual
+
+```text
+delta_bad >= s - 2 - floor((s-1)/r),
+```
+
+and the `nu_1 = 0` tail residual from torsion/48 remain open outside the families already covered by the repository's other author/reviewed packets.
 
 No unrestricted JC2 conclusion and none of the four inverse identities from `docs/target.md` is asserted here.
 
@@ -237,4 +289,4 @@ A fresh reviewer should reconstruct, in order:
 5. the composition into the reviewed source consumer (1)--(2);
 6. the infinity-level statement (8).
 
-The existing exact checker in the author packet passed 84 algebraic/regression assertions, but computation does not independently certify the topology or source interfaces.
+The exact checker in this packet replayed 84 algebraic/regression assertions. That computation does not independently certify the topology or the imported source interfaces.
