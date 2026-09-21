@@ -1,0 +1,52 @@
+CI-04c fresh independent review receipt
+Date: 2026-09-22 Europe/Vienna
+No author/PLAN/graph/ledger files edited. No commit, push, full gate, or Lean run.
+
+FROZEN AUTHOR INPUT
+requested handoff base: 84f723efcc328809461cc15d68ddd2a7e3c7a6a7
+concurrent integration commit: 92613dd3348570447f754c31dd2de2d402e4a108
+four-file addition patch sha256: 388911efb0cac896643841ece02ec1d3ffcb9fd4a1ef036d876180b721c932d8
+file sha256 values are recorded in review.md.
+
+INDEPENDENT ORACLE
+source: review-luna-20260922/independent_oracle.py
+sha256: 67a49753574c3e71426d68a34fc447fa0ad5895fa39003a938b6d4c78806eb9d
+command:
+  python3 -m py_compile research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/review-luna-20260922/independent_oracle.py
+  python3 research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/review-luna-20260922/independent_oracle.py
+status: both commands exited zero; final run 25.1 s; FAILS 0 []
+
+MAIN FIXTURE
+PASS tree/roles: r=140, edges=139, C/Ps/Qs/Dd/VF=122/8/8/1/1
+PASS fibre/section rows; A2=B2=0; A.B=16
+PASS adjunction and ramification labels; effective R; corner resonance
+PASS corrected max and both-large pole counts: bp=bq=8; pole sums 16,16
+PASS VF contract: one attached negative-definite [-3] cluster
+PASS strict budget: e=5 and 1<=5<=15; common D slope 9:9
+PASS all 122 star rows and summed star identity
+PASS genus: K.A=K.B=12, so g=g'=7
+PASS K2=-130=10-r
+PASS signature=(1,139,0), det=-1
+PASS L0 rank 138, negative, disc=256=16^2
+PASS independent blowup ledger: 141 legal boundary blowups, 2 legal boundary blowdowns,
+  final graph/self-intersections/lambda labels equal the table
+
+CONTROLS
+M1 positive control: all generic checks pass (det=+1, complement disc=-1)
+mu=3 negative control: exactly unimodularity and K2=10-r fail
+mutations: D-lambda/adjunction, section pole/fibre rows, VF weight/contract,
+  and D-weight/unimodularity are each rejected
+
+AUTHOR CONSISTENCY CHECK (not independent)
+python3 .../CI-04c-discriminant-induction/verify_counterconfiguration.py
+status: exit zero; author output FAILS 0 [] and metrics agree.
+
+FIRST RUN NOTE
+The first fresh-oracle run had a name-keyed sparse-vector conversion bug in
+the complement Gram routine and over-applied the fixture-specific det=-1 /
+positive-disc signs to M1. After dense conversion and generic sign/formula
+separation, main and controls pass. This was an oracle implementation bug,
+not a defect in the certificate.
+
+WRITING CHECK
+python3 /Users/ert/code/prompts/scripts/check-headings.py review.md: PASS

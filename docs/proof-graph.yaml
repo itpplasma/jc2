@@ -201,6 +201,43 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/CI-04b-joint-pole-sections/review-luna-repair-20260921/review.md
   - research/unblock-round-20260920/torsion/workers-20260921/CW-two-writings/review-luna-20260921/ci04b-scope-followup.md
 
+- id: CI_20260922_JOINT_DISCRIMINANT_COUNTERCONFIGURATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/review-luna-20260922/review.md
+  lane: SPECIAL-INFINITY
+  depends_on:
+  - CI_20260921_JOINT_POLE_SECTION_SKELETON
+  statement: >-
+    Test whether the reviewed CI-04b numerical skeleton, fibre and
+    adjunction identities, source budgets and unimodular boundary force the
+    orthogonal discriminant to differ from mu squared in arbitrary degree.
+  result: >-
+    A fresh independent reconstruction passes an explicit mu=16,
+    140-vertex counterconfiguration with 122 corners, eight P-pole sections,
+    eight Q-pole sections, one D vertex and one noncontractible VF cluster.
+    It satisfies every reviewed CI-04b numerical condition, has
+    signature (1,139), det(L)=-1, K^2=10-140, and the integral orthogonal
+    complement has negative-definite Gram form and discriminant
+    256=mu^2. An independent 141-blowup/two-blowdown ledger realizes the
+    weighted tree as an SNC compactification with retained open A^2.
+    Therefore the proposed universal numerical discriminant obstruction is
+    false, including in the stronger both-large pole-count subcase.
+  boundary: >-
+    This is a numerical and boundary-surface counterconfiguration, not a
+    Keller pair. The two effective isotropic lattice vectors have not been
+    realized as simultaneous base-point-free polynomial pencils, functions
+    on the open plane, or a constant-Jacobian map. It neither proves nor
+    disproves JC2. A larger abstract lattice search is retired; reopening
+    requires a source-faithful obstruction or realization using precisely
+    the missing polynomial-pencil, coframe or Keller data.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/01-frontier.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/build_counterconfiguration.py
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/verify_counterconfiguration.py
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/review-luna-20260922/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/review-luna-20260922/independent_oracle.py
+
 - id: CI_20260921_TWO_WRITINGS_LINE_MONODROMY
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/unblock-round-20260920/torsion/workers-20260921/CW-two-writings/review-luna-20260921/followup-review.md

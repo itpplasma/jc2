@@ -6041,6 +6041,32 @@ printed caps for the both-large subcase, all local-identity survivors fail
 unimodularity. CI-04b excludes no Keller source and special infinity remains
 open.
 
+## CI-04c joint-discriminant counterconfiguration, 22 September 2026
+
+Fresh Luna review independently reconstructs and passes the exact
+140-vertex certificate at its stated numerical scope. With `mu=16`, the SNC
+boundary has 122 corners, eight P-pole sections, eight Q-pole sections, one D
+vertex and one noncontractible VF cluster. It satisfies every reviewed
+CI-04b numerical condition, while
+
+    det(L)=-1,
+    signature(L)=(1,139),
+    K^2=10-140,
+    disc(<A,B_Q>^perp)=256=mu^2.
+
+An independent operation ledger realizes the weighted tree by 141 boundary
+blowups and two legal boundary blowdowns from the line at infinity, retaining
+the open `A^2`. This refutes the proposed universal implication from the
+CI-04b numerical conditions to a discriminant mismatch, including inside the
+stronger both-large pole-count subcase.
+
+The certificate supplies no simultaneous base-point-free pencils, no pair of
+polynomial functions on the retained plane and no constant-Jacobian map.
+Those missing data are now the live source-faithful distinction. Larger
+abstract lattice searches are retired unless they test a new invariant forced
+by one of those data; the counterconfiguration neither proves nor disproves
+JC2.
+
 ## CW two-writings line relation, 21 September 2026
 
 Fresh Luna review passes the repaired line-monodromy lemma.  In one genuine
