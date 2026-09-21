@@ -62,6 +62,41 @@ normalizer and cap claims in that packet were not reviewed. This reviewed
 source identity is now the base for the separate H_B residue-correction
 candidate; it is not itself a same-frame producer or universal exclusion.
 
+## Route A: C-to-trace experiment and next exact test
+
+User-requested author packet:
+`research/route-A-20260921/CA-663c97d4-astra/`.
+The two proofs and 538-check executed control suite are frozen in `handoff.md`;
+all new claims remain AUTHOR-PROOF pending fresh independent reconstruction.
+The current C, H_B, union, ACQ and T123 owners retain their files and tasks.
+
+The packet identifies `J_i` with the pushforward divisorial different, but
+finds a decisive limitation: under exact C/126 branch separation the actual
+retained ideals already satisfy
+
+    I_k S_hat subset (f^k,g^k) S_hat
+
+for every k and full analytic branch partition, before the codifferent is
+introduced. The proposed global sum of these all-k containments therefore
+supplies no new ramification inequality. Do not escalate k or relabel this
+saturated test as a new source obstruction. Other global A mechanisms are
+not refuted.
+
+**Next review:** reconstruct packet 01's retained-ideal/base-change argument
+and packet 02's Artin-trace pole calculation separately. The latter yields a
+smaller exact endpoint: for ONE missing prime of residue degree one and
+normal index a, regularity of `Tr(x^a)` and `Tr(y^a)` forces finiteness and all
+four inverse identities. That regularity is still OPEN. Its later one-cusp
+R1 equality application is not covered by the Sections 1--4 review above.
+
+**Next discovery after that review:** prove this two-trace regularity from
+whole-plane polynomiality using an identity not implied by the saturated
+multibranch tests, or supply a different source-global A obstruction. Retain
+all residue degrees and competing polar factors in any broader extension.
+The C0 trace-zero closed-lift/multiplicative-trace-image boundary is unchanged.
+`handoff.md` supplies proposed graph/route-ledger entries, not a second graph;
+no existing reviewed status or unrestricted terminal verdict is promoted.
+
 ## 1. What one complete proof still needs
 
 | Head | Exact current target | Status |
@@ -199,7 +234,7 @@ producer is still a separate consumer input.
 
 BP21-06: actual action descent across ONE specialization wall, with a proved map direction, explicit kernel, retained marking, and original-ledger transfer. No blanket isotopy or specialization arrow is assumed. Start only when a frozen wall provides those maps.
 
-BP21-07: an actual relative chain/attaching-map test beyond scalar Euler, on ONE existing cycle packet. A class must survive all remaining attachments; an arbitrary Fox matrix, guessed plumbing or subcomplex cycle is not an obstruction. Continue only if it distinguishes cases not separated by existing C4/Euler/boundary constraints.
+BP21-07: an actual relative chain/attaching-map test beyond scalar Euler, on ONE existing cycle packet. A class must survive all remaining attachments; an arbitrary Fox matrix, guessed plumbing or subcomplex cycle is not an obstruction. Continue only if it distinguishes cases not separated by existing C4/Euler/boundary constraints; otherwise park the reformulation.
 
 Do not run seven new broad workers. Protect promising work after falsification and use exact mathematical checkpoints. The existing approximate 40/35/20/5 R1/special-infinity/union/T123 orientation is not automatically changed by these proposals; the first new review is a small cross-cutting exception with an immediate consumer.
 
