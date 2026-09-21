@@ -10296,6 +10296,9 @@ nodes:
     exported B5 presentation algebra. C/104--115 add the reviewed seed
     geometry, actual peripheral words, local retained Euler and degree-five
     composition under explicit certified-library/classical imports.
+    C/129--135 and C/139 now extend that first-E6 exclusion to every n>=5
+    in its exact one-E6/otherwise-ordinary graph-dual stratum, after the
+    marked local-core repair and independent dependency-closure check.
     Torsion/27--31 extend universal cusp-space and nonprimitive claims at
     AUTHOR scope. C/117--121 record independent scope corrections: the
     translate diagonal is a divisor, member identification needs a repaired
@@ -10304,8 +10307,8 @@ nodes:
     T123/04 adds author deck-divisibility and joint boundary Euler tests.
   boundary: >-
     The root remains OPEN.  The live geometry gaps are the actual mixed-braid
-    kernel/source-factorization for reducible unions after C/98--99; the
-    higher-degree E6 local-specialization/propagation adapter; the unreviewed
+    kernel/source-factorization for reducible unions after C/98--99; higher
+    or multiple E6 and other nonordinary degenerations; the unreviewed
     universal-space/member bridges and degenerate Sigma-loci; arbitrary
     nonlinear singularity strata; special-infinity/nonordinary m'>1 cases;
     and combinations thereof. Seven degree types or sampled strata do not
@@ -10427,11 +10430,11 @@ nodes:
   - research/frontier-global-20260920/C/99-vertical-product-countercontrol-review.md
 
 - id: C_20260921_FIRST_E6_GEOMETRIC_ADAPTER
-  status: OPEN
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/139-luna-final-first-e6-dependency-check.md
   lane: UNBLOCK-TOPO
   depends_on:
-  - C_20260921_FIRST_E6_PUNCTURED_SUPPORT
+  - C_20260921_GENERIC_MARKED_BRAID_SLICE
   - C_20260921_E6_EXPORTED_PRESENTATION
   - C_20260921_E6_PERIPHERAL_WORD_ALGEBRA
   - C_20260921_DEGREE_FIVE_E6_EXCLUSION
@@ -10449,11 +10452,14 @@ nodes:
     C/102--103 give centralizer algebra; C/104--112 now independently supply
     the seed source, actual path/word certification and local retained Euler.
     C/113--115 give the degree-five composition and its source/import audit.
+    C/129--133 supply the all-degree stratum, marked local-core repair,
+    root induction and far-root peripheral proof with separate fresh reviews.
+    C/139 verifies the dependency closure and absence of circular propagation.
   boundary: >-
-    The seed is not an all-degree theorem. The higher-degree author proof
-    needs the local compact-core/isotopy lemma identified by fresh review;
-    its repaired form and the complete composition require review. The
-    classical/certified-software trust boundary is not a Lean certificate.
+    Exactly one double root of f'', all other roots simple, and one E6 with
+    only ordinary remaining cusps/nodes at distinct target points. No
+    arbitrary degeneration or reducible union. Classical and certified
+    software imports remain explicit; this is not a Lean certificate.
   files:
   - research/frontier-global-20260920/C/92-first-e6-euler-window.md
   - research/frontier-global-20260920/C/94-e6-b5-punctured-support.md
@@ -10463,6 +10469,29 @@ nodes:
 
   - research/frontier-global-20260920/C/102-e6-peripheral-centralizer.md
   - research/frontier-global-20260920/C/103-luna-review-e6-peripheral-centralizer.md
+
+  - research/frontier-global-20260920/C/129-general-first-e6-geometry.md
+  - research/frontier-global-20260920/C/130-luna-review-general-e6-root.md
+  - research/frontier-global-20260920/C/131-first-e6-local-core-repair.md
+  - research/frontier-global-20260920/C/132-luna-review-e6-local-core.md
+  - research/frontier-global-20260920/C/133-luna-review-general-e6-peripheral.md
+  - research/frontier-global-20260920/C/139-luna-final-first-e6-dependency-check.md
+  - research/frontier-global-20260920/C/check_general_first_e6.py
+
+- id: C_20260921_ALL_DEGREE_FIRST_E6_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/139-luna-final-first-e6-dependency-check.md
+  depends_on:
+  - C_20260921_FIRST_E6_GEOMETRIC_ADAPTER
+  - C_20260921_FIRST_E6_PUNCTURED_SUPPORT
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260920_BRAID_STRAND_IMAGE_OBSTRUCTION
+  statement: For every n>=5 the complete graph dual of a degree-n polynomial with exactly one E6 point and otherwise ordinary cusps/nodes in the stated double-critical-root stratum is excluded as a nontrivial Keller nonproper divisor, including invertible affine target images.
+  boundary: C/134--135 retain their earlier conditional headers; C/139 discharges the repaired geometric dependency under the explicit classical/computational contracts. No higher-flex, multiple-E6, general nonordinary, reducible or unrestricted JC2 conclusion.
+  files:
+  - research/frontier-global-20260920/C/134-all-degree-first-e6-exclusion.md
+  - research/frontier-global-20260920/C/135-luna-review-all-degree-first-e6.md
+  - research/frontier-global-20260920/C/139-luna-final-first-e6-dependency-check.md
 
 - id: C_20260921_DEGREE_FIVE_E6_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE

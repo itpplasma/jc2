@@ -424,10 +424,14 @@ integration responsibility.
    C/115 corrects printed SIROCCO theorem
    typos; the actual validator uses subtraction. These are computer-assisted
    paper proofs under the recorded library/classical imports, not Lean.
-   The all-degree extension is separate: fresh review requests a compact
-   quartic-core/isotopy lemma before the local specialization kernel can
-   be used. Astra owns that repair; a separate Luna reviews the higher-degree
-   peripheral construction. No all-degree E6 promotion follows from the seed.
+   C/129--135 and C/139 now close the ALL-DEGREE first-E6 graph-dual
+   stratum at reviewed paper-proof scope: the marked compact-core repair,
+   root induction, far-root peripheral construction and full dependency
+   composition pass separately. The exact scope is one E6, all other
+   singularities ordinary cusps/nodes at distinct points, n>=5, and the
+   complete divisor. Do not re-prove this stratum. Higher/multiple E6 and
+   arbitrary nonordinary curves remain open; declared classical/software
+   imports have not become Lean certificates.
 4. **Universal geometry, Fable; independent intake, Codex/Luna.**
    Torsion/27--28 now claim universal cusp-cell groups and identification
    of ordinary members at AUTHOR scope. Torsion/29 gives seven E6-plus-node
