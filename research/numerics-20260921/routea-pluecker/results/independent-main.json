@@ -1,0 +1,43 @@
+{
+  "arithmetic": "QQ exact via Sage/libSingular",
+  "payload_sha256": "8789a3c528f43fb71ec2d6019445d0d1c329e48787cc227c7d48c8e9c6a9f761",
+  "result": {
+    "a": 2,
+    "all_reconstructed_basis_integral": true,
+    "ambient_dim": 15,
+    "ambient_positive_bracket_xy": 1,
+    "constraint_rank": 4,
+    "constraint_rows": 4,
+    "degree": 4,
+    "equations": 58,
+    "integral_basis_tz": [
+      "1",
+      "-z",
+      "t^3*z + t^2",
+      "t^2*z + t",
+      "t*z + 1",
+      "t^6*z^2 + 2*t^5*z + t^4",
+      "t^5*z^2 + 2*t^4*z + t^3",
+      "t^4*z^2 + 2*t^3*z + t^2",
+      "t^9*z^3 + 3*t^8*z^2 + 3*t^7*z + t^6",
+      "t^8*z^3 + 3*t^7*z^2 + 3*t^6*z + t^5",
+      "t^12*z^4 + 4*t^11*z^3 + 6*t^10*z^2 + 4*t^9*z + t^8"
+    ],
+    "integral_dim": 11,
+    "linear_span": {
+      "augmented_rank": 21,
+      "bracket_count": 55,
+      "bracket_rank": 21,
+      "constant_in_linear_span": true,
+      "output_dim": 58
+    },
+    "m": 2,
+    "transported_groebner_basis": [
+      "1"
+    ],
+    "transported_groebner_is_unit": true,
+    "variables": 22
+  },
+  "sage": "SageMath version 10.9, Release Date: 2026-05-04",
+  "schema": "1"
+}

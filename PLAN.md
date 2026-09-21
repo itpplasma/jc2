@@ -34,7 +34,15 @@ The exact proof graph/reviews govern evidence, not this table. This rewrite prom
 
 **Literal K38 packet.** `R1-k38-full-factorisation/` now has an independent full-relator/piece-relator and exact free-group generation reconstruction. Preserve the literal-member result at its computational/source-adapter scope. The review still distinguishes one Sirocco geometric factorization implementation from an independently constructed braid computation; no universal R1 theorem follows. Do not reopen its old word gap from a stale plan.
 
-**Rank-zero forcing.** `R1-TUBE/rank-one-normalizer-2d525063-astra/` remains AUTHOR. It proposes rank-zero forcing in the smooth one-prime sector and end-factorization constraints, with new genus/retained-action adapters requiring fresh review. Keep its author and requested independent review separate; no low-I or rank-one theorem is extended by this plan.
+**Rank-zero forcing.** Fresh independent review plus focused repair now passes
+`R1-TUBE/rank-one-normalizer-2d525063-astra/` at its exact H1--H3 actual-source
+scope. It excludes the smooth one-prime residue-one coprime R1 sub-sector in
+which the finite normalization has rank one at every finite point of the
+missing prime. Equivalently, a survivor satisfying H1--H2 must contain a
+rank-zero point. This does not exclude that rank-zero residual, weaken the
+actual C/201--202/C126 boundary/cap hypotheses, or extend to multiple primes,
+higher residue degree, singular normalizers, reducible support or special
+infinity. The packet's all-index rank-zero family remains a non-Keller control.
 
 **Active A integrality lane.** `research/route-A-20260921/CI-37e70a97-astra/` is already owned and tests separated chart components plus the exact Jacobian for a monic integrality certificate. Its directory prefix CI is not this plan's special-infinity package code. Preserve this task and its rank-zero/contracted-chart controls. The claim is in progress, not a theorem or new source exclusion. A second worker must take a complementary coframe/class target rather than duplicate its calculation.
 
@@ -47,11 +55,13 @@ counterpassport at `mu=7,r=0`: source ledger, same-frame commutators, joint
 transitivity and both signed-incidence tests all hold, but retained sets are
 disjoint and leak exceeds budget. Do not raise `mu`; add actual carrier data.
 The first CR run extracts an all-`e` integral-normalizer recurrence with
-`Pi_(e-1)=0`, so raising `e` in that class is retired; independent review is
-in progress. The first AT linear-coframe run finds an explicit two-bracket
-identity for `1`, so larger linear rank tables are retired; independent review
-is in progress and any successor must impose nonlinear decomposability plus
-actual normalization/etale data. Use `uv` for reproducible Python environments
+`Pi_(e-1)=0`, so raising `e` in that class is retired; independent review
+passes that calibration at exact scope. The first AT linear-coframe run finds
+an explicit two-bracket identity for `1`, so larger linear rank tables are
+retired; independent review passes it. Its first nonlinear successor finds
+that the degree-four pure-collar bracket fibre contains `1` linearly but has
+empty decomposable fibre. That bounded result also passes review, but carries
+no actual-normalization adapter. Use `uv` for reproducible Python environments
 and Homebrew only for justified native solvers, recording versions and locks.
 
 ## 4. Active queue and ownership transition
@@ -100,11 +110,16 @@ passes the exact claim and source applicability. Current order:
    bounded rank certificate. This kills the proposed linear functional, not
    the single-bracket problem. A successor must impose nonlinear
    decomposability/Pluecker rank one and the actual one-prime, globally etale
-   plane data; no larger linear rank table is admissible.
+   plane data; no larger linear rank table is admissible. The reviewed first
+   Pluecker test gives a unit ideal in the degree-four pure collar after the
+   linear fibre first becomes nonempty. The next step is a source-faithful
+   valuation/initial-form theorem or adapter, not a higher arbitrary cutoff.
 5. **CC gets one actual-carrier augmentation, not a larger permutation run.**
-   Add paired source intersections, boundary equations or one complete
-   complement word to the `mu=7` counterpassport and test whether that single
-   datum kills it.
+   The first paired affine intersection matrix does not kill the `mu=7`
+   counterpassport and is not one actual carrier: it remains uncoupled from
+   the permutation action. The next admissible datum is one source-derived
+   complete based complement word, or an equivalent degree-seven
+   normalization/monodromy coupling including infinity data.
 
 CI-03/04, CV coverage and EN remain queued. All other BP23 proposals wait
 until they beat one of these five on direct consumer reach or falsify a live
