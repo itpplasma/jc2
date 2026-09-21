@@ -11227,6 +11227,58 @@ nodes:
   - research/frontier-global-20260920/C/check_heavy_r1_tube_frame.py
   - research/frontier-global-20260920/C/285-luna-review-heavy-r1-tube-frame-repair.md
 
+- id: C_20260921_ALL_COPRIME_CANONICAL_RIGIDITY
+  status: AUTHOR-PROOF
+  review: pending
+  depends_on:
+  - C_20260921_NONORDINARY_FIXED_PROFILE_MEMBER_ADAPTER
+  - C_20260921_CONDUCTOR_DELTA_SOURCE_FLOOR
+  statement: >-
+    For every coprime monic degree pair 2<=r<s in the full canonical conductor
+    family, nonrigidity forces cyclic complement after the reviewed member
+    transfer, with no projection-monodromy, indecomposability or exceptional-
+    group hypothesis. Hence any nonabelian survivor is canonical rigid R1 and
+    satisfies delta_bad>=s-1-floor((s-1)/r).
+  result: >-
+    The candidate replaces the old pair/triple monodromy split by a generic
+    parallel-slice argument: persistent finite triple concurrence is ruled out
+    by the fixed local profile/birationality constraints; Oka--Sakamoto gives
+    the marked parallel-factor product; actual block-moving loops fuse the
+    normal commuting factor images, making the universal group cyclic.
+  boundary: >-
+    AUTHOR only. Independent review must check the no-persistent-triple
+    analytic profile argument, natural marked product/Hopfian step, actual
+    block-fusion loops and unchanged C/265--266 member transfer. It does not
+    exclude rigid R1, special/noncoprime infinity or reducible supports.
+  files:
+  - research/frontier-global-20260920/C/canonical-parallel-slice-rigidity-20260921.md
+  - research/frontier-global-20260920/C/check_parallel_profile_20260921.py
+  - research/frontier-global-20260920/C/projection-rigidity-integration-20260921.yaml
+
+- id: C_20260921_HEAVY_R1_TUBE_FRAME_GENERATION
+  status: OPEN
+  review: pending
+  depends_on:
+  - C_20260921_HEAVY_R1_TUBE_FRAME_OBSTRUCTION
+  statement: >-
+    For every surviving complete irreducible node-plus-unibranch rigid-R1
+    divisor, prove that the bad-point local groups whiskered through the SAME
+    actual normal-tube connectors used by C/284--285 jointly generate the
+    actual complement permutation image.
+  result: >-
+    This is the exact missing producer for the reviewed heavy-R1 source
+    consumer. A proof immediately gives a common retained fixed sheet for a
+    supposedly transitive degree-mu>1 action and excludes that profile.
+  boundary: >-
+    Arbitrary Zariski--van Kampen connectors followed by independent
+    rewhiskering are insufficient; C/285's S3 control disproves that move.
+    Conductor weight, normal generation, an unbased incidence graph or the
+    same finite permutation image do not discharge this node. Extend to
+    multibranch bad points only if an actual surviving template requires it.
+  files:
+  - research/frontier-global-20260920/C/284-heavy-r1-tube-frame-repair.md
+  - research/frontier-global-20260920/C/285-luna-review-heavy-r1-tube-frame-repair.md
+
 - id: C_20260921_HIGHER_NONORDINARY_COMPONENT_FRONTIER
   status: OPEN
   review: pending
@@ -11234,68 +11286,39 @@ nodes:
   depends_on:
   - C_20260921_ORDINARY_COPRIME_EXCLUSION
   - C_20260921_ALL_DEGREE_FIRST_E6_EXCLUSION
-  - C_20260921_MISSING_BRANCH_SEPARATION
-  - C_20260921_TWO_A4_SEPTIC_EXCLUSION
-  - C_20260921_CUSP_A4_QUINTIC_EXCLUSION
-  - C_20260921_BALANCED_TRIGONAL_EXCLUSION
-  - C_20260921_ADJACENT_TRIGONAL_EXCLUSION
   - C_20260921_CONDUCTOR_DELTA_SOURCE_FLOOR
   - C_20260921_ONE_FIBRE_R2_SOURCE_EXCLUSION
   - C_20260921_CANONICAL_CONDUCTOR_R2_COLLAPSE
   - C_20260921_INDECOMPOSABLE_CONDUCTOR_DICHOTOMY
   - C_20260921_HEAVY_R1_TUBE_FRAME_OBSTRUCTION
+  - C_20260921_ALL_COPRIME_CANONICAL_RIGIDITY
+  - C_20260921_HEAVY_R1_TUBE_FRAME_GENERATION
   statement: >-
-    Exclude every remaining primitive irreducible component with higher,
-    multiple or otherwise nonstandard nonordinary intrinsic singularities,
-    or reduce it to a reviewed marked core consumed by the source-Euler/braid
-    machinery.
+    Close the remaining coprime irreducible nonordinary frontier by reducing
+    every nonabelian member to rigid R1 and then producing source-faithful
+    same-tube joint generation for the bad-point local groups.
   result: >-
-    Ordinary coprime node/cusp geometry and the exact first-E6 graph-dual
-    stratum are closed. Torsion/29 supplies author/scoped Z certificates for
-    several A4, tacnode, triple and E6-plus-node strata, but no reviewed
-    universal classification follows from those samples. Torsion/34--36
-    adds author interpolation/jet candidates. C193--194 repairs /34's
-    exact criterion to require pair separation as well as triple rank.
-    Theorem M's new independent audit passes evaluation surjectivity but
-    requires repairs to the universal fibre/H1 and member-identification
-    interfaces. C/264--266 supplies the uniform canonical-conductor floor
-    2*delta_bad>=s-1 for every nonabelian survivor at its fixed-profile
-    scope. C/283 independently passes the stronger indecomposable-projection
-    dichotomy: unordered-triple homogeneity is unnecessary, and every
-    nonabelian survivor in the canonical reviewed member-transfer scope is
-    rigid R1 with delta_bad>=s-1-floor((s-1)/r). Decomposable projections and
-    the rigid R1 source contradiction remain open. C/284--285 provide the
-    uniform source consumer for node-plus-unibranch R1 profiles: local groups
-    whiskered through one actual normal tube share a retained fixed sheet and
-    cannot jointly generate. Producing joint generation in exactly that frame
-    is the remaining geometric bridge. The full affine (3,7)
-    two-finite-A4 stratum and the finite
-    A2+A4 degree-(3,5) stratum are now excluded for nontrivial Keller sources
-    by C203--210/C213 using polynomial normal forms and original-source
-    Euler. C214--223 extends this to the whole balanced (3,3k+1),
-    two-A_(2k) family by one normal form, ODE and real-corridor theorem
-    for all k>=1. Other torsion/37 examples remain scoped candidates,
-    not a universal coverage theorem.
+    Ordinary coprime and first-E6 sectors plus large trigonal families are
+    reviewed closed. C/264--266 gives the conductor floor; C/267--268 removes
+    polynomial R2/canonical rank-two escape. C/283 independently removes the
+    unordered-triple hypothesis for every indecomposable projection. C/284--285
+    gives the uniform source consumer: in one actual normal-tube frame the
+    bad unibranch local groups share a retained fixed sheet and therefore
+    cannot jointly generate a nontrivial transitive action. The new all-coprime
+    canonical-parallel-slice theorem would remove the remaining decomposable
+    and exceptional projection split entirely, but is AUTHOR pending review.
   boundary: >-
-    Higher or multiple E6, higher flexes, exceptional moduli and other
-    nonlinear strata remain. Generic or fixed-p certificates do not establish
-    arbitrary source coverage. Conductor weight and arbitrary-connector
-    generation do not supply tube-compatible joint generation; nonabelianity
-    does not force a deficient root triple alone.
+    Two gates remain on the shortest path: independent review of the
+    all-coprime canonical-rigidity candidate, and the OPEN same-tube joint
+    generation producer. If the candidate passes, projection-monodromy
+    classification, decomposable/exceptional case enumeration and further
+    degree cutoffs are retired from the primary coprime route. Multibranch
+    bad points and special/noncoprime infinity stay separate.
   files:
-  - research/unblock-round-20260920/torsion/29-fixed-p-linear-strata-nonordinary-members.md
-  - research/unblock-round-20260920/torsion/34-exact-criterion-and-single-point-strata-theorem.md
-  - research/unblock-round-20260920/torsion/36-interpolation-theorem-any-configuration.md
-  - research/unblock-round-20260920/torsion/37-rigid-vertical-configurations-enumeration.md
-  - research/frontier-global-20260920/C/200-luna-review-theorem-m.md
-  - research/frontier-global-20260920/C/194-luna-review-line-slice-repair.md
-  - research/frontier-global-20260920/C/126-luna-review-t123-branch-separation.md
-  - research/frontier-global-20260920/C/139-luna-final-first-e6-dependency-check.md
-  - research/frontier-global-20260920/C/indecomposable-conductor-dichotomy-20260921.md
   - research/frontier-global-20260920/C/283-luna-review-indecomposable-conductor-dichotomy.md
+  - research/frontier-global-20260920/C/canonical-parallel-slice-rigidity-20260921.md
   - research/frontier-global-20260920/C/284-heavy-r1-tube-frame-repair.md
   - research/frontier-global-20260920/C/285-luna-review-heavy-r1-tube-frame-repair.md
-
 - id: C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER
   status: OPEN
   review: pending
@@ -11416,60 +11439,77 @@ nodes:
   - research/unblock-round-20260920/torsion/42-deepest-special-infinity-normal-form.md
   - research/frontier-global-20260920/C/286-luna-review-deepest-uniform-r3.md
 
+- id: C_20260921_ROOTUNITY_CERTIFIED_MARKED_GENERATION
+  status: AUTHOR-PROOF
+  review: pending
+  depends_on:
+  - C_20260921_ROOTUNITY_TWO_MERIDIAN_CONTROL
+  - C_20260921_REDUCIBLE_JOINT_GENERATING_CORE
+  statement: >-
+    For the surviving root-of-unity intersecting pair, four explicitly
+    certified based parameter loops give exact six-strand braid relations from
+    which two ORIGINAL positive component meridians generate the actual affine
+    complement; C/273--274 then excludes the pair for mu>1.
+  result: >-
+    Exact rational Rouche bounds certify the root paths/configuration-space
+    isotopies. The checked inverse Artin action derives two commutators and
+    solves every fibre meridian in the selected pair; the direct affine
+    van Kampen argument keeps the same based frame and adding further actual
+    relations cannot destroy generation.
+  boundary: >-
+    AUTHOR only pending fresh independent review of the Rouche-to-isotopy
+    bridge, braid convention, common-frame word deductions and source
+    composition. This is a bounded intersecting-union calibration, not
+    universal intersecting nongraph coverage.
+  files:
+  - research/frontier-global-20260920/C/rootunity-zvk-20260921/02-certified-marked-generation-and-source.md
+  - research/frontier-global-20260920/C/rootunity-zvk-20260921/certify_paths.py
+  - research/frontier-global-20260920/C/rootunity-zvk-20260921/check_marked_generation.py
+  - research/frontier-global-20260920/C/rootunity-zvk-20260921/check_certificate_controls.py
+
 - id: C_20260921_REDUCIBLE_NONGRAPH_CONTACT_TREE_FRONTIER
   status: OPEN
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260921_ALL_CONTACT_CUBIC_FIRST_E6_UNIONS
-  - C_20260921_CYCLIC_INFINITY_CONTACT_CONTROL
   - C_20260920_SIMULTANEOUS_NORI_LEDGER
   - C_20260921_NODAL_UNION_CONTACT_TREE
-  - C_20260921_NODAL_HIGH_CONTACT_CONTROL
-  - C_20260921_DISJOINT_QUADRATIC_NODAL_ADAPTER
-  - C_20260921_CHEBYSHEV_ENDPOINT_SUPPORT
-  - C_20260921_DISJOINT_QUADRATIC_NODAL_EXCLUSION
-  - C_20260921_MARKED_SPIDER_SUPPORT
-  - C_20260921_NODAL_SPIDER_GEOMETRIC_PRODUCER
   - C_20260921_REDUCIBLE_UNIBRANCH_SATURATION
   - C_20260921_REDUCIBLE_JOINT_GENERATING_CORE
   - C_20260921_PAIRWISE_DISJOINT_REDUCIBLE_EXCLUSION
+  - C_20260921_ROOTUNITY_TWO_MERIDIAN_CONTROL
+  - C_20260921_ROOTUNITY_CERTIFIED_MARKED_GENERATION
   statement: >-
-    Exclude reducible complete divisors containing nongraph components by an
-    actual source-action/generating-core construction or a simultaneous
-    resolution/contact-tree inequality that retains finite transversality
-    centres and the true infinity tree.
+    Exclude every remaining affine-INTERSECTING nongraph complete reducible
+    divisor by producing actual based component-local generators consumed by
+    the reviewed joint-generation/source-Euler obstruction, or by a stronger
+    simultaneous contact-tree source theorem.
   result: >-
-    C/168--185 closes finite unions made from ordinary graph-dual components
-    n>=3 and exact first-E6 graph-dual components n>=5 at arbitrary finite
-    mutual-contact scope. C/262--263 proves that every total-unibranch point
-    of any complete reduced A1-normalized union has an actual source preimage,
-    so its local action is nontransitive. C/273--274 converts joint based
-    component-local generation into a universal nodal source contradiction.
-    C/186--187 gives an exact nongraph nodal control in
-    which good affine geometry coexists with changing infinity contact, so a
-    naive deformation-to-separated-cores argument is unavailable. C188--190
-    excludes the nodal common-coprime class under the strict finite-pair-
-    intersection bound; the root-of-unity negative-margin control survives
-    that sufficient test. C/275--276 now excludes EVERY complete pairwise-
-    disjoint reducible A1-normalized divisor, using the exhaustive coordinate
-    and connected-ADE alternatives. Only affine-intersecting nongraph unions
-    remain in this frontier; the failed positive-sign packet is unused.
+    C/168--185 closes the reviewed graph-dual mixture scopes. C/262--263 gives
+    total-unibranch saturation and C/273--274 proves that one based smooth
+    local group per component, if jointly generating the actual permutation
+    image, forces a common fixed sheet and contradicts transitivity. C/275--276
+    closes EVERY pairwise-disjoint A1-normalized reducible divisor, so disjoint
+    geometry is no longer live. C/278--279 shows retained/Euler data and
+    normal generation alone do not force the needed based generation. The
+    certified root-unity packet now supplies an AUTHOR exact marked ZvK
+    generation/exclusion for the principal surviving control, pending review.
   boundary: >-
-    Abstract cyclicity of individual nongraph components does not construct
-    jointly generating retained cores, and finite-good geometry alone does
-    not determine the infinity contact tree. The Nori sufficient criterion
-    is reviewed; low-finite-contact/high-infinity-contact coverage is open.
+    The sole live reducible producer is source-faithful BASED joint generation
+    for arbitrary intersecting nongraph unions, especially low-finite-contact
+    / high-infinity-contact configurations. Generalize the marked mechanism,
+    not the root-unity numerical example. Same finite permutation image,
+    unbased incidence, normal generation, or further disjoint-pair work is
+    insufficient.
   files:
-  - research/frontier-global-20260920/C/185-luna-final-cubic-e6-composition.md
-  - research/frontier-global-20260920/C/186-cyclic-infinity-contact-control.md
-  - research/frontier-global-20260920/C/187-luna-review-cyclic-infinity-control.md
-  - research/frontier-global-20260920/C/06-general-nori-ledger.md
-  - research/frontier-global-20260920/C/11-luna-review-general-nori-ledger.md
-  - research/frontier-global-20260920/C/188-nodal-union-contact-tree.md
-  - research/frontier-global-20260920/C/189-luna-review-nodal-contact-tree.md
-  - research/frontier-global-20260920/C/190-luna-review-nodal-contact-controls.md
-
+  - research/frontier-global-20260920/C/273-reducible-generating-core.md
+  - research/frontier-global-20260920/C/274-luna-review-reducible-generating-core.md
+  - research/frontier-global-20260920/C/275-pairwise-disjoint-reducible-exclusion.md
+  - research/frontier-global-20260920/C/276-luna-final-pairwise-disjoint-composition.md
+  - research/frontier-global-20260920/C/278-rootunity-two-meridian-control.md
+  - research/frontier-global-20260920/C/279-luna-review-rootunity-two-meridian-control.md
+  - research/frontier-global-20260920/C/rootunity-zvk-20260921/02-certified-marked-generation-and-source.md
 - id: C_20260921_T123_DECK_BOUNDARY_OBSTRUCTIONS
   status: AUTHOR-PROOF
   review: pending
@@ -13241,6 +13281,21 @@ critical_paths:
     finite contact. C/145--146 removes only the generic-infinity ordinary
     nonprimitive sector. Historical R30 and the old first-E6/mixed-kernel/X_b
     heads remain evidence nodes, not current blockers.
+  fast_finish_review_gates:
+  - C_20260921_ALL_COPRIME_CANONICAL_RIGIDITY
+  - C_20260921_ROOTUNITY_CERTIFIED_MARKED_GENERATION
+  fast_finish_producers:
+  - C_20260921_HEAVY_R1_TUBE_FRAME_GENERATION
+  - C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER
+  - C_20260921_REDUCIBLE_NONGRAPH_CONTACT_TREE_FRONTIER
+  fast_finish_note: >-
+    Run the two review gates immediately. If all-coprime canonical rigidity
+    passes, retire the old projection-monodromy/decomposable/exceptional split
+    from the primary coprime route. The primary proof then has exactly three
+    source producers: same-tube heavy-R1 joint generation, actual N=m'r-sheet
+    special-infinity local-core forcing, and based joint generation for
+    intersecting nongraph unions. Pairwise-disjoint reducible geometry and
+    further degree enumeration are not live finish tasks.
   primary_positive:
   - C_20260921_ORDINARY_COPRIME_EXCLUSION
   - C_20260921_ALL_DEGREE_FIRST_E6_EXCLUSION
@@ -13255,6 +13310,10 @@ critical_paths:
   - DEGREE_ONE_FOUR_IDENTITIES
   - INVERSE_THEOREM
   - LEAN_FULL_JC2
+  - C_20260921_INDECOMPOSABLE_CONDUCTOR_DICHOTOMY
+  - C_20260921_HEAVY_R1_TUBE_FRAME_OBSTRUCTION
+  - C_20260921_PAIRWISE_DISJOINT_REDUCIBLE_EXCLUSION
+  - C_20260921_DEEP_SPECIAL_INFINITY_TANGENCY_CORRIDOR
   fallback_end_topology:
   - C_20260921_RECONSTRUCTED_SOURCE_TRICHOTOMY
   - C_20260921_INTRINSIC_SEIFERT_EMBEDDING_OBSTRUCTION
