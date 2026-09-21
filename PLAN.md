@@ -472,10 +472,13 @@ integration responsibility.
    The new higher-singularities/01 packet is an AUTHOR branch-defect budget
    for actual finite normalizations; the independent T123 lane owns it.
    Its sections 1--3 now pass independently at the full stated boundary
-   interface (C/126). Codex is reviewing a shorter braid-sector consumer:
-   one actual node gives disjoint supports and contradicts pure-braid
-   transitivity, conditional on an actual marked root factorization. This
-   does not assume that a root epimorphism supplies that factorization.
+   interface (C/126). C/136--138 independently pass the shorter braid-sector
+   consumer: one actual node gives W=0, contradicting W>=2 under actual
+   marked root factorization. Without factorization, the single root kernel
+   must act transitively. No peripheral-centralizer or Euler adapter is
+   needed for this consumer. Codex is reviewing its tuple-kernel extension
+   and Fable's generic-union root product; the latter may now suffice without
+   a separate peripheral-product theorem. Fable retains live torsion files.
 
 Only one universal contradiction is required. Complete the primary
 source/Euler mechanism if possible; do not expand the fallback merely to

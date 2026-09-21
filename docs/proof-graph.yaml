@@ -88,6 +88,22 @@ nodes:
   - research/frontier-global-20260920/C/127-ordinary-coprime-exclusion.md
   - research/frontier-global-20260920/C/128-luna-review-ordinary-coprime-exclusion.md
 
+- id: C_20260921_NODE_SUPPORT_BRAID_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/138-luna-review-node-support.md
+  depends_on:
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260920_BRAID_STRAND_IMAGE_OBSTRUCTION
+  - C_20260921_GENERAL_BRAID_SUPPORT_WEIGHT
+  - UNBLOCK_20260920_MONODROMY_BASIC_CONDITIONS
+  statement: An actual Keller action factoring through a marked B_n epimorphism, n>=4, with one actual node mapping to a standard disjoint half-twist pair is impossible in degree greater than one.
+  result: Actual branch separation gives W=0; actual C4 gives pure-braid transitivity and hence W>=2. Without factorization, the single root kernel must instead act transitively.
+  boundary: Uses actual normalization and boundary premises, not arbitrary labelled permutations. No Euler, peripheral centralizer or retained-label descent to blocks is required. A root epimorphism is not assumed injective or a source factorization.
+  files:
+  - research/frontier-global-20260920/C/136-node-support-braid-exclusion.md
+  - research/frontier-global-20260920/C/137-node-kernel-transitivity.md
+  - research/frontier-global-20260920/C/138-luna-review-node-support.md
+
 - id: FRONTEND
   status: OPEN
   statement: Construct the arbitrary-input preparation/coverage needed by the legacy marked-corner route.
@@ -10350,8 +10366,8 @@ nodes:
   - research/frontier-parallel-20260921/T123/02-cover-invariants-and-exact-controls.md
 
 - id: C_20260921_MAXIMAL_CUSP_UNIVERSAL_SPACE
-  status: AUTHOR-PROOF
-  review: pending
+  status: REPAIR-REQUIRED-WITH-SCOPED-SUCCESSOR
+  review: research/frontier-global-20260920/C/119-luna-review-universal-cusp-groups.md
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260920_NORI_COPRIME_NODAL_EXCLUSION
@@ -10362,16 +10378,16 @@ nodes:
     outside the graph-dual d=1 cell strongly enough to exclude the remaining
     Keller nonproper geometry.
   result: >-
-    Torsion/25 proves Lemma S at author scope: every member complement
-    surjects onto pi_1(X_b).  Torsion/26 strengthens this at author scope:
-    every member off an explicit proper closed locus Sigma has
-    pi_1(A2 minus h)=pi_1(X_b).  Certified computations give pi_1(X_b)=Z for
+    The unrestricted member-wise Lemma S assertion fails for nonbirational
+    parameters (C/119). C/122--128 repair the full affine cusp-incidence
+    argument and ordinary coprime member identification; they do not prove
+    every fixed-b group assertion. Certified computations give pi_1(X_b)=Z for
     (3,2), (5,2), and generic root patterns of (4,3) and (5,3); Nori's
     inequality gives the large-d range.  The d=1 universal space is the
     reviewed graph-dual B_(r+1) case.
   boundary: >-
-    Torsion/25--26 are not yet independently reviewed.  Remaining low-d
-    X_b groups, members on the degenerate Sigma-locus, degenerate root
+    Use C/119--120 scope corrections, not the old every-member surjection.
+    Remaining fixed-b X_b groups, members on the degenerate Sigma-locus, degenerate root
     patterns, tacnode/triple/higher nonlinear strata and m'>1 geometry are
     not covered.  Certified samples are scoped computations, not a universal
     classification.
