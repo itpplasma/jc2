@@ -62,6 +62,26 @@ tube, fibre surjection and C/300 source composition and returns
 excluded for every real `delta>=45/64`. No complex parameter off the ray is
 covered.
 
+## Cycle leakage signed-incidence restriction, 21 September 2026
+
+Astra's `CYCLE-LEAKAGE/session-2438a849-astra/` packet replaces a scalar
+linking shortcut by an actual missing-prime incidence balance. At author scope,
+failure of every connector through one component tube forces
+`1+r=sum a_Z c_Z` with `|c_Z|<=f_Z`. Therefore nonmembership in this finite
+bounded signed-sum set proves the desired existential connector; for immersed
+components this includes common-divisor cases and index set `(2,5)`. Each
+physical endpoint incidence is counted once, so the identity is not extra
+Euler credit.
+
+The packet corrects the predecessor's linking convention: with the full
+complex-oriented boundary matrix the affine intersection pairing uses
+`Q^-1`, while linking value one detects failure of at least one connector,
+not both. The exact simultaneous-failure residual retains two actual
+unit-divergence incidence graphs, cross-pairing `I_2`, and the same canonical
+and infinity decorations. This is AUTHOR-PROOF pending fresh review. It does
+not supply same-frame joint generation, a universal leakage bound, or a
+Keller-source counterexample.
+
 ## Coordinator route triage — 20 September 2026
 
 The current architecture has three viable proof tracks and one counterexample

@@ -107,6 +107,36 @@ nodes:
   - research/frontier-prompts-20260921/INFINITY-CORE/review-a4-real-ray-2438a849/review.md
   - research/frontier-prompts-20260921/INFINITY-CORE/review-a4-real-ray-2438a849/check_a4_independent.py
 
+- id: C_20260921_CYCLE_SIGNED_INCIDENCE_OBSTRUCTION
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET
+  - C_20260921_HEAVY_R1_TUBE_FRAME_OBSTRUCTION
+  statement: >-
+    In the two-component, two-mutual-node actual-source setting, constrain
+    failure of every connector through one component tube by the actual
+    missing-prime incidences over the opposite component.
+  result: >-
+    Failure forces 1+r=sum_Z a_Z c_Z with |c_Z| at most the residue degree
+    f_Z. Thus nonmembership in this bounded signed-sum set proves the desired
+    existential connector. For immersed components f_Z=1 and r=0, covering
+    common-divisor cases and bounded-sum holes such as indices (2,5). The
+    author checker passes 163 exact arithmetic, blowup and curve-cover
+    controls.
+  boundary: >-
+    Author proof pending independent review. The universal connector theorem
+    remains open when both bounded sums occur. Simultaneous immersed failure
+    retains two unit-divergence prime-incidence graphs, cross-pairing I_2 and
+    the same canonical/infinity decorations. This supplies neither same-frame
+    local-core generation nor a Keller-source counterexample.
+  files:
+  - research/frontier-prompts-20260921/CYCLE-LEAKAGE/session-2438a849-astra/proof.md
+  - research/frontier-prompts-20260921/CYCLE-LEAKAGE/session-2438a849-astra/check_boundary_balance.py
+  - research/frontier-prompts-20260921/CYCLE-LEAKAGE/session-2438a849-astra/README.md
+
 - id: C_20260921_SIX_SHEET_RATIONAL_EXCEPTIONS
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-prompts-20260921/INFINITY-CORE/review-rational-exceptions-a6faf3ea/review.md
