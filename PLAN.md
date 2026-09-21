@@ -19,10 +19,10 @@ The source-pinned strategy rationale `docs/strategy-review-20260921-bp22.md`
 and its historical snapshots are now imported from the remote BP22 branch.
 The referenced slack dossier
 `research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md`
-is still absent from every fetched remote ref, so routing item 2 cannot be
-independently reviewed until that exact file and checker are published. The
-reported 10,106 scalar checks are not independent proof review, a repository
-gate, Lean verification, or universal source coverage.
+and its checker/receipt are now published on `main` at author scope. Queue a
+fresh Luna reconstruction as soon as the current cap-polar or ACQ audit slot
+returns. The reported 10,106 scalar checks are not independent proof review,
+a repository gate, Lean verification, or universal source coverage.
 
 ## Checkpoint, preservation, and current correction
 
@@ -130,14 +130,17 @@ The C0 trace-zero closed-lift/multiplicative-trace-image boundary is unchanged.
 `handoff.md` supplies proposed graph/route-ledger entries, not a second graph;
 no existing reviewed status or unrestricted terminal verdict is promoted.
 
-**Active Codex handoff:** Astra owns one bounded attempt at the displayed
-one-prime residue-one two-trace regularity implication, using the actual
-polynomial Keller source and the reviewed saturation/shear controls. It must
-either prove a genuinely source-global identity or return an exact hostile
-control; it may not assume trace regularity or reopen the saturated all-k
-test. Fresh Luna reviews separately own the ready author packets
-`R1-no-fixed-sheet/` and `source-equality-04b870fa-astra/global-line-reduction.md`.
-These reviews do not duplicate Fable's still-active ACQ repair.
+**Codex/Astra result:** `trace-regularity-51b82ecf-astra/` does not prove the
+two-trace producer. It supplies an all-degree whole-plane polynomial control
+`F=(y,x^(a+1)y+x)` with one residue-one index-`a` missing line, correct
+canonical/exact-volume/scalar Euler data, but `Tr(x^a)=-a/U`. Its sole Keller
+failure is a disjoint interior critical `C*`, invisible to the scalar Euler
+ledger. The exact target-moment residue vanishes through total degree `a-2`
+and first detects the defect at `V^(a-1)`. Thus polynomiality, boundary class,
+exact volume, scalar Euler balance, product formula and any fixed moment cutoff
+do not force regularity. This is AUTHOR evidence pending fresh review; the
+actual Keller implication remains OPEN and must use the global absence of the
+interior critical divisor in a stronger way.
 
 ## 1. What one complete proof still needs
 

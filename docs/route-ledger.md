@@ -5577,3 +5577,16 @@ still to prove those two trace regularities from the actual Keller source.
 Source shears show that the local ramification/different ledger alone cannot
 bound their pole orders. Tied dominant factors, higher residue degree and
 multiple missing primes remain outside the endpoint.
+
+The Astra follow-up
+`research/route-A-20260921/trace-regularity-51b82ecf-astra/` is author-level
+negative evidence, not a closure. For every `a>=2`, the polynomial map
+`(y,x^(a+1)y+x)` has the one-prime residue-one index-`a` boundary data,
+canonical order, regular exact volume primitive and scalar identity
+`mu-1=e=a`, but `Tr(x^a)=-a/U`. Its extra interior critical curve and image
+are both `C*`, so scalar Euler bookkeeping misses them. The author derives an
+all-index target residue functional whose first nonzero moment is
+`V^(a-1)`. Pending independent review, this blocks polynomiality plus the
+listed boundary/scalar/product-formula shortcuts and every fixed moment
+cutoff; the live producer must exploit the actual Keller absence of that
+interior critical divisor.

@@ -47,6 +47,19 @@ Therefore that component has exactly one missing prime of residue degree one. Fo
 
 **Status: strategy, not theorem.** For each complete-divisor stratum, record one of: reviewed direct source exclusion; reviewed actual based/no-fixed-sheet geometry; reviewed same-action quotient exclusion; exact equality residual; or genuinely unhandled producer. Completion requires the union to cover all sources, not simultaneous completion of every optional route. No probability, commit count or percentage of examples is evidence of universal closure.
 
+### BP22-07. Detect the missing Keller premise, not another scalar shadow
+
+**Status: AUTHOR countercontrol; review pending.** The whole-plane family
+`F=(y,x^(a+1)y+x)` has one residue-one missing prime of index `a`, the expected
+boundary canonical order, a regular exact volume primitive and the scalar row
+`mu-1=e=a`, yet `Tr(x^a)=-a/U`. A disjoint interior critical `C*` is the sole
+Keller failure and contributes zero Euler characteristic. Its exact target
+moment functional vanishes through degree `a-2` and detects the defect first
+at `V^(a-1)`. A viable Route-A producer must therefore use the global
+constant-Jacobian/no-interior-critical-divisor condition in a way not reduced
+to divisor class, scalar Euler balance, product formula or a fixed moment
+cutoff.
+
 ## BP21: big-picture synthesis
 
 Requested by the user after the three-producer proof-map discussion. Author: GPT-6 Astra Pro. Mathematical source pin: `ea118a912e1cfb950374ce3def51fba4cc0391b9`; synchronization through `06e42a33dcd38858ff3f054d47b4438d03ccf8e4`.

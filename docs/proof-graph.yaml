@@ -102,11 +102,17 @@ nodes:
   boundary: >-
     It is not proved by the separated all-k containments, localized exact
     volume, additive trace closure or an assumed multiplicative trace-image
-    theorem. Multiple missing primes and tied dominant polar factors are
-    outside this stated producer.
+    theorem. The author all-degree polynomial control additionally blocks
+    boundary canonical class, global exact volume, scalar Euler/product
+    formula and every fixed target-moment cutoff unless the Keller-specific
+    absence of its interior critical C* is used. Multiple missing primes and
+    tied dominant polar factors are outside this stated producer.
   files:
   - research/route-A-20260921/CA-663c97d4-astra/02-two-traces-and-pole-order.md
   - research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md
+  - research/route-A-20260921/trace-regularity-51b82ecf-astra/proof.md
+  - research/route-A-20260921/trace-regularity-51b82ecf-astra/handoff.md
+  - research/route-A-20260921/trace-regularity-51b82ecf-astra/check_controls.py
 
 - id: C_20260921_MARKED_OREVKOV_ACTIVE_SUPPORT
   status: AUTHOR-PROOF
