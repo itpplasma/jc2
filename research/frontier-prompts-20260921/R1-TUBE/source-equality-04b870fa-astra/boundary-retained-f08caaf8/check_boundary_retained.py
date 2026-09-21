@@ -172,7 +172,8 @@ def parity_controls() -> dict[str,int]:
             require(product == identity and exponent_sum % 3 == 0,
                     "paired_cover", "opposite node pairs kill infinity monodromy")
             genus=(4*N-1-3)//2
-            require(genus == 2*N-2, "paired_cover", "actual genus")+    reject_mutation(compose(b,b) == identity, "replace one opposite exponent by an equal exponent")
+            require(genus == 2*N-2, "paired_cover", "actual genus")
+    reject_mutation(compose(b,b) == identity, "replace one opposite exponent by an equal exponent")
     return counts
 
 
