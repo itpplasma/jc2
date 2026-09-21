@@ -11,7 +11,8 @@ counterexample. This file is the live task queue; evidence status lives in
 This is a focused final-coverage phase. The live mathematical lanes are:
 
 1. **C — source-faithful geometry / generating-core Euler (primary).**
-2. **T123 — independent source-end T1/T2/T3 gluing obstruction (fallback).**
+2. **T123 — independent source-end T1/T2/T3 gluing obstruction (fallback;
+   lowest priority for Codex, by the user's latest instruction).**
 3. **B0 — source-boundary/RNS support only; parked unless it supplies a genuinely global Keller mechanism.**
 
 Reviewed closure has moved the C frontier substantially. Do **not** reopen the
@@ -419,8 +420,13 @@ generic infinity (C/145--146).
    a general-position line slice needs pair separation AND triple rank.
    Its rank-only criterion and deficient-triple-only consequence fail on
    an exact polynomial example. The interpolation in /36 supplies both
-   evaluation conditions; fresh Luna is checking the separate universal-
-   group and all-member bridges before using D>s-r as a source restriction.
+   evaluation conditions. The new C/200 Luna audit passes interpolation but
+   requires an explicit universal fibre/H1 argument and a repaired member
+   adapter. In particular, arbitrary jet conditions need not contain the
+   constant and p shear directions; nonordinary off-Sigma applicability is
+   not established. D>s-r is NOT a universal source restriction yet.
+   Torsion/37 supplies new author/computational cusp+A4 and A4+A4 examples;
+   these are not a classification or independently certified marked groups.
 
 2. **Special-infinity / nonordinary m'>1 — Fable primary, Codex bounded
    source-side assists.** C/145--146 closes the ordinary birational generic-
@@ -451,6 +457,12 @@ generic infinity (C/145--146).
    Hurwitz action. Do not promote through the earlier positive-sign packet.
    The shorter support proof supersedes the cubic-only kernel argument and
    needs no connected-generic-fibre or higher-Artin quotient hypothesis.
+   The quadratic geometric adapter and conditional all-odd source consumer
+   have now passed their separate reviews; corrected inverse-sign target
+   marking and final composition are under fresh review. After this packet,
+   Astra owns a bounded extension to complete disjoint nodal A1-normalized
+   pairs without the quadratic-coordinate hypothesis. Seek an actual-source
+   support obstruction or an exact control, not another target-only census.
 4. **Universal T1/T2/T3 gluing residual — independent T123 lane.**
    T123/01--04 give author Seifert twisting, lifted-cover, retained-deck and
    simultaneous boundary/Euler obstructions; C/126 independently supplies
@@ -465,7 +477,12 @@ generic infinity (C/145--146).
    AUTHOR criterion for actual two-cone Seifert decompositions: complementary
    pieces must be solid tori and their actual meridians satisfy the stated
    determinant-one test. It does not identify those pieces or meridians for
-   every Keller source. Independent scope review is still required.
+   every Keller source. Independent scope review is still required. Incoming
+   `actual-gluing/02-minimal-source-caps-and-meridians.md` proposes a minimal
+   plane-source cap identification and explicit plumbing meridians; it is
+   AUTHOR scope, with actual collar/source applicability still to be reviewed.
+   Leave T123 discovery with its independent owner; do not divert our active
+   C proof/review capacity to this lowest-priority fallback.
 
 5. **B0 support-only.** Use B0 only when it yields a genuinely global
    whole-plane Keller identity or a boundary/contact input consumed by one of

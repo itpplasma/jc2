@@ -84,7 +84,10 @@ Current division within the primary route:
 - **T123:** own the actual source-end gluing residual after the Seifert,
   retained-deck and joint-boundary filters. The task is to couple T1/T2 to
   the complete actual gluing/source realization, not to add another necessary
-  condition with no universal consumer.
+  condition with no universal consumer. By the user's latest instruction,
+  this is the lowest priority for Codex: leave discovery with the independent
+  T123 owner, retain incoming results at their evidence scope, and do not
+  divert active C proof/review capacity merely to complete backup nodes.
 - Cross-lane handoff remains authorized under the rules below. A closed sector
   may be used as a dependency but should not be re-researched unless a new
   control invalidates its exact reviewed hypotheses.

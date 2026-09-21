@@ -2,7 +2,7 @@ metadata:
   version: r34-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  coordinator_base: ea95f6789564ec3080c00603566768da4533685e
+  coordinator_base: 4c4a229e94365df17a5810fc6cc68db30ef7fcd9
   integration_note: docs/route-ledger.md
   ruling: PLAN.md
   work_allocation: AGENTS.md
@@ -394,6 +394,41 @@ nodes:
   - research/frontier-global-20260920/C/193-line-slice-pair-separation-repair.md
   - research/frontier-global-20260920/C/194-luna-review-line-slice-repair.md
   - research/unblock-round-20260920/torsion/34-exact-criterion-and-single-point-strata-theorem.md
+
+- id: C_20260921_DISJOINT_QUADRATIC_NODAL_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/192-luna-review-disjoint-quadratic-adapter.md
+  statement: Two affine-disjoint nodal polynomial curves with one common target coordinate of parameter degree two and odd second-coordinate degrees at least three have equal degree and are carried by an explicit polynomial target automorphism to the two fibres y^2-T_r(x)=+/-1.
+  result: Unit restriction gives a common pencil; nodality gives squarefree factors; the resulting polynomial Pell identity forces the Chebyshev differential equation. The automorphism preserves the Keller condition, generic degree and the exact complete nonproper divisor.
+  boundary: This geometric adapter alone is not a source exclusion. Additional components, affine intersections, nonordinary singularities and curves without the common quadratic parameter coordinate are outside its scope. No Suzuki theorem is used.
+  files:
+  - research/frontier-global-20260920/C/191-disjoint-quadratic-nodal-adapter.md
+  - research/frontier-global-20260920/C/192-luna-review-disjoint-quadratic-adapter.md
+
+- id: C_20260921_CHEBYSHEV_ENDPOINT_SUPPORT
+  status: CONDITIONAL-REVIEWED-CANDIDATE
+  review: research/frontier-global-20260920/C/196-luna-review-chebyshev-source.md
+  depends_on:
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: A nontrivial transitive finite action with the exact alternating-chain Nielsen relations, same-component meridian conjugacy and four stated disjoint-support node pairs has both component-meridian fixed counts equal to half its degree.
+  result: Endpoint support containment and forward/backward generation force two support partitions. For an actual complete two-component nodal Chebyshev divisor, original-source Euler gives d_++d_-=mu+1, contradicting the resulting bound d_++d_-<=mu.
+  boundary: The source/permutation consumer is independently reviewed; exclusion still requires the actual positive inverse-sign node words in the SAME based Hurwitz frame. The first positive-sign target packet fails this interface. Corrected target marking and final composition are under fresh review. No arbitrary nodal-union or unrestricted coverage follows.
+  files:
+  - research/frontier-global-20260920/C/195-chebyshev-endpoint-support.md
+  - research/frontier-global-20260920/C/196-luna-review-chebyshev-source.md
+
+- id: C_20260921_JET_INTERPOLATION_SCOPE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/200-luna-review-theorem-m.md
+  depends_on:
+  - C_20260921_LINE_SLICE_PAIR_SEPARATION
+  statement: For the stated fixed-p homogeneous finite-jet stratum of total weight D, s>=r+D implies evaluation of its direction space onto C^r at a generic fibre of p, hence both pair separation and full triple rank.
+  result: Multiplication of degree-at-most-r-1 Lagrange interpolants by the jet-vanishing polynomial supplies the required evaluations. Theorem M's interpolation step passes; its universal-group and all-member consequences receive REPAIR, not promotion.
+  boundary: Universal cyclicity needs the corrected fibre-surjection and irreducible-support H1 arguments. Member identification additionally needs constant/shear invariance and an actual nonordinary profile/off-Sigma/no-escape adapter. D>s-r is not established as a universal necessary condition for nonabelian curves.
+  files:
+  - research/unblock-round-20260920/torsion/36-interpolation-theorem-any-configuration.md
+  - research/frontier-global-20260920/C/200-luna-review-theorem-m.md
 
 - id: FRONTEND
   status: OPEN
@@ -10629,6 +10664,10 @@ nodes:
     universal classification follows from those samples. Torsion/34--36
     adds author interpolation/jet candidates. C193--194 repairs /34's
     exact criterion to require pair separation as well as triple rank.
+    Theorem M's new independent audit passes evaluation surjectivity but
+    requires repairs to the universal fibre/H1 and member-identification
+    interfaces. Torsion/37 adds author/computational cusp+A4 and A4+A4
+    candidates outside the closed sectors, not a coverage theorem.
   boundary: >-
     Higher or multiple E6, higher flexes, exceptional moduli and other
     nonlinear strata remain. Generic or fixed-p certificates do not establish
@@ -10639,6 +10678,8 @@ nodes:
   - research/unblock-round-20260920/torsion/29-fixed-p-linear-strata-nonordinary-members.md
   - research/unblock-round-20260920/torsion/34-exact-criterion-and-single-point-strata-theorem.md
   - research/unblock-round-20260920/torsion/36-interpolation-theorem-any-configuration.md
+  - research/unblock-round-20260920/torsion/37-rigid-vertical-configurations-enumeration.md
+  - research/frontier-global-20260920/C/200-luna-review-theorem-m.md
   - research/frontier-global-20260920/C/194-luna-review-line-slice-repair.md
   - research/frontier-global-20260920/C/126-luna-review-t123-branch-separation.md
   - research/frontier-global-20260920/C/139-luna-final-first-e6-dependency-check.md
@@ -10681,6 +10722,8 @@ nodes:
   - C_20260920_SIMULTANEOUS_NORI_LEDGER
   - C_20260921_NODAL_UNION_CONTACT_TREE
   - C_20260921_NODAL_HIGH_CONTACT_CONTROL
+  - C_20260921_DISJOINT_QUADRATIC_NODAL_ADAPTER
+  - C_20260921_CHEBYSHEV_ENDPOINT_SUPPORT
   statement: >-
     Exclude reducible complete divisors containing nongraph components by an
     actual source-action/generating-core construction or a simultaneous
@@ -10694,8 +10737,11 @@ nodes:
     naive deformation-to-separated-cores argument is unavailable. C188--190
     excludes the nodal common-coprime class under the strict finite-pair-
     intersection bound; the root-of-unity negative-margin control survives
-    that sufficient test. An all-odd Chebyshev endpoint-support theorem and
-    disjoint (2,odd) source adapter are in separate scope review.
+    that sufficient test. The disjoint (2,odd) geometric adapter now passes
+    review, as does the conditional all-odd endpoint-support/source-Euler
+    consumer. The corrected actual node marking and final composition are
+    still under fresh review; no exclusion is promoted through the failed
+    positive-sign target packet.
   boundary: >-
     Abstract cyclicity of individual nongraph components does not construct
     jointly generating retained cores, and finite-good geometry alone does
@@ -10759,7 +10805,11 @@ nodes:
     author packet gives actual-complement rigidity and a determinant-one
     criterion for specified two-cone decompositions, with actual meridians
     retained. It awaits independent review and supplies no universal
-    source-to-decomposition or source-to-meridian construction.
+    source-to-decomposition or source-to-meridian construction. Packet 02
+    proposes such an adapter under actual minimal plane-source hypotheses,
+    together with exact linear-plumbing cap meridians and collar transport.
+    This remains AUTHOR scope pending source/collar applicability review;
+    no actual gluing matrix or universal contradiction is supplied.
   boundary: >-
     Actual gluing matrices and source realization are essential. No arbitrary
     longitude assignment, quotient-Euler transfer or inference from
@@ -10769,6 +10819,7 @@ nodes:
   - research/frontier-parallel-20260921/T123/01-seifert-embedding-obstruction.md
   - research/frontier-parallel-20260921/T123/04-deck-symmetry-and-joint-boundary-obstruction.md
   - research/frontier-parallel-20260921/T123/actual-gluing/01-actual-complement-rigidity.md
+  - research/frontier-parallel-20260921/T123/actual-gluing/02-minimal-source-caps-and-meridians.md
 
 - id: C_20260921_RECONSTRUCTED_SOURCE_TRICHOTOMY
   status: AUTHOR-PROOF
