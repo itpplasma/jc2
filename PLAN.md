@@ -471,6 +471,15 @@ for the source-extension, contact-unrestricted marking, cap import and final
 `I<=1` contradiction. The passed cap must not silently promote an unreviewed
 parent interface.
 
+That audit returns PASS-WITH-SCOPE for the source extension, arbitrary smooth
+finite-contact marking, imported marked cap at its own SP1--SP4 contract, and
+corrected filling arithmetic. The full `I<=1` composition FAILS-WITH-SCOPE:
+the packet never proves that the source-extension output satisfies every
+marked compactification/end hypothesis of the cap, and the no-multibranch
+branch still uses unreviewed `node-free-exclusion.md`. The conditional
+multibranch `I=1` and `I=0` suffix survives when the full cap contract is
+carried explicitly; no unrestricted R1 promotion follows.
+
 Incoming `R1-straight-arm/` (W12) is an AUTHOR discovery packet. It supplies
 exact dirty-basis controls refuting universal STRAIGHT-ARM/FAR-ARM shortcuts,
 an author chamber/wall-crossing theorem, and nine claimed scoped closures.

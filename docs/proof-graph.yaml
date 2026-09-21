@@ -604,28 +604,81 @@ nodes:
   - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-marked-cap-3bacfcbf/review.md
 
 - id: C_20260921_R1_ONE_CAP_FILLING_OBSTRUCTION
-  status: OPEN
-  review: research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-marked-cap-3bacfcbf/review.md
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md
   lane: UNBLOCK-SOURCE
   depends_on:
   - C_20260921_R1_SMOOTH_PRIME_CAP
   - C_20260921_R1_RETAINED_PULLBACK_COVER
   statement: >-
-    Compose the actual one-prime cap with the source transfer, orbifold Euler
-    and Seifert determinant identities to exclude the I<=1 equality package.
+    Given the actual one-prime marked cap package, compose source transfer,
+    orbifold Euler and Seifert determinant identities to exclude its filling
+    packages.
   result: >-
-    Independent audit finds the transfer and filling arithmetic consistent
-    conditional on the accepted cap. The required congruences follow directly
-    from r+s=Au+Bv=2AB-A-B and gcd(A,B)=1, repairing the author's erroneous
-    derivation from the cycle-count equation.
+    Independent audit passes the transfer, orbifold Euler identity, integral
+    determinant, cone reduction and both cone-origin cases conditional on the
+    actual marked cap. The congruences follow directly from
+    r+s=Au+Bv=2AB-A-B and gcd(A,B)=1.
   boundary: >-
-    The reviewed congruence correction has now been applied to the source
-    file. The final composition still depends on the unreviewed
-    source-extension result and parent source-equality/local-normalizer
-    interfaces. It does not close arbitrary R1 or JC2.
+    This pass does not prove that an arbitrary source-extension output meets
+    the cap's complete compactification/marked-end contract. It is a
+    conditional filling obstruction, not the full I<=1 composition or an
+    arbitrary R1/JC2 result.
   files:
   - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/02-filling-obstruction.md
-  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-marked-cap-3bacfcbf/review.md
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md
+
+- id: C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_R1_RETAINED_PULLBACK_COVER
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Extend the one-prime equality reduction through arbitrary finite contacts
+    of two smooth branches in one actual marked connector frame.
+  result: >-
+    At I=1, any surviving multibranch point consists of two smooth branches
+    and forces mu=2e, d=e, J=e-1, one residue-one missing prime and zero loss.
+    In one marked frame the two local covers are Kummer germs
+    z^e=u^t and z^e=-u^t for arbitrary contact t, including e dividing t;
+    splitting retained pullbacks creates no new missing prime or singular Y.
+  boundary: >-
+    Requires the reviewed complete irreducible actual-source interfaces and
+    one common connector frame. It does not establish the cap's full marked
+    compactification/end contract, handle I>=2 or reducible support, or close
+    universal R1.
+  files:
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/01-source-extension.md
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/independent_oracle.py
+
+- id: C_20260921_R1_I_LE_ONE_COMPOSITION
+  status: OPEN
+  review: research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
+  - C_20260921_R1_SMOOTH_PRIME_CAP
+  - C_20260921_R1_ONE_CAP_FILLING_OBSTRUCTION
+  statement: >-
+    Exclude every complete coprime irreducible A1-normalized R1 divisor with
+    I<=1 by composing the source extension, marked cap, filling obstruction
+    and node-free branch.
+  result: >-
+    The multibranch I=1 suffix is valid if the full cap contract is supplied
+    on that same source; the multibranch I=0 case follows directly from the
+    reviewed source identity.
+  boundary: >-
+    FAIL-WITH-SCOPE. The source extension has not been shown to imply every
+    compactification, separated-end and marked-framing hypothesis consumed by
+    the cap. The no-multibranch branch separately depends on unreviewed
+    node-free-exclusion.md. Both adapters must pass before full I<=1 closure.
+  files:
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/proof.md
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md
 
 - id: C_20260921_R1_FOLD_INCLUSIVE_CHAIN
   status: INDEPENDENT-PASS-WITH-SCOPE

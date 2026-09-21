@@ -5655,6 +5655,19 @@ cone congruences now come from the degree equation plus coprimality. These
 edits do not discharge the remaining source-extension or parent-interface
 dependencies of the `I<=1` composition.
 
+Fresh full-packet audit now passes the contact-unrestricted source extension:
+at a surviving `I=1` multibranch point the two smooth branches have arbitrary
+contact order and literal same-frame Kummer germs, still forcing the
+`mu=2e`, one-prime residue-one equality package. It also passes the corrected
+Seifert/filling arithmetic conditional on the actual marked-cap contract.
+
+The advertised full `I<=1` theorem fails at composition. The source extension
+does not by itself establish every compactification, separated-end and marked
+framing premise required by the cap; the no-multibranch branch separately
+uses unreviewed `node-free-exclusion.md`. The multibranch `I=1` suffix remains
+valid with the cap contract made explicit, and multibranch `I=0` follows from
+the source identity, but universal R1 is not closed.
+
 ## R1 fold-inclusive chain audit, 21 September 2026
 
 Fresh Luna audit of `R1-fold-inclusive/` independently passes the fold

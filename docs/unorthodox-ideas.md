@@ -94,6 +94,10 @@ lesson: a Seifert or plumbing slope becomes consumable only after its marked
 torus is identified on the original carrier. The downstream one-cap filling
 obstruction is still conditional on source-extension interfaces and does not
 cover singular normalizers or several missing primes.
+The subsequent full audit passes arbitrary smooth finite-contact marking and
+the filling arithmetic, but rejects the complete `I<=1` composition until a
+source-contract adapter supplies every marked compactification/end premise;
+the node-free branch also remains separately unreviewed.
 
 ### BP22-11. Test retained covers with source coordinates
 
