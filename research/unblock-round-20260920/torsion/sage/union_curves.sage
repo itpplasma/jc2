@@ -34,3 +34,9 @@ if which == "dual34_vtranslate2":  run(which, D34 * impl(p34, q34 + 5) * impl(p3
 if which == "two_dual34_generic":  # two (3,4) graph duals with deg(P_1 - P_2) = 3: the maximal 8 + 3 = 11 finite mutual intersections (note 32)
     P1 = xi^4/4 - 3*xi^2/2; P2 = xi^4/4 + xi^3 - xi
     run(which, impl(P1.derivative(), xi*P1.derivative() - P1) * impl(P2.derivative(), xi*P2.derivative() - P2))
+if which == "two_dual34_k1":  # deg(P_1 - P_2) = 1: 8 + 1 = 9 finite mutual intersections (note 32 section 6, stratum T_1)
+    P1 = xi^4/4 - 3*xi^2/2; P2 = P1 + 2*xi + 1
+    run(which, impl(P1.derivative(), xi*P1.derivative() - P1) * impl(P2.derivative(), xi*P2.derivative() - P2))
+if which == "two_dual34_k2":  # deg(P_1 - P_2) = 2: 8 + 2 = 10 finite mutual intersections (stratum T_2)
+    P1 = xi^4/4 - 3*xi^2/2; P2 = P1 + 3*xi^2 + xi - 2
+    run(which, impl(P1.derivative(), xi*P1.derivative() - P1) * impl(P2.derivative(), xi*P2.derivative() - P2))

@@ -60,4 +60,13 @@ is an open subset of an affine space, monic in `v`, with simply connected base, 
 3. Intermediate `k`: `W_k` interpolates; `1 <= k <= n-2` are the pairs with some but not all intersections at infinity. Their universal groups are equally computable from one sample each (`union_curves.sage` with `P_2 = P_1 + (polynomial of degree k)`), and the source-side constraints Codex derives for `K_0` should be stated for `K_k := ker(G_k -> B_n x B_n)` uniformly, since only `k = n-1` has `K = 1`.
 4. For `m` components the same holds with the pairwise degrees `deg(P_i - P_j)`; the generic stratum (all pairwise degrees `n-1`) has the marked product `B_n^m`.
 
+## 7. Samples for the strata T_k, n = 4
+
+`union_curves.sage two_dual34_k1`, `two_dual34_k2` (`run_two_dual34_k1.log`, `run_two_dual34_k2.log`), `P_1 = xi^4/4 - 3xi^2/2`, `P_2 = P_1 + (polynomial of degree k)`:
+
+    == two_dual34_k1: deg 8, factors 2, sing length 19, group: 6 gens 15 rels, AbelianInvariants [ 0, 0 ], 3s
+    == two_dual34_k2: deg 8, factors 2, sing length 20, group: 6 gens 15 rels, AbelianInvariants [ 0, 0 ], 4s
+
+`k = 1`: affine Tjurina 19 = 4 cusps (8) + 2 nodes (2) + 9 mutual nodes (`n(n-2) + 1`), as predicted for `T_1`; its certified presentation (6 generators, 15 relators) is, by Lemma L, the universal group `G_1` once its singular fibres are checked distinct in a generic direction. The first `k = 2` sample (`P_2 = P_1 + xi^2 - 2xi + 1`) had length 23, a degenerate member of `T_2` (three extra units: a non-transverse mutual point), and was replaced. Together with `k = 0` (`dual34_vtranslate`, length 18) and `k = 3` (`two_dual34_generic`, length 21, universal group `B_4 x B_4`) these are one certified sample per stratum `T_0, ..., T_3` of degree-4 graph-dual pairs.
+
 ## 5. Fingerprint
