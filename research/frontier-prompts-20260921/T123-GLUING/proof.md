@@ -222,3 +222,357 @@ All results here are author evidence pending independent review of the
 local-action proof, completion adapter, source pair hypotheses and Euler
 composition. In particular no red parent becomes green. No four inverse
 identities from docs/target.md have been proved for unrestricted sources.
+
+
+# Part II. Actual endpoint quotient forcing and elimination of semilinear escape
+
+21 September 2026. AUTHOR-PROOF, independent review PENDING. This part was
+written after \`source-interface.md\` closed the six-cap (3,7) chosen-cap gap.
+It does not repeat that proof. Its inputs are the SAME original finite
+normalization and the actual minimal cap/collar/canonical packets. The new
+conclusions are:
+
+* the determinant of every actual finite tail is the local cyclic quotient
+  order on the finite normalization, hence every actual missing cone order
+  satisfies \`a_cap <= p+q-1\`;
+* the strict-threshold one-cap family of \`actual-gluing/09\` is impossible,
+  so every finite point obeys the stronger branch bound
+  \`b_z(p+q) < pq\`;
+* the (3,7) exterior survivor family is excluded as an actual source by
+  combining the endpoint forcing with S37/C37; and
+* for every fixed coprime pair \`(3,q)\`, the aggregate semilinear tail
+  parameter \`K\` of \`actual-gluing/08\` is uniformly bounded on actual
+  sources. Thus the \`p=3\` branch has no unbounded tail escape.
+
+The unrestricted T123 parent and JC2 remain OPEN.
+
+## 8. Endpoint quotient adapter: the actual tail determinant is local order
+
+Keep the complete irreducible coprime actual-source category of
+\`actual-gluing/02,04,05,07\`. Let \`M\` be one missing boundary prime, let
+\`e>=1\` be its generic normal ramification index, and let
+
+    M -- E_1 -- ... -- E_s
+
+be its relatively minimal finite type-4 tail. Put \`alpha=1\` if \`s=0\`;
+otherwise let \`alpha\` be the positive determinant of the negative
+intersection matrix of \`E_1,...,E_s\`, exactly as in \`actual-gluing/02\`.
+Let \`a_cap\` be the actual missing filling order, so the marked canonical
+corner identity is
+
+    e*a_cap = alpha*L - 1,       L=p+q.                  (6)
+
+The finite normalization used here is the same \`X\` as in
+\`docs/ramification-controls-normalization-singularities.md\`. Its Theorem
+QS was proved for an arbitrary original plane Keller map using the actual
+endpoint chain. At a singular point of a boundary component it gives an
+analytic cyclic quotient pair
+
+    (X,M,z) = (C^2,{u=0})/1/n(1,q0),
+    1<n<e, gcd(n,e)=1, q0=-e mod n,                     (7)
+
+and each boundary component has at most one such point.
+
+The chain contracted to \`z\` in that theorem is precisely the constant
+finite tail \`E_1,...,E_s\`: \`actual-gluing/02\` and the QS endpoint theorem
+both factor the same resolved plane source through the same finite
+normalization, and both contract exactly the constant curves on the far
+side of the same type-3 prime. The order of the cyclic link group is the
+absolute determinant of this chain. Hence
+
+    n = alpha.                                           (8)
+
+For an empty tail there is no exceptional fibre and the proper birational
+map is an isomorphism at the corresponding point; this is the \`alpha=1\`
+case. For a nonempty minimal tail every \`b_i>=2\`, so \`alpha>1\`, and
+(7)-(8) give
+
+    alpha < e.                                           (9)
+
+This is not an abstract Hirzebruch-Jung replacement filling. It is the
+local group of the ACTUAL contracted source tail. Borisov's primary
+Theorem 3.4 independently records that the corresponding finite points
+on type-3 curves are cyclic quotient singularities; the stricter
+\`n<e\` statement is the repository QS coefficient argument.
+
+There is a useful marking cross-check. If
+\`alpha/beta=[b_1,...,b_s]^-\`, packet 04 gives
+\`beta*e+1=0 mod alpha\`. Combining this with \`q0=-e mod alpha\` yields
+
+    q0*beta = 1 mod alpha.                               (10)
+
+Thus the quotient character and the plumbing continuant are inverse in
+the marked convention. A sign-reversed longitude would fail this test.
+
+### Corollary 8.1: every actual cap order is at most \`L-1\`
+
+If \`alpha=1\`, (6) gives \`e*a_cap=L-1\`, hence \`a_cap<=L-1\`.
+If \`alpha>1\`, (9) and (6) give
+
+    alpha < (alpha*L-1)/a_cap,
+
+so \`alpha*a_cap < alpha*L-1\`, and therefore the integer \`a_cap\` satisfies
+
+    a_cap <= L-1.                                       (11)
+
+This removes, at actual-source scope, both six-case rows having one
+nonregular cap and no regular cap: those rows require respectively
+\`a_cap=L+1\` and \`a_cap=L+A\`.
+
+### Corollary 8.2: the strict-threshold family of packet 09 is empty
+
+Suppose a finite point has \`bL>pq\`. Packet 09 proves, under exactly the
+same actual-source/cap hypotheses, that there is one nonregular cap and
+
+    a_cap=L+A,
+    e=(L*r-1)/A,
+    alpha=((L+A)*r-1)/A,     r>=1, A>=1.                (12)
+
+Equation (11) already contradicts \`a_cap=L+A\`. Independently,
+
+    alpha-e=r>0,
+
+whereas \`alpha>1\` and (9) require \`alpha<e\`. Thus the conclusion does
+not depend on a marginal sign choice in one of the two calculations.
+
+Consequently no finite point can satisfy \`bL>pq\`. Equality \`bL=pq\` is
+also impossible because
+
+    gcd(L,pq)=gcd(p+q,pq)=1
+
+for coprime \`p,q\`, while \`L>1\`. Hence every finite point of an actual
+source in this category obeys the strict source bound
+
+    b_z*(p+q) < p*q.                                    (13)
+
+Combining (13) with the forced-collision theorem of
+\`global-balance/04\`, which supplies some finite point with \`b_z>=2\`,
+gives the global necessary inequality
+
+    2*(p+q) < p*q.                                      (14)
+
+In particular the small pairs already isolated elsewhere (\`p=2\`,
+\`(3,4)\`, \`(3,5)\`) cannot survive this actual-source package. This is a
+consumer of the author-level cap and endpoint inputs, not an independent
+promotion of those dependencies.
+
+## 9. The exterior \`(3,7)\` survivor is now excluded as an actual source
+
+The concurrent \`source-interface.md\` already proves C37 directly from the
+actual one-curve tail resolution, without assuming a quotient
+classification. The endpoint adapter gives a second source-to-S37 route
+and is useful because it survives for arbitrary tail length.
+
+For the family in \`retention-separation/02\`, put \`h=k+1\`. The actual
+simultaneous filling calculation forces all six caps regular. Therefore
+the five short caps have
+
+    e=9, alpha=1,
+
+and the long cap has
+
+    e=10h-1, alpha=h.
+
+By Section 8, the short finite pairs are smooth. For \`h>1\` the long tail
+contracts to the actual cyclic quotient pair of order \`h\`; for \`h=1\` it
+is smooth. Packet 05 supplies normalization degree one. These are exactly
+the local pair hypotheses of S37, while the exterior packet supplies
+\`mu=21h+84\` and \`d=11h+40\`. S37 therefore excludes every \`h>=1\`.
+
+Thus the infinite \`(3,7)\` family remains a valid unbranched exterior
+cover with a chosen topological S3 filling, but NONE of its cap records
+can be the actual finite-source gluing of a polynomial Keller source
+under the stated source producers. This is source realization failure,
+not a claim that the exterior construction itself was wrong.
+
+## 10. No unbounded semilinear tail escape for \`p=3\`
+
+**Theorem P3-TERM.** Fix \`q>3\` with \`gcd(3,q)=1\`, and assume the complete
+irreducible coprime actual-source hypotheses of packets 02--08. Then there
+is a finite bound \`B(q)\` such that every actual source in the six cap
+templates of packet 07 satisfies
+
+    K=sum_j k_j <= B(q),                                 (15)
+
+where \`e_j=e0_j+(q+3)k_j\` and
+\`alpha_j=alpha0_j+a_cap,j*k_j\` are the exact semilinear parameters of
+packet 08. No finite search is used to infer (15).
+
+### 10.1 All finite intrinsic branches are one-pair and have finite budget
+
+Put \`L=q+3\`. The projective curve has degree \`q\`. Its unique infinity
+branch has pair \`(q-3,q)\` (smooth when \`q=4\`) and delta
+
+    delta_infty=(q-4)(q-1)/2.
+
+Subtracting this from the arithmetic genus \`(q-1)(q-2)/2\` gives
+
+    sum_(finite points) delta = q-1.                    (16)
+
+At a finite normalization parameter, an intrinsically singular branch
+has multiplicity at most three because the first coordinate has degree
+three. Its multiplicity is therefore 2 or 3. Since these are prime, the
+first characteristic exponent coprime to the multiplicity terminates the
+Puiseux gcd sequence, so every intrinsic finite branch has exactly one
+Puiseux pair. Its possible numerical form is
+
+    (2,b), b odd, 3<=b<=2q-1,
+    (3,b), gcd(3,b)=1, 4<=b<=q,                         (17)
+
+where the upper bounds follow from (16).
+
+Moreover an intrinsic singular normalization parameter is a zero of the
+quadratic polynomial \`P_D'(t)\`. Hence there are at most two such
+parameters counted with the appropriate multiplicity: a multiplicity-2
+branch consumes at least one zero and a multiplicity-3 branch at least
+two.
+
+### 10.2 Every nonresonant tail determinant is explicitly bounded
+
+Take a cap with \`alpha>1\`. Section 8 puts its unique quotient point over
+an intrinsically singular selected branch; a smooth selected image branch
+would make the local normal extension smooth, as in QS Section 3.1.
+For a one-pair branch \`(a,b)\` put \`L0=a+b\`. The resonance divisibility
+already proved in Section 7 gives
+
+    alpha*L0-1 divides a*b*(L-L0).                       (18)
+
+If \`L0!=L\`, then
+
+    alpha <= (a*b*abs(L-L0)+1)/L0 < 3q.                 (19)
+
+The last inequality is uniform over (17). For \`a=2\`,
+\`abs(L-L0)=abs(q+1-b)<=q-2\`, so the right side is less than \`2q\`.
+For \`a=3\`, \`b<=q\` and
+\`[3b(q-b)+1]/(b+3)<3q\`.
+
+Thus only a RESONANT branch with \`a+b=L\` can support a sequence with
+unbounded \`alpha\` (and hence unbounded \`k\`).
+
+### 10.3 Odd \`q\`: resonance consumes the collision budget
+
+For odd \`q\`, the pair \`(2,q+1)\` is not primitive, so the only resonant
+type in (17) is
+
+    (3,q).
+
+Its intrinsic delta is \`q-1\`, equal to the whole finite budget (16).
+But \`global-balance/04\` forces a finite normalization collision in every
+nontrivial actual source. Any collision of distinct normalization
+branches contributes positive additional delta. Therefore \`(3,q)\` cannot
+occur in an actual source together with the forced collision. All tails
+are nonresonant and (19) bounds every \`alpha\`, hence every \`k\`.
+
+### 10.4 Even \`q\`: the only possible resonance also cannot escape
+
+Now let \`q\` be even. The pair \`(3,q)\` is excluded exactly as above.
+The only remaining resonant type is
+
+    beta_0=(2,q+1),       delta(beta_0)=q/2.             (20)
+
+Assume for contradiction that \`K\` is unbounded among actual sources at
+this fixed \`q\`. There are only finitely many six-case cap templates and,
+by (16)-(17), finitely many finite branch topological profiles and
+assignments of the finitely many quotient points. Passing to a subsequence,
+hold all of these discrete data fixed. Equation (19) bounds every
+nonresonant cap parameter, so after another subsequence they are fixed.
+Let \`K_*\` be the sum of the remaining resonant \`k_j\`; then
+\`K_* -> infinity\`, and every growing cap has its unique quotient point
+over the same branch \`beta_0\`.
+
+The branch (20) consumes at least one zero of \`P_D'\`. There can be at most
+one other intrinsically singular normalization parameter. If it exists,
+it has multiplicity two; call its pair \`(2,b)\`, with \`b\` odd. (If the
+first zero has multiplicity two in \`P_D'\`, no second intrinsic branch is
+available.) Smooth branches, including branches participating only in a
+normalization collision, have zero local missing defect.
+
+For one unit increase of a resonant \`k_j\`, the canonical equations change
+
+    alpha_j -> alpha_j+a_cap,j,
+    e_j     -> e_j+L.                                   (21)
+
+At the quotient branch \`(2,q+1)\`, formula (1) and
+\`e_j a_cap,j=alpha_j L-1\` give local degree
+\`2 alpha_j(q+1)/a_cap,j\`. Therefore its retained defect increases by
+
+    2(q+1)-L = q-1                                      (22)
+
+per unit of \`k_j\`, independently of the cap order.
+
+If the second intrinsic branch \`(2,b)\` exists, this same missing prime is
+smooth there because a boundary component has at most one quotient point.
+The smooth local formula gives defect
+
+    e_j*(b-1)/(b+1),
+
+which increases by
+
+    L*(b-1)/(b+1)                                       (23)
+
+per unit of \`k_j\`. There are no other intrinsic branches.
+
+On the other hand packet 08 gives
+
+    d=d0+(3q-L)K=d0+(2q-3)K.                            (24)
+
+The exact source Euler identity is \`sum Delta=d-1\`. All fixed cap
+parameters contribute only constants along the chosen subsequence.
+Therefore the coefficient of the unbounded \`K_*\` must agree. If no
+second intrinsic branch exists, (22) would require \`q-1=2q-3\`, impossible
+for \`q>3\`. If \`(2,b)\` exists, coefficient equality is
+
+    q-1 + (q+3)(b-1)/(b+1) = 2q-3,
+
+hence
+
+    5b = 2q+1.                                          (25)
+
+If (25) has no integer solution, we are done. If it does, put
+
+    h0=(b+1)/2=(q+3)/5=L/5 > 1.                         (26)
+
+At the smooth branch \`(2,b)\`, the local surface degree
+\`2e_j b/(b+1)=e_j b/h0\` is an integer. Since \`gcd(b,h0)=1\`, this forces
+
+    h0 divides e_j.                                     (27)
+
+But (26) also gives \`h0|L\`. The canonical identity for the same cap says
+
+    e_j*a_cap,j = alpha_j*L - 1.
+
+The left side is divisible by \`h0\` by (27), while the right side is
+congruent to \`-1 mod h0\`, a contradiction. Hence no unbounded resonant
+subsequence exists.
+
+Sections 10.2--10.4 prove P3-TERM. QED.
+
+## 11. What this closes and what remains
+
+The endpoint quotient adapter removes an entire live mechanism, not just
+one numerical example:
+
+1. the strict-threshold one-cap branch of packet 09 is EMPTY at actual
+   source scope;
+2. every actual finite point satisfies the strengthened branch bound
+   \`b_z(p+q)<pq\`;
+3. the known infinite \`(3,7)\` exterior/sphere-filling survivor family
+   cannot be sourced; and
+4. for every fixed coprime \`(3,q)\`, the aggregate unbounded parameter of
+   packet 08 terminates.
+
+This does NOT yet prove the universal T123 obstruction. For \`p=3\`, finitely
+many bounded actual records may remain for each fixed \`q\`, and \`q\` itself
+is not bounded here. For \`p>=4\`, finite branches can have several Puiseux
+pairs, so the one-pair resonance theorem is not universal. Special
+multi-piece infinity and reducible nongraph divisors are outside the
+coprime irreducible packet. The first new open implication is therefore:
+extend the endpoint local-degree/resonance calculation to arbitrary
+iterated algebraic-knot branches, or obtain a different actual-source
+invariant that bounds their tail determinant.
+
+Review status is AUTHOR-PROOF. A fresh reviewer must check the identification
+of packet 02's minimal tail determinant with the QS endpoint link order,
+the use of the older QS theorem on the SAME finite normalization, the
+p=3 finite-delta calculation, and the coefficient comparison in Section
+10.4. No authoritative red parent is promoted by this note.
