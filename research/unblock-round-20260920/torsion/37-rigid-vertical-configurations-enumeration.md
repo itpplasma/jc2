@@ -42,3 +42,11 @@ Neither is covered by the closed sectors (they are non-ordinary and not graph du
 ## 5. Next enumeration steps
 
 Extend the vertical enumeration to `r = 5, 6` and `s <= 11` (running time is dominated by SIROCCO for the rigid members), add horizontal configurations (tacnode/triple at fibre pairs, with the pair as a parameter), and, for each new nonabelian rigid configuration, compute the peripheral data the C-lane consumers need. The finite list of rigid configurations per `(r, s)` is the object the frontier now asks for; in range it consists of torus knots, graph duals and their degenerations, and the two new configurations above (plus the undecided (3,7) cases).
+
+## 6. Horizontal configurations (fibre coincidences): all abelian in range
+
+`sage/horizontal_config_enumerator.sage` (`horizontal_config_enumerator.log`) treats tacnodes `A_3`, `A_5` (contact order 3), triple points and their mixes with cusps at rational critical points, for `(3,4), (3,5), (3,7), (4,5), (4,7)` with `p_3 = xi^3 - (11/3) xi^2 + (8/3) xi` (`p_3(0) = p_3(1)`, critical points `2`, `4/9`) and `p_4 = xi(xi-1)(xi+1)(xi-2)` (triple fibre `0, 1, -1`). Every configuration is EMPTY, passes the exact criterion (`Z`), or is rigid with an abelian member: `(3,4)` tacnode (Tjurina 4 = `A_3` + node, `Z`); `(3,5)` `A_5` + node (`Z`), tacnode + cusp (either cusp, `Z`); `(3,7)` `A_5` + cusp (`Z`), tacnode + two cusps (`Z`). No horizontal configuration in this range is nonabelian. Combined with section 3, the only nonabelian irreducible configurations found for `r <= 4`, `s <= 7` outside torus knots and graph-dual degenerations are the two vertical ones of section 4, both of the form "all critical points of `p` are singular points of the curve and one of them is an `A_4`".
+
+## 7. Decisions by Knuth-Bendix
+
+`kb_decide.g` (Tietze simplification, confluent rewriting system, all commutators): the `(3,7)` `A_8` + node group is ABELIAN (confluent system, commutator trivial, `kb_a8.log`), settling that undecided case as `Z`; the remaining undecided `(3,7)` and `(4,7)` cases are being decided the same way (`kb_decide_37.log`, `kb_decide_47.log`; the `(4,7)` `A_10`- and `A_8`-type members already simplify to one generator, `Z`).
