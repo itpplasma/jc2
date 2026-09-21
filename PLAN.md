@@ -176,6 +176,13 @@ The trace countercontrol and AP/AG detector reviews have passed at their
 stated scopes. They do not exclude a new source sector. Their freed review
 capacity is reassigned below; the source-global first-trace regularity arrow
 remains OPEN.
+
+Incoming author lane `research/route-A-20260921/SF-958d25f2-astra/` now owns
+the simple-pole continuation: use the integral companion and the polynomial
+Keller coframe/primitives to force a genuinely new global relation, while
+retaining transverse residues on the actual normalization. Its current
+checkpoint is an assignment only; no source relation, exclusion or status
+promotion exists until a proof packet and independent audit arrive.
 With the two geometry audits complete, a fresh Luna review slot owns the
 bounded `R1-fold-inclusive/` packet. It must separate exact finite word/GAP
 certificates from the literal source-tube and fold-connector adapters, test
