@@ -265,3 +265,25 @@ Hence: S1--S5 + H_A + H_B + H_C => `mu=1` => (H) => all four identities of
   Non-deepest special-infinity levels and the `r=1` wall are unchanged.
 * **G0** is now covered at author level by `05-keller-to-divisor-interface.md`;
   **G2** was a citation gap (section 6 there). G1 is unchanged.
+
+## 9. Addendum 2 (later on 21 September): coverage-lane and R1-TUBE updates
+
+* **G1** is marked closed by already-reviewed scope in Astra's coverage
+  packet (`research/frontier-prompts-20260921/COVERAGE-ASSEMBLY/.../integration.md`,
+  "G1 is closed by already-reviewed scope"; coordinator delta proposed there).
+* **r=1 wall (leaf I.0.b)** is reduced at AUTHOR level by
+  `r1-wall-closure.md` (commit 8910abf8): when the smaller normalization
+  degree divides the larger, a triangular TARGET automorphism of the whole
+  Keller map lowers the degree sum; iteration ends in the line/graph case
+  (closed) or in reduced coprime degrees `r>=2`. The transformed complete
+  divisor re-enters the coverage tree; componentwise shears of reducible
+  divisors are not permitted. Pending fresh review; the leaf becomes RED only
+  through H_A/H_B/H_C after descent.
+* **H_A framing control.** R1-TUBE `session-astra-two-critical/proof.md`
+  exhibits `p=t^4+t^3+t^2, q=t^5+t^4/2` (one A6, three nodes) whose canonical
+  conductor space is shear-only yet whose p-projection has two smooth folds.
+  So canonical rigidity does NOT imply the no-fold condition; the no-fold
+  subclass attacked by worker `torsion/workers-20260921/R1-nofold/` is a
+  proper subclass of H_A, and folds must be absorbed separately (C/303
+  weighted absorption, corridor forests) or handled by a different framing.
+* Universal residuals unchanged by this cycle: H_A, H_B(rigid), H_C all RED.
