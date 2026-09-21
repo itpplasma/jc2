@@ -70,6 +70,17 @@ The sufficient condition `sum_j |B_j|<=mu-1` discards overlap. With a geometrica
 
 Target: derive `L` from actual source intersections and retained transport around one incidence cycle, with every group and fixed set transported by the same connector. This complements U21-10/U21-11 and Bridge X. U21-10 is already assigned in `CYCLE-LEAKAGE/session-2438a849-astra/`; do not duplicate or edit that live task without coordination. It may allow a cyclic core instead of proving every configuration becomes a forest.
 
+The returned Astra packet proves at author scope that universal connector
+failure forces `1+r=sum a_Z c_Z` with `|c_Z|<=f_Z` for the actual missing
+primes over the opposite component. This closes every case where the retained
+count is absent from that bounded signed-sum set and keeps the same physical
+incidences from being charged twice. It also replaces the predecessor's
+incorrect negative inverse-matrix sign and single-scalar failure criterion.
+The remaining simultaneous-failure target consists of two unit-divergence
+incidence graphs and the cross-pairing `I_2` in one actual decorated source
+completion. Independent review is pending; no universal cycle theorem or
+same-frame core producer follows yet.
+
 Failure controls: arbitrary subsets have no source meaning; a lower bound guessed from an unbased target graph is invalid; one source event cannot be credited twice. Defining `L` to be the unknown overlap gives no new theorem.
 
 ### BP21-05. Compress the ACTUAL monodromy action using missing support
