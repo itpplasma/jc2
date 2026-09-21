@@ -194,6 +194,15 @@ the `m=a` source-translation threshold versus target descent, the refutation
 of a globally etale cyclic retained chart for `q>1`, and the all-index
 vanishing of the resonant coefficient `b_a`. Even if all four pass, universal
 first-trace regularity and the remaining chart/source impossibility stay OPEN.
+
+That audit now passes all four claims at their exact scopes. The collar
+coefficient gives a concrete nonzero centered-power trace-kernel class with
+residue multiplier `f`, not `af`; source translation preserves the normalizer
+exactly when `m=a` but does not thereby preserve the target ring; the claimed
+global free/etale cyclic retained chart is false for `q>1`; and simultaneous
+original Keller plus polynomial-chart hypotheses force `b_a=0`. The remaining
+producer is still global trace regularity, target descent, or annihilation of
+that explicit class. No new source sector is excluded by these lemmas alone.
 With the two geometry audits complete, a fresh Luna review slot owns the
 bounded `R1-fold-inclusive/` packet. It must separate exact finite word/GAP
 certificates from the literal source-tube and fold-connector adapters, test

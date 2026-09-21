@@ -83,6 +83,10 @@ The discovery target is now the reverse Keller-specific arrow: force
 `Tr(W)` to extend regularly, or use the global source to contradict its
 nonzero leading residue. Repeating moment grids or treating the detector as
 regularity would not advance the route.
+Fresh SF review adds a concrete target for that attack: the first surviving
+collar coefficient is an explicit nonzero centered-power trace-kernel class.
+Normalizer-preserving source translation exists only at `m=a`, but target
+descent remains separate; a valid polynomial chart also forces `b_a=0`.
 
 ### BP22-10. Mark the cap before using its slope
 

@@ -5763,3 +5763,17 @@ critical divisors that `Tr(W)` is regular, or otherwise contradict its
 nonzero leading residue. The coordinate depends on the actual valuation
 passport; no fixed-frame or uniform-exponent claim is made, and no new source
 sector is excluded by the detector alone.
+
+The follow-up SF packet now has a fresh scoped pass. Its collar calculation
+identifies the first nonzero coefficient with an explicit nonzero centered-
+power trace-kernel class, with residue multiplier `f` rather than `af`.
+Source translation preserves the normalizer iff `m=a` and is then locally
+nilpotent without an integral slice, but this does not imply preservation of
+the target ring. The proposed global free cyclic retained chart is ramified
+for `q>1`; separately, any chart that is both polynomial and induced from the
+original Keller pair forces the resonant coefficient `b_a=0`.
+
+These sharpen the red producer rather than solve it. The live Route-A arrow
+is still global trace regularity, target descent, or annihilation of the
+explicit kernel class. No universal chart coverage or source exclusion is
+promoted.
