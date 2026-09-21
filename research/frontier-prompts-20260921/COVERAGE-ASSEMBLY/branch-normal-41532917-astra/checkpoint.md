@@ -1,63 +1,76 @@
-# Coverage assembly: branch-normal/source-defect checkpoint
+# Coverage assembly checkpoint: branch-normal losses and omitted multibranch sources
 
-Author: GPT-6 Astra Pro, 21 September 2026. AUTHOR-PROOF / pending independent review. Initial main: 41532917e118acf92b36458a76da0586e16f6b2e. Refreshed before this write: e02e8a88e913590d9f8dde0e253f47ea50be5f7b.
+Author: GPT-6 Astra Pro, 21 September 2026. Status: AUTHOR-PROOF, review pending.
+Initial main: 41532917e118acf92b36458a76da0586e16f6b2e.
+First checkpoint committed and verified on main:
+7b056900a3eecd9deaf0aca4a42f0e0aed390bc7.
+Proof dependency pin: 5ad7e93fce4d78d54475b6d4a4238b33ecad3dd4.
+Later write/inclusion verification is recorded in verification.md.
 
-## Ownership and incoming work
+## Exact result
 
-User-assigned frontier prompt 5, isolated API scope. Fable's incoming research/final-assembly-20260921/01--04 was discovered on refresh; 01 sections 0--I.1 and 02's aligned-full-local-group theorem were read. Preserve that packet. This sublane does NOT duplicate its forest alignment or the R1 worker's generation construction. It replaces full local groups by branch-normal subgroups and develops a direct source exclusion which needs no generation producer. Shared PLAN/graph remain coordinator-owned.
+For an actual polynomial Keller source with its COMPLETE nonproper divisor,
+the local branch-normal loss a_(y,j) sums to the exact source defect Delta_y.
+Independent branchwise tube transport yields a common fixed sheet with
+|W|>=1+sum(unselected losses), for arbitrary finite singularities, intrinsic
+multibranch points, component mixtures and contact cycles. No full-local-group
+alignment or transitive-core producer is silently supplied.
 
-## Exact source and inputs
+For complete irreducible support and mu>1, e>=2. At a b>=2 branch point y,
 
-F=(P,Q):A2_C->A2_C is polynomial Keller; mu is its FUNCTION FIELD degree. D is the COMPLETE reduced nonproper divisor, pi:Y->A2 its actual finite normalization, X=A2=Y minus M, with no isolated omissions and the full plane-source SNC boundary. Principal inputs read: C201; C31; T123/higher-singularities/01; C126 review of its sections 1--3; C284--285; C287--288 (only reviewed sections 2--4.1); C300's forest proof; immersed-source-extension sections 1--3. No independence review of this new deduction is claimed.
+    sum_(z!=y)Delta_z >= (b-1)e-1 >= 2b-3.
 
-Write d_i for actual generic retained degree, e_i=mu-d_i>0, b_(i,y) for analytic branch multiplicity and n_y=#F^{-1}(y). The reviewed ledger is
+Only intrinsically singular branches contribute Delta. Hence no such source
+can concentrate all intrinsically singular branches at one multibranch point.
+A reducible single-center class is excluded with the exact weighted formula.
+This is a direct source exclusion, not conditional on generation.
 
-    Delta_y=mu-sum_i b_(i,y)e_i-n_y >= 0,
-    sum_i e_i+sum_y Delta_y=mu-1.
+The excluded class includes the explicitly certified canonical rigid-R1
+curve (p,q)=(t^2(t-1)(t-2),t^3(t-1)(t-3)): one cusp-plus-smooth point,
+three nodes, full L0=span(1,p). No Keller realization is asserted.
 
-Delta is a SOURCE SHEET DEFECT, not the analytic delta invariant/conductor.
+## Coverage and assembly
 
-## New direct source obstruction (author proof)
+assembly.md derives D=pi(M) and actual finite birational A1 component
+normalizations from unrestricted Keller input; proves finite legal target
+shear descent removing a separate irreducible r=1 degree wall; and proves
+no omissions, polynomial descent and all four inverse identities after an
+independent original-degree-one conclusion. Infinity data is recomputed
+after each coordinate change. Reducible components are never reduced by
+independent target changes.
 
-For complete irreducible D, e>=2 when mu>1: e=1 makes a generic meridian fix mu-1 sheets, hence every sheet. Meridians of one irreducible divisor are conjugate and normally generate the complement group, contradicting the connected nontrivial cover.
+## Dependencies and concurrent work
 
-At any b-branch finite point y, rearranging the ledger gives
+C201/C202; C126 orbitwise sections 1--3; C31/C62 GENERAL adapter (not C62's
+quartic suffix); C287/C288 ledger; C284/C285 pathwise retained-tube transport.
+Exact source and artifact pins: freeze.json. Primary imports and hypotheses:
+assembly.md section 6. Scope readings C243, C264--269, C284--285, C290,
+C298 and the weighted consumer are incorporated in integration.md.
 
-    n_y=1-(b-1)e+sum_(z!=y) Delta_z.
+Fable's incoming final-assembly packet is preserved: its full-local-group
+alignment cost is not erased by our branch-normal replacement. Incoming
+R1-TUBE/session-astra-two-critical/proof.md was read at 5ad7e93f and its
+ramification-saturation countercontrol respected. Shared PLAN/graph unchanged.
 
-Therefore
+## Checks actually run
 
-    sum_(z!=y) Delta_z >= (b-1)e-1 >= 2b-3  (b>=2).
+Python 3.13.5 / SymPy 1.14.0. Final checker exit0; named full-local and
+resultant mutations each exit1; py_compile exit0. Exact resultant, tangent
+and collision gcds, conductor jets, local group orders, set budgets,
+nonbirational boundary mutation and four inverse identities are tested.
+66,792 set instances; 6,720 external-defect instances. Details: controls.md,
+execution.md, checks.json. Finite tests are not universal coverage.
 
-Only intrinsically singular analytic branches can contribute Delta: C126 assigns each missing local orbit to exactly one target branch; after filling the other branches, a smooth distinguished branch has cyclic local group, hence a transitive cyclic orbit with no retained sheet on that branch (also for the missing singleton). Thus all-smooth-branch points have Delta=0.
+## First still-open implication and next mathematical step
 
-CONSEQUENCE: a complete irreducible divisor with a multibranch point y and ALL intrinsically singular branches concentrated at y is impossible for mu>1. All other finite points may have arbitrary contacts among smooth branches. This covers nonordinary multibranch points without using C284 outside its scope, without projection-degree or infinity hypotheses, and without a generating-core assumption.
+Supply a generating/transitive family in these SAME original sheet/tube
+frames for residual sources with sufficient external singular defects, or
+find a different complete-source contradiction. A full local group theorem,
+normal generation, or deepest-infinity-only result does not automatically
+supply this. Universal R1, intermediate/deep infinity, arbitrary intersecting
+unions and the universal source contradiction remain OPEN.
 
-Reducible version: n_y=1+sum_(z!=y)Delta_z-sum_i(b_(i,y)-1)e_i. If every component passes through y, b_y>=h+2, and all other analytic branches are smooth, this is negative. That complete-support class is also excluded. A single component of a larger divisor cannot be substituted here.
-
-## Branch-normal replacement under development
-
-For each analytic branch beta_j at y let N_(y,j) be its meridian's normal closure INSIDE the local group L_y, not inside the global group. C126's distinguished-orbit assertion makes all other N's trivial on an owned missing orbit. Since the local meridians normally generate L_y, the distinguished N acts transitively there. A missing singleton has no retained sheet on its distinguished branch. Consequently
-
-    a_(y,j)=|R_(y,j) minus Fix(N_(y,j))|,
-    sum_j a_(y,j)=Delta_y.
-
-Transport each branch through the tube of its global component to one reference retained set R_i. The exclusions have total size at most sum_i e_i+sum_(y,j)a_(y,j)=mu-1. Hence these branch-normal groups share a fixed sheet, even for intrinsic multibranch points and cyclic incidence graphs. Full proof and connector controls are being prepared. This does NOT put the full L_y's in those independently chosen branch frames or assert ordinary joint generation.
-
-## Coverage repairs being supplied
-
-G0 in Fable's incoming coverage tree can be derived without the questionable general phrase 'a smooth curve dominated by A1 is A1': C126 makes every missing-prime normalization A1; its finite dominant map to a component lifts finitely to the component normalization. Extension to projective completions shows genus zero and exactly one removed point. Completeness ensures a missing prime over every component.
-
-The apparent r=1 wall for an irreducible normalization (degrees m,ms) admits an elementary target shear cancelling the leading power. Repeating strictly decreases the sum of the ACTUAL coordinate degrees, until a graph boundary or degrees mr,ms with 2<=r<s is reached. All infinity data must be recomputed after the shear; no generic-infinity theorem is being transported with stale degrees.
-
-## Checks actually run so far
-
-Python 3.13.5; SymPy 1.14.0. For p=t^2(t-1)(t-a), q=t^3(t-1)(t-b), the resultant of p'/t and q'/t^2 was computed exactly:
-
-    15*a^2*b-20*a^2-16*a*b^2+22*a*b+8*a-9*b.
-
-At (a,b)=(2,3) it is -67; gcd(p',q')=t and gcd(p,q)=t^2(t-1). Degrees 4 and 5 give birationality. This is a TARGET-CURVE calibration of the single-center exclusion, not a Keller map or a JC2 counterexample. No repository gate, Lean run or independent review has run.
-
-## First open implication / proposed integration delta
-
-Keep JC2 and all three universal producers OPEN. Proposed new AUTHOR nodes: branch-normal same-tube common-sheet theorem; external-defect forcing/single-center multibranch exclusion; actual component-normalization adapter; legal r=1 degree descent. Do not replace existing full-local-group generation nodes by branch-normal generation without proving that stronger based interface. Next: complete proofs, exact local/permutation mutation controls, frozen dependency and review request, and integration.md for the coordinator.
+The requested fresh independent reviewer was not invoked; review-request.md
+freezes the candidate, not a PASS. This packet is a scoped coverage theorem
+and conditional assembly, not a complete JC2 proof. Next independent review
+should first challenge the orbitwise branch-loss and G0 source-entry maps.
