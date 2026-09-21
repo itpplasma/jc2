@@ -183,6 +183,11 @@ Keller coframe/primitives to force a genuinely new global relation, while
 retaining transverse residues on the actual normalization. Its current
 checkpoint is an assignment only; no source relation, exclusion or status
 promotion exists until a proof packet and independent audit arrive.
+The lane has since added author collar/trace-kernel, source-translation,
+cyclic-chart guard and resonant-coefficient notes. These are active proof
+development, not reviewed trace regularity or a source exclusion; preserve
+the distinction between source shears and target descent when reviewing the
+eventual composition.
 With the two geometry audits complete, a fresh Luna review slot owns the
 bounded `R1-fold-inclusive/` packet. It must separate exact finite word/GAP
 certificates from the literal source-tube and fold-connector adapters, test
