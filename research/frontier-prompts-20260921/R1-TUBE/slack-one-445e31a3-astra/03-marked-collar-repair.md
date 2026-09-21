@@ -116,6 +116,15 @@ so h0=-2s log|u| in a full smaller corner around Mbar intersect B. This
 agrees there with h=log(f composed with pi), by (0) and f=|Q|^2.
 Their difference q=h-h0 is smooth and is zero in that corner.
 
+The whole-corner assertion uses the morphism hypothesis explicitly:
+P/Q=u^(s-r)A0(u)+u^(k+s-r)w^e is regular at (0,0), since the corner
+maps to [0:1:0]. Its second term has unit coefficient and cannot cancel
+a negative u-power against the first term, so k+s-r>=0. Shrinking the
+product corner now makes |P/Q| uniformly small, including when k+s-r=0.
+Thus f=|Q|^2 on that full corner, not merely on M or one torus. This is
+the clarification requested by review-marked-cap-3bacfcbf/review.md, blob
+85a88990c735966c2bc6f7b3afc312080229e74a; it adds no new hypothesis.
+
 Large h0-levels are rounded plumbing boundaries: along a single component
 they are its small normal-circle bundle; in a crossing bidisk, in variables
 x_i=-log|u_i| their radial boundary is a_1 x_1+a_2 x_2=constant.
@@ -240,6 +249,10 @@ Fresh review must reconstruct the moving-disk vector field, the global
 logarithmic collar including its pointwise fixed corner, proper component
 separation in (6), the relative normal-bundle surgery, and (8)'s sign. The
 old FAIL-WITH-SCOPE review is not superseded by the author's own verdict.
-02-filling-obstruction.md may explore this repair as an explicit author
-input; a new independent review is still required before source promotion.
+An incoming independent review, review-marked-cap-3bacfcbf/review.md,
+accepts these two constructions at SP1--SP4 scope and requests the explicit
+whole-corner clarification now given in Lemma B. It does not establish the
+new contact adapter or the complete source-dependency closure. Paper 02
+uses this cap at that exact scope; source promotion still requires those
+remaining checks.
 No checker or algebraic calculation certifies these topological steps.
