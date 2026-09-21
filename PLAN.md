@@ -532,6 +532,16 @@ complete coprime irreducible A1-normalized `I<=1` sector at the recorded
 actual-source hypotheses. It does not cover `I>=2`, reducible support,
 singular normalizers, several missing primes or special/nonprimitive infinity.
 
+**Active post-`I<=1` R1 handoff:** a fresh bounded source-geometry task owns
+the first surviving `I>=2` equality sector. Starting from the reviewed
+retained-cover census and the literal inclusions `E subset Y` and
+`X=A2 subset Y`, it must either derive a new obstruction that uses the
+simultaneous embedding in the actual finite normalization, or construct an
+exact same-scope control showing which additional source datum is missing.
+Abstract Hurwitz/monodromy census, a model cover, or another independent
+rewhiskering is not an acceptable output. The named consumer is the H_A
+same-retained-geometry head; no universal R1 claim is assigned.
+
 Incoming `R1-straight-arm/` (W12) is an AUTHOR discovery packet. It supplies
 exact dirty-basis controls refuting universal STRAIGHT-ARM/FAR-ARM shortcuts,
 an author chamber/wall-crossing theorem, and nine claimed scoped closures.
