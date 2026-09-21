@@ -118,3 +118,70 @@ Classical-reference integration: assembly.md section 6 supplies exact Stacks
 statements, hypotheses and primary URLs for the coordinator's canonical
 literature registry. This lane does not overwrite shared literature files;
 reconcile these entries before promoting the new source-entry adapter.
+
+
+## Final coverage delta (21 September 2026, after incoming-lane sync)
+
+Two additional coverage questions are now separated from the three universal
+producer problems.
+
+### G1 is closed by already-reviewed scope
+
+`g1-multibranch-scope-closure.md`, commit
+`b169331cba7509303a27aa05f5676eddf179d76f`, reconstructs the exact C/265--266
+scope. C/265's independent PASS explicitly uses the normalization product over
+*all* branches of every nonnodal point, and C/266's independently passed
+member-transfer counts `(P,j)` over all such branches. Hence the canonical
+coprime member-transfer interface used by C/290 has no unibranch restriction.
+This is a reviewed-scope reconciliation, not a new proof and not an extension
+of C/284--285.
+
+Coordinator delta: G1 may be marked `CLOSED-BY-REVIEWED-SCOPE`. Multibranch
+rigid R1 still needs a valid source consumer/producer; the scope closure merely
+removes the spurious member-transfer split.
+
+### The irreducible r=1 wall is not an independent terminal stratum
+
+`r1-wall-closure.md`, commit
+`8910abf8c6447b258d917715b447b9951428bd34`, isolates assembly.md §3:
+whenever the smaller actual normalization degree divides the larger one, an
+invertible triangular TARGET automorphism of the entire Keller map cancels
+the leading power and strictly lowers the sum of the two normalization
+coordinate degrees. Iteration ends at a line/graph case (closed for
+`mu>1`) or at reduced coprime degrees with smaller degree `r>=2`.
+
+Status remains AUTHOR-PROOF pending fresh review. No infinity label is
+transported through the shear: after every step the transformed complete
+source is re-entered into the full coverage tree. The result does not permit
+componentwise shears of a reducible complete divisor.
+
+### Incoming UNION-CORE residue theorem
+
+The later UNION-CORE residue packet on current main proves at AUTHOR scope a
+new universal necessary condition
+`Res_(M_j)(eta_(G(P,Q)))=0` for every missing prime and every target
+polynomial `G`. Its own checkpoint explicitly leaves universal nonvanishing
+on the actual target subalgebra open, so it does not discharge H_C and is not
+silently composed here.
+
+### Exact remaining universal obligations
+
+After the source-entry theorem, the direct multibranch exclusions, G1 scope
+closure, and the legal r=1 descent, the primary assembly has no unidentified
+source-to-case stratum. What remains is explicit:
+
+1. **H_A / heavy irreducible R1:** produce transitivity in one legal
+   same-tube/branch-normal framing, or another complete-source contradiction.
+2. **H_B / special infinity:** cover every transformed `r>=2` residual
+   level, including rigid/dependent-tail sectors not killed by the protected
+   cyclicity results. A deepest-level result does not cover intermediate
+   levels.
+3. **H_C / reducible intersecting nongraph support:** produce the weighted
+   same-source based core/generation at the complete-support level, or a
+   different complete-source obstruction. Componentwise irreducible results
+   remain illegal substitutes.
+
+No finite-enumeration or termination claim is used. If H_A--H_C close on the
+same original/transformed sources at their exact interfaces, assembly.md §4
+then gives `mu=1`, absence of omissions, polynomial descent, and the four
+target identities separately. Until then unrestricted JC2 remains OPEN.
