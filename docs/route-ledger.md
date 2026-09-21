@@ -151,6 +151,28 @@ checker repair only the finite accounting, not the source bridge. Reopen only
 with a source-faithful leak bound in the generation frame. Finite permutation
 tests or Euler arithmetic alone do not suffice.
 
+## Ordered tied-infinity multicore theorem, 21 September 2026
+
+Fable's `UNION-CORE/ordered-multicore-c00b3ee8-astra/` packet constructs one
+literal positive-axis section path for arbitrarily many components
+
+`(u,v)=(a_i+t^r,t^k(t^r+(1+k/r)a_i))`,
+
+with coprime `r>k>=1` and distinct nonnegative real centres. Fresh Luna audit
+`review-ordered-multicore-663c97d4/review.md` returns `PASS-WITH-SCOPE`.
+Ordinary node relations remove the actual Artin conjugations in common-stem
+frames, while a component collapse changes exterior stems only by words in
+the newly acquired full local group. The ordered induction captures every
+regular-fibre meridian; monicity gives full fibre-to-complement surjection.
+C/287--288 then supplies a common retained fixed sheet and excludes the
+displayed complete reduced divisor for every original Keller degree `mu>1`.
+
+The result is uniform in component count and degree and permits simultaneous
+positive-axis nodes, intrinsic multibranch points away from the selected
+cores, and an optional zero centre. It does not realify arbitrary complex
+centres, deform tied infinity contacts, license arbitrary pure-braid
+corrections, or close the universal H_C parent.
+
 ## Coordinator route triage — 20 September 2026
 
 The current architecture has three viable proof tracks and one counterexample

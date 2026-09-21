@@ -212,6 +212,17 @@ universal special-infinity head.
 
 **Unions.** Preserve `UNION-CORE/contact-transport-b6921e3d-astra/` and its independent relative-collar, branch-cover gluing, retained phantom-cycle and infinity-properness review. Its frozen finite checks do not certify those bridges. Preserve `UNION-CORE/radial-corridor-a6faf3ea-astra/`: the new fixed-ray argument includes coprime odd `k`, especially all `k=1` and the two-cubic control, but is AUTHOR-PROOF. Review literal stars/stems, endpoint shrinking, full-divisor surjection and the same-source ledger. Arbitrary overlapping clusters, intrinsic multibranch points and cycles remain outside these scoped conclusions.
 
+Fresh Luna review `UNION-CORE/review-ordered-multicore-663c97d4/`
+independently passes the ordered tied-infinity theorem. For every `h>=2`,
+coprime `r>k>=1`, and distinct nonnegative real centres, one actual section
+path bases the full local groups at the component collapses; node relations
+kill the exact Artin corrections and collapse corrections lie in the newly
+acquired group. These groups generate the full affine complement, so the
+C/287--288 original-source ledger excludes the displayed complete reduced
+divisor for every `mu>1`. This gives unbounded component/degree H_C coverage,
+including simultaneous nodes and the zero centre, but no realification or
+deformation of arbitrary complex centres and no universal H_C producer.
+
 **Coverage and independent review.** Fable's `research/final-assembly-20260921/` retains the complete-divisor coverage tree, multibranch consumer, conditional assembly and source-interface duties. Preserve the fresh reconstruction of `C/one-fibre-source-saturation-unions-20260921.md` and the cross-lane Fable single-cap task in `research/frontier-parallel-20260921/T123-crosslane-fable-20260921/`. The exact predecessor PLAN records frozen blobs and historical handoffs; use current reviews when they supersede an old header.
 
 **T123.** The independent owner retains `research/frontier-parallel-20260921/T123/` and incoming `T123-GLUING` packets. The latest multi-Puiseux correction falsifies a first-pair degree shortcut; one-pair finite-axis/polar consequences must retain their actual germ, same-prime cap and source hypotheses. Universal gluing remains OPEN. Consume a local result only when it shortens an active primary implication; do not divert the primary programme to finish every fallback. B0/RNS remain parked except for a genuinely new source-global mechanism.
