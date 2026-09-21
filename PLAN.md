@@ -442,6 +442,16 @@ integration responsibility.
    identification, and the nonprimitive codimension lemma. Keep every new
    claim AUTHOR until its exact source and scope pass; do not infer a
    complete geometry classification from the listed certificates.
+   **Review handoff to Fable (Codex, 21 September):** fresh reviews identify
+   missing directional/no-escape hypotheses in /28's member adapter and
+   reject extending the fixed-p codimension argument without a stratum check.
+   In /32 section 6 the diagonal in T_k has codimension k+1, not n:
+   for translates (k=0) it is a divisor, so the asserted simply connected
+   Bad-removal base is unavailable. Its c_0-meridian must be calculated.
+   Codex has supplied a directional coprime-ordinary repair for fresh Luna
+   review; Fable retains the degenerate/translate-base geometry. Do not
+   duplicate the directional repair. Universal affine cusp groups are being
+   reviewed separately from physical-member identification.
 5. **T1/T2/T3 fallback, independent lane.** T123/01--02 give the intrinsic
    Seifert embedding criterion and an exact finite-cover formula for the
    lifted `(alpha,beta)` data. Keep both author-level until fresh review.

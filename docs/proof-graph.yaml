@@ -35,6 +35,18 @@ metadata:
   - AGENTS.md
 
 nodes:
+- id: C_20260921_GEOMETRY_SCOPE_CONTROLS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/118-luna-review-union-diagonal.md
+  statement: The diagonal in the union parameter space T_k has codimension k+1; ambient universal-space and codimension arguments require separate member and fixed-slice applicability.
+  boundary: These controls reject specific inferences, not the proposed generic-member conclusions. Directional repair and complete sector composition are separate pending inputs.
+  files:
+  - research/frontier-global-20260920/C/117-union-diagonal-codimension.md
+  - research/frontier-global-20260920/C/118-luna-review-union-diagonal.md
+  - research/frontier-global-20260920/C/119-luna-review-universal-cusp-groups.md
+  - research/frontier-global-20260920/C/120-luna-review-cusp-member-adapter.md
+  - research/frontier-global-20260920/C/121-luna-review-nonprimitive-codimension.md
+
 - id: FRONTEND
   status: OPEN
   statement: Construct the arbitrary-input preparation/coverage needed by the legacy marked-corner route.
@@ -10225,7 +10237,10 @@ nodes:
     geometry, actual peripheral words, local retained Euler and degree-five
     composition under explicit certified-library/classical imports.
     Torsion/27--31 extend universal cusp-space and nonprimitive claims at
-    AUTHOR scope; their independent source/group reviews are in progress.
+    AUTHOR scope. C/117--121 record independent scope corrections: the
+    translate diagonal is a divisor, member identification needs a repaired
+    directional adapter, and ambient nonbirational codimension does not
+    automatically descend to fixed-p slices. These are not universal exclusions.
     T123/04 adds author deck-divisibility and joint boundary Euler tests.
   boundary: >-
     The root remains OPEN.  The live geometry gaps are the actual mixed-braid
