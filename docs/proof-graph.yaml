@@ -1,5 +1,5 @@
 metadata:
-  version: r34-live-20260921
+  version: r35-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
   coordinator_base: 4c4a229e94365df17a5810fc6cc68db30ef7fcd9
@@ -442,6 +442,60 @@ nodes:
   - research/frontier-global-20260920/C/197-chebyshev-actual-node-marking.md
   - research/frontier-global-20260920/C/198-luna-review-chebyshev-marking.md
   - research/frontier-global-20260920/C/199-luna-review-chebyshev-composition.md
+
+- id: C_20260921_CUSP_A4_QUINTIC_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/206-luna-review-h3-quintic-composition.md
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: No polynomial Keller map of generic degree mu>1 has complete reduced nonproper support an irreducible affine curve with polynomial parametrization degrees (3,5), a finite A2 point and a distinct finite A4 point.
+  result: The finite-affine derivative normal form gives one target-shear orbit. Actual geometric paths, not the exported basis, give marked H3 local subgroups with a common retained test. Their generation forces n_cusp+n_A4<=d while original-source Euler gives 1=n_cusp+n_A4-d.
+  boundary: C204's repair is incorporated by the explicit finite-affine qualification of C203; C206 checks the repaired input and model. The conclusion here is mu>1, not a new degree-one theorem. Extra nonproper components and all other singularity/degree strata remain outside scope. No finite rigidity enumeration is used.
+  files:
+  - research/frontier-global-20260920/C/203-quintic-cusp-a4-normal-form.md
+  - research/frontier-global-20260920/C/204-luna-review-quintic-normal-form.md
+  - research/frontier-global-20260920/C/205-h3-quintic-marked-source.md
+  - research/frontier-global-20260920/C/206-luna-review-h3-quintic-composition.md
+
+- id: C_20260921_TWO_A4_SEPTIC_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/213-luna-final-septic-composition.md
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: No polynomial Keller map has complete reduced nonproper support an irreducible affine curve admitting a polynomial parametrization of degrees (3,7) with two distinct finite A4 singularities.
+  result: A derivative normal form covers the whole stated stratum and derives exactly two further ordinary nodes. The real paths give local groups jointly generating the actual complement group and one common retained test. Original-source Euler gives 1=n0+n1-d while generation gives n0+n1<=d. The degree-one edge case has empty nonproper set.
+  boundary: This is not a classification of all nonordinary curves, all degree-(3,7) curves, or curves with additional nonproper components. Finite A4 points cannot be replaced by projective infinity singularities.
+  files:
+  - research/frontier-global-20260920/C/207-septic-two-a4-normal-form.md
+  - research/frontier-global-20260920/C/208-luna-review-septic-normal-form.md
+  - research/frontier-global-20260920/C/209-two-a4-septic-source.md
+  - research/frontier-global-20260920/C/210-luna-review-septic-source.md
+  - research/frontier-global-20260920/C/213-luna-final-septic-composition.md
+
+- id: C_20260921_MARKED_SPIDER_SUPPORT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/212-luna-review-spider-support.md
+  statement: A nontrivial transitive finite action on a mixed-parity spider with the literal conjugate disjoint-support node pairs, leaf conjugation identities and degree-two arm subgroup memberships of C211 section 6 has both base-meridian supports of size mu/2.
+  result: Leaf inequalities equate the two support sizes; arm induction and equal central support synchronize every carrier. This covers the abstract E6 and E8 arm shapes without requiring a central-branch relation.
+  boundary: Only section 6 is independently reviewed. Sections 3--5 and their geometric controls remain author scope. An actual polynomial pencil must still supply the same-frame node words, arm recurrences and generation; an unbased ADE diagram does not suffice.
+  files:
+  - research/frontier-global-20260920/C/211-marked-spider-support.md
+  - research/frontier-global-20260920/C/212-luna-review-spider-support.md
+
+- id: C_20260921_NODAL_SPIDER_GEOMETRIC_PRODUCER
+  status: OPEN
+  review: pending
+  depends_on:
+  - C_20260921_MARKED_SPIDER_SUPPORT
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: Produce exact common-frame node pairs and arm recurrences for the non-Chebyshev E6 polynomial pencil, then determine the source-faithful scope of a broader disjoint-nodal-pair reduction.
+  boundary: The quartic target and proposed infinity classification are not a Keller source or an established universal producer. Filling, connectedness and marked geometric applicability remain separate obligations.
+  files:
+  - research/frontier-global-20260920/C/211-marked-spider-support.md
 
 - id: C_20260921_JET_INTERPOLATION_SCOPE
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -10677,6 +10731,8 @@ nodes:
   - C_20260921_ORDINARY_COPRIME_EXCLUSION
   - C_20260921_ALL_DEGREE_FIRST_E6_EXCLUSION
   - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260921_TWO_A4_SEPTIC_EXCLUSION
+  - C_20260921_CUSP_A4_QUINTIC_EXCLUSION
   statement: >-
     Exclude every remaining primitive irreducible component with higher,
     multiple or otherwise nonstandard nonordinary intrinsic singularities,
@@ -10691,8 +10747,11 @@ nodes:
     exact criterion to require pair separation as well as triple rank.
     Theorem M's new independent audit passes evaluation surjectivity but
     requires repairs to the universal fibre/H1 and member-identification
-    interfaces. Torsion/37 adds author/computational cusp+A4 and A4+A4
-    candidates outside the closed sectors, not a coverage theorem.
+    interfaces. The full affine (3,7) two-finite-A4 stratum and the finite
+    A2+A4 degree-(3,5) stratum are now excluded for nontrivial Keller sources
+    by C203--210/C213 using polynomial normal forms and original-source
+    Euler. Other torsion/37 examples remain scoped candidates, not a
+    universal coverage theorem.
   boundary: >-
     Higher or multiple E6, higher flexes, exceptional moduli and other
     nonlinear strata remain. Generic or fixed-p certificates do not establish
@@ -10750,6 +10809,8 @@ nodes:
   - C_20260921_DISJOINT_QUADRATIC_NODAL_ADAPTER
   - C_20260921_CHEBYSHEV_ENDPOINT_SUPPORT
   - C_20260921_DISJOINT_QUADRATIC_NODAL_EXCLUSION
+  - C_20260921_MARKED_SPIDER_SUPPORT
+  - C_20260921_NODAL_SPIDER_GEOMETRIC_PRODUCER
   statement: >-
     Exclude reducible complete divisors containing nongraph components by an
     actual source-action/generating-core construction or a simultaneous

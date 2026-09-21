@@ -82,10 +82,12 @@ Current division within the primary route:
   a deficient triple alone. Torsion/35--36 remain author-level; the
   interpolation-surjectivity argument in /36 supplies pair separation,
   but the universal-space/member interfaces need their own review.
-  Codex/Sol now takes one bounded source-forcing intake from torsion/37:
-  the (3,5) cusp+A4+node member, its H3 presentation, and actual common
-  retained-test transport. Fable retains the wider geometry enumeration
-  and classification; do not duplicate this one marked-source calculation.
+  Codex/Sol's torsion/37 intake has closed the complete irreducible (3,5)
+  finite A2+A4 and (3,7) two-finite-A4 sectors at the reviewed source scopes
+  (C/203--210, C/213). Its next bounded intake is the general real trigonal
+  node-free-interval adapter; the complex-wiring extension is not proved.
+  Fable retains wider geometry enumeration and classification; do not
+  duplicate these completed marked-source calculations.
 - **T123:** own the actual source-end gluing residual after the Seifert,
   retained-deck and joint-boundary filters. The task is to couple T1/T2 to
   the complete actual gluing/source realization, not to add another necessary

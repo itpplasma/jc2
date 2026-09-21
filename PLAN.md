@@ -427,15 +427,21 @@ generic infinity (C/145--146).
    not established. D>s-r is NOT a universal source restriction yet.
    Torsion/37 supplies new author/computational cusp+A4 and A4+A4 examples;
    these are not a classification or independently certified marked groups.
-   Bounded Codex/Sol source intake: the (3,5) cusp+A4+node presentation
-   rewrites to the rank-three Artin H3 presentation. Certify the ACTUAL two
-   unibranch local groups and their shared retained test, then consume the
-   original-source identity 1=n_cusp+n_A4-d. Fable keeps geometry enumeration
-   and higher-stratum coverage; this intake does not duplicate that search.
-   The same bounded intake next tests the explicit (3,7) two-A4 member:
-   both extra nodal critical values are nonreal, so the two real A4 paths
-   may share an untouched retained test. Use actual paths and Euler, not its
-   finite group fingerprint. Codex supplies the derivative normal-form step.
+   C/203--206 now exclude the WHOLE affine (3,5) finite A2+A4 stratum as
+   the complete nonproper divisor of a Keller map with mu>1. The exact
+   normal form replaces enumeration; actual H3 paths give the common test,
+   and 1=n_cusp+n_A4-d contradicts n_cusp+n_A4<=d. Fable keeps geometry
+   enumeration and higher-stratum coverage; this intake does not duplicate it.
+   C/207--210 and C/213 now exclude the WHOLE affine (3,7) stratum with two
+   finite A4 singularities as a complete irreducible nonproper divisor.
+   The derivative normal form derives the two additional nodes; exact real
+   paths supply the common retained test. Fresh final composition discharges
+   source applicability and the degree-one edge case, without a group fingerprint.
+   Codex/Sol
+   also tests a uniform real trigonal, node-free-interval producer. The
+   proposed unrestricted complex-wiring extension is withdrawn: van Kampen
+   monodromy relations alone do not construct a simultaneous disk-adapted
+   basis or its common retained test. Fable retains the wider enumeration.
 
 2. **Special-infinity / nonordinary m'>1 — Fable primary, Codex bounded
    source-side assists.** C/145--146 closes the ordinary birational generic-
@@ -467,6 +473,12 @@ generic infinity (C/145--146).
    Astra now owns a bounded extension to complete disjoint nodal A1-normalized
    pairs without the quadratic-coordinate hypothesis. Seek an actual-source
    support obstruction or an exact control, not another target-only census.
+   C/211 section 6 and C/212's abstract mixed-parity spider theorem have passed scoped
+   review: exact arm/node data force both component-meridian fixed counts
+   to be mu/2, including E6/E8 shapes. Astra now owns its actual E6 pencil
+   marking producer. Codex investigates the separate connectedness/filling
+   and infinity-monodromy inputs needed for broader geometric coverage;
+   an unbased incidence graph is not the required marked producer.
 4. **Universal T1/T2/T3 gluing residual — independent T123 lane.**
    T123/01--04 give author Seifert twisting, lifted-cover, retained-deck and
    simultaneous boundary/Euler obstructions; C/126 independently supplies
