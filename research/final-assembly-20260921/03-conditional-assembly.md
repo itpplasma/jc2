@@ -315,3 +315,36 @@ All under `research/unblock-round-20260920/torsion/workers-20260921/`
   linking identity `lk_infinity(Gamma, Gamma') = 2` for the two retained
   components through a source point over `y_1` (worker RED-cycle-linking).
 * Universal residuals: H_A, H_B(rigid), H_C remain RED.
+
+## 11. Addendum 4 (21 September, after c00b3ee8): reviewed gains and exact residuals per head
+
+Reviewed since section 10: BP21-01 (`e>=2` for complete irreducible
+divisors; 31/1728 excluded) passed twice independently; the same-tube,
+union-budget and abelian/canonical-rigidity chains have Claude-side
+cross-model PASS-WITH-SCOPE; Codex's A4 real ray (`delta>=45/64`), the two
+complex exceptional parameters, the meridional index identity and the
+ordered tied-infinity multicore family passed at scope. The ACQ and
+overlap-credit packets returned FAIL-WITH-SCOPE (identities pass; universal
+hypotheses not produced); repairs are in progress (`ACQ-repair/`).
+
+Exact residual statements now on file, one per head, in the workers' language:
+
+* H_A: (i) no-fold generic coprime curves: CLEAN-CHAIN holds on ten types;
+  the universal candidate is STRAIGHT-ARM (`R1-straight-arm/`); (ii) fold
+  members: fold-inclusive tube generation (`R1-fold-inclusive/`), where the
+  two-critical A6 control already has `pi_1=Z` (`R1-no-fixed-sheet/`);
+  (iii) non-generic no-fold strata and multibranch bad points.
+* H_B: rigid deepest members (`delta_bad >= s-2-floor((s-1)/r)`, torsion/48);
+  the computed rigid members (`lam=3`, W2's `s=7,9`) all have `pi_1=Z`, so the
+  live question is a uniform cyclicity or fold-inclusive generation theorem
+  for one-bad-point deepest members, and multi-core members otherwise;
+  non-deepest levels and `r=1` are covered by the C/145--146, C/298--301 and
+  descent results at their scopes.
+* H_C: two-node immersed unions reduce to the closing-edge leak; the
+  smallest undecided profile is `mu=6`, `(a^(1),a^(2))=((2,1),(1,1))`
+  (`RED-overlap-credit/`); Codex's signed-incidence theorem gives the
+  bounded signed-sum criterion; the far-place splitting under the Keller
+  end data is the open input. Three or more components, tangential contacts
+  and intrinsic multibranch selected points are untouched.
+
+No universal residual has closed; every head still needs its producer.
