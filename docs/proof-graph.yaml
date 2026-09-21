@@ -329,6 +329,35 @@ nodes:
   - research/frontier-global-20260920/C/179-cubic-inclusive-ordinary-unions.md
   - research/frontier-global-20260920/C/180-luna-final-cubic-inclusive-unions.md
 
+- id: C_20260921_ALL_CONTACT_CUBIC_FIRST_E6_UNIONS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/185-luna-final-cubic-e6-composition.md
+  depends_on:
+  - C_20260921_CUBIC_INCLUSIVE_ORDINARY_UNIONS
+  - C_20260921_ORDINARY_FIRST_E6_UNIONS
+  - C_20260921_BRANCH_PRODUCT_RETAINED_TRANSPORT
+  - C_20260921_NONORDINARY_MUTUAL_EULER
+  - C_20260921_NONMONIC_GRAPH_DUAL_ADAPTER
+  statement: A finite reduced union of ordinary graph duals n_i>=3 and exact first-E6 graph duals n_i>=5 is excluded as the complete nonproper divisor of a nontrivial plane Keller map, under the recorded actual source and marked geometry interfaces, with arbitrary finite mutual contacts and nonzero leading coefficients.
+  result: Original and generic individual E6 knot actions agree before the local root kernel is killed. Actual triple tests give nonpositive mutual corrections even at E6/E6 or cubic/E6 contacts. Every component contributes its common retained-test intersection, and jointly generating images force original-source Euler at most zero.
+  boundary: C182 and C183 separately review local/source and global geometry scopes; C185 checks faithful composition and records the E6 triple terminology correction. The C31/C126 and reviewed marked-core imports remain explicit. No generic source, T(3,4)=B4 assertion, higher/multiple intrinsic E6 profile, nongraph component classification, or unrestricted JC2 proof is supplied.
+  files:
+  - research/frontier-global-20260920/C/181-e6-arbitrary-contact-extension.md
+  - research/frontier-global-20260920/C/182-luna-review-e6-contact-local.md
+  - research/frontier-global-20260920/C/183-luna-review-e6-contact-global.md
+  - research/frontier-global-20260920/C/184-cubic-e6-contact-composition.md
+  - research/frontier-global-20260920/C/185-luna-final-cubic-e6-composition.md
+
+- id: C_20260921_CYCLIC_INFINITY_CONTACT_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/187-luna-review-cyclic-infinity-control.md
+  statement: Ordinary finite geometry and noncoincidence do not imply constant infinity contact for unions of nongraph coprime nodal polynomial curves.
+  result: The exact (3,5) family in C186 has four nodes per component; the a=1,b=2 pair has infinity intersection 16 at zero relative shift and 15 at shift one, while both affine unions have only ordinary transverse nodes. Corrected primitive discriminants and absence of intrinsic-node collisions were independently checked.
+  boundary: A countercontrol to finite-good-only infinity transport, not a Keller example or a refutation of graph-dual transport. The v1 printed discriminants were incorrect and are not certified. Source-action or direct-resolution adapters may bypass the failed transport.
+  files:
+  - research/frontier-global-20260920/C/186-cyclic-infinity-contact-control.md
+  - research/frontier-global-20260920/C/187-luna-review-cyclic-infinity-control.md
+
 - id: FRONTEND
   status: OPEN
   statement: Construct the arbitrary-input preparation/coverage needed by the legacy marked-corner route.
@@ -10533,6 +10562,12 @@ nodes:
     source; higher intrinsic component coverage remains open. C/177--180
     extend this union theorem to n_i>=3 with the reviewed literal cubic
     core and its one-branch cusp test.
+    C/181--185 also permit mixtures with exact first-E6 components n_i>=5
+    at arbitrary finite mutual contacts, including cubic/E6 and E6/E6
+    collisions, under the explicit reviewed source/geometry contracts.
+    C/186--187 prevent a naive extension of the infinity-constant transport
+    locus to nongraph nodal unions; their finite-good geometry can coexist
+    with an infinity-contact wall.
     The reducible product-union Euler consumer C/87--95
     and first-E6 punctured-support consumer C/92--97 are independently passed
     conditional contradictions; C/100--101 also close the degree-five E6
@@ -10551,7 +10586,7 @@ nodes:
   boundary: >-
     The root remains OPEN. The live geometry gaps include higher intrinsic
     component degenerations and reducible geometry outside the reviewed
-    ordinary graph-dual classes, including the pending E6 union extension; higher
+    ordinary/exact-first-E6 graph-dual classes; higher
     or multiple E6 and other nonordinary degenerations; the unreviewed
     universal-space/member bridges and degenerate Sigma-loci; arbitrary
     nonlinear singularity strata; special-infinity/nonordinary m'>1 cases;
@@ -10646,13 +10681,14 @@ nodes:
 
 - id: C_20260921_REDUCIBLE_MIXED_BRAID_KERNEL
   status: INDEPENDENT-PASS-WITH-SCOPE
-  review: research/frontier-global-20260920/C/174-luna-final-arbitrary-contact-unions.md
+  review: research/frontier-global-20260920/C/185-luna-final-cubic-e6-composition.md
   lane: UNBLOCK-TOPO
   depends_on:
-  - C_20260921_ALL_FINITE_CONTACT_ORDINARY_UNIONS
+  - C_20260921_ALL_CONTACT_CUBIC_FIRST_E6_UNIONS
   statement: >-
     Derive a direct actual-source Euler contradiction for finite unions of
-    ordinary graph-dual components of graph-polynomial degrees at least four,
+    ordinary graph-dual components of graph-polynomial degrees at least three
+    and exact first-E6 components of degrees at least five,
     without assuming the false marked product or trivial mixed kernel.
   result: >-
     C/98 independently passes simultaneous tuple-root surjectivity and the
@@ -10677,14 +10713,16 @@ nodes:
     local action and retained-system transport, compatible exterior geometry,
     and representation-level cores give a direct original-source Euler
     contradiction. Arbitrary nonzero leading coefficients are covered.
+    C/177--185 extend this to cubic components and exact first-E6 mixtures,
+    with arbitrary finite contacts and the same explicit source contracts.
   boundary: >-
     A surjective tuple root map is not an injective marked product and actual
     source monodromy cannot be pushed through the quotient without a new
     factorization/kernel theorem. C/87--95 remains a valid conditional
     consumer; the later generating-core route independently excludes its
-    stated union classes without that premise. The ordinary n_i>=4
+    stated union classes without that premise. The ordinary/exact-first-E6
     mixed-kernel target is closed by bypass, not by proving kernel triviality.
-    Higher intrinsic component degenerations, n=3 union geometry and
+    Higher or multiple intrinsic component degenerations and
     non-graph-dual reducible geometry remain outside this scoped closure.
   files:
   - research/frontier-global-20260920/C/87-reducible-product-euler.md

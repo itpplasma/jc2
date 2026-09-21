@@ -421,7 +421,7 @@ integration responsibility.
    do not consume that peripheral proof as written.
    **Depth assignment:** Ordinary graph-dual unions n_i>=4 are now closed
    at arbitrary finite mutual-contact scope by C/168--176 below. Do not
-   keep seeking mixed-kernel triviality for that class. Codex/Astra extends
+   keep seeking mixed-kernel triviality for that class. C/181--185 now extend
    the actual source composition to exact first-E6 component mixtures;
    C/177--180 now close the cubic-inclusive n_i>=3 extension after fresh
    adapter and composition reviews. The
@@ -429,8 +429,12 @@ integration responsibility.
    independent review, Codex/Astra tests a bounded source-action adapter
    across the nongraph (3,5) infinity-contact wall: construct cyclic core
    actions without assuming a constant infinity tree or a global product.
-   The exact two-component control is in independent Luna review; it is
-   not a Keller counterexample. These bounded tasks do not
+   C/186--187 independently verify the exact two-component infinity-contact
+   control after correcting two printed discriminants; it is not a Keller
+   counterexample. The current replacement attempt is a simultaneous Nori
+   contact-tree inequality, avoiding any deformation through the infinity
+   wall. It must retain the final transversality centres and its explicit contact
+   bound; cyclicity of each component alone is insufficient. These tasks do not
    edit Fable's torsion files or duplicate the T123 source-end programme.
    C/147--148 now exclude the GENERIC maximal-intersection ordinary
    graph-dual union locus, using the repaired literal product and total
@@ -457,8 +461,11 @@ integration responsibility.
    allowed. Euler remains on the original source; no generic Keller source
    or global product is asserted. Higher intrinsic/non-graph-dual components
    and special infinity remain open. Fable owns that broader coverage;
-   Codex owns the pending E6 union extension and bounded cyclic-infinity
-   source-action task above. C/177--180 extend the ordinary union theorem
+   C/181--185 close that E6 union extension at reviewed source-interface
+   scope, including E6/E6 and cubic/E6 collisions. Individual knot actions
+   are matched before using the local B4 root quotient; no T(3,4)=B4
+   identification is made. Codex now owns the bounded cyclic-infinity
+   source-action/direct-Nori task above. C/177--180 extend the ordinary union theorem
    to n_i>=3: the cubic contributes its cusp pair test without requiring
    an intrinsic node. At collisions this is not the full source fibre.
 3. **First E6 degeneration, Codex/Sol/Astra.** C/104--112 supply reviewed

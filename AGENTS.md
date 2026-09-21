@@ -74,13 +74,17 @@ Current division within the primary route:
   packets pending fresh Luna review; they strengthen T3 and compute lifted
   Seifert invariants but do not replace the primary Euler/support route or
   certify JC2.
-- Current bounded Codex cross-lane intake: exact first-E6 mixtures at
-  arbitrary mutual contacts and a source-action adapter across nongraph
-  cyclic infinity-contact walls. C/177--180 close the cubic-inclusive
+- Current bounded Codex cross-lane intake: a source-action/direct-Nori
+  adapter across nongraph cyclic infinity-contact walls. C/181--185 close
+  exact first-E6 mixtures at arbitrary finite mutual contacts, including
+  cubic/E6 collisions, at their reviewed source-interface scope.
+  C/177--180 close the cubic-inclusive
   ordinary n_i>=3 extension at reviewed paper-proof scope. C/168--176
   now close the ordinary graph-dual n_i>=4 mutual-contact problem through
   action/retention transport, not source transport or kernel triviality.
-  Cyclic-core union geometry remains a separate conditional extension.
+  Cyclic-core union geometry remains a separate conditional extension;
+  C/186--187 show that finite-good geometry alone does not fix its infinity
+  tree. The bounded replacement task does not take over Fable's classification.
   Fable retains higher
   component singularities and special-infinity classification; T123 retains
   end geometry. The local-contact task consumes T123's branch separation
