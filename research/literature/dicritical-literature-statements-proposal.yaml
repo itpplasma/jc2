@@ -1,0 +1,325 @@
+# PROPOSED registry fragment for docs/literature-statements.yaml (not merged).
+# Dossier: research/literature/dicritical-divisors-keller-dossier.md
+# (21 September 2026). Statuses follow the registry rules: QUOTED-CHECKED only
+# for statements read verbatim in the primary text at the cited location;
+# SECONDARY when taken from a citing paper or a zbMATH review;
+# UNPROVED-IN-SOURCE when the source states the result without proof.
+# Every `our_notation` line marked DERIVED is the dossier's inference, not a
+# printed statement, and needs its own review. Notation: F=(P,Q) Keller map,
+# mu=[C(x,y):C(P,Q)], Y = normalisation of the target A^2 in C(x,y),
+# M_j = missing primes, a_j = index, f_j = residue degree, C_j = F(M_j),
+# A_F = D = union of the C_j.
+# PDFs: /mnt/storage/claude-scratch/jc2/lit/ (sha256 in the dossier, Section 0).
+
+papers:
+- key: heinzer-shannon-2017-dicritical-survey
+  cite: "Heinzer, Shannon, Abhyankar's work on dicritical divisors, arXiv:1707.06733v1 (2017)"
+  url: https://arxiv.org/abs/1707.06733
+  sha256: 0d48ba8998d9a308883f6d7b49b775196038b7578ae61c4d83479a87756e8a26
+- key: cossart-matusinski-2011-dicritical
+  cite: "Cossart, Matusinski, Dicritical divisors after S.S. Abhyankar and I. Luengo, J. Algebra 342 (2011) 147-153; arXiv:1103.0707v2"
+  doi: 10.1016/j.jalgebra.2011.05.032
+  sha256: abdd75c2d4cd99b58521998c952d8105067befa77addf985287dfe3e4ba8b5f5
+- key: abhyankar-2011-more-about-dicriticals
+  cite: "Abhyankar, More about dicriticals, Proc. Amer. Math. Soc. 139 (2011) 3083-3097"
+  doi: 10.1090/S0002-9939-2011-10732-9
+  sha256: 8595b247b9eac3544ebb521107dc1c00eb975340bb343ef23df535367a0f1fda
+- key: abhyankar-luengo-2011-algebraic-dicritical
+  cite: "Abhyankar, Luengo, Algebraic theory of dicritical divisors, Amer. J. Math. 133 (2011) 1713-1732"
+  doi: 10.1353/ajm.2011.0045
+  access: "NOT accessed (Project MUSE wall); statements via Cossart-Matusinski and zbMATH Zbl 5994424"
+- key: abhyankar-2010-dicritical-jacobian
+  cite: "Abhyankar, Dicritical divisors and Jacobian problem, Indian J. Pure Appl. Math. 41 (2010) 77-97"
+  doi: 10.1007/s13226-010-0017-x
+  access: "NOT accessed (Springer paywall); zbMATH review Zbl 5734650 read"
+- key: cassou-nogues-daigle-2013-field-generators
+  cite: "Cassou-Nogues, Daigle, Very good and very bad field generators, Kyoto J. Math. 55 (2015); arXiv:1308.0154v1"
+  doi: 10.1215/21562261-2848160
+  sha256: cc32431483183964c5c98d6be75262dc0bdec698b7d2e36e4bce6e3a547e3863
+- key: artal-luengo-melle-2014-highschool
+  cite: "Artal Bartolo, Luengo, Melle-Hernandez, High-school algebra of the theory of dicritical divisors, arXiv:1408.0743v1 (2014)"
+  url: https://arxiv.org/abs/1408.0743
+  sha256: 4f843da849629df91a25d62a9452e6303b9178b4aaa961926b2825bf99281863
+- key: artal-cassou-maugendre-2003
+  cite: "Artal Bartolo, Cassou-Nogues, Maugendre, Quotients jacobiens d'applications polynomiales, Ann. Inst. Fourier 53 (2003) 399-428"
+  doi: 10.5802/aif.1948
+  sha256: 21b7c38131cafa3e69e640cdddb535d317642ea04915b8efe69ae4a1add8c308
+- key: domrina-orevkov-1998
+  cite: "Domrina, Orevkov, Mat. Zametki 64:6 (1998) 847-862 (Russian); Math. Notes 64 (1998) 732-744"
+  doi: 10.1007/BF02313031
+  url: https://www.mathnet.ru/eng/mzm1464
+  sha256: 6883978d6c24165de932c548acb1dfabde0492c0d8614ea4eb8734f14023bf1b
+  note: "Genuine full text from Math-Net.Ru (16 pages); replaces the DEFECTIVE local literature/domrina-orevkov-1998.pdf flagged in DO98-T1. Text layer garbled; read from rendered page images."
+- key: orevkov-1990-example
+  cite: "Orevkov, An example in connection with the Jacobian conjecture, Mat. Zametki 47:1 (1990) 127-136; Math. Notes 47 (1990) 82-88"
+  note: "local literature/orevkov-1990-example-ramanujam.pdf"
+- key: chau-2010-note-arxiv
+  cite: "Nguyen Van Chau, A note on the plane Jacobian conjecture, arXiv:1005.3866v2 (2010)"
+  sha256: d99b81bbad007a6c33f7db70e142d39eb885d3b23d784e0d02e9ecdd7f3b5479
+- key: jelonek-zoladek-2020
+  cite: "Jelonek, Zoladek, A note on the Jacobian Conjecture, arXiv:2004.05003 (2020), v2 withdrawn"
+  url: https://arxiv.org/abs/2004.05003
+- key: zoladek-2008
+  cite: "Zoladek, An application of Newton-Puiseux charts to the Jacobian problem, Topology 47 (2008) 431-469"
+  doi: 10.1016/j.top.2008.04.001
+  access: "NOT accessed (sciencedirect 403, CORE mirror 403)"
+
+statements:
+
+- id: HS17-DEF24-DICRITICAL
+  paper: heinzer-shannon-2017-dicritical-survey
+  cite: "Definition 2.4 and Remark 2.5, pp. 6-7; Definition 2.10, p. 9"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "B=k[X,Y], L=Frac B, f in B\\k."
+  statement: "I(B/k,f) is the set of DVRs V of L with k in V, residue field transcendental over k, B not in V, and the image of f in the residue field transcendental over k; it is finite and equals the set of places at infinity of the generic curve f=u over k(f). The degree of a dicritical V of z is [k'(tau):k(z)] with k'(tau) the residue field."
+  our_notation: "Every missing prime M_j lies in I(B/C,P) and in I(B/C,Q) (DERIVED, dossier Section 1). Its degree as a P-dicritical is deg(P|M_j) = f_j [C(C_j):C(u)]."
+  caveats: "Survey; secondary for Abhyankar's own papers. Abhyankar's general local definition (Definition 2.1) is for a rational function z over a 2-dimensional regular local ring."
+  uses: []
+
+- id: CND13-DEF21-REM23
+  paper: cassou-nogues-daigle-2013-field-generators
+  cite: "Definition 2.1 and Remark 2.3, p. 3"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "V_inf(F,A) = {R in V(K/k(F)) : A not in R} are the dicriticals of F in A; [R/m_R : k(F)] is the degree of the dicritical. 'Except for the notations, our definitions of dicritical and of degree of dicritical are identical to those given by Abhyankar in [Abh10] (see the last sentence of page 92).'"
+  our_notation: "Locates the definition in the inaccessible Abhyankar 2010 (p. 92)."
+  uses: []
+
+- id: CND13-T25-GCD
+  paper: cassou-nogues-daigle-2013-field-generators
+  cite: "Theorem 2.5, p. 5 (with proof)"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "k a field, A=k[X,Y], F in A\\k, Delta(F,A)=[d_1,...,d_t] the dicritical degrees."
+  statement: "gcd(d_1,...,d_t) = eta(Frac(A)/k(F)), the gcd of the degrees of all points of the generic fibre over k(F); in particular a field generator has gcd 1."
+  our_notation: "Constrains all P-dicriticals jointly; the missing primes are a proper subset (at least one P-dicritical carries a pole of Q), so no constraint on f_j or on the number of missing primes follows."
+  uses: []
+
+- id: CM11-T31-FLAT
+  paper: cossart-matusinski-2011-dicritical
+  cite: "Theorem 3.1, p. 2 (with proof); Corollary 4.2, p. 6"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "R a 2-dimensional regular local ring, z in QF(R) nonzero, R_v a dicritical divisor of z, x in m\\m^2 and m with z x^m in R (special pencil); polynomial case: k[x,y] not in R_v, k(f) in R_v, Res(f) transcendental."
+  statement: "The parameter t of the residue field K'(t) can be chosen so that Res_v(z) in K'[t]; for a polynomial f every dicritical divisor satisfies Res(f) in k'[t]."
+  our_notation: "P|M_j and Q|M_j are polynomials in a parameter of M_j with one pole each; with BGV26-T11.2-5 (M_j = A^1) both poles are the unique point at infinity, so M_j -> C_j is a polynomial parametrisation of degree f_j (DERIVED). Consistent with CHAU04-T1; no new constraint."
+  caveats: "CM state this as the main theorem of Abhyankar-Luengo 2011 and generalise it; the AL11 text itself was not accessed."
+  uses: []
+
+- id: AL11-MAIN-SECONDARY
+  paper: abhyankar-luengo-2011-algebraic-dicritical
+  cite: "Main theorem, as restated by Cossart-Matusinski Theorem 3.1 and by zbMATH review Zbl 5994424 (A. Nobile)"
+  read: secondary
+  status: SECONDARY
+  statement: "For V dominating R with residually transcendental z such that z x^m in R for some regular parameter x, H(V) = k'(t) with the residue of z in k'[t]."
+  our_notation: "Same as CM11-T31-FLAT."
+  uses: []
+
+- id: AB11-P21-EXISTENCE
+  paper: abhyankar-2011-more-about-dicriticals
+  cite: "Proposition 2.1, p. 3084 (restating Abhyankar-Heinzer, Amer. J. Math. 134 (2012) 171-192)"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "For a 2-dimensional regular local domain R and any finite set U of prime divisors of R there exists z in L^x with D(R,z)=U; with infinite residue field z can be taken with sharp and flat dicritical sets equal to U."
+  our_notation: "Existence with prescribed dicritical set; no Keller hypothesis. Abhyankar-Artal 2013 (Proc. AMS 141) and Artal-Veys 2025 (arXiv:2505.24648, Theorem 1) extend this to prescribed degrees. Not a constraint on missing primes."
+  uses: []
+
+- id: AB10-ZBMATH-SECONDARY
+  paper: abhyankar-2010-dicritical-jacobian
+  cite: "zbMATH review Zbl 5734650 (T. Krasinski)"
+  read: secondary
+  status: SECONDARY
+  statement: "The paper describes, with motivations, the algebraisation of the topological notion of dicritical divisors to general two-dimensional local rings and refers to the later papers with Heinzer and Luengo."
+  our_notation: "No Keller-pair theorem is reported; the primary text was not accessible (Springer paywall). Do not cite a theorem from this paper without reading it."
+  uses: []
+
+- id: ALM14-TWOPOINT-SECONDARY
+  paper: artal-luengo-melle-2014-highschool
+  cite: "p. 2, 'The Two Point Theorem. ([1])', [1] = Abhyankar, Lectures on expansion techniques in algebraic geometry, Tata 1977"
+  read: secondary
+  status: SECONDARY
+  statement: "If f_1, f_2 is a Jacobian pair, then f_1 and f_2 have at most two points at infinity. Moreover, if the Jacobian condition implies that f_1 and f_2 have at most one point at infinity then the Jacobian problem has an affirmative answer."
+  our_notation: "Classical; already covered by LANG91-T19-IV (ii)."
+  uses: []
+
+- id: ALM14-ZOLADEK-COMMON
+  paper: artal-luengo-melle-2014-highschool
+  cite: "p. 3, attributing to Zoladek [29] = Topology 47 (2008) and to P. Cassou-Nogues (private communication)"
+  read: secondary
+  status: SECONDARY
+  statement: "A Jacobian pair with two points at infinity has some common dicriticals; not all dicritical components can be in common, since then the degree of the polynomial map would vanish."
+  our_notation: "Common dicritical = missing prime (dossier Section 1). Gives M nonempty (already CHAU07-EQ) and: at least one P-dicritical carries a pole of Q. No lower bound of two on missing primes."
+  caveats: "Zoladek's paper was not accessible; do not cite it directly."
+  uses: []
+
+- id: ALM14-P15-ONE-DICRITICAL
+  paper: artal-luengo-melle-2014-highschool
+  cite: "p. 15, citing [16] (Artal, Crelle 464 (1995)), [27] (Moh, Crelle 340 (1983)), [21] (Ephraim 1983)"
+  read: secondary
+  status: SECONDARY
+  statement: "A primitive polynomial with only one dicritical has that dicritical of degree 1; all its fibres have one branch at infinity and there is no atypical value at infinity."
+  our_notation: "A Keller non-automorphism P (primitive, since dP never vanishes) has at least two dicriticals. Consistent with ALM14-ZOLADEK-COMMON."
+  uses: []
+
+- id: LW94-P378-STRONG-COMPONENT
+  paper: le-weber-1994
+  cite: "Proposition, p. 378 (proved in the text) and the sentence on p. 379 'The above proposition says that if C(f)=empty and I(f) nonempty, then phi has at least one strongly non-equisingular component.'"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "f has no critical point and is not a locally trivial fibration; phi its minimal compactification."
+  statement: "There is at least one strongly non-equisingular dicritical component D_0 of phi (in a bamboo of length >= 2, or carrying a critical point of phi)."
+  our_notation: "For a Keller non-automorphism both P and Q satisfy the hypotheses (DERIVED: the Jacobian identity forces dP, dQ nonvanishing; the fibration case gives an automorphism by the Corollary p. 375). So P has a strongly non-equisingular dicritical."
+  uses: []
+
+- id: LW94-P379-MAIN
+  paper: le-weber-1994
+  cite: "Main Theorem, p. 379 (stated without proof: 'We can prove that...')"
+  read: primary-text
+  status: UNPROVED-IN-SOURCE
+  hypotheses: "C(f)=empty, I(f) nonempty, C(g)=empty."
+  statement: "(f,g) is not a Jacobian pair if 1. there is a strongly non-equisingular component of phi not dicritical for psi, or 2. there is a strongly non-equisingular dicritical D_0 of phi with phi|D_0 or psi|D_0 of degree one. The unsolved case is 1 a iv (D_0 dicritical for both) with both degrees >= 2."
+  our_notation: "Part 1: every strongly non-equisingular P-dicritical is a missing prime; in the one-missing-prime sector it is M, for P and for Q. Part 2 is vacuous for Keller pairs: degree one forces f_j=1 and C_j the graph of a polynomial, excluded by CHAU04-C2 (DERIVED). The unsolved case is the sector."
+  caveats: "ACM03-P314 gives a proved analogue of part 1. Corrects the registry caveat of LEWEBER94-HYP: the no-critical-point hypothesis is implied by the Keller identity."
+  uses: []
+
+- id: LW94-P380-CANONICAL
+  paper: le-weber-1994
+  cite: "Proposition, p. 380 (no proof given) and the following paragraph"
+  read: primary-text
+  status: UNPROVED-IN-SOURCE
+  hypotheses: "(f,g) a Jacobian pair; w: Z -> P^2 a composition of point blow-ups above the line at infinity making F/T^d and G/T^d' morphisms phi, psi."
+  statement: "The support of the divisor of d phi wedge d psi is contained in w^{-1}(T=0); its multiplicities are the canonical multiplicities computed from the blow-ups. A dicritical of phi with negative multiplicity carries a pole of psi and cannot be a common dicritical."
+  our_notation: "The multiplicity of M_j is a_j - 1 >= 0 (programme K_Y); DO98-L12 proves the same identity K~ = F*K + B."
+  uses: []
+
+- id: ACM03-N32-N34-DEFS
+  paper: artal-cassou-maugendre-2003
+  cite: "Notation 3.2 and Notation 3.4, p. 410; Definition 3.3, p. 410"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "For a resolution of h, a boundary component D is h-infinie if H(D)=infinity, (h,t)-constante if H(D)=t in C, h-dicritique if H|D is surjective (Notation 3.2, p. 410); a component both f-dicritical and g-dicritical is 'notee dorenavant (f,g)-dicritique' (p. 416)."
+  our_notation: "(f,g)-dicritique = missing prime (dossier Section 1)."
+  caveats: "OCR of a scanned French text; symbols in formulas were lost, the prose was read."
+  uses: []
+
+- id: ACM03-L311-BRANCHES
+  paper: artal-cassou-maugendre-2003
+  cite: "Lemme 3.11, p. 416"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "Standing hypotheses p. 399: f-a, g-b without common factor for all a,b; (f,g) dominant."
+  statement: "Every branch K of the nonproperness curve S at (infinity,infinity) is the image of an (f,g)-dicritical component A_i, and conversely the image of every (f,g)-dicritical component is a branch of S at (infinity,infinity)."
+  our_notation: "Each missing prime gives one branch of the closure of A_F at (infinity,infinity); the map is onto the set of such branches. Consistent with M_j = A^1 and CHAU04-C2."
+  caveats: "The displayed image expression was lost in OCR; the prose is unambiguous."
+  uses: []
+
+- id: ACM03-P421-BAD-DEF
+  paper: artal-cassou-maugendre-2003
+  cite: "p. 421, end of Section 3"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "An f-dicritical D is bad (mauvais) if F|D has degree > 1 or D is adjacent to (f,t)-constant components in the minimal resolution of f; otherwise good. f is equisingular at infinity iff all f-dicriticals are good."
+  our_notation: "Every missing prime is a bad P-dicritical, since deg(P|M_j)=1 would give C_j = A^1 (CHAU04-C2) (DERIVED)."
+  uses: []
+
+- id: ACM03-P314-BAD-INFINITE
+  paper: artal-cassou-maugendre-2003
+  cite: "Proposition 3.14, p. 421 (proof by cases 1 and 2 of Section 3.6)"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "If there is a bad f-dicritical which is g-infinite, then the Jacobian locus of (f,g) is nonempty."
+  our_notation: "For a Keller pair every bad P-dicritical is Q-bounded, hence a missing prime (a (Q,t)-constant one would give a line component of A_F, excluded by CHAU04-C2). Proved counterpart of LW94-P379-MAIN part 1. Gives no count beyond M nonempty."
+  uses: []
+
+- id: ACM03-C410-BAD-FIELD-GENERATOR
+  paper: artal-cassou-maugendre-2003
+  cite: "Corollaire 4.10, p. 426"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "If f is a bad field generator then for every g the pair (f,g) has nonempty Jacobian locus."
+  our_notation: "Needs P to be a field generator (a rational mate generating C(x,y)); not a sector hypothesis."
+  uses: []
+
+- id: DO98-P847-DEF
+  paper: domrina-orevkov-1998
+  cite: "p. 847, introduction (Russian original, rendered page read; own translation)"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "An irreducible component g~ of L~ = X~ \\ C^2 is called dicritical if F(g~) is not contained in L = X \\ C^2 and F is nonconstant on g~."
+  our_notation: "Dicritical component = missing prime M_j (DERIVED adapter, dossier Section 1)."
+  uses: []
+
+- id: DO98-T1-P848
+  paper: domrina-orevkov-1998
+  cite: "Theorem 1, p. 848, and the proof scheme on p. 848"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "There is no four-sheeted locally invertible polynomial map C~^2 -> C^2 having one dicritical component. Proof scheme: unimodular-tree (splice diagram) data of L~ and L, finitely many combinatorial types for bounded topological degree, each excluded by F*(dx~ wedge dy~) = const dx wedge dy in canonical-divisor form (Lemma 12) and the splice formula for the coefficients of K_L~ (Lemma 4)."
+  our_notation: "Exactly the mu=4 (h=1) instance of the one-missing-prime sector. Same statement as the registered DO98-T1, now with the definition and page verified on the genuine full text."
+  uses: [ORIGINAL_DEGREE_ONE]
+
+- id: DO98-P852-REDUCTIONS
+  paper: domrina-orevkov-1998
+  cite: "Section 2, p. 852, items A), B), and p. 853 items D), E)"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "A four-sheeted Keller map with one dicritical component g~."
+  statement: "By Orevkov 1986 Lemma 4.2 and the Remark to Lemma 5.3 the branching order along g~ is 2 with m(g~)=1, n(g~)=2; after blow-ups g~ meets F^{-1}(L) in exactly one point, g=F(g~) meets L transversally at one smooth point, and by a polynomial automorphism neither of deg_x g, deg_y g divides the other."
+  our_notation: "a=2, f=1, mu=4: the h=1 sector data. M = A^1 with one point at infinity, as in BGV26-T11.2-5."
+  uses: []
+
+- id: DO98-L12-CANONICAL
+  paper: domrina-orevkov-1998
+  cite: "Lemma 12, p. 860 (with proof)"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "If K~ = sum a_s~ s~ is the canonical divisor of X~ supported on L~, then a_g~ = 1; proof: K~ = F*(K) + B with B the ramification divisor, g not in the support of K, so a_g~ = b_g~ = n(g~) - 1."
+  our_notation: "K_Y = sum (a_j - 1) M_j in the compactified source; here a=2."
+  uses: []
+
+- id: DO98-P848-BARRIER
+  paper: domrina-orevkov-1998
+  cite: "p. 848, paragraph after the proof scheme (own translation)"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "Orevkov's example [4] (see also [6]) shows that without additional restrictions this approach does not work for large topological degree: that example has topological degree 36, lowerable to 9, the minimal possible for examples of this kind; it seems very plausible that the method proves a counterexample must have topological degree at least 9; a topological-degree-9 map must have polynomial degrees (48,64), the first difficult case of Moh 1983 and Heitmann 1990."
+  our_notation: "Documented barrier: divisor-at-infinity data plus the Jacobian identity admit non-Keller solutions from mu=9. Any closure of the one-missing-prime sector for general mu must use that the source is A^2 (BGV affineness of X union M_j, the W16 chart polynomiality)."
+  uses: []
+
+- id: OREV86-C43-REMARK
+  paper: orevkov-1987
+  cite: "Corollary 4.3, Lemma 5.3 and the final Remark of Section 5 (local re-typeset copy; printed page numbers not visible)"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "f a Keller map of multiplicity N; L_F the boundary components mapped into C^2 on which f is nonconstant; mu_l f* the generic local multiplicity along l."
+  statement: "sum over l in L_F of mu_l f* <= N-1 with equality iff no excess at finite points; if N>2, L_F irreducible and mu_l f = N-1 then f|l' is a biregular isomorphism onto a nonsingular curve; and L_F cannot contain a component l with mu_l f* = N-1."
+  our_notation: "No missing prime of index mu-1 (if mu_l f* = a_l; the registered caveat of AUDIT-OREV87-L42 on this dictionary stands). In the sector a = h+1 = mu/2, so this does not bite for h >= 1."
+  uses: []
+
+- id: OREV90-P01-EXAMPLE
+  paper: orevkov-1990-example
+  cite: "Proposition 0.1, p. 82 (English translation) and the discussion p. 83"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "There is a smooth noncompact surface X with a smooth rational curve L of self-intersection +1 and meromorphic f_1, f_2 such that X-L -> C^2 is locally one-to-one but not injective; the branching image is one polynomially parametrised rational curve; the Gauss degree of the boundary map is not one, so it does not extend to a counterexample (also by Orevkov 1986 Lemma 4.2)."
+  our_notation: "The non-Keller solution of the divisor-at-infinity constraints referred to in DO98-P848-BARRIER."
+  uses: []
+
+- id: CHAU10-T3-SAME-GENUS
+  paper: chau-2010-note-arxiv
+  cite: "Nguyen Van Chau, arXiv:1005.3866v2, Theorem 3, p. 1"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "A polynomial function P: C^2 -> C with irreducible fibres of the same genus is a coordinate."
+  our_notation: "Possibly identical to the registered CHAU12-SAMEGENUS; requires all fibres irreducible, not a sector hypothesis."
+  uses: []
+
+- id: JZ20-WITHDRAWN
+  paper: jelonek-zoladek-2020
+  cite: "arXiv:2004.05003v2, comment field"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "'We do not know whether the main result is true, the proof of theorem 2.1 contains a gap.' (withdrawn)"
+  our_notation: "Nothing to import."
+  uses: []
