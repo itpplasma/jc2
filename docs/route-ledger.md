@@ -214,6 +214,18 @@ checker repair only the finite accounting, not the source bridge. Reopen only
 with a source-faithful leak bound in the generation frame. Finite permutation
 tests or Euler arithmetic alone do not suffice.
 
+The first exact joint numerical search now supplies a sharper countercontrol.
+At `mu=7,r=0`, one finite passport satisfies the source ledger, both literal
+same-frame transverse commutators, joint transitivity, retained-set accounting
+and both bounded signed-incidence conditions (including order-one primes), yet
+its retained sets are disjoint and the closing leak is one. Independent review
+reconstructs all 12,881 tested allocations and the hit. The saturated
+necessary rank bound is
+`2[(e_1-s_1)+(e_2-s_2)]>=mu-1`. This proves that increasing permutation degree
+under the same finite conditions is pointless. The next search must add actual
+carrier information: paired source intersections, boundary/infinity equations
+or a complete complement word with its connectors.
+
 ## Ordered tied-infinity multicore theorem, 21 September 2026
 
 Fable's `UNION-CORE/ordered-multicore-c00b3ee8-astra/` packet constructs one

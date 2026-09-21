@@ -175,6 +175,12 @@ replay. A stable row pattern is only a prompt for a proof; a broken pattern is
 an exact control. Blindly increasing degree, source index or permutation size
 is outside this programme.
 
+The first H_C run has already stopped with a reviewed finite counterpassport
+at `mu=7,r=0`: all encoded ledger, commutator, transitivity and signed-incidence
+conditions hold, but the retained sets are disjoint and leak exceeds budget.
+The next H_C computation must add an actual carrier invariant; increasing
+`mu` under the same specification is retired.
+
 ## BP21: big-picture synthesis
 
 Requested by the user after the three-producer proof-map discussion. Author: GPT-6 Astra Pro. Mathematical source pin: `ea118a912e1cfb950374ce3def51fba4cc0391b9`; synchronization through `06e42a33dcd38858ff3f054d47b4438d03ccf8e4`.

@@ -37,6 +37,36 @@ metadata:
   - AGENTS.md
 
 nodes:
+- id: N_20260921_HC_CYCLE_FINITE_CONJUNCTION_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/numerics-20260921/hc-cycle-joint/review-independent-20260921-293d91bc/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_CYCLE_SIGNED_INCIDENCE_OBSTRUCTION
+  - C_20260921_CYCLE_OVERLAP_CREDIT
+  statement: >-
+    Test whether source Euler, literal same-frame transverse commutators,
+    joint transitivity, retained-set overlap bookkeeping and both reviewed
+    signed-incidence conditions already force the two-node leak bound.
+  result: >-
+    Independent review validates a finite counterpassport at mu=7,r=0 with
+    partitions (1) and (1,4), same-frame joint transitivity and all encoded
+    conditions, but A1={6}, A2={5} and leak=1>r. The necessary cycle-rank bound
+    2[(e1-s1)+(e2-s2)]>=mu-1 is valid and saturated by the hit.
+  boundary: >-
+    Finite passport control only. It lacks actual normalization/source
+    realization, literal complement words/connectors, paired intersections,
+    boundary-at-infinity equations and a Keller-source carrier. Do not raise
+    mu; add one of those actual carrier invariants before another search.
+  files:
+  - research/numerics-20260921/hc-cycle-joint/README.md
+  - research/numerics-20260921/hc-cycle-joint/search.py
+  - research/numerics-20260921/hc-cycle-joint/receipt.json
+  - research/numerics-20260921/hc-cycle-joint/independent_oracle.py
+  - research/numerics-20260921/hc-cycle-joint/check_controls.py
+  - research/numerics-20260921/hc-cycle-joint/review-independent-20260921-293d91bc/review.md
+  - research/numerics-20260921/hc-cycle-joint/review-independent-20260921-293d91bc/independent_oracle.py
+
 - id: BP22_20260921_EXACT_SOURCE_BUDGET_SLACK
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/big-picture-20260921/BP22-6e6ff82e/review-luna-277a0a5e/review.md

@@ -300,6 +300,14 @@ a separate proof and review.
    based group relations, source Euler ledger and same-frame overlap data
    simultaneously. Search for a sharp lower bound on overlap/upper bound on
    leak. Separate permutation-only and Euler-only controls are not hits.
+   The first exact run has already met its stop rule and independently passes
+   as a finite-data countercontrol: at `mu=7,r=0`, a same-frame jointly
+   transitive passport satisfies the source ledger, both literal commutators
+   and both signed-incidence tests, yet has disjoint retained sets and leak
+   one. The saturated necessary rank bound is
+   `2[(e_1-s_1)+(e_2-s_2)]>=mu-1`. Do not raise `mu`; the next run must add an
+   actual carrier invariant such as paired source intersections, boundary
+   equations or a complete complement word.
 3. **Route-A coframe syzygies:** in bounded polynomial ansatzes, eliminate the
    Keller equations together with coframe-pole and trace-kernel residue data,
    seeking either a uniform syzygy that kills the class or the smallest exact
