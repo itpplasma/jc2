@@ -1,7 +1,8 @@
 # Coordinator handoff, NOT the canonical proof graph and NOT a status promotion.
 source_base: fa596d8d28145db3e9e5bacef8d444989cdfb4d6
+remote_sync_note: "Synced to real main via GitHub contents API after refreshing concurrent work; no status promotion implied."
 repository: itpplasma/jc2
-remote_write_performed: false
+remote_write_performed: true
 universal_JC2_proved: false
 independent_review: NOT_RUN
 file_scope: research/frontier-parallel-20260921/T123/global-balance/
