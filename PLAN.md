@@ -394,9 +394,14 @@ Current primary proof obligations (ownership is in AGENTS.md):
 3. **First E6 degeneration, Codex/Sol/Astra.** The source Euler candidate
    is 1=T-C_E, not the ordinary T=1. Consecutive-window counting handles
    n>=6 and the singleton-support argument handles n=5; C/97 independently
-   passes this conditional consumer. The actual marked group/root-kernel and peripheral adapter
-   are still separate open hypotheses. Ordinary-family closure does not
-   silently include degenerations.
+   passes this conditional consumer. C/100--101 now independently prove
+   that the degree-five exported five-relator presentation is exactly B5,
+   with both normal-closure inclusions and an exact word certificate.
+   Source/ZVK applicability and the actual root epimorphism remain explicit
+   inputs; their fresh audit is running. Peripheral path certification,
+   exact centralizer extraction, and local-cluster/source-Euler composition
+   have separate author packets under independent review. Ordinary-family
+   closure does not silently include degenerations.
 4. **Universal geometry, Fable.** Continue the maximal-cusp X_b and
    remaining-stratum investigations in torsion/22--24. Consume C/88's
    exact coordinate, degeneration and half-twist controls before claiming

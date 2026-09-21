@@ -10760,6 +10760,27 @@ nodes:
   - research/frontier-global-20260920/C/98-translated-peripheral-image-review.md
   - research/frontier-global-20260920/C/99-vertical-product-countercontrol-review.md
 
+- id: C_20260921_E6_EXPORTED_PRESENTATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/101-luna-review-e6-root-presentation.md
+  lane: UNBLOCK-TOPO
+  depends_on: []
+  statement: >-
+    The five frozen exported degree-five E6 relators have exactly the
+    normal closure of the standard B5 Artin relations on the same four
+    generators. Both inclusions are proved, with a universal free-word
+    certificate and independent GAP comparison to the source export.
+  boundary: >-
+    This is a presentation theorem. Actual ZVK source applicability and
+    literal root-map surjectivity are separate premises of its Hopfian
+    root-isomorphism application. No peripheral identity or E6 sector
+    exclusion is promoted by the algebra alone.
+  files:
+  - research/frontier-global-20260920/C/100-e6-root-presentation.md
+  - research/frontier-global-20260920/C/101-luna-review-e6-root-presentation.md
+  - research/frontier-global-20260920/C/check_e6_root_presentation.py
+  - research/frontier-global-20260920/C/check_e6_root_source.g
+
 - id: C_20260921_FIRST_E6_PUNCTURED_SUPPORT
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/97-luna-review-e6-punctured-support.md
