@@ -537,6 +537,22 @@ generic infinity (C/145--146).
    COMPLETE union of at least three pairwise disjoint A1-normalized
    components. Thus this disjoint sector needs only a noncoordinate pair;
    intersecting unions remain outside this reduction.
+   The new UNIFORM/support-recovery/01 now gives an AUTHOR all-N,
+   all-finite-degree C4 obstruction for the EXACT split-handle presentation:
+   a nonzero integral cocycle survives maximal fixed-meridian filling. This
+   upgrades C/211 section 5.1 from one five-sheet control to a uniform
+   conditional exclusion. It is NOT yet an actual-source theorem: the exact
+   target presentation must be produced, or the cocycle must be checked on
+   every additional actual relation; the same permutation image is
+   insufficient. support-recovery/02--03 give AUTHOR recovery-tree and
+   stronger full-Nielsen-word consumers which can bypass a separate
+   connectedness theorem conditionally (non-A2 components by the word
+   obstruction, all-A2 forests by the split-handle C4 theorem). The geometric
+   spectrum and based word/presentation producers remain the live gap.
+   support-recovery/04 records decorated retained-label transport only at its
+   stated marked-node scope. Fresh independent review is required before any
+   promotion.
+
 4. **Universal T1/T2/T3 gluing residual — independent T123 lane.**
    T123/01--04 give author Seifert twisting, lifted-cover, retained-deck and
    simultaneous boundary/Euler obstructions; C/126 independently supplies
