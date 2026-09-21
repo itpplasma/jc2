@@ -547,8 +547,10 @@ generic infinity (C/145--146).
    insufficient. support-recovery/02--03 give AUTHOR recovery-tree and
    stronger full-Nielsen-word consumers which can bypass a separate
    connectedness theorem conditionally (non-A2 components by the word
-   obstruction, all-A2 forests by the split-handle C4 theorem). The geometric
-   spectrum and based word/presentation producers remain the live gap.
+   obstruction, all-A2 forests by the split-handle C4 theorem). C/250 has
+   independently supplied spectrum and connectedness for actual disjoint
+   pairs; these alternate consumers remain author-scope and are not needed
+   for that geometric reduction. Exact based words/presentations still matter.
    support-recovery/04 records decorated retained-label transport only at its
    stated marked-node scope. Fresh independent review is required before any
    promotion.
