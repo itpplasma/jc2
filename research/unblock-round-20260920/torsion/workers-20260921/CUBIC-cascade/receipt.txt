@@ -1,0 +1,378 @@
+# receipt: CUBIC-cascade worker, 2026-09-21T20:41:48Z
+# main at session start: dca22cf13728cb7b454c6df171c989a2a4c62204 (recorded by 'git rev-parse HEAD' before any work)
+# host: Linux 7.2.6-arch2-1 x86_64; python: Python 3.14.7; sympy: 1.14.0; 10.9
+# input digests (sha256):
+aba9ecb03e708f0a4a9d4c884b914d8eda07547781eb40ac6dcc5a033cceb0bc  ../../../../../research/external-intake/grok-20260921/01-theorem34-constant-leading-34-chart.md
+76a5f6ef8554cb7d75d5b517c8f6aa9ae77eee0b8b2198240744030bf9f357d9  ../../../../../research/external-intake/grok-20260921/grok.md
+6b626b20ea8b536ba3d9660dcd4c5729cdff2004a40d386c286c29dfdd66f957  ../../../../../research/external-intake/grok-20260921/check_theorem34.py
+486e04b83cd47c35c6952b87411b2bab36ada16822a9639a71647d2a7de78049  ../../../../../research/route-A-20260921/CI-37e70a97-astra/01-chart-integrality-and-retained-line.md
+9fb685a5644f8252d0624e1028182dafbd3da775304e00b5e6bb2ace5f817027  ../../../../../research/route-A-20260921/CI-37e70a97-astra/03-legal-target-descent-and-unresolved-coverage.md
+# script digests (sha256):
+8a18d26c03ba38ea797a4a50b60a216db6b0cd3685a9508af556e77d2060a1b6  cascade.py
+5dd8a6dd88df6d1f2e63151ec8da3b8e6bd928ededd650ad6348e4586adb5f60  formal_power.py
+875b1495e0701bf4115e8be59b64ceba739e16f79987a3ab08933c5a89330f0d  exotic_line.py
+312c9a752f8851ab381d8f5c81da1025fd1e9bca28b5346e23b5bb019cdd4f5a  families.py
+bf49f9e7b228460d913d4f0381d8e80e59819454692bb6af907f97e0e6b89094  newton_box.py
+3867bde4e1846941fa0f09aa3ff5f67781e7af04b84040b313f2ee6b4c459623  verify_member.py
+a48905f24e1b2c027ebe6e2c415913b0494f38e8f6bcab626fe02dc23fc21feb  run_verify.py
+83add566bf14a681804281fb47e1860dd0c065c4aa412039173de6c7343f122b  check_d4.py
+2d08380946d810e4e70363c7f6b5b3964c6a2cd7b185d623d3998ca00a5e96c6  check_n11.sage
+f8803c480f6c03f4801be6f56d214ac0e6500427a5f8bfdc400d6b377499d6ad  controls.py
+
+$ timeout 300 python3 cascade.py 4 5 7 8 10 11
+===== N = 4 =====
+b_3 = c3
+b_2 = 4*F/3 + c2
+b_1 = F*c3 + 4*G/3 + c1
+b_0 = 2*F**2/9 + 2*F*c2/3 + G*c3 + c0
+R_N (scaled by -3; condition R_N(f,g) = delta):
+   -4*F*G/3 - F*c1 - 2*G*c2
+R_N top face (consts=0): -4*F*G/3
+J = c_0 = 4*F**2*fp/9 + 2*F*c2*fp/3 - 4*G*gp/3 - c1*gp
+===== N = 5 =====
+b_4 = c4
+b_3 = 5*F/3 + c3
+b_2 = 4*F*c4/3 + 5*G/3 + c2
+b_1 = 5*F**2/9 + F*c3 + 4*G*c4/3 + c1
+b_0 = 2*F**2*c4/9 + 10*F*G/9 + 2*F*c2/3 + G*c3 + c0
+R_N (scaled by -3; condition R_N(f,g) = delta):
+   5*F**3/27 - 4*F*G*c4/3 - F*c1 - 5*G**2/3 - 2*G*c2
+R_N top face (consts=0): 5*(F**3 - 9*G**2)/27
+J = c_0 = 4*F**2*c4*fp/9 + 5*F**2*gp/9 + 10*F*G*fp/9 + 2*F*c2*fp/3 - 4*G*c4*gp/3 - c1*gp
+===== N = 7 =====
+b_6 = c6
+b_5 = 7*F/3 + c5
+b_4 = 2*F*c6 + 7*G/3 + c4
+b_3 = 14*F**2/9 + 5*F*c5/3 + 2*G*c6 + c3
+b_2 = F**2*c6 + 28*F*G/9 + 4*F*c4/3 + 5*G*c5/3 + c2
+b_1 = 14*F**3/81 + 5*F**2*c5/9 + 2*F*G*c6 + F*c3 + 14*G**2/9 + 4*G*c4/3 + c1
+b_0 = 14*F**2*G/27 + 2*F**2*c4/9 + 10*F*G*c5/9 + 2*F*c2/3 + G**2*c6 + G*c3 + c0
+R_N (scaled by -3; condition R_N(f,g) = delta):
+   7*F**4/81 + 5*F**3*c5/27 - 14*F*G**2/9 - 4*F*G*c4/3 - F*c1 - 5*G**2*c5/3 - 2*G*c2
+R_N top face (consts=0): 7*F*(F**3 - 18*G**2)/81
+J = c_0 = 28*F**3*gp/81 + 28*F**2*G*fp/27 + 4*F**2*c4*fp/9 + 5*F**2*c5*gp/9 + 10*F*G*c5*fp/9 + 2*F*c2*fp/3 - 14*G**2*gp/9 - 4*G*c4*gp/3 - c1*gp
+===== N = 8 =====
+b_7 = c7
+b_6 = 8*F/3 + c6
+b_5 = 7*F*c7/3 + 8*G/3 + c5
+b_4 = 20*F**2/9 + 2*F*c6 + 7*G*c7/3 + c4
+b_3 = 14*F**2*c7/9 + 40*F*G/9 + 5*F*c5/3 + 2*G*c6 + c3
+b_2 = 40*F**3/81 + F**2*c6 + 28*F*G*c7/9 + 4*F*c4/3 + 20*G**2/9 + 5*G*c5/3 + c2
+b_1 = 14*F**3*c7/81 + 40*F**2*G/27 + 5*F**2*c5/9 + 2*F*G*c6 + F*c3 + 14*G**2*c7/9 + 4*G*c4/3 + c1
+b_0 = -10*F**4/243 + 14*F**2*G*c7/27 + 2*F**2*c4/9 + 40*F*G**2/27 + 10*F*G*c5/9 + 2*F*c2/3 + G**2*c6 + G*c3 + c0
+R_N (scaled by -3; condition R_N(f,g) = delta):
+   7*F**4*c7/81 + 40*F**3*G/81 + 5*F**3*c5/27 - 14*F*G**2*c7/9 - 4*F*G*c4/3 - F*c1 - 40*G**3/27 - 5*G**2*c5/3 - 2*G*c2
+R_N top face (consts=0): 40*G*(F**3 - 3*G**2)/81
+J = c_0 = -40*F**4*fp/243 + 28*F**3*c7*gp/81 + 28*F**2*G*c7*fp/27 + 40*F**2*G*gp/27 + 4*F**2*c4*fp/9 + 5*F**2*c5*gp/9 + 40*F*G**2*fp/27 + 10*F*G*c5*fp/9 + 2*F*c2*fp/3 - 14*G**2*c7*gp/9 - 4*G*c4*gp/3 - c1*gp
+===== N = 10 =====
+b_9 = c9
+b_8 = 10*F/3 + c8
+b_7 = 3*F*c9 + 10*G/3 + c7
+b_6 = 35*F**2/9 + 8*F*c8/3 + 3*G*c9 + c6
+b_5 = 3*F**2*c9 + 70*F*G/9 + 7*F*c7/3 + 8*G*c8/3 + c5
+b_4 = 140*F**3/81 + 20*F**2*c8/9 + 6*F*G*c9 + 2*F*c6 + 35*G**2/9 + 7*G*c7/3 + c4
+b_3 = F**3*c9 + 140*F**2*G/27 + 14*F**2*c7/9 + 40*F*G*c8/9 + 5*F*c5/3 + 3*G**2*c9 + 2*G*c6 + c3
+b_2 = 35*F**4/243 + 40*F**3*c8/81 + 3*F**2*G*c9 + F**2*c6 + 140*F*G**2/27 + 28*F*G*c7/9 + 4*F*c4/3 + 20*G**2*c8/9 + 5*G*c5/3 + c2
+b_1 = 140*F**3*G/243 + 14*F**3*c7/81 + 40*F**2*G*c8/27 + 5*F**2*c5/9 + 3*F*G**2*c9 + 2*F*G*c6 + F*c3 + 140*G**3/81 + 14*G**2*c7/9 + 4*G*c4/3 + c1
+b_0 = -14*F**5/729 - 10*F**4*c8/243 + 70*F**2*G**2/81 + 14*F**2*G*c7/27 + 2*F**2*c4/9 + 40*F*G**2*c8/27 + 10*F*G*c5/9 + 2*F*c2/3 + G**3*c9 + G**2*c6 + G*c3 + c0
+R_N (scaled by -3; condition R_N(f,g) = delta):
+   70*F**4*G/243 + 7*F**4*c7/81 + 40*F**3*G*c8/81 + 5*F**3*c5/27 - 140*F*G**3/81 - 14*F*G**2*c7/9 - 4*F*G*c4/3 - F*c1 - 40*G**3*c8/27 - 5*G**2*c5/3 - 2*G*c2
+R_N top face (consts=0): 70*F*G*(F**3 - 6*G**2)/243
+J = c_0 = -70*F**5*fp/729 - 40*F**4*c8*fp/243 + 280*F**3*G*gp/243 + 28*F**3*c7*gp/81 + 140*F**2*G**2*fp/81 + 28*F**2*G*c7*fp/27 + 40*F**2*G*c8*gp/27 + 4*F**2*c4*fp/9 + 5*F**2*c5*gp/9 + 40*F*G**2*c8*fp/27 + 10*F*G*c5*fp/9 + 2*F*c2*fp/3 - 140*G**3*gp/81 - 14*G**2*c7*gp/9 - 4*G*c4*gp/3 - c1*gp
+===== N = 11 =====
+b_10 = c10
+b_9 = 11*F/3 + c9
+b_8 = 10*F*c10/3 + 11*G/3 + c8
+b_7 = 44*F**2/9 + 3*F*c9 + 10*G*c10/3 + c7
+b_6 = 35*F**2*c10/9 + 88*F*G/9 + 8*F*c8/3 + 3*G*c9 + c6
+b_5 = 220*F**3/81 + 3*F**2*c9 + 70*F*G*c10/9 + 7*F*c7/3 + 44*G**2/9 + 8*G*c8/3 + c5
+b_4 = 140*F**3*c10/81 + 220*F**2*G/27 + 20*F**2*c8/9 + 6*F*G*c9 + 2*F*c6 + 35*G**2*c10/9 + 7*G*c7/3 + c4
+b_3 = 110*F**4/243 + F**3*c9 + 140*F**2*G*c10/27 + 14*F**2*c7/9 + 220*F*G**2/27 + 40*F*G*c8/9 + 5*F*c5/3 + 3*G**2*c9 + 2*G*c6 + c3
+b_2 = 35*F**4*c10/243 + 440*F**3*G/243 + 40*F**3*c8/81 + 3*F**2*G*c9 + F**2*c6 + 140*F*G**2*c10/27 + 28*F*G*c7/9 + 4*F*c4/3 + 220*G**3/81 + 20*G**2*c8/9 + 5*G*c5/3 + c2
+b_1 = -22*F**5/729 + 140*F**3*G*c10/243 + 14*F**3*c7/81 + 220*F**2*G**2/81 + 40*F**2*G*c8/27 + 5*F**2*c5/9 + 3*F*G**2*c9 + 2*F*G*c6 + F*c3 + 140*G**3*c10/81 + 14*G**2*c7/9 + 4*G*c4/3 + c1
+b_0 = -14*F**5*c10/729 - 110*F**4*G/729 - 10*F**4*c8/243 + 70*F**2*G**2*c10/81 + 14*F**2*G*c7/27 + 2*F**2*c4/9 + 440*F*G**3/243 + 40*F*G**2*c8/27 + 10*F*G*c5/9 + 2*F*c2/3 + G**3*c9 + G**2*c6 + G*c3 + c0
+R_N (scaled by -3; condition R_N(f,g) = delta):
+   -44*F**6/2187 + 70*F**4*G*c10/243 + 7*F**4*c7/81 + 220*F**3*G**2/243 + 40*F**3*G*c8/81 + 5*F**3*c5/27 - 140*F*G**3*c10/81 - 14*F*G**2*c7/9 - 4*F*G*c4/3 - F*c1 - 110*G**4/81 - 40*G**3*c8/27 - 5*G**2*c5/3 - 2*G*c2
+R_N top face (consts=0): -22*(2*F**6 - 90*F**3*G**2 + 135*G**4)/2187
+J = c_0 = -70*F**5*c10*fp/729 - 88*F**5*gp/729 - 440*F**4*G*fp/729 - 40*F**4*c8*fp/243 + 280*F**3*G*c10*gp/243 + 28*F**3*c7*gp/81 + 140*F**2*G**2*c10*fp/81 + 220*F**2*G**2*gp/81 + 28*F**2*G*c7*fp/27 + 40*F**2*G*c8*gp/27 + 4*F**2*c4*fp/9 + 5*F**2*c5*gp/9 + 440*F*G**3*fp/243 + 40*F*G**2*c8*fp/27 + 10*F*G*c5*fp/9 + 2*F*c2*fp/3 - 140*G**3*c10*gp/81 - 14*G**2*c7*gp/9 - 4*G*c4*gp/3 - c1*gp
+[exit=0, wall=0s]
+
+$ timeout 300 python3 formal_power.py 4 5 6 7 8 9 10 11 13 14
+N=4: b_k match=True  R_N match=True  J match=True  R free of c_k(3|k)=True
+N=5: b_k match=True  R_N match=True  J match=True  R free of c_k(3|k)=True
+N=6: b_k match=True  R_N match=True  J match=True  R free of c_k(3|k)=True
+N=7: b_k match=True  R_N match=True  J match=True  R free of c_k(3|k)=True
+N=8: b_k match=True  R_N match=True  J match=True  R free of c_k(3|k)=True
+N=9: b_k match=True  R_N match=True  J match=True  R free of c_k(3|k)=True
+N=10: b_k match=True  R_N match=True  J match=True  R free of c_k(3|k)=True
+N=11: b_k match=True  R_N match=True  J match=True  R free of c_k(3|k)=True
+N=13: b_k match=True  R_N match=True  J match=True  R free of c_k(3|k)=True
+N=14: b_k match=True  R_N match=True  J match=True  R free of c_k(3|k)=True
+ALL OK
+[exit=0, wall=2s]
+
+$ timeout 300 python3 exotic_line.py 8
+N = 8  ordinary degree 4  top form: F**3*(7*F*c7 + 40*G)/81
+a_N = 40/81  a_{N-1} = 7/81
+number of equations (all coefficients F^{D-1}..F^0): 4
+linear unknowns: [c5, c4, c2, c1, delta]  parameter e free
+solutions (parametric in e and free constants):
+    c1 = 7*(-320*delta + 19683*e**3)/(25920*e)
+    c2 = (-512000*delta + 12597120*e**3 - 750141*e**2)/(2073600*e)
+    c4 = -7*(34560*e - 343)/51200
+    c5 = -(8640*e - 343)/1600
+member parameters: {c1: 3715607/77760, c2: 332346971/6220800, c4: -723359/51200, c5: -25577/1600, c7: 1, delta: 2, e: 3, c6: 0, c3: 0, c0: 0}  f0 free symbol kept
+J_{Z,t} = -(129600*f0 + 64000*t + 11907)*(272097792000*f0**3 + 403107840000*f0**2*t + 224990861760*f0**2 + 199065600000*f0*t**2 + 222213196800*f0*t + 34451725707*f0 + 32768000000*t**3 + 54867456000*t**2 + 17013197880*t + 29111248703097)/433811768034816000
+Res degree in t: 12  leading coeff: -4194304000000000000000/1144561273430837494885949696427
+R_N(f,g) - delta along family: 0
+[exit=0, wall=3s]
+
+$ timeout 300 python3 families.py 5
+N = 5  top face roots beta (F=1): [-1/3, 1/3]
+beta = 1/3: 6 equations, unknowns [f0, g2, g1, g0, c4, c2, c1, delta]
+  family 0: free = [g2, g1, g0]
+     c1 = 5*(6*g0*g2 + g1**2 - 12*g1*g2**2 + 9*g2**4)/9
+     c2 = -5*(g0 - 2*g1*g2 + 3*g2**3)/3
+     c4 = -5*g2/2
+     delta = 5*(9*g0**2 - 36*g0*g1*g2 + 54*g0*g2**3 + 2*g1**3 + 45*g1**2*g2**2 - 108*g1*g2**4 + 54*g2**6)/27
+     f0 = 2*g1 - 3*g2**2
+[exit=0, wall=1s]
+
+$ timeout 300 python3 families.py 7
+N = 7  top face roots beta (F=1): [-sqrt(2)/6, sqrt(2)/6]
+beta = sqrt(2)/6: 8 equations, unknowns [f0, g2, g1, g0, c5, c4, c2, c1, delta]
+  family 0: free = [g1, g0]
+     c1 = 7*(36*g0**2 - 11*sqrt(2)*g1**3)/162
+     c2 = 7*sqrt(2)*g0*g1/3
+     c4 = -7*g0/3
+     c5 = -7*sqrt(2)*g1/5
+     delta = -7*g1*(36*sqrt(2)*g0**2 + 5*g1**3)/108
+     f0 = 5*sqrt(2)*g1/2
+     g2 = 0
+  family 1: free = [g1, g0]
+     c1 = 7*(4*g0**2 + 3*sqrt(2)*g1**3)/18
+     c2 = -7*sqrt(2)*g0*g1/3
+     c4 = -7*g0/3
+     c5 = 7*sqrt(2)*g1/5
+     delta = 7*g1*(4*sqrt(2)*g0**2 + 3*g1**3)/12
+     f0 = 3*sqrt(2)*g1/2
+     g2 = 0
+[exit=0, wall=2s]
+
+$ timeout 300 python3 families.py 8
+N = 8  top face roots beta (F=1): [0, -sqrt(3)/3, sqrt(3)/3]
+beta = sqrt(3)/3: 9 equations, unknowns [f0, g2, g1, g0, c7, c5, c4, c2, c1, delta]
+  family 0: free = [g1, g0]
+     c1 = -40*g0*g1**2/81
+     c2 = 20*(81*g0**2 + 2*sqrt(3)*g1**3)/729
+     c4 = 10*g1**2/27
+     c5 = -8*g0/3
+     c7 = 0
+     delta = -40*g0*(27*g0**2 + 2*sqrt(3)*g1**3)/729
+     f0 = 2*sqrt(3)*g1/3
+     g2 = 0
+  family 1: free = [g2, g0]
+     c1 = -32*g2*(125*g0**2 - 150*g0*g2**3 + 57*g2**6)/1125
+     c2 = 4*(25*g0**2 + 6*g0*g2**3 - 15*g2**6)/45
+     c4 = 16*g2*(5*g0 - 3*g2**3)/15
+     c5 = -8*(25*g0 + 3*g2**3)/75
+     c7 = -16*g2/7
+     delta = -8*(25*g0 - 21*g2**3)*(125*g0**2 + 150*g0*g2**3 - 99*g2**6)/16875
+     f0 = -3*g2**2/5
+     g1 = 3*sqrt(3)*g2**2/5
+  family 2: free = [g2, g0]
+     c1 = -32*g2*(125*g0**2 + 450*g0*g2**3 + 411*g2**6)/1125
+     c2 = 4*(25*g0**2 + 126*g0*g2**3 + 141*g2**6)/45
+     c4 = 16*g2*(5*g0 + 9*g2**3)/15
+     c5 = -8*(25*g0 + 63*g2**3)/75
+     c7 = -16*g2/7
+     delta = -8*(5*g0 + 9*g2**3)*(5*g0 + 21*g2**3)*(25*g0 + 39*g2**3)/3375
+     f0 = -3*g2**2
+     g1 = -3*sqrt(3)*g2**2/5
+[exit=0, wall=5s]
+
+$ timeout 300 python3 newton_box.py 5 8
+N=5 UNIQUE-FIXED: 62 directions
+N=5 EDGE(2:3): 2 directions
+   (a,b)=(2,3) top monomials [((3, 0), '5/27'), ((0, 2), '-5/3')]
+   (a,b)=(4,6) top monomials [((3, 0), '5/27'), ((0, 2), '-5/3')]
+N=5 EDGE-PARAM: 0 directions
+N=5 CONST-f: 8 directions
+   (a,b)=(0,1) top monomials [((0, 2), '-5/3')]
+   (a,b)=(0,2) top monomials [((0, 2), '-5/3')]
+   (a,b)=(0,3) top monomials [((0, 2), '-5/3')]
+   (a,b)=(0,4) top monomials [((0, 2), '-5/3')]
+   (a,b)=(0,5) top monomials [((0, 2), '-5/3')]
+   (a,b)=(0,6) top monomials [((0, 2), '-5/3')]
+   (a,b)=(0,7) top monomials [((0, 2), '-5/3')]
+   (a,b)=(0,8) top monomials [((0, 2), '-5/3')]
+N=5 CONST-g: 8 directions
+   (a,b)=(1,0) top monomials [((3, 0), '5/27')]
+   (a,b)=(2,0) top monomials [((3, 0), '5/27')]
+   (a,b)=(3,0) top monomials [((3, 0), '5/27')]
+   (a,b)=(4,0) top monomials [((3, 0), '5/27')]
+   (a,b)=(5,0) top monomials [((3, 0), '5/27')]
+   (a,b)=(6,0) top monomials [((3, 0), '5/27')]
+   (a,b)=(7,0) top monomials [((3, 0), '5/27')]
+   (a,b)=(8,0) top monomials [((3, 0), '5/27')]
+[exit=0, wall=0s]
+
+$ timeout 300 python3 newton_box.py 7 8
+N=7 UNIQUE-FIXED: 62 directions
+N=7 EDGE(2:3): 2 directions
+   (a,b)=(2,3) top monomials [((4, 0), '7/81'), ((1, 2), '-14/9')]
+   (a,b)=(4,6) top monomials [((4, 0), '7/81'), ((1, 2), '-14/9')]
+N=7 EDGE-PARAM: 0 directions
+N=7 CONST-f: 8 directions
+   (a,b)=(0,1) top monomials [((1, 2), '-14/9'), ((0, 2), '-5*c5/3')]
+   (a,b)=(0,2) top monomials [((1, 2), '-14/9'), ((0, 2), '-5*c5/3')]
+   (a,b)=(0,3) top monomials [((1, 2), '-14/9'), ((0, 2), '-5*c5/3')]
+   (a,b)=(0,4) top monomials [((1, 2), '-14/9'), ((0, 2), '-5*c5/3')]
+   (a,b)=(0,5) top monomials [((1, 2), '-14/9'), ((0, 2), '-5*c5/3')]
+   (a,b)=(0,6) top monomials [((1, 2), '-14/9'), ((0, 2), '-5*c5/3')]
+   (a,b)=(0,7) top monomials [((1, 2), '-14/9'), ((0, 2), '-5*c5/3')]
+   (a,b)=(0,8) top monomials [((1, 2), '-14/9'), ((0, 2), '-5*c5/3')]
+N=7 CONST-g: 8 directions
+   (a,b)=(1,0) top monomials [((4, 0), '7/81')]
+   (a,b)=(2,0) top monomials [((4, 0), '7/81')]
+   (a,b)=(3,0) top monomials [((4, 0), '7/81')]
+   (a,b)=(4,0) top monomials [((4, 0), '7/81')]
+   (a,b)=(5,0) top monomials [((4, 0), '7/81')]
+   (a,b)=(6,0) top monomials [((4, 0), '7/81')]
+   (a,b)=(7,0) top monomials [((4, 0), '7/81')]
+   (a,b)=(8,0) top monomials [((4, 0), '7/81')]
+[exit=0, wall=1s]
+
+$ timeout 300 python3 newton_box.py 8 8
+N=8 UNIQUE-FIXED: 54 directions
+N=8 EDGE(2:3): 2 directions
+   (a,b)=(2,3) top monomials [((3, 1), '40/81'), ((0, 3), '-40/27')]
+   (a,b)=(4,6) top monomials [((3, 1), '40/81'), ((0, 3), '-40/27')]
+N=8 EDGE-PARAM: 8 directions
+   (a,b)=(1,1) top monomials [((4, 0), '7*c7/81'), ((3, 1), '40/81')]
+   (a,b)=(2,2) top monomials [((4, 0), '7*c7/81'), ((3, 1), '40/81')]
+   (a,b)=(3,3) top monomials [((4, 0), '7*c7/81'), ((3, 1), '40/81')]
+   (a,b)=(4,4) top monomials [((4, 0), '7*c7/81'), ((3, 1), '40/81')]
+   (a,b)=(5,5) top monomials [((4, 0), '7*c7/81'), ((3, 1), '40/81')]
+   (a,b)=(6,6) top monomials [((4, 0), '7*c7/81'), ((3, 1), '40/81')]
+   (a,b)=(7,7) top monomials [((4, 0), '7*c7/81'), ((3, 1), '40/81')]
+   (a,b)=(8,8) top monomials [((4, 0), '7*c7/81'), ((3, 1), '40/81')]
+N=8 CONST-f: 8 directions
+   (a,b)=(0,1) top monomials [((0, 3), '-40/27')]
+   (a,b)=(0,2) top monomials [((0, 3), '-40/27')]
+   (a,b)=(0,3) top monomials [((0, 3), '-40/27')]
+   (a,b)=(0,4) top monomials [((0, 3), '-40/27')]
+   (a,b)=(0,5) top monomials [((0, 3), '-40/27')]
+   (a,b)=(0,6) top monomials [((0, 3), '-40/27')]
+   (a,b)=(0,7) top monomials [((0, 3), '-40/27')]
+   (a,b)=(0,8) top monomials [((0, 3), '-40/27')]
+N=8 CONST-g: 8 directions
+   (a,b)=(1,0) top monomials [((4, 0), '7*c7/81')]
+   (a,b)=(2,0) top monomials [((4, 0), '7*c7/81')]
+   (a,b)=(3,0) top monomials [((4, 0), '7*c7/81')]
+   (a,b)=(4,0) top monomials [((4, 0), '7*c7/81')]
+   (a,b)=(5,0) top monomials [((4, 0), '7*c7/81')]
+   (a,b)=(6,0) top monomials [((4, 0), '7*c7/81')]
+   (a,b)=(7,0) top monomials [((4, 0), '7*c7/81')]
+   (a,b)=(8,0) top monomials [((4, 0), '7*c7/81')]
+[exit=0, wall=0s]
+
+$ timeout 300 python3 newton_box.py 10 8
+N=10 UNIQUE-FIXED: 62 directions
+N=10 EDGE(2:3): 2 directions
+   (a,b)=(2,3) top monomials [((4, 1), '70/243'), ((1, 3), '-140/81')]
+   (a,b)=(4,6) top monomials [((4, 1), '70/243'), ((1, 3), '-140/81')]
+N=10 EDGE-PARAM: 0 directions
+N=10 CONST-f: 8 directions
+   (a,b)=(0,1) top monomials [((1, 3), '-140/81'), ((0, 3), '-40*c8/27')]
+   (a,b)=(0,2) top monomials [((1, 3), '-140/81'), ((0, 3), '-40*c8/27')]
+   (a,b)=(0,3) top monomials [((1, 3), '-140/81'), ((0, 3), '-40*c8/27')]
+   (a,b)=(0,4) top monomials [((1, 3), '-140/81'), ((0, 3), '-40*c8/27')]
+   (a,b)=(0,5) top monomials [((1, 3), '-140/81'), ((0, 3), '-40*c8/27')]
+   (a,b)=(0,6) top monomials [((1, 3), '-140/81'), ((0, 3), '-40*c8/27')]
+   (a,b)=(0,7) top monomials [((1, 3), '-140/81'), ((0, 3), '-40*c8/27')]
+   (a,b)=(0,8) top monomials [((1, 3), '-140/81'), ((0, 3), '-40*c8/27')]
+N=10 CONST-g: 8 directions
+   (a,b)=(1,0) top monomials [((4, 1), '70/243'), ((4, 0), '7*c7/81')]
+   (a,b)=(2,0) top monomials [((4, 1), '70/243'), ((4, 0), '7*c7/81')]
+   (a,b)=(3,0) top monomials [((4, 1), '70/243'), ((4, 0), '7*c7/81')]
+   (a,b)=(4,0) top monomials [((4, 1), '70/243'), ((4, 0), '7*c7/81')]
+   (a,b)=(5,0) top monomials [((4, 1), '70/243'), ((4, 0), '7*c7/81')]
+   (a,b)=(6,0) top monomials [((4, 1), '70/243'), ((4, 0), '7*c7/81')]
+   (a,b)=(7,0) top monomials [((4, 1), '70/243'), ((4, 0), '7*c7/81')]
+   (a,b)=(8,0) top monomials [((4, 1), '70/243'), ((4, 0), '7*c7/81')]
+[exit=0, wall=1s]
+
+$ timeout 300 python3 newton_box.py 11 8
+N=11 UNIQUE-FIXED: 62 directions
+N=11 EDGE(2:3): 2 directions
+   (a,b)=(2,3) top monomials [((6, 0), '-44/2187'), ((3, 2), '220/243'), ((0, 4), '-110/81')]
+   (a,b)=(4,6) top monomials [((6, 0), '-44/2187'), ((3, 2), '220/243'), ((0, 4), '-110/81')]
+N=11 EDGE-PARAM: 0 directions
+N=11 CONST-f: 8 directions
+   (a,b)=(0,1) top monomials [((0, 4), '-110/81')]
+   (a,b)=(0,2) top monomials [((0, 4), '-110/81')]
+   (a,b)=(0,3) top monomials [((0, 4), '-110/81')]
+   (a,b)=(0,4) top monomials [((0, 4), '-110/81')]
+   (a,b)=(0,5) top monomials [((0, 4), '-110/81')]
+   (a,b)=(0,6) top monomials [((0, 4), '-110/81')]
+   (a,b)=(0,7) top monomials [((0, 4), '-110/81')]
+   (a,b)=(0,8) top monomials [((0, 4), '-110/81')]
+N=11 CONST-g: 8 directions
+   (a,b)=(1,0) top monomials [((6, 0), '-44/2187')]
+   (a,b)=(2,0) top monomials [((6, 0), '-44/2187')]
+   (a,b)=(3,0) top monomials [((6, 0), '-44/2187')]
+   (a,b)=(4,0) top monomials [((6, 0), '-44/2187')]
+   (a,b)=(5,0) top monomials [((6, 0), '-44/2187')]
+   (a,b)=(6,0) top monomials [((6, 0), '-44/2187')]
+   (a,b)=(7,0) top monomials [((6, 0), '-44/2187')]
+   (a,b)=(8,0) top monomials [((6, 0), '-44/2187')]
+[exit=0, wall=0s]
+
+$ timeout 300 python3 controls.py
+[M3] (A0,B0) = (H^2,H^3), H = Z^2+u^2: J = 0 ; B0^2 - A0^3 = 0 ; Lemma A's UFD step yields only A0 = H^2 (no contradiction) -> coprimality load-bearing: True
+[M4] J((Z+u)^3, (Z+u)^5) = 0 -> zero Z^2-coefficient (depression) load-bearing: True
+[M5] exotic line member: R_8 = 2  J = -(64000*u + 141507)*(8192000000*u**3 + 63483264000*u**2 + 160583558670*u + 7410697270641)/108452942008704000
+     c1 -> c1 + 1: R_8 - delta = -40*u/81 - 1  J Z-degree = 1 -> True
+CONTROLS M3-M5 OK
+[exit=0, wall=1s]
+
+$ timeout 300 python3 check_d4.py
+[Z^-1] A^(5/4) = -5*(alpha**3 - 8*alpha*gamma - 4*beta**2)/128
+[Z^-2] A^(5/4) = -5*beta*(3*alpha**2 - 8*gamma)/128
+solutions (beta, gamma) in terms of alpha: [{beta: 0, gamma: alpha**2/8}, {beta: -sqrt(2)*sqrt(-alpha**3)/2, gamma: 3*alpha**2/8}, {beta: sqrt(2)*sqrt(-alpha**3)/2, gamma: 3*alpha**2/8}]
+(4,5) member beta=0, gamma=alpha**2/8, s=u: J=-405*u**7/32 | Res deg_u=20 (dNw=20) lc=59049/524288 | OK=True
+(4,5) member beta=0, gamma=alpha**2/8, s=u**2 + u: J=-405*u**7*(u + 1)**7*(2*u + 1)/32 | Res deg_u=40 (dNw=40) lc=59049/524288 | OK=True
+(4,5) member beta=-sqrt(2)*sqrt(-alpha**3)/2, gamma=3*alpha**2/8, s=u: J=-4455*u**7/32 | Res deg_u=20 (dNw=20) lc=-7144929/262144 | OK=True
+(4,5) member beta=-sqrt(2)*sqrt(-alpha**3)/2, gamma=3*alpha**2/8, s=u**2 + u: J=-4455*u**7*(u + 1)**7*(2*u + 1)/32 | Res deg_u=40 (dNw=40) lc=-7144929/262144 | OK=True
+(4,5) member beta=sqrt(2)*sqrt(-alpha**3)/2, gamma=3*alpha**2/8, s=u: J=-4455*u**7/32 | Res deg_u=20 (dNw=20) lc=-7144929/262144 | OK=True
+(4,5) member beta=sqrt(2)*sqrt(-alpha**3)/2, gamma=3*alpha**2/8, s=u**2 + u: J=-4455*u**7*(u + 1)**7*(2*u + 1)/32 | Res deg_u=40 (dNw=40) lc=-7144929/262144 | OK=True
+THEOREM 2 (4,5) CONTROLS OK
+[exit=0, wall=19s]
+
+$ timeout 300 sage check_n11.sage
+N=11 member s=u: J=((-208440375/2*r - 8732134125/2)) * u^12 | Res deg_u=33 (NW/2=33) lc=(-31506893047058203125/2*r - 1319909452627426171875/2) | OK=True
+N=11 member s=u^2 + u: J=((-208440375*r - 8732134125)) * (u + 1/2) * u^12 * (u + 1)^12 | Res deg_u=66 (NW/2=66) lc=(-31506893047058203125/2*r - 1319909452627426171875/2) | OK=True
+N=11 CONTROLS OK
+[exit=0, wall=1s]
+
+$ timeout 480 python3 -u run_verify.py
+[N=4 Thm34(b) s=u^2+u] N=4 deg f=2 deg g=0 W=6 | R_N const=True J in C[u]\0=True J(A0,B0)=8*u**5/9 mono=True | Res(A0,B0)=2*u**12/729 mono=True | Res(A-X,B-Y): deg_u=12 (NW/2=12) lc=2/729 | THEOREM STEPS OK=True
+[N=5 cusp face s=u] N=5 deg f=2 deg g=3 W=6 | R_N const=True J in C[u]\0=True J(A0,B0)=35*u**6/27 mono=True | Res(A0,B0)=-49*u**15/19683 mono=True | Res(A-X,B-Y): deg_u=15 (NW/2=15) lc=-49/19683 | THEOREM STEPS OK=True
+[N=5 nodal (g1=2) s=u] N=5 deg f=2 deg g=3 W=6 | R_N const=True J in C[u]\0=True J(A0,B0)=35*u**6/27 mono=True | Res(A0,B0)=-49*u**15/19683 mono=True | Res(A-X,B-Y): deg_u=15 (NW/2=15) lc=-49/19683 | THEOREM STEPS OK=True
+[N=5 nodal g2=3 s=u^2+u] N=5 deg f=4 deg g=6 W=12 | R_N const=True J in C[u]\0=True J(A0,B0)=70*u**13/27 mono=True | Res(A0,B0)=-49*u**30/19683 mono=True | Res(A-X,B-Y): deg_u=30 (NW/2=30) lc=-49/19683 | THEOREM STEPS OK=True
+[N=7 fam1 nodal s=u (scaled)] N=7 deg f=2 deg g=3 W=6 | R_N const=True J in C[u]\0=True J(A0,B0)=1232*u**8/81 mono=True | Res(A0,B0)=-123904*u**21/531441 mono=True | Res(A-X,B-Y): deg_u=21 (NW/2=21) lc=-123904/531441 | THEOREM STEPS OK=True
+[N=7 fam1 nodal s=u^2+u (scaled)] N=7 deg f=4 deg g=6 W=12 | R_N const=True J in C[u]\0=True J(A0,B0)=2464*u**17/81 mono=True | Res(A0,B0)=-123904*u**42/531441 mono=True | Res(A-X,B-Y): deg_u=42 (NW/2=42) lc=-123904/531441 | THEOREM STEPS OK=True
+[N=7 (AD) f=const g=u^3+u] N=7 deg f=0 deg g=3 W=6 | R_N const=True J in C[u]\0=True J(A0,B0)=-14*u**8/3 mono=True | Res(A0,B0)=8*u**21/729 mono=True | Res(A-X,B-Y): deg_u=21 (NW/2=21) lc=8/729 | THEOREM STEPS OK=True
+[N=8 g=const f=u^3+u] N=8 deg f=3 deg g=0 W=9 | R_N const=True J in C[u]\0=True J(A0,B0)=-40*u**14/81 mono=True | Res(A0,B0)=-250*u**36/14348907 mono=True | Res(A-X,B-Y): deg_u=36 (NW/2=36) lc=-250/14348907 | THEOREM STEPS OK=True
+[N=8 exotic line t=u^2+u] N=8 deg f=2 deg g=2 W=6 | R_N const=True J in C[u]\0=True J(A0,B0)=-8192000000*u**9/847288609443 mono=True | Res(A0,B0)=-4194304000000000000000*u**24/1144561273430837494885949696427 mono=True | Res(A-X,B-Y): deg_u=24 (NW/2=24) lc=-4194304000000000000000/1144561273430837494885949696427 | THEOREM STEPS OK=True
+[N=8 fam1 (c7!=0) s=u (scaled)] N=8 deg f=2 deg g=3 W=6 | R_N const=True J in C[u]\0=True J(A0,B0)=520*u**9 mono=True | Res(A0,B0)=21125*u**24/27 mono=True | Res(A-X,B-Y): deg_u=24 (NW/2=24) lc=21125/27 | THEOREM STEPS OK=True
+[N=10 WH face s=u] N=10 deg f=2 deg g=3 W=6 | R_N const=True J in C[u]\0=True J(A0,B0)=38080*u**11 mono=True | Res(A0,B0)=812048384*u**30/27 mono=True | Res(A-X,B-Y): deg_u=30 (NW/2=30) lc=812048384/27 | THEOREM STEPS OK=True
+[N=10 WH face s=u^2+u] N=10 deg f=4 deg g=6 W=12 | R_N const=True J in C[u]\0=True J(A0,B0)=76160*u**23 mono=True | Res(A0,B0)=812048384*u**60/27 mono=True | Res(A-X,B-Y): deg_u=60 (NW/2=60) lc=812048384/27 | THEOREM STEPS OK=True
+[N=10 g=const f=u^3+u] N=10 deg f=3 deg g=0 W=9 | R_N const=True J in C[u]\0=True J(A0,B0)=-70*u**17/243 mono=True | Res(A0,B0)=-686*u**45/387420489 mono=True | Res(A-X,B-Y): deg_u=45 (NW/2=45) lc=-686/387420489 | THEOREM STEPS OK=True
+[mutation b_2 -> b_2 + u, N=4] J = (27*Z**4 - 27*Z**2*u**2 - 9*Z**2*u + 8*u**5 + 20*u**4 + 100*u**3 + 130*u**2 + 42*u)/9  Z-degree: 4 (must be > 0)
+[N=6 descent control] J(A, A^2+Z) = -3*u**2 - 1 ; B - A^2 = Z, so u is integral over C[A,Z] (g monic in u)
+ALL MEMBER CHECKS OK
+[exit=0, wall=5s]
+
+# end of receipt 2026-09-21T20:42:30Z
