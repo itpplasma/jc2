@@ -120,7 +120,9 @@ by changing the polynomial curve.
 The remaining exceptional values on this axis are precisely the centres,
 where all r punctures of ONE component collapse to zero. No other component
 has a puncture at zero there. All ordinary r-fold intrinsic points with
-positive centre lie on the NEGATIVE axis and remain unselected.
+positive centre lie on the NEGATIVE axis and remain unselected. A crossing
+value of other components may coincide with a_i; the associated nodes have
+nonzero v and are disjoint from the collapse at (a_i,0).
 
 ## 3. Based meridian combs and the two permitted local changes
 
@@ -162,9 +164,15 @@ the entire punctured-Delta group.
 
 Bypass a_i by a still smaller upper semicircle. Throughout this bypass
 all component-i punctures remain in U_i near zero; the others stay outside
-Delta after a small trivialization. Their exterior trajectories extend
-over the whole small u-disk without a collision, and can be trivialized
-relative to its inner fiber boundary. The component-i rotation, including
+Delta after a small trivialization. If other components have nodes over
+this SAME u-value, put them in disjoint small fiber disks outside Delta.
+None involves component i, whose punctures all tend to zero. The bypass
+is the product of the central collapse motion and these disjoint node
+motions. Apply the node rule in the outer disks; in G those label-matched
+meridian images are unchanged. After these explicit corrections, the
+remaining exterior trajectories extend over the small u-disk without a
+collision and are trivialized relative to the inner fiber boundary. The
+component-i rotation, including
 all of its k/r winding (or (r+k)/r when a_i=0), is confined to Delta and
 is NOT replaced by a permutation of labels.
 
@@ -203,7 +211,10 @@ centre has been passed belongs to H=<the already selected K_i>.
 
 It holds initially, including the optional zero centre. Between events it
 is preserved by the radial homotopy. At a node it is preserved by the
-actual commutator/Artin rule. At a collapse, the newly selected K_i contains
+actual commutator/Artin rule. For a simultaneous node/collapse value first
+apply that rule in the disjoint nonzero-v disks, and then the central
+collapse rule; no collision value is split by deforming D. At a collapse,
+the newly selected K_i contains
 all its own meridians, and every change to an older acquired meridian is
 conjugation by a word in K_i. Thus the invariant holds with H enlarged by
 K_i. This is ordinary subgroup induction, not normal-closure induction.
