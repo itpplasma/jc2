@@ -50,3 +50,12 @@ Extend the vertical enumeration to `r = 5, 6` and `s <= 11` (running time is dom
 ## 7. Decisions by Knuth-Bendix
 
 `kb_decide.g` (Tietze simplification, confluent rewriting system, all commutators): the `(3,7)` `A_8` + node group is ABELIAN (confluent system, commutator trivial, `kb_a8.log`), settling that undecided case as `Z`; the remaining undecided `(3,7)` and `(4,7)` cases are being decided the same way (`kb_decide_37.log`, `kb_decide_47.log`; the `(4,7)` `A_10`- and `A_8`-type members already simplify to one generator, `Z`).
+
+## 8. The pattern behind the new nonabelian configurations, and the r = 3 series
+
+Both new configurations lie in the maximal-cusp family `q' = b p'` (every critical point of `p` is a cusp or worse) with `b` vanishing at cusp positions: a zero of `b` of order `k` at a critical point `c` turns the cusp there into `A_(2k+2)` (`k = 1`: `A_4`). For fixed `p` the direction space of the sub-stratum with extra vanishing orders `k_1, k_2` (for `r = 3`) has dimension `s - 2 - k_1 - k_2`, and the shears `C[p]_(<= s-1)` have dimension `floor((s-1)/3) + 1`, so the sub-stratum is rigid iff
+
+    k_1 + k_2 = s - 3 - floor((s-1)/3):   (3,5): 1 [cusp + A_4, nonabelian];  (3,7): 2 [A_4 + A_4 nonabelian; cusp + A_6 abelian by KB];
+                                          (3,8): 3;  (3,10): 4;  (3,11): 5.
+
+`vertical_config_enumerator_r3s11.log` lists the rigid `(3,8), (3,10), (3,11)` configurations exactly as predicted (plus the smooth-vertical-tangent + `A_(2k)` and the single-branch torus-knot cases), and `rigid_members_r3s11.log` (running) computes their groups. Note that the rigid maximal-cusp sub-strata have `D = 2 + k_1 + k_2 + 2 = s - floor((s-1)/3) + 1 > s - 3`, in agreement with note 36's necessary condition, and that the rigidity condition is a Diophantine relation between `s` and the vanishing orders, so for each `s` there are finitely many rigid configurations, all explicit. Whether nonabelianity within this series is decided by a simple rule (for `(3,7)`: the symmetric `A_4 + A_4` is nonabelian, the asymmetric cusp + `A_6` is abelian) is what the `(3,8)-(3,11)` groups will show.
