@@ -536,6 +536,13 @@ generic infinity (C/145--146).
    constraint for reducible targets. A component's unibranch germ does not
    qualify if another component meets it, and local-to-global generation of
    the whole union remains an additional obligation.
+   C/273--274 gives the exact multicomponent repair: for a complete nodal
+   A1-normalized union, if one based smooth local group per component jointly
+   generates the actual permutation image, source Euler and saturation force
+   a common fixed sheet, contradicting transitivity. A single local group can
+   never generate a genuinely reducible complement, by abelianization. For
+   the (3,5) root-of-unity control the remaining target obligation is now
+   precisely based two-meridian generation; normal generation is insufficient.
    C/168--185 closes ordinary/cubic/exact-first-E6 graph-dual mixtures even
    with arbitrary finite mutual contacts and arbitrary nonzero leading
    coefficients. Do not seek mixed-kernel triviality for that closed class.
@@ -570,12 +577,12 @@ generic infinity (C/145--146).
    transports the same literal common-face words and source-Euler consumer
    to EVERY actual E6 configuration produced by C/250. Thus the E6 branch
    is closed uniformly. C/255--257 and the final C/261 source composition
-   now close EVERY actual E8 configuration as well. The A_(2N) chain is the
-   sole remaining noncoordinate disjoint-pair branch and still needs its
-   all-N based consumer.
+   close EVERY actual E8 configuration. C/270--272 now also close every
+   A_(2N) configuration, including A2, by an all-N boundary-flag/Nielsen
+   construction transported through the reviewed actual ADE adapter.
    The reviewed abstract C/212 spider consumer does not replace those words.
-   No universal disjoint-pair SOURCE exclusion is promoted until the A-even
-   consumer and final composition are checked.
+   The final exhaustive coordinate/A-even/E6/E8 disjoint-union composition
+   is under fresh review.
    C/242 independently closes the coordinate-pencil alternative and any
    COMPLETE union of at least three pairwise disjoint A1-normalized
    components. Thus this disjoint sector needs only a noncoordinate pair;

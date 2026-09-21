@@ -793,6 +793,21 @@ nodes:
   - research/frontier-global-20260920/C/262-reducible-unibranch-saturation.md
   - research/frontier-global-20260920/C/263-luna-final-reducible-unibranch-saturation.md
 
+- id: C_20260921_REDUCIBLE_JOINT_GENERATING_CORE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/274-luna-review-reducible-generating-core.md
+  depends_on:
+  - C_20260921_REDUCIBLE_UNIBRANCH_SATURATION
+  - C_20260921_REDUCIBLE_JOINT_GENERATING_CORE
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: A complete nodal union of A1-normalized components cannot occur for mu>1 if one based smooth local group per component jointly generates the actual complement permutation image.
+  result: Node terms cancel to sum_i(mu-d_i)=mu-1. Saturation gives each retained set a local fixed sheet, and the union bound leaves a common fixed sheet for all jointly generating local images, contradicting transitivity. No single local group can surject for h>1 because its H1 image lies in one meridian summand.
+  boundary: Joint generation of the actual permutation image is an explicit geometric premise; normal generation and connected contact graph do not imply it. For the (3,5) root-of-unity pair this based two-meridian premise remains open.
+  files:
+  - research/frontier-global-20260920/C/273-reducible-generating-core.md
+  - research/frontier-global-20260920/C/274-luna-review-reducible-generating-core.md
+
 - id: C_20260921_CONNECTED_DISJOINT_ADE_TEMPLATE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/250-luna-final-disjoint-ade-template.md
@@ -832,19 +847,38 @@ nodes:
   - research/frontier-global-20260920/C/241-luna-final-e6-quartic-composition.md
 
 - id: C_20260921_NODAL_SPIDER_GEOMETRIC_PRODUCER
-  status: OPEN
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/272-luna-final-even-chain-source-composition.md
   depends_on:
   - C_20260921_MARKED_SPIDER_SUPPORT
   - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
   - C_20260921_EXPLICIT_E6_NODAL_PAIR_EXCLUSION
   - C_20260921_CONNECTED_DISJOINT_ADE_TEMPLATE
-  statement: Complete the source exclusion for the remaining A_(2N) branch of the reviewed connected ADE nodal-pair classification.
-  boundary: C/253--254 closes every actual E6 branch. C/255--257 and C/261 close every actual E8 branch. Only the A-even all-N based consumer remains before the noncoordinate disjoint-pair source theorem can be composed.
+  statement: Every actual connected A_(2N), E6 or E8 branch of the reviewed noncoordinate disjoint nodal-pair classification has a based marked source consumer and is excluded for mu>1.
+  boundary: C/270--272 closes A_even, C/253--254 closes E6, and C/255--257/C261 closes E8. The exhaustive coordinate-versus-noncoordinate union composition is recorded separately; intersecting unions and extra components are outside scope.
   files:
   - research/frontier-global-20260920/C/211-marked-spider-support.md
   - research/frontier-global-20260920/C/253-uniform-ade-marked-source-adapter.md
   - research/frontier-global-20260920/C/254-luna-review-uniform-ade-source-adapter.md
+  - research/frontier-global-20260920/C/270-even-chain-marked-source-consumer.md
+  - research/frontier-global-20260920/C/271-even-chain-ribbon-check.py
+  - research/frontier-global-20260920/C/272-luna-final-even-chain-source-composition.md
+
+- id: C_20260921_UNIFORM_AEVEN_DISJOINT_PAIR_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/272-luna-final-even-chain-source-composition.md
+  depends_on:
+  - C_20260921_CONNECTED_DISJOINT_ADE_TEMPLATE
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: Every noncoordinate complete disjoint pair whose actual nodal vanishing configuration is A_(2N), N>=1, is excluded as the nonproper divisor of a plane Keller map of generic degree mu>1.
+  result: The first boundary flags of the oriented chain give a triangular free Nielsen basis and the exact reviewed endpoint twist table for every N. The uniform actual ADE adapter transfers the literal same-frame node pairs; endpoint support gives fixed-set sum mu while original-source Euler gives retained-degree sum mu+1.
+  boundary: Includes A2 with duplicated endpoint tests. The checker through N=32 is regression only; the proof is the symbolic all-N flag and insertion calculation. No E6/E8, intersecting-union or universal JC2 claim.
+  files:
+  - research/frontier-global-20260920/C/270-even-chain-marked-source-consumer.md
+  - research/frontier-global-20260920/C/271-even-chain-ribbon-check.py
+  - research/frontier-global-20260920/C/272-luna-final-even-chain-source-composition.md
 
 - id: C_20260921_UNIFORM_E8_DISJOINT_PAIR_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -11221,7 +11255,9 @@ nodes:
     n>=3 and exact first-E6 graph-dual components n>=5 at arbitrary finite
     mutual-contact scope. C/262--263 proves that every total-unibranch point
     of any complete reduced A1-normalized union has an actual source preimage,
-    so its local action is nontransitive. C/186--187 gives an exact nongraph nodal control in
+    so its local action is nontransitive. C/273--274 converts joint based
+    component-local generation into a universal nodal source contradiction.
+    C/186--187 gives an exact nongraph nodal control in
     which good affine geometry coexists with changing infinity contact, so a
     naive deformation-to-separated-cores argument is unavailable. C188--190
     excludes the nodal common-coprime class under the strict finite-pair-
