@@ -284,6 +284,38 @@ FOLD-CLEAN-CHAIN and arbitrary multibranch coverage remain OPEN.
 | Route A: algebraic escape | Use the Keller absence of an interior critical divisor to force regularity of the two prescribed traces in the one-prime residue-one sector | OPEN |
 | Coverage/assembly | Prove that every complete nonproper divisor enters reviewed scopes or a successfully discharged head; then obtain original degree one and all four identities | OPEN |
 
+### Parallel exact-numerics discovery programme
+
+By the user's explicit instruction, run high-throughput exact computation in
+parallel with proof work, but only against named universal mechanisms. These
+runs are discovery/falsification evidence and never promote a theorem without
+a separate proof and review.
+
+1. **R1 polar-tail order:** on the reviewed `I=2` boundary identity, enumerate
+   admissible exact jets/compactified section orders to discover or refute a
+   uniform degree/infinity obstruction for `Pi_(e-1)` and `G_0`. Stop when a
+   counterexample breaks the proposed inequality or a stable symbolic
+   recurrence has been extracted; do not merely raise `e`.
+2. **H_C cycle conjunction:** enumerate only records satisfying the actual
+   based group relations, source Euler ledger and same-frame overlap data
+   simultaneously. Search for a sharp lower bound on overlap/upper bound on
+   leak. Separate permutation-only and Euler-only controls are not hits.
+3. **Route-A coframe syzygies:** in bounded polynomial ansatzes, eliminate the
+   Keller equations together with coframe-pole and trace-kernel residue data,
+   seeking either a uniform syzygy that kills the class or the smallest exact
+   countercontrol retaining every tested premise. Stop at the first missing
+   adapter; bounded emptiness is not evidence of universal regularity.
+4. **H_B equality profiles:** enumerate only residue-gate equality survivors
+   and record the global infinity invariant needed to distinguish them. This
+   is lower priority than the first three and must not reopen arbitrary
+   `N=m'r` profile enumeration.
+
+Use exact rational/modular arithmetic with reconstructible certificates, an
+independent verifier, positive/negative/mutation controls and transitive hashes.
+Each packet must state the conjectured uniform theorem, named consumer and
+predeclared stop rule. No protected host is used without a separate explicit
+host instruction.
+
 C/284--285 supplies the same-tube common-retained-fixed-sheet consumer. C/287--288 supplies the arbitrary-singularity weighted source-Euler consumer. C/300 supplies its reviewed forest-basing refinement. Their geometric input hypotheses are NOT supplied by merely knowing an unbased incidence graph, normal generation, or a finite permutation fingerprint.
 
 Already reviewed sectors are dependencies, not new assignments: ordinary coprime C/127--128; exact first-E6 C/134--139; ordinary/cubic/exact-first-E6 graph-dual unions at C/168--185 scope; generic-infinity ordinary nonprimitive C/145--146; all-coprime canonical rigidity C/290; pairwise-disjoint reducible C/275--276; certified root-unity pair C/297; and the other scoped closures in the authoritative graph. Retire the old projection-monodromy/decomposable/exceptional enumeration on the coprime route. Do not confuse original Keller degree `mu` with projection puncture count `N`.
@@ -315,6 +347,15 @@ outputs land under `research/unblock-round-20260920/torsion/workers-20260921/`
   subgroup has index one, but the displayed words are not yet proved to be
   the actual C/284 same-normal-tube local groups. Review the literal braid/path
   certificate; do not substitute the author-level R1-nofold formula.
+  The new full-factorization packet repairs this gap for the literal normalized
+  `(3,8)` `A2+A8` member and now passes independent review. Its frozen
+  Sirocco factorization has a full relator set and single two-strand positive
+  pieces with the same normal closure; `j0=3` lies in both bad clusters, so the
+  reviewed C/285 tube words are literal. Their subgroup contains `g1,g2,g3`
+  already in `F3`, hence has exact index one. C/284 then excludes this one
+  complete irreducible actual-source member. Sirocco remains the sole braid-
+  monodromy implementation; the y-projection fingerprint is only receipt
+  evidence. No universal CLEAN-CHAIN/H_A promotion follows.
 - Priority 4 (BP21-04): repair the reviewed-failed overlap-credit producer.
   Preserve the exact union-leak identity in `RED-overlap-credit/`, but prove
   a Keller-source bound on the actual closing-edge leak and P3 generation in

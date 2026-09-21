@@ -5754,6 +5754,17 @@ braids and the right-Artin cocycle. The only integration clarification is that
 stated actual-tube scope; it does not promote Theorem 3 or produce a chain for
 every member.
 
+The later full-factorization packet closes the literal normalized `(3,8)`
+`A2+A8` member at reviewed tube/source scope. Independent audit verifies the
+full/piece Artin factorizations and both normal-closure directions. Since
+`j0=3` belongs to both bad clusters, the actual C/285 tube cocycles are
+trivial; with `h=g2 g3 g2`, the exact identity `h w h^(-1)=g1` shows that the
+two local groups generate `F3` before any quotient. C/284's common-fixed-sheet
+consumer therefore excludes this literal complete irreducible member. This is
+not a universal R1 producer: Sirocco is still the sole braid implementation,
+the y-projection low-index fingerprint is receipt-only, and no arbitrary
+CLEAN-CHAIN or fold coverage follows.
+
 ## R1 straight-arm chamber controls, 21 September 2026
 
 Fresh W12 audit independently reconstructs dirty N37 and N49 bases and an
