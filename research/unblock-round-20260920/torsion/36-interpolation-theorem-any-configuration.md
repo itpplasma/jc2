@@ -2,6 +2,8 @@
 
 Author: coordinator (Fable 5.1), 21 September 2026. Status: AUTHOR (Lagrange interpolation plus the exact criterion of note 34, Lemma S, Hattori, Lemma L); consistency check `sage/theorem_m_check.sage`. Not Luna-reviewed. Consumer: PLAN item 1 (higher/multiple nonordinary intrinsic geometry): a uniform coverage statement for arbitrary configurations, complementary to the sharp roots-of-unity theorems (notes 27, 28, 34, 35) which need joint strata.
 
+**Review status (C/200).** The interpolation step passes audit; what the audit requires before use is (i) an explicit universal-fibre/`H_1` argument for `Y_L` (the `H_1 = Z` claim and the irreducibility of the discriminant divisor in an arbitrary jet stratum), and (ii) a repaired member adapter: arbitrary jet conditions need not contain the constant and shear directions, and the off-`Sigma` applicability of Lemma L to non-ordinary members (the singular-fibre count for higher singularities in a generic direction) is not yet established. Until then `D > s - r` is a candidate necessary condition, not a universal restriction.
+
 ## 1. Statement
 
 Fix `p` monic of degree `r` and a singular configuration given by homogeneous linear jet conditions on `q` at finitely many points `xi_a` (each condition involves `q^(i)(xi_a)`, `i <= K_a`, at one or several of the points; cross-point conditions such as `q(xi_1) = q(xi_2)` or the tacnode condition are allowed, with `K_a` the highest derivative order used at `xi_a`; jet conditions at infinity of note 35 are not included here). Put

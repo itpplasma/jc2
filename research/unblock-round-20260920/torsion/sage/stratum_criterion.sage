@@ -19,7 +19,8 @@ def criterion(name, p, s, funcs, u0s=(-7, -2, 1/3, 5, 11)):
         if not pu.is_squarefree(): continue
         roots = [z for z, _ in pu.roots(K)]
         E = matrix(K, [[K(q(z)) for z in roots] for q in [qstar] + [qstar + m for m in ker]])   # rows span ev(L) linearly (as vectors)
-        bad = [(i, j, k) for i in range(r) for j in range(i+1, r) for k in range(j+1, r) if E.matrix_from_columns([i, j, k]).rank() < 3]
+        E0 = matrix(K, [[K(m(z)) for z in roots] for m in ker]); unsep = [(i, j) for i in range(r) for j in range(i+1, r) if all(E0[a, i] == E0[a, j] for a in range(E0.nrows()))]
+        bad = [(i, j, k) for i in range(r) for j in range(i+1, r) for k in range(j+1, r) if E.matrix_from_columns([i, j, k]).rank() < 3] + [(i, j, -1) for i, j in unsep]
         verdict.append((u0, len(bad)))
         if not bad: break
     ok = any(b == 0 for _, b in verdict)

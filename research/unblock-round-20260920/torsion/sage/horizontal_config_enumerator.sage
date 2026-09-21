@@ -35,7 +35,9 @@ def criterion(p, s, qstar, ker, u0s=(-7, -2, 1/3, 5, 11, 13/2)):
         if not pu.is_squarefree(): continue
         roots = [z for z, _ in pu.roots(K_)]
         E = matrix(K_, [[K_(q(z)) for z in roots] for q in [qstar] + [qstar + m for m in ker]])
-        if all(E.matrix_from_columns([i, j, k]).rank() == 3 for i in range(r) for j in range(i+1, r) for k in range(j+1, r)): return True
+        E0 = matrix(K_, [[K_(m(z)) for z in roots] for m in ker])   # directions only (separation of pairs)
+        sep = all(any(E0[a, i] != E0[a, j] for a in range(E0.nrows())) for i in range(r) for j in range(i+1, r))
+        if sep and all(E.matrix_from_columns([i, j, k]).rank() == 3 for i in range(r) for j in range(i+1, r) for k in range(j+1, r)): return True
     return False
 def member_group(p, q):
     Rr.<u,v> = QQ[]; T.<uu,vv,x> = QQ[]; F = Rr((uu - p(x)).resultant(vv - q(x), x)(u, v, 0))
