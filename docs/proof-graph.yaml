@@ -38,8 +38,8 @@ metadata:
 
 nodes:
 - id: BP22_20260921_EXACT_SOURCE_BUDGET_SLACK
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/big-picture-20260921/BP22-6e6ff82e/review-luna-277a0a5e/review.md
   lane: UNBLOCK-SOURCE
   depends_on:
   - C_20260921_SOURCE_MERIDIONAL_INDEX_IDENTITY
@@ -49,23 +49,26 @@ nodes:
     Retain every discarded slack when combining the reviewed global source-index
     identity with weighted original-source point counts.
   result: >-
-    The author derives
+    Independent review derives
     (1-Lambda)mu+I+Q+L_tot+sum_i s_i e_i
     +sum_y lambda_y(n_y+Delta_y)=1.
     Under the certificate sign hypotheses every summand is nonnegative; at
     I=Lambda=1 all remaining slacks vanish.
   boundary: >-
-    Independent proof and applicability review pending. This is an exact
-    equality classifier, not a geometric source-realization theorem, universal
-    certificate, trace-regularity result or JC2 exclusion.
+    Requires the reviewed C31/C126/C201--202/C287--288 actual-source
+    hypotheses, a finite weighted point set and the certificate signs. This is
+    not a universal certificate, source-realization theorem, trace-regularity
+    result or JC2 exclusion; zero-weight points are unconstrained.
   files:
   - research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md
   - research/big-picture-20260921/BP22-6e6ff82e/check_slack.py
   - research/big-picture-20260921/BP22-6e6ff82e/execution.json
+  - research/big-picture-20260921/BP22-6e6ff82e/review-luna-277a0a5e/review.md
+  - research/big-picture-20260921/BP22-6e6ff82e/review-luna-277a0a5e/independent_oracle.py
 
 - id: BP22_20260921_EQUALITY_ONE_PRIME_HANDOFF
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/big-picture-20260921/BP22-6e6ff82e/review-luna-277a0a5e/review.md
   lane: UNBLOCK-SOURCE
   depends_on:
   - BP22_20260921_EXACT_SOURCE_BUDGET_SLACK
@@ -80,10 +83,61 @@ nodes:
     endpoint applies conditionally with a=e.
   boundary: >-
     Componentwise one-prime is not global one-prime on reducible support.
-    Trace regularity remains OPEN, and independent review of this equality
-    adapter is pending.
+    Vanishing n_y=Delta_y holds only at positive-weight points. Trace
+    regularity remains OPEN, so the handoff is not an exclusion.
   files:
   - research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md
+  - research/big-picture-20260921/BP22-6e6ff82e/review-luna-277a0a5e/review.md
+
+- id: T123_20260921_ARBITRARY_CAP_POLAR_COERCIVITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/T123-GLUING/review-cap-polar-91d308ba/review.md
+  lane: T123
+  depends_on:
+  - C_20260921_T123_GLUING_RESIDUAL
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Bound cyclic quotient order H and normal index e for an arbitrary actual
+    finite cap germ by its inverse-line polar loss kappa, without a one-pair,
+    bounded-Puiseux or constructed-family assumption.
+  result: >-
+    Under the exact local contract, independent review proves
+    H<=A*kappa+1 and e<=L*kappa+(L-1)/A<=L*(kappa+1)-1. For a nodal inverse
+    line, H<=L and e<=2L-1. Conditional on the stated whole-Seifert source
+    formulas, fixed p,q and bounded kappa give the displayed finite mu bound.
+  boundary: >-
+    The actual quotient/collar/same-prime-cap and whole-Seifert source
+    interfaces remain author-level. No uniform kappa bound, bounded-record
+    exclusion, universal T123 gluing theorem or JC2 result follows.
+  files:
+  - research/frontier-prompts-20260921/T123-GLUING/polar-tail-ea118a91-astra/cap-polar-coercivity.md
+  - research/frontier-prompts-20260921/T123-GLUING/polar-tail-ea118a91-astra/check_cap_polar.py
+  - research/frontier-prompts-20260921/T123-GLUING/review-cap-polar-91d308ba/review.md
+  - research/frontier-prompts-20260921/T123-GLUING/review-cap-polar-91d308ba/independent_oracle.py
+
+- id: T123_20260921_FIXED_BRANCH_GROWING_LOSS_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/T123-GLUING/review-cap-polar-91d308ba/review.md
+  lane: T123
+  depends_on: []
+  statement: >-
+    Test whether fixed local branch data and scalar cap compatibility bound
+    cyclic quotient order or inverse-line polar loss.
+  result: >-
+    Independent review validates an all-H finite-germ family with fixed branch
+    (z^4,z^14+lambda z^19), quotient 1/H(1,1), A=1,L=18,
+    e=18H-1 and kappa=16H-7, including the polynomial-part lift and endpoint
+    determinant. Thus the local-plus-scalar uniform-loss shortcut is false.
+  boundary: >-
+    Local/non-Keller control only. It constructs no complete target divisor,
+    exterior action, plane Keller source or source-end gluing. It does not
+    refute the reviewed coercive inequality, whose right side grows with
+    kappa.
+  files:
+  - research/frontier-prompts-20260921/T123-GLUING/polar-tail-ea118a91-astra/growing-loss-control.md
+  - research/frontier-prompts-20260921/T123-GLUING/polar-tail-ea118a91-astra/check_growing_loss.py
+  - research/frontier-prompts-20260921/T123-GLUING/review-cap-polar-91d308ba/review.md
+  - research/frontier-prompts-20260921/T123-GLUING/review-cap-polar-91d308ba/independent_oracle.py
 
 - id: A_20260921_SINGLE_MISSING_TRACE_REGULARITY
   status: OPEN
@@ -248,7 +302,7 @@ nodes:
 
 - id: C_20260921_ACQUISITION_NO_STALLING_CONSUMER
   status: OPEN
-  review: research/unblock-round-20260920/torsion/workers-20260921/ACQ-no-stalling/review-luna-de0d5e6d/review.md
+  review: research/unblock-round-20260920/torsion/workers-20260921/ACQ-repair/review-luna-f8cf0a39/review.md
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260921_FOREST_LOCAL_CORE_SOURCE_EULER
@@ -259,24 +313,27 @@ nodes:
     next core through a correction in H N_G(K), or produce an original-source
     contradiction, while retaining the actual fixed-sheet and overlap budget.
   result: >-
-    Independent review preserves the exact overlap identity, the normalizer
-    group algebra, the connected-disk van Kampen lemma at all its displayed
-    hypotheses, and the conditional implication that based CC plus NS and a
-    genuine fibre surjection give H=G and the fixed-sheet contradiction. The
-    forest credit is repairable by the C/126 disjoint-incident-block argument.
+    Fresh review passes Theorem A0 and the conditional H1--H9 acquisition
+    theorem, the exact multibranch retained-set inclusion, affine monic fibre
+    surjection, complete disk-chain hypotheses, both same-bundle connector
+    paths and the own-bundle fibre-to-core inclusion. A4 remains a valid chain
+    instance and C/297 a valid direct A0 instance.
   boundary: >-
-    FAIL-WITH-SCOPE as a universal producer. The broad multibranch fixed-set
-    equality is false; the affine W=A1 fibre-surjection step is unsupported;
-    AC omits control of the stem; OC still needs based local-fibre-to-core CC;
-    and the stalling definition omits disk-chain hypotheses. C/297 is a direct
-    H=G consumer rather than a chain instance, C/307 was unavailable, and the
-    C/300 forest and two-point cycle remain count-only. Reopen only after the
-    review's seven repairs and a fresh independent audit.
+    REPAIR/OPEN as a universal producer. CC-transport still needs a smooth
+    proper disk embedding or explicit ambient isotopy; continuity plus constant
+    cardinality is insufficient. The C/293 row must distinguish its constant
+    overlap path from the transported cusp stem. C/300, two-point cycles and
+    R1-nofold remain count-only/noninstances. No universal H1--H10 existence,
+    no closure of H_A/H_B/H_C and no JC2 conclusion.
   files:
   - research/unblock-round-20260920/torsion/workers-20260921/ACQ-no-stalling/01-target-and-bridge.md
   - research/unblock-round-20260920/torsion/workers-20260921/ACQ-no-stalling/02-result.md
   - research/unblock-round-20260920/torsion/workers-20260921/ACQ-no-stalling/README.md
   - research/unblock-round-20260920/torsion/workers-20260921/ACQ-no-stalling/review-luna-de0d5e6d/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/ACQ-repair/01-target-and-bridge.md
+  - research/unblock-round-20260920/torsion/workers-20260921/ACQ-repair/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/ACQ-repair/review-luna-f8cf0a39/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/ACQ-repair/review-luna-f8cf0a39/check_independent.py
 
 - id: C_20260921_R1_ONE_BAD_COUNTING_GATE
   status: INDEPENDENT-PASS-WITH-SCOPE

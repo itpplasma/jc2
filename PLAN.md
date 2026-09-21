@@ -16,13 +16,14 @@ This checkpoint supersedes the older BP21 priority ordering where they conflict;
 6. **Coverage is by a union of valid sufficient mechanisms.** A complete proof need not finish every backup route. H_A, H_B, H_C and final coverage remain OPEN until every complete nonproper divisor is placed in a reviewed exclusion or a discharged residual. T123 stays a fallback unless it shortens a live primary implication.
 
 The source-pinned strategy rationale `docs/strategy-review-20260921-bp22.md`
-and its historical snapshots are now imported from the remote BP22 branch.
-The referenced slack dossier
-`research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md`
-and its checker/receipt are now published on `main` at author scope. Queue a
-fresh Luna reconstruction as soon as the current cap-polar or ACQ audit slot
-returns. The reported 10,106 scalar checks are not independent proof review,
-a repository gate, Lean verification, or universal source coverage.
+and its historical snapshots are now imported. Fresh Luna review of
+`BP22-6e6ff82e/source-budget-slack.md` passes the exact slack identity and
+`I=Lambda=1` equality classifier at the reviewed actual-source scope. It
+confirms one residue-one missing prime componentwise, and globally only for
+irreducible support; zero-weight points remain unconstrained and the two
+trace regularities remain OPEN. The 10,106 author checks and 12,312-case
+independent oracle support the algebra, not universal certificate existence,
+source realization, a repository gate, Lean verification or JC2.
 
 ## Checkpoint, preservation, and current correction
 
@@ -165,9 +166,14 @@ outputs land under `research/unblock-round-20260920/torsion/workers-20260921/`
   `research/big-picture-20260921/BP21-ea118a91/review-bp21-01-e1-gate-fable-20260921.md`
   and independently agrees with Luna's scoped PASS.
 - Priority 2: repair the failed universal acquisition / no-stalling packet
-  (`ACQ-no-stalling/`). Preserve its valid conditional consumer, add the
-  multibranch/source-fibre/path hypotheses listed above, and separate direct
-  `H=G` certificates from actual disk-chain instances before fresh review.
+  (`ACQ-repair/`). Fresh Luna review validates Theorem A0, the conditional
+  H1--H9 acquisition theorem, the repaired C/31 multibranch inclusion,
+  affine fibre surjection, disk-chain interface and own-bundle fibre-to-core
+  inclusion. It still returns REPAIR: CC-transport must require a smooth
+  proper disk embedding/ambient isotopy, not merely a continuous disk family,
+  and the C/293 row must distinguish its constant overlap path from the
+  transported stem ending in the cusp ball. The universal H1--H10 producer
+  remains OPEN; preserve A4 at reviewed scope and C/297 as A0-only.
 - Priority 3 (BP21-02): no-fixed-sheet weakening on the two-critical A6 and
   (3,8) A2+A8 survivors (`R1-no-fixed-sheet/`). Fresh Luna review passes the
   one-bad counting theorem and its exact residue-one/divisibility conclusion.
@@ -339,7 +345,7 @@ is a source consumer, not a universal based-core producer.
 
 **Coverage and independent review.** Fable's `research/final-assembly-20260921/` retains the complete-divisor coverage tree, multibranch consumer, conditional assembly and source-interface duties. Preserve the fresh reconstruction of `C/one-fibre-source-saturation-unions-20260921.md` and the cross-lane Fable single-cap task in `research/frontier-parallel-20260921/T123-crosslane-fable-20260921/`. The exact predecessor PLAN records frozen blobs and historical handoffs; use current reviews when they supersede an old header.
 
-**T123.** The independent owner retains `research/frontier-parallel-20260921/T123/` and incoming `T123-GLUING` packets. The latest multi-Puiseux correction falsifies a first-pair degree shortcut; one-pair finite-axis/polar consequences must retain their actual germ, same-prime cap and source hypotheses. The newly pulled `T123-GLUING/polar-tail-ea118a91-astra/` arbitrary-germ cap-polar bound, nodal corollary, bounded-loss degree bound and growing-loss control are AUTHOR-PROOF pending a fresh Luna audit now owned by Codex. Review the actual quotient/collar/cap adapter separately from the local inequality and global scalar composition. Universal gluing remains OPEN. Consume a local result only when it shortens an active primary implication; do not divert the primary programme to finish every fallback. B0/RNS remain parked except for a genuinely new source-global mechanism.
+**T123.** The independent owner retains `research/frontier-parallel-20260921/T123/` and incoming `T123-GLUING` packets. The latest multi-Puiseux correction falsifies a first-pair degree shortcut; one-pair finite-axis/polar consequences must retain their actual germ, same-prime cap and source hypotheses. Fresh Luna review passes the `polar-tail-ea118a91-astra/` arbitrary-germ cap-polar inequality and nodal corollary at their exact local contract, and passes the fixed-`(p,q)` bounded-loss degree bound only conditionally on the author-level whole-Seifert quotient/collar/cap interfaces. It also passes the all-index fixed-branch growing-loss finite-germ control, which proves that local branch plus scalar cap data cannot yield a uniform loss bound. Universal source/cap applicability, the genuinely growing-loss regime, gluing and JC2 remain OPEN. Consume a local result only when it shortens an active primary implication; do not divert the primary programme to finish every fallback. B0/RNS remain parked except for a genuinely new source-global mechanism.
 
 ## 4. Execution, integration, and terminal criterion
 
