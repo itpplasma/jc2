@@ -5977,6 +5977,23 @@ the prime decomposition of the same normalization; labels chosen after the
 fact do not define a missing prime.  Further searches on this passport are
 retired unless they also realize the source ledger and infinity data.
 
+## CI-04 pole-section structure, 21 September 2026
+
+Fresh cross-model review passes the repaired high-`|Q|` theorem. Every
+`P`-dicritical on which `Q` has a pole is a degree-one section of the
+`P`-pencil. Consequently the pole ends and their orders are constant over
+finite `P`-discs, their orders sum to the covering degree, and all atypical
+infinity topology over such a disc lies in the `Q`-bounded region. The
+minimal-`P` adapter gives a reduced adjacent infinity component and only the
+inequality `n_(E')>=n_E`; the earlier equality, self-intersection and
+nonresonance assertions are retracted.
+
+This adds a universal structural input but removes no source class. The live
+problem is the joint incompatibility of the pole sections, D-type ends,
+resonance/corner ledger, bounded atypical topology and plane-regular
+fibrewise time. The family `x+x^(1+bm)y^b`, for all `b,m>=2`, remains the
+exact warning that the generic `P`-ledger by itself is insufficient.
+
 ## R1 smooth one-prime rank-one exclusion, 21 September 2026
 
 Fresh independent audit initially returned REPAIR for the author rank-zero

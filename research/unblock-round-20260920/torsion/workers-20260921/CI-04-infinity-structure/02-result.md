@@ -85,18 +85,22 @@ Then `lambda_E != 0` and exactly one of:
 `Q` constant on a `P`-dicritical is impossible: it would put a horizontal
 line in `D`, against (D1).
 
-(A.4) Fibre dictionary at every point. Let `p in E` be a smooth point of
+(A.4) Fibre dictionary at generic points. Let `p in E` be a smooth point of
 `Delta` at which `phi|_E` is unramified and `phi(p) = a`. Then `(P - a, t)`
-are local coordinates, `Gbar_a` is smooth and transverse to `E` at `p`, and:
-pole type: `Q|_{G_a}` has a pole of order exactly `n_E = -lambda_E` at `p`;
-D type: `Q|_{G_a} - Q(p)` vanishes to order exactly `e_E = lambda_E` at `p`
-(the coefficient `f_t` of `dP ^ dQ` is `t^{lambda_E - 1}` times a unit at
-EVERY such `p` by (A.1); integrate in `t`). At points where `phi|_E`
-ramifies or several boundary components meet, the orders are the local
-intersection numbers of `Gbar_a` with the polar divisor of `Q`,
+are local coordinates, `Gbar_a` is smooth and transverse to `E` at `p`, and
+the generic local orders are as follows. On a pole-type component, the pole
+order of `Q|_{G_a}` is `n_E = -lambda_E`; on a D-type component, put
+`e_p := ord_t(Q|_{P=a} - Q(p))`. The coefficient of `dP ^ dQ` has the
+generic form `t^{lambda_E - 1}` times a unit, so `e_p = e_E = lambda_E`
+outside a finite exceptional subset of `E`. At a special smooth point the
+normal coefficient can vanish and `e_p > e_E` even without a boundary
+crossing; the local order `e_p` is the one used there. At points where
+`phi|_E` ramifies or several boundary components meet, the orders are the
+local intersection numbers of `Gbar_a` with the polar divisor of `Q`,
 respectively with `Qbar^{-1}(v)`, summed over the branches of `Gbar_a` at `p`.
-Mutation: a local model whose `dP ^ dQ` coefficient vanishes on an interior
-curve (non-Keller) has fibre order `j+1 != lambda_E = 1` (script, PASS).
+The generic version is the one used in (B.3) and Riemann--Hurwitz. Mutation: a
+local model whose `dP ^ dQ` coefficient vanishes on an interior curve
+(non-Keller) has fibre order `j+1 != lambda_E = 1` (script, PASS).
 
 ## 2. Theorem B (global ledger; author proof; identical to reviewed identities)
 
@@ -142,13 +146,22 @@ system and comparing with the Gelfand--Leray form (`check_graph_ledger.py`).
 ## 3. Lemma C (corner lemma; author proof)
 
 Let `E` be a D-type dicritical. Then `Qbar|_E` has its poles exactly at the
-points of `E cap Lambda_oo` (where `phi = oo`): `{psi = oo} cap E = {phi = oo}
-cap E` as sets, so `E` meets the `P`-polar tree only at corner components
+points of `E cap Lambda_oo` where `phi = oo`. As sets,
+`{psi = oo} cap E = {phi = oo} cap E`, so `E` meets the `P`-polar tree only at corner components
 (both `P` and `Q` polar). Proof: if `p in E` had `phi(p) = a in C` and
 `psi(p) = oo`, then points of `E` near `p` would have finite values
 `(a', v')` with `|v'|` arbitrarily large and `a'` near `a`; every finite
 `Fbar`-value of a boundary point lies in `D` (it is a limit of `F` along a
-sequence going to infinity), contradicting (D2). Symmetrically for `P`.
+sequence going to infinity), contradicting (D2). For the converse inclusion we
+must use the full transported `CHAU04-C2` branch statement, not D2 alone:
+every branch of `D` at infinity has `U ~ c V^{d/e}` with `c != 0` and both
+coordinates unbounded. Thus a boundary point with `phi = oo` and finite
+`psi` would give an escaping branch with `|U| -> oo` but bounded `V`, which
+is impossible. Since the source shear transports both coordinates and the
+Jacobian relation, this invocation is in the same Chau frame. Hence the set
+equality holds. At a point of `E cap Lambda_oo`, SNC puts the adjacent
+component of `Lambda_oo` through the point; because `E` is not itself polar,
+that point is a corner for the two polar divisors.
 
 ## 4. Theorem E (pole-type dicriticals are sections; author proof)
 
@@ -164,48 +177,77 @@ the family of pole ends `G_a cap {|Q| > R}` is trivial.
 (E.2) Each pole-type `E` meets `Lambda_oo` in exactly one point, on a
 component `E'` with `m_{E'} = 1` (a REDUCED component of the fibre at
 infinity `P_oo`). In the minimal compactification of `P` (Le--Weber's sense:
-the only `(-1)`-curves are dicriticals and possibly `L`) `E` is a leaf with
-`E^2 = -1`, `lambda_{E'} = -n_E - 1`, `Q` has pole order `n_{E'} = n_E`
-along `E'`, and `E'` is nonresonant.
+the only `(-1)`-curves are dicriticals and possibly `L`) `E` is a leaf. If
+`j >= 0` is the number of node blow-ups after `E`'s creation, then
+`lambda_{E'} = -(j+1) n_E - 1`, and `Q` has a pole along `E'` of order
+`n_{E'} = (j+1) n_E + rho_{E'} >= n_E`. No equality of the two pole orders
+or nonresonance of `E'` is claimed in general. In the reduced-node case
+`j = 0`, `rho_{E'} = 0` precisely when no level curve of `Q` closes through
+`E cap E'`.
 
 (E.3) With `CHAU99-THMA` (a counterexample has at least two poles of `Q` on
 `{P = 0}`): a counterexample has `b_p >= 2` pole sections, and the fibre at
 infinity of `P` has at least one reduced component adjacent to each.
 
-(E.4) All atypical behaviour of `P` at infinity (Euler jumps, vanishing
-cycles at infinity of CI-03) is carried by the `Q`-bounded region
+(E.4) For every relatively compact disc `Delta` in the finite `P`-line, choose
+`R` from (D2) so that `D cap (Delta x {|V| > R})` is empty. Over this disc,
+all atypical behaviour of `P` at infinity (Euler jumps, vanishing cycles at
+infinity of CI-03) is carried by the `Q`-bounded region
 `F^{-1}(Delta x {|V| <= R})`, i.e. by the D-type dicriticals, the finite
-points of `D` on the line `{U = a}` and the components contracted to them.
+points of `D` on the lines `{U = a}` for `a in Delta`, and the components
+contracted to them. This is a local-in-`a` statement; it is not a global
+fibration over all of `C` or a vanishing-cycle classification by itself.
 
-Proof of Theorem E. Fix `a_0 in C`, an open disc `Delta` around `a_0`, and
-by (D2) an `R` with `T := Delta x {|V| > R}` disjoint from `D`. Then
+Proof of Theorem E. Fix `a_0 in C` and a relatively compact open disc `Delta`
+around `a_0`. By (D2), after shrinking `Delta` if needed, choose `R` with
+`T := Delta x {|V| > R}` disjoint from `D`. Then
 `F: F^{-1}(T) -> T` is a finite covering of degree `mu` (proper because
 `T cap D = empty`, etale by Keller). Since `T` is homotopy equivalent to a
 circle, `F^{-1}(T) = union of T_i`, `T_i` connected of degree `n_i`, and each
 `T_i` is biholomorphic to `Delta x {0 < |w| < R^{-1/n_i}}` with
 `(P, Q) = (a, w^{-n_i})`; write `w = Q^{-1/n_i}`, a holomorphic function on
 `T_i`. In a joint resolution `Xbar` put
-`U := phi^{-1}(Delta) cap psi^{-1}({|v| > R} cup {oo})`, open in `Xbar`,
-`U cap A^2 = F^{-1}(T)`, and `U cap Delta_Xbar` an analytic curve. Every
-boundary point of `U` has `psi = oo`: a finite value `(a,v)` of a boundary
-point lies in `D cap T = empty`. Let `U_i` be the component of `U`
-containing `T_i` (components of `U` correspond to those of `U cap A^2`
-because `U cap Delta_Xbar` is nowhere dense). `w` is bounded on `T_i` and
-extends holomorphically to `U_i` (Riemann extension across the analytic
-curve `U_i \ T_i`), with `w = 0` on `U_i \ T_i`. The map
-`rho := (phi, w): U_i -> Delta x {|w| < R^{-1/n_i}}` is holomorphic, proper
-(the preimage of a compact `K` is closed in `Xbar`, since `U_i` is cut out by
-`phi in Delta`, `|psi| > R` or `psi = oo`, and `K` stays away from the edge)
-and biholomorphic over `Delta x {w != 0}`. By Stein factorization and
-normality of the target, all fibres of `rho` are connected (Zariski's main
-theorem). The curve `U_i \ T_i` maps to `Delta x {0}`; its dicritical pieces
-(pieces of components with `phi` nonconstant) map onto `Delta x {0}`, its
-other pieces (components with `phi` constant) map to points. Over a generic
-`(a,0)` the fibre of `rho` is finite (the set of positive-dimensional fibres
-is a proper analytic subset of the disc), hence a single point. Therefore
-the union of the dicritical pieces in `U_i` maps injectively onto a dense
-subset of `Delta`, so exactly ONE dicritical piece `E_i` lies in `U_i` and
-`phi|_{E_i}: E_i -> Delta` is a bijection (proper of degree one).
+`W_R := {|v| > R} cup {oo} subset P^1` and
+`U := phi^{-1}(Delta) cap psi^{-1}(W_R)`, open in `Xbar`,
+`U cap A^2 = F^{-1}(T)`, and `A := U cap Delta_Xbar` an analytic curve.
+Every point of `A` has `psi = oo`: a finite value `(a,v)` of a boundary point
+would lie in `D cap T = empty`.
+
+We use the standard path-avoidance lemma: if `M` is a connected complex
+manifold and `A` is a proper closed analytic subset, then any two points of
+`M \ A` can be joined by a path avoiding `A`; perturb a piecewise smooth
+path to be transverse to `A`, whose real codimension is at least two. Apply
+this to each connected component `U_i` of `U`. Its complement
+`U_i \ A = U_i cap A^2` is connected, so it is exactly one `T_i`; hence
+the components of `U` and `F^{-1}(T)` correspond.
+
+The bounded function `w` on `T_i` extends holomorphically to `U_i` by the
+Riemann extension theorem across the analytic curve `U_i cap A`. In a target
+coordinate `z = 1/psi` near infinity, `z = w^{n_i}` on `T_i`; the identity
+extends, so `w = 0` on `U_i cap A`. The map
+`rho := (phi, w): U_i -> Delta x {|w| < R^{-1/n_i}}` is therefore holomorphic
+and biholomorphic over `Delta x {w != 0}`.
+
+It is proper by a sequential argument. Let `K` be compact in the target and
+let `p_l` be a sequence in `rho^{-1}(K)`. A subsequence converges in the
+compact surface `Xbar` to `p`. Its `phi`-coordinate remains in `Delta`. If
+the limiting `w` is nonzero, `psi = w^{-n_i}` gives a finite value with
+`|psi| > R`; if the limiting `w` is zero, the identity `1/psi = w^{n_i}`
+and continuity to `P^1` give `psi = oo`. Thus `p in U`; because `U_i` is a
+connected component and hence closed in `U`, `p in U_i`. The extended
+`(phi,w)` map then gives `rho(p) in K`, so `rho^{-1}(K)` is closed in the
+compact `Xbar` and is compact.
+
+Stein factorization gives `U_i -> Z -> Delta x {|w| < R^{-1/n_i}}`, with the
+first map having connected fibres and the second finite. The second map is
+finite birational because `rho` is biholomorphic over `w != 0`; the target is
+normal, so analytic Zariski's main theorem makes it an isomorphism. Hence all
+fibres of `rho` are connected. The central fibre is finite for generic `a`:
+only finitely many constant-`phi` boundary components can contribute a
+positive-dimensional fibre, and each dicritical meets a generic `phi`-fibre
+in finitely many points. A generic central fibre is therefore one point.
+Consequently exactly one dicritical piece `E_i` lies in `U_i`, and
+`phi|_{E_i}: E_i -> Delta` is a degree-one proper map.
 Now let `E` be any `P`-dicritical along which `Q` has a pole. Then
 `psi|_E = oo`, so `E cap phi^{-1}(Delta) subset U cap Delta_Xbar`, and each
 connected component of `E cap phi^{-1}(Delta)` is some `E_i`, a section over
@@ -216,17 +258,26 @@ connected finite etale cover of `C`: degree `d_E = 1`. QED.
 Proof of (E.1)-(E.4). (E.1): `G_a cap U_i = rho^{-1}({a} x {w != 0})` is one
 punctured disc with `Q = w^{-n_i}` for every `a in Delta`, whichever
 boundary component (the section `E_i` or an exceptional curve over a point
-of it) carries the place. (E.2): `P_oo . E = d_E = 1` and `E` meets
-`Lambda_oo` at the unique pole of `phi|_E`, on one component `E'` (SNC), so
-`m_{E'} = 1`; in the minimal model no exceptional curve hangs on `E` and the
-node `E cap E'` was not blown up (both would create `(-1)`-curves that are
-neither dicritical nor `L`), so `E` is a leaf never blown up after its
-creation and `E^2 = -1`; adjunction `K . E = -1` gives
-`lambda_{E'} = lambda_E - 1 = -n_E - 1`; (A.2) at `E'` (`alpha = -1`,
-`beta = -n_{E'}`) reads `-n_E - 1 = -1 - n_{E'} + rho_{E'}`, and the ratio
-`(Q/P^{n_{E'}})|_{E'}` has a pole of order `n_E` at `E cap E'`, so it is
-nonconstant, `rho_{E'} = 0`, `n_{E'} = n_E`. (E.3): immediate. (E.4):
-the family over `Delta` of `G_a cap {|Q| > R}` is trivial by (E.1), and
+of it) carries the place. (E.2): `P_oo . E = d_E = 1`, so the unique pole of
+`phi|_E` lies on exactly one component `E'` of `Lambda_oo` (SNC), and its
+local contribution gives `m_{E'} = 1`. To pass from a joint resolution to the
+minimal `P`-model, contract the `P`-constant vertical `(-1)`-curves created
+by resolving the other coordinate; this does not create a new `P`-dicritical.
+A branch hanging from `E` at a finite `phi`-value contains neither a polar
+component nor a dicritical, so its last curve would be a contractible
+vertical `(-1)`-curve. Minimality therefore makes `E` a leaf. Let `j >= 0`
+count the node blow-ups after `E`'s creation, so `E^2 = -(j+1)` in the
+resulting minimal model. Adjunction gives
+`lambda_{E'} = -(j+1) n_E - 1`. At `E'`, `alpha = -1`; `beta_{E'}` cannot be
+nonnegative because (A.2) would then give `lambda_{E'} >= -1`, whereas
+`lambda_{E'} <= -2`. Thus `Q` has a pole of order `n_{E'} >= 1`, and (A.2)
+gives
+`n_{E'} = (j+1) n_E + rho_{E'} >= n_E`.
+When `j = 0`, the ratio `(Q/P^{n_{E'}})|_{E'}` has a pole at the node exactly
+when no level curve of `Q` closes through `E cap E'`; this is the
+`rho_{E'} = 0` case. In general no equality of pole orders or nonresonance is
+claimed. (E.3): immediate. (E.4): for each chosen `Delta` and `R`, the
+family over `Delta` of `G_a cap {|Q| > R}` is trivial by (E.1), and
 `G_a cap {|Q| <= R}` is the `mu`-sheeted cover of `{a} x {|v| <= R}` minus
 the finitely many points of `D` on the line, with the missing sheets of (B.1).
 
@@ -236,7 +287,7 @@ after the lawful frame change). Novelty UNRESOLVED: Le--Weber's Corollary
 (p. 380 (1)) is a consequence (a pole-type dicritical is never strongly
 non-equisingular); the degree-one statement is not in that note.
 
-## 5. Proposition D (the P-only route is refuted; `check_controls.py`)
+## 5. Proposition D (the generic P-only ledger route is refuted; `check_controls.py`)
 
 **Proposition D.** For integers `b, m >= 2` put `P_{b,m} := x + x^{1+bm} y^b`.
 Then (i) `P_{b,m}` has no critical points; (ii) the generic fibre is
@@ -257,28 +308,31 @@ i.e. in the plane, with `w = x^m y` and `p = x (1 + x^{bm} y^b)`,
 hence `Q + kappa R = h(P)` with `h in C(p)` (the generic fibre is irreducible,
 so the algebraic closure of `C(P)` in `C(x,y)` is `C(P)`). `R` has a pole
 along the curve `{1 + x^{bm} y^b = 0}` (a component of the atypical fibre
-`P = 0`) as soon as `S(zeta) != 0` for one root `zeta` of `w^b = -1` (then
-`ord_zeta S = 0`, pole order `m`; the script verifies that the denominator is
-exactly `(1 + x^{bm} y^b)^m` in the four cases), and `R` is regular along
-`{x = 0}`; `h(P)` has poles only along whole fibres `{P = p_i}`. A pole of
-`h` at `0` leaves a pole along `{x = 0}`, no pole at `0` leaves the pole of
-`R`; either way `Q` is not polynomial. QED (for the four verified cases;
-for general `(b,m)` under the stated `S(zeta) != 0`).
+`P = 0`). For every root `zeta^b = -1`, polynomial integration along the
+segment `t = zeta u` gives
+`S(zeta) = zeta int_0^1 (1 - u^b)^{m-1} du != 0` for `b,m >= 2`: the
+integrand is positive on `0 <= u < 1` and is not identically zero. Thus
+`ord_zeta S = 0`, the pole order of `R` along each such component is `m`, and
+the displayed denominator is exactly `(1 + x^{bm} y^b)^m` (the script checks
+four sample pairs). The numerator is regular along `{x = 0}` because
+`S(w)/w` is a polynomial. Finally, `h(P)` has poles only along whole fibres
+`{P = p_i}`. A pole of `h` at `0` leaves a pole along `{x = 0}`, while no pole
+at `0` leaves the pole of `R` along `1 + x^{bm} y^b = 0`; a pole at any other
+value creates a pole along a fibre where `R` is regular. In every case `Q`
+is not polynomial. This proves (iv) for all `b,m >= 2`.
 
-Consequences. (a) The invariant that CI-04 proposed to compare ("the
-invariant forced by a polynomial mate" on the resolution of `P`) is exactly
-`(N1)-(N4)` plus Le--Weber's equisingularity of pole-type dicriticals; it is
-satisfied by `P_{3,2} = x + x^7 y^3` (`nu = 4`, four-punctured rational
-generic fibre, not excluded by `CHAU99-T46` or `AUDIT-OREV87-T11`), so no
-P-only infinity invariant of this type can prove the target. (b) What does
-exclude `P_{b,m}` is the descent of the fibrewise time to the plane (the AT/R30
-polynomiality of the rational time), i.e. joint data. (c) For `P_{b,m}` the
-atypical value `0` sits at the pole end (Milnor number of the compactified
-fibre at `[0:1:0]` jumps `54 -> 57` for `(7,3)`, hand computation, not
-scripted), so Le--Weber's Corollary (1) also excludes these; a P-only
-survivor of Le--Weber's conditions would need its atypical behaviour at
-D-type ends only. Finding one, or proving none exists, is the P-only test
-left open (NON-CLAIMS).
+Consequences. (a) The generic resolution ledger `(N1)-(N4)` is satisfied by
+`P_{3,2} = x + x^7 y^3` (`nu = 4`, four-punctured rational generic fibre,
+not excluded by `CHAU99-T46` or `AUDIT-OREV87-T11`). Therefore the
+`(N1)-(N4)`/generic-ledger-only route cannot prove the target. This does not
+refute stronger P-only conditions: the atypical value `0` for `P_{b,m}` sits
+at the pole end (the Milnor number of the compactified fibre at `[0:1:0]`
+jumps `54 -> 57` for `(7,3)`, hand computation, not scripted), and
+Le--Weber's Corollary (1) also excludes these examples. (b) What does exclude
+`P_{b,m}` is the descent of the fibrewise time to the plane (the AT/R30
+polynomiality of the rational time), i.e. joint data. (c) A P-only survivor
+of Le--Weber's full conditions would need its atypical behaviour at D-type
+ends only. Finding one, or proving none exists, remains open (NON-CLAIMS).
 
 ## 6. Hand-derived resolutions used in `check_graph_ledger.py`
 
@@ -303,8 +357,8 @@ the lawful linear source frame change needed for `CHAU04-C2`. They exclude
 no member; they constrain the class: quantifier coverage is "a structural
 condition on the entire universal producer" (pole sections, reduced
 components of `P_oo`, `Q`-bounded localization of all infinity topology), not
-a removed subclass. Proposition D: four explicit polynomials (and the
-family `P_{b,m}` under `S(zeta) != 0`).
+a removed subclass. Proposition D: the family `P_{b,m}` for all `b,m >= 2`;
+the scripts cover four sample pairs.
 
 ## CONSUMER
 
@@ -340,26 +394,35 @@ family `P_{b,m}` under `S(zeta) != 0`).
 
 ## RESIDUAL
 
-Strongest surviving class after this note: Keller pairs `(P,Q)`, `mu >= 4`,
-such that on a joint SNC resolution
+Strongest surviving conditional class after this note: Keller pairs `(P,Q)`,
+`mu >= 4`, such that on a joint SNC resolution
 
     (R1) the P-dicriticals split into b_p >= 2 pole SECTIONS E_i
          (lambda = -n_i, sum n_i = mu, each attached to a reduced component
-         of P_oo with the same Q-pole order) and D-type dicriticals E_j
+         of P_oo whose adjacent Q-pole order satisfies n_{E_i'} >= n_i) and
+         D-type dicriticals E_j
          (lambda = e_j in [1, mu-1], degree d_j = f_j deg_V(h_j), meeting
          Lambda_oo only at corner components), with
-         sum_j d_j (e_j - 1) = mu + 2g + b_p - 2  (g >= 2 after Kaliman's
-         reduction, FRIEDLAND99-C52);
+         sum_j d_j (e_j - 1) = mu + 2g + b_p - 2. The clause `g >= 2` is
+         available only after a separate Kaliman target reduction and
+         FRIEDLAND99-C52 in that changed degree frame, not as a literal-source
+         hypothesis here;
     (R2) every component E satisfies lambda_E = alpha_E + beta_E + rho_E with
          the resonance criterion of (A.2), lambda_E fixed by the tree;
-    (R3) all atypical values of P arise in the Q-bounded region, from the
-         degeneration of the covering data of G_a -> {U = a} at the points
-         of D on the line (missing sheets m_{(a,v)} = sum e_beta);
-    (R4) the fibrewise time R (unique up to C(P)) is regular on A^2.
+    (R3) for every relatively compact disc Delta in the finite P-line, all
+         atypical values visible over Delta outside the high-Q product lie in
+         the Q-bounded region, from degeneration of the covering data of
+         G_a -> {U = a} at points of D on those lines (missing sheets
+         m_{(a,v)} = sum e_beta);
+    (R4) the fibrewise time R (unique up to C(P)) admits a representative
+         regular on A^2 after adding h(P). This is the source-faithful mate
+         condition, not an independent consequence of the infinity ledger.
 
-The first unsupported implication is: (R1)-(R4) are jointly impossible.
-(R1)-(R3) alone are satisfiable by actual critical-point-free polynomials
-(Proposition D), so the missing bridge must use (R4) or the joint resonance
+The first unsupported implication is the joint incompatibility of (R1)-(R4).
+The actual polynomials in Proposition D satisfy the generic P-only ledger
+`(N1)-(N4)` but have no mate, so they refute the generic-ledger-only route;
+they do not realize the full source-and-mate residual. The missing bridge must
+use the source-faithful condition (R4) together with the joint resonance
 ledger (R2) along the corner subtree, i.e. the Abhyankar--Moh/approximate-root
 information, not a topological invariant of `P` alone.
 
@@ -376,10 +439,13 @@ information, not a topological invariant of `P` alone.
   criterion is an unverified import, not used).
 * Neumann--Norbury/Fourrier link-at-infinity classifications were NOT
   imported (no local text); nothing here uses them.
-* The `(E.2)` self-intersection statement holds only in the minimal
-  compactification; `(E.1)`, `(E.3)`, `(E.4)` do not depend on minimality.
-* Proposition D is proved for four `(b,m)` and conditionally in general;
-  no claim that a critical-point-free `P` survives Le--Weber's full Corollary.
+* In `(E.2)` only the reduced adjacent component, leaf statement, and order
+  inequality `n_{E'} >= n_E` are claimed; `E^2 = -1`, equality of orders, and
+  nonresonance are not claimed without the extra reduced-node hypothesis.
+  `(E.1)`, `(E.3)`, `(E.4)` do not depend on the minimal model.
+* Proposition D is proved for all `b,m >= 2`; the scripts cover four sample
+  pairs, and no claim is made that a critical-point-free `P` survives
+  Le--Weber's full Corollary.
 * The registry caveat on `LEWEBER94-HYP` ("no critical point is strictly
   stronger than Keller") is inaccurate: Keller forces `dP != 0` everywhere,
   and Le--Weber say so on p. 375. Reported, not edited.

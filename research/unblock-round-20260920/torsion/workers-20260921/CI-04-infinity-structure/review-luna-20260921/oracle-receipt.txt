@@ -1,0 +1,17 @@
+CI-04 independent review oracle
+================================
+
+Frozen review HEAD: 8b4e104bf3ed96a57f30479b6194e21bf9383a4f
+Python: Python 3.14.6
+SymPy: 1.14.0
+Command:
+  python3 -B review-luna-20260921/independent_oracle.py
+Scope: exact QQ identities for P=x+x^(1+b*m)y^b on 20 values
+       (2<=b<=6, 2<=m<=5), plus non-Keller, localized-Keller and
+       Broughton mutations.  No topology is inferred.
+Result: exit 0; 204 PASS, 0 FAIL (205 output lines including summary).
+Output SHA-256: 9250abeb4b219f248fc5ff81c742b564057e5ea829bd952e0322d8cc71d8025b
+Script SHA-256: a1594d1efeccc3486fd45f7e526d8cc77a99ccb3e90b4ba9372738685c164600
+
+The output was captured from the exact command above.  The author scripts
+were also rerun independently at this HEAD; each ended with FAILS = 0.

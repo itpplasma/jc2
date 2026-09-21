@@ -129,6 +129,43 @@ nodes:
   - research/numerics-20260921/hc-coupled-word-ee44446a-astra/review-independent-20260921-9fd95b8c/review.md
   - research/numerics-20260921/hc-coupled-word-ee44446a-astra/review-independent-20260921-9fd95b8c/independent_oracle.py
 
+- id: CI_20260921_POLE_DICRITICAL_SECTION_THEOREM
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/workers-20260921/CI-04-infinity-structure/review-fresh-20260921/review.md
+  lane: SPECIAL-INFINITY
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - R19_FIBRE_AT_INFINITY
+  - R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE
+  statement: >-
+    Determine the complete high-|Q| part of every finite P-fibre of an actual
+    Keller pair from a joint compactification, retaining the literal finite
+    covering and the complete nonproper divisor.
+  result: >-
+    Every P-dicritical along which Q has a pole is a degree-one section of the
+    P-pencil. Thus every finite P-fibre has the same pole ends with constant
+    orders summing to mu, each section meets a reduced adjacent component of
+    the P-fibre at infinity, and over each relatively compact finite P-disc
+    all atypical infinity topology is confined to the Q-bounded region. In a
+    minimal P-model the adjacent pole order satisfies n_E'>=n_E. The generic
+    local-order and corner/resonance dictionaries also pass at their stated
+    scope.
+  boundary: >-
+    Equality n_E'=n_E, E^2=-1 and nonresonance are not claimed in general.
+    This is a structural theorem, not a source exclusion: joint incompatibility
+    of the resulting R1--R4 data, including plane-regular fibrewise time,
+    remains open. Proposition D supplies all b,m>=2 critical-point-free
+    controls satisfying the generic P-ledger but admitting no polynomial mate.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04-infinity-structure/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04-infinity-structure/repair-note-20260921.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04-infinity-structure/review-fable-theorem-E-20260921.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04-infinity-structure/review-luna-20260921/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04-infinity-structure/review-fresh-20260921/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04-infinity-structure/check_local_orders.py
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04-infinity-structure/check_graph_ledger.py
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04-infinity-structure/check_controls.py
+
 - id: BP22_20260921_EXACT_SOURCE_BUDGET_SLACK
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/big-picture-20260921/BP22-6e6ff82e/review-luna-277a0a5e/review.md

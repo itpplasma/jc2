@@ -461,9 +461,9 @@ statements:
   reader: parallel-reader
   status: QUOTED-CHECKED
   statement: "Under the standing hypothesis that f has no critical point, and with A(f) non-empty and a second critical-point-free g, dicritical/bamboo data of the minimal compactification obstruct (f,g) from being a Jacobian pair in the two stated cases."
-  our_notation: "NOT directly applicable: 'no critical point' is a hypothesis on the SINGLE polynomial f, strictly stronger than our J(P,Q)=kappa on the pair. Applying it to our P would assume something we have not proved."
+  our_notation: "For a Keller pair, both P and Q have no critical point because dP and dQ are nowhere zero. The standing hypothesis therefore applies; only the paper's two specific bamboo/dicritical obstruction cases may be imported, not a general exclusion."
   uses: []
-  caveats: "The reader confirms the hypothesis is standing for the whole paper. Recorded mainly so that nobody imports it by analogy."
+  caveats: "The hypothesis is standing for the whole paper. Keller supplies it for each coordinate, but applicability still requires the exact minimal-compactification cases stated in the paper."
 
 - id: LANG91-T19-IV
   paper: lang-1991-newton-polygons
