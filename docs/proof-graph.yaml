@@ -208,6 +208,37 @@ nodes:
   - research/frontier-prompts-20260921/INFINITY-CORE/review-rational-exceptions-a6faf3ea/review.md
   - research/frontier-prompts-20260921/INFINITY-CORE/review-rational-exceptions-a6faf3ea/check_rational_review.py
 
+- id: C_20260921_SIX_SHEET_COMPLEX_EXCEPTIONS
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_IRREDUCIBLE_MISSING_DEGREE_ONE_GATE
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET
+  statement: >-
+    Analyze the conjugate six-sheet parameters delta=-25/1728 plus or minus
+    i sqrt(2)/54 in the original source frame, retaining their full mixed
+    ordinary-cusp and smooth-branch germs.
+  result: >-
+    The author packet gives two separate conclusions. An ordinary-cusp
+    capacity lemma and the source ledger force e=2, both selected defects one,
+    and actual Keller degree mu=5. A literal central-rectangle corridor then
+    claims direct exclusion by identifying same-based meridian actions from
+    two distinct analytic branches, whose moved supports C/126 separates. The
+    exact checker passes 730 algebra, profile, positivity and bounded-action
+    controls.
+  boundary: >-
+    Author proof pending separate independent verdicts on the source-degree
+    reduction and the direct rectangle/cap topology. Rejection of the latter
+    must preserve any valid mu=5 suffix. No other off-ray complex parameter,
+    AB4, universal special infinity or unrestricted JC2 conclusion follows.
+  files:
+  - research/frontier-prompts-20260921/INFINITY-CORE/complex-exceptions-source-8bc51d49-astra/proof.md
+  - research/frontier-prompts-20260921/INFINITY-CORE/complex-exceptions-source-8bc51d49-astra/check_complex_exceptions.py
+  - research/frontier-prompts-20260921/INFINITY-CORE/complex-exceptions-source-8bc51d49-astra/README.md
+
 - id: C_20260921_SPECIAL_INFINITY_NONCYCLIC_COMPLEX_HUB
   status: OPEN
   review: research/frontier-prompts-20260921/INFINITY-CORE/review-endpoint-4a1f75f3/review.md
