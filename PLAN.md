@@ -424,6 +424,11 @@ whole-corner regularity is now explicit in the marked collar, and the cone
 congruences are derived from the degree equation. This removes those two
 presentation defects only. The one-cap filling obstruction remains OPEN on
 the unreviewed source-extension/parent interfaces recorded in the graph.
+The expanded `slack-one-445e31a3-astra/proof.md` now freezes an AUTHOR
+contact-unrestricted `I<=1` composition with executed marking controls and a
+review request. It is not promoted by those checks: the source-extension,
+contact marking and complete dependency composition still require a fresh
+proof audit beyond the already passed cap sublemma.
 
 Incoming `R1-straight-arm/` (W12) is an AUTHOR discovery packet. It supplies
 exact dirty-basis controls refuting universal STRAIGHT-ARM/FAR-ARM shortcuts,
