@@ -85,6 +85,11 @@ Current division within the primary route:
   Cyclic-core union geometry remains a separate conditional extension;
   C/186--187 show that finite-good geometry alone does not fix its infinity
   tree. The bounded replacement task does not take over Fable's classification.
+  C/188--190 now prove the direct Nori contact-tree filter with its strict
+  pair-contact bound. Codex/Astra and bounded Sol workers next split the
+  disjoint nodal-cubic test into actual-source Euler/kernel forcing and
+  exact target fibration/node marking. Fable retains higher/nonstandard
+  component geometry and special/nonprimitive infinity; T123 retains gluing.
   Fable retains higher
   component singularities and special-infinity classification; T123 retains
   end geometry. The local-contact task consumes T123's branch separation

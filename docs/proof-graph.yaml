@@ -358,6 +358,32 @@ nodes:
   - research/frontier-global-20260920/C/186-cyclic-infinity-contact-control.md
   - research/frontier-global-20260920/C/187-luna-review-cyclic-infinity-control.md
 
+- id: C_20260921_NODAL_UNION_CONTACT_TREE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/189-luna-review-nodal-contact-tree.md
+  depends_on:
+  - C_20260920_NORI_COPRIME_NODAL_EXCLUSION
+  - C_20260920_SIMULTANEOUS_NORI_LEDGER
+  - UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM
+  statement: For a complete nodal union of polynomial curves with the same coprime coordinate degrees 2<=r<s, the simultaneous infinity resolution has component Nori margin r+s-1-lambda_i, where lambda_i=max(0,max_j(I_infinity(D_i,D_j)-s(s-r))).
+  result: If every finite pair intersection length exceeds (r-1)(s-1), all margins are positive, the actual complement is Z^h, and the reviewed abelian Keller consumer excludes the complete divisor in every covering degree. The resolution uses one contact tree, including final boundary-separation centres, with no deformation across infinity walls.
+  boundary: The full affine union must be nodal and every component has the same coprime degree pair. High-contact/nonpositive-margin unions are not excluded. C189 minimizes the source consumer to abelian complement/C2; the optional C126 argument is unnecessary.
+  files:
+  - research/frontier-global-20260920/C/188-nodal-union-contact-tree.md
+  - research/frontier-global-20260920/C/189-luna-review-nodal-contact-tree.md
+
+- id: C_20260921_NODAL_HIGH_CONTACT_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/190-luna-review-nodal-contact-controls.md
+  depends_on:
+  - C_20260921_CYCLIC_INFINITY_CONTACT_CONTROL
+  statement: Affine nodality of coprime polynomial components and their complete union does not force positive simultaneous Nori margins.
+  result: In the exact (3,5) family, parameters 1 and a primitive cube root give four self-nodes per component, five transverse mutual nodes, infinity contact 20 and margin -3. The earlier parameters 1,2 wall has positive margins 1 and 2 on its two sides and is excluded separately by C188.
+  boundary: This disproves a universal contact bound, not a source constraint. It does not prove the high-contact union nonabelian or realize any Keller map.
+  files:
+  - research/frontier-global-20260920/C/188-nodal-union-contact-tree.md
+  - research/frontier-global-20260920/C/190-luna-review-nodal-contact-controls.md
+
 - id: FRONTEND
   status: OPEN
   statement: Construct the arbitrary-input preparation/coverage needed by the legacy marked-corner route.
@@ -10568,6 +10594,11 @@ nodes:
     C/186--187 prevent a naive extension of the infinity-constant transport
     locus to nongraph nodal unions; their finite-good geometry can coexist
     with an infinity-contact wall.
+    C/188--190 supply a reviewed direct Nori contact-tree criterion for
+    complete nodal unions of one common coprime degree pair, without
+    infinity transport. The high-contact root-of-unity control shows that
+    affine nodality alone does not force this criterion; nongraph union
+    source forcing remains open.
     The reducible product-union Euler consumer C/87--95
     and first-E6 punctured-support consumer C/92--97 are independently passed
     conditional contradictions; C/100--101 also close the degree-five E6

@@ -431,11 +431,36 @@ integration responsibility.
    actions without assuming a constant infinity tree or a global product.
    C/186--187 independently verify the exact two-component infinity-contact
    control after correcting two printed discriminants; it is not a Keller
-   counterexample. The current replacement attempt is a simultaneous Nori
+   counterexample. C/188--190 now give a reviewed simultaneous Nori
    contact-tree inequality, avoiding any deformation through the infinity
-   wall. It must retain the final transversality centres and its explicit contact
-   bound; cyclicity of each component alone is insufficient. These tasks do not
+   wall. For complete nodal unions of one common coprime pair (r,s), every
+   finite pair intersection length greater than (r-1)(s-1) suffices for an
+   abelian complement. The root-of-unity control has margin -3, so its
+   explicit contact bound cannot be dropped. These tasks do not
    edit Fable's torsion files or duplicate the T123 source-end programme.
+   Sol has a separate bounded test of the high-contact nodal pair from that
+   same (3,5) family, with parameters 1 and a primitive cube root of unity:
+   derive its actual marked complement/source-action obstruction, not finite
+   group fingerprints. This tests whether the cyclic-core source mechanism
+   survives when the direct Nori contact bound fails; it is not a new
+   universal component classification assignment.
+   A simpler test of the same mechanism is the disjoint pair of nodal
+   cubics y^2=x^3-3x+2 and y^2=x^3-3x-2. With the contact-tree
+   theorem reviewed, Astra separately attacks an actual-source obstruction
+   for this pair via the polynomial pencil and its original-source Euler
+   data; Sol owns target-group/monodromy production. Neither assumes that
+   a topological cover reconstructs a Keller source.
+   Split this test explicitly: Sol's existing research agent keeps the (3,5)
+   root-of-unity pair; a second bounded Sol research agent proves the cubic target
+   fibration and its marked free-by-free presentation. Astra consumes that
+   derivation only after its hypotheses are established. These are distinct
+   targets, not duplicate calculations.
+   Codex supplies the finite-critical-set/connected-generic-pencil lemma
+   and conditional source kernel-killing argument; fresh Luna review is
+   running. The cubic derivation must identify the actual positive node
+   branch meridians in the SAME boundary-fixed free-by-free marking.
+   A B4 support consumer remains conditional until that path/sign bridge
+   is verified. No topology-only construction of a Keller source is used.
    C/147--148 now exclude the GENERIC maximal-intersection ordinary
    graph-dual union locus, using the repaired literal product and total
    kernel theorem. No peripheral-product claim is consumed. The genuinely
