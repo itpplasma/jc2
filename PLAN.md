@@ -428,8 +428,14 @@ integration responsibility.
    C/147--148 now exclude the GENERIC maximal-intersection ordinary
    graph-dual union locus, using the repaired literal product and total
    kernel theorem. No peripheral-product claim is consumed. The genuinely
-   mixed vertical-translate case is separate: a generating-core Euler
-   candidate and infinity transport are under independent review.
+   mixed vertical-translate case is now also closed: C/149--155 independently
+   exclude ALL ordinary vertical-translate unions of a fixed graph dual,
+   any n>=4 and finite number of components, at the stated finite-node/no-
+   triple scope. The generating-core Euler theorem bypasses the mixed kernel;
+   it neither proves a product nor needs C4. Do not continue seeking kernel
+   triviality for this closed class. Codex is reviewing its transport/core
+   extension to different ordinary graph-dual shapes and degrees. Fable
+   retains nonordinary component/intersection and special-infinity geometry.
 3. **First E6 degeneration, Codex/Sol/Astra.** C/104--112 supply reviewed
    degree-five source/ZVK applicability, actual peripheral paths and root
    words, and the local-cluster retained Euler identity `1=T-C_E`.

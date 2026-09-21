@@ -155,6 +155,38 @@ nodes:
   - research/frontier-global-20260920/C/147-generic-ordinary-union-exclusion.md
   - research/frontier-global-20260920/C/148-luna-review-generic-ordinary-union.md
 
+- id: C_20260921_GENERATING_CORE_EULER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/150-luna-review-generating-core-euler.md
+  depends_on:
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260920_LOCAL_RETENTION_EULER
+  statement: Under actual ordinary marked braid-core, own-centralizer and joint-generation hypotheses, every transitive source cover of degree greater than one satisfying the stated normalization/boundary interfaces has Euler characteristic at most zero.
+  result: Full node retained-label separation makes each intrinsic Euler contribution the size of the common retained core set; mutual-node defects vanish. Positive source Euler forces a common fixed sheet. No C4, pure-braid transitivity, marked product or block-Euler descent is used.
+  boundary: Actual core/local/peripheral hypotheses must be constructed; arbitrary abstract braid subgroups or moved-support disjointness alone do not supply them.
+  files:
+  - research/frontier-global-20260920/C/149-generating-core-source-euler.md
+  - research/frontier-global-20260920/C/150-luna-review-generating-core-euler.md
+  - research/frontier-global-20260920/C/151-luna-review-separated-core-generation.md
+
+- id: C_20260921_ALL_ORDINARY_TRANSLATE_UNIONS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/155-luna-final-ordinary-translates.md
+  depends_on:
+  - C_20260921_GENERATING_CORE_EULER
+  - C_20260921_GENERIC_MARKED_BRAID_SLICE
+  - C_20260921_GENERAL_PERIPHERAL_SATURATION
+  statement: Any finite union of distinct vertical translates of the same ordinary degree-n graph dual, n>=4, with only transverse finite mutual nodes and no finite triple or intrinsic-singularity collisions is excluded as a complete nontrivial Keller nonproper divisor.
+  result: Separated compact cores jointly generate; exact infinity contact 2n and relative marked pair transport extend the source-Euler contradiction to every finite-ordinary translate configuration. The nontrivial mixed-root kernel is allowed and no product assertion is made.
+  boundary: The common nontransverse infinity point is allowed and resolved explicitly. Does not cover finite tangencies/triples, nonordinary components or arbitrary reducible divisors. Different-shape extension is separately pending.
+  files:
+  - research/frontier-global-20260920/C/149-generating-core-source-euler.md
+  - research/frontier-global-20260920/C/151-luna-review-separated-core-generation.md
+  - research/frontier-global-20260920/C/152-ordinary-translate-marked-transport.md
+  - research/frontier-global-20260920/C/153-luna-review-translate-transport.md
+  - research/frontier-global-20260920/C/154-all-ordinary-translates-exclusion.md
+  - research/frontier-global-20260920/C/155-luna-final-ordinary-translates.md
+
 - id: FRONTEND
   status: OPEN
   statement: Construct the arbitrary-input preparation/coverage needed by the legacy marked-corner route.
@@ -10344,6 +10376,10 @@ nodes:
     C/145--146 also exclude ordinary nonprimitive complete divisors with
     reduced ratio 2<=r<s under the explicit full-cell generic-infinity
     hypothesis. Special infinity and nonordinary members remain outside it.
+    C/147--155 exclude both generic maximal-intersection ordinary graph-dual
+    unions and all finite-ordinary vertical-translate unions of a fixed
+    ordinary graph dual. The latter uses generating cores and source Euler,
+    not the refuted marked-product assertion.
     The reducible product-union Euler consumer C/87--95
     and first-E6 punctured-support consumer C/92--97 are independently passed
     conditional contradictions; C/100--101 also close the degree-five E6
@@ -10478,6 +10514,9 @@ nodes:
     no separate peripheral-product theorem is needed for that application.
     C/147--148 now close precisely that generic maximal-intersection ordinary
     union locus after repairing diagonal removal and the directional count.
+    C/149--155 also exclude ALL finite-ordinary vertical-translate unions
+    of one fixed ordinary graph dual. This bypasses, rather than trivializes,
+    their transitive mixed kernels, using generating cores and source Euler.
   boundary: >-
     A surjective tuple root map is not an injective marked product and actual
     source monodromy cannot be pushed through the quotient without a new
