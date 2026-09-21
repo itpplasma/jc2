@@ -1,8 +1,8 @@
 metadata:
-  version: r44-live-20260921
+  version: r45-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  coordinator_base: fbdcb74d15f3780740f0aebf6ee37d92ff2d46cf
+  coordinator_base: ce79c9412b6c104ab63fe089b5d95cc3a96da179
   integration_note: docs/route-ledger.md
   ruling: PLAN.md
   work_allocation: AGENTS.md
@@ -11467,6 +11467,38 @@ nodes:
   - research/frontier-global-20260920/C/rootunity-zvk-20260921/check_marked_generation.py
   - research/frontier-global-20260920/C/rootunity-zvk-20260921/check_certificate_controls.py
 
+- id: C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/288-luna-review-intersecting-union-source-core-budget.md
+  depends_on:
+  - C_20260921_REDUCIBLE_UNIBRANCH_SATURATION
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    For a complete reduced union of A1-normalized components with arbitrary
+    finite singularities, the exact global defect ledger bounds any selected
+    based local cores. In particular, component-simple points have actual
+    source preimages, and suitably generating cores whose weighted defect cost
+    is at most mu-1 force a common fixed sheet.
+  result: >-
+    The defect identity has nonnegative local terms and total budget mu-1.
+    Applied to simultaneous pure-power coordinates
+    p_i=a+alpha_i(t-b_i)^r_i, monic fixed-polynomial Zariski--van Kampen makes
+    the component-simple local clusters jointly generating. Source Euler then
+    excludes every such complete union for mu>1, even with different q_i(b_i),
+    arbitrary finite contacts and noncoprime degrees.
+  boundary: >-
+    Sections 2--4.1 only are independently reviewed. The packet's missing-
+    prime normalization claims need repair: trivial other-branch monodromy
+    must be upgraded to the cyclic local model by an explicit purity/Kummer
+    lemma, with selected-orbit and local-partition qualifications. Universal
+    intersecting nongraph geometry still needs actual cores meeting the
+    weighted cost.
+  files:
+  - research/frontier-global-20260920/C/287-intersecting-union-source-core-budget.md
+  - research/frontier-global-20260920/C/288-luna-review-intersecting-union-source-core-budget.md
+  - research/frontier-global-20260920/C/289-luna-review-intersecting-union-section5.md
+
 - id: C_20260921_REDUCIBLE_NONGRAPH_CONTACT_TREE_FRONTIER
   status: OPEN
   review: pending
@@ -11480,6 +11512,7 @@ nodes:
   - C_20260921_PAIRWISE_DISJOINT_REDUCIBLE_EXCLUSION
   - C_20260921_ROOTUNITY_TWO_MERIDIAN_CONTROL
   - C_20260921_ROOTUNITY_CERTIFIED_MARKED_GENERATION
+  - C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET
   statement: >-
     Exclude every remaining affine-INTERSECTING nongraph complete reducible
     divisor by producing actual based component-local generators consumed by
@@ -11495,13 +11528,15 @@ nodes:
     normal generation alone do not force the needed based generation. The
     certified root-unity packet now supplies an AUTHOR exact marked ZvK
     generation/exclusion for the principal surviving control, pending review.
+    C/287--288 removes the nodal restriction from the source core budget and
+    independently excludes all simultaneous pure-power-coordinate unions,
+    including distinct finite q-values and arbitrary contact.
   boundary: >-
-    The sole live reducible producer is source-faithful BASED joint generation
-    for arbitrary intersecting nongraph unions, especially low-finite-contact
-    / high-infinity-contact configurations. Generalize the marked mechanism,
-    not the root-unity numerical example. Same finite permutation image,
-    unbased incidence, normal generation, or further disjoint-pair work is
-    insufficient.
+    The sole live reducible producer is source-faithful BASED local-core
+    generation meeting the reviewed weighted defect budget for arbitrary
+    intersecting nongraph unions. Generalize the marked mechanism, not the
+    root-unity numerical example. Same finite permutation image, unbased
+    incidence, normal generation, or further disjoint-pair work is insufficient.
   files:
   - research/frontier-global-20260920/C/273-reducible-generating-core.md
   - research/frontier-global-20260920/C/274-luna-review-reducible-generating-core.md
@@ -11510,6 +11545,8 @@ nodes:
   - research/frontier-global-20260920/C/278-rootunity-two-meridian-control.md
   - research/frontier-global-20260920/C/279-luna-review-rootunity-two-meridian-control.md
   - research/frontier-global-20260920/C/rootunity-zvk-20260921/02-certified-marked-generation-and-source.md
+  - research/frontier-global-20260920/C/287-intersecting-union-source-core-budget.md
+  - research/frontier-global-20260920/C/288-luna-review-intersecting-union-source-core-budget.md
 - id: C_20260921_T123_DECK_BOUNDARY_OBSTRUCTIONS
   status: AUTHOR-PROOF
   review: pending

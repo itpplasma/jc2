@@ -166,6 +166,17 @@ permutation image is insufficient. Prefer an actual marked ZvK/infinity
 presentation or a stronger based multi-local retained core that directly feeds
 C/273--274.
 
+C/287--288 now strengthens the consumer at reviewed scope: the exact global
+defect budget works for arbitrary finite singularities, and selected based
+local cores suffice when their weighted defect cost is at most `mu-1`. Its
+first geometric application excludes every complete simultaneous pure-power-
+coordinate union `p_i=a+alpha_i(t-b_i)^r_i`, even with different `q_i(b_i)`,
+arbitrary finite contacts and noncoprime degrees. Use this weighted consumer,
+not the older nodal-only formulation, for new intersecting families. C/289
+finds a repairable but real gap only in the packet's separate missing-prime
+normalization claim; that claim is not used by the reviewed core budget or
+pure-power exclusion.
+
 ### D. Resource and stopping rules
 
 - **Primary research capacity:** A same-tube R1 generation and C intersecting
