@@ -1,0 +1,11 @@
+Read("../gap_checks.g");
+LowIndexProfile("K38n_pieces_data.g", 7);
+LowIndexProfile("K38n_data.g", 7);
+NormalClosureQuotients("K38n_data.g", "K38n_pieces_data.g", 7);
+Read("K38y_data.g");; F := FreeGroup(n);; G := F / List(rels, r -> Wd(F, r));;
+Print("[y-projection] gens ", n, " rels ", Length(rels), " AbelianInvariants ", AbelianInvariants(G), "\n");
+Gs := SimplifiedFpGroup(G);;
+Print("[y-projection] simplified: gens ", Length(GeneratorsOfGroup(Gs)), " rels ", Length(RelatorsOfFpGroup(Gs)), " lengths ", List(RelatorsOfFpGroup(Gs), Length), "\n");
+L := LowIndexSubgroupsFpGroup(Gs, 7);;
+Print("[y-projection] low-index counts 1..7: ", List([1..7], i -> Number(L, U -> Index(Gs, U) = i)), "\n");
+QUIT;

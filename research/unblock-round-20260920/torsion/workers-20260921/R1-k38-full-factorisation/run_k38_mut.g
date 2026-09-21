@@ -1,0 +1,21 @@
+Read("../gap_checks.g");
+TestWords := function(file, label, ws, limit, maxidx)
+  local F, gF, G, hom, gens, tab, idx, Lidx, acts, trans, proper;
+  Read(file); F := FreeGroup(n); gF := GeneratorsOfGroup(F); G := F / List(rels, r -> Wd(F, r));
+  hom := GroupHomomorphismByImages(F, G, gF, GeneratorsOfGroup(G)); gens := List(ws, w -> Wd(F, w));
+  tab := CosetTableFromGensAndRels(FreeGeneratorsOfFpGroup(G), RelatorsOfFpGroup(G), List(gens, w -> UnderlyingElement(Image(hom, w))) : max := limit, silent := true);
+  if tab = fail then idx := "limit"; else idx := IndexCosetTab(tab); fi;
+  Lidx := LowIndexSubgroupsFpGroup(G, maxidx); acts := List(Filtered(Lidx, U -> Index(G, U) > 1), U -> FactorCosetAction(G, U));
+  trans := List(acts, a -> IsTransitive(Group(Concatenation([()], List(gens, w -> Image(a, Image(hom, w))))), [1..NrMovedPoints(Image(a))]));
+  proper := Positions(trans, false);
+  Print("[mutation] ", label, " words ", ws, " index in G (limit ", limit, "): ", idx, "; intransitive in ", Length(proper), " of ", Length(acts), " transitive actions of index <= ", maxidx, " (degrees ", List(proper, i -> NrMovedPoints(Image(acts[i]))), ")\n");
+end;;
+TestWords("K38n_data.g", "K38n j0=3 tube words (1.1), trivial base loops", [[2],[3],[3],[-2,-3,-2,1,2,3,2]], 200000, 6);
+TestWords("K38n_data.g", "K38n MUTATION far-based factors (v dropped)", [[2],[3],[-3,-2,-1,2,3,-2,1,2,3],[-3,-2,-1,-3,-2,1,2,3,1,2,3]], 200000, 6);
+TestWords("K38n_data.g", "K38n MUTATION K_A8^(3) alone", [[2],[3]], 200000, 6);
+TestWords("K38n_data.g", "K38n MUTATION K_A2^(3) alone", [[3],[-2,-3,-2,1,2,3,2]], 200000, 6);
+TestWords("K38n_data.g", "K38n MUTATION wrong-frame: K_A2^(3) conjugated by g_1", [[2],[3],[1,3,-1],[1,-2,-3,-2,1,2,3,2,-1]], 200000, 6);
+TestWords("K38n_data.g", "K38n MUTATION wrong-frame: K_A2^(3) conjugated by g_1 g_2", [[2],[3],[1,2,3,-2,-1],[1,2,-2,-3,-2,1,2,3,2,-2,-1]], 200000, 6);
+TestWords("K38n_data.g", "K38n MUTATION mixed frames K_A8^(3) + K_A2^(1)", [[2],[3],[2,3,2,3,-2,-3,-2],[1]], 200000, 6);
+TestWords("R295_data.g", "R295 j0=3 bad-only tube words (fold curve; fibre-level infinite index)", [[2],[3],[3],[4,-2,5,2,-4],[3],[4]], 200000, 5);
+QUIT;

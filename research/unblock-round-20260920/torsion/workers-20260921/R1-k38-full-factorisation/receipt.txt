@@ -1,0 +1,399 @@
+# receipt.txt -- R1-k38-full-factorisation (Fable/Claude, 2026-09-21). HEAD at start 7c0e54c004d9383bfd48d86de298002da2fb5faa.
+# Environment: SageMath 10.9 (sirocco); GAP 4.16dev; Python 3.14.7; host mailuefterl.
+# All logs below were produced by ./run_all.sh (replay of the pipeline, 19:42-19:45 local time) from this directory; the same commands were
+# first run interactively in /mnt/storage/claude-scratch/jc2/k38full at 17:27-17:39 with identical decisive outputs.
+# NOT RUN / NOT USED: run_k38_final.g (written by a parallel instance of this worker, never executed here: it includes GAP's default Index()
+#   and low-index to 10, both unbounded); artin_vs_sage.py/.sage and disc_points.sage (same origin): artin_vs_sage timed out on the Sage side
+#   (timeout 420 s, EXIT 124 in logs/artin_vs_sage_K38n.log; the partial output was lost when logs/ was cleared for the replay). The
+#   Artin-action cross-check against Sage is instead the field-for-field regeneration of R1-nofold/c295_data.g (logs/make_c295.log).
+# COMMITS: none (handed to coordinator).
+
+## sha256 of scripts and data
+cc211f7dda6f591f52f53d725aba0500bbe7d08e72b4e0ecd2a5761cb80b949a  artin.py
+2f45205a6f9391565647b8c44ebcfb52d413c5c6e477f4cbcb6fb0256ac6f9fa  bm_sirocco.sage
+579d601674b3f8e671af999a00e9246b178c707b7166b163c38f7ab55af9749b  make_data.py
+7d8720cf7582ca3f14d75013ab7cf74df119b62353f157682859aac2ea3d5926  fold_controls.py
+75b279039f906032736677f66423752df4449ec5694c0ac39f584a3975e94d49  gap_checks.g
+6efef31263ac6fd6124824af65b2b39d760311576dfb9fd0e2675d425ee8e9ef  run_all.sh
+e3d4f5a5cfe18a7b012cc8491be498f0512a7bbfdec267fd83f6e26fcbe6e71f  run_c295_core.g
+6d9df1a641a50725c121af047d7ccdfab060fbdb2baa7cdbaeec4ec94eaa33fb  run_k38_core.g
+67effb2c5d561d4a9f697bd87917ad86fda87b598e143495f2221f7b0f82699e  run_k38_direct.g
+5bd86f2a825a552f66f787d7755cea19f44badef53d11ccc1f0e86ef8544f057  run_k38_final.g
+fb214ba35d66b7c08287b76482317e883eb48de2ac73ebcdd8598a82961dcc65  run_k38_mut.g
+d53f0125ea4a8fd7bcd879bb9ee9f0a954994841d2671b0083c47c95e3aa5b3e  run_profiles.g
+6208f81669279f5814bb19e06e8ae3ac68e9b32ffc2296b8207eb9fd0d79bbd7  run_R295.g
+e5de4e5214a3a49203276833a74eb2e9e142a0ab5196d9a7f24181cdb45fbabe  data/c295_bm.json
+546127c46046b1c81a028d732526fb3697e2ae9d3403bd90dc265eae84c2e9b7  data/c295_cert.json
+bccd01f79f7184ce5fb067f0bdd3027add8f16f0deddfe09de29684d903cfb76  data/c295_data.g
+abadf14df4802ee9d320524d7b97d974ed6b5a1ff5c413178a2cea65fb17a76d  data/c295_pieces_data.g
+9e5a871b0146bf400131b4326f9f26837cfa7712d5932c90027e7fa616f3fa35  data/K38n_bm.json
+7844591e11b1397c2553dbc896ccbe1b11053af777559d2083ada7fcb920c753  data/K38n_cert.json
+4548240660e966651fc728ff7644888672db3b4540e518ec326f784b222dc7fb  data/K38n_data.g
+2c203a665f30aea789fffa87c220ae3dcfaca915e27a389e0c3ae21fdef03e88  data/K38n_pieces_data.g
+c9a8475f3e2426b2ab56a532e20444321f117f5391d729080972f6bb77600b70  data/K38n_words.json
+1b8d0ef44ce6a6acaeed050817c6d7e7312b399ae37ebf441de1109fc16d35c6  data/K38y_bm.json
+c28ce4b301849f760c47cce7f8adbb82bd97307e5b7962429fd6e40c80973e23  data/K38y_cert.json
+7e30d261763f765bc52281eefecbbdb02677b3e993581c57fad08ac4d2001172  data/K38y_data.g
+ba5c40d9dfabcff053f3b0ae72e387d725e312fee5b9fddd9a8e979acc1cf3a9  data/K38y_pieces_data.g
+263c29ae7d799117e0a477eedb40ce09d7531b3c4fee660572edec6ac20f8169  data/R295_bm.json
+0252bff2cfacafb7e4945c026fe6e21a35b9b0b2d34e3fc09c5bf836c344ac47  data/R295_cert.json
+5445d9794d06a34288325c54192e0eb69c83d00d538f302429e02336bacef84b  data/R295_data.g
+3aa8b89ee4cbc9ea9a4f3f72f86e034e9bf4f6bbb630a043991cf76883aa7892  data/R295_pieces_data.g
+
+## git blob ids (git hash-object) of consumed dependencies
+ac1f4a9a20eae03f50a94a9c151378a8b9902d6b  research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/02-result.md
+dc2d85ffac322fbac07aeab15954f1ac23f0f954  research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/K38n_data.g
+acd82cf087f88a78fcfd6c1b07b3ef2bd84e37c3  research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/review-luna-51b82ecf/review.md
+41b3549da9b69bae8f92e34908ca9e85547cbed8  research/unblock-round-20260920/torsion/workers-20260921/R1-nofold/02-result.md
+e6a0c2b8522e6b5f54a48fb6da76366b5765305a  research/unblock-round-20260920/torsion/workers-20260921/R1-nofold/review-fable-tube-model-20260921.md
+e352bebd1e545e3722d4c611a0cc67c771d436c2  research/unblock-round-20260920/torsion/workers-20260921/R1-nofold/check_review_tube_model_fable.py
+cfaf7c5cf201fd27223ac983ba9718f833e3ad6f  research/unblock-round-20260920/torsion/workers-20260921/R1-nofold/c295_data.g
+5b6ef6cfd829196cf6b0be27109cab67eb2967c1  research/frontier-global-20260920/C/284-heavy-r1-tube-frame-repair.md
+3a7fc90f2db6bde6ed054361d7d7de2bfe991e02  research/frontier-global-20260920/C/285-luna-review-heavy-r1-tube-frame-repair.md
+367bc789da5d155f0648bf74a47dd981d6f70872  research/unblock-round-20260920/torsion/workers-20260921/R1-fold-inclusive/02-result.md
+
+## logs (verbatim, GAP package warnings filtered)
+
+=== logs/bm_K38n.log
+2026-09-21T19:42:21+02:00
+CMD: timeout 600 sage /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/bm_sirocco.sage K38n 4*t^3-3*t 16*t^8-32*t^7+8*t^5+14*t^4-8*t^2+t .
+== K38n: p=4*t^3 - 3*t q=16*t^8 - 32*t^7 + 8*t^5 + 14*t^4 - 8*t^2 + t
+   deg p=3, deg q=8, deg_y F=3, monic in y: True, irreducible=True, squarefree=True
+   p'=(12) * (t - 1/2) * (t + 1/2)   q'=(128) * (t - 1/2) * (t + 1/2) * (t^5 - 7/4*t^4 + 1/4*t^3 - 1/8*t^2 + 1/2*t - 1/32)   gcd(p',q')=(t - 1/2) * (t + 1/2)   no-fold=True
+   braid_monodromy (sirocco): 2.8s, strands=3, braids=4, vertical={}
+   total braid exponent sum 16 (expected s(n-1) = 16), total permutation (1,3,2)
+   braid 1: |beta|=27 perm=(2,3) piece alpha=s1^9 strands=[2, 3] expsum=9 |gamma|=0 beta==gamma.alpha.gamma^-1: True
+   braid 2: |beta|=24 perm=() piece alpha=s0^2 strands=[1, 2] expsum=2 |gamma|=8 beta==gamma.alpha.gamma^-1: True
+   braid 3: |beta|=19 perm=(1,3) piece alpha=s1^3 strands=[2, 3] expsum=3 |gamma|=6 beta==gamma.alpha.gamma^-1: True
+   braid 4: |beta|=12 perm=() piece alpha=s1^2 strands=[2, 3] expsum=2 |gamma|=2 beta==gamma.alpha.gamma^-1: True
+   wrote ./K38n_bm.json
+EXIT 0
+
+=== logs/bm_c295.log
+2026-09-21T19:42:25+02:00
+CMD: timeout 600 sage /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/bm_sirocco.sage c295 -5*t^4-2*t 4*t^5+t^2 .
+== c295: p=-5*t^4 - 2*t q=4*t^5 + t^2
+   deg p=4, deg q=5, deg_y F=4, monic in y: True, irreducible=True, squarefree=True
+   p'=(-20) * (t^3 + 1/10)   q'=(20) * t * (t^3 + 1/10)   gcd(p',q')=t^3 + 1/10   no-fold=True
+   braid_monodromy (sirocco): 2.3s, strands=4, braids=6, vertical={}
+   total braid exponent sum 15 (expected s(n-1) = 15), total permutation (1,2,4,3)
+   braid 1: |beta|=29 perm=(1,3) piece alpha=s1^3 strands=[2, 3] expsum=3 |gamma|=5 beta==gamma.alpha.gamma^-1: True
+   braid 2: |beta|=22 perm=() piece alpha=s0^2 strands=[1, 2] expsum=2 |gamma|=4 beta==gamma.alpha.gamma^-1: True
+   braid 3: |beta|=17 perm=(3,4) piece alpha=s2^3 strands=[3, 4] expsum=3 |gamma|=0 beta==gamma.alpha.gamma^-1: True
+   braid 4: |beta|=22 perm=() piece alpha=s0^2 strands=[1, 2] expsum=2 |gamma|=7 beta==gamma.alpha.gamma^-1: True
+   braid 5: |beta|=14 perm=() piece alpha=s1^2 strands=[2, 3] expsum=2 |gamma|=10 beta==gamma.alpha.gamma^-1: True
+   braid 6: |beta|=13 perm=(2,4) piece alpha=s1^3 strands=[2, 3] expsum=3 |gamma|=5 beta==gamma.alpha.gamma^-1: True
+   wrote ./c295_bm.json
+EXIT 0
+
+=== logs/bm_R295.log
+2026-09-21T19:42:28+02:00
+CMD: timeout 600 sage /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/bm_sirocco.sage R295 4*t^5-5*t^4+t^2-2*t -5*t^4-2*t .
+== R295: p=4*t^5 - 5*t^4 + t^2 - 2*t q=-5*t^4 - 2*t
+   deg p=5, deg q=4, deg_y F=5, monic in y: True, irreducible=True, squarefree=True
+   p'=(20) * (t - 1) * (t^3 + 1/10)   q'=(-20) * (t^3 + 1/10)   gcd(p',q')=t^3 + 1/10   no-fold=False
+   braid_monodromy (sirocco): 2.7s, strands=5, braids=7, vertical={}
+   total braid exponent sum 16 (expected s(n-1) = 16), total permutation (1,5,4,3,2)
+   braid 1: |beta|=21 perm=(1,2) piece alpha=s0 strands=[1, 2] expsum=1 |gamma|=13 beta==gamma.alpha.gamma^-1: True
+   braid 2: |beta|=19 perm=(2,3) piece alpha=s1^3 strands=[2, 3] expsum=3 |gamma|=0 beta==gamma.alpha.gamma^-1: True
+   braid 3: |beta|=14 perm=() piece alpha=s1^2 strands=[2, 3] expsum=2 |gamma|=9 beta==gamma.alpha.gamma^-1: True
+   braid 4: |beta|=21 perm=(3,5) piece alpha=s2^3 strands=[3, 4] expsum=3 |gamma|=15 beta==gamma.alpha.gamma^-1: True
+   braid 5: |beta|=16 perm=() piece alpha=s0^2 strands=[1, 2] expsum=2 |gamma|=8 beta==gamma.alpha.gamma^-1: True
+   braid 6: |beta|=18 perm=() piece alpha=s3^2 strands=[4, 5] expsum=2 |gamma|=17 beta==gamma.alpha.gamma^-1: True
+   braid 7: |beta|=9 perm=(3,4) piece alpha=s2^3 strands=[3, 4] expsum=3 |gamma|=0 beta==gamma.alpha.gamma^-1: True
+   wrote ./R295_bm.json
+EXIT 0
+
+=== logs/bm_K38y.log
+2026-09-21T19:42:31+02:00
+CMD: timeout 600 sage /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/bm_sirocco.sage K38y 16*t^8-32*t^7+8*t^5+14*t^4-8*t^2+t 4*t^3-3*t .
+== K38y: p=16*t^8 - 32*t^7 + 8*t^5 + 14*t^4 - 8*t^2 + t q=4*t^3 - 3*t
+   deg p=8, deg q=3, deg_y F=8, monic in y: True, irreducible=True, squarefree=True
+   p'=(128) * (t - 1/2) * (t + 1/2) * (t^5 - 7/4*t^4 + 1/4*t^3 - 1/8*t^2 + 1/2*t - 1/32)   q'=(12) * (t - 1/2) * (t + 1/2)   gcd(p',q')=(t - 1/2) * (t + 1/2)   no-fold=False
+   braid_monodromy (sirocco): 45.6s, strands=8, braids=9, vertical={}
+   total braid exponent sum 21 (expected s(n-1) = 21), total permutation (1,8,5,2,7,3,6,4)
+   braid 1: |beta|=35 perm=(1,8) piece alpha=s6 strands=[7, 8] expsum=1 |gamma|=22 beta==gamma.alpha.gamma^-1: True
+   braid 2: |beta|=47 perm=(3,6) piece alpha=s1 strands=[2, 3] expsum=1 |gamma|=49 beta==gamma.alpha.gamma^-1: True
+   braid 3: |beta|=37 perm=(3,7) piece alpha=s3^3 strands=[4, 5] expsum=3 |gamma|=23 beta==gamma.alpha.gamma^-1: True
+   braid 4: |beta|=61 perm=(1,4) piece alpha=s2 strands=[3, 4] expsum=1 |gamma|=145 beta==gamma.alpha.gamma^-1: True
+   braid 5: |beta|=63 perm=(5,7) piece alpha=s5 strands=[6, 7] expsum=1 |gamma|=152 beta==gamma.alpha.gamma^-1: True
+   braid 6: |beta|=61 perm=(4,5) piece alpha=s3^9 strands=[4, 5] expsum=9 |gamma|=0 beta==gamma.alpha.gamma^-1: True
+   braid 7: |beta|=42 perm=() piece alpha=s1^2 strands=[2, 3] expsum=2 |gamma|=46 beta==gamma.alpha.gamma^-1: True
+   braid 8: |beta|=33 perm=(2,7) piece alpha=s2 strands=[3, 4] expsum=1 |gamma|=45 beta==gamma.alpha.gamma^-1: True
+   braid 9: |beta|=22 perm=() piece alpha=s5^2 strands=[6, 7] expsum=2 |gamma|=0 beta==gamma.alpha.gamma^-1: True
+   wrote ./K38y_bm.json
+EXIT 0
+
+=== logs/make_K38n.log
+2026-09-21T19:43:18+02:00
+CMD: timeout 600 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/make_data.py K38n_bm.json K38n /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/../R1-no-fixed-sheet/K38n_data.g
+piece braid 1: alpha=s2^9 S=[2, 3] |X|=[1, 1] |v|=[0, 0] |r_piece|=18 full->piece certs ok=True (terms [0, 1, 1]) piece->full ok=True (terms 1)
+piece braid 2: alpha=s1^2 S=[1, 2] |X|=[11, 21] |v|=[5, 10] |r_piece|=32 full->piece certs ok=True (terms [9, 7, 8]) piece->full ok=True (terms 11)
+piece braid 3: alpha=s2^3 S=[3, 1] |X|=[9, 11] |v|=[4, 5] |r_piece|=30 full->piece certs ok=True (terms [7, 6, 7]) piece->full ok=True (terms 11)
+piece braid 4: alpha=s2^2 S=[3, 1] |X|=[1, 5] |v|=[0, 2] |r_piece|=10 full->piece certs ok=True (terms [3, 0, 1]) piece->full ok=True (terms 1)
+NORMAL CLOSURE EQUALITY (full ZvK set <-> pieces set), exact free-group certificates: True
+wrote K38n_data.g (12 full relators, lengths [0, 18, 18, 20, 60, 80, 24, 48, 72, 8, 0, 8]), K38n_pieces_data.g (4 relators, lengths [18, 32, 30, 10]), K38n_cert.json
+braid_perm: [[1, 3, 2], [1, 2, 3], [3, 2, 1], [1, 2, 3]]
+compare with frozen /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/../R1-no-fixed-sheet/K38n_data.g: pieces(braid,m,expsum,X,S,v) identical: True; rels identical to full set: False; rels identical to pieces set: True; braid_perm identical: False; braid_conj identical: False
+EXIT 0
+
+=== logs/make_c295.log
+2026-09-21T19:43:18+02:00
+CMD: timeout 600 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/make_data.py c295_bm.json c295 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/../R1-nofold/c295_data.g
+piece braid 1: alpha=s2^3 S=[3, 1] |X|=[3, 5] |v|=[1, 2] |r_piece|=8 full->piece certs ok=True (terms [3, 2, 1, 0]) piece->full ok=True (terms 5)
+piece braid 2: alpha=s1^2 S=[4, 1] |X|=[1, 3] |v|=[0, 1] |r_piece|=6 full->piece certs ok=True (terms [3, 2, 2, 1]) piece->full ok=True (terms 1)
+piece braid 3: alpha=s3^3 S=[3, 4] |X|=[1, 1] |v|=[0, 0] |r_piece|=6 full->piece certs ok=True (terms [0, 0, 1, 1]) piece->full ok=True (terms 1)
+piece braid 4: alpha=s1^2 S=[2, 1] |X|=[5, 11] |v|=[2, 5] |r_piece|=18 full->piece certs ok=True (terms [3, 3, 2, 2]) piece->full ok=True (terms 5)
+piece braid 5: alpha=s2^2 S=[2, 3] |X|=[9, 13] |v|=[4, 6] |r_piece|=20 full->piece certs ok=True (terms [4, 5, 3, 2]) piece->full ok=True (terms 9)
+piece braid 6: alpha=s2^3 S=[4, 2] |X|=[1, 5] |v|=[0, 2] |r_piece|=12 full->piece certs ok=True (terms [4, 3, 0, 1]) piece->full ok=True (terms 5)
+NORMAL CLOSURE EQUALITY (full ZvK set <-> pieces set), exact free-group certificates: True
+wrote c295_data.g (24 full relators, lengths [6, 14, 6, 0, 4, 10, 10, 4, 0, 0, 6, 6, 12, 38, 26, 24, 0, 12, 12, 24, 0, 12, 0, 12]), c295_pieces_data.g (6 relators, lengths [8, 6, 6, 18, 20, 12]), c295_cert.json
+braid_perm: [[3, 2, 1, 4], [1, 2, 3, 4], [1, 2, 4, 3], [1, 2, 3, 4], [1, 2, 3, 4], [1, 4, 3, 2]]
+compare with frozen /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/../R1-nofold/c295_data.g: pieces(braid,m,expsum,X,S,v) identical: True; rels identical to full set: True; rels identical to pieces set: False; braid_perm identical: True; braid_conj identical: True
+EXIT 0
+
+=== logs/make_R295.log
+2026-09-21T19:43:18+02:00
+CMD: timeout 600 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/make_data.py R295_bm.json R295
+piece braid 1: alpha=s1^1 S=[2, 1] |X|=[7, 15] |v|=[3, 7] |r_piece|=16 full->piece certs ok=True (terms [3, 3, 2, 2, 2]) piece->full ok=True (terms 15)
+piece braid 2: alpha=s2^3 S=[2, 3] |X|=[1, 1] |v|=[0, 0] |r_piece|=6 full->piece certs ok=True (terms [0, 1, 1, 0, 0]) piece->full ok=True (terms 1)
+piece braid 3: alpha=s2^2 S=[4, 2] |X|=[3, 5] |v|=[1, 2] |r_piece|=8 full->piece certs ok=True (terms [4, 3, 2, 1, 0]) piece->full ok=True (terms 3)
+piece braid 4: alpha=s3^3 S=[3, 5] |X|=[13, 17] |v|=[6, 8] |r_piece|=30 full->piece certs ok=True (terms [4, 6, 9, 8, 3]) piece->full ok=True (terms 17)
+piece braid 5: alpha=s1^2 S=[5, 2] |X|=[1, 3] |v|=[0, 1] |r_piece|=6 full->piece certs ok=True (terms [4, 3, 2, 2, 1]) piece->full ok=True (terms 1)
+piece braid 6: alpha=s4^2 S=[5, 4] |X|=[15, 11] |v|=[7, 5] |r_piece|=22 full->piece certs ok=True (terms [4, 4, 6, 3, 1]) piece->full ok=True (terms 15)
+piece braid 7: alpha=s3^3 S=[3, 4] |X|=[1, 1] |v|=[0, 0] |r_piece|=6 full->piece certs ok=True (terms [0, 0, 1, 1, 0]) piece->full ok=True (terms 1)
+NORMAL CLOSURE EQUALITY (full ZvK set <-> pieces set), exact free-group certificates: True
+wrote R295_data.g (35 full relators, lengths [8, 26, 18, 18, 16, 0, 6, 6, 0, 0, 0, 4, 10, 4, 0, 0, 36, 92, 72, 18, 0, 4, 10, 10, 4, 0, 0, 24, 12, 12, 0, 0, 6, 6, 0]), R295_pieces_data.g (7 relators, lengths [16, 6, 8, 30, 6, 22, 6]), R295_cert.json
+braid_perm: [[2, 1, 3, 4, 5], [1, 3, 2, 4, 5], [1, 2, 3, 4, 5], [1, 2, 5, 4, 3], [1, 2, 3, 4, 5], [1, 2, 3, 4, 5], [1, 2, 4, 3, 5]]
+EXIT 0
+
+=== logs/make_K38y.log
+2026-09-21T19:43:18+02:00
+CMD: timeout 600 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/make_data.py K38y_bm.json K38y
+piece braid 1: alpha=s7^1 S=[8, 1] |X|=[1, 15] |v|=[0, 7] |r_piece|=16 full->piece certs ok=True (terms [3, 0, 0, 0, 0, 0, 0, 1]) piece->full ok=True (terms 15)
+piece braid 2: alpha=s2^1 S=[6, 3] |X|=[5, 19] |v|=[2, 9] |r_piece|=20 full->piece certs ok=True (terms [6, 4, 5, 4, 4, 9, 4, 4]) piece->full ok=True (terms 19)
+piece braid 3: alpha=s4^3 S=[7, 3] |X|=[3, 9] |v|=[1, 4] |r_piece|=20 full->piece certs ok=True (terms [4, 4, 3, 0, 0, 2, 1, 0]) piece->full ok=True (terms 9)
+piece braid 4: alpha=s3^1 S=[4, 1] |X|=[123, 159] |v|=[61, 79] |r_piece|=160 full->piece certs ok=True (terms [17, 12, 32, 21, 20, 56, 36, 12]) piece->full ok=True (terms 159)
+piece braid 5: alpha=s6^1 S=[7, 5] |X|=[91, 85] |v|=[45, 42] |r_piece|=96 full->piece certs ok=True (terms [12, 12, 30, 34, 31, 34, 25, 12]) piece->full ok=True (terms 85)
+piece braid 6: alpha=s4^9 S=[4, 5] |X|=[1, 1] |v|=[0, 0] |r_piece|=18 full->piece certs ok=True (terms [0, 0, 0, 1, 1, 0, 0, 0]) piece->full ok=True (terms 1)
+piece braid 7: alpha=s2^2 S=[1, 3] |X|=[15, 31] |v|=[7, 15] |r_piece|=48 full->piece certs ok=True (terms [5, 4, 5, 4, 4, 8, 6, 4]) piece->full ok=True (terms 15)
+piece braid 8: alpha=s3^1 S=[7, 2] |X|=[7, 17] |v|=[3, 8] |r_piece|=18 full->piece certs ok=True (terms [6, 5, 4, 4, 4, 10, 9, 4]) piece->full ok=True (terms 17)
+piece braid 9: alpha=s6^2 S=[6, 7] |X|=[1, 1] |v|=[0, 0] |r_piece|=4 full->piece certs ok=True (terms [0, 0, 0, 0, 0, 1, 1, 0]) piece->full ok=True (terms 1)
+NORMAL CLOSURE EQUALITY (full ZvK set <-> pieces set), exact free-group certificates: True
+wrote K38y_data.g (72 full relators, lengths [14, 0, 0, 0, 0, 0, 0, 14, 28, 0, 14, 0, 0, 14, 0, 0, 0, 0, 18, 0, 0, 38, 18, 0, 36, 0, 144, 182, 144, 290, 144, 0, 0, 0, 32, 98, 80, 34, 16, 0, 0, 0, 0, 18, 18, 0, 0, 0, 32, 0, 32, 0, 0, 130, 64, 0, 24, 12, 0, 0, 0, 26, 12, 0, 0, 0, 0, 0, 0, 4, 4, 0]), K38y_pieces_data.g (9 relators, lengths [16, 20, 20, 160, 96, 18, 48, 18, 4]), K38y_cert.json
+braid_perm: [[8, 2, 3, 4, 5, 6, 7, 1], [1, 2, 6, 4, 5, 3, 7, 8], [1, 2, 7, 4, 5, 6, 3, 8], [4, 2, 3, 1, 5, 6, 7, 8], [1, 2, 3, 4, 7, 6, 5, 8], [1, 2, 3, 5, 4, 6, 7, 8], [1, 2, 3, 4, 5, 6, 7, 8], [1, 7, 3, 4, 5, 6, 2, 8], [1, 2, 3, 4, 5, 6, 7, 8]]
+EXIT 0
+
+=== logs/fold_controls.log
+2026-09-21T19:43:19+02:00
+CMD: timeout 600 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/fold_controls.py
+K38n: n=3 bad clusters [[2, 3], [3, 1]] sheets common to all bad clusters: [3]
+   j0=3 (1.1) tube words, trivial base loops: index in F_3 (Stallings): 1   words [[2], [3], [3], [-2, -3, -2, 1, 2, 3, 2]]
+   j0=3 MUTATION far-based factors (v dropped): index in F_3: None
+c295: n=4 bad clusters [[3, 1], [3, 4], [4, 2]] sheets common to all bad clusters: []
+R295: n=5 bad clusters [[2, 3], [3, 5], [3, 4]] sheets common to all bad clusters: [3]
+   j0=3 (1.1) tube words, trivial base loops: index in F_5 (Stallings): None   words [[2], [3], [3], [4, -2, 5, 2, -4], [3], [4]]
+   j0=3 MUTATION far-based factors (v dropped): index in F_5: None
+K38n MUTATION mixed frames K_A8^(3) + K_A2^(1): index in F_3: 1  words [[2], [3], [2, 3, 2, 3, -2, -3, -2], [1]]
+K38n MUTATION K_A8^(3) alone: index in F_3: None ; K_A2^(3) alone: None
+K38n MUTATION wrong frame, K_A2^(3) conjugated by u=[1]: index in F_3: None
+K38n MUTATION wrong frame, K_A2^(3) conjugated by u=[1, 2]: index in F_3: None
+K38n MUTATION wrong frame, K_A2^(3) conjugated by u=[-1, 3]: index in F_3: None
+K38n MUTATION wrong frame, K_A2^(3) conjugated by u=[2, 1]: index in F_3: None
+fold sanity: <g1,g2,g3> in F_3: 1 ; <g1^2,g2,g3,g1g2g1^-1,g1g3g1^-1> (expect 2): 2 ; <g1,g2> in F_3 (expect infinite=None): None ; <g1^3,g2,g1g2g1^-1,g1^2g2g1^-2> in F_2 (expect 3): 3
+EXIT 0
+
+=== logs/gap_k38_direct.log
+2026-09-21T19:43:19+02:00
+CMD: timeout 600 gap -q -b /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/run_k38_direct.g
+[direct] K38n_data.g j0=3 bad pieces (braid,expsum,S) 
+[ [ 1, 9, [ 2, 3 ] ], [ 3, 3, [ 3, 1 ] ] ] words 
+[ [ 2 ], [ 3 ], [ 3 ], [ -2, -3, -2, 1, 2, 3, 2 ] ]
+[direct] every word contains g_j0 as a member of its local group: true
+[direct] index of <K_t : t bad> in G (coset limit 4000000): 1
+[direct] K38n_pieces_data.g j0=3 bad pieces (braid,expsum,S) 
+[ [ 1, 9, [ 2, 3 ] ], [ 3, 3, [ 3, 1 ] ] ] words 
+[ [ 2 ], [ 3 ], [ 3 ], [ -2, -3, -2, 1, 2, 3, 2 ] ]
+[direct] every word contains g_j0 as a member of its local group: true
+[direct] index of <K_t : t bad> in G (coset limit 4000000): 1
+[direct] K38n_data.g j0=1: sheet not in cluster of bad piece braid 1 S=
+[ 2, 3 ] -> no trivial-base-loop word
+[direct] K38n_data.g j0=2: sheet not in cluster of bad piece braid 3 S=
+[ 3, 1 ] -> no trivial-base-loop word
+EXIT 0
+
+=== logs/gap_k38_core.log
+2026-09-21T19:43:20+02:00
+CMD: timeout 900 gap -q -b /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/run_k38_core.g
+[core] perm/conj fields agree with Artin action reconstructed from rels: true
+[core] piece braid 1 (m,exp)=[ 2, 9 ] S=
+[ 2, 3 ] X beta-invariant true g_j in v^-1Xv true
+[core] piece braid 2 (m,exp)=[ 2, 2 ] S=
+[ 1, 2 ] X beta-invariant true g_j in v^-1Xv true
+[core] piece braid 3 (m,exp)=[ 2, 3 ] S=
+[ 3, 1 ] X beta-invariant true g_j in v^-1Xv true
+[core] piece braid 4 (m,exp)=[ 2, 2 ] S=
+[ 3, 1 ] X beta-invariant true g_j in v^-1Xv true
+[core] packet cocycle = true F_n cocycle mod right g_j' powers in all 
+46 quotients (12 words x 3 sheets): true
+[core] fibre-level transported disk group (unique conjugate of X.beta^-1 conta\
+ining g_1) = c K^(j') c^-1 in all quotients: true
+[core] fixed sheet: cocycle trivial mod g_j in G  <=>  sheet outside every loc\
+al disk of that fibre: true
+[core] node loop on a node sheet: cocycle = other node meridian (mod g_j) in a\
+ll quotients: true
+[5.2] K38n_data.g j0=1 words [ [ 3 ], [  ] ] clusters [ [ 1, 2 ], [ 1, 3 ] 
+ ] star true index in G 1
+[5.2] K38n_data.g j0=2 words [ [  ], [ 1 ] ] clusters [ [ 2, 3 ], [ 1, 2 ] 
+ ] star true index in G 1
+[5.2] K38n_data.g j0=3 words [ [  ], [  ] ] clusters [ [ 2, 3 ], [ 1, 3 ] 
+ ] star true index in G 1
+[5.2] telescoping: piece braid 
+1 K_t(tube) = x X_t^ch x^-1, x in previous chain group, in all 
+22 quotients: true
+[5.2] telescoping: piece braid 
+3 K_t(tube) = x X_t^ch x^-1, x in previous chain group, in all 
+22 quotients: true
+EXIT 0
+
+=== logs/gap_c295_core.log
+2026-09-21T19:44:21+02:00
+CMD: timeout 900 gap -q -b /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/run_c295_core.g
+[core] perm/conj fields agree with Artin action reconstructed from rels: true
+[core] piece braid 1 (m,exp)=[ 2, 3 ] S=
+[ 3, 1 ] X beta-invariant true g_j in v^-1Xv true
+[core] piece braid 2 (m,exp)=[ 2, 2 ] S=
+[ 4, 1 ] X beta-invariant true g_j in v^-1Xv true
+[core] piece braid 3 (m,exp)=[ 2, 3 ] S=
+[ 3, 4 ] X beta-invariant true g_j in v^-1Xv true
+[core] piece braid 4 (m,exp)=[ 2, 2 ] S=
+[ 2, 1 ] X beta-invariant true g_j in v^-1Xv true
+[core] piece braid 5 (m,exp)=[ 2, 2 ] S=
+[ 2, 3 ] X beta-invariant true g_j in v^-1Xv true
+[core] piece braid 6 (m,exp)=[ 2, 3 ] S=
+[ 4, 2 ] X beta-invariant true g_j in v^-1Xv true
+[core] packet cocycle = true F_n cocycle mod right g_j' powers in all 
+9 quotients (9 words x 4 sheets): true
+[core] fibre-level transported disk group (unique conjugate of X.beta^-1 conta\
+ining g_1) = c K^(j') c^-1 in all quotients: true
+[core] fixed sheet: cocycle trivial mod g_j in G  <=>  sheet outside every loc\
+al disk of that fibre: true
+[core] node loop on a node sheet: cocycle = other node meridian (mod g_j) in a\
+ll quotients: true
+[5.2] c295_data.g j0=1 words [ [  ], [ 1 ], [ 1, 3 ] ] clusters 
+[ [ 1, 3 ], [ 1, 4 ], [ 1, 2 ] ] star true index in G 1
+[5.2] telescoping: piece braid 
+1 K_t(tube) = x X_t^ch x^-1, x in previous chain group, in all 
+7 quotients: true
+[5.2] telescoping: piece braid 
+3 K_t(tube) = x X_t^ch x^-1, x in previous chain group, in all 
+7 quotients: true
+[5.2] telescoping: piece braid 
+6 K_t(tube) = x X_t^ch x^-1, x in previous chain group, in all 
+7 quotients: true
+[5.2] c295_data.g j0=2 words [ [ 6, 3 ], [ 6 ], [  ] ] clusters 
+[ [ 1, 2 ], [ 2, 3 ], [ 2, 4 ] ] star true index in G 1
+[5.2] c295_data.g j0=3 words [ [  ], [  ], [ 3 ] ] clusters 
+[ [ 1, 3 ], [ 3, 4 ], [ 2, 3 ] ] star true index in G 1
+[5.2] c295_data.g j0=4 words [ [ 3 ], [  ], [  ] ] clusters 
+[ [ 1, 4 ], [ 3, 4 ], [ 2, 4 ] ] star true index in G 1
+[direct] c295_data.g j0=1: sheet not in cluster of bad piece braid 3 S=
+[ 3, 4 ] -> no trivial-base-loop word
+[direct] c295_data.g j0=3: sheet not in cluster of bad piece braid 6 S=
+[ 4, 2 ] -> no trivial-base-loop word
+EXIT 0
+
+=== logs/gap_profiles.log
+2026-09-21T19:44:38+02:00
+CMD: timeout 900 gap -q -b /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/run_profiles.g
+[lowindex] K38n_pieces_data.g gens 3 rels 4 AbelianInvariants 
+[ 0 ] low-index counts (conjugacy classes, index 1..7): 
+[ 1, 1, 2, 5, 2, 12, 7 ]
+[lowindex] K38n_data.g gens 3 rels 12 AbelianInvariants 
+[ 0 ] low-index counts (conjugacy classes, index 1..7): 
+[ 1, 1, 2, 5, 2, 12, 7 ]
+[closure-evidence] K38n_pieces_data.g relators trivial in all 
+30 quotients (index<=7) of K38n_data.g: true; converse: true
+[y-projection] gens 8 rels 72 AbelianInvariants [ 0 ]
+[y-projection] simplified: gens 3 rels 9 lengths 
+[ 12, 16, 18, 26, 26, 28, 34, 120, 292 ]
+[y-projection] low-index counts 1..7: [ 1, 1, 2, 5, 2, 12, 7 ]
+EXIT 0
+
+=== logs/gap_R295.log
+2026-09-21T19:45:27+02:00
+CMD: timeout 600 gap -q -b /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/run_R295.g
+[R295] pieces (braid, expsum, S): [ [ 1, 1, [ 2, 1 ] ], [ 2, 3, [ 2, 3 ] ], 
+  [ 3, 2, [ 4, 2 ] ], [ 4, 3, [ 3, 5 ] ], [ 5, 2, [ 5, 2 ] ], 
+  [ 6, 2, [ 5, 4 ] ], [ 7, 3, [ 3, 4 ] ] ]
+[badonly] R295_data.g j0=1: only 0 of 
+3 bad pieces reachable through bad clusters
+[badonly] R295_data.g j0=2 bad pieces (braid,expsum) 
+[ [ 2, 3 ], [ 4, 3 ], [ 7, 3 ] ] words [ [  ], [ 2 ], [ 2 ] ] clusters 
+[ [ 2, 3 ], [ 2, 5 ], [ 2, 4 ] ] index in G (limit 200000): 
+1; intransitive in 0 of 5 transitive actions of index <= 5 (degrees [  ])
+[badonly] R295_data.g j0=3 bad pieces (braid,expsum) 
+[ [ 2, 3 ], [ 4, 3 ], [ 7, 3 ] ] words [ [  ], [  ], [  ] ] clusters 
+[ [ 2, 3 ], [ 3, 5 ], [ 3, 4 ] ] index in G (limit 200000): 
+1; intransitive in 0 of 5 transitive actions of index <= 5 (degrees [  ])
+[badonly] R295_data.g j0=4 bad pieces (braid,expsum) 
+[ [ 2, 3 ], [ 4, 3 ], [ 7, 3 ] ] words [ [ 7 ], [ 7 ], [  ] ] clusters 
+[ [ 3, 4 ], [ 2, 4 ], [ 4, 5 ] ] index in G (limit 200000): 
+1; intransitive in 0 of 5 transitive actions of index <= 5 (degrees [  ])
+[badonly] R295_data.g j0=5 bad pieces (braid,expsum) 
+[ [ 2, 3 ], [ 4, 3 ], [ 7, 3 ] ] words [ [ 4 ], [  ], [ 4 ] ] clusters 
+[ [ 3, 5 ], [ 2, 5 ], [ 4, 5 ] ] index in G (limit 200000): 
+1; intransitive in 0 of 5 transitive actions of index <= 5 (degrees [  ])
+[badonly] c295_data.g j0=1 bad pieces (braid,expsum) 
+[ [ 1, 3 ], [ 3, 3 ], [ 6, 3 ] ] words [ [  ], [ 1 ], [ 1, 3 ] ] clusters 
+[ [ 1, 3 ], [ 1, 4 ], [ 1, 2 ] ] index in G (limit 200000): 
+1; intransitive in 0 of 5 transitive actions of index <= 5 (degrees [  ])
+[badonly] K38n_data.g j0=3 bad pieces (braid,expsum) [ [ 1, 9 ], [ 3, 3 ] 
+ ] words [ [  ], [  ] ] clusters [ [ 2, 3 ], [ 1, 3 ] ] index in G (limit 
+200000): 1; intransitive in 0 of 10 transitive actions of index <= 5 (degrees 
+[  ])
+EXIT 0
+
+=== logs/gap_k38_mut.log
+2026-09-21T19:45:29+02:00
+CMD: timeout 600 gap -q -b /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/run_k38_mut.g
+[mutation] K38n j0=3 tube words (1.1), trivial base loops words 
+[ [ 2 ], [ 3 ], [ 3 ], [ -2, -3, -2, 1, 2, 3, 2 ] ] index in G (limit 
+200000): 1; intransitive in 0 of 22 transitive actions of index <= 6 (degrees 
+[  ])
+[mutation] K38n MUTATION far-based factors (v dropped) words 
+[ [ 2 ], [ 3 ], [ -3, -2, -1, 2, 3, -2, 1, 2, 3 ], 
+  [ -3, -2, -1, -3, -2, 1, 2, 3, 1, 2, 3 ] ] index in G (limit 
+200000): limit; intransitive in 2 of 22 transitive actions of index <= 
+6 (degrees [ 4, 6 ])
+[mutation] K38n MUTATION K_A8^(3) alone words 
+[ [ 2 ], [ 3 ] ] index in G (limit 200000): limit; intransitive in 2 of 
+22 transitive actions of index <= 6 (degrees [ 4, 6 ])
+[mutation] K38n MUTATION K_A2^(3) alone words 
+[ [ 3 ], [ -2, -3, -2, 1, 2, 3, 2 ] ] index in G (limit 
+200000): limit; intransitive in 2 of 22 transitive actions of index <= 
+6 (degrees [ 4, 6 ])
+[mutation] K38n MUTATION wrong-frame: K_A2^(3) conjugated by g_1 words 
+[ [ 2 ], [ 3 ], [ 1, 3, -1 ], [ 1, -2, -3, -2, 1, 2, 3, 2, -1 ] 
+ ] index in G (limit 200000): 1; intransitive in 0 of 
+22 transitive actions of index <= 6 (degrees [  ])
+[mutation] K38n MUTATION wrong-frame: K_A2^(3) conjugated by g_1 g_2 words 
+[ [ 2 ], [ 3 ], [ 1, 2, 3, -2, -1 ], [ 1, 2, -2, -3, -2, 1, 2, 3, 2, -2, -1 ] 
+ ] index in G (limit 200000): limit; intransitive in 2 of 
+22 transitive actions of index <= 6 (degrees [ 4, 6 ])
+[mutation] K38n MUTATION mixed frames K_A8^(3) + K_A2^(1) words 
+[ [ 2 ], [ 3 ], [ 2, 3, 2, 3, -2, -3, -2 ], [ 1 ] ] index in G (limit 
+200000): 1; intransitive in 0 of 22 transitive actions of index <= 6 (degrees 
+[  ])
+[mutation] R295 j0=3 bad-only tube words (fold curve; fibre-level infinite ind\
+ex) words [ [ 2 ], [ 3 ], [ 3 ], [ 4, -2, 5, 2, -4 ], [ 3 ], [ 4 ] 
+ ] index in G (limit 200000): 1; intransitive in 0 of 
+5 transitive actions of index <= 5 (degrees [  ])
+EXIT 0
+
+=== logs/artin_vs_sage_K38n.log
+Sage convention: g1*s1 = x0*x1*x0^-1 ; g2*s1 = x0  | artin.py: [1, 2, -1] [1]
+   braid 1 (|beta|=27) g_1: Sage 30.36s, |image|=1, agrees with artin.py: True
+   braid 1 (|beta|=27) g_2: Sage 4.12s, |image|=19, agrees with artin.py: True
+   braid 1 (|beta|=27) g_3: Sage 0.61s, |image|=17, agrees with artin.py: True
+   braid 1: all 26 proper prefixes x 3 generators checked, agree so far: True (59.5s)
