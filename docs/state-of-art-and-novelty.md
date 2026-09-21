@@ -116,6 +116,12 @@ u_P-1
    established literature; only the source-to-trace adapter is project-specific.
    Its novelty remains unresolved pending a focused comparison with complex
    surface fillings and knot-trace applications in the Jacobian literature.
+7. **Two-prime link-trace exclusion:** the reviewed extension constructs the
+   full two-handle matrix, primitive Chern vector and embedded adjunction
+   spheres from one simultaneous actual-source cap. The adjunction theorem is
+   classical; the simultaneous source adapter is project-specific. Its
+   novelty remains unresolved, and no claim extends beyond the exact smooth
+   two-prime residue-one coprime contract.
 
 The smooth-companion rigidity filter is currently an author corollary of
 reviewed Hurwitz/Suzuki inputs; even after review it should be described as a

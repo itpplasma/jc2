@@ -6044,3 +6044,26 @@ outside the marked-cap interfaces remain open. The non-Keller all-index
 rank-zero family lacks the standard-`B^4` and primitive-cocore adapter; it does
 not challenge the obstruction. This is a genuine H_A reduction, not
 unrestricted R1 or universal JC2 coverage.
+
+## R1 smooth two-prime Stein-trace closure, 21 September 2026
+
+The first genuine multi-prime extension now passes fresh independent review
+under the exact complete irreducible coprime source contract with smooth `Y`
+and exactly two smooth residue-one missing primes. One simultaneous marked
+collar preserves both primes and yields the literal source `B^4` with two
+ordinary handles. In the primitive handle basis the Chern vector is
+`(1-e_1,1-e_2)` and the full intersection matrix has off-diagonal linking
+`-D` and diagonal entries `(1-a_2D)/a_1`, `(1-a_1D)/a_2`.
+
+The actual Seifert patterns are exhausted without a degree bound. Two regular
+caps give an embedded nonzero sphere in class `(1,-1)` with square `+2`; one
+exceptional cap gives a primitive sphere violating the full signed Stein
+adjunction inequality; two exceptional caps fail integral handle framing.
+The exact affine two-prime control has matrix `[[-2,-1],[-1,-2]]` and zero
+Chern vector, but its plane restriction has retained critical divisors, so it
+locates rather than defeats the Keller input.
+
+This closes precisely the two-smooth-prime residue-one coprime class. Three or
+more primes, higher residue degree, singular normalization, reducible support,
+special/noncoprime infinity and unproved source-to-cap adapters remain open.
+No componentwise cap inference or split-link assumption is licensed.
