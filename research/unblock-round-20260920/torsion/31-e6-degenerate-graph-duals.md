@@ -29,3 +29,5 @@ If the fingerprint matches, the natural conjecture is `pi_1(U_n) = B_n` and equa
 3. The complete list of nonabelian irreducible primitive candidates that the geometry lane has NOT excluded at author scope is now: the E6-degenerate graph duals `U_n` (and other graph-dual degenerations with `P''` non-squarefree), plus members on `Sigma` of the certified strata. Every ordinary member of every cusp cell that is not a graph dual, and every member with exactly one tacnode/triple point/`A_4`/`E_6` plus nodes in the certified types, is abelian.
 
 ## 5. Fingerprint
+
+`fp_e6_dual_56.log`: conjugacy classes of subgroups of index `<= 6` per index `[1, 1, 1, 1, 1, 3]`, no epimorphisms onto `S_3, A_4, S_4, A_5, S_5`: identical to `B_6` (`braid_fingerprint.log`). So the `(5,6)` member with one `E_6`, two cusps and five nodes has the `B_6` fingerprint, as conjectured in section 3; a certified isomorphism with `B_6` would, by the Hopfian squeeze, give `pi_1(U_6) = B_6` and `B_6` for every off-`Sigma` member of that type.
