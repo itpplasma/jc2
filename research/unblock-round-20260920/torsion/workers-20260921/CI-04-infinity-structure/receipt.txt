@@ -1,0 +1,122 @@
+# receipt: CI-04-infinity-structure worker (Fable/Claude, Opus 5), 21 September 2026
+# repository root: /home/ert/proj/jc2 ; HEAD at run time: fdf2434e82d11b8590d3d1642e4152945b0dbc01
+# python: Python 3.14.7 ; sympy: 1.14.0
+
+$ timeout 480 python3 -B research/unblock-round-20260920/torsion/workers-20260921/CI-04-infinity-structure/check_local_orders.py
+PASS pole-type n=1: ord_E(dP^dQ) = -n-1
+PASS pole-type n=1: fibre pole order n
+PASS pole-type n=2: ord_E(dP^dQ) = -n-1
+PASS pole-type n=2: fibre pole order n
+PASS pole-type n=3: ord_E(dP^dQ) = -n-1
+PASS pole-type n=3: fibre pole order n
+PASS pole-type n=5: ord_E(dP^dQ) = -n-1
+PASS pole-type n=5: fibre pole order n
+PASS D-type a=1: ord_E(dP^dQ) = a-1
+PASS D-type a=1: fibre s=0 zero order = a
+PASS D-type a=1: fibre s=1/3 zero order = a
+PASS D-type a=1: fibre s=2 zero order = a
+PASS D-type a=2: ord_E(dP^dQ) = a-1
+PASS D-type a=2: fibre s=0 zero order = a
+PASS D-type a=2: fibre s=1/3 zero order = a
+PASS D-type a=2: fibre s=2 zero order = a
+PASS D-type a=3: ord_E(dP^dQ) = a-1
+PASS D-type a=3: fibre s=0 zero order = a
+PASS D-type a=3: fibre s=1/3 zero order = a
+PASS D-type a=3: fibre s=2 zero order = a
+PASS D-type a=4: ord_E(dP^dQ) = a-1
+PASS D-type a=4: fibre s=0 zero order = a
+PASS D-type a=4: fibre s=1/3 zero order = a
+PASS D-type a=4: fibre s=2 zero order = a
+PASS mutation: interior zero curve gives ord_E = 0
+PASS mutation: fibre order (j+1) != a_E (=1)
+PASS mutation: coefficient vanishes at an interior point
+PASS (alpha,beta)=(-2,-3): rho=0 >= 0
+PASS (alpha,beta)=(-2,-3): rho==0 iff ratio nonconstant
+PASS (alpha,beta)=(-2,-3): rho == 0
+PASS (alpha,beta)=(-1,-1): rho=1 >= 0
+PASS (alpha,beta)=(-1,-1): rho==0 iff ratio nonconstant
+PASS (alpha,beta)=(-1,-1): rho == 1
+PASS (alpha,beta)=(-1,-1): rho=2 >= 0
+PASS (alpha,beta)=(-1,-1): rho==0 iff ratio nonconstant
+PASS (alpha,beta)=(-1,-1): rho == 2
+PASS (alpha,beta)=(-2,-1): rho=1 >= 0
+PASS (alpha,beta)=(-2,-1): rho==0 iff ratio nonconstant
+PASS (alpha,beta)=(-2,-1): rho == 1
+PASS (alpha,beta)=(1,-2): rho=0 >= 0
+PASS (alpha,beta)=(1,-2): rho==0 iff ratio nonconstant
+PASS (alpha,beta)=(1,-2): rho == 0
+PASS (alpha,beta)=(2,3): rho=0 >= 0
+PASS (alpha,beta)=(2,3): rho==0 iff ratio nonconstant
+PASS (alpha,beta)=(2,3): rho == 0
+PASS (alpha,beta)=(0,-2): rho=0 >= 0
+PASS (alpha,beta)=(0,-2): rho==0 iff ratio nonconstant
+PASS (alpha,beta)=(0,-2): rho == 0
+PASS (alpha,beta)=(0,1): rho=0 >= 0
+PASS (alpha,beta)=(0,1): rho==0 iff ratio nonconstant
+PASS (alpha,beta)=(0,1): rho == 0
+PASS P^2 chart: ord_L(dP^dQ) = -3 for automorphism (x+y^2, y)
+PASS P^2 chart: generic pair nonresonant at L: ord = -(2+2)-1 = -5
+FAILS = 0
+exit=0
+
+$ timeout 480 python3 -B research/unblock-round-20260920/torsion/workers-20260921/CI-04-infinity-structure/check_graph_ledger.py
+PASS A: intersection matrix unimodular
+PASS A: a_E from tree = {'L': -2, 'E1': -1, 'E2': -3, 'E3': -2, 'E4': -1}
+PASS A: P_inf.E = 0 on polar tree, = d_E4 = 1 on the dicritical
+PASS A: eta = du (no zeros/poles on the affine fibre)
+PASS A: place y=oo: ord(eta)=-2, c=1 = -a_E4 = 1 (pole type, mu = 1)
+PASS B: intersection matrix unimodular
+PASS B: a_E from tree = {'L': -2, 'E1': -1, 'E2': 0, 'E3': 1, 'E1p': -1, 'E3p': -1, 'E2p': 0}
+PASS B: P_inf.E = d_E (1 on E3, 1 on E3p) and 0 on polar components
+PASS B: place x=0 (E3p): c=1 = -a_E3p = 1 (pole type, n=1)
+PASS B: place x=oo (E3): c=-1 = -a_E3 = -1 (D type, e=1)
+PASS B: nu = 1 and the D-place e=1 violates the strict budget e <= nu-1 (no mate)
+PASS B: a_E2p = 0 with P vanishing on E2p forces any mate to have a pole along the bamboo
+FAILS = 0
+exit=0
+
+$ timeout 480 python3 -B research/unblock-round-20260920/torsion/workers-20260921/CI-04-infinity-structure/check_controls.py
+PASS (a) (x+y^2, y) Keller: J = 1
+PASS (a) ledger: c={oo: 1}, nu=1, N1=True, N3=True, N4=True; mu=1
+PASS (b) F_2: Jacobian nonconstant: -3*x**2*(x**2*y + 1)**2*(3*x**2*y + 1)
+PASS (b) F_2: P has critical points (4 solutions of dP=0)
+PASS (b) F_2: dP^dQ vanishes on the interior curve g=0
+PASS (c) localized: J = 1
+PASS (c) localized: generic fibre has a components (a distinct roots of x^a = const)
+PASS (c) localized: P|_{y=oo} = -x^-a/a has degree a >= 2 (pole-type curve is not a section)
+PASS (c) localized: image misses the vertical line U = 0 (P never vanishes)
+PASS (c) localized: ledger nu=3=a, N1=True, N3=True, N4 (with c=a components)=True
+PASS (d) x+x^2y: no critical points; c={0: 1, oo: -1}; nu=1; N1=True N3=False N4=True (N3 fails by equality e=nu)
+PASS (d) x+x^3y: no critical points; c={0: 2, oo: -2}; nu=2; N1=True N3=False N4=True (N3 fails by equality e=nu)
+PASS (d) x+x^4y: no critical points; c={0: 3, oo: -3}; nu=3; N1=True N3=False N4=True (N3 fails by equality e=nu)
+PASS (d) x+x^5y: no critical points; c={0: 4, oo: -4}; nu=4; N1=True N3=False N4=True (N3 fails by equality e=nu)
+PASS (e) x(xy+1)(xy+2): no critical points; c={-1: -1, -2: -1, oo: 1}; nu=1; N3 fails
+PASS (f) y+x^2y^2: no critical points; c={sqrt(p): 0, -sqrt(p): 0, oo: -1}; N1 fails (simple pole of eta)
+PASS (g) b=2,m=2: parametrisation lies on P = p
+PASS (g) b=2,m=2: w = x^m y recovers the parameter (birational, fibre irreducible)
+PASS (g) b=2,m=2: no critical points; c={-I: -2, I: -2, oo: 3}; nu=3; N1=True N3=True N4=True
+PASS (g) b=2,m=2: rational time R = -w*(w**2 + 3)/(3*p**2) has denominator 3*(x**4*y**2 + 1)**2 in (x,y): pole along 1+x^(bm)y^b=0, regular along x=0
+PASS (g) b=3,m=2: parametrisation lies on P = p
+PASS (g) b=3,m=2: w = x^m y recovers the parameter (birational, fibre irreducible)
+PASS (g) b=3,m=2: no critical points; c={-1: -2, 1/2 - sqrt(3)*I/2: -2, 1/2 + sqrt(3)*I/2: -2, oo: 4}; nu=4; N1=True N3=True N4=True
+PASS (g) b=3,m=2: rational time R = -w*(w**3 + 4)/(4*p**2) has denominator 4*(x**2*y + 1)**2*(x**4*y**2 - x**2*y + 1)**2 in (x,y): pole along 1+x^(bm)y^b=0, regular along x=0
+PASS (g) b=2,m=3: parametrisation lies on P = p
+PASS (g) b=2,m=3: w = x^m y recovers the parameter (birational, fibre irreducible)
+PASS (g) b=2,m=3: no critical points; c={-I: -3, I: -3, oo: 5}; nu=5; N1=True N3=True N4=True
+PASS (g) b=2,m=3: rational time R = -w*(3*w**4 + 10*w**2 + 15)/(15*p**3) has denominator 15*(x**6*y**2 + 1)**3 in (x,y): pole along 1+x^(bm)y^b=0, regular along x=0
+PASS (g) b=4,m=2: parametrisation lies on P = p
+PASS (g) b=4,m=2: w = x^m y recovers the parameter (birational, fibre irreducible)
+PASS (g) b=4,m=2: no critical points; c={-sqrt(2)/2 - sqrt(2)*I/2: -2, -sqrt(2)/2 + sqrt(2)*I/2: -2, sqrt(2)/2 - sqrt(2)*I/2: -2, sqrt(2)/2 + sqrt(2)*I/2: -2, oo: 5}; nu=5; N1=True N3=True N4=True
+PASS (g) b=4,m=2: rational time R = -w*(w**4 + 5)/(5*p**2) has denominator 5*(x**8*y**4 + 1)**2 in (x,y): pole along 1+x^(bm)y^b=0, regular along x=0
+PASS (h) abstract ledger mu=3, g=0, finite ends [2, 2]: N1=True N3=True N4=True, permutation-realisable=True
+PASS (h) abstract ledger mu=4, g=0, finite ends [2, 2, 2]: N1=True N3=True N4=True, permutation-realisable=True
+PASS (h) abstract ledger mu=4, g=2, finite ends [3, 3, 3, 2]: N1=True N3=True N4=True, permutation-realisable=True
+FAILS = 0
+exit=0
+
+# sha256 of scripts
+d71867fa019dc60d82f26841dc3e4d0b122d6b7d905e4f699c6930d54015bc4c  research/unblock-round-20260920/torsion/workers-20260921/CI-04-infinity-structure/check_local_orders.py
+b598a725ee0c0b01abfac20997fa49658152f5d39b6d5ff34d68f0f784356757  research/unblock-round-20260920/torsion/workers-20260921/CI-04-infinity-structure/check_graph_ledger.py
+da1fb0cd3c06af45bf959df77efb4f6d394a0e2aceafd0d2dd6b05109f158fa4  research/unblock-round-20260920/torsion/workers-20260921/CI-04-infinity-structure/check_controls.py
+# sha256 of primary PDF read (statement level, pages 1-8): literature/le-weber-1994.pdf
+a12ff5c987b2a9a6993959a610ef64b9f7cb30345773d815e8bd9854f9b93d82  literature/le-weber-1994.pdf
