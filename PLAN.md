@@ -62,6 +62,41 @@ normalizer and cap claims in that packet were not reviewed. This reviewed
 source identity is now the base for the separate H_B residue-correction
 candidate; it is not itself a same-frame producer or universal exclusion.
 
+## Route A: C-to-trace experiment and next exact test
+
+User-requested author packet:
+`research/route-A-20260921/CA-663c97d4-astra/`.
+The two proofs and 538-check executed control suite are frozen in `handoff.md`;
+all new claims remain AUTHOR-PROOF pending fresh independent reconstruction.
+The current C, H_B, union, ACQ and T123 owners retain their files and tasks.
+
+The packet identifies `J_i` with the pushforward divisorial different, but
+finds a decisive limitation: under exact C/126 branch separation the actual
+retained ideals already satisfy
+
+    I_k S_hat subset (f^k,g^k) S_hat
+
+for every k and full analytic branch partition, before the codifferent is
+introduced. The proposed global sum of these all-k containments therefore
+supplies no new ramification inequality. Do not escalate k or relabel this
+saturated test as a new source obstruction. Other global A mechanisms are
+not refuted.
+
+**Next review:** reconstruct packet 01's retained-ideal/base-change argument
+and packet 02's Artin-trace pole calculation separately. The latter yields a
+smaller exact endpoint: for ONE missing prime of residue degree one and
+normal index a, regularity of `Tr(x^a)` and `Tr(y^a)` forces finiteness and all
+four inverse identities. That regularity is still OPEN. Its later one-cusp
+R1 equality application is not covered by the Sections 1--4 review above.
+
+**Next discovery after that review:** prove this two-trace regularity from
+whole-plane polynomiality using an identity not implied by the saturated
+multibranch tests, or supply a different source-global A obstruction. Retain
+all residue degrees and competing polar factors in any broader extension.
+The C0 trace-zero closed-lift/multiplicative-trace-image boundary is unchanged.
+`handoff.md` supplies proposed graph/route-ledger entries, not a second graph;
+no existing reviewed status or unrestricted terminal verdict is promoted.
+
 ## 1. What one complete proof still needs
 
 | Head | Exact current target | Status |
@@ -96,18 +131,24 @@ outputs land under `research/unblock-round-20260920/torsion/workers-20260921/`
   that same minimizing connector frame. The independent review rejects the
   existing packet as a closer and supplies the exact reopening condition.
 
-## Codex/Astra H_B handoff (21 September, after 87a96fd9)
+## Codex/Astra H_B source gate (21 September, reviewed after c4eafdcd)
 
-Codex has assigned Astra Max one nonduplicative H_B discovery task under
-`research/frontier-prompts-20260921/INFINITY-CORE/hb-universal-87a96fd9-astra/`.
-The target is an all-parameter, source-faithful producer for arbitrary
-special-infinity `N=m'r`, preferably a resolution/local-meridional capacity
-inequality composed with the original-source ledger or a theorem producing
-weighted based acquisition. It must retain the `r=1`, nonordinary,
-protected-rigid and nonbirational controls and may return a route-changing
-falsifier instead. It does not touch Fable's ACQ, R1 no-fixed-sheet or cycle
-leak repairs. Any candidate remains author scope until fresh Luna Max expands
-and independently audits the frozen argument.
+Astra's `INFINITY-CORE/hb-universal-87a96fd9-astra/` packet and fresh Luna
+review `review-hb-residue-c4eafdcd/` establish
+
+    mu-1=(I+1)J+k-B,  B>=0,
+
+for a complete irreducible actual-source divisor, retaining every missing
+prime, residue degree, unramified missing cycle and the unique infinity
+ramification. At a point with `b>=2` branches, `I_out<=b-1` is impossible
+except `b=2,I_out=1`. The boundary forces one residue-degree-one missing
+prime and a unique outside multiplicity-two cusp with
+`2e-1 | q` and `mu<=2e+I_y(e-1)`. Thus its literal profile gives a finite
+source-degree residual. Sharp finite polynomial controls have `B=0` for
+arbitrary multiplicity and normal index, so no universally positive local
+surplus can finish H_B. The remaining task is an actual global source/
+infinity relation or same-frame core for the surviving profiles; arbitrary
+special infinity and JC2 remain OPEN.
 
 Completed worker packets since the previous PLAN (all author/evidence
 scope, exact residuals in `research/final-assembly-20260921/03-conditional-assembly.md`
@@ -199,7 +240,7 @@ producer is still a separate consumer input.
 
 BP21-06: actual action descent across ONE specialization wall, with a proved map direction, explicit kernel, retained marking, and original-ledger transfer. No blanket isotopy or specialization arrow is assumed. Start only when a frozen wall provides those maps.
 
-BP21-07: an actual relative chain/attaching-map test beyond scalar Euler, on ONE existing cycle packet. A class must survive all remaining attachments; an arbitrary Fox matrix, guessed plumbing or subcomplex cycle is not an obstruction. Continue only if it distinguishes cases not separated by existing C4/Euler/boundary constraints.
+BP21-07: an actual relative chain/attaching-map test beyond scalar Euler, on ONE existing cycle packet. A class must survive all remaining attachments; an arbitrary Fox matrix, guessed plumbing or subcomplex cycle is not an obstruction. Continue only if it distinguishes cases not separated by existing C4/Euler/boundary constraints; otherwise park the reformulation.
 
 Do not run seven new broad workers. Protect promising work after falsification and use exact mathematical checkpoints. The existing approximate 40/35/20/5 R1/special-infinity/union/T123 orientation is not automatically changed by these proposals; the first new review is a small cross-cutting exception with an immediate consumer.
 
