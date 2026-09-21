@@ -17,8 +17,8 @@
     {
       "path": "checkpoint.md",
       "bytes": 2907,
-      "sha256": "c0d05bd295cd7c188aa9f6fbf0c69932bef24d720fe732397b443815c0a1a02d",
-      "git_blob": "d02da51a61f0191d781ed0cfa8bd6f26fedd7198"
+      "sha256": "a26cc985041b9b84ad74ec041237856c01c7b14b8670a3bb5126e906aad5d746",
+      "git_blob": "8b274fc8fe11cb9d4d07ac2b972b6f9d4377d0b0"
     },
     {
       "path": "checks.json",
@@ -52,12 +52,13 @@
     },
     {
       "path": "proof.md",
-      "bytes": 19770,
-      "sha256": "d3a2aec5ce53f2542d121161e154b5f17b04d539e0267ec70f78c0cf4fe84cda",
-      "git_blob": "deb4a7792fdc2b6da1d2405343eb4d0e892e863b"
+      "bytes": 20506,
+      "sha256": "564f6d4bd1dd5b338175177d4fdf1de8349ffb362762d20f3f142da3c7044fb8",
+      "git_blob": "55f0547817eca96dc334c9180e75fb51d99dca3b"
     },
     {
-      "path": "references.md",+      "bytes": 2753,
+      "path": "references.md",
+      "bytes": 2753,
       "sha256": "d881e268c8e7a5cef1e78f4452b6f3d190699ab4f47d5f51198fb4ded12356d6",
       "git_blob": "600e236eb8d6985f9dbbb8bfc3de09a2e2204adb"
     },

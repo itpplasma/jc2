@@ -5937,3 +5937,42 @@ points or compactified infinity order. Only five integer a-values were
 enumerated; arbitrary rational a is the class scope, not computational
 coverage. CR must now identify the actual-source obstruction to the
 integral-normalizer reduction and globalize the coefficient.
+
+## Nonlinear collar and uncoupled H_C carrier controls, 21 September 2026
+
+The first nonlinear Route-A computation now passes fresh review at exact
+bounded scope. For the pure collar `x=t^(-1), y=t^2+t^3 z`, the degree-four
+collar-integral space has dimension eleven and the linear bracket image first
+contains one, but the full characteristic-zero equations `{P,Q}=1` have unit
+Groebner ideal. The known two-bracket witness has Pluecker value `-3`, so it is
+genuinely nondecomposable. This supplies a real nonlinear discriminator, not a
+source theorem: no actual one-prime finite normalization, global divisor data
+or all-degree obstruction is present. Further arbitrary degree increases are
+retired pending a source-faithful valuation/initial-form mechanism.
+
+For H_C, four explicit affine lines realize the paired transverse intersection
+matrix `I_2`, but fresh review returns REPAIR on the proposed carrier reading.
+The line arrangement and the fixed `mu=7,r=0` permutation passport are
+uncoupled, so the leak-one passport survives by assigning labels after the
+fact. This is an exact uncoupled countercontrol only. Another free intersection
+matrix cannot advance the adapter. The next admissible numerical datum is one
+complete source-derived based complement word, or an equivalent degree-seven
+normalization/monodromy coupling with infinity data.
+
+## R1 smooth one-prime rank-one exclusion, 21 September 2026
+
+Fresh independent audit initially returned REPAIR for the author rank-zero
+forcing packet. The exact corrections replace a false fibre-loop surjection
+by the outer-exterior surjection, state preservation of the actual transported
+fixed sets, identify the local orbit size with the finite local degree and its
+restricted meridian index with `e-1`, and carry C/201--202/C126 explicitly
+through the cap. Focused follow-up passes the corrected theorem at scope.
+
+Consequently the complete irreducible coprime R1 actual-source sector with one
+smooth residue-one missing prime and rank one at every finite point of that
+prime is excluded. Any H1--H2 survivor must contain a rank-zero point. The
+degree-free end factorization remains necessary without the rank-one
+hypothesis. No rank-zero exclusion, universal R1 theorem, multiple-prime or
+singular-normalizer extension follows; the displayed rank-zero polynomial
+family is non-Keller. The packet manifest now parses and records current proof
+and checkpoint hashes, but receipt validity is separate from the theorem.

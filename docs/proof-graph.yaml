@@ -67,6 +67,33 @@ nodes:
   - research/numerics-20260921/hc-cycle-joint/review-independent-20260921-293d91bc/review.md
   - research/numerics-20260921/hc-cycle-joint/review-independent-20260921-293d91bc/independent_oracle.py
 
+- id: N_20260921_HC_UNCOUPLED_AFFINE_INTERSECTION_CONTROL
+  status: REPAIR-REQUIRED-WITH-SCOPED-SUCCESSOR
+  review: research/numerics-20260921/hc-carrier/review-independent-20260921-hc-audit/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - N_20260921_HC_CYCLE_FINITE_CONJUNCTION_CONTROL
+  statement: >-
+    Test whether adjoining one paired affine source-intersection matrix to the
+    fixed mu=7,r=0 finite passport forces the required leak bound.
+  result: >-
+    Independent review verifies four affine lines with transverse paired
+    matrix I_2 and reconstructs the frozen passport with leak 1>0. The
+    intersection datum does not kill the passport.
+  boundary: >-
+    REPAIR: the affine arrangement and finite permutation passport are
+    uncoupled, so they are not one actual carrier. No meridian-to-permutation
+    map, based connector word, finite normalization or infinity data is
+    supplied. The next admissible test must add one complete source-derived
+    based complement word or equivalent normalization/monodromy coupling;
+    another free intersection matrix is retired.
+  files:
+  - research/numerics-20260921/hc-carrier/README.md
+  - research/numerics-20260921/hc-carrier/check_pairing.py
+  - research/numerics-20260921/hc-carrier/independent_oracle.py
+  - research/numerics-20260921/hc-carrier/review-independent-20260921-hc-audit/review.md
+  - research/numerics-20260921/hc-carrier/review-independent-20260921-hc-audit/independent_oracle.py
+
 - id: BP22_20260921_EXACT_SOURCE_BUDGET_SLACK
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/big-picture-20260921/BP22-6e6ff82e/review-luna-277a0a5e/review.md
@@ -470,6 +497,33 @@ nodes:
   - research/numerics-20260921/routea-coframe/review-independent-991ceef1/review.md
   - research/numerics-20260921/routea-coframe/review-independent-991ceef1/independent_oracle.py
 
+- id: A_20260921_NONLINEAR_COLLAR_PLUECKER_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/numerics-20260921/routea-pluecker/review-independent-20260921-7e473528/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260921_LINEAR_COLLAR_BRACKET_CONTROL
+  statement: >-
+    At the first pure collar degree where one enters the linear bracket image,
+    test whether the full bracket fibre meets the decomposable Pluecker cone.
+  result: >-
+    Independent exact reconstruction gives an 11-dimensional collar-integral
+    space at degree four, a surjective 21-dimensional linear bracket image,
+    and unit Groebner ideal for the 23 equations {P,Q}=1. The displayed
+    two-bracket witness has Pluecker value -3 and is nondecomposable.
+  boundary: >-
+    Exact bounded characteristic-zero computation only. It does not realize
+    the collar in an actual one-prime finite normalization, encode all source
+    divisors, or extend degree-four emptiness to arbitrary source polynomials.
+    The next step needs a source-faithful valuation/initial-form obstruction or
+    adapter, not a higher unsupported cutoff.
+  files:
+  - research/numerics-20260921/routea-pluecker/README.md
+  - research/numerics-20260921/routea-pluecker/pluecker_groebner.py
+  - research/numerics-20260921/routea-pluecker/independent_oracle.sage
+  - research/numerics-20260921/routea-pluecker/review-independent-20260921-7e473528/review.md
+  - research/numerics-20260921/routea-pluecker/review-independent-20260921-7e473528/independent_audit.py
+
 - id: A_20260921_SINGLE_MISSING_TRACE_REGULARITY
   status: OPEN
   review: pending
@@ -486,6 +540,7 @@ nodes:
   - A_20260921_CHART_RETAINED_RECIPROCAL_EXCLUSION
   - A_20260921_CHART_LEGAL_C_DEGREE_DESCENT
   - A_20260921_LINEAR_COLLAR_BRACKET_CONTROL
+  - A_20260921_NONLINEAR_COLLAR_PLUECKER_CONTROL
   statement: >-
     On a whole-plane polynomial Keller source with globally one missing prime
     of residue degree one and normal index a, prove regularity at the nonproper
@@ -988,6 +1043,36 @@ nodes:
   - research/numerics-20260921/r1-polar-tail/verify.py
   - research/numerics-20260921/r1-polar-tail/review-luna-20260921-r1/review.md
   - research/numerics-20260921/r1-polar-tail/review-luna-20260921-r1/independent_oracle.py
+
+- id: C_20260921_R1_SMOOTH_ONE_PRIME_RANK_ONE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPED-REPAIR
+  review: research/frontier-prompts-20260921/R1-TUBE/rank-one-normalizer-2d525063-astra/review-rank-zero-20260921/followup.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260921_R1_SMOOTH_PRIME_CAP
+  statement: >-
+    Exclude the complete irreducible coprime R1 actual-source sector with one
+    smooth residue-one missing prime and rank one at every finite point of the
+    missing prime.
+  result: >-
+    After exact review repairs, retained-deck Euler forces trivial regular-
+    fibre action, every rank-one germ has zero local source surplus, and the
+    global genus bound contradicts the actual marked cap/end arithmetic. Thus
+    any source satisfying H1--H2 must contain a rank-zero point on M. Without
+    the rank-one hypothesis the necessary end factorization survives.
+  boundary: >-
+    The actual C/201--202/C126 source boundary, one-attachment, branch-
+    separation and marked-cap hypotheses remain explicit. This does not
+    exclude the rank-zero residual, multiple primes, higher residue degree,
+    singular normalizers, reducible support or special infinity. The packet's
+    rank-zero polynomial family is a non-Keller control only.
+  files:
+  - research/frontier-prompts-20260921/R1-TUBE/rank-one-normalizer-2d525063-astra/proof.md
+  - research/frontier-prompts-20260921/R1-TUBE/rank-one-normalizer-2d525063-astra/check_rank_one.py
+  - research/frontier-prompts-20260921/R1-TUBE/rank-one-normalizer-2d525063-astra/review-rank-zero-20260921/review.md
+  - research/frontier-prompts-20260921/R1-TUBE/rank-one-normalizer-2d525063-astra/review-rank-zero-20260921/followup.md
+  - research/frontier-prompts-20260921/R1-TUBE/rank-one-normalizer-2d525063-astra/review-rank-zero-20260921/independent_oracle.py
 
 - id: A_20260921_ONE_PRIME_CHART_EQUIVALENCE
   status: REVIEWED-REPAIR-REQUIRED

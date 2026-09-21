@@ -1,0 +1,58 @@
+{
+  "mode": "DISCOVER/FALSIFY",
+  "base_passport": {
+    "path": "../hc-cycle-joint/receipt.json",
+    "sha256": "8a950c40f8af3469449b838f5a4ec2ef80c0dadf52b2000fc7dec4d32cf4b420",
+    "mu": 7,
+    "r": 0,
+    "n": 1,
+    "A1": [6],
+    "A2": [5],
+    "leak": 1
+  },
+  "one_added_datum": {
+    "kind": "paired_affine_source_intersections",
+    "matrix": [[1, 0], [0, 1]],
+    "curves": [
+      "Gamma_(1,1): y=0",
+      "Gamma_(1,2): x=0",
+      "Gamma_(2,1): x=1",
+      "Gamma_(2,2): y=1"
+    ],
+    "points": {
+      "(1,1)": [1, 0],
+      "(2,2)": [0, 1]
+    },
+    "transverse": true
+  },
+  "author_check": {
+    "command": "uv run --with sympy==1.14.0 python check_pairing.py",
+    "exit_code": 0,
+    "python": "3.14.6",
+    "sympy": "1.14.0",
+    "status": "PASS scoped uncoupled affine countercontrol",
+    "result_sha256": "6480d17cbce5762ef224044c7bde14e9828ce3792fef70524500f8b81b46a409"
+  },
+  "independent_oracle": {
+    "command": "python3 -B independent_oracle.py",
+    "exit_code": 0,
+    "python": "3.14.6",
+    "dependencies": "standard library only",
+    "status": "PASS scoped uncoupled affine countercontrol",
+    "result_sha256": "04ba9dbe216c2375447d6beee3d5f5ae25fd83466c34475e9d812f748b7707b6"
+  },
+  "controls": {
+    "source_equation_mutation_second_family_to_x1_x2": "rejects matrix [[1,1],[0,0]]",
+    "curve_label_swap": "rejects anti-diagonal [[0,1],[1,0]]",
+    "passport_label_mutation_A2_to_A1": "removes leak, so not frozen hit"
+  },
+  "interpretation": "The paired matrix does not kill the finite passport; no map from affine curve labels to passport permutations is supplied.",
+  "scope": "Explicit A2 arrangement uncoupled from the passport; not a Keller map, degree-seven normalization, complement-word realization, or JC2 counterexample.",
+  "file_sha256": {
+    "passport.json": "3b1a779c423a4f002cd2f2501525ee5437ad2cb3109e368fa020aa03c2093fff",
+    "check_pairing.py": "2c40c070947300321ea99bd50b93b4d85a48c853e92d38fa18e8fd543dd049ba",
+    "independent_oracle.py": "54778307ec2011d1a132db2cde09bb7777836346566ea21ce9a431d1d0edf1d9",
+    "requirements.txt": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+    "README.md": "cb4e53e61ac8f1eb20c30b5cb432dcc7b0203b1098d78d325c0595c0ab8a9b7b"
+  }
+}

@@ -1,7 +1,9 @@
 # Rank-zero forcing on a smooth one-prime finite normalization
 
 21 September 2026. Author: GPT-6 Astra Pro.
-**AUTHOR-PROOF CANDIDATE; independent review pending. NOT PUSHED.**
+**INDEPENDENT PASS-WITH-SCOPE after exact repair.** Reviews:
+`review-rank-zero-20260921/review.md` and `followup.md`. The theorem remains
+scoped to (H1)--(H3); unrestricted R1 and the rank-zero residual are open.
 Mathematical source pin: 2d525063323e0bcad4d0732659e823b4345528fa.
 Dependencies rechecked through d25b395bdbdc527f497ae6887d6f7fd87a7c7d77.
 
@@ -78,8 +80,10 @@ separate occurrences.
 We record the elementary retained-deck argument rather than assume the
 special mu=2e local fixed-sheet configuration. Let h_t be the positively
 marked regular Seifert fibre in the actual (r,s) infinity exterior. Its
-inclusion into G=pi1(A2 minus C) is surjective, as in the reviewed cap
-argument. Therefore z=rho(h_t) is central in the actual transitive image.
+outer/link exterior E has a surjective inclusion-induced map
+pi1(E)->G=pi1(A2 minus C), as in the reviewed cap argument. The regular
+fibre is central in pi1(E), so z=rho(h_t) is central in the actual transitive
+image.
 The loop h_t can be taken on the normal tube at the smooth infinity end of
 C, so it preserves the generic retained set R. This is a geometric input
 about the SAME tube, not an assertion that every central permutation
@@ -87,9 +91,12 @@ preserves a selected subset.
 
 Let o be the order of z. Every z-orbit on the sheet set has length o: if a
 power fixes one sheet, centrality and transitivity make it fix all sheets.
-Consequently o divides mu and d. Centrality also makes z preserve every
-transported branch-retained set and every local-group fixed set. By C/31's
-actual fibre formula, it therefore preserves each set counted by n_y, so
+Consequently o divides mu and d. In the actual tube/connector frame, the
+generic retained set is R=Fix(rho(sigma)); for each branch connector beta the
+transported set is R_beta=Fix(rho(sigma_beta)), and the local retained set is
+F_y=intersection_beta R_beta. Centrality makes z preserve every R_beta and
+F_y. By C/31's actual fibre formula, it therefore preserves each set counted
+by n_y, so
 
     o divides mu, d, e, n_y, and Delta_y for every y.
 
@@ -166,7 +173,11 @@ For m=1 the ring is already normal and the same formula gives zero.
 
 On u=0, (2.2) says Q(0,z)-B(0) has exact order n. Therefore
 ell=length C[[u,z]]/(u,Q-B)=n. This is the local finite-map degree.
-The actual meridian has index e-1 on the missing local orbit, so
+The actual local-cover construction of C/126 identifies the invariant orbit
+O_z containing the missing point with this connected punctured-ball cover;
+hence |O_z|=ell. The single global missing e-cycle lies in O_z and there are
+no other moved cycles there, so the restricted meridian index is j_z=e-1.
+Therefore
 b_z=m(e-1)-ell+1=0. QED.
 
 At a multibranch target point C/126 assigns distinct missing points to
@@ -216,8 +227,10 @@ It was not obtained from conductor rigidity or from mu=2e.
 
 ## 4. Actual marked cap and degree-free filling calculation
 
-Set L0=r+s. Under (H1)--(H2) and Section 1's trivial fibre action, the scoped
-marked collar and disk-cap proof supplies the SAME actual exterior cover,
+Set L0=r+s. Under (H1)--(H2), the actual-source boundary/one-attachment and
+branch-separation adapters of C/201--202 and C/126, and Section 1's trivial
+fibre action, the scoped marked collar and disk-cap proof supplies the SAME
+actual exterior cover,
 d retained fillings along primitive meridians, and the one missing filling
 
     lambda=a*m_M-h,  e*a=L0-1,  a an integer >=1.          (4.1)
