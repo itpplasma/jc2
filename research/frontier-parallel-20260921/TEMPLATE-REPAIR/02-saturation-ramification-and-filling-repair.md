@@ -15,7 +15,7 @@ The subsequent interpretation as **equal multiplicities on a fibre is wrong at a
 
 Proof: write `A(u)=(u-c)^ell U(u)` with `U(c)!=0`, and `p(t)-c=(t-a)^e V(t)` with `V(a)!=0`; substitution gives order `e*ell`.
 
-Thus the equality case consists of complete fibres with multiplicities proportional to their ramification indices. Equal multiplicities follow only on an unramified fibre. In terms of the jet presentation, `K_a+1=e_a(p) ell_c`. A missing point of a fibre or inconsistent ratios `(K_a+1)/e_a(p)` rules out equality and forces `D>=s` in the rigid setting.
+Thus the equality case consists of complete fibres with multiplicities proportional to their ramification indices. On an unramified fibre these raw multiplicities are equal; more generally, they are equal whenever the ramification indices on that fibre coincide. In terms of the jet presentation, `K_a+1=e_a(p) ell_c`. A missing point of a fibre or inconsistent ratios `(K_a+1)/e_a(p)` rules out equality and forces `D>=s` in the rigid setting.
 
 Exact countercontrol, already implicit in torsion/38's D5 example:
 
