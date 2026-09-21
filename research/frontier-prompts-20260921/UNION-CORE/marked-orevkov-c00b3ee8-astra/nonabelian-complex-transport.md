@@ -156,8 +156,10 @@ glued covering is connected and its global action remains transitive.
 The retained/missing labels glue for the same reason: on each overlap they
 were transported from the SAME original marked tube, not chosen afresh.
 Local restrictions still have retained singleton orbits and distinguished-
-branch pieces. Therefore this construction can be iterated over finitely
-many small deformation intervals. For every new finite point define
+branch pieces. We use this construction ONCE, to leave the initial contact
+stratum. It does not assert that an arbitrary reverse collision admits
+extension. The later path in Section 5 is an ordinary ambient isotopy.
+For every new finite point define
 
     A_(p,s)=Fix(local image) intersect
             intersection_(analytic branches beta) R_(beta,s).
@@ -232,42 +234,98 @@ On bounded x, monicity of p_a=t^r+a bounds all parameters and then all y.
 Consequently every singular point and changing contact stays in a fixed
 compact region. No finite contact enters from infinity along this path.
 
-## 5. Complex parameter coverage, including all finite collision walls
+## 5. One outward splitting, then an explicitly equisingular path
 
 Fix which centre, if any, is zero. For the remaining labelled centres the
-allowed parameter set is the complement of the hyperplanes
+allowed parameter space V is the complement of the hyperplanes
 
     a_i=0, a_i-a_j=0, a_i+a_j=0.                             (9)
 
-It is path connected: generic complex polygonal lines, detoured around the
-finitely many intersections on each chosen line, join any two points.
-Choose a piecewise smooth compact path from the given data to distinct
-strictly positive real centres, keeping the optional zero stationary.
-We do NOT assume a global ambient isotopy through every finite contact wall.
-Instead the following local construction supplies the required passage.
+It is path connected. It is NOT enough to join two points by an arbitrary
+path and invoke Section 2 in both directions: an action on the separated
+configuration has not been shown to extend across every reverse collision.
+Here we prove and use a smaller open set U with an ordinary ambient isotopy.
 
-At any parameter value choose small disjoint balls around its finite singular
-points, transverse boundaries, and normalization disks for every analytic
-branch there. The individual component affine motions give the one-branch
-isotopies in Section 2. To keep the fixed ball, correct the moving boundary
-in its transverse collar: a vector field tangent to the smooth branch collar
-can cancel the normal boundary velocity, since the branch is transverse to
-the boundary. Extend this field off the collar and leave the intrinsic germ
-unchanged. Integrating supplies an isotopy of the fixed ball pair. For small parameter variations no new branch enters
-or leaves a ball; each singular branch keeps its one intrinsic singularity
-and smooth disks remain smooth. At a multiple point the distinct branch
-disks persist separately. They may meet disks from other components in a
-different contact configuration. That is exactly what the local lemma allows.
+Remove first the hyperplanes a_i=-alpha*a_j and -alpha*a_i=a_j for nonzero
+centres. On the resulting open W, no component passes through an intrinsic
+singularity of another. The optional zero component has no such collision,
+since f_a(0)!=0 for a!=0. Thus a mutual intersection has y!=0.
 
-The boundary links vary by one labelled isotopy. On the compact exterior,
-all curve strata are smooth, embedded, disjoint, and away from singular
-points; their small motion extends by tubular vector fields. Combining with
-Section 4 gives the proper exterior isotopy. Hence Sections 2--3 apply at
-EVERY parameter value, even when a cusp of one component coincides with a
-multiple point or cusp of another, or several mutual contacts collide.
-Compactness of the parameter path supplies a finite subdivision into these
-local neighborhoods. This is an all-parameter proof, not a numerical search
-or a claimed finite enumeration of all singular configurations.
+For a pair put g_ij(x)=f_(a_i)(x)-f_(a_j)(x), with f_a from (6). Its degree is
+r+k-2, and its leading coefficient is
+
+    -k*(1+alpha)*(a_i^2-a_j^2)/2,
+
+a unit on V. After division by this coefficient its root scheme is finite
+over V. On the locus g_ij=0 in W all f values and all x-a, x+alpha*a are
+nonzero. At a nonzero varied centre a the derivative is
+
+    partial_a f_a = -k*(1+alpha)*a*f_a/((x-a)*(x+alpha*a)),   (11)
+
+which is nonzero there. Hence the universal pair incidence is reduced;
+in characteristic zero its generic polynomial in x is squarefree. More
+explicitly a repeated factor of g over the parameter fraction field would
+also divide every parameter derivative, contradicting (11) after clearing
+parameter denominators. The finite root scheme therefore has a proper closed
+branch locus in W. Removing it makes every pair intersection transverse:
+at y!=0 both curve equations have the same nonzero y derivative, and their
+x derivatives differ by the nonzero g'_ij.
+
+For three distinct components, the equations g_ij=g_il=0 have independent
+parameter derivatives in a_j and a_l, after choosing i to be the optional
+zero centre if it occurs. Both derivatives are nonzero by (11). Thus their
+incidence has dimension at most dim(V)-1. It is finite over its image in V,
+because it is a closed part of a pair root scheme. Its image is closed and
+proper. Remove these finitely many triple-incidence images as well. This
+constructs a nonempty Zariski open U in V on which every mutual intersection
+is a transverse double point, disjoint from all intrinsic singularities.
+All individual intrinsic germs remain the specified fixed types.
+
+The complement of a proper complex algebraic subset of affine space is path
+connected: a complex line through two allowed points cannot be contained in
+the bad set; on a generic pair of such lines its intersection with the bad
+set is finite, and small detours give a path. The same applies to U with
+one coordinate fixed at zero. Moreover U meets the open region of distinct
+positive real centres (and the optional zero), since a nonzero complex
+polynomial cannot vanish on an open real box. Thus there is a positive-real
+endpoint a'' in U where the reviewed ordered theorem applies.
+
+Now start with the GIVEN a in V, not assumed to lie in U. Choose a' in U
+sufficiently close to a. At a, take disjoint balls about all finite singular
+points, transverse boundaries, and normalization disks for all their analytic
+branches. Individual affine component motions give the one-branch isotopies
+in Section 2. To keep each ball fixed, correct the motion in its transverse
+boundary collar by a vector field tangent to the branch collar whose normal
+boundary velocity cancels the moving boundary; transversality supplies that
+field. Leave the intrinsic germ unchanged and extend the correction smoothly.
+For small parameter change no branch enters or leaves a ball. Singular
+branches retain their intrinsic germ and smooth disks remain smooth. On the
+compact exterior the embedded disjoint smooth strata have tubular isotopy;
+Section 4 supplies the proper tail. Sections 2--3 therefore transport the
+original marked covering from a to a' in this ONE outward step.
+
+Join a' to a'' by a piecewise smooth compact path entirely in U. Here the
+WHOLE curve has an ordinary proper ambient isotopy, constructed as follows.
+Near each intrinsic point, use its explicit component affine trivialization;
+no other component meets it. Near a mutual node use the two transverse curve
+equations as local coordinates. Their independent gradients solve for a
+smooth ambient velocity carrying both branches and the moving intersection.
+On a remaining smooth stratum solve its single normal-velocity equation.
+Patch these fields by a partition of unity: the required tangency equations
+are linear in the velocity, so they remain satisfied on the curve. Near the
+singular germs the prescribed smooth fields are retained. On the tails use
+Section 4 and match in a compact collar. All velocities are bounded outside
+a compact region and smooth inside it, so the flows exist for the compact
+path interval. Finitely many parameter neighborhoods suffice. No projection-
+critical-value separation is needed; two distinct nodes may share an x-value.
+
+Transport the ENTIRE covering and its markings by this proper isotopy from
+a' to a''. Connectivity, local orbit types and the ledger (5) are unchanged.
+There is no second singular splitting and no unsupported reverse-wall step.
+This treats every initial finite collision permitted by V without asserting
+a global isotopy through that collision. The arguments using finite schemes,
+nonzero derivatives and compact paths are universal in r,k,h and the stated
+complex parameters, not consequences of a bounded enumeration.
 
 ## 6. Reviewed endpoint and source contradiction
 
@@ -367,7 +425,8 @@ the unreviewed maximal-etale-enlargement theorem are NOT inputs.
 
 Fresh review must reconstruct the path in the boundary stabilizer, collar
 extension, orbit connectivity and actual gluing, retained-cycle marking,
-defect conservation, shrinking-tail vector field, finite path subdivision,
+defect conservation, shrinking-tail vector field, reduced finite incidence
+and the one-way genericization/equisingular path,
 and composition with the reviewed endpoint. The checker cannot certify these
 geometric assertions. The author does not certify independent review,
 a repository-wide gate, Lean, or full JC2 coverage.

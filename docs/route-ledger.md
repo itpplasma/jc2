@@ -16,9 +16,40 @@ The ordered tied-infinity multicore theorem was independently rechecked after an
 
 Route A also has two reviewed scoped results. `C_20260921_CA_SEPARATED_TRACE_SATURATION` identifies the divisorial different/index dictionary and proves the old finite multibranch all-order containments are already saturated under C/126 separation, so increasing `k` there is retired as a discovery tactic. `C_20260921_CA_TWO_TRACE_ENDPOINT` proves that, with one missing residue-one prime of normal index `a`, regularity of `Tr(x^a)` and `Tr(y^a)` forces the inverse. The source-global trace-regularity producer remains OPEN.
 
-BP22 adds one new author calculation, `research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md`. It retains all slack in the weighted source-capacity derivation and shows that the `I=Lambda=1` equality sector forces `J_i=e_i-1` on the unique intrinsically singular component, hence one residue-one missing prime over that component. Global one-prime follows only in the irreducible case. This gives a precise conditional handoff to the reviewed two-trace endpoint; it does not prove trace regularity or exclude the equality sector. Fresh independent review is required.
+BP22's exact slack calculation is now independently passed in
+`BP22-6e6ff82e/review-luna-277a0a5e/review.md`. It retains all slack in the
+weighted source-capacity derivation and shows that the `I=Lambda=1` equality
+sector forces `J_i=e_i-1` on the unique intrinsically singular component,
+hence one residue-one missing prime over that component. Global one-prime
+follows only in the irreducible case; zero-weight points remain unconstrained.
+This gives a precise conditional handoff to the reviewed two-trace endpoint;
+it does not prove trace regularity or exclude the equality sector.
+
+The T123 cap-polar audit
+`T123-GLUING/review-cap-polar-91d308ba/review.md` independently passes the
+arbitrary cyclic-quotient germ inequality
+`H<=A*kappa+1`, `e<=L*kappa+(L-1)/A`, and its nodal bounds, at the exact
+local cap contract. The fixed-`(p,q)` bounded-loss source-degree bound remains
+conditional on author-level whole-Seifert quotient/collar/cap interfaces.
+The same audit passes the fixed-branch all-index growing-loss finite-germ
+control, showing that local branch data plus scalar cap compatibility cannot
+give a uniform loss bound. Universal source applicability, growing-loss
+control and T123 gluing remain open.
 
 The marked-Orevkov active-support work is retained as an AUTHOR candidate for a third mechanism: build a marked quotient carrying the same original action and a complete generating tuple, then consume the original support budget. It is not yet a reviewed source theorem and does not cover singular active branches, tied infinity or arbitrary complete divisors.
+
+## Acquisition repair audit, 21 September 2026
+
+Fresh review `ACQ-repair/review-luna-f8cf0a39/review.md` passes the direct
+Theorem A0 consumer and the conditional H1--H9 acquisition theorem, including
+the corrected C/31 multibranch retained-set inclusion, actual monic affine
+fibre surjection, full disk-chain interface, both connector paths in the same
+bundle and the own-bundle fibre-to-core inclusion. It does not produce those
+hypotheses universally. CC-transport still needs a smooth proper disk
+embedding or explicit ambient isotopy; a merely continuous disk family is
+insufficient. The C/293 row also needs its transported cusp stem separated
+from the constant overlap path. A4 remains valid at reviewed real-ray scope,
+C/297 is A0-only, and C/300/cycles/R1-nofold remain count-only or noninstances.
 
 ## AB4 endpoint control and source-frame proposals, 21 September 2026
 
@@ -5577,3 +5608,16 @@ still to prove those two trace regularities from the actual Keller source.
 Source shears show that the local ramification/different ledger alone cannot
 bound their pole orders. Tied dominant factors, higher residue degree and
 multiple missing primes remain outside the endpoint.
+
+The Astra follow-up
+`research/route-A-20260921/trace-regularity-51b82ecf-astra/` is author-level
+negative evidence, not a closure. For every `a>=2`, the polynomial map
+`(y,x^(a+1)y+x)` has the one-prime residue-one index-`a` boundary data,
+canonical order, regular exact volume primitive and scalar identity
+`mu-1=e=a`, but `Tr(x^a)=-a/U`. Its extra interior critical curve and image
+are both `C*`, so scalar Euler bookkeeping misses them. The author derives an
+all-index target residue functional whose first nonzero moment is
+`V^(a-1)`. Pending independent review, this blocks polynomiality plus the
+listed boundary/scalar/product-formula shortcuts and every fixed moment
+cutoff; the live producer must exploit the actual Keller absence of that
+interior critical divisor.

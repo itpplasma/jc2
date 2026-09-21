@@ -15,7 +15,15 @@ This checkpoint supersedes the older BP21 priority ordering where they conflict;
 5. **Treat same-action quotient transport as a third mechanism, not source replacement.** The marked-Orevkov active-support work is author-level: if its marked quotient really carries the SAME original source action and a complete generating tuple, the original source budget can be consumed without assigning a new Euler characteristic to a deformed source. Independent review of the marked boundary/LCP and proper-tail interfaces is required before use.
 6. **Coverage is by a union of valid sufficient mechanisms.** A complete proof need not finish every backup route. H_A, H_B, H_C and final coverage remain OPEN until every complete nonproper divisor is placed in a reviewed exclusion or a discharged residual. T123 stays a fallback unless it shortens a live primary implication.
 
-The accompanying strategy rationale is `docs/strategy-review-20260921-bp22.md`. The BP22 scalar checker passes 10,106 exact symbolic/rational/equality/mutation/input checks; this is not independent proof review, a repository gate, Lean verification, or universal source coverage.
+The source-pinned strategy rationale `docs/strategy-review-20260921-bp22.md`
+and its historical snapshots are now imported. Fresh Luna review of
+`BP22-6e6ff82e/source-budget-slack.md` passes the exact slack identity and
+`I=Lambda=1` equality classifier at the reviewed actual-source scope. It
+confirms one residue-one missing prime componentwise, and globally only for
+irreducible support; zero-weight points remain unconstrained and the two
+trace regularities remain OPEN. The 10,106 author checks and 12,312-case
+independent oracle support the algebra, not universal certificate existence,
+source realization, a repository gate, Lean verification or JC2.
 
 ## Checkpoint, preservation, and current correction
 
@@ -123,14 +131,24 @@ The C0 trace-zero closed-lift/multiplicative-trace-image boundary is unchanged.
 `handoff.md` supplies proposed graph/route-ledger entries, not a second graph;
 no existing reviewed status or unrestricted terminal verdict is promoted.
 
-**Active Codex handoff:** Astra owns one bounded attempt at the displayed
-one-prime residue-one two-trace regularity implication, using the actual
-polynomial Keller source and the reviewed saturation/shear controls. It must
-either prove a genuinely source-global identity or return an exact hostile
-control; it may not assume trace regularity or reopen the saturated all-k
-test. Fresh Luna reviews separately own the ready author packets
-`R1-no-fixed-sheet/` and `source-equality-04b870fa-astra/global-line-reduction.md`.
-These reviews do not duplicate Fable's still-active ACQ repair.
+**Codex/Astra result:** `trace-regularity-51b82ecf-astra/` does not prove the
+two-trace producer. It supplies an all-degree whole-plane polynomial control
+`F=(y,x^(a+1)y+x)` with one residue-one index-`a` missing line, correct
+canonical/exact-volume/scalar Euler data, but `Tr(x^a)=-a/U`. Its sole Keller
+failure is a disjoint interior critical `C*`, invisible to the scalar Euler
+ledger. The exact target-moment residue vanishes through total degree `a-2`
+and first detects the defect at `V^(a-1)`. Thus polynomiality, boundary class,
+exact volume, scalar Euler balance, product formula and any fixed moment cutoff
+do not force regularity. This is AUTHOR evidence pending fresh review; the
+actual Keller implication remains OPEN and must use the global absence of the
+interior critical divisor in a stronger way.
+
+**Active review handoff:** fresh Luna audits now own this all-degree trace
+countercontrol, the author R1 packet
+`source-equality-04b870fa-astra/boundary-retained-f08caaf8/`, and the author
+marked same-action complex transport in
+`UNION-CORE/marked-orevkov-c00b3ee8-astra/`. Review the exact source/action,
+cap and infinity adapters separately; none is promoted by presence on main.
 
 ## 1. What one complete proof still needs
 
@@ -155,9 +173,14 @@ outputs land under `research/unblock-round-20260920/torsion/workers-20260921/`
   `research/big-picture-20260921/BP21-ea118a91/review-bp21-01-e1-gate-fable-20260921.md`
   and independently agrees with Luna's scoped PASS.
 - Priority 2: repair the failed universal acquisition / no-stalling packet
-  (`ACQ-no-stalling/`). Preserve its valid conditional consumer, add the
-  multibranch/source-fibre/path hypotheses listed above, and separate direct
-  `H=G` certificates from actual disk-chain instances before fresh review.
+  (`ACQ-repair/`). Fresh Luna review validates Theorem A0, the conditional
+  H1--H9 acquisition theorem, the repaired C/31 multibranch inclusion,
+  affine fibre surjection, disk-chain interface and own-bundle fibre-to-core
+  inclusion. It still returns REPAIR: CC-transport must require a smooth
+  proper disk embedding/ambient isotopy, not merely a continuous disk family,
+  and the C/293 row must distinguish its constant overlap path from the
+  transported stem ending in the cusp ball. The universal H1--H10 producer
+  remains OPEN; preserve A4 at reviewed scope and C/297 as A0-only.
 - Priority 3 (BP21-02): no-fixed-sheet weakening on the two-critical A6 and
   (3,8) A2+A8 survivors (`R1-no-fixed-sheet/`). Fresh Luna review passes the
   one-bad counting theorem and its exact residue-one/divisibility conclusion.
@@ -329,7 +352,7 @@ is a source consumer, not a universal based-core producer.
 
 **Coverage and independent review.** Fable's `research/final-assembly-20260921/` retains the complete-divisor coverage tree, multibranch consumer, conditional assembly and source-interface duties. Preserve the fresh reconstruction of `C/one-fibre-source-saturation-unions-20260921.md` and the cross-lane Fable single-cap task in `research/frontier-parallel-20260921/T123-crosslane-fable-20260921/`. The exact predecessor PLAN records frozen blobs and historical handoffs; use current reviews when they supersede an old header.
 
-**T123.** The independent owner retains `research/frontier-parallel-20260921/T123/` and incoming `T123-GLUING` packets. The latest multi-Puiseux correction falsifies a first-pair degree shortcut; one-pair finite-axis/polar consequences must retain their actual germ, same-prime cap and source hypotheses. The newly pulled `T123-GLUING/polar-tail-ea118a91-astra/` arbitrary-germ cap-polar bound, nodal corollary, bounded-loss degree bound and growing-loss control are AUTHOR-PROOF pending a fresh Luna audit now owned by Codex. Review the actual quotient/collar/cap adapter separately from the local inequality and global scalar composition. Universal gluing remains OPEN. Consume a local result only when it shortens an active primary implication; do not divert the primary programme to finish every fallback. B0/RNS remain parked except for a genuinely new source-global mechanism.
+**T123.** The independent owner retains `research/frontier-parallel-20260921/T123/` and incoming `T123-GLUING` packets. The latest multi-Puiseux correction falsifies a first-pair degree shortcut; one-pair finite-axis/polar consequences must retain their actual germ, same-prime cap and source hypotheses. Fresh Luna review passes the `polar-tail-ea118a91-astra/` arbitrary-germ cap-polar inequality and nodal corollary at their exact local contract, and passes the fixed-`(p,q)` bounded-loss degree bound only conditionally on the author-level whole-Seifert quotient/collar/cap interfaces. It also passes the all-index fixed-branch growing-loss finite-germ control, which proves that local branch plus scalar cap data cannot yield a uniform loss bound. Universal source/cap applicability, the genuinely growing-loss regime, gluing and JC2 remain OPEN. Consume a local result only when it shortens an active primary implication; do not divert the primary programme to finish every fallback. B0/RNS remain parked except for a genuinely new source-global mechanism.
 
 ## 4. Execution, integration, and terminal criterion
 

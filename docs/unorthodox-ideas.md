@@ -10,7 +10,7 @@ This section is newer than BP21. `PLAN.md` alone schedules work; statuses come f
 
 ### BP22-01. Keep every source-budget slack
 
-**Status: AUTHOR-PROOF; independent review pending.** From the reviewed full-germ source identity and the original-source point equalities, define
+**Status: INDEPENDENT-PASS-WITH-SCOPE.** From the reviewed full-germ source identity and the original-source point equalities, define
 
     Lambda = sum_y lambda_y,
     s_i = sum_y lambda_y b_(y,i) - (1+I_i),
@@ -25,7 +25,7 @@ Under the certificate sign conditions every summand is nonnegative. This recover
 
 ### BP22-02. Equality forces a one-prime component
 
-**Status: AUTHOR-PROOF; independent review pending.** At `I=Lambda=1` with the certificate signs, every other slack vanishes. Since exactly one component has `I_i=1`, it satisfies `J_i=e_i-1`, hence
+**Status: INDEPENDENT-PASS-WITH-SCOPE.** At `I=Lambda=1` with the certificate signs, every other slack vanishes. Since exactly one component has `I_i=1`, it satisfies `J_i=e_i-1`, hence
 
     e_i-J_i = sum_(missing primes over C_i) f_j = 1.
 
@@ -46,6 +46,19 @@ Therefore that component has exactly one missing prime of residue degree one. Fo
 ### BP22-06. Coverage by union of mechanisms
 
 **Status: strategy, not theorem.** For each complete-divisor stratum, record one of: reviewed direct source exclusion; reviewed actual based/no-fixed-sheet geometry; reviewed same-action quotient exclusion; exact equality residual; or genuinely unhandled producer. Completion requires the union to cover all sources, not simultaneous completion of every optional route. No probability, commit count or percentage of examples is evidence of universal closure.
+
+### BP22-07. Detect the missing Keller premise, not another scalar shadow
+
+**Status: AUTHOR countercontrol; review pending.** The whole-plane family
+`F=(y,x^(a+1)y+x)` has one residue-one missing prime of index `a`, the expected
+boundary canonical order, a regular exact volume primitive and the scalar row
+`mu-1=e=a`, yet `Tr(x^a)=-a/U`. A disjoint interior critical `C*` is the sole
+Keller failure and contributes zero Euler characteristic. Its exact target
+moment functional vanishes through degree `a-2` and detects the defect first
+at `V^(a-1)`. A viable Route-A producer must therefore use the global
+constant-Jacobian/no-interior-critical-divisor condition in a way not reduced
+to divisor class, scalar Euler balance, product formula or a fixed moment
+cutoff.
 
 ## BP21: big-picture synthesis
 
@@ -163,7 +176,7 @@ Complete text and provenance: [verbatim predecessor ledger](history/unorthodox-i
 | --- | --- | --- |
 | U21-01 | Actual pure braid at six-sheet endpoint | Required negative control; no label-only repair |
 | U21-02 | Separate exceptional-parameter consumers | Complete: C/267 excludes `5/64`, BP21-01 excludes `31/1728`, and independent review passes both the `mu=5` reduction and direct rectangle exclusion for the conjugate complex pair, all at complete irreducible actual-source scope |
-| U21-03 | Controlled-conjugation subgroup growth | Focused review passes the disjoint-disk simultaneous-event repair, so ordered tied-infinity acquisition now covers all distinct nonnegative real centres in the displayed family. Universal ACQ remains OPEN |
+| U21-03 | Controlled-conjugation subgroup growth | Focused review passes the ordered simultaneous-event repair and the separate ACQ audit validates the conditional A0/H1--H9 consumer. Universal ACQ remains OPEN: CC-transport still needs smooth ambient-isotopy data and no all-member H1--H10 producer exists |
 | U21-04 | Regional groups for cyclic dependencies | BP21-04 proposes actual overlap credit |
 | U21-05 | Tube invariance of surviving fixed sheets | Alternative to full generation; still OPEN |
 | U21-06 | Legal generic projection with full braid data | Data, not automatic acquisition order |
