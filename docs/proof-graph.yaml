@@ -1,5 +1,5 @@
 metadata:
-  version: r35-live-20260921
+  version: r36-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
   coordinator_base: 4c4a229e94365df17a5810fc6cc68db30ef7fcd9
@@ -485,6 +485,65 @@ nodes:
   files:
   - research/frontier-global-20260920/C/211-marked-spider-support.md
   - research/frontier-global-20260920/C/212-luna-review-spider-support.md
+
+- id: C_20260921_BALANCED_TRIGONAL_GEOMETRY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: C/215 normal form and C/217 residual singularities
+  statement: For every k>=1, a degree-(3,3k+1) polynomial parametrization with two distinct finite A_(2k) singularities is polynomial-target equivalent to the real iterated cubic (p,F_k); this canonical curve has exactly those two cusps and k ordinary nodes, with no node preimage in the normalization interval (0,1).
+  result: Repeated division by p' gives the whole-stratum normal form. A second-order differential equation excludes tangencies and triple collisions uniformly; the exact integral difference supplies the real corridor.
+  boundary: Not a classification of asymmetric cusp orders, all trigonal curves, nonprimitive infinity or reducible unions. No degree cutoff or finite enumeration is used.
+  files:
+  - research/frontier-global-20260920/C/214-balanced-trigonal-normal-form.md
+  - research/frontier-global-20260920/C/215-luna-review-balanced-trigonal-normal-form.md
+  - research/frontier-global-20260920/C/216-iterated-cubic-node-theorem.md
+  - research/frontier-global-20260920/C/217-luna-review-iterated-cubic-node-theorem.md
+
+- id: C_20260921_REAL_TRIGONAL_CORRIDOR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/219-luna-review-real-trigonal-corridor.md
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: A real trigonal polynomial curve with two unibranch critical images, otherwise ordinary nodes, and no node preimage in (0,1) has jointly generating endpoint local groups with one common retained test and is excluded as a complete nonproper divisor for mu>1.
+  result: Every corridor node involves the outer two sheets. Their supported half-detours preserve the middle stem and their actual commuting node relation preserves the common frame. Euler gives 1=n0+n1-d but generation gives n0+n1<=d.
+  boundary: No arbitrary-complex wiring assertion, additional nonproper components or isolated target-group fingerprint is consumed. Reality and the actual smooth normalization corridor are essential.
+  files:
+  - research/frontier-global-20260920/C/218-real-trigonal-corridor.md
+  - research/frontier-global-20260920/C/219-luna-review-real-trigonal-corridor.md
+
+- id: C_20260921_BALANCED_TRIGONAL_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/223-luna-balanced-trigonal-dependency-closure.md
+  depends_on:
+  - C_20260921_BALANCED_TRIGONAL_GEOMETRY
+  - C_20260921_REAL_TRIGONAL_CORRIDOR
+  statement: For every k>=1, the whole degree-(3,3k+1) two-finite-A_(2k) stratum is excluded as the complete irreducible nonproper divisor of a polynomial Keller map of generic degree mu>1.
+  result: The lawful complex target automorphism produces the real canonical model on the same original source. All node contributions cancel in the source Euler identity, independently of k.
+  boundary: C223 closes the two geometry-review prerequisites and the actual-source composition for mu>1. This is one infinite template, not universal source coverage or a finite final case list; additional nonproper components are not covered.
+  files:
+  - research/frontier-global-20260920/C/220-balanced-trigonal-source-composition.md
+  - research/frontier-global-20260920/C/221-luna-final-balanced-trigonal-composition.md
+  - research/frontier-global-20260920/C/223-luna-balanced-trigonal-dependency-closure.md
+
+- id: C_20260921_PARITY_SPECTRAL_TEMPLATE_REDUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/222-luna-review-parity-spectral-template.md
+  statement: A finite nonnegative integral square matrix with odd determinant and bipartite adjacency spectral radius at most two has every graph component of type A_(2k), E6 or E8. A mod-two homology basis on a one-boundary surface supplies the parity input.
+  result: The all-size graph classification includes exclusion of the spectral-radius-two equality cases and allows disconnected graphs. Only section 1 and the mod-two surface input in section 2 are independently reviewed here.
+  boundary: Actual geometric spectral radius, filling, finite-to-infinity monodromy identification, connectedness and based marked-source production remain open. A finite regression is not the proof; this does not exclude a new Keller sector by itself.
+  files:
+  - research/frontier-parallel-20260921/UNIFORM/parity-spectral/01-parity-spectral-template-theorem.md
+  - research/frontier-global-20260920/C/222-luna-review-parity-spectral-template.md
+
+- id: C_20260921_NODAL_CYCLE_INTEGRAL_BASIS
+  status: AUTHOR-PROOF
+  review: pending
+  statement: For a connected polynomial regular fibre whose first Betti number equals the total number of selected finite nodes, the transported node cores form an integral homology basis by vanishing-cycle direct-summand saturation.
+  result: The proposed Neumann--Norbury import supplies the parity input for the two-nodal-fibre pencil under its separately assumed genus and puncture calculation, without asserting trivial infinity monodromy.
+  boundary: Primary-import applicability and saturation require fresh review. C211 sections 2--3 remain author scope; C212 reviews only section 6. No geometric spectral bound, connectedness or marked-source producer follows here.
+  files:
+  - research/frontier-parallel-20260921/UNIFORM/parity-spectral/03-integral-vanishing-cycle-basis.md
 
 - id: C_20260921_NODAL_SPIDER_GEOMETRIC_PRODUCER
   status: OPEN
@@ -10733,6 +10792,7 @@ nodes:
   - C_20260921_MISSING_BRANCH_SEPARATION
   - C_20260921_TWO_A4_SEPTIC_EXCLUSION
   - C_20260921_CUSP_A4_QUINTIC_EXCLUSION
+  - C_20260921_BALANCED_TRIGONAL_EXCLUSION
   statement: >-
     Exclude every remaining primitive irreducible component with higher,
     multiple or otherwise nonstandard nonordinary intrinsic singularities,
@@ -10750,8 +10810,10 @@ nodes:
     interfaces. The full affine (3,7) two-finite-A4 stratum and the finite
     A2+A4 degree-(3,5) stratum are now excluded for nontrivial Keller sources
     by C203--210/C213 using polynomial normal forms and original-source
-    Euler. Other torsion/37 examples remain scoped candidates, not a
-    universal coverage theorem.
+    Euler. C214--223 extends this to the whole balanced (3,3k+1),
+    two-A_(2k) family by one normal form, ODE and real-corridor theorem
+    for all k>=1. Other torsion/37 examples remain scoped candidates,
+    not a universal coverage theorem.
   boundary: >-
     Higher or multiple E6, higher flexes, exceptional moduli and other
     nonlinear strata remain. Generic or fixed-p certificates do not establish

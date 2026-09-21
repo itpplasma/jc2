@@ -84,8 +84,10 @@ Current division within the primary route:
   but the universal-space/member interfaces need their own review.
   Codex/Sol's torsion/37 intake has closed the complete irreducible (3,5)
   finite A2+A4 and (3,7) two-finite-A4 sectors at the reviewed source scopes
-  (C/203--210, C/213). Its next bounded intake is the general real trigonal
-  node-free-interval adapter; the complex-wiring extension is not proved.
+  (C/203--210, C/213). Codex now owns the all-k balanced trigonal
+  (3,3k+1), two-A_(2k) normal form, residual-node ODE and real-corridor
+  source composition (C/214--221); these replace larger-degree enumeration
+  of that template. The arbitrary-complex wiring extension is not proved.
   Fable retains wider geometry enumeration and classification; do not
   duplicate these completed marked-source calculations.
 - **T123:** own the actual source-end gluing residual after the Seifert,
@@ -161,6 +163,15 @@ The local/free-model discovery fanout remains disabled. Do not restart its
 queue, services or remote jobs as a side effect of these assignments.
 
 ## Low-trust breadth and computational trust
+
+Enumeration is a discovery/falsification instrument, not the primary
+termination strategy. After the current r=3,4 batches, every proposed
+continuation must name the uniform theorem, finite-template assertion or
+source-forcing mechanism it tests, and the evidence that would stop or
+change that test. Do not raise degree/index cutoffs merely to produce more
+groups. A finite list of combinatorial singularity profiles does not remove
+continuous moduli or prove a source-to-profile coverage theorem. Prefer a
+single all-parameter proof once a structural pattern is identified.
 
 Keep `/usr/bin/opencode` and configured local/cloud routes parked in this
 review phase; credentials remain owner-only and non-hosted routes use isolated

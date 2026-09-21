@@ -33,6 +33,13 @@ The live C geometry is now concentrated in three residual classes:
 - **reducible nongraph components and their infinity/contact trees**, where
   C/186--187 explicitly blocks a naive constant-infinity deformation.
 
+These are finite categories of missing theorems, not a proved finite final
+case list. Degrees and continuous moduli remain unbounded. After the current
+r=3,4 batches, further enumeration must test a named uniform classification,
+finite-template claim, or source obstruction; increasing cutoffs alone is
+not a primary task. A source-universal theorem may bypass classification
+entirely. No global degree bound or exhaustive finite template list is known.
+
 The T123 lane is a genuinely separate fallback. Its author-level retained-deck,
 joint boundary and Seifert-twisting obstructions narrow the source end, but the
 universal gluing/source-realization implication is still open. B0 remains
@@ -437,11 +444,20 @@ generic infinity (C/145--146).
    The derivative normal form derives the two additional nodes; exact real
    paths supply the common retained test. Fresh final composition discharges
    source applicability and the degree-one edge case, without a group fingerprint.
-   Codex/Sol
-   also tests a uniform real trigonal, node-free-interval producer. The
+   C/218--219 now pass the real trigonal corridor producer, allowing
+   arbitrarily many outer-sheet nodes along the projection interval. The
    proposed unrestricted complex-wiring extension is withdrawn: van Kampen
    monodromy relations alone do not construct a simultaneous disk-adapted
    basis or its common retained test. Fable retains the wider enumeration.
+   C/214--217 now independently pass the all-k balanced (3,3k+1),
+   two-finite-A_(2k) normal form and residual-node theorem. Repeated
+   D=(1/p')d/dt gives one real iterated-cubic model; an ODE rules out
+   residual tangencies/triples and an exact sign integral supplies the
+   corridor. C/220--221 composes the complete-divisor source exclusion;
+   C/223 independently closes its dependencies for every k>=1 and mu>1.
+   Stop enumerating this
+   balanced template. Higher asymmetric and nontrigonal configurations
+   remain outside the theorem; no universal degree bound follows.
 
 2. **Special-infinity / nonordinary m'>1 — Fable primary, Codex bounded
    source-side assists.** C/145--146 closes the ordinary birational generic-
@@ -479,6 +495,20 @@ generic infinity (C/145--146).
    marking producer. Codex investigates the separate connectedness/filling
    and infinity-monodromy inputs needed for broader geometric coverage;
    an unbased incidence graph is not the required marked producer.
+   The parallel parity-spectral packet now passes C/222 review for its
+   all-size graph theorem and mod-two surface input: only A_(2k), E6 and
+   E8 components survive odd determinant and geometric spectral radius<=2.
+   This does not supply those inputs from a polynomial pencil. In
+   particular, finite nodal critical values must be connected to ALL
+   irregular-value monodromy and the actual infinity open book before
+   treating their two multitwists as the full monodromy. Filling and
+   exact based node words remain separate requirements; no universal
+   nodal-pair classification is promoted.
+   The incoming parity-spectral/03 offers a sharper AUTHOR basis adapter:
+   selected finite node cores are a direct summand, and equality of total
+   node count with b1 forces integral saturation without assuming no
+   infinity contribution. Fresh Luna checks its exact Neumann--Norbury
+   imports; even if it passes, the geometric spectral/marking gap remains.
 4. **Universal T1/T2/T3 gluing residual — independent T123 lane.**
    T123/01--04 give author Seifert twisting, lifted-cover, retained-deck and
    simultaneous boundary/Euler obstructions; C/126 independently supplies
