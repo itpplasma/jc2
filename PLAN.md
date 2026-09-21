@@ -209,6 +209,12 @@ shears (or no independently reviewed universal-space cyclicity consumer).
 C/301 now reviews that cyclicity consumer: every protected non-shear direction
 does exclude the complete irreducible member. The remaining prompt-3 geometry
 is therefore precisely the protected-rigid case `W subset C[p]`.
+C/304 makes that residual explicit: protected directions form a finite
+dictionary with a conductor matrix, of multiplier-independent width at fixed
+Chau slope. Moreover `s>=2 deg(p)` forces `W=span(1,p)` universally, so the
+protected-cyclicity mechanism cannot close that cone. Prompt 3 must now couple
+the full-rank matrix case to a different source obstruction; more protected-
+direction searches inside the silent cone are retired.
 
 The target is now one of the following, in order:
 

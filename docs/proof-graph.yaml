@@ -1,8 +1,8 @@
 metadata:
-  version: r49-live-20260921
+  version: r50-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  coordinator_base: 7a7100a6a9dc0db6a4df101a8e2d07250be8cbf1
+  coordinator_base: 41532917b16521abec3a52a961457b4fe781907d
   integration_note: docs/route-ledger.md
   ruling: PLAN.md
   work_allocation: AGENTS.md
@@ -11388,6 +11388,7 @@ nodes:
   - C_20260921_INFINITY_PROTECTED_CONDUCTOR_ADAPTER
   - C_20260921_INFINITY_PROTECTED_CYCLICITY
   - C_20260921_DEEPEST_WEIGHTED_FOREST_CONTROL
+  - C_20260921_PROTECTED_DIRECTION_DICTIONARY
   statement: >-
     Exclude nonprimitive m'>1 components outside the reviewed ordinary
     birational generic-infinity locus, including special-infinity,
@@ -11425,6 +11426,9 @@ nodes:
     C/303 proves that simple-tangency edges are not universally available in
     the fixed actual projection and replaces them by a conditional
     ramification-weighted disk-absorption lemma.
+    C/304 gives an exact finite protected-direction dictionary and conductor
+    matrix. It also proves that the whole cone s>=2 deg(p) is protected-rigid,
+    so C/301 is necessarily silent there.
   boundary: >-
     Special infinity, nonordinary m'>1, nonbirational interactions and the
     r=1 wall remain open. Deepest-level vanishing does not itself force an
@@ -11502,6 +11506,31 @@ nodes:
   - research/frontier-global-20260920/C/check_infinity_protected_20260921.py
   - research/frontier-global-20260920/C/check_parallel_profile_20260921.py
   - research/frontier-global-20260920/C/301-luna-review-infinity-protected-cyclicity.md
+
+- id: C_20260921_PROTECTED_DIRECTION_DICTIONARY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/304-luna-review-protected-direction-dictionary.md
+  depends_on:
+  - C_20260921_INFINITY_PROTECTED_CONDUCTOR_ADAPTER
+  statement: >-
+    The infinity-protected space has an exact finite direction dictionary and
+    conductor-matrix description. For fixed reduced Chau slope its size is
+    independent of the multiplier, and for s>=2 deg(p) it contains only the
+    shear directions 1,p.
+  result: >-
+    W_infinity intersect C[p]=span(1,p); all further candidates are
+    H_j=Pol(p^j/q^(j-1)) with j(s-n)<s, and W/span(1,p) is the kernel of the
+    explicit finite conductor matrix. The nodal family
+    (t^2,t^(2k+1)+t) shows protected rigidity need not mean heavy geometry.
+  boundary: >-
+    Exact reduction and route-scope theorem only. It does not exclude
+    conductor-matrix-full-rank members; throughout s>=2n the protected
+    cyclicity mechanism is universally silent and another source theorem is
+    required.
+  files:
+  - research/frontier-global-20260920/C/protected-direction-dictionary-20260921.md
+  - research/frontier-global-20260920/C/check_protected_direction_dictionary_20260921.py
+  - research/frontier-global-20260920/C/304-luna-review-protected-direction-dictionary.md
 
 - id: C_20260921_DEEPEST_LEVEL_EXACT_CONTROLS
   status: INDEPENDENT-PASS-WITH-SCOPE
