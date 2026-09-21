@@ -2,7 +2,7 @@
 metadata:
   date: '2026-09-21'
   author: GPT-6 Astra Pro
-  last_source_main: aa89ceff2ecbc72a733a1150f559880c31f4b004
+  last_source_main: 997aac4b435751bc03eb197dd362a5effc660a9c
   initial_source_main: 565e2826a7e4aec5827d47ee44f35b9f5d982eca
   terminal_status: OPEN
   canonical_graph: docs/proof-graph.yaml

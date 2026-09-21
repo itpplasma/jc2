@@ -1,8 +1,8 @@
 metadata:
-  version: r45-live-20260921
+  version: r46-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  coordinator_base: ce79c9412b6c104ab63fe089b5d95cc3a96da179
+  coordinator_base: 70ce200e2245df4efee33012b6b126dbb4f0937b
   integration_note: docs/route-ledger.md
   ruling: PLAN.md
   work_allocation: AGENTS.md
@@ -11228,8 +11228,8 @@ nodes:
   - research/frontier-global-20260920/C/285-luna-review-heavy-r1-tube-frame-repair.md
 
 - id: C_20260921_ALL_COPRIME_CANONICAL_RIGIDITY
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/290-luna-review-all-coprime-canonical-rigidity.md
   depends_on:
   - C_20260921_NONORDINARY_FIXED_PROFILE_MEMBER_ADAPTER
   - C_20260921_CONDUCTOR_DELTA_SOURCE_FLOOR
@@ -11240,26 +11240,29 @@ nodes:
     group hypothesis. Hence any nonabelian survivor is canonical rigid R1 and
     satisfies delta_bad>=s-1-floor((s-1)/r).
   result: >-
-    The candidate replaces the old pair/triple monodromy split by a generic
+    The reviewed theorem replaces the old pair/triple monodromy split by a generic
     parallel-slice argument: persistent finite triple concurrence is ruled out
     by the fixed local profile/birationality constraints; Oka--Sakamoto gives
     the marked parallel-factor product; actual block-moving loops fuse the
     normal commuting factor images, making the universal group cyclic.
   boundary: >-
-    AUTHOR only. Independent review must check the no-persistent-triple
-    analytic profile argument, natural marked product/Hopfian step, actual
-    block-fusion loops and unchanged C/265--266 member transfer. It does not
-    exclude rigid R1, special/noncoprime infinity or reducible supports.
+    Scoped to the canonical coprime irreducible family and the reviewed
+    C/265--266 transfer. It does not exclude rigid R1, special/noncoprime
+    infinity or reducible supports. Projection-monodromy classification and
+    decomposable/exceptional projection enumeration are no longer needed on
+    this branch.
   files:
   - research/frontier-global-20260920/C/canonical-parallel-slice-rigidity-20260921.md
   - research/frontier-global-20260920/C/check_parallel_profile_20260921.py
   - research/frontier-global-20260920/C/projection-rigidity-integration-20260921.yaml
+  - research/frontier-global-20260920/C/290-luna-review-all-coprime-canonical-rigidity.md
 
 - id: C_20260921_HEAVY_R1_TUBE_FRAME_GENERATION
   status: OPEN
   review: pending
   depends_on:
   - C_20260921_HEAVY_R1_TUBE_FRAME_OBSTRUCTION
+  - C_20260921_UNIVERSAL_LOCAL_CORE_CONTROL
   statement: >-
     For every surviving complete irreducible node-plus-unibranch rigid-R1
     divisor, prove that the bad-point local groups whiskered through the SAME
@@ -11304,19 +11307,19 @@ nodes:
     unordered-triple hypothesis for every indecomposable projection. C/284--285
     gives the uniform source consumer: in one actual normal-tube frame the
     bad unibranch local groups share a retained fixed sheet and therefore
-    cannot jointly generate a nontrivial transitive action. The new all-coprime
-    canonical-parallel-slice theorem would remove the remaining decomposable
-    and exceptional projection split entirely, but is AUTHOR pending review.
+    cannot jointly generate a nontrivial transitive action. The independently
+    reviewed all-coprime canonical-parallel-slice theorem removes the remaining
+    decomposable and exceptional projection split entirely.
   boundary: >-
-    Two gates remain on the shortest path: independent review of the
-    all-coprime canonical-rigidity candidate, and the OPEN same-tube joint
-    generation producer. If the candidate passes, projection-monodromy
-    classification, decomposable/exceptional case enumeration and further
-    degree cutoffs are retired from the primary coprime route. Multibranch
-    bad points and special/noncoprime infinity stay separate.
+    The sole shortest-path gate at the node-plus-unibranch canonical coprime
+    scope is the OPEN same-tube joint-generation producer. Projection-
+    monodromy classification, decomposable/exceptional case enumeration and
+    further degree cutoffs are retired from this route. Multibranch bad points
+    and special/noncoprime infinity stay separate.
   files:
   - research/frontier-global-20260920/C/283-luna-review-indecomposable-conductor-dichotomy.md
   - research/frontier-global-20260920/C/canonical-parallel-slice-rigidity-20260921.md
+  - research/frontier-global-20260920/C/290-luna-review-all-coprime-canonical-rigidity.md
   - research/frontier-global-20260920/C/284-heavy-r1-tube-frame-repair.md
   - research/frontier-global-20260920/C/285-luna-review-heavy-r1-tube-frame-repair.md
 - id: C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER
@@ -11330,6 +11333,7 @@ nodes:
   - C_20260921_ONE_FIBRE_R2_SOURCE_EXCLUSION
   - C_20260921_DEEPEST_LEVEL_EXACT_CONTROLS
   - C_20260921_DEEP_SPECIAL_INFINITY_TANGENCY_CORRIDOR
+  - C_20260921_DEEPEST_ORDERED_CORRIDOR
   - C_20260921_DEEPEST_R3_NONCOPRIME_SCOPE_CONTROL
   statement: >-
     Exclude nonprimitive m'>1 components outside the reviewed ordinary
@@ -11357,13 +11361,17 @@ nodes:
     C/286 rejects torsion/42 section 6's advertised uniform r>=3 closure:
     total degrees m'*r,m'*s are noncoprime, so C/283 is inapplicable, and the
     reviewed member adapter excludes special infinity. The rank>=3 calculation
-    survives only as a conditional input.
+    survives only as a conditional input. C/293--294 adds a reviewed ordered-
+    corridor theorem and excludes the explicit deepest family
+    p=t^4+4t, q=t^6+6t^3+6t^2 (and its stated scaling family), even though no
+    affine projection supplies a one-step cluster.
   boundary: >-
     Special infinity, nonordinary m'>1, nonbirational interactions and the
     r=1 wall remain open. Deepest-level vanishing does not itself force an
     affine collapsed fibre. Universal coverage now needs a producer of actual
-    tangency corridors/local-generating cores or a different source
-    obstruction. C/119--125 scope repairs are mandatory.
+    ordered tangency forests/local-generating cores or a different source
+    obstruction. The existence of such forests for arbitrary deepest normal
+    forms is not proved. C/119--125 scope repairs are mandatory.
   files:
   - research/frontier-global-20260920/C/142-nonbirational-closedness.md
   - research/frontier-global-20260920/C/143-luna-review-nonbirational-closedness.md
@@ -11376,6 +11384,8 @@ nodes:
   - research/frontier-global-20260920/C/281-luna-review-deep-special-infinity-geometry.md
   - research/frontier-global-20260920/C/282-luna-review-deep-special-infinity-source.md
   - research/frontier-global-20260920/C/286-luna-review-deepest-uniform-r3.md
+  - research/frontier-global-20260920/C/293-deepest-ordered-corridor.md
+  - research/frontier-global-20260920/C/294-luna-review-deepest-ordered-corridor.md
 
 - id: C_20260921_DEEPEST_LEVEL_EXACT_CONTROLS
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -11439,9 +11449,36 @@ nodes:
   - research/unblock-round-20260920/torsion/42-deepest-special-infinity-normal-form.md
   - research/frontier-global-20260920/C/286-luna-review-deepest-uniform-r3.md
 
+- id: C_20260921_DEEPEST_ORDERED_CORRIDOR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/294-luna-review-deepest-ordered-corridor.md
+  depends_on:
+  - C_20260921_DEEPEST_LEVEL_EXACT_CONTROLS
+  - C_20260921_ONE_FIBRE_R2_SOURCE_EXCLUSION
+  statement: >-
+    An ordered tree of genuinely based smooth-tangency corridors adjoining
+    one new generic-fibre puncture at a time makes the initial local group
+    surject onto the affine complement.  The deepest family
+    p=t^4+4t, q=t^6+6t^3+6t^2 supplies a two-corridor realization.
+  result: >-
+    Exact collision and chord-separation calculations prove one cusp and
+    three nodes, disprove every one-step affine cluster, and construct two
+    actual vanishing corridors in one based frame.  The cusp local group is
+    therefore globally surjective, so C/267 excludes the complete divisor;
+    the stated scaling relation excludes its affine-equivalent parameter
+    family.
+  boundary: >-
+    The ordered-tree lemma is uniform only conditional on actual corridors.
+    This packet proves them for one affine-equivalence family, not for every
+    deepest special-infinity member or arbitrary m'.
+  files:
+  - research/frontier-global-20260920/C/293-deepest-ordered-corridor.md
+  - research/frontier-global-20260920/C/check_deepest_ordered_corridor.py
+  - research/frontier-global-20260920/C/294-luna-review-deepest-ordered-corridor.md
+
 - id: C_20260921_ROOTUNITY_CERTIFIED_MARKED_GENERATION
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/297-luna-review-rootunity-certified-marked-generation.md
   depends_on:
   - C_20260921_ROOTUNITY_TWO_MERIDIAN_CONTROL
   - C_20260921_REDUCIBLE_JOINT_GENERATING_CORE
@@ -11457,15 +11494,40 @@ nodes:
     van Kampen argument keeps the same based frame and adding further actual
     relations cannot destroy generation.
   boundary: >-
-    AUTHOR only pending fresh independent review of the Rouche-to-isotopy
-    bridge, braid convention, common-frame word deductions and source
-    composition. This is a bounded intersecting-union calibration, not
-    universal intersecting nongraph coverage.
+    Independently reviewed for the literal primitive-cube-root pair as a
+    complete divisor with mu>1. This is a bounded intersecting-union
+    calibration, not universal intersecting nongraph coverage.
   files:
   - research/frontier-global-20260920/C/rootunity-zvk-20260921/02-certified-marked-generation-and-source.md
   - research/frontier-global-20260920/C/rootunity-zvk-20260921/certify_paths.py
   - research/frontier-global-20260920/C/rootunity-zvk-20260921/check_marked_generation.py
   - research/frontier-global-20260920/C/rootunity-zvk-20260921/check_certificate_controls.py
+  - research/frontier-global-20260920/C/297-luna-review-rootunity-certified-marked-generation.md
+
+- id: C_20260921_UNIVERSAL_LOCAL_CORE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/296-luna-review-universal-local-core-control.md
+  depends_on:
+  - C_20260921_HEAVY_R1_TUBE_FRAME_OBSTRUCTION
+  statement: >-
+    Tube-aligned local groups need not generate even when the normalization
+    ramification tree is transitive; an ordered clean-corridor certificate is
+    sufficient, but existence of such a certificate remains a geometric
+    producer obligation.
+  result: >-
+    The exact polynomial curve (-5t^4-2t,4t^5+t^2) has actual S5 root action
+    while its tube-aligned cusp/node images lie in an S4 fixing one sheet,
+    refuting the overstrong all-connectors claim.  A B3 control likewise
+    refutes ramification-tree sufficiency.  The reviewed ordered-corridor
+    lemma preserves a valid conditional producer.
+  boundary: >-
+    This is a route-changing countercontrol plus conditional theorem. It does
+    not refute existential good connectors, does not produce corridors for
+    every rigid R1 curve, and does not discharge C/284--285.
+  files:
+  - research/frontier-global-20260920/C/295-universal-local-core-control.md
+  - research/frontier-global-20260920/C/check_universal_local_core_control.py
+  - research/frontier-global-20260920/C/296-luna-review-universal-local-core-control.md
 
 - id: C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -11488,16 +11550,18 @@ nodes:
     excludes every such complete union for mu>1, even with different q_i(b_i),
     arbitrary finite contacts and noncoprime degrees.
   boundary: >-
-    Sections 2--4.1 only are independently reviewed. The packet's missing-
-    prime normalization claims need repair: trivial other-branch monodromy
-    must be upgraded to the cyclic local model by an explicit purity/Kummer
-    lemma, with selected-orbit and local-partition qualifications. Universal
-    intersecting nongraph geometry still needs actual cores meeting the
-    weighted cost.
+    Sections 2--4.1 and the repaired section 5 are independently reviewed.
+    The latter proves the cyclic local model on each selected orbit component,
+    residue degree one for missing primes over immersed components, and the
+    exact pointwise orbit partition. Universal intersecting nongraph geometry
+    still needs actual cores meeting the weighted cost; no marked product
+    decomposition follows.
   files:
   - research/frontier-global-20260920/C/287-intersecting-union-source-core-budget.md
   - research/frontier-global-20260920/C/288-luna-review-intersecting-union-source-core-budget.md
   - research/frontier-global-20260920/C/289-luna-review-intersecting-union-section5.md
+  - research/frontier-global-20260920/C/291-intersecting-union-section5-repair.md
+  - research/frontier-global-20260920/C/292-luna-review-intersecting-union-section5-repair.md
 
 - id: C_20260921_REDUCIBLE_NONGRAPH_CONTACT_TREE_FRONTIER
   status: OPEN
@@ -11526,8 +11590,8 @@ nodes:
     closes EVERY pairwise-disjoint A1-normalized reducible divisor, so disjoint
     geometry is no longer live. C/278--279 shows retained/Euler data and
     normal generation alone do not force the needed based generation. The
-    certified root-unity packet now supplies an AUTHOR exact marked ZvK
-    generation/exclusion for the principal surviving control, pending review.
+    certified root-unity packet supplies an independently reviewed exact
+    marked ZvK generation/exclusion for the principal surviving control.
     C/287--288 removes the nodal restriction from the source core budget and
     independently excludes all simultaneous pure-power-coordinate unions,
     including distinct finite q-values and arbitrary contact.

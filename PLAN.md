@@ -71,29 +71,31 @@ removing the **first source-faithful open implication** on the shortest path to
 
 ### Gate 0: review the two shortest-path candidates immediately
 
-1. **All-coprime canonical rigidity.** Independently review
+1. **All-coprime canonical rigidity — PASSED at scoped review.** The independent
+   review is `C/290-luna-review-all-coprime-canonical-rigidity.md`. It audits
    `research/frontier-global-20260920/C/canonical-parallel-slice-rigidity-20260921.md`
-   now. Its author claim removes *all* projection-monodromy and
+   the author theorem, which removes *all* projection-monodromy and
    indecomposability hypotheses from the canonical nonrigid-to-cyclic
    implication at fixed coprime monic degrees. Split review into:
    no-persistent-triple/profile control; marked parallel-product theorem;
    actual block-fusion loops; unchanged C/265--266 member transfer.
-   **If it passes, retire the P/T monodromy classification,
-   decomposable/exceptional-projection split and further projection
-   enumeration from the primary coprime irreducible path.** C/283 remains
-   reviewed fallback/evidence. If it fails, repair only the first bad bridge
-   before reopening the older classification tree.
+   The P/T monodromy classification, decomposable/exceptional-projection split
+   and further projection enumeration are therefore retired from the primary
+   coprime irreducible path. C/283 remains reviewed fallback/evidence. The sole
+   live node-plus-unibranch coprime producer is now A below.
 
-2. **Certified root-unity intersecting pair.** Independently review
+2. **Certified root-unity intersecting pair — PASSED at scoped review.** The
+   independent review is `C/297-luna-review-rootunity-certified-marked-generation.md`.
+   It audits
    `research/frontier-global-20260920/C/rootunity-zvk-20260921/02-certified-marked-generation-and-source.md`
    now, including the rational Rouché-to-isotopy certificates, right Artin
    action/inverse convention, common based frame, finite word deductions and
-   C/273--274 source composition. A pass closes this important intersecting
-   control and validates the exact same-frame Zariski--van Kampen method; it
-   does **not** close arbitrary intersecting unions.
+   C/273--274 source composition. This closes the literal primitive-cube-root
+   intersecting pair and validates the exact same-frame Zariski--van Kampen
+   method; it does **not** close arbitrary intersecting unions.
 
-Do not launch parallel replacement theories while either review is pending;
-use review latency for the independent source tasks below.
+Both Gate-0 reviews have passed. Do not reopen their retired branches; work on
+the three source producers below.
 
 ### A. Coprime irreducible endgame: rigid R1 -> same-tube joint generation
 
@@ -107,7 +109,8 @@ same normal-tube connectors
         -> jointly generating local groups cannot act transitively for mu>1.
 ```
 
-The **first open implication** is therefore exact and geometric:
+The all-coprime canonical-rigidity theorem has passed review, so the **sole
+open implication at this scope** is exact and geometric:
 
 > For every surviving rigid-R1 complete irreducible curve, prove that the bad
 > unibranch local groups, whiskered by the SAME normal-tube connectors used by
@@ -116,12 +119,14 @@ The **first open implication** is therefore exact and geometric:
 Attack this with an actual based Zariski--van Kampen/contact-tree construction
 in that frame. Arbitrary generating connectors followed by independent
 rewhiskering are forbidden: C/285's S3 control disproves that inference.
+The reviewed C/295--296 control further disproves the stronger claim that
+every tube-compatible connector system generates, and shows that a transitive
+ramification tree alone is insufficient. The surviving target is existential:
+produce an ordered clean-corridor forest (or an equivalent same-frame core)
+from the actual curve geometry.
 Conductor weight alone is not generation. Do not spend primary effort on more
-degree enumeration, monodromy taxonomy or R2 examples. If the all-coprime
-canonical-rigidity candidate passes review, this same-frame generation theorem
-becomes the sole coprime irreducible source blocker at the reviewed
-node-plus-unibranch scope. Extend to multibranch bad points only when an actual
-surviving template requires it.
+degree enumeration, monodromy taxonomy or R2 examples. Extend to multibranch
+bad points only when an actual surviving template requires it.
 
 ### B. Deep special infinity: solve the actual N=m'r-sheet source problem
 
@@ -129,6 +134,10 @@ C/277 permanently retires the exact-power/nonbirational equivalence, contact
 equality and rank-r/triple shortcuts. Do not restore collapsed-fibre forcing:
 C/280--282 gives an exact deepest family with no collapsed affine projection,
 yet excludes it by a source-faithful simple-tangency corridor.
+C/293--294 adds a reviewed ordered-tree consumer and a second explicit deepest
+family requiring two genuine tangency corridors; it is excluded even though
+every one-step affine cluster fails. This validates ordered corridor forests
+as the uniform object, but does not produce them for every member.
 
 The target is now one of the following, in order:
 
@@ -173,9 +182,12 @@ first geometric application excludes every complete simultaneous pure-power-
 coordinate union `p_i=a+alpha_i(t-b_i)^r_i`, even with different `q_i(b_i)`,
 arbitrary finite contacts and noncoprime degrees. Use this weighted consumer,
 not the older nodal-only formulation, for new intersecting families. C/289
-finds a repairable but real gap only in the packet's separate missing-prime
-normalization claim; that claim is not used by the reviewed core budget or
-pure-power exclusion.
+found a gap in the packet's separate missing-prime normalization claim;
+C/291--292 repairs and independently reviews it. On each selected orbit
+component the local cover is cyclic Kummer, missing primes over immersed
+components have residue degree one, and the pointwise orbit partition has
+zero defect. This still supplies no marked product and no universal jointly
+generating core.
 
 ### D. Resource and stopping rules
 

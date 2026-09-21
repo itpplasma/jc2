@@ -57,7 +57,11 @@ convention in section 4. One can straighten the distinct real-coordinate
 configuration vertically before choosing this basis. Transport the basis
 back through the certified disjoint-disk isotopy to the actual roots.
 Every xi is a based positive meridian, not just a homology class.
-The basepoint and connectors are common to all four loops.
+The basepoint is the same fixed outer point of the fibre over X*=6/5 for all
+four loops, and the access arcs from that point to the six small root disks
+are the transported arcs of this single geometric basis.  Thus the basepoint
+and connectors are common to all four loops; no relation below uses an
+independently rewhiskered meridian.
 
 Here is a finite, entirely rational specification of the base loops. For a
 pair (c,r), start with the stem
