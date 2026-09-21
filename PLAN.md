@@ -452,8 +452,13 @@ integration responsibility.
    review; Fable retains the degenerate/translate-base geometry. Do not
    duplicate the directional repair. C/122--125 now independently pass the
    repaired directional coprime-ordinary member identification and the full
-   affine universal cusp-group theorem, separately. Their complete exclusion
-   composition is pending the exact small cubic exception/import repair.
+   affine universal cusp-group theorem, separately. C/127--128 now complete
+   the independently reviewed exclusion of every irreducible coprime-degree
+   ordinary node/cusp COMPLETE nonproper divisor. The cubic exception uses
+   the precise Chau 1999 Theorem 1.1 import, not an author B3 conjecture.
+   Do not restart this ordinary sector. Fable's live geometry task is now
+   nonordinary/degenerate members and nonprimitive infinity; Codex retains
+   actual mixed-braid factorization and the all-degree first-E6 composition.
 5. **T1/T2/T3 fallback, independent lane.** T123/01--02 give the intrinsic
    Seifert embedding criterion and an exact finite-cover formula for the
    lifted `(alpha,beta)` data. Keep both author-level until fresh review.

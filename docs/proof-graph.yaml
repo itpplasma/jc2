@@ -74,6 +74,20 @@ nodes:
   - research/frontier-parallel-20260921/T123/higher-singularities/01-local-branch-budget.md
   - research/frontier-global-20260920/C/126-luna-review-t123-branch-separation.md
 
+- id: C_20260921_ORDINARY_COPRIME_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/128-luna-review-ordinary-coprime-exclusion.md
+  depends_on:
+  - C_20260921_UNIVERSAL_AFFINE_CUSP_GROUPS
+  - C_20260921_DIRECTIONAL_ORDINARY_MEMBER
+  - C_20260921_ALL_ORDINARY_GRAPH_DUAL_EXCLUSION
+  statement: An irreducible polynomially parametrized curve with coprime coordinate degrees 2<=r<s and only ordinary finite nodes and cusps cannot be the complete nonproper divisor of a degree-greater-than-one plane Keller map.
+  result: Non-graph cusp cells have cyclic complement; graph-dual cells use C/84--85, and the cubic exception uses the precise imported Chau 1999 Theorem 1.1.
+  boundary: C/127 preserves its pre-review conditional header. C/128 final dependency check discharges the directional condition using C/122--125. No nonordinary, noncoprime, reducible or single-component-of-a-union conclusion.
+  files:
+  - research/frontier-global-20260920/C/127-ordinary-coprime-exclusion.md
+  - research/frontier-global-20260920/C/128-luna-review-ordinary-coprime-exclusion.md
+
 - id: FRONTEND
   status: OPEN
   statement: Construct the arbitrary-input preparation/coverage needed by the legacy marked-corner route.
@@ -10257,7 +10271,10 @@ nodes:
     cyclic/common-power, complete link and torus-knot, coprime nodal m'=1,
     translated nodal, all-k two-component torus-link, canonical quartic, and
     the complete squarefree ordinary graph-dual B_n family in every covering
-    degree (C/84--85).  The reducible product-union Euler consumer C/87--95
+    degree (C/84--85). C/122--128 now exclude all irreducible coprime-degree
+    ordinary node/cusp complete divisors, after separate universal-space,
+    directional-member and final composition reviews.
+    The reducible product-union Euler consumer C/87--95
     and first-E6 punctured-support consumer C/92--97 are independently passed
     conditional contradictions; C/100--101 also close the degree-five E6
     exported B5 presentation algebra. C/104--115 add the reviewed seed
