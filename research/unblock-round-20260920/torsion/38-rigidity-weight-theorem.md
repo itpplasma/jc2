@@ -10,11 +10,11 @@ Fixed `p` monic of degree `r >= 2`; a singular configuration `C` given by homoge
 
     h_C := prod_a (xi - xi_a)^(K_a + 1),      D := deg h_C = sum_a (K_a + 1)      (total jet weight).
 
-`L_0` always contains `C[p]_(<= s-1)` (translations and shears preserve every configuration). The stratum is **maximally rigid** if `L_0 = C[p]_(<= s-1)`, i.e. the only configuration-preserving deformations of `q` with `p` fixed are the de Jonquieres shears `q -> q + A(p)`.
+`L_0` is assumed to contain `C[p]_(<= s-1)`; this shear-invariance interface must be verified for the chosen geometric stratum and is not automatic for arbitrary homogeneous raw-jet equations. The stratum is **maximally rigid** if `L_0 = C[p]_(<= s-1)`, i.e. the only configuration-preserving deformations of `q` with `p` fixed are the de Jonquieres shears `q -> q + A(p)`.
 
 ## 2. Theorem R
 
-**Theorem R.** If the fixed-`p` stratum of `C` is maximally rigid, then `D >= s - 1`; and if `D = s - 1`, then `h_C` is a polynomial in `p`. In particular, unless the singular points form complete `p`-fibres with equal jet orders, maximal rigidity forces `D >= s`.
+**Theorem R.** If the fixed-`p` stratum of `C` is maximally rigid, then `D >= s - 1`; and if `D = s - 1`, then `h_C` is a polynomial in `p`. In particular, unless the singular points form complete `p`-fibres with jet weights `K_a + 1 = n_c e_a` on each fibre (root multiplicity `n_c` times the ramification index `e_a`), maximal rigidity forces `D >= s`.
 
 Proof. Every polynomial vanishing to order `>= K_a + 1` at each `xi_a` satisfies all conditions of `C`, so `J := h_C . Poly_(<= s-1-D) subset L_0`. Maximal rigidity gives `J subset C[p]`. If `s - 1 - D >= 1`, both `h_C` and `xi h_C` lie in `J subset C[p]`, so `xi = (xi h_C)/h_C in C(p)`, contradicting `[C(xi) : C(p)] = r >= 2`. Hence `s - 1 - D <= 0`. If `s - 1 - D = 0`, `J = C h_C subset C[p]`, so `h_C = A(p)` for a polynomial `A`, whose zero set is a union of complete fibres `p^(-1)(c)` with multiplicities `K_a + 1 = n_c e_a` (`n_c` the multiplicity of the root `c` of `A`, `e_a` the ramification index of `p` at `xi_a`). QED.
 
