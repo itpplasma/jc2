@@ -480,6 +480,14 @@ branch still uses unreviewed `node-free-exclusion.md`. The conditional
 multibranch `I=1` and `I=0` suffix survives when the full cap contract is
 carried explicitly; no unrestricted R1 promotion follows.
 
+**Immediate repair audits:** two fresh Luna slots own the exact remaining
+`I<=1` adapters separately. One reconstructs whether C/126 and C/201--202 plus
+the one-prime source line imply every Section-0 marked compactification/end
+hypothesis of the cap, or states the missing lemma. The other audits
+`source-equality-04b870fa-astra/node-free-exclusion.md`, including its
+Lin--Zaidenberg/Palka imports, weighted scaling and actual-source applicability.
+Neither may reuse the passed filling arithmetic as evidence for its premise.
+
 Incoming `R1-straight-arm/` (W12) is an AUTHOR discovery packet. It supplies
 exact dirty-basis controls refuting universal STRAIGHT-ARM/FAR-ARM shortcuts,
 an author chamber/wall-crossing theorem, and nine claimed scoped closures.
