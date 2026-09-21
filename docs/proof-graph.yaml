@@ -197,6 +197,38 @@ nodes:
   - research/route-A-20260921/review-shear-first-trace-current/review.md
   - research/route-A-20260921/review-shear-first-trace-current/independent_oracle.py
 
+- id: A_20260921_SOURCE_FORCING_SCOPED_RESTRICTIONS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/route-A-20260921/SF-958d25f2-astra/review-luna-bfdf7a23/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260921_SYNCHRONIZED_FIRST_TRACE_POLE
+  - C_20260921_CA_TWO_TRACE_ENDPOINT
+  statement: >-
+    Extract Keller-specific collar, derivation and polynomial-chart restrictions
+    in the single-missing/simple-pole sector without assuming trace regularity.
+  result: >-
+    The first nonzero collar coefficient represents an explicit nonzero
+    centered-power trace-kernel class with differential residue multiplier f.
+    The source derivation preserves the finite normalizer exactly when m=a and
+    is locally nilpotent there without an integral slice, but target-ring
+    preservation is separate. A proposed cyclic retained chart is ramified
+    along w=0 for q>1, while any chart that is both polynomial and comes from
+    the original Keller pair must satisfy the resonant restriction b_a=0.
+  boundary: >-
+    These are scoped restrictions and a guard, not trace regularity, target
+    descent, chart coverage or an exclusion. The remaining producer must force
+    regularity, annihilate the explicit kernel class, or prove target descent
+    using genuinely global Keller data. The cyclic guard invalidates only the
+    global free/etale claim, not every punctured or infinity chart strategy.
+  files:
+  - research/route-A-20260921/SF-958d25f2-astra/01-collar-coefficients-and-trace-kernel.md
+  - research/route-A-20260921/SF-958d25f2-astra/02-source-translation-and-target-descent.md
+  - research/route-A-20260921/SF-958d25f2-astra/03-cyclic-chart-source-guard.md
+  - research/route-A-20260921/SF-958d25f2-astra/04-puiseux-resonance-coefficient.md
+  - research/route-A-20260921/SF-958d25f2-astra/review-luna-bfdf7a23/review.md
+  - research/route-A-20260921/SF-958d25f2-astra/review-luna-bfdf7a23/independent_oracle.py
+
 - id: A_20260921_SINGLE_MISSING_TRACE_REGULARITY
   status: OPEN
   review: pending
@@ -206,6 +238,7 @@ nodes:
   - C_20260921_CA_TWO_TRACE_ENDPOINT
   - A_20260921_WHOLE_PLANE_TRACE_COUNTERCONTROL
   - A_20260921_SYNCHRONIZED_FIRST_TRACE_POLE
+  - A_20260921_SOURCE_FORCING_SCOPED_RESTRICTIONS
   statement: >-
     On a whole-plane polynomial Keller source with globally one missing prime
     of residue degree one and normal index a, prove regularity at the nonproper
@@ -604,28 +637,140 @@ nodes:
   - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-marked-cap-3bacfcbf/review.md
 
 - id: C_20260921_R1_ONE_CAP_FILLING_OBSTRUCTION
-  status: OPEN
-  review: research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-marked-cap-3bacfcbf/review.md
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md
   lane: UNBLOCK-SOURCE
   depends_on:
   - C_20260921_R1_SMOOTH_PRIME_CAP
   - C_20260921_R1_RETAINED_PULLBACK_COVER
   statement: >-
-    Compose the actual one-prime cap with the source transfer, orbifold Euler
-    and Seifert determinant identities to exclude the I<=1 equality package.
+    Given the actual one-prime marked cap package, compose source transfer,
+    orbifold Euler and Seifert determinant identities to exclude its filling
+    packages.
   result: >-
-    Independent audit finds the transfer and filling arithmetic consistent
-    conditional on the accepted cap. The required congruences follow directly
-    from r+s=Au+Bv=2AB-A-B and gcd(A,B)=1, repairing the author's erroneous
-    derivation from the cycle-count equation.
+    Independent audit passes the transfer, orbifold Euler identity, integral
+    determinant, cone reduction and both cone-origin cases conditional on the
+    actual marked cap. The congruences follow directly from
+    r+s=Au+Bv=2AB-A-B and gcd(A,B)=1.
   boundary: >-
-    The reviewed congruence correction has now been applied to the source
-    file. The final composition still depends on the unreviewed
-    source-extension result and parent source-equality/local-normalizer
-    interfaces. It does not close arbitrary R1 or JC2.
+    This pass does not prove that an arbitrary source-extension output meets
+    the cap's complete compactification/marked-end contract. It is a
+    conditional filling obstruction, not the full I<=1 composition or an
+    arbitrary R1/JC2 result.
   files:
   - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/02-filling-obstruction.md
-  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-marked-cap-3bacfcbf/review.md
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md
+
+- id: C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_R1_RETAINED_PULLBACK_COVER
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Extend the one-prime equality reduction through arbitrary finite contacts
+    of two smooth branches in one actual marked connector frame.
+  result: >-
+    At I=1, any surviving multibranch point consists of two smooth branches
+    and forces mu=2e, d=e, J=e-1, one residue-one missing prime and zero loss.
+    In one marked frame the two local covers are Kummer germs
+    z^e=u^t and z^e=-u^t for arbitrary contact t, including e dividing t;
+    splitting retained pullbacks creates no new missing prime or singular Y.
+  boundary: >-
+    Requires the reviewed complete irreducible actual-source interfaces and
+    one common connector frame. It does not establish the cap's full marked
+    compactification/end contract, handle I>=2 or reducible support, or close
+    universal R1.
+  files:
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/01-source-extension.md
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/independent_oracle.py
+
+- id: C_20260921_R1_NODE_FREE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/review-node-free-694ae756/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: >-
+    Exclude a complete irreducible A1-normalized actual Keller divisor whose
+    finite points are everywhere unibranch.
+  result: >-
+    The normalization is a proper bijective homeomorphism, so the
+    Lin--Zaidenberg/Palka reduction applies. Its target automorphism preserves
+    the literal Keller subring and source. The source Euler identity gives one
+    retained point at the unique singular value, and weighted monomial scaling
+    is a genuine local-to-global complement equivalence; the local group then
+    fixes a sheet globally, contradicting transitivity for mu>1.
+  boundary: >-
+    Requires complete irreducible reduced support, actual finite normalization
+    and source interfaces, A1 normalization and every finite point unibranch.
+    Nodal/multibranch, reducible, partial-support and cap-contract claims are
+    outside scope.
+  files:
+  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/node-free-exclusion.md
+  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/review-node-free-694ae756/review.md
+  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/review-node-free-694ae756/independent_oracle.py
+
+- id: C_20260921_R1_I_LE_ONE_COMPOSITION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-cap-contract-second-20260921-db811329/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
+  - C_20260921_R1_SMOOTH_PRIME_CAP
+  - C_20260921_R1_ONE_CAP_FILLING_OBSTRUCTION
+  - C_20260921_R1_NODE_FREE_EXCLUSION
+  - C_20260921_R1_CAP_CONTRACT_ADAPTER
+  statement: >-
+    Exclude every complete coprime irreducible A1-normalized R1 divisor with
+    I<=1 by composing the source extension, marked cap, filling obstruction
+    and node-free branch.
+  result: >-
+    The node-free branch is independently excluded; multibranch I=0 follows
+    from the source identity; and at multibranch I=1 the contact-unrestricted
+    equality package supplies the independently reconstructed marked cap
+    contract, whose filling arithmetic gives the contradiction. Thus the
+    complete coprime irreducible A1-normalized I<=1 sector is excluded.
+  boundary: >-
+    Requires the complete irreducible actual-source interfaces, A1
+    normalization, coprime finite birational degree frame and all recorded
+    local-normalizer/marked-cap hypotheses. It does not cover I>=2, reducible
+    support, singular Y, several missing primes, special/nonprimitive infinity
+    or universal R1/JC2.
+  files:
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/proof.md
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-cap-contract-second-20260921-db811329/review.md
+
+- id: C_20260921_R1_CAP_CONTRACT_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-cap-contract-second-20260921-db811329/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
+  - C_20260921_R1_GLOBAL_MISSING_LINE_REDUCTION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Derive every marked compactification/end hypothesis of the one-prime cap
+    from the actual source-extension equality package in the same carrier.
+  result: >-
+    Independent reconstruction passes the explicit composition lemma: resolve
+    the projective normalization only over target infinity, prove the one-end
+    statement on that same compactification, separate retained ends by
+    boundary-only blowups, retain the source S3 plumbing, and derive the
+    literal corner Q=u^{-s}, P=u^{-r}(A0+u^k w^e), eta=u^k w^e.
+  boundary: >-
+    Scoped to the one-prime irreducible smooth-normalizer residue-one I=1
+    multibranch package, coprime degree frame and reviewed source/cap
+    interfaces. It says nothing about higher I, reducible support, singular Y,
+    multiple missing primes or special/nonprimitive infinity.
+  files:
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-cap-contract-694ae756/review.md
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-cap-contract-second-20260921-db811329/review.md
 
 - id: C_20260921_R1_FOLD_INCLUSIVE_CHAIN
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -658,6 +803,67 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/R1-fold-inclusive/review-luna-41a2251a/review.md
   - research/unblock-round-20260920/torsion/workers-20260921/R1-fold-inclusive/review-luna-41a2251a/independent_oracle.py
   - research/unblock-round-20260920/torsion/workers-20260921/R1-fold-inclusive/review-repair-luna-af415e03/review.md
+
+- id: C_20260921_R1_STRAIGHT_ARM_CHAMBER
+  status: OPEN
+  review: research/unblock-round-20260920/torsion/workers-20260921/R1-straight-arm/review-luna-w12-89ac5e07/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_FOLD_INCLUSIVE_CHAIN
+  statement: >-
+    Produce a clean straight-arm chamber for every generic no-fold R1 curve,
+    or prove a cusp-adjacent clean chamber, with full labelled braid and actual
+    tube data.
+  result: >-
+    Independent audit validates exact dirty N37/N49 bases, an infinite-index
+    N411s2 basis in an unbounded wall-free wedge, the directional full-braid
+    wall rule, and one clean N310 (3,10) member. Thus universal STRAIGHT-ARM
+    and FAR-ARM are false; Theorem C survives only as a conditional transport
+    lemma.
+  boundary: >-
+    FAIL-WITH-SCOPE for the universal producer. Numerical chamber enumeration
+    lacks certified separation and completeness. The W2 parameter-transport
+    theorem also lacks a joint parameter/basepoint adapter from the certified
+    interior clean basis to its chosen far base. EXISTS-CHAMBER, CUSP-ARM,
+    the nine-type closures and all-degree H_A coverage remain open.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-straight-arm/01-target-and-bridge.md
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-straight-arm/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-straight-arm/chambers.py
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-straight-arm/review-luna-w12-89ac5e07/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-straight-arm/review-luna-w12-89ac5e07/independent_oracle.py
+
+- id: C_20260921_HC_INVARIANT_MISSING_NEIGHBOURHOOD
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/UNION-CORE/review-cycle-source-7de2587c/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260921_HEAVY_R1_TUBE_FRAME_OBSTRUCTION
+  statement: >-
+    Exclude an immersed component of a complete nongraph divisor by combining
+    a same-frame invariant missing-sheet set with Nori's normalized-neighbourhood
+    index bound and the original source ledger.
+  result: >-
+    Full local groups entered through one smooth component tube preserve the
+    literal missing set E_C. A parameter-disc/groupoid-van-Kampen repair shows
+    that the Nori neighbourhood image preserves the same set, including its
+    infinity generator. Coset averaging gives mu dividing n e_C, and the
+    original source ledger plus normal generation excludes indices 1, 2 and 3.
+    Since H^2=c-2delta, c>(8/3)delta gives the contradiction.
+  boundary: >-
+    Requires an actual immersed distinguished component, A1-normalized source
+    interfaces, separated smooth transverse infinity and every infinity
+    blowup cost in c. It supplies no universal leakage theorem and covers no
+    nonimmersed branch, tied/unseparated infinity or insufficient/nonpositive
+    margin. The (3,5) root-unity control has c=5, delta=4 and remains outside;
+    no named hard residual is newly closed without an applicability proof.
+  files:
+  - research/frontier-prompts-20260921/UNION-CORE/cycle-closing-source-73699721-astra/proof.md
+  - research/frontier-prompts-20260921/UNION-CORE/cycle-closing-source-73699721-astra/check_controls.py
+  - research/frontier-prompts-20260921/UNION-CORE/review-cycle-source-7de2587c/review.md
+  - research/frontier-prompts-20260921/UNION-CORE/review-cycle-source-7de2587c/independent_oracle.py
 
 - id: C_20260921_CYCLE_OVERLAP_CREDIT
   status: OPEN

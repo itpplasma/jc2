@@ -45,6 +45,17 @@ all-complex/k>1 continuation remains OPEN: it still needs one common labelled
 relative-boundary isotopy and commuting covering pushout at simultaneous
 contacts and intrinsic singularities. No arbitrary nongraph coverage follows.
 
+A separate H_C producer now passes independently at a strict geometric scope.
+For an actual component immersed at every finite normalization point with
+separated smooth transverse infinity, full local groups based through its one
+component tube preserve the literal missing-sheet set. A reviewed
+parameter-disc/groupoid-van-Kampen adapter puts the normalized-neighbourhood
+image in that same stabilizer, including the infinity generator. Nori gives
+`n<=floor(c/(c-2delta))`; coset averaging and the original source ledger
+exclude indices one, two and three. Hence `c>(8/3)delta` is impossible.
+This bypasses cycle leakage in that scope but does not cover tied infinity,
+nonimmersed distinguished branches or the root-unity hard control.
+
 ## Acquisition repair audit, 21 September 2026
 
 Fresh review `ACQ-repair/review-luna-f8cf0a39/review.md` passes the direct
@@ -5644,6 +5655,46 @@ cone congruences now come from the degree equation plus coprimality. These
 edits do not discharge the remaining source-extension or parent-interface
 dependencies of the `I<=1` composition.
 
+Fresh full-packet audit now passes the contact-unrestricted source extension:
+at a surviving `I=1` multibranch point the two smooth branches have arbitrary
+contact order and literal same-frame Kummer germs, still forcing the
+`mu=2e`, one-prime residue-one equality package. It also passes the corrected
+Seifert/filling arithmetic conditional on the actual marked-cap contract.
+
+The advertised full `I<=1` theorem fails at composition. The source extension
+does not by itself establish every compactification, separated-end and marked
+framing premise required by the cap; the no-multibranch branch separately
+uses unreviewed `node-free-exclusion.md`. The multibranch `I=1` suffix remains
+valid with the cap contract made explicit, and multibranch `I=0` follows from
+the source identity, but universal R1 is not closed.
+
+The separate node-free branch now has a fresh PASS-WITH-SCOPE. At complete
+irreducible A1-normalized actual-source scope with every finite point
+unibranch, proper bijective normalization permits the exact
+Lin--Zaidenberg/Palka reduction; the target automorphism preserves the Keller
+subring, and weighted scaling identifies the local and global complement
+groups. The resulting retained point is globally fixed, contradicting
+transitivity. Thus the full `I<=1` composition now waits only on proving the
+cap's complete marked compactification/end contract for the output of the
+contact-unrestricted source extension.
+
+The first cap-contract audit supplies a concrete missing composition lemma:
+compactify the same finite normalization over target infinity, apply C/126's
+one-end tree result to `Mbar`, separate retained ends using boundary-only
+blowups, preserve the original `S3` plumbing, and derive the literal marked
+corner `Q=u^{-s}`, `eta=u^k w^e`. This is a substantive new repair inside the
+audit and remains AUTHOR-PROOF until a second independent reconstruction.
+
+That second reconstruction now passes every adapter step: the projective
+normalization is resolved only over infinity, `Mbar` has one transverse edge
+on the same compactification, retained ends separate by boundary-only
+blowups, the full boundary retains the source `S3`, and Jacobian integration
+gives the literal `Q=u^{-s}`, `eta=u^k w^e` marked torus. Combining this with
+the reviewed node-free branch, contact-unrestricted source extension and
+filling arithmetic excludes the complete coprime irreducible A1-normalized
+`I<=1` sector. Higher excess, reducible support, singular normalizers and
+special infinity remain outside.
+
 ## R1 fold-inclusive chain audit, 21 September 2026
 
 Fresh Luna audit of `R1-fold-inclusive/` independently passes the fold
@@ -5668,6 +5719,23 @@ braids and the right-Artin cocycle. The only integration clarification is that
 `beta_t` denotes the full based braid/path word. This cleans Theorem 2 at its
 stated actual-tube scope; it does not promote Theorem 3 or produce a chain for
 every member.
+
+## R1 straight-arm chamber controls, 21 September 2026
+
+Fresh W12 audit independently reconstructs dirty N37 and N49 bases and an
+N411s2 infinite-index basis lying in an unbounded wall-free wedge. These
+controls refute universal STRAIGHT-ARM and FAR-ARM. The labelled full-braid
+wall/Hurwitz rule passes at its stated topological scope, with the reverse
+direction failing as it should, and one literal N310 `(3,10)` clean member
+passes exact replay.
+
+The packet does not close nine types or the general chamber problem.
+`chambers.py` uses floating critical values, tolerances and a finite sampling
+radius without a certified arrangement bound. W2 Theorem T also moves to a
+far base without a proved joint parameter/basepoint path from the certified
+interior clean basis; cleanliness can change across walls. Retain
+EXISTS-CHAMBER and CUSP-ARM as the live producers and retire the two universal
+straight/far shortcuts.
 
 ## Route A different saturation and two-trace endpoint, 21 September 2026
 
@@ -5722,3 +5790,17 @@ critical divisors that `Tr(W)` is regular, or otherwise contradict its
 nonzero leading residue. The coordinate depends on the actual valuation
 passport; no fixed-frame or uniform-exponent claim is made, and no new source
 sector is excluded by the detector alone.
+
+The follow-up SF packet now has a fresh scoped pass. Its collar calculation
+identifies the first nonzero coefficient with an explicit nonzero centered-
+power trace-kernel class, with residue multiplier `f` rather than `af`.
+Source translation preserves the normalizer iff `m=a` and is then locally
+nilpotent without an integral slice, but this does not imply preservation of
+the target ring. The proposed global free cyclic retained chart is ramified
+for `q>1`; separately, any chart that is both polynomial and induced from the
+original Keller pair forces the resonant coefficient `b_a=0`.
+
+These sharpen the red producer rather than solve it. The live Route-A arrow
+is still global trace regularity, target descent, or annihilation of the
+explicit kernel class. No universal chart coverage or source exclusion is
+promoted.

@@ -83,6 +83,10 @@ The discovery target is now the reverse Keller-specific arrow: force
 `Tr(W)` to extend regularly, or use the global source to contradict its
 nonzero leading residue. Repeating moment grids or treating the detector as
 regularity would not advance the route.
+Fresh SF review adds a concrete target for that attack: the first surviving
+collar coefficient is an explicit nonzero centered-power trace-kernel class.
+Normalizer-preserving source translation exists only at `m=a`, but target
+descent remains separate; a valid polynomial chart also forces `b_a=0`.
 
 ### BP22-10. Mark the cap before using its slope
 
@@ -94,6 +98,14 @@ lesson: a Seifert or plumbing slope becomes consumable only after its marked
 torus is identified on the original carrier. The downstream one-cap filling
 obstruction is still conditional on source-extension interfaces and does not
 cover singular normalizers or several missing primes.
+The subsequent full audit passes arbitrary smooth finite-contact marking and
+the filling arithmetic, but rejects the complete `I<=1` composition until a
+source-contract adapter supplies every marked compactification/end premise;
+the node-free branch has since passed independently, leaving that cap-contract
+adapter as the sole stated composition gap. A second independent reconstruction
+now passes that adapter, so the complete coprime irreducible A1-normalized
+`I<=1` sector is closed at the recorded actual-source scope; no broader R1
+coverage is inferred.
 
 ### BP22-11. Test retained covers with source coordinates
 
@@ -105,6 +117,17 @@ all-odd-index plane models that satisfy the cover/Riemann--Hurwitz/cusp ledger
 and shows why abstract cover data are insufficient. The next target is a
 global Keller/infinity relation excluding embeddings that pass this coordinate
 test; the condition itself is not universal H_A closure.
+
+### BP22-12. Preserve a missing set instead of paying cycle leakage
+
+**Status: INDEPENDENT-PASS-WITH-SCOPE.** For one immersed component with
+separated transverse infinity, every full local group based through its
+actual tube preserves the same literal missing-sheet set. A normalized-
+neighbourhood Nori bound plus the original source ledger excludes envelope
+indices at most three, giving the sufficient condition
+`C^2>(8/3)delta`. This permits arbitrary other finite contacts and cycles
+without proving leakage zero. It is not universal H_C: tied infinity,
+nonimmersed branches and weak/nonpositive normal margin remain open.
 
 ## BP21: big-picture synthesis
 
@@ -222,7 +245,7 @@ Complete text and provenance: [verbatim predecessor ledger](history/unorthodox-i
 | --- | --- | --- |
 | U21-01 | Actual pure braid at six-sheet endpoint | Required negative control; no label-only repair |
 | U21-02 | Separate exceptional-parameter consumers | Complete: C/267 excludes `5/64`, BP21-01 excludes `31/1728`, and independent review passes both the `mu=5` reduction and direct rectangle exclusion for the conjugate complex pair, all at complete irreducible actual-source scope |
-| U21-03 | Controlled-conjugation subgroup growth | Focused review passes the ordered simultaneous-event repair; the ACQ audit validates the conditional A0/H1--H9 consumer; and the fold-inclusive audit passes fold absorption after full-discriminant marked-tube repair. Universal ACQ/FOLD-CLEAN-CHAIN remains OPEN: no all-member producer exists |
+| U21-03 | Controlled-conjugation subgroup growth | Focused review passes the ordered simultaneous-event repair; the ACQ audit validates the conditional A0/H1--H9 consumer; and the fold-inclusive audit passes fold absorption after full-discriminant marked-tube repair. W12 exact controls refute universal STRAIGHT-ARM/FAR-ARM; EXISTS-CHAMBER/CUSP-ARM and universal ACQ/FOLD-CLEAN-CHAIN remain OPEN |
 | U21-04 | Regional groups for cyclic dependencies | BP21-04 proposes actual overlap credit |
 | U21-05 | Tube invariance of surviving fixed sheets | Alternative to full generation; still OPEN |
 | U21-06 | Legal generic projection with full braid data | Data, not automatic acquisition order |

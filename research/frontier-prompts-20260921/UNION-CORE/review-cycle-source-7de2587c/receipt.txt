@@ -1,0 +1,25 @@
+Frozen review base: main@7de2587c
+
+Commands and results:
+
+python3 -B research/frontier-prompts-20260921/UNION-CORE/cycle-closing-source-73699721-astra/check_controls.py
+PASS: 54 exact finite-group, polynomial, and mutation controls
+Python 3.14.6; SymPy 1.14.0
+Not checked: Nori applicability proof, actual-source realization, universal cycle leakage, JC2.
+
+python3 -B research/frontier-prompts-20260921/UNION-CORE/review-cycle-source-7de2587c/independent_oracle.py
+PASS: independent finite-action, threshold, H2, and mutation oracle
+
+Mutation 1: replace Fraction(8,3) by Fraction(5,2) in the independent oracle.
+Expected nonzero status: 1.
+First failure: threshold gives index at most three.
+Witness: (c,delta)=(13,5), floor(c/(c-2delta))=4.
+
+Mutation 2: replace c-2*delta by c+2*delta in the independent oracle.
+Expected nonzero status: 1.
+First failure: mutated threshold really leaves index four.
+
+git diff --check -- review-cycle-source-7de2587c
+PASS
+
+No full repository gate, Lean check, or actual Keller realization was run.

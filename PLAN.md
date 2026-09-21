@@ -188,6 +188,30 @@ cyclic-chart guard and resonant-coefficient notes. These are active proof
 development, not reviewed trace regularity or a source exclusion; preserve
 the distinction between source shears and target descent when reviewing the
 eventual composition.
+The author handoff is now frozen with 2,810 executed checks. A fresh Luna
+audit owns four separate claims: the explicit centered-power kernel class,
+the `m=a` source-translation threshold versus target descent, the refutation
+of a globally etale cyclic retained chart for `q>1`, and the all-index
+vanishing of the resonant coefficient `b_a`. Even if all four pass, universal
+first-trace regularity and the remaining chart/source impossibility stay OPEN.
+
+That audit now passes all four claims at their exact scopes. The collar
+coefficient gives a concrete nonzero centered-power trace-kernel class with
+residue multiplier `f`, not `af`; source translation preserves the normalizer
+exactly when `m=a` but does not thereby preserve the target ring; the claimed
+global free/etale cyclic retained chart is false for `q>1`; and simultaneous
+original Keller plus polynomial-chart hypotheses force `b_a=0`. The remaining
+producer is still global trace regularity, target descent, or annihilation of
+that explicit class. No new source sector is excluded by these lemmas alone.
+
+**Active Route-A discovery:** Astra owns one bounded continuation in a new
+`research/route-A-20260921/TA-75738149-astra/` packet. It must act on the
+literal centered-power kernel class or prove target-ring descent for the
+actual source derivation, using a genuinely Keller-global identity. It must
+survive the reviewed normalizer-preserving/non-target and trace-averaging
+controls. Another conditional inversion criterion or moment detector is not
+the assigned output.
+
 With the two geometry audits complete, a fresh Luna review slot owns the
 bounded `R1-fold-inclusive/` packet. It must separate exact finite word/GAP
 certificates from the literal source-tube and fold-connector adapters, test
@@ -465,6 +489,59 @@ for the source-extension, contact-unrestricted marking, cap import and final
 `I<=1` contradiction. The passed cap must not silently promote an unreviewed
 parent interface.
 
+That audit returns PASS-WITH-SCOPE for the source extension, arbitrary smooth
+finite-contact marking, imported marked cap at its own SP1--SP4 contract, and
+corrected filling arithmetic. The full `I<=1` composition FAILS-WITH-SCOPE:
+the packet never proves that the source-extension output satisfies every
+marked compactification/end hypothesis of the cap, and the no-multibranch
+branch still uses unreviewed `node-free-exclusion.md`. The conditional
+multibranch `I=1` and `I=0` suffix survives when the full cap contract is
+carried explicitly; no unrestricted R1 promotion follows.
+
+**Immediate repair audits:** two fresh Luna slots own the exact remaining
+`I<=1` adapters separately. One reconstructs whether C/126 and C/201--202 plus
+the one-prime source line imply every Section-0 marked compactification/end
+hypothesis of the cap, or states the missing lemma. The other audits
+`source-equality-04b870fa-astra/node-free-exclusion.md`, including its
+Lin--Zaidenberg/Palka imports, weighted scaling and actual-source applicability.
+Neither may reuse the passed filling arithmetic as evidence for its premise.
+
+The node-free audit now returns PASS-WITH-SCOPE. After the actual
+normalization is proved a proper bijective homeomorphism, the
+Lin--Zaidenberg/Palka reduction applies; the target automorphism preserves the
+literal Keller subring, and weighted scaling gives the local-to-global
+complement equivalence and fixed-sheet contradiction. This closes only the
+complete irreducible A1-normalized everywhere-unibranch branch. The cap-
+contract adapter is now the sole remaining dependency of the stated `I<=1`
+composition.
+
+The first cap-contract audit returns REPAIR-WITH-SCOPE and writes the missing
+adapter: resolve the projective normalization only over infinity, use C/126
+for the one transverse end of `Mbar`, separate retained ends by boundary-only
+blowups, preserve the original `S3` plumbing, and derive the literal
+`Q=u^{-s}`, `eta=u^k w^e` marked corner. Because this is new substantive
+proof supplied inside the audit, a second fresh Luna review owns the exact
+adapter before the `I<=1` composition can be promoted.
+
+The second independent reconstruction now returns PASS-WITH-SCOPE for all six
+adapter steps, including the one-end argument on the same compactification,
+boundary-only retained-end separation, meromorphic-Jacobian integration and
+literal `Q/eta` torus. Together with the passed node-free branch, contact-
+unrestricted source extension and filling arithmetic, this closes the
+complete coprime irreducible A1-normalized `I<=1` sector at the recorded
+actual-source hypotheses. It does not cover `I>=2`, reducible support,
+singular normalizers, several missing primes or special/nonprimitive infinity.
+
+**Active post-`I<=1` R1 handoff:** a fresh bounded source-geometry task owns
+the first surviving `I>=2` equality sector. Starting from the reviewed
+retained-cover census and the literal inclusions `E subset Y` and
+`X=A2 subset Y`, it must either derive a new obstruction that uses the
+simultaneous embedding in the actual finite normalization, or construct an
+exact same-scope control showing which additional source datum is missing.
+Abstract Hurwitz/monodromy census, a model cover, or another independent
+rewhiskering is not an acceptable output. The named consumer is the H_A
+same-retained-geometry head; no universal R1 claim is assigned.
+
 Incoming `R1-straight-arm/` (W12) is an AUTHOR discovery packet. It supplies
 exact dirty-basis controls refuting universal STRAIGHT-ARM/FAR-ARM shortcuts,
 an author chamber/wall-crossing theorem, and nine claimed scoped closures.
@@ -475,6 +552,15 @@ countercontrols, the chamber/wall-crossing transport theorem and one claimed
 closure from independent data, then state exactly which remaining
 EXISTS-CHAMBER/CUSP-ARM implication is still open. It need not replay every
 enumerated row before deciding the universal claim.
+
+That audit returns FAIL-WITH-SCOPE for the universal producer. Exact N37/N49
+dirty bases and an N411s2 infinite-index basis in an unbounded wall-free wedge
+refute universal STRAIGHT-ARM and FAR-ARM. The labelled full-braid wall rule
+passes conditionally, and the literal `(3,10)` N310 member is clean. But
+`chambers.py` is numerical evidence without certified separation/completeness,
+and W2 Theorem T has a basepoint adapter gap: its far base is not connected to
+the certified interior clean basis in a cleanliness-preserving way.
+EXISTS-CHAMBER and CUSP-ARM remain OPEN; nine-type closures remain conditional.
 
 **Special infinity.** Preserve the protected-direction and branchwise composite/right-factor dossiers; `INFINITY-DEFORM/branchwise-composite-8b81fcd4-astra/` is author-level at its exact hypotheses, not an arbitrary-member reduction. The protected-rigid cone and `nu_1=0` need different source forcing; tested rank formulas are not universal theorems. Keep actual `N=m'r`, weighted rather than universally simple tangencies, nonreal/multicore cases, and the `r=1` boundary explicit.
 
@@ -512,6 +598,15 @@ and incidence cycles. A fresh Luna audit owns the same-frame neighbourhood
 adapter, Nori hypotheses/direction, infinity blowup charges and low-index
 block argument. Singular distinguished branches, tied infinity and weaker
 self-intersection remain OPEN regardless of this candidate.
+
+The fresh audit returns REPAIR but supplies the missing lemma explicitly.
+The local invariant-set argument, original-ledger index `1,2,3` exclusions,
+Nori direction, `H^2=C^2-2delta` and strict `C^2>(8/3)delta` threshold all
+pass. The repair decomposes the normalized neighbourhood into parameter-disc
+charts and one actual tube, uses groupoid van Kampen, and identifies the
+infinity generator in that same tube. With this lemma the scoped sufficient
+producer is independently usable. It closes no named hard residual yet: the
+root-unity `(3,5)` control has negative margin and remains outside.
 
 Fresh Luna review of `UNION-CORE/marked-orevkov-c00b3ee8-astra/` passes the
 structured main `(IM)+(NS)` theorem and active-support adapter: the SAME
