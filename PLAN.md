@@ -312,6 +312,17 @@ Nothing promoted; BGV imports beyond Thm 11.2(5) (Lemma 11.1, 11.2(1),(7))
 are used at author level pending registry review
 (`research/literature/bgv-2026-endomorphisms-dossier.md`).
 
+The incoming W16 continuation makes the status of this chart route precise.
+At author scope, every polynomial `F=Pi o theta^{-1}` in the stated chart
+class is already a Keller non-automorphism, so asking that the class be empty
+is JC2 restricted to that class, not a simpler consequence of the monomial
+Jacobian form. Equivalently, the proposed smooth-chart exclusion says that
+every Keller non-automorphism has each partial normalization `X union M_j`
+singular. The finite searches are empty as Moh's degree bound predicts and do
+not supply a universal proof. The first genuinely new bridge would be to
+extend the local order-`e` deck map across non-immersion points and prove it
+algebraic, or derive another source-global obstruction; no status is promoted.
+
 ## Codex/Astra H_B source gate (21 September, reviewed after c4eafdcd)
 
 Astra's `INFINITY-CORE/hb-universal-87a96fd9-astra/` packet and fresh Luna

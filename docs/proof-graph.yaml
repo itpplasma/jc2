@@ -643,6 +643,36 @@ nodes:
   - research/frontier-prompts-20260921/R1-TUBE/retained-embedding-41a2251a-astra/review-r1-embedding-c99e60f1/review.md
   - research/frontier-prompts-20260921/R1-TUBE/retained-embedding-41a2251a-astra/review-r1-embedding-c99e60f1/independent_oracle.py
 
+- id: A_20260921_ONE_PRIME_CHART_EQUIVALENCE
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_R1_RETAINED_COORDINATE_COMPATIBILITY
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Reformulate a smooth one-missing-prime partial normalization on its cyclic
+    chart as a polynomial map Pi with monomial Jacobian, and determine whether
+    emptiness of the resulting chart class is a simpler producer.
+  result: >-
+    The author packet finds that every polynomial F=Pi o theta^{-1} in the
+    stated class is already a Keller non-automorphism. Thus emptiness of the
+    class is JC2 restricted to that chart class; equivalently the proposed
+    smooth-chart exclusion asserts that every Keller non-automorphism has each
+    partial normalization X union M_j singular. A local order-e deck map exists
+    on the immersion locus, but extension across exceptional parameters and
+    algebraicity are not proved.
+  boundary: >-
+    Author-level and dependent on unreviewed BGV imports beyond the registered
+    scope. Finite msolve searches and the monomial-Jacobian form do not prove
+    emptiness, factorization through (c,u^e), or any source exclusion. No R1,
+    BP22, Route-A, H_C or JC2 promotion follows.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/01-target-and-bridge.md
+  - research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/README.md
+  - research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/receipt.txt
+
 - id: C_20260921_R1_SMOOTH_PRIME_CAP
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-marked-cap-3bacfcbf/review.md

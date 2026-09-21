@@ -71,6 +71,11 @@ source/infinity relation in H_B, certify same-action transport or overlap in
 H_C, or rule out the interior-critical-divisor mechanism behind Route-A trace
 poles. Target-only divisor profiles, independently rewhiskered loops, model
 covers and deformations with a changed source do not meet this contract.
+The author one-prime chart reformulation is a guard for this principle: its
+monomial-Jacobian chart class is already equivalent to JC2 on that class, so
+the chart alone is not a simpler producer. A genuinely new use would have to
+globalize the local deck map or extract another obstruction from the literal
+embedding; bounded empty searches do neither.
 
 ### BP22-09. Synchronize a first-trace pole, then attack regularity
 

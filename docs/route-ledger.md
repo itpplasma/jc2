@@ -5695,6 +5695,16 @@ filling arithmetic excludes the complete coprime irreducible A1-normalized
 `I<=1` sector. Higher excess, reducible support, singular normalizers and
 special infinity remain outside.
 
+The incoming W16 one-prime chart continuation is retained as an AUTHOR
+equivalence, not an exclusion. In its stated cyclic chart, polynomiality of
+`F=Pi o theta^{-1}` already produces a Keller non-automorphism; consequently
+emptiness of the chart class is JC2 on that class. The equivalent geometric
+claim is that every Keller non-automorphism has each partial normalization
+`X union M_j` singular. The local order-`e` deck transformation exists on the
+immersion locus, but its extension across exceptional parameters and its
+algebraicity are open. The finite searches agree with known degree bounds and
+do not promote R1, BP22, Route A or H_C.
+
 ## R1 fold-inclusive chain audit, 21 September 2026
 
 Fresh Luna audit of `R1-fold-inclusive/` independently passes the fold
