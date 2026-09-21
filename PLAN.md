@@ -6,6 +6,37 @@ every Keller pair, or give an exact characteristic-zero polynomial
 counterexample. This file is the live task queue; evidence status lives in
 `docs/proof-graph.yaml` and `docs/route-ledger.md`.
 
+## API frontier checkpoint: noncyclic six-sheet hub (21 September 2026)
+
+A new scoped special-infinity packet is frozen at
+`research/frontier-prompts-20260921/INFINITY-CORE/session-b169331c-noncyclic-complex/`.
+It is **AUTHOR-PROOF / fresh review pending** and does not promote the open
+special-infinity parent.
+
+The new ingredient is a **group-valued central hub**: the central unibranch
+local group may be singular and noncyclic.  Fibre-stem to source-tube
+connector comparisons lie inside that already acquired hub subgroup, so the
+C/285 independent-rewhiskering countercontrol is avoided.  The packet applies
+this to the actual six-sheet family
+`P=s^4-s^6, Q_delta=Q_0+delta(s^3-2s)` on the explicit unbounded complex
+domain
+`Re(delta)<=-1/2` or
+`Re(delta)<=0, |Im(delta)|<=31/1728` or
+`|delta|<=2^-20`.  It includes the singular central wall
+`delta=-3/64` and repairs the exact failed untilted-strip point
+`delta=i*31/1728` by a tilted fibre-disk construction.  The three local
+cores acquire all `4+1+1=6` projection punctures with the same normal-tube
+basing and feed the reviewed retained/source-Euler consumer.
+
+This removes an infinite penultimate/deepest six-sheet subclass from prompt 2
+but **does not close** `C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER`.
+The first universal residual remains arbitrary source-compatible core
+production for general `N=m'r`, in particular torsion/48's heavy
+`delta_bad >= s-2-floor((s-1)/r)` cases and the `nu_1=0` tail residual
+outside already covered families.  Fresh independent review must reconstruct
+the hub topology, cap geometry, connector comparison and exact complex
+separation before any evidence promotion.
+
 ## API research handoff: frozen reviews and immersed-source extension
 
 Active session (21 September 2026), synchronized through `764c0547a17d348bcf9fb033f3eb920767d6763e`.
