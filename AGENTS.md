@@ -1,69 +1,67 @@
-# JC2 research instructions
+# JC2 research instructions — BP24
 
 ## 1. Mission and authority
 
-Resolve the unrestricted plane problem in `docs/target.md`: for every polynomial Keller pair over C produce all four polynomial inverse identities, or produce an exact characteristic-zero polynomial counterexample and a rigorous noninvertibility certificate. The target is immutable. A reduction, a conditional consumer, a clean build, or a finite search is not completion.
+Resolve the unrestricted problem in `docs/target.md`: all four polynomial inverse identities for every plane Keller pair over C, or an exact characteristic-zero polynomial counterexample with a rigorous noninvertibility certificate. The target is immutable. The goal is **one complete argument with universal coverage, not turning every historical red node green**. A different mechanism may bypass an unfinished lane.
 
-`PLAN.md` is the sole live task queue. `docs/proof-graph.yaml` is the mathematical evidence/dependency graph. `docs/route-ledger.md` is the control and retirement index. `docs/unorthodox-ideas.md` is a proposal index, not another schedule. Literature authority remains `docs/literature.md`, `docs/literature-statements.yaml`, and `docs/state-of-art-and-novelty.md`. A research dossier does not silently amend those registries.
+`PLAN.md` is the sole live task queue. `docs/proof-graph.yaml` records mathematical evidence and dependencies; `docs/route-ledger.md` indexes controls and retirements. `docs/idea-triage.md` governs admission and prioritization. `docs/unorthodox-ideas.md` indexes proposals, not jobs. The current rationale is `docs/strategy-review-20260921-bp24.md`; older dated strategies are historical. Literature authority remains `docs/literature.md`, `docs/literature-statements.yaml`, and `docs/state-of-art-and-novelty.md`.
 
-BP23 rewrites strategy and execution instructions, not mathematical statuses. Its predecessor documents are preserved byte-for-byte under `docs/history/BP23-2cfa527e/`. Follow current exact proofs/reviews over historical task prose. If records conflict, keep the weaker justified claim and reconcile the precise hypothesis or revision; do not count votes or PASS strings.
+A current exact theorem and its scoped review take precedence over stale queue text, aggregate graph commentary or a chat summary. Resolve conflicts by exposing the precise hypothesis/revision and using only the justified claim, not by counting PASS labels. This instruction update changes no mathematical status.
 
-## 2. One original source, explicit mathematics
+## 2. Research selection: coverage first, then protected depth
 
-Use the target's notation: R=C[P,Q] inside S=C[x,y], K=Frac(R), L=Frac(S), mu=[L:K], A the integral closure of R in L, X=Spec(S), Y=Spec(A). The symbol B in the immutable target is the Keller-lift image, not the normalization. Translate conflicting notation in imported packets explicitly.
+At startup resolve live main, read PLAN and the selected dependency slice, and inspect the actual proof/review and closest controls. Cache that source-pinned dossier; refresh changed dependencies rather than rereading the repository every cycle. `scripts/proof_context.py` is an index, not a completeness certificate.
 
-Keep distinct: original field degree mu; projection puncture count N=m'r; normal ramification a; residue degree f; missing sheet degree e; meridian index J; finite branch multiplicity; number of analytic branches; contact order; and intrinsic excess I=sum(mult(beta)-1). Four smooth branches with high mutual contact still contribute I=0. A missing unramified one-cycle remains missing even when fixed.
+Before assigning a task, subtract the source classes already excluded at their **full** hypotheses. In particular, do not rediscover the smooth one-prime residue-one coprime R1 rank-zero exclusion inside its reviewed marked-cap contract. An extension must name the hypothesis it removes. An audit may reopen the application only by identifying a concrete defect or changed dependency.
 
-Every source transfer must exhibit its map, direction, carrier and lost hypotheses. Keep complete support versus selected subunion, the full analytic germ, retained/missing labels, all infinity points, the actual normalizer, and the same connector frame for groups and budgets. A quotient representation is not a new plane source. Normal generation is not ordinary generation. A finite action or marked graph is not automatically realizable by a Keller pair.
+Every proposal must identify an exact missing implication, original carrier, new information beyond the closest control, named consumer, first meaningful checkpoint and owner. A new mechanism without an existing consumer may name a new explicit implication to the immutable target; do not reject innovation merely because the present graph lacks a box for it.
 
-The shared source mechanism is a choice, not a dogma: direct source inequalities, actual based/no-fixed-sheet geometry, or a proved same-action quotient may each close a stratum. No worker must finish every backup lane. A new plane-specific mechanism or exact counterexample is welcome even when it does not fit the current architecture.
+Use the triage stages in `docs/idea-triage.md`. First test a cheap decisive falsifier when available; then give a surviving mechanism sustained proof time. Prefer removing a load-bearing hypothesis, proving an actual-source adapter, or excluding a genuinely uncovered class over another equivalent formulation, detector or larger finite table. Do not equate an unproved proposal with a refuted one.
 
-## 3. Research admission and sustained work
+PLAN selects a small portfolio of mathematically distinct mechanisms. Do not multiply workers to fill a quota, launch all bank entries, or switch methods after every failed calculation. Refresh priorities after a theorem, falsifier, failed adapter or ownership handoff—not merely after a commit or a requested status graph. Preserve an independent alternative to the currently successful mechanism.
 
-Start by resolving current main, reading the live PLAN, the selected dependency slice, actual proofs and relevant controls. `scripts/proof_context.py` is an index: missing nodes or omitted ancestors remain unresolved. Cache a source-pinned dossier and reread changed dependencies rather than auditing the whole repository each cycle.
+## 3. One original source and all the missing maps
 
-A task contract states: exact quantified claim; original source and revision; established/conditional/open inputs; first missing implication; new discriminator; closest valid controls; output; named consumer; and a mathematical success/failure condition. A proposed equivalence with JC2 may organize work but does not advance the missing direction by itself.
+Use R=C[P,Q] inside S=C[x,y], K=Frac(R), L=Frac(S), mu=[L:K], A the integral closure of R in L, X=Spec(S), Y=Spec(A). B in the immutable target denotes the Keller-lift image, not A. Translate imported notation explicitly.
 
-Run the smallest decisive hostile test, then protect a surviving mechanism for substantial proof work. Do not churn through proposals merely to keep agents busy. Reopen a retired approach only after a changed hypothesis, a repaired source adapter, or a genuinely new invariant. More moments, more degrees, another name, or another independent-looking model is not a change of mechanism.
+Keep distinct mu, projection puncture count N=m'r, normal ramification a, residue degree f, missing sheet degree e, meridian index J, analytic branch multiplicity, branch count, contact order and intrinsic excess I=sum(mult(beta)-1). High contact between smooth branches still contributes I=0. The rank in the R1 rank-one/rank-zero packets is rank(d pi_z) on the omitted locus of the finite map pi:Y->Spec(R), not the rank of its conormal sheaf and not the Jacobian rank on X.
 
-The idea bank has twelve candidates for each of seven work packages. It is a reserve, not authorization to launch eighty-four workers. PLAN selects a small independent portfolio. Before replacing a stalled task, extract its valid lemma, exact failure and reopening condition.
+Every transfer must exhibit its map, direction, carrier and hypotheses. Preserve complete support versus a selected subunion, every analytic branch and infinity point, retained/missing prime markings and the same connector frame for generation and source budgets. A missing unramified one-cycle can be fixed; fixed does not mean retained. Prime-level markings must agree with the actual decomposition/tube orbits, not labels chosen after constructing a permutation action.
 
-Require a plane-specific ingredient whenever a proposed source-global principle would otherwise apply in all dimensions. The explicit higher-dimensional polynomial Keller countercontrol in the BP23 dossier tests overbroad claims; it is not a plane counterexample and does not license slicing to A2 without a theorem.
+A quotient action is not a new plane source. Normal generation is not ordinary generation. Orevkov-quotient invariance is not invariance of the full nonabelian complement group. A tree-shaped splice diagram does not construct a common labelled boundary isotopy or its covering cocycle.
 
-## 4. Ownership and shared-checkout safety
+For an actual Keller pair Q already exists. A mate-existence reformulation alone gives no contradiction, nor does the vanishing of one required class imply that the whole derivation cokernel vanishes. Theorem E concerns Q-pole P-dicriticals, not all dicriticals. A source-global claim must retain the joint P,Q data and all excluded cases. See the current strategy for the pole-order and characteristic traps.
 
-The user's shared-checkout policy remains in force: Codex and Fable/Claude work in the SAME checkout on `main`. Do not create or use a second Git worktree for this task. Preserve the `CLAUDE.md` symlink to this file. The independent T123 owner has a separate checkout whose contributions arrive through Git.
+## 4. Ownership and Git safety
 
-Existing authors retain their active files until a recorded handoff. Codex coordinates source/union integration and authoritative status; Fable retains its intrinsic/special-infinity assignments; the independent T123 lane remains a fallback; fresh Luna reviewers independently reconstruct frozen candidates. Current PLAN, not old machine/model assignments, determines exact ownership.
+Codex and Fable/Claude use the SAME checkout on `main`; do not create a second Git worktree. Preserve the `CLAUDE.md` symlink. The independent T123 owner has a separate checkout whose contributions arrive through Git. Current PLAN and explicit handoffs override historical machine assignments.
 
-Cross-lane work is authorized when it advances a named consumer. Refresh Git and inspect assignments first. Agree a split for an already owned target, or claim a bounded unowned target in PLAN before editing. Do not duplicate another live proof or overwrite its partial work. A connector cannot see uncommitted edits and must not infer that a task is idle from the absence of commits.
+Existing authors retain their active files until a recorded handoff. Before cross-lane work refresh main and inspect ownership; agree a split before two authors work on the same adapter. A connector cannot see uncommitted work and must not infer idleness from the absence of a commit. The present documentation update launches no workers.
 
-Never reset, clean, force-push, switch branches, or stash another process's work. Stage explicit owned paths only; never `git add .` or `git add -A`. Inspect the staged diff immediately before a commit because the shared index and HEAD can change. Reconcile incoming remote T123 work and immediately visible shared-checkout edits separately.
+Never reset, clean, force-push, switch branches, or stash another process's work. Stage explicit owned paths only, never `git add .` or `git add -A`; inspect the staged diff immediately before committing because both HEAD and the shared index may change. Reconcile shared-checkout edits and incoming separate-checkout commits separately. Work on main; do not introduce a branch/PR workflow as a side effect.
 
-## 5. Authors, reviewers and evidence
+## 5. Inventors, reviewers and evidence
 
-Astra is an inventor/author, not its own referee. Use fresh Luna Max review for substantive proof, repair and source-applicability checks. Routine implementation and bounded tests may use the locally authorized worker roles; mathematical uncertainty is not cured by model agreement. A substantive lemma supplied by a reviewer needs a second independent reconstruction before it becomes an unconditional premise.
+Astra is an inventor/author, not its own referee. Fresh Luna Max independently reconstructs substantive proofs, repairs and source applications. Existing Fable assignments remain owned; model identity or agreement does not establish correctness. A substantive new lemma supplied by a reviewer requires a second independent reconstruction before becoming an unconditional premise.
 
-The local/free-model discovery fanout remains DISABLED. Do not restart opencode pools, queues, services or remote jobs as a side effect of this plan. Credentials remain private. This instruction supersedes historical workflow text about machine-specific pools.
+The local/free-model discovery fanout remains DISABLED. Do not restart pools, queues, services or remote jobs from historical instructions. Credentials remain private. User-supplied external ideas may be ingested and triaged; ingestion does not authorize fanout or independent-review status.
 
-Preserve AUTHOR-PROOF, INDEPENDENT-PASS-WITH-SCOPE, CONDITIONAL, EXACT-COMPUTATION-SCOPED, QUOTED-CHECKED, REFUTED, and OPEN separately. Review proof, source applicability, dependency closure, computation and novelty separately. An unchanged scoped review can be reused; a new source application or changed load-bearing proof requires fresh review. Presence on main is not promotion.
+Keep AUTHOR-PROOF, INDEPENDENT-PASS-WITH-SCOPE, CONDITIONAL, EXACT-COMPUTATION-SCOPED, QUOTED-CHECKED, REFUTED and OPEN separate. Intake priorities are not evidence statuses. Review proof validity, actual-source applicability, dependency closure, computation and novelty separately. An unchanged scoped review may be reused; a changed load-bearing map or new source application needs fresh review. Exploratory work may proceed on a visibly conditional premise while review runs, but no unconditional downstream promotion may do so.
 
-Only the coordinator integrates authoritative status changes. Authors supply proposed entries and exact provenance. If an ancestor or source adapter fails, retract its applications without calling valid conditional algebra false. Independent final cross-model review concerns the final live dependency closure and gates publication, not every historical experiment.
+Only the coordinator integrates authoritative status. Authors supply proposed entries and frozen provenance. If an adapter fails, retract its applications, preserving valid conditional mathematics. Do not repeatedly audit unchanged green algebra in place of proving the missing map.
 
-## 6. Computation and literature
+## 6. Exact computation and primary literature
 
-Exact computations need a frozen mathematical specification, source-to-equations derivation, executable certificate and interpretation. Use rational/integer arithmetic or independently replayable polynomial identities where decisive. Record rings, variable order, denominators, saturation, all exceptional branches and code/data hashes. Include positive, negative and deliberately mutated controls.
+A computational task freezes the source-to-equations derivation, finite specification, executable/certificate and interpretation. Record coefficient field, variable order, denominators, saturation/localization, exceptional cases and code/data hashes. Use exact arithmetic for decisive claims; include positive, negative and deliberately mutated controls. A second deterministic script is not independent if it copies the same characterization without review.
 
-A checker is not independent because it is deterministic or because it reproduces its own expectations. Prefer a separately written verifier or fresh specification-to-code audit. Failed access, timeout, nontermination, no-real-root output, modular evidence, finite jets and selected-slice emptiness are not characteristic-zero universal proofs. A search cutoff requires a theorem if it is used for exclusion.
+A cutoff requires a theorem when used for universal exclusion. Timeout, modular evidence, finite jets, selected-slice emptiness or a non-real-root result is not a characteristic-zero proof. A larger search needs a changed hypothesis, new invariant or explicit mechanism-extraction objective—not merely more compute.
 
-Read primary literature at the exact statement and hypothesis level before import. Record title/version, theorem/page, URL/DOI, read depth, and the original-source adapter. Distinguish a new preprint, a bibliography lead, and a checked theorem. Do not convert a connected moduli space, a dimension-dependent result, a local chart, or finite D-module length into the missing global theorem. Novelty remains unresolved until checked.
+Read primary literature at the exact theorem/version/page and hypothesis level. Record read depth and the actual-source adapter; a strategy dossier does not promote the canonical registry. In trace arguments construct the actual oriented handlebody, framing and Chern pairing. Do not infer a trace from its outgoing boundary, sum one-knot inequalities over a link without a theorem, or assume a resolution/rational blowdown inherits the required Stein structure. Distinguish characteristic-p extension theorems from results over C. Novelty and correctness are independent.
 
-## 7. Lean, synchronization and completion
+## 7. Lean, checkpoints and publication
 
-Formalization may proceed on explicit hypotheses while paper review runs. No open source adapter enters Lean as an axiom, hidden terminal assumption or vacuous provider. Distinguish a kernel-checked conditional consumer from construction of its inputs on the literal Keller source. Preserve the allowed-axiom/trust-zero policy of `jc2-formal`.
+Formalization may build explicit conditional consumers in parallel. It must not hide an open source adapter in a project axiom, opaque provider or disconnected substitute carrier. Preserve the trust policy of `jc2-formal`; kernel-checking a consumer does not construct its geometric inputs.
 
-Commit meaningful mathematical/instruction checkpoints. Before a publication refresh main, inspect changed dependencies, reconcile PLAN and proof graph with the exact claims, and use current file SHAs/latest parents. Prefer atomic multi-file tree/commit publication for coordinated documentation changes; update refs without force. Verify the remote commit and affected content. An API commit is not a claimed local-shell git push.
+Commit meaningful proof, control or instruction checkpoints. Refresh main before publication, inspect changed dependencies and intended file SHAs, preserve concurrent work, and use current parents. For coordinated API edits prefer one tree/commit and a non-force ref update; if main advanced, reconcile and rebuild rather than overwrite. Verify remote ancestry and affected contents. An API commit is not a claimed shell `git push`.
 
-Run targeted checks and the repository gate when the checkout is available. Tool-limited documentation or author packets may be published with explicit unrun gate/Lean status and no evidence promotion. Never invent execution, reviews, workers, timings, hashes or publication identifiers.
-
-Completion is one source-universal proof with all four identities, or the exact polynomial negative certificate specified in `docs/target.md`. Forecast percentages, module counts, closed-family counts and short dependency paths are not evidence that completion has occurred.
+Run focused checks and the repository gate when a checkout is available. Connector-only documentation or author packets may be published with explicit unrun gate/Lean status and no proof promotion. Never invent runs, reviews, workers, timings or identifiers. At each checkpoint state the new implication or failure, exact scope, consumer, remaining gap and next decision. Forecast percentages, idea counts and green-node fractions are not completion evidence.
