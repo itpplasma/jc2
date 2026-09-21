@@ -46,7 +46,7 @@
     "Lean_or_kernel_replay": "NOT_RUN",
     "independent_mathematical_review": "NOT_RUN",
     "local_repository": "additive patch-staging repository, not clone of jc2",
-    "remote_push": "NOT_PERFORMED; no write action and container GitHub DNS failed",
+    "remote_push": "PERFORMED via GitHub contents API; not a local git push",
     "repository_wide_gate": "NOT_RUN",
     "source_geometry_verified_by_code": false,
     "universal_JC2_proved": false
@@ -68,5 +68,10 @@
     "scope_mutations_rejected": 5,
     "transitive_involution_odd_order_actions": 13460
   },
-  "status": "AUTHOR_PROOFS_PENDING_INDEPENDENT_REVIEW"
+  "status": "AUTHOR_PROOFS_PENDING_INDEPENDENT_REVIEW",
+  "remote_sync": {
+    "performed": true,
+    "method": "GitHub contents API commits to real main",
+    "note": "Proofs, both checkers, validation outputs, receipt and handoff synchronized after refreshing concurrent main."
+  }
 }
