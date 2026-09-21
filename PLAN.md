@@ -72,6 +72,38 @@ This is a queue, not a claim that new processes were launched. When capacity per
 
 Q1 has the shortest isolated geometric adapter; Q2 now has a specific global coefficient/line-bundle target; Q3 has cross-lane upside but must earn it with a new implication. Q4 is a cheap filter supporting those tasks, not a large optimization programme. Give promising mechanisms sustained work through a mathematical checkpoint.
 
+### Coordinator priority after BP23 intake
+
+Treat all 84 contracts as Astra-level proposals until a distinct Luna audit
+passes the exact claim and source applicability. Current order:
+
+1. **Finish the CI chart-integrality review first.** It is the only incoming
+   packet claiming an all-degree source exclusion. Reconstruct its corrected
+   affine-frame coefficient, descent, monic integrality and retained-line
+   normality argument; review the weighted-homogeneous sequel separately if
+   its hypotheses differ. Do not start a duplicate chart proof meanwhile.
+2. **CT-01/02 is the next geometric author task.** Freeze one simultaneous-
+   contact model and require one proper smooth full labelled boundary family,
+   one common isotopy, literal covering restrictions and a commuting overlap
+   cocycle. Separate branch motions or conjugate actions are failure.
+3. **CR-02 follows the reviewed I=2 identity.** Globalize
+   `Pi_(e-1)`/`G_0` as a section on the actual missing-line compactification,
+   prove extension across singular points and compute the infinity order in
+   the source-volume frame. The numerical integral-normalizer recurrence is a
+   calibration, not the theorem.
+4. **AT-01/02 proceeds only past the reviewed CI boundary.** Linear coframe
+   rank tests are retired by the two-bracket control. A successor must impose
+   nonlinear decomposability/Pluecker rank one and the actual one-prime,
+   globally etale plane data.
+5. **CC gets one actual-carrier augmentation, not a larger permutation run.**
+   Add paired source intersections, boundary equations or one complete
+   complement word to the `mu=7` counterpassport and test whether that single
+   datum kills it.
+
+CI-03/04, CV coverage and EN remain queued. All other BP23 proposals wait
+until they beat one of these five on direct consumer reach or falsify a live
+premise. Idea count alone creates no work allocation.
+
 ## 5. Retirements and reopening
 
 Use `docs/bp23-controls.md` and the full historical route ledger. Do not restart separated all-k saturation, scalar/volume-only regularity, Hamiltonian averaging as descent, fixed moment cutoffs, universal positive local surplus, independent rewhiskering, label-only pure-braid transport, guessed cap slopes, numerical chamber exhaustiveness or dimension-free étale-source inversion.
