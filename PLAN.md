@@ -25,6 +25,30 @@ C/284--285 supplies the same-tube common-retained-fixed-sheet consumer. C/287--2
 
 Already reviewed sectors are dependencies, not new assignments: ordinary coprime C/127--128; exact first-E6 C/134--139; ordinary/cubic/exact-first-E6 graph-dual unions at C/168--185 scope; generic-infinity ordinary nonprimitive C/145--146; all-coprime canonical rigidity C/290; pairwise-disjoint reducible C/275--276; certified root-unity pair C/297; and the other scoped closures in the authoritative graph. Retire the old projection-monodromy/decomposable/exceptional enumeration on the coprime route. Do not confuse original Keller degree `mu` with projection puncture count `N`.
 
+## Fable/Claude worker allocation on the BP21 stack (21 September, after 33a89022)
+
+Running now, one exact target each, under `docs/agent/worker-preamble.md`;
+outputs land under `research/unblock-round-20260920/torsion/workers-20260921/`
+(handoff template in each README) or the BP21 packet directory:
+
+- BP priority 1: fresh review of BP21-01 (`e=1` gate) ->
+  `research/big-picture-20260921/BP21-ea118a91/review-bp21-01-e1-gate-fable-20260921.md`.
+- Priority 2: universal acquisition / no-stalling theorem (`ACQ-no-stalling/`),
+  tested against C/295--296, C/285 S3, normal-closure and pure-braid controls.
+- Priority 3 (BP21-02): no-fixed-sheet weakening on the two-critical A6 and
+  (3,8) A2+A8 survivors (`R1-no-fixed-sheet/`).
+- Priority 4 (BP21-04): overlap credit from actual source intersections for
+  cycles (`RED-overlap-credit/`), building on the cycle lane's exact identity
+  and Theorem S (`RED-two-point-cycle/`, `RED-cycle-bridge-X/`,
+  `RED-cycle-linking/`).
+
+Completed worker packets since the previous PLAN (all author/evidence
+scope, exact residuals in `research/final-assembly-20260921/03-conditional-assembly.md`
+section 10): R1-nofold, R1-clean-chain (ten generic no-fold types closed via
+C/284--285, transport theorem), SI-deepest-residual, SI-crossed-corridor
+(`lam=3` member has `pi_1=Z`; Nori refuted on the rigid residual),
+RED-two-point-cycle, RED-cycle-bridge-X, RED-cycle-linking.
+
 ## 2. New big-picture work: one small review before another large topology problem
 
 Seven BP21 entries, precise tests, and their relationship to U21-01--15 are in `docs/unorthodox-ideas.md`. Their author proof/candidate dossier is
