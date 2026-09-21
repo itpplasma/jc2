@@ -200,10 +200,12 @@ the finite profile list is not H_A coverage.
 
 The author has now supplied
 `R1-fold-inclusive/03-repair-full-discriminant-tube.md`, implementing the
-requested node-inclusive discriminant arms and compact transverse tube. A
-fresh Luna repair audit owns that exact new text and its composition with the
-reviewed W1 adapter. Until it returns, retain the prior scoped verdict and do
-not treat the new file's presence as promotion.
+requested node-inclusive discriminant arms and compact transverse tube. Fresh
+Luna repair audit passes that exact bridge with the reviewed W1 adapter,
+including endpoint meridians, pure braids and right-Artin composition. In
+integration `beta_t` must mean the full based braid/path word, not an open
+arm. Theorem 2 is therefore PASS-WITH-SCOPE; Theorem 3, universal
+FOLD-CLEAN-CHAIN and arbitrary multibranch coverage remain OPEN.
 
 ## 1. What one complete proof still needs
 

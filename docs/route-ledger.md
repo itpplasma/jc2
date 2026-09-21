@@ -5640,6 +5640,15 @@ replace the actual connector adapter. Therefore folds can be absorbed once a
 legal chain is present, but universal H_A remains open at chain existence and
 same-carrier coverage.
 
+The subsequent exact repair
+`R1-fold-inclusive/03-repair-full-discriminant-tube.md` now has a fresh
+focused PASS-WITH-SCOPE. It removes node values with the full discriminant and
+uses the reviewed W1 compact marked tube to preserve endpoint meridians, pure
+braids and the right-Artin cocycle. The only integration clarification is that
+`beta_t` denotes the full based braid/path word. This cleans Theorem 2 at its
+stated actual-tube scope; it does not promote Theorem 3 or produce a chain for
+every member.
+
 ## Route A different saturation and two-trace endpoint, 21 September 2026
 
 Fresh audit `research/route-A-20260921/review-CA-c4eafdcd/review.md` passes

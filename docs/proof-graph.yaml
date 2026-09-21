@@ -600,7 +600,7 @@ nodes:
 
 - id: C_20260921_R1_FOLD_INCLUSIVE_CHAIN
   status: INDEPENDENT-PASS-WITH-SCOPE
-  review: research/unblock-round-20260920/torsion/workers-20260921/R1-fold-inclusive/review-luna-41a2251a/review.md
+  review: research/unblock-round-20260920/torsion/workers-20260921/R1-fold-inclusive/review-repair-luna-af415e03/review.md
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260921_HEAVY_R1_TUBE_FRAME_OBSTRUCTION
@@ -616,16 +616,19 @@ nodes:
     basis and index-one chain, folds add no retained-set deficit.
   boundary: >-
     The packet's original normalization-noncritical-implies-smooth shorthand
-    is false at nodes and requires the stated repair. Parameter transport is
+    was false at nodes; the exact full-discriminant repair now passes. beta_t
+    must denote the full based braid/path word. Parameter transport remains
     author/conditional and its k range must be restricted. No theorem produces
     a fold-inclusive clean chain for every rigid R1 member; finite model and
     index computations do not close H_A.
   files:
   - research/unblock-round-20260920/torsion/workers-20260921/R1-fold-inclusive/01-target-and-bridge.md
   - research/unblock-round-20260920/torsion/workers-20260921/R1-fold-inclusive/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-fold-inclusive/03-repair-full-discriminant-tube.md
   - research/unblock-round-20260920/torsion/workers-20260921/R1-fold-inclusive/wrong_frame_control.py
   - research/unblock-round-20260920/torsion/workers-20260921/R1-fold-inclusive/review-luna-41a2251a/review.md
   - research/unblock-round-20260920/torsion/workers-20260921/R1-fold-inclusive/review-luna-41a2251a/independent_oracle.py
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-fold-inclusive/review-repair-luna-af415e03/review.md
 
 - id: C_20260921_CYCLE_OVERLAP_CREDIT
   status: OPEN
