@@ -10749,13 +10749,16 @@ nodes:
     C4 descent were repaired explicitly and passed fresh review.
   boundary: >-
     P and H* remain explicit hypotheses, not universal geometric facts.
-    C/96 is an author countercontrol to marked P for vertical translates;
-    if it passes, that application is unavailable, while this conditional
-    theorem remains valid. No reducible-family exclusion is promoted here.
+    C/96 independently passes C/99: marked P is false for the fixed
+    ordinary vertical-translate control. C/93 passes C/98 only for the
+    peripheral image in the product quotient, not injectivity. This
+    conditional theorem remains valid; no reducible-family exclusion follows.
   files:
   - research/frontier-global-20260920/C/87-reducible-product-euler.md
   - research/frontier-global-20260920/C/90-luna-review-product-euler-repair.md
   - research/frontier-global-20260920/C/95-luna-review-product-euler-repaired.md
+  - research/frontier-global-20260920/C/98-translated-peripheral-image-review.md
+  - research/frontier-global-20260920/C/99-vertical-product-countercontrol-review.md
 
 - id: C_20260921_FIRST_E6_PUNCTURED_SUPPORT
   status: INDEPENDENT-PASS-WITH-SCOPE

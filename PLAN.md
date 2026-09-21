@@ -382,12 +382,15 @@ Current primary proof obligations (ownership is in AGENTS.md):
    independent node-transport and all-k C4 arguments; both are now inserted
    and pass fresh C/95 review. C/86--89 prove the exact finite intersection
    count n(n-2)+deg(g-f), not transverse-node geometry by themselves.
-2. **Reducible geometric producer, Codex/Astra.** C/93 proves at author
-   scope the full peripheral image in the tuple root product for ordinary
-   transverse vertical translates, and simultaneous surjectivity. Its
-   fresh review is running. Injectivity is NOT established. An emerging
-   total-root-braid kernel control in C/96 must be checked before further reliance
-   on P; a surjective root map is not a marked product isomorphism.
+2. **Reducible geometric adapter, Codex/Astra.** C/93 passes C/98 review:
+   full peripheral image in the tuple root product and simultaneous
+   surjectivity, not injectivity. C/96 passes C/99 review and REFUTES the
+   marked vertical-product assertion: two actual component meridians have
+   noncommuting crossing-half-twist images under the total-root map, although
+   their tuple-product images commute. C/87 remains a conditional theorem;
+   it cannot be applied to these unions without a new source-forcing
+   factorization argument. Attack the mixed-braid kernel using actual
+   retained labels and Euler, not the false marked-product statement.
 3. **First E6 degeneration, Codex/Sol/Astra.** The source Euler candidate
    is 1=T-C_E, not the ordinary T=1. Consecutive-window counting handles
    n>=6 and the singleton-support argument handles n=5; C/97 independently
