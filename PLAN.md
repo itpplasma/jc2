@@ -316,10 +316,13 @@ The incoming W16 continuation makes the status of this chart route precise.
 At author scope, every polynomial `F=Pi o theta^{-1}` in the stated chart
 class is already a Keller non-automorphism, so asking that the class be empty
 is JC2 restricted to that class, not a simpler consequence of the monomial
-Jacobian form. Equivalently, the proposed smooth-chart exclusion says that
-every Keller non-automorphism has each partial normalization `X union M_j`
-singular. The finite searches are empty as Moh's degree bound predicts and do
-not supply a universal proof. The first genuinely new bridge would be to
+Jacobian form. Fresh independent review passes that algebraic statement but
+repairs the geometric summary: emptiness forces each actual partial
+normalization `X union M_j` to be singular, while the reverse currently covers
+only non-contracted charts. The quoted divisibility is by the selected
+fibration pole order, not every coordinate pole order. The finite searches are
+empty as Moh's degree bound predicts and do not supply a universal proof. The
+first genuinely new bridge would be to exclude contracted charts, or to
 extend the local order-`e` deck map across non-immersion points and prove it
 algebraic, or derive another source-global obstruction; no status is promoted.
 

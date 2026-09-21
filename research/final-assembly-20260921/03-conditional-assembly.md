@@ -356,12 +356,12 @@ No universal residual has closed; every head still needs its producer.
   has, on its `mu_q`-cover, a chart `x=u^(-q)`, `y=u^(q+e_j)(c-beta(1/u))` in
   which `F` becomes a polynomial map `Pi` with `Jac(Pi)=const*u^(e_j-1)`;
   `F` is polynomial iff the Puiseux condition (A.4.1).
-* `ONE-PRIME-monomial-jacobian/` (W16, author): any polynomial `F=Pi∘theta^(-1)`
+* `ONE-PRIME-monomial-jacobian/` (W16, reviewed repair): any polynomial `F=Pi∘theta^(-1)`
   is automatically a Keller non-automorphism (Lemma 1), so the chart theorem is
   JC2 restricted to Keller pairs `(P,Q)` with `v_M(P),v_M(Q)>=0` for the chart
-  valuation; Corollary 2: it is equivalent to "every Keller non-automorphism has
-  every `X ∪ M_j` singular (one cyclic quotient point)". Moh's degree bound
-  predicts every bounded search empty; msolve searches confirm.
+  valuation. Emptiness implies every actual `X ∪ M_j` is singular; the reverse
+  is established only for non-contracted charts. Moh's degree bound predicts
+  every bounded search empty; msolve searches confirm.
 * Consequence for the heads (author level): combined with the reviewed
   facts that the one-bad sector has smooth `Y` (`v=1`) and that all-immersed
   divisors have smooth `Y` (C/299), the chart theorem would close the one-bad

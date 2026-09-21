@@ -5696,14 +5696,15 @@ filling arithmetic excludes the complete coprime irreducible A1-normalized
 special infinity remain outside.
 
 The incoming W16 one-prime chart continuation is retained as an AUTHOR
-equivalence, not an exclusion. In its stated cyclic chart, polynomiality of
-`F=Pi o theta^{-1}` already produces a Keller non-automorphism; consequently
-emptiness of the chart class is JC2 on that class. The equivalent geometric
-claim is that every Keller non-automorphism has each partial normalization
-`X union M_j` singular. The local order-`e` deck transformation exists on the
-immersion locus, but its extension across exceptional parameters and its
-algebraicity are open. The finite searches agree with known degree bounds and
-do not promote R1, BP22, Route A or H_C.
+chart result, not an exclusion. Fresh review passes the algebraic statement:
+in its stated cyclic chart, polynomiality of `F=Pi o theta^{-1}` already
+produces a Keller non-automorphism, so emptiness is JC2 on that class. The
+geometric summary needs repair: emptiness forces every actual `X union M_j`
+to be singular, but the reverse covers only non-contracted chart candidates.
+The local order-`e` deck transformation exists on the immersion locus, while
+extension and algebraicity are open; the quotient order is tied to the
+selected fibration pole order, not every coordinate pole order. Finite
+searches do not promote R1, BP22, Route A or H_C.
 
 ## R1 fold-inclusive chain audit, 21 September 2026
 
