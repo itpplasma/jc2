@@ -166,6 +166,39 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/CI-04-infinity-structure/check_graph_ledger.py
   - research/unblock-round-20260920/torsion/workers-20260921/CI-04-infinity-structure/check_controls.py
 
+- id: CI_20260921_JOINT_POLE_SECTION_SKELETON
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/workers-20260921/CI-04b-joint-pole-sections/review-luna-repair-20260921/review.md
+  lane: SPECIAL-INFINITY
+  depends_on:
+  - CI_20260921_POLE_DICRITICAL_SECTION_THEOREM
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - R30_TIME_DEGREE_MISSING_SHEET_BUDGET
+  statement: >-
+    Resolve both coordinate pencils on one compactification and determine the
+    role-labelled boundary skeleton, its fibre/adjunction identities and the
+    exact lattice obstruction, preserving the actual finite normalization.
+  result: >-
+    Independent audits pass Theorem S.1--S.4, the per-corner and summed
+    resonance-defect identities, and
+    det(L)=-disc(<A,B_Q>^perp)/mu^2. Contracting all exceptional fibres over
+    smooth points of a missing prime preserves the joint morphism, retained
+    A^2 and SNC pair, so BGV leaves at most one VF cluster per D-type. The
+    exact capped search mu<=6 has no unimodular configuration in its printed
+    bounds; every local-identity survivor there fails at the lattice stage.
+  boundary: >-
+    The search is bounded evidence only. No universal implication forces
+    |disc(<A,B_Q>^perp)|!=mu^2 for arbitrary trees, weights, VF sizes or mu,
+    so this node excludes no Keller source and does not close special
+    infinity. The universal discriminant obstruction is the first open
+    implication.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04b-joint-pole-sections/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04b-joint-pole-sections/abstract_search.py
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04b-joint-pole-sections/review-independent-20260921/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04b-joint-pole-sections/review-independent-20260921/independent_oracle.py
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04b-joint-pole-sections/review-luna-repair-20260921/review.md
+
 - id: BP22_20260921_EXACT_SOURCE_BUDGET_SLACK
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/big-picture-20260921/BP22-6e6ff82e/review-luna-277a0a5e/review.md
@@ -578,6 +611,40 @@ nodes:
   - research/external-intake/grok-20260921/review-theorem34-20260921/independent_oracle.py
   - research/external-intake/grok-20260921/review-theorem34-followup-20260921/review.md
   - research/external-intake/grok-20260921/review-theorem34-followup-20260921/independent_oracle.py
+
+- id: A_20260921_CONSTANT_LEADING_MONIC_CHART_INTEGRALITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/workers-20260921/CUBIC-cascade/review-luna-repair-20260921/final-review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260921_CHART_RETAINED_RECIPROCAL_EXCLUSION
+  - A_20260921_CHART_LEGAL_C_DEGREE_DESCENT
+  statement: >-
+    For a constant-leading retained chart whose depressed monic components
+    have c-degrees (3,N), or more generally coprime degrees (d,N), prove that
+    the transverse parameter is integral over their generated ring and apply
+    the literal retained-reciprocal obstruction.
+  result: >-
+    Adapted weights and the coefficient recursion force monic top faces. A
+    vanishing top Jacobian would give B_0^d=cA_0^N; coprimality and depression
+    force A_0=Z^d, a contradiction. The top resultant therefore has a
+    constant nonzero leading coefficient in u and makes u integral over
+    C[A,B]. Polynomial target descent covers every (3,N), while the same
+    proof covers every coprime (d,N). The reviewed RL normality lemma then
+    excludes the literal chart pullback.
+  boundary: >-
+    This is not source-to-chart coverage. Nonconstant leading factors,
+    nondividing gcd(d,N)>1 (beginning with (4,6)), several missing primes and
+    singular normalizers remain open. The resultant-to-integrality mechanism
+    is classical territory and novelty remains unresolved.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/CUBIC-cascade/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CUBIC-cascade/review-fable-cubic-cascade-20260921.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CUBIC-cascade/review-luna-20260921/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CUBIC-cascade/review-luna-repair-20260921/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CUBIC-cascade/review-luna-repair-20260921/followup-review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CUBIC-cascade/review-luna-repair-20260921/final-review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CUBIC-cascade/review-luna-repair-20260921/independent_oracle.py
 
 - id: A_20260921_LINEAR_COLLAR_BRACKET_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE

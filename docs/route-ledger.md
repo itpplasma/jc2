@@ -5925,6 +5925,21 @@ affine-deformation theorem. Nonconstant leading factor `h(u)`, other
 nondividing degrees and source-to-chart coverage remain open. This result is
 not a reason to raise a finite cascade cutoff.
 
+The structural cascade theorem now supersedes that isolated degree pair at
+the same literal constant-leading chart scope. Fresh independent audits pass
+the coefficient induction, adapted-weight top-face argument, UFD step,
+resultant monicity and RL handoff. Thus every `(3,N)` chart is excluded after
+legal polynomial target descent, and every coprime `(d,N)` chart with one
+constant leading component is excluded by the general weighted argument. A
+small `d=1` normalization defect and the nonintegral resultant-exponent
+wording were repaired and passed exact-byte follow-up.
+
+The gain is structural, not universal chart coverage. A nonconstant leading
+factor is not made constant by a rational coordinate change, and the
+nondividing `gcd(d,N)>1` residual starts at `(4,6)`. Multiple primes and
+singular normalizers also remain outside the RL entrance. Resultants and the
+integrality implication are classical territory; novelty is unresolved.
+
 The parallel collar/coframe computation also passes fresh review as a negative
 control. For arbitrary higher collar coefficients the constant one is an
 explicit linear combination of two Poisson brackets of collar-integral source
@@ -6005,6 +6020,24 @@ problem is the joint incompatibility of the pole sections, D-type ends,
 resonance/corner ledger, bounded atypical topology and plane-regular
 fibrewise time. The family `x+x^(1+bm)y^b`, for all `b,m>=2`, remains the
 exact warning that the generic `P`-ledger by itself is insufficient.
+
+## CI-04b joint pole-section skeleton, 21 September 2026
+
+Fresh independent review passes the joint boundary roles and attachment
+theorem, the exact fibre/adjunction ledger, the corner resonance-defect
+identities and the orthogonal-lattice determinant formula. A follow-up audit
+also passes the missing reduction used by the enumeration: exceptional fibres
+over smooth points of a missing prime are inverse point blow-ups and can be
+contracted without changing the retained `A^2`, either coordinate morphism or
+the SNC pair. The BGV one-singular-point bound then leaves at most one VF
+cluster per D-type.
+
+This certifies the search model, not its universal conclusion. Inside the
+printed caps (`mu<=6` and bounded component counts, weights and VF sizes), all
+local-identity survivors fail unimodularity. The live implication is to prove
+that the orthogonal discriminant can never equal `mu^2` for an arbitrary
+admissible skeleton, or to construct an exact beyond-cap survivor. Until then
+CI-04b excludes no Keller source and special infinity remains open.
 
 ## R1 smooth one-prime rank-one exclusion, 21 September 2026
 

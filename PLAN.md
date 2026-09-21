@@ -18,7 +18,7 @@ The objective is a sufficient set of proved mechanisms covering every source, or
 | Structured marked Orevkov transport and source budgets | Reuse the IM+NS consumer and same-action algebra | A common labelled boundary-cover construction through simultaneous contacts and wider support coverage |
 | Coupled degree-seven word/prime-orbit control: independent scoped PASS | Require prime markings to be actual tube-orbit sums, of prime orbit size a_Z f_Z | No Keller source is excluded; words, primes, source ledger and infinity must be realized together |
 | Reviewed low-degree/AD, exact homogeneous, RL and legal divisibility chart results | Apply them first at their exact chart hypotheses | General nondividing degrees, nonconstant leading factors and source-to-chart coverage |
-| Constant-leading (3,4) Theorem 34 | Review the author proof and its handoff to RL; preserve the owned cubic cascade | No independent promotion is assumed here; no universal chart theorem follows |
+| Constant-leading monic chart integrality | Apply the reviewed all-`(3,N)` and coprime-`(d,N)` theorem through the literal RL entrance | Nonconstant leading factors, nondividing gcd>1 pairs and source-to-chart coverage remain open |
 
 The source distinctions overlap. A complete irreducible target does not imply one missing prime; one prime does not imply residue degree one or smooth Y. Smooth M is not smooth Y. A successful one-prime cap does not prove that every one-prime source has that cap. Old graph-head summaries and appended queue paragraphs can lag these exact contracts.
 
@@ -34,21 +34,20 @@ Existing owners keep their work until a checkpoint/handoff. These are mathematic
 | **P1-MP: multi-prime trace continuation** | Two-prime packet now independently passed; coverage/EN owners | The exact two-smooth-prime residue-one coprime class is closed. Do not reopen it. A continuation must first produce an actual simultaneous adapter for three or more primes, higher residue degree, singular Y, or a different uncovered source class; componentwise caps and split-link assumptions remain forbidden. |
 | **P1-CT: common labelled boundary transport** | Existing UNION-CORE / CT author | In one frozen simultaneous-contact family construct the full boundary isotopy, common collar restrictions and commuting covering cocycle. Then prove its family scope. Separate component motions, quotient invariance or a tree diagram alone are failure, not the requested output. |
 | **P1-CJ: joint source/prime/infinity coupling** | Existing CC/CW and Fable joint-pole-section owners, with an explicit split | Complete `CW-two-writings/` and `CI-04b-joint-pole-sections/` at their owned scopes. Identify a constraint genuinely beyond the existing fibre ledger and compatible with prime orbits. If the large-circle equation is automatic on the admitted class, keep it as a lemma and stop calling it an exclusion. No more relabelling the retired degree-seven control. |
-| **P1-AT: chart/coframe mechanism outside the covered sector** | Existing Route-A owners and `CUBIC-cascade/` owner | Apply the reviewed constant-leading `(3,4)` exclusion only where its literal chart entrance is proved. Seek a structural integrality/descent theorem retaining nonconstant leading factors. A bounded cascade may extract a mechanism, but raising degree without a new argument is P2, not a universal proof. |
+| **P1-AT: chart/coframe mechanism outside the covered sector** | Existing Route-A owners and `CUBIC-cascade/` owner | Apply the reviewed constant-leading all-`(3,N)`/coprime-`(d,N)` exclusion only where its literal chart entrance is proved. Seek a polynomial mechanism for nonconstant leading factors or the nondividing gcd>1 residual. Raising degree without a new structural argument is P2, not a universal proof. |
 | **P2-SQ: singular-normalizer / higher-residue admission** | Coverage owner with existing EN/T123 owner; claim a split before new work | Use exact BGV/source hypotheses to identify the actual residual. For a cyclic quotient construct the resolution/filling and track the canonical class before proposing a Floer application. Rational blowdown or index-one cover is not automatically an affine Stein replacement. Promote to sustained P1 only after an explicit viable adapter. |
 | **P2-EX: bounded exact support** | Existing authorized numerical worker coordinated with the consuming owner | One falsifiable specification and a theorem-extraction objective: chart identity, capacity dual, semigroup or marked finite cover. Return certificate/control and a next decision. No unsupported cutoff promotion. |
 Fable note (after a4bf79a5): Theorem E's novelty is resolved by primary-text reading, `CI-04-infinity-structure/NOVELTY-chau1999.md`: it equals Chau 1999 Theorem 3.6(iii) + Corollary 3.7 (INDEPENDENT-REDERIVATION / COLLIDES-WITH-PRIOR-ART; statements now QUOTED-CHECKED imports, registry entries proposed). `b_p >= 2` for every counterexample is an over-reading of CHAU99-THMA (`CW-two-writings/02-result.md` section 4).
 
-Fable note (after daa2ada2): the constant-leading branch of the Route-A chart residual (packet 03) is closed at author level for all `(3,N)`, `(N,3)` and all coprime `(d,N)` with one monic component (`CUBIC-cascade/02-result.md`, fresh same-model review PASS / PASS-WITH-SCOPE; consumes reviewed Theorem RL). Remaining chart residual: constant-leading `gcd(d,N)>=2` without divisibility (smallest `(4,6)`), nonconstant leading coefficient `h`, several primes, singular normalizers. Cross-model review and the Abhyankar--Moh novelty check are still needed before promotion.
-Current bounded review state: fresh Luna passed the cubic all-`N` theorem and
-literal RL handoff, but required the arbitrary-`d` proof to be written out;
-that expansion is now in the candidate and awaits exact-byte follow-up.  The
-joint-pole audit passed S.1--S.3, S.4(a), the identity system and determinant
-lemma, but required the smooth-point VF-cluster contraction used by the
-bounded enumeration to be explicit; that repair likewise awaits follow-up.
-The universal joint discriminant implication remains open regardless of the
-bounded search. `CW-two-writings` remains an author lemma; it is not yet an
-exclusion. These are depth reviews, not a new idea wave.
+Fable note (after daa2ada2): the constant-leading branch of the Route-A chart residual (packet 03) is now independently passed for all `(3,N)`, `(N,3)` and all coprime `(d,N)` with one monic component (`CUBIC-cascade/02-result.md`; consumes reviewed Theorem RL). Remaining chart residual: constant-leading `gcd(d,N)>=2` without divisibility (smallest `(4,6)`), nonconstant leading coefficient `h`, several primes, singular normalizers. Exact comparison with the classical resultant/Abhyankar--Moh literature remains unresolved.
+Current bounded review state: fresh Luna and exact-byte follow-ups now pass
+the cubic all-`N` theorem, the coprime arbitrary-`d` expansion and literal RL
+handoff at the constant-leading chart scope. The joint-pole audit and
+follow-up pass S.1--S.4, the identity system,
+determinant lemma and the smooth-point VF-cluster contraction used by the
+bounded enumeration.  The universal joint discriminant implication remains
+open regardless of that search. `CW-two-writings` remains an author lemma;
+it is not yet an exclusion. These are depth reviews, not a new idea wave.
 
 P0 items gate publication/application, not all exploratory work. Keep a small set of distinct P1 mechanisms active, with review capacity; do not launch one worker per table row. Prioritize an owned promising task through its next mathematical checkpoint before retasking its author. A new direct unrestricted argument or exact polynomial negative candidate can supersede this order under the same admission rules.
 

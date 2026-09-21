@@ -150,6 +150,16 @@ Let `d, N >= 1` with `gcd(d,N) = 1`, `A = Z^d + sum_{i<d} a_i(u) Z^i` with
 `a_{d-1} = 0`, `B in C[Z,u]` of `Z`-degree `N`, `J(A,B) in C[u]\{0}`. Then `u`
 is integral over `C[A,B]`.
 
+If `d=1`, depression gives `A=Z`.  Since `J=B_u=rho(u)`, one has
+`b_k'=0` for every `k>=1`, while `b_0'=rho!=0`.  Thus the positive-degree
+`b_k` are constant and
+
+    b_0(u) = B - (b_N Z^N + sum_(k=1)^(N-1) b_k Z^k)
+
+lies in `C[A,B]` and is nonconstant.  After scaling by its leading
+coefficient, the equation `b_0(T)-b_0(u)=0` is monic in `T`, so `u` is
+integral over `C[A,B]`.  In the remainder assume `d>=2`.
+
 Here is the full degree argument, included because the first Luna audit found
 the former one-sentence generalization too compressed to certify.  Write
 `B = sum_{k=0}^N b_k Z^k`, with `b_k=0` outside this range.  The coefficient of
@@ -185,11 +195,12 @@ Unique factorization and `gcd(d,N)=1` force `A_0=c'H^d`.  Monicity makes
 `H=Z+h(u)` and `c'=1`; the missing `Z^(d-1)` coefficient gives `dh=0`, so
 `A_0=Z^d`, a contradiction.  Hence `J(A_0,B_0) != 0`.  The radial-orbit
 argument of 2.4 shows that `A_0,B_0` have no common zero off `u=0`.
-Isobaricity of the resultant, now of coefficient-weight `dN`, then shows
-that `Res_Z(A-X,B-Y)` has a nonzero constant leading coefficient as a
-polynomial in `u`; substituting `X=A,Y=B` supplies a monic equation for `u`
-over `C[A,B]`, exactly as in 2.5.  The case `d=1` is the direct low-degree
-equation.
+The nonzero weighted-homogeneous top resultant must be `c u^K`, where
+`K=dNw`; if `K` is not an integer, the hypothesized pair cannot exist and the
+case is vacuous.  Isobaricity of the resultant, now of coefficient-weight
+`dN`, then shows that `Res_Z(A-X,B-Y)` has a nonzero constant leading
+coefficient as a polynomial in `u`; substituting `X=A,Y=B` supplies a monic
+equation for `u` over `C[A,B]`, exactly as in 2.5.
 
 Depression `Z -> Z - a_{d-1}/(d a_d)` is a Jacobian-one chart automorphism
 when `a_d in C^*`. Verified on explicit `(4,5)` members in `receipt.txt`

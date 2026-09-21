@@ -1,0 +1,29 @@
+Fresh Luna repair review oracle
+===============================
+
+Frozen candidate HEAD: 2f9565ce843a27eae555068e7afa0e1cc72ea7b0
+Candidate blob: 14f5a75549f070e4a694fa276ec166d99a3d50e8
+Worktree patch against HEAD: empty
+Empty patch SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+Command:
+  python3 independent_oracle.py
+
+Python: 3.14.6
+SymPy: 1.14.0
+Source SHA-256:
+  5d222ecdbce23d5f3d4ddbf1e700ba3d6782ee97f6f41795a91e99a2dc9169c7
+
+Output:
+  PASS: clean-room repaired Theorem 2 oracle
+  assertion_groups=4
+    - coefficient identity (2.6.1)
+    - d=1 direct monic equation
+    - coprime weighted resultant controls
+    - literal common-root resultant substitution
+
+Output SHA-256:
+  aa53d9899a7e0ae673143052cbc05dd208619e55d32d832fa286277182997012
+
+This is bounded behavioural evidence, not a universal proof or source
+applicability certificate.
