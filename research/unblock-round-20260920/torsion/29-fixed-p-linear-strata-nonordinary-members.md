@@ -50,3 +50,20 @@ The theorem is per fixed `p`; a uniform-in-`p` statement needs a general-positio
 (appended from `one_curve.sage` runs `cusp_D5_34`, `e6_cusp45_member`)
 
 `cusp_D5_34`: `p = xi^3 - 3xi`, `q = xi^4 - 3xi^2 + 2xi` (cusp at `xi = 1` with the branch at `xi = -2` through it): affine Tjurina length 5 = one `D_5` point, no other singularity; certified group `Z` (2 s). So this dimension-2 stratum is abelian although the line-slice certificate fails: the certificate is sufficient, not necessary, and the `D_5` graph-dual degeneration (one cusp swallowed by a node) is abelian, hence excluded, unlike the `E_6` one.
+
+`e6_cusp45_member` (`q' = xi p'`): the SIROCCO presentation was exported earlier as `e6_cusp45` (note 22 section 7, `B_5` fingerprint); the rerun's abelianity check timed out and adds nothing.
+
+## 5. Joint linear families: uniform in p
+
+Fixing the singular parameters and the finitely many derivative ratios makes each stratum affine-linear in `(p, q)` jointly: `E_6` at `0` is `p'(0) = p''(0) = 0`, `q'(0) = q''(0) = 0` (no moduli after an affine change of `xi`); `A_4` at `0` with ratio `mu = p'''(0)/p''(0)` is `p'(0) = 0`, `p''' = mu p''`, same for `q`; a tacnode at `(0, 1)` with ratio `lambda = p'(0)/p'(1)` is `p(0) = p(1)`, `p'(0) = lambda p'(1)`, same for `q`; a triple point at `(0, 1, x_3)`; `c` cusps at fixed positions. The universal space `Y_Lambda = { (p, q, u, v) in Lambda x C^2 : Res != 0 }` is again an open subset of an affine space monic in `v`, so Lemma S, Lemma L and the generic-direction identification apply with the base `Lambda x C_u`, and one certificate covers every `p` in `Lambda`. `sage/joint_strata_certificate.sage` (`joint_strata_certificates.log`) certifies `pi_1(Y_Lambda) = Z` for:
+
+    E_6 (no moduli):      (4,5), (4,7), (5,7), (5,8), (5,9), (6,7), (7,8)
+    A_4, ratio mu:        (3,5) mu = 1, -2;  (4,7) mu = 0, 3;  (5,6) mu = 1     [(3,5) mu = 0 is empty]
+    tacnode, ratio lam:   (3,5) lam = 2, 1;  (4,5) lam = 2;  (4,7) lam = -3;  (5,7) lam = 2   [(3,5) lam = -1 empty]
+    triple point, x_3:    (4,5) x_3 = 2, -1;  (4,7) x_3 = 3;  (5,7) x_3 = 2;  (5,6) x_3 = -2
+    E_6 + cusp at 1:      (5,7) certified;  (4,5) no certificate (dim 1 + 2: the q' = xi p' degeneration, B_5 fingerprint)
+    controls:             two cusps (3,5) certified; graph dual (3,4) and D_5 (3,4) no certificate (dimension 1 + 2).
+
+**Theorem (author, uniform in p).** Let `(r, s)` be one of `(4,5), (4,7), (5,7), (5,8), (5,9), (6,7), (7,8)`. Every irreducible polynomial curve of type `(r, s)` whose affine singularities are exactly one `E_6` point and ordinary nodes has complement group `Z`. For the `A_4`, tacnode and triple-point strata the same holds for every member whose modulus (`mu`, `lambda`, `x_3`) is one of the certified values, and the certificate condition is a nonempty Zariski-open condition in the modulus, so it holds for all but finitely many moduli per type; the exceptional moduli need a separate certificate or slice. For `(5,7)` it also holds for exactly one `E_6`, one cusp and nodes. The `(4,5)` `E_6` + cusp family is the only sampled non-ordinary stratum without a certificate, and there the group is nonabelian (`B_5` fingerprint), so the coverage boundary is exactly where the fingerprint says it should be.
+
+Proof: `pi_1(Y_Lambda) = Z` by the certificate and Lemma S; a member with exactly the prescribed singularities plus nodes is off `Sigma_(alpha,beta)` for a generic direction (note 28 section 2(b), the singular-fibre count depends only on the singularity types), so Lemma L gives `pi_1(A^2 minus h) = pi_1(Y_Lambda)`. Coprimality of `(r, s)` excludes non-birational members. QED.
