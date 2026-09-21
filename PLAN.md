@@ -116,8 +116,10 @@ BP21-04 offers a complementary identity, not a replacement assignment:
 
 Seek a geometrically proved lower bound on this overlap credit in exactly the same based frame. It may make a cyclic core affordable without converting it to a forest. Do not double-charge a source event or use an unbased target graph as a surrogate for the overlap. Coordinate with the existing cycle owner before touching its files.
 
-The assigned Astra worker has returned
-`CYCLE-LEAKAGE/session-2438a849-astra/` at AUTHOR-PROOF scope. It proves a
+The assigned Astra worker returned
+`CYCLE-LEAKAGE/session-2438a849-astra/`, and fresh Luna review
+`review-signed-incidence-4502b212/` independently passes its bounded theorem.
+It proves a
 different quantitative restriction: failure of every `C_i`-tube connector
 forces
 
@@ -129,9 +131,8 @@ in the immersed case `f_Z=1,r=0`, covering common-divisor cases and examples
 such as indices `(2,5)`. The packet also corrects the predecessor's linking
 sign and quantifier. Its universal target remains OPEN: the exact residual is
 two actual unit-divergence incidence graphs and cross-pairing `I_2`, coupled
-to the same volume/infinity data. Fresh independent review is required before
-promotion, and a same-frame generation or no-fixed-sheet producer is still a
-separate consumer input.
+to the same volume/infinity data. A same-frame generation or no-fixed-sheet
+producer is still a separate consumer input.
 
 ### Parked until a concrete input exists
 

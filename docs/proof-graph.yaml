@@ -108,8 +108,8 @@ nodes:
   - research/frontier-prompts-20260921/INFINITY-CORE/review-a4-real-ray-2438a849/check_a4_independent.py
 
 - id: C_20260921_CYCLE_SIGNED_INCIDENCE_OBSTRUCTION
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/CYCLE-LEAKAGE/review-signed-incidence-4502b212/review.md
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
@@ -125,10 +125,11 @@ nodes:
     existential connector. For immersed components f_Z=1 and r=0, covering
     common-divisor cases and bounded-sum holes such as indices (2,5). The
     author checker passes 163 exact arithmetic, blowup and curve-cover
-    controls.
+    controls; an independent oracle reconstructs the signed-incidence,
+    orientation and finite-curve controls.
   boundary: >-
-    Author proof pending independent review. The universal connector theorem
-    remains open when both bounded sums occur. Simultaneous immersed failure
+    The universal connector theorem remains open when both bounded sums occur.
+    Simultaneous immersed failure
     retains two unit-divergence prime-incidence graphs, cross-pairing I_2 and
     the same canonical/infinity decorations. This supplies neither same-frame
     local-core generation nor a Keller-source counterexample.
@@ -136,6 +137,8 @@ nodes:
   - research/frontier-prompts-20260921/CYCLE-LEAKAGE/session-2438a849-astra/proof.md
   - research/frontier-prompts-20260921/CYCLE-LEAKAGE/session-2438a849-astra/check_boundary_balance.py
   - research/frontier-prompts-20260921/CYCLE-LEAKAGE/session-2438a849-astra/README.md
+  - research/frontier-prompts-20260921/CYCLE-LEAKAGE/review-signed-incidence-4502b212/review.md
+  - research/frontier-prompts-20260921/CYCLE-LEAKAGE/review-signed-incidence-4502b212/oracle_signed_incidence.py
 
 - id: C_20260921_IRREDUCIBLE_MISSING_DEGREE_ONE_GATE
   status: INDEPENDENT-PASS-WITH-SCOPE

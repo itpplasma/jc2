@@ -83,9 +83,11 @@ complex-oriented boundary matrix the affine intersection pairing uses
 `Q^-1`, while linking value one detects failure of at least one connector,
 not both. The exact simultaneous-failure residual retains two actual
 unit-divergence incidence graphs, cross-pairing `I_2`, and the same canonical
-and infinity decorations. This is AUTHOR-PROOF pending fresh review. It does
-not supply same-frame joint generation, a universal leakage bound, or a
-Keller-source counterexample.
+and infinity decorations. Fresh Luna review
+`review-signed-incidence-4502b212/review.md` independently passes the bounded
+incidence theorem, the positive `Q^-1` convention and the one-versus-both
+failure quantifier. It does not supply same-frame joint generation, a
+universal leakage bound, or a Keller-source counterexample.
 
 ## Coordinator route triage — 20 September 2026
 
