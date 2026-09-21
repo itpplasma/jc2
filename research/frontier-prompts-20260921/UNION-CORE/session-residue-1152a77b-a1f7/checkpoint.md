@@ -1,94 +1,79 @@
-# UNION-CORE checkpoint: actual-source residues and canonical controls
+# UNION-CORE residue checkpoint
 
-Date: 2026-09-21. Status: **AUTHOR-PROOF / COMMITTED TO MAIN**.
+21 September 2026. AUTHOR-PROOF; independent review pending.
+Scope: this residue session only. Shared PLAN/graph and the independent
+orbit-index-e02e8a88-astra lane are not edited.
 
-## Exact source and claim
+## LIVE SHA AND SYNCHRONIZATION
 
-Repository: `itpplasma/jc2`.
-Integrated on fresh main parent: `58323c98fdca759207f49c58e9f932f53c8d32d7`; original additive patch base: `19609ce84f4c3dbb87d4bd5205d5e5db6dbba400`.
-Mathematical context read at `1152a77be530d514fde106d032ce84d59143a93a`
-and `fa51a86f7c9ba8a3c564ae187a7512dd4e6ac45b`.
+Research start: 8b81fcd484c426dd9114731ac6e0c32bcfd0b8d6.
+Latest dependency comparison before follow-up freeze:
+0e85fd7b132ec74ed9771440dfa1a0aec2e06f3a.
+Incoming changes were in INFINITY-DEFORM and T123, not these dependencies.
+Earlier main commits: 1403081c3cb071174b49b557b6588bf06676b487 and
+54d0cc3cc4ac263de93778579bf2f55bbe395663. Receipt repair:
+5200f0fb79580af5292f7296502306bfac099a7a. The enclosing follow-up commit
+records the new proof/checker revisions; its actual parent controls merging.
 
-For an actual polynomial Keller source F=(P,Q), its specified open immersion
-A2_(x,y) into its actual finite normalizer Y, and every missing prime M_j,
-the residue functional L_j(b)=Res_(M_j)(eta_b), where d eta_b=b dx wedge dy
-on A2, vanishes on the entire actual target subalgebra C[P,Q]. No assumption
-on contacts, intrinsic singularities, degrees, or a based group is made.
-This is a necessary theorem, NOT the universal nongraph exclusion.
+## TARGET AND STATUS
 
-## Results and controls
+The proposed finite-normalization-to-nonzero-residue bridge is REFUTED at
+its explicitly weakened, NON-Keller scope (author proof). The original
+actual-Keller residue necessity remains valid at author scope. Arbitrary
+intersecting nongraph source coverage remains OPEN.
 
-| Evidence class | Statement |
-|---|---|
-| AUTHOR-PROOF | Theorem 2.1: every target-polynomial-weighted source primitive has zero residue along every missing prime. |
-| AUTHOR-PROOF | Propositions 3.1--3.2: explicit smooth affine Y_(m,k,A) with an open plane, arbitrarily many disjoint A1 boundaries, K=k sum M_j non-torsion, and exact extendible volume when m>=2. |
-| REFUTED IMPLICATION, author proof pending review | Open plane + disjoint A1 boundary + smoothness + exact regular source volume does NOT imply torsion canonical class. This is not a refutation with full actual Keller hypotheses. |
-| AUTHOR-PROOF | Proposition 4.1: explicit, independent residue functionals; all nonzero distinct complex parameters and all integers m>=k>=1 are handled by the paper proof. |
-| EXACT-COMPUTATION-SCOPED, author checker | 278 exact assertions passed; six deliberate mutation controls detected. Python 3.13.5; SymPy 1.14.0. |
-| CONDITIONAL | A nonzero residue witness in the ACTUAL C[P,Q] excludes that source; a nonzero residue somewhere else in O(Y) does not. |
-| OPEN | Universal nonvanishing on actual target subalgebras; arbitrary intersecting-nongraph based generation/budget; torsion canonical class for arbitrary actual normalizers. |
-| PENDING | Fresh independent mathematical and specification-to-code review. |
+## NEW RESULT
 
-The explicit finite degree-three map of section 5.2 has L(1)=L(P)=0 and
-L(Q)=1. It is NON-Keller: J=-x^3 y^2+x^2+2xy^2-1. This supplies a meaningful
-repair of the failed unweighted test, not a JC2 counterexample.
+02-all-moments-finite-control.md constructs, for all m>=2, r>=2, coprime
+2<=p<q and distinct nonzero complex lambda_j, a smooth finite normalizer of
+a polynomial NON-Keller map of field degree 3mq. Its COMPLETE nonproper
+curve is the intersecting union V^p=(U-lambda_j)^q, with A1 normalizations,
+p(q-1) transverse contacts per pair and all possible multiple contacts
+included. Its missing lines are disjoint, K=m sum[M_j] is non-torsion and
+the source volume is exactly extendible. Nevertheless EVERY polynomial
+target moment has zero residue. The (3,5) specialization has degree 15m
+and twelve contacts per pair. These curves also lie in a reviewed
+pure-power-projection exclusion class for actual Keller sources: their
+display is NOT a new Keller exclusion or a replay of the old root-unity pair.
 
-## First still-open implication and next mathematical step
+03-coordinate-power-descent.md supplies the source repair. Actual Keller
+pullbacks are reduced; the target algebra is root closed and satisfies
+S intersect Frac(R)=R. If t is a genuine polynomial SOURCE coordinate
+and t^n lies in R, the paper constructs its polynomial inverse and proves
+all four identities separately. The root-closure/square-free ingredients
+are classical. This is a scoped consumer, not a new universal producer.
 
-The source forces L_j(G(P,Q))=0 for all G. No proof has been obtained that
-arbitrary intersecting nongraph source geometry forces one of those numbers
-to be nonzero. In the explicit family, L is onto on O(Y), but it remains
-unproved that the actual target subalgebra must meet its nonzero part.
+## FIRST OPEN IMPLICATION / RESIDUAL
 
-The next concrete mathematical task is to extract a residue witness in that
-actual subalgebra from finite-normalizer/contact/infinity data, preserving
-ramification and all source labels. An arbitrary regular b with L_j(b)!=0
-is not enough. In parallel, the original C/287 same-connector generator and
-defect-budget obligation remains unchanged. No defect slack has been created.
+No proof forces coordinate-power membership or a budget-compatible jointly
+generating core for an arbitrary actual intersecting nongraph source.
+All-moment vanishing plus finite normalization cannot replace that proof.
+Do not relaunch this failed route with larger moment cutoffs, call normalizer
+membership target membership, or turn reduced pullbacks into a new name for
+JC2. No extra defect slack or source-action quotient has been introduced.
 
-## Source reads and synchronization
+## DOWNSTREAM CONSUMER
 
-The relevant files actually read in the final source-pinned dossier were:
-AGENTS.md; PLAN.md's initial assignments/priority section; docs/target.md;
-docs/agent/research-workflow.md; C/287; C/288; and
-C/immersed-source-extension-20260921.md. The C/287 proof and C/288 review
-were read in full, not inferred from their titles. C/288 reviews only the
-stated §§2--4.1 scope; the extension file remains AUTHOR-PROOF in its own
-header. No later independent promotion is asserted in this packet.
+The original C/287--300 based-core consumer remains untouched. The new
+countercontrol retires the weakened residue bridge. The conditional
+coordinate-power theorem gives the degree-one/four-identity suffix exactly
+when its explicit input has been constructed.
 
-Main was refreshed through 1152a77b, fa51a86f, and 19609ce8 during this
-checkpoint. The compare endpoint reports the last as six commits ahead of
-1152a77b. C/287, C/288, and the immersed extension were rechecked by whole-file blob
-at 19609ce8 and are unchanged. C/287 is
-`0cdd83ccdd375743d361b5ec4d14ff4182b9513d`; the other hashes are frozen
-in review-manifest.json.
+## EXACT CONTROLS AND CHECKS
 
-The full requested historical C/186--190, C/262--263, C/273--279,
-C/287--292, C/297/root-unity dossier and live authoritative dependency-graph
-closure were NOT completed as a fresh end-to-end audit. This packet claims
-neither such an audit nor closure of any result relying on it. The new
-residue theorem has its own elementary proof rather than treating those
-unread dependencies as established.
+Original checker rerun: 278 assertions, six mutations; repaired full receipt
+on main. Follow-up checker: 261 assertions, 17 mutations; Python 3.13.5,
+SymPy 1.14.0, checker and py_compile exit zero. Tests include chart and
+finite equations, Jacobians, two exact residue descriptions, maximal complex
+multiple contacts, nonprimitive root orders and all four inverse identities.
+Full hashes/results are in followup-review-manifest.json and the compressed
+receipt. No independent review, full historical dependency audit, repository
+gate or Lean run is claimed.
 
-A direct directory lookup for the assigned UNION-CORE path at 1152a77b
-returned 404. The proposed files therefore use the additional unique suffix
-`session-residue-1152a77b-a1f7`; a missing path was not treated as evidence
-of mathematical absence. Existing authors' files were not edited.
+## FILES / REVIEW REQUEST
 
-## Execution and writes
-
-Actual commits: **none**. Actual pushes: **none**. Remote writes: **none**.
-The available GitHub connector exposed read actions, not a commit/ref-update
-write action. The deliverable is an additive patch and archive, not a claimed
-remote commit. No authoritative PLAN, graph, ledger, or other author's file
-was changed. The coordinator integration proposal is local only.
-
-Executed: the exact checker and its mutation controls (see run-log.md and
-check-results.json). Not executed: repository scripts/gate.py, Lean, an
-independent second verifier, or fresh Luna review. The author checker is not
-an independent proof review. Patch replay is validated only in an empty
-sandbox; live-checkout conflicts require coordinator checking on fresh main.
-
-No polynomial inverses satisfying docs/target.md's four identities were
-constructed for the arbitrary Keller source. Unrestricted JC2 and this
-frontier remain OPEN.
+Read the frozen papers 02 and 03 with proof.md's local residue lemmas and
+check_followup.py. Independently reconstruct source-to-model maps, degree
+3mq, COMPLETE divisor, all moments, the non-Keller fence, rational descent
+and all coordinate-power quantifiers. Inspect the specification-to-code map.
+Do not promote C_20260921_REDUCIBLE_NONGRAPH_CONTACT_TREE_FRONTIER.

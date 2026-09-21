@@ -1,80 +1,71 @@
-# Proposed coordinator integration — NOT APPLIED
+# Coordinator handoff: exact finite-moment control and source repair
 
-All proposed paths are below this session's UNION-CORE directory. This file
-is a local handoff, not an assignment already published to other agents.
-The coordinator owns PLAN.md and the authoritative graph. Preserve all
-existing assignments and all red universal producers.
+21 September 2026. Proposed mathematical deltas only; authoritative PLAN,
+graph and route/literature registries remain coordinator-owned. Presence on
+main is not review. This supersedes this session's older integration proposal.
 
-## Exact proposed graph deltas, after independent review
+## Status delta
 
-Add evidence leaves (identifiers are proposals, not existing graph entries):
+Keep C_20260921_REDUCIBLE_NONGRAPH_CONTACT_TREE_FRONTIER OPEN. Do not alter
+C/287--300 or the independent orbit-index lane. No new universal source
+coverage or probability forecast is justified by this packet.
 
-1. `C_20260921_ACTUAL_SOURCE_WEIGHTED_RESIDUE_NECESSITY`
-   - Current proposed status: AUTHOR_PROOF_PENDING_REVIEW.
-   - Proof: proof.md, Lemmas 1.1--1.2 and Theorem 2.1/Corollary 2.2.
-   - Claim: L_j(G(P,Q))=0 for all polynomial G and all missing prime divisors
-     of the actual normalizer of the original polynomial Keller source.
-   - Inputs: original source/normalizer interface; regular target coordinates;
-     explicit polynomial primitive and codimension-one residue lemmas.
-   - No dependence on immersion, canonical torsion, based generation, or
-     arbitrary values of source defects. No completeness assumption is
-     dropped from any OTHER theorem by this independent necessary result.
+Retain the original actual-source weighted-residue necessity from proof.md
+as AUTHOR-PROOF. Add, pending fresh reconstruction, one exact mechanism
+control: smooth actual finite normalization + specified open plane + disjoint
+missing lines + exact source volume + positive canonical class + COMPLETE
+intersecting nongraph divisor does NOT force a nonzero target moment.
+The new paper 02 supplies all-parameter NON-Keller countercontrols and proves
+vanishing for ALL polynomial moments, not just a bounded enumeration.
 
-2. `C_20260921_EXACT_VOLUME_NONTORSION_CANONICAL_CONTROL`
-   - Current proposed status: AUTHOR_PROOF_PENDING_REVIEW, with exact checks.
-   - Proof: proof.md, Propositions 3.1--3.2.
-   - Refuted implication: smooth affine Y + specified open A2 + disjoint
-     missing A1s + exact regular extension of source volume => torsion K_Y.
-   - Uniform control: arbitrary r>=1, k>=1, m>=max(2,k), and distinct nonzero
-     complex lambda_j; K_Y=k sum[M_j] in the free group Z^r.
-   - Important fence: these models are NOT certified finite Keller normalizers.
-     This does not refute the torsion consumer or prove its missing premise.
+Its precise source failure is J=qm y^(m-1) v^(q-1)(s-2h), with target V
+pulling back to v^q. It must not be entered as a Keller counterexample or
+assigned arbitrary C/287 e_i/Delta_y data. Its pure-power target projection
+also means it does not exclude a new remaining union class by example.
 
-3. `C_20260921_EXPLICIT_NORMALIZER_RESIDUE_HIERARCHY`
-   - Current proposed status: AUTHOR_PROOF_PENDING_REVIEW, with exact checks.
-   - Proof: proof.md, Proposition 4.1 and section 5.
-   - Claim: coefficient formula for L_j and its independent Vandermonde
-     values; literal finite degree-three NON-Keller control with L(1)=0,
-     exact volume, non-torsion K, and L(Q)=1.
-   - No source-to-model exhaustiveness or finite-test exhaustion claim.
+## Repair and scope
 
-Do NOT change `C_20260921_REDUCIBLE_NONGRAPH_CONTACT_TREE_FRONTIER` to green
-or reduce its source coverage based on this packet. C/287's based generation
-and defect inequality remain open at universal scope. The packet does not
-pay for any repeated component and does not import a new same-frame tuple.
+Paper 03 rederives square-free pullback, rational intersection and root
+closure for the actual source, then gives a constructive four-identity
+consumer from t^n=H(P,Q) with t a genuine polynomial source coordinate.
+This is not an assertion that such membership is forced by arbitrary union
+geometry. Do not create another universal red producer merely by renaming
+that missing condition. Main capacity stays on the existing same-frame
+based generation/budget problem unless a concrete new source implication
+actually supplies this input.
 
-## Proposed route-ledger guard
+## Suggested route-ledger entry
 
-Retire a strengthened canonical shortcut only at its exact falsified premises:
-adding unweighted exactness of the source volume does not force torsion of
-K_Y. Preserve the original full-source canonical consumer. Any further
-replacement must derive a concrete extra source implication.
+Retire the inference `finite target algebra + all residue moments zero +
+positive canonical normalizer => impossible`. Reopening requires a genuinely
+new actual-source restriction, not more target moments, a higher degree
+cutoff, or canonical invertibility. The explicit repeated target pullback is
+a cheap rejection test; the full square-free preservation property is already
+equivalent to Keller in characteristic zero, not an independent JC2 proof.
 
-The weighted residue theorem is such a necessary implication, but its
-nonvanishing consumer remains open. Do not confuse nonzero L on O(Y) with
-nonzero L on the actual target subalgebra C[P,Q]. Do not call the finite
-examples Keller maps or assign the C/287 ledger to them.
+## Literature / novelty proposed entries
 
-## Review contract
+- de Bondt--Yan, Irreducibility properties of Keller maps,
+  arXiv:1304.0634v3, 23 March 2016, section 2, Theorem 2.1 and Corollary 2.2:
+  https://arxiv.org/html/1304.0634v3
+  Read theorem and proof in HTML. Characteristic zero is essential. Used as
+  primary provenance for the classical square-free property, independently
+  rederived here at the actual plane-source scope.
+- Jedrzejewicz--Zielinski, An approach to the Jacobian Conjecture in terms
+  of irreducibility and square-freeness, EJM 3 (2017), 199--207,
+  DOI 10.1007/s40879-017-0145-5, section 6 / Theorem 6.2:
+  https://link.springer.com/article/10.1007/s40879-017-0145-5
+  Read the root-closure discussion in HTML. This is classical context, not
+  an imported premise; paper 03 provides its own complete proof over C.
+- Explicit combined finite-normalizer family and all-moment control:
+  novelty UNRESOLVED; no originality claim before a separate priority audit.
 
-Freeze review-manifest.json and the proof/checker hashes. A fresh reviewer
-must independently check the polar decomposition and coordinate invariance,
-polynomial Poincare identity with the nonunit Jacobian constant, both affine
-localizations, all boundary components, class-group independence, global
-regularity of alpha, arbitrary complex parameters, the irreducibility and
-normalization statements for the finite examples, and every claimed control's
-premise fence. Independently replay/rewrite the checker specification; its
-278 passes alone are not certification.
+## Review request and execution
 
-No independent review has been performed. No reviewer execution or result is
-invented. The mathematical newness relative to existing affine-surface and
-residue literature is NOVELTY-UNRESOLVED.
-
-## Source-pinned context
-
-C/287 blob: 0cdd83ccdd375743d361b5ec4d14ff4182b9513d.
-C/288 blob: db6f86eafde5aef79f1e3ad05f3a415339578f3e.
-Immersed extension blob: be44ed7b1118e00ccc5ed23d9c3d26a2cad2afb6.
-These context files were read at the revisions recorded in checkpoint.md;
-no claim of a fresh audit of their full transitive dependency graph is made.
-The new elementary theorem does not promote their unreviewed suffixes.
+Freeze papers 02,03, the original local residue lemmas, checker and results
+at followup-review-manifest.json. A fresh reviewer must check complete
+nonproperness, arbitrary complex contacts, normalizer/field degree, the
+all-G quantifier and the exact distinction from Keller. For the positive
+consumer check root choice, denominator cancellation, actual source
+coordinate transport and all four identities. Execution is author-only:
+261 new assertions and 17 mutations; no gate/Lean/independent PASS.
