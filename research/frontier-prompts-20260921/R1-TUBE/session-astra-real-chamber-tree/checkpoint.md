@@ -1,29 +1,67 @@
-# R1 real-chamber tree: scoped author checkpoint
+# R1 real-chamber tree — author proof checkpoint
 
-Date: 2026-09-21. Author: GPT-6 Astra Pro. Status: DISCOVER / AUTHOR, independent review pending. Universal R1 generation and JC2 remain OPEN.
+21 September 2026. Author: GPT-6 Astra Pro. Status: AUTHOR-PROOF; independent
+review NOT STARTED. Universal R1 generation and full JC2 remain OPEN.
 
-## Ownership
+## EXACT TARGET
 
-This session writes only `research/frontier-prompts-20260921/R1-TUBE/session-astra-real-chamber-tree/`. It does not modify the active `session-astra-two-critical/` author, C/ sources, PLAN, or the authoritative graph. The distinct attack is a source-labelled tree in a totally real projection chamber, including higher local cusps and smooth critical edges, with Chebyshev projections as an all-degree producer. It is not the one-outside/separated-family programme.
+The assigned universal source-generation theorem remains the parent. This
+checkpoint gives an actual-source replacement on the infinite structural
+subclass with a Chebyshev normalization coordinate, in every degree r and
+coprime s>r, with arbitrary complex q and only nodes/unibranch singularities.
+The retained-set tree is evaluated on the original complete divisor, finite
+normalization, complement action, retained sets and source counts.
 
-Initial live main: 7ecfdb32ba029990439fdff36968d6388cf31f1d. Subsequent refreshed source pins: 4caed2e1cd21ecc8a422bd60aaee04cf80194825, a3806873b233ad5e0a35467ebb4a55f90c73cc28, b169331cba7509303a27aa05f5676eddf179d76f, 38d9ed8bb5171767ae32ba188ca2f94af72216f4. The last compare preserves C/244, C/284--285 and the canonical definition. Another author independently withdrew the broad two-critical real-frontier step at b169; do not consume its older candidate as proved.
+## NEW RESULT
 
-## Exact control already run
+proof.md and realification.md give the all-degree Chebyshev source exclusion
+and the full coprime r=2 or r=3 node-plus-unibranch corollary. The proof uses a
+recursive edge-group gauge, not arbitrary independent rewhiskering. Smooth
+projection-critical branches lying at ordinary nodes are explicitly included.
+The canonical R1 calibration p=t^4-2t^2,
+q=t^5+8t^3-16t^2+3t has exactly A6 + three nodes and full canonical
+L0=span(1,p). No actual Keller example is being constructed.
 
-In F4=<a,b,c,d> use the positive Artin convention, W=sigma_2^2 and beta=W sigma_1 W^-1. The outside label is c, and the seed subgroup is <a,b,d>. Map a=(12), b=(34), c=(45), d=(23) in S5 (rightmost permutations first). All four node coinvariants beta^2(x)=x hold. The original seed image has order 24, the half-twist-transported seed image has order 12, and the full image has order 120. Thus an actual full node relation and seed-to-seed strand permutation alone do not preserve the old based seed image. This is a braid-presentation control only, not a polynomial or Keller realization. It strengthens the concurrent elementary commuting-pair warning to a complete Artin node presentation; it does not independently refute that author's withdrawn polynomial theorem.
+The F4/S5 control satisfies every Artin full-node relation, but the original
+seed image has order 24 and the half-twist seed image has order 12, inside a
+full order-120 image. It refutes a purely based-group transport shortcut,
+not the actual-source producer. It is distinct from, and consistent with,
+the other author's independently withdrawn broad two-critical corridor.
 
-Executed locally: `python /mnt/data/r1_seed_control/explore.py`. A reproducible finalized checker, mutation controls and hash manifest will accompany the coherent proof checkpoint; no independent verification is claimed from this exploratory run.
+## FIRST UNSUPPORTED BRIDGE / RESIDUAL
 
-## Mathematical repair under construction
+At author-proof level the stated Chebyshev theorem is supplied, not merely a
+sufficient corridor criterion. Independent reconstruction of its based local
+transport and marked complex realification is pending. At universal R1 level,
+no tree or marked Chebyshev deformation has been produced for arbitrary
+remaining r>=4 projections and higher-multiplicity unibranch profiles.
+C/285, C/295--296 and C/302 continue to forbid the known shortcuts.
 
-1. Prove a finite tree lemma: adjacent retained sets related by elements of their actual edge local groups can be aligned by recursively conjugating only through previously included groups. This triangular change preserves ordinary generation, unlike independent rewhiskering. Smooth edge groups fix the aligned retained set and consume no bad-point Euler budget.
-2. Produce the tree for real q and a Chebyshev projection p: over the interval between the two critical values every normalization root and every fibre puncture is real. Ordinary nodes then involve adjacent real punctures; the unsupported nonreal seed-pair crossing is absent. Prove the exact local-group/retained-set marking, not just the permutation path.
-3. Prove the fixed-profile complex-to-real adapter using the simultaneous real-linear A_(2k) jet equations, the exact residual node resultant and marked infinity-preserving transport.
+## CHECKS ACTUALLY PERFORMED
 
-Candidate calibration being tested: p=t^4-2t^2, q=t^5+8t^3-16t^2+3t, intended one A6 at t=1 with otherwise ordinary nodes and full canonical R1. This is not yet an execution-certified claim at this checkpoint.
+Python 3.13.5 / SymPy 1.14.0. The finalized checker and py_compile exit zero.
+It checks all four Artin node relators, exact group orders and local retained
+counts, 300 deterministic finite tree/gauge assignments, 1,929 exact strict
+Euler-budget set configurations, both polynomial resultant/singularity
+calibrations, the full A6 conductor kernel, and Chebyshev derivative identities
+for r=2,...,12. Eight negative controls are detected. These bounded checks
+are NOT proofs of the universal topology or of any source realization.
+No Lean run, repository-wide gate or independent review is claimed.
 
-## Dependencies and first gap
+## DEPENDENCIES, OWNERSHIP AND SYNC
 
-Source consumer: C/284--285 on the original complete divisor, actual cover and retained labels; node transport input C/244--245; canonical R1 definition in canonical-parallel-slice-rigidity-20260921.md. C/295--296 and C/302 remain mandatory controls. Coordinate projection degree is never the Keller field degree mu.
+Read C/244--245, C/258--259, C/264--269, C/283--285, C/290, C/295--296,
+the canonical R1 source and C/302's actual control; the loaded reviewed
+consumer keeps its original C31/C126/C201--202 actual-source hypotheses.
+Exact read depth and source pins are recorded in review-request.md. The
+primary new proof does not require the canonical nonrigidity reductions;
+they define the residual and the calibration's correct R1 meaning.
 
-FIRST OPEN IMPLICATION: construct the based local/retained tree for the whole stated real-chamber class, then establish its complex fixed-profile adapter. Even after those are proved, arbitrary canonical R1 projections are not known to admit such a chamber or deformation. Do not promote the universal parent.
+Initial main: 7ecfdb32ba029990439fdff36968d6388cf31f1d.
+Pre-proof synchronization: 9b2de89763c03f7ce3ca28d10d54463f28e0713b.
+Initial lane-claim commit c46e798c2f29cc4d5fa10c3d10da160cd6bc22f1 was
+verified as an ancestor of that main (13 commits ahead, merge base identical).
+Later proof/freeze commits are recorded by the review manifest.
+
+Only this unique lane directory is written. integration.md proposes exact
+coordinator deltas; PLAN.md and the authoritative graph remain untouched.
