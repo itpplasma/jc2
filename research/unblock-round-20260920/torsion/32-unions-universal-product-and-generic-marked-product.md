@@ -69,6 +69,18 @@ is an open subset of an affine space, monic in `v`, with simply connected base, 
 
 `k = 1`: affine Tjurina 19 = 4 cusps (8) + 2 nodes (2) + 9 mutual nodes (`n(n-2) + 1`), as predicted for `T_1`; its certified presentation (6 generators, 15 relators) is, by Lemma L, the universal group `G_1` once its singular fibres are checked distinct in a generic direction. The first `k = 2` sample (`P_2 = P_1 + xi^2 - 2xi + 1`) had length 23, a degenerate member of `T_2` (three extra units: a non-transverse mutual point), and was replaced. Together with `k = 0` (`dual34_vtranslate`, length 18) and `k = 3` (`two_dual34_generic`, length 21, universal group `B_4 x B_4`) these are one certified sample per stratum `T_0, ..., T_3` of degree-4 graph-dual pairs.
 
+## 8. Member-level peripheral groups equal the universal ones (the hypothesis H* of C/87 for generic unions)
+
+Let `h = h_1 cup h_2` be off `Sigma` as in the theorem of section 2, so `pi_1(A^2 minus h) = pi_1(W) = G_1 x G_2` via the slice inclusion. The peripheral group of `h_1` in the member is the image of `pi_1(dN(h_1) minus h_2)`, where `dN(h_1) minus h_2` is a circle bundle over `h_1^sm minus h_2` (smooth points of `h_1` not on `h_2`), and `h_1^sm minus h_2 = C_xi` minus the finitely many parameters `xi` mapping to singular points of `h_1` or to `h_1 cap h_2`. In `W` the corresponding object is `dN(D_1) minus D_2`, a circle bundle over
+
+    D_1^sm minus D_2 = { (x_1, x_2, xi) : h_(x_1)(xi) a smooth point of h_(x_1), not on h_(x_2) },
+
+which is fibred over the parameter space `(x_1, x_2)` (an affine space) with fibre exactly the member's `h_1^sm minus h_2 = C_xi minus (finitely many points)`. The removed points are roots of polynomials in `xi` with constant leading coefficient (multiplicity of `h_(x_1)`, and `h_(x_1)(xi) in h_(x_2)`), so none escapes to infinity, and their number is generic exactly when the member is off `Sigma` (each singular point of `h_1` and each mutual intersection contributes its generic number of parameters). The fibre-surjectivity lemma (Lemma S) therefore gives `pi_1(h_1^sm minus h_2) ->> pi_1(D_1^sm minus D_2)` for the member, and since the circle fibre maps to the circle fibre, `pi_1(dN(h_1) minus h_2) ->> pi_1(dN(D_1) minus D_2)`. Hence the member-level peripheral group of `h_1`, transported by the identification `pi_1(member) = pi_1(W)`, EQUALS the universal peripheral group
+
+    Per_W(D_1) = Per(D_1^0 in Y_1^0) x G_2,
+
+and for a graph dual `Per(D_1^0 in Poly_n minus Disc) = C_(B_n)(half twist)` (C/70, C/77 reviewed at scope). So for generic pairs of graph duals the member-level statement `(H*)`: peripheral group of `h_i` `= C_(B_n)(sigma_i) x B_n`, holds, with the meridian of `h_i` the half twist in the `i`-th factor. This is the input C/87's product-Euler consumer requires beside the marked product `(P)` (section 2); both are now supplied for every pair with `deg(P_1 - P_2) = n - 1`, transverse mutual nodes and ordinary components. The same argument gives the peripheral groups for `k`-fold unions and for mixed unions with `Z`-strata components. (Author scope; the universal peripheral computation is the reviewed C/70-77 input, the transport is Lemma S applied to the boundary bundle.)
+
 ## 5. Fingerprint
 
 `fp_two_dual34_generic.log`: `two_dual34_generic_full`, conjugacy classes of subgroups per index up to 6: `[1, 3, 6, 15, 8, 61]`, identical to `B_4 x B_4` (`fp_models.log`); the generic pair with 11 mutual nodes has the product fingerprint, as the theorem of section 2 predicts (the fingerprint is evidence for the abstract group only; the marked statement is the theorem).
