@@ -1,9 +1,9 @@
 # SI-stein-trace: Stein-trace exclusion at special infinity (worker packet)
 
 Fable/Claude frontier worker (Opus 5), 21 September 2026. Mode: DISCOVER,
-falsification-first. **AUTHOR/EVIDENCE level; not independently reviewed;
-no PLAN/graph/ledger/registry edits; no git commands.** Only this directory
-was written. Scratch: `/mnt/storage/claude-scratch/jc2/SI-stein-trace/`.
+falsification-first. Repaired by the coordinator on 22 September after fresh
+Luna review. **AUTHOR/EVIDENCE level; repaired bytes await focused follow-up
+review; no theorem promotion.**
 
 Files: `01-target-and-bridge.md` (EXACT TARGET, FIRST UNSUPPORTED BRIDGE,
 falsification phase), `02-result.md` (Theorem T, refutation of the target,
@@ -50,8 +50,10 @@ PLAN sections 1--4, the proof-graph record of
     LIVE SHA: 57276463ef21dea44e103c42bd88403958bd81ca
     TARGET: Stein-trace exclusion at special infinity (H1'-H2', type (m'r,m's),
       m'>=2): K', n', c_1 with n'+|c_1.Sigma| <= 2 tau(K') violated.
-    STATUS: REFUTED (exact identity); target retired as a mechanism for all m'.
-    NEW RESULT: Theorem T (author). For every smooth sphere-like Y = A^2 u M
+    STATUS: REPAIRED AUTHOR CANDIDATE; follow-up review pending. At the reviewed
+      smooth residue-one one-prime source/cap scope, chart-side MPV failure is
+      retired as a producer; Bridge B and special infinity remain open.
+    NEW RESULT: Theorem T (author). For every source in that exact scope
       (BGV chart x=u^-q, y=u^{N_c}(c-beta(1/u)), N_c=q+e, K_Y=(e-1)M):
       W_Y = X_n(K_cap) with K_cap = closure of the q-strand transverse-disk
       braid beta_M, n = w(beta_M) - q - e, |c_1.Sigma| = e-1, hence
@@ -68,7 +70,7 @@ PLAN sections 1--4, the proof-graph record of
       sl <= 2 tau(K_cap) - 1; or A.4's polynomial system with Pi(c,0) of type
       (m'r,m's).
     DOWNSTREAM CONSUMER: C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER
-      (PLAN Q5; retire the Stein-trace route); consistency dependency for
+      (PLAN Q5; retire only chart-side MPV failure at this scope); consistency dependency for
       C_20260921_R1_SMOOTH_ONE_PRIME_STEIN_TRACE_EXCLUSION; per-prime
       constraint for multi-prime-stein-e7d79aad-astra.
     EXACT CONTROLS: seven charts (Y_3, D_2, D_3, T(2,-3), T(3,-2), T(3,-4),

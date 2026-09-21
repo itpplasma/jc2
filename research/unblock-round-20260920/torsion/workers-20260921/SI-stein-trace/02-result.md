@@ -1,7 +1,8 @@
 # Result: the Stein-trace inequality is a theorem of the BGV chart, so it cannot fail at special infinity (or anywhere); the coprime contradiction is an end-arithmetic mismatch
 
-21 September 2026. Fable/Claude worker (Opus 5). **AUTHOR/EVIDENCE level;
-not independently reviewed; no promotion.** Live main
+21 September 2026. Fable/Claude worker (Opus 5), repaired 22 September 2026
+after fresh Luna audit. **AUTHOR/EVIDENCE level; repaired bytes await focused
+follow-up review; no promotion.** Live main
 `57276463ef21dea44e103c42bd88403958bd81ca`. Scripts:
 `linking_framing_check.py` (numeric Gauss-integral oracle, Hopf-calibrated),
 `chart_trace_identity.py` (exact sympy checks); runs in `receipt.txt`.
@@ -113,13 +114,32 @@ braid `beta_M = beta_M(q, N_c, beta)`; its exponent sum (writhe) is
 
     w(beta_M) = sum_{k=1}^{q-1} M_{0k},   M_{0k} = top t-exponent of Y(t) - Y(zeta^k t).
 
-The face lies on a star-shaped sphere, radially isotopic to the round
-sphere at infinity, and `Gamma` is transverse to all interpolating levels
-(the leading term `|t|^{2q}` dominates), so `K_cap` is the closure of
-`beta_M` in `S^3 = partial W_X` with the complex orientation. If `y|_M` is
-finite, every exponent of `Y` is negative and `K_cap` is the MIRROR of the
-algebraic knot of the germ `(u^q, y(u))`; in general it is the iterated
-torus knot of the (signed) Puiseux data of `Y`, exactly as in Section 1.
+Put
+
+    h=max({q} union {k-N_c : b_k != 0}).
+
+After zero terms are deleted, the squared radial norm of
+`(t^q,Y(t))` has a positive leading term of order `|t|^(2h)`.  Its radial
+derivative is therefore positive uniformly in the compact angular parameter
+for all sufficiently large radii.  Radial projection is injective on the
+polydisc face: two points on one positive ray have the same `|x|`, hence the
+same `x`, and separatedness then gives the same `y`.  Thus the face moves
+through regular radial levels to a large round source sphere, preserving the
+complex transverse orientation and the braid.
+
+To identify that round-sphere knot with the attaching knot in Theorem S's
+plumbing sphere, use the standard good-neighbourhood invariance of links at
+infinity (Durfee 1983; Neumann 1989): the intersection of this algebraic
+normal-disk curve with the boundary of a rounded SNC boundary neighbourhood
+is isotopic to its intersection with a sufficiently large round sphere.
+The place `u=0` meets `M` transversely at a smooth boundary point; further
+resolution at its other place is disjoint from that normal circle.  Hence
+`K_cap` is the closure of `beta_M` in the same oriented source `S^3` used by
+the marked cap.  This good-neighbourhood statement is an explicit imported
+hypothesis until its cited relative formulation is entered in the literature
+registry.  If `y|_M` is finite, every exponent of `Y` is negative and
+`K_cap` is the MIRROR of the algebraic knot of the germ `(u^q,y(u))`; in
+general it is the iterated torus knot of the signed Puiseux data of `Y`.
 
 **2.3 Framing.** The generator `Sigma` of `H_2(W_Y) = H_2(Y) = Z` is
 `F u D`, `F` a Seifert surface of `K_cap` in the ball `W_X` and `D` the
@@ -163,9 +183,13 @@ of a braid closing to a knot; Theorem S's affine controls `Y_k` give
 with `q = 1`, `e = 1`) has diagonal entries `-2 = -N_c` as (T1) predicts.
 
 **2.6 Consequence: the Stein-trace inequality holds with slack `>= 2`.**
-By the transverse Bennequin bound for `tau` (Plamenevskaya 2004,
-`sl(T) <= 2 tau(K) - 1` for every transverse representative; IMPORT, see
-Section 6), (T2) gives
+Plamenevskaya's stated theorem is the Legendrian inequality
+`tb(L)+|r(L)| <= 2 tau(K)-1`.  Every oriented transverse knot in standard
+contact `S^3` is the positive transverse push-off of an oriented Legendrian
+approximation, and under the standard convention
+`sl(T)=tb(L)-r(L)`.  Therefore
+`sl(T)<=tb(L)+|r(L)|<=2 tau(K)-1`.  Applying this explicit adapter to (T2)
+gives
 
     n + |<c_1, Sigma>| = sl(beta_M) - 1 <= 2 tau(K_cap) - 2 < 2 tau(K_cap).   (T3)
 
@@ -175,9 +199,11 @@ with the slice-Bennequin bound `sl <= 2 g_4 - 1`. In the finite-`y|_M` case
 (all exponents negative) `w(beta_M) = -(mu_0 + q - 1)` with `mu_0` the Milnor
 number of the germ, and the slack in (T3) is exactly `2q`.
 
-So MPV17-STEIN-TRACE-TAU applied to the inherited Stein structure of
-`W_Y` is a consequence of H2' and can never be violated, for any infinity
-type of `C`, any `m'`, any level, any finite singularities. QED (author).
+Thus, under the reviewed smooth residue-one one-prime marked source/cap
+contract and the explicit good-neighbourhood import above,
+MPV17-STEIN-TRACE-TAU cannot be violated on the chart side.  This statement
+does not cover singular normalizations, higher residue degree, arbitrary
+several-prime sources, or the open source-to-end Bridge B. QED (author).
 
 ## 3. Consequences for the target and for Theorem S
 
@@ -243,11 +269,14 @@ it is not a proof of anything about the two-prime packet.
 
 ## 5. SCOPE / CONSUMER / RESIDUAL / NON-CLAIMS
 
-**SCOPE.** Theorem T covers ALL smooth sphere-like affine surfaces
-`Y = A^2 u M` (hence every smooth one-prime Keller normalization of any
-residue degree, any infinity type, any `m'`, any level), and per prime for
-smooth several-prime normalizations. It closes no source class. It refutes
-the entire universal producer "Stein-trace failure at special infinity".
+**SCOPE.** Theorem T is claimed for an actual smooth one-prime Keller
+normalization satisfying the reviewed residue-one marked source/cap
+contract.  At that scope `N_c=q+e>=q+1`, so the absolute Chern evaluation
+used in (T2) has the displayed sign.  The identity closes no source class.
+It retires only the producer "MPV Stein-trace failure on the chart side" at
+this reviewed source scope; special/nonprimitive infinity and Bridge B,
+singular normalizations, higher residue degree and arbitrary several-prime
+sources remain outside it.
 
 **CONSUMER.** (a) `C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER`
 (PLAN Q5): the Stein-trace route is retired as a mechanism; the residual
@@ -293,12 +322,19 @@ Stein fillings; not searched).
 * MPV17-STEIN-TRACE-TAU, OS03-TORUS-TAU-MIRROR (registry, QUOTED-CHECKED):
   used only to state what is being tested.
 * FORSTN03-STEIN-ADJUNCTION (registry, new): consistency remark only.
-* **UNVERIFIED IMPORT:** Plamenevskaya, "Bounds for the Thurston--Bennequin
-  number from Floer homology", Algebr. Geom. Topol. 4 (2004), Theorem 1 /
-  Corollary: `sl(T) <= 2 tau(K) - 1` for transverse `T` in `(S^3, xi_std)`.
-  Not read here; the argument's dependence is confined to (T3). Without it,
-  (T2) still gives the classical Bennequin `sl <= 2g - 1` (Bennequin 1983,
-  not read) and the slice version (Rudolph; not read).
+* **PRIMARY INPUT WITH EXPLICIT ADAPTER:** Plamenevskaya, "Bounds for the
+  Thurston--Bennequin number from Floer homology", Algebr. Geom. Topol. 4
+  (2004), Theorem 1, states
+  `tb(L)+|r(L)| <= 2 tau(K)-1`.  The standard Legendrian approximation and
+  positive transverse push-off formula `sl=tb-r` give the transverse bound
+  used in (T3).  A registry entry for the approximation/push-off adapter is
+  still required before literature promotion.
+* **UNVERIFIED IMPORT:** good-neighbourhood invariance of the link at
+  infinity, in the relative form identifying the normal-disk component in a
+  rounded SNC plumbing sphere with its component on a large round source
+  sphere (Durfee 1983; Neumann 1989).  This is used only to identify the
+  chart braid knot with Theorem S's attaching knot; (T1)--(T2) as intrinsic
+  chart/framing identities do not depend on the citation.
 * **UNVERIFIED IMPORT:** self-linking of a closed braid `sl = w - q`
   (Bennequin), writhe = blackboard framing of a closed braid: standard,
   used in 2.3/2.5; the numeric oracle checks the resulting (T1) directly.
