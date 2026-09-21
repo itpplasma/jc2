@@ -36,6 +36,11 @@ T123/actual-gluing/07-global-transfer-and-six-cap-patterns.md
 (blob 15ad30cadbd9dff2cec78a9417a75058decd0e2e). We use only its elementary
 covering and filling calculation, NOT its broader singular-tail producer.
 The new finite-contact source adapter is 01-source-extension.md. The
+incoming review-marked-cap-3bacfcbf/review.md (blob
+85a88990c735966c2bc6f7b3afc312080229e74a) accepts the marked cap at its
+SP1--SP4 scope and finds the consumer algebra consistent, requesting the
+explicit Section 3 congruence argument implemented below. The full new
+contact-source composition is still not independently reviewed. The
 arithmetic elimination below checks all placements of the remaining cones;
 merely listing their possible orders would not be an exclusion.
 
@@ -120,8 +125,13 @@ over r except the one giving A have length r; hence
 
     mu = r*n_r + r/A = A*u*n_r+u.
 
-Likewise mu=B*v*n_s+v. From (7), mu=u*v*(AB-1), so reduction modulo A and
-B gives v=-1 mod A and u=-1 mod B. Therefore
+Likewise mu=B*v*n_s+v. Use the degree equation itself to avoid any
+implicit modular cancellation: r+s=A*u+B*v=2AB-A-B and gcd(A,B)=1 give
+
+    B*(v+1)=0 mod A,  A*(u+1)=0 mod B,
+    v=-1 mod A,  u=-1 mod B.
+
+These use inverses of B modulo A and A modulo B, not of u or v. Therefore
 
     u=B j-1, v=A k-1, j,k>=1.
 
