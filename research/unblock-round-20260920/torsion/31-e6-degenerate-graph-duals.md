@@ -31,3 +31,11 @@ If the fingerprint matches, the natural conjecture is `pi_1(U_n) = B_n` and equa
 ## 5. Fingerprint
 
 `fp_e6_dual_56.log`: conjugacy classes of subgroups of index `<= 6` per index `[1, 1, 1, 1, 1, 3]`, no epimorphisms onto `S_3, A_4, S_4, A_5, S_5`: identical to `B_6` (`braid_fingerprint.log`). So the `(5,6)` member with one `E_6`, two cusps and five nodes has the `B_6` fingerprint, as conjectured in section 3; a certified isomorphism with `B_6` would, by the Hopfian squeeze, give `pi_1(U_6) = B_6` and `B_6` for every off-`Sigma` member of that type.
+
+## 6. Explicit epimorphism of the (5,6) group onto B_6
+
+`sage/e6_56_rootmap_search.sage` (`e6_56_rootmap_search.log`): the Tietze-simplified presentation of `G = pi_1` of the `(5,6)` member (`sage/tz_e6_56.g`: generators `f1..f5`, nine relators) admits the assignment
+
+    f1 -> a_12,  f2 -> a_13,  f3 -> a_14,  f4 -> a_45,  f5 -> a_46      (a_ij = positive half twist of strands i, j),
+
+under which all nine relators are trivial in `B_6` (exact Garside normal forms; the first of several solutions with `f1 = sigma_1` fixed by conjugation symmetry). The five half twists form a spanning tree on the six strands (vertex 1 of degree 3, vertex 4 of degree 3), so they generate `B_6`: `phi : G ->> B_6` is an explicit epimorphism, the "literal root epimorphism" for this member. Injectivity, hence `G = B_6` and by the squeeze `pi_1(U_6) = B_6`, is equivalent to the tree presentation relations of `B_6` for this tree (Sergiescu: adjacent edges braid, disjoint edges commute, and one cyclic-star relation at each degree-3 vertex) holding in `G`; this is the degree-six analogue of the free-word derivation of C/100 and is left as the bounded next step (attempted below with GAP rewriting).
