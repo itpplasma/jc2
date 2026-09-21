@@ -10352,6 +10352,7 @@ nodes:
   depends_on:
   - C_20260921_FIRST_E6_PUNCTURED_SUPPORT
   - C_20260921_E6_EXPORTED_PRESENTATION
+  - C_20260921_E6_PERIPHERAL_WORD_ALGEBRA
   statement: >-
     For the first nonsquarefree graph-dual E6 stratum, supply the remaining
     actual source/ZVK and literal root-map inputs, peripheral-centralizer
@@ -10364,6 +10365,8 @@ nodes:
     C/100--101 independently prove that the frozen degree-five exported
     presentation is exactly B5; with source/ZVK applicability plus a literal
     root epimorphism, Hopficity upgrades that seed root map to an isomorphism.
+    C/102--103 independently prove full-centralizer generation from the
+    candidate peripheral words, separately from their geometric certification.
   boundary: >-
     C/100--101 do not certify the Sage ZVK source geometry, the actual root
     epimorphism, peripheral equality, common normal framing or propagation
@@ -10375,6 +10378,9 @@ nodes:
   - research/frontier-global-20260920/C/97-luna-review-e6-punctured-support.md
   - research/frontier-global-20260920/C/100-e6-root-presentation.md
   - research/frontier-global-20260920/C/101-luna-review-e6-root-presentation.md
+
+  - research/frontier-global-20260920/C/102-e6-peripheral-centralizer.md
+  - research/frontier-global-20260920/C/103-luna-review-e6-peripheral-centralizer.md
 
 - id: C_20260921_INTRINSIC_SEIFERT_EMBEDDING_OBSTRUCTION
   status: AUTHOR-PROOF
@@ -10888,6 +10894,27 @@ nodes:
   - research/frontier-global-20260920/C/95-luna-review-product-euler-repaired.md
   - research/frontier-global-20260920/C/98-translated-peripheral-image-review.md
   - research/frontier-global-20260920/C/99-vertical-product-countercontrol-review.md
+
+- id: C_20260921_E6_PERIPHERAL_WORD_ALGEBRA
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/103-luna-review-e6-peripheral-centralizer.md
+  lane: UNBLOCK-TOPO
+  depends_on: []
+  statement: >-
+    The normal half twist c and the six frozen degree-five E6 peripheral
+    candidate words generate exactly C_B5(c); three longitudes suffice.
+    Exact Artin word identities extract a conjugate of the standard FRZ
+    centralizer generating set.
+  boundary: >-
+    This is an infinite-braid subgroup theorem, not geometric path
+    certification. Actual common-base peripheral realization and radial
+    framing must be supplied separately before source-label use. It does
+    not promote the E6 exclusion or unrestricted JC2.
+  files:
+  - research/frontier-global-20260920/C/102-e6-peripheral-centralizer.md
+  - research/frontier-global-20260920/C/103-luna-review-e6-peripheral-centralizer.md
+  - research/frontier-global-20260920/C/check_e6_peripheral_generation.sage
+  - research/frontier-global-20260920/C/check_e6_peripheral_freeword.py
 
 - id: C_20260921_E6_EXPORTED_PRESENTATION
   status: INDEPENDENT-PASS-WITH-SCOPE

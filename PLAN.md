@@ -410,8 +410,10 @@ Current primary proof obligations (ownership is in AGENTS.md):
    that the degree-five exported five-relator presentation is exactly B5,
    with both normal-closure inclusions and an exact word certificate.
    Source/ZVK applicability and the actual root epimorphism remain explicit
-   inputs; their fresh audit is running. Peripheral path certification,
-   exact centralizer extraction, and local-cluster/source-Euler composition
+   inputs; their fresh audit is running. C/102--103 now independently prove
+   exact full-centralizer generation from the computed peripheral words;
+   their identification as actual paths is not supplied by that algebra.
+   Peripheral path certification and local-cluster/source-Euler composition
    have separate author packets under independent review. Ordinary-family
    closure does not silently include degenerations.
 4. **Universal geometry, Fable.** Torsion/25 realizes each maximal-cusp

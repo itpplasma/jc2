@@ -32,6 +32,10 @@ create or use another Git worktree for this task. `CLAUDE.md` is a symlink
 to this file; preserve it. These live assignments supersede older model-role
 and machine-role instructions in historical workflow notes.
 
+The independent T1/T2/T3 agent uses a different checkout of the same remote
+repository. Its writes arrive through Git, unlike Fable's immediately visible
+shared-checkout edits. Fetch and inspect both sources of change at integration.
+
 The objective is ONE complete, correct proof of unrestricted JC2, with
 independent review. Completing every backup route is not required. The
 current primary route is source-labelled Euler/support exclusion; end
@@ -83,6 +87,11 @@ stash another process's work. Shared HEAD and the index can change between
 commands: stage explicit owned paths and inspect the staged diff immediately
 before committing. If another process has staged unrelated work, coordinate
 instead of committing it accidentally. Do not use `git add .` or `git add -A`.
+
+Before every push, reconcile `docs/proof-graph.yaml` and `PLAN.md` with the
+exact mathematical changes being pushed and the latest fetched contributions.
+Keep scopes and open dependencies explicit; do not push theorem changes first
+and defer their proof-map correction to a later checkpoint.
 
 Use parallel Sol-low workers for bounded proof development and escalate hard
 mathematical gaps to Astra Max when useful. Astra is an author, not its own
