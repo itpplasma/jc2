@@ -1,8 +1,9 @@
 # CI-04-infinity-structure: worker packet (Fable/Claude, Opus 5, 21 Sep 2026)
 
-Queue item Q5 / contract CI-04. AUTHOR level. No git write operations were
-performed by this worker (read-only `rev-parse`/`log`/`status` for
-provenance only). Everything is confined to this directory.
+Queue item Q5 / contract CI-04. The repaired theorem now has a fresh
+independent PASS at its exact scope in `review-fresh-20260921/review.md`.
+It does not exclude a source sector or prove the residual R1--R4
+incompatibility. The original worker performed no git write operations.
 
 ## Provenance
 
@@ -34,9 +35,12 @@ provenance only). Everything is confined to this directory.
   tree-computable mate-forced invariant N1--N4), Lemma C (corner lemma),
   Theorem E (pole-type dicriticals are sections; trivial pole-end family;
   reduced components of `P_oo`; `Q`-bounded localization of all infinity
-  topology), Proposition D (P-only route refuted by `x + x^{1+bm} y^b`),
+  topology), Proposition D (generic P-only ledger route refuted by
+  `x + x^{1+bm} y^b`),
   hand-derived resolutions, SCOPE / CONSUMER / MUTATION CONTROLS /
   RESIDUAL / NON-CLAIMS.
+* `repair-note-20260921.md`: implementation record for the accepted review
+  repairs, the weaker E.2 scope, and post-repair validation.
 
 ## Handoff
 
@@ -96,3 +100,22 @@ provenance only). Everything is confined to this directory.
               descent argument Q + kappa R = h(P)); adjacent registry note:
               LEWEBER94-HYP caveat is inaccurate (Keller => no critical
               point), coordinator to correct.
+
+## Review-repair implementation
+
+On 21 September 2026 the accepted repairs from the Luna review and the
+independent Fable review were applied to `02-result.md` only. The repaired
+proof now states the path-avoidance component lemma, bounded Riemann extension,
+sequential properness, Stein factorization/Zariski's main theorem, generic
+versus exceptional local orders, the full `CHAU04-C2` use in Lemma C, the
+minimal-`P` adapter, and the local-disc scope of (E.4). Proposition D(iv) is
+proved for every `b,m >= 2`.
+
+The Fable review supersedes the stronger local-Luna E.2 wording: only the
+reduced adjacent component, leaf statement, and
+`n_{E'} = (j+1)n_E + rho_{E'} >= n_E` are retained; `E^2 = -1`, equality of
+orders, and nonresonance are not claimed in general. No registry, PLAN,
+proof-graph, route-ledger, commit, or promotion was changed by the repair
+worker. The repaired theorem is independently passed at its exact scope;
+details are in `repair-note-20260921.md` and
+`review-fresh-20260921/review.md`.

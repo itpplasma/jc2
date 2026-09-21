@@ -80,7 +80,7 @@ Finish or checkpoint owned substantive work before retasking its author. The con
 | Q3: plane source/coframe obstruction | Current Route-A owners, preserving the new CI-37e70a97 integrality lane | Finish the owned integrality attempt; any complementary AT-01/02 task must act on the explicit connecting class using both polynomial Keller derivations. Require a new plane-specific implication and the whole-plane/non-Keller, localized/Keller and dimensional controls. |
 | Q4: exact capacity admission | Available bounded algebra worker coordinated with H_B/UNION owners | CC-01/CV-03: return an exact primal certificate or weak-dual obstruction for actual residual rows. If obstructed, name the new geometric row or invariant required. Scalar feasibility is not realization. |
 | Q5: pencil topology at infinity | Current special-infinity owner | CI-03/04: fix an actual source pencil and full compactification; test the polynomial mate on finite/infinity vanishing cycles. Smooth affine fibres alone do not give a fibration at infinity. |
-| Q5 (Fable, running) | special-infinity owner | CI-03 worker `torsion/workers-20260921/CI-03-pencil-keller-field/` (pencil P+lambda Q with the tangent Keller field V, V(Q)=0, V(P)=kappa; vanishing cycles at infinity) and CI-04 worker `CI-04-infinity-structure/` (full resolution/splice data of P at infinity versus the etale polynomial mate Q on every fibre), both falsification-first with the automorphism, F_e non-Keller and localized-Keller controls. CI-03 returned a clean falsification (its content equals the reviewed C/31 Euler identity; the flow of V is never complete for mu>1): retired from Q5; its pole-order/escaping-cycle dictionary feeds CI-04. CI-04 (`CI-04-infinity-structure/`, author): Theorem E, every P-dicritical along which Q has a pole is a SECTION of the P-pencil, so every fibre of P has the same pole ends with the same orders (sum mu) and all atypical topology of P at infinity lies in the Q-bounded region; exact `lambda_E` dictionary and resonance ledger; the control `P_(b,m)=x+x^(1+bm)y^b` satisfies every P-only ledger yet has no polynomial mate, so the missing bridge must use the fibrewise time regularity (R4) or the joint resonance data. Fresh (same-model, independent-context) review `review-fable-theorem-E-20260921.md`: Theorem E PASS, (E.2) repaired to `n_(E') >= n_E`, Proposition D strengthened to all `b,m>=2`; cross-model review and novelty check still needed before any promotion. |
+| Q5 (Fable, running) | special-infinity owner | CI-03 is retired by its clean falsification: its content is the reviewed C/31 Euler identity and its Keller field is never complete for `mu>1`. CI-04 now passes fresh cross-model review after exact repairs: every pole-type P-dicritical is a section, pole orders are constant over finite fibres and sum to `mu`, and atypical infinity topology is `Q`-bounded over each finite disc. The retained E.2 conclusion is only `n_(E')>=n_E`; Proposition D holds for all `b,m>=2`. This removes no source class. The live Q5 implication is joint incompatibility of R1--R4 using fibrewise-time regularity or the corner/resonance data; novelty remains unresolved. |
 | Q6: source coverage | Coordinator/coverage owner | CV-01/02: prove literal source-to-class predicates and resolve the old G0–G2 application boundaries at the original-ring scope. Maintain the union of sufficient mechanisms, not another result inventory. |
 | Q7: independent end fallback | Independent T123 owner | EN-01/02 or its current stronger task, with actual cap/source maps. Hand results to CR/CI/CC when they remove an input; no requirement to complete every fallback. |
 
@@ -153,8 +153,22 @@ premise. Idea count alone creates no work allocation.
 - **Luna Max / CI-04 review:** independently reconstruct Theorem E, Lemma C
   and Proposition D(iv) before using the new infinity ledger. The first review
   and Fable's independent review force the weaker `n_(E') >= n_E` scope. Their
-  repairs are implemented without promotion; a fresh exact-patch review now
-  gates the proof-graph checkpoint and any downstream use.
+  repairs are implemented and the exact repaired bytes pass fresh cross-model
+  review. The scoped structural theorem is promoted; the R1--R4 incompatibility
+  remains open and no source sector is removed.
+- **Astra Max / multi-prime Stein trace:** test whether the newly reviewed
+  source-to-trace mechanism extends from one missing disk to the first genuine
+  two-prime actual-source case. Construct the literal two-component link trace,
+  its full framing/linking matrix and inherited Chern vector from the same
+  compactification; then either derive a plane-specific Stein/Floer or lattice
+  obstruction, or give an exact affine control showing why the one-prime
+  inequality cannot extend. Do not assume the link is split, the handles are
+  Legendrian, or the outgoing three-manifold determines the attaching data.
+- **Luna Max / constant-leading `(3,4)` chart review:** independently
+  reconstruct external-intake Theorem 34, including the normalization,
+  resultant/integrality step and exact handoff to the already reviewed
+  Theorem RL. This is separate from the owned cubic-cascade worker and must
+  preserve the nonconstant-leading-coefficient residual.
 
 These tasks are pairwise distinct. Workers write only isolated evidence;
 the coordinator owns PLAN/graph integration and will hand a surviving Astra

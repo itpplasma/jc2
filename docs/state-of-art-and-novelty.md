@@ -109,6 +109,13 @@ u_P-1
    classical approximate-root/Newton-polygon literature. Their novelty status
    remains unresolved until comparison with Moh, Heitmann, GGV/GGHV and related
    Newton-Puiseux literature is complete.
+6. **Actual-source Stein-trace exclusion:** the reviewed H1--H2 smooth
+   one-prime coprime R1 sector is converted, using its marked source cap, into
+   a specific negative torus-knot trace with its inherited Chern evaluation.
+   The Heegaard--Floer trace inequality and torus-knot tau calculation are
+   established literature; only the source-to-trace adapter is project-specific.
+   Its novelty remains unresolved pending a focused comparison with complex
+   surface fillings and knot-trace applications in the Jacobian literature.
 
 The smooth-companion rigidity filter is currently an author corollary of
 reviewed Hurwitz/Suzuki inputs; even after review it should be described as a
