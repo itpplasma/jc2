@@ -76,6 +76,11 @@ the same carrier, canonical/volume data and coordinate orders can support a
 rich retained curve, but its four smooth branches have analytic `I=0`, not the
 claimed `I=2`, and its natural finite map is non-Keller. It neither closes nor
 models the first higher-excess sector.
+The repaired actual-source calculation does produce a useful `I=2` reduction:
+`e G_0=-lambda j_0+Pi_(e-1)`. The next experiment should globalize that full
+polar-tail section on the literal missing line and compute its infinity order;
+dropping `Pi_(e-1)`, inferring one infinity from residue degree, or using the
+finite triple orbit as a complete source profile would repeat the old error.
 The author one-prime chart reformulation is a guard for this principle: its
 monomial-Jacobian chart class is already equivalent to JC2 on that class, so
 the chart alone is not a simpler producer. Independent review limits the

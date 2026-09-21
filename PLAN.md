@@ -616,6 +616,19 @@ has affine critical points and normal index two. The actual first `I>=2`
 embedding/source-action task remains OPEN and still requires the simultaneous
 finite Keller pair, complete divisor and infinity marking.
 
+The repaired actual-source attack now has a reviewed local reduction on the
+first equality face `I=2`, `J=e-1`, `L=0`. It gives
+`mu=3e-1`, `d=2e-1`, one retained source point, one missing orbit of size
+`3e-2`, and the signed boundary identity
+`e G_0=-lambda j_0+Pi_(e-1)`. The local algebra, frame changes and target-unit
+scaling pass independent reconstruction. This is not yet an exclusion: the
+next exact producer is to globalize the full polar-tail section
+`Pi_(e-1)`/`G_0` on the actual `M subset Y` and compute its compactified
+line-bundle/infinity order. The single-infinity step must use the actual
+source/C126 adapter `M^nu=A1`; local residue degree does not supply it. The
+finite triple control realizes only the missing orbit and must not be called a
+Keller source or a complete retained profile.
+
 Incoming `R1-straight-arm/` (W12) is an AUTHOR discovery packet. It supplies
 exact dirty-basis controls refuting universal STRAIGHT-ARM/FAR-ARM shortcuts,
 an author chamber/wall-crossing theorem, and nine claimed scoped closures.

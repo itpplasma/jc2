@@ -5706,6 +5706,18 @@ the first `I=2` equality sector. The natural finite map is non-Keller with
 affine critical points and normal index two; actual Keller/source-action and
 infinity data remain the missing producer.
 
+The repaired higher-excess attack now has a scoped independent pass. On the
+first equality face `I=2`, `J=e-1`, `L=0`, it proves
+`mu=3e-1`, `d=2e-1`, one retained source point and one missing orbit of size
+`3e-2`. Keeping the literal Keller boundary chart yields the exact signed
+identity `e G_0=-lambda j_0+Pi_(e-1)`, including the full lower
+normal/tangential polar-tail correction. This reduces rather than closes the
+sector: `Pi_(e-1)`/`G_0` must be globalized on the actual missing line and its
+compactified infinity order computed. The `M^nu=A1` single-infinity input
+comes from the actual source adapter, not local residue degree. The finite
+triple normalizer control realizes only the missing orbit and is not a Keller
+source.
+
 The incoming W16 one-prime chart continuation is retained as an AUTHOR
 chart result, not an exclusion. Fresh review passes the algebraic statement:
 in its stated cyclic chart, polynomiality of `F=Pi o theta^{-1}` already

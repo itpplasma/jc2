@@ -743,6 +743,36 @@ nodes:
   - research/frontier-prompts-20260921/R1-TUBE/I2-embedding-control-75bb5782-astra/review-i2-control-20260921-498053be/review.md
   - research/frontier-prompts-20260921/R1-TUBE/I2-embedding-control-75bb5782-astra/review-i2-control-20260921-498053be/independent_oracle.py
 
+- id: C_20260921_R1_I2_BOUNDARY_CONDUCTOR_REDUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/R1-TUBE/I2-boundary-conductor-550ac6f1-astra/review-i2-boundary-20260921-2cfa527e/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_R1_RETAINED_COORDINATE_COMPATIBILITY
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    On the first actual I=2 equality face, retain the literal Keller boundary
+    chart and isolate the exact lower polar-tail term that remains after the
+    leading Jacobian cancellation.
+  result: >-
+    Independent review proves mu=3e-1, d=2e-1 and c=1, with one retained
+    source point and one missing orbit of size 3e-2 in the isolated triple
+    profile. In the literal boundary frame the exact signed identity is
+    e G_0=-lambda j_0+Pi_(e-1); it is stable under the checked frame and
+    target-equation unit changes.
+  boundary: >-
+    Local/source reduction only, not an exclusion. The full polar-tail section
+    Pi_(e-1)/G_0 must be globalized over the actual M subset Y and its
+    compactified line-bundle/infinity order computed. The single-infinity
+    assertion requires the actual-source/C126 M^nu=A1 adapter. The finite
+    triple control realizes only the missing orbit and is not a Keller source.
+  files:
+  - research/frontier-prompts-20260921/R1-TUBE/I2-boundary-conductor-550ac6f1-astra/proof.md
+  - research/frontier-prompts-20260921/R1-TUBE/I2-boundary-conductor-550ac6f1-astra/check_boundary_conductor.py
+  - research/frontier-prompts-20260921/R1-TUBE/I2-boundary-conductor-550ac6f1-astra/execution.md
+  - research/frontier-prompts-20260921/R1-TUBE/I2-boundary-conductor-550ac6f1-astra/review-i2-boundary-20260921-2cfa527e/review.md
+  - research/frontier-prompts-20260921/R1-TUBE/I2-boundary-conductor-550ac6f1-astra/review-i2-boundary-20260921-2cfa527e/independent_oracle.py
+
 - id: A_20260921_ONE_PRIME_CHART_EQUIVALENCE
   status: REVIEWED-REPAIR-REQUIRED
   review: research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/review-independent-20260921-75bb5782/review.md
