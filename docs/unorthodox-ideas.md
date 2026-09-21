@@ -95,6 +95,17 @@ torus is identified on the original carrier. The downstream one-cap filling
 obstruction is still conditional on source-extension interfaces and does not
 cover singular normalizers or several missing primes.
 
+### BP22-11. Test retained covers with source coordinates
+
+**Status: INDEPENDENT-PASS-WITH-SCOPE necessary condition.** In the unique
+missing-line R1 sector, every actual polynomial source coordinate has one
+value on that line and pulls back to the retained normalization with order
+proportional to the local intersection length. This rejects explicit
+all-odd-index plane models that satisfy the cover/Riemann--Hurwitz/cusp ledger
+and shows why abstract cover data are insufficient. The next target is a
+global Keller/infinity relation excluding embeddings that pass this coordinate
+test; the condition itself is not universal H_A closure.
+
 ## BP21: big-picture synthesis
 
 Requested by the user after the three-producer proof-map discussion. Author: GPT-6 Astra Pro. Mathematical source pin: `ea118a912e1cfb950374ce3def51fba4cc0391b9`; synchronization through `06e42a33dcd38858ff3f054d47b4438d03ccf8e4`.

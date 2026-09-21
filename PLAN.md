@@ -416,6 +416,15 @@ A fresh Luna review owns the affine-line closure lemma, normality/principal-
 divisor step, contact pullback and controls. General embeddings satisfying the
 condition remain OPEN even if the theorem passes.
 
+That fresh audit now returns PASS-WITH-SCOPE. It reconstructs the closure of
+embedded `A1` in affine `Y`, supplies the height-one-prime/principal-ideal
+justification, and confirms the common-value/order pattern and affine
+adjunction saturation. The odd-`e` models are legitimate rejection controls
+only: they have no smooth ambient `Y`, finite Keller map or source action.
+The live H_A implication is therefore to exclude all actual embeddings that
+do satisfy this coordinate pattern, using the literal finite map and infinity
+data.
+
 **Incoming synchronization:** main now contains the author
 `slack-one-445e31a3-astra/03-marked-collar-repair.md`, aimed exactly at the
 failed smooth-prime cap bridge, plus a Fable review of the separate R1-nofold

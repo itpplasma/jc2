@@ -5609,6 +5609,20 @@ filling. The next R1 producer must exploit the simultaneous embedding
 `E subset Y`, `X subset Y`, or repair exactly those two relative-topology
 bridges.
 
+Fresh independent audit of `retained-embedding-41a2251a-astra/` passes a new
+same-carrier necessary condition. Every source coordinate line stays closed
+in the same affine normalization, so the coordinate extends to `Y->P1`, has
+one constant value along the unique missing line, and has signed contact order
+`d I_P(E,M)` on each branch. Thus the reviewed retained cover has order `d`
+at each node end and `2d` at each missing-cusp end. The height-one-prime and
+principal-divisor step was reconstructed independently.
+
+The all-odd-`e` plane controls pass the abstract cyclic-cover, cusp and Euler
+census while violating this condition, proving that those earlier data alone
+cannot certify an embedding. They do not supply a smooth ambient normalizer,
+finite Keller map or source action. General actual embeddings satisfying the
+coordinate condition remain the H_A residual.
+
 That cap gap is now repaired at its exact SP1--SP4 scope by
 `slack-one-445e31a3-astra/03-marked-collar-repair.md` and fresh audit
 `review-marked-cap-3bacfcbf/review.md`. The target moving-disk isotopy fixes

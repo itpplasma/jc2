@@ -547,6 +547,35 @@ nodes:
   - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/review-luna-79b4c117/review.md
   - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/review-luna-79b4c117/independent_oracle.py
 
+- id: C_20260921_R1_RETAINED_COORDINATE_COMPATIBILITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/R1-TUBE/retained-embedding-41a2251a-astra/review-r1-embedding-c99e60f1/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_R1_RETAINED_PULLBACK_COVER
+  statement: >-
+    Use the literal open embedding A2 subset Y to constrain every polynomial
+    source coordinate on the retained curve and unique missing prime.
+  result: >-
+    Every embedded source A1 remains closed in affine Y. Hence each source
+    coordinate extends to Y->P1, takes one constant value on the irreducible
+    missing line M, and pulls back to each branch of E with one signed order
+    d times the local E--M intersection length. In the reviewed R1 sector this
+    gives order d at node ends and 2d at missing-cusp ends. Independent review
+    also confirms that the affine adjunction test is already saturated.
+  boundary: >-
+    This is a necessary same-carrier filter, not an exclusion of every actual
+    embedding. The explicit odd-e plane models pass the abstract cover,
+    cusp and Euler ledger but lack a smooth ambient Y, finite Keller map and
+    source action. The remaining producer must exclude actual embeddings that
+    satisfy the common-value/order pattern using the global map or infinity.
+  files:
+  - research/frontier-prompts-20260921/R1-TUBE/retained-embedding-41a2251a-astra/proof.md
+  - research/frontier-prompts-20260921/R1-TUBE/retained-embedding-41a2251a-astra/controls.md
+  - research/frontier-prompts-20260921/R1-TUBE/retained-embedding-41a2251a-astra/check_controls.py
+  - research/frontier-prompts-20260921/R1-TUBE/retained-embedding-41a2251a-astra/review-r1-embedding-c99e60f1/review.md
+  - research/frontier-prompts-20260921/R1-TUBE/retained-embedding-41a2251a-astra/review-r1-embedding-c99e60f1/independent_oracle.py
+
 - id: C_20260921_R1_SMOOTH_PRIME_CAP
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-marked-cap-3bacfcbf/review.md
