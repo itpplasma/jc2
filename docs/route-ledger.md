@@ -6085,6 +6085,29 @@ degree-seven passport lacks that line word.  The same review corrects the
 Chau scope to `max(b_p,b_q)>=2` after tame normalization, not both counts in
 the original coordinate ordering.
 
+## SI round-chart trace identity and framed-transfer gap, 22 September 2026
+
+Fresh Luna audit reconstructs, at the reviewed smooth residue-one one-prime
+marked source/cap scope, the round-chart identities
+
+    n=w(beta_M)-q-e,
+    n+|<c1,Sigma>|=sl(beta_M)-1.
+
+The repair replaces a false `|t|^(2q)` dominance assertion by the highest
+radial exponent, and derives the transverse tau inequality from
+Plamenevskaya's Legendrian theorem using `sl=tb-r`. Consequently chart-side
+MPV failure is unavailable at this scope.
+
+The actual trace application remains conditional. A primary-source audit of
+Durfee 1983 and Neumann 1989 finds no theorem transporting the ordered,
+oriented pair of parallel normal-disk curves and its product framing from the
+large round sphere to Theorem S's rounded plumbing sphere. Durfee treats
+neighbourhoods of a set, not regular neighbourhoods of marked pairs; an
+unlabelled knot or pair diffeomorphism does not identify the required
+push-off linking number. The next producer is a direct common-source collar
+isotopy of that framed pair. Bridge B and special infinity remain open; no
+universal Stein-trace retirement or source exclusion follows.
+
 ## R1 smooth one-prime rank-one exclusion, 21 September 2026
 
 Fresh independent audit initially returned REPAIR for the author rank-zero

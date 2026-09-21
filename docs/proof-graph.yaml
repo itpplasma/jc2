@@ -13376,6 +13376,43 @@ nodes:
   - research/frontier-global-20260920/C/290-luna-review-all-coprime-canonical-rigidity.md
   - research/frontier-global-20260920/C/284-heavy-r1-tube-frame-repair.md
   - research/frontier-global-20260920/C/285-luna-review-heavy-r1-tube-frame-repair.md
+- id: C_20260922_SI_CHART_TRACE_IDENTITY
+  status: CONDITIONAL-REVIEWED-CANDIDATE
+  review: research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/review-luna-20260922/literature-adapter-review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260921_R1_SMOOTH_PRIME_CAP
+  statement: >-
+    For a smooth residue-one one-prime Keller normalization with the reviewed
+    marked source/cap contract, compute the attaching framing and Chern
+    evaluation from the BGV chart and compare them with transverse
+    self-linking and the tau bound.
+  result: >-
+    Independent reconstruction passes the round-chart identities
+    n=w(beta_M)-q-e and
+    n+|<c1,Sigma>|=sl(beta_M)-1. The arbitrary-degree radial argument and
+    the Legendrian-to-transverse Plamenevskaya adapter are repaired. Thus the
+    chart triple satisfies the trace inequality with slack at least two.
+    At this exact scope, chart-side MPV failure is not an available producer;
+    the coprime calculation is conditionally reinterpreted as an end/chart
+    mismatch.
+  boundary: >-
+    The identification with the actual Theorem-S trace remains conditional.
+    Primary-source audit finds that Durfee's algebraic-neighbourhood
+    uniqueness and Neumann's link-at-infinity results do not provide an
+    orientation-preserving, component-labelled isotopy of the ordered
+    parallel pair carrying its product normal framing from the round sphere
+    to the plumbing sphere. Knot isotopy alone does not preserve the needed
+    marked push-off. Special infinity, Bridge B, higher residue degree,
+    singular normalizations and arbitrary several-prime sources remain open.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/chart_trace_identity.py
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/review-luna-20260922/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/review-luna-20260922/followup-review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/review-luna-20260922/literature-adapter-review.md
+
 - id: C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER
   status: OPEN
   review: pending
