@@ -70,3 +70,5 @@ is an open subset of an affine space, monic in `v`, with simply connected base, 
 `k = 1`: affine Tjurina 19 = 4 cusps (8) + 2 nodes (2) + 9 mutual nodes (`n(n-2) + 1`), as predicted for `T_1`; its certified presentation (6 generators, 15 relators) is, by Lemma L, the universal group `G_1` once its singular fibres are checked distinct in a generic direction. The first `k = 2` sample (`P_2 = P_1 + xi^2 - 2xi + 1`) had length 23, a degenerate member of `T_2` (three extra units: a non-transverse mutual point), and was replaced. Together with `k = 0` (`dual34_vtranslate`, length 18) and `k = 3` (`two_dual34_generic`, length 21, universal group `B_4 x B_4`) these are one certified sample per stratum `T_0, ..., T_3` of degree-4 graph-dual pairs.
 
 ## 5. Fingerprint
+
+`fp_two_dual34_generic.log`: `two_dual34_generic_full`, conjugacy classes of subgroups per index up to 6: `[1, 3, 6, 15, 8, 61]`, identical to `B_4 x B_4` (`fp_models.log`); the generic pair with 11 mutual nodes has the product fingerprint, as the theorem of section 2 predicts (the fingerprint is evidence for the abstract group only; the marked statement is the theorem).
