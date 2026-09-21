@@ -6067,6 +6067,31 @@ abstract lattice searches are retired unless they test a new invariant forced
 by one of those data; the counterconfiguration neither proves nor disproves
 JC2.
 
+## CI-04d marked-cluster pencil reduction, 22 September 2026
+
+Fresh Luna review independently passes the reduction from the CI-04c
+weighted boundary to actual plane line-bundle classes. After undoing the two
+contractions, both pole classes are degree 99 with 37 positive base
+multiplicities, square zero, canonical degree 12 and mixed intersection 16.
+Their common pre-tail divisor is effective and nef with square 16,
+`K.T0=-4`, and `h^0(T0)>=11`. Each prospective pencil imposes sixteen
+additional simple infinitely-near conditions; its virtual dimension `-5`
+does not prove nonexistence because the boundary section is already present.
+
+The essential union is a predecessor-closed 53-point cluster with six
+prescribed node centers and 47 unspecified smooth-center slots. The other 88
+blowups have zero multiplicity for both classes and preserve the section
+spaces. A section outside every polar component is equivalent to a
+base-point-free polynomial pencil on the retained `A^2`. The weighted tree
+does not determine whether such a section exists.
+
+The next admissible calculation is therefore a rank/fixed-component theorem
+over the marked-cluster parameter space, or one exact cluster with all
+infinitely-near charts. If both pencils exist their product has degree 16,
+but the constant-Jacobian identity and absence of interior critical curves
+remain separate. Abstract lattice enumeration and virtual-dimension
+arguments are retired for this fixture.
+
 ## CW two-writings line relation, 21 September 2026
 
 Fresh Luna review passes the repaired line-monodromy lemma.  In one genuine

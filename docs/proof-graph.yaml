@@ -238,6 +238,42 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/review-luna-20260922/review.md
   - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/review-luna-20260922/independent_oracle.py
 
+- id: CI_20260922_MARKED_CLUSTER_PENCIL_REDUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/CI-04d-pencil-realizability/review-luna-20260922/review.md
+  lane: SPECIAL-INFINITY
+  depends_on:
+  - CI_20260922_JOINT_DISCRIMINANT_COUNTERCONFIGURATION
+  statement: >-
+    Recover the actual plane divisor classes behind the CI-04c numerical
+    survivor and reduce simultaneous polynomial-pencil realizability to an
+    exact marked-cluster section problem.
+  result: >-
+    Fresh independent reconstruction passes the pullback to a 141-blowup
+    plane model. Both pole classes have degree 99, 37 positive base
+    multiplicities, sum beta=309, sum beta^2=9801, square zero, canonical
+    degree 12 and mixed intersection 16. Their common pre-tail divisor is
+    effective and nef with square 16, K-degree -4 and h0 at least 11. Each
+    desired class imposes sixteen additional simple infinitely-near
+    conditions. The predecessor-closed essential union has 53 points: six
+    prescribed nodes and 47 unspecified smooth-center slots; the other 88
+    blowups are zero-multiplicity pullbacks and preserve H0. A section
+    avoiding every polar component is equivalent to the required polynomial
+    pencil on the retained A2.
+  boundary: >-
+    The marked centers are not supplied by the weighted-tree ledger, and no
+    rank or fixed-component theorem is proved over their parameter space.
+    The h0 bound for the common divisor and the virtual dimension of the
+    tail systems decide neither pencil. No simultaneous polynomial pair is
+    constructed. Even two pencils would yield only a generically finite
+    degree-16 map; constant nonzero Jacobian and exclusion of interior
+    critical curves remain separate source conditions.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/CI-04d-pencil-realizability/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/CI-04d-pencil-realizability/check_class_reconstruction.py
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/CI-04d-pencil-realizability/review-luna-20260922/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/CI-04d-pencil-realizability/review-luna-20260922/independent_oracle.py
+
 - id: CI_20260921_TWO_WRITINGS_LINE_MONODROMY
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/unblock-round-20260920/torsion/workers-20260921/CW-two-writings/review-luna-20260921/followup-review.md
