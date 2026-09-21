@@ -165,6 +165,9 @@ nodes:
   - research/big-picture-20260921/BP21-ea118a91/meridian-support-and-defect.md
   - research/big-picture-20260921/BP21-ea118a91/review-e1-gate-04b870fa/review.md
   - research/big-picture-20260921/BP21-ea118a91/review-e1-gate-04b870fa/check_e1.py
+  - research/big-picture-20260921/BP21-ea118a91/review-bp21-01-e1-gate-fable-20260921.md
+  - research/big-picture-20260921/BP21-ea118a91/check_review_bp21_01_fable.py
+  - research/big-picture-20260921/BP21-ea118a91/check_review_bp21_01_fable.receipt.txt
 
 - id: C_20260921_SIX_SHEET_RATIONAL_EXCEPTIONS
   status: INDEPENDENT-PASS-WITH-SCOPE

@@ -36,8 +36,9 @@ Running now, one exact target each, under `docs/agent/worker-preamble.md`;
 outputs land under `research/unblock-round-20260920/torsion/workers-20260921/`
 (handoff template in each README) or the BP21 packet directory:
 
-- BP priority 1: fresh review of BP21-01 (`e=1` gate) ->
-  `research/big-picture-20260921/BP21-ea118a91/review-bp21-01-e1-gate-fable-20260921.md`.
+- BP priority 1: Fable's fresh BP21-01 (`e=1` gate) review is complete at
+  `research/big-picture-20260921/BP21-ea118a91/review-bp21-01-e1-gate-fable-20260921.md`
+  and independently agrees with Luna's scoped PASS.
 - Priority 2: universal acquisition / no-stalling theorem (`ACQ-no-stalling/`),
   tested against C/295--296, C/285 S3, normal-closure and pure-braid controls.
 - Priority 3 (BP21-02): no-fixed-sheet weakening on the two-critical A6 and
@@ -70,10 +71,11 @@ The author argument is: a component meridian fixes every generic retained sheet,
 
 The reviewed rational-exception packet at `31/1728` leaves exactly `e=mu-d=1,n_y=0`. Check this new composition before assigning more cap, linking, or corridor work to that residual. Required checks: exact meaning of `e`; retained fixed-sheet inclusion; complete irreducibility; classical normal-meridian generation; connected actual cover. Missing unramified one-cycles are not declared retained. Killing only one component meridian does not kill a reducible complement action.
 
-**Reviewed result:** `review-e1-gate-04b870fa/review.md` validates the exact
-`31/1728` exclusion and the general complete-irreducible `e>=2` consequence.
-It reconstructs retained support, actual connectedness and normal meridian
-generation and checks reducible, disconnected and missing-one-cycle controls.
+**Reviewed result:** Luna's `review-e1-gate-04b870fa/review.md` and Fable's
+independent hostile review both validate the exact `31/1728` exclusion and
+the general complete-irreducible `e>=2` consequence. They reconstruct retained
+support, actual connectedness and normal meridian generation and check
+reducible, disconnected and missing-one-cycle controls.
 This is not the retired inference from normal generation to ordinary
 generation by nontrivial subgroups.
 

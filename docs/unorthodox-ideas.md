@@ -19,7 +19,7 @@ Detailed proofs, exact source hypotheses and review contract: [meridian support 
 **Status: independently passed at complete irreducible actual-source scope.**
 For an actual complete irreducible divisor, put `e=mu-d`, with `d` the generic retained degree. Its positive meridian fixes at least `d` sheets, so its moved support has cardinality at most `e`. A permutation cannot move exactly one point. If `e=1`, the meridian is identity; normal generation of the irreducible affine complement by that meridian kills the entire connected action. Thus `mu>1` forces `e>=2`.
 
-Immediate application: the reviewed `31/1728` six-sheet-family residual is exactly `e=mu-d=1,n_y=0`. Fresh Luna review `review-e1-gate-04b870fa/review.md` validates the composition and excludes that exact member without a new corridor, cap formula or infinity linking identity.
+Immediate application: the reviewed `31/1728` six-sheet-family residual is exactly `e=mu-d=1,n_y=0`. Independent Luna and Fable reviews validate the composition and exclude that exact member without a new corridor, cap formula or infinity linking identity.
 
 For reducible complete divisors, the same proof kills the action when ALL component missing degrees are at most one; it does not exclude a reducible source merely because one component has missing degree one. Missing fixed cycles remain missing. This is a legitimate use of normal generation because the meridian image is IDENTITY, not the refuted inference from normal generation to ordinary generation of chosen nontrivial subgroups.
 
