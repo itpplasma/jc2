@@ -1,8 +1,8 @@
 metadata:
-  version: r43-live-20260921
+  version: r44-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  coordinator_base: da496155f925c8b9c5e2c6dc3ab2770836b73d4e
+  coordinator_base: fbdcb74d15f3780740f0aebf6ee37d92ff2d46cf
   integration_note: docs/route-ledger.md
   ruling: PLAN.md
   work_allocation: AGENTS.md
@@ -11307,6 +11307,7 @@ nodes:
   - C_20260921_ONE_FIBRE_R2_SOURCE_EXCLUSION
   - C_20260921_DEEPEST_LEVEL_EXACT_CONTROLS
   - C_20260921_DEEP_SPECIAL_INFINITY_TANGENCY_CORRIDOR
+  - C_20260921_DEEPEST_R3_NONCOPRIME_SCOPE_CONTROL
   statement: >-
     Exclude nonprimitive m'>1 components outside the reviewed ordinary
     birational generic-infinity locus, including special-infinity,
@@ -11330,6 +11331,10 @@ nodes:
     collapsed fibre, but an actual simple-tangency corridor absorbs the sole
     puncture outside the ordinary-triple local disk; the resulting based
     local group surjects globally and C/267 excludes the complete divisor.
+    C/286 rejects torsion/42 section 6's advertised uniform r>=3 closure:
+    total degrees m'*r,m'*s are noncoprime, so C/283 is inapplicable, and the
+    reviewed member adapter excludes special infinity. The rank>=3 calculation
+    survives only as a conditional input.
   boundary: >-
     Special infinity, nonordinary m'>1, nonbirational interactions and the
     r=1 wall remain open. Deepest-level vanishing does not itself force an
@@ -11347,6 +11352,7 @@ nodes:
   - research/frontier-global-20260920/C/280-deep-special-infinity-fibre-control.md
   - research/frontier-global-20260920/C/281-luna-review-deep-special-infinity-geometry.md
   - research/frontier-global-20260920/C/282-luna-review-deep-special-infinity-source.md
+  - research/frontier-global-20260920/C/286-luna-review-deepest-uniform-r3.md
 
 - id: C_20260921_DEEPEST_LEVEL_EXACT_CONTROLS
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -11389,6 +11395,26 @@ nodes:
   - research/frontier-global-20260920/C/check_deep_special_infinity_control.py
   - research/frontier-global-20260920/C/281-luna-review-deep-special-infinity-geometry.md
   - research/frontier-global-20260920/C/282-luna-review-deep-special-infinity-source.md
+
+- id: C_20260921_DEEPEST_R3_NONCOPRIME_SCOPE_CONTROL
+  status: REFUTED
+  review: research/frontier-global-20260920/C/286-luna-review-deepest-uniform-r3.md
+  statement: >-
+    The reviewed indecomposable coprime certificate theorem C/283 does not
+    imply torsion/42 section 6's uniform deepest-special-infinity closure for
+    r>=3.
+  result: >-
+    At special infinity the total degrees are m'*r and m'*s with gcd m'>1;
+    the unit-circle leading values repeat in m'-blocks, outside C/283's
+    coprime hypothesis. Moreover C/243's reviewed actual-member adapter
+    explicitly excludes nonprimitive infinity.
+  boundary: >-
+    The degrees 0,m',2m' still prove generic evaluation rank at least three
+    for r>=3. A genuinely nonprimitive pair/triple certificate, deepest-level
+    member adapter and birationality lemma could repair the route.
+  files:
+  - research/unblock-round-20260920/torsion/42-deepest-special-infinity-normal-form.md
+  - research/frontier-global-20260920/C/286-luna-review-deepest-uniform-r3.md
 
 - id: C_20260921_REDUCIBLE_NONGRAPH_CONTACT_TREE_FRONTIER
   status: OPEN

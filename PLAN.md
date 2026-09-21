@@ -559,6 +559,14 @@ generic infinity (C/145--146).
    live universal task is to produce such actual based corridors/local cores
    for every remaining deepest member, or supply another reviewed source
    obstruction. Do not restore collapsed-fibre forcing.
+   C/286 independently rejects torsion/42 section 6's proposed uniform
+   `r>=3` closure. The total degrees at special infinity have gcd `m'>1`, so
+   the coprime certificate theorem C/283 does not apply, and C/243's reviewed
+   member adapter excludes nonprimitive infinity. Only the rank-at-least-three
+   calculation survives. Repair requires a genuinely nonprimitive pair/triple
+   certificate, a deepest-level actual-member adapter, and the needed
+   birationality statement; do not promote the author theorem before those
+   bridges exist.
 
 3. **Reducible nongraph contact-tree / source-action — Codex primary.**
    C/262--263 extends the reviewed source-Euler saturation lemma to arbitrary
