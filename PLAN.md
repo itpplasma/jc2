@@ -476,6 +476,15 @@ closure from independent data, then state exactly which remaining
 EXISTS-CHAMBER/CUSP-ARM implication is still open. It need not replay every
 enumerated row before deciding the universal claim.
 
+That audit returns FAIL-WITH-SCOPE for the universal producer. Exact N37/N49
+dirty bases and an N411s2 infinite-index basis in an unbounded wall-free wedge
+refute universal STRAIGHT-ARM and FAR-ARM. The labelled full-braid wall rule
+passes conditionally, and the literal `(3,10)` N310 member is clean. But
+`chambers.py` is numerical evidence without certified separation/completeness,
+and W2 Theorem T has a basepoint adapter gap: its far base is not connected to
+the certified interior clean basis in a cleanliness-preserving way.
+EXISTS-CHAMBER and CUSP-ARM remain OPEN; nine-type closures remain conditional.
+
 **Special infinity.** Preserve the protected-direction and branchwise composite/right-factor dossiers; `INFINITY-DEFORM/branchwise-composite-8b81fcd4-astra/` is author-level at its exact hypotheses, not an arbitrary-member reduction. The protected-rigid cone and `nu_1=0` need different source forcing; tested rank formulas are not universal theorems. Keep actual `N=m'r`, weighted rather than universally simple tangencies, nonreal/multicore cases, and the `r=1` boundary explicit.
 
 **Six-sheet reviews.** `INFINITY-CORE/review-rational-exceptions-a6faf3ea/` reviewed the `5/64` exclusion and isolated the `31/1728` residual. BP21-01's fresh independent review now excludes that residual by the complete-irreducible `e>=2` gate. `INFINITY-CORE/review-braid-growth-39d5c5b2/` rejects the marked-tube continuation bridge while retaining exact profile/quotient algebra. Do not count the thirteen-root envelope as all-but-thirteen exclusion. `INFINITY-CORE/review-a4-real-ray-2438a849/` independently reconstructs the literal cap overlaps, common tube, fibre surjection and C/300 composition, and passes the direct exclusion for the complete irreducible actual-source member for every real `delta>=45/64`. Complex parameters outside that ray are not covered by it.

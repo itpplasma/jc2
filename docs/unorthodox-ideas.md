@@ -222,7 +222,7 @@ Complete text and provenance: [verbatim predecessor ledger](history/unorthodox-i
 | --- | --- | --- |
 | U21-01 | Actual pure braid at six-sheet endpoint | Required negative control; no label-only repair |
 | U21-02 | Separate exceptional-parameter consumers | Complete: C/267 excludes `5/64`, BP21-01 excludes `31/1728`, and independent review passes both the `mu=5` reduction and direct rectangle exclusion for the conjugate complex pair, all at complete irreducible actual-source scope |
-| U21-03 | Controlled-conjugation subgroup growth | Focused review passes the ordered simultaneous-event repair; the ACQ audit validates the conditional A0/H1--H9 consumer; and the fold-inclusive audit passes fold absorption after full-discriminant marked-tube repair. Universal ACQ/FOLD-CLEAN-CHAIN remains OPEN: no all-member producer exists |
+| U21-03 | Controlled-conjugation subgroup growth | Focused review passes the ordered simultaneous-event repair; the ACQ audit validates the conditional A0/H1--H9 consumer; and the fold-inclusive audit passes fold absorption after full-discriminant marked-tube repair. W12 exact controls refute universal STRAIGHT-ARM/FAR-ARM; EXISTS-CHAMBER/CUSP-ARM and universal ACQ/FOLD-CLEAN-CHAIN remain OPEN |
 | U21-04 | Regional groups for cyclic dependencies | BP21-04 proposes actual overlap credit |
 | U21-05 | Tube invariance of surviving fixed sheets | Alternative to full generation; still OPEN |
 | U21-06 | Legal generic projection with full braid data | Data, not automatic acquisition order |

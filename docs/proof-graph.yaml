@@ -659,6 +659,35 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/R1-fold-inclusive/review-luna-41a2251a/independent_oracle.py
   - research/unblock-round-20260920/torsion/workers-20260921/R1-fold-inclusive/review-repair-luna-af415e03/review.md
 
+- id: C_20260921_R1_STRAIGHT_ARM_CHAMBER
+  status: OPEN
+  review: research/unblock-round-20260920/torsion/workers-20260921/R1-straight-arm/review-luna-w12-89ac5e07/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_FOLD_INCLUSIVE_CHAIN
+  statement: >-
+    Produce a clean straight-arm chamber for every generic no-fold R1 curve,
+    or prove a cusp-adjacent clean chamber, with full labelled braid and actual
+    tube data.
+  result: >-
+    Independent audit validates exact dirty N37/N49 bases, an infinite-index
+    N411s2 basis in an unbounded wall-free wedge, the directional full-braid
+    wall rule, and one clean N310 (3,10) member. Thus universal STRAIGHT-ARM
+    and FAR-ARM are false; Theorem C survives only as a conditional transport
+    lemma.
+  boundary: >-
+    FAIL-WITH-SCOPE for the universal producer. Numerical chamber enumeration
+    lacks certified separation and completeness. The W2 parameter-transport
+    theorem also lacks a joint parameter/basepoint adapter from the certified
+    interior clean basis to its chosen far base. EXISTS-CHAMBER, CUSP-ARM,
+    the nine-type closures and all-degree H_A coverage remain open.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-straight-arm/01-target-and-bridge.md
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-straight-arm/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-straight-arm/chambers.py
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-straight-arm/review-luna-w12-89ac5e07/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-straight-arm/review-luna-w12-89ac5e07/independent_oracle.py
+
 - id: C_20260921_CYCLE_OVERLAP_CREDIT
   status: OPEN
   review: research/unblock-round-20260920/torsion/workers-20260921/RED-overlap-credit/review-luna-d38542b0/review.md

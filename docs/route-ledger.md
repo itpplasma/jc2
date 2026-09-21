@@ -5669,6 +5669,23 @@ braids and the right-Artin cocycle. The only integration clarification is that
 stated actual-tube scope; it does not promote Theorem 3 or produce a chain for
 every member.
 
+## R1 straight-arm chamber controls, 21 September 2026
+
+Fresh W12 audit independently reconstructs dirty N37 and N49 bases and an
+N411s2 infinite-index basis lying in an unbounded wall-free wedge. These
+controls refute universal STRAIGHT-ARM and FAR-ARM. The labelled full-braid
+wall/Hurwitz rule passes at its stated topological scope, with the reverse
+direction failing as it should, and one literal N310 `(3,10)` clean member
+passes exact replay.
+
+The packet does not close nine types or the general chamber problem.
+`chambers.py` uses floating critical values, tolerances and a finite sampling
+radius without a certified arrangement bound. W2 Theorem T also moves to a
+far base without a proved joint parameter/basepoint path from the certified
+interior clean basis; cleanliness can change across walls. Retain
+EXISTS-CHAMBER and CUSP-ARM as the live producers and retire the two universal
+straight/far shortcuts.
+
 ## Route A different saturation and two-trace endpoint, 21 September 2026
 
 Fresh audit `research/route-A-20260921/review-CA-c4eafdcd/review.md` passes
