@@ -132,7 +132,7 @@ proposed_nodes:
       - research/final-assembly-20260921/03-conditional-assembly.md
     review: pending
 
-  - id: FA_20260921_KELLER_TO_DIVISOR
+  FA_20260921_KELLER_TO_DIVISOR:
     status: AUTHOR-PROOF
     statement: For a polynomial Keller map with mu>1 the Jelonek nonproper set is a
       nonempty reduced plane curve whose components all have normalization A1, finite
