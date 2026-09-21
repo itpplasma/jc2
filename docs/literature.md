@@ -327,6 +327,19 @@ Records resolved live through the Crossref or zbMATH Open APIs on 20 September 2
 | Miyanishi, Sugie 1980 | Osaka J. Math. 17, 339-362, zbMATH 0457.13006 (bibliographic) | Generically rational polynomials | Not read |
 | Alpöge with Claude Fable 5, July 2026; T. Tao, 21 July 2026; Gao 2026 | https://terrytao.wordpress.com/2026/07/21/a-digestion-of-the-jacobian-conjecture-counterexample/ ; arXiv:2608.00222 | The Jacobian conjecture is false in dimension three and above; the plane case is explicitly stated to remain open; the three-variable map is the repository control (`docs/control-normalization.md`, `research/cx-20260910/README.md`) | No plane counterexample; the mechanism needs unequal degrees (idea pool row 33) |
 
+## Certified root continuation import (21 September 2026)
+
+Marco-Buzunariz and Rodriguez, *SIROCCO: A Library for Certified Polynomial
+Root Continuation*, ICMS 2016, LNCS 9725, pp. 191--197,
+DOI `10.1007/978-3-319-42432-3_24`, supplies the validated root-tube method
+used in C/111--114. The primary seven-page paper and relevant installed
+implementation were read. C/115 records and corrects the printed Newton
+sign/exclusion typos; the actual validator uses subtraction. The import is
+classical certified numerical continuation with a frozen library trust
+boundary, not formal verification of Sage/MPFR/SIROCCO. The separately
+reviewed radial paths, root docking and exact crossing audit establish this
+particular degree-five application. Novelty is not claimed for the method.
+
 ## One-place-at-infinity strategy collision (20 September 2026)
 
 A current literature check found a likely collision with the low-genus

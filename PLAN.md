@@ -412,33 +412,36 @@ integration responsibility.
    noncommuting crossing-half-twist images under the total-root map, although
    their tuple-product images commute. C/87 remains a conditional theorem;
    it cannot be applied to these unions without a new source-forcing
-   factorization argument. Attack the mixed-braid kernel using actual
+   factorization argument. Analyze the mixed-braid kernel using actual
    retained labels and Euler, not the false marked-product statement.
-3. **First E6 degeneration, Codex/Sol/Astra.** The source Euler candidate
-   is 1=T-C_E, not the ordinary T=1. Consecutive-window counting handles
-   n>=6 and the singleton-support argument handles n=5; C/97 independently
-   passes this conditional consumer. C/100--101 now independently prove
-   that the degree-five exported five-relator presentation is exactly B5,
-   with both normal-closure inclusions and an exact word certificate.
-   Source/ZVK applicability and the actual root epimorphism remain explicit
-   inputs; their fresh audit is running. C/102--103 now independently prove
-   exact full-centralizer generation from the computed peripheral words;
-   their identification as actual paths is not supplied by that algebra.
-   Peripheral path certification and local-cluster/source-Euler composition
-   have separate author packets under independent review. Ordinary-family
-   closure does not silently include degenerations.
-4. **Universal geometry, Fable.** Torsion/25 realizes each maximal-cusp
-   `X_b` as a linear section of a discriminant complement and proves
-   Lemma S at author scope: every member complement surjects onto
-   `pi_1(X_b)`. Torsion/26 now proves at author scope that every member
-   off an explicit proper closed locus `Sigma` has
-   `pi_1(A^2 minus h)=pi_1(X_b)`. Certified samples give
-   `pi_1(X_b)=Z` for `(3,2)`, `(5,2)`, and generic `(4,3)`,
-   `(5,3)`; Nori covers the large-d range. The open work is the remaining
-   low-d universal groups, the degenerate `Sigma`-locus, and the
-   tacnode/triple/higher and `m'>1` strata. C/88--91 remain scope guards:
-   neither a finite sample nor one half twist gives the universal
-   classification.
+3. **First E6 degeneration, Codex/Sol/Astra.** C/104--112 supply reviewed
+   degree-five source/ZVK applicability, actual peripheral paths and root
+   words, and the local-cluster retained Euler identity `1=T-C_E`.
+   C/113 composes these with C/97 and C/100--103 for the complete degree-five
+   double-flex/simple-flex stratum, including affine target transports.
+   C/114's addendum passes the repaired full degree-five composition; the
+   explicit plane-source C4 citation requested there is now inserted.
+   C/115 corrects printed SIROCCO theorem
+   typos; the actual validator uses subtraction. These are computer-assisted
+   paper proofs under the recorded library/classical imports, not Lean.
+   The all-degree extension is separate: fresh review requests a compact
+   quartic-core/isotopy lemma before the local specialization kernel can
+   be used. Astra owns that repair; a separate Luna reviews the higher-degree
+   peripheral construction. No all-degree E6 promotion follows from the seed.
+4. **Universal geometry, Fable; independent intake, Codex/Luna.**
+   Torsion/27--28 now claim universal cusp-cell groups and identification
+   of ordinary members at AUTHOR scope. Torsion/29 gives seven E6-plus-node
+   degree types and scoped nonordinary-stratum certificates; these do not
+   exhaust arbitrary nonordinary curves. Torsion/30 proposes a nonbirational
+   codimension repair and generic-infinity ordinary exclusion for m'>1;
+   special infinity and nonordinary strata remain open. Torsion/31 supplies
+   an E6 universal-space alternative, not an all-degree group identification.
+   Torsion/32 proposes generic-union marked products; translating components
+   is explicitly outside its maximal-intersection premise, so C/99 remains.
+   Three distinct Luna tasks own universal-group imports, member/stratum
+   identification, and the nonprimitive codimension lemma. Keep every new
+   claim AUTHOR until its exact source and scope pass; do not infer a
+   complete geometry classification from the listed certificates.
 5. **T1/T2/T3 fallback, independent lane.** T123/01--02 give the intrinsic
    Seifert embedding criterion and an exact finite-cover formula for the
    lifted `(alpha,beta)` data. Keep both author-level until fresh review.
@@ -446,6 +449,11 @@ integration responsibility.
    pieces and combine the lifted residue test with T1/T2/C3P/C4; do not assign
    unknown attachment slopes or infer a universal contradiction from the
    criterion alone.
+   T123/04 adds author retained-deck Euler divisibility and a simultaneous
+   boundary-graph/cone lower bound, with an explicit compact-core hypothesis.
+   It does not supply the actual gluing or a universal contradiction.
+   The new higher-singularities/01 packet is an AUTHOR branch-defect budget
+   for actual finite normalizations; the independent T123 lane owns it.
 
 Only one universal contradiction is required. Complete the primary
 source/Euler mechanism if possible; do not expand the fallback merely to

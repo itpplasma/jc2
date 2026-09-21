@@ -16,6 +16,23 @@
 
 statements:
 
+- id: SIROCCO16-CERTIFIED-CONTINUATION
+  paper: marco-buzunariz-rodriguez-2016-sirocco
+  cite: "ICMS 2016, LNCS 9725, pp. 191-197, Sections 2 and 3.1"
+  doi: 10.1007/978-3-319-42432-3_24
+  url: https://zaguan.unizar.es/record/131386/files/texto_completo.pdf
+  read: primary-text-and-implementation
+  status: QUOTED-CHECKED
+  hypotheses: Validated polynomial continuation along a specified path avoiding the discriminant.
+  statement: Returned root paths lie in certified disjoint tubes and give the same braid as the actual continuation.
+  caveats: >-
+    Page 194 prints an erroneous plus sign in interval Newton and an
+    erroneous zero in the exclusion clause. Import the corrected subtraction
+    and nonzero exclusion, checked against Sage and SIROCCO 2.1.1 in C/115,
+    not those literal printed formulas. This is an explicit external-library
+    trust boundary, not a Lean proof or reproducible source-to-binary build.
+  uses: [C_20260921_DEGREE_FIVE_E6_EXCLUSION]
+
 - id: STACKS-0BCV
   paper: stacks-project
   cite: "Lemma 31.17.5, tag 0BCV"

@@ -1,5 +1,5 @@
 metadata:
-  version: r32-live-20260921
+  version: r33-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
   coordinator_base: e0ff3d47bdc863d102c3d5d2fd5d80900db6d751
@@ -10221,17 +10221,21 @@ nodes:
     degree (C/84--85).  The reducible product-union Euler consumer C/87--95
     and first-E6 punctured-support consumer C/92--97 are independently passed
     conditional contradictions; C/100--101 also close the degree-five E6
-    exported B5 presentation algebra.  Torsion/25--26 add an author
-    universal-space route for maximal-cusp strata, while T123/01--02 add
-    author intrinsic Seifert T3 and lifted-cover residue tests.
+    exported B5 presentation algebra. C/104--115 add the reviewed seed
+    geometry, actual peripheral words, local retained Euler and degree-five
+    composition under explicit certified-library/classical imports.
+    Torsion/27--31 extend universal cusp-space and nonprimitive claims at
+    AUTHOR scope; their independent source/group reviews are in progress.
+    T123/04 adds author deck-divisibility and joint boundary Euler tests.
   boundary: >-
     The root remains OPEN.  The live geometry gaps are the actual mixed-braid
     kernel/source-factorization for reducible unions after C/98--99; the
-    remaining source/ZVK, peripheral and propagation adapters for E6;
-    remaining low-d maximal-cusp X_b groups and the degenerate Sigma-locus;
-    further nonlinear singularity strata; m'>1/nonprimitive infinity; and
-    combinations thereof.  T123/01--02 are pending independent review and do
-    not supply a universal mu>1 contradiction.
+    higher-degree E6 local-specialization/propagation adapter; the unreviewed
+    universal-space/member bridges and degenerate Sigma-loci; arbitrary
+    nonlinear singularity strata; special-infinity/nonordinary m'>1 cases;
+    and combinations thereof. Seven degree types or sampled strata do not
+    exhaust nonordinary primitive geometry. T123/01--04 are pending
+    independent review and do not supply a universal mu>1 contradiction.
   files:
   - research/frontier-global-20260920/C/84-all-ordinary-graph-dual-exclusion.md
   - research/frontier-global-20260920/C/85-luna-review-all-ordinary-exclusion.md
@@ -10355,25 +10359,26 @@ nodes:
   - C_20260921_FIRST_E6_PUNCTURED_SUPPORT
   - C_20260921_E6_EXPORTED_PRESENTATION
   - C_20260921_E6_PERIPHERAL_WORD_ALGEBRA
+  - C_20260921_DEGREE_FIVE_E6_EXCLUSION
   statement: >-
-    For the first nonsquarefree graph-dual E6 stratum, supply the remaining
-    actual source/ZVK and literal root-map inputs, peripheral-centralizer
-    retained transport and common local E6 branch paths required by the
-    reviewed punctured-support consumer, and propagate beyond the degree-five
-    seed.
+    Extend the degree-five first-E6 source adapter to all degrees: certify
+    the compact local quartic smoothing/core and its marked root-map
+    specialization kernel, then propagate the root isomorphism and actual
+    peripheral transport throughout the stated first-E6 stratum.
   result: >-
     C/97 independently proves that once the geometric/source-label inputs
     hold, the corrected Euler equation T-C_E=1 is impossible for every n>=4.
     C/100--101 independently prove that the frozen degree-five exported
     presentation is exactly B5; with source/ZVK applicability plus a literal
     root epimorphism, Hopficity upgrades that seed root map to an isomorphism.
-    C/102--103 independently prove full-centralizer generation from the
-    candidate peripheral words, separately from their geometric certification.
+    C/102--103 give centralizer algebra; C/104--112 now independently supply
+    the seed source, actual path/word certification and local retained Euler.
+    C/113--115 give the degree-five composition and its source/import audit.
   boundary: >-
-    C/100--101 do not certify the Sage ZVK source geometry, the actual root
-    epimorphism, peripheral equality, common normal framing or propagation
-    across the E6 stratum/all degrees.  Those remain the live adapter gaps;
-    no unconditional E6-family exclusion follows.
+    The seed is not an all-degree theorem. The higher-degree author proof
+    needs the local compact-core/isotopy lemma identified by fresh review;
+    its repaired form and the complete composition require review. The
+    classical/certified-software trust boundary is not a Lean certificate.
   files:
   - research/frontier-global-20260920/C/92-first-e6-euler-window.md
   - research/frontier-global-20260920/C/94-e6-b5-punctured-support.md
@@ -10383,6 +10388,100 @@ nodes:
 
   - research/frontier-global-20260920/C/102-e6-peripheral-centralizer.md
   - research/frontier-global-20260920/C/103-luna-review-e6-peripheral-centralizer.md
+
+- id: C_20260921_DEGREE_FIVE_E6_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/114-luna-review-degree-five-e6-exclusion.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260920_MONODROMY_BASIC_CONDITIONS
+  - C_20260920_BRAID_STRAND_IMAGE_OBSTRUCTION
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260921_FIRST_E6_PUNCTURED_SUPPORT
+  - C_20260921_E6_EXPORTED_PRESENTATION
+  - C_20260921_E6_PERIPHERAL_WORD_ALGEBRA
+  statement: >-
+    If deg(f)=5 and f'' has one double and one distinct simple root, the
+    complete reduced graph-dual D_f=(-f',tf'-f), and every invertible affine
+    target image of it, cannot be the complete nonproper set of a polynomial
+    Keller map of generic degree greater than one.
+  result: >-
+    C/104--112 certify actual seed geometry, affine ZVK, four peripheral
+    root words, centralizer transport and the local E6/cusp/node Euler
+    counts. C/114 passes C/113 after its explicit plane-source C4 import;
+    C/115 repairs the printed SIROCCO sign, not the implemented validator.
+    The source equation 1=T-C_E contradicts the reviewed B5 support theorem.
+  boundary: >-
+    Computer-assisted classical proof under frozen Sage/SIROCCO and stated
+    classical imports; no Lean or independently rebuilt binary certificate.
+    Excludes the complete degree-five stratum only, not containing unions,
+    higher-degree E6 strata or unrestricted JC2.
+  files:
+  - research/frontier-global-20260920/C/104-e6-source-geometry.md
+  - research/frontier-global-20260920/C/105-luna-review-e6-source-geometry.md
+  - research/frontier-global-20260920/C/106-e6-local-cluster-euler.md
+  - research/frontier-global-20260920/C/107-luna-review-e6-local-cluster-euler.md
+  - research/frontier-global-20260920/C/108-e6-peripheral-paths.md
+  - research/frontier-global-20260920/C/109-e6-radial-certificate.md
+  - research/frontier-global-20260920/C/110-luna-review-e6-peripheral-paths.md
+  - research/frontier-global-20260920/C/111-e6-word-certification.md
+  - research/frontier-global-20260920/C/112-luna-review-e6-word-certification.md
+  - research/frontier-global-20260920/C/113-degree-five-e6-exclusion.md
+  - research/frontier-global-20260920/C/114-luna-review-degree-five-e6-exclusion.md
+  - research/frontier-global-20260920/C/115-sirocco-printed-sign-correction.md
+  - research/frontier-global-20260920/C/116-e6-integration-replay.md
+  - research/frontier-global-20260920/C/check_e6_source_geometry.sage
+  - research/frontier-global-20260920/C/check_e6_word_certification.sage
+  - research/frontier-global-20260920/C/check_e6_peripheral_paths.sage
+  - research/frontier-global-20260920/C/check_e6_word_ties.sage
+  - research/frontier-global-20260920/C/check_e6_word_rationalization.sage
+
+- id: C_20260921_UNIVERSAL_CUSP_MEMBER_GEOMETRY
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  statement: >-
+    Proposed universal cusp-cell groups and generic/member identification
+    in torsion/25--32, including ordinary coprime members, scoped nonordinary
+    strata, a nonprimitive codimension repair and generic union products.
+  result: >-
+    Torsion/27--28 claim all-degree universal groups Z outside the graph-dual
+    cell; /29 supplies seven E6-plus-node types and other scoped certificates;
+    /30 addresses generic-infinity ordinary m'>1; /31 gives an E6 universal
+    space; /32 proposes marked products for generic unions, not translates.
+  boundary: >-
+    Independent universal-group, member-identification and codimension
+    reviews are running. None is promoted here. Sampled strata do not
+    exhaust nonordinary geometry; special infinity, degenerate Sigma-loci
+    and actual mixed-braid kernels remain unresolved. A quotient group
+    does not force an actual source action to factor through it.
+  files:
+  - research/unblock-round-20260920/torsion/25-universal-space-surjection-and-scoped-a-prime.md
+  - research/unblock-round-20260920/torsion/26-generic-member-identification-for-linear-strata.md
+  - research/unblock-round-20260920/torsion/27-maximal-cusp-universal-group-is-Z-for-d-at-least-2.md
+  - research/unblock-round-20260920/torsion/28-all-cusp-cells-and-ordinary-members.md
+  - research/unblock-round-20260920/torsion/29-fixed-p-linear-strata-nonordinary-members.md
+  - research/unblock-round-20260920/torsion/30-nonprimitive-infinity-m-prime-greater-than-one.md
+  - research/unblock-round-20260920/torsion/31-e6-degenerate-graph-duals.md
+  - research/unblock-round-20260920/torsion/32-unions-universal-product-and-generic-marked-product.md
+
+- id: C_20260921_RETAINED_DECK_JOINT_BOUNDARY_EULER
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  statement: >-
+    Under the actual retained/local-source adapter, the retained deck group
+    order divides source Euler characteristic. For a simply connected
+    compact core with connected boundary and an actual disjoint Seifert
+    decomposition, chi(W)-1 bounds the joint graph/base/cone homology ranks.
+  boundary: >-
+    Explicit source/core and gluing hypotheses remain required. Synthetic
+    finite controls are not independent theorem review or a Keller source.
+    Trivial deck group and planar tree boundaries do not imply mu=1.
+  files:
+  - research/frontier-parallel-20260921/T123/04-deck-symmetry-and-joint-boundary-obstruction.md
+  - research/frontier-parallel-20260921/T123/check_t123_deck.py
+  - research/frontier-parallel-20260921/T123/higher-singularities/01-local-branch-budget.md
 
 - id: C_20260921_INTRINSIC_SEIFERT_EMBEDDING_OBSTRUCTION
   status: AUTHOR-PROOF
