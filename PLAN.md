@@ -165,6 +165,11 @@ cap and infinity adapters separately; none is promoted by presence on main.
 The trace countercontrol review has passed. Its freed slot now owns the new
 `AP-b3f992b0-astra/` and `AG-508ecdc1-astra/` simple-pole/source-shear and
 synchronized-first-trace claims; these remain AUTHOR until that audit returns.
+With the two geometry audits complete, a fresh Luna review slot owns the
+bounded `R1-fold-inclusive/` packet. It must separate exact finite word/GAP
+certificates from the literal source-tube and fold-connector adapters, test
+the wrong-frame control, and must not infer universal H_A from the enumerated
+profiles.
 
 ## 1. What one complete proof still needs
 
