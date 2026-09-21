@@ -45,6 +45,17 @@ all-complex/k>1 continuation remains OPEN: it still needs one common labelled
 relative-boundary isotopy and commuting covering pushout at simultaneous
 contacts and intrinsic singularities. No arbitrary nongraph coverage follows.
 
+A separate H_C producer now passes independently at a strict geometric scope.
+For an actual component immersed at every finite normalization point with
+separated smooth transverse infinity, full local groups based through its one
+component tube preserve the literal missing-sheet set. A reviewed
+parameter-disc/groupoid-van-Kampen adapter puts the normalized-neighbourhood
+image in that same stabilizer, including the infinity generator. Nori gives
+`n<=floor(c/(c-2delta))`; coset averaging and the original source ledger
+exclude indices one, two and three. Hence `c>(8/3)delta` is impossible.
+This bypasses cycle leakage in that scope but does not cover tied infinity,
+nonimmersed distinguished branches or the root-unity hard control.
+
 ## Acquisition repair audit, 21 September 2026
 
 Fresh review `ACQ-repair/review-luna-f8cf0a39/review.md` passes the direct

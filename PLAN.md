@@ -528,6 +528,15 @@ adapter, Nori hypotheses/direction, infinity blowup charges and low-index
 block argument. Singular distinguished branches, tied infinity and weaker
 self-intersection remain OPEN regardless of this candidate.
 
+The fresh audit returns REPAIR but supplies the missing lemma explicitly.
+The local invariant-set argument, original-ledger index `1,2,3` exclusions,
+Nori direction, `H^2=C^2-2delta` and strict `C^2>(8/3)delta` threshold all
+pass. The repair decomposes the normalized neighbourhood into parameter-disc
+charts and one actual tube, uses groupoid van Kampen, and identifies the
+infinity generator in that same tube. With this lemma the scoped sufficient
+producer is independently usable. It closes no named hard residual yet: the
+root-unity `(3,5)` control has negative margin and remains outside.
+
 Fresh Luna review of `UNION-CORE/marked-orevkov-c00b3ee8-astra/` passes the
 structured main `(IM)+(NS)` theorem and active-support adapter: the SAME
 original transitive sheet action factors through the marked quotient, and the

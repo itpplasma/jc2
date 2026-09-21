@@ -688,6 +688,38 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/R1-straight-arm/review-luna-w12-89ac5e07/review.md
   - research/unblock-round-20260920/torsion/workers-20260921/R1-straight-arm/review-luna-w12-89ac5e07/independent_oracle.py
 
+- id: C_20260921_HC_INVARIANT_MISSING_NEIGHBOURHOOD
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/UNION-CORE/review-cycle-source-7de2587c/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260921_HEAVY_R1_TUBE_FRAME_OBSTRUCTION
+  statement: >-
+    Exclude an immersed component of a complete nongraph divisor by combining
+    a same-frame invariant missing-sheet set with Nori's normalized-neighbourhood
+    index bound and the original source ledger.
+  result: >-
+    Full local groups entered through one smooth component tube preserve the
+    literal missing set E_C. A parameter-disc/groupoid-van-Kampen repair shows
+    that the Nori neighbourhood image preserves the same set, including its
+    infinity generator. Coset averaging gives mu dividing n e_C, and the
+    original source ledger plus normal generation excludes indices 1, 2 and 3.
+    Since H^2=c-2delta, c>(8/3)delta gives the contradiction.
+  boundary: >-
+    Requires an actual immersed distinguished component, A1-normalized source
+    interfaces, separated smooth transverse infinity and every infinity
+    blowup cost in c. It supplies no universal leakage theorem and covers no
+    nonimmersed branch, tied/unseparated infinity or insufficient/nonpositive
+    margin. The (3,5) root-unity control has c=5, delta=4 and remains outside;
+    no named hard residual is newly closed without an applicability proof.
+  files:
+  - research/frontier-prompts-20260921/UNION-CORE/cycle-closing-source-73699721-astra/proof.md
+  - research/frontier-prompts-20260921/UNION-CORE/cycle-closing-source-73699721-astra/check_controls.py
+  - research/frontier-prompts-20260921/UNION-CORE/review-cycle-source-7de2587c/review.md
+  - research/frontier-prompts-20260921/UNION-CORE/review-cycle-source-7de2587c/independent_oracle.py
+
 - id: C_20260921_CYCLE_OVERLAP_CREDIT
   status: OPEN
   review: research/unblock-round-20260920/torsion/workers-20260921/RED-overlap-credit/review-luna-d38542b0/review.md

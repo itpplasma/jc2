@@ -106,6 +106,17 @@ and shows why abstract cover data are insufficient. The next target is a
 global Keller/infinity relation excluding embeddings that pass this coordinate
 test; the condition itself is not universal H_A closure.
 
+### BP22-12. Preserve a missing set instead of paying cycle leakage
+
+**Status: INDEPENDENT-PASS-WITH-SCOPE.** For one immersed component with
+separated transverse infinity, every full local group based through its
+actual tube preserves the same literal missing-sheet set. A normalized-
+neighbourhood Nori bound plus the original source ledger excludes envelope
+indices at most three, giving the sufficient condition
+`C^2>(8/3)delta`. This permits arbitrary other finite contacts and cycles
+without proving leakage zero. It is not universal H_C: tied infinity,
+nonimmersed branches and weak/nonpositive normal margin remain open.
+
 ## BP21: big-picture synthesis
 
 Requested by the user after the three-producer proof-map discussion. Author: GPT-6 Astra Pro. Mathematical source pin: `ea118a912e1cfb950374ce3def51fba4cc0391b9`; synchronization through `06e42a33dcd38858ff3f054d47b4438d03ccf8e4`.
