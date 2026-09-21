@@ -41,7 +41,7 @@ Therefore that component has exactly one missing prime of residue degree one. Fo
 
 ### BP22-05. Same-action quotient instead of fictional source transport
 
-**Status: AUTHOR candidate.** For immersed active support with distinct nonnegative Puiseux polynomial parts, the marked-Orevkov programme aims to transport a complete meridian generating tuple in a quotient through which the SAME original source action factors. If valid, one may consume the original support budget without assigning source Euler data to the deformed target. Independent review of the marked boundary/LCP and proper-tail adapters is mandatory. Singular active branches, tied polynomial parts and arbitrary infinity remain outside scope.
+**Status: structured `(IM)+(NS)` theorem INDEPENDENT-PASS-WITH-SCOPE; complex continuation OPEN.** For immersed active support with distinct nonnegative Puiseux polynomial parts, the marked-Orevkov mechanism transports a complete meridian generating tuple in a quotient through which the SAME original source action factors, consuming the original support budget without assigning source Euler data to the deformed target. The all-complex/k>1 extension still needs a common labelled boundary isotopy and commuting cover-pushout diagram. Singular arbitrary branches, tied polynomial parts and arbitrary infinity remain outside scope.
 
 ### BP22-06. Coverage by union of mechanisms
 
