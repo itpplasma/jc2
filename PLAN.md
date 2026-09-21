@@ -527,6 +527,13 @@ generic infinity (C/145--146).
    collapsed to one target point is impossible. The unresolved task is to
    force such a fibre or another reviewed consumer in every deepest special-
    infinity configuration.
+   C/277 independently passes the deepest-level scope repair: the normalized
+   fixed-p family has dimension s, but nonbirationality is not equivalent to
+   p being an exact power; the contact formula is only an upper bound; and
+   the actual projection fibre has N=m'r sheets, so the former rank-r/triple
+   shortcut is false even for indecomposable p. These exact controls retire
+   those proposed reductions. The deep-special-infinity source theorem
+   remains open and must use the actual N-sheet geometry.
 
 3. **Reducible nongraph contact-tree / source-action — Codex primary.**
    C/262--263 extends the reviewed source-Euler saturation lemma to arbitrary
@@ -543,6 +550,12 @@ generic infinity (C/145--146).
    never generate a genuinely reducible complement, by abelianization. For
    the (3,5) root-of-unity control the remaining target obligation is now
    precisely based two-meridian generation; normal generation is insufficient.
+   C/278--279 gives an exact S5 retained-label/Euler control showing that the
+   current source-local conditions alone do not force that generation. It is
+   not an actual target or C4 counterexample. The next useful calculation is
+   the actual marked six-strand Zariski--van Kampen/infinity presentation, or
+   a stronger based multi-local retained core; abstract normal generation is
+   retired as a sufficient bridge.
    C/168--185 closes ordinary/cubic/exact-first-E6 graph-dual mixtures even
    with arbitrary finite mutual contacts and arbitrary nonzero leading
    coefficients. Do not seek mixed-kernel triviality for that closed class.

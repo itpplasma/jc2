@@ -807,6 +807,16 @@ nodes:
   - research/frontier-global-20260920/C/273-reducible-generating-core.md
   - research/frontier-global-20260920/C/274-luna-review-reducible-generating-core.md
 
+- id: C_20260921_ROOTUNITY_TWO_MERIDIAN_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/279-luna-review-rootunity-two-meridian-control.md
+  statement: Existing C126 retained-label and C31 Euler conditions do not by themselves force two chosen component meridians to generate the actual permutation image in the surviving (3,5)-type numerical pattern.
+  result: An exact transitive S5 action has the required disjoint-transposition node pairs, retained sizes and Euler counts, while the chosen reference meridian pair is nongenerating. The full local pairs generate S5.
+  boundary: Finite-action control only, not an actual plane-curve monodromy, C4 record or Keller counterexample. Actual root-of-unity two-meridian generation remains open and requires marked six-strand Zariski-van Kampen/infinity data or a stronger multi-local core.
+  files:
+  - research/frontier-global-20260920/C/278-rootunity-two-meridian-control.md
+  - research/frontier-global-20260920/C/279-luna-review-rootunity-two-meridian-control.md
+
 - id: C_20260921_CONNECTED_DISJOINT_ADE_TEMPLATE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/250-luna-final-disjoint-ade-template.md
@@ -11219,6 +11229,7 @@ nodes:
   - C_20260921_NONBIRATIONAL_LOCUS_CLOSED
   - C_20260921_UNIBRANCH_LOCAL_SATURATION
   - C_20260921_ONE_FIBRE_R2_SOURCE_EXCLUSION
+  - C_20260921_DEEPEST_LEVEL_EXACT_CONTROLS
   statement: >-
     Exclude nonprimitive m'>1 components outside the reviewed ordinary
     birational generic-infinity locus, including special-infinity,
@@ -11234,6 +11245,9 @@ nodes:
     (t^r,q(t)), r>=2, through actual local saturation and source Euler.
     C/267 further forbids every finite projection fibre collapsed to one
     affine point, including every nonconstant polynomial R2 twist.
+    C/277 reviews the corrected deepest-level normal form and exact controls:
+    the nonbirational exact-power classification, contact equality and
+    rank-r/triple shortcuts are false; the actual fibre has N=m'*r sheets.
   boundary: >-
     Special infinity, nonordinary m'>1, nonbirational interactions and the
     r=1 wall remain open. C/119--125 scope repairs are mandatory.
@@ -11243,6 +11257,19 @@ nodes:
   - research/frontier-global-20260920/C/145-generic-infinity-nonprimitive-exclusion.md
   - research/frontier-global-20260920/C/146-luna-review-generic-infinity-nonprimitive.md
   - research/unblock-round-20260920/torsion/35-special-infinity-levels-theorem.md
+  - research/frontier-global-20260920/C/deepest-level-normal-form-repair-20260921.md
+  - research/frontier-global-20260920/C/277-luna-review-deepest-level-normal-form-repair.md
+
+- id: C_20260921_DEEPEST_LEVEL_EXACT_CONTROLS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/277-luna-review-deepest-level-normal-form-repair.md
+  statement: At deepest special-infinity level, q has the unique normalized form Pol_positive(Q(p^(1/r)))+c with dimension s; the actual projection degree is N=m'*r, the contact formula is only an upper bound, and neither p non-power nor rank-r directions imply birationality or generic triple separation.
+  result: Exact birational/nonbirational examples, Laurent contact calculation and an indecomposable quartic rank-two fibre falsify the previous shortcuts while preserving the corrected normal form and gcd field-degree test.
+  boundary: Exact algebraic repair and controls only. No Keller/source exclusion, no classification of the full nonbirational locus, and no generic N-sheet certificate. The deep special-infinity frontier remains open.
+  files:
+  - research/frontier-global-20260920/C/deepest-level-normal-form-repair-20260921.md
+  - research/frontier-global-20260920/C/check_deepest_level_repairs_20260921.py
+  - research/frontier-global-20260920/C/277-luna-review-deepest-level-normal-form-repair.md
 
 - id: C_20260921_REDUCIBLE_NONGRAPH_CONTACT_TREE_FRONTIER
   status: OPEN
