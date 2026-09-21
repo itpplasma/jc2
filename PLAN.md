@@ -161,6 +161,12 @@ C/293--294 adds a reviewed ordered-tree consumer and a second explicit deepest
 family requiring two genuine tangency corridors; it is excluded even though
 every one-step affine cluster fails. This validates ordered corridor forests
 as the uniform object, but does not produce them for every member.
+The infinity-protected conductor adapter and C/298 review now give a second
+uniform route without coprime total degrees: if the literal infinity-germ
+preserving space contains a non-shear direction, every member stays
+birational with fixed profile and the actual-member universal-space argument
+applies. The unresolved case is exactly when that protected space has only
+shears (or no independently reviewed universal-space cyclicity consumer).
 
 The target is now one of the following, in order:
 

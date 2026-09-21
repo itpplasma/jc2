@@ -1,8 +1,8 @@
 metadata:
-  version: r46-live-20260921
+  version: r47-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  coordinator_base: 70ce200e2245df4efee33012b6b126dbb4f0937b
+  coordinator_base: 764c0547c771e7c6a76e28f4386d2e039c56f4bd
   integration_note: docs/route-ledger.md
   ruling: PLAN.md
   work_allocation: AGENTS.md
@@ -11335,6 +11335,7 @@ nodes:
   - C_20260921_DEEP_SPECIAL_INFINITY_TANGENCY_CORRIDOR
   - C_20260921_DEEPEST_ORDERED_CORRIDOR
   - C_20260921_DEEPEST_R3_NONCOPRIME_SCOPE_CONTROL
+  - C_20260921_INFINITY_PROTECTED_CONDUCTOR_ADAPTER
   statement: >-
     Exclude nonprimitive m'>1 components outside the reviewed ordinary
     birational generic-infinity locus, including special-infinity,
@@ -11364,7 +11365,10 @@ nodes:
     survives only as a conditional input. C/293--294 adds a reviewed ordered-
     corridor theorem and excludes the explicit deepest family
     p=t^4+4t, q=t^6+6t^3+6t^2 (and its stated scaling family), even though no
-    affine projection supplies a one-step cluster.
+    affine projection supplies a one-step cluster. The reviewed infinity-
+    protected conductor adapter also gives an all-parameter birational,
+    fixed-profile actual-member family without coprime total degrees whenever
+    its protected direction space contains a non-shear direction.
   boundary: >-
     Special infinity, nonordinary m'>1, nonbirational interactions and the
     r=1 wall remain open. Deepest-level vanishing does not itself force an
@@ -11386,6 +11390,35 @@ nodes:
   - research/frontier-global-20260920/C/286-luna-review-deepest-uniform-r3.md
   - research/frontier-global-20260920/C/293-deepest-ordered-corridor.md
   - research/frontier-global-20260920/C/294-luna-review-deepest-ordered-corridor.md
+  - research/frontier-global-20260920/C/infinity-protected-conductor-20260921.md
+  - research/frontier-global-20260920/C/298-luna-review-infinity-protected-conductor.md
+
+- id: C_20260921_INFINITY_PROTECTED_CONDUCTOR_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/298-luna-review-infinity-protected-conductor.md
+  depends_on:
+  - C_20260921_NONORDINARY_FIXED_PROFILE_MEMBER_ADAPTER
+  statement: >-
+    Requiring deformation directions to preserve the literal completed local
+    ring at infinity makes every member of the resulting affine family
+    birational and fixes the finite singularity profile near the actual
+    member, without a coprime-degree hypothesis.
+  result: >-
+    A radial formal automorphism proves equality of the embedded completed
+    infinity rings for every parameter. The unique infinity point then forces
+    normalization degree one; the global delta budget preserves the marked
+    finite profile, and the reviewed monic line lemma gives the actual-member
+    universal-space isomorphism.
+  boundary: >-
+    The protected space may contain only the shear directions 1 and p. This
+    is an adapter, not a producer of a non-shear direction and not a deepest
+    special-infinity closure. Its cyclicity consequence requires a separate
+    universal-space group consumer.
+  files:
+  - research/frontier-global-20260920/C/infinity-protected-conductor-20260921.md
+  - research/frontier-global-20260920/C/check_infinity_protected_20260921.py
+  - research/frontier-global-20260920/C/infinity-protected-integration-20260921.yaml
+  - research/frontier-global-20260920/C/298-luna-review-infinity-protected-conductor.md
 
 - id: C_20260921_DEEPEST_LEVEL_EXACT_CONTROLS
   status: INDEPENDENT-PASS-WITH-SCOPE
