@@ -39,14 +39,16 @@ shared-checkout edits. Fetch and inspect both sources of change at integration.
 The objective is ONE complete, correct proof of unrestricted JC2, with
 independent review. Completing every backup route is not required. The
 current primary route is source-labelled Euler/support exclusion; end
-topology is a fallback. A' and P are complementary conjectural hypotheses
-of one proposed geometric reduction, not two alternative complete proofs.
+topology is a parallel fallback. The old A'/P reduction is not available as
+stated: the marked vertical-product assertion is refuted, and geometric
+coverage remains open. Primary assignments below organize work; they are
+not exclusive territories or a requirement to finish every lane.
 
 | Owner | Mathematical responsibility | Primary files |
 | --- | --- | --- |
-| Codex coordinator | Compose and review source-to-contradiction proofs; ordinary graph-dual exclusion; direct reducible Euler theorem; mixed-braid/product adapters; first graph-dual degeneration repair | `research/frontier-global-20260920/C/` |
-| Fable/Claude | Discover and sharpen the remaining geometry: maximal-cusp `X_b` spaces, a correctly scoped replacement for A', nonprimitive infinity, singular strata; produce exact examples and marked presentations that test or feed the product adapters | `research/unblock-round-20260920/torsion/` and its `sage/` directory |
-| Independent T1/T2/T3 lane | Develop source-faithful end-topology obstructions without assigning unknown filling slopes; keep author results conditional until fresh review | `research/frontier-parallel-20260921/T123/` |
+| Codex coordinator and research agents | Finish E6 source/path/Euler composition and higher-degree extension; derive actual-source constraints on reducible mixed-braid kernels; integrate independently reviewed proofs | `research/frontier-global-20260920/C/` |
+| Fable/Claude | Prove geometry-to-group coverage: universal maximal-cusp and sub-maximal-cusp spaces, generic-member identification, the degenerate Sigma locus, nonlinear singular strata and nonprimitive infinity; supply exact geometric examples | `research/unblock-round-20260920/torsion/` and its `sage/` directory |
+| Independent T1/T2/T3 lane | Develop source-faithful end-topology and joint group/Euler/end obstructions, actual Seifert markings and cover invariants; connect these to surviving source-labelled cases without guessing filling slopes | `research/frontier-parallel-20260921/T123/` |
 | Fresh Luna Max reviewers, coordinated by Codex | Independently reconstruct frozen candidates and their source applicability; return evidence and exact repairs | Scratch reports until coordinator integration |
 | Codex coordinator | Own authoritative PLAN/graph status, dependency reconciliation and promotion after review | `PLAN.md`, `docs/proof-graph.yaml`, route/provenance registries |
 
@@ -61,9 +63,11 @@ Current division within the primary route:
 - Codex owns the first E6 graph-dual degeneration's remaining geometric
   adapter. C/97 already reviews the punctured-support/Euler consumer and
   C/100--101 review the degree-five exported B5 presentation. The live gaps
-  are source/ZVK/root-map applicability, peripheral transport/centralizer
-  extraction, and propagation beyond the seed. Fable owns the broader
-  singular-stratum geometry and the `X_b` mechanism through torsion/26.
+  concern complete source/path applicability and propagation beyond the
+  seed; C/102--103 already review the centralizer word algebra. Fable owns
+  the broader singular-stratum geometry and universal-space arguments in
+  torsion/25--27, including the passage from a universal group to actual
+  member complements. New author claims there still require review.
 - The independent T1/T2/T3 fallback may develop source-end obstructions in
   `research/frontier-parallel-20260921/T123/`. T123/01--02 are author
   packets pending fresh Luna review; they strengthen T3 and compute lifted
@@ -73,7 +77,37 @@ Current division within the primary route:
   Degenerate graph duals need not have group B_n, and arbitrary retained
   fillings/source conditions do not automatically descend to block actions.
 
-Both controllers may commit and push coherent evidence in their owned files.
+### Cross-lane work and handoffs
+
+The user explicitly authorizes Codex and Fable to start work in each other's
+lanes once their current primary assignments are finished. The same permission
+applies in both directions to the independent T1/T2/T3 agent. No further user
+approval is needed. A lane change is also allowed earlier when a complementary
+lemma, available expertise, or an idle review wait offers a concrete advantage.
+
+Before taking a cross-lane task:
+
+- Refresh Git and read the latest PLAN, relevant notes, and active assignments.
+  Fable's shared-checkout edits and the T123 agent's remote commits must both
+  be considered; absence of a commit is not evidence that a task is unowned.
+- Choose one bounded, unfinished task with a named consumer. Record the new
+  owner, scope and files in a short PLAN handoff before starting. If the task
+  is already active, agree a split or handoff with its owner; otherwise claim
+  it and proceed. Do not duplicate an active proof or edit its live files.
+- Preserve the original author's work and report the result back to the
+  receiving lane. Either coordinator may author a proof outside its usual
+  directory, but use an agreed file scope and preserve provenance.
+- Keep authoring separate from independent review. Cross-lane permission
+  does not permit self-review, automatic promotion, or changing another
+  agent's unfinished result into a theorem. Codex retains authoritative
+  proof-status integration; all three may record task ownership in PLAN.
+
+Finish a useful cross-lane assignment rather than manufacturing more work in
+an exhausted lane. Prefer the task that advances one complete JC2 proof;
+there is no requirement to close all three programmes.
+
+All three coordinators may commit and push coherent evidence in their assigned
+or explicitly claimed files.
 Codex may also commit meaningful Fable edits, as the user authorized, after
 checking that the exact files form a complete checkpoint and are not being
 written by a live computation. Preserve authorship/provenance; this permission

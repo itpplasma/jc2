@@ -5,6 +5,8 @@ metadata:
   coordinator_base: e0ff3d47bdc863d102c3d5d2fd5d80900db6d751
   integration_note: docs/route-ledger.md
   ruling: PLAN.md
+  work_allocation: AGENTS.md
+  coordination_rule: Cross-lane work is authorized for Codex, Fable and T123 under the recorded ownership and independent-review rules; task reassignment does not promote theorem status.
   rule: presence_on_main_is_not_evidence_promotion
   completion_criterion_met: false
   primary_frontier: C_20260920_UNIVERSAL_SOURCE_LABELLED_INCOMPATIBILITY

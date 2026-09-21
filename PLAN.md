@@ -391,6 +391,14 @@ do not treat Fable's A' or P as proved or as alternative complete routes.
 
 Current primary proof obligations (ownership is in AGENTS.md):
 
+These are default assignments, not exclusive lanes. By the user's instruction,
+Codex, Fable and the independent T123 agent may take one another's unfinished
+tasks after completing their current assignment, or earlier when a coordinated
+split offers a concrete advantage. Check live ownership and record the bounded
+handoff here before starting; do not duplicate active work. The cross-lane
+rules in AGENTS.md preserve independent review and Codex's proof-status
+integration responsibility.
+
 1. **Reducible source consumer, Codex.** C/87 gives a direct union-Euler
    contradiction under the marked product and actual peripheral hypotheses,
    without descending Euler to a block quotient. C/90 requested explicit
