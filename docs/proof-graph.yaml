@@ -126,6 +126,20 @@ nodes:
   - research/frontier-global-20260920/C/142-nonbirational-closedness.md
   - research/frontier-global-20260920/C/143-luna-review-nonbirational-closedness.md
 
+- id: C_20260921_GENERIC_INFINITY_NONPRIMITIVE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/146-luna-review-generic-infinity-nonprimitive.md
+  depends_on:
+  - C_20260921_NONBIRATIONAL_LOCUS_CLOSED
+  - C_20260921_GEOMETRY_SCOPE_CONTROLS
+  - C_20260921_DIRECTIONAL_ORDINARY_MEMBER
+  - C_20260921_UNIVERSAL_AFFINE_CUSP_GROUPS
+  statement: Birational ordinary node/cusp curves of degrees (mr,ms), m>=2 and coprime 2<=r<s, with the stated open full-cell generic-infinity hypothesis have cyclic complement and cannot be complete nonproper Keller divisors of degree greater than one.
+  boundary: No fixed-p or special-infinity extension. The stronger assertion allowing r=1 is refuted by p=t^2,q=t^4+t^3, an ordinary generic-infinity cusp with B3 complement; this is not a Keller counterexample.
+  files:
+  - research/frontier-global-20260920/C/145-generic-infinity-nonprimitive-exclusion.md
+  - research/frontier-global-20260920/C/146-luna-review-generic-infinity-nonprimitive.md
+
 - id: FRONTEND
   status: OPEN
   statement: Construct the arbitrary-input preparation/coverage needed by the legacy marked-corner route.
@@ -10312,6 +10326,9 @@ nodes:
     degree (C/84--85). C/122--128 now exclude all irreducible coprime-degree
     ordinary node/cusp complete divisors, after separate universal-space,
     directional-member and final composition reviews.
+    C/145--146 also exclude ordinary nonprimitive complete divisors with
+    reduced ratio 2<=r<s under the explicit full-cell generic-infinity
+    hypothesis. Special infinity and nonordinary members remain outside it.
     The reducible product-union Euler consumer C/87--95
     and first-E6 punctured-support consumer C/92--97 are independently passed
     conditional contradictions; C/100--101 also close the degree-five E6
@@ -10484,6 +10501,9 @@ nodes:
     C/129--133 supply the all-degree stratum, marked local-core repair,
     root induction and far-root peripheral proof with separate fresh reviews.
     C/139 verifies the dependency closure and absence of circular propagation.
+    The local E6 group remains T(3,4); only its specialization has B4 image.
+    Nonlocal compact seed nullhomotopies, not a false local isomorphism,
+    kill the specialization kernel in the degree-raising argument.
   boundary: >-
     Exactly one double root of f'', all other roots simple, and one E6 with
     only ordinary remaining cusps/nodes at distinct target points. No

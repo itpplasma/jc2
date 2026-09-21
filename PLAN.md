@@ -419,6 +419,12 @@ integration responsibility.
    isomorphism directly, bypassing its peripheral-product claim. C/144
    identifies a false constant-leading/no-escape step in torsion/32 section 8;
    do not consume that peripheral proof as written.
+   **Depth assignment:** Codex/Astra owns a bounded attack on the remaining
+   TRANSITIVE mixed-kernel case for two ordinary vertical graph-dual
+   translates: combine actual disjoint node supports, cusp defects, C4 and
+   source Euler. Seek a source-forcing contradiction or an exact control;
+   no further finite-action fingerprint tables. Fable continues the universal
+   union geometry; this assignment does not edit torsion files.
 3. **First E6 degeneration, Codex/Sol/Astra.** C/104--112 supply reviewed
    degree-five source/ZVK applicability, actual peripheral paths and root
    words, and the local-cluster retained Euler identity `1=T-C_E`.
@@ -438,6 +444,11 @@ integration responsibility.
    arbitrary nonordinary curves remain open; declared classical/software
    imports have not become Lean certificates. Codex's next source constraint
    is the total mixed-kernel transitivity theorem, not another E6 seed.
+   Fable's newer torsion/33 correctly warns that the local E6 group is
+   T(3,4), not B4. C/129 section 4 kills its specialization-kernel relators
+   using transported NONLOCAL compact nullhomotopies from the degree-five
+   seed; C/131 only constructs the marked local specialization. C/139 checks
+   this dependency order. No local E6-is-B4 assertion is being consumed.
 4. **Universal geometry, Fable; independent intake, Codex/Luna.**
    Torsion/27--28 now claim universal cusp-cell groups and identification
    of ordinary members at AUTHOR scope. Torsion/29 gives seven E6-plus-node
@@ -469,11 +480,12 @@ integration responsibility.
    Do not restart this ordinary sector. Fable's live geometry task is now
    nonordinary/degenerate members and nonprimitive infinity; Codex retains
    actual mixed-braid factorization and the all-degree first-E6 composition.
-   **Bounded intake handoff:** Codex/Sol now composes the repaired ambient
-   nonbirational closedness/codimension results with C/122--125 for the
-   GENERIC-infinity ordinary nonprimitive case claimed in torsion/30.
-   This is a source-applicability repair, not a new classification or a
-   fixed-p argument; Fable retains special-infinity/nonordinary geometry.
+   **Intake complete:** C/145--146 independently pass the repaired
+   GENERIC-infinity ordinary nonprimitive case with m>=2 and reduced
+   coprime 2<=r<s. The infinity hypothesis is an open neighborhood in the
+   FULL birational cusp-incidence space, not constancy inside an arbitrary
+   special stratum. The r=1 extension is false (the explicit (2,4) cusp
+   has B3 complement). Fable retains special-infinity/nonordinary geometry.
 5. **T1/T2/T3 fallback, independent lane.** T123/01--02 give the intrinsic
    Seifert embedding criterion and an exact finite-cover formula for the
    lifted `(alpha,beta)` data. Keep both author-level until fresh review.
