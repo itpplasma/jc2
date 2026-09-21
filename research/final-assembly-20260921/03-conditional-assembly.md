@@ -348,3 +348,29 @@ Exact residual statements now on file, one per head, in the workers' language:
   and intrinsic multibranch selected points are untouched.
 
 No universal residual has closed; every head still needs its producer.
+
+## 12. Addendum 5 (21 September, after 280c3ed2): the one-missing-prime chart equivalence
+
+* `R1-embedding-E-in-Y/` (W14, author): for a Keller map with a missing
+  prime `M_j`, the partial normalization `Y_j = X ∪ M_j` (affine, BGV Cor 11.8)
+  has, on its `mu_q`-cover, a chart `x=u^(-q)`, `y=u^(q+e_j)(c-beta(1/u))` in
+  which `F` becomes a polynomial map `Pi` with `Jac(Pi)=const*u^(e_j-1)`;
+  `F` is polynomial iff the Puiseux condition (A.4.1).
+* `ONE-PRIME-monomial-jacobian/` (W16, author): any polynomial `F=Pi∘theta^(-1)`
+  is automatically a Keller non-automorphism (Lemma 1), so the chart theorem is
+  JC2 restricted to Keller pairs `(P,Q)` with `v_M(P),v_M(Q)>=0` for the chart
+  valuation; Corollary 2: it is equivalent to "every Keller non-automorphism has
+  every `X ∪ M_j` singular (one cyclic quotient point)". Moh's degree bound
+  predicts every bounded search empty; msolve searches confirm.
+* Consequence for the heads (author level): combined with the reviewed
+  facts that the one-bad sector has smooth `Y` (`v=1`) and that all-immersed
+  divisors have smooth `Y` (C/299), the chart theorem would close the one-bad
+  R1 residual, the BP22 equality sector, the Route-A endpoint sector AND every
+  all-immersed reducible union (the main H_C class). It is, however, an exact
+  equivalence with JC2 on those classes: no handle beyond the geometric
+  producers has been found. The statement is recorded as the cleanest common
+  core, not as progress toward closing it.
+* Honest status: every route (same-tube generation, corridors/cores,
+  cycle leak, trace regularity, cap filling, chart valuation) now terminates
+  in a statement equivalent to JC2 on an explicit class; the reviewed
+  exclusions cover finite lists of strata and explicit families only.
