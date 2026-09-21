@@ -74,3 +74,38 @@ The requested fresh independent reviewer was not invoked; review-request.md
 freezes the candidate, not a PASS. This packet is a scoped coverage theorem
 and conditional assembly, not a complete JC2 proof. Next independent review
 should first challenge the orbitwise branch-loss and G0 source-entry maps.
+
+
+## Final prompt-5 closure delta
+
+Subsequent main synchronization resolved two coverage items that were not part
+of the original frozen packet:
+
+- `g1-multibranch-scope-closure.md` at commit
+  `b169331cba7509303a27aa05f5676eddf179d76f`: G1 is
+  **CLOSED-BY-REVIEWED-SCOPE**. The independently passed C/265 conductor
+  profile and C/266 member transfer already quantify over all marked analytic
+  branches of every nonnodal finite singularity. This does not enlarge
+  C/284--285.
+- `r1-wall-closure.md` at commit
+  `8910abf8c6447b258d917715b447b9951428bd34`: the irreducible `r=1`
+  degree wall reduces by legal whole-target triangular automorphisms to a
+  line/graph case or to a reclassified source with reduced smaller coprime
+  degree `r>=2`. Status **AUTHOR-PROOF / fresh review pending**.
+
+Incoming UNION-CORE work was checked after publication. Its weighted-residue
+necessity theorem is a genuine all-source constraint but its own packet leaves
+nonvanishing on the actual target subalgebra open. The independent
+PASS-WITH-SCOPE review of the C/273--300 union budget chain likewise identifies
+the exact still-open producer as P1--P4: component-simple/weighted selection,
+one legal forest/same-connector frame, actual joint transitivity in that frame,
+and coverage of the finite/infinity contact types. Neither input closes H_C.
+
+Therefore prompt 5 has reached its allowed completion condition: an exact
+source-to-case coverage theorem plus precise elimination of the previously
+omitted multibranch and irreducible-r=1 coverage splits. There is no claim of
+unrestricted JC2. The first remaining mathematical implications are the
+explicit producers H_A (heavy R1 same-tube transitivity), H_B (all residual
+r>=2 special-infinity levels), and H_C (reducible intersecting nongraph
+P1--P4). Once those are supplied at scope, assembly.md §4 proves `mu=1`,
+absence of omitted points, polynomial descent, and all four inverse identities.
