@@ -470,7 +470,17 @@ generic infinity (C/145--146).
    Fable keeps the general pair/triple structure; C/243 reviews torsion/40
    only at the fixed-degree, fixed-infinity exact-profile scope, with the
    full affine closure and corrected C/122--125 interfaces. It does not
-   supply universal group cyclicity. C/244--245 now passes real-trigonal
+   supply universal group cyclicity.
+   Astra's additive \`C/jet-weight-repair-20260921.md\` is an AUTHOR candidate
+   for that remaining universal cyclicity input at finite-jet scope: using the
+   incoming \`D<=s-2\` certificate, it supplies explicit fibre-surjection and
+   irreducible-support meridian arguments for \`pi_1(Y_L)=Z\`. Fresh review is
+   pending; member transfer still uses only C/243's reviewed fixed-profile
+   scope. \`C/r2-example-rigidity-repair-20260921.md\` is an AUTHOR exact
+   control on torsion/39 section 8: both advertised R2 examples have
+   \`L0=span(1,p,p^2)\` and are rigid R1. Their group computations are not
+   retracted, but they are not evidence for genuine R2 until this repair is
+   independently reviewed. C/244--245 now passes real-trigonal
    node-crossing transport without a node-free middle corridor: node
    commutators preserve meridians and C3P peripheral invariance separately
    preserves retained subsets. With the reviewed actual-source interfaces,

@@ -664,6 +664,27 @@ nodes:
   - research/unblock-round-20260920/torsion/40-nonordinary-member-adapter.md
   - research/frontier-global-20260920/C/243-luna-review-nonordinary-member-adapter.md
 
+- id: C_20260921_FINITE_JET_UNIVERSAL_CYCLICITY
+  status: AUTHOR-PROOF
+  review: pending
+  statement: For the full affine finite-jet fixed-p family, jet annihilator weight D<=s-2 gives a general-position line certificate and an author proof that the universal incidence complement has pi1=Z.
+  result: The incoming two-spare-degree certificate supplies the slice; the new packet supplies a global monic fibre-surjection argument and irreducible-resultant meridian identification. Exact regression tests pass locally but are not independent review.
+  boundary: Full affine finite-jet space only. No automatic source-to-jet-space coverage, nonprimitive infinity, nonlinear/joint stratum, or member conclusion beyond the separately reviewed C243 fixed-profile adapter. No source-Euler or JC2 closure.
+  files:
+  - research/frontier-parallel-20260921/TEMPLATE-REPAIR/01-two-spare-degree-certificate.md
+  - research/frontier-global-20260920/C/jet-weight-repair-20260921.md
+  - research/frontier-global-20260920/C/check_jet_weight_repair_20260921.py
+
+- id: C_20260921_R2_EXAMPLE_RIGIDITY_CONTROL
+  status: AUTHOR-PROOF
+  review: pending
+  statement: The two degree-(3,7) twisted-filling examples in torsion/39 section 8 have fixed-p direction space span_C(1,p,p^2), so they are rigid R1 rather than genuine pair-separated R2 strata.
+  result: Exact rank-four jet matrices and explicit kernels give the classification; the existing complement-group computations are not retracted.
+  boundary: Author algebraic repair pending fresh review. It is not a classification of all R2 strata and gives no universal statement about twisted fillings or Keller sources.
+  files:
+  - research/frontier-global-20260920/C/r2-example-rigidity-repair-20260921.md
+  - research/frontier-global-20260920/C/check_jet_weight_repair_20260921.py
+
 - id: C_20260921_DISJOINT_PAIR_FULL_MONODROMY
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/234-luna-review-full-nodal-monodromy.md

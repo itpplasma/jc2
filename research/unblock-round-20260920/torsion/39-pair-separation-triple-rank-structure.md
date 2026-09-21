@@ -16,11 +16,11 @@ Proof. Let `F := { (x, y) : p(x) = p(y), x != y }` (the fibre-square minus the d
 
 ## 3. Theorem T (triple-rank failure)
 
-**Theorem T.** Suppose (P) holds for generic `u_0` but (T) fails for every squarefree fibre, and suppose `Mon(p)` is 3-transitive on the fibre (e.g. `Mon(p) = S_r`, which holds for generic `p` and for every `p` whose critical values are distinct with simple critical points). Then `rank M_L <= 2`: there is `m_1 in L_0` with
+**Theorem T.** Suppose (P) holds for generic `u_0` but (T) fails for every squarefree fibre, and suppose `Mon(p)` is 3-transitive on the fibre (e.g. `Mon(p) = S_r`, which holds for generic `p` and for every `p` whose critical values are distinct with simple critical points). Then `rank M_L <= 2`. Generic pair separation rules out rank one, and the independently reviewed C/225--226 PID repair gives a polynomial `m_1 notin C[p]`, with `deg m_1 <= s - 1` but **not necessarily `m_1 in L_0`**, such that
 
     L subset C[p] + C[p] m_1,   i.e.   every q in L has the form  q = A(p) + B(p) m_1(xi).
 
-Proof. The set of triples `(x, y, z)` of distinct fibre points where `ev_(xyz)(L)` spans at most two dimensions is Zariski closed in the fibre-cube minus diagonals and meets every generic fibre, so it contains a component; under 3-transitivity the fibre-cube minus diagonals is irreducible, so on every generic fibre every triple of roots has `rank ev_(xyz)(M_L) <= 2`. A matrix all of whose column triples have rank `<= 2` has rank `<= 2`, so the restriction of `M_L` to a generic fibre has dimension `<= 2`, i.e. `rank_(C[p]) M_L <= 2`. Since `1 in L_0`, the saturation of `M_L` in `C[xi]` is `C[p] + C[p] m_1` for some `m_1` (a rank-two saturated submodule of a free module containing the free summand `C[p]`), and (P) for generic `u_0` forces `m_1 notin C[p]`. QED.
+Proof. The set of triples `(x, y, z)` of distinct fibre points where `ev_(xyz)(L)` spans at most two dimensions is Zariski closed in the fibre-cube minus diagonals and meets every generic fibre, so it contains a component; under 3-transitivity the fibre-cube minus diagonals is irreducible, so on every generic fibre every triple of roots has `rank ev_(xyz)(M_L) <= 2`. A matrix all of whose column triples have rank `<= 2` has rank `<= 2`, so the restriction of `M_L` to a generic fibre has dimension `<= 2`, i.e. `rank_(C[p]) M_L <= 2`. Condition (P) supplies a direction outside `C[p]`, so the rank is exactly two. C/225--226 then applies to the saturated polynomial module and yields the stated low-degree generator. The stronger membership `m_1 in L_0` is false in general and is not used. QED.
 
 Without 3-transitivity the same argument gives: the rank-`<= 2` relation holds along one orbital of triples, a weaker "orbital-linear dependence" that occurs only for `p` with small monodromy (dihedral/Chebyshev-type and their compositions); those `p` are a separate, explicit class.
 
@@ -30,22 +30,22 @@ Without 3-transitivity the same argument gives: the rank-`<= 2` relation holds a
 
 (R1) the fixed-`p` stratum of `h` is maximally rigid, `L = q + C[p]_(<= s-1)`, and by Theorem R (note 38) the total jet weight of the non-nodal singularities is `>= s - 1`;
 
-(R2) `L subset C[p] + C[p] m_1` with `m_1 notin C[p]`, `deg m_1 <= s - 1`, so `q = A(p) + B(p) m_1`, and `h` is the image of the lower-degree curve `h_1 = (p, m_1)` under the de Jonquieres map `phi(u, v) = (u, A(u) + B(u) v)`, an isomorphism off the vertical lines `{ B(u) = 0 }`.
+(R2) `L subset C[p] + C[p] m_1` with `m_1 notin C[p]`, `deg m_1 <= s - 1`, where the repaired polynomial generator need not lie in `L_0`; thus `q = A(p) + B(p) m_1`, and `h` is the image of the lower-degree curve `h_1 = (p, m_1)` under the de Jonquieres map `phi(u, v) = (u, A(u) + B(u) v)`, an isomorphism off the vertical lines `{ B(u) = 0 }`.
 
-Proof. Otherwise a certificate exists over some `u_0` (no failure of (P) everywhere by Theorem P and indecomposability, unless rigid; no failure of (T) everywhere by Theorem T, unless rank `<= 2`), so `pi_1(Y_L) = Z` by Lemma S and Hattori, and `h` is generic in its own stratum (note 34 section 2), so Lemma L gives `pi_1(A^2 minus h) = Z`. QED (modulo the Lemma L member adapter for non-ordinary members flagged by C/200).
+Proof. Otherwise a certificate exists over some `u_0` (no failure of (P) everywhere by Theorem P and indecomposability, unless rigid; no failure of (T) everywhere by Theorem T, unless rank `<= 2`), so `pi_1(Y_L) = Z` by Lemma S and Hattori. Transfer to a particular nonordinary member is available only at the independently reviewed fixed-degree exact-profile scope of torsion/40 and C/243; outside that scope it remains an application gap. QED at that scoped member interface.
 
 In case (R2), with `V := { B = 0 } x C` the union of the exceptional vertical lines, `phi` restricts to an isomorphism `A^2 minus (h_1 cup V) -> A^2 minus (h cup V)`, so the two complement groups are quotients of one group `G_0 := pi_1(A^2 minus (h_1 cup V))` by the meridians of the lines of `V` computed in the two pictures: on the `h_1` side the meridian of `{ u = c }` is the base loop around `c` lifted at a generic fibre point; on the `h` side the same lift is transported by `phi`, whose fibre map `v -> A(u) + B(u) v` has a zero of order `k_c = ord_c B`, so the `h`-side meridian equals the `h_1`-side meridian composed with `k_c` turns of the fibre boundary loop (the product of all fibre meridians of `h_1`). Thus
 
     pi_1(A^2 minus h_1) = G_0 / << mu_c >>,       pi_1(A^2 minus h) = G_0 / << mu_c delta_c^(k_c) >>,
 
-a two-dimensional analogue of Dehn filling with slopes `(1, 0)` versus `(1, k_c)`. Nonabelian (R2) curves are therefore twisted vertical fillings of lower-degree curves `(p, m_1)`, and the recursion terminates at (R1) curves (or at abelian `h_1` with a nonabelian twisted filling, which the formula controls explicitly).
+**Orientation warning.** TEMPLATE-REPAIR/02 gives an AUTHOR repair of this printed sign: with `mu_c` the positive base meridian and `delta_c` the positive outer fibre circle, pulling back a positive target meridian yields `mu_c delta_c^(-k_c)`. The `+k_c` display is therefore convention-dependent and must not be consumed as a marked source-filling formula until that orientation repair is independently reviewed. The robust conclusion at present is only that R2 has a lower-degree polynomial representation plus a vertical-filling problem.
 
 ## 5. Consequences for termination theorem A
 
 1. For `p` indecomposable with 3-transitive monodromy the nonabelian irreducible curves fall into two templates: maximally rigid configurations with jet weight `>= s - 1` (Theorem R), and twisted vertical fillings of lower-degree curves. This is the finite-template statement asked for, at author scope, for that class of `p`; the excluded `p` (decomposable, or with imprimitive/small monodromy such as Chebyshev polynomials) form an explicit smaller class to be treated separately, and the enumerations of note 37 (`p` with distinct rational critical points and, for `r = 3, 4`, symmetric-group monodromy) are inside the theorem's scope, which is why every nonabelian configuration found there is maximally rigid.
 2. For `r = 3` the (R1) template is explicit for all `s`: two critical points carrying `A_(2k_1) + A_(2k_2)` with `k_1 + k_2 = s - 1 - floor((s-1)/3)` (note 37 section 8, rigid iff equality; heavier is empty, lighter is not rigid), the single-branch `(3, s)` torus knots (link-excluded), and the vertical-tangent + `A_(2k)` cases. The (R2) template for `r = 3` consists of `q = A(p) + B(p) m_1` with `deg m_1 <= s - 1`.
 3. The source side: an (R1) curve has non-nodal delta at least `(s-1)/2` (weights `<= 2 delta`), concentrated on at most `r - 1` critical points and the horizontal points; an (R2) curve is a twisted filling whose group is an explicit quotient of `G_0`. Both are uniform structural inputs for the source-Euler/defect-dispersal consumers, in place of individual group computations.
-4. Remaining for A: the member adapter for non-ordinary members (C/200), the decomposable / small-monodromy `p` class (the 3-transitivity hypothesis can likely be weakened to 2-transitivity plus a separate treatment of the triple orbitals), and the extension of Theorems P and T to the joint strata (positions varying), which only enlarges `L_0` and therefore can only help.
+4. Remaining for A: member transfer outside the reviewed fixed-degree exact-profile scope of C/243; the decomposable / small-monodromy `p` class; a reviewed replacement for the oriented R2 filling formula and source recursion; and the extension of Theorems P and T to genuinely joint/moving strata. C/225--226 already settles the abstract rank-two generator issue without requiring `m_1 in L_0`.
 
 ## 6. An enumeration check of Theorem P's decomposable case
 
@@ -55,8 +55,30 @@ The `r = 4` enumeration of note 37 used the critical points `0, 1, -1`, i.e. `p 
 
 `sage/rank_check.sage` computes, on a random squarefree fibre, the rank of `ev(L)` (= `rank_(C[p]) M_L`) and of `ev(L_0)` for the configurations of note 37 with and without certificates. Every configuration that lost its certificate under the corrected criterion has `rank ev(L) = 3` and `rank ev(L_0) = 2` with a DECOMPOSABLE `p` (the even `p = xi^4/4 - xi^2/2` or `p = xi^4/4`): the failure is pair separation on the symmetric root pairs `+-xi`, exactly Theorem P's `L_0 subset C[g]`, `g = xi^2`, case; the same configuration with the indecomposable `p` (critical points `0, 1, 3`) has a certificate. The certified configurations have `rank ev(L) = 3`; the rigid nonabelian `(3,5)` cusp + `A_4` has `rank ev(L) = 2`, `rank ev(L_0) = 1` (maximally rigid, case (R1)). No configuration in range realizes case (R2) with `rank ev(L) = 2` and `L_0 not subset C[p]`; the (R2) template is therefore so far only a theoretical possibility, and its first examples must be searched for deliberately (`q = A(p) + B(p) m_1` with a nonconstant `B` vanishing at a critical value of `p`).
 
-## 8. A first (R2) test: a twisted filling of the graph dual is abelian
+## 8. Twisted-filling controls: the advertised R2 classification is withdrawn
 
-`one_curve.sage r2_test_37b`: `p = xi^3 - 3xi`, `m_1 = xi p - P = (3/4) xi^4 - (3/2) xi^2` (so `(p, m_1)` is the `(3,4)` graph dual, group `B_4`), `B(p) = p - 2` (vanishing at the critical value `2 = p(-1)`), `q = B(p) m_1 + p`: a `(3,7)` curve of case (R2) by construction (its stratum lies in `C[p] + C[p] m_1`), with affine Tjurina length 10 = `delta_aff = 6` plus a non-ordinary point: over `u = 2` the fibre `xi in { -1 (double), 2 }` is collapsed to the single point `(2, 0)`, where the dual's cusp branch (`xi = -1`) and a smooth branch (`xi = 2`) meet. Its certified group is `Z` (one generator after simplification). In the filling formula of section 4 this is the statement that `G_0 / << mu_2 delta_2 >>` is abelian although `G_0 / << mu_2 >> = B_4` is not: the twisted filling with slope `(1,1)` at the exceptional line kills the braid relations. (A first attempt with `+ xi^3` instead of `+ p` was not a shear and gave a generic nodal curve, group `Z`, as it should.) So (R2) fillings of nonabelian curves can be abelian; the template needs the explicit slope computation, not just the membership `q in C[p] + C[p] m_1`.
+The two computations formerly presented here remain useful as exact twisted-map
+controls, but the inference “R2 by construction” was too strong. An expression
+\`q=A(p)+B(p)m\` for one affine base point does not show that the full fixed-\`p\`
+stratum has a non-shear direction or satisfies pair separation.
 
-Second test (`r2_test_37c`): `p = xi^3`, `m_1 = xi^4` (the `(3,4)` torus-knot curve, group `T(3,4)`), `B = p - 1`, `q = (p - 1) xi^4 + 2p`: again a `(3,7)` curve with a collapsed fibre over `u = 1` (Tjurina 10), certified group `Z`. Two for two: twisted fillings with a simple zero of `B` at a critical value abelianize both `B_4` and `T(3,4)`. The (R2) template therefore appears to be a source of abelian, hence excluded, curves in these examples; whether some `(B, m_1)` produces a nonabelian non-rigid curve is the open question that decides whether template (R2) needs any source-side work at all.
+The AUTHOR repair \`C/r2-example-rigidity-repair-20260921.md\` gives exact
+fixed-parameter jet matrices for both examples. In each case the matrix has
+rank four on polynomials of degree at most six and kernel exactly
+
+    span_C(1,p,p^2).
+
+Thus the full shear-invariant direction space is maximally rigid R1, not the
+pair-separated rank-two R2 branch. For the first example the fourth condition
+preserves the A4 branch at the ramified parameter; omitting it creates a
+spurious extra direction. For the second, the collapsed triple fibre plus the
+(3,4) branch again leaves only \`1,p,p^2\`. Independent review of this repair is
+pending.
+
+The previously reported complement-group computations (both simplify to
+\`Z\`) are **not retracted**. They show that a noninvertible vertical twist can
+change the complement group of a lower-degree curve. They do not currently
+supply examples of genuine R2 strata and therefore give no evidence that every
+R2 filling is abelian. A future genuine R2 example must exhibit the complete
+non-nodal jet matrix, a non-shear element of its kernel, and the rank-two
+module test; decomposition of the displayed \`q\` alone is insufficient.
