@@ -10714,6 +10714,72 @@ nodes:
   - research/frontier-global-20260920/C/81-luna-review-generic-seed-details.md
   - research/frontier-global-20260920/C/82-luna-review-all-ordinary-braid.md
 
+- id: C_20260921_GRAPH_DUAL_FINITE_INTERSECTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/89-luna-review-graph-dual-intersection.md
+  lane: UNBLOCK-TOPO
+  depends_on: []
+  statement: >-
+    Distinct monic polynomials f,g of degree n>=3 have graph-dual finite
+    intersection multiplicity n(n-2)+deg(g-f), without genericity assumptions.
+  boundary: >-
+    Multiplicity count alone does not prove transverse mutual nodes, no
+    triples, a product complement group, or a Keller-source exclusion.
+  files:
+  - research/frontier-global-20260920/C/86-graph-dual-finite-intersection.md
+  - research/frontier-global-20260920/C/89-luna-review-graph-dual-intersection.md
+
+- id: C_20260921_PRODUCT_UNION_EULER_CONSUMER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/95-luna-review-product-euler-repaired.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260920_BRAID_STRAND_IMAGE_OBSTRUCTION
+  - C_20260921_GENERAL_BRAID_SUPPORT_WEIGHT
+  - C_20260921_GENERAL_EULER_SUPPORT_ADAPTER
+  statement: >-
+    Under the actual marked product G=product B_(r+1), peripheral H*,
+    ordinary component/local-label hypotheses, no triple points and at least
+    r^2-1 transverse contacts per component pair, C2/C4 and source Euler
+    contradict every finite transitive cover of degree greater than one.
+  result: >-
+    Direct union Euler, without Euler descent, gives
+    1>=2h+mu(h-1)^2. Independent mutual-label conjugators and arbitrary-k
+    C4 descent were repaired explicitly and passed fresh review.
+  boundary: >-
+    P and H* remain explicit hypotheses, not universal geometric facts.
+    C/96 is an author countercontrol to marked P for vertical translates;
+    if it passes, that application is unavailable, while this conditional
+    theorem remains valid. No reducible-family exclusion is promoted here.
+  files:
+  - research/frontier-global-20260920/C/87-reducible-product-euler.md
+  - research/frontier-global-20260920/C/90-luna-review-product-euler-repair.md
+  - research/frontier-global-20260920/C/95-luna-review-product-euler-repaired.md
+
+- id: C_20260921_FIRST_E6_PUNCTURED_SUPPORT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/97-luna-review-e6-punctured-support.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260921_GENERAL_BRAID_SUPPORT_WEIGHT
+  statement: >-
+    For a transitive B_n action with transitive pure-braid image and the
+    stated equivariant retained sets, the first-E6 Euler equation T-C_E=1
+    is impossible: pointwise for n=4, by consecutive-window counts for
+    n>=6, and by the singleton-support argument for n=5.
+  boundary: >-
+    The actual degenerate source must supply marked B_n factorization,
+    full-centralizer retained transport and common local E6 branch paths.
+    Root injectivity and peripheral surjectivity are not proved by this
+    conditional support theorem. No unconditional E6 sector is promoted.
+  files:
+  - research/frontier-global-20260920/C/92-first-e6-euler-window.md
+  - research/frontier-global-20260920/C/94-e6-b5-punctured-support.md
+  - research/frontier-global-20260920/C/97-luna-review-e6-punctured-support.md
+  - research/frontier-global-20260920/C/check_e6_b5_support.py
+
 - id: C_20260921_ALL_ORDINARY_GRAPH_DUAL_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/85-luna-review-all-ordinary-exclusion.md

@@ -380,24 +380,25 @@ Current primary proof obligations (ownership is in AGENTS.md):
    contradiction under the marked product and actual peripheral hypotheses,
    without descending Euler to a block quotient. C/90 requested explicit
    independent node-transport and all-k C4 arguments; both are now inserted
-   and under fresh review. C/86--89 prove the exact finite intersection
+   and pass fresh C/95 review. C/86--89 prove the exact finite intersection
    count n(n-2)+deg(g-f), not transverse-node geometry by themselves.
 2. **Reducible geometric producer, Codex/Astra.** C/93 proves at author
    scope the full peripheral image in the tuple root product for ordinary
    transverse vertical translates, and simultaneous surjectivity. Its
    fresh review is running. Injectivity is NOT established. An emerging
-   total-root-braid kernel control must be checked before further reliance
+   total-root-braid kernel control in C/96 must be checked before further reliance
    on P; a surjective root map is not a marked product isomorphism.
 3. **First E6 degeneration, Codex/Sol/Astra.** The source Euler candidate
    is 1=T-C_E, not the ordinary T=1. Consecutive-window counting handles
-   n>=6 and an author singleton-support argument handles n=5; fresh review
-   is running. The actual marked group/root-kernel and peripheral adapter
+   n>=6 and the singleton-support argument handles n=5; C/97 independently
+   passes this conditional consumer. The actual marked group/root-kernel and peripheral adapter
    are still separate open hypotheses. Ordinary-family closure does not
    silently include degenerations.
 4. **Universal geometry, Fable.** Continue the maximal-cusp X_b and
    remaining-stratum investigations in torsion/22--24. Consume C/88's
    exact coordinate, degeneration and half-twist controls before claiming
-   A' or its universal consequence. Their independent review is running.
+   A' or its universal consequence. C/91 independently passes their stated
+   scopes, without refuting the repaired fixed-frame ordinary conjecture.
    Neither finite samples nor one half twist prove a classification.
 
 Only one universal contradiction is required. Complete the primary
