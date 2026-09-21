@@ -513,6 +513,22 @@ nodes:
   - research/frontier-global-20260920/C/244-real-trigonal-middle-node-transport.md
   - research/frontier-global-20260920/C/245-luna-review-real-trigonal-node-transport.md
 
+- id: C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/260-luna-final-complex-trigonal-composition.md
+  depends_on:
+  - C_20260921_REAL_TRIGONAL_NODE_TRANSPORT
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: Every coprime degree-(3,s) finite birational curve with exactly two finite unibranch A_even singularities and all remaining finite singularities ordinary nodes is excluded as the complete irreducible nonproper divisor of a plane Keller map of degree mu>1.
+  result: The exact cusp-jet equations define a real affine coefficient space whose saturated exact-profile open is connected and contains a real member. A simultaneous labelled resolution, including the infinity line, transports the original marked complement cover to the real target. The reviewed real node-transport consumer then contradicts the Euler ledger on the original source.
+  boundary: No deformed holomorphic or polynomial Keller source is asserted. Coprimality, two distinct simple critical parameters, exact two unibranch endpoint singularities, otherwise nodes and completeness are essential. This does not cover extra nonordinary points, nonprimitive infinity or reducible divisors.
+  files:
+  - research/frontier-global-20260920/C/258-complex-two-cusp-trigonal-deformation.md
+  - research/frontier-global-20260920/C/259-luna-review-complex-trigonal-deformation.md
+  - research/frontier-global-20260920/C/260-luna-final-complex-trigonal-composition.md
+
 - id: C_20260921_REAL_TRIGONAL_CORRIDOR
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/219-luna-review-real-trigonal-corridor.md

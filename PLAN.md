@@ -480,17 +480,17 @@ generic infinity (C/145--146).
    control on torsion/39 section 8: both advertised R2 examples have
    `L0=span(1,p,p^2)` and are rigid R1. Their group computations are not
    retracted, but they are not evidence for genuine R2 until this repair is
-   independently reviewed. C/244--245 now passes real-trigonal
-   node-crossing transport without a node-free middle corridor: node
+   independently reviewed. C/244--245 passes real-trigonal node-crossing
+   transport without a node-free middle corridor: node
    commutators preserve meridians and C3P peripheral invariance separately
    preserves retained subsets. With the reviewed actual-source interfaces,
-   the two-endpoint Euler contradiction follows. Arbitrary complex wiring,
-   extra finite singularity types and reducible targets remain outside scope.
-   Codex claims the complementary complex-to-real deformation step for
-   fixed two-cusp trigonal strata: prove connected real-defined coefficient
-   space, simultaneous marked resolution including infinity, and transport
-   of the original retained tests. This is scratch discovery, not yet a
-   removal of the reality hypothesis. Fable retains broader rigid geometry.
+   the two-endpoint Euler contradiction follows. C/258--260 independently
+   passes the complementary marked complex-to-real deformation. Therefore
+   ALL coprime complex trigonal strata with exactly two finite unibranch
+   A-even singularities and otherwise nodes are excluded as complete
+   irreducible nonproper divisors. Extra finite singularity types,
+   noncoprime infinity and reducible targets remain outside scope. Fable
+   retains broader rigid geometry.
 
 2. **Special-infinity / nonordinary m'>1 — Fable primary, Codex bounded
    source-side assists.** C/145--146 closes the ordinary birational generic-
