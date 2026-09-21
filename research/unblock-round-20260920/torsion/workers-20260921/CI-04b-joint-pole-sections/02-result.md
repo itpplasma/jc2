@@ -145,7 +145,17 @@ positive-dimensional fibres of the resolution `X~^0 -> Y`: negative
 definite, one cluster per point of `Y` on `M_j = E_j cap X~^0` (birational
 image, `M_j = A^1`), and by BGV Cor. 11.4(2) at most one non-contractible
 cluster (a resolution of the unique singular point of `Y` on `M_j`) per
-D-type dicritical after contracting the contractible ones.
+D-type dicritical after contracting the contractible ones.  Explicitly, over
+each smooth point of `Y` the proper birational map from the smooth joint
+resolution factors into point blow-ups of a smooth surface.  Contract the
+entire exceptional cluster there.  Its image is a smooth boundary point of
+the missing `A^1` prime; the contraction preserves the open `A^2`, the two
+morphisms to `P^1 x P^1`, and the SNC boundary pair.  Perform these local
+contractions at every smooth point before applying BGV.  What remains is
+zero or one VF cluster on each D-type, namely the resolution fibre over the
+unique possible singular point.  This is the WLOG reduction used by the
+enumeration in section 4; without it, the raw joint resolution can contain
+several contractible clusters over distinct smooth points of the same prime.
 
 ## 2. The exact identity system (author proof; each line is one reviewed fact rewritten)
 
