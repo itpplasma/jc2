@@ -59,10 +59,10 @@ The `r = 4` enumeration of note 37 used the critical points `0, 1, -1`, i.e. `p 
 
 The two computations formerly presented here remain useful as exact twisted-map
 controls, but the inference “R2 by construction” was too strong. An expression
-\`q=A(p)+B(p)m\` for one affine base point does not show that the full fixed-\`p\`
+`q=A(p)+B(p)m` for one affine base point does not show that the full fixed-`p`
 stratum has a non-shear direction or satisfies pair separation.
 
-The AUTHOR repair \`C/r2-example-rigidity-repair-20260921.md\` gives exact
+The AUTHOR repair `C/r2-example-rigidity-repair-20260921.md` gives exact
 fixed-parameter jet matrices for both examples. In each case the matrix has
 rank four on polynomials of degree at most six and kernel exactly
 
@@ -72,13 +72,13 @@ Thus the full shear-invariant direction space is maximally rigid R1, not the
 pair-separated rank-two R2 branch. For the first example the fourth condition
 preserves the A4 branch at the ramified parameter; omitting it creates a
 spurious extra direction. For the second, the collapsed triple fibre plus the
-(3,4) branch again leaves only \`1,p,p^2\`. Independent review of this repair is
+(3,4) branch again leaves only `1,p,p^2`. Independent review of this repair is
 pending.
 
 The previously reported complement-group computations (both simplify to
-\`Z\`) are **not retracted**. They show that a noninvertible vertical twist can
+`Z`) are **not retracted**. They show that a noninvertible vertical twist can
 change the complement group of a lower-degree curve. They do not currently
 supply examples of genuine R2 strata and therefore give no evidence that every
 R2 filling is abelian. A future genuine R2 example must exhibit the complete
 non-nodal jet matrix, a non-shear element of its kernel, and the rank-two
-module test; decomposition of the displayed \`q\` alone is insufficient.
+module test; decomposition of the displayed `q` alone is insufficient.
