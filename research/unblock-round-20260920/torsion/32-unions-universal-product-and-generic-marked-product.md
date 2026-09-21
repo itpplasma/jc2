@@ -1,0 +1,50 @@
+# Unions: the universal space of a union is the product of the components' universal spaces, so the marked product holds universally and, by Lemma L, for every union member with the maximal number of finite mutual intersections; translates are degenerate members
+
+Author: coordinator (Fable 5.1), 21 September 2026. Status: AUTHOR (Lemma S and Lemma L of notes 25-28 plus one algebraic isomorphism); exact check `sage/union_curves.sage two_dual34_generic` (`run_two_dual34_generic.log`, fingerprint `fp_two_dual34_generic.log`), `sage/vtrans_sing.sage`. Not Luna-reviewed. Consumer: the reducible/mixed-braid red head (Codex: C/87-95 conditional product-Euler theorem, C/93/98 peripheral image, C/96/99 countercontrol). This note is cross-lane work under the 21 September authorization; it does not edit any C/ file.
+
+## 1. The translation trick
+
+Every stratum `S` of polynomial curves used in notes 26-30 (coprime-pair space, cusp cells, fixed-`p` and joint linear strata, graph duals `P -> (P', xi P' - P)`) is closed under target translations `tau_(u,v) : (p, q) -> (p - u, q - v)` (for graph duals `P -> P - u xi + v`). Its universal space `Y_S = { (x, u, v) : x in S, (u, v) notin h(x) }` is therefore isomorphic to `Y_S^0 x C^2`, `Y_S^0 := { x in S : (0,0) notin h(x) }`, via `(x, u, v) -> (tau_(u,v) x, u, v)`. For graph duals `Y^0 = Poly_n minus Disc`.
+
+For a union of `k` components with `x_i in S_i` the universal space is
+
+    W := { (x_1, ..., x_k, u, v) : (u, v) notin h(x_i) for all i }  ~=  Y_(S_1)^0 x ... x Y_(S_k)^0 x C^2,
+
+by the same map, an algebraic isomorphism. Hence
+
+    pi_1(W) = pi_1(Y_(S_1)) x ... x pi_1(Y_(S_k)),
+
+and the divisor `D_i = { (u,v) in h(x_i) }` corresponds to `(discriminant of factor i) x (other factors) x C^2`, so a meridian of `D_i` lies in the `i`-th factor: the universal group of a union is the MARKED direct product of the universal groups of the components. Examples: two graph duals of degree `n`: `B_n x B_n`; graph dual plus a nodal `(3,4)` curve: `B_4 x Z` (note 06's fingerprints); `k` components from certified `Z`-strata: `Z^k`.
+
+The peripheral group of `D_i` in `W` is likewise a product: the boundary of a tubular neighbourhood of `D_i^0 x prod_(j != i) Y_j^0` is `(boundary of a tubular neighbourhood of D_i^0) x prod_(j != i) Y_j^0`, so its image is `Per(D_i^0 in Y_i^0) x prod_(j != i) pi_1(Y_j)`; for graph duals `Per = C_(B_n)(half twist)` (note 20 / C/70, C/77), i.e. the universal-level statement `(H*)`/`(Hroot)` of C/87 and C/93.
+
+## 2. Lemma S and Lemma L for unions
+
+`W` is the complement in the affine space `prod S_i x C^2` (or its linear parametrization) of a hypersurface monic in `v` (each `D_i` is monic in `v`; the product is), with simply connected base. Lemma S: every union member's complement group surjects onto `pi_1(W) = prod pi_1(Y_(S_i))`. Lemma L needs: no whole `u`-line inside `Bif`. Coincident punctures for all `u` come from a non-birational component (excluded for coprime types, codimension `>= 2` otherwise, note 30) or from two equal components `h_i = h_j` (codimension `dim S_i >= 2`), so the bad locus has codimension at least two in the `u`-quotient and Lemma L holds, in its generic-direction form.
+
+The generic count. For a generic direction, the singular fibres of a union member are: for each component its own singular fibres (nodes, cusps and other prescribed points, plus `s_i - 1 - c_i - (higher contributions)` simple tangencies), and one fibre per mutual intersection point. For the generic member of `W` the number of finite mutual intersections of `h_i` and `h_j` is the maximal one, `I_max(S_i, S_j)`; for two graph duals of degree `n` it is `n(n-2) + (n-1)` (C/86: `n(n-2) + deg(P_i - P_j)`, and `deg(P_i - P_j) = n - 1` for generic monic `P_i, P_j`).
+
+**Theorem (author).** Let `h = h_1 cup ... cup h_k` with `h_i` in strata `S_i` as above, such that (i) each `h_i` has exactly the generic singularities of `S_i`, (ii) all mutual intersections are transverse double points at smooth points and there are no triple points, and (iii) each pair has the maximal number `I_max(S_i, S_j)` of finite mutual intersections. Then the slice inclusion induces
+
+    pi_1(A^2 minus h) = pi_1(Y_(S_1)) x ... x pi_1(Y_(S_k)),
+
+with the meridians of `h_i` in the `i`-th factor (the marked product), and the peripheral group of `h_i` maps into `Per(D_i^0) x prod_(j != i) pi_1(Y_(S_j))`.
+
+Proof. Under (i)-(iii) the member has, for a generic direction, the same number of distinct singular fibres as the generic member of `W`, each containing one special point, so it is off `Sigma_(alpha,beta)`; Lemma L gives `Gamma_ell = Gamma` and the two presentations coincide; the marking is transported by the same isomorphism. QED.
+
+**Corollary (graph duals).** For `P_1, ..., P_k` monic of degree `n` with ordinary duals, `deg(P_i - P_j) = n - 1` for all `i != j`, all mutual intersections transverse at smooth points and no triple points, the complement of the union of the duals has group `B_n^k` as a marked product. This is the hypothesis `(P)` of the product-Euler consumer C/87 for this class.
+
+## 3. Why the C/96/99 countercontrol is not a counterexample
+
+Vertical translates `P_2 = P_1 + c` have `deg(P_1 - P_2) = 0`, hence only `n(n-2)` finite mutual intersections: `n - 1` intersection points have escaped to infinity. Such a pair has fewer singular fibres than the generic member of `W` in every direction, so it lies on `Sigma` and Lemma L makes no statement; Lemma S still gives a surjection onto `B_n x B_n`, and C/99 shows that surjection is not injective on the marked structure (two component meridians with noncommuting images under the total root map). So the marked product is exactly the generic-member statement, false on the translate locus, in complete agreement with the reviewed countercontrol. The same mechanism (escaped intersections) is what the mixed-braid kernel measures.
+
+Exact check (`two_dual34_generic`): `P_1 = xi^4/4 - 3 xi^2/2`, `P_2 = xi^4/4 + xi^3 - xi`, `deg(P_1 - P_2) = 3`: the union has affine Tjurina length 21 = 4 cusps (8) + 2 nodes (2) + 11 mutual nodes (11), i.e. exactly `n(n-2) + (n-1) = 11` transverse mutual points; certified presentation 6 generators, 17 relators, `H_1 = Z^2`; the low-index fingerprint against `B_4 x B_4` (per index `[1, 3, 6, 15, 8, 61]`) is in `fp_two_dual34_generic.log` (section 5). For comparison the translate with `c = 3` had a triple point (length 19) and `c = 5` the 8 transverse mutual nodes (length 18), `vtrans_sing.sage`.
+
+## 4. Consequences for the reducible lane
+
+1. Generic unions of ordinary graph duals (condition `deg(P_i - P_j) = n - 1` plus transversality) satisfy the marked product `(P)` and the universal-level peripheral hypothesis; if C/87's product-Euler contradiction applies with these hypotheses (its `(H*)` at member level should be checked against the peripheral transport of section 1), these unions are excluded for every covering degree.
+2. The surviving reducible geometry is the degenerate locus `Sigma` of the union universal space: pairs with `deg(P_i - P_j) < n - 1` (escaped intersections; translates are the extreme case), non-transverse mutual intersections, triple points, and components that are themselves degenerate. This is a proper closed subset of the union stratum, described explicitly by the leading coefficients: the same "degenerate member" structure as in the irreducible sector.
+3. Mixed unions (graph dual plus components from `Z`-strata): the marked product `B_n x Z^(k-1)` for generic members; the abelian factors then contribute nothing to the nonabelian part, which is the content of note 16's product-action reduction, now with an actual hypothesis.
+4. For `k` graph duals of the same degree, the generic condition is pairwise; for different degrees `n_i != n_j` the maximal finite intersection count must be computed (the closures share the point `[0:1:0]`), but the product structure of `W` is unconditional.
+
+## 5. Fingerprint
