@@ -5241,3 +5241,49 @@ new narrow subclass calculation in
 computes the marked group and a retained-label filling failure for
 `D_k:(v-u^k)(v+u^k)=0`, `k>=2`; it remains author-level pending fresh
 cross-review and does not cover arbitrary factorizations.
+
+
+## Frontier consolidation after reviewed C/127--187 closures (21 September 2026)
+
+Authoritative status checkpoint based on `ea95f6789564`; theorem
+statuses remain those of `docs/proof-graph.yaml`.
+
+The following former frontier classes are now **closed at reviewed scope**:
+irreducible coprime-degree ordinary node/cusp complete divisors (C/127--128);
+the exact one-E6/otherwise-ordinary graph-dual stratum in all degrees n>=5
+(C/134--139); ordinary graph-dual unions including cubics with arbitrary
+finite mutual contacts (C/168--180); and mixtures with exact first-E6
+components at arbitrary finite contact (C/181--185). C/145--146 separately
+closes ordinary birational nonprimitive components at the stated
+generic-infinity scope. These closures use the actual-source interfaces
+recorded in their reviews and are not unrestricted geometry classifications.
+
+The generating-core source-Euler theorem C/149--151 is now the preferred
+reducible consumer. For the closed graph-dual union classes it bypasses the
+false marked-product shortcut and does not require mixed-kernel triviality.
+Accordingly **mixed braid kernel triviality is retired as a primary target**.
+
+The live primary C geometry is now:
+1. higher/multiple or otherwise nonstandard nonordinary intrinsic component
+   singularities;
+2. special-infinity/nonordinary m'>1, including the r=1 boundary and
+   nonbirational interactions outside C/145--146;
+3. reducible nongraph components and their actual infinity/contact trees.
+   C/186--187 is the standing countercontrol: ordinary finite geometry can
+   coexist with a changing infinity contact, so cyclicity of components or a
+   finite-good deformation is insufficient. A source-action/generating-core
+   construction or simultaneous Nori/contact-tree inequality is required.
+
+The independent T123 fallback remains open at a different interface.
+T123/01--04 provide author-level Seifert twisting, lifted-cover,
+retained-deck and joint boundary/Euler necessary conditions. They leave a
+residual with trivial retained deck symmetry where applicable, planar
+tree-like boundary data, pairwise-coprime cone data and allowed twisting
+residues. The missing theorem is about the **actual gluing/source
+realization**; piecewise embeddability in S3 does not determine the source
+end.
+
+Do not revive old fixed-b every-member Lemma-S claims, product-group
+assertions, arbitrary missing-filling slopes, local E6=B4 identifications, or
+mixed-kernel-triviality goals. Their exact failures/scope repairs remain
+recorded in C/99, C/119--125, C/129--139 and C/186--187.

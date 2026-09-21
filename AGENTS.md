@@ -46,59 +46,42 @@ not exclusive territories or a requirement to finish every lane.
 
 | Owner | Mathematical responsibility | Primary files |
 | --- | --- | --- |
-| Codex coordinator and research agents | Derive actual-source constraints on reducible mixed-braid kernels; compose reviewed geometry adapters and source exclusions; integrate independently reviewed proofs | `research/frontier-global-20260920/C/` |
-| Fable/Claude | Prove geometry-to-group coverage: universal maximal-cusp and sub-maximal-cusp spaces, generic-member identification, the degenerate Sigma locus, nonlinear singular strata and nonprimitive infinity; supply exact geometric examples | `research/unblock-round-20260920/torsion/` and its `sage/` directory |
-| Independent T1/T2/T3 lane | Develop source-faithful end-topology and joint group/Euler/end obstructions, actual Seifert markings and cover invariants; connect these to surviving source-labelled cases without guessing filling slopes | `research/frontier-parallel-20260921/T123/` |
+| Codex coordinator and research agents | Close reducible nongraph source-action/contact-tree geometry; compose generating-core/source-Euler exclusions; integrate independently reviewed proofs | `research/frontier-global-20260920/C/` |
+| Fable/Claude | Prove remaining geometry coverage: higher/multiple nonordinary intrinsic strata and special-infinity/nonordinary m'>1; supply exact source-relevant marked examples and universal replacements for failed fixed-b/member claims | `research/unblock-round-20260920/torsion/` and its `sage/` directory |
+| Independent T1/T2/T3 lane | Close the surviving actual-gluing/source-realization residual using source-faithful end topology, joint group/Euler/end obstructions and actual Seifert data without guessing filling slopes | `research/frontier-parallel-20260921/T123/` |
 | Fresh Luna Max reviewers, coordinated by Codex | Independently reconstruct frozen candidates and their source applicability; return evidence and exact repairs | Scratch reports until coordinator integration |
 | Codex coordinator | Own authoritative PLAN/graph status, dependency reconciliation and promotion after review | `PLAN.md`, `docs/proof-graph.yaml`, route/provenance registries |
 
 Current division within the primary route:
 
-- The squarefree ordinary graph-dual family is closed at reviewed scope by
-  C/84--85; do not spend new work re-proving its marked B_n or peripheral
-  adapters. Codex now owns the reducible mixed-braid/source-factorization
-  problem exposed by C/98--99. The conditional product-Euler theorem C/87--95
-  remains available only when an actual source factorization supplies its
-  hypotheses; the marked vertical-product assertion itself is refuted.
-- The first-E6 graph-dual stratum is now excluded in all degrees n>=5 by
-  C/129--135 and C/139 at reviewed paper-proof scope, with explicit imports.
-  C/122--128 also close irreducible ordinary coprime node/cusp complete
-  divisors. Do not duplicate these closed sectors. Codex owns the actual
-  mixed-kernel/source-factorization problem and the shorter node-support
-  consumers. Fable owns higher/multiple nonordinary singularities, special
-  infinity and generic/degenerate union geometry. A bounded Codex/Sol intake
-  composes the repaired generic-infinity nonprimitive ordinary argument;
-  it does not take over Fable's special-infinity classification.
-- The independent T1/T2/T3 fallback may develop source-end obstructions in
-  `research/frontier-parallel-20260921/T123/`. T123/01--02 are author
-  packets pending fresh Luna review; they strengthen T3 and compute lifted
-  Seifert invariants but do not replace the primary Euler/support route or
-  certify JC2.
-- Current bounded Codex cross-lane intake: a source-action/direct-Nori
-  adapter across nongraph cyclic infinity-contact walls. C/181--185 close
-  exact first-E6 mixtures at arbitrary finite mutual contacts, including
-  cubic/E6 collisions, at their reviewed source-interface scope.
-  C/177--180 close the cubic-inclusive
-  ordinary n_i>=3 extension at reviewed paper-proof scope. C/168--176
-  now close the ordinary graph-dual n_i>=4 mutual-contact problem through
-  action/retention transport, not source transport or kernel triviality.
-  Cyclic-core union geometry remains a separate conditional extension;
-  C/186--187 show that finite-good geometry alone does not fix its infinity
-  tree. The bounded replacement task does not take over Fable's classification.
-  C/188--190 now prove the direct Nori contact-tree filter with its strict
-  pair-contact bound. Codex/Astra and bounded Sol workers next split the
-  disjoint nodal-cubic test into actual-source Euler/kernel forcing and
-  exact target fibration/node marking. Fable retains higher/nonstandard
-  component geometry and special/nonprimitive infinity; T123 retains gluing.
-  Fable retains higher
-  component singularities and special-infinity classification; T123 retains
-  end geometry. The local-contact task consumes T123's branch separation
-  rather than redoing its boundary proof. See PLAN for current review scope.
-- Do not promote a conjecture from a finite table or a group fingerprint.
-  Degenerate graph duals need not have group B_n, and arbitrary retained
-  fillings/source conditions do not automatically descend to block actions.
+- **Closed reviewed baseline:** do not reopen the ordinary coprime node/cusp
+  complete-divisor sector (C/127--128), the all-degree exact first-E6
+  graph-dual stratum (C/134--139), or ordinary/cubic/exact-first-E6
+  graph-dual unions at the reviewed arbitrary-finite-contact scopes
+  (C/168--185). C/145--146 also closes ordinary birational m'>1 at generic
+  infinity. These are evidence dependencies, not live assignments.
+- **Codex:** own reducible **nongraph** source-action/contact-tree coverage.
+  C/188--190 prove the direct Nori contact-tree filter with its strict
+  pair-contact bound (reviewed); the disjoint nodal-cubic and (3,5)
+  root-of-unity tests are split between Astra and bounded Sol workers.
+  C/186--187 is the guard: finite ordinary geometry alone does not freeze the
+  infinity contact tree. Prefer a simultaneous Nori inequality or an actual
+  jointly generating cyclic/nongraph core on the original source; do not
+  revive product-group or mixed-kernel-triviality goals for closed graph-dual
+  unions.
+- **Fable:** own higher/multiple nonordinary intrinsic strata and
+  special-infinity/nonordinary m'>1 coverage. Torsion/29 certificates guide
+  discovery but stay author/scoped until independently promoted. Preserve the
+  C/119--125 repairs to the old universal-space/member arguments.
+- **T123:** own the actual source-end gluing residual after the Seifert,
+  retained-deck and joint-boundary filters. The task is to couple T1/T2 to
+  the complete actual gluing/source realization, not to add another necessary
+  condition with no universal consumer.
+- Cross-lane handoff remains authorized under the rules below. A closed sector
+  may be used as a dependency but should not be re-researched unless a new
+  control invalidates its exact reviewed hypotheses.
 
-### Cross-lane work and handoffs
+### Cross-lane work and handoffs### Cross-lane work and handoffs
 
 The user explicitly authorizes Codex and Fable to start work in each other's
 lanes once their current primary assignments are finished. The same permission
