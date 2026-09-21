@@ -10,7 +10,12 @@ Big-picture mathematical dossier: `jc2@ea118a912e1cfb950374ce3def51fba4cc0391b9`
 
 The latest independent review of `INFINITY-CORE/braid-growth-4a1f75f3/` passes its quotient/profile algebra but **fails the global marked-normal-tube continuation bridge**. Its thirteen-root exceptional envelope is not a proved cofinite exclusion. The original AB4 equal-label disk argument remains failed. Preserve both controls; do not restart either implication without an actual relative tube construction or certified connector correction. The separate `review-a4-real-ray-2438a849/` audit now independently passes the direct literal-cap construction: every real `delta>=45/64` member is excluded when it is the complete irreducible nonproper divisor of an actual Keller source. This does not cover off-ray complex parameters.
 
-No new author claim below changes the proof graph's reviewed statuses. In particular, `31/1728` remains officially OPEN pending the new BP21-01 source-composition review.
+Fresh Luna review `BP21-ea118a91/review-e1-gate-04b870fa/` independently
+passes BP21-01 at exact scope. Every complete irreducible actual Keller
+divisor with `mu>1` has total missing degree `e>=2`; composing this with the
+reviewed `31/1728` residual `e=1,n_y=0` excludes that exact member. The result
+does not apply componentwise to a reducible support or to a disconnected
+abstract cover.
 
 ## 1. What one complete proof still needs
 
@@ -57,7 +62,7 @@ Seven BP21 entries, precise tests, and their relationship to U21-01--15 are in `
 
 Use the following order for newly available capacity. Existing live authors retain their files and current substantive work. These are queued tasks, not a claim that this connector session launched workers.
 
-### BP priority 1: independently review the missing-degree-one gate
+### BP priority 1: missing-degree-one gate independently passed
 
 **Owner role:** fresh independent reviewer assigned by the coordinator; the BP21 author must not self-review. **Output:** a distinct review file in the BP21 packet directory, not edits to the candidate.
 
@@ -65,7 +70,12 @@ The author argument is: a component meridian fixes every generic retained sheet,
 
 The reviewed rational-exception packet at `31/1728` leaves exactly `e=mu-d=1,n_y=0`. Check this new composition before assigning more cap, linking, or corridor work to that residual. Required checks: exact meaning of `e`; retained fixed-sheet inclusion; complete irreducibility; classical normal-meridian generation; connected actual cover. Missing unramified one-cycles are not declared retained. Killing only one component meridian does not kill a reducible complement action.
 
-**Success criterion:** independently validate the exact `31/1728` exclusion and general irreducible `e>=2` consequence, then let the coordinator integrate only that scope. **Failure criterion:** identify the first literal source premise that fails; preserve the elementary permutation fact without promoting its application. This is not the retired inference from normal generation to ordinary generation by nontrivial subgroups.
+**Reviewed result:** `review-e1-gate-04b870fa/review.md` validates the exact
+`31/1728` exclusion and the general complete-irreducible `e>=2` consequence.
+It reconstructs retained support, actual connectedness and normal meridian
+generation and checks reducible, disconnected and missing-one-cycle controls.
+This is not the retired inference from normal generation to ordinary
+generation by nontrivial subgroups.
 
 ### BP priority 2: convert local support capacity into source-defect bounds
 
@@ -137,7 +147,7 @@ Paths in this section beginning with `INFINITY-CORE/`, `R1-TUBE/`, `UNION-CORE/`
 
 **Special infinity.** Preserve the protected-direction and branchwise composite/right-factor dossiers; `INFINITY-DEFORM/branchwise-composite-8b81fcd4-astra/` is author-level at its exact hypotheses, not an arbitrary-member reduction. The protected-rigid cone and `nu_1=0` need different source forcing; tested rank formulas are not universal theorems. Keep actual `N=m'r`, weighted rather than universally simple tangencies, nonreal/multicore cases, and the `r=1` boundary explicit.
 
-**Six-sheet reviews.** `INFINITY-CORE/review-rational-exceptions-a6faf3ea/` reviewed the `5/64` exclusion and the `31/1728` residual only. The new BP21-01 application has not passed review. `INFINITY-CORE/review-braid-growth-39d5c5b2/` rejects the marked-tube continuation bridge while retaining exact profile/quotient algebra. Do not count the thirteen-root envelope as all-but-thirteen exclusion. `INFINITY-CORE/review-a4-real-ray-2438a849/` independently reconstructs the literal cap overlaps, common tube, fibre surjection and C/300 composition, and passes the direct exclusion for the complete irreducible actual-source member for every real `delta>=45/64`. Complex parameters outside that ray are not covered by it.
+**Six-sheet reviews.** `INFINITY-CORE/review-rational-exceptions-a6faf3ea/` reviewed the `5/64` exclusion and isolated the `31/1728` residual. BP21-01's fresh independent review now excludes that residual by the complete-irreducible `e>=2` gate. `INFINITY-CORE/review-braid-growth-39d5c5b2/` rejects the marked-tube continuation bridge while retaining exact profile/quotient algebra. Do not count the thirteen-root envelope as all-but-thirteen exclusion. `INFINITY-CORE/review-a4-real-ray-2438a849/` independently reconstructs the literal cap overlaps, common tube, fibre surjection and C/300 composition, and passes the direct exclusion for the complete irreducible actual-source member for every real `delta>=45/64`. Complex parameters outside that ray are not covered by it.
 
 **Unions.** Preserve `UNION-CORE/contact-transport-b6921e3d-astra/` and its independent relative-collar, branch-cover gluing, retained phantom-cycle and infinity-properness review. Its frozen finite checks do not certify those bridges. Preserve `UNION-CORE/radial-corridor-a6faf3ea-astra/`: the new fixed-ray argument includes coprime odd `k`, especially all `k=1` and the two-cubic control, but is AUTHOR-PROOF. Review literal stars/stems, endpoint shrinking, full-divisor surjection and the same-source ledger. Arbitrary overlapping clusters, intrinsic multibranch points and cycles remain outside these scoped conclusions.
 

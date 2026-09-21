@@ -36,7 +36,11 @@ C/267. Fresh Luna review
 one-member exclusion at complete irreducible actual-source scope. At
 `31/1728` it validates the pointwise vanishing of all other finite defects
 from C/299+C/126, but corrects the proposed quick contradiction: the exact
-ledger still leaves `e=1,n_y=0`. Thus this second member remains open.
+ledger still leaves `e=1,n_y=0`. Fresh BP21-01 review
+`review-e1-gate-04b870fa/review.md` proves that a complete irreducible actual
+Keller divisor with `mu>1` must have total missing degree `e>=2`, by retained
+support, normal meridian generation and connectedness. Hence this exact
+second member is now excluded at that scope.
 
 Astra's `braid-growth-4a1f75f3/` packet preserves actual braid data and
 finds a different repair: marked continuation from the restricted `delta=-1`

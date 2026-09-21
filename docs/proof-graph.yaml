@@ -137,6 +137,35 @@ nodes:
   - research/frontier-prompts-20260921/CYCLE-LEAKAGE/session-2438a849-astra/check_boundary_balance.py
   - research/frontier-prompts-20260921/CYCLE-LEAKAGE/session-2438a849-astra/README.md
 
+- id: C_20260921_IRREDUCIBLE_MISSING_DEGREE_ONE_GATE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/big-picture-20260921/BP21-ea118a91/review-e1-gate-04b870fa/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: >-
+    For a complete irreducible nonproper divisor of an actual polynomial
+    Keller map with connected degree-mu complement cover and mu>1, the total
+    missing sheet degree e=mu-d is at least two.
+  result: >-
+    A positive component meridian fixes every retained sheet, so its moved
+    support has size at most e. If e=1 the meridian is the identity. One
+    meridian normally generates the complement group of an irreducible affine
+    curve, so the connected transitive source action would be trivial. The
+    independent oracle passes 1510 permutation, ledger and scope controls.
+    Composed with the reviewed six-sheet rational residual, this excludes the
+    exact delta=31/1728 member at complete irreducible actual-source scope.
+  boundary: >-
+    This does not apply to one component of a reducible divisor, a disconnected
+    abstract cover, a noncomplete support, or an e computed from projection or
+    parametrization degree. Missing unramified one-cycles remain missing even
+    when fixed. No universal JC2 conclusion follows.
+  files:
+  - research/big-picture-20260921/BP21-ea118a91/meridian-support-and-defect.md
+  - research/big-picture-20260921/BP21-ea118a91/review-e1-gate-04b870fa/review.md
+  - research/big-picture-20260921/BP21-ea118a91/review-e1-gate-04b870fa/check_e1.py
+
 - id: C_20260921_SIX_SHEET_RATIONAL_EXCEPTIONS
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-prompts-20260921/INFINITY-CORE/review-rational-exceptions-a6faf3ea/review.md
@@ -144,6 +173,7 @@ nodes:
   depends_on:
   - C_20260921_ONE_FIBRE_R2_SOURCE_EXCLUSION
   - C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET
+  - C_20260921_IRREDUCIBLE_MISSING_DEGREE_ONE_GATE
   statement: >-
     For the six-sheet family, analyze the rational exceptional parameters
     delta=5/64 and delta=31/1728 in the original finite-birational source
@@ -155,12 +185,16 @@ nodes:
     the reviewed ledger gives n_y=1-e+sum_(z!=y) Delta_z, and the pointwise
     C/299+C/126 argument proves Delta_z=0 at every other finite value. The
     author oracle passes 24 assertions and the independent oracle passes 29,
-    including finite-birational gcds, resultants and parameter mutations.
+    including finite-birational gcds, resultants and parameter mutations. The
+    reviewed missing-degree-one gate excludes the sole residual e=1,n_y=0,
+    so this exact member is also excluded at complete irreducible actual-source
+    scope.
   boundary: >-
     The zero-other-defect conclusion uses the complete actual-source local
-    hypotheses of C/299+C/126, not smoothness alone. It leaves e=1 and n_y=0,
-    which needs another source consumer. No exclusion of 31/1728, the complex
-    exceptional pair, the AB4 family, or universal special infinity follows.
+    hypotheses of C/299+C/126, not smoothness alone. The separate reviewed
+    missing-degree-one gate rules out its e=1,n_y=0 residual. No exclusion of
+    the complex exceptional pair, the AB4 family, or universal special
+    infinity follows.
   files:
   - research/frontier-prompts-20260921/INFINITY-CORE/rational-exceptions-4a1f75f3/proof.md
   - research/frontier-prompts-20260921/INFINITY-CORE/rational-exceptions-4a1f75f3/check_rational_exceptions.py
