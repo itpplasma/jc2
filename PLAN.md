@@ -27,6 +27,18 @@ in the same acquired bundle, every disk-chain hypothesis, and a corrected
 instance table. This is now the exact Priority-2 repair target; it is not a
 promoted no-stalling theorem.
 
+Fresh Luna review of
+`INFINITY-CORE/complex-exceptions-source-8bc51d49-astra/` separately passes
+both claims. Sections 1--4 force the exact residual
+`e=2, Delta_+=Delta_-=1, mu=5, d=3` with `S_5` action; Sections 5--7 then
+exclude it by a literal same-based rectangle corridor and C/126 disjoint
+branch support. Hence both conjugate parameters
+`-25/1728 +/- i sqrt(2)/54` are excluded when the displayed curve is the
+complete reduced irreducible nonproper divisor of an actual Keller map. This
+closes the four formerly exceptional parameters individually, but does not
+repair the rejected cofinite marked-continuation theorem or prove a universal
+special-infinity producer.
+
 ## 1. What one complete proof still needs
 
 | Head | Exact current target | Status |

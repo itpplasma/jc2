@@ -74,8 +74,15 @@ author scope its ordinary-cusp capacity lemma and original-source ledger force
 rectangle construction claims more: a convex mixed-branch overlap makes two
 distinct branch meridians have the same action, which C/126 would force to be
 trivial; irreducible normal generation would then exclude both members. The
-730-check oracle certifies algebra and bounded controls only. Fresh review
-must verdict the source-degree reduction and direct corridor independently.
+730-check oracle certifies algebra and bounded controls only. Fresh Luna audit
+`review-complex-exceptions-b7819242/review.md` separately returns scoped PASS
+for both results. It reconstructs the ordinary-cusp quotient/source ledger
+and the actual based rectangle transport, convex local overlap, branch-support
+contradiction and coefficient-conjugation transfer. Thus both complex members
+are excluded at complete reduced irreducible actual-source scope. The
+degree-five `S_5` reduction is preserved independently of the corridor. This
+does not establish cofinite continuation, arbitrary complex parameters,
+universal special-infinity coverage, AB4 or JC2.
 
 ## Cycle leakage signed-incidence restriction, 21 September 2026
 
