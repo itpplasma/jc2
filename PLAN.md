@@ -34,15 +34,20 @@ The exact proof graph/reviews govern evidence, not this table. This rewrite prom
 
 **Literal K38 packet.** `R1-k38-full-factorisation/` now has an independent full-relator/piece-relator and exact free-group generation reconstruction. Preserve the literal-member result at its computational/source-adapter scope. The review still distinguishes one Sirocco geometric factorization implementation from an independently constructed braid computation; no universal R1 theorem follows. Do not reopen its old word gap from a stale plan.
 
-**Rank-zero forcing.** Fresh independent review plus focused repair now passes
+**Smooth one-prime coprime R1 closure.** Fresh independent review plus focused repair passes
 `R1-TUBE/rank-one-normalizer-2d525063-astra/` at its exact H1--H3 actual-source
 scope. It excludes the smooth one-prime residue-one coprime R1 sub-sector in
 which the finite normalization has rank one at every finite point of the
 missing prime. Equivalently, a survivor satisfying H1--H2 must contain a
-rank-zero point. This does not exclude that rank-zero residual, weaken the
-actual C/201--202/C126 boundary/cap hypotheses, or extend to multiple primes,
+rank-zero point. The new `rank-zero-source-ee44446a-astra/` Stein-trace theorem
+then excludes that residual without a finite-point rank assumption: the actual
+affine normalization would be the `(1-AB)`-trace of `T(A,-B)` with Chern
+evaluation `2AB-A-B-2`, contradicting the reviewed Heegaard--Floer trace
+inequality. Thus the full H1--H2 sector is closed. This does not weaken the
+actual C/201--202/C126 marked-cap hypotheses or extend to multiple primes,
 higher residue degree, singular normalizers, reducible support or special
-infinity. The packet's all-index rank-zero family remains a non-Keller control.
+infinity. The all-index rank-zero polynomial family remains a non-Keller
+control because it lacks the actual `B^4`/primitive-cocore adapter.
 
 **Active A integrality lane.** `research/route-A-20260921/CI-37e70a97-astra/` is already owned and tests separated chart components plus the exact Jacobian for a monic integrality certificate. Its directory prefix CI is not this plan's special-infinity package code. Preserve this task and its rank-zero/contracted-chart controls. The claim is in progress, not a theorem or new source exclusion. A second worker must take a complementary coframe/class target rather than duplicate its calculation.
 
@@ -131,15 +136,25 @@ premise. Idea count alone creates no work allocation.
 - **Astra Max / CR rank-zero discovery:** work only on the newly forced
   rank-zero point in the reviewed smooth one-prime R1 source. Seek a genuinely
   global plane/source consequence of the local rank-zero algebra, and test it
-  against the packet's all-index non-Keller family. Files are scratch until a
-  theorem or route-changing control survives Luna reconstruction.
+  against the packet's all-index non-Keller family. The resulting Stein-trace
+  candidate in `rank-zero-source-ee44446a-astra/` now passes fresh Luna review
+  at the exact H1--H2/C201--202/C126/marked-cap scope. The smooth one-prime
+  coprime R1 sector is closed; CR must not reopen it. Remaining R1 work begins
+  only outside that contract (multiple primes, singular normalization, higher
+  residue degree, reducible or special-infinity cases).
 - **Astra Max / CC coupled-word discovery:** start from the fixed `mu=7`
   passport and determine the smallest source-derived based complement-word or
   equivalent normalization datum that actually couples carrier geometry to
-  the permutation action. Free intersection matrices are forbidden.
+  the permutation action. The explicit degree-seven polynomial cover and its
+  literal cusp comparison word pass fresh review as a non-Keller control. Its
+  component-orbit calculation proves that divisor markings are orbit sums and
+  blocks the required residue-one line marking; it removes no Keller source
+  class and retires further relabelling of this control.
 - **Luna Max / CI-04 review:** independently reconstruct Theorem E, Lemma C
-  and Proposition D(iv) before using the new infinity ledger. No graph
-  promotion or downstream implementation precedes this review.
+  and Proposition D(iv) before using the new infinity ledger. The first review
+  and Fable's independent review force the weaker `n_(E') >= n_E` scope. Their
+  repairs are implemented without promotion; a fresh exact-patch review now
+  gates the proof-graph checkpoint and any downstream use.
 
 These tasks are pairwise distinct. Workers write only isolated evidence;
 the coordinator owns PLAN/graph integration and will hand a surviving Astra

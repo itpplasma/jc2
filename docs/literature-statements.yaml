@@ -16,6 +16,29 @@
 
 statements:
 
+- id: MPV17-STEIN-TRACE-TAU
+  paper: mark-piccirillo-vafaee-stein-framing
+  cite: "Mark--Piccirillo--Vafaee, On the Stein framing number of a knot, arXiv:1710.08346v1, Section 3, Theorem 3.1"
+  url: https://arxiv.org/abs/1710.08346
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: The smooth integer knot trace cobordism W_n(K) from S3 carries a Spin-c structure whose hat-Heegaard-Floer cobordism map is nonzero; in particular this holds for the canonical Spin-c structure of a Stein cobordism with incoming standard S3.
+  statement: "|<c1(s),[Sigma]>| + n <= 2 tau(K)."
+  caveats: The application must construct the actual smooth trace and inherited Stein structure; it does not follow from the outgoing boundary or from a numerical surgery determinant alone.
+  uses: [C_20260921_R1_SMOOTH_ONE_PRIME_STEIN_TRACE_EXCLUSION]
+
+- id: OS03-TORUS-TAU-MIRROR
+  paper: ozsvath-szabo-four-ball-genus
+  cite: "Ozsvath--Szabo, Knot Floer homology and the four-ball genus, Geom. Topol. 7 (2003), Corollary 1.7 and Lemma 3.3"
+  doi: 10.2140/gt.2003.7.615
+  url: https://msp.org/gt/2003/7-2/gt-v7-n2-p02-p.pdf
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: Coprime positive integers A,B and the standard torus-knot/mirror conventions.
+  statement: "tau(T(A,B))=(A-1)(B-1)/2; orientation reversal preserves tau and reflection changes its sign."
+  caveats: The repository application separately proves that the actual attaching knot is the negative or mirrored torus knot in the marked source orientation.
+  uses: [C_20260921_R1_SMOOTH_ONE_PRIME_STEIN_TRACE_EXCLUSION]
+
 - id: HATTORI75-GENERAL-POSITION-LINES
   paper: hattori-1975-affine-hyperplanes
   cite: "Topology of C^n minus a finite number of affine hyperplanes in general position, J. Fac. Sci. Univ. Tokyo 22 (1975), 205-219, Theorems 1 and 3, p.205"

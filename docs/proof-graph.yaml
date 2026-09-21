@@ -94,6 +94,41 @@ nodes:
   - research/numerics-20260921/hc-carrier/review-independent-20260921-hc-audit/review.md
   - research/numerics-20260921/hc-carrier/review-independent-20260921-hc-audit/independent_oracle.py
 
+- id: N_20260921_HC_COUPLED_WORD_ORBIT_MARKING_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/numerics-20260921/hc-coupled-word-ee44446a-astra/review-independent-20260921-9fd95b8c/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - N_20260921_HC_CYCLE_FINITE_CONJUNCTION_CONTROL
+  - N_20260921_HC_UNCOUPLED_AFFINE_INTERSECTION_CONTROL
+  statement: >-
+    Couple the fixed degree-seven passport to one explicit finite polynomial
+    normalization, its complete based complement presentation and one literal
+    cusp stem-comparison word, then test whether the required component
+    marking is realized by prime divisors of that normalization.
+  result: >-
+    Independent review reconstructs the degree-seven polynomial cover, the
+    affine presentation, the oriented comparison word and the simultaneous
+    permutation action.  The line pullback is one prime with normal index one
+    and residue degree seven.  More generally, generic sheets belonging to a
+    prime Z over a component C form an orbit of size a_Z f_Z, so divisor-level
+    component markings are disjoint sums of such orbits; a residue-one
+    unramified prime requires a fixed sheet in the same based tube frame.
+  boundary: >-
+    This is a coupled non-Keller control and a generic finite-cover marking
+    lemma, not a Keller-source exclusion.  The displayed divisor contains a
+    forbidden affine line and the map has nonconstant Jacobian.  It shows that
+    literal based words alone do not rescue a passport whose required marking
+    is incompatible with the actual normalization; the next H_C construction
+    must couple words, primes, source ledger and infinity data from the start.
+  files:
+  - research/numerics-20260921/hc-coupled-word-ee44446a-astra/proof.md
+  - research/numerics-20260921/hc-coupled-word-ee44446a-astra/component-orbit-criterion.md
+  - research/numerics-20260921/hc-coupled-word-ee44446a-astra/check_candidate.py
+  - research/numerics-20260921/hc-coupled-word-ee44446a-astra/receipt.json
+  - research/numerics-20260921/hc-coupled-word-ee44446a-astra/review-independent-20260921-9fd95b8c/review.md
+  - research/numerics-20260921/hc-coupled-word-ee44446a-astra/review-independent-20260921-9fd95b8c/independent_oracle.py
+
 - id: BP22_20260921_EXACT_SOURCE_BUDGET_SLACK
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/big-picture-20260921/BP22-6e6ff82e/review-luna-277a0a5e/review.md
@@ -1073,6 +1108,40 @@ nodes:
   - research/frontier-prompts-20260921/R1-TUBE/rank-one-normalizer-2d525063-astra/review-rank-zero-20260921/review.md
   - research/frontier-prompts-20260921/R1-TUBE/rank-one-normalizer-2d525063-astra/review-rank-zero-20260921/followup.md
   - research/frontier-prompts-20260921/R1-TUBE/rank-one-normalizer-2d525063-astra/review-rank-zero-20260921/independent_oracle.py
+
+- id: C_20260921_R1_SMOOTH_ONE_PRIME_STEIN_TRACE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/R1-TUBE/rank-zero-source-ee44446a-astra/review-stein-trace-20260921/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_R1_SMOOTH_ONE_PRIME_RANK_ONE_EXCLUSION
+  - C_20260921_R1_SMOOTH_PRIME_CAP
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Exclude the rank-zero residual, and hence the complete H1--H2 smooth
+    one-prime residue-one coprime R1 sector, using the actual affine
+    normalization and marked cap rather than a finite-point rank normal form.
+  result: >-
+    Fresh review reconstructs the standard B4 compact core, the single
+    two-handle trace, the negative torus knot K=T(A,-B), framing n=1-AB,
+    primitive cocore pairing and inherited Stein Chern evaluation
+    |<c1,Sigma>|=e-1=2AB-A-B-2. The Mark--Piccirillo--Vafaee trace inequality
+    and tau(T(A,-B))=-(A-1)(B-1)/2 would force 2g-2<=-2g for g>=1, a
+    contradiction. No finite-point rank hypothesis is used.
+  boundary: >-
+    The exact H1--H2 actual-source C/201--202/C126 and marked-cap interfaces
+    remain hypotheses. This closes that complete sector but not unrestricted
+    R1, multiple missing primes, higher residue degree, singular normalization,
+    reducible support, noncoprime/special infinity or universal coverage. The
+    all-index non-Keller rank-zero family lacks the B4 and primitive-cocore
+    adapter and is consistent with the theorem.
+  files:
+  - research/frontier-prompts-20260921/R1-TUBE/rank-zero-source-ee44446a-astra/proof.md
+  - research/frontier-prompts-20260921/R1-TUBE/rank-zero-source-ee44446a-astra/README.md
+  - research/frontier-prompts-20260921/R1-TUBE/rank-zero-source-ee44446a-astra/freeze.md
+  - research/frontier-prompts-20260921/R1-TUBE/rank-zero-source-ee44446a-astra/review-stein-trace-20260921/review.md
+  - research/frontier-prompts-20260921/R1-TUBE/rank-zero-source-ee44446a-astra/review-stein-trace-20260921/independent_oracle.py
+  - research/frontier-prompts-20260921/R1-TUBE/rank-zero-source-ee44446a-astra/review-stein-trace-20260921/execution.md
 
 - id: A_20260921_ONE_PRIME_CHART_EQUIVALENCE
   status: REVIEWED-REPAIR-REQUIRED

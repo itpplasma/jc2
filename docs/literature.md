@@ -31,6 +31,8 @@ opposite to the one the route needed.
 | Work | Verified reference | What it gives us | What it does not give |
 |---|---|---|---|
 | Keller 1939 | Monatsh. Math. Phys. 47, 299-306 (no DOI) | The problem statement | - |
+| Ozsvath--Szabo 2003 | Geom. Topol. 7, 615-639, `10.2140/gt.2003.7.615` | `tau(T(A,B))=(A-1)(B-1)/2`; reflection changes the sign of tau | Does not identify the attaching knot or its orientation in the Keller compactification; that is proved in the R1 Stein-trace application |
+| Mark--Piccirillo--Vafaee 2017/2020 | arXiv:1710.08346v1; J. Symplectic Geom. 18(1), 191-215, `10.4310/JSG.2020.v18.n1.a5` | For a knot-trace Spin-c structure with nonzero Heegaard--Floer map, `|<c1,[Sigma]>|+n<=2tau(K)`; the canonical Stein map supplies nonvanishing | Does not turn an abstract filling into a knot trace or determine the framing/Chern pairing; the actual source-to-trace adapter remains project-specific |
 | Bass, Connell, Wright 1982 | Bull. AMS 7, 287-330, `10.1090/S0273-0979-1982-15032-7` | Degree reduction, formal expansion, the standard survey reductions | No plane case |
 | Abhyankar, Moh 1973 I/II | J. reine angew. Math. 260, 47-83, `10.1515/crll.1973.260.47`; 261, 29-54, `10.1515/crll.1973.261.29` | Newton-Puiseux expansion, generalized Tschirnhausen transformation, approximate roots | The approximate-root apparatus alone does not close any Keller sector here; earlier repository routes using it stalled in remainder-degree bookkeeping |
 | Moh 1975 | J. reine angew. Math. 278/279, 301-306, `10.1515/crll.1975.278-279.301` | Approximate roots of a polynomial - the tool of the ansatz | Not a Keller statement |

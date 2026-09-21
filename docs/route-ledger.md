@@ -5959,6 +5959,24 @@ matrix cannot advance the adapter. The next admissible numerical datum is one
 complete source-derived based complement word, or an equivalent degree-seven
 normalization/monodromy coupling with infinity data.
 
+The required coupling has now been carried out for one exact non-Keller
+degree-seven control.  Its finite polynomial normalization realizes the two
+index-four branch cycles, the complete affine complement presentation and one
+literal oriented cusp comparison word in a single based frame.  Fresh review
+passes those calculations.  It also identifies the decisive marking failure:
+the pullback of the line component is one prime with normal index one and
+residue degree seven, so its generic sheets form one seven-element tube orbit.
+The demanded residue-one deletion is therefore not a divisor of this
+normalization.  In general a prime over a target component contributes an
+orbit of size `a_Z f_Z`, and a divisor marking is a disjoint orbit sum.
+
+This advances the control, not H_C coverage.  The map has nonconstant
+Jacobian and the target divisor contains a forbidden affine line.  The lesson
+is narrower and reusable: a complete based word must be checked together with
+the prime decomposition of the same normalization; labels chosen after the
+fact do not define a missing prime.  Further searches on this passport are
+retired unless they also realize the source ledger and infinity data.
+
 ## R1 smooth one-prime rank-one exclusion, 21 September 2026
 
 Fresh independent audit initially returned REPAIR for the author rank-zero
@@ -5976,3 +5994,24 @@ hypothesis. No rank-zero exclusion, universal R1 theorem, multiple-prime or
 singular-normalizer extension follows; the displayed rank-zero polynomial
 family is non-Keller. The packet manifest now parses and records current proof
 and checkpoint hashes, but receipt validity is separate from the theorem.
+
+## R1 smooth one-prime Stein-trace closure, 21 September 2026
+
+The rank-zero residual has now passed a fresh independent four-dimensional
+audit under the same exact H1--H2/C201--202/C126/marked-cap contract. The full
+reduced source boundary has standard `B^4` complement, and restoring the
+actual missing disk is one smooth two-handle. The marked Seifert conventions
+identify its attaching knot as the negative torus knot `T(A,-B)`, its framing
+as `1-AB`, and the inherited Stein Chern evaluation as
+`2AB-A-B-2`. The Mark--Piccirillo--Vafaee trace inequality, together with
+`tau(T(A,-B))=-(A-1)(B-1)/2`, would require `2g-2<=-2g` for `g>=1`.
+This contradiction uses no rank assumption at finite points of the missing
+prime, so together with the preceding rank-one result it closes the complete
+smooth one-prime residue-one coprime R1 sector at that source/cap scope.
+
+The scope is load-bearing. Multiple primes, higher residue degree, singular
+normalization, reducible support, noncoprime or special infinity, and sources
+outside the marked-cap interfaces remain open. The non-Keller all-index
+rank-zero family lacks the standard-`B^4` and primitive-cocore adapter; it does
+not challenge the obstruction. This is a genuine H_A reduction, not
+unrestricted R1 or universal JC2 coverage.
