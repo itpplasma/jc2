@@ -444,7 +444,7 @@ generic infinity (C/145--146).
    infinity is not excluded by this bound.
 
    Active bounded proof: Astra's endpoint-support consumer for all odd
-   Chebyshev pencils, Sol's actual node-word producer, and Codex's explicit
+   Chebyshev pencils, Sol's actual node-word construction, and Codex's explicit
    polynomial-target reduction of disjoint nodal (2,odd) pairs. Separate
    Luna scopes check source/permutation, geometric marking, and the
    polynomial adapter. The marked inverse signs must match the chosen
