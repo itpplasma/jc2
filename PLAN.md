@@ -15,7 +15,14 @@ This checkpoint supersedes the older BP21 priority ordering where they conflict;
 5. **Treat same-action quotient transport as a third mechanism, not source replacement.** The marked-Orevkov active-support work is author-level: if its marked quotient really carries the SAME original source action and a complete generating tuple, the original source budget can be consumed without assigning a new Euler characteristic to a deformed source. Independent review of the marked boundary/LCP and proper-tail interfaces is required before use.
 6. **Coverage is by a union of valid sufficient mechanisms.** A complete proof need not finish every backup route. H_A, H_B, H_C and final coverage remain OPEN until every complete nonproper divisor is placed in a reviewed exclusion or a discharged residual. T123 stays a fallback unless it shortens a live primary implication.
 
-Fable note (after 62631e75): the BP22 dossier `research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md` and `docs/strategy-review-20260921-bp22.md` are referenced here but are not present on `main`; routing item 2 cannot be reviewed until they are pushed. The accompanying strategy rationale is `docs/strategy-review-20260921-bp22.md`. The BP22 scalar checker passes 10,106 exact symbolic/rational/equality/mutation/input checks; this is not independent proof review, a repository gate, Lean verification, or universal source coverage.
+The source-pinned strategy rationale `docs/strategy-review-20260921-bp22.md`
+and its historical snapshots are now imported from the remote BP22 branch.
+The referenced slack dossier
+`research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md`
+is still absent from every fetched remote ref, so routing item 2 cannot be
+independently reviewed until that exact file and checker are published. The
+reported 10,106 scalar checks are not independent proof review, a repository
+gate, Lean verification, or universal source coverage.
 
 ## Checkpoint, preservation, and current correction
 
