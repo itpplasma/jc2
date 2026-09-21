@@ -444,7 +444,7 @@ generic infinity (C/145--146).
    The derivative normal form derives the two additional nodes; exact real
    paths supply the common retained test. Fresh final composition discharges
    source applicability and the degree-one edge case, without a group fingerprint.
-   C/218--219 now pass the real trigonal corridor producer, allowing
+   C/218--219 now pass the real trigonal corridor construction, allowing
    arbitrarily many outer-sheet nodes along the projection interval. The
    proposed unrestricted complex-wiring extension is withdrawn: van Kampen
    monodromy relations alone do not construct a simultaneous disk-adapted
@@ -467,11 +467,15 @@ generic infinity (C/145--146).
    low-degree generator exists but need not lie in L0. C/227 passes only
    the core weight bound in /38 under literal rigidity; ramified equality
    weights and automatic shear-invariance claims require correction.
-   Fable keeps the general pair/triple structure; the fresh torsion/40
-   review passes only the fixed-degree, fixed-infinity exact-profile scope
-   (scratch report pending integration). Codex/Sol now test a real-trigonal
-   node-crossing transport lemma to remove the node-free middle corridor;
-   this is under independent review, not yet an exclusion theorem.
+   Fable keeps the general pair/triple structure; C/243 reviews torsion/40
+   only at the fixed-degree, fixed-infinity exact-profile scope, with the
+   full affine closure and corrected C/122--125 interfaces. It does not
+   supply universal group cyclicity. C/244--245 now passes real-trigonal
+   node-crossing transport without a node-free middle corridor: node
+   commutators preserve meridians and C3P peripheral invariance separately
+   preserves retained subsets. With the reviewed actual-source interfaces,
+   the two-endpoint Euler contradiction follows. Arbitrary complex wiring,
+   extra finite singularity types and reducible targets remain outside scope.
 
 2. **Special-infinity / nonordinary m'>1 — Fable primary, Codex bounded
    source-side assists.** C/145--146 closes the ordinary birational generic-
@@ -506,9 +510,9 @@ generic infinity (C/145--146).
    C/211 section 6 and C/212's abstract mixed-parity spider theorem have passed scoped
    review: exact arm/node data force both component-meridian fixed counts
    to be mu/2, including E6/E8 shapes. Astra now owns its actual E6 pencil
-   marking producer. Codex investigates the separate connectedness/filling
+   marking construction. Codex investigates the separate connectedness/filling
    and infinity-monodromy inputs needed for broader geometric coverage;
-   an unbased incidence graph is not the required marked producer.
+   an unbased incidence graph is not the required based-path construction.
    The parallel parity-spectral packet now passes C/222 review for its
    all-size graph theorem and mod-two surface input: only A_(2k), E6 and
    E8 components survive odd determinant and geometric spectral radius<=2.
@@ -527,7 +531,7 @@ generic infinity (C/145--146).
    C/234 now independently passes parity-spectral/05: Assi's one-place
    pencil theorem and the discriminant root bound give genuine uniform
    end triviality and the FULL finite nodal multitwist product. The next
-   spectral producer (Astra) identifies this with actual infinity-knot
+   spectral construction (Astra) identifies this with actual infinity-knot
    monodromy and proves the geometric zero-entropy/radius bound. C/235--241
    now closes the explicit nonhyperelliptic E6 quartic pair: repaired actual
    common-face meridians, triangular carrier support and original-source
@@ -538,6 +542,10 @@ generic infinity (C/145--146).
    the signed semistable argument requires an explicit geometric-connectedness
    premise and careful restriction/capping of the multitwist power. No
    universal connected-template or disjoint-pair exclusion is yet promoted.
+   C/242 independently closes the coordinate-pencil alternative and any
+   COMPLETE union of at least three pairwise disjoint A1-normalized
+   components. Thus this disjoint sector needs only a noncoordinate pair;
+   intersecting unions remain outside this reduction.
 4. **Universal T1/T2/T3 gluing residual — independent T123 lane.**
    T123/01--04 give author Seifert twisting, lifted-cover, retained-deck and
    simultaneous boundary/Euler obstructions; C/126 independently supplies

@@ -498,6 +498,21 @@ nodes:
   - research/frontier-global-20260920/C/216-iterated-cubic-node-theorem.md
   - research/frontier-global-20260920/C/217-luna-review-iterated-cubic-node-theorem.md
 
+- id: C_20260921_REAL_TRIGONAL_NODE_TRANSPORT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/245-luna-review-real-trigonal-node-transport.md
+  depends_on:
+  - UNBLOCK_20260920_RETAINED_PERIPHERAL_ORBIT_C3
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: For real q and p=t^3/3-t^2/2, a finite birational parametrization with two isolated unibranch endpoint singularities and otherwise nodes admits jointly generating endpoint local groups with the same retained test even when nodes meet the middle normalization corridor.
+  result: Supported real half-detours and the actual node commutator preserve meridian elements; the local peripheral torus and C3P separately preserve retained subsets. With the reviewed actual-source interfaces, Euler gives 1=n0+n1-d while generation gives n0+n1<=d for mu>1.
+  boundary: The complete irreducible nonproper divisor and original source are required. Reality, unibranch endpoints with no extra preimages, and otherwise ordinary nodes remain essential. No arbitrary complex wiring or universal geometry coverage is asserted.
+  files:
+  - research/frontier-global-20260920/C/244-real-trigonal-middle-node-transport.md
+  - research/frontier-global-20260920/C/245-luna-review-real-trigonal-node-transport.md
+
 - id: C_20260921_REAL_TRIGONAL_CORRIDOR
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/219-luna-review-real-trigonal-corridor.md
@@ -590,6 +605,26 @@ nodes:
   files:
   - research/frontier-parallel-20260921/UNIFORM/parity-spectral/03-integral-vanishing-cycle-basis.md
   - research/frontier-global-20260920/C/224-luna-review-integral-vanishing-cycle-basis.md
+
+- id: C_20260921_COORDINATE_DISJOINT_UNION_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/242-luna-review-coordinate-disjoint-union.md
+  statement: A Keller map whose complete nonproper set lies in finitely many fibres of a polynomial target coordinate is an automorphism. In particular a complete nonproper divisor consisting of at least three pairwise disjoint A1-normalized components is impossible.
+  result: General fibres of a Keller coordinate are geometrically irreducible; a full finite etale cover of a general coordinate line has degree one. Three disjoint A1-normalized components are rational fibres of the same one-place pencil, forcing its coordinate alternative by Assi's theorem.
+  boundary: Review covers parity-spectral/08 sections 1--2 only. The complete-set and target-coordinate hypotheses are essential. This does not exclude a noncoordinate pair or an intersecting union, and does not consume the unreviewed ADE template conclusion.
+  files:
+  - research/frontier-parallel-20260921/UNIFORM/parity-spectral/08-coordinate-case-and-component-count.md
+  - research/frontier-global-20260920/C/242-luna-review-coordinate-disjoint-union.md
+
+- id: C_20260921_NONORDINARY_FIXED_PROFILE_MEMBER_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/243-luna-review-nonordinary-member-adapter.md
+  statement: At fixed coprime degrees, fixed infinity type and fixed nonzero leading coefficients, an exact prescribed finite singularity profile with only residual nodes in the full affine incidence closure admits the scoped C122 off-exceptional-locus member identification.
+  result: The directional critical-value count and fixed delta budget agree with the generic exact-profile member. Generic derivative-pencil squarefreeness follows from the basepoint-free rational-function argument. The corrected reduced-support fibre-surjection interface is retained.
+  boundary: No arbitrary nonlinear stratum, exact-gcd open, nonbirational member or nonprimitive infinity conclusion. Universal group cyclicity and source exclusion remain separate; H1=Z alone is not pi1=Z. Required affine-family directions and the projective alpha-not-zero condition must be supplied by each consumer.
+  files:
+  - research/unblock-round-20260920/torsion/40-nonordinary-member-adapter.md
+  - research/frontier-global-20260920/C/243-luna-review-nonordinary-member-adapter.md
 
 - id: C_20260921_DISJOINT_PAIR_FULL_MONODROMY
   status: INDEPENDENT-PASS-WITH-SCOPE
