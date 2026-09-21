@@ -143,6 +143,13 @@ do not force regularity. This is AUTHOR evidence pending fresh review; the
 actual Keller implication remains OPEN and must use the global absence of the
 interior critical divisor in a stronger way.
 
+**Active review handoff:** fresh Luna audits now own this all-degree trace
+countercontrol, the author R1 packet
+`source-equality-04b870fa-astra/boundary-retained-f08caaf8/`, and the author
+marked same-action complex transport in
+`UNION-CORE/marked-orevkov-c00b3ee8-astra/`. Review the exact source/action,
+cap and infinity adapters separately; none is promoted by presence on main.
+
 ## 1. What one complete proof still needs
 
 | Head | Exact current target | Status |
