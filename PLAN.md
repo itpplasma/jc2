@@ -188,6 +188,12 @@ cyclic-chart guard and resonant-coefficient notes. These are active proof
 development, not reviewed trace regularity or a source exclusion; preserve
 the distinction between source shears and target descent when reviewing the
 eventual composition.
+The author handoff is now frozen with 2,810 executed checks. A fresh Luna
+audit owns four separate claims: the explicit centered-power kernel class,
+the `m=a` source-translation threshold versus target descent, the refutation
+of a globally etale cyclic retained chart for `q>1`, and the all-index
+vanishing of the resonant coefficient `b_a`. Even if all four pass, universal
+first-trace regularity and the remaining chart/source impossibility stay OPEN.
 With the two geometry audits complete, a fresh Luna review slot owns the
 bounded `R1-fold-inclusive/` packet. It must separate exact finite word/GAP
 certificates from the literal source-tube and fold-connector adapters, test
