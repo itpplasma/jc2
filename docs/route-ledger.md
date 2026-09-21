@@ -5624,6 +5624,12 @@ from `r+s=Au+Bv=2AB-A-B` and coprimality rather than the cycle equation. Its
 final `I<=1` composition also awaits the source-extension and parent
 source-to-normalizer interfaces, so universal H_A is not promoted.
 
+The author subsequently applied the two review-prescribed textual repairs:
+whole-corner projective regularity is explicit in the marked collar, and the
+cone congruences now come from the degree equation plus coprimality. These
+edits do not discharge the remaining source-extension or parent-interface
+dependencies of the `I<=1` composition.
+
 ## R1 fold-inclusive chain audit, 21 September 2026
 
 Fresh Luna audit of `R1-fold-inclusive/` independently passes the fold
