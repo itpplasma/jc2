@@ -229,6 +229,36 @@ nodes:
   - research/route-A-20260921/SF-958d25f2-astra/review-luna-bfdf7a23/review.md
   - research/route-A-20260921/SF-958d25f2-astra/review-luna-bfdf7a23/independent_oracle.py
 
+- id: A_20260921_HAMILTONIAN_TRACE_AVERAGE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/route-A-20260921/TA-75738149-astra/review-independent-20260921-54a822/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260921_SOURCE_FORCING_SCOPED_RESTRICTIONS
+  statement: >-
+    Test whether a polynomial Hamiltonian normalized trace average of a
+    normalization-preserving source translation must be locally nilpotent or
+    arise from descent of the source action.
+  result: >-
+    Independent review validates an all-n non-Keller control. For the finite
+    free map (r,s)->(r^n,s^n), a genuine polynomial source-coordinate LND with
+    integral slice and invariant companion averages to
+    2n(U partial_U-V partial_V), which is Hamiltonian but not locally
+    nilpotent; the averaged complete flow is not an additive action. Its
+    logarithmic-Jacobian defect c has E(c)=0 but E((r+s)c)=n-1.
+  boundary: >-
+    Hostile non-Keller control with two retained interior critical primes and
+    no missing prime. It does not refute a proof using J=kappa pointwise, and
+    proves neither trace regularity, target descent nor a Keller-source
+    exclusion. It retires Hamiltonian averaging and unweighted defect trace as
+    sufficient descent mechanisms.
+  files:
+  - research/route-A-20260921/TA-75738149-astra/01-hamiltonian-average-control.md
+  - research/route-A-20260921/TA-75738149-astra/check_hamiltonian_average.py
+  - research/route-A-20260921/TA-75738149-astra/handoff.md
+  - research/route-A-20260921/TA-75738149-astra/review-independent-20260921-54a822/review.md
+  - research/route-A-20260921/TA-75738149-astra/review-independent-20260921-54a822/independent_oracle.py
+
 - id: A_20260921_SINGLE_MISSING_TRACE_REGULARITY
   status: OPEN
   review: pending
@@ -239,6 +269,7 @@ nodes:
   - A_20260921_WHOLE_PLANE_TRACE_COUNTERCONTROL
   - A_20260921_SYNCHRONIZED_FIRST_TRACE_POLE
   - A_20260921_SOURCE_FORCING_SCOPED_RESTRICTIONS
+  - A_20260921_HAMILTONIAN_TRACE_AVERAGE_CONTROL
   statement: >-
     On a whole-plane polynomial Keller source with globally one missing prime
     of residue degree one and normal index a, prove regularity at the nonproper
@@ -256,7 +287,10 @@ nodes:
     tied dominant polar factors are outside this stated two-trace producer.
     The reviewed synchronized detector handles those factors only by producing
     a polar first trace in a source-dependent legal coordinate; it still does
-    not prove the opposite regularity arrow.
+    not prove the opposite regularity arrow. The Hamiltonian trace-average
+    control additionally shows that polynomial Hamiltonian averaging of a
+    source LND, even with an integral slice, does not imply target descent or
+    local nilpotence; a valid proof must retain the pointwise Keller identity.
   files:
   - research/route-A-20260921/CA-663c97d4-astra/02-two-traces-and-pole-order.md
   - research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md
@@ -608,6 +642,40 @@ nodes:
   - research/frontier-prompts-20260921/R1-TUBE/retained-embedding-41a2251a-astra/check_controls.py
   - research/frontier-prompts-20260921/R1-TUBE/retained-embedding-41a2251a-astra/review-r1-embedding-c99e60f1/review.md
   - research/frontier-prompts-20260921/R1-TUBE/retained-embedding-41a2251a-astra/review-r1-embedding-c99e60f1/independent_oracle.py
+
+- id: A_20260921_ONE_PRIME_CHART_EQUIVALENCE
+  status: REVIEWED-REPAIR-REQUIRED
+  review: research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/review-independent-20260921-75bb5782/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_R1_RETAINED_COORDINATE_COMPATIBILITY
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Reformulate a smooth one-missing-prime partial normalization on its cyclic
+    chart as a polynomial map Pi with monomial Jacobian, and determine whether
+    emptiness of the resulting chart class is a simpler producer.
+  result: >-
+    Independent review passes the algebraic core: every polynomial
+    F=Pi o theta^{-1} in the stated class is already a Keller
+    non-automorphism, and mu>1 is redundant. Emptiness of all chart classes
+    implies singularity of every actual partial normalization X union M_j;
+    the reverse is proved only for non-contracted charts. A local order-e deck
+    map exists on the immersion locus, but extension across exceptional
+    parameters and algebraicity are not proved.
+  boundary: >-
+    REPAIR: theta is a Laurent/rational chart map, not a polynomial map; the
+    reverse geometric implication does not cover contracted charts; and the
+    cited quotient order divides the selected fibration pole order, not every
+    coordinate pole order absent another lemma. BGV adapters remain
+    author-level. Finite searches do not prove emptiness, factorization or a
+    source exclusion. No R1, BP22, Route-A, H_C or JC2 promotion follows.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/01-target-and-bridge.md
+  - research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/README.md
+  - research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/receipt.txt
+  - research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/review-independent-20260921-75bb5782/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/review-independent-20260921-75bb5782/independent_oracle.py
 
 - id: C_20260921_R1_SMOOTH_PRIME_CAP
   status: INDEPENDENT-PASS-WITH-SCOPE

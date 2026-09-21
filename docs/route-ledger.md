@@ -5695,6 +5695,17 @@ filling arithmetic excludes the complete coprime irreducible A1-normalized
 `I<=1` sector. Higher excess, reducible support, singular normalizers and
 special infinity remain outside.
 
+The incoming W16 one-prime chart continuation is retained as an AUTHOR
+chart result, not an exclusion. Fresh review passes the algebraic statement:
+in its stated cyclic chart, polynomiality of `F=Pi o theta^{-1}` already
+produces a Keller non-automorphism, so emptiness is JC2 on that class. The
+geometric summary needs repair: emptiness forces every actual `X union M_j`
+to be singular, but the reverse covers only non-contracted chart candidates.
+The local order-`e` deck transformation exists on the immersion locus, while
+extension and algebraicity are open; the quotient order is tied to the
+selected fibration pole order, not every coordinate pole order. Finite
+searches do not promote R1, BP22, Route A or H_C.
+
 ## R1 fold-inclusive chain audit, 21 September 2026
 
 Fresh Luna audit of `R1-fold-inclusive/` independently passes the fold
@@ -5804,3 +5815,16 @@ These sharpen the red producer rather than solve it. The live Route-A arrow
 is still global trace regularity, target descent, or annihilation of the
 explicit kernel class. No universal chart coverage or source exclusion is
 promoted.
+
+The subsequent TA control now passes independent review. For every `n>=2`,
+the finite free normalization `C[r^n,s^n] subset C[r,s]` has a genuine source
+coordinate translation with an integral slice and invariant companion whose
+normalized target trace is the polynomial Hamiltonian derivation
+`2n(U partial_U-V partial_V)`. It is not locally nilpotent, the original LND
+does not descend, and averaging its complete flow does not produce an
+additive action. The exact non-Keller defect is sharper than divergence:
+`E(Delta J/J)=0` but `E((r+s)Delta J/J)=n-1`. Thus Hamiltonian averaging and
+the unweighted defect trace are retired as sufficient descent mechanisms.
+This is a two-critical-prime non-Keller control, not a trace-regularity or
+source-exclusion theorem; a positive Route-A argument must use `J=kappa`
+pointwise.
