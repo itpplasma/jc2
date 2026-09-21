@@ -1,5 +1,5 @@
 metadata:
-  version: r40-live-20260921
+  version: r41-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
   coordinator_base: 4c4a229e94365df17a5810fc6cc68db30ef7fcd9
@@ -798,7 +798,6 @@ nodes:
   review: research/frontier-global-20260920/C/274-luna-review-reducible-generating-core.md
   depends_on:
   - C_20260921_REDUCIBLE_UNIBRANCH_SATURATION
-  - C_20260921_REDUCIBLE_JOINT_GENERATING_CORE
   - C_20260920_LOCAL_RETENTION_EULER
   - C_20260921_MISSING_BRANCH_SEPARATION
   statement: A complete nodal union of A1-normalized components cannot occur for mu>1 if one based smooth local group per component jointly generates the actual complement permutation image.
@@ -890,7 +889,7 @@ nodes:
   - C_20260921_MISSING_BRANCH_SEPARATION
   statement: Every noncoordinate complete disjoint pair whose actual nodal vanishing configuration is E8 is excluded as the nonproper divisor of a plane Keller map of generic degree mu>1.
   result: The uniform actual ADE adapter transfers the corrected E8 same-frame word system. Its F-leaf carrier argument gives both component meridian fixed sets size mu/2, while the original-source Euler ledger gives d0+d1=mu+1.
-  boundary: This is the actual E8 branch supplied by C250, not an abstract graph theorem or a universal disjoint-pair exclusion. The A_even branch remains open.
+  boundary: This is the actual E8 branch supplied by C250, not an abstract graph theorem or a universal disjoint-pair exclusion. A_even is closed separately by C/270--272.
   files:
   - research/frontier-global-20260920/C/253-uniform-ade-marked-source-adapter.md
   - research/frontier-global-20260920/C/254-luna-review-uniform-ade-source-adapter.md
@@ -898,6 +897,22 @@ nodes:
   - research/frontier-global-20260920/C/256-e8-ribbon-check.py
   - research/frontier-global-20260920/C/257-luna-final-e8-ribbon-support.md
   - research/frontier-global-20260920/C/261-luna-final-e8-source-composition.md
+
+- id: C_20260921_PAIRWISE_DISJOINT_REDUCIBLE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/276-luna-final-pairwise-disjoint-union.md
+  depends_on:
+  - C_20260921_COORDINATE_DISJOINT_UNION_EXCLUSION
+  - C_20260921_CONNECTED_DISJOINT_ADE_TEMPLATE
+  - C_20260921_UNIFORM_AEVEN_DISJOINT_PAIR_EXCLUSION
+  - C_20260921_UNIFORM_E6_DISJOINT_PAIR_EXCLUSION
+  - C_20260921_UNIFORM_E8_DISJOINT_PAIR_EXCLUSION
+  statement: No degree-mu>1 plane Keller map has a complete reduced nonproper divisor consisting of at least two pairwise-disjoint irreducible A1-normalized components.
+  result: Three or more components and the two-component coordinate alternative are killed by the reviewed coordinate-pencilled theorem. A noncoordinate pair is geometrically exhausted by one connected A_even, E6 or E8 configuration, each now excluded by its reviewed based source-Euler consumer.
+  boundary: Pairwise-disjoint reducible complete support only. A single irreducible curve, affine-intersecting unions, non-A1 normalizations, or a selected disjoint subunion inside a larger divisor are not covered.
+  files:
+  - research/frontier-global-20260920/C/275-pairwise-disjoint-union-exclusion.md
+  - research/frontier-global-20260920/C/276-luna-final-pairwise-disjoint-union.md
 
 - id: C_20260921_UNIFORM_E6_DISJOINT_PAIR_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -11245,6 +11260,8 @@ nodes:
   - C_20260921_MARKED_SPIDER_SUPPORT
   - C_20260921_NODAL_SPIDER_GEOMETRIC_PRODUCER
   - C_20260921_REDUCIBLE_UNIBRANCH_SATURATION
+  - C_20260921_REDUCIBLE_JOINT_GENERATING_CORE
+  - C_20260921_PAIRWISE_DISJOINT_REDUCIBLE_EXCLUSION
   statement: >-
     Exclude reducible complete divisors containing nongraph components by an
     actual source-action/generating-core construction or a simultaneous
@@ -11262,10 +11279,10 @@ nodes:
     naive deformation-to-separated-cores argument is unavailable. C188--190
     excludes the nodal common-coprime class under the strict finite-pair-
     intersection bound; the root-of-unity negative-margin control survives
-    that sufficient test. C191--199 and C201--202 now exclude complete
-    disjoint nodal (2,odd) pairs after fresh final composition review of the
-    corrected inverse-sign marking and actual Keller-source interface.
-    General nodal pairs remain open; the failed positive-sign packet is unused.
+    that sufficient test. C/275--276 now excludes EVERY complete pairwise-
+    disjoint reducible A1-normalized divisor, using the exhaustive coordinate
+    and connected-ADE alternatives. Only affine-intersecting nongraph unions
+    remain in this frontier; the failed positive-sign packet is unused.
   boundary: >-
     Abstract cyclicity of individual nongraph components does not construct
     jointly generating retained cores, and finite-good geometry alone does

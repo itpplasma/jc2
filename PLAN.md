@@ -581,8 +581,12 @@ generic infinity (C/145--146).
    A_(2N) configuration, including A2, by an all-N boundary-flag/Nielsen
    construction transported through the reviewed actual ADE adapter.
    The reviewed abstract C/212 spider consumer does not replace those words.
-   The final exhaustive coordinate/A-even/E6/E8 disjoint-union composition
-   is under fresh review.
+   C/275--276 now passes the final exhaustive composition. No degree-mu>1
+   Keller map can have a complete reduced nonproper divisor consisting of
+   two or more pairwise-disjoint A1-normalized components: h>=3 and the
+   coordinate pair alternative are killed by C/242; the noncoordinate pair
+   is exhausted by the reviewed A-even/E6/E8 consumers. Thus the live
+   reducible frontier is strictly INTERSECTING nongraph unions.
    C/242 independently closes the coordinate-pencil alternative and any
    COMPLETE union of at least three pairwise disjoint A1-normalized
    components. Thus this disjoint sector needs only a noncoordinate pair;
