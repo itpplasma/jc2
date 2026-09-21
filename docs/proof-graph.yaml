@@ -1,5 +1,5 @@
 metadata:
-  version: r39-live-20260921
+  version: r40-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
   coordinator_base: 4c4a229e94365df17a5810fc6cc68db30ef7fcd9
@@ -755,10 +755,28 @@ nodes:
   - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
   - C_20260921_EXPLICIT_E6_NODAL_PAIR_EXCLUSION
   - C_20260921_CONNECTED_DISJOINT_ADE_TEMPLATE
-  statement: Extend the reviewed explicit E6 common-frame producer to all actual connected ADE nodal pencil configurations, including E8 based words and the complete disjoint-pair source reduction.
-  boundary: The explicit quartic and general connected ADE geometric classification are reviewed at their scopes. Their combination does not itself supply the uniform based producer; actual ribbon identification, common collars, E8 words and source composition remain to be reviewed.
+  statement: Complete the source exclusion for the remaining A_(2N) and E8 branches of the reviewed connected ADE nodal-pair classification.
+  boundary: C/253--254 now reviews the uniform actual ribbon, affine-section and common-collar adapter and closes every actual E6 branch through the C/235--241 consumer. The A-even all-N consumer and the repaired E8 carrier/word consumer still require separate review and final composition.
   files:
   - research/frontier-global-20260920/C/211-marked-spider-support.md
+  - research/frontier-global-20260920/C/253-uniform-ade-marked-source-adapter.md
+  - research/frontier-global-20260920/C/254-luna-review-uniform-ade-source-adapter.md
+
+- id: C_20260921_UNIFORM_E6_DISJOINT_PAIR_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/254-luna-review-uniform-ade-source-adapter.md
+  depends_on:
+  - C_20260921_CONNECTED_DISJOINT_ADE_TEMPLATE
+  - C_20260921_EXPLICIT_E6_NODAL_PAIR_EXCLUSION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: Every noncoordinate complete disjoint pair whose actual nodal vanishing configuration is E6 is excluded as the nonproper divisor of a plane Keller map of generic degree mu>1.
+  result: Ribbon rigidity plus an affine section and simultaneous relative node collars transfer the explicit E6 common-face pairs and free-word table literally to every actual E6 pencil. The reviewed triangular support bound contradicts the original-source Euler identity.
+  boundary: The theorem concerns the E6 branch supplied by the reviewed connected-ADE classification. It does not close A_even, E8, intersecting unions, extra components or universal JC2 coverage.
+  files:
+  - research/frontier-global-20260920/C/253-uniform-ade-marked-source-adapter.md
+  - research/frontier-global-20260920/C/254-luna-review-uniform-ade-source-adapter.md
 
 - id: C_20260921_JET_INTERPOLATION_SCOPE
   status: INDEPENDENT-PASS-WITH-SCOPE

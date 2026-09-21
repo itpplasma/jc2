@@ -537,14 +537,16 @@ generic infinity (C/145--146).
    A_(2N), E6 or E8 configuration. The main proof uses marked semistable
    reduction, not guessed caps or finite-order homology. The alternate
    framed infinity-openbook construction is not a dependency of this chain.
-   C/235--241 closes the explicit nonhyperelliptic E6 quartic pair, including
-   the actual common-face meridians and triangular support/Euler composition.
-   The next task is uniform marking, not another spectral calculation:
-   Astra's all-ADE ribbon/section/collar adapter is frozen at author scope;
-   Sol's exact E8 ribbon words and carrier certificates are under review.
+   C/235--241 closes the explicit nonhyperelliptic E6 quartic pair. The
+   independently reviewed C/253--254 ADE ribbon/section/collar adapter now
+   transports the same literal common-face words and source-Euler consumer
+   to EVERY actual E6 configuration produced by C/250. Thus the E6 branch
+   of the disjoint-pair classification is closed uniformly. Sol's exact E8
+   ribbon words and carrier certificates are under repaired final review;
+   the A_(2N) chain still needs its own all-N based consumer.
    The reviewed abstract C/212 spider consumer does not replace those words.
-   No universal disjoint-pair SOURCE exclusion is promoted until the actual
-   marked configurations, source inputs and final composition are checked.
+   No universal disjoint-pair SOURCE exclusion is promoted until the A-even
+   and E8 consumers, source inputs and final composition are checked.
    C/242 independently closes the coordinate-pencil alternative and any
    COMPLETE union of at least three pairwise disjoint A1-normalized
    components. Thus this disjoint sector needs only a noncoordinate pair;
