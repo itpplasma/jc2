@@ -1,5 +1,5 @@
 metadata:
-  version: r36-live-20260921
+  version: r37-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
   coordinator_base: 4c4a229e94365df17a5810fc6cc68db30ef7fcd9
@@ -526,6 +526,51 @@ nodes:
   - research/frontier-global-20260920/C/221-luna-final-balanced-trigonal-composition.md
   - research/frontier-global-20260920/C/223-luna-balanced-trigonal-dependency-closure.md
 
+- id: C_20260921_ADJACENT_TRIGONAL_GEOMETRY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: C229 normal form and C231 Wronskian geometry
+  statement: For every m>=1, the degree-(3,3m+2) two-finite-cusp stratum with types A_(2m) and A_(2m+2) has one polynomial-target normal form; its other finite singularities are exactly m ordinary nodes and its middle real normalization interval is node-free.
+  result: Repeated differentiation with respect to p reduces to the quadratic seed (t-1)^2. The squared branch-difference Wronskian is a rational polynomial whose endpoint zero orders exhaust its degree; this excludes tangencies and triples uniformly. A real ratio argument proves the corridor.
+  boundary: This is not arbitrary asymmetric cusp coverage. Canonical geometry and target automorphism do not by themselves exclude a component of a larger nonproper divisor.
+  files:
+  - research/frontier-global-20260920/C/228-adjacent-trigonal-normal-form.md
+  - research/frontier-global-20260920/C/229-luna-review-adjacent-trigonal-normal-form.md
+  - research/frontier-global-20260920/C/230-adjacent-trigonal-wronskian.md
+  - research/frontier-global-20260920/C/231-luna-review-adjacent-trigonal-wronskian.md
+
+- id: C_20260921_ADJACENT_TRIGONAL_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/233-luna-final-adjacent-trigonal-composition.md
+  depends_on:
+  - C_20260921_ADJACENT_TRIGONAL_GEOMETRY
+  - C_20260921_REAL_TRIGONAL_CORRIDOR
+  statement: Exclude the entire degree-(3,3m+2), A_(2m)+A_(2m+2) stratum as the complete irreducible nonproper divisor of a Keller map of degree mu>1, for every m>=1.
+  result: Both geometric inputs and the same-source complex-to-real transport pass separate review; C233 closes their faithful application to the reviewed real-corridor source consumer for every m>=1.
+  boundary: Does not cover arbitrary unequal cusp orders or additional nonproper components. Universal coverage remains open.
+  files:
+  - research/frontier-global-20260920/C/232-adjacent-trigonal-source-composition.md
+  - research/frontier-global-20260920/C/233-luna-final-adjacent-trigonal-composition.md
+
+- id: C_20260921_RANK_TWO_SATURATION_REPAIR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/226-luna-review-rank-two-saturation.md
+  statement: A rank-two polynomial module containing constants and a non-shear direction of degree below s admits a generator m of degree below s after saturation, but m need not belong to the original direction space.
+  result: The exact p=t^3-t example refutes the unqualified direction-generator inference in torsion/39. The repaired PID argument retains the lower-degree representation without claiming m preserves the original jets.
+  boundary: This is an abstract polynomial-module control and repair, not a geometric jet-stratum counterexample or a universal nonabelian-curve classification. Nonconstant vertical filling is not a polynomial automorphism and needs its own source adapter.
+  files:
+  - research/frontier-global-20260920/C/225-rank-two-saturation-repair.md
+  - research/frontier-global-20260920/C/226-luna-review-rank-two-saturation.md
+
+- id: C_20260921_RIGIDITY_WEIGHT_SCOPE
+  status: REVIEWED-REPAIR-REQUIRED
+  review: research/frontier-global-20260920/C/227-luna-review-rigidity-weight-scope.md
+  statement: Under literal maximal rigidity, jet weight D is at least s-1; equality forces h=A(p), with local weights multiplied by the ramification index of p.
+  result: The core h,th contradiction passes. The review rejects automatic shear invariance for arbitrary raw jets and equal raw multiplicities over ramified fibres; template and nonabelian-to-rigidity claims are not discharged.
+  boundary: No universal finite-template classification or source-to-rigidity theorem follows from this lower bound.
+  files:
+  - research/unblock-round-20260920/torsion/38-rigidity-weight-theorem.md
+  - research/frontier-global-20260920/C/227-luna-review-rigidity-weight-scope.md
+
 - id: C_20260921_PARITY_SPECTRAL_TEMPLATE_REDUCTION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/222-luna-review-parity-spectral-template.md
@@ -537,13 +582,24 @@ nodes:
   - research/frontier-global-20260920/C/222-luna-review-parity-spectral-template.md
 
 - id: C_20260921_NODAL_CYCLE_INTEGRAL_BASIS
-  status: AUTHOR-PROOF
-  review: pending
-  statement: For a connected polynomial regular fibre whose first Betti number equals the total number of selected finite nodes, the transported node cores form an integral homology basis by vanishing-cycle direct-summand saturation.
-  result: The proposed Neumann--Norbury import supplies the parity input for the two-nodal-fibre pencil under its separately assumed genus and puncture calculation, without asserting trivial infinity monodromy.
-  boundary: Primary-import applicability and saturation require fresh review. C211 sections 2--3 remain author scope; C212 reviews only section 6. No geometric spectral bound, connectedness or marked-source producer follows here.
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/224-luna-review-integral-vanishing-cycle-basis.md
+  statement: For a connected polynomial regular fibre and selected reduced fibres with isolated finite ordinary nodes, equality of the first Betti number with the total selected node count makes the transported node cores an integral homology basis.
+  result: Neumann--Norbury Theorems 2.2--2.3 give a direct summand; rank equality kills its free complement even with infinity pieces. This supplies the parity input under the separate genus and puncture calculation and repairs the prior exhaustion objection to that input.
+  boundary: The review clarifies the isolated-finite-singularity scope and the printed vanishing-subgroup notation. C211 sections 2--3 remain author scope; C212 reviews only section 6. No geometric spectral bound, full monodromy identification, connectedness or marked-source producer follows here.
   files:
   - research/frontier-parallel-20260921/UNIFORM/parity-spectral/03-integral-vanishing-cycle-basis.md
+  - research/frontier-global-20260920/C/224-luna-review-integral-vanishing-cycle-basis.md
+
+- id: C_20260921_DISJOINT_PAIR_FULL_MONODROMY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/234-luna-review-full-nodal-monodromy.md
+  statement: Two disjoint irreducible A1-normalized plane curves lie in a common pencil which is either a coordinate pencil or has exactly two rational nodal fibres; all finite values are regular at infinity and the large-base-circle punctured monodromy is the product of their two positive nodal multitwists.
+  result: The elementary all-fibre irreducibility argument supplies Assi's hypotheses. Constant leading discriminant coefficient gives a compact-uniform end trivialization; the finite nodes exhaust the critical values. The review supplies the projective-normalization and fixed-puncture clarifications.
+  boundary: This identifies actual nodal monodromy, not a geometric spectral bound or its source forcing. Infinity knot identification, zero entropy, component connectedness and exact based marking remain separate obligations.
+  files:
+  - research/frontier-parallel-20260921/UNIFORM/parity-spectral/05-discriminant-regularity-and-full-monodromy.md
+  - research/frontier-global-20260920/C/234-luna-review-full-nodal-monodromy.md
 
 - id: C_20260921_NODAL_SPIDER_GEOMETRIC_PRODUCER
   status: OPEN
@@ -10793,6 +10849,7 @@ nodes:
   - C_20260921_TWO_A4_SEPTIC_EXCLUSION
   - C_20260921_CUSP_A4_QUINTIC_EXCLUSION
   - C_20260921_BALANCED_TRIGONAL_EXCLUSION
+  - C_20260921_ADJACENT_TRIGONAL_EXCLUSION
   statement: >-
     Exclude every remaining primitive irreducible component with higher,
     multiple or otherwise nonstandard nonordinary intrinsic singularities,

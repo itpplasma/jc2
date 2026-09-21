@@ -458,6 +458,20 @@ generic infinity (C/145--146).
    Stop enumerating this
    balanced template. Higher asymmetric and nontrigonal configurations
    remain outside the theorem; no universal degree bound follows.
+   C/228--231 independently passes the adjacent asymmetric (3,3m+2),
+   A_(2m)+A_(2m+2) geometry by uniform Wronskian degree saturation and a
+   real ratio argument; C/232--233 now closes its actual complete-divisor
+   source composition for every m>=1 and mu>1. This includes (3,8)
+   A4+A6, but not the different A2+A8 configuration.
+   C/225--226 repairs torsion/39's module-generator inference: a saturated
+   low-degree generator exists but need not lie in L0. C/227 passes only
+   the core weight bound in /38 under literal rigidity; ramified equality
+   weights and automatic shear-invariance claims require correction.
+   Fable keeps the general pair/triple structure; the fresh torsion/40
+   review passes only the fixed-degree, fixed-infinity exact-profile scope
+   (scratch report pending integration). Codex/Sol now test a real-trigonal
+   node-crossing transport lemma to remove the node-free middle corridor;
+   this is under independent review, not yet an exclusion theorem.
 
 2. **Special-infinity / nonordinary m'>1 — Fable primary, Codex bounded
    source-side assists.** C/145--146 closes the ordinary birational generic-
@@ -504,11 +518,20 @@ generic infinity (C/145--146).
    treating their two multitwists as the full monodromy. Filling and
    exact based node words remain separate requirements; no universal
    nodal-pair classification is promoted.
-   The incoming parity-spectral/03 offers a sharper AUTHOR basis adapter:
+   The parity-spectral/03 basis adapter now passes C/224 review:
    selected finite node cores are a direct summand, and equality of total
    node count with b1 forces integral saturation without assuming no
-   infinity contribution. Fresh Luna checks its exact Neumann--Norbury
-   imports; even if it passes, the geometric spectral/marking gap remains.
+   infinity contribution. The exact Neumann--Norbury imports apply to
+   selected reduced fibres with isolated finite singularities. This closes
+   the integral-basis objection, not the geometric spectral/marking gap.
+   C/234 now independently passes parity-spectral/05: Assi's one-place
+   pencil theorem and the discriminant root bound give genuine uniform
+   end triviality and the FULL finite nodal multitwist product. The next
+   spectral producer (Astra) identifies this with actual infinity-knot
+   monodromy and proves the geometric zero-entropy/radius bound. The E6
+   common-face marking has a separate collar-whisker repair that passed
+   fresh review in scratch, pending canonical composition and integration;
+   its algebraic support proof alone is not geometric certification.
 4. **Universal T1/T2/T3 gluing residual — independent T123 lane.**
    T123/01--04 give author Seifert twisting, lifted-cover, retained-deck and
    simultaneous boundary/Euler obstructions; C/126 independently supplies
