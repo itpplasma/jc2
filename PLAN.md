@@ -54,6 +54,19 @@ of the new algebra and application is assigned before promotion. At
 unreviewed, and even after it the case `e=1,n_y=0` survives. Do not report the
 second member excluded.
 
+Astra's repair packet `INFINITY-CORE/braid-growth-4a1f75f3/` replaces the
+failed label-only step by marked ambient continuation. At author level it
+proves a conditional exclusion outside the roots of the explicit squarefree
+degree-13 polynomial `Pi(delta)` in its handoff: there the curve has ten
+nodes, two selected A2 cusps, a smooth selected central point, and one
+infinity branch of type `(3,17)` meeting the infinity line with multiplicity
+nine. The application still depends on the unreviewed restricted seed at
+`delta=-1` and on fresh review of the profile-to-marked-tube adapter. The new
+wall `delta=45/64` has two A4 endpoint germs, remains eligible for C/300, and
+is a continuation wall rather than evidence against exclusion. AB4 remains
+OPEN; the current family residual is thirteen explicit parameters only at
+conditional author scope.
+
 Exact author replay: the new checker passes 47/47 assertions under Python
 3.13.5 / SymPy 1.14.0; its GitHub contents are byte-identical to the replayed
 7255-byte checker (SHA-256
@@ -167,6 +180,12 @@ These are authoring/review assignments, with no promotion. Existing Fable
 and independent T123 assignments and shared script edits remain owned by
 their current authors. Codex coordinates the source dossier and subsequent
 Luna technical development of any surviving Astra mechanism.
+
+Astra has returned the frozen `braid-growth-4a1f75f3/` candidate with patch
+digest `4bb1ef25d883ca402ddcbab99e3480163f84c50aac5f012b267b610e2b10ffd0`.
+Assign fresh Luna reconstruction separately to its based quotient theorem,
+finite/infinity profile, marked-isotopy/tube transport, and original
+restricted seed. Do not merge these scopes into an AB4 review.
 
 Next available research capacity goes to U21-10: derive a cycle-leakage
 bound from the conjunction of actual complement relations, local source

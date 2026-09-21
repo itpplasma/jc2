@@ -64,7 +64,8 @@ until their marked local hypotheses are checked.
 
 ### U21-03. Inductive subgroup growth with controlled conjugation
 
-**Status: main geometric discovery target.** For acquired H and next local
+**Status: Astra produced a conditional cofinite family theorem; universal
+growth remains open.** For acquired H and next local
 group K, g in H N_G(K) implies <H,gKg^-1>=<H,K>. Produce an ordering of
 actual cores for which every connector correction has this membership,
 retaining full braid words and proving certificates from actual local
@@ -72,6 +73,14 @@ relations. Crossings through unacquired branches create dependencies.
 The finite induction ends when each attachment acquires new punctures;
 the open theorem is why an admissible source cannot get stuck. Consumers:
 C/267, C/284--285 and the union budgets. Wrong-frame controls are mandatory.
+
+The developed `braid-growth-4a1f75f3/` packet proves that actual base-loop
+braids die on the global van Kampen quotient while arbitrary pure braids may
+change generation. Its marked-continuation repair is conditional on an
+author-level seed and excludes all but thirteen explicit parameters in the
+literal six-sheet family at author scope. It does not establish the requested
+ordering theorem for arbitrary curves or handle specialization at the thirteen
+walls. The new `45/64` A4 wall is an exact reopening control.
 
 ### U21-04. Regional groups for cyclic attachment dependencies
 

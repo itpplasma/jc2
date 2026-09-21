@@ -363,3 +363,25 @@ weaker genus-one/genus-two one-place period exclusion. The reviewed period
 condition should instead be tested on positive-genus fibres with at least two
 places at infinity, where its 2g projective-period coordinates may add
 information not already covered by the classical one-place theory.
+
+## Marked-continuation imports (21 September 2026)
+
+Three primary sources were read at statement level for the author packet
+`INFINITY-CORE/braid-growth-4a1f75f3/`. Campillo, Greuel and Lossen,
+*Equisingular Calculations for Plane Curve Singularities*,
+arXiv:math/0511407v2, Section 1, pp. 1--2, states the equivalence between
+equisingularity, constant embedded topological type, constant branch Puiseux
+pairs and constant pairwise intersection multiplicities for a flat family of
+reduced plane curve germs with section. Mather, *Notes on Topological
+Stability* (July 1970), Propositions 7.1 and 11.1, supplies compatible control
+data for a submersion and local triviality of a proper stratified submersion.
+Helmer and Nanda, *Conormal Spaces and Whitney Stratifications*, Found.
+Comput. Math. 23 (2023), 1745--1780, DOI
+`10.1007/s10208-022-09574-8`, Theorem 6.2, supplies a terminating
+flag-subordinate projective Whitney stratification construction.
+
+These are classical imported interfaces. Their hypotheses and the gluing from
+local equisingularity to the complete marked projective pair and normal-tube
+connector diagram remain part of the new author argument and require fresh
+review. None of the cited results proves the six-sheet source exclusion,
+AB4, universal special infinity, or JC2.
