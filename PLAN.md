@@ -419,14 +419,13 @@ integration responsibility.
    isomorphism directly, bypassing its peripheral-product claim. C/144
    identifies a false constant-leading/no-escape step in torsion/32 section 8;
    do not consume that peripheral proof as written.
-   **Depth assignment:** The ordinary vertical-translate task is closed at
-   the scope below. Codex owns the different-shape marked-core transport
-   and its first-E6 extension; fresh Luna reviews are active. Astra owns
-   the conditional local Euler correction at nonordinary mutual contacts,
-   assuming actual generating cores, not a new component classification.
-   Sol supplies the conditional cyclic/braid-core extension; its geometric
-   construction remains separate. These tasks do not edit Fable's torsion files
-   or duplicate the T123 source-end programme.
+   **Depth assignment:** Ordinary graph-dual unions n_i>=4 are now closed
+   at arbitrary finite mutual-contact scope by C/168--176 below. Do not
+   keep seeking mixed-kernel triviality for that class. Codex/Astra extends
+   the actual source composition to exact first-E6 component mixtures;
+   Sol's explicit B3 cubic-core adapter is in fresh repair review. The
+   cyclic-core construction remains separate. These bounded tasks do not
+   edit Fable's torsion files or duplicate the T123 source-end programme.
    C/147--148 now exclude the GENERIC maximal-intersection ordinary
    graph-dual union locus, using the repaired literal product and total
    kernel theorem. No peripheral-product claim is consumed. The genuinely
@@ -444,10 +443,15 @@ integration responsibility.
    C/164--165 prove the conditional nonpositive correction for arbitrary
    mutual contacts, and C/166--167 allow actual marked cyclic nodal cores
    and a conditional B3 edge. Neither constructs its remaining geometry.
-   **Next live bridge, Codex/Astra:** carry actual monodromy and retained
-   systems through a branch-preserving separation of degenerate mutual
-   contacts; use the original source Euler ledger, not a fictitious generic
-   Keller source. Fable retains higher component/special-infinity geometry.
+   C/168--176 now close that finite-contact bridge for ordinary graph-dual
+   components n_i>=4, also with arbitrary nonzero leading coefficients.
+   The exact local branch-product action, repaired longitude invariance,
+   compatible exterior/collar geometry and final composition independently
+   pass. Tangencies, multiple points and intrinsic node/cusp collisions are
+   allowed. Euler remains on the original source; no generic Keller source
+   or global product is asserted. Higher intrinsic/non-graph-dual components
+   and special infinity remain open. Fable owns that broader coverage;
+   Codex owns the explicitly bounded E6/B3 union extensions above.
 3. **First E6 degeneration, Codex/Sol/Astra.** C/104--112 supply reviewed
    degree-five source/ZVK applicability, actual peripheral paths and root
    words, and the local-cluster retained Euler identity `1=T-C_E`.

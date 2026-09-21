@@ -257,6 +257,53 @@ nodes:
   - research/frontier-global-20260920/C/166-cyclic-braid-generating-cores.md
   - research/frontier-global-20260920/C/167-luna-review-cyclic-braid-cores.md
 
+- id: C_20260921_BRANCH_PRODUCT_RETAINED_TRANSPORT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/169-luna-review-branch-product-local.md
+  depends_on:
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: Under the actual source interfaces, the local action factors through the product of individual analytic-branch knot groups and its retained sets have the peripheral invariance needed for branch-preserving perturbation.
+  result: Cross branch-normal commutators are the exact deletion kernel. The repaired own-longitude argument uses finite-normalization prime continuation. With marked exterior/collar diagrams the global action image and intrinsic retained tests are preserved.
+  boundary: No global product decomposition or generic Keller source is asserted. C170 reviews unchanged global sections of the earlier packet; C169 supplies the repaired local premise at the exact v2 hash. Geometry is supplied separately.
+  files:
+  - research/frontier-global-20260920/C/168-branch-product-action-retention.md
+  - research/frontier-global-20260920/C/169-luna-review-branch-product-local.md
+  - research/frontier-global-20260920/C/170-luna-review-branch-product-global.md
+
+- id: C_20260921_NONMONIC_GRAPH_DUAL_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/176-luna-review-nonmonic-adapter.md
+  depends_on:
+  - C_20260921_ARBITRARY_ORDINARY_GRAPH_DUAL_UNIONS
+  statement: Fixed graph-dual component polynomials may have arbitrary nonzero leading coefficients in the separated-core, fixed-shape infinity and mutual-perturbation geometry adapters.
+  result: Individual dilations transfer witnesses only; the union stays in common coordinates. Equal degrees with unequal leading coefficients have infinity contact n and finite pair length n^2-n.
+  boundary: Not a simultaneous componentwise target change, geometric classification, or independent source Euler theorem.
+  files:
+  - research/frontier-global-20260920/C/175-nonmonic-graph-dual-adapter.md
+  - research/frontier-global-20260920/C/176-luna-review-nonmonic-adapter.md
+
+- id: C_20260921_ALL_FINITE_CONTACT_ORDINARY_UNIONS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/174-luna-final-arbitrary-contact-unions.md
+  depends_on:
+  - C_20260921_BRANCH_PRODUCT_RETAINED_TRANSPORT
+  - C_20260921_ARBITRARY_ORDINARY_GRAPH_DUAL_UNIONS
+  - C_20260921_NONORDINARY_MUTUAL_EULER
+  - C_20260921_NONMONIC_GRAPH_DUAL_ADAPTER
+  statement: A finite union of distinct ordinary graph-dual components with graph-polynomial degrees n_i>=4 cannot be the complete nonproper divisor of a nontrivial plane Keller map, allowing arbitrary finite mutual tangencies, multiple points and intrinsic node/cusp collisions, and arbitrary nonzero leading coefficients.
+  result: A small vertical perturbation supplies compatible exterior/collar and individual-branch pairs. Transport only the action and retained systems, use generic representation-level cores, and evaluate Euler entirely on the original source. C174 separately verifies the nonmonic corollary.
+  boundary: Uses the actual C31/C126 finite-normalization/full-boundary/no-isolated-omission interfaces. Not a generic source realization or a full-pair isotopy through degeneration. Higher intrinsic singularities, non-graph-dual components, n=3 union geometry and unrestricted source coverage remain outside this node.
+  files:
+  - research/frontier-global-20260920/C/168-branch-product-action-retention.md
+  - research/frontier-global-20260920/C/169-luna-review-branch-product-local.md
+  - research/frontier-global-20260920/C/170-luna-review-branch-product-global.md
+  - research/frontier-global-20260920/C/171-mutual-contact-perturbation-geometry.md
+  - research/frontier-global-20260920/C/172-luna-review-mutual-perturbation-geometry.md
+  - research/frontier-global-20260920/C/173-arbitrary-contact-ordinary-unions.md
+  - research/frontier-global-20260920/C/174-luna-final-arbitrary-contact-unions.md
+  - research/frontier-global-20260920/C/175-nonmonic-graph-dual-adapter.md
+  - research/frontier-global-20260920/C/176-luna-review-nonmonic-adapter.md
+
 - id: FRONTEND
   status: OPEN
   statement: Construct the arbitrary-input preparation/coverage needed by the legacy marked-corner route.
@@ -10454,6 +10501,11 @@ nodes:
     use generating cores and source Euler, not the refuted marked product.
     C/164--167 supply reviewed conditional nonordinary-contact and mixed
     cyclic/braid-core Euler consumers; their missing geometry is not promoted.
+    C/168--176 now discharge the contact-perturbation geometry and retained
+    transport for ordinary graph-dual components n_i>=4, excluding unions
+    with arbitrary finite mutual contacts and arbitrary nonzero leading
+    coefficients. Original source Euler is never replaced by a generic
+    source; higher intrinsic component coverage remains open.
     The reducible product-union Euler consumer C/87--95
     and first-E6 punctured-support consumer C/92--97 are independently passed
     conditional contradictions; C/100--101 also close the degree-five E6
@@ -10470,9 +10522,9 @@ nodes:
     automatically descend to fixed-p slices. These are not universal exclusions.
     T123/04 adds author deck-divisibility and joint boundary Euler tests.
   boundary: >-
-    The root remains OPEN. The live geometry gaps include actual marked
-    monodromy/retention transport across degenerate mutual contacts and
-    reducible geometry outside the reviewed graph-dual classes; higher
+    The root remains OPEN. The live geometry gaps include higher intrinsic
+    component degenerations and reducible geometry outside the reviewed
+    ordinary graph-dual classes, including pending E6/B3 union extensions; higher
     or multiple E6 and other nonordinary degenerations; the unreviewed
     universal-space/member bridges and degenerate Sigma-loci; arbitrary
     nonlinear singularity strata; special-infinity/nonordinary m'>1 cases;
@@ -10566,17 +10618,15 @@ nodes:
   - research/unblock-round-20260920/torsion/26-generic-member-identification-for-linear-strata.md
 
 - id: C_20260921_REDUCIBLE_MIXED_BRAID_KERNEL
-  status: OPEN
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/174-luna-final-arbitrary-contact-unions.md
   lane: UNBLOCK-TOPO
   depends_on:
-  - C_20260921_PRODUCT_UNION_EULER_CONSUMER
+  - C_20260921_ALL_FINITE_CONTACT_ORDINARY_UNIONS
   statement: >-
-    Replace the false marked product decomposition for ordinary reducible
-    graph-dual unions by an actual-source theorem controlling the mixed-braid
-    kernel strongly enough to transport retained labels and activate the
-    reviewed product-union Euler contradiction, or derive a direct mixed-braid
-    Euler contradiction without factorization.
+    Derive a direct actual-source Euler contradiction for finite unions of
+    ordinary graph-dual components of graph-polynomial degrees at least four,
+    without assuming the false marked product or trivial mixed kernel.
   result: >-
     C/98 independently passes simultaneous tuple-root surjectivity and the
     full peripheral image in the product quotient.  C/99 independently passes
@@ -10596,13 +10646,19 @@ nodes:
     and degrees with ordinary finite mutual nodes and no collisions.
     The C/164--165 original-source correction is nonpositive even at
     arbitrary finite mutual contacts, conditional on actual marked cores.
+    C/168--176 now discharge the ordinary-component finite-contact bridge:
+    local action and retained-system transport, compatible exterior geometry,
+    and representation-level cores give a direct original-source Euler
+    contradiction. Arbitrary nonzero leading coefficients are covered.
   boundary: >-
     A surjective tuple root map is not an injective marked product and actual
     source monodromy cannot be pushed through the quotient without a new
     factorization/kernel theorem. C/87--95 remains a valid conditional
     consumer; the later generating-core route independently excludes its
-    stated union classes without that premise. Degenerate-contact source
-    transport and geometry outside these classes remain OPEN.
+    stated union classes without that premise. The ordinary n_i>=4
+    mixed-kernel target is closed by bypass, not by proving kernel triviality.
+    Higher intrinsic component degenerations, n=3 union geometry and
+    non-graph-dual reducible geometry remain outside this scoped closure.
   files:
   - research/frontier-global-20260920/C/87-reducible-product-euler.md
   - research/frontier-global-20260920/C/95-luna-review-product-euler-repaired.md
@@ -10611,6 +10667,8 @@ nodes:
   - research/frontier-global-20260920/C/140-tuple-root-kernel-transitivity.md
   - research/frontier-global-20260920/C/141-luna-review-tuple-root-kernel.md
   - research/frontier-global-20260920/C/144-luna-review-union-peripheral-transport.md
+  - research/frontier-global-20260920/C/173-arbitrary-contact-ordinary-unions.md
+  - research/frontier-global-20260920/C/174-luna-final-arbitrary-contact-unions.md
 
 - id: C_20260921_FIRST_E6_GEOMETRIC_ADAPTER
   status: INDEPENDENT-PASS-WITH-SCOPE

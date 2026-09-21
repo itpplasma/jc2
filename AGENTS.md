@@ -74,10 +74,11 @@ Current division within the primary route:
   packets pending fresh Luna review; they strengthen T3 and compute lifted
   Seifert invariants but do not replace the primary Euler/support route or
   certify JC2.
-- Current bounded Codex cross-lane intake: source monodromy and retained
-  transport across degenerate mutual contacts, following the reviewed
-  different-shape/first-E6 ordinary-union and conditional local-Euler results
-  C/156--167. Cyclic-core/B3 geometry is a separate conditional extension.
+- Current bounded Codex cross-lane intake: exact first-E6 mixtures at
+  arbitrary mutual contacts and the B3 cubic-core extension. C/168--176
+  now close the ordinary graph-dual n_i>=4 mutual-contact problem through
+  action/retention transport, not source transport or kernel triviality.
+  Cyclic-core union geometry remains a separate conditional extension.
   Fable retains higher
   component singularities and special-infinity classification; T123 retains
   end geometry. The local-contact task consumes T123's branch separation
