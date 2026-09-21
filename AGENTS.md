@@ -75,7 +75,9 @@ Current division within the primary route:
   Seifert invariants but do not replace the primary Euler/support route or
   certify JC2.
 - Current bounded Codex cross-lane intake: exact first-E6 mixtures at
-  arbitrary mutual contacts and the B3 cubic-core extension. C/168--176
+  arbitrary mutual contacts and a source-action adapter across nongraph
+  cyclic infinity-contact walls. C/177--180 close the cubic-inclusive
+  ordinary n_i>=3 extension at reviewed paper-proof scope. C/168--176
   now close the ordinary graph-dual n_i>=4 mutual-contact problem through
   action/retention transport, not source transport or kernel triviality.
   Cyclic-core union geometry remains a separate conditional extension.

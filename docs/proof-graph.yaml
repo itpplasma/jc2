@@ -304,6 +304,31 @@ nodes:
   - research/frontier-global-20260920/C/175-nonmonic-graph-dual-adapter.md
   - research/frontier-global-20260920/C/176-luna-review-nonmonic-adapter.md
 
+- id: C_20260921_CUBIC_MARKED_CORE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/178-luna-review-cubic-core.md
+  depends_on:
+  - C_20260920_LOCAL_RETENTION_EULER
+  statement: The literal centered-cubic discriminant has a marked B3 core with actual peripheral image equal to the half-twist centralizer and compatible retained cusp pair tests.
+  result: The rotating-root longitude is the full twist; actual prime continuation preserves the retained labels. The one-analytic-branch cusp formula uses C31/C67, not a two-branch interpretation of C126.
+  boundary: Classical braid configuration-space and PSL2(Z) facts remain imports despite C177's overly broad no-external-theorem wording. The adapter alone does not construct arbitrary union geometry.
+  files:
+  - research/frontier-global-20260920/C/177-cubic-marked-core-adapter.md
+  - research/frontier-global-20260920/C/178-luna-review-cubic-core.md
+
+- id: C_20260921_CUBIC_INCLUSIVE_ORDINARY_UNIONS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/180-luna-final-cubic-inclusive-unions.md
+  depends_on:
+  - C_20260921_ALL_FINITE_CONTACT_ORDINARY_UNIONS
+  - C_20260921_CUBIC_MARKED_CORE
+  statement: The ordinary graph-dual union exclusion extends to degrees n_i>=3, with arbitrary nonzero leading coefficients and arbitrary finite mutual contacts, under the actual source interfaces.
+  result: Degree-three compact-core and infinity geometry use the same marked witnesses. Its intrinsic Euler term is the pair-test intersection; at a mutual cusp it remains a component test, not the full source fibre. The original-source Euler contradiction follows from jointly generating images.
+  boundary: No higher intrinsic or nongraph component coverage, generic source realization, global product, or unrestricted JC2 conclusion. This is reviewed paper-proof composition, not a Lean theorem.
+  files:
+  - research/frontier-global-20260920/C/179-cubic-inclusive-ordinary-unions.md
+  - research/frontier-global-20260920/C/180-luna-final-cubic-inclusive-unions.md
+
 - id: FRONTEND
   status: OPEN
   statement: Construct the arbitrary-input preparation/coverage needed by the legacy marked-corner route.
@@ -10505,7 +10530,9 @@ nodes:
     transport for ordinary graph-dual components n_i>=4, excluding unions
     with arbitrary finite mutual contacts and arbitrary nonzero leading
     coefficients. Original source Euler is never replaced by a generic
-    source; higher intrinsic component coverage remains open.
+    source; higher intrinsic component coverage remains open. C/177--180
+    extend this union theorem to n_i>=3 with the reviewed literal cubic
+    core and its one-branch cusp test.
     The reducible product-union Euler consumer C/87--95
     and first-E6 punctured-support consumer C/92--97 are independently passed
     conditional contradictions; C/100--101 also close the degree-five E6
@@ -10524,7 +10551,7 @@ nodes:
   boundary: >-
     The root remains OPEN. The live geometry gaps include higher intrinsic
     component degenerations and reducible geometry outside the reviewed
-    ordinary graph-dual classes, including pending E6/B3 union extensions; higher
+    ordinary graph-dual classes, including the pending E6 union extension; higher
     or multiple E6 and other nonordinary degenerations; the unreviewed
     universal-space/member bridges and degenerate Sigma-loci; arbitrary
     nonlinear singularity strata; special-infinity/nonordinary m'>1 cases;

@@ -423,8 +423,14 @@ integration responsibility.
    at arbitrary finite mutual-contact scope by C/168--176 below. Do not
    keep seeking mixed-kernel triviality for that class. Codex/Astra extends
    the actual source composition to exact first-E6 component mixtures;
-   Sol's explicit B3 cubic-core adapter is in fresh repair review. The
-   cyclic-core construction remains separate. These bounded tasks do not
+   C/177--180 now close the cubic-inclusive n_i>=3 extension after fresh
+   adapter and composition reviews. The
+   cyclic-core construction remains separate. While those packets receive
+   independent review, Codex/Astra tests a bounded source-action adapter
+   across the nongraph (3,5) infinity-contact wall: construct cyclic core
+   actions without assuming a constant infinity tree or a global product.
+   The exact two-component control is in independent Luna review; it is
+   not a Keller counterexample. These bounded tasks do not
    edit Fable's torsion files or duplicate the T123 source-end programme.
    C/147--148 now exclude the GENERIC maximal-intersection ordinary
    graph-dual union locus, using the repaired literal product and total
@@ -451,7 +457,10 @@ integration responsibility.
    allowed. Euler remains on the original source; no generic Keller source
    or global product is asserted. Higher intrinsic/non-graph-dual components
    and special infinity remain open. Fable owns that broader coverage;
-   Codex owns the explicitly bounded E6/B3 union extensions above.
+   Codex owns the pending E6 union extension and bounded cyclic-infinity
+   source-action task above. C/177--180 extend the ordinary union theorem
+   to n_i>=3: the cubic contributes its cusp pair test without requiring
+   an intrinsic node. At collisions this is not the full source fibre.
 3. **First E6 degeneration, Codex/Sol/Astra.** C/104--112 supply reviewed
    degree-five source/ZVK applicability, actual peripheral paths and root
    words, and the local-cluster retained Euler identity `1=T-C_E`.
