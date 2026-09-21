@@ -72,6 +72,18 @@ H_C, or rule out the interior-critical-divisor mechanism behind Route-A trace
 poles. Target-only divisor profiles, independently rewhiskered loops, model
 covers and deformations with a changed source do not meet this contract.
 
+### BP22-09. Synchronize a first-trace pole, then attack regularity
+
+**Status: detector INDEPENDENT-PASS-WITH-SCOPE; source implication OPEN.**
+The reviewed AP/AG construction handles arbitrary residue degrees and tied
+dominant factors and chooses one legal polynomial source coordinate `W` whose
+total first trace has a pole on every actual nonproper component. This removes
+the need to guess one fixed coordinate or exponent component by component.
+The discovery target is now the reverse Keller-specific arrow: force
+`Tr(W)` to extend regularly, or use the global source to contradict its
+nonzero leading residue. Repeating moment grids or treating the detector as
+regularity would not advance the route.
+
 ## BP21: big-picture synthesis
 
 Requested by the user after the three-producer proof-map discussion. Author: GPT-6 Astra Pro. Mathematical source pin: `ea118a912e1cfb950374ce3def51fba4cc0391b9`; synchronization through `06e42a33dcd38858ff3f054d47b4438d03ccf8e4`.

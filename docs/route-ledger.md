@@ -5646,3 +5646,19 @@ all-index target residue functional whose first nonzero moment is
 boundary/scalar/product-formula shortcuts and every fixed moment cutoff; the
 live producer must exploit the actual Keller absence of that interior
 critical divisor.
+
+Fresh audit `research/route-A-20260921/review-shear-first-trace-current/`
+passes the AP arbitrary-prime resonant detector and simple-pole source shear,
+and the AG fixed-grid, generic-coordinate and synchronized-first-trace
+theorems. For the actual finite normalization with finitely many nonproper
+components, one determinant-one triangular source change produces a single
+source-dependent coordinate `W` whose total trace has a pole on every such
+component. Residue extensions, tied dominant factors and retained factors are
+included in the total-trace calculation.
+
+This is a detector, not the missing regularity theorem. The exact remaining
+arrow is to derive from whole-plane Keller data and absence of interior
+critical divisors that `Tr(W)` is regular, or otherwise contradict its
+nonzero leading residue. The coordinate depends on the actual valuation
+passport; no fixed-frame or uniform-exponent claim is made, and no new source
+sector is excluded by the detector alone.
