@@ -239,3 +239,29 @@ Hence: S1--S5 + H_A + H_B + H_C => `mu=1` => (H) => all four identities of
   special" in the C/277 sense; a consumer exists (C/267 s.1) but the PLAN B
   producer text addresses `N=m'r` sheets with `r>=2`. This is a scoping note
   for owner B, not a coverage hole.
+
+## 8. Addendum (later on 21 September): refinements from lanes 2 and 5
+
+* **H_A producer statement.** The cross-model review
+  `cross-model-review-same-tube-chain-fable-20260921.md` (PASS-WITH-SCOPE for
+  C/284--285) restates the open producer exactly: existence of ONE tube
+  connector system (paths homotopic rel endpoints, inside the exterior, into
+  the normal tube over the smooth locus) for which the whiskered unibranch
+  bad local groups are not contained in any proper finite-index subgroup of
+  `pi_1(A2 \ C)`. Generation is sufficient, not necessary; node local groups
+  may not be added (C/295--296). This is the form H_A should take.
+* **H_B split by `torsion/48`.** For a birational deepest member with `m'>=2`,
+  Astra's separation space is the level direction space cut by tail
+  conditions at negative exponents; with `nu_1 != 0` the non-shear dimension
+  of `V` is `s-2-floor((s-1)/r)-delta_bad` in every tested case. Hence:
+  - H_B(light): deepest members with `delta_bad < s-2-floor((s-1)/r)` (and
+    `nu_1 != 0`) are excluded CONDITIONALLY on Astra's Theorems A/B
+    (`C/infinity-separation-conductor-20260921.md`, under review) through
+    C/290, C/122 and `UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM`;
+  - H_B(rigid): `delta_bad >= s-2-floor((s-1)/r)`, or the `nu_1=0` stratum
+    with dependent tail conditions, remains RED and is exactly the class the
+    N-sheet corridor/multi-core producer must handle (Codex's `(4,14)`
+    member is in it).
+  Non-deepest special-infinity levels and the `r=1` wall are unchanged.
+* **G0** is now covered at author level by `05-keller-to-divisor-interface.md`;
+  **G2** was a citation gap (section 6 there). G1 is unchanged.
