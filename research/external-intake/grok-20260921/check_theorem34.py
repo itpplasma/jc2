@@ -7,6 +7,10 @@ f=Function('f')(u); g=Function('g')(u); p=Function('p')(u); q=Function('q')(u); 
 A = Z**3 + f*Z + g
 B = Z**4 + gamma*Z**3 + p*Z**2 + q*Z + r
 J = expand(diff(A,Z)*diff(B,u) - diff(A,u)*diff(B,Z))
+gamma_u=Function('gamma_u')(u)
+B_norm = Z**4 + gamma_u*Z**3 + p*Z**2 + q*Z + r
+J_norm = expand(diff(A,Z)*diff(B_norm,u) - diff(A,u)*diff(B_norm,Z))
+print("normalization Z^5 coeff minus 3 gamma':", simplify(Poly(J_norm, Z).coeff_monomial(Z**5) - 3*diff(gamma_u,u)))
 PJ = Poly(J, Z)
 print("coefficients of Z^k in J (k=4..0):")
 for k in range(4,-1,-1): print(k, PJ.coeff_monomial(Z**k))
@@ -16,9 +20,9 @@ J2 = expand(J.subs(sub).doit())
 PJ2 = Poly(J2, Z)
 print("after substitution, coefficients Z^4..Z^0:")
 for k in range(4,-1,-1): print(k, simplify(PJ2.coeff_monomial(Z**k)))
-# Z^1 coefficient should be d/du (2 f g + kappa g + mu/2 f)
+# Z^1 coefficient is -(2/3) d/du (2 f g + kappa g + mu/2 f)
 c1 = simplify(PJ2.coeff_monomial(Z))
-print("Z^1 coeff minus derivative claim:", simplify(c1 - diff(2*f*g+kappa*g+mu/2*f, u)))
+print("Z^1 coeff plus (2/3) derivative claim:", simplify(c1 + Rational(2,3)*diff(2*f*g+kappa*g+mu/2*f, u)))
 # Case f nonconstant, g = g0 constant, mu = -4 g0: check J in C[u] and compute the resultant leading term in s
 s,X,Y,g0 = symbols('s X Y g0')
 A2 = Z**3 + s*Z + g0

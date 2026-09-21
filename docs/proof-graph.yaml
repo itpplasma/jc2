@@ -544,6 +544,41 @@ nodes:
   - research/route-A-20260921/CI-37e70a97-astra/03-legal-target-descent-and-unresolved-coverage.md
   - research/route-A-20260921/CI-37e70a97-astra/review-ci-20260921/review.md
 
+- id: A_20260921_CONSTANT_LEADING_34_CHART_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPED-REPAIR
+  review: research/external-intake/grok-20260921/review-theorem34-followup-20260921/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260921_CHART_AFFINE_DEFORMATION_INTEGRAL
+  - A_20260921_CHART_RETAINED_RECIPROCAL_EXCLUSION
+  statement: >-
+    Exclude literal retained-line chart pullbacks of c-degrees (3,4) when both
+    leading c-coefficients are nonzero constants and the chart Jacobian is a
+    nonzero polynomial in the transverse parameter.
+  result: >-
+    After cubic depression the omitted Z^5 row forces the quartic Z^3
+    coefficient to be constant. The constant-f branch enters the reviewed
+    affine-deformation theorem; in the nonconstant branch an exact resultant
+    is degree six in s=f(u) with constant leading coefficient 2/729, hence u
+    is integral over the chart target ring. Applying the inverse triangular
+    chart automorphism transfers the monic equation to the original literal
+    pullbacks, where the reviewed retained-reciprocal normality argument gives
+    a contradiction.
+  boundary: >-
+    This is a restricted chart exclusion, not a source-to-chart or coverage
+    theorem. Nonconstant leading factor h(u), other nondividing degree pairs,
+    arbitrary terminal charts, multiple primes and singular normalization
+    remain open. The owned cubic cascade is a separate discovery task.
+  files:
+  - research/external-intake/grok-20260921/01-theorem34-constant-leading-34-chart.md
+  - research/external-intake/grok-20260921/check_theorem34.py
+  - research/external-intake/grok-20260921/check_theorem34.receipt.txt
+  - research/external-intake/grok-20260921/implementation-note-20260921.md
+  - research/external-intake/grok-20260921/review-theorem34-20260921/review.md
+  - research/external-intake/grok-20260921/review-theorem34-20260921/independent_oracle.py
+  - research/external-intake/grok-20260921/review-theorem34-followup-20260921/review.md
+  - research/external-intake/grok-20260921/review-theorem34-followup-20260921/independent_oracle.py
+
 - id: A_20260921_LINEAR_COLLAR_BRACKET_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/numerics-20260921/routea-coframe/review-independent-991ceef1/review.md

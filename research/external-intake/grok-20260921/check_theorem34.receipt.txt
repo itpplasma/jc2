@@ -1,3 +1,4 @@
+normalization Z^5 coeff minus 3 gamma': 0
 coefficients of Z^k in J (k=4..0):
 4 -4*Derivative(f(u), u) + 3*Derivative(p(u), u)
 3 -3*gamma*Derivative(f(u), u) - 4*Derivative(g(u), u) + 3*Derivative(q(u), u)
@@ -10,6 +11,6 @@ after substitution, coefficients Z^4..Z^0:
 2 0
 1 -2*kappa*Derivative(g(u), u)/3 - mu*Derivative(f(u), u)/3 - 4*f(u)*Derivative(g(u), u)/3 - 4*g(u)*Derivative(f(u), u)/3
 0 2*kappa*f(u)*Derivative(f(u), u)/9 - mu*Derivative(g(u), u)/3 + 4*f(u)**2*Derivative(f(u), u)/9 - 4*g(u)*Derivative(g(u), u)/3
-Z^1 coeff minus derivative claim: -5*kappa*Derivative(g(u), u)/3 - 5*mu*Derivative(f(u), u)/6 - 10*f(u)*Derivative(g(u), u)/3 - 10*g(u)*Derivative(f(u), u)/3
+Z^1 coeff plus (2/3) derivative claim: 0
 J_{Z,u} for the nonconstant-f family: 2*s*sp*(kappa + 2*s)/9
 resultant degree in s: 6  leading coefficient: 2/729

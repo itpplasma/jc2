@@ -5913,6 +5913,18 @@ that every Keller source supplies such a chart, nor that a terminal pair of
 nondividing c-degrees enters either class. Multiple-prime and singular-
 normalizer adapters remain open.
 
+The constant-leading nondividing `(3,4)` chart is now also excluded at its
+literal retained-line scope. Fresh review first found and then passed two
+repairs: the previously omitted `Z^5` Jacobian coefficient proves that the
+quartic `Z^3` coefficient is constant, and the inverse triangular chart
+automorphism transports the monic integrality equation back to the original
+pullbacks before the RL normality contradiction is invoked. In the
+nonconstant coefficient branch the exact resultant is degree six in `s=f(u)`
+with leading coefficient `2/729`; the constant branch enters the reviewed
+affine-deformation theorem. Nonconstant leading factor `h(u)`, other
+nondividing degrees and source-to-chart coverage remain open. This result is
+not a reason to raise a finite cascade cutoff.
+
 The parallel collar/coframe computation also passes fresh review as a negative
 control. For arbitrary higher collar coefficients the constant one is an
 explicit linear combination of two Poisson brackets of collar-integral source
