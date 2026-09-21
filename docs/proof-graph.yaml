@@ -725,6 +725,20 @@ nodes:
   - research/frontier-global-20260920/C/251-unibranch-local-saturation-euler.md
   - research/frontier-global-20260920/C/252-luna-review-unibranch-local-saturation.md
 
+- id: C_20260921_REDUCIBLE_UNIBRANCH_SATURATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/263-luna-final-reducible-unibranch-saturation.md
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: For an actual plane Keller source whose complete reduced nonproper divisor has finitely many A1-normalized components, every point where the total divisor is unibranch has an actual source preimage; its local action is nontransitive for mu>1.
+  result: The multicomponent Euler ledger is mu(1-h)+sum_i d_i plus nonpositive local defects. Keeping a total-unibranch defect and using d_i<=mu gives 1<=n_y. This is independent of component count and finite singularity type.
+  boundary: The point must be unibranch for the total divisor, not merely for one component. A local-to-global exclusion additionally requires that local group to generate the complement of the entire union; that is not automatic. This is not universal reducible coverage.
+  files:
+  - research/frontier-global-20260920/C/262-reducible-unibranch-saturation.md
+  - research/frontier-global-20260920/C/263-luna-final-reducible-unibranch-saturation.md
+
 - id: C_20260921_CONNECTED_DISJOINT_ADE_TEMPLATE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/250-luna-final-disjoint-ade-template.md
@@ -11134,6 +11148,7 @@ nodes:
   - C_20260921_DISJOINT_QUADRATIC_NODAL_EXCLUSION
   - C_20260921_MARKED_SPIDER_SUPPORT
   - C_20260921_NODAL_SPIDER_GEOMETRIC_PRODUCER
+  - C_20260921_REDUCIBLE_UNIBRANCH_SATURATION
   statement: >-
     Exclude reducible complete divisors containing nongraph components by an
     actual source-action/generating-core construction or a simultaneous
@@ -11142,7 +11157,9 @@ nodes:
   result: >-
     C/168--185 closes finite unions made from ordinary graph-dual components
     n>=3 and exact first-E6 graph-dual components n>=5 at arbitrary finite
-    mutual-contact scope. C/186--187 gives an exact nongraph nodal control in
+    mutual-contact scope. C/262--263 proves that every total-unibranch point
+    of any complete reduced A1-normalized union has an actual source preimage,
+    so its local action is nontransitive. C/186--187 gives an exact nongraph nodal control in
     which good affine geometry coexists with changing infinity contact, so a
     naive deformation-to-separated-cores argument is unavailable. C188--190
     excludes the nodal common-coprime class under the strict finite-pair-

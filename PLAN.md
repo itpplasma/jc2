@@ -508,6 +508,13 @@ generic infinity (C/145--146).
    infinity coordinate reduction is asserted; Fable keeps that obligation.
 
 3. **Reducible nongraph contact-tree / source-action — Codex primary.**
+   C/262--263 extends the reviewed source-Euler saturation lemma to arbitrary
+   complete reduced unions of A1-normalized components: every point where
+   the TOTAL divisor is unibranch has an actual source preimage, hence its
+   local action is nontransitive for mu>1. This is a new universal source
+   constraint for reducible targets. A component's unibranch germ does not
+   qualify if another component meets it, and local-to-global generation of
+   the whole union remains an additional obligation.
    C/168--185 closes ordinary/cubic/exact-first-E6 graph-dual mixtures even
    with arbitrary finite mutual contacts and arbitrary nonzero leading
    coefficients. Do not seek mixed-kernel triviality for that closed class.
