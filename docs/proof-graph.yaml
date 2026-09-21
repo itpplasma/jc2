@@ -413,10 +413,35 @@ nodes:
   - C_20260921_MISSING_BRANCH_SEPARATION
   statement: A nontrivial transitive finite action with the exact alternating-chain Nielsen relations, same-component meridian conjugacy and four stated disjoint-support node pairs has both component-meridian fixed counts equal to half its degree.
   result: Endpoint support containment and forward/backward generation force two support partitions. For an actual complete two-component nodal Chebyshev divisor, original-source Euler gives d_++d_-=mu+1, contradicting the resulting bound d_++d_-<=mu.
-  boundary: The source/permutation consumer is independently reviewed; exclusion still requires the actual positive inverse-sign node words in the SAME based Hurwitz frame. The first positive-sign target packet fails this interface. Corrected target marking and final composition are under fresh review. No arbitrary nodal-union or unrestricted coverage follows.
+  boundary: The conditional consumer is unchanged. C197 supplies the actual inverse-sign node words in the same based frame, and C199 discharges its application to the complete disjoint quadratic nodal pair. The earlier positive-sign packet is not used. No arbitrary nodal-union or unrestricted coverage follows.
   files:
   - research/frontier-global-20260920/C/195-chebyshev-endpoint-support.md
   - research/frontier-global-20260920/C/196-luna-review-chebyshev-source.md
+
+- id: C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md
+  statement: An actual polynomial Keller source supplies its finite normalization and open immersion, no isolated omissions, the finite complement cover outside its complete nonproper divisor, and a full source-infinity SNC boundary with S3 plumbing boundary.
+  result: C201 discharges the actual-source hypotheses used by C31 and C126 without reconstructing an abstract source or guessing any filling slope.
+  boundary: This constructs prerequisites, not a universal obstruction or a converse reconstruction theorem.
+  files:
+  - research/frontier-global-20260920/C/201-actual-keller-source-interface.md
+  - research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md
+
+- id: C_20260921_DISJOINT_QUADRATIC_NODAL_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/199-luna-review-chebyshev-composition.md
+  depends_on:
+  - C_20260921_DISJOINT_QUADRATIC_NODAL_ADAPTER
+  - C_20260921_CHEBYSHEV_ENDPOINT_SUPPORT
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: No polynomial Keller map has complete reduced nonproper support consisting of two affine-disjoint irreducible nodal polynomial curves with a common degree-two parameter coordinate and odd second-coordinate degrees at least three.
+  result: The actual Chebyshev marking and source interface discharge the reviewed consumer. Euler forces retained degree sum mu+1 while the endpoint support theorem bounds it by mu. The degree-one edge case has empty nonproper set.
+  boundary: No extra components, affine intersections, nonordinary singularities or arbitrary parameter degrees are covered. C198 records the superseded v2 prose repair; C199 independently checks the frozen v3 target used in C197. Universal JC2 remains open.
+  files:
+  - research/frontier-global-20260920/C/197-chebyshev-actual-node-marking.md
+  - research/frontier-global-20260920/C/198-luna-review-chebyshev-marking.md
+  - research/frontier-global-20260920/C/199-luna-review-chebyshev-composition.md
 
 - id: C_20260921_JET_INTERPOLATION_SCOPE
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -10724,6 +10749,7 @@ nodes:
   - C_20260921_NODAL_HIGH_CONTACT_CONTROL
   - C_20260921_DISJOINT_QUADRATIC_NODAL_ADAPTER
   - C_20260921_CHEBYSHEV_ENDPOINT_SUPPORT
+  - C_20260921_DISJOINT_QUADRATIC_NODAL_EXCLUSION
   statement: >-
     Exclude reducible complete divisors containing nongraph components by an
     actual source-action/generating-core construction or a simultaneous
@@ -10737,11 +10763,10 @@ nodes:
     naive deformation-to-separated-cores argument is unavailable. C188--190
     excludes the nodal common-coprime class under the strict finite-pair-
     intersection bound; the root-of-unity negative-margin control survives
-    that sufficient test. The disjoint (2,odd) geometric adapter now passes
-    review, as does the conditional all-odd endpoint-support/source-Euler
-    consumer. The corrected actual node marking and final composition are
-    still under fresh review; no exclusion is promoted through the failed
-    positive-sign target packet.
+    that sufficient test. C191--199 and C201--202 now exclude complete
+    disjoint nodal (2,odd) pairs after fresh final composition review of the
+    corrected inverse-sign marking and actual Keller-source interface.
+    General nodal pairs remain open; the failed positive-sign packet is unused.
   boundary: >-
     Abstract cyclicity of individual nongraph components does not construct
     jointly generating retained cores, and finite-good geometry alone does

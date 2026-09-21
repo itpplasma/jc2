@@ -63,9 +63,10 @@ Current division within the primary route:
 - **Codex:** own reducible **nongraph** source-action/contact-tree coverage.
   C/188--190 prove the direct Nori contact-tree filter with its strict
   finite-pair-contact bound (reviewed). The active source task is the
-  all-odd Chebyshev endpoint-support theorem (Astra), exact node paths
-  (Sol), and the disjoint quadratic-parameter geometric adapter (Codex).
-  Fresh Luna agents review these distinct scopes. The (3,5) root-of-unity
+  extension beyond the reviewed disjoint nodal (2,odd) exclusion
+  (C/191--199, C/201--202). Astra develops a broader actual-source support
+  theorem; Sol supplies bounded marked geometric producers as needed.
+  Fresh Luna agents review distinct scopes. The (3,5) root-of-unity
   union remains an unclosed control, not another enumeration assignment.
   C/186--187 is the guard: finite ordinary geometry alone does not freeze the
   infinity contact tree. Prefer a simultaneous Nori inequality or an actual
@@ -81,6 +82,10 @@ Current division within the primary route:
   a deficient triple alone. Torsion/35--36 remain author-level; the
   interpolation-surjectivity argument in /36 supplies pair separation,
   but the universal-space/member interfaces need their own review.
+  Codex/Sol now takes one bounded source-forcing intake from torsion/37:
+  the (3,5) cusp+A4+node member, its H3 presentation, and actual common
+  retained-test transport. Fable retains the wider geometry enumeration
+  and classification; do not duplicate this one marked-source calculation.
 - **T123:** own the actual source-end gluing residual after the Seifert,
   retained-deck and joint-boundary filters. The task is to couple T1/T2 to
   the complete actual gluing/source realization, not to add another necessary

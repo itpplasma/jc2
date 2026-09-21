@@ -427,6 +427,15 @@ generic infinity (C/145--146).
    not established. D>s-r is NOT a universal source restriction yet.
    Torsion/37 supplies new author/computational cusp+A4 and A4+A4 examples;
    these are not a classification or independently certified marked groups.
+   Bounded Codex/Sol source intake: the (3,5) cusp+A4+node presentation
+   rewrites to the rank-three Artin H3 presentation. Certify the ACTUAL two
+   unibranch local groups and their shared retained test, then consume the
+   original-source identity 1=n_cusp+n_A4-d. Fable keeps geometry enumeration
+   and higher-stratum coverage; this intake does not duplicate that search.
+   The same bounded intake next tests the explicit (3,7) two-A4 member:
+   both extra nodal critical values are nonreal, so the two real A4 paths
+   may share an untouched retained test. Use actual paths and Euler, not its
+   finite group fingerprint. Codex supplies the derivative normal-form step.
 
 2. **Special-infinity / nonordinary m'>1 — Fable primary, Codex bounded
    source-side assists.** C/145--146 closes the ordinary birational generic-
@@ -449,18 +458,13 @@ generic infinity (C/145--146).
    (r-1)(s-1). The root-of-unity control has margin -3; large contact at
    infinity is not excluded by this bound.
 
-   Active bounded proof: Astra's endpoint-support consumer for all odd
-   Chebyshev pencils, Sol's actual node-word construction, and Codex's explicit
-   polynomial-target reduction of disjoint nodal (2,odd) pairs. Separate
-   Luna scopes check source/permutation, geometric marking, and the
-   polynomial adapter. The marked inverse signs must match the chosen
-   Hurwitz action. Do not promote through the earlier positive-sign packet.
-   The shorter support proof supersedes the cubic-only kernel argument and
-   needs no connected-generic-fibre or higher-Artin quotient hypothesis.
-   The quadratic geometric adapter and conditional all-odd source consumer
-   have now passed their separate reviews; corrected inverse-sign target
-   marking and final composition are under fresh review. After this packet,
-   Astra owns a bounded extension to complete disjoint nodal A1-normalized
+   C/191--199 and C/201--202 now exclude complete disjoint nodal (2,odd)
+   pairs in all degrees. Fresh final composition review checks the repaired
+   inverse-sign target marking, actual Keller source prerequisites and the
+   degree-one edge case. Euler forces retained degree sum mu+1; endpoint
+   support bounds it by mu. The earlier positive-sign packet is not used.
+   This does not exclude arbitrary nodal pairs or extra components.
+   Astra now owns a bounded extension to complete disjoint nodal A1-normalized
    pairs without the quadratic-coordinate hypothesis. Seek an actual-source
    support obstruction or an exact control, not another target-only census.
 4. **Universal T1/T2/T3 gluing residual — independent T123 lane.**
