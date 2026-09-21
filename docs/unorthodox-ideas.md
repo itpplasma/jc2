@@ -71,6 +71,11 @@ source/infinity relation in H_B, certify same-action transport or overlap in
 H_C, or rule out the interior-critical-divisor mechanism behind Route-A trace
 poles. Target-only divisor profiles, independently rewhiskered loops, model
 covers and deformations with a changed source do not meet this contract.
+The reviewed-repair order-three contact control reinforces the distinction:
+the same carrier, canonical/volume data and coordinate orders can support a
+rich retained curve, but its four smooth branches have analytic `I=0`, not the
+claimed `I=2`, and its natural finite map is non-Keller. It neither closes nor
+models the first higher-excess sector.
 The author one-prime chart reformulation is a guard for this principle: its
 monomial-Jacobian chart class is already equivalent to JC2 on that class, so
 the chart alone is not a simpler producer. Independent review limits the

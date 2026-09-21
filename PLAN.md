@@ -568,6 +568,17 @@ Abstract Hurwitz/monodromy census, a model cover, or another independent
 rewhiskering is not an acceptable output. The named consumer is the H_A
 same-retained-geometry head; no universal R1 claim is assigned.
 
+That first attempt returns a reviewed REPAIR, not an `I=2` control. Its
+graph-complement carrier really has `X=A2 subset Y`, `M=A1`, `K_Y=2M`, an
+exact extended volume form and the stated coordinate-order/contact census.
+But the displayed curve has four distinct smooth order-three contact branches
+at the boundary point, so the analytic source quantity
+`I=sum_beta(mult(beta)-1)` is `0`, not `2`. Retain it only as a hostile
+same-carrier boundary-contact control: the natural finite map is non-Keller,
+has affine critical points and normal index two. The actual first `I>=2`
+embedding/source-action task remains OPEN and still requires the simultaneous
+finite Keller pair, complete divisor and infinity marking.
+
 Incoming `R1-straight-arm/` (W12) is an AUTHOR discovery packet. It supplies
 exact dirty-basis controls refuting universal STRAIGHT-ARM/FAR-ARM shortcuts,
 an author chamber/wall-crossing theorem, and nine claimed scoped closures.

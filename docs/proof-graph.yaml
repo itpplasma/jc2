@@ -643,6 +643,35 @@ nodes:
   - research/frontier-prompts-20260921/R1-TUBE/retained-embedding-41a2251a-astra/review-r1-embedding-c99e60f1/review.md
   - research/frontier-prompts-20260921/R1-TUBE/retained-embedding-41a2251a-astra/review-r1-embedding-c99e60f1/independent_oracle.py
 
+- id: A_20260921_R1_ORDER_THREE_CONTACT_CONTROL
+  status: REVIEWED-REPAIR-REQUIRED
+  review: research/frontier-prompts-20260921/R1-TUBE/I2-embedding-control-75bb5782-astra/review-i2-control-20260921-498053be/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_R1_RETAINED_COORDINATE_COMPATIBILITY
+  statement: >-
+    Test whether the same affine carrier, canonical/exact-volume data and
+    retained coordinate-order/contact census already exclude the first I=2
+    equality profile.
+  result: >-
+    Review validates the explicit graph-complement carrier Y with X=A2,
+    M=A1, K_Y=2M, exact extended volume form, irreducible retained curve and
+    its projection/contact/order census. However, the boundary point has four
+    distinct smooth order-three contact branches, not one multiplicity-three
+    analytic branch; its analytic I=sum(mult-1) is zero, not two.
+  boundary: >-
+    REPAIR: this is only an order-three four-branch boundary-contact control,
+    not an I=2 source-profile realization. Its natural finite map has affine
+    critical points and normal index two, and no actual Keller pair, source
+    action, complete divisor or infinity adapter is supplied. The first I>=2
+    same-carrier producer remains open.
+  files:
+  - research/frontier-prompts-20260921/R1-TUBE/I2-embedding-control-75bb5782-astra/proof.md
+  - research/frontier-prompts-20260921/R1-TUBE/I2-embedding-control-75bb5782-astra/check_i2_embedding.py
+  - research/frontier-prompts-20260921/R1-TUBE/I2-embedding-control-75bb5782-astra/execution.md
+  - research/frontier-prompts-20260921/R1-TUBE/I2-embedding-control-75bb5782-astra/review-i2-control-20260921-498053be/review.md
+  - research/frontier-prompts-20260921/R1-TUBE/I2-embedding-control-75bb5782-astra/review-i2-control-20260921-498053be/independent_oracle.py
+
 - id: A_20260921_ONE_PRIME_CHART_EQUIVALENCE
   status: REVIEWED-REPAIR-REQUIRED
   review: research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/review-independent-20260921-75bb5782/review.md

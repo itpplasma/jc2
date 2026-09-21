@@ -5695,6 +5695,17 @@ filling arithmetic excludes the complete coprime irreducible A1-normalized
 `I<=1` sector. Higher excess, reducible support, singular normalizers and
 special infinity remain outside.
 
+The first post-`I<=1` retained-embedding control needs a material scope
+repair. Its explicit affine carrier, missing line, canonical divisor, exact
+volume form, irreducible retained curve and coordinate-order/contact census
+all pass independent reconstruction. But its boundary point consists of four
+distinct smooth order-three contact branches, so the source-ledger analytic
+quantity `I=sum(mult-1)` is zero rather than two. It is therefore a valid
+hostile control against carrier/contact-only arguments, not a realization of
+the first `I=2` equality sector. The natural finite map is non-Keller with
+affine critical points and normal index two; actual Keller/source-action and
+infinity data remain the missing producer.
+
 The incoming W16 one-prime chart continuation is retained as an AUTHOR
 chart result, not an exclusion. Fresh review passes the algebraic statement:
 in its stated cyclic chart, polynomiality of `F=Pi o theta^{-1}` already
