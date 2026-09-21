@@ -57,6 +57,11 @@ deformations, intersecting unions). Fable does not edit lanes 1-4 files.
   Not self-review of Fable's own torsion notes.
 
 Codex retains authoritative promotion; these outputs are evidence packets.
+All frontier workers now use `docs/agent/worker-preamble.md` (user
+instruction, 21 September): one exact implication per worker, falsification
+before proof, strict evidence levels, fixed handoff template, coordinator
+residual loop with a 40/35/20/5 capacity split (R1 / special infinity /
+reducible cycle-multibranch / T123).
 
 Lane-2/3 pointer (Fable, later on 21 September): `torsion/48` proves that for
 a birational deepest member with `m'>=2` Astra's conjugate-separation space
