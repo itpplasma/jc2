@@ -515,6 +515,14 @@ complete irreducible A1-normalized everywhere-unibranch branch. The cap-
 contract adapter is now the sole remaining dependency of the stated `I<=1`
 composition.
 
+The first cap-contract audit returns REPAIR-WITH-SCOPE and writes the missing
+adapter: resolve the projective normalization only over infinity, use C/126
+for the one transverse end of `Mbar`, separate retained ends by boundary-only
+blowups, preserve the original `S3` plumbing, and derive the literal
+`Q=u^{-s}`, `eta=u^k w^e` marked corner. Because this is new substantive
+proof supplied inside the audit, a second fresh Luna review owns the exact
+adapter before the `I<=1` composition can be promoted.
+
 Incoming `R1-straight-arm/` (W12) is an AUTHOR discovery packet. It supplies
 exact dirty-basis controls refuting universal STRAIGHT-ARM/FAR-ARM shortcuts,
 an author chamber/wall-crossing theorem, and nine claimed scoped closures.

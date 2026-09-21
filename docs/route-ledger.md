@@ -5678,6 +5678,13 @@ transitivity. Thus the full `I<=1` composition now waits only on proving the
 cap's complete marked compactification/end contract for the output of the
 contact-unrestricted source extension.
 
+The first cap-contract audit supplies a concrete missing composition lemma:
+compactify the same finite normalization over target infinity, apply C/126's
+one-end tree result to `Mbar`, separate retained ends using boundary-only
+blowups, preserve the original `S3` plumbing, and derive the literal marked
+corner `Q=u^{-s}`, `eta=u^k w^e`. This is a substantive new repair inside the
+audit and remains AUTHOR-PROOF until a second independent reconstruction.
+
 ## R1 fold-inclusive chain audit, 21 September 2026
 
 Fresh Luna audit of `R1-fold-inclusive/` independently passes the fold

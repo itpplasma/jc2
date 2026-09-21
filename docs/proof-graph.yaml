@@ -724,6 +724,7 @@ nodes:
   - C_20260921_R1_SMOOTH_PRIME_CAP
   - C_20260921_R1_ONE_CAP_FILLING_OBSTRUCTION
   - C_20260921_R1_NODE_FREE_EXCLUSION
+  - C_20260921_R1_CAP_CONTRACT_ADAPTER
   statement: >-
     Exclude every complete coprime irreducible A1-normalized R1 divisor with
     I<=1 by composing the source extension, marked cap, filling obstruction
@@ -741,6 +742,31 @@ nodes:
   files:
   - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/proof.md
   - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md
+
+- id: C_20260921_R1_CAP_CONTRACT_ADAPTER
+  status: AUTHOR-PROOF
+  review: research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-cap-contract-694ae756/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
+  - C_20260921_R1_GLOBAL_MISSING_LINE_REDUCTION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Derive every marked compactification/end hypothesis of the one-prime cap
+    from the actual source-extension equality package in the same carrier.
+  result: >-
+    A first repair audit supplies an explicit composition lemma: resolve the
+    projective normalization only over target infinity, use the one-end tree
+    theorem for Mbar, separate retained ends by boundary-only blowups, retain
+    the source S3 plumbing, and derive the literal corner
+    Q=u^{-s}, P=u^{-r}(A0+u^k w^e), eta=u^k w^e.
+  boundary: >-
+    New substantive repair awaiting a second independent reconstruction. The
+    critical checks are the same-compactification one-edge conclusion,
+    boundary-only end separation and meromorphic-Jacobian derivation of the
+    marked eta coordinate. No promotion of the full I<=1 composition yet.
+  files:
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-cap-contract-694ae756/review.md
 
 - id: C_20260921_R1_FOLD_INCLUSIVE_CHAIN
   status: INDEPENDENT-PASS-WITH-SCOPE
