@@ -329,6 +329,35 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/review-luna-51b82ecf/review.md
   - research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/review-luna-51b82ecf/check_independent.py
 
+- id: C_20260921_R1_GLOBAL_MISSING_LINE_REDUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/R1-TUBE/review-global-line-51b82ecf/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_R1_ONE_BAD_COUNTING_GATE
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    In the node-plus-one-multiplicity-two equality residual, use the whole
+    affine-plane open source and the actual local normalizer to remove the
+    arbitrary odd cusp multiplier v.
+  result: >-
+    Independent review validates the imported affine-normal-surface theorem,
+    equality/residue-one chain and full local-cover identification. The unique
+    missing curve is A1, while its actual germ is z^2=u^v; regularity forces
+    v=1. Thus the surviving cusp is (2,2e-1), h=e-1 and mu=2h+2.
+  boundary: >-
+    Requires the complete irreducible A1-normalized actual Keller divisor,
+    at least one ordinary node, exactly one further multiplicity-two
+    unibranch point, the reviewed source interfaces and the full local-cover
+    identification. The original global v=1 finite pair remains OPEN, as do
+    node-free, multiple-bad and higher-multiplicity cases and universal H_A.
+  files:
+  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/proof.md
+  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/local-normalizer.md
+  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/global-line-reduction.md
+  - research/frontier-prompts-20260921/R1-TUBE/review-global-line-51b82ecf/review.md
+
 - id: C_20260921_CYCLE_OVERLAP_CREDIT
   status: OPEN
   review: research/unblock-round-20260920/torsion/workers-20260921/RED-overlap-credit/review-luna-d38542b0/review.md

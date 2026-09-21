@@ -75,6 +75,15 @@ normalizer and cap claims in that packet were not reviewed. This reviewed
 source identity is now the base for the separate H_B residue-correction
 candidate; it is not itself a same-frame producer or universal exclusion.
 
+Fresh Luna review `R1-TUBE/review-global-line-51b82ecf/` passes the later
+node-plus-one-`A_(2h)` equality composition at exact actual-source scope.
+The affine-normal-surface missing-line theorem and the full local-cover
+identification force the residual odd exponent `v` to equal one, hence
+`h=e-1` and `mu=2h+2`. This removes all `v>1` equality cases; it does not
+exclude the surviving original `v=1` finite Keller pair or supply same-tube
+generation, caps, the node-free case, multiple bad points or higher
+multiplicity.
+
 ## Route A: C-to-trace experiment and next exact test
 
 User-requested author packet:

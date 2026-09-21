@@ -5541,6 +5541,19 @@ may contain open A2 with a disjoint affine-line boundary. Smoothness and
 that boundary alone must not be used as an exclusion. The three primary
 source-generation obligations remain OPEN.
 
+## R1 global missing-line reduction, 21 September 2026
+
+Fresh audit `R1-TUBE/review-global-line-51b82ecf/review.md` passes the
+node-plus-one-`A_(2h)` equality composition at its complete actual-source
+scope. The source-index equality gives one residue-one missing prime and
+`mu=2e`; the actual local cover has missing germ `z^2=u^v`. The imported
+normal-affine-surface theorem applies to the literal finite normalization
+containing the whole source `A2`, so that missing curve is `A1`. Its local
+regularity forces the positive odd multiplier to be `v=1`, hence
+`h=e-1` and `mu=2h+2`. The surviving original `v=1` finite pair remains
+open; this supplies no cap, same-tube generator, node-free or universal R1
+argument.
+
 ## Route A different saturation and two-trace endpoint, 21 September 2026
 
 Fresh audit `research/route-A-20260921/review-CA-c4eafdcd/review.md` passes
