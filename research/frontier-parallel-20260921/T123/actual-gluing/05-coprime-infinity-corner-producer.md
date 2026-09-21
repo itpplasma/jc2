@@ -61,22 +61,26 @@ For small nonzero u and small eta define the target tube
 It is injective on a sufficiently thin annular tube. Indeed equality of
 Q gives u_2=zeta*u_1 with zeta^q=1. For zeta!=1 the two possible leading
 P-values differ by A_0(0)(1-zeta^-p), which is nonzero because p,q are
-coprime. Choose the u-radius and eta-disc uniformly smaller than one
-quarter of the minimum of these finitely many nonzero differences.
+coprime. Let delta be the minimum of their absolute values. Shrink the
+u-radius until |A_0(u)-A_0(0)|<delta/8 and take |eta|<delta/8.
+The two error terms cannot cancel a leading difference of size delta.
 Equality is then impossible. For zeta=1, P identifies eta. The complex
 Jacobian of (4) is nonzero off u=0.
 
 The following choice of large sphere makes the marking literal, rather
 than applying an untracked radial projection to (4). In the target use a
-smooth positive homogeneous exhaustion which equals |Q|^2 in a cone
-around [0:1:0] and equals |P|^2+|Q|^2 outside a slightly larger cone.
+positive degree-two homogeneous function, smooth outside the origin,
+which equals |Q|^2 in a cone around [0:1:0] and equals |P|^2+|Q|^2
+outside a slightly larger cone. Modify it inside a compact ball if a
+globally smooth proper exhaustion is wanted; the large levels are unchanged.
 For example, on Q!=0 use
 
     r(P,Q)=|Q|^2+chi(|P/Q|^2)|P|^2,
 
 where chi=0 near zero and chi=1 away from zero; extend by the latter
-expression where Q=0. It is positive and homogeneous of real degree two,
-so every positive level is a smooth star-shaped S3. For sufficiently
+expression where Q=0 away from the origin. The homogeneous model has
+smooth star-shaped S3 levels, since its radial derivative is 2r>0.
+The compact modification preserves all sufficiently large such levels. For sufficiently
 small |u|=epsilon, all of (4)'s chosen tube lies in the chi=0 region
 because p<q. Thus it is literally a solid-torus neighborhood on the
 level r=epsilon^(-2q).
