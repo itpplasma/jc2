@@ -176,6 +176,13 @@ The trace countercontrol and AP/AG detector reviews have passed at their
 stated scopes. They do not exclude a new source sector. Their freed review
 capacity is reassigned below; the source-global first-trace regularity arrow
 remains OPEN.
+
+Incoming author lane `research/route-A-20260921/SF-958d25f2-astra/` now owns
+the simple-pole continuation: use the integral companion and the polynomial
+Keller coframe/primitives to force a genuinely new global relation, while
+retaining transverse residues on the actual normalization. Its current
+checkpoint is an assignment only; no source relation, exclusion or status
+promotion exists until a proof packet and independent audit arrive.
 With the two geometry audits complete, a fresh Luna review slot owns the
 bounded `R1-fold-inclusive/` packet. It must separate exact finite word/GAP
 certificates from the literal source-tube and fold-connector adapters, test
@@ -190,6 +197,13 @@ discriminant complement and invoking the reviewed compact marked
 vertical-to-normal-tube adapter repairs the stated W1/ZvK chain theorem.
 Transport across strata and universal FOLD-CLEAN-CHAIN existence remain OPEN;
 the finite profile list is not H_A coverage.
+
+The author has now supplied
+`R1-fold-inclusive/03-repair-full-discriminant-tube.md`, implementing the
+requested node-inclusive discriminant arms and compact transverse tube. A
+fresh Luna repair audit owns that exact new text and its composition with the
+reviewed W1 adapter. Until it returns, retain the prior scoped verdict and do
+not treat the new file's presence as promotion.
 
 ## 1. What one complete proof still needs
 
@@ -381,6 +395,17 @@ audit owns the marked-collar/cap repair, checking the literal `Q` framing,
 relative ambient isotopy and disk-cap gluing against the retained-boundary
 review. The R1-nofold review remains scoped evidence for later coordinator
 reconciliation, not universal CLEAN-CHAIN coverage.
+
+The marked-cap audit now passes the repair at SP1--SP4 scope: its moving-disk
+isotopy fixes `Q` and the weighted normal coordinate, the logarithmic
+level-flow identifies the actual source collar, and the normal disk bundle
+attaches the cap on that same marked torus. This discharges the exact earlier
+collar/filling gap, but only for smooth `Y`, one reduced `M=A1`, one
+residue-one prime and the retained coprime frame. The downstream
+`02-filling-obstruction.md` arithmetic is REPAIR-WITH-SCOPE: its needed
+congruence follows from the degree equation and coprimality, not from the
+cycle equation as written, and the final `I<=1` composition still consumes
+unreviewed source-extension/parent interfaces. Do not call H_A closed.
 
 **Special infinity.** Preserve the protected-direction and branchwise composite/right-factor dossiers; `INFINITY-DEFORM/branchwise-composite-8b81fcd4-astra/` is author-level at its exact hypotheses, not an arbitrary-member reduction. The protected-rigid cone and `nu_1=0` need different source forcing; tested rank formulas are not universal theorems. Keep actual `N=m'r`, weighted rather than universally simple tangencies, nonreal/multicore cases, and the `r=1` boundary explicit.
 

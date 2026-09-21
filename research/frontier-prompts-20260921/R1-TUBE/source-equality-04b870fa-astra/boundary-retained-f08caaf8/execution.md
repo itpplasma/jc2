@@ -10,7 +10,8 @@ Commands executed:
     python -m py_compile check_boundary_retained.py
 
 Final result: PASS-EXACT-COMPUTATION-SCOPED; 7,767 assertions passed and
-12 deliberately false/mutation claims were rejected. Python 3.13.5,+SymPy 1.14.0. The detailed group census is all 720 permutations of six
+12 deliberately false/mutation claims were rejected. Python 3.13.5,
+SymPy 1.14.0. The detailed group census is all 720 permutations of six
 letters, including all 36 block exchanges, 18 even and 18 odd.
 
 Scope of checks: rational polynomial identities for 2<=e<=12 and selected

@@ -548,8 +548,8 @@ nodes:
   - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/review-luna-79b4c117/independent_oracle.py
 
 - id: C_20260921_R1_SMOOTH_PRIME_CAP
-  status: OPEN
-  review: research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/review-luna-79b4c117/review.md
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-marked-cap-3bacfcbf/review.md
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260921_R1_RETAINED_PULLBACK_COVER
@@ -557,17 +557,46 @@ nodes:
     Identify the actual marked missing-torus filling slope and glue the
     smooth-prime cap relative to the source boundary.
   result: >-
-    The local divisor, Jacobian-form and slope algebra pass, as do the central
-    fibre and boundary-action calculations. A source-faithful cap would give a
-    direct producer in the one-smooth-prime sector.
+    The local divisor and slope algebra pass. The repaired moving-disk isotopy
+    fixes Q and the weighted normal coordinate, the logarithmic level flow
+    identifies the actual source collar, and the normal disk bundle attaches
+    the relative cap on that same marked torus. Thus the cap slope is no longer
+    inferred from an abstract filling determinant.
   boundary: >-
-    FAIL-WITH-SCOPE. The proof lacks a marked relative collar/fibration lemma
-    identifying the transported target Seifert fibre with the exact local
-    Q-angular framing, followed by an explicit relative plumbing/cap-gluing
-    lemma. The source S3 boundary does not by itself determine this filling.
+    Requires SP1--SP4, smooth Y, one reduced M=A1, one residue-one prime, a
+    coprime frame and the stated actual compactification/marked-end hypotheses;
+    projective regularity supplies k+s-r>=0. Parent equality, local-normalizer
+    and source-line interfaces remain separate dependencies. No singular-Y,
+    multi-prime, reducible, special-infinity or universal R1 conclusion follows.
   files:
   - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/one-smooth-prime-cap.md
   - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/review-luna-79b4c117/review.md
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/03-marked-collar-repair.md
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-marked-cap-3bacfcbf/review.md
+
+- id: C_20260921_R1_ONE_CAP_FILLING_OBSTRUCTION
+  status: OPEN
+  review: research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-marked-cap-3bacfcbf/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_R1_SMOOTH_PRIME_CAP
+  - C_20260921_R1_RETAINED_PULLBACK_COVER
+  statement: >-
+    Compose the actual one-prime cap with the source transfer, orbifold Euler
+    and Seifert determinant identities to exclude the I<=1 equality package.
+  result: >-
+    Independent audit finds the transfer and filling arithmetic consistent
+    conditional on the accepted cap. The required congruences follow directly
+    from r+s=Au+Bv=2AB-A-B and gcd(A,B)=1, repairing the author's erroneous
+    derivation from the cycle-count equation.
+  boundary: >-
+    REPAIR-WITH-SCOPE. The source file must replace that congruence sentence,
+    and the final composition still depends on the unreviewed source-extension
+    result and parent source-equality/local-normalizer interfaces. It does not
+    close arbitrary R1 or JC2.
+  files:
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/02-filling-obstruction.md
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-marked-cap-3bacfcbf/review.md
 
 - id: C_20260921_R1_FOLD_INCLUSIVE_CHAIN
   status: INDEPENDENT-PASS-WITH-SCOPE

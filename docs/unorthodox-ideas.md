@@ -84,6 +84,17 @@ The discovery target is now the reverse Keller-specific arrow: force
 nonzero leading residue. Repeating moment grids or treating the detector as
 regularity would not advance the route.
 
+### BP22-10. Mark the cap before using its slope
+
+**Status: INDEPENDENT-PASS-WITH-SCOPE for the one-smooth-prime cap.** The
+successful repair preserves `Q` and the weighted normal coordinate through a
+moving-disk isotopy, then identifies the actual source collar by logarithmic
+level flow before attaching the normal disk bundle. This is the reusable
+lesson: a Seifert or plumbing slope becomes consumable only after its marked
+torus is identified on the original carrier. The downstream one-cap filling
+obstruction is still conditional on source-extension interfaces and does not
+cover singular normalizers or several missing primes.
+
 ## BP21: big-picture synthesis
 
 Requested by the user after the three-producer proof-map discussion. Author: GPT-6 Astra Pro. Mathematical source pin: `ea118a912e1cfb950374ce3def51fba4cc0391b9`; synchronization through `06e42a33dcd38858ff3f054d47b4438d03ccf8e4`.

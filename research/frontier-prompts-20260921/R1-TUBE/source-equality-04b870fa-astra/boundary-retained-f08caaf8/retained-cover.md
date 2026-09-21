@@ -43,7 +43,8 @@ normalization gives the divisor equality
 
     div_Y(h composed with pi)=e M+E.                     (2.1)
 
-Each component of E dominates C, since pi is finite; its generic residue+degree contributes to the retained total d=e. Normalizing these components
+Each component of E dominates C, since pi is finite; its generic residue
+degree contributes to the retained total d=e. Normalizing these components
 and the target gives a finite, initially possibly disconnected, degree-e
 map to C^nu. Finiteness follows either from the local finite normalization
 or from its integral coordinate rings: E is finite over C, and its
