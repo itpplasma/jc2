@@ -118,7 +118,8 @@ decomposition of `rho_a(gamma_j)` (transported into `B` along `delta_j`) is:
       retained by every branch (C/31 formula (1));
   (b) for each missing point `y in M cap pi^{-1}(p)`: the cycles of
       `rho_a(gamma_j)` inside `O_y`, which are in bijection with the analytic
-      branches of the curve `pi^{-1}(L_a)` at `y`, a branch of local
+      branches in the normalization of the reduced curve `pi^{-1}(L_a)_red`
+      at `y`, a branch of local
       `V`-degree `e` giving an `e`-cycle; these branches are the nonproper
       places `xi` of `G_a` at `y`, `e = e_xi`, and `sum_{xi at y} e_xi = |O_y|`;
   (c) on `O_y` the action of `gamma_j` factors through
@@ -155,7 +156,12 @@ coverings; the generator `[C_R]` of `pi_1(A_R) = Z` acts on the `n_xi` sheets
 of the `xi`-piece as one `n_xi`-cycle (lifting `t -> R e^{2 pi i t}` from the
 sheet `z_0` ends at `z_0 e^{-2 pi i / n_xi}`). Transporting the base point to
 `v_0` conjugates `rho_a(C_R)` and preserves the cycle type. Since the pieces
-are the connected components, no cycle joins two pieces. QED.
+are the connected components, no cycle joins two pieces. This proves the
+claim for sufficiently large `R`. If merely `R > max_j |v_j|`, enlarge it
+through concentric circles to such a radius. The swept annulus contains no
+point of `S_a`, so the two circles are freely homotopic in `C \ S_a`;
+transport to `v_0` changes monodromy only by conjugacy. Hence the cycle type
+is the same throughout the stated range. QED.
 
 **Proof of (i), second half (geometric basis).** `C \ S_a` deformation
 retracts onto `Delta_R \ S_a` (radial retraction outside `Delta_R`), and
@@ -203,7 +209,8 @@ Identification with the surface data. `pi: Y -> A^2` is finite, so
 `pi^{-1}(L_a)` is a curve in `Y`, and `G_a = pi^{-1}(L_a) \ M` is open dense
 in it (`M cap pi^{-1}(L_a) = pi^{-1}(D cap L_a) cap M` is finite by (S3)).
 Hence the places of `G_a` over `v_j` are the analytic branches of
-`pi^{-1}(L_a)` at the points `y in pi^{-1}(p) cap M`, and the affine points
+the normalization of `pi^{-1}(L_a)_red` at the points
+`y in pi^{-1}(p) cap M`, and the affine points
 `F^{-1}(p)` are the points `y in pi^{-1}(p) cap X` (at which `pi` is a local
 isomorphism, so `pi^{-1}(L_a)` is smooth there and `Q - v_j` is a
 coordinate). For (a): a sheet through an affine point is fixed by the whole
@@ -213,13 +220,14 @@ fixed by `L_p` and retained by every branch; the count is `mu - m_j`. For
 (b): by C/126 (orbit statement) the sheets in `O_y` are the sheets of
 `Y_y \ pi^{-1}(D)`; restricting the covering to `L_a cap B \ D` (a punctured
 disc) the sheets of `O_y` are the sheets of the germ of the curve
-`pi^{-1}(L_a)` at `y` over the punctured disc, i.e. the union of the branches
-of `pi^{-1}(L_a)` at `y`, each branch of local `V`-degree `e` contributing one
+`pi^{-1}(L_a)_red` at `y` over the punctured disc, i.e. the union of its
+normalized branches at `y`, each branch of local `V`-degree `e` contributing one
 `e`-cycle. `sum_{xi at y} e_xi = |O_y|`: `|O_y|` is the local degree `d_y`
 of `pi` at `y`; `Y` is a normal surface, hence Cohen--Macaulay, and `pi` is
 finite onto the smooth `A^2`, hence flat (miracle flatness), so the degree
 `d_y` is preserved by the base change to the disc `L_a cap B`, where it is
-the sum of the degrees of the branches of `pi^{-1}(L_a)` at `y`. For (c):
+the sum of the local map degrees of the normalized branches of the reduced
+line preimage at `y`. For (c):
 (L) states that the meridian of every branch `beta_l`, `l != j(y)`, fixes
 `O_y` pointwise; `O_y` is `L_p`-invariant, so every `L_p`-conjugate of such a
 meridian fixes `O_y` pointwise; hence the normal closure `N` of these
