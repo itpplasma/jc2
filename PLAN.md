@@ -460,6 +460,10 @@ contact-unrestricted `I<=1` composition with executed marking controls and a
 review request. It is not promoted by those checks: the source-extension,
 contact marking and complete dependency composition still require a fresh
 proof audit beyond the already passed cap sublemma.
+A fresh Luna slot now owns that full composition audit, with separate verdicts
+for the source-extension, contact-unrestricted marking, cap import and final
+`I<=1` contradiction. The passed cap must not silently promote an unreviewed
+parent interface.
 
 Incoming `R1-straight-arm/` (W12) is an AUTHOR discovery packet. It supplies
 exact dirty-basis controls refuting universal STRAIGHT-ARM/FAR-ARM shortcuts,
