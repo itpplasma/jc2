@@ -8,6 +8,8 @@ metadata:
   work_allocation: AGENTS.md
   coordination_rule: Cross-lane work is authorized for Codex, Fable and T123 under the recorded ownership and independent-review rules; task reassignment does not promote theorem status.
   rule: presence_on_main_is_not_evidence_promotion
+  bp22_strategy_note: docs/strategy-review-20260921-bp22.md
+  bp22_source_packet: research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md
   completion_criterion_met: false
   primary_frontier: C_20260920_UNIVERSAL_SOURCE_LABELLED_INCOMPATIBILITY
   previous_primary_frontier: AUDIT_20260920_E_NONZERO_RESIDUE_PRODUCER
@@ -35,6 +37,104 @@ metadata:
   - AGENTS.md
 
 nodes:
+- id: BP22_20260921_EXACT_SOURCE_BUDGET_SLACK
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_SOURCE_MERIDIONAL_INDEX_IDENTITY
+  - C_20260921_UNION_SOURCE_CAPACITY_CERTIFICATE
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Retain every discarded slack when combining the reviewed global source-index
+    identity with weighted original-source point counts.
+  result: >-
+    The author derives
+    (1-Lambda)mu+I+Q+L_tot+sum_i s_i e_i
+    +sum_y lambda_y(n_y+Delta_y)=1.
+    Under the certificate sign hypotheses every summand is nonnegative; at
+    I=Lambda=1 all remaining slacks vanish.
+  boundary: >-
+    Independent proof and applicability review pending. This is an exact
+    equality classifier, not a geometric source-realization theorem, universal
+    certificate, trace-regularity result or JC2 exclusion.
+  files:
+  - research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md
+  - research/big-picture-20260921/BP22-6e6ff82e/check_slack.py
+  - research/big-picture-20260921/BP22-6e6ff82e/execution.json
+
+- id: BP22_20260921_EQUALITY_ONE_PRIME_HANDOFF
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - BP22_20260921_EXACT_SOURCE_BUDGET_SLACK
+  - C_20260921_CA_TWO_TRACE_ENDPOINT
+  statement: >-
+    Extract the exact missing-prime consequence of an actual I=Lambda=1
+    source-budget certificate and identify the irreducible handoff to Route A.
+  result: >-
+    The unique component with I_i=1 has J_i=e_i-1, hence exactly one missing
+    prime of residue degree one over that component. For irreducible complete
+    support this is globally the single missing prime and the reviewed two-trace
+    endpoint applies conditionally with a=e.
+  boundary: >-
+    Componentwise one-prime is not global one-prime on reducible support.
+    Trace regularity remains OPEN, and independent review of this equality
+    adapter is pending.
+  files:
+  - research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md
+
+- id: A_20260921_SINGLE_MISSING_TRACE_REGULARITY
+  status: OPEN
+  review: pending
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_CA_SEPARATED_TRACE_SATURATION
+  - C_20260921_CA_TWO_TRACE_ENDPOINT
+  statement: >-
+    On a whole-plane polynomial Keller source with globally one missing prime
+    of residue degree one and normal index a, prove regularity at the nonproper
+    divisor of Tr(x^a) and Tr(y^a).
+  result: >-
+    This is the exact missing algebraic producer for the reviewed two-trace
+    endpoint and for the irreducible BP22 equality-sector handoff.
+  boundary: >-
+    It is not proved by the separated all-k containments, localized exact
+    volume, additive trace closure or an assumed multiplicative trace-image
+    theorem. Multiple missing primes and tied dominant polar factors are
+    outside this stated producer.
+  files:
+  - research/route-A-20260921/CA-663c97d4-astra/02-two-traces-and-pole-order.md
+  - research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md
+
+- id: C_20260921_MARKED_OREVKOV_ACTIVE_SUPPORT
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET
+  statement: >-
+    For immersed active source support with the stated separated Puiseux
+    polynomial-part hypotheses, construct a marked quotient carrying the same
+    original source action and a complete meridian generating tuple.
+  result: >-
+    The author programme kills the local commutators on the original action
+    and transports a complete generating tuple in a marked Orevkov quotient,
+    so the original support budget could be consumed without assigning source
+    Euler data to a deformed curve.
+  boundary: >-
+    Independent review is pending, especially for the marked boundary/LCP and
+    proper-tail interfaces. Singular active branches, tied polynomial parts
+    and arbitrary infinity remain outside scope; no universal union closure
+    follows.
+  files:
+  - research/frontier-prompts-20260921/UNION-CORE/marked-orevkov-c00b3ee8-astra/proof.md
+  - research/frontier-prompts-20260921/UNION-CORE/marked-orevkov-c00b3ee8-astra/integration.md
+  - research/frontier-prompts-20260921/UNION-CORE/marked-orevkov-c00b3ee8-astra/nonabelian-complex-transport.md
+
 - id: C_20260921_SIX_SHEET_MARKED_CONTINUATION
   status: OPEN
   review: research/frontier-prompts-20260921/INFINITY-CORE/review-braid-growth-39d5c5b2/review.md
