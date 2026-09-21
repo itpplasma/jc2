@@ -5898,3 +5898,42 @@ the disjoint retained critical `C*` where the non-Keller Jacobian vanishes.
 Thus whole-plane extension alone is saturated. The remaining Route-A input
 must be global etaleness/no interior critical divisor and the resulting
 coframe regularity.
+
+## Route A restricted chart exclusions and linear collar control, 21 September 2026
+
+Fresh independent reconstruction passes the CI affine-deformation theorem,
+the retained-reciprocal contradiction, the exact same-weight homogeneous
+theorem and every legal c-degree divisibility move at their stated scopes.
+The frozen CI illustration had an unused coefficient error, already corrected
+to `beta_1=f'/h`. The legal-descent example is now worded correctly: its first
+leading shear is algorithmic, while the later lower shear is known and legal
+but not discovered by divisibility. These results exclude literal retained
+charts in the exact AD/low-degree or homogeneous classes. They do not prove
+that every Keller source supplies such a chart, nor that a terminal pair of
+nondividing c-degrees enters either class. Multiple-prime and singular-
+normalizer adapters remain open.
+
+The parallel collar/coframe computation also passes fresh review as a negative
+control. For arbitrary higher collar coefficients the constant one is an
+explicit linear combination of two Poisson brackets of collar-integral source
+polynomials. A clean-room oracle reproduces all 120 bounded rank rows, all 60
+stored null certificates and the mutations. Hence no linear functional can
+annihilate every collar-integral bracket while detecting one. This does not
+produce a single decomposable bracket `{P,Q}=1` and does not encode the actual
+finite normalization or global-etale plane source. Only nonlinear Pluecker or
+equivalent source-faithful tests may continue this numerical lane; larger
+linear rank tables are retired.
+
+## R1 I=2 integral-normalizer polar-tail calibration, 21 September 2026
+
+Fresh independent review passes the exact 25-row resultant calculation and
+the all-index recurrence in the displayed polynomial integral-normalizer
+class. There `J=(-u)^(e-1)` and `Pi_(e-1)=0`, while `G_0` and `j_0` are
+separately nonzero and cancel in the reviewed conductor identity. This is a
+useful stop result: increasing e within that class cannot reveal the actual
+polar tail. It is not a source theorem. The calculation supplies no Keller
+source, source-volume frame, line-bundle descent, extension over singular
+points or compactified infinity order. Only five integer a-values were
+enumerated; arbitrary rational a is the class scope, not computational
+coverage. CR must now identify the actual-source obstruction to the
+integral-normalizer reduction and globalize the coefficient.

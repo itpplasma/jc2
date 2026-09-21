@@ -55,7 +55,7 @@ The weighted-homogeneous pair
 
     A=c^3+3c u^2,       B0=c^4+4c^2 u^2+2u^4
 
-has J=24u^5. For B=B0+A^2+2A, the degrees (3,6) allow two legal shears, recovering B0 and the WH exclusion. Neither A nor B0 meets (AD), so the WH branch is genuinely useful after descent.
+has J=24u^5. For B=B0+A^2+2A, the degrees (3,6) supply the leading-degree shear removing A^2; the explicitly known lower shear removing 2A is also a legal target automorphism, but is not discovered by the divisibility algorithm. Together they recover B0 and the WH exclusion. Neither A nor B0 meets (AD), so the WH branch is genuinely useful after descent.
 
 The pair
 

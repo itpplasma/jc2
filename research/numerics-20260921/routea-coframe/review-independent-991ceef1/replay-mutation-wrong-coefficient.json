@@ -1,0 +1,342 @@
+{
+  "all_pass": false,
+  "mutation": "wrong_coefficient",
+  "rows": [
+    {
+      "a": 2,
+      "identity": "-x**2*y/3 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 1,
+        "y": 2
+      },
+      "m": 2,
+      "pass": false
+    },
+    {
+      "a": 3,
+      "identity": "-x**2*y/3 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 1,
+        "y": 2
+      },
+      "m": 2,
+      "pass": false
+    },
+    {
+      "a": 3,
+      "identity": "-x**3*y/2 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 2,
+        "y": 3
+      },
+      "m": 3,
+      "pass": false
+    },
+    {
+      "a": 4,
+      "identity": "-x**2*y/3 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 1,
+        "y": 2
+      },
+      "m": 2,
+      "pass": false
+    },
+    {
+      "a": 4,
+      "identity": "-x**3*y/2 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 2,
+        "y": 3
+      },
+      "m": 3,
+      "pass": false
+    },
+    {
+      "a": 4,
+      "identity": "-3*x**4*y/5 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 3,
+        "y": 4
+      },
+      "m": 4,
+      "pass": false
+    },
+    {
+      "a": 5,
+      "identity": "-x**2*y/3 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 1,
+        "y": 2
+      },
+      "m": 2,
+      "pass": false
+    },
+    {
+      "a": 5,
+      "identity": "-x**3*y/2 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 2,
+        "y": 3
+      },
+      "m": 3,
+      "pass": false
+    },
+    {
+      "a": 5,
+      "identity": "-3*x**4*y/5 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 3,
+        "y": 4
+      },
+      "m": 4,
+      "pass": false
+    },
+    {
+      "a": 5,
+      "identity": "-2*x**5*y/3 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 4,
+        "y": 5
+      },
+      "m": 5,
+      "pass": false
+    },
+    {
+      "a": 6,
+      "identity": "-x**2*y/3 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 1,
+        "y": 2
+      },
+      "m": 2,
+      "pass": false
+    },
+    {
+      "a": 6,
+      "identity": "-x**3*y/2 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 2,
+        "y": 3
+      },
+      "m": 3,
+      "pass": false
+    },
+    {
+      "a": 6,
+      "identity": "-3*x**4*y/5 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 3,
+        "y": 4
+      },
+      "m": 4,
+      "pass": false
+    },
+    {
+      "a": 6,
+      "identity": "-2*x**5*y/3 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 4,
+        "y": 5
+      },
+      "m": 5,
+      "pass": false
+    },
+    {
+      "a": 6,
+      "identity": "-5*x**6*y/7 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 5,
+        "y": 6
+      },
+      "m": 6,
+      "pass": false
+    },
+    {
+      "a": 7,
+      "identity": "-x**2*y/3 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 1,
+        "y": 2
+      },
+      "m": 2,
+      "pass": false
+    },
+    {
+      "a": 7,
+      "identity": "-x**3*y/2 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 2,
+        "y": 3
+      },
+      "m": 3,
+      "pass": false
+    },
+    {
+      "a": 7,
+      "identity": "-3*x**4*y/5 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 3,
+        "y": 4
+      },
+      "m": 4,
+      "pass": false
+    },
+    {
+      "a": 7,
+      "identity": "-2*x**5*y/3 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 4,
+        "y": 5
+      },
+      "m": 5,
+      "pass": false
+    },
+    {
+      "a": 7,
+      "identity": "-5*x**6*y/7 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 5,
+        "y": 6
+      },
+      "m": 6,
+      "pass": false
+    },
+    {
+      "a": 7,
+      "identity": "-3*x**7*y/4 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 6,
+        "y": 7
+      },
+      "m": 7,
+      "pass": false
+    },
+    {
+      "a": 8,
+      "identity": "-x**2*y/3 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 1,
+        "y": 2
+      },
+      "m": 2,
+      "pass": false
+    },
+    {
+      "a": 8,
+      "identity": "-x**3*y/2 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 2,
+        "y": 3
+      },
+      "m": 3,
+      "pass": false
+    },
+    {
+      "a": 8,
+      "identity": "-3*x**4*y/5 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 3,
+        "y": 4
+      },
+      "m": 4,
+      "pass": false
+    },
+    {
+      "a": 8,
+      "identity": "-2*x**5*y/3 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 4,
+        "y": 5
+      },
+      "m": 5,
+      "pass": false
+    },
+    {
+      "a": 8,
+      "identity": "-5*x**6*y/7 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 5,
+        "y": 6
+      },
+      "m": 6,
+      "pass": false
+    },
+    {
+      "a": 8,
+      "identity": "-3*x**7*y/4 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 6,
+        "y": 7
+      },
+      "m": 7,
+      "pass": false
+    },
+    {
+      "a": 8,
+      "identity": "-7*x**8*y/9 + 1",
+      "integral_orders": {
+        "h": 0,
+        "k": 0,
+        "xy": 7,
+        "y": 8
+      },
+      "m": 8,
+      "pass": false
+    }
+  ]
+}
