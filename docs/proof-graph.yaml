@@ -10755,7 +10755,11 @@ nodes:
     The surviving exterior-level residual may have trivial retained deck
     group, planar tree boundary, pairwise-coprime cone orders and allowed
     two-cone twisting residues. Piecewise embeddability in S3 does not
-    determine the actual source assembly.
+    determine the actual source assembly. The new T123 actual-gluing/01
+    author packet gives actual-complement rigidity and a determinant-one
+    criterion for specified two-cone decompositions, with actual meridians
+    retained. It awaits independent review and supplies no universal
+    source-to-decomposition or source-to-meridian construction.
   boundary: >-
     Actual gluing matrices and source realization are essential. No arbitrary
     longitude assignment, quotient-Euler transfer or inference from
@@ -10764,6 +10768,7 @@ nodes:
   - research/frontier-parallel-20260921/T123/README.md
   - research/frontier-parallel-20260921/T123/01-seifert-embedding-obstruction.md
   - research/frontier-parallel-20260921/T123/04-deck-symmetry-and-joint-boundary-obstruction.md
+  - research/frontier-parallel-20260921/T123/actual-gluing/01-actual-complement-rigidity.md
 
 - id: C_20260921_RECONSTRUCTED_SOURCE_TRICHOTOMY
   status: AUTHOR-PROOF

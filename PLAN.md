@@ -461,6 +461,12 @@ generic infinity (C/145--146).
    impossible, or obtain another universal T1/T2/T3 obstruction. Do not assign
    unknown filling slopes or infer S3 from piecewise embeddability.
 
+   The new T123 `actual-gluing/01-actual-complement-rigidity.md` is an
+   AUTHOR criterion for actual two-cone Seifert decompositions: complementary
+   pieces must be solid tori and their actual meridians satisfy the stated
+   determinant-one test. It does not identify those pieces or meridians for
+   every Keller source. Independent scope review is still required.
+
 5. **B0 support-only.** Use B0 only when it yields a genuinely global
    whole-plane Keller identity or a boundary/contact input consumed by one of
    the live C/T123 heads. The local adjunction-sign programme remains parked.
