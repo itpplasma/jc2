@@ -8,8 +8,20 @@ Algebra input: conductor-r2-collapse-20260921.md, committed at
 c784cb5cc42f5c7d2d5ab77823465a606122c23a (AUTHOR).
 Other inputs: C/193--194, C/243, jet-weight-repair-20260921.md, and
 TEMPLATE-REPAIR/03-conductor-member-adapter-and-uniform-delta-bound.md.
-Main refreshed through 9200b4c7 to f673ad2d97e2f99ab34c25080393cb4ea8bdfbdf;
-concurrent trigonal, E8, and source-saturation work is preserved.
+Development refreshed through f673ad2d and 8a96f86c to
+eb4ca495ed1d155f06c84b6441ed7f19d67b06d3; concurrent trigonal, E8,
+source-saturation and conductor-review work is preserved.
+
+**Review synchronization.** C/265 now independently passes the canonical
+conductor local-profile construction, and C/266 independently passes its
+member-transfer and old small-conductor composition at coprime degrees.
+Their common candidate SHA-256 is
+6359066cb1c824fb5866e89fb56f0c841fd1e8eb14a4fad9d343ebd7440b7a84.
+The C/265 review blob is aaaa658e0d4921fbf2e5507903e952f853328b4c;
+C/266 is 052c973de0a0cec9ac0426693052e148cc43e9c2.
+These reviews supply (MT) below in that scope. They do NOT review the new
+rank-two-collapse theorem, this generic-monodromy argument, or the stronger
+bound. Those new results remain AUTHOR and need their own fresh review.
 
 ## 1. Definitions and two logically distinct results
 
@@ -51,13 +63,15 @@ also needs the member-transfer input
 
     (MT)  pi1(A^2 minus Gamma) -> pi1(Y_L) is an isomorphism.
 
-TEMPLATE-REPAIR/03 supplies an AUTHOR producer for (MT) at coprime degrees,
-using the canonical conductor conditions, local-algebra inclusion, persistent
-nodes and the fixed finite-delta budget. C/243 is the independently reviewed
-fixed-profile consumer, not an automatic review of that new producer.
-This note does not hide (MT), copy its review status, or claim new coverage
-of noncoprime infinity. Statements D and the certificate part of B are
-independent of (MT).
+At coprime degrees, (MT) is now supplied by TEMPLATE-REPAIR/03 sections 1--5
+with the independent C/265 and C/266 reviews. The proof uses the canonical
+conductor conditions, local-algebra inclusion, persistent nodes and the
+fixed finite-delta budget. The member-transfer argument in section 5 has
+no small-conductor bound; the older bound is needed only for that packet's
+section 6 certificate producer. This note replaces that producer, not the
+reviewed member interface. At other degrees (MT) remains an explicit
+additional hypothesis. No noncoprime infinity coverage is inferred.
+Statements D and the certificate part of B are independent of (MT).
 
 ## 2. Failure at the geometric generic fibre
 
@@ -145,11 +159,12 @@ are conjugate meridians of this hypersurface, and a reduced defining equation
 maps a positive meridian to winding number one. Consequently pi1(Y_L)=Z.
 
 Only after (MT) is supplied may this be transferred to the particular curve.
-At coprime degrees, the canonical producer in TEMPLATE-REPAIR/03 argues:
-new marked local algebras lie inside the original ones, their deltas cannot
-decrease, all original ordinary nodes persist, and the fixed total delta
-budget forces equality near q. That is the proposed exact-profile producer
-for C/243. Its independent review remains a separate obligation.
+At coprime degrees the now-reviewed canonical producer in TEMPLATE-REPAIR/03
+shows that new marked local algebras lie inside the original ones, their
+deltas cannot decrease, all original ordinary nodes persist, and the fixed
+total delta budget forces equality near q. C/265 reviews that producer;
+C/266 section 5 reviews the directional member transfer. Their PASS is used
+only for this unchanged interface, not copied onto the present new theorem.
 
 For actual Keller data whose COMPLETE nonproper divisor is Gamma, cyclic
 complement is already excluded by the reviewed cyclic source consumer. One
@@ -219,13 +234,15 @@ of one chosen fixed-projection certificate is not itself nonabelianity.
 ## 7. Review and integration boundary
 
 Review the denominator/local-ring theorem separately from this generic
-monodromy argument and from (MT). The conditional stronger source restriction
-must not become a new axiom in the formal mirror. A proposed canonical graph
-entry should depend on the R2-collapse lemma and the canonical conductor
-producer, with the latter's independent review explicit.
+monodromy argument. For coprime canonical members, use the unchanged (MT)
+interface with its C/265--266 reviews; for other degrees keep it explicit.
+The stronger restriction must not become a new axiom in the formal mirror.
+A proposed graph entry should depend on the R2-collapse lemma and the
+reviewed canonical conductor producer, but remain AUTHOR until this new
+proof and its composition receive fresh review.
 
 This removes the recursive R2 obligation only after adopting the canonical
-family and validating its member adapter. It does not kill high-weight R1,
-handle all nonprimitive/non-triple-homogeneous monodromy, control special
+family and at the verified member-adapter scope. It does not kill high-weight
+R1, handle all nonprimitive/non-triple-homogeneous monodromy, control special
 infinity, or exclude arbitrary reducible nongraph source divisors. Those are
 still mathematical obligations, not missing finite computations.
