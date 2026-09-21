@@ -101,7 +101,8 @@ cover singular normalizers or several missing primes.
 The subsequent full audit passes arbitrary smooth finite-contact marking and
 the filling arithmetic, but rejects the complete `I<=1` composition until a
 source-contract adapter supplies every marked compactification/end premise;
-the node-free branch also remains separately unreviewed.
+the node-free branch has since passed independently, leaving that cap-contract
+adapter as the sole stated composition gap.
 
 ### BP22-11. Test retained covers with source coordinates
 

@@ -688,6 +688,33 @@ nodes:
   - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md
   - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/independent_oracle.py
 
+- id: C_20260921_R1_NODE_FREE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/review-node-free-694ae756/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: >-
+    Exclude a complete irreducible A1-normalized actual Keller divisor whose
+    finite points are everywhere unibranch.
+  result: >-
+    The normalization is a proper bijective homeomorphism, so the
+    Lin--Zaidenberg/Palka reduction applies. Its target automorphism preserves
+    the literal Keller subring and source. The source Euler identity gives one
+    retained point at the unique singular value, and weighted monomial scaling
+    is a genuine local-to-global complement equivalence; the local group then
+    fixes a sheet globally, contradicting transitivity for mu>1.
+  boundary: >-
+    Requires complete irreducible reduced support, actual finite normalization
+    and source interfaces, A1 normalization and every finite point unibranch.
+    Nodal/multibranch, reducible, partial-support and cap-contract claims are
+    outside scope.
+  files:
+  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/node-free-exclusion.md
+  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/review-node-free-694ae756/review.md
+  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/review-node-free-694ae756/independent_oracle.py
+
 - id: C_20260921_R1_I_LE_ONE_COMPOSITION
   status: OPEN
   review: research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md
@@ -696,6 +723,7 @@ nodes:
   - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
   - C_20260921_R1_SMOOTH_PRIME_CAP
   - C_20260921_R1_ONE_CAP_FILLING_OBSTRUCTION
+  - C_20260921_R1_NODE_FREE_EXCLUSION
   statement: >-
     Exclude every complete coprime irreducible A1-normalized R1 divisor with
     I<=1 by composing the source extension, marked cap, filling obstruction
@@ -707,8 +735,9 @@ nodes:
   boundary: >-
     FAIL-WITH-SCOPE. The source extension has not been shown to imply every
     compactification, separated-end and marked-framing hypothesis consumed by
-    the cap. The no-multibranch branch separately depends on unreviewed
-    node-free-exclusion.md. Both adapters must pass before full I<=1 closure.
+    the cap. The node-free branch is now independently passed at its exact
+    scope; the marked cap-contract adapter is the remaining bridge before the
+    full I<=1 composition can close.
   files:
   - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/proof.md
   - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md

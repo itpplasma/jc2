@@ -506,6 +506,15 @@ hypothesis of the cap, or states the missing lemma. The other audits
 Lin--Zaidenberg/Palka imports, weighted scaling and actual-source applicability.
 Neither may reuse the passed filling arithmetic as evidence for its premise.
 
+The node-free audit now returns PASS-WITH-SCOPE. After the actual
+normalization is proved a proper bijective homeomorphism, the
+Lin--Zaidenberg/Palka reduction applies; the target automorphism preserves the
+literal Keller subring, and weighted scaling gives the local-to-global
+complement equivalence and fixed-sheet contradiction. This closes only the
+complete irreducible A1-normalized everywhere-unibranch branch. The cap-
+contract adapter is now the sole remaining dependency of the stated `I<=1`
+composition.
+
 Incoming `R1-straight-arm/` (W12) is an AUTHOR discovery packet. It supplies
 exact dirty-basis controls refuting universal STRAIGHT-ARM/FAR-ARM shortcuts,
 an author chamber/wall-crossing theorem, and nine claimed scoped closures.

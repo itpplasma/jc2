@@ -5668,6 +5668,16 @@ uses unreviewed `node-free-exclusion.md`. The multibranch `I=1` suffix remains
 valid with the cap contract made explicit, and multibranch `I=0` follows from
 the source identity, but universal R1 is not closed.
 
+The separate node-free branch now has a fresh PASS-WITH-SCOPE. At complete
+irreducible A1-normalized actual-source scope with every finite point
+unibranch, proper bijective normalization permits the exact
+Lin--Zaidenberg/Palka reduction; the target automorphism preserves the Keller
+subring, and weighted scaling identifies the local and global complement
+groups. The resulting retained point is globally fixed, contradicting
+transitivity. Thus the full `I<=1` composition now waits only on proving the
+cap's complete marked compactification/end contract for the output of the
+contact-unrestricted source extension.
+
 ## R1 fold-inclusive chain audit, 21 September 2026
 
 Fresh Luna audit of `R1-fold-inclusive/` independently passes the fold
