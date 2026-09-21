@@ -66,3 +66,13 @@ author packet (including the Astra unions note, which lane 7 reviews
 separately); no execution claims beyond the recorded checker run; no
 literature read beyond the registry entries quoted. Torsion notes 38--39 are
 cited only for their definitions, at author level.
+
+Related concurrent packet (different author): Astra's
+`research/frontier-prompts-20260921/COVERAGE-ASSEMBLY/branch-normal-41532917-astra/`
+(source-side proof that every component of the complete nonproper divisor is
+A1-normalized, proposed node `C_20260921_ACTUAL_COMPONENT_NORMALIZATION_A1`,
+which repairs G0 without Chau's frame; and a branch-normal common-sheet
+theorem `C_20260921_BRANCH_NORMAL_COMMON_SHEET` generalizing `02`). The two
+G0 proofs are independent routes to the same interface statement; a
+cross-model review of Astra's packet is in
+`cross-model-review-astra-coverage-assembly-fable-20260921.md` when present.
