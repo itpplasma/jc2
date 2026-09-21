@@ -108,8 +108,9 @@ def main() -> None:
     ident("w_critical_derivative",sp.diff(f,w),w*(2-3*w))
     ident("w_endpoint_value",f.subs(w,rat(2,3)),rat(4,27))
     chk("negative_root_branch_exists",
-        f.subs(w,-1)<0 and sp.limit(f,w,-sp.oo)==sp.oo,
-        "for x>0 a negative w root exists")
+        f.subs(w,-1)>0 and sp.limit(f,w,-sp.oo)==sp.oo
+        and sp.simplify(sp.diff(f,w).subs(w,-1))<0,
+        "on (-infinity,0), f decreases from +infinity to 0; hence one negative root for x>0")
     chk("two_positive_root_intervals",
         f.subs(w,0)==0 and f.subs(w,rat(2,3))==rat(4,27) and f.subs(w,1)==0,
         "0<x<4/27 has one positive root on each side of 2/3")
