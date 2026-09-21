@@ -1,8 +1,8 @@
 metadata:
-  version: r31-live-20260921
+  version: r32-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  coordinator_base: 48cb1252ac74e35d2e6201add73664eaa7f137cb
+  coordinator_base: e0ff3d47bdc863d102c3d5d2fd5d80900db6d751
   integration_note: docs/route-ledger.md
   ruling: PLAN.md
   rule: presence_on_main_is_not_evidence_promotion
@@ -10212,34 +10212,38 @@ nodes:
     marked braid/plumbing data, exclude every transitive degree-mu>1 cover with
     retained labels satisfying the source-side C2/C3P/C4/PB constraints.
   result: >-
-    Reviewed exclusions cover the abelian, quasi-homogeneous,
-    cyclic/common-power, quadratic/link-group, complete coprime nodal m'=1,
-    translated nodal and all-k two-component torus-link sectors.  The new
-    independently reviewed B_n support theorem and conditional Euler/support
-    adapter reduce the ordinary graph-dual family to explicit geometric
-    peripheral/marking bridges; C/70 supplies an author all-degree peripheral
-    saturation proof awaiting review.
+    Reviewed exclusions now include the abelian, quasi-homogeneous,
+    cyclic/common-power, complete link and torus-knot, coprime nodal m'=1,
+    translated nodal, all-k two-component torus-link, canonical quartic, and
+    the complete squarefree ordinary graph-dual B_n family in every covering
+    degree (C/84--85).  The reducible product-union Euler consumer C/87--95
+    and first-E6 punctured-support consumer C/92--97 are independently passed
+    conditional contradictions; C/100--101 also close the degree-five E6
+    exported B5 presentation algebra.  Torsion/25--26 add an author
+    universal-space route for maximal-cusp strata, while T123/01--02 add
+    author intrinsic Seifert T3 and lifted-cover residue tests.
   boundary: >-
-    The root remains OPEN.  The ordinary graph-dual family is not promoted
-    until the marked complement/root-map applicability and C/70 peripheral
-    theorem are independently discharged at the needed scope.  Beyond that
-    family, remaining geometry includes non-nodal singularities above the Nori
-    resolution-cost threshold, m'>1/nonprimitive infinity, multicomponent
-    divisors outside the reviewed classes, and combinations thereof.  The
-    source-end route is also not closed: C/58 withdrew the old disc/framing
-    T3 inference, while C/65--69 retain only a slope-independent conditional
-    boundary-piece obstruction.  No universal C or JC2 closure follows.
+    The root remains OPEN.  The live geometry gaps are the actual mixed-braid
+    kernel/source-factorization for reducible unions after C/98--99; the
+    remaining source/ZVK, peripheral and propagation adapters for E6;
+    remaining low-d maximal-cusp X_b groups and the degenerate Sigma-locus;
+    further nonlinear singularity strata; m'>1/nonprimitive infinity; and
+    combinations thereof.  T123/01--02 are pending independent review and do
+    not supply a universal mu>1 contradiction.
   files:
-  - research/frontier-global-20260920/C/01-nori-nodal-exclusion.md
-  - research/frontier-global-20260920/C/02-luna-review-nori-nodal-exclusion.md
-  - research/unblock-round-20260920/boundary-torsion/15-luna-review-two-component-torus-link-all-k.md
-  - research/frontier-global-20260920/C/60-general-braid-support-weight.md
-  - research/frontier-global-20260920/C/61-luna-review-general-braid-support.md
-  - research/frontier-global-20260920/C/64-general-euler-support-adapter.md
-  - research/frontier-global-20260920/C/66-luna-review-general-euler-support.md
-  - research/frontier-global-20260920/C/70-general-peripheral-saturation.md
-  - research/frontier-global-20260920/C/65-seifert-boundary-piece-repair.md
-  - research/frontier-global-20260920/C/69-luna-review-seifert-repair.md
+  - research/frontier-global-20260920/C/84-all-ordinary-graph-dual-exclusion.md
+  - research/frontier-global-20260920/C/85-luna-review-all-ordinary-exclusion.md
+  - research/frontier-global-20260920/C/87-reducible-product-euler.md
+  - research/frontier-global-20260920/C/95-luna-review-product-euler-repaired.md
+  - research/frontier-global-20260920/C/97-luna-review-e6-punctured-support.md
+  - research/frontier-global-20260920/C/98-translated-peripheral-image-review.md
+  - research/frontier-global-20260920/C/99-vertical-product-countercontrol-review.md
+  - research/frontier-global-20260920/C/100-e6-root-presentation.md
+  - research/frontier-global-20260920/C/101-luna-review-e6-root-presentation.md
+  - research/unblock-round-20260920/torsion/25-universal-space-surjection-and-scoped-a-prime.md
+  - research/unblock-round-20260920/torsion/26-generic-member-identification-for-linear-strata.md
+  - research/frontier-parallel-20260921/T123/01-seifert-embedding-obstruction.md
+  - research/frontier-parallel-20260921/T123/02-cover-invariants-and-exact-controls.md
 
 
 - id: C_20260921_RECONSTRUCTED_SOURCE_TRICHOTOMY
@@ -10255,25 +10259,150 @@ nodes:
     fundamental group at infinity; passing the valid Ramanujam/Fujita/purity
     bridge identifies the source with A2.
   result: >-
-    The author reconstruction checklist now records the actual-source,
-    purity, codimension-two and Fujita/Ramanujam ordering obligations
-    explicitly.  For fixed marked records, T1 and T2 are exact
-    group/Euler tests.  The T3 programme has been corrected after independent
-    review: the former disc/zero-framing filling model is not load-bearing,
-    while C/65--69 provide a weaker slope-independent boundary-piece
-    obstruction.
+    For fixed marked records T1 and T2 are exact group/Euler tests.  C/58
+    removed the invalid disc/zero-framing T3 shortcut; C/65--69 and C/74--83
+    retain source-faithful boundary-piece/exterior information.  T123/01
+    gives an attachment-independent author Seifert embedding criterion, and
+    T123/02 derives the lifted cone invariants in a genuinely marked finite
+    cover: alpha'=p/l and beta'=(beta+k alpha')/N.  The resulting two-cone
+    modular residue test is strictly stronger than the old capped-base
+    quotient on explicit controls.
   boundary: >-
-    The reconstruction and classical surface-theorem hypotheses are not yet
-    independently formalized as a complete source theorem.  C/58 invalidated
-    the old inference from one place at infinity to smooth disc caps and known
-    filling slopes.  The repaired T3 boundary-piece route still needs
-    connectedness/infinity-word applicability and does not prove universal
-    failure of T1/T2/T3 for mu>1.  This remains a candidate endgame, not a JC2
-    theorem.
+    The reconstruction/classical surface-theorem package and T123/01--02 are
+    not yet independently reviewed as a complete source theorem.  Applications
+    still require the actual source Seifert subpiece, a genuine target
+    peripheral Seifert presentation with the correct beta signs, and a source
+    realization satisfying the other tests.  Passing the embedding criterion
+    does not prove that the actual glued end is S3.  No universal failure of
+    T1/T2/T3 for mu>1 is proved.
   files:
   - research/unblock-round-20260920/torsion/11-ramanujam-equivalence.md
   - research/unblock-round-20260920/torsion/19-universal-theorem-state.md
   - research/frontier-global-20260920/C/58-luna-review-seifert-source.md
+  - research/frontier-global-20260920/C/65-seifert-boundary-piece-repair.md
+  - research/frontier-global-20260920/C/69-luna-review-seifert-repair.md
+  - research/frontier-parallel-20260921/T123/01-seifert-embedding-obstruction.md
+  - research/frontier-parallel-20260921/T123/02-cover-invariants-and-exact-controls.md
+
+- id: C_20260921_MAXIMAL_CUSP_UNIVERSAL_SPACE
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260920_NORI_COPRIME_NODAL_EXCLUSION
+  statement: >-
+    For a maximal-cusp fixed-b stratum of coprime type (r,s), realize the
+    universal complement X_b as a linear section of a polynomial discriminant
+    complement, identify generic members with X_b, and prove pi_1(X_b)=Z
+    outside the graph-dual d=1 cell strongly enough to exclude the remaining
+    Keller nonproper geometry.
+  result: >-
+    Torsion/25 proves Lemma S at author scope: every member complement
+    surjects onto pi_1(X_b).  Torsion/26 strengthens this at author scope:
+    every member off an explicit proper closed locus Sigma has
+    pi_1(A2 minus h)=pi_1(X_b).  Certified computations give pi_1(X_b)=Z for
+    (3,2), (5,2), and generic root patterns of (4,3) and (5,3); Nori's
+    inequality gives the large-d range.  The d=1 universal space is the
+    reviewed graph-dual B_(r+1) case.
+  boundary: >-
+    Torsion/25--26 are not yet independently reviewed.  Remaining low-d
+    X_b groups, members on the degenerate Sigma-locus, degenerate root
+    patterns, tacnode/triple/higher nonlinear strata and m'>1 geometry are
+    not covered.  Certified samples are scoped computations, not a universal
+    classification.
+  files:
+  - research/unblock-round-20260920/torsion/22-polynomial-curves-as-slices-of-the-coprime-pair-space.md
+  - research/unblock-round-20260920/torsion/24-maximal-cusp-strata-as-hypersurface-complements.md
+  - research/unblock-round-20260920/torsion/25-universal-space-surjection-and-scoped-a-prime.md
+  - research/unblock-round-20260920/torsion/26-generic-member-identification-for-linear-strata.md
+
+- id: C_20260921_REDUCIBLE_MIXED_BRAID_KERNEL
+  status: OPEN
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_PRODUCT_UNION_EULER_CONSUMER
+  statement: >-
+    Replace the false marked product decomposition for ordinary reducible
+    graph-dual unions by an actual-source theorem controlling the mixed-braid
+    kernel strongly enough to transport retained labels and activate the
+    reviewed product-union Euler contradiction, or derive a direct mixed-braid
+    Euler contradiction without factorization.
+  result: >-
+    C/98 independently passes simultaneous tuple-root surjectivity and the
+    full peripheral image in the product quotient.  C/99 independently passes
+    C/96 and refutes the marked vertical-product assertion: actual component
+    meridians can have noncommuting crossing total-root braids while their
+    tuple-product images commute.
+  boundary: >-
+    A surjective tuple root map is not an injective marked product and actual
+    source monodromy cannot be pushed through the quotient without a new
+    factorization/kernel theorem.  C/87--95 remains a valid conditional
+    consumer, not an unconditional reducible-family exclusion.
+  files:
+  - research/frontier-global-20260920/C/87-reducible-product-euler.md
+  - research/frontier-global-20260920/C/95-luna-review-product-euler-repaired.md
+  - research/frontier-global-20260920/C/98-translated-peripheral-image-review.md
+  - research/frontier-global-20260920/C/99-vertical-product-countercontrol-review.md
+
+- id: C_20260921_FIRST_E6_GEOMETRIC_ADAPTER
+  status: OPEN
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_FIRST_E6_PUNCTURED_SUPPORT
+  - C_20260921_E6_EXPORTED_PRESENTATION
+  statement: >-
+    For the first nonsquarefree graph-dual E6 stratum, supply the remaining
+    actual source/ZVK and literal root-map inputs, peripheral-centralizer
+    retained transport and common local E6 branch paths required by the
+    reviewed punctured-support consumer, and propagate beyond the degree-five
+    seed.
+  result: >-
+    C/97 independently proves that once the geometric/source-label inputs
+    hold, the corrected Euler equation T-C_E=1 is impossible for every n>=4.
+    C/100--101 independently prove that the frozen degree-five exported
+    presentation is exactly B5; with source/ZVK applicability plus a literal
+    root epimorphism, Hopficity upgrades that seed root map to an isomorphism.
+  boundary: >-
+    C/100--101 do not certify the Sage ZVK source geometry, the actual root
+    epimorphism, peripheral equality, common normal framing or propagation
+    across the E6 stratum/all degrees.  Those remain the live adapter gaps;
+    no unconditional E6-family exclusion follows.
+  files:
+  - research/frontier-global-20260920/C/92-first-e6-euler-window.md
+  - research/frontier-global-20260920/C/94-e6-b5-punctured-support.md
+  - research/frontier-global-20260920/C/97-luna-review-e6-punctured-support.md
+  - research/frontier-global-20260920/C/100-e6-root-presentation.md
+  - research/frontier-global-20260920/C/101-luna-review-e6-root-presentation.md
+
+- id: C_20260921_INTRINSIC_SEIFERT_EMBEDDING_OBSTRUCTION
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_SEIFERT_BOUNDARY_PIECE_REPAIR
+  statement: >-
+    For an actual compact connected orientable Seifert subpiece M of the
+    source end, characterize when M can embed locally flatly in S3 using only
+    intrinsic Seifert data, then compute the lifted exceptional invariants
+    directly from a genuinely marked finite-cover permutation action.
+  result: >-
+    T123/01 proves at author scope: the base must have genus zero; there are at
+    most two exceptional fibres; and for two fibres the intrinsic invariants
+    obey alpha_2 beta_1 + alpha_1 beta_2 = +/-1 modulo alpha_1 alpha_2.
+    T123/02 derives alpha'=p/l, beta'=(beta+k alpha')/N and an equivalent
+    modular two-cone test, with exact strict controls including infinite
+    families that pass the older capped-base test but fail the new residue.
+  boundary: >-
+    Fresh independent review is pending.  Applications still need an actual
+    Seifert subpiece in Z_can, a correct target peripheral Seifert marking
+    including beta signs, and a source realization satisfying the other
+    Keller conditions.  Passing the criterion does not prove the actual glued
+    end is S3, and no universal T1/T2/T3 contradiction follows.
+  files:
+  - research/frontier-parallel-20260921/T123/01-seifert-embedding-obstruction.md
+  - research/frontier-parallel-20260921/T123/02-cover-invariants-and-exact-controls.md
   - research/frontier-global-20260920/C/65-seifert-boundary-piece-repair.md
   - research/frontier-global-20260920/C/69-luna-review-seifert-repair.md
 
@@ -11633,34 +11762,35 @@ blocked_inferences:
 
 critical_paths:
   current_primary:
-  - R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR
-  - R30_POSITIVE_BRANCH_TRACE_KELLER_GAP
-  - R27_NATIVE_LEAKAGE_CHAIN_CLOSURE
-  - R30_HERMITE_ABSORPTION_GAP
-  - R30_Y2_PROPER_POWER_RESIDUAL_AUDIT
-  - R30_INTRINSIC_TIME_MODULE_CYCLIC_BRIDGE
-  - R30_Y2_M2_CROSS_BRANCH_SECTION_ALGEBRA
-  - R30_Y2_ABELIAN_MONODROMY_COMPLETION
-  - R30_Y1_Y3_GALOIS_INTERMEDIATE_NILPOTENT_EXCLUSION
-  - R30_Y4_INERTIA_SUPPORT_AFFINE_MONODROMY
-  - R30_Y4_CHARACTERISTIC_TWO_BOUNDARY_PROFILES
-  - R30_E_GENERIC_KELLER_COMPATIBILITY
-  - R30_E_ALL_FINITE_VALUE_EXTENSION
+  - C_20260920_UNIVERSAL_SOURCE_LABELLED_INCOMPATIBILITY
+  - C_20260921_REDUCIBLE_MIXED_BRAID_KERNEL
+  - C_20260921_FIRST_E6_GEOMETRIC_ADAPTER
+  - C_20260921_MAXIMAL_CUSP_UNIVERSAL_SPACE
   current_primary_note: >-
-    These are parallel viable frontier heads, not a proved implication chain.
-    PLAN.md groups them under red parents A0 (Keller trace/valuation), B0
-    (native RNS support or legal descent), C0 (one-source global gluing), and
-    the two open source bridges of path E (high-genus/infinity).
-    The coordinator's approximately 25 percent programme-level success estimate
-    is planning metadata only and is not a node status or proof claim.
+    These are the live primary geometry/source adapters after the reviewed
+    closure of the squarefree ordinary graph-dual family.  C/87--95 and C/97
+    are already reviewed conditional consumers; C/100--101 also close the
+    degree-five E6 presentation algebra.  The open work is to produce the
+    actual reducible/E6 geometry inputs and to extend universal-space coverage
+    through the remaining low-d and degenerate/nonlinear strata.  Torsion/26
+    identifies every off-Sigma linear-stratum member with its universal space
+    at author scope.  The old R30 A0/B0/C0/E list is historical and is no
+    longer the authoritative primary path.
   primary_positive:
-  - R30_POSITIVE_BRANCH_TRACE_KELLER_GAP
-  - R27_NATIVE_LEAKAGE_CHAIN_CLOSURE
-  - R30_Y2_M2_CROSS_BRANCH_SECTION_ALGEBRA
+  - C_20260921_ALL_ORDINARY_GRAPH_DUAL_EXCLUSION
+  - C_20260921_PRODUCT_UNION_EULER_CONSUMER
+  - C_20260921_FIRST_E6_PUNCTURED_SUPPORT
+  - C_20260921_E6_EXPORTED_PRESENTATION
+  - C_20260921_GENERAL_PERIPHERAL_SATURATION
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260920_BRAID_STRAND_IMAGE_OBSTRUCTION
   - ORIGINAL_DEGREE_ONE
   - DEGREE_ONE_FOUR_IDENTITIES
   - INVERSE_THEOREM
   - LEAN_FULL_JC2
+  fallback_end_topology:
+  - C_20260921_RECONSTRUCTED_SOURCE_TRICHOTOMY
+  - C_20260921_INTRINSIC_SEIFERT_EMBEDDING_OBSTRUCTION
   counterexample:
   - X2_SURFACE_DECODER
   - X1_POISSON_EXCLUSIONS

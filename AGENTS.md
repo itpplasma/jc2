@@ -40,25 +40,31 @@ of one proposed geometric reduction, not two alternative complete proofs.
 
 | Owner | Mathematical responsibility | Primary files |
 | --- | --- | --- |
-| Codex coordinator | Compose and review source-to-contradiction proofs; ordinary graph-dual exclusion; direct reducible Euler theorem; actual product/peripheral adapters; first graph-dual degeneration repair | `research/frontier-global-20260920/C/` |
+| Codex coordinator | Compose and review source-to-contradiction proofs; ordinary graph-dual exclusion; direct reducible Euler theorem; mixed-braid/product adapters; first graph-dual degeneration repair | `research/frontier-global-20260920/C/` |
 | Fable/Claude | Discover and sharpen the remaining geometry: maximal-cusp `X_b` spaces, a correctly scoped replacement for A', nonprimitive infinity, singular strata; produce exact examples and marked presentations that test or feed the product adapters | `research/unblock-round-20260920/torsion/` and its `sage/` directory |
+| Independent T1/T2/T3 lane | Develop source-faithful end-topology obstructions without assigning unknown filling slopes; keep author results conditional until fresh review | `research/frontier-parallel-20260921/T123/` |
 | Fresh Luna Max reviewers, coordinated by Codex | Independently reconstruct frozen candidates and their source applicability; return evidence and exact repairs | Scratch reports until coordinator integration |
 | Codex coordinator | Own authoritative PLAN/graph status, dependency reconciliation and promotion after review | `PLAN.md`, `docs/proof-graph.yaml`, route/provenance registries |
 
 Current division within the primary route:
 
-- Codex finishes C/84--85 ordinary-family integration and the direct
-  product-union Euler proof. Its Astra research agent owns the general marked
-  product/peripheral proof attempt for ordinary translated graph duals.
-  Fable's concrete union calculations feed that attempt; they do not certify
-  the universal product theorem.
-- Codex owns the first E6 graph-dual degeneration's root-map and Euler
-  adapter. Fable owns the broader singular-stratum geometry and `X_b`
-  mechanism in torsion/22--24. A new overlapping theorem needs an explicit
-  handoff before another research agent is launched.
-- Codex's already-running A' falsification agent returns its bounded
-  coordinate/envelope controls to Fable's geometry lane; it is not a second
-  independent classification programme.
+- The squarefree ordinary graph-dual family is closed at reviewed scope by
+  C/84--85; do not spend new work re-proving its marked B_n or peripheral
+  adapters. Codex now owns the reducible mixed-braid/source-factorization
+  problem exposed by C/98--99. The conditional product-Euler theorem C/87--95
+  remains available only when an actual source factorization supplies its
+  hypotheses; the marked vertical-product assertion itself is refuted.
+- Codex owns the first E6 graph-dual degeneration's remaining geometric
+  adapter. C/97 already reviews the punctured-support/Euler consumer and
+  C/100--101 review the degree-five exported B5 presentation. The live gaps
+  are source/ZVK/root-map applicability, peripheral transport/centralizer
+  extraction, and propagation beyond the seed. Fable owns the broader
+  singular-stratum geometry and the `X_b` mechanism through torsion/26.
+- The independent T1/T2/T3 fallback may develop source-end obstructions in
+  `research/frontier-parallel-20260921/T123/`. T123/01--02 are author
+  packets pending fresh Luna review; they strengthen T3 and compute lifted
+  Seifert invariants but do not replace the primary Euler/support route or
+  certify JC2.
 - Do not promote a conjecture from a finite table or a group fingerprint.
   Degenerate graph duals need not have group B_n, and arbitrary retained
   fillings/source conditions do not automatically descend to block actions.

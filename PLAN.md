@@ -67,6 +67,18 @@ unrestricted passport: the first is finite only after fixing `K`, and the
 second reaches only `mu <= 9` for one trefoil complement. Their finite outputs
 are calibration records, not universal source coverage.
 
+The independent T1/T2/T3 fallback now has two author packets in
+`research/frontier-parallel-20260921/T123/`. Packet 01 gives an
+attachment-independent Seifert embedding obstruction for any actual orientable
+source-end subpiece: the base must be planar, there are at most two exceptional
+fibres, and for two fibres
+`alpha_2 beta_1 + alpha_1 beta_2 = +/-1 mod alpha_1 alpha_2`.
+Packet 02 derives the lifted invariants from a genuinely marked finite cover,
+`alpha'=p/l`, `beta'=(beta+k alpha')/N`, and the corresponding modular
+two-cone test, with strict positive and negative controls. Both packets remain
+**AUTHOR-PROOF / PENDING REVIEW**; they do not prove universal T1/T2/T3
+incompatibility or supply a missing source realization.
+
 The puncture/unit dictionary is independently reviewed at scope: divisor
 relations on the completed fibre, the one-puncture constant-unit consequence,
 the restriction-degree identity under the recorded Chau hypothesis, and the
@@ -402,12 +414,25 @@ Current primary proof obligations (ownership is in AGENTS.md):
    exact centralizer extraction, and local-cluster/source-Euler composition
    have separate author packets under independent review. Ordinary-family
    closure does not silently include degenerations.
-4. **Universal geometry, Fable.** Continue the maximal-cusp X_b and
-   remaining-stratum investigations in torsion/22--24. Consume C/88's
-   exact coordinate, degeneration and half-twist controls before claiming
-   A' or its universal consequence. C/91 independently passes their stated
-   scopes, without refuting the repaired fixed-frame ordinary conjecture.
-   Neither finite samples nor one half twist prove a classification.
+4. **Universal geometry, Fable.** Torsion/25 realizes each maximal-cusp
+   `X_b` as a linear section of a discriminant complement and proves
+   Lemma S at author scope: every member complement surjects onto
+   `pi_1(X_b)`. Torsion/26 now proves at author scope that every member
+   off an explicit proper closed locus `Sigma` has
+   `pi_1(A^2 minus h)=pi_1(X_b)`. Certified samples give
+   `pi_1(X_b)=Z` for `(3,2)`, `(5,2)`, and generic `(4,3)`,
+   `(5,3)`; Nori covers the large-d range. The open work is the remaining
+   low-d universal groups, the degenerate `Sigma`-locus, and the
+   tacnode/triple/higher and `m'>1` strata. C/88--91 remain scope guards:
+   neither a finite sample nor one half twist gives the universal
+   classification.
+5. **T1/T2/T3 fallback, independent lane.** T123/01--02 give the intrinsic
+   Seifert embedding criterion and an exact finite-cover formula for the
+   lifted `(alpha,beta)` data. Keep both author-level until fresh review.
+   Next supply genuine target peripheral Seifert markings for actual infinity
+   pieces and combine the lifted residue test with T1/T2/C3P/C4; do not assign
+   unknown attachment slopes or infer a universal contradiction from the
+   criterion alone.
 
 Only one universal contradiction is required. Complete the primary
 source/Euler mechanism if possible; do not expand the fallback merely to
@@ -454,34 +479,26 @@ C/63 independently replays the quartic words and supplies the explicit
 C/30 path/label repair. C/67 independently passes the repaired local
 normalization/cusp/Euler argument, retaining the actual global paths and
 centralizer as external premises. The standard centralizer identification
-is being checked separately. C/64 derives the general graph-dual
-Euler/support identity conditional on full peripheral-centralizer image;
-C/66 independently passes that conditional argument. An all-degree
-normalization-bundle argument C/70 now has independent scoped PASS in C/77.
-It proves the peripheral image in
-the root braid group, not injectivity of the full complement root map.
-C/68 proposes a direct marked complement isomorphism for Zariski-generic
-fixed-direction coefficient slices. C/73 passes the group/topology comparison
-conditional on the stated generic fibration, divisor nonverticality and
-van Kampen inputs; their concrete all-degree seed verification is being
-written explicitly in C/76 and under fresh review. The cited
-general-plane theorem does not itself apply to these slices. Extension
-to every simple-flex/simple-bitangent member still needs a verified family
-isotopy including infinity. Surjectivity onto B_n alone is insufficient.
+is being checked separately. C/64 derives the general graph-dual Euler/support identity and C/66 passes
+its conditional algebra. C/70/C/77 independently establish the full
+half-twist-centralizer peripheral image. C/68/C/73 and C/76/C/81 close the
+generic marked seed, while C/79/C/82 propagate the literal root-map
+isomorphism through the entire squarefree-H ordinary family, including
+infinity. C/84/C/85 then close that complete ordinary graph-dual family in
+every covering degree. These are no longer live graph-dual obligations;
+only nonsquarefree degenerations, reducible unions, and other geometry remain.
 
-C/58 rejects the source-filling bridge in torsion/17 at the recorded scope.
-One place at infinity does not supply smooth disc caps or zero framing,
-and incompressibility need not survive other fillings. Conditional Seifert
-arithmetic survives, but the source exclusions and dependent torsion/18
-dessin interpretation require actual attachment data. A slope-independent
-boundary-piece obstruction in C/65 received C/69's independent repair review:
-the relative embedding and arbitrary-gluing quotient pass; genus zero needs
-the explicit normal-circle submanifold now inserted. C/75 independently
-passes that repair at scope. C/74 proposes actual exterior connectedness
-for every reduced affine plane curve; its review is running. These claims
-were not supplied by the earlier C/03 review.
-Fable's newer exact filling-group
-computations still require the missing framing and source attachment data.
+C/58 rejects the old source-filling bridge in torsion/17: one place at
+infinity does not supply smooth disc caps, zero framing, or persistence of
+incompressibility under later fillings. C/65/C/69 and C/74/C/83 retain the
+source-faithful boundary-piece and connected-exterior information at their
+reviewed scopes. T123/01--02 strengthen the fallback without assigning any
+unknown filling slope: Fox reembedding gives the intrinsic Seifert embedding
+test, and the cover-orbit formula recovers lifted cone data from a genuinely
+marked Seifert action. These packets are still author-level pending fresh
+review; applications must supply the actual target peripheral Seifert
+presentation and source realization. Exact filling-group computations using
+unspecified source attachment slopes remain non-load-bearing.
 
 The user's live instruction selects bounded **Sol-low proof discovery**,
 Astra Max for hard gaps, and fresh Luna Max review in distinct scopes.
