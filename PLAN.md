@@ -39,6 +39,13 @@ Existing owners keep their work until a checkpoint/handoff. These are mathematic
 | **P2-EX: bounded exact support** | Existing authorized numerical worker coordinated with the consuming owner | One falsifiable specification and a theorem-extraction objective: chart identity, capacity dual, semigroup or marked finite cover. Return certificate/control and a next decision. No unsupported cutoff promotion. |
 Fable note (after a4bf79a5): Theorem E's novelty is resolved by primary-text reading, `CI-04-infinity-structure/NOVELTY-chau1999.md`: it equals Chau 1999 Theorem 3.6(iii) + Corollary 3.7 (INDEPENDENT-REDERIVATION / COLLIDES-WITH-PRIOR-ART; statements now QUOTED-CHECKED imports, registry entries proposed). `b_p >= 2` for every counterexample is an over-reading of CHAU99-THMA (`CW-two-writings/02-result.md` section 4).
 
+Current bounded review assignments: fresh Luna reconstructs the author-level
+`CUBIC-cascade` all-`N`/coprime constant-leading chart theorem and separately
+audits the `CI-04b-joint-pole-sections` skeleton, identities, determinant
+formula and enumeration contract. These are review/repair jobs for existing
+depth results, not new idea generation. `CW-two-writings` remains an author
+lemma until review capacity frees; it is not yet an exclusion.
+
 P0 items gate publication/application, not all exploratory work. Keep a small set of distinct P1 mechanisms active, with review capacity; do not launch one worker per table row. Prioritize an owned promising task through its next mathematical checkpoint before retasking its author. A new direct unrestricted argument or exact polynomial negative candidate can supersede this order under the same admission rules.
 
 ## 4. Retirements and conditional carry-over
