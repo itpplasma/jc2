@@ -1,0 +1,241 @@
+# Conditional final assembly: (Keller, mu>1) + reviewed nodes + H_A + H_B + H_C => contradiction
+
+Author: Fable/Claude lane-5 agent, 2026-09-21, research HEAD
+`a785a0c69bd8d3961820d587183dfcd6e1d677bc`. Status: **AUTHOR-PROOF**
+assembly of reviewed and conditional pieces. JC2 is OPEN. This file proves
+nothing unconditional; it makes explicit which three producer statements, if
+proved, would complete the primary route, and where the assembly itself has
+gaps. Labels: [IPS] = INDEPENDENT-PASS-WITH-SCOPE record, [COND] =
+CONDITIONAL-REVIEWED-CANDIDATE, [AUTH] = AUTHOR-PROOF, [QC] = QUOTED-CHECKED
+literature statement, [OPEN] = open.
+
+## 1. Standing hypotheses and interface steps
+
+Let `F=(P,Q):A2->A2` be a polynomial Keller map, `mu=[C(x,y):C(P,Q)]`, and
+suppose `mu>1`.
+
+* **S1 [QC; node OPEN].** `A_f != emptyset` (`CHAU07-EQ`: polynomial inverse
+  iff no singularity and `A_f` empty; a Keller map with a polynomial inverse
+  has `mu=1`). Let `D` be the reduced curve `A_f`.
+* **S2 [QC; node OPEN] (gap G0).** Every component `C_i` of `D` is the image
+  of a polynomial map `A1->A2` (`JEL93-T15`, `CHAU04-T1` with its recorded
+  frame caveat), hence has normalization `A1` and a finite birational
+  polynomial parametrization of degrees `(m_i r_i, m_i s_i)`, `gcd(r_i,s_i)=1`.
+  The repository node `R19_NONPROPER_PRIMARY` is OPEN; no reviewed node
+  records S1--S2 as a theorem at the level used by the consumers.
+* **S3 [IPS].** `C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE` (C/201--202):
+  finite normalization `pi:Y->A2`, `X=A2=Y\M`, no isolated omissions,
+  connected finite etale cover of degree `mu` over `A2\D`, full SNC boundary.
+  Scope: "constructs prerequisites, not a universal obstruction".
+* **S4 [IPS].** Local counting: `C_20260920_LOCAL_RETENTION_EULER` (C31),
+  `C_20260921_MISSING_BRANCH_SEPARATION` (C/126 (L), sections 1--3 of the
+  T123 note only), `UNBLOCK_20260920_RETAINED_PERIPHERAL_ORBIT_C3`; ledger (B)
+  of C/287 s.2 [IPS via C/288]; `e_i>0` for every component of the complete
+  divisor (C/267 s.1, C/287 s.2).
+* **S5 [AUTH].** The coverage tree `01-coverage-tree.md`: `D` lies in exactly
+  one leaf, subject to G0--G2 there.
+
+## 2. The three producer hypotheses
+
+All three are universal statements over the RED leaves of the tree. Each is
+phrased so that an existing reviewed (or, for multibranch, author) consumer
+turns it into a contradiction. Notation as in `02-multibranch-consumer.md`.
+
+**H_A (coprime irreducible, rigid; PLAN section A).** For every complete
+irreducible A1-normalized curve `C` with coprime birational degrees
+`2<=r<s` that is canonical rigid R1 in the sense of C/290 and not in a
+reviewed closed subfamily (tree leaves I.1.c-rigid and I.1.d-rigid), there
+exist a finite selected set `T subset Sing(C)`, an alignment `E` with one
+branch per selected point (so `cost(E)=e*sum_(y in T)(b_y-1)`) and the
+corresponding same-tube connectors (C/284 s.2 when all `b_y=1`; C/300 s.3
+forest basing with one edge per selected point otherwise), such that
+
+    e*sum_(y in T)(b_y-1) <= sum_(z in S\T) Delta_z          (A-budget)
+    <rho(K_y): y in T> acts transitively on Omega.             (A-gen)
+
+When every selected point is unibranch, (A-budget) is `0<=0` and (A-gen) is
+exactly the statement of `C_20260921_HEAVY_R1_TUBE_FRAME_GENERATION` [OPEN]:
+"the bad-point local groups whiskered through the SAME actual normal-tube
+connectors used by C/284--285 jointly generate the actual complement
+permutation image" (a transitive image suffices, C/284 s.4).
+
+**H_B (nonprimitive protected-rigid, and the r=1 wall; PLAN section B).**
+For every complete irreducible A1-normalized curve `C` with `m'>=2` (or
+`r=1`, `m>=2`) outside the reviewed generic-infinity ordinary birational locus
+of C/145--146, with protected direction space `W subset C[p]` (C/298), and not
+in a reviewed closed family, there exist a point `y in C` and a connector
+`tau_y` such that the based local group image `rho(K_y)` acts transitively on
+`Omega`. (PLAN B item 1: "a uniform actual N-sheet corridor/local-core theorem
+producing a local group that is globally generating/surjective and then
+invoking C/267". The reviewed ordered-corridor lemma of C/293--294 is one
+sufficient route: an ordered tree of genuinely based smooth-tangency
+corridors makes the initial local group surject.)
+
+**H_C (intersecting nongraph unions; PLAN section C).** For every complete
+reduced nonproper divisor `D` with `h>=2` A1-normalized components, at least
+one affine intersection, not all components of the C/185 graph-dual types
+(tree leaf II.2.b), and not in a reviewed closed subfamily, there exist a
+finite selected set `T subset D`, an alignment `E` (forest `Q_E`) and its
+C/300 connectors such that
+
+    cost(E) <= sum_(z in S\T) Delta_z                          (C-budget)
+    <rho(K_y): y in T> acts transitively on Omega.             (C-gen)
+
+With `E` empty this is C/287 (3) plus based joint generation; with all
+selected points component-simple and all branches aligned it is the C/300
+certificate (2); with intrinsic multibranch selected points it uses Theorem
+3.1 of `02` [AUTH].
+
+Quantifier remark. H_A, H_B, H_C are existential in the connectors and the
+selected set for EACH curve; they are not finite-template statements and need
+no termination theorem. Their difficulty is the actual based construction
+(Zariski--van Kampen in the tube/forest frame), which the reviewed controls
+C/285 (S3), C/295--296, C/302 and C/278--279 show cannot be replaced by
+arbitrary connectors, normal generation, a transitive ramification tree, an
+unbased incidence graph, or the same finite permutation image.
+
+## 3. Assembly theorem
+
+**Theorem (conditional).** Assume S1--S4, the coverage tree S5 with gaps
+G0--G2 discharged, and H_A, H_B, H_C. Then no polynomial Keller map has
+`mu>1`; hence `mu=1`, i.e. `C(x,y)=C(P,Q)`.
+
+*Proof.* Suppose `mu>1` and let `D=A_f` (S1--S2). By S5, `D` lies in exactly
+one leaf of `01-coverage-tree.md`. Go through the leaves.
+
+1. **Closed leaves [IPS].** I.0.a: `C_20260921_COORDINATE_DISJOINT_UNION_EXCLUSION`
+   (complete set in one fibre of the coordinate `y-q(x)` => automorphism =>
+   `mu=1`). I.1.a: `C_20260921_ORDINARY_COPRIME_EXCLUSION`. I.1.b:
+   `C_20260921_ALL_DEGREE_FIRST_E6_EXCLUSION`. I.2.a:
+   `C_20260921_GENERIC_INFINITY_NONPRIMITIVE_EXCLUSION`. II.1:
+   `C_20260921_PAIRWISE_DISJOINT_REDUCIBLE_EXCLUSION`. II.2.a:
+   `C_20260921_ALL_CONTACT_CUBIC_FIRST_E6_UNIONS`. Closed exact subfamilies:
+   the nodes listed in the tree's table. Each statement is "cannot be the
+   complete nonproper divisor of a Keller map of degree `mu>1`" at the quoted
+   scope, contradicting `mu>1` directly.
+2. **Nonrigid coprime leaves I.1.c/I.1.d-nonrigid [IPS + G1 + G2].**
+   `C_20260921_ALL_COPRIME_CANONICAL_RIGIDITY` gives cyclic complement after
+   the C/265--266 transfer; the abelian-complement consumer (cited through
+   C/128 s.7; G2) excludes a complete irreducible divisor with `pi_1=Z` for
+   `mu>1`.
+3. **Protected non-shear leaf I.2.b [IPS + G2].**
+   `C_20260921_INFINITY_PROTECTED_CYCLICITY`: `W` not in `C[p]` => cyclic
+   complement of the actual member => excluded as in step 2.
+4. **Leaf I.1.c-rigid (all bad points unibranch) [IPS consumer + H_A].**
+   H_A supplies same-tube connectors with (A-gen). C/284 Theorem s.4 (record
+   `C_20260921_HEAVY_R1_TUBE_FRAME_OBSTRUCTION`, scope "only ordinary nodes and
+   k>=1 arbitrary unibranch bad points") gives a retained sheet fixed by every
+   `rho(K_y)`, hence by the transitive group of (A-gen): contradiction with
+   `mu>1`.
+5. **Leaf I.1.d-rigid (some multibranch bad point) [AUTH consumer + H_A].**
+   H_A supplies `T`, `E`, connectors with (A-budget) and (A-gen); Theorem 3.1
+   of `02` (Corollary 3.2(4)) gives a common fixed sheet, contradiction. This
+   step is author-level until `02` is independently reviewed.
+6. **Leaf I.0.b and I.2.b-protected-rigid [IPS consumer + H_B].** H_B gives a
+   based local group with transitive image. C/267 s.1 (record
+   `C_20260921_ONE_FIBRE_R2_SOURCE_EXCLUSION`, reviewed "Sections 1--4 are
+   valid at their stated actual-source scope"; the divisor must be the
+   complete irreducible support) proves every local action of a complete
+   irreducible divisor is nontransitive for `mu>1`, including multibranch
+   values. Contradiction. (For `r=1`, `m>=2` the same consumer applies; the
+   tree places it under H_B because the producer is the same N-sheet problem.)
+7. **Leaf II.2.b [IPS/AUTH consumer + H_C].** H_C gives `T`, `E`, connectors
+   with (C-budget) and (C-gen). If `E` is empty, C/287 s.4 (record
+   `C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET`, [IPS]) gives a common fixed
+   sheet; if all selected points are component-simple and fully aligned,
+   `C_20260921_FOREST_LOCAL_CORE_SOURCE_EULER` [IPS]; otherwise Theorem 3.1 of
+   `02` [AUTH]. Contradiction with (C-gen).
+
+Every leaf yields a contradiction, so `mu=1`. QED (conditional).
+
+## 4. The suffix: mu=1 => four polynomial inverse identities
+
+`ORIGINAL_DEGREE_ONE` [OPEN]: "For every original plane Keller pair prove
+[C(x,y):C(P,Q)]=1". The conditional theorem of section 3 is exactly this
+statement under H_A, H_B, H_C.
+
+`DEGREE_ONE_FOUR_IDENTITIES` [COND]: graph status
+CONDITIONAL-REVIEWED-CANDIDATE, `depends_on: [ORIGINAL_DEGREE_ONE]`, boundary
+"This is a consumer; it does not produce degree one." Review file
+`research/general-pq-carry-20260911/r15/c0-terminal-duel/06-original-degree-one-four-inverses.md`
+(blob `3b67bb290dd18fa89ceb018ae8b2e1aaf57ce802`) states: "Status:
+INDEPENDENT PASS as a conditional consumer, not a producer of degree one",
+with the single hypothesis (H) `C(x,y)=C(P,Q)` in the original field and the
+proof: algebraic independence of `P,Q`; no contracted curve; polynomial
+descent of `x=A0(P,Q)/A1(P,Q)` because a nonconstant denominator would give a
+curve contracted to the finite set `V(A0,A1)`; the same for `y`; then (I3),
+(I4) by injective substitution. What it needs: only (H), i.e. `mu=1` in the
+original function field (the target's `mu`, not a normalization or auxiliary
+field). The R14 contract row A7 lists it as "REVIEWED-CANDIDATE ... Degree
+one itself remains OPEN". Its `cross_model_review:` gate for publication has
+not been recorded by this agent; the graph status remains CONDITIONAL.
+
+Hence: S1--S5 + H_A + H_B + H_C => `mu=1` => (H) => all four identities of
+`docs/target.md`, with the suffix reviewed at conditional-consumer level.
+
+## 5. Status of each step
+
+| step | content | class |
+|---|---|---|
+| S1 | mu>1 => A_f nonempty | QC literature; node R19_NONPROPER_PRIMARY OPEN |
+| S2 | components A1-normalized, degrees (m r, m s) | QC literature; gap G0 |
+| S3 | actual-source interface | IPS (C/201--202) |
+| S4 | C31, C126 (L), C3P, ledger (B), e_i>0 | IPS |
+| S5 | coverage tree | AUTH (01), gaps G1, G2 |
+| 3.1 | closed leaves | IPS (each at quoted scope) |
+| 3.2 | nonrigid coprime => cyclic => excluded | IPS (C/290) + G1 + G2 |
+| 3.3 | protected non-shear => cyclic => excluded | IPS (C/298, C/301) + G2 |
+| 3.4 | rigid unibranch coprime | IPS consumer (C/284--285) + H_A OPEN |
+| 3.5 | rigid coprime with multibranch bad points | AUTH consumer (02) + H_A OPEN |
+| 3.6 | protected-rigid nonprimitive, r=1 wall | IPS consumer (C/267 s.1) + H_B OPEN |
+| 3.7 | intersecting nongraph unions | IPS consumers (C/287, C/300) / AUTH (02) + H_C OPEN |
+| 4 | mu=1 => four identities | COND (DEGREE_ONE_FOUR_IDENTITIES) |
+
+## 6. RED list: items whose closure completes the primary route
+
+1. **H_A / `C_20260921_HEAVY_R1_TUBE_FRAME_GENERATION` [OPEN].** Same-tube
+   joint generation (transitive image) for every canonical rigid R1 coprime
+   irreducible curve with node-plus-unibranch profile; plus the multibranch
+   extension with (A-budget) for leaf I.1.d (consumer `02`, author). Owner A.
+2. **H_B / protected-rigid part of `C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER`
+   [OPEN]**, including the `r=1` wall: a transitive based local group at
+   some point of every protected-rigid nonprimitive complete irreducible
+   divisor (or another all-member source obstruction). Owner B.
+3. **H_C / `C_20260921_REDUCIBLE_NONGRAPH_CONTACT_TREE_FRONTIER` [OPEN].**
+   Forest-aligned based joint generation with (C-budget) for every
+   intersecting union outside II.2.a. Owner C.
+4. **G0.** A reviewed interface node for "Keller, mu>1 => complete reduced
+   nonproper divisor with A1-normalized components, birational polynomial
+   parametrizations of degrees (m r, m s)", carrying the `CHAU04-T1` frame
+   caveat. Owner: coordinator (dependency closure).
+5. **G1.** Confirmation that the C/265--266 member transfer inside C/290
+   admits multibranch analytic profiles; otherwise I.1.d is wholly RED under
+   H_A (no change to the RED list, only to which consumer applies).
+6. **G2.** The standalone reviewed id of the `pi_1(A2\C)=Z` irreducible
+   complete-divisor consumer (used by C/128 s.7, C/290, C/301); this agent
+   located only `C_20260920_NORI_COPRIME_NODAL_EXCLUSION`, whose statement
+   names the nodal curve.
+7. **Review of `02`** (Lemma 2.1, identity (3.2), Theorem 3.1) before step
+   3.5 or the multibranch part of 3.7 is used at reviewed level.
+8. **`cross_model_review:`** of the final live dependency closure, including
+   `DEGREE_ONE_FOUR_IDENTITIES`, at publication (workflow section 9).
+
+## 7. Gaps discovered in the assembly itself
+
+* **Interface mismatch A vs C at multibranch points.** H_A and H_C use
+  different framings (single tube of one curve versus C/300 forest basing).
+  Theorem 3.1 of `02` shows they are the same theorem (Corollary 3.2(4),(5)),
+  so no coverage is lost, but the unified statement is author-level.
+* **No class is uncovered by H_A..H_C** given the tree, except through G0--G2:
+  G0 affects every leaf; G1 affects only which consumer (nonrigid/cyclic or
+  H_A) discharges I.1.d; G2 affects the three cyclic-complement leaves.
+* **No termination theorem is needed** because H_A..H_C quantify over all
+  curves; the price is that they are genuinely universal geometric producers
+  with no finite reduction, which is the PLAN's stated finish criterion.
+* **Reducible unions containing a component of a closed irreducible type**
+  (for instance an ordinary coprime curve meeting a line) are in II.2.b and
+  are NOT closed componentwise (C/252, C/267 boundaries). H_C must cover them.
+* **The `r=1` wall** sits inside H_B although its infinity is not "deep
+  special" in the C/277 sense; a consumer exists (C/267 s.1) but the PLAN B
+  producer text addresses `N=m'r` sheets with `r>=2`. This is a scoping note
+  for owner B, not a coverage hole.
