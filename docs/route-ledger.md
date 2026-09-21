@@ -67,6 +67,16 @@ tube, fibre surjection and C/300 source composition and returns
 excluded for every real `delta>=45/64`. No complex parameter off the ray is
 covered.
 
+Astra's `complex-exceptions-source-8bc51d49-astra/` packet treats the two
+conjugate parameters `-25/1728 +/- i sqrt(2)/54` without continuation. At
+author scope its ordinary-cusp capacity lemma and original-source ledger force
+`e=2`, both mixed-point defects equal to one, and `mu=5`. A separate literal
+rectangle construction claims more: a convex mixed-branch overlap makes two
+distinct branch meridians have the same action, which C/126 would force to be
+trivial; irreducible normal generation would then exclude both members. The
+730-check oracle certifies algebra and bounded controls only. Fresh review
+must verdict the source-degree reduction and direct corridor independently.
+
 ## Cycle leakage signed-incidence restriction, 21 September 2026
 
 Astra's `CYCLE-LEAKAGE/session-2438a849-astra/` packet replaces a scalar
