@@ -60,6 +60,18 @@ constant-Jacobian/no-interior-critical-divisor condition in a way not reduced
 to divisor class, scalar Euler balance, product formula or a fixed moment
 cutoff.
 
+### BP22-08. One global-source carrier principle
+
+**Status: universal research target, OPEN.** Seek a theorem using the literal
+open immersion `X=A2 subset Y` in the actual finite normalization, while
+preserving the original sheet action, retained/missing boundary and infinity
+data. Its desired output is deliberately disjunctive: either obstruct the
+rigid retained curve `E subset Y` in H_A, force a nonsaturating global
+source/infinity relation in H_B, certify same-action transport or overlap in
+H_C, or rule out the interior-critical-divisor mechanism behind Route-A trace
+poles. Target-only divisor profiles, independently rewhiskered loops, model
+covers and deformations with a changed source do not meet this contract.
+
 ## BP21: big-picture synthesis
 
 Requested by the user after the three-producer proof-map discussion. Author: GPT-6 Astra Pro. Mathematical source pin: `ea118a912e1cfb950374ce3def51fba4cc0391b9`; synchronization through `06e42a33dcd38858ff3f054d47b4438d03ccf8e4`.

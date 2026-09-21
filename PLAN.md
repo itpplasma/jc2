@@ -154,9 +154,10 @@ cap and infinity adapters separately; none is promoted by presence on main.
 
 | Head | Exact current target | Status |
 | --- | --- | --- |
-| H_A: heavy coprime irreducible R1 | Produce ordinary local generation in the SAME actual retained normal tube, or a weaker source-faithful obstruction sufficient for the common-fixed-sheet consumer | OPEN |
-| H_B: special infinity | Produce actual `N=m'r` local cores/weighted attachments or another all-member source obstruction, including protected-rigid and omitted boundary strata | OPEN |
-| H_C: intersecting nongraph unions | Produce actual based local cores with a valid original-source defect/overlap budget, including cycles and intrinsic multibranch configurations | OPEN |
+| H_A: heavy coprime irreducible R1 | Exclude or exploit the rigid retained pullback curve `E subset Y` inside the SAME finite normalization containing `X=A2`; equivalently produce the needed same-tube/no-fixed-sheet obstruction without replacing the carrier | OPEN |
+| H_B: special infinity | On the residue-gate equality residuals, produce one genuinely global source/infinity relation or a same-frame local core; exact local models show that a universal strict local surplus is false | OPEN |
+| H_C: intersecting nongraph unions | Extend actual based cores or SAME-original-action marked transport to arbitrary complete nongraph supports, including cycles, intrinsic multibranch points and tied/degenerate infinity | OPEN |
+| Route A: algebraic escape | Use the Keller absence of an interior critical divisor to force regularity of the two prescribed traces in the one-prime residue-one sector | OPEN |
 | Coverage/assembly | Prove that every complete nonproper divisor enters reviewed scopes or a successfully discharged head; then obtain original degree one and all four identities | OPEN |
 
 C/284--285 supplies the same-tube common-retained-fixed-sheet consumer. C/287--288 supplies the arbitrary-singularity weighted source-Euler consumer. C/300 supplies its reviewed forest-basing refinement. Their geometric input hypotheses are NOT supplied by merely knowing an unbased incidence graph, normal generation, or a finite permutation fingerprint.
