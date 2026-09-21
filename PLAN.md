@@ -485,6 +485,21 @@ generic infinity (C/145--146).
    while every survivor is R1 and satisfies
    `delta_bad>=s-1-floor((s-1)/r)`. This remains conditional on the stated
    monodromy class; the decomposable quartic control blocks dropping it.
+   The stronger indecomposable-projection theorem is now independently
+   reviewed in C/283. For every indecomposable coprime `p`, nonrigidity of the
+   full canonical conductor space produces the line certificate without any
+   unordered-triple-homogeneity hypothesis. Thus every nonabelian survivor in
+   the reviewed fixed-profile member scope is rigid R1 and satisfies
+   `delta_bad>=s-1-floor((s-1)/r)`. Decomposable `p`, special infinity and the
+   actual rigid-R1 source contradiction remain outside this theorem.
+   C/284--285 now supplies the uniform source-side consumer for every
+   node-plus-unibranch rigid profile: if the bad-point local groups are based
+   through one actual normal tube, C3P identifies one retained set and source
+   Euler forces those groups to share a retained fixed sheet. They therefore
+   cannot jointly generate a nontrivial transitive action. The exact remaining
+   producer is joint generation using those SAME tube connectors; arbitrary
+   generating connectors cannot be independently aligned, as the reviewed S3
+   control shows. Conductor weight alone does not produce this geometry.
    C/267 independently passes the new one-fibre source obstruction: no
    finite projection fibre of a complete irreducible A1-normalized Keller
    divisor can collapse to one target point. Therefore every nonconstant

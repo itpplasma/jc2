@@ -1,8 +1,8 @@
 metadata:
-  version: r42-live-20260921
+  version: r43-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  coordinator_base: b20b69db92e750dfa46688e386759a8cd7a345d4
+  coordinator_base: da496155f925c8b9c5e2c6dc3ab2770836b73d4e
   integration_note: docs/route-ledger.md
   ruling: PLAN.md
   work_allocation: AGENTS.md
@@ -720,6 +720,36 @@ nodes:
   files:
   - research/frontier-global-20260920/C/conductor-certificate-dichotomy-20260921.md
   - research/frontier-global-20260920/C/269-luna-review-conductor-certificate-dichotomy.md
+
+- id: C_20260921_INDECOMPOSABLE_CONDUCTOR_DICHOTOMY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/283-luna-review-indecomposable-conductor-dichotomy.md
+  depends_on:
+  - C_20260921_CANONICAL_CONDUCTOR_R2_COLLAPSE
+  - C_20260921_CONDUCTOR_DELTA_SOURCE_FLOOR
+  - C_20260921_NONORDINARY_FIXED_PROFILE_MEMBER_ADAPTER
+  statement: >-
+    For coprime monic degrees r<s, r>=3, and indecomposable projection p, the
+    canonical conductor space has a general-position line certificate exactly
+    when it is nonrigid. Thus every nonabelian complete Keller survivor in the
+    reviewed member-transfer scope is rigid R1 and satisfies
+    delta_bad>=s-1-floor((s-1)/r), without unordered-triple homogeneity.
+  result: >-
+    Indecomposability gives primitive polynomial monodromy and Burnside--Schur
+    reduces the needed determinant identities to pairs. A unit-circle argument
+    supplies the certificate for every third degree residue; if no such residue
+    exists, R-module degree reduction and C/268 force rigidity. C/265--266 then
+    transfer the cyclic alternative to the original member.
+  boundary: >-
+    Canonical full conductor space, coprime birational member, indecomposable p
+    and the reviewed fixed-profile transfer only. Rigid R1, decomposable p,
+    special/noncoprime infinity and reducible supports remain open. The finite
+    checker is supporting evidence, not the all-degree proof.
+  files:
+  - research/frontier-global-20260920/C/primitive-projection-certificate-20260921.md
+  - research/frontier-global-20260920/C/indecomposable-conductor-dichotomy-20260921.md
+  - research/frontier-global-20260920/C/check_primitive_projection_20260921.py
+  - research/frontier-global-20260920/C/283-luna-review-indecomposable-conductor-dichotomy.md
 
 - id: C_20260921_ONE_FIBRE_R2_SOURCE_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -11166,6 +11196,37 @@ nodes:
   - research/frontier-global-20260920/C/185-luna-final-cubic-e6-composition.md
   - research/frontier-global-20260920/C/187-luna-review-cyclic-infinity-control.md
 
+- id: C_20260921_HEAVY_R1_TUBE_FRAME_OBSTRUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/285-luna-review-heavy-r1-tube-frame-repair.md
+  depends_on:
+  - UNBLOCK_20260920_RETAINED_PERIPHERAL_ORBIT_C3
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Let a complete irreducible A1-normalized Keller divisor have only ordinary
+    nodes and k>=1 arbitrary unibranch bad points. Whisker their actual local
+    groups through one normal tube over the smooth curve. In the resulting
+    common sheet frame, source Euler forces at least one retained sheet fixed
+    by every one of those local groups.
+  result: >-
+    C3P path lifting makes the retained branch tests one invariant set R,
+    including node detours. Node terms cancel exactly, giving sum |T_i|=
+    (k-1)|R|+1; the finite-set union bound yields a common point. Hence these
+    tube-whiskered local groups cannot jointly generate a nontrivial transitive
+    action. The exact S3 control shows arbitrary generating connectors cannot
+    simply be conjugated independently into this frame.
+  boundary: >-
+    Uniform source consumer, not a producer. It does not prove that every
+    heavy rigid R1 curve has jointly generating local groups with these exact
+    tube connectors, does not cover multibranch bad points, and does not turn
+    conductor weight into support or generation.
+  files:
+  - research/frontier-global-20260920/C/284-heavy-r1-tube-frame-repair.md
+  - research/frontier-global-20260920/C/check_heavy_r1_tube_frame.py
+  - research/frontier-global-20260920/C/285-luna-review-heavy-r1-tube-frame-repair.md
+
 - id: C_20260921_HIGHER_NONORDINARY_COMPONENT_FRONTIER
   status: OPEN
   review: pending
@@ -11181,6 +11242,8 @@ nodes:
   - C_20260921_CONDUCTOR_DELTA_SOURCE_FLOOR
   - C_20260921_ONE_FIBRE_R2_SOURCE_EXCLUSION
   - C_20260921_CANONICAL_CONDUCTOR_R2_COLLAPSE
+  - C_20260921_INDECOMPOSABLE_CONDUCTOR_DICHOTOMY
+  - C_20260921_HEAVY_R1_TUBE_FRAME_OBSTRUCTION
   statement: >-
     Exclude every remaining primitive irreducible component with higher,
     multiple or otherwise nonstandard nonordinary intrinsic singularities,
@@ -11197,7 +11260,16 @@ nodes:
     requires repairs to the universal fibre/H1 and member-identification
     interfaces. C/264--266 supplies the uniform canonical-conductor floor
     2*delta_bad>=s-1 for every nonabelian survivor at its fixed-profile
-    scope. The full affine (3,7) two-finite-A4 stratum and the finite
+    scope. C/283 independently passes the stronger indecomposable-projection
+    dichotomy: unordered-triple homogeneity is unnecessary, and every
+    nonabelian survivor in the canonical reviewed member-transfer scope is
+    rigid R1 with delta_bad>=s-1-floor((s-1)/r). Decomposable projections and
+    the rigid R1 source contradiction remain open. C/284--285 provide the
+    uniform source consumer for node-plus-unibranch R1 profiles: local groups
+    whiskered through one actual normal tube share a retained fixed sheet and
+    cannot jointly generate. Producing joint generation in exactly that frame
+    is the remaining geometric bridge. The full affine (3,7)
+    two-finite-A4 stratum and the finite
     A2+A4 degree-(3,5) stratum are now excluded for nontrivial Keller sources
     by C203--210/C213 using polynomial normal forms and original-source
     Euler. C214--223 extends this to the whole balanced (3,3k+1),
@@ -11207,9 +11279,9 @@ nodes:
   boundary: >-
     Higher or multiple E6, higher flexes, exceptional moduli and other
     nonlinear strata remain. Generic or fixed-p certificates do not establish
-    arbitrary source coverage. The proposed necessary bound D>s-r still
-    requires the universal-group and all-member interfaces of torsion/36;
-    nonabelianity does not force a deficient root triple alone.
+    arbitrary source coverage. Conductor weight and arbitrary-connector
+    generation do not supply tube-compatible joint generation; nonabelianity
+    does not force a deficient root triple alone.
   files:
   - research/unblock-round-20260920/torsion/29-fixed-p-linear-strata-nonordinary-members.md
   - research/unblock-round-20260920/torsion/34-exact-criterion-and-single-point-strata-theorem.md
@@ -11219,6 +11291,10 @@ nodes:
   - research/frontier-global-20260920/C/194-luna-review-line-slice-repair.md
   - research/frontier-global-20260920/C/126-luna-review-t123-branch-separation.md
   - research/frontier-global-20260920/C/139-luna-final-first-e6-dependency-check.md
+  - research/frontier-global-20260920/C/indecomposable-conductor-dichotomy-20260921.md
+  - research/frontier-global-20260920/C/283-luna-review-indecomposable-conductor-dichotomy.md
+  - research/frontier-global-20260920/C/284-heavy-r1-tube-frame-repair.md
+  - research/frontier-global-20260920/C/285-luna-review-heavy-r1-tube-frame-repair.md
 
 - id: C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER
   status: OPEN
