@@ -1,143 +1,151 @@
-# T123 actual gluing: proof packets, exact tests, and the unclosed source step
+# T123 actual gluing: joint source/end constraints and the unclosed universal step
 
 21 September 2026. Independent T123 author work, not independent review.
 
 **Unrestricted JC2 and universal T1/T2/T3 incompatibility remain OPEN.**
-This directory supplies five precise author proofs and finite arithmetic
-controls. It does not claim that all higher singularities, special infinity,
-or reducible nongraph cases have been excluded. No result is self-promoted.
+All mathematical packets in this directory are author proofs pending fresh
+review of both their arguments and actual-source applicability. Exact
+arithmetic checks do not certify the geometric premises or a Keller source.
 
-## What changed
+## Current source-forcing checkpoint
 
-1. **Actual, not reembedded complements.** Packet 01 proves that an actual
-   embedded torus-boundary piece M in S3 has a solid-torus complement at T_j
-   whenever its quotient by all OTHER boundary-torus groups is noncyclic.
-   For a planar Seifert piece with two exceptional fibres this holds at
-   every boundary. Its actual cap slopes must then be regular and obey the
-   displayed signed determinant. A gluing of two trefoil exteriors is an
-   explicit control: individual embeddability and zero first homology do
-   not certify the glued manifold as S3.
-2. **Minimal-source caps and their meridians.** Packet 02 uses the precise
-   relatively minimal plane-source resolution scope of Borisov's finite-arm
-   theorem. The new relative source application identifies the finite
-   linear-plumbing caps and computes their primitive meridians:
+Read 07, 08 and 09 after the source/cap/corner contracts in 02, 04 and 05.
+The latest work couples the complete actual filling, rather than choosing
+independent slopes for its boundary pieces.
 
-       lambda = alpha*d - (b0*alpha-beta)*h0.
+* **07-global-transfer-and-six-cap-patterns.md.** Homological transfer gives
+  sum(m_j)=mu*h/(pq) in the actual N=1 exterior cover. With the actual cap
+  slopes a_j*m_j-alpha_j*h, this fixes the simultaneous signed determinant.
+  Combining it with base-cover Euler and canonical ramification leaves six
+  possible cap-count/order patterns. For fixed coprime p,q it bounds
+  missing-cap count by floor((p+q+2)/2), new cone orders by less than 2(p+q),
+  and each finite tail's length by its new cone order. It does not bound
+  tail weights, source degree, or all JC2 geometries.
+* **08-semilinear-tails-and-exterior-survivors.md.** For fixed cap order a,
+  all canonical parameters have e=e0+(p+q)k and alpha=alpha0+a*k. The
+  negative tail has a fixed suffix and only its first weight grows. The
+  degree has form mu=mu0+pq*sum k_j. A weighted-tree construction gives an
+  ACTUAL infinite family of (3,4) knot-exterior covers with mu=10+12k,
+  one missing meridian cycle e=6+7k, d=4+5k fixed cycles, trivial deck group,
+  canonical cap parameters, and a topological S3 filling. Its retained-only
+  filling group is a trefoil group. It is NOT a cover of an actual target
+  curve complement or a T1/Keller counterexample.
+* **09-finite-branch-source-forcing.md.** Adding the actual finite-point
+  capacity mu=n_z+Delta_z+b_z*(mu-d) forces
 
-   Actual collar matrices and residue/framing data must still be exported;
-   they are not inferred from an abstract passport. The relative cap
-   exhaustivity argument is a load-bearing independent-review target.
-3. **Complete Seifert solid-filling test.** Packet 03 handles every genus,
-   every number of existing cones, and fibre and non-fibre slopes. In the
-   non-fibre case, S3 requires genus zero, at most two total genuine cones,
-   and absolute filling determinant one. In the fibre case it requires
-   exactly one fibre filling, no existing cones, and regular remaining
-   fillings. The input is an actual whole-Seifert piece with solid caps.
-4. **A source/canonical coupling.** Packet 04 derives, from its literal
-   marked ramified corner and full-tail adjunction,
+      b_z*(p+q-1)<=pq.
 
-       e*a = alpha*(p+q)-1,
-       lambda = a*h0-alpha*h.
+  If b_z*(p+q)>pq, there is only ONE missing cap. For A=1 or one existing
+  cone order dividing p or q, its exact parameters are
 
-   Thus a regular missing filling (a=1) forces e=alpha*(p+q)-1 and a
-   finite tail of length at most one. An exterior already carrying two
-   exceptional fibres forces this at every missing cap, under the stated
-   whole-exterior and corner hypotheses. The marked corner is a separate
-   geometric input in that packet, not a universally constructed normal form.
-5. **Coprime-infinity source producer.** Packet 05 constructs that corner
-   and its actual fibre marking for a COMPLETE irreducible divisor of
-   coprime degrees 2<=p<q, with arbitrary finite singularities. It uses an
-   explicit target tube, actual exterior surjectivity, retained-deck Euler,
-   and the divisor of the pulled-back Keller volume form. This closes the
-   extra corner premise within that class at author scope; special m'>1
-   and reducible divisors are not included.
+      a=p+q+A, mu=pq*r/A, e=((p+q)*r-1)/A,
+      A*(n_z+Delta_z)=b_z-r*(b_z*(p+q)-pq),
+      1<=r<=floor(b_z/(b_z*(p+q)-pq)).
 
-## Exact scope boundary
+  This is a finite-source consequence, not another end-only test. It rules
+  out the entire exterior family of 08 at ANY finite multiple-branch point:
+  mu-2e=-2-2k<0. Lower branch counts and intrinsically unibranch singularities
+  do not satisfy the strict threshold and are not excluded by this theorem.
 
-For the complete irreducible coprime class, packet 05 supplies the marked
-corner in the following chain. Outside that class it remains an input.
+These three results retain all actual-cap hypotheses. The complete divisor
+must be irreducible with coprime normalization degrees, and the whole
+exterior must carry the marked torus-knot/Seifert structure. They do not
+apply a central fibre of one graph-manifold subpiece to the whole group.
 
-The logical chain is
+## Earlier source interfaces, still required
 
-    actual plane-source/minimal-resolution data
-        -> actual cap topology and meridians (02, review pending)
-        -> exact Seifert T3 test when the WHOLE exterior is Seifert (03)
-        + literal compatible corner and N=1
-        -> ramification/tail restrictions (04).
+1. **01-actual-complement-rigidity.md.** A genuine embedded torus-boundary
+   piece in S3 has a solid complement at a boundary when its quotient by all
+   other boundary-torus groups is noncyclic. The two-cone application fixes
+   actual, not merely reembedded, cap slopes. Glued trefoil exteriors guard
+   against inferring S3 from separate embeddability and vanishing H1.
+2. **02-minimal-source-caps-and-meridians.md.** At Borisov's precise minimal
+   plane-source scope, finite arms are linear. The relative source/collar
+   argument identifies the actual solid caps. Their primitive meridians are
+   alpha*d-(b0*alpha-beta)*h0. Actual collar maps, residue degrees and signs
+   are required. Relative cap exhaustivity is a load-bearing review target.
+3. **03-complete-seifert-filling-test.md.** The exact test includes every
+   genus, existing cone count and fibre/non-fibre slope. For non-fibre caps,
+   genus zero, at most two genuine cones and determinant of absolute value
+   one characterize S3. Three-cone homology spheres are not accepted.
+4. **04-canonical-ramification-slope-coupling.md.** The literal marked corner
+   and full-tail adjunction give e*a=alpha*(p+q)-1 and
+   lambda=a*h0-alpha*h. A regular cap forces e=alpha*(p+q)-1 and at most
+   one finite tail component. Corner/fibre marking is not a degree passport.
+5. **05-coprime-infinity-corner-producer.md.** For the complete irreducible
+   coprime divisor, the actual tube, retained-deck Euler and pulled-back
+   Keller volume form produce that corner. Finite singularities are not
+   restricted, but special m'>1 and reducible divisors are not included.
 
-Packet 01 provides an alternative actual-cap rigidity test without the
-minimal-source theorem, but only under its noncyclic partial-boundary
-condition. Neither route replaces arbitrary complementary pieces by
-solid tori without a proof. No target zero-framing is guessed.
+The source chain is: actual minimal source -> actual caps and collars ->
+marked corner -> actual signed filling -> global transfer -> finite branch
+capacity. The new arithmetic does not remove the unreviewed geometric
+premises at the beginning of this chain.
 
-The remaining source-forcing task has two distinct parts:
+## Exact verification
 
-* For special-infinity graph manifolds and higher singularities, obtain
-  the complete actual marked gluing or a source theorem bypassing it.
-  A single Seifert subpiece does not inherit whole-exterior centrality.
-* Prove that every genuine degree-mu>1 record satisfying T1 and source
-  Euler fails those actual filling tests, or derive a contradictory
-  global Euler inequality. The local positive corner example in packet
-  04 shows that the new equations alone are not contradictory.
+For the newest checkpoint run with the Python standard library:
 
-The ordinary/first-E6 graph-dual, nodal-contact, Chebyshev, and rigid
-configuration work of other controllers has not been duplicated or
-replaced. Source pins were refreshed and changed dependencies inspected.
+    python check_global_cap_patterns.py > global-validation-replay.json
+    python check_finite_branch_transfer.py > branch-validation-replay.json
+    python -m py_compile check_global_cap_patterns.py check_finite_branch_transfer.py
 
-## Verification
+Receipt 10 contains the outputs, command history, code and proof hashes,
+remote blob read-back checks, and the exact non-claims. Both scripts ran
+twice with byte-identical outputs and compiled successfully. Coverage:
+169974 six-row comparisons; 19448 tail/corner templates; 2200 integral
+filling and section-change checks; 81 explicitly constructed exterior
+covers; 348126 finite-capacity remainders; 42526 cap-positivity cases;
+501 exterior-family multiple-branch exclusions; and 23 negative controls.
+These bounded counts do not prove the universal mathematical statements.
 
-Run from this directory, with the Python standard library only:
+Earlier check_actual_gluing.py and gluing_core.py remain unchanged. Receipt
+06 records their prior runs: 106722 collar/section checks, 3505 canonical
+corners, 3969 two-cone determinant cases, 4000 general fillings, 1089 plumbing
+presentations, 250 Laurent Jacobians and negative controls. Use its own
+historical receipt, not the newest runs, as the source for those claims.
 
-    python check_actual_gluing.py > validation-replay.json
-    cmp validation.json validation-replay.json
-    python -m py_compile gluing_core.py check_actual_gluing.py
+No fresh independent mathematical reviewer, separate checker agent,
+Sage/GAP, Lean, or repository-wide gate was run in the newest checkpoint.
+Repository access used the connector; no full local checkout was present.
 
-The test was run twice with byte-identical output; both files compiled.
-Remote Git blob IDs for the five proof packets and two code files match
-the local delivery files; the executed code is the committed code. The
-receipt records their full hashes. This does not test the topology proofs.
+## Remaining universal theorem and integration boundary
 
-The 106722 collar/section checks, 3505 canonical-corner records, 3969
-regular two-cone determinant cases, 4000 general filling presentations,
-1089 integral plumbing presentations, 250 Laurent Jacobians, section
-changes and ten invalid-input controls are finite scoped checks. In
-particular a (2,3,5) quotient with determinant of absolute value one is
-correctly rejected. Unknown cap markings give UNKNOWN, not a positive
-sphere result. No code result certifies a Keller source.
+A successful source proof must still exclude every actual degree-mu>1
+record passing T1, source Euler, and the actual end test. The high-branch
+threshold in 09 closes only a stated part of that problem. Below it the
+finite-source kernel and retained incidence remain unclosed. Special
+infinity and reducible nongraph links also need their actual multi-piece
+interfaces or a different universal source argument.
 
-There is no fresh independent mathematical review, separate checker
-agent, Sage/GAP computation, Lean run, or repository-wide gate here.
-Classical provenance is recorded in packets 01 and 02. Novelty remains
-unresolved; the Seifert and minimal-resolution ingredients have prior art.
+Packet 08 proves that even exact topological sphere fillings with the
+canonical cap arithmetic leave unbounded exterior families. Packet 09 then
+shows how finite-source information can reject such a family. Neither
+statement supplies an actual polynomial source or a universal exclusion.
+Do not restore missing primes in the affine source merely because the end
+construction fills their boundary tori.
 
-## Coordinator integration handoff
+This README is an evidence handoff, not a second authoritative proof graph
+or task queue. The universal parent stays OPEN. Receipt 10 proposes four
+AUTHOR-PROOF nodes for coordinator integration; no promotion is requested.
+Review the 02/05 source-collar and fibre conventions, the transfer sign and
+integral determinant, and higher-singularities/01's branch separation before
+using 09 on an actual source. Authoritative PLAN/graph status remains with
+the coordinator, and concurrent geometry/strategy changes were preserved.
 
-This is not another strategy queue or a replacement canonical graph.
-The proposed evidence entries are listed in 06-verification-and-integration.json.
-All five remain AUTHOR-PROOF; effective source applicability stays conditional.
-Do not close the universal source-forcing parent or any unrestricted
-higher-singularity, special-infinity, or reducible-nongraph parent from them.
+## Remote-main checkpoints
 
-Fresh review should prioritize the packet-02 relative actual-cap identification
-and packet-05 actual tube and volume-form construction, including the
-packet-04 common corner/fibre/plumbing marking, then independently check
-packet-01 partial-boundary quotients and packet-03 fibre-slope cases. Arithmetic
-replay alone is not that review. Authoritative PLAN/graph promotion remains
-with the coordinator; existing concurrent records were not overwritten.
+Earlier proof/code commits are 55c5b72e, 4c4a229e, 40483be3, 2c021290,
+34322435, 0153e24e, 66d4ac9d and a5b500d9, detailed in receipt 06.
 
-## Remote main proof/code checkpoints
-
-| Commit | Output |
+| New commit | Output |
 | --- | --- |
-| `55c5b72e` | Actual-complement rigidity and exact two-cone gluing |
-| `4c4a229e` | Minimal-source cap construction and meridian formula |
-| `40483be3` | Complete orientable-base Seifert filling test |
-| `2c021290` | Canonical ramification / slope / tail coupling |
-| `34322435` | Exact marked gluing arithmetic |
-| `0153e24e` | Independent arithmetic routes and negative controls |
-| `66d4ac9d` | Coprime-infinity actual corner producer |
-| `a5b500d9` | Explicit tube bounds and exterior exhaustion convention |
+| 87cac18a | Global transfer and six cap patterns |
+| 651d7cc3 | Semilinear tails and infinite actual exterior covers |
+| 565e2826 | Exact cap-pattern and exterior checker |
+| bbd92856 | Joint finite-branch source forcing |
+| 772cff99 | Exact finite-branch checker |
+| fa596d8d | Remote-byte verification and integration receipt |
 
-These are GitHub contents-API commits directly on remote main, not a local
-checkout push. Subsequent metadata commits contain the validation output,
-verification/integration receipt, and this README.
+These are contents-API commits directly on remote main. No local git push,
+force update, independent proof promotion, or final JC2 completion is claimed.
