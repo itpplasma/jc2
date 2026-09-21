@@ -1,42 +1,82 @@
 # INFINITY-CORE noncyclic complex checkpoint
 
 Date: 2026-09-21.
-Original author branch base: `0e85fd7b132ec74ed9771440dfa1a0aec2e06f3a`.
 Status: **AUTHOR-PROOF / REVIEW PENDING**. Universal special infinity and unrestricted JC2 remain OPEN.
 
-## New result
+## Strongest current result in this packet
 
-The packet proves a source-compatible **group-valued hub** theorem: the central local group need not be cyclic or smooth. Connector changes are allowed only by elements already in the acquired hub subgroup, so the C/285 wrong-frame obstruction is avoided.
-
-It applies this to
+For
 
 ```text
 P(s) = s^4 - s^6
 Q_delta(s) = Q0(s) + delta (s^3 - 2s)
 ```
 
-through the unbounded parameter domain
+the original group-valued hub construction has now been strengthened by
+`all-but-four.md`.
+
+**AUTHOR theorem:** every complex parameter delta is excluded as the COMPLETE
+reduced irreducible nonproper divisor of a degree-`mu>1` polynomial Keller
+source except
 
 ```text
-Re(delta) <= -1/2
-or [Re(delta) <= 0 and |Im(delta)| <= 31/1728]
-or |delta| <= 2^(-20).
+5/64
+31/1728
+-25/1728 + i sqrt(2)/54
+-25/1728 - i sqrt(2)/54.
 ```
 
-The exact failed untilted-strip parameter `delta = (31/1728)i` is repaired by a tilted real-linear fibre functional. The singular central wall `delta = -3/64` is handled by retaining the whole central local group.
+No reality, sign, smallness or coefficient-size hypothesis remains in this
+one-complex-parameter family.
+
+The strengthening replaces the straight/tilted strip by complex base-path
+transport of the actual four-puncture disk. A thin simply connected corridor
+avoids the finitely many finite collision values; because the only projection
+critical values of `P` are `0` and `4/27`, these detours do not permute
+the `P)-root labels. The same group-valued hub then aligns the source-tube
+connectors for the two endpoint cores.
+
+The four residual parameters are not failures of the corridor choice: at each
+one a selected target point becomes intrinsically multibranch, so the
+unibranch retained/source-Euler consumer used here no longer applies
+literally.
 
 ## Consumer
 
-Same-frame generation of the three selected unibranch local groups feeds C/251--252 / C/284--285 / C/300. Their common retained fixed sheet contradicts the original transitive `mu > 1` action.
+The three selected actual local groups are based in the same normal tube,
+jointly generate the full complement action, and feed the reviewed
+C/251--252 / C/284--285 retained/source-Euler consumer. That consumer forces
+a common retained fixed sheet, contradicting the connected transitive
+`mu>1` source cover.
 
-## Residual
-
-Still open: arbitrary special-infinity members outside this projection/family; general `N = m' r`; torsion/48 heavy finite-singularity residual and `nu_1 = 0` tail residual. No universal coverage theorem or JC2 proof is claimed.
+Other finite singularities are allowed; their nonnegative defects remain in
+the source-Euler remainder.
 
 ## Verification
 
-The exact author checker replayed 84 assertions under Python 3.13.5 / SymPy 1.14.0. It checks algebraic identities and specified mutations, not topology, universal coverage, repository-wide gates or Lean.
+The earlier scoped checker replayed 84 exact assertions.
+
+The new `check_all_but_four.py` GitHub blob is
+`6e025ba8618bda0dc7f58e8c364b187873058e39`, SHA-256
+`78b98b4b314418af9d42d7586fe22f74f0b8d8400d8cd2eb265fa5b79dc18748`,
+7255 bytes. A byte-identical replay under Python 3.13.5 / SymPy 1.14.0 passed
+47/47 exact assertions. See `all-but-four-receipt.md`.
+
+Neither checker certifies the ambient isotopy, corridor topology, van Kampen,
+actual-source imports, independent review or universal coefficient coverage.
+
+## Universal residual
+
+Still OPEN: arbitrary special-infinity members outside this explicit family;
+general `N=m' r`; torsion/48 heavy finite-singularity residuals; the
+`nu_1=0` tail residual; and the four explicit multibranch parameters above
+unless another reviewed producer consumes them.
+
+No universal coverage theorem or unrestricted JC2 proof is claimed.
 
 ## Review
 
-Fresh independent reconstruction required, especially the hub topology, cap attachment geometry, connector conversion, finite-birational boundary cases, and tilted-strip inequalities.
+Fresh independent reconstruction is required for `all-but-four.md`,
+especially finite birationality for all delta, the four-value collision
+classification, complex corridor isotopy, endpoint cap attachments, same-tube
+connector conversion, and the unibranch source-Euler composition.
