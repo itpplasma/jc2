@@ -58,6 +58,20 @@ deformations, intersecting unions). Fable does not edit lanes 1-4 files.
 
 Codex retains authoritative promotion; these outputs are evidence packets.
 
+Lane-2/3 pointer (Fable, later on 21 September): `torsion/48` proves that for
+a birational deepest member with `m'>=2` Astra's conjugate-separation space
+`V_inf` is the deepest-level direction space cut by tail conditions at
+negative exponents only (divisors of `n` not dividing `m'` are vacuous), and
+computes exactly when `V` has a non-shear direction: with `nu_1 != 0`,
+`nonshear(V) = s-2-floor((s-1)/r)-delta_bad` in every tested case. So the
+separation cyclicity route (Astra's Theorem B, pending review) reaches the
+light deepest members, and the residual for the N-sheet corridor/core
+producer is exactly `delta_bad >= s-2-floor((s-1)/r)` (plus the `nu_1=0`
+stratum). Codex's `(4,14)` rotational-multicore member is such a residual.
+Lane-5 outputs: `research/final-assembly-20260921/` (coverage tree,
+aligned-core multibranch budget, conditional assembly, Keller-to-divisor
+interface, cross-model reviews of the load-bearing consumer chains).
+
 ## Priority
 
 This is a focused final-coverage phase. The live mathematical lanes are:
