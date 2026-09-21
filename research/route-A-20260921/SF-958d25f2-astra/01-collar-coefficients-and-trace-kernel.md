@@ -95,7 +95,7 @@ At the first nonzero collar coefficient,
 
 In contrast, the corresponding classes for r<m-1 vanish. More generally (CK) says that the centered low power b_r has a polynomial primitive with BOTH Keller-coframe coefficients in K0 if and only if c_(r+1)=0. This is exactly what vanishing in the quotient (2) means.
 
-Thus the nonzero A0 obstruction has an explicit source-coordinate representative of degree m-1 in the AP-normalized sector. Scalar trace regularity of x^(m-1) is already true by (3); it does NOT imply that its centered polynomial has a trace-zero primitive. Full-plane polynomial exactness supplies beta_r, but its trace carries the nonzero logarithmic class (5).
+Thus the nonzero A0 obstruction has the explicit centered-power representative (6), with exponent m-1 in the AP-normalized coordinate. This is NOT a bound on the total source-polynomial degree of b_r: the trace subtraction T_r(P,Q) may have larger degree. Scalar trace regularity of x^(m-1) is already true by (3); it does NOT imply that its centered polynomial has a trace-zero primitive. Full-plane polynomial exactness supplies beta_r, but its trace carries the nonzero logarithmic class (5).
 
 The r=0 case is consistent: b_0=0 and (CK) recovers c_1=0. It does not force c_2,...,c_a to vanish. To exclude this sector by this route one must prove an independent source constraint annihilating the class (6), or another contradiction retaining the original Keller pair. No such annihilation is proved here. The result diagnoses precisely where an attempted continuation by repeated polynomial integration stops.
 
