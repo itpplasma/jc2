@@ -140,6 +140,21 @@ nodes:
   - research/frontier-global-20260920/C/145-generic-infinity-nonprimitive-exclusion.md
   - research/frontier-global-20260920/C/146-luna-review-generic-infinity-nonprimitive.md
 
+- id: C_20260921_GENERIC_ORDINARY_UNION_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/148-luna-review-generic-ordinary-union.md
+  depends_on:
+  - C_20260921_DIRECTIONAL_ORDINARY_MEMBER
+  - C_20260921_GRAPH_DUAL_FINITE_INTERSECTION
+  - C_20260921_TUPLE_ROOT_KERNEL_TRANSITIVITY
+  - UNBLOCK_20260920_MONODROMY_BASIC_CONDITIONS
+  statement: For n>=4 and any finite ordinary graph-dual union with pairwise degree-(n-1) polynomial differences and maximal transverse finite mutual intersections, no triples or intrinsic collisions, the literal tuple root map is an isomorphism to B_n^h and the complete divisor is excluded for every nontrivial Keller degree.
+  result: Equal-component diagonals are removed from both base and total space; the directional member argument gives the marked product, and total-kernel transitivity yields the contradiction without peripheral-product saturation.
+  boundary: Does not cover vertical translates, lower difference degrees, nonordinary components or finite tangencies/triples. The failed constant-leading peripheral proof in torsion/32 section 8 is not used.
+  files:
+  - research/frontier-global-20260920/C/147-generic-ordinary-union-exclusion.md
+  - research/frontier-global-20260920/C/148-luna-review-generic-ordinary-union.md
+
 - id: FRONTEND
   status: OPEN
   statement: Construct the arbitrary-input preparation/coverage needed by the legacy marked-corner route.
@@ -10461,6 +10476,8 @@ nodes:
     actual intrinsic-node marking, without a product or source-factorization
     assumption. Generic marked product isomorphisms would therefore suffice;
     no separate peripheral-product theorem is needed for that application.
+    C/147--148 now close precisely that generic maximal-intersection ordinary
+    union locus after repairing diagonal removal and the directional count.
   boundary: >-
     A surjective tuple root map is not an injective marked product and actual
     source monodromy cannot be pushed through the quotient without a new

@@ -425,6 +425,11 @@ integration responsibility.
    source Euler. Seek a source-forcing contradiction or an exact control;
    no further finite-action fingerprint tables. Fable continues the universal
    union geometry; this assignment does not edit torsion files.
+   C/147--148 now exclude the GENERIC maximal-intersection ordinary
+   graph-dual union locus, using the repaired literal product and total
+   kernel theorem. No peripheral-product claim is consumed. The genuinely
+   mixed vertical-translate case is separate: a generating-core Euler
+   candidate and infinity transport are under independent review.
 3. **First E6 degeneration, Codex/Sol/Astra.** C/104--112 supply reviewed
    degree-five source/ZVK applicability, actual peripheral paths and root
    words, and the local-cluster retained Euler identity `1=T-C_E`.
