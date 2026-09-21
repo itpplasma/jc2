@@ -226,16 +226,15 @@ universal special-infinity head.
 
 **Unions.** Preserve `UNION-CORE/contact-transport-b6921e3d-astra/` and its independent relative-collar, branch-cover gluing, retained phantom-cycle and infinity-properness review. Its frozen finite checks do not certify those bridges. Preserve `UNION-CORE/radial-corridor-a6faf3ea-astra/`: the new fixed-ray argument includes coprime odd `k`, especially all `k=1` and the two-cubic control, but is AUTHOR-PROOF. Review literal stars/stems, endpoint shrinking, full-divisor surjection and the same-source ledger. Arbitrary overlapping clusters, intrinsic multibranch points and cycles remain outside these scoped conclusions.
 
-Fresh Luna review `UNION-CORE/review-ordered-multicore-663c97d4/`
-independently passes the ordered tied-infinity theorem. For every `h>=2`,
-coprime `r>k>=1`, and distinct nonnegative real centres, one actual section
-path bases the full local groups at the component collapses; node relations
-kill the exact Artin corrections and collapse corrections lie in the newly
-acquired group. These groups generate the full affine complement, so the
-C/287--288 original-source ledger excludes the displayed complete reduced
-divisor for every `mu>1`. This gives unbounded component/degree H_C coverage,
-including simultaneous nodes and the zero centre, but no realification or
-deformation of arbitrary complex centres and no universal H_C producer.
+Luna review `UNION-CORE/review-ordered-multicore-663c97d4/` passed the
+original ordered tied-infinity proof, but the subsequent author addendum
+found an omitted event: outer-component nodes can occur at the same base
+value as a central component collapse. The reviewed theorem remains valid
+when these event values are distinct. The author has inserted a disjoint-disk
+simultaneous-event repair in `review-addendum.md`; the claimed full uniform
+nonnegative-centre scope is demoted to OPEN until a focused fresh review of
+that changed proof. The C/287--288 source composition and all previously
+reviewed relative node/collapse rules remain valid conditionally.
 
 **Coverage and independent review.** Fable's `research/final-assembly-20260921/` retains the complete-divisor coverage tree, multibranch consumer, conditional assembly and source-interface duties. Preserve the fresh reconstruction of `C/one-fibre-source-saturation-unions-20260921.md` and the cross-lane Fable single-cap task in `research/frontier-parallel-20260921/T123-crosslane-fable-20260921/`. The exact predecessor PLAN records frozen blobs and historical handoffs; use current reviews when they supersede an old header.
 

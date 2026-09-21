@@ -207,7 +207,7 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/RED-overlap-credit/review-luna-d38542b0/check_independent.py
 
 - id: C_20260921_ORDERED_TIED_INFINITY_MULTICORE
-  status: INDEPENDENT-PASS-WITH-SCOPE
+  status: OPEN
   review: research/frontier-prompts-20260921/UNION-CORE/review-ordered-multicore-663c97d4/review.md
   lane: UNBLOCK-TOPO
   depends_on:
@@ -219,22 +219,25 @@ nodes:
     distinct nonnegative real centres, construct one ordered section path
     whose based full local groups jointly generate the affine complement.
   result: >-
-    Independent review reconstructs the complete positive-axis event list,
+    Independent review reconstructs the positive-axis event list when node
+    and collapse values are distinct,
     common-stem node relations, collapse correction words in the newly
     acquired local group, simultaneous-node handling, zero-centre start and
     monic full-fibre surjection. The resulting local groups generate the
     complement. C/287--288 gives a common retained fixed sheet and excludes
-    the displayed complete reduced divisor for every original Keller degree
-    mu>1. The theorem is uniform in component count and unbounded r,k.
+    that reviewed distinct-event scope for every original Keller degree mu>1.
   boundary: >-
-    Scoped to the displayed family and its common triangular affine/polynomial
-    target transports. It does not realify arbitrary complex centres, deform
-    arbitrary tied infinity data, permit independent rewhiskering or arbitrary
-    pure-braid corrections, or close the universal intersecting-union parent.
+    A later exact control shows outer nodes may coincide with a different
+    component collapse value, invalidating the first proof's collision-free
+    outer-trajectory sentence. The author disjoint-disk repair in
+    review-addendum.md is pending focused review, so full nonnegative-centre
+    uniformity is OPEN. No arbitrary complex-centre realification,
+    independent rewhiskering, pure-braid theorem or universal union closure.
   files:
   - research/frontier-prompts-20260921/UNION-CORE/ordered-multicore-c00b3ee8-astra/proof.md
   - research/frontier-prompts-20260921/UNION-CORE/ordered-multicore-c00b3ee8-astra/checkpoint.md
   - research/frontier-prompts-20260921/UNION-CORE/ordered-multicore-c00b3ee8-astra/integration.md
+  - research/frontier-prompts-20260921/UNION-CORE/ordered-multicore-c00b3ee8-astra/review-addendum.md
   - research/frontier-prompts-20260921/UNION-CORE/review-ordered-multicore-663c97d4/review.md
 
 - id: C_20260921_SOURCE_MERIDIONAL_INDEX_IDENTITY

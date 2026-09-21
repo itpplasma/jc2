@@ -158,8 +158,9 @@ literal positive-axis section path for arbitrarily many components
 
 `(u,v)=(a_i+t^r,t^k(t^r+(1+k/r)a_i))`,
 
-with coprime `r>k>=1` and distinct nonnegative real centres. Fresh Luna audit
-`review-ordered-multicore-663c97d4/review.md` returns `PASS-WITH-SCOPE`.
+with coprime `r>k>=1` and distinct nonnegative real centres. Luna audit
+`review-ordered-multicore-663c97d4/review.md` returned `PASS-WITH-SCOPE` for
+the frozen first proof.
 Ordinary node relations remove the actual Artin conjugations in common-stem
 frames, while a component collapse changes exterior stems only by words in
 the newly acquired full local group. The ordered induction captures every
@@ -167,11 +168,15 @@ regular-fibre meridian; monicity gives full fibre-to-complement surjection.
 C/287--288 then supplies a common retained fixed sheet and excludes the
 displayed complete reduced divisor for every original Keller degree `mu>1`.
 
-The result is uniform in component count and degree and permits simultaneous
-positive-axis nodes, intrinsic multibranch points away from the selected
-cores, and an optional zero centre. It does not realify arbitrary complex
-centres, deform tied infinity contacts, license arbitrary pure-braid
-corrections, or close the universal H_C parent.
+After that review, an exact `(r,k)=(3,2)` cubic control showed that an outer
+node event can coincide with a different component's collapse value. The
+first collapse paragraph and its review had assumed those outer trajectories
+were collision-free. The author now factors the actual motion into disjoint
+outer node disks and the central collapse disk, but this changed proof is
+pending focused review. Therefore only the distinct-event scope remains
+independently passed; full uniform nonnegative-centre coverage is OPEN. The
+packet still does not realify arbitrary complex centres, deform tied infinity
+contacts, license arbitrary pure-braid corrections, or close H_C.
 
 ## Original-source meridional-index identity, 21 September 2026
 

@@ -120,7 +120,7 @@ Complete text and provenance: [verbatim predecessor ledger](history/unorthodox-i
 | --- | --- | --- |
 | U21-01 | Actual pure braid at six-sheet endpoint | Required negative control; no label-only repair |
 | U21-02 | Separate exceptional-parameter consumers | Complete: C/267 excludes `5/64`, BP21-01 excludes `31/1728`, and independent review passes both the `mu=5` reduction and direct rectangle exclusion for the conjugate complex pair, all at complete irreducible actual-source scope |
-| U21-03 | Controlled-conjugation subgroup growth | Universal ACQ still fails scope, but ordered tied-infinity multicores now independently pass: actual node relations and collapse words give same-path acquisition for arbitrary component count and unbounded `(r,k)` in the stated nonnegative-centre family |
+| U21-03 | Controlled-conjugation subgroup growth | Ordered tied-infinity acquisition passes when node/collapse event values are distinct; a newly found simultaneous-event case has an author disjoint-disk repair pending focused review. Universal ACQ remains OPEN |
 | U21-04 | Regional groups for cyclic dependencies | BP21-04 proposes actual overlap credit |
 | U21-05 | Tube invariance of surviving fixed sheets | Alternative to full generation; still OPEN |
 | U21-06 | Legal generic projection with full braid data | Data, not automatic acquisition order |
