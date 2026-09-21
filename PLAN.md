@@ -194,6 +194,12 @@ C/293--294 adds a reviewed ordered-tree consumer and a second explicit deepest
 family requiring two genuine tangency corridors; it is excluded even though
 every one-step affine cluster fails. This validates ordered corridor forests
 as the uniform object, but does not produce them for every member.
+C/303 now shows that even simple tangency edges are not universal in the fixed
+actual projection: a deepest six-sheet finite-birational member has no simple
+smooth tangency and no full finite local cluster. The reviewed repair is a
+ramification-weighted disk lemma. Prompt 2 must therefore produce an actual
+weighted attachment forest (or use a changed projection/surjective local
+group), not assume a simple-edge tree from branch-cycle data.
 The infinity-protected conductor adapter and C/298 review now give a second
 uniform route without coprime total degrees: if the literal infinity-germ
 preserving space contains a non-shear direction, every member stays

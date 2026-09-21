@@ -1,8 +1,8 @@
 metadata:
-  version: r48-live-20260921
+  version: r49-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  coordinator_base: bbce8de641f496da3ae20d9671a2ca734aa0b140
+  coordinator_base: 7a7100a6a9dc0db6a4df101a8e2d07250be8cbf1
   integration_note: docs/route-ledger.md
   ruling: PLAN.md
   work_allocation: AGENTS.md
@@ -11387,6 +11387,7 @@ nodes:
   - C_20260921_DEEPEST_R3_NONCOPRIME_SCOPE_CONTROL
   - C_20260921_INFINITY_PROTECTED_CONDUCTOR_ADAPTER
   - C_20260921_INFINITY_PROTECTED_CYCLICITY
+  - C_20260921_DEEPEST_WEIGHTED_FOREST_CONTROL
   statement: >-
     Exclude nonprimitive m'>1 components outside the reviewed ordinary
     birational generic-infinity locus, including special-infinity,
@@ -11421,6 +11422,9 @@ nodes:
     fixed-profile actual-member family without coprime total degrees whenever
     its protected direction space contains a non-shear direction; the reviewed
     cyclicity theorem then excludes that complete irreducible member.
+    C/303 proves that simple-tangency edges are not universally available in
+    the fixed actual projection and replaces them by a conditional
+    ramification-weighted disk-absorption lemma.
   boundary: >-
     Special infinity, nonordinary m'>1, nonbirational interactions and the
     r=1 wall remain open. Deepest-level vanishing does not itself force an
@@ -11587,6 +11591,31 @@ nodes:
   - research/frontier-global-20260920/C/293-deepest-ordered-corridor.md
   - research/frontier-global-20260920/C/check_deepest_ordered_corridor.py
   - research/frontier-global-20260920/C/294-luna-review-deepest-ordered-corridor.md
+
+- id: C_20260921_DEEPEST_WEIGHTED_FOREST_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/303-luna-review-deepest-weighted-forest.md
+  depends_on:
+  - C_20260921_DEEPEST_LEVEL_EXACT_CONTROLS
+  - C_20260921_DEEPEST_ORDERED_CORRIDOR
+  statement: >-
+    Literal simple-tangency forests are not universal in the fixed actual
+    deepest projection. A based smooth ramification block of arbitrary local
+    degree can nevertheless absorb all its new punctures when its disk has an
+    already-acquired overlap puncture.
+  result: >-
+    The explicit deepest finite-birational six-sheet pair has no simple smooth
+    tangencies and no full finite local cluster. The weighted van Kampen lemma
+    replaces simple edges by higher-degree smooth blocks under explicit based
+    attachment hypotheses.
+  boundary: >-
+    No weighted forest is produced for the example or for every deepest
+    member. The obstruction is only for the fixed p-projection and does not
+    rule out changed projections or a surjective singular local group.
+  files:
+  - research/frontier-global-20260920/C/deepest-ramification-weighted-forest-20260921.md
+  - research/frontier-global-20260920/C/check_deepest_weighted_forest_20260921.py
+  - research/frontier-global-20260920/C/303-luna-review-deepest-weighted-forest.md
 
 - id: C_20260921_ROOTUNITY_CERTIFIED_MARKED_GENERATION
   status: INDEPENDENT-PASS-WITH-SCOPE
