@@ -1,5 +1,5 @@
 metadata:
-  version: r38-live-20260921
+  version: r39-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
   coordinator_base: 4c4a229e94365df17a5810fc6cc68db30ef7fcd9
@@ -591,7 +591,7 @@ nodes:
   review: research/frontier-global-20260920/C/222-luna-review-parity-spectral-template.md
   statement: A finite nonnegative integral square matrix with odd determinant and bipartite adjacency spectral radius at most two has every graph component of type A_(2k), E6 or E8. A mod-two homology basis on a one-boundary surface supplies the parity input.
   result: The all-size graph classification includes exclusion of the spectral-radius-two equality cases and allows disconnected graphs. Only section 1 and the mod-two surface input in section 2 are independently reviewed here.
-  boundary: Actual geometric spectral radius, filling, finite-to-infinity monodromy identification, connectedness and based marked-source production remain open. A finite regression is not the proof; this does not exclude a new Keller sector by itself.
+  boundary: This graph theorem alone supplies no geometric or source hypotheses. C250 separately composes the actual disjoint-pair spectrum and connectedness; based marked-source construction remains separate. A finite regression is not the proof.
   files:
   - research/frontier-parallel-20260921/UNIFORM/parity-spectral/01-parity-spectral-template-theorem.md
   - research/frontier-global-20260920/C/222-luna-review-parity-spectral-template.md
@@ -636,6 +636,25 @@ nodes:
   - research/frontier-parallel-20260921/UNIFORM/parity-spectral/05-discriminant-regularity-and-full-monodromy.md
   - research/frontier-global-20260920/C/234-luna-review-full-nodal-monodromy.md
 
+- id: C_20260921_CONNECTED_DISJOINT_ADE_TEMPLATE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/250-luna-final-disjoint-ade-template.md
+  depends_on:
+  - C_20260921_DISJOINT_PAIR_FULL_MONODROMY
+  - C_20260921_NODAL_CYCLE_INTEGRAL_BASIS
+  - C_20260921_PARITY_SPECTRAL_TEMPLATE_REDUCTION
+  statement: Two disjoint irreducible A1-normalized affine plane curves in the noncoordinate common-pencil case have actual transported nodal vanishing systems forming one connected A_(2N), E6 or E8 configuration, filling the genus-N once-punctured page, for arbitrary N>=1.
+  result: Marked semistable reduction gives a negative multitwist power. The repaired restriction-before-capping argument supplies the geometric spectral bound. Odd determinant gives ADE components; positive boundary-twist powers contradict the negative power if there is more than one component.
+  boundary: Read parity-spectral/06 with C247 and its fresh C248 review; C246 preserves the initial gap. C249 reviews connectedness and C250 checks actual-pencil composition. This is geometric coverage for disjoint pairs, not actual based node words or a Keller exclusion, and not coverage of intersecting unions or other JC2 sectors.
+  files:
+  - research/frontier-parallel-20260921/UNIFORM/parity-spectral/06-geometric-infinity-sign-and-template-components.md
+  - research/frontier-parallel-20260921/UNIFORM/parity-spectral/07-opposite-twist-signs-force-connectedness.md
+  - research/frontier-global-20260920/C/246-luna-review-infinity-spectrum-gap.md
+  - research/frontier-global-20260920/C/247-geometric-spectrum-restriction-repair.md
+  - research/frontier-global-20260920/C/248-luna-review-spectrum-restriction-repair.md
+  - research/frontier-global-20260920/C/249-luna-review-signed-template-connectedness.md
+  - research/frontier-global-20260920/C/250-luna-final-disjoint-ade-template.md
+
 - id: C_20260921_EXPLICIT_E6_NODAL_PAIR_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/241-luna-final-e6-quartic-composition.md
@@ -662,8 +681,9 @@ nodes:
   - C_20260921_MARKED_SPIDER_SUPPORT
   - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
   - C_20260921_EXPLICIT_E6_NODAL_PAIR_EXCLUSION
+  - C_20260921_CONNECTED_DISJOINT_ADE_TEMPLATE
   statement: Extend the reviewed explicit E6 common-frame producer to all actual connected ADE nodal pencil configurations, including E8 based words and the complete disjoint-pair source reduction.
-  boundary: The explicit quartic is closed at its complete-divisor scope. General geometric spectral and connectedness adapters remain under review; even a reviewed unbased ADE classification would not itself supply the marked producer.
+  boundary: The explicit quartic and general connected ADE geometric classification are reviewed at their scopes. Their combination does not itself supply the uniform based producer; actual ribbon identification, common collars, E8 words and source composition remain to be reviewed.
   files:
   - research/frontier-global-20260920/C/211-marked-spider-support.md
 

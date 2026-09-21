@@ -476,6 +476,11 @@ generic infinity (C/145--146).
    preserves retained subsets. With the reviewed actual-source interfaces,
    the two-endpoint Euler contradiction follows. Arbitrary complex wiring,
    extra finite singularity types and reducible targets remain outside scope.
+   Codex claims the complementary complex-to-real deformation step for
+   fixed two-cusp trigonal strata: prove connected real-defined coefficient
+   space, simultaneous marked resolution including infinity, and transport
+   of the original retained tests. This is scratch discovery, not yet a
+   removal of the reality hypothesis. Fable retains broader rigid geometry.
 
 2. **Special-infinity / nonordinary m'>1 — Fable primary, Codex bounded
    source-side assists.** C/145--146 closes the ordinary birational generic-
@@ -483,6 +488,12 @@ generic infinity (C/145--146).
    complement: special infinity, nonordinary strata, the r=1 wall, and
    nonbirational interactions. Preserve C/119--125 scope repairs; do not
    resurrect unrestricted fixed-b Lemma-S/member claims.
+   Codex supplies a bounded source-side candidate for every birational
+   parametrization (t^r,q(t)): the totally ramified vertical fibre puts all
+   global meridians in one local group; smooth-branch retained counts would
+   make source Euler equal that fibre's source-point count. Fresh review
+   must check the missing singleton orbits. No universal special-infinity
+   coordinate reduction is asserted; Fable keeps that geometric obligation.
 
 3. **Reducible nongraph contact-tree / source-action — Codex primary.**
    C/168--185 closes ordinary/cubic/exact-first-E6 graph-dual mixtures even
@@ -507,41 +518,21 @@ generic infinity (C/145--146).
    Astra now owns a bounded extension to complete disjoint nodal A1-normalized
    pairs without the quadratic-coordinate hypothesis. Seek an actual-source
    support obstruction or an exact control, not another target-only census.
-   C/211 section 6 and C/212's abstract mixed-parity spider theorem have passed scoped
-   review: exact arm/node data force both component-meridian fixed counts
-   to be mu/2, including E6/E8 shapes. Astra now owns its actual E6 pencil
-   marking construction. Codex investigates the separate connectedness/filling
-   and infinity-monodromy inputs needed for broader geometric coverage;
-   an unbased incidence graph is not the required based-path construction.
-   The parallel parity-spectral packet now passes C/222 review for its
-   all-size graph theorem and mod-two surface input: only A_(2k), E6 and
-   E8 components survive odd determinant and geometric spectral radius<=2.
-   This does not supply those inputs from a polynomial pencil. In
-   particular, finite nodal critical values must be connected to ALL
-   irregular-value monodromy and the actual infinity open book before
-   treating their two multitwists as the full monodromy. Filling and
-   exact based node words remain separate requirements; no universal
-   nodal-pair classification is promoted.
-   The parity-spectral/03 basis adapter now passes C/224 review:
-   selected finite node cores are a direct summand, and equality of total
-   node count with b1 forces integral saturation without assuming no
-   infinity contribution. The exact Neumann--Norbury imports apply to
-   selected reduced fibres with isolated finite singularities. This closes
-   the integral-basis objection, not the geometric spectral/marking gap.
-   C/234 now independently passes parity-spectral/05: Assi's one-place
-   pencil theorem and the discriminant root bound give genuine uniform
-   end triviality and the FULL finite nodal multitwist product. The next
-   spectral construction (Astra) identifies this with actual infinity-knot
-   monodromy and proves the geometric zero-entropy/radius bound. C/235--241
-   now closes the explicit nonhyperelliptic E6 quartic pair: repaired actual
-   common-face meridians, triangular carrier support and original-source
-   Euler have separate reviews and a final composition pass. Stop treating
-   that example as open. Astra now attempts the uniform ADE configuration
-   transport; Sol produces E8 ribbon words and carrier certificates.
-   Incoming parity-spectral/06--08 have separate reviews in progress;
-   the signed semistable argument requires an explicit geometric-connectedness
-   premise and careful restriction/capping of the multitwist power. No
-   universal connected-template or disjoint-pair exclusion is yet promoted.
+   C/250 now composes the actual disjoint-pair classification in all degrees:
+   C/234 supplies the common pencil and full nodal monodromy, C/224 the
+   integral node basis, C/246--248 the repaired geometric spectrum, and
+   C/249 the signed connectedness argument. The result is ONE connected
+   A_(2N), E6 or E8 configuration. The main proof uses marked semistable
+   reduction, not guessed caps or finite-order homology. The alternate
+   framed infinity-openbook construction is not a dependency of this chain.
+   C/235--241 closes the explicit nonhyperelliptic E6 quartic pair, including
+   the actual common-face meridians and triangular support/Euler composition.
+   The next task is uniform marking, not another spectral calculation:
+   Astra's all-ADE ribbon/section/collar adapter is frozen at author scope;
+   Sol's exact E8 ribbon words and carrier certificates are under review.
+   The reviewed abstract C/212 spider consumer does not replace those words.
+   No universal disjoint-pair SOURCE exclusion is promoted until the actual
+   marked configurations, source inputs and final composition are checked.
    C/242 independently closes the coordinate-pencil alternative and any
    COMPLETE union of at least three pairwise disjoint A1-normalized
    components. Thus this disjoint sector needs only a noncoordinate pair;
