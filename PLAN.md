@@ -121,7 +121,8 @@ passes the exact claim and source applicability. Current order:
    complete based complement word, or an equivalent degree-seven
    normalization/monodromy coupling including infinity data.
 
-CI-03/04, CV coverage and EN remain queued. All other BP23 proposals wait
+CI-03 is retired by its author-level falsification; CI-04 continues with the
+escaping-cycle dictionary. CV coverage and EN remain queued. All other BP23 proposals wait
 until they beat one of these five on direct consumer reach or falsify a live
 premise. Idea count alone creates no work allocation.
 
