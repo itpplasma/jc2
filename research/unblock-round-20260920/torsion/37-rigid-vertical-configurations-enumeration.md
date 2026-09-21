@@ -1,0 +1,44 @@
+# Enumerating rigid vertical configurations for small coprime types: the maximally rigid strata are torus knots, graph duals and their degenerations, and NEW nonabelian configurations (3,5) cusp + A_4 + node and (3,7) A_4 + A_4 + nodes
+
+Author: coordinator (Fable 5.1), 21 September 2026. Status: exact computations (`sage/vertical_config_enumerator.sage`, logs `vertical_config_enumerator_r4s7.log`, `rigid_members_r4s7.log`; exported presentations `G_rigid_*_full.g`; GAP fingerprints `rigid_gap_pass.g`, `q_cuspA4.g`, `decide_37.g`; Alexander polynomials `alexander_rigid.sage`) on top of the author theorems of notes 34 and 36. Not Luna-reviewed. Consumer: PLAN item 1 (high-weight rigid nonordinary configurations): the first explicit list of nonabelian irreducible candidates outside the closed sectors, with marked presentations for the source-forcing consumers.
+
+## 1. What is enumerated
+
+"Vertical" configurations: all non-nodal singular points sit at critical points of `p` (ramification points of the `u`-projection). For coprime `(r, s)` with `r <= 4`, `s <= 7`: a partition `(mu_i)` of `r - 1` into critical multiplicities at rational points `c_i` (so `p' = prod (xi - c_i)^(mu_i)`), and at each critical point a number `K_i >= 0` of branch conditions: with branch parameter `t` (`p - p(c_i) = t^(mu_i + 1)`), the first `K_i` coefficients `b_j` of `q(xi(t))` with `j` not divisible by `mu_i + 1` vanish (`K = 1` at a simple critical point: cusp; `K = 2`: `A_4`; `K = 3`: `A_6`; at a double critical point `K = 2`: `E_6`, `K = 3`: the `(3,5)` branch, etc.). The `b_j` are computed exactly by series inversion and are linear in the Taylor coefficients of `q` at `c_i`. For each configuration the fixed-`p` stratum `L` (monic `q` of degree `s`), its direction space `L_0`, the exact criterion of note 34 (evaluation onto `C^3` on all root triples over some `u_0`) and rigidity (`dim L_0 = dim C[p]_(<= s-1)`, i.e. only shears) are computed; for rigid strata a member is built and its complement group certified (SIROCCO), with low-index fingerprints, small quotients and Alexander polynomials.
+
+Horizontal singularities (nodes, tacnodes, triple points at fibre coincidences) are not part of this enumeration except as free nodes; they are the next enumeration (joint strata with fibre-pair parameters).
+
+## 2. Result: every non-rigid vertical configuration in range has a certificate
+
+For `(3,4), (3,5), (3,7), (4,5), (4,7)` every vertical configuration is either EMPTY (over-determined), rigid, or passes the exact criterion (universal group `Z`). No configuration is "non-rigid without certificate". So in this range the dichotomy of note 34 is sharp: nonabelian is possible only on the maximally rigid strata `L = q + C[p]_(<= s-1)`.
+
+## 3. The rigid strata and their groups
+
+| type | configuration (crit. mults; conditions) | member group | identification |
+|---|---|---|---|
+| (3,4) | [2]; K=2 (one `(3,4)` branch) | 39 classes idx<=6 | `T(3,4)` torus knot (link-excluded) |
+| (3,4) | [1,1]; K=(1,1) two cusps | 23 | `B_4`, the graph dual (closed C/84-85) |
+| (3,4) | [1,1]; K=(2,0) or (0,2): one `A_4` + node | 6 = Z | abelian (rigid but abelian, like the `D_5` of note 29) |
+| (3,5) | [2]; K=3 (`(3,5)` branch) | 22 | `T(3,5)` (link-excluded) |
+| (3,5) | [1,1]; K=(3,0)/(0,3): one `A_6` + node | Z | abelian |
+| (3,5) | [1,1]; K=(1,2)/(2,1): **one cusp, one `A_4`, one node** | per index<=8 `[1,1,1,1,3,5,1,1]`; quotients `A_5` (2), `A_6` (1), `PSL(2,11)` (2); Alexander polynomial trivial | **NEW nonabelian**, not `B_4` (23), not a torus knot |
+| (3,7) | [2]; K=4 (`(3,7)` branch) | `[1,1,1,1,1,1,51,127]`, Alexander `Phi` of `T(3,7)` | `T(3,7)` (link-excluded) |
+| (3,7) | [1,1]; K=(2,2): **two `A_4` + nodes** | per index<=8 `[1,1,1,1,1,1,2,1]` | **NEW nonabelian** (two subgroups of index 7; `Z` has one) |
+| (3,7) | [1,1]; K=(0,4), (1,3), (3,1): `A_8`; cusp+`A_6`; `A_6`+cusp | all-ones to index 8, trivial Alexander polynomial | undecided (`decide_37.g`: quotients onto `A_7`, `PSL(2,13)`, `PSL(3,3)`, `A_8` and index <= 10, running) |
+| (4,5) | [3]; K=3 (`(4,5)` branch) | 57 | `T(4,5)` |
+| (4,5) | [2,1]; K=(1,2), (2,1) and others | Z (1 generator after simplification) | abelian |
+| (4,5) | [1,1,1]; K=(1,1,1) three cusps | (graph dual, `B_5`) | closed |
+| (4,7) | [3]; K=5, [2,1] mixed, [1,1,1] mixed | mostly `Z`; several idx<=6 = 6 undecided | see `rigid_members_r4s7.log` (batch continuing) |
+
+Rigidity is necessary, not sufficient, for nonabelian (note 34); the abelian rigid strata (`A_4` alone, `A_6` alone, `D_5`) show the necessary condition has slack.
+
+## 4. The new nonabelian configurations
+
+1. **`(3,5)`, one cusp, one `A_4`, one node.** `p = xi^3/3 - xi^2/2` (critical points `0, 1`), `q'` vanishes at both (so `q' = b p'` with `b` quadratic: the curve lies in the maximal-cusp cell of `(3,5)`), and the `A_4` condition at one critical point. It is a degenerate member (on `Sigma`) of `X^(3,2)`, whose universal group is `Z` (note 27): consistent with Lemma S (`G ->> Z`). The group `G` (`G_rigid_3_5_11_12_full.g`, three meridian generators, Tietze form in `rigid_gap_pass.g`) has abelianization `Z`, trivial Alexander polynomial (perfect commutator subgroup modulo the check), and finite quotients `A_5, A_6, PSL(2,11)` but not `S_3, S_4, S_5, PSL(2,7)`; it is not `B_4` and not a torus-knot group. Since the stratum is rigid, every `(3,5)` curve with this configuration is affinely equivalent to this one up to shears and the position of the two critical points (the critical positions are a modulus of `p`; the enumeration fixed `0, 1`, which is no loss for `r = 3`).
+2. **`(3,7)`, two `A_4` points and nodes.** `p` as above with `A_4` at both critical points (`G_rigid_3_7_11_22_full.g`). Nonabelian by the index-7 count.
+
+Neither is covered by the closed sectors (they are non-ordinary and not graph duals); both are coprime, primitive, one place at infinity, so they are admissible Chau types for an irreducible nonproper component, and they must be handed to the source-forcing consumers (generating-core / source-Euler, C/126 and successors) with these exact marked presentations. Their `q' = b p'` structure (both critical points are cusps or worse) means they are degenerate maximal-cusp members; the mechanism that makes them nonabelian is the `A_4` coalescence of a cusp with a node, i.e. a rigid heavy configuration in the sense of note 36 (`D = 5 > 2` and `D = 6 > 4`).
+
+## 5. Next enumeration steps
+
+Extend the vertical enumeration to `r = 5, 6` and `s <= 11` (running time is dominated by SIROCCO for the rigid members), add horizontal configurations (tacnode/triple at fibre pairs, with the pair as a parameter), and, for each new nonabelian rigid configuration, compute the peripheral data the C-lane consumers need. The finite list of rigid configurations per `(r, s)` is the object the frontier now asks for; in range it consists of torus knots, graph duals and their degenerations, and the two new configurations above (plus the undecided (3,7) cases).
