@@ -1,8 +1,8 @@
 metadata:
-  version: r50-live-20260921
+  version: r51-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  coordinator_base: 41532917b16521abec3a52a961457b4fe781907d
+  coordinator_base: e02e8a88b1ad1aa20cda08f965c65fb2c2ffaf5e
   integration_note: docs/route-ledger.md
   ruling: PLAN.md
   work_allocation: AGENTS.md
@@ -11758,6 +11758,31 @@ nodes:
   - research/frontier-global-20260920/C/check_forest_local_core_20260921.py
   - research/frontier-global-20260920/C/300-luna-review-forest-local-core-source-euler.md
 
+- id: C_20260921_ASYNCHRONOUS_PURE_POWER_CLUSTER_CORE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/305-luna-review-asynchronous-cluster-core.md
+  depends_on:
+  - C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET
+  - C_20260921_FOREST_LOCAL_CORE_SOURCE_EULER
+  statement: >-
+    Separated asynchronous pure-power component projections, with different
+    collapse values allowed, admit exact same-frame local cluster groups that
+    jointly generate the affine complement and are excluded by source Euler.
+  result: >-
+    A common base disk, disjoint vertical cluster disks and boundary-fixed
+    isotopies give literal connectors from the generic fibre to one local
+    point per component group. Monic fibre generation and the C/287 c_i=1
+    budget exclude every nontrivial Keller source in this infinite template.
+  boundary: >-
+    Requires the stated disk-separation geometry and finite-birational complete
+    components. Arbitrary overlapping asynchronous clusters remain open; the
+    braid wrong-frame control shows colour and ramification data alone do not
+    supply the connectors.
+  files:
+  - research/frontier-global-20260920/C/asynchronous-pure-power-cluster-core-20260921.md
+  - research/frontier-global-20260920/C/check_asynchronous_cluster_core_20260921.py
+  - research/frontier-global-20260920/C/305-luna-review-asynchronous-cluster-core.md
+
 - id: C_20260921_REDUCIBLE_NONGRAPH_CONTACT_TREE_FRONTIER
   status: OPEN
   review: pending
@@ -11773,6 +11798,7 @@ nodes:
   - C_20260921_ROOTUNITY_CERTIFIED_MARKED_GENERATION
   - C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET
   - C_20260921_FOREST_LOCAL_CORE_SOURCE_EULER
+  - C_20260921_ASYNCHRONOUS_PURE_POWER_CLUSTER_CORE
   statement: >-
     Exclude every remaining affine-INTERSECTING nongraph complete reducible
     divisor by producing actual based component-local generators consumed by
@@ -11793,7 +11819,10 @@ nodes:
     including distinct finite q-values and arbitrary contact. The reviewed
     forest-basing theorem removes repeated-component costs for every
     component-simple selected incidence forest, leaving only ordinary based
-    joint generation in those exact frames.
+    joint generation in those exact frames. C/305 supplies that generation
+    and exclusion for every disk-separated asynchronous pure-power template,
+    including distinct collapse values and arbitrary finite contacts outside
+    the selected disk.
   boundary: >-
     The sole live reducible producer is source-faithful BASED local-core
     generation meeting the reviewed weighted defect budget for arbitrary

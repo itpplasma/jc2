@@ -270,6 +270,12 @@ component cost when selected component-simple points have forest incidence:
 all selected local groups share a fixed sheet in their actual tube frames.
 Prompt 4 is now ordinary based joint generation in those frames; cycles and
 intrinsic multibranch points remain separate coverage obligations.
+C/305 closes a new all-degree template inside that producer: separated
+asynchronous pure-power projections may have different collapse values, yet
+explicit boundary-fixed cluster transports give exact same-frame joint
+generation and the C/287 budget excludes them. The residual prompt-4 geometry
+is arbitrary overlapping clusters, incidence cycles and intrinsic
+multibranch points—not merely unequal critical values.
 
 ### Parallel prompt allocation
 
