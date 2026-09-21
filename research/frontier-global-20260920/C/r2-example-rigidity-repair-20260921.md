@@ -103,3 +103,51 @@ To certify a future genuine R2 example, give the complete non-nodal jet
 matrix, a non-shear element of its kernel, and the rank-two module test.
 Do not infer any of these from a decomposition of q alone. No renewed
 bounded search is required by this repair; it is an intake guard for any
+subsequent examples.
+
+## 5. Reproduction
+
+The adjacent `check_jet_weight_repair_20260921.py` checks both matrices with
+exact SymPy and Fraction arithmetic, verifies their ranks and explicit
+kernel bases, verifies the q jet conditions and the local order-five
+coefficient, and rejects a deliberately weakened first system that omits
+the higher-branch condition. These are algebraic certificates; the local
+profile interpretation and full source scope still require fresh review.
+
+## 6. General canonical-family replacement and synchronized handoff
+
+The continuation `conductor-r2-collapse-20260921.md` proves at AUTHOR scope
+that, for the actual canonical subring I retaining all finite non-nodal
+local algebras and r=deg(p)>=3,
+
+    I intersect (C(p)+C(p)q)=C[p]+C[p]q.
+
+For a birational pair with deg(q)=s>r and r not dividing s, canonical rank
+two therefore forces L0=C[p]_(<s): there is no genuine R2 branch in this
+canonical family. This is an all-parameter theorem with explicit ramified,
+unramified and degree-two controls, not an extrapolation from the two
+examples above. It does not assert the same for arbitrary weaker jet spaces.
+
+`conductor-certificate-dichotomy-20260921.md` then gives the certificate-or-
+rigid dichotomy under primitive, unordered-triple-homogeneous monodromy, and
+
+    delta_bad >= s-1-floor((s-1)/r)
+
+for a nonabelian coprime member at the canonical member-transfer scope.
+C/265--266 have independently reviewed that unchanged conductor member
+interface. The new local-algebra theorem, generic-monodromy proof and
+stronger bound still require their OWN fresh reviews. In particular, these
+incoming reviews do not promote the two examples in this file or the new
+reduction automatically.
+
+`check_conductor_linear_saturation.py` has 13 passing exact tests, including
+nine finite local-algebra cases; the earlier 16-test checker was also
+replayed successfully. These are author-side tests, not independent review.
+`conductor-rigidity-integration-20260921.yaml` records the exact file hashes,
+execution receipt, review requests and proposed canonical graph/PLAN entries.
+It is an integration proposal, not a second authoritative proof graph.
+
+The previous API-uploaded version of this note ended mid-sentence in section
+4. This checkpoint restores the missing end of section 4 and reproduction
+section 5 from the delivered 115-line source before adding this section.
+The displayed matrices and their mathematical scopes are unchanged.
