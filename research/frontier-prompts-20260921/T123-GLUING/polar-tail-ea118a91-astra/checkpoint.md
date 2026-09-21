@@ -1,27 +1,40 @@
-# Polar-tail publication and continuation checkpoint
+# T123 polar-tail live checkpoint
 
-21 September 2026. AUTHOR-PROOF, independent review pending.
+21 September 2026. AUTHOR-PROOF / fresh independent review PENDING.
+Original publication: 9edaecca1ebd81f2e84ca39807488a2fba70a0d4.
 
-Published mathematical packet: proof.md (unchanged original), both original
-checkers, their specification, frozen source pins and a fresh replay receipt.
-This is the previously unpushed polar-tail result, not a new universal proof.
-The older archive's NOT PUSHED strings are historical provenance.
+The current successor is cap-polar-coercivity.md, not only the explicit
+construction in proof.md. For every actual cyclic-quotient finite germ
+with the SAME-prime cap equation e*A=H*L-1, it proves
 
-Exact result: arbitrary Puiseux depth and quotient order can coexist locally
-with polar loss kappa=1. In the constructed germ class, the SAME-prime actual
-cap equation e A=H(p+q)-1 bounds H and e and feeds the fixed-(p,q) degree bound.
+    H<=A*kappa+1,
+    e<=L*kappa+(L-1)/A<=L*(kappa+1)-1.
 
-Consumer: T123 actual source-end/cap programme. Universal gluing remains OPEN.
-No shared PLAN or graph promotion is made. Main was read at
-04b870fafef02b513a6ff5a4a7407f8ec513b4d5; the intervening compare changes
-no dependency consumed by this packet. New trigonal work is not duplicated.
+No restriction on target Puiseux depth, analytic normal form, or local
+normalized tangential degree is used. Every nodal inverse-line germ has
+H|(e-1), H|(A+1), H<=L and e<=2L-1.
 
-Current complementary continuation: remove the explicit normal-form membership
-hypothesis from the bounded-polar-loss cutoff using the ACTUAL quotient
-character and cap marking. This work is confined to this directory. The
-root endpoint/collar owner retains its files and review obligations.
+Whole-source consumer: under the explicit actual coprime whole-Seifert
+interfaces, all nonempty-tail losses kappa<=K imply
 
-First open universal implication: arbitrary source realizations and their
-actual inverse-line polar losses are not controlled by local complexity
-alone. Check the same normalization, quotient order, retained labels and
-transported meridians before any application.
+    mu <= (pq/L)*[floor((L+2)/2)*(L*(K+1)-2)+2].
+
+This eliminates unbounded-tail/degree escape for the entire bounded-loss
+class, not just the earlier binomial family. It does not exclude bounded
+records or prove a uniform loss bound for all sources. The remaining
+unbounded fixed-(p,q) class has genuinely growing actual polar loss.
+
+Checks: check_cap_polar.py exited 0 under Python 3.13.5 / SymPy 1.14.0,
+367 named checks, 52 invariant functions, 1101 invariant-quadratic character
+rows and 4625 scalar arithmetic rows. Exact proof/checker/output hashes
+are in cap-polar-execution.md. No independent review, Lean or full gate ran.
+
+Original same-normalization quotient/collar/cap producers remain author-level.
+No actual meridian is inferred from a chosen filling; no source Euler is
+transferred to an abstract quotient action. Universal T123 and JC2 remain OPEN.
+
+Frozen review target: reconstruct cap-polar-coercivity.md's character
+transport, the rank-A pullback of PARTIALS, local Bezout and the global
+consumer at their exact source scope. The next control tests whether the
+growing-loss residual already occurs with a fixed target cusp and scalar
+cap equation; no global Keller realization will be inferred from it.
