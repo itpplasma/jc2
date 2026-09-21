@@ -389,6 +389,16 @@ same-scope control showing why the census and embedding data still permit the
 sector. Abstract covers and new enumerations are not substitutes for this
 carrier-level implication.
 
+That packet now returns an AUTHOR necessary condition: every source
+coordinate is constant on the unique missing line and pulls back with one
+common signed order, scaled by the local `E`--`M` intersection length. It
+therefore predicts order `d` at node ends and `2d` at missing-cusp ends.
+Explicit odd-`e` plane models pass the abstract cover/cusp/Euler census but
+fail this same-carrier coordinate test, while adjunction is exactly saturated.
+A fresh Luna review owns the affine-line closure lemma, normality/principal-
+divisor step, contact pullback and controls. General embeddings satisfying the
+condition remain OPEN even if the theorem passes.
+
 **Incoming synchronization:** main now contains the author
 `slack-one-445e31a3-astra/03-marked-collar-repair.md`, aimed exactly at the
 failed smooth-prime cap bridge, plus a Fable review of the separate R1-nofold
