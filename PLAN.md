@@ -78,6 +78,9 @@ Packet 02 derives the lifted invariants from a genuinely marked finite cover,
 two-cone test, with strict positive and negative controls. Both packets remain
 **AUTHOR-PROOF / PENDING REVIEW**; they do not prove universal T1/T2/T3
 incompatibility or supply a missing source realization.
+The companion `check_t123_seifert.py` is now present and replays locally
+with exit zero (synthetic controls only); this does not discharge the
+pending mathematical review or actual source realization.
 
 The puncture/unit dictionary is independently reviewed at scope: divisor
 relations on the completed fibre, the one-puncture constant-unit consequence,

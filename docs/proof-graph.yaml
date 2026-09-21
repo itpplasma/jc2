@@ -10409,6 +10409,7 @@ nodes:
   files:
   - research/frontier-parallel-20260921/T123/01-seifert-embedding-obstruction.md
   - research/frontier-parallel-20260921/T123/02-cover-invariants-and-exact-controls.md
+  - research/frontier-parallel-20260921/T123/check_t123_seifert.py
   - research/frontier-global-20260920/C/65-seifert-boundary-piece-repair.md
   - research/frontier-global-20260920/C/69-luna-review-seifert-repair.md
 
