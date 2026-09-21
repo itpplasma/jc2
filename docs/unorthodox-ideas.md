@@ -49,7 +49,7 @@ Therefore that component has exactly one missing prime of residue degree one. Fo
 
 ### BP22-07. Detect the missing Keller premise, not another scalar shadow
 
-**Status: AUTHOR countercontrol; review pending.** The whole-plane family
+**Status: INDEPENDENT-PASS-WITH-SCOPE countercontrol.** The whole-plane family
 `F=(y,x^(a+1)y+x)` has one residue-one missing prime of index `a`, the expected
 boundary canonical order, a regular exact volume primitive and the scalar row
 `mu-1=e=a`, yet `Tr(x^a)=-a/U`. A disjoint interior critical `C*` is the sole

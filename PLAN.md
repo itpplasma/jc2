@@ -137,11 +137,12 @@ two-trace producer. It supplies an all-degree whole-plane polynomial control
 canonical/exact-volume/scalar Euler data, but `Tr(x^a)=-a/U`. Its sole Keller
 failure is a disjoint interior critical `C*`, invisible to the scalar Euler
 ledger. The exact target-moment residue vanishes through total degree `a-2`
-and first detects the defect at `V^(a-1)`. Thus polynomiality, boundary class,
-exact volume, scalar Euler balance, product formula and any fixed moment cutoff
-do not force regularity. This is AUTHOR evidence pending fresh review; the
-actual Keller implication remains OPEN and must use the global absence of the
-interior critical divisor in a stronger way.
+and first detects the defect at `V^(a-1)`. Fresh Luna review independently
+passes the complete normalization, divisor/Euler/trace calculations and the
+all-index residue functional. Thus polynomiality, boundary class, exact
+volume, scalar Euler balance, product formula and any fixed moment cutoff do
+not force regularity. The actual Keller implication remains OPEN and must use
+the global absence of the interior critical divisor in a stronger way.
 
 **Active review handoff:** fresh Luna audits now own this all-degree trace
 countercontrol, the author R1 packet

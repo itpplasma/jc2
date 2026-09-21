@@ -139,6 +139,33 @@ nodes:
   - research/frontier-prompts-20260921/T123-GLUING/review-cap-polar-91d308ba/review.md
   - research/frontier-prompts-20260921/T123-GLUING/review-cap-polar-91d308ba/independent_oracle.py
 
+- id: A_20260921_WHOLE_PLANE_TRACE_COUNTERCONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/route-A-20260921/review-trace-control-79b4c117/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_CA_TWO_TRACE_ENDPOINT
+  statement: >-
+    Test whether whole-plane polynomiality, one-prime boundary data,
+    canonical/exact-volume and scalar Euler/product-formula constraints force
+    the prescribed trace regularities without the full Keller condition.
+  result: >-
+    Independent review validates the all-a family
+    (P,Q)=(y,x^(a+1)y+x): it has one residue-one index-a missing line and the
+    weakened global data, but Tr(x^a)=-a/U. Its disjoint interior critical C*
+    is the sole Keller failure. The exact target residue vanishes through
+    degree a-2 and first detects V^(a-1), so no fixed moment cutoff suffices.
+  boundary: >-
+    Hostile non-Keller control only. It does not refute the actual Keller
+    trace-regularity implication, the CA endpoint or BP22 handoff. A valid
+    producer must use global constant Jacobian/no interior critical divisor,
+    not merely the weakened boundary/scalar data.
+  files:
+  - research/route-A-20260921/trace-regularity-51b82ecf-astra/proof.md
+  - research/route-A-20260921/trace-regularity-51b82ecf-astra/check_controls.py
+  - research/route-A-20260921/review-trace-control-79b4c117/review.md
+  - research/route-A-20260921/review-trace-control-79b4c117/independent_oracle.py
+
 - id: A_20260921_SINGLE_MISSING_TRACE_REGULARITY
   status: OPEN
   review: pending
@@ -146,6 +173,7 @@ nodes:
   depends_on:
   - C_20260921_CA_SEPARATED_TRACE_SATURATION
   - C_20260921_CA_TWO_TRACE_ENDPOINT
+  - A_20260921_WHOLE_PLANE_TRACE_COUNTERCONTROL
   statement: >-
     On a whole-plane polynomial Keller source with globally one missing prime
     of residue degree one and normal index a, prove regularity at the nonproper
