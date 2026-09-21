@@ -8,7 +8,7 @@ The complete immediately preceding ledger is preserved byte-for-byte in [the 06e
 
 Requested by the user after the three-producer proof-map discussion. Author: GPT-6 Astra Pro. Mathematical source pin: `ea118a912e1cfb950374ce3def51fba4cc0391b9`; synchronization through `06e42a33dcd38858ff3f054d47b4438d03ccf8e4`.
 
-The incoming review at `INFINITY-CORE/review-braid-growth-39d5c5b2/` independently retains the quotient/profile algebra but rejects the marked-normal-tube continuation bridge. The thirteen-root envelope is NOT a proved cofinite exclusion. The separate `a4-wall-39d5c5b2/` direct real-ray construction remains AUTHOR-PROOF. Both updates are preserved in the current PLAN and in the complete predecessor ledger above.
+The review at `INFINITY-CORE/review-braid-growth-39d5c5b2/` independently retains the quotient/profile algebra but rejects the marked-normal-tube continuation bridge. The thirteen-root envelope is NOT a proved cofinite exclusion. The separate `review-a4-real-ray-2438a849/` audit passes the direct literal-cap construction for real `delta>=45/64` at complete irreducible actual-source scope. Off-ray complex parameters remain open. Both updates are preserved in the current PLAN and in the complete predecessor ledger above.
 
 These seven entries are not seven solved blockers. BP21-01, BP21-03's finite inequality, BP21-04's identity, and BP21-05 have elementary author deductions. Their source applications require independent review. BP21-02, BP21-06 and BP21-07 contain open producers. No success percentage, count of green nodes, or regression count promotes a theorem.
 
@@ -109,7 +109,7 @@ Complete text and provenance: [verbatim predecessor ledger](history/unorthodox-i
 | --- | --- | --- |
 | U21-01 | Actual pure braid at six-sheet endpoint | Required negative control; no label-only repair |
 | U21-02 | Separate exceptional-parameter consumers | BP21-01 adds an unreviewed `31/1728` source composition |
-| U21-03 | Controlled-conjugation subgroup growth | Quotient/profile reviewed; marked continuation failed; direct A4 ray is author-only |
+| U21-03 | Controlled-conjugation subgroup growth | Quotient/profile reviewed; marked continuation failed; direct real ray `delta>=45/64` independently passes at exact complete-source scope |
 | U21-04 | Regional groups for cyclic dependencies | BP21-04 proposes actual overlap credit |
 | U21-05 | Tube invariance of surviving fixed sheets | Alternative to full generation; still OPEN |
 | U21-06 | Legal generic projection with full braid data | Data, not automatic acquisition order |

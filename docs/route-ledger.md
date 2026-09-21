@@ -55,9 +55,12 @@ hub and cap disks for `delta>=45/64`, including the A4 wall itself. Its claimed
 comparison loops remain inside the acquired hub, so the connector correction
 is in `H` rather than inferred from labels or continuation. Exact controls
 retain the five-half-twist A4 braid and show the straight corridor fails just
-below the wall. This is AUTHOR-PROOF pending independent reconstruction of
-the disk bundle, cap overlaps, common tube and C/300 source composition; it
-does not cover any complex parameter off the real ray.
+below the wall. Fresh Luna review `review-a4-real-ray-2438a849/review.md`
+independently reconstructs the disk bundle, fifth-order cap overlaps, common
+tube, fibre surjection and C/300 source composition and returns
+`PASS-WITH-SCOPE`. Thus the complete irreducible actual-source member is
+excluded for every real `delta>=45/64`. No complex parameter off the ray is
+covered.
 
 ## Coordinator route triage — 20 September 2026
 
