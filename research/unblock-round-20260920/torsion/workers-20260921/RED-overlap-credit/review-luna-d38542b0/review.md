@@ -340,4 +340,3 @@ component incidence) while keeping the same connector frame for all local
 groups and retained sets.  A finite permutation check, the affine
 intersection/linking identity, the generic-line inequality, or scalar Euler
 data alone is insufficient.
-
