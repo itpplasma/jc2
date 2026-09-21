@@ -1,4 +1,225 @@
-# Unorthodox angles — reviewed verdicts
+# JC2 idea ledger
+
+## Source-frame proposals from the user, 21 September 2026
+
+Provenance: user research memo based on `a893dc05`, recorded against local
+main `4a1f75f3`. These fifteen entries preserve proposals and supplied exact
+deductions; they are not independent reviews. `PLAN.md` alone assigns work.
+Readers are the frontier authors and reviewers deciding which missing
+source implication to attack. The common target is actual local groups in
+one retained source frame, with connector corrections and source costs
+proved together. H_A denotes rigid-R1 same-tube generation; H_B denotes
+special-infinity core production; H_C denotes intersecting-union generation.
+
+### U21-01. Actual pure braid at the six-sheet endpoint
+
+**Status: reported exact countercontrol; AB4 application held OPEN.**
+In `research/frontier-prompts-20260921/INFINITY-CORE/session-b169331c-noncyclic-complex/all-but-four.md`,
+Section 3's endpoint refinement asserts that equal enclosed labels determine
+isotopy; Section 5 uses it for endpoint overlap. For free meridians a,b,c,
+the right convention given by sigma_2(a)=a, sigma_2(b)=bcb^-1,
+sigma_2(c)=b gives sigma_2^2(ab)=abcb c^-1 b^-1. Both words are cyclically
+reduced, of lengths 2 and 6; they are not conjugate. The pure braid fixes
+every label. Thus the refinement is false; initial disk transport is not
+refuted. Audit the actual endpoint braid and prove either the required
+overlaps or harmless action on the acquired subgroup. Consumers: AB4,
+H_A/H_B/H_C controlled attachments. Do not replace braids by permutations.
+
+### U21-02. Separate consumers for the four exceptional parameters
+
+**Status: user-supplied exact deductions; source compositions await review.**
+Keep p=s^4-s^6 and q_delta=q0+delta(s^3-2s), where
+q0=s^9-3s^7/2+3s^5/8+19s^3/64-3s/32.
+At delta=5/64,
+q=s(s-1)(s+1)(8s^6-4s^4-s^2+2)/8. All normalization points over p=0
+map to (0,0). Check finite birationality and apply reviewed C/267, which
+permits a multibranch collapsed fibre. The user reports the exact
+function-field gcd gcd_T(p(T)-p(s),q(T)-q(s))=T-s.
+
+At delta=31/1728, gcd(p',q') is proportional to 3s^2-2,
+q mod (3s^2-2)=0, and q'(0)=-7/54. The only intrinsically singular
+branches map to y=(4/27,0); all other analytic branches are smooth.
+With b_y=2, the proposed external-defect identity
+n_y=1-(b_y-1)e+sum_(z!=y) Delta_z gives n_y=1-e<0 if e>=2 and
+the other defects vanish. Verify birationality and the exact source
+premises of `research/final-assembly-20260921/02-multibranch-consumer.md`;
+its author-level lemmas are not reviewed inputs merely because they fit.
+
+For delta=-25/1728 +/- i sqrt(2)/54, investigate the ordinary-cusp bound
+Delta_y<=e/2, including local normalization multiplicity and applicability
+to every actual missing germ. If the two mixed cusp/smooth points give
+Delta_+,Delta_->=e-1, then these upper bounds force e=2 and both defects
+equal 1; the proposed source ledger then gives mu=5. Audit that ledger
+separately. Only a proved degree bound licenses a complete degree-five
+action/source-realization search. T123 local formulas remain conditional
+until their marked local hypotheses are checked.
+
+### U21-03. Inductive subgroup growth with controlled conjugation
+
+**Status: main geometric discovery target.** For acquired H and next local
+group K, g in H N_G(K) implies <H,gKg^-1>=<H,K>. Produce an ordering of
+actual cores for which every connector correction has this membership,
+retaining full braid words and proving certificates from actual local
+relations. Crossings through unacquired branches create dependencies.
+The finite induction ends when each attachment acquires new punctures;
+the open theorem is why an admissible source cannot get stuck. Consumers:
+C/267, C/284--285 and the union budgets. Wrong-frame controls are mandatory.
+
+### U21-04. Regional groups for cyclic attachment dependencies
+
+**Status: proposal.** When the dependency graph cycles, merge each strongly
+connected cluster into an actual regional group. Prove existence of the
+region and connectors, subgroup identification in one frame, and a source
+cost without counting a branch or singular point twice. Seek a local-to-
+region surjection or an affordable branch-normal/orbit-index estimate.
+The noncyclic hub is a prototype, not a universal merging theorem. Consumer:
+U21-03 when a simple ordered tree fails.
+
+### U21-05. Tube invariance of surviving fixed sheets
+
+**Status: proposal using an author-level envelope theorem.** Let
+H=<K_1,...,K_k>, E=<Gamma,H>, and S=R intersect Fix(H). Reviewed source
+counting gives S nonempty. Prove Gamma S=S using actual source geometry;
+then E=G contradicts transitivity because S is proper. The peripheral-index
+packet claims E=G for canonical R1 with r<=5, but neither this claim nor
+its index bound has independent review yet. Its countercontrol forbids
+inferring invariance abstractly. For larger r, investigate an E-orbit O and
+the valid bound mu<=[G:E]|O|. Consumer: C/284--285 via an invariant set,
+without requiring deletion of every tube generator.
+
+### U21-06. Legal generic projection with complete braid factorization
+
+**Status: proposal.** Choose a lawful target projection with separated
+simple smooth critical points, retaining any increased fibre degree.
+Compute beta_infinity=product_j alpha_j beta_j alpha_j^-1 in one marked
+fibre, including every local and infinity factor. Determine whether actual
+polynomial rational-curve realizability forces U21-03's acquisition order
+or U21-04's regional alternative. A transitive ramification permutation
+graph alone is insufficient. Consumers: H_A and H_B.
+
+### U21-07. Integrated deformations of both coordinates
+
+**Status: proposal.** Study p_lambda=p+lambda a+lambda^2 a2+... and
+q_lambda=q+lambda b+lambda^2 b2+..., preserving finite birationality,
+marked finite branch algebras, infinity and discriminant data needed by an
+actual-member transfer. Quotient linearized constraints by source
+reparametrizations and target automorphisms, then integrate an actual curve
+of solutions. Tangent vectors alone do not suffice. Test whether nu_1=0
+deforms into a handled stratum or forces a different core. Consumers:
+protected-deformation cyclicity and H_B. Constant degree or delta alone
+does not establish marked equisingularity.
+
+### U21-08. Exact rank and rank-drop geometry
+
+**Status: proposal replacing experimental dimension extrapolation.** Use
+the actual finite-jet evaluation map E:V_infinity -> direct_sum_P
+(Otilde_P/O_P), with V=ker(E). Seek an all-order module decomposition,
+symbolic elimination, or complete rank-drop factorization. A non-shear
+kernel direction feeds the deformation consumer. In the injective case,
+extract restrictions on critical fibres, branches or contacts that feed a
+core theorem; another zero-dimension statement alone does not close H_B.
+Do not promote torsion/48's tested formula to an all-degree theorem.
+
+### U21-09. Degree drops through another finite projection
+
+**Status: proposal motivated by the ell=5 boundary repair.** Allow a
+deformation direction rejected by fixed-coordinate degree when another
+fixed finite projection supplies a literal monic incidence equation.
+Prove actual-member transfer using the reduced discriminant D(lambda,u):
+check leading coefficient, squarefreeness, fixed factors and root count
+at the original member, and exclude a whole swallowed parameter fibre.
+Keep C/267's distinction between actual-member and universal-complement
+groups. Consumer: extensions of U21-07, not an automatic specialisation
+of a universal-space fundamental group.
+
+### U21-10. Charge actual cycle leakage to the source ledger
+
+**Status: main source discovery target.** In the two-point cycle identity
+|A_y1 intersect A'_y2|=1+r-epsilon_i, seek compatible connectors and cores
+with min_i epsilon_i<=r, rather than requiring zero holonomy leakage.
+Lift selected arcs to closures of retained source curves; charge every
+lost sheet to an actual missing-divisor event without repeated charges.
+Use boundary intersections and normalization maps, not just target incidence.
+Consumer: H_C common-fixed-sheet contradiction.
+
+The reported actual curve-group controls have e1+e2+sum Delta=11 while
+mu-1=8; they fail the Euler ledger. Separate Euler-compatible permutation
+controls have no actual complement realization. They do not refute the
+conjunction of actual global relations, local source conditions and the
+Euler ledger. Verify those packet values before using them as evidence.
+
+Synchronization addendum: incoming `1bfbc865` supplies the author-level
+`research/unblock-round-20260920/torsion/workers-20260921/RED-cycle-bridge-X/`
+handoff. It reports 721 transitive actions through degree 12, 79 locally
+admissible and none satisfying the ledger, and narrows its proposed repair
+to retained-component connectivity/end linking. These are imported author
+claims, not replayed or promoted here. Check that packet before reassignment;
+the bounded search does not prove the universal conjunction impossible.
+
+### U21-11. Joint optimization of cores, connectors and cost
+
+**Status: proposal; orbit-index theorem remains author-level.** The proposed
+criterion is sum_i u_i w_i - sum_(i:v_i=0) w_i <=
+k-1+sum_(unselected z)(Delta_z+eta_z). Preserve the packet's exact
+definitions when importing it. A certificate must prove sufficient
+generation and budget in the same frame. Seek an exchange operation
+preserving the acquired subgroup while lowering cost. Start with a common
+fibre, where generation is explicit, and find a legal projection/fibre with
+affordable weighted normalization preimages. Do not assume universal fibre
+collapse. Consumers: U21-03/U21-04 and source nontransitivity.
+
+### U21-12. Branch-normal groups at multibranch points
+
+**Status: proposal based on author-level defect decomposition.** For branch
+j take N_j, the normal closure of its meridian in the local group. Determine
+when these groups supply exactly the subgroup needed for attachment at a
+cost measured by branch-normal losses. Base each through its actual
+component tube. If a full local group is needed, prove its reconstruction
+after global basing; local normal generation does not survive arbitrary
+independent conjugation. Consumers: U21-02's exceptional points and H_C.
+
+### U21-13. Local ramification inequalities exported from T123
+
+**Status: bounded cross-lane proposal, not fallback expansion.** Derive
+relative defect bounds from resolved branches and actual missing-axis data,
+including normalization multiplicities and unrestricted source degree.
+First test U21-02's cusp inequality. Review the exact marked-germ hypotheses
+before applying author-level T123 formulas. Consumer: an immediate budget
+contradiction or a proved finite source-degree reduction for H_A/H_B/H_C.
+A fixed singularity does not justify an absolute defect bound; separate
+tail bounds for each fixed curve do not prove universal coverage.
+
+### U21-14. Simultaneous lifted coordinate derivations
+
+**Status: secondary speculative source-algebra proposal.** For the original
+Keller map with Jacobian kappa, use D_P=(Q_y d_x-Q_x d_y)/kappa and
+D_Q=(-P_y d_x+P_x d_y)/kappa. They commute and satisfy
+D_P(P)=D_Q(Q)=1, D_P(Q)=D_Q(P)=0. Study their simultaneous valuations and
+the valuations of original x,y along actual missing divisors. Seek a
+compatibility inequality between adjacent boundary components that excludes
+a surviving packet or forces a geometric budget. Continue only after an
+extra restriction absent from non-Keller controls appears. Completeness
+or local nilpotence of the derivations is not a replacement task.
+
+### U21-15. Universal enlargement or source contradiction
+
+**Status: proposed all-degree finish architecture.** Induct within one
+actual projection on N minus the number of acquired punctures. Every
+admissible partial core must either enlarge in the same frame and budget
+or yield an actual-source contradiction. U21-03, U21-04 and U21-10 are
+the intended ingredients; the no-stalling theorem remains open. A second
+possibility is lawful degree-lowering of the whole Keller map and complete
+divisor, with proved marked transfer. Smoothing a chosen target curve is
+not such an operation. Finite stratification in each degree does not prove
+all-degree termination or unrestricted JC2.
+
+Initial priority from the user: U21-01 topology audit; U21-02 rational
+exceptional compositions; U21-03/U21-04 growth and merging; U21-10 actual
+relations plus Euler leakage; then U21-07/U21-08 nonlinear deformation
+and exact rank. Model roles: Astra Max discovery, Luna Max technical
+development, and a fresh independent Luna Max review of substantive results.
+
+## Historical verdicts
 
 17 September 2026. This file is the parking lot for ideas outside the current
 frontier. It is not a second plan: `PLAN.md` is authoritative. The purpose here

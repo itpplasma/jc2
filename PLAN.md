@@ -10,19 +10,21 @@ counterexample. This file is the live task queue; evidence status lives in
 
 Scoped packet:
 `research/frontier-prompts-20260921/INFINITY-CORE/session-b169331c-noncyclic-complex/`.
-Status remains **AUTHOR-PROOF / fresh review pending**; the universal
-special-infinity parent remains OPEN.
+Status: **OPEN / endpoint attachment gap reported by the user**. The
+universal special-infinity parent remains OPEN. See the exact control and
+repair proposals U21-01--15 in `docs/unorthodox-ideas.md`.
 
 The group-valued central-hub mechanism removes the smooth/cyclic-hub
 requirement and controls fibre-stem/source-tube connector changes by elements
 already in the acquired hub subgroup. The stronger successor
-`all-but-four.md` now excludes the explicit actual six-sheet family
+`all-but-four.md` claims exclusion of the explicit actual six-sheet family
 
 ```text
 P=s^4-s^6,   Q_delta=Q0+delta(s^3-2s)
 ```
 
-for **every complex delta except exactly four values**
+for every complex delta except the four values below, but its Section 3
+endpoint refinement is false and its Section 5 application is unsupported:
 
 ```text
 5/64,
@@ -31,11 +33,13 @@ for **every complex delta except exactly four values**
 -25/1728 - i sqrt(2)/54.
 ```
 
-The proof no longer uses a real/tilted strip: it transports the four-puncture
-hub along a complex base path avoiding finitely many collision values, then
-attaches the two isolated endpoint cores. The four surviving parameters are
-exactly where one of the selected local target points becomes multibranch,
-so the unibranch source consumer no longer applies literally.
+Transport of the four-puncture disk along a complex path does not establish
+the required endpoint overlaps. A pure braid can preserve every puncture
+label while changing the boundary's free homotopy class. Retain the actual
+braid and prove that its correction lies in the acquired subgroup times the
+next core's normalizer, or supply another source-compatible attachment.
+The four listed parameters mark failure of the selected unibranch hypothesis;
+they are not an exhaustive residual of a proved family exclusion.
 
 Exact author replay: the new checker passes 47/47 assertions under Python
 3.13.5 / SymPy 1.14.0; its GitHub contents are byte-identical to the replayed
@@ -43,12 +47,14 @@ Exact author replay: the new checker passes 47/47 assertions under Python
 `78b98b4b314418af9d42d7586fe22f74f0b8d8400d8cd2eb265fa5b79dc18748`).
 This does not certify topology or independent review.
 
-This is a substantial family closure, not a universal producer. The first
+No general complex-family closure is currently justified by AB4. The first
 universal residual remains source-compatible core production for general
 `N=m'r`, including torsion/48 heavy
 `delta_bad >= s-2-floor((s-1)/r)` cases and the `nu_1=0` tail residual
-outside already covered families. The four displayed multibranch points are
-also a concrete local residual for this family.
+outside already covered families. The four displayed multibranch points
+also admit separate consumer tests: `5/64` by C/267 collapsed fibre,
+`31/1728` by the conditional single-centre defect argument, and the complex
+pair by a proposed cusp-defect bound whose actual-source applicability is open.
 
 ## API research handoff: frozen reviews and immersed-source extension
 
@@ -122,6 +128,45 @@ aligned-core multibranch budget, conditional assembly, Keller-to-divisor
 interface, cross-model reviews of the load-bearing consumer chains).
 
 ## Priority
+
+### Live Codex continuation handoff (21 September 2026)
+
+At `4a1f75f3`, the user's pure-braid countercontrol redirects this wave.
+Codex assigns Astra Max the actual-braid subgroup-growth repair of the
+six-sheet hub endpoint attachment, with a reusable controlled-conjugation
+theorem as the intended consumer; output only in
+`research/frontier-prompts-20260921/INFINITY-CORE/braid-growth-4a1f75f3/`.
+Fresh Luna Max independently audits the committed `all-but-four.md`
+endpoint refinement and its downstream scope, writing only in
+`research/frontier-prompts-20260921/INFINITY-CORE/review-endpoint-4a1f75f3/`.
+A separate Luna Max develops the exact `5/64` collapsed-fibre and
+`31/1728` single-centre compositions, distinguishing the reviewed C/267
+consumer from author-level defect premises; output only in
+`research/frontier-prompts-20260921/INFINITY-CORE/rational-exceptions-4a1f75f3/`.
+The general AB4 conclusion must not be consumed pending this audit/repair:
+equal labelled puncture subsets do not determine the isotopy class of
+their boundary. The original disk-transport lemma is a separate claim.
+These are authoring/review assignments, with no promotion. Existing Fable
+and independent T123 assignments and shared script edits remain owned by
+their current authors. Codex coordinates the source dossier and subsequent
+Luna technical development of any surviving Astra mechanism.
+
+Next available research capacity goes to U21-10: derive a cycle-leakage
+bound from the conjunction of actual complement relations, local source
+conditions and the global Euler ledger. Check incoming union packets before
+claiming that task. Then consider U21-07/U21-08 (integrated two-coordinate
+deformations and exact evaluation rank), with U21-15's enlargement-or-source-
+contradiction theorem as the intended universal destination. The other ideas
+remain proposals, not simultaneous assignments. Fetch and compare main
+before each assignment, integration and push; inspect shared edits as well.
+
+Incoming `1bfbc865` adds Fable's
+`torsion/workers-20260921/RED-cycle-bridge-X/`: its author-level handoff
+isolates retained-component connectivity and an end-linking bridge for the
+cycle problem. Read and review that evidence before duplicating U21-10.
+Incoming `9b6a7afa` adds an author-level all-degree negative-contact radial
+pair candidate under `UNION-CORE/contact-transport-b6921e3d-astra/`.
+Neither packet closes the universal parent or receives promotion here.
 
 This is a focused final-coverage phase. The live mathematical lanes are:
 

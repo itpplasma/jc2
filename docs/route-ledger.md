@@ -6,6 +6,24 @@ Historical entries below preserve the status language of their checkpoint;
 when they conflict with a later review, the current proof graph and `PLAN.md`
 win.
 
+## AB4 endpoint control and source-frame proposals, 21 September 2026
+
+The user's memo against `a893dc05` supplies a pure-braid countercontrol to
+the endpoint refinement in `all-but-four.md` Section 3, consumed in Section
+5. Under sigma_2(a)=a, sigma_2(b)=bcb^-1, sigma_2(c)=b, the pure square
+sends ab to abcb c^-1 b^-1. Their cyclically reduced lengths differ,
+although the enclosed labels agree. The general complex-family application
+is therefore held OPEN pending an actual-braid repair and independent
+review. Disk transport itself and the possible truth of the exclusion are
+separate questions; the 47 algebraic checks do not certify endpoint topology.
+
+`docs/unorthodox-ideas.md` U21-01--15 preserves the complete proposal pool,
+including separate rational exceptional-parameter consumers, controlled
+subgroup growth, regional merging, actual cycle-leakage charging, integrated
+two-coordinate deformation, exact evaluation rank, and source derivations.
+PLAN contains the current assignments. No idea or user-supplied calculation
+has been promoted to an independently reviewed source theorem here.
+
 ## Coordinator route triage — 20 September 2026
 
 The current architecture has three viable proof tracks and one counterexample

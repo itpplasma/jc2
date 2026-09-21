@@ -36,7 +36,7 @@ metadata:
 
 nodes:
 - id: C_20260921_SPECIAL_INFINITY_NONCYCLIC_COMPLEX_HUB
-  status: AUTHOR-PROOF
+  status: OPEN
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
@@ -45,26 +45,28 @@ nodes:
   - C_20260921_HEAVY_R1_TUBE_FRAME_OBSTRUCTION
   - C_20260921_DEEPEST_WEIGHTED_FOREST_CONTROL
   statement: >-
-    For the explicit actual six-sheet family P=s^4-s^6 and
+    Proposed, not established: for the explicit actual six-sheet family P=s^4-s^6 and
     Q_delta=Q_0+delta(s^3-2s), a group-valued four-sheet hub and two endpoint
     local cores can be based in one actual normal tube and jointly generate
     the affine complement for every complex delta except four explicit
     multibranch parameters. The central hub may be singular and noncyclic.
   result: >-
-    The complex-corridor extension removes all sign, reality and smallness
-    hypotheses in this one-parameter family. The only residual values are
-    delta=5/64, delta=31/1728 and
-    delta=-25/1728 +/- i*sqrt(2)/54, exactly where a selected local target
-    point has more than one normalization preimage. For every other delta,
-    same-frame generation composes with the reviewed retained/source-Euler
-    consumer to exclude the complete irreducible support for mu>1.
+    User countercontrol at a893dc05 identifies a false endpoint-isotopy
+    refinement in all-but-four.md section 3, used in section 5. A pure
+    sigma_2^2 braid fixes all labels but sends the boundary word ab to
+    abcb c^-1 b^-1, a nonconjugate cyclically reduced word. Actual disk
+    transport survives; the required endpoint overlap and same-frame
+    generation need repair. The algebraic exceptional set remains useful,
+    but does not certify exclusion outside it. See idea U21-01.
   execution: >-
     AUTHOR replay: check_all_but_four.py passed 47/47 exact algebraic and
     mutation assertions under Python 3.13.5 / SymPy 1.14.0. GitHub checker
     SHA-256 78b98b4b314418af9d42d7586fe22f74f0b8d8400d8cd2eb265fa5b79dc18748.
     The checker does not certify topology.
   boundary: >-
-    AUTHOR-PROOF only. Fresh reconstruction is pending. No reduction from an
+    AB4 application is OPEN pending actual-braid repair and fresh review.
+    This does not refute the family exclusion or automatically invalidate
+    the earlier restricted hub argument. No reduction from an
     arbitrary special-infinity member to this family is proved; general
     N=m'r, torsion/48 heavy finite-singularity cases and the nu_1=0 tail
     residual remain open. The four explicit multibranch values also require
