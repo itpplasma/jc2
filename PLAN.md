@@ -541,12 +541,13 @@ generic infinity (C/145--146).
    independently reviewed C/253--254 ADE ribbon/section/collar adapter now
    transports the same literal common-face words and source-Euler consumer
    to EVERY actual E6 configuration produced by C/250. Thus the E6 branch
-   of the disjoint-pair classification is closed uniformly. Sol's exact E8
-   ribbon words and carrier certificates are under repaired final review;
-   the A_(2N) chain still needs its own all-N based consumer.
+   is closed uniformly. C/255--257 and the final C/261 source composition
+   now close EVERY actual E8 configuration as well. The A_(2N) chain is the
+   sole remaining noncoordinate disjoint-pair branch and still needs its
+   all-N based consumer.
    The reviewed abstract C/212 spider consumer does not replace those words.
    No universal disjoint-pair SOURCE exclusion is promoted until the A-even
-   and E8 consumers, source inputs and final composition are checked.
+   consumer and final composition are checked.
    C/242 independently closes the coordinate-pencil alternative and any
    COMPLETE union of at least three pairwise disjoint A1-normalized
    components. Thus this disjoint sector needs only a noncoordinate pair;

@@ -771,12 +771,31 @@ nodes:
   - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
   - C_20260921_EXPLICIT_E6_NODAL_PAIR_EXCLUSION
   - C_20260921_CONNECTED_DISJOINT_ADE_TEMPLATE
-  statement: Complete the source exclusion for the remaining A_(2N) and E8 branches of the reviewed connected ADE nodal-pair classification.
-  boundary: C/253--254 now reviews the uniform actual ribbon, affine-section and common-collar adapter and closes every actual E6 branch through the C/235--241 consumer. The A-even all-N consumer and the repaired E8 carrier/word consumer still require separate review and final composition.
+  statement: Complete the source exclusion for the remaining A_(2N) branch of the reviewed connected ADE nodal-pair classification.
+  boundary: C/253--254 closes every actual E6 branch. C/255--257 and C/261 close every actual E8 branch. Only the A-even all-N based consumer remains before the noncoordinate disjoint-pair source theorem can be composed.
   files:
   - research/frontier-global-20260920/C/211-marked-spider-support.md
   - research/frontier-global-20260920/C/253-uniform-ade-marked-source-adapter.md
   - research/frontier-global-20260920/C/254-luna-review-uniform-ade-source-adapter.md
+
+- id: C_20260921_UNIFORM_E8_DISJOINT_PAIR_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/261-luna-final-e8-source-composition.md
+  depends_on:
+  - C_20260921_CONNECTED_DISJOINT_ADE_TEMPLATE
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: Every noncoordinate complete disjoint pair whose actual nodal vanishing configuration is E8 is excluded as the nonproper divisor of a plane Keller map of generic degree mu>1.
+  result: The uniform actual ADE adapter transfers the corrected E8 same-frame word system. Its F-leaf carrier argument gives both component meridian fixed sets size mu/2, while the original-source Euler ledger gives d0+d1=mu+1.
+  boundary: This is the actual E8 branch supplied by C250, not an abstract graph theorem or a universal disjoint-pair exclusion. The A_even branch remains open.
+  files:
+  - research/frontier-global-20260920/C/253-uniform-ade-marked-source-adapter.md
+  - research/frontier-global-20260920/C/254-luna-review-uniform-ade-source-adapter.md
+  - research/frontier-global-20260920/C/255-e8-ribbon-producer.md
+  - research/frontier-global-20260920/C/256-e8-ribbon-check.py
+  - research/frontier-global-20260920/C/257-luna-final-e8-ribbon-support.md
+  - research/frontier-global-20260920/C/261-luna-final-e8-source-composition.md
 
 - id: C_20260921_UNIFORM_E6_DISJOINT_PAIR_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
