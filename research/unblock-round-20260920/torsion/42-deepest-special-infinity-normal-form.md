@@ -33,3 +33,20 @@ Consequences. (i) For fixed `p` the deepest level is the affine space `{ Pol_(>=
 ## 4. Remaining for termination theorem B
 
 With the normal form the deepest level is a single explicit template; the non-deepest levels are `Z` at author scope (note 35). With section 3 item 3 the deepest level is abelian at author scope for indecomposable `p` and generic affine singularities; what remains is (a) the decomposable-`p` (`g`-rigid) case, which is the `m'`-fold-cover degeneration and the natural place for a source-side argument (the members are approximations of the non-birational `(g^r, Q(g))`), and (b) the special affine sub-strata of the level, handled by notes 34-40 per stratum. No enumeration is needed for either; the deepest level is no longer the least-compressed branch but a single explicit template with an explicit residual.
+
+## 5. Repaired statement: generic-fibre certificates per p (exact, finite-field sufficient test)
+
+`sage/deepest_level_generic_fibre.sage` (exact `QQbar`) and `sage/deepest_level_modp.sage` (over `GF(ell)` with `p - u_0` split: nonvanishing mod `ell` implies nonvanishing over `Qbar`, so a certificate mod `ell` is a certificate) test the corrected criterion (P)+(T) for the deepest-level stratum `L_p = { Pol_(>= 1)(Q(p^(1/r))) + c }` on a GENERIC fibre `u_0 = 5` for fixed `p`:
+
+    (4,6):  p = xi^4 + xi            CERTIFICATE (rank ev(L_0) = 2, rank ev(L) = 3)      (the p of C/277's special-fibre falsifier)
+    (4,6):  p = xi^4 + 3xi^2 + xi    CERTIFICATE
+    (4,6):  p = xi^4 + 2xi^3 - xi    no certificate: p is invariant under xi -> -1 - xi, i.e. DECOMPOSABLE (p = P(xi^2 + xi)), Theorem P's g-rigid case
+    (6,8):  p = xi^6 + xi^2 - 3xi    CERTIFICATE (rank 3 / 4)
+    (6,9):  p = xi^6 + xi^4 - xi and xi^6 + xi^5 + 2xi^2 - xi    CERTIFICATE (rank 2 / 3)
+    (6,10): p = xi^6 - 2xi^3 + xi    CERTIFICATE (rank 4 / 5)
+    (4,10): p = xi^4 + xi            CERTIFICATE (rank 3 / 4)
+    (6,15): p = xi^6 + xi^4 - xi     CERTIFICATE (rank 3 / 4)
+
+So C/277's falsifier is fibre-special (the fibre `p = 0` with a root at `t = 0` where the directions `t^2`, `t^3` vanish), and the correct statement is: **for each of these `(type, p)` the deepest level has a general-position line slice, hence (Lemma S, Hattori, `H_1 = Z`) `pi_1(Y^(deep)_p) = Z`, and by Lemma L in level-exact form with the member adapter (notes 35, 40) every level-exact member with the level's generic affine singularities and this `p` has abelian complement.** The rank of `ev(L)` is `1 + (number of directions Pol(w^j), j <= s, that are C(p)-independent)`, between `3` and `min(N, s + 1)`; the criterion needs only rank `>= 3` plus the coordinate conditions, not full rank `N`, which is why `r = 2` types certify although their direction rank is `2` on `L_0` (the particular member `q_*` supplies the third dimension). The certificate condition is Zariski-open in `p` for fixed type (nonvanishing of finitely many determinants), so it holds for all `p` outside a proper closed subset containing the decomposable `p`; a uniform witness for all indecomposable `p` is not claimed.
+
+Residual for the deepest level after this: decomposable `p` (note 46 reduces `p = g^m` to the rotated union upstairs; the non-birational members `p = g^r` are inside it), the closed exceptional set of indecomposable `p` without certificate (not known to be nonempty), and the special affine sub-strata of the level (notes 34-40 per stratum).
