@@ -150,3 +150,50 @@ proposed_nodes:
     consumers:
       - FA_20260921_COVERAGE_TREE
       - FA_20260921_CONDITIONAL_ASSEMBLY
+
+  # Worker packets (author/evidence scope) proposed for fresh review and scoped integration.
+  FA_20260921_W_R1_NOFOLD_TUBE_REALIZATION:
+    status: AUTHOR-PROOF
+    statement: For no-fold curves (every root of p' a unibranch singular point, other singularities ordinary nodes)
+      the tube-whiskered bad local groups equal conjugates of the ZvK cluster free factors by the transport cocycle;
+      hypertree re-rooting gives base paths with every bad cluster containing the base sheet; if the chain-based
+      standard bad disks of a geometric basis generate the fibre group, the tube groups generate G and C/284-285 excludes
+      the curve. Seven exact curves closed by coset enumeration; the generic no-fold stratum U_(n,s) is connected and
+      cleanliness is constant on it (Theorem T), ten coprime types certified.
+    files:
+      - research/unblock-round-20260920/torsion/workers-20260921/R1-nofold/02-result.md
+      - research/unblock-round-20260920/torsion/workers-20260921/R1-clean-chain/02-result.md
+    first_open_implication: STRAIGHT-ARM (every straight-arm basis of a generic no-fold curve is clean) or ONE-PER-TYPE.
+  FA_20260921_W_R1_NO_FIXED_SHEET:
+    status: AUTHOR-PROOF
+    statement: One bad A_(2h) point plus N>=1 nodes on a complete irreducible divisor with mu>1 forces d=e, mu=2e,
+      one missing prime of index e and residue degree one, and 2e-1 | 2h+1. The two-critical A6 curve has pi_1=Z
+      (excluded by UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM); the rigid (3,8) A2+A8 member's tube-whiskered
+      pair generates G (index 1), so C/284-285 excludes it.
+    files:
+      - research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/02-result.md
+    first_open_implication: (B1) for nonabelian one-bad members; two-bad members have no counting bound.
+  FA_20260921_W_SI_DEEPEST_RESIDUAL:
+    status: AUTHOR-PROOF
+    statement: Rigid deepest members can have smooth folds; for p=t^4+4t, real q, single unibranch bad point and
+      ordinary nodes, five exact Sturm certificates give C/293's ordered star tree and C/267 excludes the member
+      (s=5,7,9 instances certified); the lam=3 member has pi_1=Z (explicit ZvK presentation, hand Tietze reduction,
+      two projections); Nori's nodal criterion fails on the whole rigid residual (N=3-e-E_fin).
+    files:
+      - research/unblock-round-20260920/torsion/workers-20260921/SI-deepest-residual/02-result.md
+      - research/unblock-round-20260920/torsion/workers-20260921/SI-crossed-corridor/02-result.md
+    first_open_implication: uniform cyclicity or fold-inclusive generation for one-bad-point deepest members;
+      multi-core members; the equisingular-triviality import for the s=5 family is unregistered.
+  FA_20260921_W_RED_CYCLE_LEAK:
+    status: AUTHOR-PROOF
+    statement: For two-point cycles the common fixed set is exactly 1+r-eps_i per tube frame; for immersed D the
+      bridge eps_i<=r equals (CYC) and is equivalent to a linking identity; Theorem S bounds failure by a signed
+      subset sum of the other component's missing indices; the general overlap identity carries a per-closing-edge
+      leak L with L=1-[all selected source points lie on one retained component]; the mu=5 profiles are excluded.
+    files:
+      - research/unblock-round-20260920/torsion/workers-20260921/RED-two-point-cycle/02-result.md
+      - research/unblock-round-20260920/torsion/workers-20260921/RED-cycle-bridge-X/02-result.md
+      - research/unblock-round-20260920/torsion/workers-20260921/RED-cycle-linking/02-result.md
+      - research/unblock-round-20260920/torsion/workers-20260921/RED-overlap-credit/02-result.md
+    first_open_implication: bound the closing-edge leak from actual Keller data (smallest undecided profile mu=6,
+      ((2,1),(1,1))); the far-place splitting under the Keller end data.
