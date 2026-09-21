@@ -29,6 +29,13 @@ two-coordinate deformation, exact evaluation rank, and source derivations.
 PLAN contains the current assignments. No idea or user-supplied calculation
 has been promoted to an independently reviewed source theorem here.
 
+Luna's subsequent author packet `rational-exceptions-4a1f75f3/` proves the
+exact finite-birational collapse needed to compose `delta=5/64` with reviewed
+C/267, subject to fresh review of this new application. At `31/1728` it
+corrects the proposed quick contradiction: the exact formula retains the
+nonnegative defects at all other target values, and setting them to zero is
+an unreviewed implication. Even under that premise, `e=1,n_y=0` remains.
+
 ## Coordinator route triage — 20 September 2026
 
 The current architecture has three viable proof tracks and one counterexample

@@ -43,6 +43,17 @@ next core's normalizer, or supply another source-compatible attachment.
 The four listed parameters mark failure of the selected unibranch hypothesis;
 they are not an exhaustive residual of a proved family exclusion.
 
+Luna's author packet
+`INFINITY-CORE/rational-exceptions-4a1f75f3/` treats the two rational values
+exactly. At `delta=5/64`, the whole `P=0` normalization fibre maps to one
+target point and the parametrization is finite birational, so reviewed C/267
+excludes this member at complete irreducible actual-source scope; fresh review
+of the new algebra and application is assigned before promotion. At
+`delta=31/1728`, the exact result is
+`n_y=1-e+sum_(z!=y) Delta_z`; vanishing of the other defects remains
+unreviewed, and even after it the case `e=1,n_y=0` survives. Do not report the
+second member excluded.
+
 Exact author replay: the new checker passes 47/47 assertions under Python
 3.13.5 / SymPy 1.14.0; its GitHub contents are byte-identical to the replayed
 7255-byte checker (SHA-256
@@ -145,10 +156,10 @@ theorem as the intended consumer; output only in
 Fresh Luna Max independently audited the committed `all-but-four.md`
 endpoint refinement and returned `FAIL WITH SCOPE` in
 `research/frontier-prompts-20260921/INFINITY-CORE/review-endpoint-4a1f75f3/`.
-A separate Luna Max develops the exact `5/64` collapsed-fibre and
-`31/1728` single-centre compositions, distinguishing the reviewed C/267
-consumer from author-level defect premises; output only in
-`research/frontier-prompts-20260921/INFINITY-CORE/rational-exceptions-4a1f75f3/`.
+A separate Luna Max has developed the exact `5/64` collapsed-fibre and
+`31/1728` single-centre compositions in
+`research/frontier-prompts-20260921/INFINITY-CORE/rational-exceptions-4a1f75f3/`;
+fresh independent review is the next step.
 The general AB4 conclusion must not be consumed pending this audit/repair:
 equal labelled puncture subsets do not determine the isotopy class of
 their boundary. The original disk-transport lemma is a separate claim.

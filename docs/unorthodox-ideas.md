@@ -27,7 +27,7 @@ H_A/H_B/H_C controlled attachments. Do not replace braids by permutations.
 
 ### U21-02. Separate consumers for the four exceptional parameters
 
-**Status: user-supplied exact deductions; source compositions await review.**
+**Status: Luna author packet complete; fresh review pending.**
 Keep p=s^4-s^6 and q_delta=q0+delta(s^3-2s), where
 q0=s^9-3s^7/2+3s^5/8+19s^3/64-3s/32.
 At delta=5/64,
@@ -44,6 +44,14 @@ n_y=1-(b_y-1)e+sum_(z!=y) Delta_z gives n_y=1-e<0 if e>=2 and
 the other defects vanish. Verify birationality and the exact source
 premises of `research/final-assembly-20260921/02-multibranch-consumer.md`;
 its author-level lemmas are not reviewed inputs merely because they fit.
+
+The developed packet is
+`research/frontier-prompts-20260921/INFINITY-CORE/rational-exceptions-4a1f75f3/`.
+It confirms the 5/64 finite-birational collapsed-fibre composition. For
+31/1728 it derives the exact formula
+`n_y=1-e+sum_(z!=y) Delta_z`; immersed branches can still collide, so the
+sum cannot be deleted without a separate source-defect theorem. Under the
+proposed vanishing premise the residual is `e=1,n_y=0`, not a contradiction.
 
 For delta=-25/1728 +/- i sqrt(2)/54, investigate the ordinary-cusp bound
 Delta_y<=e/2, including local normalization multiplicity and applicability
