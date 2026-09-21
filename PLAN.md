@@ -420,6 +420,11 @@ exact dirty-basis controls refuting universal STRAIGHT-ARM/FAR-ARM shortcuts,
 an author chamber/wall-crossing theorem, and nine claimed scoped closures.
 Do not count its enumerated members or its chamber theorem as universal
 EXISTS-CHAMBER/CUSP-ARM coverage without a separate exact review.
+A fresh Luna slot owns a bounded mechanism audit: reconstruct the dirty-basis
+countercontrols, the chamber/wall-crossing transport theorem and one claimed
+closure from independent data, then state exactly which remaining
+EXISTS-CHAMBER/CUSP-ARM implication is still open. It need not replay every
+enumerated row before deciding the universal claim.
 
 **Special infinity.** Preserve the protected-direction and branchwise composite/right-factor dossiers; `INFINITY-DEFORM/branchwise-composite-8b81fcd4-astra/` is author-level at its exact hypotheses, not an arbitrary-member reduction. The protected-rigid cone and `nu_1=0` need different source forcing; tested rank formulas are not universal theorems. Keep actual `N=m'r`, weighted rather than universally simple tangencies, nonreal/multicore cases, and the `r=1` boundary explicit.
 
