@@ -16,6 +16,11 @@ although the enclosed labels agree. The general complex-family application
 is therefore held OPEN pending an actual-braid repair and independent
 review. Disk transport itself and the possible truth of the exclusion are
 separate questions; the 47 algebraic checks do not certify endpoint topology.
+Fresh Luna review `INFINITY-CORE/review-endpoint-4a1f75f3/review.md` now
+independently returns `FAIL WITH SCOPE` at precisely this bridge. Its separate
+checker reproduces the word calculation under Python 3.14.6. The review finds
+no contamination of the earlier explicit restricted chord construction;
+that author-level result keeps its previous scope and is not promoted here.
 
 `docs/unorthodox-ideas.md` U21-01--15 preserves the complete proposal pool,
 including separate rational exceptional-parameter consumers, controlled

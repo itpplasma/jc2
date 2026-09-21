@@ -10,9 +10,11 @@ counterexample. This file is the live task queue; evidence status lives in
 
 Scoped packet:
 `research/frontier-prompts-20260921/INFINITY-CORE/session-b169331c-noncyclic-complex/`.
-Status: **OPEN / endpoint attachment gap reported by the user**. The
-universal special-infinity parent remains OPEN. See the exact control and
-repair proposals U21-01--15 in `docs/unorthodox-ideas.md`.
+Status: **OPEN / endpoint attachment failed independent review**. Fresh Luna
+reconstruction in `INFINITY-CORE/review-endpoint-4a1f75f3/review.md` returns
+`FAIL WITH SCOPE`: the equal-label endpoint refinement is false and Section 5
+does not establish the cap overlaps. The universal special-infinity parent
+remains OPEN. See U21-01--15 in `docs/unorthodox-ideas.md`.
 
 The group-valued central-hub mechanism removes the smooth/cyclic-hub
 requirement and controls fibre-stem/source-tube connector changes by elements
@@ -140,8 +142,8 @@ Codex assigns Astra Max the actual-braid subgroup-growth repair of the
 six-sheet hub endpoint attachment, with a reusable controlled-conjugation
 theorem as the intended consumer; output only in
 `research/frontier-prompts-20260921/INFINITY-CORE/braid-growth-4a1f75f3/`.
-Fresh Luna Max independently audits the committed `all-but-four.md`
-endpoint refinement and its downstream scope, writing only in
+Fresh Luna Max independently audited the committed `all-but-four.md`
+endpoint refinement and returned `FAIL WITH SCOPE` in
 `research/frontier-prompts-20260921/INFINITY-CORE/review-endpoint-4a1f75f3/`.
 A separate Luna Max develops the exact `5/64` collapsed-fibre and
 `31/1728` single-centre compositions, distinguishing the reviewed C/267

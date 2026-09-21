@@ -37,7 +37,7 @@ metadata:
 nodes:
 - id: C_20260921_SPECIAL_INFINITY_NONCYCLIC_COMPLEX_HUB
   status: OPEN
-  review: pending
+  review: research/frontier-prompts-20260921/INFINITY-CORE/review-endpoint-4a1f75f3/review.md
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
@@ -51,8 +51,9 @@ nodes:
     the affine complement for every complex delta except four explicit
     multibranch parameters. The central hub may be singular and noncyclic.
   result: >-
-    User countercontrol at a893dc05 identifies a false endpoint-isotopy
-    refinement in all-but-four.md section 3, used in section 5. A pure
+    Independent Luna review confirms the user's countercontrol against the
+    endpoint-isotopy refinement in all-but-four.md section 3, used in section
+    5. A pure
     sigma_2^2 braid fixes all labels but sends the boundary word ab to
     abcb c^-1 b^-1, a nonconjugate cyclically reduced word. Actual disk
     transport survives; the required endpoint overlap and same-frame
@@ -78,6 +79,8 @@ nodes:
   - research/frontier-prompts-20260921/INFINITY-CORE/session-b169331c-noncyclic-complex/check_all_but_four.py
   - research/frontier-prompts-20260921/INFINITY-CORE/session-b169331c-noncyclic-complex/all-but-four-receipt.md
   - research/frontier-prompts-20260921/INFINITY-CORE/session-b169331c-noncyclic-complex/review-request-all-but-four.md
+  - research/frontier-prompts-20260921/INFINITY-CORE/review-endpoint-4a1f75f3/review.md
+  - research/frontier-prompts-20260921/INFINITY-CORE/review-endpoint-4a1f75f3/check_pure_braid.py
 
 - id: C_20260921_IMMERSED_SOURCE_EXTENSION
   status: INDEPENDENT-PASS-WITH-SCOPE
