@@ -399,6 +399,15 @@ universal special-infinity head.
 
 **Unions.** Preserve `UNION-CORE/contact-transport-b6921e3d-astra/` and its independent relative-collar, branch-cover gluing, retained phantom-cycle and infinity-properness review. Its frozen finite checks do not certify those bridges. Preserve `UNION-CORE/radial-corridor-a6faf3ea-astra/`: the new fixed-ray argument includes coprime odd `k`, especially all `k=1` and the two-cubic control, but is AUTHOR-PROOF. Review literal stars/stems, endpoint shrinking, full-divisor surjection and the same-source ledger. Arbitrary overlapping clusters, intrinsic multibranch points and cycles remain outside these scoped conclusions.
 
+**Active H_C discovery:** Astra owns one bounded cycle task in a new
+`UNION-CORE/cycle-closing-source-73699721-astra/` packet. It must keep the
+literal connector frame used for P3/local-core generation and derive a lower
+bound on closing-edge overlap (or an upper bound on actual leak) from the
+original source normalization/intersections. If the current source data are
+insufficient, it must give an actual-carrier control satisfying the reviewed
+ledger and group hypotheses, not splice unrelated permutation and Euler
+examples. No broader forestification or profile enumeration is assigned.
+
 Fresh Luna review of `UNION-CORE/marked-orevkov-c00b3ee8-astra/` passes the
 structured main `(IM)+(NS)` theorem and active-support adapter: the SAME
 original transitive sheet action factors through the marked quotient, and the
