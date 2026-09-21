@@ -41,7 +41,7 @@ Therefore that component has exactly one missing prime of residue degree one. Fo
 
 ### BP22-05. Same-action quotient instead of fictional source transport
 
-**Status: AUTHOR candidate.** For immersed active support with distinct nonnegative Puiseux polynomial parts, the marked-Orevkov programme aims to transport a complete meridian generating tuple in a quotient through which the SAME original source action factors. If valid, one may consume the original support budget without assigning source Euler data to the deformed target. Independent review of the marked boundary/LCP and proper-tail adapters is mandatory. Singular active branches, tied polynomial parts and arbitrary infinity remain outside scope.
+**Status: structured `(IM)+(NS)` theorem INDEPENDENT-PASS-WITH-SCOPE; complex continuation OPEN.** For immersed active support with distinct nonnegative Puiseux polynomial parts, the marked-Orevkov mechanism transports a complete meridian generating tuple in a quotient through which the SAME original source action factors, consuming the original support budget without assigning source Euler data to the deformed target. The all-complex/k>1 extension still needs a common labelled boundary isotopy and commuting cover-pushout diagram. Singular arbitrary branches, tied polynomial parts and arbitrary infinity remain outside scope.
 
 ### BP22-06. Coverage by union of mechanisms
 
@@ -49,7 +49,7 @@ Therefore that component has exactly one missing prime of residue degree one. Fo
 
 ### BP22-07. Detect the missing Keller premise, not another scalar shadow
 
-**Status: AUTHOR countercontrol; review pending.** The whole-plane family
+**Status: INDEPENDENT-PASS-WITH-SCOPE countercontrol.** The whole-plane family
 `F=(y,x^(a+1)y+x)` has one residue-one missing prime of index `a`, the expected
 boundary canonical order, a regular exact volume primitive and the scalar row
 `mu-1=e=a`, yet `Tr(x^a)=-a/U`. A disjoint interior critical `C*` is the sole

@@ -92,6 +92,18 @@ exclude the surviving original `v=1` finite Keller pair or supply same-tube
 generation, caps, the node-free case, multiple bad points or higher
 multiplicity.
 
+Fresh Luna audit of
+`R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/`
+passes, at the parent equality/local-normalizer scope, the actual retained
+pullback `E subset Y`, its connected degree-`e` normalization cover, the
+node/cusp branch census and Riemann--Hurwitz ledger. The degree-six and
+odd-index pairing deductions also pass conditional on the literal connector
+adapter. The proposed smooth-prime cap does not pass: the marked collar must
+identify the target Seifert fibre with the exact local `Q`-angular framing,
+and the relative cap gluing must be proved. Thus the sharp H_A question is
+to exploit or exclude this same-surface embedding `E subset Y` with
+`X=A2 subset Y`; the cover census alone is not a contradiction.
+
 ## Route A: C-to-trace experiment and next exact test
 
 User-requested author packet:
@@ -137,11 +149,12 @@ two-trace producer. It supplies an all-degree whole-plane polynomial control
 canonical/exact-volume/scalar Euler data, but `Tr(x^a)=-a/U`. Its sole Keller
 failure is a disjoint interior critical `C*`, invisible to the scalar Euler
 ledger. The exact target-moment residue vanishes through total degree `a-2`
-and first detects the defect at `V^(a-1)`. Thus polynomiality, boundary class,
-exact volume, scalar Euler balance, product formula and any fixed moment cutoff
-do not force regularity. This is AUTHOR evidence pending fresh review; the
-actual Keller implication remains OPEN and must use the global absence of the
-interior critical divisor in a stronger way.
+and first detects the defect at `V^(a-1)`. Fresh Luna review independently
+passes the complete normalization, divisor/Euler/trace calculations and the
+all-index residue functional. Thus polynomiality, boundary class, exact
+volume, scalar Euler balance, product formula and any fixed moment cutoff do
+not force regularity. The actual Keller implication remains OPEN and must use
+the global absence of the interior critical divisor in a stronger way.
 
 **Active review handoff:** fresh Luna audits now own this all-degree trace
 countercontrol, the author R1 packet
@@ -149,6 +162,14 @@ countercontrol, the author R1 packet
 marked same-action complex transport in
 `UNION-CORE/marked-orevkov-c00b3ee8-astra/`. Review the exact source/action,
 cap and infinity adapters separately; none is promoted by presence on main.
+The trace countercontrol review has passed. Its freed slot now owns the new
+`AP-b3f992b0-astra/` and `AG-508ecdc1-astra/` simple-pole/source-shear and
+synchronized-first-trace claims; these remain AUTHOR until that audit returns.
+With the two geometry audits complete, a fresh Luna review slot owns the
+bounded `R1-fold-inclusive/` packet. It must separate exact finite word/GAP
+certificates from the literal source-tube and fold-connector adapters, test
+the wrong-frame control, and must not infer universal H_A from the enumerated
+profiles.
 
 ## 1. What one complete proof still needs
 
@@ -316,6 +337,22 @@ Paths in this section beginning with `INFINITY-CORE/`, `R1-TUBE/`, `UNION-CORE/`
 
 **R1.** Preserve `R1-TUBE/one-bad-mult2-aacfe482-astra/` and its separate local capacity, actual T123 source/cap, and target geometry reviews. The final exclusion is author-conditional until all needed source/cap inputs pass; multiple bad points, higher multiplicity and multibranch coverage remain. Preserve `research/unblock-round-20260920/torsion/workers-20260921/R1-nofold/`: its author hypertree/tube reductions do not prove CLEAN-CHAIN existence. Fold members remain a distinct issue. Do not assert that every tube connector system generates; C/295--296 refutes that stronger claim.
 
+The retained-boundary review now supplies an actual irreducible degree-`e`
+curve `E subset Y` with the exact finite branch census in the surviving
+one-prime equality sector. Treat the simultaneous embedding with
+`X=A2 subset Y` as the producer target. Do not use the packet's
+smooth-prime slope until a marked relative collar/fibre lemma and explicit
+cap-gluing lemma are independently checked; its local divisor and slope
+algebra by themselves do not identify the actual filling.
+
+**Active H_A discovery:** Astra owns one bounded source-native attempt in a
+new `R1-TUBE/retained-embedding-41a2251a-astra/` packet. Starting from the
+reviewed retained-cover hypotheses, it must derive a genuine obstruction from
+the simultaneous pair `X=A2 subset Y` and `E subset Y`, or construct an exact
+same-scope control showing why the census and embedding data still permit the
+sector. Abstract covers and new enumerations are not substitutes for this
+carrier-level implication.
+
 **Special infinity.** Preserve the protected-direction and branchwise composite/right-factor dossiers; `INFINITY-DEFORM/branchwise-composite-8b81fcd4-astra/` is author-level at its exact hypotheses, not an arbitrary-member reduction. The protected-rigid cone and `nu_1=0` need different source forcing; tested rank formulas are not universal theorems. Keep actual `N=m'r`, weighted rather than universally simple tangencies, nonreal/multicore cases, and the `r=1` boundary explicit.
 
 **Six-sheet reviews.** `INFINITY-CORE/review-rational-exceptions-a6faf3ea/` reviewed the `5/64` exclusion and isolated the `31/1728` residual. BP21-01's fresh independent review now excludes that residual by the complete-irreducible `e>=2` gate. `INFINITY-CORE/review-braid-growth-39d5c5b2/` rejects the marked-tube continuation bridge while retaining exact profile/quotient algebra. Do not count the thirteen-root envelope as all-but-thirteen exclusion. `INFINITY-CORE/review-a4-real-ray-2438a849/` independently reconstructs the literal cap overlaps, common tube, fibre surjection and C/300 composition, and passes the direct exclusion for the complete irreducible actual-source member for every real `delta>=45/64`. Complex parameters outside that ray are not covered by it.
@@ -332,6 +369,15 @@ actual-source scope. This does not repair cofinite continuation or close the
 universal special-infinity head.
 
 **Unions.** Preserve `UNION-CORE/contact-transport-b6921e3d-astra/` and its independent relative-collar, branch-cover gluing, retained phantom-cycle and infinity-properness review. Its frozen finite checks do not certify those bridges. Preserve `UNION-CORE/radial-corridor-a6faf3ea-astra/`: the new fixed-ray argument includes coprime odd `k`, especially all `k=1` and the two-cubic control, but is AUTHOR-PROOF. Review literal stars/stems, endpoint shrinking, full-divisor surjection and the same-source ledger. Arbitrary overlapping clusters, intrinsic multibranch points and cycles remain outside these scoped conclusions.
+
+Fresh Luna review of `UNION-CORE/marked-orevkov-c00b3ee8-astra/` passes the
+structured main `(IM)+(NS)` theorem and active-support adapter: the SAME
+original transitive sheet action factors through the marked quotient, and the
+original source ledger—not a deformed-source Euler characteristic—is consumed.
+The all-complex/nonabelian continuation still needs one common labelled
+boundary isotopy and commuting cover-pushout diagram at simultaneous contacts
+and intrinsic singularities. Keep that continuation AUTHOR/OPEN; it is not
+arbitrary nongraph coverage.
 
 Luna review `UNION-CORE/review-ordered-multicore-663c97d4/` passed the
 original ordered tied-infinity proof, and focused audit

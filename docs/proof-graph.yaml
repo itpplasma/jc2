@@ -139,6 +139,33 @@ nodes:
   - research/frontier-prompts-20260921/T123-GLUING/review-cap-polar-91d308ba/review.md
   - research/frontier-prompts-20260921/T123-GLUING/review-cap-polar-91d308ba/independent_oracle.py
 
+- id: A_20260921_WHOLE_PLANE_TRACE_COUNTERCONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/route-A-20260921/review-trace-control-79b4c117/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_CA_TWO_TRACE_ENDPOINT
+  statement: >-
+    Test whether whole-plane polynomiality, one-prime boundary data,
+    canonical/exact-volume and scalar Euler/product-formula constraints force
+    the prescribed trace regularities without the full Keller condition.
+  result: >-
+    Independent review validates the all-a family
+    (P,Q)=(y,x^(a+1)y+x): it has one residue-one index-a missing line and the
+    weakened global data, but Tr(x^a)=-a/U. Its disjoint interior critical C*
+    is the sole Keller failure. The exact target residue vanishes through
+    degree a-2 and first detects V^(a-1), so no fixed moment cutoff suffices.
+  boundary: >-
+    Hostile non-Keller control only. It does not refute the actual Keller
+    trace-regularity implication, the CA endpoint or BP22 handoff. A valid
+    producer must use global constant Jacobian/no interior critical divisor,
+    not merely the weakened boundary/scalar data.
+  files:
+  - research/route-A-20260921/trace-regularity-51b82ecf-astra/proof.md
+  - research/route-A-20260921/trace-regularity-51b82ecf-astra/check_controls.py
+  - research/route-A-20260921/review-trace-control-79b4c117/review.md
+  - research/route-A-20260921/review-trace-control-79b4c117/independent_oracle.py
+
 - id: A_20260921_SINGLE_MISSING_TRACE_REGULARITY
   status: OPEN
   review: pending
@@ -146,6 +173,7 @@ nodes:
   depends_on:
   - C_20260921_CA_SEPARATED_TRACE_SATURATION
   - C_20260921_CA_TWO_TRACE_ENDPOINT
+  - A_20260921_WHOLE_PLANE_TRACE_COUNTERCONTROL
   statement: >-
     On a whole-plane polynomial Keller source with globally one missing prime
     of residue degree one and normal index a, prove regularity at the nonproper
@@ -169,8 +197,8 @@ nodes:
   - research/route-A-20260921/trace-regularity-51b82ecf-astra/check_controls.py
 
 - id: C_20260921_MARKED_OREVKOV_ACTIVE_SUPPORT
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/UNION-CORE/review-marked-transport-79b4c117/review.md
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
@@ -181,19 +209,50 @@ nodes:
     polynomial-part hypotheses, construct a marked quotient carrying the same
     original source action and a complete meridian generating tuple.
   result: >-
-    The author programme kills the local commutators on the original action
-    and transports a complete generating tuple in a marked Orevkov quotient,
-    so the original support budget could be consumed without assigning source
-    Euler data to a deformed curve.
+    Independent review validates the structured main theorem at (IM)+(NS):
+    inactive identity-meridian components are deleted in the correct map
+    direction, the same original transitive action factors through the marked
+    Orevkov quotient, and a complete generating tuple consumes the original
+    source support budget without assigning Euler data to a deformed curve.
   boundary: >-
-    Independent review is pending, especially for the marked boundary/LCP and
-    proper-tail interfaces. Singular active branches, tied polynomial parts
-    and arbitrary infinity remain outside scope; no universal union closure
-    follows.
+    Requires the exact IM/NS structured-family hypotheses and reviewed
+    C126/C202/C287--288 source interfaces. The all-complex and k>1 nonabelian
+    continuation still lacks a common labelled relative-boundary isotopy and
+    commuting covering pushout at simultaneous contacts. Singular arbitrary
+    support, tied polynomial parts and arbitrary infinity remain outside;
+    no universal union closure follows.
   files:
   - research/frontier-prompts-20260921/UNION-CORE/marked-orevkov-c00b3ee8-astra/proof.md
   - research/frontier-prompts-20260921/UNION-CORE/marked-orevkov-c00b3ee8-astra/integration.md
   - research/frontier-prompts-20260921/UNION-CORE/marked-orevkov-c00b3ee8-astra/nonabelian-complex-transport.md
+  - research/frontier-prompts-20260921/UNION-CORE/review-marked-transport-79b4c117/review.md
+  - research/frontier-prompts-20260921/UNION-CORE/review-marked-transport-79b4c117/independent_oracle.py
+
+- id: C_20260921_MARKED_OREVKOV_COMPLEX_CONTINUATION
+  status: OPEN
+  review: research/frontier-prompts-20260921/UNION-CORE/review-marked-transport-79b4c117/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_MARKED_OREVKOV_ACTIVE_SUPPORT
+  statement: >-
+    Extend the same-action marked quotient transport to the stated complex
+    centre and k>1 nonabelian families through simultaneous finite contacts
+    and intrinsic singularities.
+  result: >-
+    The algebraic family, tail separation, proper open incidence locus and
+    nonabelian orbitwise construction survive conditionally. The exact repair
+    is a single common labelled boundary isotopy, branchwise collar corrections
+    restricting to it, and a commuting cover-pushout diagram before gluing.
+  boundary: >-
+    REPAIR/OPEN. Separate component motions and collars do not yet prove the
+    relative boundary-cover identification. Opposite-centre walls, zero
+    centres, arbitrary complete nongraph supports and universal H_C remain
+    outside scope.
+  files:
+  - research/frontier-prompts-20260921/UNION-CORE/marked-orevkov-c00b3ee8-astra/nonabelian-complex-transport.md
+  - research/frontier-prompts-20260921/UNION-CORE/marked-orevkov-c00b3ee8-astra/complex-ordered-transfer.md
+  - research/frontier-prompts-20260921/UNION-CORE/marked-orevkov-c00b3ee8-astra/active-support-extension.md
+  - research/frontier-prompts-20260921/UNION-CORE/review-marked-transport-79b4c117/review.md
 
 - id: C_20260921_SIX_SHEET_MARKED_CONTINUATION
   status: OPEN
@@ -420,6 +479,59 @@ nodes:
   - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/local-normalizer.md
   - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/global-line-reduction.md
   - research/frontier-prompts-20260921/R1-TUBE/review-global-line-51b82ecf/review.md
+
+- id: C_20260921_R1_RETAINED_PULLBACK_COVER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/review-luna-79b4c117/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_R1_GLOBAL_MISSING_LINE_REDUCTION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Construct and audit the actual retained pullback curve in the same finite
+    normalization for the surviving one-prime R1 equality sector.
+  result: >-
+    Conditional on the parent equality and local-normalizer germs, the actual
+    divisor pullback contains an irreducible retained curve E in Y whose
+    normalization is a connected degree-e cover of A1. Its node and cusp
+    branch census, cusp factorization and Riemann--Hurwitz/Euler ledger are
+    exact. Degree-six opposite-node and odd-index pairing deductions also
+    hold conditional on the literal connector adapter.
+  boundary: >-
+    This is a rigid ledger, not an exclusion. The parent germs are retained as
+    hypotheses, and the remaining producer must use the simultaneous embedding
+    E subset Y with X=A2 subset Y or prove same-frame generation. The packet's
+    author checker has a TypeError and is not a reproducible receipt; the
+    independent oracle checks the algebra separately.
+  files:
+  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/retained-cover.md
+  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/boundary-reduction.md
+  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/degree-six-pairing.md
+  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/odd-index-pairing.md
+  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/review-luna-79b4c117/review.md
+  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/review-luna-79b4c117/independent_oracle.py
+
+- id: C_20260921_R1_SMOOTH_PRIME_CAP
+  status: OPEN
+  review: research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/review-luna-79b4c117/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_RETAINED_PULLBACK_COVER
+  statement: >-
+    Identify the actual marked missing-torus filling slope and glue the
+    smooth-prime cap relative to the source boundary.
+  result: >-
+    The local divisor, Jacobian-form and slope algebra pass, as do the central
+    fibre and boundary-action calculations. A source-faithful cap would give a
+    direct producer in the one-smooth-prime sector.
+  boundary: >-
+    FAIL-WITH-SCOPE. The proof lacks a marked relative collar/fibration lemma
+    identifying the transported target Seifert fibre with the exact local
+    Q-angular framing, followed by an explicit relative plumbing/cap-gluing
+    lemma. The source S3 boundary does not by itself determine this filling.
+  files:
+  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/one-smooth-prime-cap.md
+  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/review-luna-79b4c117/review.md
 
 - id: C_20260921_CYCLE_OVERLAP_CREDIT
   status: OPEN

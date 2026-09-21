@@ -37,6 +37,13 @@ give a uniform loss bound. Universal source applicability, growing-loss
 control and T123 gluing remain open.
 
 The marked-Orevkov active-support work is retained as an AUTHOR candidate for a third mechanism: build a marked quotient carrying the same original action and a complete generating tuple, then consume the original support budget. It is not yet a reviewed source theorem and does not cover singular active branches, tied infinity or arbitrary complete divisors.
+Fresh audit `UNION-CORE/review-marked-transport-79b4c117/review.md` now
+passes the structured `(IM)+(NS)` theorem and active-support adapter at the
+exact original-source interfaces. The same original transitive action factors
+through the marked quotient and consumes the original ledger. The broader
+all-complex/k>1 continuation remains OPEN: it still needs one common labelled
+relative-boundary isotopy and commuting covering pushout at simultaneous
+contacts and intrinsic singularities. No arbitrary nongraph coverage follows.
 
 ## Acquisition repair audit, 21 September 2026
 
@@ -5585,6 +5592,23 @@ regularity forces the positive odd multiplier to be `v=1`, hence
 open; this supplies no cap, same-tube generator, node-free or universal R1
 argument.
 
+## R1 retained pullback and cap split, 21 September 2026
+
+Fresh Luna audit of the frozen `boundary-retained-f08caaf8` packet passes the
+actual retained curve `E subset Y`, its connected degree-`e` cover, exact
+node/cusp census and Riemann--Hurwitz ledger at the parent equality and
+local-normalizer scope. Conditional opposite-node pairing deductions also
+survive. This is stronger than an abstract permutation cover because `E`
+lives in the same finite normalization as `X=A2`.
+
+The proposed smooth-prime cap is retained as OPEN. Its local divisor and
+slope calculations are correct, but no relative marked-collar lemma yet
+identifies the transported Seifert fibre with the local `Q` angular framing,
+and no explicit cap-gluing lemma identifies that slope with the actual source
+filling. The next R1 producer must exploit the simultaneous embedding
+`E subset Y`, `X subset Y`, or repair exactly those two relative-topology
+bridges.
+
 ## Route A different saturation and two-trace endpoint, 21 September 2026
 
 Fresh audit `research/route-A-20260921/review-CA-c4eafdcd/review.md` passes
@@ -5610,14 +5634,15 @@ bound their pole orders. Tied dominant factors, higher residue degree and
 multiple missing primes remain outside the endpoint.
 
 The Astra follow-up
-`research/route-A-20260921/trace-regularity-51b82ecf-astra/` is author-level
-negative evidence, not a closure. For every `a>=2`, the polynomial map
+`research/route-A-20260921/trace-regularity-51b82ecf-astra/` now has a scoped
+independent pass in `review-trace-control-79b4c117/review.md`. For every
+`a>=2`, the polynomial map
 `(y,x^(a+1)y+x)` has the one-prime residue-one index-`a` boundary data,
 canonical order, regular exact volume primitive and scalar identity
 `mu-1=e=a`, but `Tr(x^a)=-a/U`. Its extra interior critical curve and image
 are both `C*`, so scalar Euler bookkeeping misses them. The author derives an
 all-index target residue functional whose first nonzero moment is
-`V^(a-1)`. Pending independent review, this blocks polynomiality plus the
-listed boundary/scalar/product-formula shortcuts and every fixed moment
-cutoff; the live producer must exploit the actual Keller absence of that
-interior critical divisor.
+`V^(a-1)`. This blocks polynomiality plus the listed
+boundary/scalar/product-formula shortcuts and every fixed moment cutoff; the
+live producer must exploit the actual Keller absence of that interior
+critical divisor.
