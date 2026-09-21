@@ -35,6 +35,41 @@ metadata:
   - AGENTS.md
 
 nodes:
+- id: C_20260921_SPECIAL_INFINITY_NONCYCLIC_COMPLEX_HUB
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260921_UNIBRANCH_LOCAL_SATURATION
+  - C_20260921_HEAVY_R1_TUBE_FRAME_OBSTRUCTION
+  - C_20260921_DEEPEST_WEIGHTED_FOREST_CONTROL
+  statement: >-
+    For the explicit actual six-sheet family P=s^4-s^6 and
+    Q_delta=Q_0+delta(s^3-2s), on the stated unbounded complex half-plane,
+    half-strip and small-disk domain, a central unibranch local group and two
+    endpoint local groups can be based in one actual normal tube and jointly
+    generate the affine complement group.  The central local group is allowed
+    to be singular and noncyclic.
+  result: >-
+    The group-valued hub replaces the failed universal simple-tangency
+    mechanism of C/303 for this family.  It covers the singular central wall
+    delta=-3/64 and repairs the exact straight-strip failure at
+    delta=i*31/1728 by a tilted fibre-disk construction.  The resulting
+    4+1+1 six-puncture core composes with the reviewed retained/source-Euler
+    consumer to exclude these complete irreducible supports for mu>1.
+  boundary: >-
+    AUTHOR-PROOF only.  Exact algebraic/regression checks do not certify the
+    topology.  No reduction from an arbitrary special-infinity member to this
+    projection or coefficient domain is proved; general N=m'r, torsion/48
+    heavy finite-singularity cases and the nu_1=0 tail residual remain open.
+    The universal special-infinity parent and unrestricted JC2 remain OPEN.
+  files:
+  - research/frontier-prompts-20260921/INFINITY-CORE/session-b169331c-noncyclic-complex/proof.md
+  - research/frontier-prompts-20260921/INFINITY-CORE/session-b169331c-noncyclic-complex/check_complex_core.py
+  - research/frontier-prompts-20260921/INFINITY-CORE/session-b169331c-noncyclic-complex/check-spec.md
+  - research/frontier-prompts-20260921/INFINITY-CORE/session-b169331c-noncyclic-complex/review-request.md
+
 - id: C_20260921_IMMERSED_SOURCE_EXTENSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/299-luna-review-immersed-source-extension.md
