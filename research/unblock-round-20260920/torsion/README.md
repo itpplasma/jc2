@@ -45,5 +45,6 @@ Open items, in order: (1) done in 04/06: G = Z for nodal curves (now the reviewe
 | 24 | maximal-cusp strata as hypersurface complements X_b; half-twist mechanism withdrawn after C/88; generic-member identification AUTHOR | AUTHOR, corrected |
 | 25 | X_b as a linear discriminant section with the extra hyperplanes H_j filled; Lemma S: every member's group surjects onto pi_1(X_b); certified pi_1(X_b) = Z for (r,d) = (3,2), (5,2), generic (4,3), (5,3); scoped Conjecture A''; translate-union data for C/87/C/93 | lemma + exact; A'' open |
 | 26 | generic-member identification for the linear strata: Lemma L (u-line monodromy group = whole monodromy group off an explicit locus Sigma), hence pi_1(A^2 minus h) = pi_1(X_b) for every member off Sigma; explicit Sigma check | AUTHOR + exact check |
+| 27 | pi_1(X^(r,d)) = Z for all r and all d >= 2: a b-direction slice of the stratum-wide space is the complement of r affine lines in general position (witness p_0 = xi^r - 1), Lemma S; with note 26 every off-Sigma maximal-cusp curve with d >= 2 has group Z | AUTHOR proof + exact check |
 
 Scripts and receipts are in `sage/` (all `.log` files force-tracked). Superseded or invalid outputs: `t3_pi1*.log` (framing assumption), the exceptional-fibre columns of `t3_lowindex_*.log` and `t3_general.log` (genus columns valid).

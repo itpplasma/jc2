@@ -2,6 +2,8 @@
 
 Author: coordinator (Fable 5.1), 21 September 2026. Status: AUTHOR proof from two standard imports (Zariski-van Kampen presentations for a plane curve and for a hypersurface complement monic in one variable) plus the fibre-surjectivity argument of note 25 Lemma S applied to the base; exact genericity check `sigma_check.sage`. Not Luna-reviewed. Supersedes the AUTHOR identification of note 24 section 2 (which relied on the note-14 normality argument) by an explicit condition. Consumer: note 25 sections 4-6, PLAN item 4; the same mechanism is the one C/68-C/82 verified for the ordinary graph-dual family (d = 1), so the review of those notes is the template for this one.
 
+**Update (note 27).** `pi_1(X^(r,d)) = Z` holds for all `d >= 2`, so the theorem gives group `Z` for every off-`Sigma` maximal-cusp member with `d >= 2`.
+
 ## 1. Statement
 
 Notation of note 25: `X_b subset Poly_r x C`, `Bif = Delta_r cup Max_b subset Poly_r` (reduced: `p` with a multiple root; `p` with two distinct roots of equal `Q_b(p)`-value), `rho : Poly_r -> Poly_r / C.1 =: B = C^(r-1)` forgetting the constant term, so the fibres of `rho` are the `u`-lines `ell_[p_0] = { p_0 - u }` and the slice through `(p_0, v_0)` is `rho^-1([p_0]) x C cap X_b`.
@@ -53,3 +55,25 @@ Remarks. (i) Lemma S (note 25) is the inclusion `N(Gamma_ell) subset N(Gamma)`, 
 ## 5. Files
 
 `sage/sigma_check.sage NAME "p" "q"`: prints the number of distinct critical values, distinct node `u`-values, and whether the member is off `Sigma`. Results: `gen35_bt2`, `k35c2s1` (4 of 4 points), `k47c3s1` (9 of 9), `k57c4s1` (12 of 12), all off `Sigma`.
+
+## 6. The stratum-wide universal space: one sample per cell
+
+The moduli of `b` (note 25 section 2) disappear if `b` is allowed to vary. With `b` monic of degree `d` (a scaling of `q`, i.e. an affine target map, makes any `b` monic) put
+
+    X^(r,d) := { (b, p, v) in Poly_d x Poly_r x C : Res_xi(p, Q_b(p) + v) != 0 },
+
+the complement of the irreducible hypersurface `D^(r,d)` (image of `{ (b, p, xi) : p(xi) = 0 }`), still monic of degree `r` in `v`, over the simply connected base `Poly_d x Poly_r = C^(d+r)`; the member curve of `(b_0, p_0, v_0)` is again the `(u, v)`-plane slice, and `X_(b_0)` is the slice `{ b = b_0 }`. Lemma S and Lemma L apply verbatim with `B = Poly_d x Poly_r / C.1 = C^(d+r-1)` and
+
+    Sigma^(r,d) := { [(b_0, p_0)] : the u-line meets Bif^(r,d) in fewer than N = (r-1) + (r-1)(r+d-3)/2 distinct points },
+
+the same explicit condition (distinct critical values of `p_0`, `(r-1)(r+d-3)/2` nodes with distinct `u`-coordinates, disjoint from the critical values). Hence:
+
+**Corollary.** (i) If one member of the maximal-cusp stratum of type `(r, r+d)` (any `b`, any `p`, ordinary or not) has abelian complement, then `pi_1(X^(r,d)) = Z`. (ii) If `pi_1(X^(r,d)) = Z`, every member with `[(b_0, p_0)] notin Sigma^(r,d)` has complement group `Z`. (iii) Also `pi_1(X_(b_0)) = Z` for every `b_0`, by Lemma S applied to `X_(b_0)` and then (ii) for a member off `Sigma` with that `b_0`... more directly, by (i) applied to `X_(b_0)` with any of its abelian members; conversely a `Z` value for one `b_0` gives `pi_1(X^(r,d)) = Z` by Lemma S for the slice `{ b = b_0 }`, whose group surjects onto `pi_1(X^(r,d))` (presentation comparison with `Gamma_(b_0) <= Gamma^(r,d)`).
+
+The same construction covers every cusp cell `(r, s, c)` of note 06: with `w in Poly_c`, `a in Poly_(r-1-c)`, `b in Poly_(s-1-c)` monic, `p' = w a`, `q' = w b`, the space `Y^(r,s,c) := { (w, a, b, u, v) : Res(p, q) != 0 }` is an open subset of `C^(r+s-c)` monic in `v`, its `(u, v)`-slices are the members of the cell, and the base `C^(r+s-c-2)` is simply connected. So one certified abelian member per cell gives `pi_1(Y^(r,s,c)) = Z`, and then every member of the cell off the explicit `Sigma^(r,s,c)` (distinct critical values of `p`, `delta - c` nodes at distinct `u`-values disjoint from them) has group `Z`. Non-linear strata (prescribed tacnodes, triple points) are not covered: their universal spaces are not open subsets of affine spaces with a simply connected `u`-quotient.
+
+Updated table (with note 06 samples and `run_maxcusp_queue.sh`, `run_mc_*.log`): `pi_1(X^(r,d)) = Z` is certified for
+
+    (r,d) = (3,2), (3,4), (3,5), (4,3), (4,5), (5,2), (5,3), (5,4)
+
+(and `(7,2)`, `(5,6)`, `(6,5)` when their queued runs finish), and holds for all `d >= 2r - 2` by Nori's inequality; `pi_1(Y^(r,s,c)) = Z` is certified for every cell with `c <= r - 2` in note 06's table ( `(3,4,1)`, `(3,5,1)`, `(4,5,1)`, `(4,5,2)`, `(4,7,2)`, `(5,6,3)`, `(5,7,3)` ). The graph-dual cell `(r, r+1, r-1)` has `pi_1 = B_(r+1)`. Within these cells the only members not covered are those on `Sigma`.
