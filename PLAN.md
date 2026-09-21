@@ -82,6 +82,19 @@ outputs land under `research/unblock-round-20260920/torsion/workers-20260921/`
   that same minimizing connector frame. The independent review rejects the
   existing packet as a closer and supplies the exact reopening condition.
 
+## Codex/Astra H_B handoff (21 September, after 87a96fd9)
+
+Codex has assigned Astra Max one nonduplicative H_B discovery task under
+`research/frontier-prompts-20260921/INFINITY-CORE/hb-universal-87a96fd9-astra/`.
+The target is an all-parameter, source-faithful producer for arbitrary
+special-infinity `N=m'r`, preferably a resolution/local-meridional capacity
+inequality composed with the original-source ledger or a theorem producing
+weighted based acquisition. It must retain the `r=1`, nonordinary,
+protected-rigid and nonbirational controls and may return a route-changing
+falsifier instead. It does not touch Fable's ACQ, R1 no-fixed-sheet or cycle
+leak repairs. Any candidate remains author scope until fresh Luna Max expands
+and independently audits the frozen argument.
+
 Completed worker packets since the previous PLAN (all author/evidence
 scope, exact residuals in `research/final-assembly-20260921/03-conditional-assembly.md`
 section 10): R1-nofold, R1-clean-chain (ten generic no-fold types closed via
@@ -186,18 +199,16 @@ Paths in this section beginning with `INFINITY-CORE/`, `R1-TUBE/`, `UNION-CORE/`
 
 **Six-sheet reviews.** `INFINITY-CORE/review-rational-exceptions-a6faf3ea/` reviewed the `5/64` exclusion and isolated the `31/1728` residual. BP21-01's fresh independent review now excludes that residual by the complete-irreducible `e>=2` gate. `INFINITY-CORE/review-braid-growth-39d5c5b2/` rejects the marked-tube continuation bridge while retaining exact profile/quotient algebra. Do not count the thirteen-root envelope as all-but-thirteen exclusion. `INFINITY-CORE/review-a4-real-ray-2438a849/` independently reconstructs the literal cap overlaps, common tube, fibre surjection and C/300 composition, and passes the direct exclusion for the complete irreducible actual-source member for every real `delta>=45/64`. Complex parameters outside that ray are not covered by it.
 
-Astra Max has returned
-`INFINITY-CORE/complex-exceptions-source-8bc51d49-astra/` at AUTHOR-PROOF
-scope for the two conjugate complex exceptional parameters. Sections 1--4
-prove the source reduction `e=2`, `Delta_+=Delta_-=1`, `mu=5`, with exact
-residue-degree bookkeeping and no arbitrary cutoff. Sections 5--7 claim a
-stronger direct exclusion: literal central rectangles identify two
-same-based meridian actions from distinct analytic branches, so C/126 forces
-that common action to be trivial. Its checker passes 730 algebraic and bounded
-action controls. Fresh Luna must review the degree-five reduction and direct
-corridor exclusion separately; failure of the latter must preserve the former.
-Neither argument uses rejected marked continuation or equal-label endpoint
-isotopy.
+`INFINITY-CORE/review-complex-exceptions-b7819242/` independently passes both
+parts of the complex-exception packet. Sections 1--4 force
+`e=2`, `Delta_+=Delta_-=1`, `mu=5`, `d=3` and the `S_5` action. Sections 5--7
+then directly exclude the residual: the literal central rectangle gives two
+same-based branch meridians with equal action, while C/126 gives disjoint
+moved supports. Coefficient conjugation covers the second parameter. Together
+with the reviewed rational exceptions, all four formerly exceptional
+parameters are individually excluded at complete reduced irreducible
+actual-source scope. This does not repair cofinite continuation or close the
+universal special-infinity head.
 
 **Unions.** Preserve `UNION-CORE/contact-transport-b6921e3d-astra/` and its independent relative-collar, branch-cover gluing, retained phantom-cycle and infinity-properness review. Its frozen finite checks do not certify those bridges. Preserve `UNION-CORE/radial-corridor-a6faf3ea-astra/`: the new fixed-ray argument includes coprime odd `k`, especially all `k=1` and the two-cubic control, but is AUTHOR-PROOF. Review literal stars/stems, endpoint shrinking, full-divisor surjection and the same-source ledger. Arbitrary overlapping clusters, intrinsic multibranch points and cycles remain outside these scoped conclusions.
 
