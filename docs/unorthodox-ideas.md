@@ -120,7 +120,7 @@ Complete text and provenance: [verbatim predecessor ledger](history/unorthodox-i
 | --- | --- | --- |
 | U21-01 | Actual pure braid at six-sheet endpoint | Required negative control; no label-only repair |
 | U21-02 | Separate exceptional-parameter consumers | BP21-01 independently excludes `31/1728`; the conjugate complex pair has an author-level `mu=5` reduction and direct corridor exclusion pending separate review |
-| U21-03 | Controlled-conjugation subgroup growth | Quotient/profile reviewed; marked continuation failed; direct real ray `delta>=45/64` independently passes at exact complete-source scope |
+| U21-03 | Controlled-conjugation subgroup growth | The algebraic `H N_G(K)` consumer and conditional CC+NS induction survive review, but the universal ACQ producer fails scope; exact multibranch, affine-fibre, stem and disk-chain repairs are recorded. Direct real ray `delta>=45/64` independently passes |
 | U21-04 | Regional groups for cyclic dependencies | BP21-04 proposes actual overlap credit |
 | U21-05 | Tube invariance of surviving fixed sheets | Alternative to full generation; still OPEN |
 | U21-06 | Legal generic projection with full braid data | Data, not automatic acquisition order |

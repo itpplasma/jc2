@@ -99,6 +99,30 @@ incidence theorem, the positive `Q^-1` convention and the one-versus-both
 failure quantifier. It does not supply same-frame joint generation, a
 universal leakage bound, or a Keller-source counterexample.
 
+## Acquisition/no-stalling package audit, 21 September 2026
+
+Fable's `ACQ-no-stalling/` packet attempted to abstract the reviewed A4 ray,
+corridor and root-unity constructions into one acquisition theorem. Fresh
+Luna review returns `FAIL-WITH-SCOPE`. The exact overlap identity, the group
+identity
+`h in N_G(K)H => <H,h^-1 K h>=<H,K>`, the stated connected-disk van Kampen
+lemma, and the conditional CC+NS induction are valid at their literal
+hypotheses. The forest credit is also recoverable after inserting the C/126
+disjoint-incident-block argument.
+
+The packet does not supply a universal producer. Its first broad false scope
+is the equality between one selected tube's fixed set and the full retained
+set at an arbitrary multibranch point; C/31 instead intersects the groups of
+all local branches. The affine `W=A1` use of the relatively compact bundle
+lemma is unsupported, AC omits the stem from the acquired bundle, OC still
+needs a based local-fibre-to-core certificate, and “fibre stalling” omits
+several disk-chain hypotheses. C/297 is a direct word-generation consumer,
+not a disk-chain instance; the claimed C/307 source was unavailable; C/300
+and the two-point cycle remain count-only. Reopen only after the seven-item
+repair contract in the frozen review is met and freshly reviewed. The
+pure-braid, S3 rewhiskering, dirty-basis and normal-closure controls remain
+binding.
+
 ## Coordinator route triage — 20 September 2026
 
 The current architecture has three viable proof tracks and one counterexample

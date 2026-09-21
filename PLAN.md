@@ -17,6 +17,16 @@ reviewed `31/1728` residual `e=1,n_y=0` excludes that exact member. The result
 does not apply componentwise to a reducible support or to a disconnected
 abstract cover.
 
+Fresh Luna review of `ACQ-no-stalling/` returns **FAIL-WITH-SCOPE** on the
+proposed universal acquisition package. The exact overlap identity,
+controlled-conjugation algebra and conditional CC+NS induction survive, but
+the geometry does not yet produce their hypotheses universally. Reopening
+requires the C/31 multibranch fixed-set formula (or a unibranch restriction),
+C/267 affine fibre surjection (or a proper exhaustion), both connector paths
+in the same acquired bundle, every disk-chain hypothesis, and a corrected
+instance table. This is now the exact Priority-2 repair target; it is not a
+promoted no-stalling theorem.
+
 ## 1. What one complete proof still needs
 
 | Head | Exact current target | Status |
@@ -39,8 +49,10 @@ outputs land under `research/unblock-round-20260920/torsion/workers-20260921/`
 - BP priority 1: Fable's fresh BP21-01 (`e=1` gate) review is complete at
   `research/big-picture-20260921/BP21-ea118a91/review-bp21-01-e1-gate-fable-20260921.md`
   and independently agrees with Luna's scoped PASS.
-- Priority 2: universal acquisition / no-stalling theorem (`ACQ-no-stalling/`),
-  tested against C/295--296, C/285 S3, normal-closure and pure-braid controls.
+- Priority 2: repair the failed universal acquisition / no-stalling packet
+  (`ACQ-no-stalling/`). Preserve its valid conditional consumer, add the
+  multibranch/source-fibre/path hypotheses listed above, and separate direct
+  `H=G` certificates from actual disk-chain instances before fresh review.
 - Priority 3 (BP21-02): no-fixed-sheet weakening on the two-critical A6 and
   (3,8) A2+A8 survivors (`R1-no-fixed-sheet/`).
 - Priority 4 (BP21-04): overlap credit from actual source intersections for

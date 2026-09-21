@@ -140,6 +140,38 @@ nodes:
   - research/frontier-prompts-20260921/CYCLE-LEAKAGE/review-signed-incidence-4502b212/review.md
   - research/frontier-prompts-20260921/CYCLE-LEAKAGE/review-signed-incidence-4502b212/oracle_signed_incidence.py
 
+- id: C_20260921_ACQUISITION_NO_STALLING_CONSUMER
+  status: OPEN
+  review: research/unblock-round-20260920/torsion/workers-20260921/ACQ-no-stalling/review-luna-de0d5e6d/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_FOREST_LOCAL_CORE_SOURCE_EULER
+  - C_20260921_HEAVY_R1_TUBE_FRAME_OBSTRUCTION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Turn based local-core acquisition into a no-stalling theorem: attach each
+    next core through a correction in H N_G(K), or produce an original-source
+    contradiction, while retaining the actual fixed-sheet and overlap budget.
+  result: >-
+    Independent review preserves the exact overlap identity, the normalizer
+    group algebra, the connected-disk van Kampen lemma at all its displayed
+    hypotheses, and the conditional implication that based CC plus NS and a
+    genuine fibre surjection give H=G and the fixed-sheet contradiction. The
+    forest credit is repairable by the C/126 disjoint-incident-block argument.
+  boundary: >-
+    FAIL-WITH-SCOPE as a universal producer. The broad multibranch fixed-set
+    equality is false; the affine W=A1 fibre-surjection step is unsupported;
+    AC omits control of the stem; OC still needs based local-fibre-to-core CC;
+    and the stalling definition omits disk-chain hypotheses. C/297 is a direct
+    H=G consumer rather than a chain instance, C/307 was unavailable, and the
+    C/300 forest and two-point cycle remain count-only. Reopen only after the
+    review's seven repairs and a fresh independent audit.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/ACQ-no-stalling/01-target-and-bridge.md
+  - research/unblock-round-20260920/torsion/workers-20260921/ACQ-no-stalling/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/ACQ-no-stalling/README.md
+  - research/unblock-round-20260920/torsion/workers-20260921/ACQ-no-stalling/review-luna-de0d5e6d/review.md
+
 - id: C_20260921_IRREDUCIBLE_MISSING_DEGREE_ONE_GATE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/big-picture-20260921/BP21-ea118a91/review-e1-gate-04b870fa/review.md
