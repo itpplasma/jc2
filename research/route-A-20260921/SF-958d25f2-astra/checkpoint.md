@@ -2,26 +2,52 @@
 
 21 September 2026. Author: GPT-6 Astra Pro. User-authorized continuation.
 Initial main: 958d25f2a53f0c6ab55e01cba46c9690a8b662f7.
-Pre-write refresh: 9113bb4e399142fca6076b1d7c9501e116775ec2.
+Final dependency refresh: bfdf7a23d5760869451fbc32074902e398d6b0ab.
 
-Unrestricted JC2 remains OPEN. This packet is author research, not an independent review. Own only SF-958d25f2-astra and a narrowly reconciled PLAN handoff. Preserve AP, AG, C, R1, H_B, union, BP22 and T123 authors. No shared working tree is visible in this connector session.
+Status: substantive author checkpoint published; fresh independent review pending. Unrestricted JC2, universal first-trace regularity and the one-prime/simple-pole exclusion remain OPEN. This is not a proof-completion claim.
 
-## Inspected source and strategy
+## Owned scope and authority
 
-Read current PLAN, AGENTS (d50ff027d1e894b3fe22c88787f228fd988b6b4f), the existing research workflow and actual-source target. The live strategy puts source restrictions before stronger topology. AP/AG and their current independent audit now supply general pole detection, synchronized source coordinates and the simple-pole source reduction. Those do not prove regularity. The old separated all-k trace test is already saturated and is not reopened.
+Own only SF-958d25f2-astra. Preserve AP, AG, C, R1, H_B, union, BP22 and T123 authors. No shared working tree is visible in this connector session. PLAN.md remains the authoritative queue; handoff.md contains proposed integration entries rather than replacing it. No authoritative theorem status was promoted.
 
-Use R=C[P,Q] in B=C[x,y], J(P,Q)=kappa in C*, the same field extension and finite normalization S, and every retained/missing prime. Distinguish normal ramification a, residue degree f and source field degree mu.
+The latest comparison from the frozen handoff commit a1ab055ecec25486dc0d6a7fd125ed644d063b48 to bfdf7a23 changes PLAN, graph/ledger and an unrelated R1 straight-arm review. It changes no SF file or directly used AP/AG/A0 proof input.
 
-## Exact attack
+## Results now available
 
-Continue the reviewed simple-pole implication before introducing another detection interface. For a single missing prime and a source coordinate of pole order one, AP yields a legal companion y' in S with 2<=v_M(y')<=a. Test whether this integral coordinate yields a source-global closure. Derive the exact additional restrictions imposed by the polynomial Keller coframe and by polynomial primitives, retaining their transverse residues and their behavior on the actual finite normalization. Compare with the existing A0 trace-kernel obstruction rather than silently treating full-plane exactness as exactness in its trace-zero submodule.
+1. `01-collar-coefficients-and-trace-kernel.md`: under the actual unique-missing/simple-pole hypotheses, the centered low power has class
 
-A useful output must be a genuinely forced source relation, an excluded class, or a precise obstruction to a proposed next implication. A further criterion saying that regular traces imply inversion is not the objective. General missing-prime coverage and the first-trace regularity producer remain red until proved.
+       [x^r-Tr(x^r)/mu]=kappa*f*c_(r+1)*eta_D,
+       0<=r<=a-1.
 
-## Controls
+   The first nonzero collar coefficient yields a specific nonzero A0 class despite regularity of that low-power scalar trace. This identifies rather than annihilates the obstruction. The exponent is not a total source-degree bound.
 
-Preserve the reviewed whole-polynomial non-Keller family with an interior critical C* and the connected rational Jacobian-one controls. Neither has the full Keller-source premises. Preserve the constant low collar coefficients and the restriction that positive t-powers are not polynomial shears in x=1/t. No auxiliary normalization, source replacement, missing unramified-factor deletion or coordinate-degree/field-degree identification is permitted.
+2. `02-source-translation-and-target-descent.md`: for delta=partial_x in the AP-normalized source, delta(S) subset S iff m=a. When it holds, the LND has no slice in S. Descent to the TARGET ring R would force inversion by the classical equivariant consumer, but is not proved. Explicit finite non-Keller controls distinguish normalization preservation from target descent and show that trace-averaging an LND need not preserve local nilpotence.
 
-## Execution boundary
+3. `03-cyclic-chart-source-guard.md`: the new normal-form packet's x=w^q base change is ramified on the retained w=0 line for q>1, so its asserted GLOBAL etale/free cover is not valid as written. Punctured/local chart calculations may survive. This does not prove q=1 and is not a blanket rejection of the chart programme.
 
-Authenticated contents-API writes to main are available. These are remote Git commits, not a claimed local-shell git push. Each new file is read back and main is refreshed before integration. Author exact checks will be run locally before any receipt is claimed. No independent reviewer, full repository gate or Lean build has been run by this session.
+4. `04-puiseux-resonance-coefficient.md`: if the original pair is polynomial Keller and its displayed Puiseux-chart pullback is also polynomial, the coefficient b_a of beta is zero for EVERY q,a>=1. This is a source-forced all-index restriction for the existing chart worker, independent of the invalid global-etale premise. Remaining coefficients and universal chart applicability are still open.
+
+## Exact remaining source implication
+
+The reviewed AP/AG theorem constructs an actual source coordinate W whose total first trace has poles on all nonproper components of any hypothetical nonproper Keller source. No source-global argument in this packet forces Tr(W) regular or contradicts its leading moment. Neither the new kernel-class formula, normalizer LND, nor b_a=0 may be relabelled as that missing theorem.
+
+In the restricted simple-pole sector one must annihilate the explicit nonzero class by a genuinely independent source mechanism, force target-ring descent, or prove the remaining detecting trace regular. Outside it, no universal simple-pole coordinate or one-prime reduction is supplied. The old separated all-k trace tests remain saturated and are not reopened.
+
+## Evidence and publication
+
+`handoff.md` freezes exact proof/checker blobs, the independent-review request, source applicability guards, and the integration proposal. It also corrects the incoming chart handoff's degree scope: the substitution has degree q*mu, specializing to 2*a*q only under the separate R1 equality mu=2*a. Smoothness of Y is another stated chart hypothesis, not automatic for arbitrary one-prime inputs.
+
+The standalone checker `check_sf.py` was run twice successfully with byte-identical output, and byte compilation passed. It has 2,810 exact assertions; Python 3.13.5 and SymPy 1.14.0. Its local Git blob equals remotely fetched c2057a7f2e107491137183bbe6af0a0e0559a9fd. These are author finite regression checks, not a proof of source applicability or a fresh independent mathematical audit.
+
+Actual remote-main checkpoints before this final status update:
+
+- a8456ff6: task and ownership;
+- 4e63e465: collar/kernel formula;
+- d25b395b: source translation / target descent;
+- 50a346ae: cyclic retained-source guard;
+- c4e852eb: all-index chart resonance vanishing;
+- 758bede5: executed checker;
+- 1aecdeeb: exponent-versus-degree wording correction;
+- a1ab055e: frozen handoff, checks and review request.
+
+All writes used authenticated Contents-API commits to main, without force or deletion. One genuine concurrent-head conflict was reconciled by refreshing and retrying the new-file write. Incoming work was preserved. A raw-source download attempt failed DNS; no full checkout, scripts/gate.py, Lean build, local-shell git push or independent reviewer invocation is claimed.
