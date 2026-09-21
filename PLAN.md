@@ -203,6 +203,15 @@ global free/etale cyclic retained chart is false for `q>1`; and simultaneous
 original Keller plus polynomial-chart hypotheses force `b_a=0`. The remaining
 producer is still global trace regularity, target descent, or annihilation of
 that explicit class. No new source sector is excluded by these lemmas alone.
+
+**Active Route-A discovery:** Astra owns one bounded continuation in a new
+`research/route-A-20260921/TA-75738149-astra/` packet. It must act on the
+literal centered-power kernel class or prove target-ring descent for the
+actual source derivation, using a genuinely Keller-global identity. It must
+survive the reviewed normalizer-preserving/non-target and trace-averaging
+controls. Another conditional inversion criterion or moment detector is not
+the assigned output.
+
 With the two geometry audits complete, a fresh Luna review slot owns the
 bounded `R1-fold-inclusive/` packet. It must separate exact finite word/GAP
 certificates from the literal source-tube and fold-connector adapters, test
