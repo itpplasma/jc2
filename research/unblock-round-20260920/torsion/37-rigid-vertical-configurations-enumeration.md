@@ -10,7 +10,7 @@ Horizontal singularities (nodes, tacnodes, triple points at fibre coincidences) 
 
 ## 2. Result: every non-rigid vertical configuration in range has a certificate
 
-For `(3,4), (3,5), (3,7), (4,5), (4,7)` every vertical configuration is either EMPTY (over-determined), rigid, or passes the exact criterion (universal group `Z`). No configuration is "non-rigid without certificate". So in this range the dichotomy of note 34 is sharp: nonabelian is possible only on the maximally rigid strata `L = q + C[p]_(<= s-1)`.
+**Corrected after C/193-194 (criterion = pair separation (P) and triple rank (T)).** With the corrected test (`vertical_config_enumerator_r4s7_v2.log`) the 55 rigid configurations are unchanged, but six non-rigid configurations lose their certificate at the sampled `u_0` values: `(4,5)` `K = (2,0,0)` (one `A_4` at one of three critical points, `dim L_0 = 3`), and `(4,7)` `K = (2,1,1), (3,0,0), (3,0,1), (3,1,0)` and `[3]; K = 4`. Their members' groups are being computed (`nocert_members_r4s7.log`); until then the statement "nonabelian only on rigid strata" holds for all configurations in range except these six, whose failure is a pair-separation failure (some pair of fibre roots is not separated by any configuration-preserving deformation), the mechanism C/193 identified. In the horizontal enumeration (`horizontal_config_enumerator_v2.log`) the configurations losing their certificate (`(4,5)` tacnode, `(4,7)` `A_5`, and two more) have members with group `Z` (one generator after simplification).
 
 ## 3. The rigid strata and their groups
 
