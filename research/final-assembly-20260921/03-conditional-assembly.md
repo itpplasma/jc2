@@ -287,3 +287,31 @@ Hence: S1--S5 + H_A + H_B + H_C => `mu=1` => (H) => all four identities of
   proper subclass of H_A, and folds must be absorbed separately (C/303
   weighted absorption, corridor forests) or handled by a different framing.
 * Universal residuals unchanged by this cycle: H_A, H_B(rigid), H_C all RED.
+
+## 10. Addendum 3 (later on 21 September): exact residuals after workers W1-W4
+
+All under `research/unblock-round-20260920/torsion/workers-20260921/`
+(author scope, handoff template in each README):
+
+* **H_A (R1-nofold, W1).** For no-fold curves (every root of `p'` a unibranch
+  singular point) the ALL-connector reading is refuted (C/295's curve is
+  no-fold); the hypertree re-rooting and tube-realization theorems reduce
+  same-tube generation to CLEAN-CHAIN: existence of one geometric basis whose
+  chain-based standard bad disks generate the fibre group. Seven exact
+  no-fold curves are closed by coset enumeration through C/284--285.
+  Residual: CLEAN-CHAIN (worker R1-clean-chain), fold members (C/303),
+  multibranch bad points.
+* **H_B (SI-deepest-residual, W2).** The no-fold alternative fails inside the
+  rigid deepest residual (exact `p=t^4+4t` members with one `A_{s-3}` point
+  and two smooth folds). A certified same-tube corridor theorem closes the
+  `p=t^4+4t`, real `q`, single-unibranch-bad-point members whose five Sturm
+  certificates hold (`s=5,7,9` instances certified). Residual: crossed
+  chords (exact instance `lam=3`, worker SI-crossed-corridor), several bad
+  points (multi-core), `p` not affinely `t^4+4t`, non-real `q`.
+* **H_C (RED-two-point-cycle W3, RED-cycle-bridge-X W4).** The two-point
+  cycle common-sheet bound is false universally; exact identity
+  `|A_{y1} ∩ A'_{y2}| = 1 + r - eps_i`. Bridge X (`eps_i <= r`) is open;
+  for immersed `D` it equals (CYC) and is equivalent (Lemma D) to the
+  linking identity `lk_infinity(Gamma, Gamma') = 2` for the two retained
+  components through a source point over `y_1` (worker RED-cycle-linking).
+* Universal residuals: H_A, H_B(rigid), H_C remain RED.

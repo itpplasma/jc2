@@ -112,6 +112,10 @@ instruction, 21 September): one exact implication per worker, falsification
 before proof, strict evidence levels, fixed handoff template, coordinator
 residual loop with a 40/35/20/5 capacity split (R1 / special infinity /
 reducible cycle-multibranch / T123).
+Worker packets (author scope, handoff templates in each README) live under
+`research/unblock-round-20260920/torsion/workers-20260921/`; the exact
+residuals they leave are summarized in
+`research/final-assembly-20260921/03-conditional-assembly.md` section 10.
 
 Lane-2/3 pointer (Fable, later on 21 September): `torsion/48` proves that for
 a birational deepest member with `m'>=2` Astra's conjugate-separation space
