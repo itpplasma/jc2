@@ -27,7 +27,7 @@ H_A/H_B/H_C controlled attachments. Do not replace braids by permutations.
 
 ### U21-02. Separate consumers for the four exceptional parameters
 
-**Status: Luna author packet complete; fresh review pending.**
+**Status: independently reviewed at exact scope; only 5/64 is excluded.**
 Keep p=s^4-s^6 and q_delta=q0+delta(s^3-2s), where
 q0=s^9-3s^7/2+3s^5/8+19s^3/64-3s/32.
 At delta=5/64,
@@ -50,8 +50,11 @@ The developed packet is
 It confirms the 5/64 finite-birational collapsed-fibre composition. For
 31/1728 it derives the exact formula
 `n_y=1-e+sum_(z!=y) Delta_z`; immersed branches can still collide, so the
-sum cannot be deleted without a separate source-defect theorem. Under the
-proposed vanishing premise the residual is `e=1,n_y=0`, not a contradiction.
+sum cannot be deleted from smoothness alone. Fresh independent review in
+`review-rational-exceptions-a6faf3ea/review.md` supplies the pointwise
+C/299+C/126 source argument proving those other defects vanish. The residual
+is nevertheless `e=1,n_y=0`, not a contradiction. Consequently the reviewed
+result excludes 5/64 but does not exclude 31/1728.
 
 For delta=-25/1728 +/- i sqrt(2)/54, investigate the ordinary-cusp bound
 Delta_y<=e/2, including local normalization multiplicity and applicability

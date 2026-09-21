@@ -47,12 +47,14 @@ Luna's author packet
 `INFINITY-CORE/rational-exceptions-4a1f75f3/` treats the two rational values
 exactly. At `delta=5/64`, the whole `P=0` normalization fibre maps to one
 target point and the parametrization is finite birational, so reviewed C/267
-excludes this member at complete irreducible actual-source scope; fresh review
-of the new algebra and application is assigned before promotion. At
+excludes this member at complete irreducible actual-source scope. Fresh Luna
+review `INFINITY-CORE/review-rational-exceptions-a6faf3ea/review.md` passes
+that exact composition. At
 `delta=31/1728`, the exact result is
-`n_y=1-e+sum_(z!=y) Delta_z`; vanishing of the other defects remains
-unreviewed, and even after it the case `e=1,n_y=0` survives. Do not report the
-second member excluded.
+`n_y=1-e+sum_(z!=y) Delta_z`. The same review validates
+`Delta_z=0` away from the two-branch centre by the pointwise C/299+C/126
+local argument, but the case `e=1,n_y=0` survives. Do not report the second
+member excluded.
 
 Astra's repair packet `INFINITY-CORE/braid-growth-4a1f75f3/` replaces the
 failed label-only step by marked ambient continuation. At author level it
@@ -172,7 +174,9 @@ endpoint refinement and returned `FAIL WITH SCOPE` in
 A separate Luna Max has developed the exact `5/64` collapsed-fibre and
 `31/1728` single-centre compositions in
 `research/frontier-prompts-20260921/INFINITY-CORE/rational-exceptions-4a1f75f3/`;
-fresh independent review is the next step.
+fresh independent review passes the `5/64` exclusion and the conditional
+`31/1728` zero-other-defect calculation at their exact scopes. The latter
+still leaves `e=1,n_y=0`, so it is not an exclusion.
 The general AB4 conclusion must not be consumed pending this audit/repair:
 equal labelled puncture subsets do not determine the isotopy class of
 their boundary. The original disk-transport lemma is a separate claim.

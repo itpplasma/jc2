@@ -70,8 +70,8 @@ nodes:
   - research/frontier-prompts-20260921/INFINITY-CORE/braid-growth-4a1f75f3/handoff.md
 
 - id: C_20260921_SIX_SHEET_RATIONAL_EXCEPTIONS
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/INFINITY-CORE/review-rational-exceptions-a6faf3ea/review.md
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260921_ONE_FIBRE_R2_SOURCE_EXCLUSION
@@ -84,19 +84,21 @@ nodes:
     At 5/64 the complete P=0 normalization fibre maps to (0,0), so reviewed
     C/267 excludes this member if it is the complete irreducible nonproper
     divisor. At 31/1728 exactly two nonimmersive branches meet at (4/27,0),
-    and the reviewed ledger gives n_y=1-e+sum_(z!=y) Delta_z. The exact oracle
-    passes 24 assertions, including finite-birational gcds, resultants and
-    parameter mutations.
+    the reviewed ledger gives n_y=1-e+sum_(z!=y) Delta_z, and the pointwise
+    C/299+C/126 argument proves Delta_z=0 at every other finite value. The
+    author oracle passes 24 assertions and the independent oracle passes 29,
+    including finite-birational gcds, resultants and parameter mutations.
   boundary: >-
-    Author packet pending independent review. Smoothness of the other
-    normalization branches does not prove their source defects vanish. If a
-    future review proves that vanishing, e=1 and n_y=0 still survives and
-    needs another source consumer. No exclusion of 31/1728, the complex
+    The zero-other-defect conclusion uses the complete actual-source local
+    hypotheses of C/299+C/126, not smoothness alone. It leaves e=1 and n_y=0,
+    which needs another source consumer. No exclusion of 31/1728, the complex
     exceptional pair, the AB4 family, or universal special infinity follows.
   files:
   - research/frontier-prompts-20260921/INFINITY-CORE/rational-exceptions-4a1f75f3/proof.md
   - research/frontier-prompts-20260921/INFINITY-CORE/rational-exceptions-4a1f75f3/check_rational_exceptions.py
   - research/frontier-prompts-20260921/INFINITY-CORE/rational-exceptions-4a1f75f3/receipt.txt
+  - research/frontier-prompts-20260921/INFINITY-CORE/review-rational-exceptions-a6faf3ea/review.md
+  - research/frontier-prompts-20260921/INFINITY-CORE/review-rational-exceptions-a6faf3ea/check_rational_review.py
 
 - id: C_20260921_SPECIAL_INFINITY_NONCYCLIC_COMPLEX_HUB
   status: OPEN

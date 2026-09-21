@@ -31,10 +31,12 @@ has been promoted to an independently reviewed source theorem here.
 
 Luna's subsequent author packet `rational-exceptions-4a1f75f3/` proves the
 exact finite-birational collapse needed to compose `delta=5/64` with reviewed
-C/267, subject to fresh review of this new application. At `31/1728` it
-corrects the proposed quick contradiction: the exact formula retains the
-nonnegative defects at all other target values, and setting them to zero is
-an unreviewed implication. Even under that premise, `e=1,n_y=0` remains.
+C/267. Fresh Luna review
+`review-rational-exceptions-a6faf3ea/review.md` independently passes this
+one-member exclusion at complete irreducible actual-source scope. At
+`31/1728` it validates the pointwise vanishing of all other finite defects
+from C/299+C/126, but corrects the proposed quick contradiction: the exact
+ledger still leaves `e=1,n_y=0`. Thus this second member remains open.
 
 Astra's `braid-growth-4a1f75f3/` packet preserves actual braid data and
 finds a different repair: marked continuation from the restricted `delta=-1`
