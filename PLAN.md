@@ -419,12 +419,14 @@ integration responsibility.
    isomorphism directly, bypassing its peripheral-product claim. C/144
    identifies a false constant-leading/no-escape step in torsion/32 section 8;
    do not consume that peripheral proof as written.
-   **Depth assignment:** Codex/Astra owns a bounded attack on the remaining
-   TRANSITIVE mixed-kernel case for two ordinary vertical graph-dual
-   translates: combine actual disjoint node supports, cusp defects, C4 and
-   source Euler. Seek a source-forcing contradiction or an exact control;
-   no further finite-action fingerprint tables. Fable continues the universal
-   union geometry; this assignment does not edit torsion files.
+   **Depth assignment:** The ordinary vertical-translate task is closed at
+   the scope below. Codex owns the different-shape marked-core transport
+   and its first-E6 extension; fresh Luna reviews are active. Astra owns
+   the conditional local Euler correction at nonordinary mutual contacts,
+   assuming actual generating cores, not a new component classification.
+   Sol supplies the conditional cyclic/braid-core extension; its geometric
+   construction remains separate. These tasks do not edit Fable's torsion files
+   or duplicate the T123 source-end programme.
    C/147--148 now exclude the GENERIC maximal-intersection ordinary
    graph-dual union locus, using the repaired literal product and total
    kernel theorem. No peripheral-product claim is consumed. The genuinely
@@ -433,9 +435,19 @@ integration responsibility.
    any n>=4 and finite number of components, at the stated finite-node/no-
    triple scope. The generating-core Euler theorem bypasses the mixed kernel;
    it neither proves a product nor needs C4. Do not continue seeking kernel
-   triviality for this closed class. Codex is reviewing its transport/core
-   extension to different ordinary graph-dual shapes and degrees. Fable
-   retains nonordinary component/intersection and special-infinity geometry.
+   triviality for this closed class. C/156--159 now extend this to arbitrary
+   fixed monic ordinary graph-dual shapes and degrees n_i>=4, under the same
+   finite-node/no-triple/no-intrinsic-collision conditions. The repaired
+   infinity/no-escape adapter and final composition independently pass.
+   C/160--163 also permit mixtures with exact first-E6 components n_i>=5,
+   using the reviewed single-component root/peripheral contracts.
+   C/164--165 prove the conditional nonpositive correction for arbitrary
+   mutual contacts, and C/166--167 allow actual marked cyclic nodal cores
+   and a conditional B3 edge. Neither constructs its remaining geometry.
+   **Next live bridge, Codex/Astra:** carry actual monodromy and retained
+   systems through a branch-preserving separation of degenerate mutual
+   contacts; use the original source Euler ledger, not a fictitious generic
+   Keller source. Fable retains higher component/special-infinity geometry.
 3. **First E6 degeneration, Codex/Sol/Astra.** C/104--112 supply reviewed
    degree-five source/ZVK applicability, actual peripheral paths and root
    words, and the local-cluster retained Euler identity `1=T-C_E`.

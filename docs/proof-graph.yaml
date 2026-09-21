@@ -187,6 +187,76 @@ nodes:
   - research/frontier-global-20260920/C/154-all-ordinary-translates-exclusion.md
   - research/frontier-global-20260920/C/155-luna-final-ordinary-translates.md
 
+- id: C_20260921_ARBITRARY_ORDINARY_GRAPH_DUAL_UNIONS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/159-luna-final-arbitrary-ordinary-unions.md
+  depends_on:
+  - C_20260921_GENERATING_CORE_EULER
+  - C_20260921_ALL_ORDINARY_TRANSLATE_UNIONS
+  statement: Every finite union of distinct monic ordinary graph-dual components of degrees n_i>=4, allowing different shapes and degrees, is excluded as a complete nontrivial Keller nonproper divisor when finite mutual contacts are transverse smooth-point nodes with no triples or intrinsic collisions.
+  result: Explicit infinity jets give relative marked transport to separated configurations and actual jointly generating cores. The final review addendum discharges the repaired adapter at its exact hash; no source map or labels are transported.
+  boundary: No nonordinary mutual contacts, arbitrary leading-coefficient extension, non-graph-dual components or universal source coverage. Paper-proof scope with the recorded classical and actual-source imports, not Lean.
+  files:
+  - research/frontier-global-20260920/C/156-arbitrary-ordinary-dual-union-transport.md
+  - research/frontier-global-20260920/C/157-luna-review-arbitrary-union-transport.md
+  - research/frontier-global-20260920/C/158-all-ordinary-dual-unions-exclusion.md
+  - research/frontier-global-20260920/C/159-luna-final-arbitrary-ordinary-unions.md
+
+- id: C_20260921_FIRST_E6_GENERATING_CORE_EULER
+  status: CONDITIONAL-REVIEWED-CANDIDATE
+  review: research/frontier-global-20260920/C/161-luna-review-e6-generating-core-euler.md
+  depends_on:
+  - C_20260921_GENERATING_CORE_EULER
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: The generating-core source Euler contradiction permits ordinary and exact first-E6 graph-dual components, provided the actual marked local/root/peripheral cores jointly generate and mutual contacts are ordinary nodes without collisions.
+  result: The whole-sheet E6 ledger E=T-C_E is valid on intransitive cores; an intrinsic node forces s<=2, hence C_E=0 and E equals the common retained core count.
+  boundary: This node is a conditional consumer. The local E6 group is not identified with B4; only its reviewed root image and actual single-branch labels are used.
+  files:
+  - research/frontier-global-20260920/C/160-e6-generating-core-euler.md
+  - research/frontier-global-20260920/C/161-luna-review-e6-generating-core-euler.md
+
+- id: C_20260921_ORDINARY_FIRST_E6_UNIONS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/163-luna-review-ordinary-e6-union-geometry.md
+  depends_on:
+  - C_20260921_ARBITRARY_ORDINARY_GRAPH_DUAL_UNIONS
+  - C_20260921_FIRST_E6_GENERATING_CORE_EULER
+  - C_20260921_ALL_DEGREE_FIRST_E6_EXCLUSION
+  statement: Finite unions of monic ordinary degree-n_i>=4 and exact first-E6 degree-n_i>=5 graph-dual components are excluded as complete nontrivial Keller nonproper divisors when finite mutual contacts are ordinary smooth-point nodes without triples or intrinsic collisions.
+  result: Fixed E6 germs translate literally; the same relative infinity resolution and separated finite marked witnesses supply joint generation. C157 discharges the ordinary adapter import pending when C163 was written; C129--139 supply the exact E6 root and peripheral contracts.
+  boundary: Only the one-E6 otherwise-ordinary stratum per component is covered; higher/multiple degenerations within a component, finite contact degenerations, and arbitrary geometry remain open. No local E6 group isomorphism or source transport.
+  files:
+  - research/frontier-global-20260920/C/160-e6-generating-core-euler.md
+  - research/frontier-global-20260920/C/161-luna-review-e6-generating-core-euler.md
+  - research/frontier-global-20260920/C/162-ordinary-e6-union-geometry.md
+  - research/frontier-global-20260920/C/163-luna-review-ordinary-e6-union-geometry.md
+
+- id: C_20260921_NONORDINARY_MUTUAL_EULER
+  status: CONDITIONAL-REVIEWED-CANDIDATE
+  review: research/frontier-global-20260920/C/165-luna-review-nonordinary-mutual-euler.md
+  depends_on:
+  - C_20260921_GENERATING_CORE_EULER
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: With actual jointly generating ordinary braid cores and common-frame intrinsic branch paths, arbitrary finite mutual tangencies, multiple points and intrinsic cusp/node collisions have nonpositive source Euler correction.
+  result: Counting k_p global components, not analytic branches, gives C_p=mu*(k_p-1)+n_p-sum_i t_(i,p)=-sum_y a_y<=0. Smooth owners give zero. Thus the original-source Euler contradiction survives under the stated core hypotheses.
+  boundary: Does not construct cores at degenerate contacts or justify specialization of retained labels; that geometric bridge remains OPEN. T123 local-budget provenance is acknowledged without promoting its unreviewed suffix by citation.
+  files:
+  - research/frontier-global-20260920/C/164-nonordinary-mutual-euler.md
+  - research/frontier-global-20260920/C/165-luna-review-nonordinary-mutual-euler.md
+
+- id: C_20260921_CYCLIC_BRAID_GENERATING_CORES
+  status: CONDITIONAL-REVIEWED-CANDIDATE
+  review: research/frontier-global-20260920/C/167-luna-review-cyclic-braid-cores.md
+  depends_on:
+  - C_20260921_GENERATING_CORE_EULER
+  - C_20260921_ORDINARY_COPRIME_EXCLUSION
+  statement: Actual jointly generating cyclic nodal cores and marked ordinary braid cores satisfy the same source Euler contradiction, including the conditional B3 cusp ledger.
+  result: C126 at an intrinsic node and actual same-core retained transports force a cyclic core to retain every sheet and act trivially. Every nongraph ordinary coprime cyclic component has a node; the unique node-free cell is the B3 cuspidal cubic.
+  boundary: Abstract cyclicity does not construct a cyclic core or its retained transport inside a union. The B3 geometry producer is not supplied. C167 makes the intrinsic-node C126 instance and actual transport equations explicit.
+  files:
+  - research/frontier-global-20260920/C/166-cyclic-braid-generating-cores.md
+  - research/frontier-global-20260920/C/167-luna-review-cyclic-braid-cores.md
+
 - id: FRONTEND
   status: OPEN
   statement: Construct the arbitrary-input preparation/coverage needed by the legacy marked-corner route.
@@ -10378,8 +10448,12 @@ nodes:
     hypothesis. Special infinity and nonordinary members remain outside it.
     C/147--155 exclude both generic maximal-intersection ordinary graph-dual
     unions and all finite-ordinary vertical-translate unions of a fixed
-    ordinary graph dual. The latter uses generating cores and source Euler,
-    not the refuted marked-product assertion.
+    ordinary graph dual. C/156--163 now extend this to arbitrary fixed monic
+    ordinary and exact first-E6 graph-dual shapes and degrees, at finite
+    ordinary mutual-node/no-triple/no-intrinsic-collision scope. These results
+    use generating cores and source Euler, not the refuted marked product.
+    C/164--167 supply reviewed conditional nonordinary-contact and mixed
+    cyclic/braid-core Euler consumers; their missing geometry is not promoted.
     The reducible product-union Euler consumer C/87--95
     and first-E6 punctured-support consumer C/92--97 are independently passed
     conditional contradictions; C/100--101 also close the degree-five E6
@@ -10396,8 +10470,9 @@ nodes:
     automatically descend to fixed-p slices. These are not universal exclusions.
     T123/04 adds author deck-divisibility and joint boundary Euler tests.
   boundary: >-
-    The root remains OPEN.  The live geometry gaps are the actual mixed-braid
-    kernel/source-factorization for reducible unions after C/98--99; higher
+    The root remains OPEN. The live geometry gaps include actual marked
+    monodromy/retention transport across degenerate mutual contacts and
+    reducible geometry outside the reviewed graph-dual classes; higher
     or multiple E6 and other nonordinary degenerations; the unreviewed
     universal-space/member bridges and degenerate Sigma-loci; arbitrary
     nonlinear singularity strata; special-infinity/nonordinary m'>1 cases;
@@ -10517,11 +10592,17 @@ nodes:
     C/149--155 also exclude ALL finite-ordinary vertical-translate unions
     of one fixed ordinary graph dual. This bypasses, rather than trivializes,
     their transitive mixed kernels, using generating cores and source Euler.
+    C/156--163 further cover arbitrary fixed monic ordinary/first-E6 shapes
+    and degrees with ordinary finite mutual nodes and no collisions.
+    The C/164--165 original-source correction is nonpositive even at
+    arbitrary finite mutual contacts, conditional on actual marked cores.
   boundary: >-
     A surjective tuple root map is not an injective marked product and actual
     source monodromy cannot be pushed through the quotient without a new
-    factorization/kernel theorem.  C/87--95 remains a valid conditional
-    consumer, not an unconditional reducible-family exclusion.
+    factorization/kernel theorem. C/87--95 remains a valid conditional
+    consumer; the later generating-core route independently excludes its
+    stated union classes without that premise. Degenerate-contact source
+    transport and geometry outside these classes remain OPEN.
   files:
   - research/frontier-global-20260920/C/87-reducible-product-euler.md
   - research/frontier-global-20260920/C/95-luna-review-product-euler-repaired.md
