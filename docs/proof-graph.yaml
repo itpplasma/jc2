@@ -1,8 +1,8 @@
 metadata:
-  version: r41-live-20260921
+  version: r42-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  coordinator_base: 4c4a229e94365df17a5810fc6cc68db30ef7fcd9
+  coordinator_base: b20b69db92e750dfa46688e386759a8cd7a345d4
   integration_note: docs/route-ledger.md
   ruling: PLAN.md
   work_allocation: AGENTS.md
@@ -11230,6 +11230,7 @@ nodes:
   - C_20260921_UNIBRANCH_LOCAL_SATURATION
   - C_20260921_ONE_FIBRE_R2_SOURCE_EXCLUSION
   - C_20260921_DEEPEST_LEVEL_EXACT_CONTROLS
+  - C_20260921_DEEP_SPECIAL_INFINITY_TANGENCY_CORRIDOR
   statement: >-
     Exclude nonprimitive m'>1 components outside the reviewed ordinary
     birational generic-infinity locus, including special-infinity,
@@ -11248,9 +11249,17 @@ nodes:
     C/277 reviews the corrected deepest-level normal form and exact controls:
     the nonbirational exact-power classification, contact equality and
     rank-r/triple shortcuts are false; the actual fibre has N=m'*r sheets.
+    C/280--282 independently close the exact deepest family
+    p=t^4+a*t, q=t^6+(3/2)*a*t^3, a!=0. No affine linear projection has a
+    collapsed fibre, but an actual simple-tangency corridor absorbs the sole
+    puncture outside the ordinary-triple local disk; the resulting based
+    local group surjects globally and C/267 excludes the complete divisor.
   boundary: >-
     Special infinity, nonordinary m'>1, nonbirational interactions and the
-    r=1 wall remain open. C/119--125 scope repairs are mandatory.
+    r=1 wall remain open. Deepest-level vanishing does not itself force an
+    affine collapsed fibre. Universal coverage now needs a producer of actual
+    tangency corridors/local-generating cores or a different source
+    obstruction. C/119--125 scope repairs are mandatory.
   files:
   - research/frontier-global-20260920/C/142-nonbirational-closedness.md
   - research/frontier-global-20260920/C/143-luna-review-nonbirational-closedness.md
@@ -11259,6 +11268,9 @@ nodes:
   - research/unblock-round-20260920/torsion/35-special-infinity-levels-theorem.md
   - research/frontier-global-20260920/C/deepest-level-normal-form-repair-20260921.md
   - research/frontier-global-20260920/C/277-luna-review-deepest-level-normal-form-repair.md
+  - research/frontier-global-20260920/C/280-deep-special-infinity-fibre-control.md
+  - research/frontier-global-20260920/C/281-luna-review-deep-special-infinity-geometry.md
+  - research/frontier-global-20260920/C/282-luna-review-deep-special-infinity-source.md
 
 - id: C_20260921_DEEPEST_LEVEL_EXACT_CONTROLS
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -11270,6 +11282,37 @@ nodes:
   - research/frontier-global-20260920/C/deepest-level-normal-form-repair-20260921.md
   - research/frontier-global-20260920/C/check_deepest_level_repairs_20260921.py
   - research/frontier-global-20260920/C/277-luna-review-deepest-level-normal-form-repair.md
+
+- id: C_20260921_DEEP_SPECIAL_INFINITY_TANGENCY_CORRIDOR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review:
+  - research/frontier-global-20260920/C/281-luna-review-deep-special-infinity-geometry.md
+  - research/frontier-global-20260920/C/282-luna-review-deep-special-infinity-source.md
+  depends_on:
+  - C_20260921_DEEPEST_LEVEL_EXACT_CONTROLS
+  - C_20260921_ONE_FIBRE_R2_SOURCE_EXCLUSION
+  statement: >-
+    For p=t^4+a*t and q=t^6+(3/2)*a*t^3 with a nonzero, the normalization is
+    finite birational with one ordinary triple point and lies at deepest
+    special infinity. No affine linear projection has a collapsed fibre, but
+    a genuine simple-tangency corridor joins the sole puncture outside the
+    triple-point local disk to a puncture inside it, so the based local group
+    surjects onto the affine complement group.
+  result: >-
+    The all-direction contact calculation refutes collapsed-fibre forcing.
+    The real corridor, common connectors and monic fixed-member Zariski--van
+    Kampen lemma give literal local-to-global generation. C/267 then excludes
+    this complete irreducible divisor for every Keller degree mu>1.
+  boundary: >-
+    Exact one-parameter family and a reusable conditional one-remaining-
+    puncture lemma only. No classification of general deepest members, no
+    universal corridor producer, no nonlinear target-coordinate claim, and no
+    component-inside-a-larger-divisor claim.
+  files:
+  - research/frontier-global-20260920/C/280-deep-special-infinity-fibre-control.md
+  - research/frontier-global-20260920/C/check_deep_special_infinity_control.py
+  - research/frontier-global-20260920/C/281-luna-review-deep-special-infinity-geometry.md
+  - research/frontier-global-20260920/C/282-luna-review-deep-special-infinity-source.md
 
 - id: C_20260921_REDUCIBLE_NONGRAPH_CONTACT_TREE_FRONTIER
   status: OPEN

@@ -534,6 +534,16 @@ generic infinity (C/145--146).
    shortcut is false even for indecomposable p. These exact controls retire
    those proposed reductions. The deep-special-infinity source theorem
    remains open and must use the actual N-sheet geometry.
+   C/280--282 now close the exact deepest family
+   `p=t^4+a*t, q=t^6+(3/2)*a*t^3`, `a!=0`, in every Keller degree. This family
+   is also a decisive control: no affine linear projection has a collapsed
+   fibre. Its exclusion instead comes from a source-faithful simple-tangency
+   corridor that absorbs the sole puncture outside the ordinary-triple local
+   disk, making that local group globally surjective and invoking C/267.
+   The reusable consumer is the all-degree one-remaining-puncture lemma; the
+   live universal task is to produce such actual based corridors/local cores
+   for every remaining deepest member, or supply another reviewed source
+   obstruction. Do not restore collapsed-fibre forcing.
 
 3. **Reducible nongraph contact-tree / source-action — Codex primary.**
    C/262--263 extends the reviewed source-Euler saturation lemma to arbitrary
