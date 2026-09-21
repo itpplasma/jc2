@@ -101,6 +101,15 @@ The C0 trace-zero closed-lift/multiplicative-trace-image boundary is unchanged.
 `handoff.md` supplies proposed graph/route-ledger entries, not a second graph;
 no existing reviewed status or unrestricted terminal verdict is promoted.
 
+**Active Codex handoff:** Astra owns one bounded attempt at the displayed
+one-prime residue-one two-trace regularity implication, using the actual
+polynomial Keller source and the reviewed saturation/shear controls. It must
+either prove a genuinely source-global identity or return an exact hostile
+control; it may not assume trace regularity or reopen the saturated all-k
+test. Fresh Luna reviews separately own the ready author packets
+`R1-no-fixed-sheet/` and `source-equality-04b870fa-astra/global-line-reduction.md`.
+These reviews do not duplicate Fable's still-active ACQ repair.
+
 ## 1. What one complete proof still needs
 
 | Head | Exact current target | Status |
