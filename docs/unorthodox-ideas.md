@@ -127,7 +127,7 @@ Complete text and provenance: [verbatim predecessor ledger](history/unorthodox-i
 | U21-07 | Integrated two-coordinate deformation | BP21-06 studies action descent where isotopy fails |
 | U21-08 | Exact evaluation rank/rank-drop geometry | Distinct source-geometry proposal |
 | U21-09 | Degree drops through another finite projection | Preserve monic/no-escape source adapter |
-| U21-10 | Charge actual cycle leakage | ALREADY OWNED; BP21-04 is a complementary counting target |
+| U21-10 | Charge actual cycle leakage | Exact union-leak/overlap accounting independently passes, but the packet fails as a closer: a Keller-source leak bound and P3 generation in the same minimizing frame remain OPEN |
 | U21-11 | Joint cores/connectors/cost optimization | Keep actual overlap rather than discard it |
 | U21-12 | Branch-normal groups at multibranch points | Source input to BP21-03, not ordinary generation |
 | U21-13 | Local ramification inequalities | BP21-03 offers a meridional-support approach |

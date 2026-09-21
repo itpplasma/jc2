@@ -130,6 +130,27 @@ repair contract in the frozen review is met and freshly reviewed. The
 pure-braid, S3 rewhiskering, dirty-basis and normal-closure controls remain
 binding.
 
+## Cycle overlap-credit audit, 21 September 2026
+
+Fable's `RED-overlap-credit/` packet derives an exact finite-set identity for
+the common retained set after choosing a spanning forest, with explicit
+nonincident credit, forest overlap credit and the union `L` of actual
+closing-edge leaks. Fresh Luna review returns `FAIL-WITH-SCOPE` as a closing
+theorem but passes this accounting, the Keller-etale pullback-intersection
+statement and the balanced-`e_i` consequences. Its independent checker passes
+explicit controls and 29,098 random separated ledger instances, including
+overlapping leak sets.
+
+The load-bearing implication remains open: an actual Keller source must bound
+`l_(i,y)` (or force the required component incidence) while the same connector
+frame also supplies P3 local-group generation. Etaleness identifies where
+retained pullback components may intersect but does not force the needed
+second source intersection. One author checker test for cyclic case (g) was
+tautological whenever a closing edge existed; the direct proof and independent
+checker repair only the finite accounting, not the source bridge. Reopen only
+with a source-faithful leak bound in the generation frame. Finite permutation
+tests or Euler arithmetic alone do not suffice.
+
 ## Coordinator route triage — 20 September 2026
 
 The current architecture has three viable proof tracks and one counterexample

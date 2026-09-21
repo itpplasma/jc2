@@ -39,6 +39,15 @@ closes the four formerly exceptional parameters individually, but does not
 repair the rejected cofinite marked-continuation theorem or prove a universal
 special-infinity producer.
 
+Fresh Luna review of `RED-overlap-credit/` returns **FAIL-WITH-SCOPE** as a
+cycle closer. Its exact overlap identity, union-leak accounting and balanced
+`e_i` consequences pass, including nonincident missing degree and overlapping
+leaks. The first open implication is unchanged: actual Keller source data
+must bound the closing-edge leak (and preserve P3 generation in the same
+minimizing frame). One author checker predicate for cyclic case (g) was
+tautological; the independent checker replaces it on 29,098 separated ledger
+instances. Do not promote the author packet to a leakage theorem.
+
 ## 1. What one complete proof still needs
 
 | Head | Exact current target | Status |
@@ -67,10 +76,11 @@ outputs land under `research/unblock-round-20260920/torsion/workers-20260921/`
   `H=G` certificates from actual disk-chain instances before fresh review.
 - Priority 3 (BP21-02): no-fixed-sheet weakening on the two-critical A6 and
   (3,8) A2+A8 survivors (`R1-no-fixed-sheet/`).
-- Priority 4 (BP21-04): overlap credit from actual source intersections for
-  cycles (`RED-overlap-credit/`), building on the cycle lane's exact identity
-  and Theorem S (`RED-two-point-cycle/`, `RED-cycle-bridge-X/`,
-  `RED-cycle-linking/`).
+- Priority 4 (BP21-04): repair the reviewed-failed overlap-credit producer.
+  Preserve the exact union-leak identity in `RED-overlap-credit/`, but prove
+  a Keller-source bound on the actual closing-edge leak and P3 generation in
+  that same minimizing connector frame. The independent review rejects the
+  existing packet as a closer and supplies the exact reopening condition.
 
 Completed worker packets since the previous PLAN (all author/evidence
 scope, exact residuals in `research/final-assembly-20260921/03-conditional-assembly.md`

@@ -172,6 +172,40 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/ACQ-no-stalling/README.md
   - research/unblock-round-20260920/torsion/workers-20260921/ACQ-no-stalling/review-luna-de0d5e6d/review.md
 
+- id: C_20260921_CYCLE_OVERLAP_CREDIT
+  status: OPEN
+  review: research/unblock-round-20260920/torsion/workers-20260921/RED-overlap-credit/review-luna-d38542b0/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_CYCLE_SIGNED_INCIDENCE_OBSTRUCTION
+  - C_20260921_FOREST_LOCAL_CORE_SOURCE_EULER
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Charge the actual loss from closing incidence-cycle edges against source
+    overlap or defect credit while keeping the identical connector frame used
+    for local-group generation.
+  result: >-
+    Independent review passes the exact finite-set overlap identity, the
+    spanning-forest formula with nonincident credit and union leak L, the
+    distinction between leak unions and their sum, Keller-etale pullback
+    intersection structure, and the balanced-e_i consequences. An independent
+    checker passes explicit controls and 29,098 random separated ledger
+    instances, including overlapping leaks.
+  boundary: >-
+    FAIL-WITH-SCOPE as a leakage closer. No source-faithful argument bounds a
+    closing-edge leak or proves l=0, and P3 generation in the minimizing frame
+    is also open. One author checker predicate for cyclic case (g) was
+    tautological whenever closing edges existed. Reopen only with an actual
+    Keller-source leak bound, or forced component incidence, preserving the
+    same frame for retained sets and generating local cores.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/RED-overlap-credit/01-target-and-bridge.md
+  - research/unblock-round-20260920/torsion/workers-20260921/RED-overlap-credit/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/RED-overlap-credit/README.md
+  - research/unblock-round-20260920/torsion/workers-20260921/RED-overlap-credit/review-luna-d38542b0/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/RED-overlap-credit/review-luna-d38542b0/check_independent.py
+
 - id: C_20260921_IRREDUCIBLE_MISSING_DEGREE_ONE_GATE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/big-picture-20260921/BP21-ea118a91/review-e1-gate-04b870fa/review.md
