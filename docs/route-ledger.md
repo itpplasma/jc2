@@ -42,10 +42,13 @@ Astra's `braid-growth-4a1f75f3/` packet preserves actual braid data and
 finds a different repair: marked continuation from the restricted `delta=-1`
 seed outside an explicit thirteen-value algebraic envelope. Exact controls
 give the complete generic finite profile and infinity type, including the
-new A2-to-A4 wall at `45/64`. This is AUTHOR-PROOF and conditional on the
-old seed; neither the equisingularity/tube adapter nor the seed is promoted.
-The result shrinks this literal family's conditional generic residual but
-does not reduce arbitrary special-infinity members to the family.
+new A2-to-A4 wall at `45/64`. Fresh Luna review
+`review-braid-growth-39d5c5b2/review.md` independently passes the quotient
+and profile algebra but returns `FAIL WITH SCOPE` on the global marked
+normal-tube adapter; the old seed's cap/source-frame generation also remains
+unreviewed. Thus there is no established cofinite family exclusion. The
+surviving algebra does not reduce arbitrary special-infinity members to the
+family.
 
 ## Coordinator route triage — 20 September 2026
 

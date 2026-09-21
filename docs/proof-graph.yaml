@@ -36,8 +36,8 @@ metadata:
 
 nodes:
 - id: C_20260921_SIX_SHEET_MARKED_CONTINUATION
-  status: AUTHOR-PROOF
-  review: pending
+  status: OPEN
+  review: research/frontier-prompts-20260921/INFINITY-CORE/review-braid-growth-39d5c5b2/review.md
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260921_SPECIAL_INFINITY_NONCYCLIC_COMPLEX_HUB
@@ -54,20 +54,23 @@ nodes:
     Pi(delta), exact elimination gives ten nodes, two A2 cusps, a smooth
     central selected point, and a (3,17) infinity branch with line contact 9.
     Marked continuation from delta=-1 would therefore give same-tube
-    generation and the C/300 contradiction throughout that cofinite set.
+    generation and the C/300 contradiction throughout that cofinite set, but
+    fresh review does not validate that continuation.
   boundary: >-
-    Author theorem and conditional application only. The restricted delta=-1
-    hub is an unreviewed seed, and the profile-to-global-marked-isotopy/tube
-    adapter needs fresh reconstruction. The thirteen special parameters remain
-    open except for separately reviewed exclusions. At delta=45/64 the
-    endpoints become A4 but remain isolated unibranch points; this blocks
-    continuation across the wall, not the desired source exclusion. AB4,
-    universal special infinity and unrestricted JC2 remain OPEN.
+    Independent review passes the quotient and exact finite/infinity profile,
+    but fails the profile-to-global-marked-isotopy/normal-tube adapter. The
+    restricted delta=-1 hub seed also lacks reviewed cap/source-frame
+    generation. The thirteen special parameters remain open except for
+    separately reviewed exclusions. At delta=45/64 the endpoints become A4
+    but remain isolated unibranch points. AB4, universal special infinity and
+    unrestricted JC2 remain OPEN.
   files:
   - research/frontier-prompts-20260921/INFINITY-CORE/braid-growth-4a1f75f3/proof.md
   - research/frontier-prompts-20260921/INFINITY-CORE/braid-growth-4a1f75f3/profile.md
   - research/frontier-prompts-20260921/INFINITY-CORE/braid-growth-4a1f75f3/check_controls.py
   - research/frontier-prompts-20260921/INFINITY-CORE/braid-growth-4a1f75f3/handoff.md
+  - research/frontier-prompts-20260921/INFINITY-CORE/review-braid-growth-39d5c5b2/review.md
+  - research/frontier-prompts-20260921/INFINITY-CORE/review-braid-growth-39d5c5b2/check_profile_independent.py
 
 - id: C_20260921_SIX_SHEET_RATIONAL_EXCEPTIONS
   status: INDEPENDENT-PASS-WITH-SCOPE

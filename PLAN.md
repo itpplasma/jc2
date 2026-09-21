@@ -62,12 +62,15 @@ proves a conditional exclusion outside the roots of the explicit squarefree
 degree-13 polynomial `Pi(delta)` in its handoff: there the curve has ten
 nodes, two selected A2 cusps, a smooth selected central point, and one
 infinity branch of type `(3,17)` meeting the infinity line with multiplicity
-nine. The application still depends on the unreviewed restricted seed at
-`delta=-1` and on fresh review of the profile-to-marked-tube adapter. The new
+nine. Fresh Luna review
+`INFINITY-CORE/review-braid-growth-39d5c5b2/review.md` independently passes
+the quotient and profile algebra but returns `FAIL WITH SCOPE` on the claimed
+global marked normal-tube adapter. The application also depends on the
+unreviewed restricted seed at `delta=-1`, whose cap/source-frame generation
+the review does not promote. The new
 wall `delta=45/64` has two A4 endpoint germs, remains eligible for C/300, and
 is a continuation wall rather than evidence against exclusion. AB4 remains
-OPEN; the current family residual is thirteen explicit parameters only at
-conditional author scope.
+OPEN; no cofinite family exclusion is established.
 
 Exact author replay: the new checker passes 47/47 assertions under Python
 3.13.5 / SymPy 1.14.0; its GitHub contents are byte-identical to the replayed
@@ -187,9 +190,12 @@ Luna technical development of any surviving Astra mechanism.
 
 Astra has returned the frozen `braid-growth-4a1f75f3/` candidate with patch
 digest `4bb1ef25d883ca402ddcbab99e3480163f84c50aac5f012b267b610e2b10ffd0`.
-Assign fresh Luna reconstruction separately to its based quotient theorem,
-finite/infinity profile, marked-isotopy/tube transport, and original
-restricted seed. Do not merge these scopes into an AB4 review.
+Fresh Luna reconstruction passes its based quotient and finite/infinity
+profile but fails the marked-isotopy/tube bridge and leaves the original
+restricted seed author-level. The exact repair target is a relative
+simultaneous-resolution/vector-field/tube proof or certified endpoint-braid
+membership in `H N_G(K)`. Do not merge the surviving algebraic scopes into
+an AB4 review.
 
 Next available research capacity goes to U21-10: derive a cycle-leakage
 bound from the conjunction of actual complement relations, local source
