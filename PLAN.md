@@ -254,6 +254,23 @@ outputs land under `research/unblock-round-20260920/torsion/workers-20260921/`
   that same minimizing connector frame. The independent review rejects the
   existing packet as a closer and supplies the exact reopening condition.
 
+## Fable: one-missing-prime chart reformulation (21 September, after 9f9e3e58)
+
+`torsion/workers-20260921/R1-embedding-E-in-Y/02-result.md` Part A (author)
+turns every Keller map with exactly one missing prime `M` (residue degree
+one, index `e`) into a chart problem: on the `mu_q`-cover of `Y` there are
+coordinates `(c,u)` with `x=u^(-q)`, `y=u^(q+e)(c-beta(1/u))`, and
+`Pi := F o theta` is a POLYNOMIAL map with `Jac(Pi) = -q u^(e-1)`; `F` is
+polynomial iff the explicit Puiseux condition (A.4.1) holds. Conversely any
+such `(Pi, beta)` yields a Keller map. This sector contains the reviewed
+one-bad R1 residual (`mu=2e`), the BP22 equality sector and the Route-A
+two-trace endpoint. Worker `ONE-PRIME-monomial-jacobian/` runs an exact
+small-parameter solution search (a solution with `mu>1` would be a
+counterexample candidate) and then a Newton-polygon impossibility proof.
+Nothing promoted; BGV imports beyond Thm 11.2(5) (Lemma 11.1, 11.2(1),(7))
+are used at author level pending registry review
+(`research/literature/bgv-2026-endomorphisms-dossier.md`).
+
 ## Codex/Astra H_B source gate (21 September, reviewed after c4eafdcd)
 
 Astra's `INFINITY-CORE/hb-universal-87a96fd9-astra/` packet and fresh Luna
