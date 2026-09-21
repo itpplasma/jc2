@@ -62,6 +62,145 @@ checkpoints. The latest intake adds a source-end-to-C4 retained-lift transfer,
 scoped T2 Euler arithmetic, and local braid-support transport lemmas; their
 geometric producers and the global support theorem remain open.
 
+## Fast-finish control plane (21 September 2026)
+
+This is the authoritative execution order for the current final-coverage phase.
+It overrides older lane narrative below when priorities conflict. Optimize for
+removing the **first source-faithful open implication** on the shortest path to
+`mu=1`, not for theorem count, degree cutoffs, or completion of backup routes.
+
+### Gate 0: review the two shortest-path candidates immediately
+
+1. **All-coprime canonical rigidity.** Independently review
+   `research/frontier-global-20260920/C/canonical-parallel-slice-rigidity-20260921.md`
+   now. Its author claim removes *all* projection-monodromy and
+   indecomposability hypotheses from the canonical nonrigid-to-cyclic
+   implication at fixed coprime monic degrees. Split review into:
+   no-persistent-triple/profile control; marked parallel-product theorem;
+   actual block-fusion loops; unchanged C/265--266 member transfer.
+   **If it passes, retire the P/T monodromy classification,
+   decomposable/exceptional-projection split and further projection
+   enumeration from the primary coprime irreducible path.** C/283 remains
+   reviewed fallback/evidence. If it fails, repair only the first bad bridge
+   before reopening the older classification tree.
+
+2. **Certified root-unity intersecting pair.** Independently review
+   `research/frontier-global-20260920/C/rootunity-zvk-20260921/02-certified-marked-generation-and-source.md`
+   now, including the rational Rouché-to-isotopy certificates, right Artin
+   action/inverse convention, common based frame, finite word deductions and
+   C/273--274 source composition. A pass closes this important intersecting
+   control and validates the exact same-frame Zariski--van Kampen method; it
+   does **not** close arbitrary intersecting unions.
+
+Do not launch parallel replacement theories while either review is pending;
+use review latency for the independent source tasks below.
+
+### A. Coprime irreducible endgame: rigid R1 -> same-tube joint generation
+
+C/284--285 is now the reviewed uniform source consumer for every
+node-plus-unibranch profile in its stated scope:
+
+```text
+same normal-tube connectors
+        -> one retained set R
+        -> source Euler gives a common fixed retained sheet
+        -> jointly generating local groups cannot act transitively for mu>1.
+```
+
+The **first open implication** is therefore exact and geometric:
+
+> For every surviving rigid-R1 complete irreducible curve, prove that the bad
+> unibranch local groups, whiskered by the SAME normal-tube connectors used by
+> C/284--285, jointly generate the actual complement permutation image.
+
+Attack this with an actual based Zariski--van Kampen/contact-tree construction
+in that frame. Arbitrary generating connectors followed by independent
+rewhiskering are forbidden: C/285's S3 control disproves that inference.
+Conductor weight alone is not generation. Do not spend primary effort on more
+degree enumeration, monodromy taxonomy or R2 examples. If the all-coprime
+canonical-rigidity candidate passes review, this same-frame generation theorem
+becomes the sole coprime irreducible source blocker at the reviewed
+node-plus-unibranch scope. Extend to multibranch bad points only when an actual
+surviving template requires it.
+
+### B. Deep special infinity: solve the actual N=m'r-sheet source problem
+
+C/277 permanently retires the exact-power/nonbirational equivalence, contact
+equality and rank-r/triple shortcuts. Do not restore collapsed-fibre forcing:
+C/280--282 gives an exact deepest family with no collapsed affine projection,
+yet excludes it by a source-faithful simple-tangency corridor.
+
+The target is now one of the following, in order:
+
+1. a **uniform actual N-sheet corridor/local-core theorem** producing a local
+   group that is globally generating/surjective and then invoking C/267;
+2. another reviewed source obstruction with the same all-member scope;
+3. only if neither exists, a proved finite-template reduction of the deepest
+   level followed by those consumers.
+
+Torsion/42 section 6 and any claimed uniform deepest-level certificate remain
+author input until independently reconstructed against C/277's N-sheet
+controls. Per-p certificates without a termination theorem are not the finish
+strategy.
+
+### C. Reducible endgame: intersecting nongraph unions only
+
+C/275--276 closes **all pairwise-disjoint** A1-normalized reducible divisors.
+Do not work on disjoint pairs again unless a dependency is invalidated.
+C/273--274 already supplies the reviewed consumer:
+
+```text
+one based smooth local group per component jointly generates
+        + source Euler/saturation
+        -> common fixed sheet
+        -> contradiction to transitivity.
+```
+
+Thus the only live reducible producer is **actual based joint generation for
+affine-intersecting nongraph unions**. Use the certified root-unity packet as
+the bounded calibration once reviewed: explicit root paths -> exact braid
+words -> actual fibre relations -> a small set of original positive meridians
+generates. Generalize the *source-faithful based mechanism*, not its numerical
+example. Normal generation, an unbased incidence graph, or the same finite
+permutation image is insufficient. Prefer an actual marked ZvK/infinity
+presentation or a stronger based multi-local retained core that directly feeds
+C/273--274.
+
+### D. Resource and stopping rules
+
+- **Primary research capacity:** A same-tube R1 generation and C intersecting
+  based generation; **Fable:** B deep special infinity; independent Luna:
+  review the two Gate-0 candidates immediately.
+- **T123 stays independent fallback.** Consume a result only if it gives a
+  shorter universal actual-source contradiction; do not divert C capacity to
+  finish backup topology.
+- No enumeration expansion unless it tests or falsifies a named uniform
+  theorem. No new degree cutoff is progress by itself.
+- No new necessary condition without an explicit downstream source consumer.
+- A failed candidate must return the first exact bad bridge/control, not a new
+  renamed conjecture.
+- Prefer one theorem eliminating an infinite template class over many exact
+  examples. Prefer one common-frame producer over separate endgames.
+- Refresh main before every write/review; promote only independently reviewed
+  scope.
+
+### Current finish metric
+
+The primary route should be managed as **three producer obligations**, not a
+large case catalogue:
+
+```text
+rigid coprime irreducible     -> same-tube joint generation        RED
+deep special infinity         -> actual N-sheet local-core route   RED
+intersecting nongraph unions  -> based multi-local generation      RED
+
+reviewed source consumers / mu=1 / four inverse identities         GREEN suffix
+```
+
+Closing those producers (or replacing any by a stronger universal source
+obstruction) is the finish criterion. Completing every historical P/T,
+monodromy, T123, B0 or enumeration branch is explicitly unnecessary.
+
 ## Candidate C endgame: reconstructed-source trichotomy
 
 At author scope, `torsion/11-ramanujam-equivalence.md` recasts a hypothetical
@@ -405,6 +544,13 @@ open. Next: degenerations and actual reducible product/peripheral adapters;
 do not treat Fable's A' or P as proved or as alternative complete routes.
 
 Current primary proof obligations (ownership is in AGENTS.md):
+
+### Fast-finish override
+The three-producer control plane above is the execution queue. The detailed
+items below are dependency/history records and must not reopen closed sectors
+or supersede Gate 0, same-tube R1 generation, the actual N-sheet
+special-infinity problem, or intersecting based joint generation.
+
 
 The following reviewed sectors are **closed at their stated scopes** and are
 not live assignments: irreducible ordinary coprime node/cusp complete divisors
