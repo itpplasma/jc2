@@ -606,6 +606,44 @@ nodes:
   - research/frontier-parallel-20260921/UNIFORM/parity-spectral/03-integral-vanishing-cycle-basis.md
   - research/frontier-global-20260920/C/224-luna-review-integral-vanishing-cycle-basis.md
 
+- id: C_20260921_SPLIT_HANDLE_UNIFORM_C4_COCYCLE
+  status: AUTHOR-PROOF
+  depends_on:
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: For the exact split-handle presentation G_N, every finite transitive action satisfying the marked positive-node disjoint-support hypotheses admits a nonzero integral stabilizer cocycle killing every fixed-meridian retained filling loop.
+  result: The construction works for every N and every finite sheet degree and upgrades C/211 section 5.1 from a single five-sheet C4 failure to a uniform exact-presentation obstruction. Bounded regression includes noninvolutory higher-sheet controls.
+  boundary: Exact presentation is load-bearing. An unchecked quotient or the same finite permutation image may add a relation with nonzero cocycle period. The actual geometric source/presentation producer remains OPEN; no unrestricted disjoint-pair or JC2 conclusion follows.
+  files:
+  - research/frontier-parallel-20260921/UNIFORM/support-recovery/01-split-handle-c4-obstruction.md
+  - research/frontier-parallel-20260921/UNIFORM/support-recovery/verify.py
+
+- id: C_20260921_MARKED_RECOVERY_TREE_SUPPORT
+  status: AUTHOR-PROOF
+  statement: Marked support propagation extends from spiders to arbitrary rooted recovery trees under literal based recovery memberships, with explicit protected-core controls.
+  result: One protected root in a tree can be peeled completely; two protected centres leave the connecting core, and cycles leave their cyclic core. The theorem records exactly where support propagation succeeds and fails.
+  boundary: No polynomial pencil is proved to produce the required based memberships. An unbased incidence graph is insufficient. Independent review pending.
+  files:
+  - research/frontier-parallel-20260921/UNIFORM/support-recovery/02-marked-recovery-trees.md
+
+- id: C_20260921_DISCONNECTED_TEMPLATE_SPLIT
+  status: AUTHOR-PROOF
+  depends_on:
+  - C_20260921_PARITY_SPECTRAL_TEMPLATE_REDUCTION
+  - C_20260921_SPLIT_HANDLE_UNIFORM_C4_COCYCLE
+  - C_20260921_MARKED_RECOVERY_TREE_SUPPORT
+  statement: Under stronger literal full-Nielsen word inputs, non-A2 parity-spectral components are excluded by the even-valence block argument; if every component is A2, the exact split-handle C4 theorem excludes the resulting exact presentation.
+  result: This gives a conditional route through disconnected A_(2k)/E6/E8 template forests without separately assuming global connectedness.
+  boundary: The stronger word identities are not consequences of C/212's membership hypotheses. The geometric spectral bound, based word producer and exact presentation descent remain OPEN. This is not a universal nodal-pair classification.
+  files:
+  - research/frontier-parallel-20260921/UNIFORM/support-recovery/03-even-valence-and-disconnected-templates.md
+
+- id: C_20260921_DECORATED_NODE_TRANSPORT
+  status: AUTHOR-PROOF
+  statement: Under certified positive Hurwitz moves, actual retained labels transport together with their marked meridians and preserve the stated node-cover constraints.
+  boundary: This is a scoped marked-node transport lemma, not a universal complex-wiring producer or complete source marking theorem. Independent review pending.
+  files:
+  - research/frontier-parallel-20260921/UNIFORM/support-recovery/04-decorated-node-transport.md
+
 - id: C_20260921_COORDINATE_DISJOINT_UNION_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/242-luna-review-coordinate-disjoint-union.md
