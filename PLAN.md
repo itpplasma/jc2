@@ -182,6 +182,15 @@ certificates from the literal source-tube and fold-connector adapters, test
 the wrong-frame control, and must not infer universal H_A from the enumerated
 profiles.
 
+That audit now returns REPAIR with a scoped surviving consumer. The finite
+fold Artin identities, actual-tube fold meridian lemma and wrong-frame control
+pass. The packet's claim that every normalization-noncritical fibre is smooth
+on the plane curve is false at node values. Choosing arms in the full
+discriminant complement and invoking the reviewed compact marked
+vertical-to-normal-tube adapter repairs the stated W1/ZvK chain theorem.
+Transport across strata and universal FOLD-CLEAN-CHAIN existence remain OPEN;
+the finite profile list is not H_A coverage.
+
 ## 1. What one complete proof still needs
 
 | Head | Exact current target | Status |

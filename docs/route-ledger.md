@@ -5609,6 +5609,22 @@ filling. The next R1 producer must exploit the simultaneous embedding
 `E subset Y`, `X subset Y`, or repair exactly those two relative-topology
 bridges.
 
+## R1 fold-inclusive chain audit, 21 September 2026
+
+Fresh Luna audit of `R1-fold-inclusive/` independently passes the fold
+meridian lemma, 70 frozen Artin identities and the exact wrong-frame control.
+The first statement-level defect is that a fibre regular for the normalization
+projection need not be smooth on the plane curve: ordinary node values are
+the explicit counterexample. The scoped chain consumer survives after arms
+are chosen in the full discriminant complement and the reviewed compact
+marked vertical-to-normal-tube adapter is used.
+
+This does not produce those chains universally. The stratum-transport suffix
+remains author/conditional, and the finite GAP/free-group models cannot
+replace the actual connector adapter. Therefore folds can be absorbed once a
+legal chain is present, but universal H_A remains open at chain existence and
+same-carrier coverage.
+
 ## Route A different saturation and two-trace endpoint, 21 September 2026
 
 Fresh audit `research/route-A-20260921/review-CA-c4eafdcd/review.md` passes
