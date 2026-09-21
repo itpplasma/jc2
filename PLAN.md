@@ -66,8 +66,9 @@ candidate; it is not itself a same-frame producer or universal exclusion.
 
 User-requested author packet:
 `research/route-A-20260921/CA-663c97d4-astra/`.
-The two proofs and 538-check executed control suite are frozen in `handoff.md`;
-all new claims remain AUTHOR-PROOF pending fresh independent reconstruction.
+The two proofs and 538-check executed control suite are frozen in `handoff.md`,
+with fresh independent audit
+`research/route-A-20260921/review-CA-c4eafdcd/review.md`.
 The current C, H_B, union, ACQ and T123 owners retain their files and tasks.
 
 The packet identifies `J_i` with the pushforward divisorial different, but
@@ -82,12 +83,15 @@ supplies no new ramification inequality. Do not escalate k or relabel this
 saturated test as a new source obstruction. Other global A mechanisms are
 not refuted.
 
-**Next review:** reconstruct packet 01's retained-ideal/base-change argument
-and packet 02's Artin-trace pole calculation separately. The latter yields a
-smaller exact endpoint: for ONE missing prime of residue degree one and
-normal index a, regularity of `Tr(x^a)` and `Tr(y^a)` forces finiteness and all
-four inverse identities. That regularity is still OPEN. Its later one-cusp
-R1 equality application is not covered by the Sections 1--4 review above.
+The fresh audit independently passes packet 01's different dictionary and
+factorwise saturation theorem at the exact C/126 finite-normalization scope.
+It also passes packet 02's Artin trace formula, strict-dominant-pole theorem
+and conditional two-trace endpoint after repairing the residue-degree control:
+over `C(s)` use `alpha^2=s`, not the spurious constant extension by `sqrt(2)`.
+Thus for ONE missing prime of residue degree one and normal index `a`,
+regularity of `Tr(x^a)` and `Tr(y^a)` forces finiteness and all four inverse
+identities. That regularity is still OPEN. The one-cusp R1 application remains
+conditional on the unreviewed suffix of its source-equality packet.
 
 **Next discovery after that review:** prove this two-trace regularity from
 whole-plane polynomiality using an identity not implied by the saturated
@@ -96,6 +100,15 @@ all residue degrees and competing polar factors in any broader extension.
 The C0 trace-zero closed-lift/multiplicative-trace-image boundary is unchanged.
 `handoff.md` supplies proposed graph/route-ledger entries, not a second graph;
 no existing reviewed status or unrestricted terminal verdict is promoted.
+
+**Active Codex handoff:** Astra owns one bounded attempt at the displayed
+one-prime residue-one two-trace regularity implication, using the actual
+polynomial Keller source and the reviewed saturation/shear controls. It must
+either prove a genuinely source-global identity or return an exact hostile
+control; it may not assume trace regularity or reopen the saturated all-k
+test. Fresh Luna reviews separately own the ready author packets
+`R1-no-fixed-sheet/` and `source-equality-04b870fa-astra/global-line-reduction.md`.
+These reviews do not duplicate Fable's still-active ACQ repair.
 
 ## 1. What one complete proof still needs
 
@@ -268,14 +281,22 @@ universal special-infinity head.
 **Unions.** Preserve `UNION-CORE/contact-transport-b6921e3d-astra/` and its independent relative-collar, branch-cover gluing, retained phantom-cycle and infinity-properness review. Its frozen finite checks do not certify those bridges. Preserve `UNION-CORE/radial-corridor-a6faf3ea-astra/`: the new fixed-ray argument includes coprime odd `k`, especially all `k=1` and the two-cubic control, but is AUTHOR-PROOF. Review literal stars/stems, endpoint shrinking, full-divisor surjection and the same-source ledger. Arbitrary overlapping clusters, intrinsic multibranch points and cycles remain outside these scoped conclusions.
 
 Luna review `UNION-CORE/review-ordered-multicore-663c97d4/` passed the
-original ordered tied-infinity proof, but the subsequent author addendum
-found an omitted event: outer-component nodes can occur at the same base
-value as a central component collapse. The reviewed theorem remains valid
-when these event values are distinct. The author has inserted a disjoint-disk
-simultaneous-event repair in `review-addendum.md`; the claimed full uniform
-nonnegative-centre scope is demoted to OPEN until a focused fresh review of
-that changed proof. The C/287--288 source composition and all previously
-reviewed relative node/collapse rules remain valid conditionally.
+original ordered tied-infinity proof, and focused audit
+`UNION-CORE/review-ordered-addendum-f08caaf8/` validates the later repair for
+simultaneous outer-node/central-collapse events. Disjoint supported disks,
+common stems, actual node relations and the central local-group correction
+restore the full stated scope: distinct nonnegative real centres in the
+displayed family, including coincident event values. C/287--288 then excludes
+that complete actual-source divisor for every `mu>1`. Arbitrary complex
+centres and universal union coverage remain OPEN.
+
+The same focused audit separately passes `source-capacity.md`. If nonnegative
+weights satisfy `sum_y lambda_y b_(y,i)>=1+I_i` in every component column and
+`L=sum lambda_y<=1`, then `(1-L)mu<=1-I`; hence `I>=2` is impossible, as is
+`I=1,L<1`. For the displayed nonzero distinct complex-centre family this
+excludes `k>=2, hk<=r` and `k=1, r>=h+1`. The residual ranges `k>=2,hk>r`,
+`k=1,r<=h`, zero centres and arbitrary divisors remain OPEN; the certificate
+is a source consumer, not a universal based-core producer.
 
 **Coverage and independent review.** Fable's `research/final-assembly-20260921/` retains the complete-divisor coverage tree, multibranch consumer, conditional assembly and source-interface duties. Preserve the fresh reconstruction of `C/one-fibre-source-saturation-unions-20260921.md` and the cross-lane Fable single-cap task in `research/frontier-parallel-20260921/T123-crosslane-fable-20260921/`. The exact predecessor PLAN records frozen blobs and historical handoffs; use current reviews when they supersede an old header.
 
