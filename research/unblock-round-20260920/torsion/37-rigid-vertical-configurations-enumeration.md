@@ -63,3 +63,18 @@ Both new configurations lie in the maximal-cusp family `q' = b p'` (every critic
 ## 9. (3,8): cusp + A_8 + two nodes has the B_4 fingerprint
 
 `rigid_members_r3s11.log`, `fp_38_b4.g` (`fp_38_b4.log`): the rigid `(3,8)` configuration with one cusp and one `A_8` (`K = (1,4)` or `(4,1)`, Tjurina 12 = 2 + 8 + 2 nodes) has subgroup classes per index `<= 7` equal to `[1, 1, 2, 5, 2, 12, 7]` and quotient counts `S_3:1, A_4:1, S_4:3, A_5:1, SL(2,3):2, S_5:0, PSL(2,7):1`, identical to `B_4` in every entry. So the maximal-cusp series produces, besides the new `(3,5)` and `(3,7)` groups, a `(3,8)` curve whose group is (by fingerprint) the braid group `B_4`, although it is not a graph dual and not a shear of one (degrees forbid it). The `A_4 + A_6` `(3,8)` members (`K = (2,3), (3,2)`) and the vertical-tangent + `A_10` members have no subgroups of index `<= 6` beyond `Z`'s; Knuth-Bendix decisions are running (`kb_decide_38.log`). The `(3,10)` and `(3,11)` members are being computed.
+
+## 10. Status table of the rigid vertical enumeration (as of this commit)
+
+| type | rigid configuration | group status |
+|---|---|---|
+| (3,4) | (3,4)-branch; two cusps; A_4 + node | T(3,4); B_4; Z |
+| (3,5) | (3,5)-branch; A_6 + node; cusp + A_4 + node | T(3,5); Z; **nonabelian (new)** |
+| (3,7) | (3,7)-branch; A_8 + node; cusp + A_6; A_4 + A_4 | T(3,7); Z (KB); Z (KB); **nonabelian (new)** |
+| (3,8) | (3,8)-branch; vertical tangent + A_10; cusp + A_8; A_4 + A_6 | T(3,8); Z (KB, one of two orientations); **B_4 fingerprint**; undecided (index <= 6 only) |
+| (3,10) | five maximal-cusp sub-strata (K = (1,5) ... (5,1)) | undecided at index <= 6 (index <= 8 running, `idx8_r3.log`) |
+| (3,11) | four sub-strata (K = (2,5) ... (5,2)) | undecided at index <= 6 (index <= 8 running) |
+| (4,5) | (4,5)-branch; three cusps; all other rigid ones | T(4,5); B_5; Z |
+| (4,7) | 25 rigid configurations | 9 proved Z (one generator); 16 undecided at index <= 6, KB running (`kb_decide_47.log`) |
+
+Proof status of the decisions: "Z (KB)" is a proof (confluent rewriting system, commutators trivial); "one generator" is a proof (Tietze); "nonabelian" is a proof when witnessed by a subgroup count exceeding `Z`'s or by nonabelian quotients; fingerprint identifications (`B_4`) are evidence only. Every rigid configuration in range now has an exported marked presentation `G_rigid_<r>_<s>_<mults>_<K>_full.g`.
