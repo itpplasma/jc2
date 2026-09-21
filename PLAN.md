@@ -6,28 +6,33 @@ every Keller pair, or give an exact characteristic-zero polynomial
 counterexample. This file is the live task queue; evidence status lives in
 `docs/proof-graph.yaml` and `docs/route-ledger.md`.
 
-## API research handoff: frozen Gate-0 review and immersed-source extension
+## API research handoff: frozen reviews and immersed-source extension
 
-Active session (21 September 2026), based on `52bdceab25718421140c63efaeb73454f3566d82`.
-The API coordinator claims only these bounded scopes; existing Codex/Fable/T123
-discovery assignments remain unchanged.
+Active session (21 September 2026), synchronized through `764c0547a17d348bcf9fb033f3eb920767d6763e`.
+Existing Codex/Fable/T123 discovery assignments remain unchanged.
 
-- Fresh Luna Max reviewer A: reconstruct the frozen all-coprime
-  `canonical-parallel-slice-rigidity-20260921.md` proof and its necessary
-  member-transfer dependencies. Return scratch evidence; do not edit the
-  candidate or promote statuses.
-- Fresh Luna Max reviewer B: reconstruct the frozen root-unity
+- Fresh Luna Max reviewer A is reconstructing frozen all-coprime
+  `canonical-parallel-slice-rigidity-20260921.md`, including member transfer.
+- Fresh Luna Max reviewer B is reconstructing frozen
   `rootunity-zvk-20260921/02-certified-marked-generation-and-source.md`,
-  exact certificate scripts, based conventions and source consumer.
-  Return scratch evidence; no candidate edits or self-promotion.
-- API coordinator: investigate whether C/287 section 5, after the explicit
-  C/289 local normalization repair, yields a further source obstruction for
-  immersed targets. New evidence uses the unique prefix
-  `immersed-source-extension-20260921`; this does not claim the running
-  infinity-protected, same-tube, root-unity authoring, or T123 files.
+  exact certificate scripts, based conventions and source composition.
+- The API coordinator has written
+  `research/frontier-global-20260920/C/immersed-source-extension-20260921.md`.
+  It explicitly supplies C/289's local cyclic-extension repair and the
+  pointwise orbit partition. It also derives a torsion-canonical-class
+  obstruction from reviewed R30/168, including the global complete-
+  intersection exclusion and an exact smooth-surface/open-A2 control.
+  This is AUTHOR-PROOF, with a third fresh Luna Max review running.
+  The class-group result itself is reused, not rebranded as new.
+- No claim that smooth normalization alone forces JC2, no proof that an
+  arbitrary normalizer has torsion canonical class, and no promotion of
+  any universal producer. The original three primary producers stay OPEN.
 
-Before integration refresh main and compare frozen dependencies. These are
-assignments, not proof-status changes. Full JC2 remains OPEN.
+Reviewers return scratch evidence and do not edit candidates or authoritative
+state. The API coordinator's new evidence retains the unique prefix
+`immersed-source-extension-20260921`. Before integration refresh main,
+compare frozen dependencies, and reconcile reviews rather than duplicating
+the running infinity-protected, same-tube, root-unity authoring, or T123 files.
 
 ## Priority
 

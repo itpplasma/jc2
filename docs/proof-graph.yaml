@@ -35,6 +35,34 @@ metadata:
   - AGENTS.md
 
 nodes:
+- id: C_20260921_IMMERSED_SOURCE_EXTENSION
+  status: AUTHOR-PROOF
+  review: pending
+  depends_on:
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET
+  - R30_Y2_ZM_BOUNDARY_CLASS_GROUP
+  statement: >-
+    An explicit local cyclic-normalization lemma repairs C/287 section 5:
+    missing primes over immersed components are smooth affine lines of
+    residue degree one; if all components are immersed the finite
+    normalization is smooth and every local source-Euler defect is zero.
+    Separately, torsion canonical class of the actual finite normalization
+    forces original degree one and all four inverse identities.
+  result: >-
+    The source-normalizer class group and canonical relation are reused from
+    reviewed R30/168. The torsion-class consumer excludes normal global
+    affine complete-intersection normalizers. An explicit Danielewski
+    control shows that smoothness plus a disjoint affine-line complement
+    of an open A2 is not itself a contradiction.
+  boundary: >-
+    Pending fresh independent review. No claim that an arbitrary finite
+    normalizer has torsion canonical class; no local-core producer,
+    universal immersed-target exclusion, or unrestricted JC2 result.
+  files:
+  - research/frontier-global-20260920/C/immersed-source-extension-20260921.md
+
 - id: C_20260921_GEOMETRY_SCOPE_CONTROLS
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/118-luna-review-union-diagonal.md

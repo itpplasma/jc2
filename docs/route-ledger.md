@@ -5287,3 +5287,16 @@ Do not revive old fixed-b every-member Lemma-S claims, product-group
 assertions, arbitrary missing-filling slopes, local E6=B4 identifications, or
 mixed-kernel-triviality goals. Their exact failures/scope repairs remain
 recorded in C/99, C/119--125, C/129--139 and C/186--187.
+
+## 21 September 2026: immersed-source normalization repair (author checkpoint)
+
+C/immersed-source-extension-20260921.md supplies the explicit local
+cyclic-cover/normalization lemma requested by C/289 and the local orbit
+partition missing from C/287 section 5. Fresh independent review is pending.
+It reuses R30/168 to exclude torsion-canonical-class normalizers, including
+normal global affine complete intersections. This is a conditional consumer,
+not a proof that actual arbitrary normalizers meet its extra hypothesis.
+The explicit surfaces ab=product(z-c_i) show that a smooth affine surface
+may contain open A2 with a disjoint affine-line boundary. Smoothness and
+that boundary alone must not be used as an exclusion. The three primary
+source-generation obligations remain OPEN.
