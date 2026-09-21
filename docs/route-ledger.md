@@ -5851,3 +5851,15 @@ whole-plane polynomial source: `P=x^(-a)` has a pole at the retained line
 `x=0`, and localization supplies the `dlog(x)` correction that cancels the
 class. Route A must therefore exploit extension across retained divisors;
 weighted defect moments alone are saturated.
+
+The subsequent retained-extension test also passes, but negatively. The
+connecting morphism sends the polar trace form with residue `-dU/U` to the
+nonzero trace-kernel top class; absence of a global logarithmic primitive is
+the obstruction, not a reason for it to vanish. In the all-`a` whole-plane
+control, the source top form is globally regular with retained zero divisor
+`(a-1){x=0}`, has no global regular primitive, and its total trace includes
+the retained sheet. Its target-coframe coefficients develop poles exactly on
+the disjoint retained critical `C*` where the non-Keller Jacobian vanishes.
+Thus whole-plane extension alone is saturated. The remaining Route-A input
+must be global etaleness/no interior critical divisor and the resulting
+coframe regularity.

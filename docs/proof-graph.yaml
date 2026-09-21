@@ -291,6 +291,37 @@ nodes:
   - research/route-A-20260921/WM-75bb5782-astra/review-independent-20260921-75bb5782/review.md
   - research/route-A-20260921/WM-75bb5782-astra/review-independent-20260921-75bb5782/independent_oracle.py
 
+- id: A_20260921_RETAINED_EXTENSION_CONNECTING_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/route-A-20260921/RE-550ac6f1-astra/review-re-20260921-550ac6f1/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260921_WEIGHTED_JACOBIAN_COLLAR_BOUNDARY
+  - A_20260921_WHOLE_PLANE_TRACE_COUNTERCONTROL
+  statement: >-
+    Test whether whole-plane extension across retained source divisors removes
+    the logarithmic correction and therefore forces the centered-power
+    trace-kernel class to vanish.
+  result: >-
+    Independent review verifies the opposite connecting direction: the polar
+    trace form with residue -dU/U maps to the nonzero trace-kernel top class,
+    so absence of a global logarithmic primitive preserves the obstruction.
+    In the all-a whole-plane control, the regular source top form has retained
+    zero divisor (a-1){x=0}, no global regular primitive, and total trace
+    -dU/U including the retained sheet.
+  boundary: >-
+    Hostile non-Keller control only. Its Jacobian vanishes on a disjoint
+    retained C* critical divisor, exactly where the target-coframe
+    coefficients have poles. It proves neither trace regularity nor target
+    descent. The live producer must use global etaleness/no interior critical
+    divisor, not extension or connecting-map orientation alone.
+  files:
+  - research/route-A-20260921/RE-550ac6f1-astra/01-retained-extension-and-connecting-class.md
+  - research/route-A-20260921/RE-550ac6f1-astra/check_retained_extension.py
+  - research/route-A-20260921/RE-550ac6f1-astra/handoff.md
+  - research/route-A-20260921/RE-550ac6f1-astra/review-re-20260921-550ac6f1/review.md
+  - research/route-A-20260921/RE-550ac6f1-astra/review-re-20260921-550ac6f1/independent_oracle.py
+
 - id: A_20260921_SINGLE_MISSING_TRACE_REGULARITY
   status: OPEN
   review: pending
@@ -303,6 +334,7 @@ nodes:
   - A_20260921_SOURCE_FORCING_SCOPED_RESTRICTIONS
   - A_20260921_HAMILTONIAN_TRACE_AVERAGE_CONTROL
   - A_20260921_WEIGHTED_JACOBIAN_COLLAR_BOUNDARY
+  - A_20260921_RETAINED_EXTENSION_CONNECTING_CONTROL
   statement: >-
     On a whole-plane polynomial Keller source with globally one missing prime
     of residue degree one and normal index a, prove regularity at the nonproper
@@ -326,7 +358,10 @@ nodes:
     local nilpotence. The weighted-collar theorem then shows that the natural
     pointwise-Jacobian weighted identities reach the codifferent threshold but
     reproduce the nonzero class. A valid proof must use whole-plane extension
-    across retained divisors, not the weighted identities alone.
+    across retained divisors, not the weighted identities alone. The retained-
+    extension control then shows extension itself preserves the connecting
+    obstruction; the remaining Keller-specific input is global etaleness and
+    regularity of the target coframe across every retained divisor.
   files:
   - research/route-A-20260921/CA-663c97d4-astra/02-two-traces-and-pole-order.md
   - research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md

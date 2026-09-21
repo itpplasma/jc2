@@ -110,6 +110,12 @@ nonzero logarithmic class with coefficient `kappa*f*c_m`. A localized
 constant-Jacobian control satisfies all weighted defect-moment identities but
 fails whole-plane extension at a retained line. The useful new target is thus
 global extension across retained source divisors, not a denser moment family.
+The reviewed retained-extension control then corrects that target: absence of
+a global logarithmic primitive preserves the nonzero connecting class. In the
+closest whole-plane polynomial model, the only remaining failure is the
+retained interior critical divisor, exactly where coframe coefficients have
+poles. Route A must now use global etaleness to control that coframe; extension
+by itself is not enough.
 
 ### BP22-10. Mark the cap before using its slope
 

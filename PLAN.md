@@ -238,6 +238,18 @@ available. Retire weighted defect moments alone; the next positive Route-A
 target is a global extension/regularity theorem across every retained source
 divisor.
 
+The retained-extension bridge has now been tested and independently passed as
+a negative control. Absence of a global logarithmic correction does not kill
+the collar class: the connecting morphism sends the polar trace form to the
+nonzero trace-kernel top class. In the all-`a` whole-plane family
+`F=(y,x^(a+1)y+x)`, the relevant source form is regular (with retained zero
+divisor), has no global regular primitive, and its total trace including the
+retained sheet is `-dU/U`. The coframe coefficients fail exactly along the
+retained interior critical `C*`, where the non-Keller Jacobian vanishes.
+Therefore polynomial extension alone is also retired; the live Route-A
+producer must use global etaleness/no interior critical divisor to force
+coframe regularity or eliminate the connecting class.
+
 With the two geometry audits complete, a fresh Luna review slot owns the
 bounded `R1-fold-inclusive/` packet. It must separate exact finite word/GAP
 certificates from the literal source-tube and fold-connector adapters, test
