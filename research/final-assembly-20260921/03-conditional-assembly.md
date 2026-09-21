@@ -394,3 +394,25 @@ No universal residual has closed; every head still needs its producer.
   `g` with `H_P(g) = -div V_0`), i.e. exactly the Route-A obstruction class
   (Q3); Theorem E confines its support to the `Q`-bounded region. No
   `P`-only invariant can finish (Proposition D).
+
+## 14. Addendum 7 (21 September, after 9f99e9d2): Stein-trace closure and its extension targets
+
+* Reviewed at scope (Codex, `R1-TUBE/rank-zero-source-ee44446a-astra/`,
+  node `C_20260921_R1_SMOOTH_ONE_PRIME_STEIN_TRACE_EXCLUSION`): under
+  H1--H2 (complete irreducible coprime `C`, `Y` smooth, one reduced missing
+  `M ≅ A^1` of residue degree one, the actual marked cap) the compact core of
+  the Stein surface `Y` with the disk `M` capped is the `(1-AB)`-trace of
+  `T(A,-B)` with Chern evaluation `2AB-A-B-2`, violating the Stein-trace
+  `tau` inequality. This closes the smooth one-prime coprime R1 sector
+  (leaves I.1.d rigid/no-fixed-sheet for one prime with `Y` smooth) and is
+  the first mechanism that consumes the affineness of `Y` globally.
+* Coverage effect: H_A now reduces to (i) several missing primes, (ii)
+  residue degree `>1`, (iii) singular `Y` (cyclic quotient point), (iv) the
+  fold/no-fold generation questions only where (i)--(iii) apply. The
+  torsion-workers' family closures inside the smooth one-prime coprime
+  sector are superseded as dependencies (retained as controls).
+* Extension in progress (Fable lane, `SI-stein-trace/`): the same argument
+  at special infinity (`(m'r, m's)`, iterated-torus-knot end, cable `tau`),
+  which would close the one-prime smooth part of H_B uniformly. Natural next
+  extensions: several primes (a link trace; each `M_j` a 2-handle) and the
+  cyclic-quotient case (orbifold/rational blow-down end).
