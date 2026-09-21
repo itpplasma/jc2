@@ -31,3 +31,6 @@ if which == "two_dual45":  # two (4,5) dual-of-graph curves through O: P1 = x^5 
 if which == "dual34_vtranslate":   run(which, D34 * impl(p34, q34 + 5))   # a (3,4) dual-of-graph and its vertical translate v -> v + 5: 8 transverse mutual nodes (C/93 class); v -> v + 3 instead gives a triple point (vtrans_sing.sage)
 if which == "dual34_vtranslate_triple": run(which, D34 * impl(p34, q34 + 3))   # non-generic translate: the translate's node lies on the first curve (ordinary triple point, total length 19)
 if which == "dual34_vtranslate2":  run(which, D34 * impl(p34, q34 + 5) * impl(p34, q34 - 7))   # three vertical translates
+if which == "two_dual34_generic":  # two (3,4) graph duals with deg(P_1 - P_2) = 3: the maximal 8 + 3 = 11 finite mutual intersections (note 32)
+    P1 = xi^4/4 - 3*xi^2/2; P2 = xi^4/4 + xi^3 - xi
+    run(which, impl(P1.derivative(), xi*P1.derivative() - P1) * impl(P2.derivative(), xi*P2.derivative() - P2))
