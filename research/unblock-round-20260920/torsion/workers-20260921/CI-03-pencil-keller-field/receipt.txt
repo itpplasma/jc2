@@ -1,0 +1,62 @@
+# CI-03 worker receipt, 21 September 2026 (Fable/Claude). Commands run from repo root; scratch dir /mnt/storage/claude-scratch/jc2/ci03
+HEAD: 5e1c0e50ea10772e41d52c1fd497a93292d93a7b
+date: 2026-09-21T19:04:13Z
+sage: SageMath version 10.9, Release Date: 2026-05-04
+python3: Python 3.14.7 sympy: 1.14.0
+
+$ sha256sum research/unblock-round-20260920/torsion/workers-20260921/CI-03-pencil-keller-field/fibre_identity_check.sage research/unblock-round-20260920/torsion/workers-20260921/CI-03-pencil-keller-field/pencil_bookkeeping.py
+db2577119f1b56a880f381eaab2403adeab68975c7fbf58e94f802be7ee63240  research/unblock-round-20260920/torsion/workers-20260921/CI-03-pencil-keller-field/fibre_identity_check.sage
+b1f014d6f5fab8ec5c7edb862bacac63bd98a38b26d6fc78e61f4bb0fa615930  research/unblock-round-20260920/torsion/workers-20260921/CI-03-pencil-keller-field/pencil_bookkeeping.py
+
+$ (cd /mnt/storage/claude-scratch/jc2/ci03 && timeout 480 sage research/unblock-round-20260920/torsion/workers-20260921/CI-03-pencil-keller-field/fibre_identity_check.sage 2>&1 | grep -v '^See https')
+== AUT: (x+(y+x^2)^3, y+x^2), Keller kappa=1 | Jac = 1 | mu = 1 [1, 1, 1]
+  c=0 comp x^2 + y (mult 1): g=0 p=1 chi=1 | proper(a,orddP)=[(1, -2)] nonproper(b,orddP)=[] Rfin=0 | degP=1 | rhs=1 PASS
+  c=0: chi(G_c reduced)=1, sum deg P|comp = 1 (mu=1)
+  c=1 comp x^2 + y - 1 (mult 1): g=0 p=1 chi=1 | proper(a,orddP)=[(1, -2)] nonproper(b,orddP)=[] Rfin=0 | degP=1 | rhs=1 PASS
+  c=1: chi(G_c reduced)=1, sum deg P|comp = 1 (mu=1)
+== W_2 = (y, x^3 y + x), whole-plane non-Keller | Jac = -3*x^2*y - 1 | mu = 3 [3, 3, 3]
+  c=1 comp x^3*y + x - 1 (mult 1): g=0 p=2 chi=0 | proper(a,orddP)=[(3, -4)] nonproper(b,orddP)=[(2, 1)] Rfin=1 | degP=3 | rhs=0 PASS
+  c=1: chi(G_c reduced)=0, sum deg P|comp = 3 (mu=3)
+  c=0 comp x (mult 1): g=0 p=1 chi=1 | proper(a,orddP)=[(1, -2)] nonproper(b,orddP)=[] Rfin=0 | degP=1 | rhs=1 PASS
+  c=0 comp x^2*y + 1 (mult 1): g=0 p=2 chi=0 | proper(a,orddP)=[(2, -3)] nonproper(b,orddP)=[(2, 1)] Rfin=0 | degP=2 | rhs=0 PASS
+  c=0: chi(G_c reduced)=1, sum deg P|comp = 3 (mu=3)
+== W_3 = (y, x^4 y + x), whole-plane non-Keller | Jac = -4*x^3*y - 1 | mu = 4 [4, 4, 4]
+  c=1 comp x^4*y + x - 1 (mult 1): g=0 p=2 chi=0 | proper(a,orddP)=[(4, -5)] nonproper(b,orddP)=[(3, 2)] Rfin=1 | degP=4 | rhs=0 PASS
+  c=1: chi(G_c reduced)=0, sum deg P|comp = 4 (mu=4)
+  c=0 comp x (mult 1): g=0 p=1 chi=1 | proper(a,orddP)=[(1, -2)] nonproper(b,orddP)=[] Rfin=0 | degP=1 | rhs=1 PASS
+  c=0 comp x^3*y + 1 (mult 1): g=0 p=2 chi=0 | proper(a,orddP)=[(3, -4)] nonproper(b,orddP)=[(3, 2)] Rfin=0 | degP=3 | rhs=0 PASS
+  c=0: chi(G_c reduced)=1, sum deg P|comp = 4 (mu=4)
+== F_2 = (g^2+y, g^3), g=x^3y+x (R1-embedding C.2) [base Q(w), w^3=1] | Jac = -9*x^8*y^3 - 21*x^6*y^2 - 15*x^4*y - 3*x^2 | mu = 9 [9, 9, 9]
+  c=1 comp x^3*y + x - 1 (mult 1): g=0 p=2 chi=0 | proper(a,orddP)=[(3, -4)] nonproper(b,orddP)=[(2, 1)] Rfin=1 | degP=3 | rhs=0 PASS
+  c=1 comp x^3*y + x + (-w) (mult 1): g=0 p=2 chi=0 | proper(a,orddP)=[(3, -4)] nonproper(b,orddP)=[(2, 1)] Rfin=1 | degP=3 | rhs=0 PASS
+  c=1 comp x^3*y + x + (w + 1) (mult 1): g=0 p=2 chi=0 | proper(a,orddP)=[(3, -4)] nonproper(b,orddP)=[(2, 1)] Rfin=1 | degP=3 | rhs=0 PASS
+  c=1: chi(G_c reduced)=0, sum deg P|comp = 9 (mu=9)
+  c=0 comp x (mult 3): g=0 p=1 chi=1 | proper(a,orddP)=[(1, -2)] nonproper(b,orddP)=[] Rfin=0 | degP=1 | rhs=1 PASS
+  c=0 comp x^2*y + 1 (mult 3): g=0 p=2 chi=0 | proper(a,orddP)=[(2, -3)] nonproper(b,orddP)=[(2, 1)] Rfin=0 | degP=2 | rhs=0 PASS
+  c=0: chi(G_c reduced)=1, sum deg P|comp = 3 (mu=9)
+== L_2 = (x^2, xy) localized etale on C*xC | Jac = 2*x^2 | mu = 2 [2, 2, 2]
+  c=1 comp x*y - 1 (mult 1): g=0 p=2 chi=0 | proper(a,orddP)=[(2, -3)] nonproper(b,orddP)=[(2, 1)] Rfin=0 | degP=2 | rhs=0 PASS
+  c=1: chi(G_c reduced)=0, sum deg P|comp = 2 (mu=2)
+== L_3 = (x^3, xy) localized etale on C*xC | Jac = 3*x^3 | mu = 3 [3, 3, 3]
+  c=1 comp x*y - 1 (mult 1): g=0 p=2 chi=0 | proper(a,orddP)=[(3, -4)] nonproper(b,orddP)=[(3, 2)] Rfin=0 | degP=3 | rhs=0 PASS
+  c=1: chi(G_c reduced)=0, sum deg P|comp = 3 (mu=3)
+== GEN1: (x, y^2-x^3-x) elliptic fibre | Jac = 2*y | mu = 2 [2, 2, 2]
+  c=0 comp -x^3 + y^2 - x (mult 1): g=1 p=1 chi=-1 | proper(a,orddP)=[(2, -3)] nonproper(b,orddP)=[] Rfin=3 | degP=2 | rhs=-1 PASS
+  c=0: chi(G_c reduced)=-1, sum deg P|comp = 2 (mu=2)
+== TWO-NONPROP: (x, xy(x-1)) | Jac = x^2 - x | mu = 1 [1, 1, 1]
+  c=1 comp x^2*y - x*y - 1 (mult 1): g=0 p=3 chi=-1 | proper(a,orddP)=[(1, -2)] nonproper(b,orddP)=[(1, 0), (1, 0)] Rfin=0 | degP=1 | rhs=-1 PASS
+  c=1: chi(G_c reduced)=-1, sum deg P|comp = 1 (mu=1)
+== B2-NONPROP: (y^2(x-1)^2, xy(x-1)) | Jac = -2*x^3*y^2 + 6*x^2*y^2 - 6*x*y^2 + 2*y^2 | mu = 2 [2, 2, 2]
+  c=1 comp x^2*y - x*y - 1 (mult 1): g=0 p=3 chi=-1 | proper(a,orddP)=[(2, -3)] nonproper(b,orddP)=[(2, 1), (1, 0)] Rfin=0 | degP=2 | rhs=-1 PASS
+  c=1: chi(G_c reduced)=-1, sum deg P|comp = 2 (mu=2)
+ALL_FIBRE_IDENTITIES_PASS
+exit=0
+
+$ timeout 300 python3 research/unblock-round-20260920/torsion/workers-20260921/CI-03-pencil-keller-field/pencil_bookkeeping.py
+('L_2=(x^2,xy) on C*xC', 2, [2, 2, 2], [0, 0, 0], 0, 2, 0, 0, True)
+('W_2=(y,x^3y+x) on C^2 minus fold', 3, [3, 3, 3], [1, 1, 1], (2, 1), (2, 2), 1, 1, True)
+('L_3=(x^3,xy) on C*xC', 3, [3, 3, 3], [0, 0, 0], 0, 3, 0, 0, True)
+('W_3=(y,x^4y+x) on C^2 minus fold', 4, [4, 4, 4], [1, 1, 1], (3, 2), (3, 2), 1, 1, True)
+MUTATION: Keller identity (chi(X)=1) on L_a would read mu-1 = l_1*chi(D): [('L_2', (1, 2)), ('L_3', (2, 3))] -> fails (a-1 != a); general-X form holds above.
+ALL_STRATIFIED_CHECKS_PASS
+exit=0
