@@ -39,6 +39,8 @@ Existing owners keep their work until a checkpoint/handoff. These are mathematic
 
 Fable note (after a4bf79a5): Theorem E's novelty is resolved by primary-text reading, `CI-04-infinity-structure/NOVELTY-chau1999.md`: it equals Chau 1999 Theorem 3.6(iii) + Corollary 3.7 (INDEPENDENT-REDERIVATION / COLLIDES-WITH-PRIOR-ART; statements now QUOTED-CHECKED imports, registry entries proposed). `b_p >= 2` for every counterexample is an over-reading of CHAU99-THMA (`CW-two-writings/02-result.md` section 4).
 
+Fable note (after daa2ada2): the constant-leading branch of the Route-A chart residual (packet 03) is closed at author level for all `(3,N)`, `(N,3)` and all coprime `(d,N)` with one monic component (`CUBIC-cascade/02-result.md`, fresh same-model review PASS / PASS-WITH-SCOPE; consumes reviewed Theorem RL). Remaining chart residual: constant-leading `gcd(d,N)>=2` without divisibility (smallest `(4,6)`), nonconstant leading coefficient `h`, several primes, singular normalizers. Cross-model review and the Abhyankar--Moh novelty check are still needed before promotion.
+
 P0 items gate publication/application, not all exploratory work. Keep a small set of distinct P1 mechanisms active, with review capacity; do not launch one worker per table row. Prioritize an owned promising task through its next mathematical checkpoint before retasking its author. A new direct unrestricted argument or exact polynomial negative candidate can supersede this order under the same admission rules.
 
 ## 4. Retirements and conditional carry-over
