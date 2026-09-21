@@ -1,0 +1,15 @@
+coefficients of Z^k in J (k=4..0):
+4 -4*Derivative(f(u), u) + 3*Derivative(p(u), u)
+3 -3*gamma*Derivative(f(u), u) - 4*Derivative(g(u), u) + 3*Derivative(q(u), u)
+2 -3*gamma*Derivative(g(u), u) + f(u)*Derivative(p(u), u) - 2*p(u)*Derivative(f(u), u) + 3*Derivative(r(u), u)
+1 f(u)*Derivative(q(u), u) - 2*p(u)*Derivative(g(u), u) - q(u)*Derivative(f(u), u)
+0 f(u)*Derivative(r(u), u) - q(u)*Derivative(g(u), u)
+after substitution, coefficients Z^4..Z^0:
+4 0
+3 0
+2 0
+1 -2*kappa*Derivative(g(u), u)/3 - mu*Derivative(f(u), u)/3 - 4*f(u)*Derivative(g(u), u)/3 - 4*g(u)*Derivative(f(u), u)/3
+0 2*kappa*f(u)*Derivative(f(u), u)/9 - mu*Derivative(g(u), u)/3 + 4*f(u)**2*Derivative(f(u), u)/9 - 4*g(u)*Derivative(g(u), u)/3
+Z^1 coeff minus derivative claim: -5*kappa*Derivative(g(u), u)/3 - 5*mu*Derivative(f(u), u)/6 - 10*f(u)*Derivative(g(u), u)/3 - 10*g(u)*Derivative(f(u), u)/3
+J_{Z,u} for the nonconstant-f family: 2*s*sp*(kappa + 2*s)/9
+resultant degree in s: 6  leading coefficient: 2/729
