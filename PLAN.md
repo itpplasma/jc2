@@ -478,6 +478,13 @@ generic infinity (C/145--146).
    irreducible Keller divisor with nonabelian complement must satisfy the
    uniform floor `2*delta_bad>=s-1`. This does not classify high-delta rigid
    profiles, noncoprime/special infinity, or nonlinear joint strata.
+   The stronger canonical dichotomy in `conductor-certificate-dichotomy-
+   20260921.md`, independently reviewed in C/269, applies when the projection
+   monodromy is primitive and transitive on unordered triples. In that scope
+   every nonrigid conductor space has a certificate and cyclic complement,
+   while every survivor is R1 and satisfies
+   `delta_bad>=s-1-floor((s-1)/r)`. This remains conditional on the stated
+   monodromy class; the decomposable quartic control blocks dropping it.
    C/267 independently passes the new one-fibre source obstruction: no
    finite projection fibre of a complete irreducible A1-normalized Keller
    divisor can collapse to one target point. Therefore every nonconstant

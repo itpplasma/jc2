@@ -707,6 +707,20 @@ nodes:
   - research/frontier-global-20260920/C/265-luna-review-conductor-local-profile.md
   - research/frontier-global-20260920/C/266-luna-review-conductor-member-composition.md
 
+- id: C_20260921_CANONICAL_CONDUCTOR_DICHOTOMY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/269-luna-review-conductor-certificate-dichotomy.md
+  depends_on:
+  - C_20260921_CANONICAL_CONDUCTOR_R2_COLLAPSE
+  - C_20260921_CONDUCTOR_DELTA_SOURCE_FLOOR
+  - C_20260921_NONORDINARY_FIXED_PROFILE_MEMBER_ADAPTER
+  statement: For normalization degree r>=3 with primitive projection monodromy transitive on unordered triples, the canonical conductor space has a certificate exactly when it is nonrigid; a complete nonabelian Keller survivor is R1 and satisfies delta_bad>=s-1-floor((s-1)/r).
+  result: Generic pair failure contradicts primitivity; generic triple-rank failure and unordered-triple transitivity force K-rank at most two, which the canonical local-algebra theorem collapses to R1. Conductor codimension then gives the sharp numerical floor, and a certificate makes the reviewed member complement cyclic.
+  boundary: Primitive unordered-triple-homogeneous monodromy, r>=3, canonical conductor family and reviewed fixed-profile member transfer. The decomposable quartic control shows primitivity cannot be removed. No classification of high-delta R1 profiles, noncoprime infinity, or all polynomial monodromy groups.
+  files:
+  - research/frontier-global-20260920/C/conductor-certificate-dichotomy-20260921.md
+  - research/frontier-global-20260920/C/269-luna-review-conductor-certificate-dichotomy.md
+
 - id: C_20260921_ONE_FIBRE_R2_SOURCE_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/267-luna-review-one-fibre-r2-source-exclusion.md
