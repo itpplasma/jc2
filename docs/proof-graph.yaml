@@ -37,6 +37,36 @@ metadata:
   - AGENTS.md
 
 nodes:
+- id: N_20260921_HC_CYCLE_FINITE_CONJUNCTION_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/numerics-20260921/hc-cycle-joint/review-independent-20260921-293d91bc/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_CYCLE_SIGNED_INCIDENCE_OBSTRUCTION
+  - C_20260921_CYCLE_OVERLAP_CREDIT
+  statement: >-
+    Test whether source Euler, literal same-frame transverse commutators,
+    joint transitivity, retained-set overlap bookkeeping and both reviewed
+    signed-incidence conditions already force the two-node leak bound.
+  result: >-
+    Independent review validates a finite counterpassport at mu=7,r=0 with
+    partitions (1) and (1,4), same-frame joint transitivity and all encoded
+    conditions, but A1={6}, A2={5} and leak=1>r. The necessary cycle-rank bound
+    2[(e1-s1)+(e2-s2)]>=mu-1 is valid and saturated by the hit.
+  boundary: >-
+    Finite passport control only. It lacks actual normalization/source
+    realization, literal complement words/connectors, paired intersections,
+    boundary-at-infinity equations and a Keller-source carrier. Do not raise
+    mu; add one of those actual carrier invariants before another search.
+  files:
+  - research/numerics-20260921/hc-cycle-joint/README.md
+  - research/numerics-20260921/hc-cycle-joint/search.py
+  - research/numerics-20260921/hc-cycle-joint/receipt.json
+  - research/numerics-20260921/hc-cycle-joint/independent_oracle.py
+  - research/numerics-20260921/hc-cycle-joint/check_controls.py
+  - research/numerics-20260921/hc-cycle-joint/review-independent-20260921-293d91bc/review.md
+  - research/numerics-20260921/hc-cycle-joint/review-independent-20260921-293d91bc/independent_oracle.py
+
 - id: BP22_20260921_EXACT_SOURCE_BUDGET_SLACK
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/big-picture-20260921/BP22-6e6ff82e/review-luna-277a0a5e/review.md
@@ -624,6 +654,38 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/K38n_data.g
   - research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/review-luna-51b82ecf/review.md
   - research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/review-luna-51b82ecf/check_independent.py
+
+- id: C_20260921_R1_K38_LITERAL_MEMBER_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/review-independent-20260921-2cfa527e/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_A6_AND_K38_CONTROLS
+  - C_20260921_HEAVY_R1_TUBE_FRAME_OBSTRUCTION
+  statement: >-
+    Supply a complete based braid factorization and literal C/285 tube words
+    for the normalized (3,8) A2+A8 member, then test whether its two bad-point
+    groups generate in the same source frame.
+  result: >-
+    Independent review passes Theorem 2.1 in both directions and verifies that
+    the full relators and all single two-strand positive pieces have the same
+    normal closure. Both bad clusters contain j0=3, so the C/285 cocycles are
+    trivial. With h=g2 g3 g2 and the displayed tube word w, h w h^(-1)=g1;
+    hence the joint subgroup is F3 before quotienting and has exact index one.
+    The reviewed C/284 source consumer excludes this literal member.
+  boundary: >-
+    Scoped to the frozen normalized K38n member as a complete irreducible
+    actual Keller divisor under the reviewed C/284--285 interfaces. Sirocco is
+    the sole braid-monodromy implementation. The y-projection low-index
+    fingerprint remains packet receipt evidence. No universal R1,
+    CLEAN-CHAIN, fold, reducible-union or JC2 conclusion follows.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/01-target-and-bridge.md
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/README.md
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/receipt.txt
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/review-independent-20260921-2cfa527e/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-k38-full-factorisation/review-independent-20260921-2cfa527e/independent_oracle.py
 
 - id: C_20260921_R1_GLOBAL_MISSING_LINE_REDUCTION
   status: INDEPENDENT-PASS-WITH-SCOPE

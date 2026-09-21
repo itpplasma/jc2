@@ -1,0 +1,19 @@
+{
+  "package": "BP23",
+  "status": "STRATEGY_AND_PROPOSALS_ONLY",
+  "research_pin": "2cfa527ea5a43c26be36e6f446013eb5218bd8a2",
+  "incoming_reconciled_through": "5bef0bce9d6f7101195b145a119be936ee896b9b",
+  "formal_pin_inspected": "f31051a5db874d1f1e1f49391cf560f1cc42a4b9",
+  "idea_counts": {"CR": 12, "CI": 12, "CT": 12, "CC": 12, "AT": 12, "CV": 12, "EN": 12},
+  "idea_total": 84,
+  "literature_records": 25,
+  "pilot_script_git_blob": "bf3dfe6bdf268e51d8336e52ceb168d140b0f611",
+  "pilot_script_sha256": "11df932c00b6c138a348884969d123d3d296db4335e68e2c2a2fc14ee6e790e1",
+  "pilot_receipt_git_blob": "acb92a4844a1afd58df8325387c5a62bc11373d5",
+  "pilot_content_matches_executed_bytes": true,
+  "pilot_checks": 16,
+  "mathematical_status_promotions": false,
+  "repository_gate": "NOT RUN",
+  "lean": "NOT RUN",
+  "independent_new_proof_review": "NOT RUN"
+}

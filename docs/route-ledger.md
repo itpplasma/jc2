@@ -214,6 +214,18 @@ checker repair only the finite accounting, not the source bridge. Reopen only
 with a source-faithful leak bound in the generation frame. Finite permutation
 tests or Euler arithmetic alone do not suffice.
 
+The first exact joint numerical search now supplies a sharper countercontrol.
+At `mu=7,r=0`, one finite passport satisfies the source ledger, both literal
+same-frame transverse commutators, joint transitivity, retained-set accounting
+and both bounded signed-incidence conditions (including order-one primes), yet
+its retained sets are disjoint and the closing leak is one. Independent review
+reconstructs all 12,881 tested allocations and the hit. The saturated
+necessary rank bound is
+`2[(e_1-s_1)+(e_2-s_2)]>=mu-1`. This proves that increasing permutation degree
+under the same finite conditions is pointless. The next search must add actual
+carrier information: paired source intersections, boundary/infinity equations
+or a complete complement word with its connectors.
+
 ## Ordered tied-infinity multicore theorem, 21 September 2026
 
 Fable's `UNION-CORE/ordered-multicore-c00b3ee8-astra/` packet constructs one
@@ -5753,6 +5765,17 @@ braids and the right-Artin cocycle. The only integration clarification is that
 `beta_t` denotes the full based braid/path word. This cleans Theorem 2 at its
 stated actual-tube scope; it does not promote Theorem 3 or produce a chain for
 every member.
+
+The later full-factorization packet closes the literal normalized `(3,8)`
+`A2+A8` member at reviewed tube/source scope. Independent audit verifies the
+full/piece Artin factorizations and both normal-closure directions. Since
+`j0=3` belongs to both bad clusters, the actual C/285 tube cocycles are
+trivial; with `h=g2 g3 g2`, the exact identity `h w h^(-1)=g1` shows that the
+two local groups generate `F3` before any quotient. C/284's common-fixed-sheet
+consumer therefore excludes this literal complete irreducible member. This is
+not a universal R1 producer: Sirocco is still the sole braid implementation,
+the y-projection low-index fingerprint is receipt-only, and no arbitrary
+CLEAN-CHAIN or fold coverage follows.
 
 ## R1 straight-arm chamber controls, 21 September 2026
 
