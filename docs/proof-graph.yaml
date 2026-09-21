@@ -207,8 +207,8 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/RED-overlap-credit/review-luna-d38542b0/check_independent.py
 
 - id: C_20260921_ORDERED_TIED_INFINITY_MULTICORE
-  status: OPEN
-  review: research/frontier-prompts-20260921/UNION-CORE/review-ordered-multicore-663c97d4/review.md
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/UNION-CORE/review-ordered-addendum-f08caaf8/review.md
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET
@@ -219,26 +219,56 @@ nodes:
     distinct nonnegative real centres, construct one ordered section path
     whose based full local groups jointly generate the affine complement.
   result: >-
-    Independent review reconstructs the positive-axis event list when node
-    and collapse values are distinct,
-    common-stem node relations, collapse correction words in the newly
-    acquired local group, simultaneous-node handling, zero-centre start and
-    monic full-fibre surjection. The resulting local groups generate the
-    complement. C/287--288 gives a common retained fixed sheet and excludes
-    that reviewed distinct-event scope for every original Keller degree mu>1.
+    Independent review reconstructs the positive-axis event list, including
+    simultaneous outer-node and central-collapse values. Disjoint supported
+    disks, common-stem node relations without prior acquisition, commuting
+    central corrections in the newly acquired local group, the zero-centre
+    start and monic full-fibre surjection give one same-frame induction. The
+    resulting local groups generate the complement, and C/287--288 excludes
+    the full displayed nonnegative-real-centre scope for every mu>1.
   boundary: >-
-    A later exact control shows outer nodes may coincide with a different
-    component collapse value, invalidating the first proof's collision-free
-    outer-trajectory sentence. The author disjoint-disk repair in
-    review-addendum.md is pending focused review, so full nonnegative-centre
-    uniformity is OPEN. No arbitrary complex-centre realification,
-    independent rewhiskering, pure-braid theorem or universal union closure.
+    Scoped to the displayed family, distinct nonnegative real centres and the
+    reviewed complete actual-source hypotheses. No arbitrary complex-centre
+    realification, independent rewhiskering, general pure-braid theorem,
+    arbitrary complete-divisor producer or universal union closure.
   files:
   - research/frontier-prompts-20260921/UNION-CORE/ordered-multicore-c00b3ee8-astra/proof.md
   - research/frontier-prompts-20260921/UNION-CORE/ordered-multicore-c00b3ee8-astra/checkpoint.md
   - research/frontier-prompts-20260921/UNION-CORE/ordered-multicore-c00b3ee8-astra/integration.md
   - research/frontier-prompts-20260921/UNION-CORE/ordered-multicore-c00b3ee8-astra/review-addendum.md
   - research/frontier-prompts-20260921/UNION-CORE/review-ordered-multicore-663c97d4/review.md
+  - research/frontier-prompts-20260921/UNION-CORE/review-ordered-addendum-f08caaf8/review.md
+  - research/frontier-prompts-20260921/UNION-CORE/review-ordered-addendum-f08caaf8/check_independent.py
+
+- id: C_20260921_UNION_SOURCE_CAPACITY_CERTIFICATE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/UNION-CORE/review-ordered-addendum-f08caaf8/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_SOURCE_MERIDIONAL_INDEX_IDENTITY
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET
+  statement: >-
+    Convert componentwise branch incidence into a weighted original-source
+    capacity obstruction without presupposing a based generation theorem.
+  result: >-
+    If nonnegative weights satisfy sum_y lambda_y b_(y,i)>=1+I_i in every
+    component column and L=sum_y lambda_y<=1, then (1-L)mu<=1-I. Thus I>=2
+    is impossible, and I=1 is impossible when L<1. For the displayed family
+    with nonzero distinct complex centres this excludes k>=2,hk<=r and
+    k=1,r>=h+1 for every mu>1.
+  boundary: >-
+    Requires the complete actual finite normalization, C/126 branch
+    separation, full analytic-germ meridional generation and one connector
+    frame. It does not produce weights for arbitrary divisors. The ranges
+    k>=2,hk>r, k=1,r<=h, zero centres, I=1,L=1 and arbitrary divisors remain
+    OPEN; no universal union closure follows.
+  files:
+  - research/frontier-prompts-20260921/UNION-CORE/ordered-multicore-c00b3ee8-astra/source-capacity.md
+  - research/frontier-prompts-20260921/UNION-CORE/ordered-multicore-c00b3ee8-astra/check_capacity.py
+  - research/frontier-prompts-20260921/UNION-CORE/review-ordered-addendum-f08caaf8/review.md
+  - research/frontier-prompts-20260921/UNION-CORE/review-ordered-addendum-f08caaf8/check_independent.py
 
 - id: C_20260921_SOURCE_MERIDIONAL_INDEX_IDENTITY
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -299,6 +329,59 @@ nodes:
   - research/frontier-prompts-20260921/INFINITY-CORE/hb-universal-87a96fd9-astra/README.md
   - research/frontier-prompts-20260921/INFINITY-CORE/review-hb-residue-c4eafdcd/review.md
   - research/frontier-prompts-20260921/INFINITY-CORE/review-hb-residue-c4eafdcd/check_hb_review.py
+
+- id: C_20260921_CA_SEPARATED_TRACE_SATURATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/route-A-20260921/review-CA-c4eafdcd/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Identify the generic meridional index with the pushed-forward divisorial
+    different and test whether all-order retained trace/codifferent ideals
+    yield a new finite multibranch obstruction.
+  result: >-
+    The different identity and completed factorwise argument pass. Under the
+    exact C/126 branch separation, every retained ideal already satisfies
+    I_k S_hat subset (f^k,g^k)S_hat before introducing the codifferent. Thus
+    the historical all-k finite multibranch deficit tests are saturated and
+    cannot supply a contradiction on this class.
+  boundary: >-
+    Requires the reviewed finite-flat normalization, actual retained/missing
+    labels and full C/126 boundary hypotheses. This is a scoped redundancy
+    theorem, not trace regularity, a global branch selection, an infinity
+    statement or a JC2 exclusion.
+  files:
+  - research/route-A-20260921/CA-663c97d4-astra/01-different-and-trace-saturation.md
+  - research/route-A-20260921/CA-663c97d4-astra/check_bridge.py
+  - research/route-A-20260921/review-CA-c4eafdcd/review.md
+
+- id: C_20260921_CA_TWO_TRACE_ENDPOINT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/route-A-20260921/review-CA-c4eafdcd/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    In the one-missing-prime residue-one sector, reduce finiteness and degree
+    one to regularity of two prescribed coordinate-power traces.
+  result: >-
+    For one missing prime of residue degree one and normal index a, the Artin
+    trace formula and strict dominant pole theorem show that regularity of
+    Tr(x^a) and Tr(y^a) at its image forces x,y into the finite normalizer.
+    Hence the map is finite etale of degree one and all four inverse identities
+    follow. The residue-degree control is repaired using C(s)(sqrt(s))/C(s).
+  boundary: >-
+    This is a conditional endpoint: actual Keller-source regularity of the two
+    traces remains OPEN. Strict dominance, one missing prime and residue degree
+    one are essential; tied dominant factors, higher residue degree and
+    multiple missing primes are not covered. The R1 one-cusp use also depends
+    on an unreviewed source-equality suffix.
+  files:
+  - research/route-A-20260921/CA-663c97d4-astra/02-two-traces-and-pole-order.md
+  - research/route-A-20260921/CA-663c97d4-astra/check_bridge.py
+  - research/route-A-20260921/review-CA-c4eafdcd/review.md
 
 - id: C_20260921_IRREDUCIBLE_MISSING_DEGREE_ONE_GATE
   status: INDEPENDENT-PASS-WITH-SCOPE

@@ -120,7 +120,7 @@ Complete text and provenance: [verbatim predecessor ledger](history/unorthodox-i
 | --- | --- | --- |
 | U21-01 | Actual pure braid at six-sheet endpoint | Required negative control; no label-only repair |
 | U21-02 | Separate exceptional-parameter consumers | Complete: C/267 excludes `5/64`, BP21-01 excludes `31/1728`, and independent review passes both the `mu=5` reduction and direct rectangle exclusion for the conjugate complex pair, all at complete irreducible actual-source scope |
-| U21-03 | Controlled-conjugation subgroup growth | Ordered tied-infinity acquisition passes when node/collapse event values are distinct; a newly found simultaneous-event case has an author disjoint-disk repair pending focused review. Universal ACQ remains OPEN |
+| U21-03 | Controlled-conjugation subgroup growth | Focused review passes the disjoint-disk simultaneous-event repair, so ordered tied-infinity acquisition now covers all distinct nonnegative real centres in the displayed family. Universal ACQ remains OPEN |
 | U21-04 | Regional groups for cyclic dependencies | BP21-04 proposes actual overlap credit |
 | U21-05 | Tube invariance of surviving fixed sheets | Alternative to full generation; still OPEN |
 | U21-06 | Legal generic projection with full braid data | Data, not automatic acquisition order |
@@ -128,7 +128,7 @@ Complete text and provenance: [verbatim predecessor ledger](history/unorthodox-i
 | U21-08 | Exact evaluation rank/rank-drop geometry | Distinct source-geometry proposal |
 | U21-09 | Degree drops through another finite projection | Preserve monic/no-escape source adapter |
 | U21-10 | Charge actual cycle leakage | Exact union-leak/overlap accounting independently passes, but the packet fails as a closer: a Keller-source leak bound and P3 generation in the same minimizing frame remain OPEN |
-| U21-11 | Joint cores/connectors/cost optimization | Keep actual overlap rather than discard it |
+| U21-11 | Joint cores/connectors/cost optimization | The weighted source-capacity certificate independently passes and excludes the displayed complex-centre ranges `k>=2,hk<=r` and `k=1,r>=h+1`; arbitrary certificate existence and complementary ranges remain OPEN |
 | U21-12 | Branch-normal groups at multibranch points | Source input to BP21-03, not ordinary generation |
 | U21-13 | Local ramification inequalities | Independently passed: the residue-corrected identity `mu-1=(I+1)J+k-B`, an all-germ branch-count exclusion, and a finite cusp-divisibility residual. Sharp non-Keller controls show no strict universal local surplus; surviving H_B needs global source/infinity input |
 | U21-14 | Simultaneous lifted coordinate derivations | Secondary speculative source-algebra option |

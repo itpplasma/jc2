@@ -170,13 +170,26 @@ displayed complete reduced divisor for every original Keller degree `mu>1`.
 
 After that review, an exact `(r,k)=(3,2)` cubic control showed that an outer
 node event can coincide with a different component's collapse value. The
-first collapse paragraph and its review had assumed those outer trajectories
-were collision-free. The author now factors the actual motion into disjoint
-outer node disks and the central collapse disk, but this changed proof is
-pending focused review. Therefore only the distinct-event scope remains
-independently passed; full uniform nonnegative-centre coverage is OPEN. The
-packet still does not realify arbitrary complex centres, deform tied infinity
-contacts, license arbitrary pure-braid corrections, or close H_C.
+focused audit `review-ordered-addendum-f08caaf8/review.md` validates the
+repair: disjoint outer node disks and the central collapse disk factor the
+actual supported motion; common-stem node relations apply without prior
+acquisition; and the central correction lies in the newly acquired local
+group in the same source frame. The full stated distinct-nonnegative-real-
+centre scope is therefore restored, including simultaneous event values.
+The packet still does not realify arbitrary complex centres, deform tied
+infinity contacts, license arbitrary pure-braid corrections, or close H_C.
+
+## Weighted source-capacity certificate, 21 September 2026
+
+The same focused audit independently passes the separate source theorem in
+`source-capacity.md`. For actual complete-source data, weights with
+`sum_y lambda_y b_(y,i)>=1+I_i` in every component column and
+`L=sum_y lambda_y<=1` imply `(1-L)mu<=1-I`. Consequently `I>=2` is
+impossible, and `I=1` is impossible for `L<1`. Applied to the displayed
+nonzero distinct complex-centre family, this excludes `k>=2,hk<=r` and
+`k=1,r>=h+1`. It does not prove that an arbitrary divisor admits such a
+certificate; `k>=2,hk>r`, `k=1,r<=h`, zero centres and the equality boundary
+remain open.
 
 ## Original-source meridional-index identity, 21 September 2026
 
@@ -5513,3 +5526,27 @@ The explicit surfaces ab=product(z-c_i) show that a smooth affine surface
 may contain open A2 with a disjoint affine-line boundary. Smoothness and
 that boundary alone must not be used as an exclusion. The three primary
 source-generation obligations remain OPEN.
+
+## Route A different saturation and two-trace endpoint, 21 September 2026
+
+Fresh audit `research/route-A-20260921/review-CA-c4eafdcd/review.md` passes
+the different dictionary and factorwise saturation theorem at the exact
+C/126 finite-normalization scope. The generic meridional index is the
+pushed-forward divisorial different coefficient. More importantly, completed
+branch separation already gives
+`I_k S_hat subset (f^k,g^k)S_hat` for every `k`, before the codifferent is
+introduced. The historical all-order finite multibranch trace/codifferent
+deficit tests are therefore redundant on this separated class; this does not
+imply trace regularity or a global branch selection.
+
+The same audit passes the Artin trace formula, strict-dominant-pole theorem
+and the conditional two-trace consumer. With exactly one missing prime of
+residue degree one and normal index `a`, regularity of `Tr(x^a)` and
+`Tr(y^a)` at its image forces `x,y` into the finite normalizer, then finite
+etaleness, degree one and all four inverse identities. The packet's constant
+`sqrt(2)` residue extension was invalid over a complex function field; the
+review repairs the control with `C(s)(sqrt(s))/C(s)`. The live implication is
+still to prove those two trace regularities from the actual Keller source.
+Source shears show that the local ramification/different ledger alone cannot
+bound their pole orders. Tied dominant factors, higher residue degree and
+multiple missing primes remain outside the endpoint.
