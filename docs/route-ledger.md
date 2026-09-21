@@ -6,6 +6,20 @@ Historical entries below preserve the status language of their checkpoint;
 when they conflict with a later review, the current proof graph and `PLAN.md`
 win.
 
+## BP22 big-picture synthesis, 21 September 2026
+
+The proof architecture is now explicitly source-first. The reviewed full-germ meridional-index identity is shared by three alternative mechanisms: direct numerical source restriction, actual based/no-fixed-sheet geometry on the original carrier, and a quotient through which the same original source action provably factors. These mechanisms are alternatives; no route may silently replace the original source or inherit its Euler characteristic after deformation.
+
+Two direct filters have since been independently promoted. `C_20260921_HB_RESIDUE_BRANCH_GATE` proves `mu-1=(I+1)J+k-B` at complete irreducible actual-source scope and excludes the stated low-outside-multiplicity multibranch profiles while bounding its exact boundary. `C_20260921_UNION_SOURCE_CAPACITY_CERTIFICATE` proves the weighted branch-incidence capacity obstruction and closes the stated complex-centre ranges. Neither supplies universal profile coverage.
+
+The ordered tied-infinity multicore theorem was independently rechecked after an omitted simultaneous outer-node/central-collapse event was found; the disjoint-disk repair passes and the full displayed distinct nonnegative-real-centre scope is again reviewed. This does not realify arbitrary complex centres or close universal intersecting nongraph unions.
+
+Route A also has two reviewed scoped results. `C_20260921_CA_SEPARATED_TRACE_SATURATION` identifies the divisorial different/index dictionary and proves the old finite multibranch all-order containments are already saturated under C/126 separation, so increasing `k` there is retired as a discovery tactic. `C_20260921_CA_TWO_TRACE_ENDPOINT` proves that, with one missing residue-one prime of normal index `a`, regularity of `Tr(x^a)` and `Tr(y^a)` forces the inverse. The source-global trace-regularity producer remains OPEN.
+
+BP22 adds one new author calculation, `research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md`. It retains all slack in the weighted source-capacity derivation and shows that the `I=Lambda=1` equality sector forces `J_i=e_i-1` on the unique intrinsically singular component, hence one residue-one missing prime over that component. Global one-prime follows only in the irreducible case. This gives a precise conditional handoff to the reviewed two-trace endpoint; it does not prove trace regularity or exclude the equality sector. Fresh independent review is required.
+
+The marked-Orevkov active-support work is retained as an AUTHOR candidate for a third mechanism: build a marked quotient carrying the same original action and a complete generating tuple, then consume the original support budget. It is not yet a reviewed source theorem and does not cover singular active branches, tied infinity or arbitrary complete divisors.
+
 ## AB4 endpoint control and source-frame proposals, 21 September 2026
 
 The user's memo against `a893dc05` supplies a pure-braid countercontrol to
