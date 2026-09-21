@@ -172,6 +172,63 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/ACQ-no-stalling/README.md
   - research/unblock-round-20260920/torsion/workers-20260921/ACQ-no-stalling/review-luna-de0d5e6d/review.md
 
+- id: C_20260921_R1_ONE_BAD_COUNTING_GATE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/review-luna-51b82ecf/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_IRREDUCIBLE_MISSING_DEGREE_ONE_GATE
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Reduce a complete irreducible A1-normalized divisor with at least one node
+    and exactly one further A_(2h) point using only the actual source action
+    and the common-retained-sheet consumer.
+  result: >-
+    Independent reconstruction proves d=e, mu=2e, one missing prime of normal
+    index e and residue degree one, and 2e-1 divides 2h+1. The fixed-set count
+    is connector-independent whenever the author R1 tube formula actually
+    supplies the stated conjugated local groups.
+  boundary: >-
+    The counting theorem does not prove the R1-nofold tube formula, CLEAN-CHAIN
+    existence, actual local-group generation or exclusion of every surviving
+    member. Multiple bad points, higher multiplicity and N=0 remain outside
+    scope.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/local_model_enum.py
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/review-luna-51b82ecf/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/review-luna-51b82ecf/check_independent.py
+
+- id: C_20260921_R1_A6_AND_K38_CONTROLS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/review-luna-51b82ecf/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_ONE_BAD_COUNTING_GATE
+  statement: >-
+    Audit the frozen two-critical A6 and normalized (3,8) A2+A8 presentations
+    as tests of the weaker no-fixed-sheet and same-tube generation strategy.
+  result: >-
+    Independent libgap replay proves the three frozen A6 presentations are Z,
+    so the reviewed abelian-complement consumer excludes any literal curve for
+    which one is the certified affine complement presentation. For the frozen
+    K38 presentation, the displayed joint subgroup has exact index one.
+  boundary: >-
+    The A6 braid datasets lack a second specification-to-presentation oracle.
+    More importantly, K38 is not excluded: identification of its subgroup
+    words with actual C/284 same-normal-tube local groups is the unreviewed
+    R1-nofold/CLEAN-CHAIN bridge. Finite low-index enumeration does not repair
+    that geometric adapter or close universal H_A.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/A6_data.g
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/A6swap_data.g
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/A6p_data.g
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/K38n_data.g
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/review-luna-51b82ecf/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/R1-no-fixed-sheet/review-luna-51b82ecf/check_independent.py
+
 - id: C_20260921_CYCLE_OVERLAP_CREDIT
   status: OPEN
   review: research/unblock-round-20260920/torsion/workers-20260921/RED-overlap-credit/review-luna-d38542b0/review.md

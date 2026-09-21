@@ -137,7 +137,14 @@ outputs land under `research/unblock-round-20260920/torsion/workers-20260921/`
   multibranch/source-fibre/path hypotheses listed above, and separate direct
   `H=G` certificates from actual disk-chain instances before fresh review.
 - Priority 3 (BP21-02): no-fixed-sheet weakening on the two-critical A6 and
-  (3,8) A2+A8 survivors (`R1-no-fixed-sheet/`).
+  (3,8) A2+A8 survivors (`R1-no-fixed-sheet/`). Fresh Luna review passes the
+  one-bad counting theorem and its exact residue-one/divisibility conclusion.
+  It also independently replays the frozen A6 presentations as cyclic, so the
+  reviewed abelian-complement consumer applies at that presentation scope.
+  The claimed `(3,8)` closure FAILS at the actual-tube adapter: its frozen
+  subgroup has index one, but the displayed words are not yet proved to be
+  the actual C/284 same-normal-tube local groups. Review the literal braid/path
+  certificate; do not substitute the author-level R1-nofold formula.
 - Priority 4 (BP21-04): repair the reviewed-failed overlap-credit producer.
   Preserve the exact union-leak identity in `RED-overlap-credit/`, but prove
   a Keller-source bound on the actual closing-edge leak and P3 generation in
