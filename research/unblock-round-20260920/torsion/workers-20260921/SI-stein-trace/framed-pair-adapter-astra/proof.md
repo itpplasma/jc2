@@ -96,14 +96,20 @@ Hermitian norms handles different choices of norms. Thus the choices can
 be made relative to every product patch already prescribed by the cap.
 
 In particular choose the finite product patch over `J` to be the above
-`(c,u)` chart. The normal bundle over `Delta` is trivial. Its prescribed
-trivialization on the infinity collar can be retained while imposing this
-chart on the smaller finite disk: a transition unit on that disk has a
-logarithm, so multiply its logarithm by a cutoff before exponentiating.
-There is no winding obstruction on a disk. Tubular embeddings with that
-first-order trivialization are joined after shrinking by radial rescaling
-of their higher-order terms. This yields an isotopy of the same normal
-bundle, fixed on the infinity collar. It does not change a cap slope.
+`(c,u)` chart. We do not interpolate this frame with the prescribed frame
+on the infinity collar: their transition is defined on an annulus and may
+have nonzero winding. Instead use the following relative metric lemma.
+For the actual complex normal line bundle over `Delta`, start with the
+Hermitian metric prescribed near `partial Delta`. On the smaller patch over
+`J`, multiply it by the positive smooth ratio which makes the norm of the
+canonical divisor section equal to `const*|u|`; set this multiplier equal to
+one near the boundary collar and interpolate its real logarithm with a
+partition of unity. Positive functions have no phase or winding. Hence the
+complex normal line, its boundary transition and the cap slope are unchanged,
+while the local product strip over `J` is measured in the honest `u` frame.
+After shrinking, the associated tubular embeddings are joined relative to
+the boundary collar by radial isotopy extension. No global frame agreeing
+with both prescribed local frames is asserted or needed.
 
 It is therefore permissible to use a logarithmic plumbing representative
 of the same marked `N(D)`. If `s_D` is the effective divisor section of
@@ -175,9 +181,15 @@ On `Z` the other exhaustion is literally
 
 with the pulled-back metric. Its restriction to `X` is unchanged. The
 divisor of `j^*Z_0` is supported on ALL of `E`, with strictly positive
-integer coefficients: `j^{-1}(A2_source)=X`. Likewise
-`p^{-1}(D)=E`, so `p^*s_D` has strictly positive multiplicity on every
-component of `E`, including all exceptional curves introduced later.
+integer coefficients. Choose the common resolution relative to `X`, so
+every center lies over the source line at infinity. Equivalently, for any
+component `E_0` of `E`, its divisorial valuation gives a pole to at least
+one of `x,y`: if both valuations were nonnegative, it would have a center in
+`Spec C[x,y]=X`, contradicting that its center on `Z` lies in `E`. Thus every
+`E_0` maps into the source line at infinity, its order in `j^*Z_0` is
+positive, and `j^{-1}(A2_source)=X`. Likewise `p^{-1}(D)=E`, so `p^*s_D`
+has strictly positive multiplicity on every component of `E`, including all
+exceptional curves introduced later.
 Thus in every SNC chart of `Z`, with boundary coordinates `z_1,...,z_l`,
 `l=1` or `2`, the two exhaustions have the exact forms
 

@@ -6123,15 +6123,23 @@ radial exponent, and derives the transverse tau inequality from
 Plamenevskaya's Legendrian theorem using `sl=tb-r`. Consequently chart-side
 MPV failure is unavailable at this scope.
 
-The actual trace application remains conditional. A primary-source audit of
-Durfee 1983 and Neumann 1989 finds no theorem transporting the ordered,
-oriented pair of parallel normal-disk curves and its product framing from the
-large round sphere to Theorem S's rounded plumbing sphere. Durfee treats
-neighbourhoods of a set, not regular neighbourhoods of marked pairs; an
-unlabelled knot or pair diffeomorphism does not identify the required
-push-off linking number. The next producer is a direct common-source collar
-isotopy of that framed pair. Bridge B and special infinity remain open; no
-universal Stein-trace retirement or source exclusion follows.
+The cited Durfee/Neumann results do not themselves transport the ordered,
+oriented pair and its product framing. A subsequent direct construction now
+does. On one common resolution of the full source boundary, both round and
+plumbing exhaustions have positive orders on every boundary component. A
+common logarithmic field increases both, is tangent to every labelled curve
+end, and fixes `c,arg(u)` on the whole marked normal strip. Its compactly
+supported level flow carries the complete round boundary to the plumbing
+boundary and preserves the ordered push-off linking number. Fresh Luna review
+passes the relative Hermitian-metric repair and the divisorial-valuation
+positivity lemma.
+
+Therefore the identity applies to the actual trace at the smooth one-prime
+residue-one marked-cap scope. This is structural, not an exclusion of special
+infinity. The next producer is Bridge B's computation of `n+e` from the
+literal multi-piece branched cover; the adapter neither constructs the cap
+entrance for every special-infinity source nor closes higher residue,
+singular or several-prime cases.
 
 ## R1 smooth one-prime rank-one exclusion, 21 September 2026
 
