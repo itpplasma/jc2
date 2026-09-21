@@ -1,11 +1,11 @@
 # UNION-CORE checkpoint: actual-source residues and canonical controls
 
-Date: 2026-09-21. Status: **AUTHOR-PROOF / NOT PUSHED**.
+Date: 2026-09-21. Status: **AUTHOR-PROOF / COMMITTED TO MAIN**.
 
 ## Exact source and claim
 
 Repository: `itpplasma/jc2`.
-Additive patch base: `19609ce84f4c3dbb87d4bd5205d5e5db6dbba400`.
+Integrated on fresh main parent: `58323c98fdca759207f49c58e9f932f53c8d32d7`; original additive patch base: `19609ce84f4c3dbb87d4bd5205d5e5db6dbba400`.
 Mathematical context read at `1152a77be530d514fde106d032ce84d59143a93a`
 and `fa51a86f7c9ba8a3c564ae187a7512dd4e6ac45b`.
 

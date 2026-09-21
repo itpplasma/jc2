@@ -30,5 +30,4 @@ exhaustive parameter testing. The paper supplies the uniform proofs, pending
 independent review.
 
 No repository gate, Lean build, independent verifier, or independent Luna
-review was run. No remote commit or push was made. Patch application is tested
-only in an empty sandbox, not in the live shared checkout.
+review was run. The packet was committed directly to fresh `main` as `1403081c3cb071174b49b557b6588bf06676b487`, parent `58323c98fdca759207f49c58e9f932f53c8d32d7`, using a non-force ref update. The original patch application was tested in an empty sandbox; the committed files were subsequently read back from GitHub.

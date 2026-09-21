@@ -3,7 +3,7 @@
 **Date:** 21 September 2026.  
 **Lane:** UNION-CORE/session-residue-1152a77b-a1f7.  
 **Evidence:** AUTHOR-PROOF; fresh independent review pending.  
-**Delivery:** NOT PUSHED. This is a new-file checkpoint, not an integrated theorem.
+**Delivery:** COMMITTED TO MAIN at `1403081c3cb071174b49b557b6588bf06676b487`; AUTHOR-PROOF, not an integrated/promoted theorem.
 
 ## 0. Claim, scope, and the remaining frontier
 
