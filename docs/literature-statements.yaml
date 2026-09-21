@@ -16,6 +16,18 @@
 
 statements:
 
+- id: HATTORI75-GENERAL-POSITION-LINES
+  paper: hattori-1975-affine-hyperplanes
+  cite: "Topology of C^n minus a finite number of affine hyperplanes in general position, J. Fac. Sci. Univ. Tokyo 22 (1975), 205-219, Theorems 1 and 3, p.205"
+  url: https://repository.dl.itc.u-tokyo.ac.jp/records/39761
+  read: primary-statement-visual-inspection
+  status: QUOTED-CHECKED
+  hypotheses: At least three complex affine lines in C2, with no parallel pair and no triple intersection.
+  statement: The complement fundamental group is free abelian of rank the number of lines.
+  caveats: Primary statement and general-position definition read; not a new proof or a Lean import. Two lines are handled directly in C/124.
+  source_sha256: 0cb677461d1963644615d2848eb43890303339b3a665a57b437ed3c6fce3a570
+  uses: [C_20260921_UNIVERSAL_AFFINE_CUSP_GROUPS]
+
 - id: SIROCCO16-CERTIFIED-CONTINUATION
   paper: marco-buzunariz-rodriguez-2016-sirocco
   cite: "ICMS 2016, LNCS 9725, pp. 191-197, Sections 2 and 3.1"

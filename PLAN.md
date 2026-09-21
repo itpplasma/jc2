@@ -450,8 +450,10 @@ integration responsibility.
    Bad-removal base is unavailable. Its c_0-meridian must be calculated.
    Codex has supplied a directional coprime-ordinary repair for fresh Luna
    review; Fable retains the degenerate/translate-base geometry. Do not
-   duplicate the directional repair. Universal affine cusp groups are being
-   reviewed separately from physical-member identification.
+   duplicate the directional repair. C/122--125 now independently pass the
+   repaired directional coprime-ordinary member identification and the full
+   affine universal cusp-group theorem, separately. Their complete exclusion
+   composition is pending the exact small cubic exception/import repair.
 5. **T1/T2/T3 fallback, independent lane.** T123/01--02 give the intrinsic
    Seifert embedding criterion and an exact finite-cover formula for the
    lifted `(alpha,beta)` data. Keep both author-level until fresh review.
@@ -464,6 +466,11 @@ integration responsibility.
    It does not supply the actual gluing or a universal contradiction.
    The new higher-singularities/01 packet is an AUTHOR branch-defect budget
    for actual finite normalizations; the independent T123 lane owns it.
+   Its sections 1--3 now pass independently at the full stated boundary
+   interface (C/126). Codex is reviewing a shorter braid-sector consumer:
+   one actual node gives disjoint supports and contradicts pure-braid
+   transitivity, conditional on an actual marked root factorization. This
+   does not assume that a root epimorphism supplies that factorization.
 
 Only one universal contradiction is required. Complete the primary
 source/Euler mechanism if possible; do not expand the fallback merely to
