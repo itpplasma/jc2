@@ -130,7 +130,7 @@ Complete text and provenance: [verbatim predecessor ledger](history/unorthodox-i
 | U21-10 | Charge actual cycle leakage | Exact union-leak/overlap accounting independently passes, but the packet fails as a closer: a Keller-source leak bound and P3 generation in the same minimizing frame remain OPEN |
 | U21-11 | Joint cores/connectors/cost optimization | Keep actual overlap rather than discard it |
 | U21-12 | Branch-normal groups at multibranch points | Source input to BP21-03, not ordinary generation |
-| U21-13 | Local ramification inequalities | BP21-03 offers a meridional-support approach |
+| U21-13 | Local ramification inequalities | The full-germ original-source index identity is independently passed, retaining exact generic meridian indices and nonnegative local surplus; H_B's stronger residue correction remains a separate author candidate |
 | U21-14 | Simultaneous lifted coordinate derivations | Secondary speculative source-algebra option |
 | U21-15 | Universal enlargement or source contradiction | OPEN all-degree architecture |
 

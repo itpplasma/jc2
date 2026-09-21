@@ -48,6 +48,20 @@ minimizing frame). One author checker predicate for cyclic case (g) was
 tautological; the independent checker replaces it on 29,098 separated ledger
 instances. Do not promote the author packet to a leakage theorem.
 
+Fresh Luna review of Sections 1--4 of
+`R1-TUBE/source-equality-04b870fa-astra/proof.md` returns
+`PASS-WITH-SCOPE`. For every complete actual-source divisor with
+`A1`-normalized components it validates the full-germ meridional-index
+identity
+
+    mu-1 = sum_i(e_i+I_i J_i) - sum_(y,beta)L_(y,beta),  L>=0,
+
+including nonconstant residue maps, multiple missing primes, missing
+unramified cycles and repeated branch occurrences. Later equality-case,
+normalizer and cap claims in that packet were not reviewed. This reviewed
+source identity is now the base for the separate H_B residue-correction
+candidate; it is not itself a same-frame producer or universal exclusion.
+
 ## 1. What one complete proof still needs
 
 | Head | Exact current target | Status |

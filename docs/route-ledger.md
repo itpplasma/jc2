@@ -173,6 +173,23 @@ cores, and an optional zero centre. It does not realify arbitrary complex
 centres, deform tied infinity contacts, license arbitrary pure-braid
 corrections, or close the universal H_C parent.
 
+## Original-source meridional-index identity, 21 September 2026
+
+Fresh Luna audit `R1-TUBE/review-source-index-663c97d4/review.md`
+independently passes Sections 1--4 of the source-equality packet. For each
+component, the generic meridian index `J_i`, missing degree `e_i`, and every
+finite branch multiplicity contribute through the exact identity
+
+`mu-1=sum_i(e_i+I_i J_i)-sum_(y,beta)L_(y,beta)`, with `L>=0`.
+
+The proof uses the full analytic branch germ to obtain `m_beta` conjugate
+meridional generators, then retains the actual C/126 orbit partition and
+C/287 source Euler ledger. It remains valid for nonconstant residue maps,
+several missing primes, missing one-cycles, singleton orbits and repeated
+analytic branches of one component. This is a source-native capacity theorem,
+not a based global-generation theorem. The review explicitly excludes the
+packet's later one-cusp equality, local-normalizer and global-control claims.
+
 ## Coordinator route triage — 20 September 2026
 
 The current architecture has three viable proof tracks and one counterexample

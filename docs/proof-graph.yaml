@@ -237,6 +237,34 @@ nodes:
   - research/frontier-prompts-20260921/UNION-CORE/ordered-multicore-c00b3ee8-astra/integration.md
   - research/frontier-prompts-20260921/UNION-CORE/review-ordered-multicore-663c97d4/review.md
 
+- id: C_20260921_SOURCE_MERIDIONAL_INDEX_IDENTITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/R1-TUBE/review-source-index-663c97d4/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Express the original-source Euler defect using the exact generic
+    meridian indices and full-germ finite branch multiplicities, without
+    dropping residue degrees or missing unramified cycles.
+  result: >-
+    Independent review proves mu-1=sum_i(e_i+I_i J_i)-sum L with L>=0.
+    Full-germ m-meridian generation, branch filling, actual orbit cycle-index
+    sums and the orbit-to-Delta equality remain valid for nonconstant residue
+    maps, multiple missing primes, singleton and unramified missing cycles,
+    and repeated analytic branch occurrences.
+  boundary: >-
+    Scoped to complete actual-source divisors with A1-normalized components
+    and the reviewed C/126/C/287 hypotheses in one connector frame. This does
+    not supply based global generation, an absolute source-degree bound or a
+    universal exclusion. Sections 5--7 and the companion normalizer/global
+    packets were not reviewed.
+  files:
+  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/proof.md
+  - research/frontier-prompts-20260921/R1-TUBE/review-source-index-663c97d4/review.md
+
 - id: C_20260921_IRREDUCIBLE_MISSING_DEGREE_ONE_GATE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/big-picture-20260921/BP21-ea118a91/review-e1-gate-04b870fa/review.md
