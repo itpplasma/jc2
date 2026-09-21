@@ -15,28 +15,47 @@ residual list (smallest nondividing bidegree `(3,4)`), PLAN Q3.
 Chart problem (W14 A.4, reviewed with scope): `A = P∘theta`, `B = Q∘theta`
 in `C[Z,u]` (here `Z` is the chart coordinate `c`), with Jacobian
 `J := A_Z B_u - A_u B_Z` in `C[u] \ {0}` (for the actual chart it is
-`-q u^(e-1)`; only `J ∈ C[u]\{0}` is used). Theorem RL: if `u` is integral over
-`C[A,B]`, then `u^q = 1/x` lies in the integral closure of `C[P,Q]` in
-`C(x,y)`, which is inside the normal ring `C[x,y]`; contradiction. So it
-suffices to prove integrality of `u`.
+`-q_0 u^(e-1)`; only `J ∈ C[u]\{0}` is used). For the literal substitution
+`theta(c,u) = (u^(-q_0), u^n(c - beta(u^(-1))))`, with `q_0,n >= 1`, Theorem
+RL says that integrality of `u` over the pullback target ring forces
+`u^(q_0) = theta(1/x)` into the normal source ring, hence would put `1/x` in
+`C[x,y]`, a contradiction. So it suffices to prove integrality of `u`.
 
 Normalization. Suppose `deg_Z A = 3`, `deg_Z B = 4`, both with leading
-coefficients in `C^×` (the "constant-leading" case of packet 03). The chart
-automorphism `Z -> Z - a_2(u)/3` (allowed: `c -> c + gamma(u)`, W14 A.1)
-depresses `A`; the target shear `B -> B - lambda A` removes the `Z^3` term up to
-a constant `gamma` times `Z^3`... after scaling we may write
+coefficients in `C^×` (the "constant-leading" case of packet 03). Let
+`A_0 = P∘theta` and `B_0 = Q∘theta` denote the literal pullbacks. After
+multiplying them by nonzero constants to make the leading coefficients one
+(which does not change `C[A_0,B_0]`), use the same names and write them in the
+chart coordinate `c`.
+If `a_2(u)` is the `c^2` coefficient of the monic cubic, let `sigma` be the
+triangular chart automorphism
+
+    sigma(c) = c - a_2(u)/3,       sigma(u) = u,
+
+and rename `sigma(c)` as `Z`. Thus `A = sigma(A_0)` is depressed, while the
+quartic still has a coefficient that must initially be retained:
 
     A = Z^3 + f(u) Z + g(u),
-    B = Z^4 + gamma Z^3 + p(u) Z^2 + q(u) Z + r(u),        gamma ∈ C.
+    B = Z^4 + gamma(u) Z^3 + p(u) Z^2 + q(u) Z + r(u).
 
-Both moves preserve `J ∈ C[u]\{0}` up to a nonzero constant and preserve
-the ring `C[A,B]` up to the shear (which does not change integrality of `u`
-over `C[A,B]`).
+A constant target shear may remove a constant part of `gamma` after the
+coefficient check below; it is not used to assume that `gamma(u)` is constant.
+
+These chart and target changes preserve `J ∈ C[u]\{0}` up to a nonzero
+constant and preserve the generated target ring up to the shear (which does
+not change integrality of `u`).
 
 ## 2. The Jacobian coefficients
 
-`J` is a polynomial in `Z` of degree `<= 4` with coefficients
-(`check_theorem34.py`, exact):
+Before `gamma` is known to be constant, `J` can have degree five. At fixed `Z`,
+`A_u = f' Z + g'` has no `Z^2` term, while the `gamma(u)' Z^3` term in `B_u`
+therefore gives
+
+    [Z^5]J = 3 gamma'(u).
+
+Because `J ∈ C[u]`, this coefficient vanishes, so `gamma'(u) = 0` and
+`gamma ∈ C`. Only now is `J` a polynomial in `Z` of degree `<= 4`; its
+coefficients are (`check_theorem34.py`, exact):
 
     Z^4:  3p' - 4f'
     Z^3:  3q' - 4g' - 3 gamma f'
@@ -44,7 +63,8 @@ over `C[A,B]`).
     Z^1:  f q' - 2p g' - q f'
     Z^0:  f r' - q g'
 
-`J ∈ C[u]` forces the first four to vanish. Integrating the first three:
+`J ∈ C[u]` forces the first four displayed coefficients to vanish. Integrating
+the first three:
 
     p = (4f + kappa)/3,
     q = (4g + 3 gamma f + mu)/3,
@@ -88,16 +108,35 @@ satisfies a monic (after scaling by `729/2`) degree-6 equation over `C[A,B]`:
 `s` is integral over `C[A,B]`. Since `s = f(u)` is a nonconstant polynomial,
 `u` is integral over `C[s]`, hence over `C[A,B]`.
 
+The preceding equation is for the normalized pair. To transfer it back to the
+literal chart pair, write the monic equation as
+
+    s^d + h_{d-1}(A,B)s^(d-1) + ... + h_0(A,B) = 0,
+
+with `h_i ∈ C[A,B]`, and apply `sigma^(-1)` to the whole equation. Since
+`sigma` fixes `u` and hence `s = f(u)`, this gives
+
+    s^d + sigma^(-1)(h_{d-1}(A,B))s^(d-1) + ... + sigma^(-1)(h_0(A,B)) = 0
+
+with coefficients in `C[A_0,B_0]`. Thus `s`, and then `u`, is integral over
+the original pullback ring. The same inverse-automorphism step applies to the
+monic equation supplied by Theorem CI in branch (a). Constant target scalings
+and the shear `B -> B - gamma A` do not change the generated target subring.
+
 Together with (a): in every constant-leading `(3,4)` chart with
 `J ∈ C[u]\{0}`, `u` is integral over `C[A,B]`.
 
 ## 5. Consequence (Theorem 34)
 
-By Theorem RL (reviewed scope), there is no Keller pair `(P,Q)` whose chart
-pullbacks `A = P∘theta`, `B = Q∘theta` have `Z`-degrees `(3,4)` with constant
-leading coefficients (after the allowed chart automorphism and a polynomial
-target shear). This removes exactly the smallest nondividing bidegree of
-packet 03's residual in its constant-leading normalization.
+For the original literal pullbacks `A_0 = P∘theta`, `B_0 = Q∘theta`, let
+`S_theta := theta(C[x,y])`. The transfer above gives `u` integral over
+`C[A_0,B_0]`, hence also over the normal ring `S_theta`. Its fraction field
+contains `u^(q_0) = theta(1/x)`. Normality then gives `u^(q_0) ∈ S_theta`, which would
+put `1/x` in `C[x,y]`, a contradiction. Therefore Theorem RL (reviewed scope)
+rules out every literal Keller chart whose pullbacks become constant-leading
+degree `(3,4)` after the stated triangular chart automorphism and polynomial
+target shear. This removes exactly the smallest nondividing bidegree of packet
+03's residual in its constant-leading normalization.
 
 Scope. Constant leading coefficients in `Z` are essential: packet 03's
 general residual has leading coefficients `a = alpha h^(d/g)`,

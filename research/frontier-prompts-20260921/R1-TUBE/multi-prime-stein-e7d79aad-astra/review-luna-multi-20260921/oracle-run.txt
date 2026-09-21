@@ -1,0 +1,10 @@
+Command:
+  python3 research/frontier-prompts-20260921/R1-TUBE/multi-prime-stein-e7d79aad-astra/review-luna-multi-20260921/independent_oracle.py
+Exit status: 0
+Python: 3.14.6
+SymPy: 1.14.0
+Oracle SHA-256:
+  82f540ff68a80caa7e000ec06ae1390d4b96fb6729e83b27f758afe0a03850b5
+
+Output:
+{'trace': {'patterns': 602, 'regular_rows': 95, 'one_exceptional_rows': 96, 'two_exceptional_rows': 158, 'annulus_failures': 0, 'exceptional_failures': 0}, 'affine': {'jacobian': '9*t**2*x**3/2 - 3*x/2', 'compact_matrix': [[-2, -1], [-1, -2]]}, 'mutations': {'drop_c1_removes_component': True, 'annulus_survives_drop_c1': True, 'wrong_framing_removes_two_tests': True, 'split_link_breaks_marking': True, 'shifted_matrix_breaks_marking': True, 'false_c1_rejects_control': True, 'zero_framing_rejects_control': True, 'null_sphere_exception': True}, 'status': 'PASS', 'scope': 'independent exact arithmetic and affine-control checks; topology excluded'}

@@ -5913,6 +5913,18 @@ that every Keller source supplies such a chart, nor that a terminal pair of
 nondividing c-degrees enters either class. Multiple-prime and singular-
 normalizer adapters remain open.
 
+The constant-leading nondividing `(3,4)` chart is now also excluded at its
+literal retained-line scope. Fresh review first found and then passed two
+repairs: the previously omitted `Z^5` Jacobian coefficient proves that the
+quartic `Z^3` coefficient is constant, and the inverse triangular chart
+automorphism transports the monic integrality equation back to the original
+pullbacks before the RL normality contradiction is invoked. In the
+nonconstant coefficient branch the exact resultant is degree six in `s=f(u)`
+with leading coefficient `2/729`; the constant branch enters the reviewed
+affine-deformation theorem. Nonconstant leading factor `h(u)`, other
+nondividing degrees and source-to-chart coverage remain open. This result is
+not a reason to raise a finite cascade cutoff.
+
 The parallel collar/coframe computation also passes fresh review as a negative
 control. For arbitrary higher collar coefficients the constant one is an
 explicit linear combination of two Poisson brackets of collar-integral source
@@ -6032,3 +6044,26 @@ outside the marked-cap interfaces remain open. The non-Keller all-index
 rank-zero family lacks the standard-`B^4` and primitive-cocore adapter; it does
 not challenge the obstruction. This is a genuine H_A reduction, not
 unrestricted R1 or universal JC2 coverage.
+
+## R1 smooth two-prime Stein-trace closure, 21 September 2026
+
+The first genuine multi-prime extension now passes fresh independent review
+under the exact complete irreducible coprime source contract with smooth `Y`
+and exactly two smooth residue-one missing primes. One simultaneous marked
+collar preserves both primes and yields the literal source `B^4` with two
+ordinary handles. In the primitive handle basis the Chern vector is
+`(1-e_1,1-e_2)` and the full intersection matrix has off-diagonal linking
+`-D` and diagonal entries `(1-a_2D)/a_1`, `(1-a_1D)/a_2`.
+
+The actual Seifert patterns are exhausted without a degree bound. Two regular
+caps give an embedded nonzero sphere in class `(1,-1)` with square `+2`; one
+exceptional cap gives a primitive sphere violating the full signed Stein
+adjunction inequality; two exceptional caps fail integral handle framing.
+The exact affine two-prime control has matrix `[[-2,-1],[-1,-2]]` and zero
+Chern vector, but its plane restriction has retained critical divisors, so it
+locates rather than defeats the Keller input.
+
+This closes precisely the two-smooth-prime residue-one coprime class. Three or
+more primes, higher residue degree, singular normalization, reducible support,
+special/noncoprime infinity and unproved source-to-cap adapters remain open.
+No componentwise cap inference or split-link assumption is licensed.

@@ -16,6 +16,18 @@
 
 statements:
 
+- id: FORSTN03-STEIN-ADJUNCTION
+  paper: forstneric-stein-domains-complex-surfaces
+  cite: "Forstneric, Stein domains in complex surfaces, J. Geom. Anal. 13 (2003), 77--94, Appendix Theorem II, pp. 91--92"
+  doi: 10.1007/BF02930998
+  url: https://users.fmf.uni-lj.si/forstneric/papers/2003J.Geom.Anal.pdf
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: A closed connected oriented surface is smoothly embedded in a Stein surface.
+  statement: "Sigma^2+|<c1(TY),Sigma>| <= 2g(Sigma)-2, except for a homologically trivial sphere."
+  caveats: The application must construct the embedded representative and prove its class is nonzero in the actual Stein core; a lattice vector alone is insufficient.
+  uses: [C_20260921_R1_SMOOTH_TWO_PRIME_STEIN_TRACE_EXCLUSION]
+
 - id: MPV17-STEIN-TRACE-TAU
   paper: mark-piccirillo-vafaee-stein-framing
   cite: "Mark--Piccirillo--Vafaee, On the Stein framing number of a knot, arXiv:1710.08346v1, Section 3, Theorem 3.1"

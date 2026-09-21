@@ -544,6 +544,41 @@ nodes:
   - research/route-A-20260921/CI-37e70a97-astra/03-legal-target-descent-and-unresolved-coverage.md
   - research/route-A-20260921/CI-37e70a97-astra/review-ci-20260921/review.md
 
+- id: A_20260921_CONSTANT_LEADING_34_CHART_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPED-REPAIR
+  review: research/external-intake/grok-20260921/review-theorem34-followup-20260921/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260921_CHART_AFFINE_DEFORMATION_INTEGRAL
+  - A_20260921_CHART_RETAINED_RECIPROCAL_EXCLUSION
+  statement: >-
+    Exclude literal retained-line chart pullbacks of c-degrees (3,4) when both
+    leading c-coefficients are nonzero constants and the chart Jacobian is a
+    nonzero polynomial in the transverse parameter.
+  result: >-
+    After cubic depression the omitted Z^5 row forces the quartic Z^3
+    coefficient to be constant. The constant-f branch enters the reviewed
+    affine-deformation theorem; in the nonconstant branch an exact resultant
+    is degree six in s=f(u) with constant leading coefficient 2/729, hence u
+    is integral over the chart target ring. Applying the inverse triangular
+    chart automorphism transfers the monic equation to the original literal
+    pullbacks, where the reviewed retained-reciprocal normality argument gives
+    a contradiction.
+  boundary: >-
+    This is a restricted chart exclusion, not a source-to-chart or coverage
+    theorem. Nonconstant leading factor h(u), other nondividing degree pairs,
+    arbitrary terminal charts, multiple primes and singular normalization
+    remain open. The owned cubic cascade is a separate discovery task.
+  files:
+  - research/external-intake/grok-20260921/01-theorem34-constant-leading-34-chart.md
+  - research/external-intake/grok-20260921/check_theorem34.py
+  - research/external-intake/grok-20260921/check_theorem34.receipt.txt
+  - research/external-intake/grok-20260921/implementation-note-20260921.md
+  - research/external-intake/grok-20260921/review-theorem34-20260921/review.md
+  - research/external-intake/grok-20260921/review-theorem34-20260921/independent_oracle.py
+  - research/external-intake/grok-20260921/review-theorem34-followup-20260921/review.md
+  - research/external-intake/grok-20260921/review-theorem34-followup-20260921/independent_oracle.py
+
 - id: A_20260921_LINEAR_COLLAR_BRACKET_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/numerics-20260921/routea-coframe/review-independent-991ceef1/review.md
@@ -1179,6 +1214,41 @@ nodes:
   - research/frontier-prompts-20260921/R1-TUBE/rank-zero-source-ee44446a-astra/review-stein-trace-20260921/review.md
   - research/frontier-prompts-20260921/R1-TUBE/rank-zero-source-ee44446a-astra/review-stein-trace-20260921/independent_oracle.py
   - research/frontier-prompts-20260921/R1-TUBE/rank-zero-source-ee44446a-astra/review-stein-trace-20260921/execution.md
+
+- id: C_20260921_R1_SMOOTH_TWO_PRIME_STEIN_TRACE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/R1-TUBE/multi-prime-stein-e7d79aad-astra/review-luna-multi-20260921/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: >-
+    Exclude the complete irreducible coprime actual-source sector with smooth
+    finite normalization and exactly two smooth residue-one missing primes,
+    retaining both primes in one simultaneous marked cap and link trace.
+  result: >-
+    Fresh review reconstructs the literal B4 with two 2-handles, primitive
+    cocore pairings, Chern vector (1-e1,1-e2), and full matrix with diagonal
+    entries (1-a2 D)/a1, (1-a1 D)/a2 and linking -D. Two regular caps give a
+    nonzero embedded sphere of square +2; one exceptional cap gives a
+    primitive sphere violating Stein adjunction; two exceptional caps are
+    incompatible with integral handle framing. These cases exhaust the actual
+    two-prime Seifert patterns without a degree or index bound.
+  boundary: >-
+    The reviewed C/201--202/C126 and marked-cap/source-boundary interfaces,
+    smooth Y, two smooth residue-one primes, complete irreducible support and
+    coprime ordinary infinity remain hypotheses. This does not cover three or
+    more primes, higher residue degree, singular normalization, reducible or
+    special infinity, or universal source coverage. The affine two-prime
+    control fails Keller etaleness on retained critical divisors.
+  files:
+  - research/frontier-prompts-20260921/R1-TUBE/multi-prime-stein-e7d79aad-astra/proof.md
+  - research/frontier-prompts-20260921/R1-TUBE/multi-prime-stein-e7d79aad-astra/affine-control.md
+  - research/frontier-prompts-20260921/R1-TUBE/multi-prime-stein-e7d79aad-astra/check_arithmetic.py
+  - research/frontier-prompts-20260921/R1-TUBE/multi-prime-stein-e7d79aad-astra/freeze.md
+  - research/frontier-prompts-20260921/R1-TUBE/multi-prime-stein-e7d79aad-astra/review-luna-multi-20260921/review.md
+  - research/frontier-prompts-20260921/R1-TUBE/multi-prime-stein-e7d79aad-astra/review-luna-multi-20260921/independent_oracle.py
+  - research/frontier-prompts-20260921/R1-TUBE/multi-prime-stein-e7d79aad-astra/review-luna-multi-20260921/oracle-run.txt
 
 - id: A_20260921_ONE_PRIME_CHART_EQUIVALENCE
   status: REVIEWED-REPAIR-REQUIRED
