@@ -1,8 +1,8 @@
 metadata:
-  version: r33-live-20260921
+  version: r34-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  coordinator_base: e0ff3d47bdc863d102c3d5d2fd5d80900db6d751
+  coordinator_base: ea95f6789564ec3080c00603566768da4533685e
   integration_note: docs/route-ledger.md
   ruling: PLAN.md
   work_allocation: AGENTS.md
@@ -27,7 +27,7 @@ metadata:
   - docs/history/proof-graph-r26-q16-complete.yaml
   demoted_lane_note: 'Every imported node whose id begins with R26_ carries execution: DEMOTED-BOUNDED-LANE. The R26 (75,125) Family F2 work is the bounded construction and oracle lane R27-D of PLAN.md, not a primary exclusion route; see docs/route-ledger.md section "R26 demotion".'
   review_note: R16-C0 checkpoints 10-12 independently passed the R17 all-row, shared-face, rigidity and conductor results; RNS remains OPEN
-  full_scope_bridge: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
+  full_scope_bridge: C_20260920_UNIVERSAL_SOURCE_LABELLED_INCOMPATIBILITY
   orientation:
   - PLAN.md
   - docs/route-ledger.md
@@ -10534,80 +10534,180 @@ nodes:
   - UNBLOCK_20260920_COVER_RANK_INTERSECTION_IDENTITY
   statement: >-
     For every admissible Jelonek--Chau complete nonproper divisor with its full
-    marked braid/plumbing data, exclude every transitive degree-mu>1 cover with
-    retained labels satisfying the source-side C2/C3P/C4/PB constraints.
+    marked/source data, exclude every transitive degree-mu>1 cover satisfying
+    the necessary source-labelled conditions, or prove original generic degree
+    one directly.
   result: >-
-    Reviewed exclusions now include the abelian, quasi-homogeneous,
-    cyclic/common-power, complete link and torus-knot, coprime nodal m'=1,
-    translated nodal, all-k two-component torus-link, canonical quartic, and
-    the complete squarefree ordinary graph-dual B_n family in every covering
-    degree (C/84--85). C/122--128 now exclude all irreducible coprime-degree
-    ordinary node/cusp complete divisors, after separate universal-space,
-    directional-member and final composition reviews.
-    C/145--146 also exclude ordinary nonprimitive complete divisors with
-    reduced ratio 2<=r<s under the explicit full-cell generic-infinity
-    hypothesis. Special infinity and nonordinary members remain outside it.
-    C/147--155 exclude both generic maximal-intersection ordinary graph-dual
-    unions and all finite-ordinary vertical-translate unions of a fixed
-    ordinary graph dual. C/156--163 now extend this to arbitrary fixed monic
-    ordinary and exact first-E6 graph-dual shapes and degrees, at finite
-    ordinary mutual-node/no-triple/no-intrinsic-collision scope. These results
-    use generating cores and source Euler, not the refuted marked product.
-    C/164--167 supply reviewed conditional nonordinary-contact and mixed
-    cyclic/braid-core Euler consumers; their missing geometry is not promoted.
-    C/168--176 now discharge the contact-perturbation geometry and retained
-    transport for ordinary graph-dual components n_i>=4, excluding unions
-    with arbitrary finite mutual contacts and arbitrary nonzero leading
-    coefficients. Original source Euler is never replaced by a generic
-    source; higher intrinsic component coverage remains open. C/177--180
-    extend this union theorem to n_i>=3 with the reviewed literal cubic
-    core and its one-branch cusp test.
-    C/181--185 also permit mixtures with exact first-E6 components n_i>=5
-    at arbitrary finite mutual contacts, including cubic/E6 and E6/E6
-    collisions, under the explicit reviewed source/geometry contracts.
-    C/186--187 prevent a naive extension of the infinity-constant transport
-    locus to nongraph nodal unions; their finite-good geometry can coexist
-    with an infinity-contact wall.
-    The reducible product-union Euler consumer C/87--95
-    and first-E6 punctured-support consumer C/92--97 are independently passed
-    conditional contradictions; C/100--101 also close the degree-five E6
-    exported B5 presentation algebra. C/104--115 add the reviewed seed
-    geometry, actual peripheral words, local retained Euler and degree-five
-    composition under explicit certified-library/classical imports.
-    C/129--135 and C/139 now extend that first-E6 exclusion to every n>=5
-    in its exact one-E6/otherwise-ordinary graph-dual stratum, after the
-    marked local-core repair and independent dependency-closure check.
-    Torsion/27--31 extend universal cusp-space and nonprimitive claims at
-    AUTHOR scope. C/117--121 record independent scope corrections: the
-    translate diagonal is a divisor, member identification needs a repaired
-    directional adapter, and ambient nonbirational codimension does not
-    automatically descend to fixed-p slices. These are not universal exclusions.
-    T123/04 adds author deck-divisibility and joint boundary Euler tests.
+    Reviewed closure now includes all historical abelian/link/common-power
+    sectors; every irreducible coprime-degree ordinary node/cusp complete
+    divisor (C/127--128); the exact one-E6/otherwise-ordinary graph-dual
+    stratum in every n>=5 (C/134--139); ordinary graph-dual unions including
+    cubics with arbitrary finite mutual contacts (C/168--180); mixtures with
+    exact first-E6 components at arbitrary finite contact (C/181--185); and
+    ordinary birational nonprimitive divisors at the stated generic-infinity
+    scope (C/145--146). The generating-core source-Euler theorem C/149--151
+    is the reusable union consumer and does not require a marked product or
+    mixed-kernel triviality.
   boundary: >-
-    The root remains OPEN. The live geometry gaps include higher intrinsic
-    component degenerations and reducible geometry outside the reviewed
-    ordinary/exact-first-E6 graph-dual classes; higher
-    or multiple E6 and other nonordinary degenerations; the unreviewed
-    universal-space/member bridges and degenerate Sigma-loci; arbitrary
-    nonlinear singularity strata; special-infinity/nonordinary m'>1 cases;
-    and combinations thereof. Seven degree types or sampled strata do not
-    exhaust nonordinary primitive geometry. T123/01--04 are pending
-    independent review and do not supply a universal mu>1 contradiction.
+    The root remains OPEN. The live C geometry is concentrated in
+    higher/multiple or otherwise nonstandard nonordinary intrinsic
+    singularities; special-infinity/nonordinary m'>1 and the r=1 wall; and
+    reducible nongraph components whose actual infinity/contact tree is not
+    controlled by the graph-dual transport. C/186--187 is an explicit guard
+    against inferring constant infinity contact from good finite geometry.
+    The independent T123 route still lacks a universal actual-gluing/source-
+    realization contradiction. No listed scoped closure implies unrestricted
+    JC2.
   files:
-  - research/frontier-global-20260920/C/84-all-ordinary-graph-dual-exclusion.md
-  - research/frontier-global-20260920/C/85-luna-review-all-ordinary-exclusion.md
-  - research/frontier-global-20260920/C/87-reducible-product-euler.md
-  - research/frontier-global-20260920/C/95-luna-review-product-euler-repaired.md
-  - research/frontier-global-20260920/C/97-luna-review-e6-punctured-support.md
-  - research/frontier-global-20260920/C/98-translated-peripheral-image-review.md
-  - research/frontier-global-20260920/C/99-vertical-product-countercontrol-review.md
-  - research/frontier-global-20260920/C/100-e6-root-presentation.md
-  - research/frontier-global-20260920/C/101-luna-review-e6-root-presentation.md
-  - research/unblock-round-20260920/torsion/25-universal-space-surjection-and-scoped-a-prime.md
-  - research/unblock-round-20260920/torsion/26-generic-member-identification-for-linear-strata.md
-  - research/frontier-parallel-20260921/T123/01-seifert-embedding-obstruction.md
-  - research/frontier-parallel-20260921/T123/02-cover-invariants-and-exact-controls.md
+  - research/frontier-global-20260920/C/127-ordinary-coprime-exclusion.md
+  - research/frontier-global-20260920/C/128-luna-review-ordinary-coprime-exclusion.md
+  - research/frontier-global-20260920/C/134-all-degree-first-e6-exclusion.md
+  - research/frontier-global-20260920/C/139-luna-final-first-e6-dependency-check.md
+  - research/frontier-global-20260920/C/145-generic-infinity-nonprimitive-exclusion.md
+  - research/frontier-global-20260920/C/146-luna-review-generic-infinity-nonprimitive.md
+  - research/frontier-global-20260920/C/149-generating-core-source-euler.md
+  - research/frontier-global-20260920/C/150-luna-review-generating-core-euler.md
+  - research/frontier-global-20260920/C/174-luna-final-arbitrary-contact-unions.md
+  - research/frontier-global-20260920/C/180-luna-final-cubic-inclusive-unions.md
+  - research/frontier-global-20260920/C/185-luna-final-cubic-e6-composition.md
+  - research/frontier-global-20260920/C/187-luna-review-cyclic-infinity-control.md
 
+- id: C_20260921_HIGHER_NONORDINARY_COMPONENT_FRONTIER
+  status: OPEN
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_ORDINARY_COPRIME_EXCLUSION
+  - C_20260921_ALL_DEGREE_FIRST_E6_EXCLUSION
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: >-
+    Exclude every remaining primitive irreducible component with higher,
+    multiple or otherwise nonstandard nonordinary intrinsic singularities,
+    or reduce it to a reviewed marked core consumed by the source-Euler/braid
+    machinery.
+  result: >-
+    Ordinary coprime node/cusp geometry and the exact first-E6 graph-dual
+    stratum are closed. Torsion/29 supplies author/scoped Z certificates for
+    several A4, tacnode, triple and E6-plus-node strata, but no reviewed
+    universal classification follows from those samples.
+  boundary: >-
+    Higher or multiple E6, higher flexes, exceptional moduli and other
+    nonlinear strata remain. Generic or fixed-p certificates do not establish
+    arbitrary source coverage.
+  files:
+  - research/unblock-round-20260920/torsion/29-fixed-p-linear-strata-nonordinary-members.md
+  - research/frontier-global-20260920/C/126-luna-review-t123-branch-separation.md
+  - research/frontier-global-20260920/C/139-luna-final-first-e6-dependency-check.md
+
+- id: C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER
+  status: OPEN
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_GENERIC_INFINITY_NONPRIMITIVE_EXCLUSION
+  - C_20260921_NONBIRATIONAL_LOCUS_CLOSED
+  statement: >-
+    Exclude nonprimitive m'>1 components outside the reviewed ordinary
+    birational generic-infinity locus, including special-infinity,
+    nonordinary and r=1 boundary cases, without using invalid fixed-p
+    codimension or unrestricted member-surjection shortcuts.
+  result: >-
+    C/145--146 excludes the ordinary birational generic-infinity sector for
+    reduced coprime 2<=r<s and m>=2. The explicit r=1 control shows that a
+    broader automatic cyclicity statement is false.
+  boundary: >-
+    Special infinity, nonordinary m'>1, nonbirational interactions and the
+    r=1 wall remain open. C/119--125 scope repairs are mandatory.
+  files:
+  - research/frontier-global-20260920/C/142-nonbirational-closedness.md
+  - research/frontier-global-20260920/C/143-luna-review-nonbirational-closedness.md
+  - research/frontier-global-20260920/C/145-generic-infinity-nonprimitive-exclusion.md
+  - research/frontier-global-20260920/C/146-luna-review-generic-infinity-nonprimitive.md
+
+- id: C_20260921_REDUCIBLE_NONGRAPH_CONTACT_TREE_FRONTIER
+  status: OPEN
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_ALL_CONTACT_CUBIC_FIRST_E6_UNIONS
+  - C_20260921_CYCLIC_INFINITY_CONTACT_CONTROL
+  - C_20260920_SIMULTANEOUS_NORI_LEDGER
+  statement: >-
+    Exclude reducible complete divisors containing nongraph components by an
+    actual source-action/generating-core construction or a simultaneous
+    resolution/contact-tree inequality that retains finite transversality
+    centres and the true infinity tree.
+  result: >-
+    C/168--185 closes finite unions made from ordinary graph-dual components
+    n>=3 and exact first-E6 graph-dual components n>=5 at arbitrary finite
+    mutual-contact scope. C/186--187 gives an exact nongraph nodal control in
+    which good affine geometry coexists with changing infinity contact, so a
+    naive deformation-to-separated-cores argument is unavailable.
+  boundary: >-
+    Abstract cyclicity of individual nongraph components does not construct
+    jointly generating retained cores, and finite-good geometry alone does
+    not determine the infinity contact tree. The required simultaneous source
+    or Nori/contact-tree mechanism is open.
+  files:
+  - research/frontier-global-20260920/C/185-luna-final-cubic-e6-composition.md
+  - research/frontier-global-20260920/C/186-cyclic-infinity-contact-control.md
+  - research/frontier-global-20260920/C/187-luna-review-cyclic-infinity-control.md
+  - research/frontier-global-20260920/C/06-general-nori-ledger.md
+  - research/frontier-global-20260920/C/11-luna-review-general-nori-ledger.md
+
+- id: C_20260921_T123_DECK_BOUNDARY_OBSTRUCTIONS
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: >-
+    Combine exact source Euler with retained-label-preserving deck symmetry
+    and an actual torus decomposition of a connected source boundary to obtain
+    simultaneous group/Euler/end restrictions without assigning missing
+    filling slopes.
+  result: >-
+    T123/04 derives |D_R| dividing chi(X), kills regular-fibre monodromy under
+    the stated whole-Seifert-exterior hypotheses, and gives
+    chi(W)-1 >= b1(Lambda)+2 sum g_v+sum max(k_(v,l)-1,0) for every prime l.
+    These force trivial retained deck symmetry at chi=1 and planar tree-like,
+    pairwise-coprime boundary data under T1+T2.
+  boundary: >-
+    Fresh independent review is pending. The actual disjoint torus
+    decomposition, whole-exterior centrality/peripheral premises and source
+    counting interfaces are load-bearing. These are necessary conditions, not
+    a universal source contradiction.
+  files:
+  - research/frontier-parallel-20260921/T123/04-deck-symmetry-and-joint-boundary-obstruction.md
+  - research/frontier-parallel-20260921/T123/check_t123_deck.py
+  - research/frontier-parallel-20260921/T123/check_t123_deck.log
+
+- id: C_20260921_T123_GLUING_RESIDUAL
+  status: OPEN
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_RECONSTRUCTED_SOURCE_TRICHOTOMY
+  - C_20260921_INTRINSIC_SEIFERT_EMBEDDING_OBSTRUCTION
+  - C_20260921_T123_DECK_BOUNDARY_OBSTRUCTIONS
+  statement: >-
+    Prove that every degree-mu>1 actual source surviving the T1/T2 and
+    Seifert/deck/boundary necessary conditions has impossible actual gluing or
+    source realization, or replace these filters by another universal
+    T1/T2/T3 contradiction.
+  result: >-
+    The surviving exterior-level residual may have trivial retained deck
+    group, planar tree boundary, pairwise-coprime cone orders and allowed
+    two-cone twisting residues. Piecewise embeddability in S3 does not
+    determine the actual source assembly.
+  boundary: >-
+    Actual gluing matrices and source realization are essential. No arbitrary
+    longitude assignment, quotient-Euler transfer or inference from
+    piecewise S3 embeddings is permitted.
+  files:
+  - research/frontier-parallel-20260921/T123/README.md
+  - research/frontier-parallel-20260921/T123/01-seifert-embedding-obstruction.md
+  - research/frontier-parallel-20260921/T123/04-deck-symmetry-and-joint-boundary-obstruction.md
 
 - id: C_20260921_RECONSTRUCTED_SOURCE_TRICHOTOMY
   status: AUTHOR-PROOF
@@ -12305,27 +12405,27 @@ blocked_inferences:
 critical_paths:
   current_primary:
   - C_20260920_UNIVERSAL_SOURCE_LABELLED_INCOMPATIBILITY
-  - C_20260921_REDUCIBLE_MIXED_BRAID_KERNEL
-  - C_20260921_FIRST_E6_GEOMETRIC_ADAPTER
-  - C_20260921_MAXIMAL_CUSP_UNIVERSAL_SPACE
+  - C_20260921_HIGHER_NONORDINARY_COMPONENT_FRONTIER
+  - C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER
+  - C_20260921_REDUCIBLE_NONGRAPH_CONTACT_TREE_FRONTIER
   current_primary_note: >-
-    These are the live primary geometry/source adapters after the reviewed
-    closure of the squarefree ordinary graph-dual family.  C/87--95 and C/97
-    are already reviewed conditional consumers; C/100--101 also close the
-    degree-five E6 presentation algebra.  The open work is to produce the
-    actual reducible/E6 geometry inputs and to extend universal-space coverage
-    through the remaining low-d and degenerate/nonlinear strata.  Torsion/26
-    identifies every off-Sigma linear-stratum member with its universal space
-    at author scope.  The old R30 A0/B0/C0/E list is historical and is no
-    longer the authoritative primary path.
+    These are the live C geometry/source heads after reviewed closure of the
+    ordinary coprime, exact first-E6 and graph-dual-union programmes.
+    C/168--185 removes the former mixed-braid/product frontier for unions made
+    from ordinary/cubic/exact-first-E6 graph-dual components even at arbitrary
+    finite contact. C/145--146 removes only the generic-infinity ordinary
+    nonprimitive sector. Historical R30 and the old first-E6/mixed-kernel/X_b
+    heads remain evidence nodes, not current blockers.
   primary_positive:
-  - C_20260921_ALL_ORDINARY_GRAPH_DUAL_EXCLUSION
-  - C_20260921_PRODUCT_UNION_EULER_CONSUMER
-  - C_20260921_FIRST_E6_PUNCTURED_SUPPORT
-  - C_20260921_E6_EXPORTED_PRESENTATION
-  - C_20260921_GENERAL_PERIPHERAL_SATURATION
+  - C_20260921_ORDINARY_COPRIME_EXCLUSION
+  - C_20260921_ALL_DEGREE_FIRST_E6_EXCLUSION
+  - C_20260921_GENERATING_CORE_EULER
+  - C_20260921_ALL_FINITE_CONTACT_ORDINARY_UNIONS
+  - C_20260921_CUBIC_INCLUSIVE_ORDINARY_UNIONS
+  - C_20260921_ALL_CONTACT_CUBIC_FIRST_E6_UNIONS
+  - C_20260921_GENERIC_INFINITY_NONPRIMITIVE_EXCLUSION
+  - C_20260921_MISSING_BRANCH_SEPARATION
   - C_20260920_LOCAL_RETENTION_EULER
-  - C_20260920_BRAID_STRAND_IMAGE_OBSTRUCTION
   - ORIGINAL_DEGREE_ONE
   - DEGREE_ONE_FOUR_IDENTITIES
   - INVERSE_THEOREM
@@ -12333,6 +12433,8 @@ critical_paths:
   fallback_end_topology:
   - C_20260921_RECONSTRUCTED_SOURCE_TRICHOTOMY
   - C_20260921_INTRINSIC_SEIFERT_EMBEDDING_OBSTRUCTION
+  - C_20260921_T123_DECK_BOUNDARY_OBSTRUCTIONS
+  - C_20260921_T123_GLUING_RESIDUAL
   counterexample:
   - X2_SURFACE_DECODER
   - X1_POISSON_EXCLUSIONS

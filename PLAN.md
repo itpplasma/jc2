@@ -8,30 +8,37 @@ counterexample. This file is the live task queue; evidence status lives in
 
 ## Priority
 
-This is a focused unblock phase. Only two mathematical lanes are active:
+This is a focused final-coverage phase. The live mathematical lanes are:
 
-1. **C — source-faithful nonabelian complement/gluing (primary).**
-2. **B0 — finite cusp/contact RNS route (support/fallback).**
+1. **C — source-faithful geometry / generating-core Euler (primary).**
+2. **T123 — independent source-end T1/T2/T3 gluing obstruction (fallback).**
+3. **B0 — source-boundary/RNS support only; parked unless it supplies a genuinely global Keller mechanism.**
 
-The retarget is evidence-driven. The irreducible coprime nodal m'=1 class is
-now independently excluded by Nori plus the reviewed abelian-complement
-theorem, and the two-component torus-link family is excluded for every k and
-covering degree under its marked source adapter. In contrast, stress-test B0
-controls show that its remaining adjunction sign cannot follow from one-factor,
-boundary-degree, or any fixed finite Keller-jet argument; it requires a
-JC2-strength global whole-plane mechanism.
+Reviewed closure has moved the C frontier substantially. Do **not** reopen the
+irreducible ordinary coprime node/cusp sector (C/127--128), the exact
+one-E6/otherwise-ordinary graph-dual stratum in any degree n>=5 (C/134--139),
+or finite unions built from ordinary graph-dual components n>=3 and exact
+first-E6 components n>=5 at arbitrary finite mutual-contact scope
+(C/168--185). The generating-core source-Euler mechanism, not mixed-kernel
+triviality or a marked product, is the reusable consumer for those unions.
+C/145--146 also close the ordinary birational m'>1 sector at the stated
+generic-infinity scope.
 
-Use B0 when it supplies source-boundary, ramification, infinity, or
-factor-incidence constraints to C, or when a genuinely global Keller identity
-appears. Do not restart local/contact-coefficient discovery merely because B0
-has a compact formula.
+The live C geometry is now concentrated in three residual classes:
 
-B (fibre periods), C0 (trace/source primitive), E (whole-plane weighted
-obstruction), and D0 (counterexample construction) remain documented and
-protected, but are parked: do not start broad discovery or queue new work in
-those lanes until C or global-B0 reaches a reviewed checkpoint.
+- higher/multiple or otherwise nonstandard **nonordinary intrinsic
+  singularities** beyond the reviewed first-E6 stratum;
+- **special-infinity / nonordinary m'>1** geometry outside C/145--146;
+- **reducible nongraph components and their infinity/contact trees**, where
+  C/186--187 explicitly blocks a naive constant-infinity deformation.
 
-No author packet, exact script, or Opus report promotes a claim. Fresh Luna
+The T123 lane is a genuinely separate fallback. Its author-level retained-deck,
+joint boundary and Seifert-twisting obstructions narrow the source end, but the
+universal gluing/source-realization implication is still open. B0 remains
+support-only: do not restart local/contact-coefficient discovery merely
+because a compact formula exists.
+
+No author packet, exact script, or Opus report promotes a claim.No author packet, exact script, or Opus report promotes a claim. Fresh Luna
 scope review is required before load-bearing use; cross-model review gates
 publication under the repository workflow.
 
@@ -391,166 +398,53 @@ do not treat Fable's A' or P as proved or as alternative complete routes.
 
 Current primary proof obligations (ownership is in AGENTS.md):
 
-These are default assignments, not exclusive lanes. By the user's instruction,
-Codex, Fable and the independent T123 agent may take one another's unfinished
-tasks after completing their current assignment, or earlier when a coordinated
-split offers a concrete advantage. Check live ownership and record the bounded
-handoff here before starting; do not duplicate active work. The cross-lane
-rules in AGENTS.md preserve independent review and Codex's proof-status
-integration responsibility.
+The following reviewed sectors are **closed at their stated scopes** and are
+not live assignments: irreducible ordinary coprime node/cusp complete divisors
+(C/127--128); the all-degree exact first-E6 graph-dual stratum (C/134--139);
+ordinary graph-dual unions including cubics at arbitrary finite contact
+(C/168--180); mixtures with exact first-E6 components at arbitrary finite
+contact (C/181--185); and ordinary birational nonprimitive divisors at
+generic infinity (C/145--146).
 
-1. **Reducible source consumer, Codex.** C/87 gives a direct union-Euler
-   contradiction under the marked product and actual peripheral hypotheses,
-   without descending Euler to a block quotient. C/90 requested explicit
-   independent node-transport and all-k C4 arguments; both are now inserted
-   and pass fresh C/95 review. C/86--89 prove the exact finite intersection
-   count n(n-2)+deg(g-f), not transverse-node geometry by themselves.
-2. **Reducible geometric adapter, Codex/Astra.** C/93 passes C/98 review:
-   full peripheral image in the tuple root product and simultaneous
-   surjectivity, not injectivity. C/96 passes C/99 review and REFUTES the
-   marked vertical-product assertion: two actual component meridians have
-   noncommuting crossing-half-twist images under the total-root map, although
-   their tuple-product images commute. C/87 remains a conditional theorem;
-   it cannot be applied to these unions without a new source-forcing
-   factorization argument. C/140--141 now force the TOTAL mixed kernel to
-   act transitively under the exact intrinsic-node/root marking. This
-   excludes an injective marked product immediately; it leaves genuinely
-   transitive mixed-kernel actions open. Review Fable's generic product
-   isomorphism directly, bypassing its peripheral-product claim. C/144
-   identifies a false constant-leading/no-escape step in torsion/32 section 8;
-   do not consume that peripheral proof as written.
-   **Depth assignment:** Ordinary graph-dual unions n_i>=4 are now closed
-   at arbitrary finite mutual-contact scope by C/168--176 below. Do not
-   keep seeking mixed-kernel triviality for that class. C/181--185 now extend
-   the actual source composition to exact first-E6 component mixtures;
-   C/177--180 now close the cubic-inclusive n_i>=3 extension after fresh
-   adapter and composition reviews. The
-   cyclic-core construction remains separate. While those packets receive
-   independent review, Codex/Astra tests a bounded source-action adapter
-   across the nongraph (3,5) infinity-contact wall: construct cyclic core
-   actions without assuming a constant infinity tree or a global product.
-   C/186--187 independently verify the exact two-component infinity-contact
-   control after correcting two printed discriminants; it is not a Keller
-   counterexample. The current replacement attempt is a simultaneous Nori
-   contact-tree inequality, avoiding any deformation through the infinity
-   wall. It must retain the final transversality centres and its explicit contact
-   bound; cyclicity of each component alone is insufficient. These tasks do not
-   edit Fable's torsion files or duplicate the T123 source-end programme.
-   C/147--148 now exclude the GENERIC maximal-intersection ordinary
-   graph-dual union locus, using the repaired literal product and total
-   kernel theorem. No peripheral-product claim is consumed. The genuinely
-   mixed vertical-translate case is now also closed: C/149--155 independently
-   exclude ALL ordinary vertical-translate unions of a fixed graph dual,
-   any n>=4 and finite number of components, at the stated finite-node/no-
-   triple scope. The generating-core Euler theorem bypasses the mixed kernel;
-   it neither proves a product nor needs C4. Do not continue seeking kernel
-   triviality for this closed class. C/156--159 now extend this to arbitrary
-   fixed monic ordinary graph-dual shapes and degrees n_i>=4, under the same
-   finite-node/no-triple/no-intrinsic-collision conditions. The repaired
-   infinity/no-escape adapter and final composition independently pass.
-   C/160--163 also permit mixtures with exact first-E6 components n_i>=5,
-   using the reviewed single-component root/peripheral contracts.
-   C/164--165 prove the conditional nonpositive correction for arbitrary
-   mutual contacts, and C/166--167 allow actual marked cyclic nodal cores
-   and a conditional B3 edge. Neither constructs its remaining geometry.
-   C/168--176 now close that finite-contact bridge for ordinary graph-dual
-   components n_i>=4, also with arbitrary nonzero leading coefficients.
-   The exact local branch-product action, repaired longitude invariance,
-   compatible exterior/collar geometry and final composition independently
-   pass. Tangencies, multiple points and intrinsic node/cusp collisions are
-   allowed. Euler remains on the original source; no generic Keller source
-   or global product is asserted. Higher intrinsic/non-graph-dual components
-   and special infinity remain open. Fable owns that broader coverage;
-   C/181--185 close that E6 union extension at reviewed source-interface
-   scope, including E6/E6 and cubic/E6 collisions. Individual knot actions
-   are matched before using the local B4 root quotient; no T(3,4)=B4
-   identification is made. Codex now owns the bounded cyclic-infinity
-   source-action/direct-Nori task above. C/177--180 extend the ordinary union theorem
-   to n_i>=3: the cubic contributes its cusp pair test without requiring
-   an intrinsic node. At collisions this is not the full source fibre.
-3. **First E6 degeneration, Codex/Sol/Astra.** C/104--112 supply reviewed
-   degree-five source/ZVK applicability, actual peripheral paths and root
-   words, and the local-cluster retained Euler identity `1=T-C_E`.
-   C/113 composes these with C/97 and C/100--103 for the complete degree-five
-   double-flex/simple-flex stratum, including affine target transports.
-   C/114's addendum passes the repaired full degree-five composition; the
-   explicit plane-source C4 citation requested there is now inserted.
-   C/115 corrects printed SIROCCO theorem
-   typos; the actual validator uses subtraction. These are computer-assisted
-   paper proofs under the recorded library/classical imports, not Lean.
-   C/129--135 and C/139 now close the ALL-DEGREE first-E6 graph-dual
-   stratum at reviewed paper-proof scope: the marked compact-core repair,
-   root induction, far-root peripheral construction and full dependency
-   composition pass separately. The exact scope is one E6, all other
-   singularities ordinary cusps/nodes at distinct points, n>=5, and the
-   complete divisor. Do not re-prove this stratum. Higher/multiple E6 and
-   arbitrary nonordinary curves remain open; declared classical/software
-   imports have not become Lean certificates. Codex's next source constraint
-   is the total mixed-kernel transitivity theorem, not another E6 seed.
-   Fable's newer torsion/33 correctly warns that the local E6 group is
-   T(3,4), not B4. C/129 section 4 kills its specialization-kernel relators
-   using transported NONLOCAL compact nullhomotopies from the degree-five
-   seed; C/131 only constructs the marked local specialization. C/139 checks
-   this dependency order. No local E6-is-B4 assertion is being consumed.
-4. **Universal geometry, Fable; independent intake, Codex/Luna.**
-   Torsion/27--28 now claim universal cusp-cell groups and identification
-   of ordinary members at AUTHOR scope. Torsion/29 gives seven E6-plus-node
-   degree types and scoped nonordinary-stratum certificates; these do not
-   exhaust arbitrary nonordinary curves. Torsion/30 proposes a nonbirational
-   codimension repair and generic-infinity ordinary exclusion for m'>1;
-   special infinity and nonordinary strata remain open. Torsion/31 supplies
-   an E6 universal-space alternative, not an all-degree group identification.
-   Torsion/32 proposes generic-union marked products; translating components
-   is explicitly outside its maximal-intersection premise, so C/99 remains.
-   Three distinct Luna tasks own universal-group imports, member/stratum
-   identification, and the nonprimitive codimension lemma. Keep every new
-   claim AUTHOR until its exact source and scope pass; do not infer a
-   complete geometry classification from the listed certificates.
-   **Review handoff to Fable (Codex, 21 September):** fresh reviews identify
-   missing directional/no-escape hypotheses in /28's member adapter and
-   reject extending the fixed-p codimension argument without a stratum check.
-   In /32 section 6 the diagonal in T_k has codimension k+1, not n:
-   for translates (k=0) it is a divisor, so the asserted simply connected
-   Bad-removal base is unavailable. Its c_0-meridian must be calculated.
-   Codex has supplied a directional coprime-ordinary repair for fresh Luna
-   review; Fable retains the degenerate/translate-base geometry. Do not
-   duplicate the directional repair. C/122--125 now independently pass the
-   repaired directional coprime-ordinary member identification and the full
-   affine universal cusp-group theorem, separately. C/127--128 now complete
-   the independently reviewed exclusion of every irreducible coprime-degree
-   ordinary node/cusp COMPLETE nonproper divisor. The cubic exception uses
-   the precise Chau 1999 Theorem 1.1 import, not an author B3 conjecture.
-   Do not restart this ordinary sector. Fable's live geometry task is now
-   nonordinary/degenerate members and nonprimitive infinity; Codex retains
-   actual mixed-braid factorization and the all-degree first-E6 composition.
-   **Intake complete:** C/145--146 independently pass the repaired
-   GENERIC-infinity ordinary nonprimitive case with m>=2 and reduced
-   coprime 2<=r<s. The infinity hypothesis is an open neighborhood in the
-   FULL birational cusp-incidence space, not constancy inside an arbitrary
-   special stratum. The r=1 extension is false (the explicit (2,4) cusp
-   has B3 complement). Fable retains special-infinity/nonordinary geometry.
-5. **T1/T2/T3 fallback, independent lane.** T123/01--02 give the intrinsic
-   Seifert embedding criterion and an exact finite-cover formula for the
-   lifted `(alpha,beta)` data. Keep both author-level until fresh review.
-   Next supply genuine target peripheral Seifert markings for actual infinity
-   pieces and combine the lifted residue test with T1/T2/C3P/C4; do not assign
-   unknown attachment slopes or infer a universal contradiction from the
-   criterion alone.
-   T123/04 adds author retained-deck Euler divisibility and a simultaneous
-   boundary-graph/cone lower bound, with an explicit compact-core hypothesis.
-   It does not supply the actual gluing or a universal contradiction.
-   The new higher-singularities/01 packet is an AUTHOR branch-defect budget
-   for actual finite normalizations; the independent T123 lane owns it.
-   Its sections 1--3 now pass independently at the full stated boundary
-   interface (C/126). C/136--138 independently pass the shorter braid-sector
-   consumer: one actual node gives W=0, contradicting W>=2 under actual
-   marked root factorization. Without factorization, the single root kernel
-   must act transitively. No peripheral-centralizer or Euler adapter is
-   needed for this consumer. Codex is reviewing its tuple-kernel extension
-   and Fable's generic-union root product; the latter may now suffice without
-   a separate peripheral-product theorem. Fable retains live torsion files.
+1. **Higher / multiple nonordinary intrinsic geometry — Fable, with Codex
+   intake after a concrete theorem.** Find a uniform source-relevant
+   classification or exclusion for higher/multiple E6, higher flexes, A4,
+   tacnode, triple and other nonlinear strata. Torsion/29 supplies useful
+   AUTHOR certificates and examples only; sampled or generic-Z strata are not
+   universal coverage. Feed any surviving marked core to the reviewed
+   C/126 + generating-core/source-Euler consumers.
 
-Only one universal contradiction is required. Complete the primary
+2. **Special-infinity / nonordinary m'>1 — Fable primary, Codex bounded
+   source-side assists.** C/145--146 closes the ordinary birational generic-
+   infinity case with reduced coprime 2<=r<s. The live theorem is the
+   complement: special infinity, nonordinary strata, the r=1 wall, and
+   nonbirational interactions. Preserve C/119--125 scope repairs; do not
+   resurrect unrestricted fixed-b Lemma-S/member claims.
+
+3. **Reducible nongraph contact-tree / source-action — Codex primary.**
+   C/168--185 closes ordinary/cubic/exact-first-E6 graph-dual mixtures even
+   with arbitrary finite mutual contacts and arbitrary nonzero leading
+   coefficients. Do not seek mixed-kernel triviality for that closed class.
+   C/186--187 shows that finite-good nongraph cyclic components can change
+   infinity contact, so the next theorem must use an actual source-action/core
+   construction or a simultaneous Nori/contact-tree inequality retaining
+   final transversality centres and the infinity tree.
+
+4. **Universal T1/T2/T3 gluing residual — independent T123 lane.**
+   T123/01--04 give author Seifert twisting, lifted-cover, retained-deck and
+   simultaneous boundary/Euler obstructions; C/126 independently supplies
+   the reviewed missing-branch interface used by downstream consumers.
+   The surviving case has trivial retained deck symmetry where applicable,
+   planar tree-like boundary data, pairwise-coprime cone data and allowed
+   two-cone residues. Prove that its **actual** gluing/source realization is
+   impossible, or obtain another universal T1/T2/T3 obstruction. Do not assign
+   unknown filling slopes or infer S3 from piecewise embeddability.
+
+5. **B0 support-only.** Use B0 only when it yields a genuinely global
+   whole-plane Keller identity or a boundary/contact input consumed by one of
+   the live C/T123 heads. The local adjunction-sign programme remains parked.
+
+Only one universal contradiction is required.Only one universal contradiction is required. Complete the primary
 source/Euler mechanism if possible; do not expand the fallback merely to
 close every historical yellow node. Unrestricted JC2 remains OPEN.
 
