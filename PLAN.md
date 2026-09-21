@@ -345,6 +345,14 @@ smooth-prime slope until a marked relative collar/fibre lemma and explicit
 cap-gluing lemma are independently checked; its local divisor and slope
 algebra by themselves do not identify the actual filling.
 
+**Active H_A discovery:** Astra owns one bounded source-native attempt in a
+new `R1-TUBE/retained-embedding-41a2251a-astra/` packet. Starting from the
+reviewed retained-cover hypotheses, it must derive a genuine obstruction from
+the simultaneous pair `X=A2 subset Y` and `E subset Y`, or construct an exact
+same-scope control showing why the census and embedding data still permit the
+sector. Abstract covers and new enumerations are not substitutes for this
+carrier-level implication.
+
 **Special infinity.** Preserve the protected-direction and branchwise composite/right-factor dossiers; `INFINITY-DEFORM/branchwise-composite-8b81fcd4-astra/` is author-level at its exact hypotheses, not an arbitrary-member reduction. The protected-rigid cone and `nu_1=0` need different source forcing; tested rank formulas are not universal theorems. Keep actual `N=m'r`, weighted rather than universally simple tangencies, nonreal/multicore cases, and the `r=1` boundary explicit.
 
 **Six-sheet reviews.** `INFINITY-CORE/review-rational-exceptions-a6faf3ea/` reviewed the `5/64` exclusion and isolated the `31/1728` residual. BP21-01's fresh independent review now excludes that residual by the complete-irreducible `e>=2` gate. `INFINITY-CORE/review-braid-growth-39d5c5b2/` rejects the marked-tube continuation bridge while retaining exact profile/quotient algebra. Do not count the thirteen-root envelope as all-but-thirteen exclusion. `INFINITY-CORE/review-a4-real-ray-2438a849/` independently reconstructs the literal cap overlaps, common tube, fibre surjection and C/300 composition, and passes the direct exclusion for the complete irreducible actual-source member for every real `delta>=45/64`. Complex parameters outside that ray are not covered by it.
