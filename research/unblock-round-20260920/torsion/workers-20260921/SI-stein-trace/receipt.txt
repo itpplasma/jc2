@@ -1,0 +1,75 @@
+# receipt.txt -- SI-stein-trace (Fable/Claude worker, 21 Sep 2026)
+# cwd: /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace
+# live main: 57276463ef21dea44e103c42bd88403958bd81ca
+# python: Python 3.14.7; sympy 1.14.0 numpy 2.5.3
+# scratch: /mnt/storage/claude-scratch/jc2/SI-stein-trace/ (calib.py, calib.log, calib2.log, linking_2500.log = pre-calibration run with reversed R^3 orientation, linking_2500_calibrated.log, chart_identity.log)
+
+## 1. numeric framing oracle (Hopf-calibrated Gauss integral), command:
+timeout 480 python3 linking_framing_check.py 2500
+Hopf calibration: raw Gauss integral of the complex-axes Hopf link = -1.00000; all values below are multiplied by -1 to report the complex orientation
+rotation calibration: (e^it,0) vs (e^it,0.3e^3it) -> lk = +3.0000 (expect +3)
+Y_3 torsor control (q=1, e=5): expect -2k=-6
+   q=1 Nc=6 beta={3: -1.0} w(beta)=0 predicted n=-6  numeric lk=-6.0001  mirror lk=+6.0001  min-sep=0.0277  PASS
+D_2 chart (2,3,w^2): expect -4 (= -|det G_B|)
+   q=2 Nc=3 beta={2: 1.0} w(beta)=-1 predicted n=-4  numeric lk=-4.0000  mirror lk=+4.0000  min-sep=0.166  PASS
+D_3 chart (3,4,w^3): expect -6
+   q=3 Nc=4 beta={3: 1.0} w(beta)=-2 predicted n=-6  numeric lk=-6.0002  mirror lk=+6.0002  min-sep=0.0915  PASS
+(2,5,w^2): K_cap=T(2,-3), e=3: expect -8
+   q=2 Nc=5 beta={2: 1.0} w(beta)=-3 predicted n=-8  numeric lk=-8.0001  mirror lk=+8.0001  min-sep=0.0503  PASS
+(3,4,w^2): K_cap=T(3,-2), e=1: expect -8
+   q=3 Nc=4 beta={2: 1.0} w(beta)=-4 predicted n=-8  numeric lk=-8.0002  mirror lk=+8.0002  min-sep=0.0915  PASS
+(3,5,w): K_cap=T(3,-4), e=2: expect -13
+   q=3 Nc=5 beta={1: 1.0} w(beta)=-8 predicted n=-13  numeric lk=-13.0327  mirror lk=+13.0327  min-sep=0.0503  PASS
+(2,3,w+w^4) reviewer witness: y has a pole, expect -2
+   q=2 Nc=3 beta={1: 1.0, 4: 1.0} w(beta)=1 predicted n=-2  numeric lk=-2.0000  mirror lk=+2.0000  min-sep=0.166  PASS
+ALL PASS
+
+## 2. exact checks, command:
+timeout 480 python3 chart_trace_identity.py
+== A. Puiseux characteristic at infinity ==
+lam=3 deepest (4,10) member (SI-crossed-corridor): n1=4 n2=10
+   nonzero exponents e (c_e): [(10, '1'), (6, '3'), (2, '-2'), (0, '-18'), (-1, '4'), (-2, '10'), (-3, '12'), (-5, '8'), (-6, '18'), (-7, '-2'), (-8, '-385/8'), (-9, '18')]
+   characteristic exponents [10, -1]; Newton pairs [(2, 5), (2, -11)]; EN cabling pairs [(2, 5), (2, 9)]
+   K_inf = iterated torus knot with 2 cabling(s); g(K_inf)=8; JSJ pieces of E(K_inf) = 2; algebraic-cabling inequality a_2 > p1 p2 a1: False
+C/280 deepest (4,6) family, a=1: n1=4 n2=6
+   nonzero exponents e (c_e): [(6, '1'), (0, '-3/8'), (-3, '1/16'), (-6, '3/128'), (-9, '3/512'), (-12, '-231/32768')]
+   characteristic exponents [6, -3]; Newton pairs [(2, 3), (2, -9)]; EN cabling pairs [(2, 3), (2, 3)]
+   K_inf = iterated torus knot with 2 cabling(s); g(K_inf)=3; JSJ pieces of E(K_inf) = 2; algebraic-cabling inequality a_2 > p1 p2 a1: False
+C/277 nonbirational control p=t^4+t^2, q=t^6+3/2t^4+3/8t^2: n1=4 n2=6
+   nonzero exponents e (c_e): [(6, '1'), (0, '1/16'), (-2, '-3/128'), (-6, '1/512'), (-10, '-2439/4194304'), (-12, '3003/8388608'), (-14, '-4041/33554432')]
+   gcd chain ends at 2 != 1 within the computed order: NON-BIRATIONAL or deeper order needed
+generic-infinity (4,6) control p=t^4-t, q=t^6+t^5: n1=4 n2=6
+   nonzero exponents e (c_e): [(6, '1'), (5, '1'), (3, '3/2'), (2, '5/4'), (0, '3/4'), (-1, '15/32'), (-3, '5/64'), (-6, '-3/128'), (-7, '-25/2048'), (-9, '21/4096'), (-10, '3/512'), (-12, '-231/32768')]
+   characteristic exponents [6, 5]; Newton pairs [(2, 3), (2, -1)]; EN cabling pairs [(2, 3), (2, 11)]
+   K_inf = iterated torus knot with 2 cabling(s); g(K_inf)=7; JSJ pieces of E(K_inf) = 2; algebraic-cabling inequality a_2 > p1 p2 a1: False
+coprime (2,3) control p=t^2, q=t^3+t: n1=2 n2=3
+   nonzero exponents e (c_e): [(3, '1'), (1, '1')]
+   characteristic exponents [3]; Newton pairs [(2, 3)]; EN cabling pairs [(2, 3)]
+   K_inf = iterated torus knot with 1 cabling(s); g(K_inf)=1; JSJ pieces of E(K_inf) = 1; algebraic-cabling inequality a_2 > p1 p2 a1: n/a
+== B. D_n boundary plumbing determinant vs chart |n_fr| = 2n ==
+   D_1: |det G_B| = 2, chart n_fr = -2, |n_fr| = 2, PASS
+   D_2: |det G_B| = 4, chart n_fr = -4, |n_fr| = 4, PASS
+   D_3: |det G_B| = 6, chart n_fr = -6, |n_fr| = 6, PASS
+   D_4: |det G_B| = 8, chart n_fr = -8, |n_fr| = 8, PASS
+   D_5: |det G_B| = 10, chart n_fr = -10, |n_fr| = 10, PASS
+   D_6: |det G_B| = 12, chart n_fr = -12, |n_fr| = 12, PASS
+== C. Coprime end arithmetic (0.1) against the chart dictionary ==
+   (0.1): n = 1-AB, e = 2AB-A-B-1, K_cap = T(A,-B); chart: n + |c1.Sigma| = sl(beta) - 1 = w - q - 1
+   all coprime 2<=A<B<12: n+|c1.Sigma| = 2g-2 (Theorem S), sl(beta) = 2g-1 = Bennequin value of T(A,B); both bounds violated for every pair: PASS
+   mutation: replace T(A,-B) by T(A,B) (tau=+g): n+|c1| = 2g-2 <= 2g holds, so the chirality is load-bearing in Theorem S; in the chart dictionary a positive-braid K_cap would need sl <= 2g-1, satisfied with equality: the chart identity alone does not exclude a chart with sl = 2g-1 and positive K_cap.
+== D. Parity and slack for the numeric chart cases ==
+   q=1 Nc=6 w=0: n=-6, e=5, |c1.Sigma|=4, n+|c1| = -2 = sl-1 with sl=-1; parity n = c1 mod 2: True
+   q=2 Nc=3 w=-1: n=-4, e=1, |c1.Sigma|=0, n+|c1| = -4 = sl-1 with sl=-3; parity n = c1 mod 2: True; K_cap=T(2,-1), 2tau=0, MPV slack 2tau-(n+|c1|)=4 (= 2q = 4)
+   q=3 Nc=4 w=-2: n=-6, e=1, |c1.Sigma|=0, n+|c1| = -6 = sl-1 with sl=-5; parity n = c1 mod 2: True; K_cap=T(3,-1), 2tau=0, MPV slack 2tau-(n+|c1|)=6 (= 2q = 6)
+   q=2 Nc=5 w=-3: n=-8, e=3, |c1.Sigma|=2, n+|c1| = -6 = sl-1 with sl=-5; parity n = c1 mod 2: True; K_cap=T(2,-3), 2tau=-2, MPV slack 2tau-(n+|c1|)=4 (= 2q = 4)
+   q=3 Nc=4 w=-4: n=-8, e=1, |c1.Sigma|=0, n+|c1| = -8 = sl-1 with sl=-7; parity n = c1 mod 2: True; K_cap=T(3,-2), 2tau=-2, MPV slack 2tau-(n+|c1|)=6 (= 2q = 6)
+   q=3 Nc=5 w=-8: n=-13, e=2, |c1.Sigma|=1, n+|c1| = -12 = sl-1 with sl=-11; parity n = c1 mod 2: True; K_cap=T(3,-4), 2tau=-6, MPV slack 2tau-(n+|c1|)=6 (= 2q = 6)
+   q=2 Nc=3 w=1: n=-2, e=1, |c1.Sigma|=0, n+|c1| = -2 = sl-1 with sl=-1; parity n = c1 mod 2: True
+
+## 3. note on calibration history: the first run (scratch linking_2500.log) reported the same magnitudes with all signs reversed because the stereographic chart of R^3 was oriented opposite to the complex orientation of S^3 = boundary of B^4; the Hopf link of the complex axes (lk = +1 in the complex orientation) fixes the sign, and the (e^it,0)/(e^it,0.3e^3it) pair (+3 by complex intersection count) confirms it. No prediction was changed.
+
+## 4. sha256 of packet files
+1c4ab401c858648f92a7bb5b7bf252415a36e7acd8142d83a438e20d9ca81d58  01-target-and-bridge.md
+5e0ef805b7ea07cddc612a59cbea2533c8483b88253f41a6c3cf0a67eda69fae  02-result.md
+3e3ea7dc3dacc03b742e3927ad41f9503fce852cdfb33a1cb138f29d853ce19a  linking_framing_check.py
+b7fccfccba61c529305ad0bb34cec3dd25a0aae1b30556c058db11c98dc2a87f  chart_trace_identity.py
