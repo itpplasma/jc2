@@ -5839,3 +5839,15 @@ the unweighted defect trace are retired as sufficient descent mechanisms.
 This is a two-critical-prime non-Keller control, not a trace-regularity or
 source-exclusion theorem; a positive Route-A argument must use `J=kappa`
 pointwise.
+
+The focused WM continuation now passes independent review. Under the actual
+SF one-missing/simple-pole hypotheses, the weighted Keller identity makes all
+weights through `m-2` polynomial exact, but the threshold weight is precisely
+`kappa*f*c_m*dlog(d)+dG`. It re-derives the existing collar class rather than
+annihilating it. The all-index localized constant-Jacobian model preserves
+arbitrary collar coefficients and kills every weighted Jacobian-defect moment
+while retaining the logarithmic residue and failed descent. It is not a
+whole-plane polynomial source: `P=x^(-a)` has a pole at the retained line
+`x=0`, and localization supplies the `dlog(x)` correction that cancels the
+class. Route A must therefore exploit extension across retained divisors;
+weighted defect moments alone are saturated.

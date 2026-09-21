@@ -259,6 +259,38 @@ nodes:
   - research/route-A-20260921/TA-75738149-astra/review-independent-20260921-54a822/review.md
   - research/route-A-20260921/TA-75738149-astra/review-independent-20260921-54a822/independent_oracle.py
 
+- id: A_20260921_WEIGHTED_JACOBIAN_COLLAR_BOUNDARY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/route-A-20260921/WM-75bb5782-astra/review-independent-20260921-75bb5782/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260921_SOURCE_FORCING_SCOPED_RESTRICTIONS
+  - A_20260921_HAMILTONIAN_TRACE_AVERAGE_CONTROL
+  statement: >-
+    Test whether all polynomially weighted pointwise Keller-Jacobian trace
+    identities annihilate the first nonzero centered-power collar class or
+    force target descent.
+  result: >-
+    Under the actual SF hypotheses, independent review proves that lower
+    weights through m-2 are polynomial exact, while the threshold weight is
+    theta_(m-1)=kappa*f*c_m*dlog(d)+dG with G polynomial. Thus it reproduces
+    the CK class. An all-index localized constant-Jacobian model retains
+    arbitrary collar coefficients, vanishing weighted Jacobian-defect moments
+    and the same logarithmic residue; its dlog(x) correction cancels the class
+    only after localization.
+  boundary: >-
+    The control is not a whole-plane Keller source: P=x^(-a) has a pole at the
+    retained line x=0 and there are no retained sheets above U=0. It does not
+    prove trace regularity, target descent or a source exclusion. The live
+    producer must use polynomial extension across every retained source
+    divisor, not weighted defect moments alone.
+  files:
+  - research/route-A-20260921/WM-75bb5782-astra/01-weighted-jacobian-collar-boundary.md
+  - research/route-A-20260921/WM-75bb5782-astra/check_weighted_collar.py
+  - research/route-A-20260921/WM-75bb5782-astra/handoff.md
+  - research/route-A-20260921/WM-75bb5782-astra/review-independent-20260921-75bb5782/review.md
+  - research/route-A-20260921/WM-75bb5782-astra/review-independent-20260921-75bb5782/independent_oracle.py
+
 - id: A_20260921_SINGLE_MISSING_TRACE_REGULARITY
   status: OPEN
   review: pending
@@ -270,6 +302,7 @@ nodes:
   - A_20260921_SYNCHRONIZED_FIRST_TRACE_POLE
   - A_20260921_SOURCE_FORCING_SCOPED_RESTRICTIONS
   - A_20260921_HAMILTONIAN_TRACE_AVERAGE_CONTROL
+  - A_20260921_WEIGHTED_JACOBIAN_COLLAR_BOUNDARY
   statement: >-
     On a whole-plane polynomial Keller source with globally one missing prime
     of residue degree one and normal index a, prove regularity at the nonproper
@@ -290,7 +323,10 @@ nodes:
     not prove the opposite regularity arrow. The Hamiltonian trace-average
     control additionally shows that polynomial Hamiltonian averaging of a
     source LND, even with an integral slice, does not imply target descent or
-    local nilpotence; a valid proof must retain the pointwise Keller identity.
+    local nilpotence. The weighted-collar theorem then shows that the natural
+    pointwise-Jacobian weighted identities reach the codifferent threshold but
+    reproduce the nonzero class. A valid proof must use whole-plane extension
+    across retained divisors, not the weighted identities alone.
   files:
   - research/route-A-20260921/CA-663c97d4-astra/02-two-traces-and-pole-order.md
   - research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md

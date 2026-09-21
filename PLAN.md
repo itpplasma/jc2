@@ -224,6 +224,20 @@ target averaging is retired as a descent mechanism: the next Route-A attack
 must use `J=kappa` pointwise to annihilate the explicit trace-kernel class or
 force target descent. No Keller source sector or trace regularity is proved.
 
+The next weighted-Jacobian continuation also passes independent review and
+narrows the producer again. Under the actual SF hypotheses, every lower
+weight through `m-2` gives a polynomial-exact traced form, while the threshold
+weight gives exactly
+`theta_(m-1)=kappa*f*c_m*dlog(d)+dG`; it reconstructs the existing nonzero
+collar class rather than killing it. An all-index localized model keeps
+`J=kappa` pointwise and all weighted logarithmic-Jacobian moments zero while
+retaining this residue and failure of target descent. Its precise missing
+whole-plane hypothesis is extension across the retained line `x=0`, where
+`P=x^(-a)` has a pole and the localized `dlog(x)` correction becomes
+available. Retire weighted defect moments alone; the next positive Route-A
+target is a global extension/regularity theorem across every retained source
+divisor.
+
 With the two geometry audits complete, a fresh Luna review slot owns the
 bounded `R1-fold-inclusive/` packet. It must separate exact finite word/GAP
 certificates from the literal source-tube and fold-connector adapters, test
