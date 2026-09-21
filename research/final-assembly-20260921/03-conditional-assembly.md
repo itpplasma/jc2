@@ -374,3 +374,23 @@ No universal residual has closed; every head still needs its producer.
   cycle leak, trace regularity, cap filling, chart valuation) now terminates
   in a statement equivalent to JC2 on an explicit class; the reviewed
   exclusions cover finite lists of strata and explicit families only.
+
+## 13. Addendum 6 (21 September, after 82cb2b02): CI-03 falsified, CI-04 Theorem E
+
+* CI-03 (pencil with the tangent Keller field `V`, `V(Q)=0`, `V(P)=kappa`):
+  refuted as a mechanism. Its fibrewise identities reduce exactly to the
+  reviewed C/31 Euler identity; the flow of `V` is complete on a fibre iff
+  the line misses `D`, never for `mu>1`. Exact dictionary retained: pole
+  order of `V` at a puncture = escaping cycle length minus one.
+* CI-04 (author, review running): Theorem E, every `P`-dicritical along which
+  `Q` has a pole is a section of the `P`-pencil; hence all fibres of `P`
+  share the same `b_p` pole ends with orders summing to `mu`, and every
+  atypical topology of `P` at infinity lies in the `Q`-bounded region. The
+  `lambda_E = ord_E(dx∧dy)+1` dictionary reads pole orders and missing
+  indices off the resolution tree of `P`. Decisive control
+  `P_(b,m)=x+x^(1+bm)y^b`: passes every `P`-only ledger, has no mate.
+* Consequence for the architecture: the mate question is a cokernel
+  condition for the fibre derivation `H_P` on `C[x,y]` (a polynomial
+  `g` with `H_P(g) = -div V_0`), i.e. exactly the Route-A obstruction class
+  (Q3); Theorem E confines its support to the `Q`-bounded region. No
+  `P`-only invariant can finish (Proposition D).
