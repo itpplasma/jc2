@@ -498,6 +498,17 @@ insufficient, it must give an actual-carrier control satisfying the reviewed
 ledger and group hypotheses, not splice unrelated permutation and Euler
 examples. No broader forestification or profile enumeration is assigned.
 
+That task now returns an AUTHOR sufficient producer. For an actual component
+immersed at every finite normalization point with separated transverse
+infinity, full local groups based through the same component tube preserve
+the literal missing-sheet set. Combining the normalized-neighbourhood Nori
+index bound with coset averaging and the original source ledger excludes the
+component when `C^2 > (8/3) delta`, allowing arbitrary other finite contacts
+and incidence cycles. A fresh Luna audit owns the same-frame neighbourhood
+adapter, Nori hypotheses/direction, infinity blowup charges and low-index
+block argument. Singular distinguished branches, tied infinity and weaker
+self-intersection remain OPEN regardless of this candidate.
+
 Fresh Luna review of `UNION-CORE/marked-orevkov-c00b3ee8-astra/` passes the
 structured main `(IM)+(NS)` theorem and active-support adapter: the SAME
 original transitive sheet action factors through the marked quotient, and the
