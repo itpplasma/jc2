@@ -75,14 +75,13 @@ the home of its stronger cap classification, not these overlapping lists.
 Our first derivation was locally committed before /07 was discovered;
 independent derivation is not independent review or a priority claim.
 
-GitHub write actions were unavailable in this session. The container's
-`git ls-remote https://github.com/itpplasma/jc2.git refs/heads/main` failed
-with DNS resolution error; no local git push or remote API commit is claimed.
-The local checkpoint commits and complete additive patches preserve the work.
-The authoritative PLAN and proof-graph are not modified; the scoped
-`integration-proposal.yaml` provides a coordinator handoff, not a second
-canonical graph. Refresh main and check for concurrently adopted files
-before applying the patch.
+The packet has now been synchronized to the real remote `main` through the
+GitHub contents API after refreshing concurrent work. The mathematical files,
+both checkers, validation outputs, receipt and integration handoff live under
+this directory on remote main. The original local checkpoint SHAs are retained
+as provenance only; the authoritative PLAN and proof-graph were not modified
+by this sync. The integration proposal remains a coordinator handoff, not a
+second canonical graph or a status promotion.
 
 ## Replay
 
