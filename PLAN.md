@@ -382,6 +382,17 @@ relative ambient isotopy and disk-cap gluing against the retained-boundary
 review. The R1-nofold review remains scoped evidence for later coordinator
 reconciliation, not universal CLEAN-CHAIN coverage.
 
+The marked-cap audit now passes the repair at SP1--SP4 scope: its moving-disk
+isotopy fixes `Q` and the weighted normal coordinate, the logarithmic
+level-flow identifies the actual source collar, and the normal disk bundle
+attaches the cap on that same marked torus. This discharges the exact earlier
+collar/filling gap, but only for smooth `Y`, one reduced `M=A1`, one
+residue-one prime and the retained coprime frame. The downstream
+`02-filling-obstruction.md` arithmetic is REPAIR-WITH-SCOPE: its needed
+congruence follows from the degree equation and coprimality, not from the
+cycle equation as written, and the final `I<=1` composition still consumes
+unreviewed source-extension/parent interfaces. Do not call H_A closed.
+
 **Special infinity.** Preserve the protected-direction and branchwise composite/right-factor dossiers; `INFINITY-DEFORM/branchwise-composite-8b81fcd4-astra/` is author-level at its exact hypotheses, not an arbitrary-member reduction. The protected-rigid cone and `nu_1=0` need different source forcing; tested rank formulas are not universal theorems. Keep actual `N=m'r`, weighted rather than universally simple tangencies, nonreal/multicore cases, and the `r=1` boundary explicit.
 
 **Six-sheet reviews.** `INFINITY-CORE/review-rational-exceptions-a6faf3ea/` reviewed the `5/64` exclusion and isolated the `31/1728` residual. BP21-01's fresh independent review now excludes that residual by the complete-irreducible `e>=2` gate. `INFINITY-CORE/review-braid-growth-39d5c5b2/` rejects the marked-tube continuation bridge while retaining exact profile/quotient algebra. Do not count the thirteen-root envelope as all-but-thirteen exclusion. `INFINITY-CORE/review-a4-real-ray-2438a849/` independently reconstructs the literal cap overlaps, common tube, fibre surjection and C/300 composition, and passes the direct exclusion for the complete irreducible actual-source member for every real `delta>=45/64`. Complex parameters outside that ray are not covered by it.

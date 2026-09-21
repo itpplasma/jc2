@@ -5609,6 +5609,21 @@ filling. The next R1 producer must exploit the simultaneous embedding
 `E subset Y`, `X subset Y`, or repair exactly those two relative-topology
 bridges.
 
+That cap gap is now repaired at its exact SP1--SP4 scope by
+`slack-one-445e31a3-astra/03-marked-collar-repair.md` and fresh audit
+`review-marked-cap-3bacfcbf/review.md`. The target moving-disk isotopy fixes
+`Q` and the weighted normal coordinate; a logarithmic level-flow identifies
+the literal source collar; and the normal disk bundle supplies the relative
+cap on the same torus. This is a marked actual-source filling, not a slope
+chosen from homology. Smooth `Y`, one reduced `A1` missing prime, residue one,
+the coprime frame and all parent compactification hypotheses remain essential.
+
+The companion one-cap filling obstruction is retained as
+REPAIR-WITH-SCOPE. Its arithmetic survives, but one congruence must be derived
+from `r+s=Au+Bv=2AB-A-B` and coprimality rather than the cycle equation. Its
+final `I<=1` composition also awaits the source-extension and parent
+source-to-normalizer interfaces, so universal H_A is not promoted.
+
 ## R1 fold-inclusive chain audit, 21 September 2026
 
 Fresh Luna audit of `R1-fold-inclusive/` independently passes the fold
