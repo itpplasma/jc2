@@ -4,6 +4,49 @@
 
 The complete immediately preceding ledger is preserved byte-for-byte in [the 06e42a33 snapshot](history/unorthodox-ideas-before-BP21-06e42a33.md), using its existing Git blob `a1c7b1fe7d4e4722c3d11a4428c2c8f89a00e01c`. All U21 proposals, historical verdicts, and K/L entries remain available there. Their live index is below. Archival does not revive a retired route or retract a scoped result.
 
+## BP22: exact source slack, equality routing, and mechanism union
+
+This section is newer than BP21. `PLAN.md` alone schedules work; statuses come from `docs/proof-graph.yaml` and exact reviews. The detailed author note is `research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md`.
+
+### BP22-01. Keep every source-budget slack
+
+**Status: AUTHOR-PROOF; independent review pending.** From the reviewed full-germ source identity and the original-source point equalities, define
+
+    Lambda = sum_y lambda_y,
+    s_i = sum_y lambda_y b_(y,i) - (1+I_i),
+    Q = sum_i I_i(e_i-1-J_i).
+
+Then the author derives the exact identity
+
+    (1-Lambda)mu + I + Q + L_tot + sum_i s_i e_i
+      + sum_y lambda_y(n_y+Delta_y) = 1.
+
+Under the certificate sign conditions every summand is nonnegative. This recovers the reviewed/coarser capacity exclusions but, more importantly, exposes the exact equality sector instead of treating it as an unstructured failure of an inequality.
+
+### BP22-02. Equality forces a one-prime component
+
+**Status: AUTHOR-PROOF; independent review pending.** At `I=Lambda=1` with the certificate signs, every other slack vanishes. Since exactly one component has `I_i=1`, it satisfies `J_i=e_i-1`, hence
+
+    e_i-J_i = sum_(missing primes over C_i) f_j = 1.
+
+Therefore that component has exactly one missing prime of residue degree one. For irreducible support this is the unique missing prime of the whole source; for reducible support it is only componentwise. Do not collapse those two statements.
+
+### BP22-03. Use reviewed source filters before new core topology
+
+**Status: strategy from reviewed inputs.** The H_B residue branch gate and UNION weighted source-capacity certificate are independently passed at exact scope. They should be applied as filters before stronger generation constructions. Their failure to exclude a profile means “residual source data”, not “topology is impossible” and not “the profile is realized”.
+
+### BP22-04. Equality-to-trace handoff
+
+**Status: conditional route; producer OPEN.** Reviewed `C_20260921_CA_TWO_TRACE_ENDPOINT` says that in the globally-one-missing-prime residue-one sector, regularity of `Tr(x^a)` and `Tr(y^a)` forces finiteness, degree one, and the four polynomial inverse identities. BP22-02 supplies that source sector conditionally in the irreducible equality case. The missing implication is the whole-plane polynomial-source regularity of those two traces. Reviewed separated all-`k` saturation shows the previous multibranch containments cannot provide it on the separated class.
+
+### BP22-05. Same-action quotient instead of fictional source transport
+
+**Status: AUTHOR candidate.** For immersed active support with distinct nonnegative Puiseux polynomial parts, the marked-Orevkov programme aims to transport a complete meridian generating tuple in a quotient through which the SAME original source action factors. If valid, one may consume the original support budget without assigning source Euler data to the deformed target. Independent review of the marked boundary/LCP and proper-tail adapters is mandatory. Singular active branches, tied polynomial parts and arbitrary infinity remain outside scope.
+
+### BP22-06. Coverage by union of mechanisms
+
+**Status: strategy, not theorem.** For each complete-divisor stratum, record one of: reviewed direct source exclusion; reviewed actual based/no-fixed-sheet geometry; reviewed same-action quotient exclusion; exact equality residual; or genuinely unhandled producer. Completion requires the union to cover all sources, not simultaneous completion of every optional route. No probability, commit count or percentage of examples is evidence of universal closure.
+
 ## BP21: big-picture synthesis
 
 Requested by the user after the three-producer proof-map discussion. Author: GPT-6 Astra Pro. Mathematical source pin: `ea118a912e1cfb950374ce3def51fba4cc0391b9`; synchronization through `06e42a33dcd38858ff3f054d47b4438d03ccf8e4`.
