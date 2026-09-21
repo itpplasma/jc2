@@ -1,0 +1,269 @@
+CI-04b receipt. 21 Sep 2026. Live SHA at start: bcf5756e13a2082aba2ad3ee6405ab617a98e853
+Host: Linux 7.2.6-arch2-1; Python 3.14.7; sympy 1.14.0
+Working dir: /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CI-04b-joint-pole-sections
+
+## sha256 of scripts
+31d6ecf846a38e05b9044b72b3a7a95d9ff2065f0a9528ea294b3463d57de9db  blowup_engine.py
+69493cac51547b897268d7a5057a63deb4ebb4010d9f4cdc5fcc0dd894e19a8e  joint_ledger.py
+eea079b360f6ba3e1e7f2451d429fce204013d4229675ae4c04fbad226d8eff7  check_controls_models.py
+8ee2997e78d90141157ad30cedf3c1d41a0fda9b3e8bb748e3c01f16fcfef46b  check_nonkeller_F2.py
+f2279756565acd012a7831fb8ccf276ce653ec2cc569583e99889c45c8bfb036  abstract_search.py
+7a9e6bf2c28750df7a60d9188edc3c962bf8d7d6534482c9e340cc01742c5a21  check_det_formula.py
+
+## CMD: timeout 480 python3 check_controls_models.py
+== M1: P = x + y**2, Q = y, mu = 1
+  step 1: blow up c1 at (0, 0) on ['L'] -> E1
+  step 2: blow up c1b at (0, 0) on ['E1', 'L'] -> E2
+  step 3: blow up c1ba at (0, -1) on ['E2'] -> E3
+  step 4: blow up c1baa at (0, 0) on ['E3'] -> E4
+  resolved after 4 blow-ups
+  components (5):
+    L    E^2= -1 nbrs=E2                 ordP= -2 ordQ= -1 degP=0 degQ=0 lam= -2 role=C
+    E1   E^2= -2 nbrs=E2                 ordP= -1 ordQ=  0 degP=0 degQ=1 lam= -1 role=Qs
+    E2   E^2= -2 nbrs=E1,E3,L            ordP= -2 ordQ= -1 degP=0 degQ=0 lam= -3 role=C
+    E3   E^2= -2 nbrs=E2,E4              ordP= -1 ordQ= -1 degP=0 degQ=0 lam= -2 role=C
+    E4   E^2= -1 nbrs=E3                 ordP=  0 ordQ= -1 degP=1 degQ=0 lam= -1 role=Ps
+PASS M1: boundary is a tree (edges = r-1)
+PASS M1: intersection form unimodular (det=1)
+PASS M1: signature (1, r-1) = (1,4)
+PASS M1: lambda_E from tree (K.E=-2-E^2) equals ord_E(dx^dy)+1 from charts
+PASS M1: A.E = deg(phi|_E) for every E (A = phi^*(oo))
+PASS M1: B_Q.E = deg(psi|_E) for every E
+PASS M1: A^2 = 0, B_Q^2 = 0
+PASS M1: A.B_Q = mu = 1 (got 1)
+PASS M1: K^2 = 10 - r (K^2=5, r=5)
+PASS M1: K.A = 2g-2 even, g>=0 (K.A=-2)
+PASS M1: K.B_Q = 2g'-2 even, g'>=0 (K.B=-2)
+PASS M1: R = K + 2A + 2B_Q effective
+PASS M1: R_E = multiplicity - 1 on Ps (n_i-1), Qs (n'_k-1), Dd (e_j-1)
+PASS M1: no boundary component maps onto a horizontal/vertical line of the target
+PASS M1: P-pole components are sections of phi (deg 1)
+PASS M1: Q-pole components are sections of psi (deg 1)
+PASS M1: sum n_i = mu over P-pole sections (b_p=1)
+PASS M1: sum n'_k = mu over Q-pole sections (b_q=1)
+PASS M1: P-sections pairwise disjoint; Q-sections pairwise disjoint
+PASS M1: each section meets the other polar tree once, at a reduced C or crossing section; other nbrs private
+PASS M1: each D-type dicritical meets one corner component E_c with d_j=m_Ec, d'_j=n_Ec
+PASS M1: resonance lambda_E >= alpha_E + beta_E on every component
+== M2: P = x + y**2, Q = y + (x + y**2)**2, mu = 1
+  step 1: blow up c1 at (0, 0) on ['L'] -> E1
+  step 2: blow up c1b at (0, 0) on ['E1', 'L'] -> E2
+  step 3: blow up c1ba at (0, -1) on ['E2'] -> E3
+  step 4: blow up c1baa at (0, 0) on ['E3'] -> E4
+  step 5: blow up c1baab at (0, 0) on ['E3', 'E4'] -> E5
+  step 6: blow up c1baaba at (0, -1) on ['E5'] -> E6
+  step 7: blow up c1baabaa at (0, 0) on ['E6'] -> E7
+  resolved after 7 blow-ups
+  components (8):
+    L    E^2= -1 nbrs=E2                 ordP= -2 ordQ= -4 degP=0 degQ=0 lam= -2 role=C
+    E1   E^2= -2 nbrs=E2                 ordP= -1 ordQ= -2 degP=0 degQ=0 lam= -1 role=C
+    E2   E^2= -2 nbrs=E1,E3,L            ordP= -2 ordQ= -4 degP=0 degQ=0 lam= -3 role=C
+    E3   E^2= -3 nbrs=E2,E5              ordP= -1 ordQ= -2 degP=0 degQ=0 lam= -2 role=C
+    E4   E^2= -2 nbrs=E5                 ordP=  0 ordQ= -1 degP=1 degQ=0 lam= -1 role=Ps
+    E5   E^2= -2 nbrs=E3,E4,E6           ordP= -1 ordQ= -2 degP=0 degQ=0 lam= -3 role=C
+    E6   E^2= -2 nbrs=E5,E7              ordP= -1 ordQ= -1 degP=0 degQ=0 lam= -2 role=C
+    E7   E^2= -1 nbrs=E6                 ordP= -1 ordQ=  0 degP=0 degQ=1 lam= -1 role=Qs
+PASS M2: boundary is a tree (edges = r-1)
+PASS M2: intersection form unimodular (det=-1)
+PASS M2: signature (1, r-1) = (1,7)
+PASS M2: lambda_E from tree (K.E=-2-E^2) equals ord_E(dx^dy)+1 from charts
+PASS M2: A.E = deg(phi|_E) for every E (A = phi^*(oo))
+PASS M2: B_Q.E = deg(psi|_E) for every E
+PASS M2: A^2 = 0, B_Q^2 = 0
+PASS M2: A.B_Q = mu = 1 (got 1)
+PASS M2: K^2 = 10 - r (K^2=2, r=8)
+PASS M2: K.A = 2g-2 even, g>=0 (K.A=-2)
+PASS M2: K.B_Q = 2g'-2 even, g'>=0 (K.B=-2)
+PASS M2: R = K + 2A + 2B_Q effective
+PASS M2: R_E = multiplicity - 1 on Ps (n_i-1), Qs (n'_k-1), Dd (e_j-1)
+PASS M2: no boundary component maps onto a horizontal/vertical line of the target
+PASS M2: P-pole components are sections of phi (deg 1)
+PASS M2: Q-pole components are sections of psi (deg 1)
+PASS M2: sum n_i = mu over P-pole sections (b_p=1)
+PASS M2: sum n'_k = mu over Q-pole sections (b_q=1)
+PASS M2: P-sections pairwise disjoint; Q-sections pairwise disjoint
+PASS M2: each section meets the other polar tree once, at a reduced C or crossing section; other nbrs private
+PASS M2: each D-type dicritical meets one corner component E_c with d_j=m_Ec, d'_j=n_Ec
+PASS M2: resonance lambda_E >= alpha_E + beta_E on every component
+PASS M2: exactly one P-pole section with n = 1
+== M3: P = x, Q = x**2 + y, mu = 1
+  step 1: blow up c2 at (0, 0) on ['L'] -> E1
+  step 2: blow up c2b at (0, 0) on ['E1', 'L'] -> E2
+  step 3: blow up c2ba at (0, -1) on ['E2'] -> E3
+  step 4: blow up c2baa at (0, 0) on ['E3'] -> E4
+  resolved after 4 blow-ups
+  components (5):
+    L    E^2= -1 nbrs=E2                 ordP= -1 ordQ= -2 degP=0 degQ=0 lam= -2 role=C
+    E1   E^2= -2 nbrs=E2                 ordP=  0 ordQ= -1 degP=1 degQ=0 lam= -1 role=Ps
+    E2   E^2= -2 nbrs=E1,E3,L            ordP= -1 ordQ= -2 degP=0 degQ=0 lam= -3 role=C
+    E3   E^2= -2 nbrs=E2,E4              ordP= -1 ordQ= -1 degP=0 degQ=0 lam= -2 role=C
+    E4   E^2= -1 nbrs=E3                 ordP= -1 ordQ=  0 degP=0 degQ=1 lam= -1 role=Qs
+PASS M3: boundary is a tree (edges = r-1)
+PASS M3: intersection form unimodular (det=1)
+PASS M3: signature (1, r-1) = (1,4)
+PASS M3: lambda_E from tree (K.E=-2-E^2) equals ord_E(dx^dy)+1 from charts
+PASS M3: A.E = deg(phi|_E) for every E (A = phi^*(oo))
+PASS M3: B_Q.E = deg(psi|_E) for every E
+PASS M3: A^2 = 0, B_Q^2 = 0
+PASS M3: A.B_Q = mu = 1 (got 1)
+PASS M3: K^2 = 10 - r (K^2=5, r=5)
+PASS M3: K.A = 2g-2 even, g>=0 (K.A=-2)
+PASS M3: K.B_Q = 2g'-2 even, g'>=0 (K.B=-2)
+PASS M3: R = K + 2A + 2B_Q effective
+PASS M3: R_E = multiplicity - 1 on Ps (n_i-1), Qs (n'_k-1), Dd (e_j-1)
+PASS M3: no boundary component maps onto a horizontal/vertical line of the target
+PASS M3: P-pole components are sections of phi (deg 1)
+PASS M3: Q-pole components are sections of psi (deg 1)
+PASS M3: sum n_i = mu over P-pole sections (b_p=1)
+PASS M3: sum n'_k = mu over Q-pole sections (b_q=1)
+PASS M3: P-sections pairwise disjoint; Q-sections pairwise disjoint
+PASS M3: each section meets the other polar tree once, at a reduced C or crossing section; other nbrs private
+PASS M3: each D-type dicritical meets one corner component E_c with d_j=m_Ec, d'_j=n_Ec
+PASS M3: resonance lambda_E >= alpha_E + beta_E on every component
+== L2: localized Keller (-x^-2/2, x^3 y) on G_m x A^1 (expected violations)
+  step 1: blow up c01 at (0, 0) on ['X0', 'Yinf'] -> E1
+  step 2: blow up c10 at (0, 0) on ['Xinf'] -> E2
+  step 3: blow up c01a at (0, 0) on ['E1', 'Yinf'] -> E3
+  step 4: blow up c10a at (0, 0) on ['E2'] -> E4
+  step 5: blow up c01aa at (0, 0) on ['E3', 'Yinf'] -> E5
+  step 6: blow up c10aa at (0, 0) on ['E4'] -> E6
+  resolved after 6 blow-ups
+  components (9):
+    E1   E^2= -2 nbrs=E3,X0              ordP= -2 ordQ=  2 degP=0 degQ=0 lam=  0 role=VQ
+    E2   E^2= -2 nbrs=E4,Xinf            ordP=  2 ordQ= -2 degP=0 degQ=0 lam=  0 role=VP
+    E3   E^2= -2 nbrs=E1,E5              ordP= -2 ordQ=  1 degP=0 degQ=0 lam= -1 role=VQ
+    E4   E^2= -2 nbrs=E2,E6              ordP=  2 ordQ= -1 degP=0 degQ=0 lam=  1 role=VP
+    E5   E^2= -1 nbrs=E3,Yinf            ordP= -2 ordQ=  0 degP=0 degQ=1 lam= -2 role=Qs
+    E6   E^2= -1 nbrs=E4                 ordP=  2 ordQ=  0 degP=0 degQ=1 lam=  2 role=BAD(horizontal/vertical line in D)
+    X0   E^2= -1 nbrs=E1                 ordP= -2 ordQ=  3 degP=0 degQ=0 lam=  1 role=VQ
+    Xinf E^2= -1 nbrs=E2,Yinf            ordP=  2 ordQ= -3 degP=0 degQ=0 lam= -1 role=VP
+    Yinf E^2= -3 nbrs=E5,Xinf            ordP=  0 ordQ= -1 degP=2 degQ=0 lam= -1 role=Ps
+pass L2: boundary is a tree (edges = r-1)   [L2 control: recorded, not counted]
+fail L2: intersection form unimodular (det=0)   [L2 control: recorded, not counted]
+fail L2: signature (1, r-1) = (1,7)   [L2 control: recorded, not counted]
+pass L2: A.E = deg(phi|_E) for every E (A = phi^*(oo))   [L2 control: recorded, not counted]
+pass L2: B_Q.E = deg(psi|_E) for every E   [L2 control: recorded, not counted]
+pass L2: A^2 = 0, B_Q^2 = 0   [L2 control: recorded, not counted]
+pass L2: A.B_Q = mu = 2 (got 2)   [L2 control: recorded, not counted]
+fail L2: K^2 = 10 - r (K^2=2, r=9)   [L2 control: recorded, not counted]
+fail L2: K.A = 2g-2 even, g>=0 (K.A=-4)   [L2 control: recorded, not counted]
+pass L2: K.B_Q = 2g'-2 even, g'>=0 (K.B=-2)   [L2 control: recorded, not counted]
+pass L2: R = K + 2A + 2B_Q effective   [L2 control: recorded, not counted]
+pass L2: R_E = multiplicity - 1 on Ps (n_i-1), Qs (n'_k-1), Dd (e_j-1)   [L2 control: recorded, not counted]
+fail L2: no boundary component maps onto a horizontal/vertical line of the target   [L2 control: recorded, not counted]
+fail L2: P-pole components are sections of phi (deg 1)   [L2 control: recorded, not counted]
+pass L2: Q-pole components are sections of psi (deg 1)   [L2 control: recorded, not counted]
+fail L2: sum n_i = mu over P-pole sections (b_p=1)   [L2 control: recorded, not counted]
+pass L2: sum n'_k = mu over Q-pole sections (b_q=1)   [L2 control: recorded, not counted]
+pass L2: P-sections pairwise disjoint; Q-sections pairwise disjoint   [L2 control: recorded, not counted]
+fail L2: each section meets the other polar tree once, at a reduced C or crossing section; other nbrs private   [L2 control: recorded, not counted]
+pass L2: each D-type dicritical meets one corner component E_c with d_j=m_Ec, d'_j=n_Ec   [L2 control: recorded, not counted]
+pass L2: resonance lambda_E >= alpha_E + beta_E on every component   [L2 control: recorded, not counted]
+PASS L2 violates the plane hypothesis: intersection form NOT unimodular / boundary not a Z-basis
+PASS L2 violates K^2 = 10 - r (r counts dependent boundary curves)
+PASS L2 violates Theorem E conclusion (a P-pole component of phi-degree 2) or (D1)
+L2 recorded failures: ['L2: intersection form unimodular (det=0)', 'L2: signature (1, r-1) = (1,7)', 'L2: K^2 = 10 - r (K^2=2, r=9)', 'L2: K.A = 2g-2 even, g>=0 (K.A=-4)', 'L2: no boundary component maps onto a horizontal/vertical line of the target', 'L2: P-pole components are sections of phi (deg 1)', 'L2: sum n_i = mu over P-pole sections (b_p=1)', 'L2: each section meets the other polar tree once, at a reduced C or crossing section; other nbrs private']
+FAILS = 0
+exit=0
+
+## CMD: timeout 470 python3 -u check_nonkeller_F2.py  (run in background; log copied from /mnt/storage/claude-scratch/jc2/CI-04b/F2_run.log)
+J(P,Q) = -3*x**2*(x**2*y + 1)**2*(3*x**2*y + 1)
+PASS F_2: Jacobian is NOT constant (interior ramification curve {J=0} in A^2)
+PASS F_2: J is divisible by g = x (x^2 y + 1); J = -3 x^2 (x^2 y+1)^2 (3 x^2 y+1)
+  step 1: blow up c1 at (0, 0) on ['L'] -> E1
+  step 2: blow up c2 at (0, 0) on ['L'] -> E2
+  step 3: blow up c1a at (0, 0) on ['E1'] -> E3
+  step 4: blow up c2a at (0, 0) on ['E2'] -> E4
+  step 5: blow up c1aa at (0, 0) on ['E3'] -> E5
+  step 6: blow up c2ab at (0, 0) on ['E2', 'E4'] -> E6
+  step 7: blow up c1aaa at (0, -1) on ['E5'] -> E7
+  step 8: blow up c2abb at (0, 0) on ['E2', 'E6'] -> E8
+  resolution not completed: RuntimeError('too many blow-ups')
+  (interior ramification alone already violates the named hypothesis)
+FAILS = 0
+exit=0
+
+## CMD: timeout 120 python3 check_det_formula.py
+PASS M1: A^2 = B^2 = 0, A.B = mu
+PASS M1: basis vectors orthogonal to A and B_Q, rank r-2
+   det(L) = 1, disc(L_0) = -1, -disc(L_0)/mu^2 = 1
+PASS M1: det(L) = -disc(L_0)/mu^2
+PASS M2: A^2 = B^2 = 0, A.B = mu
+PASS M2: basis vectors orthogonal to A and B_Q, rank r-2
+   det(L) = -1, disc(L_0) = 1, -disc(L_0)/mu^2 = -1
+PASS M2: det(L) = -disc(L_0)/mu^2
+PASS mu3-candidate: A^2 = B^2 = 0, A.B = mu
+PASS mu3-candidate: basis vectors orthogonal to A and B_Q, rank r-2
+   det(L) = -3, disc(L_0) = 27, -disc(L_0)/mu^2 = -3
+PASS mu3-candidate: det(L) = -disc(L_0)/mu^2
+FAILS = 0
+exit=0
+
+## CMD: timeout 300 python3 abstract_search.py 3 8 1 0 1 0   (positive control, mu=1; only summary and the M1-skeleton lines kept)
+abstract_search: W=3 NMAX=8 mus=[1] MAXVF=0 BP_MIN=1 JMIN=0 ESLACK=0
+  FOUND mu=1 r=5 g=0 g'=0: C0[w=-2,lam=-3,m=2,n=1] C1[w=-2,lam=-2,m=1,n=1] C2[w=-1,lam=-2,m=2,n=1] P1@C1[w=-1,lam=-1,m=0,n=1] Q1@C0[w=-2,lam=-1,m=1,n=0]
+mu=1: 1248 configurations; stats {'weight_vectors': 1575, 'mult_ok': 1285, 'r_ok': 1248, 'dd_ok': 1248, 'global': 1248}
+TOTAL configurations found: 1248
+exit=0
+
+## CMD: timeout 300 python3 abstract_search.py 5 9 2,3,4 2   (W=5, NMAX=9, MAXVF=2)
+abstract_search: W=5 NMAX=9 mus=[2, 3, 4] MAXVF=2 BP_MIN=2 JMIN=1 ESLACK=0
+mu=2: 0 configurations; stats {'weight_vectors': 1200, 'mult_ok': 561, 'r_ok': 0, 'dd_ok': 0, 'global': 0}
+mu=3: 0 configurations; stats {'weight_vectors': 1200, 'mult_ok': 1268, 'r_ok': 301, 'dd_ok': 128, 'global': 0, 'fail_det': 34, 'det_mod_mu': {0: 34}, 'det_values': {-3: 2, 3: 30, -30: 2}}
+mu=4: 0 configurations; stats {'weight_vectors': 1200, 'mult_ok': 1925, 'r_ok': 1741, 'dd_ok': 579, 'global': 0, 'fail_det': 2, 'det_mod_mu': {0: 2}, 'det_values': {-4: 2}}
+TOTAL configurations found: 0
+exit=0
+
+## CMD (background, logs copied): timeout 470 python3 -u abstract_search.py 6 10 <mu> 3   for mu = 3,4,5  (W=6, NMAX=10, MAXVF=3)
+abstract_search: W=6 NMAX=10 mus=[3] MAXVF=3 BP_MIN=2 JMIN=1
+mu=3: 0 configurations; stats {'weight_vectors': 22242, 'mult_ok': 9005, 'r_ok': 3080, 'dd_ok': 1510, 'global': 0, 'fail_det': 300}
+TOTAL configurations found: 0
+exit=0
+abstract_search: W=6 NMAX=10 mus=[4] MAXVF=3 BP_MIN=2 JMIN=1
+mu=4: 0 configurations; stats {'weight_vectors': 22242, 'mult_ok': 18801, 'r_ok': 19858, 'dd_ok': 8827, 'global': 0, 'fail_det': 48}
+TOTAL configurations found: 0
+exit=0
+abstract_search: W=6 NMAX=10 mus=[5] MAXVF=3 BP_MIN=2 JMIN=1
+mu=5: 0 configurations; stats {'weight_vectors': 22242, 'mult_ok': 28126, 'r_ok': 16486, 'dd_ok': 3911, 'global': 0, 'fail_det': 2}
+TOTAL configurations found: 0
+exit=0
+(mu = 6 at these caps exceeded the 470 s cap: exit=124, no output)
+
+## CMD (background): timeout 470 python3 -u abstract_search.py 5 10 6 2   (W=5, NMAX=10, MAXVF=2)
+abstract_search: W=5 NMAX=10 mus=[6] MAXVF=2 BP_MIN=2 JMIN=1 ESLACK=0
+mu=6: 0 configurations; stats {'weight_vectors': 8435, 'mult_ok': 10802, 'r_ok': 9740, 'dd_ok': 2144, 'global': 0, 'fail_det': 2, 'det_mod_mu': {3: 2}, 'det_values': {-3: 2}}
+TOTAL configurations found: 0
+exit=0
+
+## CMD (background): timeout 450 python3 -u abstract_search.py 4 9 3,4 2 1 1 2   (relaxed: b_p,b_q >= 1, e_j <= mu+1)
+abstract_search: W=4 NMAX=9 mus=[3, 4] MAXVF=2 BP_MIN=1 JMIN=1 ESLACK=2
+mu=3: 0 configurations; stats {'weight_vectors': 15750, 'mult_ok': 5801, 'r_ok': 22134, 'dd_ok': 25532, 'global': 0, 'fail_det': 34, 'det_mod_mu': {0: 34}, 'det_values': {-3: 2, 3: 30, -30: 2}}
+mu=4: 0 configurations; stats {'weight_vectors': 15750, 'mult_ok': 3026, 'r_ok': 6520, 'dd_ok': 6126, 'global': 0, 'fail_det': 2, 'det_mod_mu': {0: 2}, 'det_values': {-4: 2}}
+TOTAL configurations found: 0
+exit=0
+
+## CMD: timeout 200 python3 abstract_search.py 5 9 3,4 2 | grep -E 'LATTICE|mu='   (lattice-stage samples)
+  LATTICE-STAGE (det=-3) mu=3: C0[w=-1,lam=-5,m=3,n=3] C1[w=-3,lam=-3,m=2,n=1] C2[w=-3,lam=-3,m=1,n=2] P1@C2[w=-2,lam=-1,m=0,n=1] P2@C2[w=-1,lam=-2,m=0,n=2] Q1@C1[w=-2,lam=-1,m=1,n=0] Q2@C1[w=-1,lam=-2,m=2,n=0] D2@C0[w=2,lam=2,m=0,n=0] clusters=((0, 1, 0, 0, 0),)
+  LATTICE-STAGE (det=3) mu=3: C0[w=-1,lam=-5,m=3,n=3] C1[w=-3,lam=-3,m=2,n=1] C2[w=-3,lam=-3,m=1,n=2] P1@C2[w=-2,lam=-1,m=0,n=1] P2@C2[w=-1,lam=-2,m=0,n=2] Q1@C1[w=-2,lam=-1,m=1,n=0] Q2@C1[w=-1,lam=-2,m=2,n=0] D2@C0[w=1,lam=2,m=0,n=0] clusters=((1, -1, 1, 2, -4),)
+  LATTICE-STAGE (det=-30) mu=3: C0[w=-1,lam=-5,m=3,n=3] C1[w=-3,lam=-3,m=2,n=1] C2[w=-3,lam=-3,m=1,n=2] P1@C2[w=-2,lam=-1,m=0,n=1] P2@C2[w=-1,lam=-2,m=0,n=2] Q1@C1[w=-2,lam=-1,m=1,n=0] Q2@C1[w=-1,lam=-2,m=2,n=0] D1@C0[w=4,lam=1,m=0,n=0] D2@C0[w=2,lam=2,m=0,n=0] clusters=((0, 1, 0, 0, 0), (0, 1, 0, 0, 0))
+mu=3: 0 configurations; stats {'weight_vectors': 1200, 'mult_ok': 1268, 'r_ok': 301, 'dd_ok': 128, 'global': 0, 'fail_det': 34, 'det_mod_mu': {0: 34}, 'det_values': {-3: 2, 3: 30, -30: 2}}
+  LATTICE-STAGE (det=-4) mu=4: C0[w=-2,lam=-3,m=2,n=2] C1[w=-2,lam=-4,m=1,n=3] C2[w=-2,lam=-4,m=3,n=1] P1@C1[w=-3,lam=-1,m=0,n=1] P3@C1[w=-1,lam=-3,m=0,n=3] Q1@C2[w=-3,lam=-1,m=1,n=0] Q3@C2[w=-1,lam=-3,m=3,n=0] D2@C0[w=1,lam=2,m=0,n=0] D2@C0[w=1,lam=2,m=0,n=0] clusters=((0, 1, 0, 0, 0), (0, 1, 0, 0, 0))
+  LATTICE-STAGE (det=-4) mu=4: C0[w=-2,lam=-3,m=2,n=2] C1[w=-2,lam=-4,m=3,n=1] C2[w=-2,lam=-4,m=1,n=3] P1@C2[w=-3,lam=-1,m=0,n=1] P3@C2[w=-1,lam=-3,m=0,n=3] Q1@C1[w=-3,lam=-1,m=1,n=0] Q3@C1[w=-1,lam=-3,m=3,n=0] D2@C0[w=1,lam=2,m=0,n=0] D2@C0[w=1,lam=2,m=0,n=0] clusters=((0, 1, 0, 0, 0), (0, 1, 0, 0, 0))
+mu=4: 0 configurations; stats {'weight_vectors': 1200, 'mult_ok': 1925, 'r_ok': 1741, 'dd_ok': 579, 'global': 0, 'fail_det': 2, 'det_mod_mu': {0: 2}, 'det_values': {-4: 2}}
+
+## CMD: timeout 300 python3 check_random_lattice.py
+{'tested': 173, 'div': 172, 'nondiv': 1}
+counterexample (mu, det, c, edges, corner w, m_C, n_C, Ps, Qs, Dd(corner,weight)): (2, 5, 1, [], [-2], [1], [1], [(0, 1), (0, 1)], [(0, 1), (0, 1)], [(0, 3)])
+exit=0
+
+## Script versions
+The background W=6/NMAX=10 runs (mu=3,4,5) were launched from the abstract_search.py revision before the ESLACK parameter (default 0, no mathematical change) and before the LATTICE-STAGE log line were added; their header lines therefore lack 'ESLACK=0'. All other runs used the final revision hashed below.
+
+## Final sha256 of all scripts
+31d6ecf846a38e05b9044b72b3a7a95d9ff2065f0a9528ea294b3463d57de9db  blowup_engine.py
+69493cac51547b897268d7a5057a63deb4ebb4010d9f4cdc5fcc0dd894e19a8e  joint_ledger.py
+eea079b360f6ba3e1e7f2451d429fce204013d4229675ae4c04fbad226d8eff7  check_controls_models.py
+8ee2997e78d90141157ad30cedf3c1d41a0fda9b3e8bb748e3c01f16fcfef46b  check_nonkeller_F2.py
+d04134334fa784b331e849fef7b4b4863c8d60d51ebdd1c84a1bf0ad0b6657b7  abstract_search.py
+7a9e6bf2c28750df7a60d9188edc3c962bf8d7d6534482c9e340cc01742c5a21  check_det_formula.py
+9927bfe126012927632fa1993b11630e7483104b84ef11b12640f66cefb50700  check_random_lattice.py
