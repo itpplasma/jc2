@@ -86,6 +86,12 @@ frame generation. Hence it establishes no cofinite exclusion. It also does
 not prove the requested ordering theorem for arbitrary curves or handle the
 thirteen walls. The new `45/64` A4 wall is an exact reopening control.
 
+The follow-up `a4-wall-39d5c5b2/` gives a direct author-level certificate on
+the real ray `delta>=45/64`: explicit hub and cap disks, comparison loops in
+the acquired hub, and the full A4 local group at the endpoint. It is a bounded
+instance of the requested `H N_G(K)` mechanism and awaits independent review;
+it is not a continuation result or a universal ordering theorem.
+
 ### U21-04. Regional groups for cyclic attachment dependencies
 
 **Status: proposal.** When the dependency graph cycles, merge each strongly

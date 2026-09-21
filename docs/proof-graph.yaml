@@ -72,6 +72,38 @@ nodes:
   - research/frontier-prompts-20260921/INFINITY-CORE/review-braid-growth-39d5c5b2/review.md
   - research/frontier-prompts-20260921/INFINITY-CORE/review-braid-growth-39d5c5b2/check_profile_independent.py
 
+- id: C_20260921_SIX_SHEET_A4_REAL_RAY
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_FOREST_LOCAL_CORE_SOURCE_EULER
+  - C_20260921_HEAVY_R1_TUBE_FRAME_OBSTRUCTION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    For the literal six-sheet family at delta=45/64, and more generally for
+    real delta at least 45/64, construct the central four-puncture hub and two
+    endpoint caps directly in one actual normal-circle tube, retaining the A4
+    endpoint braid at the wall.
+  result: >-
+    Exact inequalities place the six punctures at plus/minus A, plus/minus iB
+    and plus/minus C with 0<A<C throughout the real corridor. The proposed
+    literal hub and cap comparison loops lie in the acquired hub group H, so
+    each connector correction has an explicit H N_G(K) certificate with
+    normalizer factor one. Van Kampen and C/300 would then exclude the complete
+    irreducible actual-source member along the stated real ray. The author
+    checker passes the corridor, A4, collision, infinity and mutation controls.
+  boundary: >-
+    Author proof pending independent reconstruction of the disk bundle, cap
+    overlaps, common normal tube, fibre-surjection argument and exact C/300
+    application. This does not use or repair marked continuation, and it covers
+    no complex parameter outside the real ray. AB4, universal special infinity
+    and unrestricted JC2 remain OPEN.
+  files:
+  - research/frontier-prompts-20260921/INFINITY-CORE/a4-wall-39d5c5b2/proof.md
+  - research/frontier-prompts-20260921/INFINITY-CORE/a4-wall-39d5c5b2/check_controls.py
+  - research/frontier-prompts-20260921/INFINITY-CORE/a4-wall-39d5c5b2/handoff.md
+
 - id: C_20260921_SIX_SHEET_RATIONAL_EXCEPTIONS
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-prompts-20260921/INFINITY-CORE/review-rational-exceptions-a6faf3ea/review.md

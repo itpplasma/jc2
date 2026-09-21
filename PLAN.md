@@ -72,6 +72,18 @@ wall `delta=45/64` has two A4 endpoint germs, remains eligible for C/300, and
 is a continuation wall rather than evidence against exclusion. AB4 remains
 OPEN; no cofinite family exclusion is established.
 
+Astra's separate direct packet `INFINITY-CORE/a4-wall-39d5c5b2/` avoids both
+failed bridges. At AUTHOR-PROOF scope it uses exact real-puncture inequalities
+to build one literal four-puncture hub and two endpoint caps for every real
+`delta>=45/64`. The comparison loops lie inside the acquired hub, giving the
+required `H N_G(K)` certificate with normalizer factor one; at the wall the
+full A4 five-half-twist group is retained. Its checker passes the exact
+corridor, selected-germ, collision, infinity and hostile-mutation controls.
+Fresh independent review must reconstruct the disk bundle, cap overlaps,
+common normal tube, fibre surjection and C/300 application before any member
+or real-ray exclusion is promoted. Complex parameters off this ray remain
+untreated by this construction.
+
 Exact author replay: the new checker passes 47/47 assertions under Python
 3.13.5 / SymPy 1.14.0; its GitHub contents are byte-identical to the replayed
 7255-byte checker (SHA-256
@@ -196,6 +208,12 @@ restricted seed author-level. The exact repair target is a relative
 simultaneous-resolution/vector-field/tube proof or certified endpoint-braid
 membership in `H N_G(K)`. Do not merge the surviving algebraic scopes into
 an AB4 review.
+
+Astra has supplied the second repair directly at the A4 wall and along the
+real ray `delta>=45/64` in `a4-wall-39d5c5b2/`; it is now frozen as an author
+packet. Assign a fresh Luna reviewer to Sections 4--5 and the C/300
+composition. This bounded direct construction neither repairs marked
+continuation nor closes the complex family.
 
 Next available research capacity goes to U21-10: derive a cycle-leakage
 bound from the conjunction of actual complement relations, local source

@@ -50,6 +50,15 @@ unreviewed. Thus there is no established cofinite family exclusion. The
 surviving algebra does not reduce arbitrary special-infinity members to the
 family.
 
+A separate Astra packet `a4-wall-39d5c5b2/` constructs literal real-fibre
+hub and cap disks for `delta>=45/64`, including the A4 wall itself. Its claimed
+comparison loops remain inside the acquired hub, so the connector correction
+is in `H` rather than inferred from labels or continuation. Exact controls
+retain the five-half-twist A4 braid and show the straight corridor fails just
+below the wall. This is AUTHOR-PROOF pending independent reconstruction of
+the disk bundle, cap overlaps, common tube and C/300 source composition; it
+does not cover any complex parameter off the real ray.
+
 ## Coordinator route triage — 20 September 2026
 
 The current architecture has three viable proof tracks and one counterexample
