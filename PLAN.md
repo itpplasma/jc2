@@ -200,10 +200,12 @@ the finite profile list is not H_A coverage.
 
 The author has now supplied
 `R1-fold-inclusive/03-repair-full-discriminant-tube.md`, implementing the
-requested node-inclusive discriminant arms and compact transverse tube. A
-fresh Luna repair audit owns that exact new text and its composition with the
-reviewed W1 adapter. Until it returns, retain the prior scoped verdict and do
-not treat the new file's presence as promotion.
+requested node-inclusive discriminant arms and compact transverse tube. Fresh
+Luna repair audit passes that exact bridge with the reviewed W1 adapter,
+including endpoint meridians, pure braids and right-Artin composition. In
+integration `beta_t` must mean the full based braid/path word, not an open
+arm. Theorem 2 is therefore PASS-WITH-SCOPE; Theorem 3, universal
+FOLD-CLEAN-CHAIN and arbitrary multibranch coverage remain OPEN.
 
 ## 1. What one complete proof still needs
 
@@ -387,6 +389,16 @@ same-scope control showing why the census and embedding data still permit the
 sector. Abstract covers and new enumerations are not substitutes for this
 carrier-level implication.
 
+That packet now returns an AUTHOR necessary condition: every source
+coordinate is constant on the unique missing line and pulls back with one
+common signed order, scaled by the local `E`--`M` intersection length. It
+therefore predicts order `d` at node ends and `2d` at missing-cusp ends.
+Explicit odd-`e` plane models pass the abstract cover/cusp/Euler census but
+fail this same-carrier coordinate test, while adjunction is exactly saturated.
+A fresh Luna review owns the affine-line closure lemma, normality/principal-
+divisor step, contact pullback and controls. General embeddings satisfying the
+condition remain OPEN even if the theorem passes.
+
 **Incoming synchronization:** main now contains the author
 `slack-one-445e31a3-astra/03-marked-collar-repair.md`, aimed exactly at the
 failed smooth-prime cap bridge, plus a Fable review of the separate R1-nofold
@@ -406,6 +418,28 @@ residue-one prime and the retained coprime frame. The downstream
 congruence follows from the degree equation and coprimality, not from the
 cycle equation as written, and the final `I<=1` composition still consumes
 unreviewed source-extension/parent interfaces. Do not call H_A closed.
+
+The author has applied both audit-local textual repairs: projective
+whole-corner regularity is now explicit in the marked collar, and the cone
+congruences are derived from the degree equation. This removes those two
+presentation defects only. The one-cap filling obstruction remains OPEN on
+the unreviewed source-extension/parent interfaces recorded in the graph.
+The expanded `slack-one-445e31a3-astra/proof.md` now freezes an AUTHOR
+contact-unrestricted `I<=1` composition with executed marking controls and a
+review request. It is not promoted by those checks: the source-extension,
+contact marking and complete dependency composition still require a fresh
+proof audit beyond the already passed cap sublemma.
+
+Incoming `R1-straight-arm/` (W12) is an AUTHOR discovery packet. It supplies
+exact dirty-basis controls refuting universal STRAIGHT-ARM/FAR-ARM shortcuts,
+an author chamber/wall-crossing theorem, and nine claimed scoped closures.
+Do not count its enumerated members or its chamber theorem as universal
+EXISTS-CHAMBER/CUSP-ARM coverage without a separate exact review.
+A fresh Luna slot owns a bounded mechanism audit: reconstruct the dirty-basis
+countercontrols, the chamber/wall-crossing transport theorem and one claimed
+closure from independent data, then state exactly which remaining
+EXISTS-CHAMBER/CUSP-ARM implication is still open. It need not replay every
+enumerated row before deciding the universal claim.
 
 **Special infinity.** Preserve the protected-direction and branchwise composite/right-factor dossiers; `INFINITY-DEFORM/branchwise-composite-8b81fcd4-astra/` is author-level at its exact hypotheses, not an arbitrary-member reduction. The protected-rigid cone and `nu_1=0` need different source forcing; tested rank formulas are not universal theorems. Keep actual `N=m'r`, weighted rather than universally simple tangencies, nonreal/multicore cases, and the `r=1` boundary explicit.
 

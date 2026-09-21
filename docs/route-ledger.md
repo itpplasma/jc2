@@ -5624,6 +5624,12 @@ from `r+s=Au+Bv=2AB-A-B` and coprimality rather than the cycle equation. Its
 final `I<=1` composition also awaits the source-extension and parent
 source-to-normalizer interfaces, so universal H_A is not promoted.
 
+The author subsequently applied the two review-prescribed textual repairs:
+whole-corner projective regularity is explicit in the marked collar, and the
+cone congruences now come from the degree equation plus coprimality. These
+edits do not discharge the remaining source-extension or parent-interface
+dependencies of the `I<=1` composition.
+
 ## R1 fold-inclusive chain audit, 21 September 2026
 
 Fresh Luna audit of `R1-fold-inclusive/` independently passes the fold
@@ -5639,6 +5645,15 @@ remains author/conditional, and the finite GAP/free-group models cannot
 replace the actual connector adapter. Therefore folds can be absorbed once a
 legal chain is present, but universal H_A remains open at chain existence and
 same-carrier coverage.
+
+The subsequent exact repair
+`R1-fold-inclusive/03-repair-full-discriminant-tube.md` now has a fresh
+focused PASS-WITH-SCOPE. It removes node values with the full discriminant and
+uses the reviewed W1 compact marked tube to preserve endpoint meridians, pure
+braids and the right-Artin cocycle. The only integration clarification is that
+`beta_t` denotes the full based braid/path word. This cleans Theorem 2 at its
+stated actual-tube scope; it does not promote Theorem 3 or produce a chain for
+every member.
 
 ## Route A different saturation and two-trace endpoint, 21 September 2026
 
