@@ -5804,3 +5804,16 @@ These sharpen the red producer rather than solve it. The live Route-A arrow
 is still global trace regularity, target descent, or annihilation of the
 explicit kernel class. No universal chart coverage or source exclusion is
 promoted.
+
+The subsequent TA control now passes independent review. For every `n>=2`,
+the finite free normalization `C[r^n,s^n] subset C[r,s]` has a genuine source
+coordinate translation with an integral slice and invariant companion whose
+normalized target trace is the polynomial Hamiltonian derivation
+`2n(U partial_U-V partial_V)`. It is not locally nilpotent, the original LND
+does not descend, and averaging its complete flow does not produce an
+additive action. The exact non-Keller defect is sharper than divergence:
+`E(Delta J/J)=0` but `E((r+s)Delta J/J)=n-1`. Thus Hamiltonian averaging and
+the unweighted defect trace are retired as sufficient descent mechanisms.
+This is a two-critical-prime non-Keller control, not a trace-regularity or
+source-exclusion theorem; a positive Route-A argument must use `J=kappa`
+pointwise.

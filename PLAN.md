@@ -212,6 +212,18 @@ survive the reviewed normalizer-preserving/non-target and trace-averaging
 controls. Another conditional inversion criterion or moment detector is not
 the assigned output.
 
+That continuation has returned a negative but route-changing control, now
+independently passed. For every `n>=2`, the finite free map
+`(r,s)->(r^n,s^n)` admits a genuine polynomial source translation with slice
+and integral invariant companion whose normalized trace mean is the
+polynomial Hamiltonian field `2n(U partial_U-V partial_V)`, yet is not locally
+nilpotent and does not descend from the source action. Averaging the complete
+source flow also fails. The precise non-Keller defect has zero unweighted
+trace but nonzero weighted logarithmic-Jacobian moment. Therefore Hamiltonian
+target averaging is retired as a descent mechanism: the next Route-A attack
+must use `J=kappa` pointwise to annihilate the explicit trace-kernel class or
+force target descent. No Keller source sector or trace regularity is proved.
+
 With the two geometry audits complete, a fresh Luna review slot owns the
 bounded `R1-fold-inclusive/` packet. It must separate exact finite word/GAP
 certificates from the literal source-tube and fold-connector adapters, test

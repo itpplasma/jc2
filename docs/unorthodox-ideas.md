@@ -87,6 +87,12 @@ Fresh SF review adds a concrete target for that attack: the first surviving
 collar coefficient is an explicit nonzero centered-power trace-kernel class.
 Normalizer-preserving source translation exists only at `m=a`, but target
 descent remains separate; a valid polynomial chart also forces `b_a=0`.
+The independently passed TA control further shows that a polynomial
+Hamiltonian trace mean of a genuine source LND, even with an integral slice
+and invariant companion, need not be locally nilpotent or descend. Its
+unweighted logarithmic-Jacobian defect trace vanishes while a weighted moment
+does not. Hence the next attack must consume the pointwise Keller identity;
+Hamiltonian averaging is a falsified shortcut, not a producer.
 
 ### BP22-10. Mark the cap before using its slope
 
