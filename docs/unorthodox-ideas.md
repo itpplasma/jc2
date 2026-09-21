@@ -102,7 +102,10 @@ The subsequent full audit passes arbitrary smooth finite-contact marking and
 the filling arithmetic, but rejects the complete `I<=1` composition until a
 source-contract adapter supplies every marked compactification/end premise;
 the node-free branch has since passed independently, leaving that cap-contract
-adapter as the sole stated composition gap.
+adapter as the sole stated composition gap. A second independent reconstruction
+now passes that adapter, so the complete coprime irreducible A1-normalized
+`I<=1` sector is closed at the recorded actual-source scope; no broader R1
+coverage is inferred.
 
 ### BP22-11. Test retained covers with source coordinates
 

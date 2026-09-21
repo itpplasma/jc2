@@ -5685,6 +5685,16 @@ blowups, preserve the original `S3` plumbing, and derive the literal marked
 corner `Q=u^{-s}`, `eta=u^k w^e`. This is a substantive new repair inside the
 audit and remains AUTHOR-PROOF until a second independent reconstruction.
 
+That second reconstruction now passes every adapter step: the projective
+normalization is resolved only over infinity, `Mbar` has one transverse edge
+on the same compactification, retained ends separate by boundary-only
+blowups, the full boundary retains the source `S3`, and Jacobian integration
+gives the literal `Q=u^{-s}`, `eta=u^k w^e` marked torus. Combining this with
+the reviewed node-free branch, contact-unrestricted source extension and
+filling arithmetic excludes the complete coprime irreducible A1-normalized
+`I<=1` sector. Higher excess, reducible support, singular normalizers and
+special infinity remain outside.
+
 ## R1 fold-inclusive chain audit, 21 September 2026
 
 Fresh Luna audit of `R1-fold-inclusive/` independently passes the fold

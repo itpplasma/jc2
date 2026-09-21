@@ -716,8 +716,8 @@ nodes:
   - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/review-node-free-694ae756/independent_oracle.py
 
 - id: C_20260921_R1_I_LE_ONE_COMPOSITION
-  status: OPEN
-  review: research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-cap-contract-second-20260921-db811329/review.md
   lane: UNBLOCK-SOURCE
   depends_on:
   - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
@@ -730,22 +730,25 @@ nodes:
     I<=1 by composing the source extension, marked cap, filling obstruction
     and node-free branch.
   result: >-
-    The multibranch I=1 suffix is valid if the full cap contract is supplied
-    on that same source; the multibranch I=0 case follows directly from the
-    reviewed source identity.
+    The node-free branch is independently excluded; multibranch I=0 follows
+    from the source identity; and at multibranch I=1 the contact-unrestricted
+    equality package supplies the independently reconstructed marked cap
+    contract, whose filling arithmetic gives the contradiction. Thus the
+    complete coprime irreducible A1-normalized I<=1 sector is excluded.
   boundary: >-
-    FAIL-WITH-SCOPE. The source extension has not been shown to imply every
-    compactification, separated-end and marked-framing hypothesis consumed by
-    the cap. The node-free branch is now independently passed at its exact
-    scope; the marked cap-contract adapter is the remaining bridge before the
-    full I<=1 composition can close.
+    Requires the complete irreducible actual-source interfaces, A1
+    normalization, coprime finite birational degree frame and all recorded
+    local-normalizer/marked-cap hypotheses. It does not cover I>=2, reducible
+    support, singular Y, several missing primes, special/nonprimitive infinity
+    or universal R1/JC2.
   files:
   - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/proof.md
   - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-cap-contract-second-20260921-db811329/review.md
 
 - id: C_20260921_R1_CAP_CONTRACT_ADAPTER
-  status: AUTHOR-PROOF
-  review: research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-cap-contract-694ae756/review.md
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-cap-contract-second-20260921-db811329/review.md
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
@@ -755,18 +758,19 @@ nodes:
     Derive every marked compactification/end hypothesis of the one-prime cap
     from the actual source-extension equality package in the same carrier.
   result: >-
-    A first repair audit supplies an explicit composition lemma: resolve the
-    projective normalization only over target infinity, use the one-end tree
-    theorem for Mbar, separate retained ends by boundary-only blowups, retain
-    the source S3 plumbing, and derive the literal corner
-    Q=u^{-s}, P=u^{-r}(A0+u^k w^e), eta=u^k w^e.
+    Independent reconstruction passes the explicit composition lemma: resolve
+    the projective normalization only over target infinity, prove the one-end
+    statement on that same compactification, separate retained ends by
+    boundary-only blowups, retain the source S3 plumbing, and derive the
+    literal corner Q=u^{-s}, P=u^{-r}(A0+u^k w^e), eta=u^k w^e.
   boundary: >-
-    New substantive repair awaiting a second independent reconstruction. The
-    critical checks are the same-compactification one-edge conclusion,
-    boundary-only end separation and meromorphic-Jacobian derivation of the
-    marked eta coordinate. No promotion of the full I<=1 composition yet.
+    Scoped to the one-prime irreducible smooth-normalizer residue-one I=1
+    multibranch package, coprime degree frame and reviewed source/cap
+    interfaces. It says nothing about higher I, reducible support, singular Y,
+    multiple missing primes or special/nonprimitive infinity.
   files:
   - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-cap-contract-694ae756/review.md
+  - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-cap-contract-second-20260921-db811329/review.md
 
 - id: C_20260921_R1_FOLD_INCLUSIVE_CHAIN
   status: INDEPENDENT-PASS-WITH-SCOPE

@@ -523,6 +523,15 @@ blowups, preserve the original `S3` plumbing, and derive the literal
 proof supplied inside the audit, a second fresh Luna review owns the exact
 adapter before the `I<=1` composition can be promoted.
 
+The second independent reconstruction now returns PASS-WITH-SCOPE for all six
+adapter steps, including the one-end argument on the same compactification,
+boundary-only retained-end separation, meromorphic-Jacobian integration and
+literal `Q/eta` torus. Together with the passed node-free branch, contact-
+unrestricted source extension and filling arithmetic, this closes the
+complete coprime irreducible A1-normalized `I<=1` sector at the recorded
+actual-source hypotheses. It does not cover `I>=2`, reducible support,
+singular normalizers, several missing primes or special/nonprimitive infinity.
+
 Incoming `R1-straight-arm/` (W12) is an AUTHOR discovery packet. It supplies
 exact dirty-basis controls refuting universal STRAIGHT-ARM/FAR-ARM shortcuts,
 an author chamber/wall-crossing theorem, and nine claimed scoped closures.
