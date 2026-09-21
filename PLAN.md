@@ -126,6 +126,25 @@ escaping-cycle dictionary. CV coverage and EN remain queued. All other BP23 prop
 until they beat one of these five on direct consumer reach or falsify a live
 premise. Idea count alone creates no work allocation.
 
+### Active coordinator wave after CI-04 intake
+
+- **Astra Max / CR rank-zero discovery:** work only on the newly forced
+  rank-zero point in the reviewed smooth one-prime R1 source. Seek a genuinely
+  global plane/source consequence of the local rank-zero algebra, and test it
+  against the packet's all-index non-Keller family. Files are scratch until a
+  theorem or route-changing control survives Luna reconstruction.
+- **Astra Max / CC coupled-word discovery:** start from the fixed `mu=7`
+  passport and determine the smallest source-derived based complement-word or
+  equivalent normalization datum that actually couples carrier geometry to
+  the permutation action. Free intersection matrices are forbidden.
+- **Luna Max / CI-04 review:** independently reconstruct Theorem E, Lemma C
+  and Proposition D(iv) before using the new infinity ledger. No graph
+  promotion or downstream implementation precedes this review.
+
+These tasks are pairwise distinct. Workers write only isolated evidence;
+the coordinator owns PLAN/graph integration and will hand a surviving Astra
+mechanism to a fresh Luna implementer.
+
 ## 5. Retirements and reopening
 
 Use `docs/bp23-controls.md` and the full historical route ledger. Do not restart separated all-k saturation, scalar/volume-only regularity, Hamiltonian averaging as descent, fixed moment cutoffs, universal positive local surplus, independent rewhiskering, label-only pure-braid transport, guessed cap slopes, numerical chamber exhaustiveness or dimension-free étale-source inversion.
