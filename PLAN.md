@@ -198,6 +198,13 @@ vertical-to-normal-tube adapter repairs the stated W1/ZvK chain theorem.
 Transport across strata and universal FOLD-CLEAN-CHAIN existence remain OPEN;
 the finite profile list is not H_A coverage.
 
+The author has now supplied
+`R1-fold-inclusive/03-repair-full-discriminant-tube.md`, implementing the
+requested node-inclusive discriminant arms and compact transverse tube. A
+fresh Luna repair audit owns that exact new text and its composition with the
+reviewed W1 adapter. Until it returns, retain the prior scoped verdict and do
+not treat the new file's presence as promotion.
+
 ## 1. What one complete proof still needs
 
 | Head | Exact current target | Status |
