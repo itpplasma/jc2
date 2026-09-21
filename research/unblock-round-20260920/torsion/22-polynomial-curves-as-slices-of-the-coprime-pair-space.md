@@ -2,6 +2,8 @@
 
 Author: coordinator (Fable 5.1), 21 September 2026. AUTHOR derivation with two literature imports at statement level (Segal 1979, 10.1007/bf02392088; Guest-Kozlowski-Yamaguchi 1999, 10.4064/fm-161-1-2-93-117); not Luna-reviewed. Consumer: PLAN "hard nonabelian geometry" (non-nodal m'=1, m'>1, multicomponent); it organizes that sector instead of leaving it as a list of examples.
 
+**Correction (21 September 2026, after C/88).** Section 6's "Conjecture A' (sharpened)", the "r = 2, always abelian" row and the envelope heuristic are withdrawn; see note 25 section 0 and C/88. The universal-space form and the surjection lemma are in note 25.
+
 ## 1. The universal space
 
 A point (u, v) lies on the polynomial curve h = image of xi -> (p(xi), q(xi)) iff the polynomials p - u and q - v have a common root, i.e. iff the pair (p - u, q - v) lies on the resultant hypersurface Res = 0 in Poly_r x Poly_s (monic polynomials of degrees r and s). So

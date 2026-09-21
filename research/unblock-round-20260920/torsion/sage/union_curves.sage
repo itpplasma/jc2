@@ -24,3 +24,10 @@ if which == "dual_deg6_generic":
 if which == "dual34_plus_nodal34":  run(which, D34 * impl(xi^3 - 3*xi + 1, xi^4 + 2*xi^2 - xi))        # (3,4) dual-of-graph + nodal (3,4) curve, both through O
 if which == "dual34_plus_nodal34b": run(which, D34 * impl(xi^3 + xi, xi^4 - 2*xi^3 + 3*xi))
 if which == "three_dual34":         run(which, D34 * impl(xi^3 - 3*xi + 1, xi^4 + 4*xi^3 - 2*xi^2 - 12*xi + 3) * impl(xi^3 - 3*xi - 2, xi^4 + 4*xi^3 - 2*xi^2 - 12*xi - 5))
+if which == "two_dual45":  # two (4,5) dual-of-graph curves through O: P1 = x^5 - 5x^3 + ..., P2 = another quintic; duals via p = P', q = xi p - P
+    P1 = xi^5 - 5*xi^3 + 2*xi^2 + 3*xi; P2 = xi^5 + xi^4 - 6*xi^3 - xi^2 + 2*xi
+    p1 = P1.derivative(); q1 = xi*p1 - P1; p2 = P2.derivative(); q2 = xi*p2 - P2
+    run(which, impl(p1, q1) * impl(p2, q2))
+if which == "dual34_vtranslate":   run(which, D34 * impl(p34, q34 + 5))   # a (3,4) dual-of-graph and its vertical translate v -> v + 5: 8 transverse mutual nodes (C/93 class); v -> v + 3 instead gives a triple point (vtrans_sing.sage)
+if which == "dual34_vtranslate_triple": run(which, D34 * impl(p34, q34 + 3))   # non-generic translate: the translate's node lies on the first curve (ordinary triple point, total length 19)
+if which == "dual34_vtranslate2":  run(which, D34 * impl(p34, q34 + 5) * impl(p34, q34 - 7))   # three vertical translates

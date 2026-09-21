@@ -2,6 +2,8 @@
 
 Author: coordinator (Fable 5.1), 21 September 2026. AUTHOR; a reduction under two explicit conjectures, with one unconditional lemma. Not Luna-reviewed. Consumer: PLAN "hard nonabelian geometry" sector; notes 15, 16, 22.
 
+**Correction (21 September 2026, after C/88).** Section 2's literal reduction (all irreducible curves, `m' > 1` abelian, `B_(r+1)^a x Z^b` including degenerations) is withdrawn; C/88 sections 2-3 give exact countercontrols. Section 1 stands. The scoped replacement is note 25 section 6; P remains Codex's separate open hypothesis (C/87, C/93).
+
 ## 1. Lemma (the dual-of-graph stratum lies in m' = 1)
 
 If a polynomial curve xi -> (p, q) of Chau type (m' r, m' s), r < s coprime, has q' = (alpha xi + beta) p' with alpha != 0, then deg q = deg p + 1, so m'(s - r) = 1 and m' = 1, s = r + 1. Hence no m' > 1 component and no component with s >= r + 2 is a dual of a polynomial graph.

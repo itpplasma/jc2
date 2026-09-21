@@ -2,6 +2,8 @@
 
 Author: coordinator (Fable 5.1), 21 September 2026. AUTHOR derivation (the note-14 slice argument applied inside a stratum) plus an explicit local monodromy computation; not Luna-reviewed. Consumer: note 22 (Conjecture A'), note 23.
 
+**Correction (21 September 2026, after C/88).** The half-twist mechanism of section 3 and its local coefficient are withdrawn (note 25 section 0, items 4-5; C/88 sections 4-5). Note 25 gives the linear-section description of `X_b`, the surjection from every member (Lemma S), and certified `pi_1(X_b) = Z` for `(r,d) = (3,2), (5,2)` and generic `(4,3), (5,3)`. Section 2's generic-member identification remains AUTHOR.
+
 ## 1. The stratum and its universal space
 
 Fix coprime r < s and put d = s - r. The maximal-cusp stratum of type (r, s) consists of the polynomial curves with q' = b p' for a polynomial b of degree d (then p' and q' share all r - 1 roots of p': r - 1 ordinary cusps for generic data). For d = 1 this is the dual-of-graph stratum. For fixed b, every such curve is (p, q) = (p, Q_b(p) + v) with Q_b(p) := the primitive of p' b vanishing at 0, so the stratum with this b is parametrized by (p, v) in Poly_r x C, and the curve is the (u, v)-plane slice through (p_0, v_0) of
