@@ -16,10 +16,10 @@ Detailed proofs, exact source hypotheses and review contract: [meridian support 
 
 ### BP21-01. Apply a small-missing-degree gate before difficult topology
 
-**Status: AUTHOR-PROOF; fresh source-composition review is the next task.**
+**Status: independently passed at complete irreducible actual-source scope.**
 For an actual complete irreducible divisor, put `e=mu-d`, with `d` the generic retained degree. Its positive meridian fixes at least `d` sheets, so its moved support has cardinality at most `e`. A permutation cannot move exactly one point. If `e=1`, the meridian is identity; normal generation of the irreducible affine complement by that meridian kills the entire connected action. Thus `mu>1` forces `e>=2`.
 
-Immediate application: the reviewed `31/1728` six-sheet-family residual is exactly `e=mu-d=1,n_y=0`. The new composition would exclude it without a new corridor, cap formula or infinity linking identity. This is an author application, NOT an independently closed graph node yet.
+Immediate application: the reviewed `31/1728` six-sheet-family residual is exactly `e=mu-d=1,n_y=0`. Independent Luna and Fable reviews validate the composition and exclude that exact member without a new corridor, cap formula or infinity linking identity.
 
 For reducible complete divisors, the same proof kills the action when ALL component missing degrees are at most one; it does not exclude a reducible source merely because one component has missing degree one. Missing fixed cycles remain missing. This is a legitimate use of normal generation because the meridian image is IDENTITY, not the refuted inference from normal generation to ordinary generation of chosen nontrivial subgroups.
 
@@ -70,7 +70,8 @@ The sufficient condition `sum_j |B_j|<=mu-1` discards overlap. With a geometrica
 
 Target: derive `L` from actual source intersections and retained transport around one incidence cycle, with every group and fixed set transported by the same connector. This complements U21-10/U21-11 and Bridge X. U21-10 is already assigned in `CYCLE-LEAKAGE/session-2438a849-astra/`; do not duplicate or edit that live task without coordination. It may allow a cyclic core instead of proving every configuration becomes a forest.
 
-The returned Astra packet proves at author scope that universal connector
+The returned Astra packet, now independently passed by Luna at exact scope,
+proves that universal connector
 failure forces `1+r=sum a_Z c_Z` with `|c_Z|<=f_Z` for the actual missing
 primes over the opposite component. This closes every case where the retained
 count is absent from that bounded signed-sum set and keeps the same physical
@@ -78,8 +79,7 @@ incidences from being charged twice. It also replaces the predecessor's
 incorrect negative inverse-matrix sign and single-scalar failure criterion.
 The remaining simultaneous-failure target consists of two unit-divergence
 incidence graphs and the cross-pairing `I_2` in one actual decorated source
-completion. Independent review is pending; no universal cycle theorem or
-same-frame core producer follows yet.
+completion. No universal cycle theorem or same-frame core producer follows.
 
 Failure controls: arbitrary subsets have no source meaning; a lower bound guessed from an unbased target graph is invalid; one source event cannot be credited twice. Defining `L` to be the unknown overlap gives no new theorem.
 
@@ -119,7 +119,7 @@ Complete text and provenance: [verbatim predecessor ledger](history/unorthodox-i
 | ID | Existing mechanism | Current relation to BP21 |
 | --- | --- | --- |
 | U21-01 | Actual pure braid at six-sheet endpoint | Required negative control; no label-only repair |
-| U21-02 | Separate exceptional-parameter consumers | BP21-01 adds an unreviewed `31/1728` source composition |
+| U21-02 | Separate exceptional-parameter consumers | BP21-01 now independently excludes the `31/1728` residual |
 | U21-03 | Controlled-conjugation subgroup growth | Quotient/profile reviewed; marked continuation failed; direct real ray `delta>=45/64` independently passes at exact complete-source scope |
 | U21-04 | Regional groups for cyclic dependencies | BP21-04 proposes actual overlap credit |
 | U21-05 | Tube invariance of surviving fixed sheets | Alternative to full generation; still OPEN |

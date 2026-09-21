@@ -36,7 +36,12 @@ C/267. Fresh Luna review
 one-member exclusion at complete irreducible actual-source scope. At
 `31/1728` it validates the pointwise vanishing of all other finite defects
 from C/299+C/126, but corrects the proposed quick contradiction: the exact
-ledger still leaves `e=1,n_y=0`. Thus this second member remains open.
+ledger still leaves `e=1,n_y=0`. Fresh BP21-01 review
+`review-e1-gate-04b870fa/review.md`, independently corroborated by Fable's
+hostile BP21-01 review, proves that a complete irreducible actual Keller
+divisor with `mu>1` must have total missing degree `e>=2`, by retained support,
+normal meridian generation and connectedness. Hence this exact second member
+is now excluded at that scope.
 
 Astra's `braid-growth-4a1f75f3/` packet preserves actual braid data and
 finds a different repair: marked continuation from the restricted `delta=-1`
@@ -78,9 +83,11 @@ complex-oriented boundary matrix the affine intersection pairing uses
 `Q^-1`, while linking value one detects failure of at least one connector,
 not both. The exact simultaneous-failure residual retains two actual
 unit-divergence incidence graphs, cross-pairing `I_2`, and the same canonical
-and infinity decorations. This is AUTHOR-PROOF pending fresh review. It does
-not supply same-frame joint generation, a universal leakage bound, or a
-Keller-source counterexample.
+and infinity decorations. Fresh Luna review
+`review-signed-incidence-4502b212/review.md` independently passes the bounded
+incidence theorem, the positive `Q^-1` convention and the one-versus-both
+failure quantifier. It does not supply same-frame joint generation, a
+universal leakage bound, or a Keller-source counterexample.
 
 ## Coordinator route triage — 20 September 2026
 
