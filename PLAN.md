@@ -4,6 +4,19 @@
 
 This is the sole live task queue. `AGENTS.md` governs ownership; `docs/proof-graph.yaml` and exact reviews govern mathematical status; `docs/unorthodox-ideas.md` is a proposal pool. This update adds the user-requested big-picture programme, not a theorem promotion.
 
+## BP22 big-picture routing — source restrictions before stronger topology
+
+This checkpoint supersedes the older BP21 priority ordering where they conflict; it does not replace the owner-specific assignments below. The current proof should be attacked by the weakest source-faithful sufficient mechanism, in this order:
+
+1. **Apply reviewed direct source restrictions first.** `C_20260921_HB_RESIDUE_BRANCH_GATE` and `C_20260921_UNION_SOURCE_CAPACITY_CERTIFICATE` are now independently passed at their stated scopes. Use them before commissioning another family-specific core construction. They do not provide universal source-to-profile coverage.
+2. **Review the BP22 exact slack/equality lemma.** `research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md` retains every discarded term in the reviewed source budget. It is AUTHOR-PROOF only. If its `I=Lambda=1` equality sector passes, the unique intrinsically singular component has `e_i-J_i=1`, hence one missing prime of residue degree one over that component. Global one-prime follows only for irreducible support.
+3. **Exploit the equality handoff before more topology.** In the irreducible one-prime residue-one sector, reviewed `C_20260921_CA_TWO_TRACE_ENDPOINT` reduces inversion to regularity of `Tr(x^a)` and `Tr(y^a)`. That trace regularity is OPEN and is the exact algebraic Route-A producer. The reviewed `C_20260921_CA_SEPARATED_TRACE_SATURATION` shows that escalating the old finite multibranch all-`k` containments will not prove it on the separated class.
+4. **Otherwise use original-carrier geometry, but only as strong as needed.** Same-frame joint generation is sufficient, not mandatory; a proved absence of a common retained fixed sheet can also feed the reviewed consumers. The ordered tied-infinity nonnegative-real family is now independently passed including simultaneous node/collapse events. Extend geometry only to residual configurations not already removed numerically.
+5. **Treat same-action quotient transport as a third mechanism, not source replacement.** The marked-Orevkov active-support work is author-level: if its marked quotient really carries the SAME original source action and a complete generating tuple, the original source budget can be consumed without assigning a new Euler characteristic to a deformed source. Independent review of the marked boundary/LCP and proper-tail interfaces is required before use.
+6. **Coverage is by a union of valid sufficient mechanisms.** A complete proof need not finish every backup route. H_A, H_B, H_C and final coverage remain OPEN until every complete nonproper divisor is placed in a reviewed exclusion or a discharged residual. T123 stays a fallback unless it shortens a live primary implication.
+
+The accompanying strategy rationale is `docs/strategy-review-20260921-bp22.md`. The BP22 scalar checker passes 10,106 exact symbolic/rational/equality/mutation/input checks; this is not independent proof review, a repository gate, Lean verification, or universal source coverage.
+
 ## Checkpoint, preservation, and current correction
 
 Big-picture mathematical dossier: `jc2@ea118a912e1cfb950374ce3def51fba4cc0391b9`. Incoming research was reconciled through `06e42a33dcd38858ff3f054d47b4438d03ccf8e4` before this queue was written. The complete immediately preceding PLAN is preserved byte-for-byte in `docs/history/PLAN-before-BP21-06e42a33.md`, using blob `a44af003230b4f4e7795cfbd1d57c047ffa927e3`. All historical dependency pointers and handoffs remain available there; no original proof file is deleted or rewritten.
