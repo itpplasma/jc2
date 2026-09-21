@@ -1,0 +1,22 @@
+sion/workers-20260921/R1-no-fixed-sheet/control_torus_local_action.g:17
+                                                                              \
+sion/workers-20260921/R1-no-fixed-sheet/control_torus_local_action.g:17
+                                                                              \
+h=1 n=3: transitive (h+1)-cycle actions satisfying torus relation: 2
+   example b=(2,3) |G|=6 fixedpts common? a fixes [ 3 ] b fixes [ 1 ]
+   structure: S3
+h=2 n=5: transitive (h+1)-cycle actions satisfying torus relation: 6
+   example b=(1,4,5) |G|=60 fixedpts common? a fixes [ 4, 5 ] b fixes [ 2, 3 ]
+   structure: A5
+h=3 n=7: transitive (h+1)-cycle actions satisfying torus relation: 24
+   example b=(1,5,6,7) |G|=5040 fixedpts common? a fixes [ 5, 6, 7 ] b fixes 
+[ 2, 3, 4 ]
+   structure: S7
+h=4 n=9: transitive (h+1)-cycle actions satisfying torus relation: 120
+   example b=(1,6,7,8,9) |G|=181440 fixedpts common? a fixes 
+[ 6, 7, 8, 9 ] b fixes [ 2, 3, 4, 5 ]
+   structure: A9
+h=5 n=11: transitive (h+1)-cycle actions satisfying torus relation: 720
+   example b=( 1, 9,10, 7,11, 8) |G|=39916800 fixedpts common? a fixes 
+[ 7, 8, 9, 10, 11 ] b fixes [ 2, 3, 4, 5, 6 ]
+   structure: S11
