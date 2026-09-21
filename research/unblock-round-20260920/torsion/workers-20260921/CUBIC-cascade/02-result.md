@@ -148,15 +148,55 @@ satisfies the monic equation `rho_res^(-1) P(u) = 0` over `C[A,B]`. ∎
 
 Let `d, N >= 1` with `gcd(d,N) = 1`, `A = Z^d + sum_{i<d} a_i(u) Z^i` with
 `a_{d-1} = 0`, `B in C[Z,u]` of `Z`-degree `N`, `J(A,B) in C[u]\{0}`. Then `u`
-is integral over `C[A,B]`. Proof: Fact 0 (`Z^(N+d-1)`-coefficient `d b_N'`),
-Fact 1, the degree bound with `w := max_i deg a_i/(d-i)`, top faces for
-`wt Z = W := lcm-scaled d!·w`-type integer weights, Lemma A with `B_0^d = c A_0^N`
-and `gcd(d,N) = 1` forcing `A_0 = (Z + h)^d`, hence `h = 0` by `a_{d-1} = 0`, and
-2.4-2.5 with `3` replaced by `d`. Depression `Z -> Z - a_{d-1}/(d a_d)` is a
-Jacobian-one chart automorphism when `a_d in C^*`. Verified on explicit
-`(4,5)` members in `receipt.txt` (`check_d4.py`). Not part of the assigned
-target; recorded because it removes the constant-leading normalization of
-**every** coprime bidegree in packet 03's residual.
+is integral over `C[A,B]`.
+
+Here is the full degree argument, included because the first Luna audit found
+the former one-sentence generalization too compressed to certify.  Write
+`B = sum_{k=0}^N b_k Z^k`, with `b_k=0` outside this range.  The coefficient of
+`Z^m` in the Jacobian is
+
+    c_m = d b_(m-d+1)'
+          + sum_(i<d) i a_i b_(m-i+1)'
+          - sum_(i<d) (m-i+1) a_i' b_(m-i+1).                 (2.6.1)
+
+The top row gives `b_N in C^*`, which we scale to one.  If all `a_i` were
+constant, `J=A_Z B_u` could be `Z`-free only when it vanished.  Thus
+
+    w := max_(i<d, a_i != 0) deg(a_i)/(d-i) > 0.
+
+Descending in `j=m-d+1`, equation (2.6.1) solves for `d b_j'` using only
+coefficients `b_(j+d-i)` with larger index.  Assuming their already obtained
+bounds, every summand has degree at most
+
+    deg(a_i) + deg(b_(j+d-i))' <= (N-j)w - 1,
+
+and the terms with `a_i'` obey the same inequality.  Integration therefore
+gives `deg b_j <= (N-j)w` (a zero right side only makes `b_j` constant).
+
+Choose a positive integer `D` for which `W := Dw` is integral (for example a
+multiple of `lcm(1,...,d)`), and set `wt(u)=D`, `wt(Z)=W`.  The highest-weight
+forms `A_0,B_0` have weights `dW,NW`, are monic of `Z`-degrees `d,N`, and
+`A_0 != Z^d`; the last assertion is exactly the definition of `w`.  If
+`J(A_0,B_0)=0`, the weighted Euler derivation gives
+
+    B_0^d = c A_0^N.
+
+Unique factorization and `gcd(d,N)=1` force `A_0=c'H^d`.  Monicity makes
+`H=Z+h(u)` and `c'=1`; the missing `Z^(d-1)` coefficient gives `dh=0`, so
+`A_0=Z^d`, a contradiction.  Hence `J(A_0,B_0) != 0`.  The radial-orbit
+argument of 2.4 shows that `A_0,B_0` have no common zero off `u=0`.
+Isobaricity of the resultant, now of coefficient-weight `dN`, then shows
+that `Res_Z(A-X,B-Y)` has a nonzero constant leading coefficient as a
+polynomial in `u`; substituting `X=A,Y=B` supplies a monic equation for `u`
+over `C[A,B]`, exactly as in 2.5.  The case `d=1` is the direct low-degree
+equation.
+
+Depression `Z -> Z - a_{d-1}/(d a_d)` is a Jacobian-one chart automorphism
+when `a_d in C^*`. Verified on explicit `(4,5)` members in `receipt.txt`
+(`check_d4.py`). This general theorem remains at author level pending review
+of this expanded text. It would remove the constant-leading normalization of
+every coprime bidegree in packet 03's residual; it says nothing about
+nonconstant leading factors or nondividing `gcd(d,N)>1`.
 
 ## 3. `3 | N`: the divisibility descent stays inside the class
 
