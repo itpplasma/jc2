@@ -1,0 +1,71 @@
+{
+  "source_base": "9bd39d2f2a72c5efe857b325cf759927806ebc99",
+  "status": "PASS",
+  "groups": {
+    "dimensional_control": 5,
+    "trace_arithmetic": 68,
+    "trace_mutation_guards": 68,
+    "E2_guard": 3,
+    "pole_order_guard": 20,
+    "chart34_arithmetic": 3,
+    "documents": 24,
+    "policy": 5
+  },
+  "assertions": 196,
+  "python": "3.13.5",
+  "sympy": "1.14.0",
+  "script_sha256": "45aa258d70addb2971b361838b4617bbb696b1536769e8c3c0cfeca38a74edec",
+  "documents": {
+    "AGENTS.md": {
+      "sha256": "3a95baa381c5cec0677318ef0b07e6b20b408348c51add78b29e8225287ce290",
+      "git_blob": "f783849aefb5b49e58a94852087f48abaebe8a8d",
+      "bytes": 10411
+    },
+    "PLAN.md": {
+      "sha256": "949c885e827905caeb648ff4b2bdd2d1b5d60388b760088959ff51d8fa0ed460",
+      "git_blob": "d14d37f7a17538b6ffb41f95376b592a275b20e1",
+      "bytes": 9507
+    },
+    "docs/idea-triage.md": {
+      "sha256": "b8bc39eb02fc0ded31f0cb3ee583c981342c09eb13e97512498fcb3f67e26a87",
+      "git_blob": "3cc4938d93d57c41217d71cf62612bac21a633ef",
+      "bytes": 8246
+    },
+    "docs/unorthodox-ideas.md": {
+      "sha256": "c80fcfe41bd68c108a6fdcd886624a3d3d1180e4f358031ce9d13aeabf5af077",
+      "git_blob": "de34078ed548ced64c4ab098ef3085c51ec91e6f",
+      "bytes": 4539
+    },
+    "docs/agent/research-workflow.md": {
+      "sha256": "4cd47ff4bff0d4ecd83d07322e6fa56a6a2e79981fc72ab671ade92c3160048b",
+      "git_blob": "d76ff0734e362a636accd18d554cd422177c0a4d",
+      "bytes": 5140
+    },
+    "docs/strategy-review-20260921-bp24.md": {
+      "sha256": "542221854de24184fe5ff58c6822b8d04e0461750b71704ace914303d72dacc2",
+      "git_blob": "26dc5d677301e503bc1dc03f0db4702ca0588c70",
+      "bytes": 18669
+    }
+  },
+  "scope": "Exact displayed controls and document structure only.",
+  "not_run": [
+    "Full repository gate",
+    "Lean",
+    "Independent source/topology proof review"
+  ],
+  "unchanged_by_this_update": [
+    "docs/target.md",
+    "docs/proof-graph.yaml",
+    "docs/literature-statements.yaml",
+    "docs/literature.md",
+    "docs/state-of-art-and-novelty.md",
+    "Existing mathematical proof/review packets",
+    "CLAUDE.md symlink"
+  ],
+  "archive_blobs_at_9bd39d2f": {
+    "AGENTS.md": "92930723223d808d438f7617565b567d3b2d60a8",
+    "PLAN.md": "642e24ab9f81f6a1613f27f5067e62ca60fc2832",
+    "research-workflow.md": "ad178ac3831b8a057bb3a08fa80dedaa690332e3",
+    "unorthodox-ideas.md": "44cba03a417eba61a7807c6906f7258b17ec8903"
+  }
+}

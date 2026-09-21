@@ -1,50 +1,42 @@
-# JC2 idea ledger — BP23
+# JC2 idea index — BP24
 
-21 September 2026. **Unrestricted JC2 remains OPEN.** This is a proposal index, not a task queue. `PLAN.md` schedules work; `docs/proof-graph.yaml` and exact independent reviews determine mathematical status. The complete predecessor is preserved byte-for-byte at [the BP23 archive](history/BP23-2cfa527e/unorthodox-ideas.md). Existing BP21/BP22/U21 identifiers and controls remain valid at their recorded scope and are not reassigned or promoted by this rewrite.
+21 September 2026. This is an inventory, **not a second queue**. `PLAN.md` selects the active work; `idea-triage.md` governs admission. The current rationale is `strategy-review-20260921-bp24.md`. Mathematical status comes from exact proofs/reviews and `proof-graph.yaml`, not an idea's priority or this index.
 
-## The new portfolio
+## Two separate banks
 
-The [strategy review](strategy-review-20260921-bp23.md) explains the source-first, explicitly plane-specific direction. The [current control register](bp23-controls.md) records which plausible shortcuts have already failed and what a replacement must use.
+The original BP23 bank and the later external bank each contain 84 numbered proposals. Their counts do not establish 168 distinct viable mechanisms. Keep provenance and namespaces separate, then deduplicate by the actual missing implication.
 
-The new bank contains **84 proposal contracts: twelve for each of seven work packages**. Each gives an object or quantified target, first decisive test, hostile control/failure boundary and named consumer. These are hypotheses and research tasks, not 84 proofs or 84 authorized worker launches.
+| Original BP23 namespace | Inventory |
+|---|---|
+| CR-01–12: coprime R1/source embedding | [CR](../research/big-picture-20260921/BP23-2cfa527e/CR-ideas.md) |
+| CI-01–12: special infinity | [CI](../research/big-picture-20260921/BP23-2cfa527e/CI-ideas.md) |
+| CT-01–12: common labelled transport | [CT](../research/big-picture-20260921/BP23-2cfa527e/CT-ideas.md) |
+| CC-01–12: cycles/overlap | [CC](../research/big-picture-20260921/BP23-2cfa527e/CC-ideas.md) |
+| AT-01–12: algebraic A/coframe | [AT](../research/big-picture-20260921/BP23-2cfa527e/AT-ideas.md) |
+| CV-01–12: source coverage/alternatives | [CV](../research/big-picture-20260921/BP23-2cfa527e/CV-ideas.md) |
+| EN-01–12: actual ends/fillings | [EN](../research/big-picture-20260921/BP23-2cfa527e/EN-ideas.md) |
 
-| Package | Ideas | File |
-|---|---:|---|
-| CR — rigid coprime R1, genuine I>=2, actual source/retained embedding | CR-01–12 | [CR ideas](../research/big-picture-20260921/BP23-2cfa527e/CR-ideas.md) |
-| CI — special/nonprimitive infinity and global source relations | CI-01–12 | [CI ideas](../research/big-picture-20260921/BP23-2cfa527e/CI-ideas.md) |
-| CT — common labelled boundary and nonabelian same-action transport | CT-01–12 | [CT ideas](../research/big-picture-20260921/BP23-2cfa527e/CT-ideas.md) |
-| CC — intersecting cycles, source overlap and weak geometric margin | CC-01–12 | [CC ideas](../research/big-picture-20260921/BP23-2cfa527e/CC-ideas.md) |
-| AT — algebraic Lane A, plane coframe and global trace forcing | AT-01–12 | [AT ideas](../research/big-picture-20260921/BP23-2cfa527e/AT-ideas.md) |
-| CV — universal source coverage, lawful reduction and alternatives | CV-01–12 | [CV ideas](../research/big-picture-20260921/BP23-2cfa527e/CV-ideas.md) |
-| EN — actual end/cap/filling fallback, including growing loss | EN-01–12 | [EN ideas](../research/big-picture-20260921/BP23-2cfa527e/EN-ideas.md) |
+The separate [external idea intake](../research/external-intake/grok-ideas-20260921/README.md) records its own seven headings and twelve entries per heading; its [original note](../research/external-intake/grok-ideas-20260921/grok-ideas.md) is preserved. The [earlier external chart intake](../research/external-intake/grok-20260921/README.md) contains Theorem 34 and the cubic-cascade proposal, not another 84-item bank.
 
-CT and CC split H_C into two distinct bottlenecks. CR is H_A inside Lane C and must not be confused with algebraic Lane A. Historical B0/RNS reopening is covered by CV-11: it requires a new source-global implication, not a larger archived search.
+This update does not claim a new independent mathematical audit of every bank entry. Historical KILL/LOCAL labels retain their provenance; use the more precise dispositions in `idea-triage.md` before treating any rejection as a mathematical refutation.
 
-## First tests worth doing
+## Post-Stein applicability changes
 
-The live PLAN prioritizes CT-01/02 (one common boundary and compatible covering maps), CR-01/02 (the first actual I=2 patterns and two-coframe constraints), and AT-01/02 (the explicit connecting class on the plane). CC-01/CV-03 supplies a bounded exact admission test. CI-03/04 adds a global pencil/infinity mechanism; EN stays a small independent fallback with its current owner.
+| Mechanism family | Current disposition and required change |
+|---|---|
+| Smooth one-prime residue-one coprime rank-zero/I=2 | Superseded as an exclusion task **inside the complete reviewed Stein/cap contract**. Keep local lemmas; continuation must remove a named hypothesis or address a source not covered by that contract. |
+| Special-infinity and multi-prime Stein extensions | Sustained source-adapter work; existing SI and multi-prime owners retain their tasks. Cabling formulas/link matrices without actual attachments are only probes. |
+| Singular-normalizer / higher-residue variants | Adapter-first candidates. BGV classification, index covers and rational blowdowns do not by themselves extend the smooth Stein theorem. |
+| CT-01/02 and external transport proposals | Still live at the common-boundary map, not at a slogan about tree-shaped diagrams. Preserve the owned frozen-family task. |
+| CC / CW / joint pole sections | Couple actual words, primes, source ledger and infinity from the start. The degree-seven realization's marking failure is a reviewed control, not a remaining relabelling problem. |
+| Theorem 34 / cubic cascade / AT | Review (3,4) separately from discovery. Require source entrance, nonconstant-leading scope and a structural all-degree step; finite degree growth is not coverage. |
+| BP23 CI-03 pencil flow | Retired mechanism; keep the pole/escaping-cycle dictionary. CI-04's repaired Theorem E is a distinct structural result, not the missing joint contradiction. |
+| Capacity and scalar probes | Only a named changed row/invariant or a decisive dual certificate earns another run. Preserve equality cases. |
 
-The bank is deliberately diverse: surface intersection and coordinate fibrations; valuations and pole semigroups; singularity/index covers; exact capacity duality; groupoid and covering cocycles; relative monodromy and vanishing cycles; Newton nondegeneracy; D-module characteristic data and strict-chain tests; coframe/residue complexes; integral linking and actual fillings; and exact polynomial negative construction.
+CR denotes the R1 package within C, not algebraic Lane A. CI in `route-A-20260921/CI-37e70a97-astra/` names chart integrality, not the special-infinity package.
 
-The same invariant in new terminology does not count as a new mechanism. Read the closest control before investing. Once a mechanism survives its first falsification test, pursue it through a meaningful proof checkpoint rather than cycling through the whole bank.
+## Reuse and future intake
 
-## Literature and developed pilots
+Read the [BP23 control register](bp23-controls.md) and the route ledger, identify the current uncovered predicates, then attach a short admission card. Historical strategy rankings do not dispatch workers. A successful new mechanism can bypass an old route; a valid external contribution is welcome after the same source and review checks. Local/free-model fanout remains disabled under AGENTS.
 
-The [literature dossier](../research/big-picture-20260921/BP23-2cfa527e/literature.md) contains 25 source records, explicitly distinguishing statement/proof-level reads, recent preprints and bibliographic leads. No canonical literature-registry promotion is made by the dossier.
-
-The [pilot note](../research/big-picture-20260921/BP23-2cfa527e/pilots.md) develops the exact weak-duality test and a concrete relative-boundary proof contract. Its adjacent script and receipt record sixteen executed exact checks, including a three-dimensional polynomial Keller countercontrol against dimension-free arguments. That control is not JC2 and cannot be sliced to a plane counterexample without another theorem.
-
-### Coordinator numerical addendum
-
-Exact numerics is active only against named BP23 bridges, with conjectures and
-predeclared stop rules. The reviewed CC finite conjunction already fails at
-`mu=7,r=0`; another permutation-degree increase is forbidden until an actual
-carrier invariant is added. CR polar-tail tests have extracted an all-`e`
-integral-normalizer recurrence with vanishing lower correction, while AT
-linear coframe tests have produced an all-parameter two-bracket control;
-both await independent audit. Stable rows prompt symbolic proofs, broken rows
-become controls, and bounded emptiness never certifies source geometry.
-
-## What this update does not claim
-
-It does not prove any universal producer, promote a new paper theorem, certify source geometry by computation, or remove a formal terminal binder. It also does not restart completed low-I coprime tasks: use the existing exclusions before pursuing a BP22 equality or trace handoff. The aim is one complete correct unrestricted resolution, by whichever source-faithful mechanism succeeds.
+Pre-BP24 live-index bytes are archived in `history/BP24-9bd39d2f/`; the older BP23 archive and all original proposal/proof files are unchanged. New priorities do not promote mathematical evidence.
