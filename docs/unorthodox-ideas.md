@@ -71,6 +71,11 @@ source/infinity relation in H_B, certify same-action transport or overlap in
 H_C, or rule out the interior-critical-divisor mechanism behind Route-A trace
 poles. Target-only divisor profiles, independently rewhiskered loops, model
 covers and deformations with a changed source do not meet this contract.
+The reviewed-repair order-three contact control reinforces the distinction:
+the same carrier, canonical/volume data and coordinate orders can support a
+rich retained curve, but its four smooth branches have analytic `I=0`, not the
+claimed `I=2`, and its natural finite map is non-Keller. It neither closes nor
+models the first higher-excess sector.
 The author one-prime chart reformulation is a guard for this principle: its
 monomial-Jacobian chart class is already equivalent to JC2 on that class, so
 the chart alone is not a simpler producer. Independent review limits the
@@ -99,6 +104,12 @@ and invariant companion, need not be locally nilpotent or descend. Its
 unweighted logarithmic-Jacobian defect trace vanishes while a weighted moment
 does not. Hence the next attack must consume the pointwise Keller identity;
 Hamiltonian averaging is a falsified shortcut, not a producer.
+The subsequent weighted-collar theorem passes as well: lower weights are
+polynomial exact, while the first threshold weight reproduces the same
+nonzero logarithmic class with coefficient `kappa*f*c_m`. A localized
+constant-Jacobian control satisfies all weighted defect-moment identities but
+fails whole-plane extension at a retained line. The useful new target is thus
+global extension across retained source divisors, not a denser moment family.
 
 ### BP22-10. Mark the cap before using its slope
 

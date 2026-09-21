@@ -224,6 +224,20 @@ target averaging is retired as a descent mechanism: the next Route-A attack
 must use `J=kappa` pointwise to annihilate the explicit trace-kernel class or
 force target descent. No Keller source sector or trace regularity is proved.
 
+The next weighted-Jacobian continuation also passes independent review and
+narrows the producer again. Under the actual SF hypotheses, every lower
+weight through `m-2` gives a polynomial-exact traced form, while the threshold
+weight gives exactly
+`theta_(m-1)=kappa*f*c_m*dlog(d)+dG`; it reconstructs the existing nonzero
+collar class rather than killing it. An all-index localized model keeps
+`J=kappa` pointwise and all weighted logarithmic-Jacobian moments zero while
+retaining this residue and failure of target descent. Its precise missing
+whole-plane hypothesis is extension across the retained line `x=0`, where
+`P=x^(-a)` has a pole and the localized `dlog(x)` correction becomes
+available. Retire weighted defect moments alone; the next positive Route-A
+target is a global extension/regularity theorem across every retained source
+divisor.
+
 With the two geometry audits complete, a fresh Luna review slot owns the
 bounded `R1-fold-inclusive/` packet. It must separate exact finite word/GAP
 certificates from the literal source-tube and fold-connector adapters, test
@@ -313,14 +327,15 @@ are used at author level pending registry review
 (`research/literature/bgv-2026-endomorphisms-dossier.md`).
 Outcome (worker `ONE-PRIME-monomial-jacobian/`, author): the chart theorem
 is JC2 restricted to Keller pairs with `v_M(P),v_M(Q)>=0` (any solution is
-automatically a non-automorphism), equivalent to "every Keller
-non-automorphism has every `X ∪ M_j` singular"; combined with C/299 (all-
-immersed divisors have smooth `Y`) it would also close every all-immersed
-union. Literature check (`research/literature/dicritical-divisors-keller-dossier.md`,
-27 proposed registry statements): this sector is the literature's own
-frontier (Le--Weber unsolved case; Domrina--Orevkov close only `mu=4`); no
-known theorem constrains it further. Recorded as the cleanest common core;
-not progress toward closing it.
+automatically a non-automorphism). Fresh review limits the geometric reverse
+to non-contracted charts, so the unqualified equivalence with “every Keller
+non-automorphism has every `X union M_j` singular” is not retained; nor is a
+closure of every all-immersed union. Literature check
+(`research/literature/dicritical-divisors-keller-dossier.md`, 27 proposed
+registry statements): this sector is the literature's own frontier (Le--Weber
+unsolved case; Domrina--Orevkov close only `mu=4`); no known theorem constrains
+it further. Recorded as a common core with a contracted-case gap, not progress
+toward closing it.
 
 The incoming W16 continuation makes the status of this chart route precise.
 At author scope, every polynomial `F=Pi o theta^{-1}` in the stated chart
@@ -577,6 +592,17 @@ exact same-scope control showing which additional source datum is missing.
 Abstract Hurwitz/monodromy census, a model cover, or another independent
 rewhiskering is not an acceptable output. The named consumer is the H_A
 same-retained-geometry head; no universal R1 claim is assigned.
+
+That first attempt returns a reviewed REPAIR, not an `I=2` control. Its
+graph-complement carrier really has `X=A2 subset Y`, `M=A1`, `K_Y=2M`, an
+exact extended volume form and the stated coordinate-order/contact census.
+But the displayed curve has four distinct smooth order-three contact branches
+at the boundary point, so the analytic source quantity
+`I=sum_beta(mult(beta)-1)` is `0`, not `2`. Retain it only as a hostile
+same-carrier boundary-contact control: the natural finite map is non-Keller,
+has affine critical points and normal index two. The actual first `I>=2`
+embedding/source-action task remains OPEN and still requires the simultaneous
+finite Keller pair, complete divisor and infinity marking.
 
 Incoming `R1-straight-arm/` (W12) is an AUTHOR discovery packet. It supplies
 exact dirty-basis controls refuting universal STRAIGHT-ARM/FAR-ARM shortcuts,
