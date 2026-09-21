@@ -1,4 +1,4 @@
-# Result: the Stein-trace inequality is a theorem of the BGV chart, so it cannot fail at special infinity (or anywhere); the coprime contradiction is an end-arithmetic mismatch
+# Result: a conditional chart trace identity and the remaining special-infinity end adapter
 
 21 September 2026. Fable/Claude worker (Opus 5), repaired 22 September 2026
 after fresh Luna audit. **AUTHOR/EVIDENCE level; repaired bytes await focused
@@ -7,15 +7,14 @@ follow-up review; no promotion.** Live main
 `linking_framing_check.py` (numeric Gauss-integral oracle, Hopf-calibrated),
 `chart_trace_identity.py` (exact sympy checks); runs in `receipt.txt`.
 
-Status in one line: the exact target (Stein-trace failure at special
-infinity) is REFUTED by an exact identity, for every `m'>=1`. The new
-result is Theorem T below: for every smooth sphere-like `Y = A^2 u M`, the
-trace data of the compact core satisfy `n + |c_1.Sigma| = sl(beta_M) - 1`,
-where `beta_M` is the explicit transverse-disk braid of `M`; the transverse
-Bennequin bound then gives MPV's inequality with slack `>= 2`. Theorem S
+Status in one line: under the reviewed smooth residue-one one-prime marked
+source/cap contract, and conditional on the relative framed
+good-neighbourhood import stated in Section 2.2, the chart data satisfy
+`n+|c_1.Sigma|=sl(beta_M)-1`, so chart-side MPV failure cannot be the
+producer at that scope.  This does not exclude special infinity.  Theorem S
 (coprime) remains valid: its content is that the reviewed end arithmetic
 (0.1) is not chart-realizable. The first open implication for special
-infinity is the two-piece end arithmetic for `n + e` (Section 5).
+infinity is the two-piece end arithmetic for `n+e` (Section 5).
 
 ## 1. The link at infinity for nonprimitive `(m'r, m's)`, and what (0.1) loses
 
@@ -118,7 +117,8 @@ Put
 
     h=max({q} union {k-N_c : b_k != 0}).
 
-After zero terms are deleted, the squared radial norm of
+Choose the radius beyond every zero of every strand difference for both
+parallel disks `c=c_0,c_1`. After zero terms are deleted, the squared radial norm of
 `(t^q,Y(t))` has a positive leading term of order `|t|^(2h)`.  Its radial
 derivative is therefore positive uniformly in the compact angular parameter
 for all sufficiently large radii.  Radial projection is injective on the
@@ -207,13 +207,13 @@ several-prime sources, or the open source-to-end Bridge B. QED (author).
 
 ## 3. Consequences for the target and for Theorem S
 
-**3.1 The exact target is refuted.** Statement 4 of 01-target ("the
-Stein-trace inequality fails") is false under H1'--H2' for every `m'`. No
-choice of `K'`, `n'`, Chern evaluation, or `tau` formula for cables can
-change this: (T2)--(T3) are identities of the actual `(Y, M)`. The
-mechanism "actual Stein trace + Floer inequality" carries NO information
-beyond the chart; whatever excludes a sector must be an incompatibility
-between the source-end data and the chart.
+**3.1 The chart-side producer at the reviewed scope.** Under the exact
+smooth residue-one one-prime marked source/cap contract, and conditional on
+the relative framed import in Section 2.2, (T2)--(T3) show that MPV failure
+cannot occur on the chart side.  This does not refute Statement 4 of
+01-target for every special-infinity source and does not compute the missing
+end data.  Any exclusion at this scope must be an incompatibility between
+the source-end data and the chart.
 
 **3.2 Theorem S re-read.** In the coprime H1--H2 sector the reviewed end
 arithmetic (0.1) gives `n = 1 - AB`, `e = 2AB - A - B - 1`, `K_cap = T(A,-B)`.
@@ -279,13 +279,14 @@ singular normalizations, higher residue degree and arbitrary several-prime
 sources remain outside it.
 
 **CONSUMER.** (a) `C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER`
-(PLAN Q5): the Stein-trace route is retired as a mechanism; the residual
-is re-scoped below. (b) `C_20260921_R1_SMOOTH_ONE_PRIME_STEIN_TRACE_EXCLUSION`
+(PLAN Q5): only chart-side MPV failure at the reviewed source/cap scope is
+retired as a producer; the special-infinity end residual is re-scoped below.
+(b) `C_20260921_R1_SMOOTH_ONE_PRIME_STEIN_TRACE_EXCLUSION`
 (reviewed): an exact source-side consistency check of its (n, K_cap, c_1)
 data; proposed as an evidence dependency, not a change of status. (c) The
 two-prime packet: per-prime constraint (3.3).
 
-**RESIDUAL (exact).** After Theorem T the surviving special-infinity class
+**RESIDUAL (exact).** Conditional on Theorem T, the surviving special-infinity class
 is the full H_B residual: pairs `(P,Q)` with `C` of type `(m'r, m's)` and a
 smooth one-prime `Y`, whose chart data `(q, e, beta)` and polynomial map
 `Pi = F o theta` (R1-embedding A.4, `Jac Pi = -q u^{e-1}`,

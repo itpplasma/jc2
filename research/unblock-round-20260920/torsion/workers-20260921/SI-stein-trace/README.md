@@ -1,4 +1,4 @@
-# SI-stein-trace: Stein-trace exclusion at special infinity (worker packet)
+# SI-stein-trace: conditional chart trace identity and special-infinity residual
 
 Fable/Claude frontier worker (Opus 5), 21 September 2026. Mode: DISCOVER,
 falsification-first. Repaired by the coordinator on 22 September after fresh
@@ -48,7 +48,7 @@ PLAN sections 1--4, the proof-graph record of
 ## Handoff template
 
     LIVE SHA: 57276463ef21dea44e103c42bd88403958bd81ca
-    TARGET: Stein-trace exclusion at special infinity (H1'-H2', type (m'r,m's),
+    TARGET: Test the Stein-trace exclusion at special infinity (H1'-H2', type (m'r,m's),
       m'>=2): K', n', c_1 with n'+|c_1.Sigma| <= 2 tau(K') violated.
     STATUS: REPAIRED AUTHOR CANDIDATE; follow-up review pending. At the reviewed
       smooth residue-one one-prime source/cap scope, chart-side MPV failure is
@@ -70,7 +70,7 @@ PLAN sections 1--4, the proof-graph record of
       sl <= 2 tau(K_cap) - 1; or A.4's polynomial system with Pi(c,0) of type
       (m'r,m's).
     DOWNSTREAM CONSUMER: C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER
-      (PLAN Q5; retire only chart-side MPV failure at this scope); consistency dependency for
+      (PLAN Q5; conditionally retire only chart-side MPV failure at this scope); consistency dependency for
       C_20260921_R1_SMOOTH_ONE_PRIME_STEIN_TRACE_EXCLUSION; per-prime
       constraint for multi-prime-stein-e7d79aad-astra.
     EXACT CONTROLS: seven charts (Y_3, D_2, D_3, T(2,-3), T(3,-2), T(3,-4),
