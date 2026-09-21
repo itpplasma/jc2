@@ -528,10 +528,16 @@ generic infinity (C/145--146).
    pencil theorem and the discriminant root bound give genuine uniform
    end triviality and the FULL finite nodal multitwist product. The next
    spectral producer (Astra) identifies this with actual infinity-knot
-   monodromy and proves the geometric zero-entropy/radius bound. The E6
-   common-face marking has a separate collar-whisker repair that passed
-   fresh review in scratch, pending canonical composition and integration;
-   its algebraic support proof alone is not geometric certification.
+   monodromy and proves the geometric zero-entropy/radius bound. C/235--241
+   now closes the explicit nonhyperelliptic E6 quartic pair: repaired actual
+   common-face meridians, triangular carrier support and original-source
+   Euler have separate reviews and a final composition pass. Stop treating
+   that example as open. Astra now attempts the uniform ADE configuration
+   transport; Sol produces E8 ribbon words and carrier certificates.
+   Incoming parity-spectral/06--08 have separate reviews in progress;
+   the signed semistable argument requires an explicit geometric-connectedness
+   premise and careful restriction/capping of the multitwist power. No
+   universal connected-template or disjoint-pair exclusion is yet promoted.
 4. **Universal T1/T2/T3 gluing residual — independent T123 lane.**
    T123/01--04 give author Seifert twisting, lifted-cover, retained-deck and
    simultaneous boundary/Euler obstructions; C/126 independently supplies

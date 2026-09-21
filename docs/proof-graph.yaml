@@ -1,5 +1,5 @@
 metadata:
-  version: r37-live-20260921
+  version: r38-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
   coordinator_base: 4c4a229e94365df17a5810fc6cc68db30ef7fcd9
@@ -601,14 +601,34 @@ nodes:
   - research/frontier-parallel-20260921/UNIFORM/parity-spectral/05-discriminant-regularity-and-full-monodromy.md
   - research/frontier-global-20260920/C/234-luna-review-full-nodal-monodromy.md
 
+- id: C_20260921_EXPLICIT_E6_NODAL_PAIR_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/241-luna-final-e6-quartic-composition.md
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  statement: The complete pair K=plus-or-minus 3sqrt(3)/4, where K=x^3-9x/4+v^4-6(x-3/2)v^2, cannot be the nonproper divisor of a plane Keller map of generic degree mu>1.
+  result: Actual real-double geometry and the repaired common-face collar construction produce six based positive node pairs. A triangular carrier argument gives both meridian fixed sets size mu/2, contradicting the original-source Euler identity d_minus+d_plus=mu+1.
+  boundary: C235 must be read with C236; C237 records the repaired gap, C238 discharges it and C239/C241 check algebra and composition. This is not an arbitrary E6 configuration or a universal disjoint-pair exclusion. The strict spider arm hypothesis is replaced, not silently assumed.
+  files:
+  - research/frontier-global-20260920/C/235-e6-quartic-marked-producer.md
+  - research/frontier-global-20260920/C/236-e6-common-meridian-collar-repair.md
+  - research/frontier-global-20260920/C/237-luna-e6-geometric-gap.md
+  - research/frontier-global-20260920/C/238-luna-e6-collar-repair.md
+  - research/frontier-global-20260920/C/239-luna-e6-algebra-source.md
+  - research/frontier-global-20260920/C/240-e6-marking-certificate.py
+  - research/frontier-global-20260920/C/241-luna-final-e6-quartic-composition.md
+
 - id: C_20260921_NODAL_SPIDER_GEOMETRIC_PRODUCER
   status: OPEN
   review: pending
   depends_on:
   - C_20260921_MARKED_SPIDER_SUPPORT
   - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
-  statement: Produce exact common-frame node pairs and arm recurrences for the non-Chebyshev E6 polynomial pencil, then determine the source-faithful scope of a broader disjoint-nodal-pair reduction.
-  boundary: The quartic target and proposed infinity classification are not a Keller source or an established universal producer. Filling, connectedness and marked geometric applicability remain separate obligations.
+  - C_20260921_EXPLICIT_E6_NODAL_PAIR_EXCLUSION
+  statement: Extend the reviewed explicit E6 common-frame producer to all actual connected ADE nodal pencil configurations, including E8 based words and the complete disjoint-pair source reduction.
+  boundary: The explicit quartic is closed at its complete-divisor scope. General geometric spectral and connectedness adapters remain under review; even a reviewed unbased ADE classification would not itself supply the marked producer.
   files:
   - research/frontier-global-20260920/C/211-marked-spider-support.md
 
