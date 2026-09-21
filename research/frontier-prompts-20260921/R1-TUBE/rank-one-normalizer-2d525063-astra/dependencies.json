@@ -1,0 +1,52 @@
+{
+  "source_pin": "2d525063323e0bcad4d0732659e823b4345528fa",
+  "compared_main": "c4e852eb1b3a4ac2daa65fd0e434fe6979ea9c79",
+  "patch_base": "c4e852eb1b3a4ac2daa65fd0e434fe6979ea9c79",
+  "publication": "NOT PUSHED; no remote commit",
+  "author_status": "AUTHOR-PROOF / independent review pending",
+  "dependencies": [
+    {
+      "path": "../source-equality-04b870fa-astra/proof.md",
+      "git_blob": "a8558e4c9406377d6f2f6934d29f9a583833ccaf",
+      "scope": "Sections 1--4 only; independently passed actual-source index identity"
+    },
+    {
+      "path": "../review-source-index-663c97d4/review.md",
+      "git_blob": "72afc79a8156e14bacf812cb9314b1f71faa94a1",
+      "scope": "Independent reconstruction and precise C/126/C/287 dependency boundary"
+    },
+    {
+      "path": "../slack-one-445e31a3-astra/03-marked-collar-repair.md",
+      "git_blob": "4f3d8b9abbc09422841352518a76fb8d767dc6fa",
+      "scope": "Actual marked collar/cap, whole-corner clarification; SP4 replacement new"
+    },
+    {
+      "path": "../slack-one-445e31a3-astra/review-marked-cap-3bacfcbf/review.md",
+      "git_blob": "85a88990c735966c2bc6f7b3afc312080229e74a",
+      "scope": "REPAIR/PASS-WITH-SCOPE on SP1--SP4; not a review of this extension"
+    },
+    {
+      "path": "../slack-one-445e31a3-astra/02-filling-obstruction.md",
+      "git_blob": "7e0c6891dc80ce6854fdec48e483120fbbcf689b",
+      "scope": "Transfer and degree-free cone equations; final old mu=2e suffix replaced"
+    },
+    {
+      "path": "../slack-one-445e31a3-astra/01-source-extension.md",
+      "git_blob": "529ff685c31791fc422416e1b77c0643c2bcca6f",
+      "scope": "Read for scope/coordination; not a theorem premise"
+    },
+    {
+      "path": "../retained-embedding-41a2251a-astra/proof.md",
+      "git_blob": "34c94d11f3bafea3e538b1c6d25cd8a11a7bf838",
+      "scope": "Read for coordination; not a theorem premise"
+    }
+  ],
+  "governance": {
+    "AGENTS.md": "d50ff027d1e894b3fe22c88787f228fd988b6b4f",
+    "docs/agent/research-workflow.md": "341fecb4e85cdc7f918c6cd0f71cd2ceff6e64bd",
+    "PLAN.md_read_at_source_pin": "2d525063323e0bcad4d0732659e823b4345528fa",
+    "docs/proof-graph.yaml_at_source_pin": "6cc0d5e5a28ea8514b9579c938deed748bb762f2",
+    "graph_read_boundary": "fetch_file returned empty content; no status inferred",
+    "docs/route-ledger.md_at_source_pin": "7e3ce1c496aca8af9213a5da66369a95aa4d68ee"
+  }
+}
