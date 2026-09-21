@@ -46,7 +46,7 @@ not exclusive territories or a requirement to finish every lane.
 
 | Owner | Mathematical responsibility | Primary files |
 | --- | --- | --- |
-| Codex coordinator and research agents | Finish E6 source/path/Euler composition and higher-degree extension; derive actual-source constraints on reducible mixed-braid kernels; integrate independently reviewed proofs | `research/frontier-global-20260920/C/` |
+| Codex coordinator and research agents | Derive actual-source constraints on reducible mixed-braid kernels; compose reviewed geometry adapters and source exclusions; integrate independently reviewed proofs | `research/frontier-global-20260920/C/` |
 | Fable/Claude | Prove geometry-to-group coverage: universal maximal-cusp and sub-maximal-cusp spaces, generic-member identification, the degenerate Sigma locus, nonlinear singular strata and nonprimitive infinity; supply exact geometric examples | `research/unblock-round-20260920/torsion/` and its `sage/` directory |
 | Independent T1/T2/T3 lane | Develop source-faithful end-topology and joint group/Euler/end obstructions, actual Seifert markings and cover invariants; connect these to surviving source-labelled cases without guessing filling slopes | `research/frontier-parallel-20260921/T123/` |
 | Fresh Luna Max reviewers, coordinated by Codex | Independently reconstruct frozen candidates and their source applicability; return evidence and exact repairs | Scratch reports until coordinator integration |
@@ -60,14 +60,15 @@ Current division within the primary route:
   problem exposed by C/98--99. The conditional product-Euler theorem C/87--95
   remains available only when an actual source factorization supplies its
   hypotheses; the marked vertical-product assertion itself is refuted.
-- Codex owns the first E6 graph-dual degeneration's remaining geometric
-  adapter. C/97 already reviews the punctured-support/Euler consumer and
-  C/100--101 review the degree-five exported B5 presentation. The live gaps
-  concern complete source/path applicability and propagation beyond the
-  seed; C/102--103 already review the centralizer word algebra. Fable owns
-  the broader singular-stratum geometry and universal-space arguments in
-  torsion/25--27, including the passage from a universal group to actual
-  member complements. New author claims there still require review.
+- The first-E6 graph-dual stratum is now excluded in all degrees n>=5 by
+  C/129--135 and C/139 at reviewed paper-proof scope, with explicit imports.
+  C/122--128 also close irreducible ordinary coprime node/cusp complete
+  divisors. Do not duplicate these closed sectors. Codex owns the actual
+  mixed-kernel/source-factorization problem and the shorter node-support
+  consumers. Fable owns higher/multiple nonordinary singularities, special
+  infinity and generic/degenerate union geometry. A bounded Codex/Sol intake
+  composes the repaired generic-infinity nonprimitive ordinary argument;
+  it does not take over Fable's special-infinity classification.
 - The independent T1/T2/T3 fallback may develop source-end obstructions in
   `research/frontier-parallel-20260921/T123/`. T123/01--02 are author
   packets pending fresh Luna review; they strengthen T3 and compute lifted

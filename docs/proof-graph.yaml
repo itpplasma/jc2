@@ -104,6 +104,28 @@ nodes:
   - research/frontier-global-20260920/C/137-node-kernel-transitivity.md
   - research/frontier-global-20260920/C/138-luna-review-node-support.md
 
+- id: C_20260921_TUPLE_ROOT_KERNEL_TRANSITIVITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/141-luna-review-tuple-root-kernel.md
+  depends_on:
+  - C_20260921_NODE_SUPPORT_BRAID_EXCLUSION
+  - UNBLOCK_20260920_MONODROMY_BASIC_CONDITIONS
+  statement: For an actual Keller source with an onto tuple root map to braid factors of size at least four, single-coordinate meridian marking, and an actual disjoint-pair intrinsic node in every factor, the TOTAL tuple-root kernel acts transitively on the source sheets.
+  result: C4 forces the stabilizer image to be a product; the separate node-kernel constraints force every projection full. If the tuple-root map is injective, this excludes every nontrivial cover without a peripheral-product hypothesis.
+  boundary: Actual local node marking is separate from C/98 root-image surjectivity. Does not exclude transitive actions of a nontrivial mixed kernel or infer intersection transitivity from individual kernels alone.
+  files:
+  - research/frontier-global-20260920/C/140-tuple-root-kernel-transitivity.md
+  - research/frontier-global-20260920/C/141-luna-review-tuple-root-kernel.md
+
+- id: C_20260921_NONBIRATIONAL_LOCUS_CLOSED
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/143-luna-review-nonbirational-closedness.md
+  statement: The common-degree-k right-composition locus of fixed-degree monic polynomial pairs is closed, and the nonbirational locus is the finite union over common degree divisors k>1; closure persists on affine cusp-incidence pullbacks.
+  boundary: Uses constant full g-adic digits, not vanishing ordinary remainder. Closedness alone proves no codimension, fixed-p, topology or special-infinity claim.
+  files:
+  - research/frontier-global-20260920/C/142-nonbirational-closedness.md
+  - research/frontier-global-20260920/C/143-luna-review-nonbirational-closedness.md
+
 - id: FRONTEND
   status: OPEN
   statement: Construct the arbitrary-input preparation/coverage needed by the legacy marked-corner route.
@@ -10418,6 +10440,10 @@ nodes:
     C/96 and refutes the marked vertical-product assertion: actual component
     meridians can have noncommuting crossing total-root braids while their
     tuple-product images commute.
+    C/140--141 now force the TOTAL mixed kernel to act transitively under
+    actual intrinsic-node marking, without a product or source-factorization
+    assumption. Generic marked product isomorphisms would therefore suffice;
+    no separate peripheral-product theorem is needed for that application.
   boundary: >-
     A surjective tuple root map is not an injective marked product and actual
     source monodromy cannot be pushed through the quotient without a new
@@ -10428,6 +10454,9 @@ nodes:
   - research/frontier-global-20260920/C/95-luna-review-product-euler-repaired.md
   - research/frontier-global-20260920/C/98-translated-peripheral-image-review.md
   - research/frontier-global-20260920/C/99-vertical-product-countercontrol-review.md
+  - research/frontier-global-20260920/C/140-tuple-root-kernel-transitivity.md
+  - research/frontier-global-20260920/C/141-luna-review-tuple-root-kernel.md
+  - research/frontier-global-20260920/C/144-luna-review-union-peripheral-transport.md
 
 - id: C_20260921_FIRST_E6_GEOMETRIC_ADAPTER
   status: INDEPENDENT-PASS-WITH-SCOPE
