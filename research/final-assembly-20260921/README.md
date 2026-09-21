@@ -31,6 +31,13 @@ Files:
 * `04-integration-proposal.yaml`: proposed records `FA_20260921_COVERAGE_TREE`,
   `FA_20260921_MULTIBRANCH_CONSUMER`, `FA_20260921_CONDITIONAL_ASSEMBLY`
   (status AUTHOR-PROOF) for Codex integration after fresh review.
+* `05-keller-to-divisor-interface.md` (added later on 21 September by the
+  lane-5 coordinator): author packet closing gap G0 at author level (Keller,
+  `mu>1` => nonempty nonproper curve with A1-normalized components of one
+  common coprime type `(d,e)` and one point at infinity; Lemmas 1--4 with the
+  Chau frame bookkeeping; Jelonek 1993 Theorem 15 and Chau 2004 Theorem 1 read
+  at theorem level in the local PDFs), and recording that gap G2 is closed by
+  citation of `UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM`.
 
 Dependency blobs read (git hash-object at the time of reading):
 C/284 `5b6ef6cfd829196cf6b0be27109cab67eb2967c1`, C/285

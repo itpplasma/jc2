@@ -131,3 +131,22 @@ proposed_nodes:
     files:
       - research/final-assembly-20260921/03-conditional-assembly.md
     review: pending
+
+  - id: FA_20260921_KELLER_TO_DIVISOR
+    status: AUTHOR-PROOF
+    statement: For a polynomial Keller map with mu>1 the Jelonek nonproper set is a
+      nonempty reduced plane curve whose components all have normalization A1, finite
+      birational polynomial parametrizations of degrees (m'_i d, m'_i e) in Chau's
+      source frame with one common coprime type (d,e), and one common point at infinity.
+    depends_on:
+      - R19_NONPROPER_PRIMARY
+    literature:
+      - JEL93-T15
+      - CHAU04-T1
+    files:
+      - research/final-assembly-20260921/05-keller-to-divisor-interface.md
+    first_open_implication: none inside the packet; fresh review of the elementary
+      Lemmas 1 and 4 and of the theorem-level reading of the two imports.
+    consumers:
+      - FA_20260921_COVERAGE_TREE
+      - FA_20260921_CONDITIONAL_ASSEMBLY
