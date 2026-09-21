@@ -152,6 +152,16 @@ Paths in this section beginning with `INFINITY-CORE/`, `R1-TUBE/`, `UNION-CORE/`
 
 **Six-sheet reviews.** `INFINITY-CORE/review-rational-exceptions-a6faf3ea/` reviewed the `5/64` exclusion and isolated the `31/1728` residual. BP21-01's fresh independent review now excludes that residual by the complete-irreducible `e>=2` gate. `INFINITY-CORE/review-braid-growth-39d5c5b2/` rejects the marked-tube continuation bridge while retaining exact profile/quotient algebra. Do not count the thirteen-root envelope as all-but-thirteen exclusion. `INFINITY-CORE/review-a4-real-ray-2438a849/` independently reconstructs the literal cap overlaps, common tube, fibre surjection and C/300 composition, and passes the direct exclusion for the complete irreducible actual-source member for every real `delta>=45/64`. Complex parameters outside that ray are not covered by it.
 
+Codex assigns Astra Max the two conjugate complex exceptional parameters at
+base `8bc51d49`, with output restricted to
+`INFINITY-CORE/complex-exceptions-source-8bc51d49-astra/`. The bounded target
+is to derive a source-degree/action restriction from the actual cusp germs,
+BP21 support capacity and the original defect ledger, or give an exact
+source-faithful control showing why the proposed `mu=5` reduction fails. It
+must prove the local-source adapter and a genuine degree bound before any
+finite action search; it may not reuse the rejected marked-continuation or
+equal-label endpoint arguments.
+
 **Unions.** Preserve `UNION-CORE/contact-transport-b6921e3d-astra/` and its independent relative-collar, branch-cover gluing, retained phantom-cycle and infinity-properness review. Its frozen finite checks do not certify those bridges. Preserve `UNION-CORE/radial-corridor-a6faf3ea-astra/`: the new fixed-ray argument includes coprime odd `k`, especially all `k=1` and the two-cubic control, but is AUTHOR-PROOF. Review literal stars/stems, endpoint shrinking, full-divisor surjection and the same-source ledger. Arbitrary overlapping clusters, intrinsic multibranch points and cycles remain outside these scoped conclusions.
 
 **Coverage and independent review.** Fable's `research/final-assembly-20260921/` retains the complete-divisor coverage tree, multibranch consumer, conditional assembly and source-interface duties. Preserve the fresh reconstruction of `C/one-fibre-source-saturation-unions-20260921.md` and the cross-lane Fable single-cap task in `research/frontier-parallel-20260921/T123-crosslane-fable-20260921/`. The exact predecessor PLAN records frozen blobs and historical handoffs; use current reviews when they supersede an old header.
