@@ -195,6 +195,30 @@ analytic branches of one component. This is a source-native capacity theorem,
 not a based global-generation theorem. The review explicitly excludes the
 packet's later one-cusp equality, local-normalizer and global-control claims.
 
+## H_B residue correction and branch-count gate, 21 September 2026
+
+Astra's `INFINITY-CORE/hb-universal-87a96fd9-astra/` packet evaluates the
+residue-degree loss left implicit in the reviewed source-index identity.
+Fresh Luna audit `review-hb-residue-c4eafdcd/review.md` independently passes
+all three scopes. Every missing-prime normalization is an actual `A1->A1`
+polynomial map; finite Riemann--Hurwitz gives total residue loss `c-k`, with
+the unique infinity ramification counted exactly once. Hence
+
+`mu-1=(I+1)J+k-B`, with explicit cycle surplus `B>=0`.
+
+The resulting pointwise identity excludes any value with `b>=3` and
+`I_out<=b-1`, and excludes `b=2,I_out=0`. The only boundary
+`b=2,I_out=1` has one missing prime of residue degree one, no source point
+at the selected value, one outside multiplicity-two cusp of full type
+`(2,q)`, `2e-1|q`, and `mu<=2e+I_y(e-1)`. This supplies a source-derived
+finite degree list for the literal profile, not an arbitrary cutoff.
+
+The exact maps `Psi_(m,kappa)` independently verify `B=0` for every tested
+and symbolically proved `m>=2,kappa>=1`; they are non-Keller finite-map
+controls with open source `C* x C`. Thus a strict universal local-capacity
+repair is unavailable. Surviving H_B profiles still require a global
+Keller/infinity relation or actual based acquisition.
+
 ## Coordinator route triage — 20 September 2026
 
 The current architecture has three viable proof tracks and one counterexample

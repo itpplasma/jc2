@@ -268,6 +268,38 @@ nodes:
   - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/proof.md
   - research/frontier-prompts-20260921/R1-TUBE/review-source-index-663c97d4/review.md
 
+- id: C_20260921_HB_RESIDUE_BRANCH_GATE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/INFINITY-CORE/review-hb-residue-c4eafdcd/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_SOURCE_MERIDIONAL_INDEX_IDENTITY
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Evaluate the global residue-degree correction in the meridional-index
+    identity and use it to exclude low-outside-multiplicity multibranch
+    profiles or bound their original Keller source degree.
+  result: >-
+    Independent review proves mu-1=(I+1)J+k-B with B>=0 by summing finite
+    ramification of the actual polynomial missing-prime maps A1 to A1.
+    Values with b>=3 and I_out<=b-1, and b=2 with I_out=0, are impossible.
+    The boundary b=2,I_out=1 forces one residue-one missing prime and an
+    outside cusp (2,q) with 2e-1 dividing q and
+    mu<=2e+I_y(e-1). An independent checker passes 471 controls.
+  boundary: >-
+    Complete irreducible actual-source scope with all C/126/C/287 hypotheses.
+    The identity does not universally bound J,k or B and supplies no based
+    global core. Exact non-Keller finite maps realize B=0 at arbitrary local
+    multiplicity and index, so a strict local-surplus theorem cannot close
+    the surviving special-infinity profiles. Universal H_B remains OPEN.
+  files:
+  - research/frontier-prompts-20260921/INFINITY-CORE/hb-universal-87a96fd9-astra/proof.md
+  - research/frontier-prompts-20260921/INFINITY-CORE/hb-universal-87a96fd9-astra/check_controls.py
+  - research/frontier-prompts-20260921/INFINITY-CORE/hb-universal-87a96fd9-astra/README.md
+  - research/frontier-prompts-20260921/INFINITY-CORE/review-hb-residue-c4eafdcd/review.md
+  - research/frontier-prompts-20260921/INFINITY-CORE/review-hb-residue-c4eafdcd/check_hb_review.py
+
 - id: C_20260921_IRREDUCIBLE_MISSING_DEGREE_ONE_GATE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/big-picture-20260921/BP21-ea118a91/review-e1-gate-04b870fa/review.md
