@@ -11,10 +11,10 @@ session-independent, same-model reconstruction, **not a fresh Luna Max review
 and not the repository's required promotion gate**. The present session did
 not author or modify the frozen candidate. No model identity is relabelled.
 
-**Delivery status: NOT PUSHED.** No GitHub write/commit action is exposed by
-the connector tools available in this session. The complete new-file patch
-is supplied separately. No author proof, PLAN, graph, or other worker's
-file was edited. Actual remote commits by this session: **none**.
+**Delivery status: PUSHED TO MAIN.** The exact 16-file review packet was
+committed as `30a55eb862daf242c7563f95eafc42bac3e0c2b8` on top of fresh main
+`00e848b30688a357d9b7dc7758d4d3193a971751`, with a non-force ref update.
+No author proof, PLAN, graph, or other worker's file was edited.
 
 ## 1. Selection, immutable freeze, and authority
 

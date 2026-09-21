@@ -2,7 +2,7 @@
 
 Date: 21 September 2026. Reviewer: GPT-6 Astra Pro, separate nonauthor session.
 Gate: supplementary same-model evidence; **fresh Luna Max still required**.
-Delivery: **NOT PUSHED**. Actual remote commits by this session: **none**.
+Delivery: **PUSHED TO MAIN**. Packet commit: `30a55eb862daf242c7563f95eafc42bac3e0c2b8`.
 
 ## Immutable scope
 
@@ -42,7 +42,7 @@ Patch syntax and exact scratch application are validated by the delivery build.
 ## Synchronization and safe handoff
 
 Initial main: `41532917e118acf92b36458a76da0586e16f6b2e`.
-Latest checked main / patch base: `19609ce84f4c3dbb87d4bd5205d5e5db6dbba400`.
+Patch was rebased cleanly onto fresh main `00e848b30688a357d9b7dc7758d4d3193a971751` and pushed as `30a55eb862daf242c7563f95eafc42bac3e0c2b8`.
 Successive comparisons cover all 16 intervening commits after the source
 freeze. The candidate and mathematical control/adapter files are unchanged;
 PLAN/graph and other lanes advanced and were preserved. The candidate blob

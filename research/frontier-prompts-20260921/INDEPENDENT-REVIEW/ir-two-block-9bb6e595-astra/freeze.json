@@ -107,7 +107,7 @@
   "checker_sha256": "2de06237a409debe8e8cc7f37eaf4ffab2406c63b0a214cccd053f56dbcc24d5",
   "external_checker_data": null,
   "remote_commits_created": [],
-  "push_status": "NOT PUSHED",
+  "push_status": "PUSHED TO MAIN: 30a55eb862daf242c7563f95eafc42bac3e0c2b8",
   "synchronization": [
     {
       "main": "41532917e118acf92b36458a76da0586e16f6b2e"
