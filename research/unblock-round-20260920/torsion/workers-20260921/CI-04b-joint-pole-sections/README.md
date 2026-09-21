@@ -36,10 +36,11 @@ inputs (computed as `sha1("blob <len>\0" + content)`, no git command):
     7884479f8ad0d9e159b61f1ed820af4219a912ee  docs/agent/worker-preamble.md
     ca939625198a2629a1a493273cfdf13b4f750505  PLAN.md
 
-Registry statement used at the registry level: `CHAU99-THMA` (QUOTED-CHECKED):
-"a counterexample forces `{P=0}` to have AT LEAST TWO BRANCHES at infinity
-along which `Q -> oo`"; with Theorem E (E.1) this is `b_p >= 2`, and applied
-to `(Q,P)` it is `b_q >= 2`.
+Corrected Chau 1999 scope (see `CW-two-writings/02-result.md` section 4 and
+its Luna review): after lawful tame target normalization a `mu>1` survivor
+has `max(b_p,b_q)>=2`. Neither `b_p>=2` nor `b_q>=2` is separately forced in
+the original ordering. The reported enumeration imposed both and therefore
+covers only that explicit subcase.
 
 ## Handoff
 
@@ -70,7 +71,8 @@ to `(Q,P)` it is `b_q >= 2`.
     EXACT CONTROLS: M1/M2/M3 (mu=1, all identities PASS; search reproduces the M1 skeleton);
       L2 localized Keller (det=0, K^2 != 10-r, (D1) and Theorem E fail); F_2 non-Keller (interior
       ramification); random fibre-consistent trees without adjunction (mu | det fails, det=5 at mu=2);
-      relaxed budget/b_p >= 1 (still no unimodular skeleton).
+      relaxed budget/b_p >= 1 (still no unimodular skeleton in that bounded
+      run; not a universal repair of the omitted one-section cases).
     RESIDUAL CLASS: skeletons of 02-result.md RESIDUAL with |disc(<A,B_Q>^perp)| = mu^2, necessarily
       with r > 10 components, or a weight < -6, or a VF cluster of size > 3, or mu > 6.
     FILES: research/unblock-round-20260920/torsion/workers-20260921/CI-04b-joint-pole-sections/

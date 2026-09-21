@@ -6032,12 +6032,32 @@ contracted without changing the retained `A^2`, either coordinate morphism or
 the SNC pair. The BGV one-singular-point bound then leaves at most one VF
 cluster per D-type.
 
-This certifies the search model, not its universal conclusion. Inside the
-printed caps (`mu<=6` and bounded component counts, weights and VF sizes), all
-local-identity survivors fail unimodularity. The live implication is to prove
-that the orthogonal discriminant can never equal `mu^2` for an arbitrary
-admissible skeleton, or to construct an exact beyond-cap survivor. Until then
-CI-04b excludes no Keller source and special infinity remains open.
+This certifies the structural model, not its universal conclusion. A later
+primary-text correction removes the packet's claim that both pole counts are
+at least two: after lawful tame normalization Chau gives only
+`max(b_p,b_q)>=2`. The printed search imposed both and therefore covers only
+that explicit subcase; `min(b_p,b_q)=1` remains unenumerated. Inside the
+printed caps for the both-large subcase, all local-identity survivors fail
+unimodularity. CI-04b excludes no Keller source and special infinity remains
+open.
+
+## CW two-writings line relation, 21 September 2026
+
+Fresh Luna review passes the repaired line-monodromy lemma.  In one genuine
+geometric basis, the cyclically ordered product of all finite escape
+permutations equals the large-circle permutation, whose cycles are the pole
+orders.  The local cycles at a missing normalization point are the local
+degrees of normalized branches of the reduced line preimage.  The pole
+partition is constant across fibres by the reviewed pole-section theorem,
+and the statement is symmetric in `P,Q`.
+
+This packages the ordinary boundary relation of the actual fibre cover.  It
+is not a contradiction.  It constrains a finite passport only after all line
+intersections, connector paths, prime orbits and pole data are supplied in one
+common frame; separate conjugations do not define the product.  The frozen
+degree-seven passport lacks that line word.  The same review corrects the
+Chau scope to `max(b_p,b_q)>=2` after tame normalization, not both counts in
+the original coordinate ordering.
 
 ## R1 smooth one-prime rank-one exclusion, 21 September 2026
 

@@ -36,9 +36,9 @@ neighbours, `r := #components of B`. Generic fibre genera `g` (of `P`) and
 Imports and their status: Theorem E and its proved (E.2)-part (`m_{E'} = 1`
 at the pole point of a pole section; pole sections meet `Lambda_oo` once)
 -- CI-04 review PASS; (A.1)-(A.4), Lemma C, (B.1)-(B.4) -- PASS-WITH-SCOPE;
-(D1),(D2) -- `CHAU04-T1/C2` QUOTED-CHECKED; `CHAU99-THMA` QUOTED-CHECKED
-(registry line 381-390 read: "a counterexample forces `{P=0}` to have at
-least two branches at infinity along which `Q -> oo`"); the strict
+(D1),(D2) -- `CHAU04-T1/C2` QUOTED-CHECKED; the corrected Chau 1999
+divisibility consequence from `CW-two-writings/02-result.md` section 4
+(after lawful tame normalization, `max(b_p,b_q)>=2`, not both); the strict
 missing-sheet budget `e <= mu - 1` -- `R30_TIME_DEGREE_MISSING_SHEET_BUDGET`
 (INDEPENDENT-PASS-WITH-SCOPE, via (N3)); BGV Cor. 11.4 (missing primes
 `= A^1`, at most one singular point of `Y` on each) -- QUOTED in the dossier;
@@ -114,7 +114,9 @@ is attached to a corner component with `m = 1`, every Q-pole section to a
 corner component with `n = 1`, every D-type dicritical to a corner
 component; every VP (VQ, VF) component lies in a maximal connected VP
 (VQ, VF) cluster meeting exactly one `Ps` (`Qs`, `Dd`) component, at one
-point. Moreover `b_p >= 2` and `b_q >= 2`.
+point. After lawful tame target normalization one may assume
+`max(b_p,b_q) >= 2`; neither inequality is separately forced in the original
+coordinate ordering.
 
 Proof. A VP cluster is connected with neighbours only in `Ps`; it meets
 some `Ps` (`B` is connected and `B != cluster`), and meeting two `Ps`, or
@@ -125,9 +127,10 @@ has all neighbours of all its components inside `W` (S.2 (v),(vi) and the
 cluster statement), so `W = B`, `C = Dd = emptyset`, `b_p = b_q = 1`,
 `mu = n_1 = 1`. Hence for `mu > 1` no crossing occurs, the `Lambda_oo`
 neighbour of `E_i` is a corner with `m = 1`, and `C != emptyset`. Finally
-`b_p` is the number of pole ends of EVERY fibre `G_a` (E.1), in particular
-of `{P = 0}`, so `CHAU99-THMA` gives `b_p >= 2`; applying the same registry
-statement to the Keller pair `(Q,P)` gives `b_q >= 2`. QED.
+The final pole-count statement is the corrected per-pair consequence of Chau
+1999: if both counts are one, the divisibility theorem permits a legal tame
+target degree reduction; at a minimal endpoint with `mu>1` at least one count
+is at least two. This does not imply both inequalities. QED.
 
 **S.4 (WLOG contraction; VF clusters).** (a) Every VP cluster on `E_i` over
 `a` is the exceptional set of the proper bimeromorphic morphism
@@ -282,7 +285,8 @@ D-type weights `w_j = (2(m_c+n_c) - 2 - r_c - r_att)/e_j in Z`; section
 weights `-n_c/n_i, -m_c/n'_k in Z`; then `K.A`, `K.B_Q` parity/`>= -2`,
 `det = +-1` (Schur complement over the clusters), `K^2 = 10 - r`, signature
 `(1, r-1)` (Descartes on the characteristic polynomial). Budget
-`e_j <= mu - 1`, `b_p, b_q >= 2` (S.3), `#Dd >= 1` (`D != emptyset` for
+`e_j <= mu - 1`, the both-large search filter `b_p, b_q >= 2`,
+`#Dd >= 1` (`D != emptyset` for
 `mu > 1`, interface Lemma 1), Chau slope at D-type corners.
 
 Positive control: with `mu = 1`, `b_p = b_q = 1`, `#Dd = 0` allowed
@@ -334,7 +338,8 @@ all satisfied by the candidates), and the random experiment in
 Caveats of the enumeration (each a cap, not a theorem): `r <= 10`; corner
 and VF weights `>= -W`; VF clusters of size `<= MAXVF`; D-type dicriticals
 assumed to attach to distinct-or-equal corners with `e_j <= mu - 1` (strict
-budget from R30, reviewed); `b_p, b_q >= 2` (CHAU99-THMA); `mu <= 6`.
+budget from R30, reviewed); the additional subcase restriction
+`b_p, b_q >= 2`; `mu <= 6`. Chau does not make that subcase universal.
 The joint resolution of an actual counterexample has `r` at least of the
 order of `deg P + deg Q` and is outside every cap used here.
 
@@ -352,15 +357,16 @@ birationally), and `d_j = f_j m'_j d = m_{c(j)}`, `d'_j = f_j m'_j e = n_{c(j)}`
 three horizontal types (generic-point Jacobian computation; verified on M1,
 M2, M3, L2). (d) By (D1),(D2) and Lemma C, every boundary component maps
 onto `H_U`, onto `H_V`, onto a `C_j`-bar, or to a point of
-`{(oo,oo)} cup {(a,oo)} cup {(oo,v)} cup D` (S.1).
-`b_p >= 2` and `b_q >= 2` for `mu > 1`: verified at the registry level
-(`CHAU99-THMA`, QUOTED-CHECKED, applied to `(P,Q)` and to `(Q,P)`) through
-(E.1). Two P-sections are disjoint (S.2(i)); two Q-sections are disjoint;
+`{(oo,oo)} cup {(a,oo)} cup {(oo,v)} cup D` (S.1). After lawful tame
+normalization `max(b_p,b_q)>=2` for `mu>1`; the stronger
+pair of inequalities formerly stated here was an invalid reading of Chau
+1999. Two P-sections are disjoint (S.2(i)); two Q-sections are disjoint;
 `E_i . E'_k = 0` for `mu > 1` (S.3); `E_i . G~_a = 1` for every `a` (section);
 `E_i^2 = -n_c/n_i` after contracting the VP clusters, so `n_i | n_c`; the
 coexistence of `>= 2` P-sections and `>= 2` Q-sections is NOT excluded by
 the local identities (the `mu = 3` candidate of section 4 has all of them)
--- it is excluded, inside the caps, only by unimodularity.
+-- it is excluded, inside the caps, only by unimodularity. The cases with
+exactly one P- or Q-section were not covered by the reported search.
 
 ## SCOPE
 
@@ -412,8 +418,9 @@ enumeration inside explicit caps (`r <= 10`, weights `>= -6` (`-5` for
 
 ## RESIDUAL
 
-Strongest surviving class after this note: Keller pairs `(P,Q)` with
-`mu >= 3` whose joint resolution (VP/VQ contracted) has skeleton
+Strongest surviving class inside the enumerated both-large subcase after this
+note: Keller pairs `(P,Q)` with `mu >= 3` whose joint resolution (VP/VQ
+contracted) has skeleton
 
     corner tree C (all w_E <= -1), b_p >= 2 P-sections at corners with m = 1 and
     n_i | n_c, b_q >= 2 Q-sections at corners with n = 1 and n'_k | m_c, D-type
@@ -422,7 +429,9 @@ Strongest surviving class after this note: Keller pairs `(P,Q)` with
     (Glob) all satisfied, and, by section 4, r > 10 or some weight < -6 or a
     VF cluster of size > 3 or mu > 6.
 
-Equivalently (Lemma 4.1): a skeleton with `|disc(<A,B_Q>^perp)| = mu^2`.
+Outside that subcase, the additional residual has `min(b_p,b_q)=1` and was
+not enumerated. Equivalently (Lemma 4.1), any universal survivor requires a
+skeleton with `|disc(<A,B_Q>^perp)| = mu^2`.
 First open implication: (skeleton with (F_A),(F_B),(Adj),(★),(Bud)) =>
 `|disc(L_0)| != mu^2` for `mu > 1`. It is unproved; every one of the 352
 lattice-stage candidates of the `W=6,NMAX=10` (mu=3,4,5) and `W=5,NMAX=10`
