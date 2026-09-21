@@ -1,0 +1,30 @@
+{
+  "status": "PASS_SCOPED_PILOT_CONTROLS",
+  "checks": 16,
+  "tests": [
+    "I2 triple-branch point has a certificate",
+    "I2 double-branch rows have a dual obstruction",
+    "stronger unproved row cannot be substituted",
+    "I1 equality certificate is not strict exclusion",
+    "two component joint demand is covered",
+    "separate rows cannot secretly share cost",
+    "negative certificate weights rejected",
+    "nonpositive dual margin rejected",
+    "dual constraint violation rejected",
+    "omitted component column rejected",
+    "3D Keller determinant",
+    "3D exact collision 0",
+    "3D exact collision 1",
+    "3D exact collision 2",
+    "3D collision points distinct",
+    "3D coefficient mutation rejected"
+  ],
+  "python": "3.13.5",
+  "sympy": "1.14.0",
+  "script_sha256": "11df932c00b6c138a348884969d123d3d296db4335e68e2c2a2fc14ee6e790e1",
+  "scope": "Exact finite weak-duality controls and a 3D dimensional countercontrol only.",
+  "source_geometry_verified": false,
+  "independent_proof_review": "NOT RUN",
+  "repository_gate": "NOT RUN",
+  "lean": "NOT RUN"
+}
