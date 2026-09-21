@@ -135,6 +135,16 @@ regularity of `Tr(x^a)` and `Tr(y^a)` forces finiteness and all four inverse
 identities. That regularity is still OPEN. The one-cusp R1 application remains
 conditional on the unreviewed suffix of its source-equality packet.
 
+Fresh Luna audit of `AP-b3f992b0-astra/` and `AG-508ecdc1-astra/` passes the
+arbitrary-prime resonant detector, simple-pole shear reduction, fixed-grid and
+synchronized-coordinate theorems at their exact hypotheses. In particular,
+if a Keller normalization has any nonproper components, there is one legal
+polynomial source coordinate `W`, chosen simultaneously from its actual
+valuation passport, whose total first trace has a pole on every component.
+This is a reviewed detector, not trace regularity: the remaining Route-A
+producer is the Keller-specific global implication forcing `Tr(W)` regular,
+or another contradiction to its nonzero leading residue.
+
 **Next discovery after that review:** prove this two-trace regularity from
 whole-plane polynomiality using an identity not implied by the saturated
 multibranch tests, or supply a different source-global A obstruction. Retain
@@ -162,9 +172,10 @@ countercontrol, the author R1 packet
 marked same-action complex transport in
 `UNION-CORE/marked-orevkov-c00b3ee8-astra/`. Review the exact source/action,
 cap and infinity adapters separately; none is promoted by presence on main.
-The trace countercontrol review has passed. Its freed slot now owns the new
-`AP-b3f992b0-astra/` and `AG-508ecdc1-astra/` simple-pole/source-shear and
-synchronized-first-trace claims; these remain AUTHOR until that audit returns.
+The trace countercontrol and AP/AG detector reviews have passed at their
+stated scopes. They do not exclude a new source sector. Their freed review
+capacity is reassigned below; the source-global first-trace regularity arrow
+remains OPEN.
 With the two geometry audits complete, a fresh Luna review slot owns the
 bounded `R1-fold-inclusive/` packet. It must separate exact finite word/GAP
 certificates from the literal source-tube and fold-connector adapters, test
