@@ -224,6 +224,16 @@ contradiction theorem as the intended universal destination. The other ideas
 remain proposals, not simultaneous assignments. Fetch and compare main
 before each assignment, integration and push; inspect shared edits as well.
 
+U21-10 is now assigned to Astra Max at committed base `2438a849`, with output
+restricted to
+`research/frontier-prompts-20260921/CYCLE-LEAKAGE/session-2438a849-astra/`.
+The exact objective is either a source-faithful proof of
+`min_i epsilon_i<=r` (or a stronger charge inequality) for the reviewed
+two-point cycle, or an actual curve/source control falsifying it. The packet
+must combine actual complement relations, local source data and the Euler
+ledger in one frame, and must prevent double charging. It may not substitute
+an abstract permutation example or raise an enumeration cutoff.
+
 Incoming `1bfbc865` adds Fable's
 `torsion/workers-20260921/RED-cycle-bridge-X/`: its author-level handoff
 isolates retained-component connectivity and an end-linking bridge for the
