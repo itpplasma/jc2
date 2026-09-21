@@ -62,8 +62,11 @@ Current division within the primary route:
   infinity. These are evidence dependencies, not live assignments.
 - **Codex:** own reducible **nongraph** source-action/contact-tree coverage.
   C/188--190 prove the direct Nori contact-tree filter with its strict
-  pair-contact bound (reviewed); the disjoint nodal-cubic and (3,5)
-  root-of-unity tests are split between Astra and bounded Sol workers.
+  finite-pair-contact bound (reviewed). The active source task is the
+  all-odd Chebyshev endpoint-support theorem (Astra), exact node paths
+  (Sol), and the disjoint quadratic-parameter geometric adapter (Codex).
+  Fresh Luna agents review these distinct scopes. The (3,5) root-of-unity
+  union remains an unclosed control, not another enumeration assignment.
   C/186--187 is the guard: finite ordinary geometry alone does not freeze the
   infinity contact tree. Prefer a simultaneous Nori inequality or an actual
   jointly generating cyclic/nongraph core on the original source; do not
@@ -73,6 +76,11 @@ Current division within the primary route:
   special-infinity/nonordinary m'>1 coverage. Torsion/29 certificates guide
   discovery but stay author/scoped until independently promoted. Preserve the
   C/119--125 repairs to the old universal-space/member arguments.
+  C/193--194 repairs torsion/34's line-slice criterion: pair separation is
+  necessary in addition to triple rank. A nonabelian member does not force
+  a deficient triple alone. Torsion/35--36 remain author-level; the
+  interpolation-surjectivity argument in /36 supplies pair separation,
+  but the universal-space/member interfaces need their own review.
 - **T123:** own the actual source-end gluing residual after the Seifert,
   retained-deck and joint-boundary filters. The task is to couple T1/T2 to
   the complete actual gluing/source realization, not to add another necessary
@@ -81,7 +89,7 @@ Current division within the primary route:
   may be used as a dependency but should not be re-researched unless a new
   control invalidates its exact reviewed hypotheses.
 
-### Cross-lane work and handoffs### Cross-lane work and handoffs
+### Cross-lane work and handoffs
 
 The user explicitly authorizes Codex and Fable to start work in each other's
 lanes once their current primary assignments are finished. The same permission

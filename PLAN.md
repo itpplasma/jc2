@@ -38,8 +38,8 @@ universal gluing/source-realization implication is still open. B0 remains
 support-only: do not restart local/contact-coefficient discovery merely
 because a compact formula exists.
 
-No author packet, exact script, or Opus report promotes a claim.No author packet, exact script, or Opus report promotes a claim. Fresh Luna
-scope review is required before load-bearing use; cross-model review gates
+No author packet, exact script, or Opus report promotes a claim. Fresh Luna
+scope review is required before use in a proof; cross-model review gates
 publication under the repository workflow.
 
 The formal mirror `../jc2-formal` now has a Current-C intake at
@@ -414,6 +414,14 @@ generic infinity (C/145--146).
    universal coverage. Feed any surviving marked core to the reviewed
    C/126 + generating-core/source-Euler consumers.
 
+   Torsion/34--36 are new author candidates, not a reviewed reduction to
+   high-weight configurations. C/193--194 independently repairs /34:
+   a general-position line slice needs pair separation AND triple rank.
+   Its rank-only criterion and deficient-triple-only consequence fail on
+   an exact polynomial example. The interpolation in /36 supplies both
+   evaluation conditions; fresh Luna is checking the separate universal-
+   group and all-member bridges before using D>s-r as a source restriction.
+
 2. **Special-infinity / nonordinary m'>1 — Fable primary, Codex bounded
    source-side assists.** C/145--146 closes the ordinary birational generic-
    infinity case with reduced coprime 2<=r<s. The live theorem is the
@@ -430,7 +438,19 @@ generic infinity (C/145--146).
    construction or a simultaneous Nori/contact-tree inequality retaining
    final transversality centres and the infinity tree.
 
-   C/188--190 (reviewed): the direct simultaneous Nori contact-tree criterion for complete nodal unions of one common coprime pair (r,s): every finite pair intersection length greater than (r-1)(s-1) gives an abelian complement; the root-of-unity control has margin -3, so the explicit contact bound cannot be dropped. Sol tests the high-contact (3,5) root-of-unity pair for an actual marked complement/source-action obstruction; a second bounded Sol agent proves the cubic target fibration and marked free-by-free presentation for the disjoint nodal cubics y^2=x^3-3x+-2, which Astra consumes for an actual-source Euler obstruction only after its hypotheses are established. Codex supplies the finite-critical-set/connected-generic-pencil lemma (fresh Luna review running); the B4 support consumer stays conditional until the path/sign bridge is verified.
+   C/188--190 (reviewed) excludes complete nodal unions of one common
+   coprime pair (r,s) when every FINITE pair intersection length exceeds
+   (r-1)(s-1). The root-of-unity control has margin -3; large contact at
+   infinity is not excluded by this bound.
+
+   Active bounded proof: Astra's endpoint-support consumer for all odd
+   Chebyshev pencils, Sol's actual node-word producer, and Codex's explicit
+   polynomial-target reduction of disjoint nodal (2,odd) pairs. Separate
+   Luna scopes check source/permutation, geometric marking, and the
+   polynomial adapter. The marked inverse signs must match the chosen
+   Hurwitz action. Do not promote through the earlier positive-sign packet.
+   The shorter support proof supersedes the cubic-only kernel argument and
+   needs no connected-generic-fibre or higher-Artin quotient hypothesis.
 4. **Universal T1/T2/T3 gluing residual — independent T123 lane.**
    T123/01--04 give author Seifert twisting, lifted-cover, retained-deck and
    simultaneous boundary/Euler obstructions; C/126 independently supplies
@@ -445,7 +465,7 @@ generic infinity (C/145--146).
    whole-plane Keller identity or a boundary/contact input consumed by one of
    the live C/T123 heads. The local adjunction-sign programme remains parked.
 
-Only one universal contradiction is required.Only one universal contradiction is required. Complete the primary
+Only one universal contradiction is required. Complete the primary
 source/Euler mechanism if possible; do not expand the fallback merely to
 close every historical yellow node. Unrestricted JC2 remains OPEN.
 

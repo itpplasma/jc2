@@ -384,6 +384,17 @@ nodes:
   - research/frontier-global-20260920/C/188-nodal-union-contact-tree.md
   - research/frontier-global-20260920/C/190-luna-review-nodal-contact-controls.md
 
+- id: C_20260921_LINE_SLICE_PAIR_SEPARATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/194-luna-review-line-slice-repair.md
+  statement: For the fixed-p affine line-slice setup with the constant direction, a simultaneous slice with distinct slopes and no triple concurrence exists exactly when every root pair is separated by the direction space and every root triple has full evaluation span.
+  result: The exact p=z^3-z, q_star=z^4, L0=span(1,p,z(z+1)) example refutes torsion/34's triple-rank-only criterion. C193 proves the repaired pair-plus-triple criterion; C194 independently checks the counterexample, both implications, simultaneous genericity, and r=1,2.
+  boundary: The deficient-triple-only consequence is unavailable without a separate pair-separation theorem. This does not refute the interpolation-surjectivity calculation in torsion/36, which supplies pair separation. Universal group, member identification, Theorem U/M and singular-configuration coverage are not certified by this linear-algebra repair.
+  files:
+  - research/frontier-global-20260920/C/193-line-slice-pair-separation-repair.md
+  - research/frontier-global-20260920/C/194-luna-review-line-slice-repair.md
+  - research/unblock-round-20260920/torsion/34-exact-criterion-and-single-point-strata-theorem.md
+
 - id: FRONTEND
   status: OPEN
   statement: Construct the arbitrary-input preparation/coverage needed by the legacy marked-corner route.
@@ -10615,13 +10626,20 @@ nodes:
     Ordinary coprime node/cusp geometry and the exact first-E6 graph-dual
     stratum are closed. Torsion/29 supplies author/scoped Z certificates for
     several A4, tacnode, triple and E6-plus-node strata, but no reviewed
-    universal classification follows from those samples.
+    universal classification follows from those samples. Torsion/34--36
+    adds author interpolation/jet candidates. C193--194 repairs /34's
+    exact criterion to require pair separation as well as triple rank.
   boundary: >-
     Higher or multiple E6, higher flexes, exceptional moduli and other
     nonlinear strata remain. Generic or fixed-p certificates do not establish
-    arbitrary source coverage.
+    arbitrary source coverage. The proposed necessary bound D>s-r still
+    requires the universal-group and all-member interfaces of torsion/36;
+    nonabelianity does not force a deficient root triple alone.
   files:
   - research/unblock-round-20260920/torsion/29-fixed-p-linear-strata-nonordinary-members.md
+  - research/unblock-round-20260920/torsion/34-exact-criterion-and-single-point-strata-theorem.md
+  - research/unblock-round-20260920/torsion/36-interpolation-theorem-any-configuration.md
+  - research/frontier-global-20260920/C/194-luna-review-line-slice-repair.md
   - research/frontier-global-20260920/C/126-luna-review-t123-branch-separation.md
   - research/frontier-global-20260920/C/139-luna-final-first-e6-dependency-check.md
 
@@ -10640,7 +10658,9 @@ nodes:
   result: >-
     C/145--146 excludes the ordinary birational generic-infinity sector for
     reduced coprime 2<=r<s and m>=2. The explicit r=1 control shows that a
-    broader automatic cyclicity statement is false.
+    broader automatic cyclicity statement is false. Torsion/35 supplies new
+    author level-stratum certificates; no reviewed all-member special-
+    infinity exclusion is inferred from them.
   boundary: >-
     Special infinity, nonordinary m'>1, nonbirational interactions and the
     r=1 wall remain open. C/119--125 scope repairs are mandatory.
@@ -10649,6 +10669,7 @@ nodes:
   - research/frontier-global-20260920/C/143-luna-review-nonbirational-closedness.md
   - research/frontier-global-20260920/C/145-generic-infinity-nonprimitive-exclusion.md
   - research/frontier-global-20260920/C/146-luna-review-generic-infinity-nonprimitive.md
+  - research/unblock-round-20260920/torsion/35-special-infinity-levels-theorem.md
 
 - id: C_20260921_REDUCIBLE_NONGRAPH_CONTACT_TREE_FRONTIER
   status: OPEN
@@ -10658,6 +10679,8 @@ nodes:
   - C_20260921_ALL_CONTACT_CUBIC_FIRST_E6_UNIONS
   - C_20260921_CYCLIC_INFINITY_CONTACT_CONTROL
   - C_20260920_SIMULTANEOUS_NORI_LEDGER
+  - C_20260921_NODAL_UNION_CONTACT_TREE
+  - C_20260921_NODAL_HIGH_CONTACT_CONTROL
   statement: >-
     Exclude reducible complete divisors containing nongraph components by an
     actual source-action/generating-core construction or a simultaneous
@@ -10668,18 +10691,25 @@ nodes:
     n>=3 and exact first-E6 graph-dual components n>=5 at arbitrary finite
     mutual-contact scope. C/186--187 gives an exact nongraph nodal control in
     which good affine geometry coexists with changing infinity contact, so a
-    naive deformation-to-separated-cores argument is unavailable.
+    naive deformation-to-separated-cores argument is unavailable. C188--190
+    excludes the nodal common-coprime class under the strict finite-pair-
+    intersection bound; the root-of-unity negative-margin control survives
+    that sufficient test. An all-odd Chebyshev endpoint-support theorem and
+    disjoint (2,odd) source adapter are in separate scope review.
   boundary: >-
     Abstract cyclicity of individual nongraph components does not construct
     jointly generating retained cores, and finite-good geometry alone does
-    not determine the infinity contact tree. The required simultaneous source
-    or Nori/contact-tree mechanism is open.
+    not determine the infinity contact tree. The Nori sufficient criterion
+    is reviewed; low-finite-contact/high-infinity-contact coverage is open.
   files:
   - research/frontier-global-20260920/C/185-luna-final-cubic-e6-composition.md
   - research/frontier-global-20260920/C/186-cyclic-infinity-contact-control.md
   - research/frontier-global-20260920/C/187-luna-review-cyclic-infinity-control.md
   - research/frontier-global-20260920/C/06-general-nori-ledger.md
   - research/frontier-global-20260920/C/11-luna-review-general-nori-ledger.md
+  - research/frontier-global-20260920/C/188-nodal-union-contact-tree.md
+  - research/frontier-global-20260920/C/189-luna-review-nodal-contact-tree.md
+  - research/frontier-global-20260920/C/190-luna-review-nodal-contact-controls.md
 
 - id: C_20260921_T123_DECK_BOUNDARY_OBSTRUCTIONS
   status: AUTHOR-PROOF
