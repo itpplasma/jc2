@@ -2,7 +2,8 @@
 
 21 September 2026. AUTHOR-PROOF, pending fresh independent review.
 API coordinator source pin: 70ce200e2245df4efee33012b6b126dbb4f0937b;
-main refreshed through d30ab7c96480efdd25faba88448277e3e7d43666.
+main refreshed for independent review through
+09a9dcc0f676ead3d07b7465e78f2243a6c2c343.
 Unrestricted JC2 remains OPEN.
 
 ## Contract, provenance, and what is new
@@ -226,4 +227,3 @@ consumer: torsion canonical class of the actual normalizer excludes it.
 Neither a universal local-core generator nor torsion of K_Y for arbitrary
 Keller normalizers is proved. The heavy-R1, deep-special-infinity and
 arbitrary intersecting-nongraph producer obligations remain OPEN.
-

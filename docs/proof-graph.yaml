@@ -1,8 +1,8 @@
 metadata:
-  version: r47-live-20260921
+  version: r48-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  coordinator_base: 764c0547c771e7c6a76e28f4386d2e039c56f4bd
+  coordinator_base: bbce8de641f496da3ae20d9671a2ca734aa0b140
   integration_note: docs/route-ledger.md
   ruling: PLAN.md
   work_allocation: AGENTS.md
@@ -36,8 +36,8 @@ metadata:
 
 nodes:
 - id: C_20260921_IMMERSED_SOURCE_EXTENSION
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/299-luna-review-immersed-source-extension.md
   depends_on:
   - C_20260921_MISSING_BRANCH_SEPARATION
   - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
@@ -57,11 +57,12 @@ nodes:
     control shows that smoothness plus a disjoint affine-line complement
     of an open A2 is not itself a contradiction.
   boundary: >-
-    Pending fresh independent review. No claim that an arbitrary finite
-    normalizer has torsion canonical class; no local-core producer,
+    Independently reviewed at the stated actual-source scope. No claim that an
+    arbitrary finite normalizer has torsion canonical class; no local-core producer,
     universal immersed-target exclusion, or unrestricted JC2 result.
   files:
   - research/frontier-global-20260920/C/immersed-source-extension-20260921.md
+  - research/frontier-global-20260920/C/299-luna-review-immersed-source-extension.md
 
 - id: C_20260921_GEOMETRY_SCOPE_CONTROLS
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -11291,6 +11292,7 @@ nodes:
   depends_on:
   - C_20260921_HEAVY_R1_TUBE_FRAME_OBSTRUCTION
   - C_20260921_UNIVERSAL_LOCAL_CORE_CONTROL
+  - C_20260921_SAME_TUBE_NORMAL_CLOSURE_CONTROL
   statement: >-
     For every surviving complete irreducible node-plus-unibranch rigid-R1
     divisor, prove that the bad-point local groups whiskered through the SAME
@@ -11309,6 +11311,26 @@ nodes:
   files:
   - research/frontier-global-20260920/C/284-heavy-r1-tube-frame-repair.md
   - research/frontier-global-20260920/C/285-luna-review-heavy-r1-tube-frame-repair.md
+
+- id: C_20260921_SAME_TUBE_NORMAL_CLOSURE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/302-luna-review-same-tube-normal-closure-control.md
+  statement: >-
+    Normal closure of local commutators cannot replace ordinary same-frame
+    local generation in the heavy-R1 source consumer, even after imposing
+    C1/C2/C3P/C4, the rank-one abelianization and one-cusp Euler counts.
+  result: >-
+    An all-n sign-pullback marked group has a transitive degree-n action and
+    local torus-knot image H_n whose commutator normally generates the global
+    commutator, while every allowed tube rewhiskering leaves H_n intransitive.
+  boundary: >-
+    Exact abstract marked-group countercontrol only. It has no polynomial
+    complement realization or PB/Keller source and does not refute ordinary
+    same-tube generation from actual plane geometry.
+  files:
+  - research/frontier-global-20260920/C/same-tube-normal-closure-countercontrol-20260921.md
+  - research/frontier-global-20260920/C/check_same_tube_normal_closure_control.py
+  - research/frontier-global-20260920/C/302-luna-review-same-tube-normal-closure-control.md
 
 - id: C_20260921_HIGHER_NONORDINARY_COMPONENT_FRONTIER
   status: OPEN
@@ -11364,6 +11386,7 @@ nodes:
   - C_20260921_DEEPEST_ORDERED_CORRIDOR
   - C_20260921_DEEPEST_R3_NONCOPRIME_SCOPE_CONTROL
   - C_20260921_INFINITY_PROTECTED_CONDUCTOR_ADAPTER
+  - C_20260921_INFINITY_PROTECTED_CYCLICITY
   statement: >-
     Exclude nonprimitive m'>1 components outside the reviewed ordinary
     birational generic-infinity locus, including special-infinity,
@@ -11396,7 +11419,8 @@ nodes:
     affine projection supplies a one-step cluster. The reviewed infinity-
     protected conductor adapter also gives an all-parameter birational,
     fixed-profile actual-member family without coprime total degrees whenever
-    its protected direction space contains a non-shear direction.
+    its protected direction space contains a non-shear direction; the reviewed
+    cyclicity theorem then excludes that complete irreducible member.
   boundary: >-
     Special infinity, nonordinary m'>1, nonbirational interactions and the
     r=1 wall remain open. Deepest-level vanishing does not itself force an
@@ -11447,6 +11471,33 @@ nodes:
   - research/frontier-global-20260920/C/check_infinity_protected_20260921.py
   - research/frontier-global-20260920/C/infinity-protected-integration-20260921.yaml
   - research/frontier-global-20260920/C/298-luna-review-infinity-protected-conductor.md
+
+- id: C_20260921_INFINITY_PROTECTED_CYCLICITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/301-luna-review-infinity-protected-cyclicity.md
+  depends_on:
+  - C_20260921_INFINITY_PROTECTED_CONDUCTOR_ADAPTER
+  - C_20260921_ALL_COPRIME_CANONICAL_RIGIDITY
+  - C_20260921_UNIVERSAL_AFFINE_CUSP_GROUPS
+  statement: >-
+    If the literal finite-local and infinity-germ protected direction space W
+    contains m outside C[p], then the universal protected family and the
+    actual irreducible member have cyclic complement group, without assuming
+    coprime total degrees.
+  result: >-
+    C/298 supplies all-parameter birationality and fixed infinity/finite
+    profile, replacing the two coprime inputs in C/290. The marked parallel
+    product and block-fusion argument then gives pi1=Z. The dimension test
+    delta_bad<h_inf-h_R is a sufficient producer of a non-shear direction.
+  boundary: >-
+    Conditional on W not being contained in C[p]. The deepest shear-only
+    control shows this condition is not automatic. No arbitrary deepest,
+    reducible, multibranch or JC2 closure follows.
+  files:
+  - research/frontier-global-20260920/C/infinity-protected-cyclicity-controls-20260921.md
+  - research/frontier-global-20260920/C/check_infinity_protected_20260921.py
+  - research/frontier-global-20260920/C/check_parallel_profile_20260921.py
+  - research/frontier-global-20260920/C/301-luna-review-infinity-protected-cyclicity.md
 
 - id: C_20260921_DEEPEST_LEVEL_EXACT_CONTROLS
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -11624,6 +11675,31 @@ nodes:
   - research/frontier-global-20260920/C/291-intersecting-union-section5-repair.md
   - research/frontier-global-20260920/C/292-luna-review-intersecting-union-section5-repair.md
 
+- id: C_20260921_FOREST_LOCAL_CORE_SOURCE_EULER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/300-luna-review-forest-local-core-source-euler.md
+  depends_on:
+  - C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET
+  - C_20260921_REDUCIBLE_UNIBRANCH_SATURATION
+  statement: >-
+    For component-simple selected points whose component-point incidence graph
+    is a forest, actual normal-tube basing aligns all occurrences of each
+    component with one retained set, eliminating repeated-component defect
+    costs from the source-Euler fixed-sheet estimate.
+  result: >-
+    The exact orbit-complement partition and global defect ledger give
+    |intersection A_y| >= 1 + sum_(unselected z) Delta_z. Hence local groups
+    selected in these same frames share a fixed sheet and cannot jointly
+    generate a nontrivial transitive image.
+  boundary: >-
+    Conditional consumer only: it does not produce ordinary joint generation.
+    Incidence cycles have uncontrolled holonomy, and intrinsic multibranch
+    points cannot be collapsed to a single component vertex.
+  files:
+  - research/frontier-global-20260920/C/forest-local-core-source-euler-20260921.md
+  - research/frontier-global-20260920/C/check_forest_local_core_20260921.py
+  - research/frontier-global-20260920/C/300-luna-review-forest-local-core-source-euler.md
+
 - id: C_20260921_REDUCIBLE_NONGRAPH_CONTACT_TREE_FRONTIER
   status: OPEN
   review: pending
@@ -11638,6 +11714,7 @@ nodes:
   - C_20260921_ROOTUNITY_TWO_MERIDIAN_CONTROL
   - C_20260921_ROOTUNITY_CERTIFIED_MARKED_GENERATION
   - C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET
+  - C_20260921_FOREST_LOCAL_CORE_SOURCE_EULER
   statement: >-
     Exclude every remaining affine-INTERSECTING nongraph complete reducible
     divisor by producing actual based component-local generators consumed by
@@ -11655,7 +11732,10 @@ nodes:
     marked ZvK generation/exclusion for the principal surviving control.
     C/287--288 removes the nodal restriction from the source core budget and
     independently excludes all simultaneous pure-power-coordinate unions,
-    including distinct finite q-values and arbitrary contact.
+    including distinct finite q-values and arbitrary contact. The reviewed
+    forest-basing theorem removes repeated-component costs for every
+    component-simple selected incidence forest, leaving only ordinary based
+    joint generation in those exact frames.
   boundary: >-
     The sole live reducible producer is source-faithful BASED local-core
     generation meeting the reviewed weighted defect budget for arbitrary

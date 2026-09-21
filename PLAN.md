@@ -176,6 +176,10 @@ every tube-compatible connector system generates, and shows that a transitive
 ramification tree alone is insufficient. The surviving target is existential:
 produce an ordered clean-corridor forest (or an equivalent same-frame core)
 from the actual curve geometry.
+C/302 adds a further exact all-degree countercontrol: Orevkov-style normal
+generation by local commutators cannot replace ordinary generation even after
+C1/C2/C3P/C4 and the source Euler count. Thus prompt 1 must deliver ordinary
+same-frame generation or add a genuinely plane-specific invariant.
 Conductor weight alone is not generation. Do not spend primary effort on more
 degree enumeration, monodromy taxonomy or R2 examples. Extend to multibranch
 bad points only when an actual surviving template requires it.
@@ -196,6 +200,9 @@ preserving space contains a non-shear direction, every member stays
 birational with fixed profile and the actual-member universal-space argument
 applies. The unresolved case is exactly when that protected space has only
 shears (or no independently reviewed universal-space cyclicity consumer).
+C/301 now reviews that cyclicity consumer: every protected non-shear direction
+does exclude the complete irreducible member. The remaining prompt-3 geometry
+is therefore precisely the protected-rigid case `W subset C[p]`.
 
 The target is now one of the following, in order:
 
@@ -246,6 +253,26 @@ component the local cover is cyclic Kummer, missing primes over immersed
 components have residue degree one, and the pointwise orbit partition has
 zero defect. This still supplies no marked product and no universal jointly
 generating core.
+The reviewed forest-basing theorem C/300 further removes every repeated-
+component cost when selected component-simple points have forest incidence:
+all selected local groups share a fixed sheet in their actual tube frames.
+Prompt 4 is now ordinary based joint generation in those frames; cycles and
+intrinsic multibranch points remain separate coverage obligations.
+
+### Parallel prompt allocation
+
+The active prompts are intentionally short; their exact mathematical scope is
+the corresponding section above.
+
+1. **Rigid R1: same-tube joint generation.**
+2. **Special infinity: actual N-sheet corridor/core theorem.**
+3. **Protected deformations: cyclicity and the remaining rigid cases.**
+4. **Intersecting nongraph unions: based generation and defect budget.**
+5. **Exhaustive coverage, including multibranch cases, and final assembly** is
+   owned by the coordinator and starts from reviewed outputs of 1--4.
+6. **Optional T123 fallback: actual source-end gluing** remains lowest priority.
+7. **Fresh independent reconstruction of a frozen candidate** is the review
+   role and never self-promotes its input.
 
 ### D. Resource and stopping rules
 
