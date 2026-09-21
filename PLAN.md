@@ -311,6 +311,16 @@ counterexample candidate) and then a Newton-polygon impossibility proof.
 Nothing promoted; BGV imports beyond Thm 11.2(5) (Lemma 11.1, 11.2(1),(7))
 are used at author level pending registry review
 (`research/literature/bgv-2026-endomorphisms-dossier.md`).
+Outcome (worker `ONE-PRIME-monomial-jacobian/`, author): the chart theorem
+is JC2 restricted to Keller pairs with `v_M(P),v_M(Q)>=0` (any solution is
+automatically a non-automorphism), equivalent to "every Keller
+non-automorphism has every `X ∪ M_j` singular"; combined with C/299 (all-
+immersed divisors have smooth `Y`) it would also close every all-immersed
+union. Literature check (`research/literature/dicritical-divisors-keller-dossier.md`,
+27 proposed registry statements): this sector is the literature's own
+frontier (Le--Weber unsolved case; Domrina--Orevkov close only `mu=4`); no
+known theorem constrains it further. Recorded as the cleanest common core;
+not progress toward closing it.
 
 The incoming W16 continuation makes the status of this chart route precise.
 At author scope, every polynomial `F=Pi o theta^{-1}` in the stated chart
