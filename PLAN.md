@@ -34,6 +34,30 @@ state. The API coordinator's new evidence retains the unique prefix
 compare frozen dependencies, and reconcile reviews rather than duplicating
 the running infinity-protected, same-tube, root-unity authoring, or T123 files.
 
+## Fable handoff: lanes 5-7 (21 September 2026, user instruction)
+
+By the user's instruction Fable/Claude works the three lanes below in parallel
+while Codex works lanes 1-4 (same-tube R1, N-sheet corridor/core, protected
+deformations, intersecting unions). Fable does not edit lanes 1-4 files.
+
+- Lane 5, exhaustive coverage and final assembly: new directory
+  `research/final-assembly-20260921/` (coverage tree of the complete
+  nonproper divisor against reviewed nodes, multibranch consumer extension,
+  conditional assembly to `ORIGINAL_DEGREE_ONE` and
+  `DEGREE_ONE_FOUR_IDENTITIES`, integration proposal). Author scope only.
+- Lane 6, T123 fallback cross-lane task: new directory
+  `research/frontier-parallel-20260921/T123-crosslane-fable-20260921/`;
+  the independent T123 owner's files are not edited. Target: the surviving
+  N=1 single-cap case of `T123/actual-gluing/09` below the strict branch
+  threshold, coupled to reviewed unibranch saturation (C/251--252, C/267).
+- Lane 7, fresh independent reconstruction of the frozen Astra candidate
+  `C/one-fibre-source-saturation-unions-20260921.md` (HEAD blob
+  b093a98f71a48383c9c7443a3185fceaa947bc6b) by a context-free reviewer;
+  output `C/review-one-fibre-source-saturation-unions-fable-20260921.md`.
+  Not self-review of Fable's own torsion notes.
+
+Codex retains authoritative promotion; these outputs are evidence packets.
+
 ## Priority
 
 This is a focused final-coverage phase. The live mathematical lanes are:
