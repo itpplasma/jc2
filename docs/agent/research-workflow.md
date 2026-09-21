@@ -1,128 +1,84 @@
-# JC2 mathematical research workflow
+# JC2 research workflow — BP23
 
-Use this for substantial research, not routine Git-only operations. `AGENTS.md` governs roles and `PLAN.md` alone assigns current work. This file is an execution method, not another proof graph, theorem inventory or orchestration project. The reasoning behind the 20 September revision is in `docs/strategy-review-20260920.md`.
+`AGENTS.md` governs roles, shared-checkout safety and evidence rules. `PLAN.md` alone schedules work. This document is the execution method, not another programme dashboard. Its predecessor is preserved at `docs/history/BP23-2cfa527e/research-workflow.md`.
 
-## 1. One live task, one reusable source dossier
+## 1. Start from one actual open implication
 
-Resolve actual main and inspect the selected PLAN obligation, current owner, existing packet and review. Do not restart a running lane from an old prompt. Read its exact mathematical dependencies, relevant controls and source definitions. Use the context helper as an index, then check that it returned the intended IDs and did not omit dependencies. A helper's empty result is not evidence that no dependency exists.
+Resolve live main and inspect the selected PLAN item, its current owner, exact source packet and dependency reviews. Check shared-checkout changes locally; a connector session must state that uncommitted work is not visible. Do not start a duplicate proof because no new commit is visible.
 
-Keep one compact dossier per mathematical obligation in the existing queue/worktree record: source revision, dependency file/blob IDs, source data, live conclusion, first gap, controls and owner. Share that dossier between discovery and review where appropriate. A clean-room proposer may omit the author's proof but must retain the exact problem and hypotheses. After main advances, compare changed paths/blobs and reread only affected dependencies. Expand deliberately into history or primary literature when the mechanism changes; do not perform a whole-repository audit every cycle.
+Use `scripts/proof_context.py` to locate the dependency slice, then confirm that it returned the intended nodes and ancestors. Read the actual proof at the claimed scope. A missing graph entry, incomplete search or omitted dependency is not evidence of closure or absence.
 
-Canonical references are `docs/target.md`, `docs/proof-graph.yaml`, `docs/route-ledger.md`, `docs/unorthodox-ideas.md`, the literature/novelty registries and `scripts/README.md`. Historical notes remain evidence at their stated scope, not live assignments. A missing graph entry, duplicate ID or omitted ancestor must be resolved or kept explicitly unknown before claiming closure.
+Freeze one small dossier:
 
-## 2. Compact mathematical contract
+    SOURCE PIN / EXACT RINGS AND MAPS
+    QUANTIFIED CLAIM / NAMED CONSUMER
+    ESTABLISHED, CONDITIONAL AND OPEN INPUTS
+    FIRST UNSUPPORTED IMPLICATION
+    NEW DISCRIMINATOR / CLOSEST VALID CONTROLS
+    OUTPUT FILES / OWNER / REVIEW BOUNDARY
 
-Before significant work, freeze this information in the task record rather than repeating it in every response:
+Reuse that dossier and inspect changed dependencies on refresh. Do not reread the whole repository at every checkpoint.
 
-    CLAIM: exact implication, hypotheses and quantifiers
-    SOURCE: literal rings, maps, coordinates and current revision
-    INPUTS: established, author-proof, conditional and open separately
-    DELTA: what this task adds beyond the existing theorem or control
-    FIRST GAP: the one implication being attacked or replaced
-    CONTROLS: closest valid positive/negative examples and their hypotheses
-    OUTPUT: proof/certificate/candidate, file and consumer
-    CHECK: decisive falsification/review test and bounded resources
+## 2. Separate discovery, testing, repair and review
 
-A task may discover a stronger route or an exact counterexample to its preferred mechanism. Change the contract explicitly rather than hiding new premises. Distinguish DISCOVER, TEST, REPAIR, REVIEW and INTEGRATE. A failed proof can return a valid lemma or reusable control; an unsupported proof suffix must remain visible.
+A discovery task proposes and proves a new implication. A test task checks a specified mechanism. A repair task supplies a named missing bridge. A review reconstructs a frozen candidate independently. Integration updates status only after those distinctions are respected.
 
-Before investing in a long derivation ask: is the next claim new, and does it distinguish something not already assumed? An equivalence with JC2 can define a useful endpoint, but proving another equivalence does not force that endpoint. Do not mistake a conditional consumer for a source construction method, a dimension count for surjectivity, a finite certificate test for an all-source existence theorem, or an ansatz theorem for universal coverage.
+Before a long derivation, answer: what information does this step add beyond the current source ledger, and which known control has that information missing? If it is only an equivalence, another detector or a stronger-looking version of an automatic containment, record that honestly and change the task.
 
-## 3. Source passport and transfer contract
+Use the smallest decisive hostile test first. After a mechanism survives, allow sustained proof work until a mathematical checkpoint. Do not repeatedly replace depth with a new list of methods. The 84 BP23 ideas are a reserve with first tests and failure boundaries; they are not simultaneous jobs.
 
-Every cross-lane application must identify the SAME source object or exhibit the map relating the objects. Record only fields material to the task, but do not silently drop them:
+## 3. Carry one source passport through every transformation
 
-- Original polynomial ring, target inclusion, common fraction fields and field degree; actual finite normalization and open immersion.
-- Any source/target change with its inverse and transported Jacobian. Make initial generic choices before constructing objects that depend on them; state the excluded directions/values. Do not retain old RNS degrees after an unrelated target reduction.
-- All retained/missing divisors, residue degrees and ramification, ordinary versus reflexive powers, boundary points and infinity. Separate the boundary component from its normalization and its coordinate ring.
-- The exact module, filtration, derivation, trace and cohomology complex. State whether one is using the source-field trace, value-algebra trace, normal residue, tangential connection or another operation.
-- Generic versus exceptional fibres; original source versus localized/formal model; actual source-cover monodromy versus boundary-value or mapping-class monodromy.
+Preserve R=C[P,Q] inside S=C[x,y], K inside L, the actual degree mu and finite normalization A. Record X inside Y, retained/missing primes, normal indices and residue degrees, the complete divisor and every analytic branch. State all lawful source/target automorphisms and their inverses; transport both coordinates and the Jacobian.
 
-For a proposed link between lanes write `source object -> map -> target object -> conclusion`, including its kernel and the conditions lost or added. Similar names or formulas are not an adapter. Freeze a transfer before separately proving its source production and conditional consumption; neither agent may silently assume the other's open conclusion.
+Keep I=sum(mult(beta)-1) separate from branch count, delta and contact order. Keep N=m'r separate from mu. Retain missing unramified one-cycles. Distinguish affine curve, normalization and projective completion.
 
-Check quantifiers explicitly. One stable vector need not make the full source image stable. A nonzero class in a subcomplex can vanish after enlarging the complex. A regular generic function can acquire finite special-value poles. More powers can give scalar multiples of one class rather than independent conditions. Keep all these distinctions in the mathematical statement, not only in a final disclaimer.
+A cross-lane transfer is
 
-## 4. Discovery that generates information
+    original object -> explicit map -> destination object -> conclusion.
 
-Keep a small active portfolio of genuinely different mechanisms, including unrestricted invention and actual counterexample construction. Do not rigidly force all work into current lanes. Astra may directly invent a new architecture; no execution-failure ritual is required. Luna handles normal follow-through and bounded research, escalating routine work only after materially different serious attempts plus repair fail. Unexpected mathematics from any proposer is eligible for development, not automatically trusted.
+Include the kernel, direction, labels, boundary and hypotheses lost or added. For geometry, based groups and retained sets use the same connector. For deformation, build one common labelled boundary and compatible covering restrictions. For algebra, state whether the operation acts on S, A, R, K or a completion. Normalizer preservation is not target descent.
 
-Use the smallest decisive test before a large proof or solver run. A control with weaker hypotheses can disprove a claimed intermediate implication but cannot refute a theorem requiring hypotheses it lacks. Write which premise separates the control from an actual Keller source. Do not call a rational or localized J=1 example a polynomial counterexample.
+## 4. Admission tests specific to the current frontier
 
-After a mechanism passes initial tests, protect uninterrupted work on it. Do not replace depth with an endless fresh list of methods. At a genuine mathematical checkpoint either strengthen its source scope, extract a reusable result, change mechanism at the first exact failure, or park it with a precise reopening condition. Arbitrary timeouts and repeated known failure criteria are not advances.
+For CR: verify that the proposed first-I=2 example has genuinely singular analytic branches; high contact between smooth branches does not count. Do not reuse the low-I cap beyond its full source contract.
 
-Before enlarging a search, compare the exact proposed family with existing all-degree exclusions and prove that the parameter slice is legitimate. The q=3 calibration is not the admissible minimal-counterexample sector. An empty slice does not prove an empty full system; arbitrary-depth compatible jets do not provide one terminating polynomial pair.
+For CI: record actual N, protected/r=1 strata and all infinity ramification. A sharp zero local surplus is not an error to be wished away.
 
-## 5. Low-trust breadth with review-capacity limits
+For CT: construct the full proper smooth labelled link family before branchwise collar adjustments; use actual groupoid and covering maps if overlaps are disconnected.
 
-Machine 1 owns `/usr/bin/opencode`, local service health and the existing `/home/ert/code/prompts/scripts/opencode-math-queue.sh`. Use the configured provider buckets and isolated bare envelopes for non-hosted routes; keep credentials owner-only and out of prompts/Git. `opencode-math-fanout.sh` remains available for bounded experiments. Preserve the configured local and cloud pool; route availability, balances and context limits are verified from actual configuration/completions, not inferred from a dated provider list.
+For CC: keep cost and generation in one admissible frame. Ask for an exact capacity certificate or weak-dual obstruction before optimizing the same rows again.
 
-Current synchronized support phase: the Machine 2 checkout does not invoke
-the local/free/cloud pool or Astra. It handles only support and independent
-review on the active B0 and C lanes with Luna Max; Sol Max is reserved for a
-difficult-proof escalation. Machine 1 may use its explicitly assigned frontier
-routes and must pull the resulting checkpoints before integration.
+For AT: distinguish pole detection from regularity. Test the whole-plane non-Keller and localized Keller controls, and identify an explicitly dimension-two ingredient against the dimensional countercontrol.
 
-Assign distinct mechanism or failure-test slots. Suitable outputs are a concrete invariant with a formula, a source/family surviving named controls, an exact failure criterion, a finite reduction/candidate certificate, stress-test inputs, or a different-field theorem with its missing source adapter identified. A proposed proof is allowed, but it is an untrusted candidate to mine for mathematics—not a review PASS. Do not turn the entire pool into generic critics or prohibit positive invention.
+For CV/EN: prove source-to-class/filling hypotheses, not just conditional suffixes. A finite task list or determinant is not a coverage or cap theorem.
 
-Every packet states one main new object, derivation, control result, first gap and cheapest decisive stronger-model check. Preserve the raw proposal and subsequent correction separately. A model's own claim to have run a script is not an execution receipt unless the actual command/artifact is independently available.
+## 5. Computation must match its mathematical specification
 
-Luna gives each raw packet a triage disposition: `KILL`, `LOCAL`, `TESTABLE`, `PROMISING` or `FRONTIER`. Deduplicate known mechanisms and failures before costly reconstruction. Only `PROMISING`/`FRONTIER` survivors enter an Astra dossier or a frozen Machine 2 proof task. Every packet must be checked before reliance, but a duplicate need not receive a full new proof audit. A rejected proposal earns value only when it adds a new reusable control, resolves a real uncertainty, or exposes a verification defect.
+Freeze four items: source-to-equations derivation; exact finite problem; executable/certificate; meaning of the result. Use exact arithmetic for decisive equalities, ranks, signs and polynomial identities. Retain coefficient field, variables, denominators, localization, saturation and every exceptional branch.
 
-Consume `.state/review-queue.tsv` as packets arrive; do not wait for all routes or `summary.tsv`. Do not launch more indistinguishable work merely because an endpoint is idle. When arrivals exceed review capacity, pause redundant slots or redirect them to data-only input generation for already-specified checked tests. Maintain diversity of mechanisms and model families, not a target count of busy providers.
+Run positive controls, closest valid negative controls and deliberate mutations of the implementation or theorem premise. A second script is independent only if its mathematical characterization and implementation were reconstructed rather than copied. A source-level reviewer must inspect the specification-to-code bridge.
 
-Use the existing queue, not a new telemetry system, to record:
+Record the real command, versions, exit code, source/data hashes and result count. Do not invent a receipt, repeat a stale count for changed code, or call a numerical image an exact certificate. Bounded computation does not establish all-degree existence or nonexistence without a separate coverage/bound theorem.
 
-    source pin | exact claim/mechanism | origin route | developer | reviewer
-    verdict | retained artifact/control | changed scope | measured cost, if known
+## 6. Literature and proof review
 
-Do not fabricate timings. Judge batches by new useful mathematics per review/execution effort, with systematic/random baselines for finite searches. Multiple endpoints serving one model are sampling capacity, not independent families. An external handoff is not automatically local/free; distinguish originating suggestion, corrected theorem author and reviewer. Aggregate agreement counts do not establish a model-specific contribution.
+Use the primary statement and its actual hypotheses. Record theorem/page, version, URL/DOI, read depth and the source adapter. Abstract-only leads and recent preprints stay labelled accordingly. Novelty is independent of correctness. The BP23 literature dossier is an intake aid, not automatic registry promotion.
 
-## 6. Independent proof review, including applicability
+The author does not referee the same argument. A fresh reviewer separately checks the proof, intended-source applicability, dependency closure and computational evidence. If the review introduces substantial new mathematics, freeze that repair for a second independent reconstruction before relying on it unconditionally.
 
-Machine 1 Luna reconstructs and tests promising work. Machine 2 uses a fresh Luna to independently rebuild, strengthen and finalize frozen candidates with their dependencies; it is not another broad discovery manager. The author never supplies its own independent review. Astra invents/replans; its mathematical outputs return to independent review rather than being labelled audits of itself.
+A scoped PASS can coexist with an OPEN or failed application. Keep valid conditional algebra when an ancestor fails; retract only the unjustified use. Reuse an unchanged exact review when neither proof nor necessary source hypotheses changed.
 
-Freeze exact source, proof and checker/data blobs. Give the reviewer the original problem and equations, not only transformed equations or output. The review must separately answer:
+## 7. Formal handoff
 
-1. Is the theorem correct with exactly its stated hypotheses, including exceptional cases?
-2. Does the actual intended source satisfy those hypotheses, and is the imported result read at that scope?
-3. Does any computation implement the specified mathematics, and is the certificate independently checkable?
-4. What is the first unresolved ancestor or application, and which downstream claims depend on it?
+Supply precise source rings, maps, statements, certificates and proof pins. Lean may formalize a conditional consumer without resolving its geometric producer, but the status must say so. No `sorry`, project axiom, hidden JC2 provider or disconnected substitute carrier is admitted under the formal repository's trust policy.
 
-Use a short verdict identifying valid statements, repairs, failed applications and remaining dependencies. A `PASS-WITH-SCOPE` plus `FAIL` for an application is legitimate; do not collapse them into a blanket PASS or blanket retraction. A reviewer may repair a scoped error, but substantive new mathematics introduced by repair needs another fresh pass.
+Prefer a small module that discharges a real binder or catches a source-scope error over another unconnected wrapper. The current canonical terminal still needs actual source realization and universal incompatibility; module count does not remove either.
 
-Reuse a review when proof, hypotheses and required dependencies are unchanged. A new source application, changed mathematical premise or repaired core step needs review even if the filename is unchanged. Prioritize shared load-bearing ancestors and new source adapters, not every historical leaf. A leaf review cannot close an unreviewed ancestor.
+## 8. Checkpoint and publication
 
-Keep evidence classes `AUTHOR-PROOF`, `INDEPENDENT-PASS`, `EXACT-COMPUTATION-SCOPED`, `QUOTED-CHECKED`, `CONDITIONAL`, `REFUTED` and `OPEN` distinct; preserve existing more specific labels. Record effective route status from both proof and applicability dependencies. Author proofs can support explicitly conditional exploration while reviews run. If a premise fails, repair affected applications without declaring valid conditional algebra false.
+At each meaningful checkpoint state the strongest new conclusion, its consumer, remaining implication and actual validation. Preserve the author packet and the review separately. Update PLAN by replacing completed or invalid tasks, not by appending another competing history.
 
-## 7. A deterministic verifier is itself a mathematical artifact
+Refresh remote main before writes. Preserve concurrent shared-checkout and separate-checkout contributions. Use explicit owned paths, latest parents and current content SHAs; no reset, force-push or staging of another process's work. For coordinated API edits use one tree/commit and a non-force ref update, then verify remote content.
 
-Cheap models may propose inputs, certificates or code; they cannot certify them. Luna owns the specification and implementation/reconstruction. A fresh reviewer must inspect load-bearing code in depth. Prefer an independently written second verifier using a different characterization; if impractical, deeply audit or rewrite the checker from the frozen mathematical specification. Two implementations sharing the same missing premise are not independent mathematical coverage.
-
-Separate the work into four checkable artifacts: the source-to-equations derivation, the exact finite specification, the executable/certificate, and the interpretation of its output. A solver can settle its input system without proving that the input represents the source theorem.
-
-Check all degree drops and denominators before inversion/saturation, preserve multiplicities, and handle collisions, axes, zero coefficients and non-generic strata. A finite truncation needs a theorem bounding what it determines. Prefer elimination of linear variables, lawful symmetries, resultants/subresultants or finite local algebra when they simplify the actual question.
-
-Use exact arithmetic for decisive identities. Serialize canonical polynomials, coefficient fields, variable order, localization/saturation conventions, versions and transitive code/data hashes. Prefer certificates such as `D^k=sum A_i E_i` or `1=sum A_i E_i+B(zD-1)` with direct independent replay. Modular computations need characteristic-zero reconstruction and verification; numerical evidence is exploratory.
-
-Replay positive, negative and deliberate mutation controls. Include implementation failure regimes, not just the curated cases the code already handles: shape-position assumptions, parser differences, missing branches, trace conventions and wrong multiplicities. Invalid input, timeout, solver error and no-real-root output are not complex emptiness. Nontermination is not a failure criterion. A script that runs or reproduces its own expected values has not thereby been certified.
-
-A claimed universal result from finite experiments requires a coverage/termination theorem. Conversely, one exact valid counterexample can refute a universal intermediate claim at its stated scope. Record actual command, output, environment and artifact digest; do not turn an ephemeral or copied upstream receipt into a new execution claim.
-
-## 8. Literature, novelty and attribution
-
-Search the existing literature registries before importing a theorem or claiming originality. Use primary sources and current public records for the exact objects and hypotheses, not only JC2 keywords. Read the actual theorem and load-bearing conditions; an abstract is a lead, not an imported proof. Record author, DOI/URL, version/date, theorem/page, read depth and the source-to-instance adapter. Record failed access honestly.
-
-Update `docs/literature.md` and `docs/literature-statements.yaml` when authorized, or supply an integration entry in a scoped packet. Compare with prior results and use `CLASSICAL-IMPORTED`, `INDEPENDENT-REDERIVATION`, `CANDIDATE-ORIGINAL`, `COLLIDES-WITH-PRIOR-ART` or `NOVELTY-UNRESOLVED` appropriately. A valid theorem can be classical; a novel idea can be unproved. Concurrent unreviewed manuscripts are priority evidence, not certified premises.
-
-Preserve authoring route/external handoff, source pin, subsequent developer, checker author, reviewer and integration commit when known. Unknown attribution stays unknown. Copyright/provenance under `docs/external-source-and-copyright-policy.md` is separate from mathematical validity. At publication repeat the current literature, copyright and final dependency audits; do not burden every unchanged bounded replay with an exhaustive novelty search.
-
-## 9. Main synchronization and completion
-
-Coordinator integrates; parallel workers use isolated worktrees/branches or explicitly assigned non-overlapping API write scopes. Before assignments, substantive checkpoints, writes and final reporting, resolve actual main and compare the selected dependencies. Reread modified shared files before replacing them. Use fresh content SHAs/latest parents, reconcile conflicts, and preserve concurrent changes. Never reset another session or force-push.
-
-Commit meaningful intermediate packets regularly. Verify returned commits and remotely read the written content. A contents-API commit updates remote main but is not a claimed local `git push`. Do not invent commits or successful tests. Run targeted checks and `python3 scripts/gate.py` when available; inspect live coverage and unresolved warnings, not only the exit code. In a tool-limited session, state exactly which checks did not run and do not promote evidence on that basis.
-
-At mathematical checkpoints replace completed or invalid PLAN assignments, preserve controls and record the new first implication. Avoid several competing dashboards and endless append-only summaries. General guidance/strategy edits do not promote mathematical statuses. No forecast percentage is an evidence metric.
-
-`../jc2-formal` may formalize scoped author mathematics eagerly. Supply original maps, exact rings, certificates and explicit hypotheses; no open source adapter may enter as an axiom or hidden target premise. The owner's separate `cross_model_review:` covers the actual final live dependency closure and gates publication; it never replaces standard `review:` and is not assigned to the cheap proposal pool.
-
-The final check is universal source coverage plus all four polynomial inverse identities, or an independently verified exact characteristic-zero polynomial Keller counterexample and noninvertibility certificate. A rational/formal inverse, finite computation, reviewed conditional suffix or completed task queue is not the final result. Report useful partial results and their exact boundary without promising an unsupported future completion.
+Run the normal repository gate and focused tests when a real checkout is available. Connector-only documentation/author packets may be published with explicit unrun gate/Lean status and no proof promotion. Report execution limits directly. The terminal result is the immutable unrestricted proof or exact polynomial negative certificate, not completion of this workflow.
