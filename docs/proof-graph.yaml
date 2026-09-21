@@ -274,6 +274,39 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/CI-04d-pencil-realizability/review-luna-20260922/review.md
   - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/CI-04d-pencil-realizability/review-luna-20260922/independent_oracle.py
 
+- id: CI_20260922_SIMULTANEOUS_POLYNOMIAL_PENCIL_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/CI-04d-pencil-realizability/cluster-rank-astra/review-luna-20260922/review.md
+  lane: SPECIAL-INFINITY
+  depends_on:
+  - CI_20260922_MARKED_CLUSTER_PENCIL_REDUCTION
+  statement: >-
+    Decide uniformly whether the two CI-04d degree-99 tail systems admit
+    simultaneous sections avoiding every polar component over the full
+    admissible marked-cluster parameter space.
+  result: >-
+    Fresh independent reconstruction passes exact boundary cohomology and
+    infinitely-near jet calculations. For every admissible common cluster,
+    h0(T)=11. Each sixteen-tail system has h0=1 with the full polar divisor
+    fixed, or h0=2 and a base-point-free polynomial pencil. Good first-tail
+    positions form an affine six-space and good second slopes an affine
+    three-space, hence a nonempty codimension-seven locus. Two good P/Q
+    systems can always be chosen with distinct first centers. They yield
+    simultaneous degree-99 polynomials on the retained A2 whose product map
+    is generically finite of degree 16.
+  boundary: >-
+    These polynomial maps are not Keller pairs. The boundary classes,
+    section ranks and pole-free pencil construction do not imply
+    P_x Q_y-P_y Q_x is a nonzero constant and do not exclude interior
+    critical curves. The result applies to the ledger's admissible
+    noncollision/finite-chart center choices, not arbitrary degenerate
+    clusters. The next producer is the literal joint coframe/Jacobian
+    equation on this parameterized pencil family.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/CI-04d-pencil-realizability/cluster-rank-astra/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/CI-04d-pencil-realizability/cluster-rank-astra/check_cohomology.py
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/CI-04d-pencil-realizability/cluster-rank-astra/review-luna-20260922/review.md
+
 - id: CI_20260921_TWO_WRITINGS_LINE_MONODROMY
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/unblock-round-20260920/torsion/workers-20260921/CW-two-writings/review-luna-20260921/followup-review.md

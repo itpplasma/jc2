@@ -6092,6 +6092,29 @@ but the constant-Jacobian identity and absence of interior critical curves
 remain separate. Abstract lattice enumeration and virtual-dimension
 arguments are retired for this fixture.
 
+## CI-04d simultaneous degree-99 polynomial pencils, 22 September 2026
+
+Fresh Luna review passes the uniform tail-rank theorem. Exact
+forced-component and boundary-cohomology certificates give `h^0(T)=11` for
+every admissible common cluster. The eight first-tail conditions have a
+nonempty affine six-dimensional good locus; over it, the genuine
+infinitely-near second-tail jet equations have an affine three-dimensional
+good locus. Thus each sixteen-parameter tail system has `h^0=1` with the
+entire polar divisor fixed, or `h^0=2` and a base-point-free pencil. The good
+locus has codimension seven.
+
+Two good P/Q systems can always be chosen with distinct first centers on
+all eight branches. Restoring the pullback-only blowups and descending the
+reviewed contractions produces simultaneous degree-99 polynomials on the
+literal retained `A^2`; their product map is generically finite of degree
+16. This is a strong hostile control to any argument using only the complete
+boundary lattice, divisor classes or polynomial-pencil realizability.
+
+No Keller pair is constructed. The next missing implication is exactly the
+joint coframe condition `P_x Q_y-P_y Q_x in C*`, or equivalently a proof that
+every pair in this pencil family has an interior critical divisor. The
+boundary ramification vector does not decide that equation.
+
 ## CW two-writings line relation, 21 September 2026
 
 Fresh Luna review passes the repaired line-monodromy lemma.  In one genuine
