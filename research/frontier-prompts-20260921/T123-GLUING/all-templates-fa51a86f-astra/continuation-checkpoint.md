@@ -1,53 +1,63 @@
-# Live continuation checkpoint: finite-axis source obstruction
+# Live T123 continuation checkpoint
 
-21 September 2026. AUTHOR-PROOF, fresh independent review pending.
-Original packet restoration is committed on main at
-4a1f75f3fed5fe41a97e4ccdf0ab3144cb1880c2. All 13 archived files are exact;
-README.md supersedes their historical NOT PUSHED statements. The five-file
-abridgement is not the proof to consume.
+21 September 2026. AUTHOR-PROOF / independent review PENDING.
+Publication repair: 4a1f75f3fed5fe41a97e4ccdf0ab3144cb1880c2.
+Finite-axis consumer: 0887ec9ae998ce1b66a00885c3ed884f0b3b1667.
+This containing commit adds the multi-Puiseux/polar/resonant checkpoint.
+All 13 original archived files remain byte-identical. Their NOT PUSHED
+strings are historical; README.md supplies current publication provenance.
 
-EXACT TARGET: finite actual smooth-critical-axis germs with literal monomial
-discriminant satisfy f(a+b)-1 | ea OR eb. Coupling the SAME missing quotient
-and cap gives H(a+b)-1 | a(S-a-b) OR b(S-a-b).
+## Exact results
 
-RESULT: finite-axis.md proves this from the root compact-action producer,
-not from numerical local degree alone. It eliminates every nonempty tail
-in the all-template (3,7) consumer. Its empty-tail cases were already
-excluded without C5, so the final signed filling determinant is no longer
-needed for this ACTUAL-germ consumer. The archived determinant proof remains
-available at its explicit contract scope; its numerical controls are kept.
+FA: for the stated actual finite smooth-critical-axis germ with literal
+monomial discriminant, f(a+b)-1 | ea OR eb. Same-prime cap coupling gives
+H(a+b)-1 | a(S-a-b) OR b(S-a-b). This removes all nonempty tails from the
+(3,7) consumer and makes its final signed filling determinant C5 unnecessary.
+The original empty-tail exclusions remain; no additional source premise is
+inferred from merely integral local degrees.
 
-DEPENDENCIES: local-degree.md blob ba862fad98d080649780ed94d5c4e648a4ac1df8;
-archived proof.md blob 7306c1ed09144d54a4cecec5c919d134697b48d2;
-root Part II endpoint argument blob e5d19872913457e91e3e9c99dad2bea25edae491
-and its QS input, both AUTHOR; actual-gluing/02,04,05 source/collar marking.
-The later endpoint argument was read and is acknowledged rather than
-incorrectly called absent. Its independent applicability review remains.
+RA: in the resonant one-pair case S=a+b, the cap order A divides a OR b.
+Every mixed-factor order violating this is excluded. In particular all
+(4,9), A=6, H=1+6k, e=2+13k numerical caps, k>=1, are nonrealizable as
+actual finite germs, although their older arithmetic/index tests pass.
 
-CONTROLS: genuine degree-four quotient and smooth A4 reject AND in place
-of OR; the fixed-cusp family passes for every k with defect 2k; E8/H=2/e=19
-passes integral degree/canonical tests but cannot be finite in the produced
-weights; a zero divisor constant is rejected as an unbounded resonance.
+FALSIFIER: for every odd d>=7, the displayed polynomial germ with critical
+image (t^4,t^6+c t^d), c!=0, has N=24,e=9,f=1,r=15 and two characteristic
+levels. Using its reduced first pair in the one-pair formula gives 27/2.
+It is not a Keller counterexample. At c=0 f becomes two and r becomes six.
 
-CHECKS EXECUTED: python check_finite_axis.py --output finite-axis-checks.json;
-38 named exact controls plus 2530 primitive-weight regression rows pass;
-Python 3.13.5, SymPy 1.14.0. Byte compilation passes. Both original checkers
-were replayed again by python check_packet.py --replay and still reproduce
-their archived certificates byte-for-byte. No Lean/full repository gate,
-source topology checker, independent reviewer, or universal proof is claimed.
+REPAIR: for an arbitrary owned branch, the classical polar calculation on
+the ACTUAL smooth source gives N=(e-1)fm-mu_line+1. At a smooth-axis quotient
+of order H and normalized degree one, r=(m-1)(e-1)-kappa with
+kappa=(mu_line+H-1)/H a nonnegative integer. Exact source Euler then gives
+mu-1=(T+1)M-cT-K_pol. This last identity is a consumer, not universal exclusion.
 
-FIRST REMAINING REVIEW GAP: actual endpoint/QS pair on the SAME finite
-normalization must compose with the cap equation; the compact circle and
-removable-extension producer must be independently reconstructed. The
-new theorem is not a statement about arbitrary integral LD records.
+## Checks actually executed
 
-NEXT MATHEMATICAL APPLICATION: the root Part II identifies multi-Puiseux
-branches as its new local residual. Test whether the one-pair formula can
-be extended by preserving only the first characteristic data; preserve the
-actual normalized tangential degree when testing. Other coprime pairs,
-resonance, special/multi-piece infinity and reducible divisors remain OPEN.
+Python 3.13.5, SymPy 1.14.0. The finite-axis checker passes 38 named controls
+and 2530 bounded primitive-weight regressions. The multi-Puiseux checker
+passes 84 named controls, including symbolic all-d/all-k identities. Both
+new scripts byte-compile. The two original checkers replay byte-for-byte
+via check_packet.py --replay, and the original 13-file manifest matches.
+No Lean, full repository gate or independent mathematical review was run.
 
-SYNC: mathematical inputs read at 9b6a7afad7a1565c41ef05b4c51c575176ecb6ab;
-compared through aacfe482930f6eed9ccd50fc5ebf7b4ecf9e7181 with no consumed
-T123 dependency changed. The unrelated AB4 endpoint demotion was read in
-PLAN and is not a premise of this lane. Shared PLAN/graph remain untouched.
+## Ownership, source pins, and first remaining implication
+
+The root local-degree producer and Part II endpoint/QS argument are consumed
+at the pins in continuation-freeze.json; they remain AUTHOR. We do not
+duplicate or certify the root owner's H=alpha proof. The first applicability
+review must compose that SAME-normalization pair with actual-gluing/02,04,05
+and the analytic finite-axis proof. C5 was removed only from the actual-germ
+consumer, not from arbitrary numerical C1--C4 records.
+
+For multi-Puiseux sources the next genuine mathematical task is to constrain
+the ACTUAL inverse-line Milnor numbers in K_pol by the resolved map/cap data.
+Choosing those integers to satisfy Euler is forbidden. Resonant orders
+that divide one factor, other coprime pairs, nonprimitive/multipiece infinity
+and reducible complete divisors are not excluded by this checkpoint.
+Universal C_20260921_T123_GLUING_RESIDUAL and JC2 stay OPEN.
+
+Latest dependency compare at freeze preparation:
+a6faf3ea3c6f610df7bbd8daafbbe4e07fc1b784. Changes after 0887ec9a concern other
+lanes, not consumed T123 inputs. Authoritative PLAN/graph/bibliography remain
+untouched; integration-continuation.md contains proposed deltas only.

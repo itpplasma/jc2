@@ -939,3 +939,40 @@ statements:
     components or Puiseux pairs change that calculation. No universal JC2 conclusion.
   uses:
   - C_20260920_NORI_COPRIME_NODAL_EXCLUSION
+
+- id: CGL05-PLANE-CURVE-EQUISINGULARITY
+  paper: campillo-greuel-lossen-2005
+  cite: "Equisingular Calculations for Plane Curve Singularities, arXiv:math/0511407v2, Section 1, pp. 1-2, conditions (1)-(5)"
+  url: https://arxiv.org/pdf/math/0511407v2
+  read: primary-statement
+  status: QUOTED-CHECKED
+  hypotheses: A flat family of reduced complex plane curve germs with section.
+  statement: Equisingularity, constant embedded topological type, constant branch Puiseux pairs and pairwise intersection multiplicities, constant delta plus branch count, and constant Milnor number are equivalent.
+  caveats: Applying this local theorem to a global projective family, the infinity line, and a complete normal-tube connector diagram requires a separate adapter.
+  uses:
+  - C_20260921_SIX_SHEET_MARKED_CONTINUATION
+
+- id: MATHER70-FIRST-ISOTOPY
+  paper: mather-1970-topological-stability
+  cite: "Notes on Topological Stability, July 1970, Propositions 7.1 and 11.1, printed pp. 14 and 26"
+  url: https://webhomes.maths.ed.ac.uk/~v1ranick/surgery/mather.pdf
+  read: primary-statement-and-proof-interface
+  status: QUOTED-CHECKED
+  hypotheses: A closed Whitney pre-stratified set whose proper map restricts to a submersion on every stratum; Proposition 7.1 assumes the ambient map is a submersion for compatible control data.
+  statement: The proper stratified submersion is locally trivial; compatible control data exist under the stated submersion hypothesis.
+  caveats: The author packet must construct the required compatible stratification and verify properness and all stratumwise submersion conditions; local triviality alone does not certify the source tube diagram.
+  uses:
+  - C_20260921_SIX_SHEET_MARKED_CONTINUATION
+
+- id: HN23-FLAG-WHITNEY
+  paper: helmer-nanda-2023
+  cite: "Conormal Spaces and Whitney Stratifications, Found. Comput. Math. 23 (2023), 1745-1780, Theorem 6.2"
+  doi: 10.1007/s10208-022-09574-8
+  url: https://link.springer.com/article/10.1007/s10208-022-09574-8
+  read: primary-statement
+  status: QUOTED-CHECKED
+  hypotheses: A pure-dimensional complex projective variety X and a flag on X.
+  statement: The WhitStratFlag algorithm terminates and outputs a flag-subordinate Whitney stratification of X.
+  caveats: This gives existence through the stated algorithm for a projective variety and flag; the family projection must still be made stratumwise submersive away from an explicitly controlled parameter set.
+  uses:
+  - C_20260921_SIX_SHEET_MARKED_CONTINUATION

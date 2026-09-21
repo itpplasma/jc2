@@ -31,10 +31,36 @@ has been promoted to an independently reviewed source theorem here.
 
 Luna's subsequent author packet `rational-exceptions-4a1f75f3/` proves the
 exact finite-birational collapse needed to compose `delta=5/64` with reviewed
-C/267, subject to fresh review of this new application. At `31/1728` it
-corrects the proposed quick contradiction: the exact formula retains the
-nonnegative defects at all other target values, and setting them to zero is
-an unreviewed implication. Even under that premise, `e=1,n_y=0` remains.
+C/267. Fresh Luna review
+`review-rational-exceptions-a6faf3ea/review.md` independently passes this
+one-member exclusion at complete irreducible actual-source scope. At
+`31/1728` it validates the pointwise vanishing of all other finite defects
+from C/299+C/126, but corrects the proposed quick contradiction: the exact
+ledger still leaves `e=1,n_y=0`. Thus this second member remains open.
+
+Astra's `braid-growth-4a1f75f3/` packet preserves actual braid data and
+finds a different repair: marked continuation from the restricted `delta=-1`
+seed outside an explicit thirteen-value algebraic envelope. Exact controls
+give the complete generic finite profile and infinity type, including the
+new A2-to-A4 wall at `45/64`. Fresh Luna review
+`review-braid-growth-39d5c5b2/review.md` independently passes the quotient
+and profile algebra but returns `FAIL WITH SCOPE` on the global marked
+normal-tube adapter; the old seed's cap/source-frame generation also remains
+unreviewed. Thus there is no established cofinite family exclusion. The
+surviving algebra does not reduce arbitrary special-infinity members to the
+family.
+
+A separate Astra packet `a4-wall-39d5c5b2/` constructs literal real-fibre
+hub and cap disks for `delta>=45/64`, including the A4 wall itself. Its claimed
+comparison loops remain inside the acquired hub, so the connector correction
+is in `H` rather than inferred from labels or continuation. Exact controls
+retain the five-half-twist A4 braid and show the straight corridor fails just
+below the wall. Fresh Luna review `review-a4-real-ray-2438a849/review.md`
+independently reconstructs the disk bundle, fifth-order cap overlaps, common
+tube, fibre surjection and C/300 source composition and returns
+`PASS-WITH-SCOPE`. Thus the complete irreducible actual-source member is
+excluded for every real `delta>=45/64`. No complex parameter off the ray is
+covered.
 
 ## Coordinator route triage — 20 September 2026
 
