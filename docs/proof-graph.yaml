@@ -707,6 +707,30 @@ nodes:
   - research/frontier-global-20260920/C/265-luna-review-conductor-local-profile.md
   - research/frontier-global-20260920/C/266-luna-review-conductor-member-composition.md
 
+- id: C_20260921_ONE_FIBRE_R2_SOURCE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/267-luna-review-one-fibre-r2-source-exclusion.md
+  depends_on:
+  - C_20260921_UNIBRANCH_LOCAL_SATURATION
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: A complete irreducible A1-normalized nonproper divisor of a degree-mu>1 plane Keller map has no finite projection fibre supported at one affine target point; in particular it admits no nonconstant polynomial R2 twist q=A(p)+B(p)h.
+  result: Unibranch saturation and the orbitwise missing-branch theorem make every local action nontransitive. A collapsed finite projection fibre places a full generic vertical puncture system in one local ball, whose fixed-polynomial monic Zariski-van Kampen map surjects onto the global complement group, contradiction. Any root of nonconstant B supplies such a fibre.
+  boundary: The divisor must be the complete irreducible support and the parametrization finite birational. This is not a componentwise theorem inside a union and does not produce the R1/R2 template for every curve. The direct fixed-polynomial fibre lemma, not universal member identification, is used.
+  files:
+  - research/frontier-global-20260920/C/one-fibre-r2-source-exclusion-20260921.md
+  - research/frontier-global-20260920/C/267-luna-review-one-fibre-r2-source-exclusion.md
+
+- id: C_20260921_CANONICAL_CONDUCTOR_R2_COLLAPSE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/268-luna-review-conductor-r2-collapse.md
+  statement: For normalization projection degree r>=3, the canonical partial-normalization algebra I satisfies I intersect (C(p)+C(p)q)=C[p]+C[p]q; consequently a canonical full conductor direction space of K-rank at most two is already rigid R1.
+  result: A genuine denominator collapses the whole p-fibre to a nonnodal singular point, where membership in the completed local algebra contradicts the free q-power basis and its pole. Ramified and multibranch fibres are included.
+  boundary: The r=2 node-only countercontrol is genuine. This is the canonical conductor algebra, not every raw/minimal jet space, and member/source classification remains separate.
+  files:
+  - research/frontier-global-20260920/C/conductor-r2-collapse-20260921.md
+  - research/frontier-global-20260920/C/268-luna-review-conductor-r2-collapse.md
+
 - id: C_20260921_R2_EXAMPLE_RIGIDITY_CONTROL
   status: AUTHOR-PROOF
   review: pending
@@ -11082,6 +11106,8 @@ nodes:
   - C_20260921_BALANCED_TRIGONAL_EXCLUSION
   - C_20260921_ADJACENT_TRIGONAL_EXCLUSION
   - C_20260921_CONDUCTOR_DELTA_SOURCE_FLOOR
+  - C_20260921_ONE_FIBRE_R2_SOURCE_EXCLUSION
+  - C_20260921_CANONICAL_CONDUCTOR_R2_COLLAPSE
   statement: >-
     Exclude every remaining primitive irreducible component with higher,
     multiple or otherwise nonstandard nonordinary intrinsic singularities,
@@ -11129,6 +11155,7 @@ nodes:
   - C_20260921_GENERIC_INFINITY_NONPRIMITIVE_EXCLUSION
   - C_20260921_NONBIRATIONAL_LOCUS_CLOSED
   - C_20260921_UNIBRANCH_LOCAL_SATURATION
+  - C_20260921_ONE_FIBRE_R2_SOURCE_EXCLUSION
   statement: >-
     Exclude nonprimitive m'>1 components outside the reviewed ordinary
     birational generic-infinity locus, including special-infinity,
@@ -11142,6 +11169,8 @@ nodes:
     infinity exclusion is inferred from them. C/251--252 now excludes every
     complete irreducible curve finitely birationally parametrized by
     (t^r,q(t)), r>=2, through actual local saturation and source Euler.
+    C/267 further forbids every finite projection fibre collapsed to one
+    affine point, including every nonconstant polynomial R2 twist.
   boundary: >-
     Special infinity, nonordinary m'>1, nonbirational interactions and the
     r=1 wall remain open. C/119--125 scope repairs are mandatory.

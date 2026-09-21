@@ -478,6 +478,13 @@ generic infinity (C/145--146).
    irreducible Keller divisor with nonabelian complement must satisfy the
    uniform floor `2*delta_bad>=s-1`. This does not classify high-delta rigid
    profiles, noncoprime/special infinity, or nonlinear joint strata.
+   C/267 independently passes the new one-fibre source obstruction: no
+   finite projection fibre of a complete irreducible A1-normalized Keller
+   divisor can collapse to one target point. Therefore every nonconstant
+   polynomial R2 twist is excluded at actual-source scope. C/268 also passes
+   the canonical local-algebra theorem that rank two is already R1 for
+   normalization degree r>=3. Production/classification of every remaining
+   curve by that canonical space is still open.
    `C/r2-example-rigidity-repair-20260921.md` is an AUTHOR exact
    control on torsion/39 section 8: both advertised R2 examples have
    `L0=span(1,p,p^2)` and are rigid R1. Their group computations are not
@@ -508,6 +515,11 @@ generic infinity (C/145--146).
    curve with finite birational parametrization (t^r,q(t)), r>=2, regardless
    of gcd, reality or other finite singularities. No universal special-
    infinity coordinate reduction is asserted; Fable keeps that obligation.
+   C/267 strengthens this for complete irreducible curves: every local action
+   is nontransitive, including multibranch values, and any projection fibre
+   collapsed to one target point is impossible. The unresolved task is to
+   force such a fibre or another reviewed consumer in every deepest special-
+   infinity configuration.
 
 3. **Reducible nongraph contact-tree / source-action — Codex primary.**
    C/262--263 extends the reviewed source-Euler saturation lemma to arbitrary
