@@ -8,34 +8,47 @@ counterexample. This file is the live task queue; evidence status lives in
 
 ## API frontier checkpoint: noncyclic six-sheet hub (21 September 2026)
 
-A new scoped special-infinity packet is frozen at
+Scoped packet:
 `research/frontier-prompts-20260921/INFINITY-CORE/session-b169331c-noncyclic-complex/`.
-It is **AUTHOR-PROOF / fresh review pending** and does not promote the open
-special-infinity parent.
+Status remains **AUTHOR-PROOF / fresh review pending**; the universal
+special-infinity parent remains OPEN.
 
-The new ingredient is a **group-valued central hub**: the central unibranch
-local group may be singular and noncyclic.  Fibre-stem to source-tube
-connector comparisons lie inside that already acquired hub subgroup, so the
-C/285 independent-rewhiskering countercontrol is avoided.  The packet applies
-this to the actual six-sheet family
-`P=s^4-s^6, Q_delta=Q_0+delta(s^3-2s)` on the explicit unbounded complex
-domain
-`Re(delta)<=-1/2` or
-`Re(delta)<=0, |Im(delta)|<=31/1728` or
-`|delta|<=2^-20`.  It includes the singular central wall
-`delta=-3/64` and repairs the exact failed untilted-strip point
-`delta=i*31/1728` by a tilted fibre-disk construction.  The three local
-cores acquire all `4+1+1=6` projection punctures with the same normal-tube
-basing and feed the reviewed retained/source-Euler consumer.
+The group-valued central-hub mechanism removes the smooth/cyclic-hub
+requirement and controls fibre-stem/source-tube connector changes by elements
+already in the acquired hub subgroup. The stronger successor
+`all-but-four.md` now excludes the explicit actual six-sheet family
 
-This removes an infinite penultimate/deepest six-sheet subclass from prompt 2
-but **does not close** `C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER`.
-The first universal residual remains arbitrary source-compatible core
-production for general `N=m'r`, in particular torsion/48's heavy
+```text
+P=s^4-s^6,   Q_delta=Q0+delta(s^3-2s)
+```
+
+for **every complex delta except exactly four values**
+
+```text
+5/64,
+31/1728,
+-25/1728 + i sqrt(2)/54,
+-25/1728 - i sqrt(2)/54.
+```
+
+The proof no longer uses a real/tilted strip: it transports the four-puncture
+hub along a complex base path avoiding finitely many collision values, then
+attaches the two isolated endpoint cores. The four surviving parameters are
+exactly where one of the selected local target points becomes multibranch,
+so the unibranch source consumer no longer applies literally.
+
+Exact author replay: the new checker passes 47/47 assertions under Python
+3.13.5 / SymPy 1.14.0; its GitHub contents are byte-identical to the replayed
+7255-byte checker (SHA-256
+`78b98b4b314418af9d42d7586fe22f74f0b8d8400d8cd2eb265fa5b79dc18748`).
+This does not certify topology or independent review.
+
+This is a substantial family closure, not a universal producer. The first
+universal residual remains source-compatible core production for general
+`N=m'r`, including torsion/48 heavy
 `delta_bad >= s-2-floor((s-1)/r)` cases and the `nu_1=0` tail residual
-outside already covered families.  Fresh independent review must reconstruct
-the hub topology, cap geometry, connector comparison and exact complex
-separation before any evidence promotion.
+outside already covered families. The four displayed multibranch points are
+also a concrete local residual for this family.
 
 ## API research handoff: frozen reviews and immersed-source extension
 
