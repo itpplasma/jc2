@@ -1,0 +1,13 @@
+LIB "normal.lib";
+ring r = 0, (x,y), dp;
+poly s0 = x*y+1;
+poly p0 = x*s0+1;
+poly u = p0^2*(s0^2+y) - 5*p0*s0/3 - s0/3;
+proc report(number c, string label) {
+  poly f = u - c;
+  string irr = string(size(factorize(f)[1])-1);
+  int gg = genus(f);
+  label+" c="+string(c)+" irred_factors="+irr+" genus="+string(gg);
+}
+report(2,"A"); report(-1,"B"); report(-16/9+1,"C"); report(1/1000000,"D");
+quit;

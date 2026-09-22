@@ -1,0 +1,13 @@
+ring r = 0, (x,y), dp;
+poly s0 = x*y+1;
+poly p0 = x*s0+1;
+poly u = p0^2*(s0^2+y) - 5*p0*s0/3 - s0/3;
+poly ux = diff(u,x);
+poly uy = diff(u,y);
+ideal I = ux, uy;
+ideal G = std(I);
+G;
+"dim ideal:";
+dim(G);
+"is unit ideal (1 means no common zero):";
+G[1];

@@ -1,0 +1,19 @@
+LIB "normal.lib";
+ring r = 0, (x,y), dp;
+poly s0 = x*y+1;
+poly p0 = x*s0+1;
+poly u = p0^2*(s0^2+y) - 5*p0*s0/3 - s0/3;
+
+proc report(number c, string label) {
+  poly f = u - c;
+  "=== "+label+" (c="+string(c)+") ===";
+  "factorize:";
+  factorize(f);
+  "genus (delta-invariant based, via normal.lib genus()):";
+  genus(f);
+}
+
+report(1, "generic c=1");
+report(0, "atypical c=0");
+report(-16/9, "atypical c=-16/9");
+quit;

@@ -1,0 +1,40 @@
+{
+  "polynomial": "u = p^2*(s^2+y) - (5/3)*p*s - s/3, s=xy+1, p=xs+1",
+  "degree": 10,
+  "leading_form_u10": "x^6*y^4",
+  "points_at_infinity": [
+    {"point": "[1:0:0]", "local_intersection_mult": 4},
+    {"point": "[0:1:0]", "local_intersection_mult": 6}
+  ],
+  "submersion_check": {
+    "method_A": "sympy resultant(u_x,u_y,y) then substitute x-roots into (u_x,u_y)",
+    "method_A_result": "resultant = 6*x^17; at x=0, u_y(0,y)=1 (never 0); no common zero",
+    "method_B_sympy": "groebner([u_x,u_y], order=lex) = [1]",
+    "method_C_singular": "std(ideal(u_x,u_y)) = ideal(1)",
+    "conclusion": "u has NO finite critical points on all of C^2 (genuine global submersion)"
+  },
+  "genus_via_singular_normal_lib": {
+    "c=1_generic": {"irreducible": true, "genus": 1},
+    "c=0": {"irreducible": true, "genus": 0, "note": "genus DROP, curve remains irreducible (differs from the (p,s)-birational-model prediction of reducibility at U=0; direct computation is authoritative for the true affine fibre)"},
+    "c=-16/9": {"irreducible": true, "genus": 0, "note": "genus DROP"},
+    "spot_checks_generic": {"c=2":1, "c=-1":1, "c=-7/9":1, "c=1e-6":1}
+  },
+  "discriminant_cross_check_from_reviewed_checkpoint": {
+    "source": "research/autonomous-20260922/briancon-volume-low/check.py, D=B^2+36*U*p^3*(p-1), B=8p^2-4p-1",
+    "disc_p(D)": "-559872 * U^2 * (9U+16)^2",
+    "roots": ["U=0 (double)", "U=-16/9 (double)"],
+    "agreement": "matches the two genus-drop values found by direct Singular genus() computation on u(x,y)-c"
+  },
+  "newton_puiseux_at_infinity": {
+    "point_1_0_0": {
+      "local_eq_leading_form": "(Y + t^2)^4  [Y=y/x-branch coordinate wait see README for exact chart def]",
+      "next_order_obstruction": "-c*t^10 (independent of the free correction parameter)",
+      "interpretation": "this local tangential direction is compatible only with c=0; localizes the c=0 drop mechanism at [1:0:0]",
+      "status": "EXACT-COMPUTATION-SCOPED, single ansatz, not a full branch count"
+    },
+    "point_0_1_0": {
+      "local_eq_leading_form": "(X^2 + t^3)^3",
+      "status": "cusp-type triple degeneracy; one-parameter unfolding did not isolate -16/9 within budget; OPEN"
+    }
+  }
+}
