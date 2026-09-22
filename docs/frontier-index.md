@@ -37,8 +37,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    ├─ Thm 4: resolved core simply connected, negative definite; Sigma QHS      IPWS
       │    ├─ Thm 5 p-rank prefilter; weaker than torsion note 19 tests T1-T3          IPWS  research/unblock-round-20260920/torsion/
       │    └─ next: full discriminant-form lattice test                               running  R/pi1-lattice/
+      │    review lattice: Thm6/6.1-3/Thm7/LemmaU IPWS-scope; EXACT-COMP-SCOPED 118 covers  R/pi1-lattice/review-opus/
       │    BASE PROGRAMME (read first): research/unblock-round-20260920/torsion/
       │    ├─ 10 Kaliman fibre connectivity; 11 Ramanujam equiv.; 17 T3 Seifert crit.; 44 Mueller; 48 open  author
+      │    review foundation-a: 25/26/28 IPWS-scope; Lemma S non-birat clause FALSE  torsion/review-foundation-a-opus/
+      │    review foundation-b: items4-6 IPWS-scope; item7 COND, 2/6 rows wrong stratum  torsion/review-foundation-b-opus/
+      │    review mueller-repair: note44 list WRONG (4 not 12 sporadics, spurious A_4)  torsion/review-mueller-sonnet/
       │    ├─ inputs: research/unblock-round-20260920/boundary-torsion/ (C3P IPWS, LF, NC, torus-link)
       │    ├─ worked residual: research/frontier-global-20260920/C/ (131 nodes, 6 OPEN tips, B4/E6/E8,
       │    │      special infinity, reducible nongraph unions)                        IPWS/AP
@@ -70,6 +74,7 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │      the Kaliman/genus-drop chain (S_F, rho intrinsic).
       │    FOUNDATION GAP: note 47 universal-group theorems and note 23 reduction are author-level;
       │      review order in research/unblock-round-20260920/torsion/PROPOSED-STATUS-20260921.md never run.
+      │    review unions: Lemma1 IPWS-scope, holds for every S_F; Z_i normaliz. wording fix  R/unions/review-opus/
       │    NOTE: the covering formulation is itself equivalent to JC2; progress = classifying
       │    admissible S_F families and deciding T1-T3 per family. Algebraic input candidate:
       │    rational cuspidal / polynomial curve theory (extraction running).
