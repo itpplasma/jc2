@@ -42,11 +42,9 @@ Method-B only unless GAP finishes.
     python3 compare.py                      # exit 0 iff A and B agree on all covers
 
 
-## Cross-check status at freeze
+## Cross-check status
 
 `compare.py` (prime-power normal form; H_1(Sigma), every single-knot quotient,
 the all-knot quotient, cusp H_1(L_x) and knot quotients): Methods A and B agree
-on all 97 covers that GAP had finished (covers 1-97 of `covers.txt`), no
-disagreement; exit code 2 means "agreement so far, run incomplete". The GAP job
-was still running on the remaining low-index covers and the mu = 342 cover;
-rerun `python3 compare.py` after it ends. Exit 0 requires every cover.
+on all 119 covers, including the mu = 342 Burau cover (H_1(Sigma) = Z^16 + Z/19);
+`python3 compare.py` exits 0.

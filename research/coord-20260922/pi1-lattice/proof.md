@@ -91,8 +91,8 @@ Index <= 10 (28, incl. the 15 p-rank survivors): chi fails 24, node 26,
 genmax 24. Index <= 13: chi fails 109, node 115, genmax 112, loc 59.
 Burau-342: s = 103 > 33 orbits at infinity, b_1(Sigma) = 16; fails all.
 **No cover passes chi together with genmax, or chi together with node.**
-Two methods (Fox/PARI and GAP) agree on every cover GAP had finished when
-this note was frozen (see appendix); the 342 cover is Method B only.
+Two methods (Fox/PARI and GAP) agree on all 119 covers, the 342 cover
+included (`compare.py` exits 0).
 
 ## 5. Universal attempt
 

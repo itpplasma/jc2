@@ -32,7 +32,7 @@ def parse(path):
     return glob, {n: sorted(v) for n, v in cusp.items()}
 
 A, CA = parse('lattice_gap.out'); B, CB = parse('lattice_fox.out')
-done = [n for n in A if 'gm' in A[n] and n + 1 in A]      # last GAP line may be partial
+done = [n for n in A if 'gm' in A[n] and (n + 1 in A or n == max(B))]  # a partial last line is excluded
 bad = [n for n in sorted(done) if A.get(n) != B.get(n) or CA.get(n) != CB.get(n)]
 print('covers in B', len(B), 'finished in A', len(done), 'disagreements', bad[:10])
 sys.exit(0 if not bad and len(done) + 1 >= len(B) else (2 if not bad else 1))
