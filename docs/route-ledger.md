@@ -6309,3 +6309,27 @@ Thus every surviving `B!=0` companion has `X_j!=0`, and
 applies without the zero-edge alternative. The formula alone is not an
 exclusion. The remaining branch needs an additional original-source
 constraint; source entrance and general cable recognition also remain open.
+
+## Special-infinity nine-sheet end-action equality control, 22 September 2026
+
+Fresh independent review passes a complete hostile control for the surviving
+all-nonzero companion branch. The explicit birational polynomial curve
+
+    p=t^12+t^7,
+    q=t^16+(4/3)t^11+(2/9)t^6-(4/81)t
+
+has end `C_(4,23)(T(3,4))`. One transitive nine-sheet action of the full
+cable/companion amalgam realizes the complete peripheral maps, one `e=2`
+missing orbit, seven retained sheets, all restored fillings and a literal
+source-sphere cap. The resulting marked knot is the unknot with `n=-3`, while
+`X=15` and `S_edge=3`; therefore
+
+    n+e=-1=2*tau(unknot)-1.
+
+This refutes the exact implication that end/action/peripheral/cap data alone
+force a strict transverse violation. It is not a Keller-source control:
+extension across finite target singularities, the complete finite
+normalization containing the polynomial plane, the source Euler/defect ledger
+and the global Keller coframe are absent. The remaining special-infinity task
+must use one of those original-source inputs rather than another end-only
+inequality.
