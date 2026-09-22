@@ -3965,3 +3965,19 @@ F_20260922_CANONICAL_SECANT_FINITE_MOMENT_CONTROL:
   provenance: gate-run
   result: PASS
   seconds: 0.69
+
+F_20260922_ALL_WORDS_SUBMERSION_SEED_EXCLUSION:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/submersion-all-words-max/check.py
+  - python3 research/autonomous-20260922/submersion-all-words-max/review-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/submersion-all-words-max/check.py: bcc6bad441ebeb4a8f1d426ecc3bd1b60a9fcc9d0203bec714b792ffc6114822
+    research/autonomous-20260922/submersion-all-words-max/proof.md: f636c615604863fe1103ec00b2690c11fbcb65a3d875b81f36154e68d49228bf
+    research/autonomous-20260922/submersion-all-words-max/review-astra/independent_oracle.py: 7bf213c6700b380d348e9aa2043d5dcab4a785bc15ab9fcd579f96898c7fd775
+    research/autonomous-20260922/submersion-all-words-max/review-astra/review.md: b2077e7c95c2e654b62ea167844be4747b902f34028066724e338a53a0d26c49
+  provenance: gate-run
+  result: PASS
+  seconds: 0.61

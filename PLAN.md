@@ -30,15 +30,17 @@ tasks in parallel, preserve completed work, and push checked batches regularly.
 | Task | Owner | Next decisive implication |
 |---|---|---|
 | Full canonical space with a rational slice | `full_canonical_joint_max` | After the Low stop, construct a same-plane control or obstruct the full saturated canonical lattice generating the source unit ideal |
-| Surface submersion under arbitrary automorphisms | `submersion_all_words_max` | After the Low stop, resolve arbitrary affine frames and all triangular words for the fixed seed U+U^2 V^2, or produce an exact retained-degree-at-least-two seed |
+| Surface submersion after the fixed-seed exclusion | controller / Max strategy | The entire automorphism orbit of U+U^2 V^2 now passes independent exclusion; choose a distinct mechanism for other seeds or genuine v-dependent outputs |
 | Exact CAS hints | Low workers assigned by the proof owners | Check a specified family, identity or complete source ideal; finite cutoffs do not prove the producer |
-| Big picture and new mechanisms | `big_picture_strategy_max` | Round 2 is complete; reassess after these substantive checkpoints or a concrete new mechanism |
+| Big picture and new mechanisms | `big_picture_strategy_max` | Round 3 is running after the all-word exclusion and new full-lattice checkpoints; recommend exact tests and retire exhausted families |
 | Lean intake and fresh review | controller assigns distinct Low authors/reviewers | Keep proved dependencies current; the latest concrete double-cover criterion is integrated and verified |
 | Reviewed-result integration | controller | Preserve exact source obligations, scoped reviews and compact replay evidence |
 
 The [second Max reassessment](research/autonomous-20260922/big-picture-strategy/round-2.md)
 supersedes round 1's active A1 priority. The two new Low attempts reached
-precise gaps and now have distinct Max continuations. The full-space test has
+precise gaps and received distinct Max continuations. The fixed-seed
+automorphism continuation now passes independent review; the full-lattice
+continuation has a quadratic-family theorem under fresh review. The full-space test has
 universal reach; the automorphism test is a counterexample-construction hedge
 on one surface. These are priorities for information, not proof probabilities.
 A1, asymmetric C, scalar secant moments, triad divisor counts and higher-genus
@@ -252,8 +254,12 @@ within this class. Higher x-degree and genuine v-dependence remain open;
 the next structural test is the full algebraic polar curve, not a larger
 bounded mate search. The [two-shear seed classification](research/autonomous-20260922/submersion-automorphism-seed-low/review-astra/review.md)
 now also passes for arbitrary shear degrees: every surviving submersion in
-that family has retained degree one. The active continuation addresses all
-polynomial automorphisms of a fixed seed, including affine-frame cancellation.
+that family has retained degree one. The [all-word theorem](research/autonomous-20260922/submersion-all-words-max/review-astra/review.md)
+now excludes the entire polynomial-automorphism orbit of the fixed seed
+U+U^2 V^2, including arbitrary affine frames and both coefficient resonances.
+The bounded-coordinate proof uses Jung generation for actual automorphisms.
+Further word-length search in this orbit is retired; other seeds and genuine
+v-dependent outputs require a distinct argument.
 
 ## C: exact residual source geometry
 

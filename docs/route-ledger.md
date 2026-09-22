@@ -7085,3 +7085,15 @@ classifies the entire normalized family at arbitrary shear degrees, including
 all leading cancellations. It supplies no retained-degree-at-least-two
 submersion seed. The next attempt removes the automorphism-word restriction;
 another coefficient cutoff is not the task.
+
+
+## Entire automorphism orbit of the surface seed — 22 September 2026
+
+The [all-word review](../research/autonomous-20260922/submersion-all-words-max/review-astra/review.md)
+excludes every regular constant-bracket mate for a surface submersion in the
+polynomial-automorphism orbit of U+U^2 V^2 on x^2*w=v*(v-1). A bounded-coordinate
+lemma covers every word and affine frame, including the cancellation
+resonances; every surviving submersion has retained degree one. Increasing
+word length in this orbit is retired. Other seeds and genuine v-dependent
+outputs remain open. This imports Jung generation only for actual plane
+automorphisms and supplies no normal form for arbitrary Keller pairs.

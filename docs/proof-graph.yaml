@@ -1348,6 +1348,21 @@ nodes:
   - research/autonomous-20260922/submersion-automorphism-seed-low/checkpoint.md
   - research/autonomous-20260922/submersion-automorphism-seed-low/review-astra/review.md
 
+- id: F_20260922_ALL_WORDS_SUBMERSION_SEED_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/submersion-all-words-max/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - F_20260922_DANIELEWSKI_RETAINED_LINE_EXCLUSION
+  statement: For every polynomial automorphism (U,V) of C[x,w], every surface submersion F=U+U^2*V^2 on x^2*w=v*(v-1) has retained restriction F(0,w) of degree one.
+  result: A bounded-coordinate lemma from Jung generation handles all automorphism words, affine frames and coefficient cancellations. The four endpoint orientations include both exceptional resonances. The retained-line consumer excludes every regular constant-bracket mate for this entire fixed-seed orbit.
+  boundary: Other seeds, arbitrary plane submersions and genuine v-dependent surface outputs remain open. Jung generation is imported for actual automorphisms only; no Keller normal form or universal source exclusion is claimed. Novelty is unresolved.
+  files:
+  - research/autonomous-20260922/submersion-all-words-max/proof.md
+  - research/autonomous-20260922/submersion-all-words-max/check.py
+  - research/autonomous-20260922/submersion-all-words-max/review-astra/review.md
+  - research/autonomous-20260922/submersion-all-words-max/review-astra/independent_oracle.py
+
 - id: C_20260922_DIRECTIONAL_SOURCE_PRODUCER
   status: OPEN
   review: pending
