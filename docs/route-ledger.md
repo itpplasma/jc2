@@ -6563,3 +6563,32 @@ independence must be retained. The theorem is conditional on a literal
 constant-leading chart. Nonconstant-leading gcd-two charts, all larger
 nondividing composite-gcd pairs, source admission and actual degree coverage
 remain open.
+
+## The `mu=6`, `((2,1),(1,1))` nongraph profile, 22 September 2026
+
+Fresh independent review confirms that this smallest H_C profile survives
+the reviewed finite passport conditions. The P3 transitivity shadow is the
+only finite killer, but it is not a source theorem; indeed, in the actual
+C/300 normal-tube frame both two-node local groups stabilize a proper
+source-labelled set. Thus the existing two-node local-core consumer cannot
+close the profile, regardless of cycle leak. More enumeration of the same
+passport is retired.
+
+The useful positive output is a source-relevant line constraint. Combining
+the reviewed two-writings dictionary, atypical-fibre pole constancy and
+Riemann--Hurwitz gives
+
+    N_1 >= 6+g
+
+in every linear direction, and `N_1>=7+g` when a pencil contains a bitangent
+or order-four contact. The review explicitly supplies the tangent-node word
+`m_1^i m_2^j` and the no-graph/CHAU07 input needed for `N_1>=2`. A degree-
+semigroup argument reduces multiplier-one survivors to hyperelliptic-nodal
+coordinate rings. An exact marked `(6,9)+(2,3)` pair is excluded by its
+bitangent lines.
+
+The profile itself is not excluded and the marked pair is not a Keller
+realization. The live residual begins with a `(6,12)+(2,4)` hyperelliptic-
+nodal pair, or requires a larger actual core/source relation. The general
+`rho` tangent formula, overlap/leakage closer and recalled Abhyankar--Moh
+classification remain author/conditional.

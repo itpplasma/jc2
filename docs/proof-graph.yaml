@@ -921,6 +921,42 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/CHART-gcd2/candidate46.sage
   - research/unblock-round-20260920/torsion/workers-20260921/CHART-gcd2/review-luna-20260922/review.md
 
+- id: C_20260922_MU6_NONGRAPH_PROFILE_REDUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/workers-20260921/RED-mu6-profile/review-luna-20260922/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260921_CYCLE_SIGNED_INCIDENCE_OBSTRUCTION
+  - C_20260921_NODAL_CYCLE_INTEGRAL_BASIS
+  - C_20260921_CYCLE_OVERLAP_CREDIT
+  statement: >-
+    Decide the smallest remaining mu=6, two-component nongraph passport and
+    derive source-relevant line and degree restrictions on every actual
+    survivor.
+  result: >-
+    The profile survives the reviewed finite passport conditions; the only
+    passport killer is the unproved P3 shadow. In the actual C/300 tube frame,
+    both selected node groups stabilize a proper source-labelled set, so the
+    two-node local-core consumer is structurally intransitive. Independent
+    review proves the profile-specific tangent-line bounds N_1>=6+g in every
+    direction and N_1>=7+g for a bitangent or order-four contact, together
+    with the degree-semigroup/hyperelliptic-nodal reduction. The exact marked
+    (6,9)+(2,3) target pair is excluded by its bitangent lines.
+  boundary: >-
+    No passport or marked target pair is a Keller source realization, and the
+    profile is not excluded. The general rho tangent formula, overlap/leakage
+    closer and recalled Abhyankar--Moh residual classification remain
+    author/conditional. The live residual begins with a (6,12)+(2,4)
+    hyperelliptic-nodal pair or requires a larger actual core/source relation.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/RED-mu6-profile/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/RED-mu6-profile/passport_search.py
+  - research/unblock-round-20260920/torsion/workers-20260921/RED-mu6-profile/line_passport.py
+  - research/unblock-round-20260920/torsion/workers-20260921/RED-mu6-profile/geometric_test.py
+  - research/unblock-round-20260920/torsion/workers-20260921/RED-mu6-profile/review-luna-20260922/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/RED-mu6-profile/review-luna-20260922/independent_oracle.py
+  - research/unblock-round-20260920/torsion/workers-20260921/RED-mu6-profile/review-luna-20260922/oracle-receipt.txt
+
 - id: A_20260921_LINEAR_COLLAR_BRACKET_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/numerics-20260921/routea-coframe/review-independent-991ceef1/review.md

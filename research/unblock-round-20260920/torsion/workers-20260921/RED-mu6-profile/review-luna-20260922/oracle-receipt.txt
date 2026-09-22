@@ -1,0 +1,19 @@
+# Independent Luna oracle receipt — RED-mu6-profile
+
+Base review commit: 4a5c20c77398dad580c9b52d5eb795b0bd6d5503
+Runtime: Python 3.14.6; SymPy (available environment)
+Command:
+
+    python3 -B independent_oracle.py
+
+Oracle SHA-256:
+    f0284629aed25fdc8fda3ed2d0f971d0dbd8c096c5fe2e2ef49cab8cbb0b78a3
+
+Result: 46 PASS lines, 0 failures.  The oracle is standalone and does not
+import packet code.  It checks profile ledger/capacity, the common-sheet
+stabilizer obstruction, short S6 transposition cycle bounds, the RH and
+tangent/bitangent inequalities, 2-membership in coprime semigroups, and the
+marked example's exact identities, immersion, and bitangent contacts.
+
+The oracle is arithmetic/control evidence only; it does not certify the
+actual Keller source adapters, line connectors, or Theorem-E compactification.
