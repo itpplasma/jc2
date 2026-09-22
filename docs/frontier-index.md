@@ -74,6 +74,9 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    gcd>=16 window feasible   R/w16-boundary-coupling/review-opus/review.md
       ├─ 3 A1 fixed degree: NO all-order lower bound (exact control)  IPWS  R/a1-fixed-degree/ -> terminal
       ├─ 4 degree realizability (G): mu+n+sum alpha_i zeta_i <= D; upper bounds only   IPWS  R/degree-realizability/
+      ├─ 6 iteration: exact dictionary for missing data of F^n (S_{F^n}=union F^k(S_F)); growth collapses to
+      │    mu<=lambda (already in research/keller-iteration-discrepancy-20260909.md); pseudo-planes satisfy it
+      │    -> needs pi_1=1 or Lin-Zaidenberg input                                      AP  R/iterates/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
