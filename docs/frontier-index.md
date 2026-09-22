@@ -61,6 +61,9 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    ├─ 47: universal-group theorems; most nonproper components have pi_1=Z (abelian, excluded)
       │    └─ residual: graph duals (B_(r+1)), non-ordinary members, m'>1, REDUCIBLE UNIONS,
       │           T123 gluing (10+12k family, M=mu/2)                                  OPEN
+      │    unions (R/unions/, AP): Thm E end constellation + ledger; EXPLICIT END SURVIVORS
+      │      (3,4) h=2 mu=10 and (2,3) h=3 mu=12 pass every test at infinity; next: realize as actual
+      │      unions and test finite-distance conditions (node rule, T2 count, criterion 6.3, T1)
       │    NOTE: the covering formulation is itself equivalent to JC2; progress = classifying
       │    admissible S_F families and deciding T1-T3 per family. Algebraic input candidate:
       │    rational cuspidal / polynomial curve theory (extraction running).
