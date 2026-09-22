@@ -83,7 +83,8 @@ The [rational-deformation theorem](research/autonomous-20260922/rational-deforma
 now has an [independent scoped pass](research/autonomous-20260922/rational-deformation/review-luna/review.md).
 It classifies every rational target modification whose pullback is polynomial
 as a pair in the explicit smooth surface ring below. Any bracket-one pair
-there gives a plane Keller map of degree `3*delta`, with `delta>=3`.
+there gives a plane Keller map of degree `3*delta`, now with `delta>=4`
+by the independently reviewed two-chart refinement.
 They must change the missing global implication, not repeat fixed-coordinate
 pole cancellation. The [reviewed principal-part classification](research/r30-general-polar-rules/frontier-cross-domain-20260919/04-cyclic-bridge-and-component-principal-parts.md)
 already characterizes cancellation modulo a rational function of `P`.
@@ -109,10 +110,14 @@ for every `ell>=1` over `C`, an étale plane map to
 `{P^(ell+1)W=V(V-a)}` omits exactly one point and has non-Galois degree
 `2*ell+1`. This answers BGV v1 Remark 25.5 at those exponents and field.
 It is not an adapter from every Keller source or a map back to the plane.
-`retained_pole_frontier` now attacks the resulting full bracket-one problem
-on `B=C[P,v,W]/(P^2W-v(v+4/27))`, using the reviewed intersection
-theorem. The target is arbitrary mixed `F,G in B`, not another fixed-`P`
-repair or a larger finite search.
+The full bracket-one attempt has produced a reviewed
+[affine-extension control](research/autonomous-20260922/danielewski-bracket/proof.md),
+with an [independent pass](research/autonomous-20260922/danielewski-bracket/review-luna/review.md).
+Even two retained plane charts, disjoint added boundary, an affine-line
+fibration and an exact effective canonical form coexist. Finiteness over
+the plane and the actual coordinate pair remain essential unproduced inputs.
+The completion deduction retains its conditional BD hypothesis. No author
+currently owns the arbitrary bracket-one endpoint.
 Target moments are not automatically the periods of every generic fibre.
 No numerical success forecast is proof evidence.
 
@@ -128,7 +133,25 @@ their own questions; they are not prerequisites to A1's literal consumer.
 ## Other routes and integration
 
 Lane C, global geometry, exact counterexample mechanisms, and new routes are
-available without an A1 prerequisite. The two-stage special-infinity
+available without an A1 prerequisite. The local one-node target descent
+is frozen for `mu6_nodal_descent_review` and awaits publication after review.
+The author argument covers every one-node C1 embedding, including the
+`(6,12)+(2,4)` candidate, by actual
+target automorphisms and the reviewed source line-count. A degree-two ring
+element alone would not suffice. A frozen strict-bound extension tests
+the two-node class in the same review. Both remain author-level until
+independent reconstruction; the full degree-six profile stays open.
+The distinct local elliptic-section bound is also frozen, for
+`mu6_elliptic_review`, and awaits publication after review. It derives
+`deg p<=6` from the two-intersection equation, including exceptional constants, while allowing
+the four-node `(6,9)+(2,3)` target control. Its source application would
+exclude every one-node C2 case, conditionally on the first descent theorem
+and independent acceptance. `mu6_nodal_descent` now tests the higher-genus
+extension only for C2 already in actual target coordinates
+`Y^2=X*h(X)^2`, with squarefree `h` and `h(0)!=0`. It must use the Jacobian
+of the generic curve, not a fictitious group law on that curve. No ambient
+adapter from an arbitrary multi-node embedding is assumed.
+The two-stage special-infinity
 source-to-margin attempt has finished its author-level checkpoint: an
 intersection comparison, not the needed sign theorem. No author currently
 owns its continuation. Under the [reviewed source contract](research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/nori-source-continuation/proof.md),

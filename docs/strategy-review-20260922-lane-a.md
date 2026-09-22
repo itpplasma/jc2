@@ -121,8 +121,9 @@ normalizer's ring. The deformation attack has instead reached a
 The exact polynomial intersection is
 `B=C[P,v,W]/(P^2W-v(v+4/27))`. All rational target repairs of this model are
 precisely bracket-one pairs in `B`; a solution would produce a plane Keller
-map of degree at least nine. This changes the construction target without
-reducing arbitrary Keller sources to this one surface.
+map of degree at least twelve after the reviewed two-chart refinement. This
+changes the construction target without reducing arbitrary Keller sources
+to this one surface.
 
 The complementary marked route is constrained by the
 [reviewed scope gate](../research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md)
@@ -174,14 +175,26 @@ complements for every `ell>=1`; the reverse étale map remains the JC2-facing
 question. The singular-cover adapter has passed with scoped repairs,
 so A2 is no longer a separate entrance obligation. The new conditional AR46
 Lean bridge has passed statement-fidelity review with its producers explicit.
-The geometric alternative is the
-two-stage special-infinity
-source-to-margin adapter. Its reviewed Nori consumer excludes positive
-`B_infty-E_fin`; the remaining theorem must use global source/coframe data
-absent from the exact negative-margin target/local/scalar control. It need
-not prove positivity if a different global contradiction closes that class.
-Its latest author-level comparison identifies the Nori margin with a corrected
-boundary self-intersection; the needed sign remains unproved.
+Current geometric proof time is on Lane C's degree-six nongraph survivor.
+The low-node ambient descent is frozen for independent review: it constructs
+actual target automorphisms, rather than lifting a curve-ring element by
+assertion. The next distinct test uses the two mutual intersections, after
+normalizing a one-node second component, to obtain a polynomial-section
+equation on an elliptic surface. A uniform degree bound must be proved, not
+inferred from a finite search or finiteness of integral points. These are
+author-level attempts until review, not exclusions of the whole profile.
+
+The older two-stage special-infinity adapter remains unowned. Its reviewed
+Nori consumer excludes positive `B_infty-E_fin`; the author-level comparison
+only identifies this margin with a corrected boundary self-intersection.
+The required sign is still absent, and the exact negative-margin control
+rules out using target resolution and scalar counts alone.
+
+Lane F's two-chart completion attempt has passed independent review as a
+control. Fibration, disjoint boundary and an exact effective canonical
+form coexist on its explicit affine extension. A continuation must retain
+the actual finite plane map and its coordinate pair; that control supplies
+neither. Keep the conditional boundary lemma conditional on its stated input.
 
 Freedom to choose a route does not make its missing hypothesis available:
 each assignment still needs an exact consumer and a test against the closest
