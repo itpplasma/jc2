@@ -6289,3 +6289,23 @@ recognition. The live Bridge-B branch is `B!=0`: compute `A_*n-N_*` from the
 same companion edge maps or the retained-core linking sum, retaining the
 zero-`X_j` alternative. Deeper cables and the higher-residue, several-prime
 and singular-normalizer cases remain open.
+
+## Special-infinity nonzero-B zero-edge exclusion, 22 September 2026
+
+Fresh independent review removes the exceptional zero-denominator branch of
+the companion framing formula. Under the same literal marked-cap and supplied
+two-pair cable contract, `B!=0` and `X_j=0` force `|A_*|=1`. A zero edge cannot
+be a solid companion; the actual source `S3` then reduces the decomposition to
+one two-cone companion and a common product collar. Keeping the retained
+solid companions in that collar yields a signed system that contradicts both
+possible torus-knot chiralities. The argument is all-degree and uses no
+transverse/Floer inequality.
+
+Thus every surviving `B!=0` companion has `X_j!=0`, and
+
+    n=e*S_edge/(B*S_edge-me),
+    S_edge=sum_j D_j*delta_j/X_j
+
+applies without the zero-edge alternative. The formula alone is not an
+exclusion. The remaining branch needs an additional original-source
+constraint; source entrance and general cable recognition also remain open.
