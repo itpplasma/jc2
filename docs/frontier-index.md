@@ -26,13 +26,14 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
    │   2delta=r-d+e(m-1), mu_x=(e-1)(m-1)-(d-m); local site exclusion <=> JC2
    ├─ No counting squeeze in any target coordinate                IPWS  C_20260922_NO_COUNTING_SQUEEZE          R/coordinate-squeeze/proof.md
    │   every count = chi(X)=1+s + RH(F^-1(L)->L) + RH(w∘nu_i)
-   ├─ mu=2,3 recovered from (B) + Abhyankar-Moh                   QC    A_20260922_OREVKOV_BUDGET_CALIBRATION    R/orevkov-chau-calibration/audit.md
+   ├─ mu=3 from (B) + Chau Cor.3 or Lin-Zaidenberg (the Abhyankar-Moh route has a gap: pi(Z) may be a cusp)
+   │                                                               IPWS  R/pi1-covering/review-opus/review.md
    └─ FRONTIER: exclude genus drop                                 OPEN  C_20260922_KALIMAN_GENUS_DROP_EXCLUSION
       ├─ 1 pi_1 covering: rho: pi_1(C^2\S_F)->S_mu, Keller meridian cycle types,
       │    simply connected filling                                 OPEN  C_20260922_PI1_COVERING_OBSTRUCTION     R/pi1-covering/
-      │    ├─ no simply connected filling for conical branch curves (all degrees)   AP+ECS (Opus review running)
-      │    ├─ mu=3 in normalizer language from (B)+Chau Cor.3                         AP
-      │    ├─ Thm 5 p-rank: rank_p H_1(Sigma) <= s + local links; kills 13/28 B_4    AP
+      │    ├─ Thm 0: no rationally acyclic filling for conical branch curves, all rho   IPWS (Keller consequence known: Chau)
+      │    ├─ Thm 4: resolved core simply connected, negative definite; Sigma QHS      IPWS
+      │    ├─ Thm 5 p-rank prefilter; weaker than torsion note 19 tests T1-T3          IPWS  research/unblock-round-20260920/torsion/
       │    └─ next: full discriminant-form lattice test                               running  R/pi1-lattice/
       ├─ 2 same-source dictionary W16 <-> Z_i covering <-> drop sites (central)
       │                                                            OPEN  C_20260922_SAME_SOURCE_DICTIONARY       R/w16-boundary-coupling/
