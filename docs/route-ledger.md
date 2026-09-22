@@ -6835,3 +6835,28 @@ coordinate of restriction degree below six. It retires that geometric
 adapter only, not a source-specific one or the whole profile. The independent
 positive, repeated-root and mutation oracle passes in under one second.
 See `C_20260922_MU6_HYPERELLIPTIC_SECTION_BOUND`.
+
+## Joint quadratic reflection, 22 September 2026
+
+Fresh independent Astra review passes the finite flat degree-two theorem
+for two one-place plane curves of finite intersection two. Its reflection
+is an actual target automorphism with literal invariant ring, not a source
+symmetry. In the reviewed degree-six profile, lawful target descent forces
+C1 degrees `(2m,km)` with odd `m>=5`, odd `k>=3`, and at least seven nodes.
+The joint almost-square embedding problem remains open. The earlier review's
+contact objection is overturned by the primary strong-triangle inequality;
+the frozen author proof is unchanged and both reports are retained. The
+independent exact oracle passes 33 checks, including the one-place mutation.
+See `C_20260922_MU6_JOINT_QUADRATIC_REFLECTION`. Neither the complete profile
+nor unrestricted JC2 is excluded.
+
+## Reflected source non-lift, 22 September 2026
+
+The actual degree-six profile and common reflection now imply that no lift
+exists to the finite normalizer or source field, without assuming preservation
+of the original plane. The independently reviewed completion fills all ends;
+the fixed-axis preimage is irreducible, and the marked unramified prime forces
+the contradiction. Paired monodromy is exactly `S6 x_sign S6`, giving the
+irreducible degree-36 reflected fibre product. This sharpens the conditional
+symmetry consumer; it does not produce kernel invariance or exclude the
+profile. Twelve exact controls pass. See `C_20260922_MU6_REFLECTION_NONLIFT`.

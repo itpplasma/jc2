@@ -1527,6 +1527,79 @@ nodes:
   - research/autonomous-20260922/mu6-hyperelliptic-sections/review-luna/independent_oracle.py
   - research/autonomous-20260922/mu6-hyperelliptic-sections/review-luna/oracle-receipt.txt
 
+- id: C_20260922_MU6_JOINT_QUADRATIC_REFLECTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/mu6-joint-quadratic/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_MU6_NONGRAPH_PROFILE_REDUCTION
+  statement: >-
+    Two reduced irreducible plane curves with one place at infinity each
+    and finite intersection two define a finite flat quadratic map. Apply
+    its actual ambient reflection to the reviewed immersed degree-six profile.
+  result: >-
+    There are genuine target coordinates x,y with literal
+    C[f,g]=C[x,y^2]. The nodal A1 hypotheses give simultaneous parity,
+    quotient-line embeddings C[P_i(s),s H_i(s)^2]=C[s], and coprime
+    almost-square branch-line coordinates generating C[z]. Lawful target
+    shears and the reviewed source line-count force C1 degrees (2m,km),
+    with odd m>=5 and odd k>=3, hence at least seven intrinsic nodes.
+    The fresh audit reconstructs the original strong-triangle argument
+    and overturns the earlier contact objection; no author repair is needed.
+    Base 8f64b9b5b39a5c8edc00d0f447338cb81281fada; author patch SHA-256
+    ef10d286b31d46ca46fec8987bb373d285bedede60c8c502c50ac9783c730179.
+    Fresh review SHA-256
+    b2712796ae3b3dc56eee68e2316915a395e26cac581f9cc8662032b8f94acb15;
+    exact oracle SHA-256
+    2a2c39b593399b6f82b79476f24ec533ceb3a72046da7062a3713ca764529fe1.
+  boundary: >-
+    No lift of the target reflection to the original source or its field
+    is supplied. Quotient coordinate changes need not preserve the marked
+    components or lift to the target plane. The joint almost-square adapter,
+    complete degree-six profile and unrestricted JC2 remain OPEN. The earlier
+    review is preserved as audit history, not the controlling verdict.
+  files:
+  - research/autonomous-20260922/mu6-joint-quadratic/proof.md
+  - research/autonomous-20260922/mu6-joint-quadratic/review-astra/review.md
+  - research/autonomous-20260922/mu6-joint-quadratic/review-luna/review.md
+  - research/autonomous-20260922/mu6-joint-quadratic/review-luna/independent_oracle.py
+  - research/autonomous-20260922/mu6-joint-quadratic/review-luna/oracle-receipt.txt
+
+- id: C_20260922_MU6_REFLECTION_NONLIFT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/mu6-reflection-source/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_MU6_NONGRAPH_PROFILE_REDUCTION
+  - C_20260922_MU6_JOINT_QUADRATIC_REFLECTION
+  statement: >-
+    In the reviewed marked immersed degree-six profile, the common target
+    reflection does not lift to the finite normalizer or original source field.
+  result: >-
+    The finite branch projection permits filling every infinity end over
+    a small disc, proving the fixed-axis preimage smooth and irreducible.
+    A putative lift exchanges ramified node points and preserves the marked
+    unramified prime, whose fixed point gives a contradiction. No preservation
+    of the original plane or all missing primes is assumed. The full paired
+    monodromy is S6 x_sign S6; the reflected fibre product is integral of
+    degree 36, with irreducible normalization. Finite flatness excludes
+    vertical components, as detailed in the review.
+    Base 4bf6992e6c5577dfd34301ce336bffeda775a045; author patch SHA-256
+    c323730b644098f2feb2cfaec302912b5996cacd321cddb16dc5f42e92120497.
+    Review SHA-256
+    6dd7459210cb8b860fbf83080eb213446a6b001100dfdd22061455b5c0ff2863;
+    independent oracle SHA-256
+    7f4862a97f2af4e40203cab19e4b21715e1785088a6416441587d596bcddb9c9.
+  boundary: >-
+    Full monodromy-kernel invariance has no producer. The seven-node bound
+    is not needed here; the exact marked local node fibre is essential.
+    Neither the complete degree-six profile nor unrestricted JC2 is excluded.
+    A target symmetry alone never supplies the forbidden lift.
+  files:
+  - research/autonomous-20260922/mu6-reflection-source/proof.md
+  - research/autonomous-20260922/mu6-reflection-source/review-astra/review.md
+  - research/autonomous-20260922/mu6-reflection-source/review-astra/independent_oracle.py
+
 - id: A_20260921_LINEAR_COLLAR_BRACKET_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/numerics-20260921/routea-coframe/review-independent-991ceef1/review.md
@@ -14000,6 +14073,10 @@ nodes:
   - UNBLOCK_20260920_RETAINED_PERIPHERAL_ORBIT_C3
   - UNBLOCK_20260920_MONODROMY_BOUNDARY_HOMOLOGY_BRIDGE
   - UNBLOCK_20260920_COVER_RANK_INTERSECTION_IDENTITY
+  - C_20260922_MU6_LOW_NODE_AMBIENT_DESCENT
+  - C_20260922_MU6_HYPERELLIPTIC_SECTION_BOUND
+  - C_20260922_MU6_JOINT_QUADRATIC_REFLECTION
+  - C_20260922_MU6_REFLECTION_NONLIFT
   statement: >-
     For every admissible Jelonek--Chau complete nonproper divisor with its full
     marked/source data, exclude every transitive degree-mu>1 cover satisfying
@@ -14015,7 +14092,12 @@ nodes:
     ordinary birational nonprimitive divisors at the stated generic-infinity
     scope (C/145--146). The generating-core source-Euler theorem C/149--151
     is the reusable union consumer and does not require a marked product or
-    mixed-kernel triviality.
+    mixed-kernel triviality. The degree-six nongraph slice now has reviewed
+    low-node exclusions, the actual-standard-coordinate section consumer,
+    and a common ambient reflection forcing at least seven C1 nodes.
+    The reflection cannot lift to the finite normalizer or source field;
+    the full paired monodromy is S6 x_sign S6. Kernel invariance remains open.
+    These added edges record scoped coverage, not universal closure.
   boundary: >-
     The root remains OPEN. The live C geometry is concentrated in
     higher/multiple or otherwise nonstandard nonordinary intrinsic

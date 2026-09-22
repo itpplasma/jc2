@@ -6,13 +6,45 @@ allocation rationale is [the current strategy](docs/strategy-review-20260922-lan
 The user's updated goal opens every lane and new mechanisms to autonomous
 selection. Earlier Lane-A-only allocation is superseded; evidence is unchanged.
 
+## Backward goal and active parallel work
+
+The terminal algebraic target is `C[P,Q]=C[x,y]`: recover both original
+coordinates as polynomials in the outputs, then verify all four inverse
+identities. Local/formal inversion is already supplied by the Jacobian;
+global injectivity and polynomial recovery are the missing information.
+Universal progress and actual counterexample construction take precedence
+over closing a special degree-six sector for its own sake.
+
+| Attack | Owner | First useful checkpoint |
+|---|---|---|
+| A1, exact chart algebra | Checkpoint complete; new mechanism unowned | Critical-value norm also holds without a mate; literal integrality and lawful descent remain open |
+| F/D0, polynomial counterexample | Slice proof under independent review; bracket endpoint unowned | All hyperplane slices of the 3D example tested; arbitrary bracket-one pairs still need new joint information |
+| Source collisions, backward inverse | `backward_collision_inverse_max`; fresh control audit | Abstract collision geometry has an author countercontrol; now test the actual polynomial primitive/coboundary condition |
+| Iteration | Checkpoint complete; universal closure unowned | Author derivation bounds descendant quotient orders; smooth residue-one transverse ramification still survives |
+| Full two-map geometry | `universal_two_map_geometry_max` | Use the joint principal divisors of x,y,P,Q on the actual resolved source and target |
+| C, joint polynomial embeddings | `c_joint_embedding_max` | Liftable marked-axis descent or an exact joint embedded-line countercontrol |
+
+Use only Astra: Low for implementation, Max for ideas, frontier proofs and
+decisive independent audits. The latest model instruction supersedes the
+older Luna-only review allocation; authors still cannot review themselves.
+Expand on distinct useful mechanisms, then contract after real checkpoints.
+
+Every universal proof must identify its two-dimensional step and survive
+comparison with the genuine [C3 Keller counterexample](docs/control-normalization.md).
+Its constant Jacobian, collisions and smooth finite free normalization are
+exact controls, not a plane counterexample. Polynomiality and a globally
+regular Keller coframe alone do not imply inversion in all dimensions.
+
 ## A1. Universal integrality on the actual source chart
 
-Owner: controller for selection and integration; no current algebraic author.
+The latest author checkpoint is complete; controller integrates.
 The mixed-root/eliminant checkpoint still leaves the nonconstant retained-line
 leading coefficient. The coefficient-flow checkpoint recovered existing
 scalar-tail results. Neither produced a new integrality invariant; do not
-restart either calculation without a distinct mechanism.
+restart either calculation without a distinct mechanism. The critical-value
+norm is already a Laurent monomial for a nonsingular monic first coordinate,
+including the hostile non-Keller control. It does not use the polynomial mate
+and supplies no new literal-ring integrality implication.
 
 ```text
 hypothetical noninvertible polynomial Keller pair
@@ -116,8 +148,12 @@ with an [independent pass](research/autonomous-20260922/danielewski-bracket/revi
 Even two retained plane charts, disjoint added boundary, an affine-line
 fibration and an exact effective canonical form coexist. Finiteness over
 the plane and the actual coordinate pair remain essential unproduced inputs.
-The completion deduction retains its conditional BD hypothesis. No author
-currently owns the arbitrary bracket-one endpoint.
+The completion deduction retains its conditional BD hypothesis.
+The arbitrary bracket-one attempt reached its checkpoint without a new
+joint constraint. Its 3D hyperplane-slice obstruction
+is under fresh independent Astra review; it does not exclude arbitrary pairs
+on this surface. A further endpoint attack needs information beyond the
+existing fixed-coordinate, monic and volume-form controls.
 Target moments are not automatically the periods of every generic fibre.
 No numerical success forecast is proof evidence.
 
@@ -130,7 +166,7 @@ smooth. Its prerequisite repairs reuse reviewed lemmas; the quotient bound
 Singularity classification and other routes may retain
 their own questions; they are not prerequisites to A1's literal consumer.
 
-## Other routes and integration
+## C. Degree-six source geometry
 
 Lane C, global geometry, exact counterexample mechanisms, and new routes are
 available without an A1 prerequisite. The
@@ -150,13 +186,33 @@ of `X*h(X)^2-b`. Its source consumer excludes C2 in actual target coordinates
 `Y^2=X*h(X)^2`. Use divisor generation only for the polynomial points needed.
 The [reviewed ambient countercontrol](research/autonomous-20260922/mu6-ambient-adapter/control.md)
 shows that the abstract ring and two intersections alone do not give a target
-coordinate; it is not a full source control. The distinct joint
-quadratic-map theorem is frozen for `mu6_joint_quadratic_review`: it would
-give a common ambient reflection and lawful descent to C1 degrees `(2m,km)`,
-with odd `m>=5`, odd `k>=3`, hence at least seven nodes. These claims remain
-author-level. `mu6_nodal_descent` now tests the resulting joint embedded-line
-pair of coprime almost-squares. Quotient shears do not automatically lift or
-preserve the marked components; no symmetry of the original source is assumed.
+coordinate; it is not a full source control. The [joint quadratic theorem](research/autonomous-20260922/mu6-joint-quadratic/proof.md)
+now has a [fresh independent Astra pass](research/autonomous-20260922/mu6-joint-quadratic/review-astra/review.md).
+It gives a common ambient reflection and lawful descent to C1 degrees
+`(2m,km)`, with odd `m>=5`, odd `k>=3`, hence at least seven nodes.
+The earlier review's contact objection is explicitly overturned at the
+primary theorem; the frozen author proof requires no repair.
+The joint almost-square Pell attempt reached its checkpoint:
+the proposed pair factors through a cubic and fails the line-embedding
+condition. No universal marked-axis descent or source-compatible control
+was obtained; another coefficient search needs a different mechanism.
+`c_joint_embedding_max` now owns the universal marked-axis algebraic question.
+The [normalizer non-lift theorem](research/autonomous-20260922/mu6-reflection-source/proof.md)
+has a [fresh independent scoped pass](research/autonomous-20260922/mu6-reflection-source/review-astra/review.md).
+It excludes a lift even without assuming preservation of the original plane:
+the fixed-axis preimage is irreducible and the marked unramified prime forces
+an impossible fixed point. Full paired monodromy is the equal-sign subgroup
+of `S6 x S6`, and the reflected fibre product is irreducible of degree 36.
+Full monodromy-kernel invariance still has no producer; the whole profile
+is not excluded. Quotient shears do not automatically
+lift or preserve the marked components.
+
+For this task start with the selected C slice, not the whole A frontier:
+
+```sh
+python3 scripts/proof_context.py --node C_20260922_MU6_JOINT_QUADRATIC_REFLECTION --tree 1
+```
+
 The two-stage special-infinity
 source-to-margin attempt has finished its author-level checkpoint: an
 intersection comparison, not the needed sign theorem. No author currently
@@ -167,11 +223,14 @@ are already excluded; the exact cusp-plus-two-nodes control defeats any
 argument using only target resolution, local germs, and scalar counts.
 The controller may pivot without routine approval. Historical gaps stay open.
 
+## Integration and formalization
+
 In `../jc2-formal`, the AR46 auxiliary-square integrality bridge now has an
 independent scoped pass on the existing literal chart carrier. Its explicit
 integral auxiliary and nonconstant-polynomial hypotheses remain unproduced.
-`formal_hyperelliptic_rigidity` now formalizes the section theorem's generic
-polynomial coefficient-rigidity step, not its geometric or Jacobian premises.
+The section theorem's generic polynomial coefficient-rigidity step now has
+an independent Astra formal pass and a passing full gate (1,183 allowed-axiom
+reports). It supplies no geometric or Jacobian premises.
 Preserve that
 repo's trust-zero policy, independent review, and explicit open producers;
 a clean conditional Lean build is not an unrestricted proof or submission.

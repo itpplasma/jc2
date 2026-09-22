@@ -1,13 +1,44 @@
-# JC2 strategy: exact equations and global polynomiality
+# JC2 strategy: recover the original polynomial coordinates
 
-22 September 2026. Source base: `f6a32fc40fafbd32a2098e8617a653afc511c728`.
+22 September 2026. Integration base: `4bf6992e6c5577dfd34301ce336bffeda775a045`;
+individual results retain their exact review pins.
 This is the current allocation rationale; [PLAN](../PLAN.md) alone assigns
 work. The user's subsequent autonomous goal opens every lane and new
 mechanisms, superseding the Lane-A-only allocation. Historical evidence and
 the immutable target are unchanged. Unrestricted JC2 and universal A1 remain
 open.
 
-## The prospective proof
+## Work backward from the mission
+
+The goal is `x,y in C[P,Q]`, not merely local invertibility. This ring
+equality supplies a polynomial left inverse; algebraic independence then
+gives the right inverse identities as well. Sufficient global routes include
+degree one, integrality of the whole source ring followed by finite etale
+triviality, or a genuinely injective source line via the plane-specific
+Gwozdziewicz consumer. The counterexample route must exhibit exact polynomial
+coordinates, constant nonzero Jacobian and a collision or field-degree
+certificate. A formal inverse, rational chart or symmetric passport is not
+one of these outputs.
+
+The July 2026 [three-dimensional counterexample](control-normalization.md)
+is a mandatory negative test, not an open conjectural scenario. Its exact
+Jacobian is -2 and three distinct points collide; even its normalization is
+smooth and finite free. Hence local polynomiality, coframes, smoothness or
+dimension-independent iteration alone cannot prove inversion. The binary
+factor construction uses the nonzero resultant scaling character for degrees
+one and two. That particular normalization fails for equal degrees one and
+one; this does not rule out every plane counterexample mechanism.
+
+Allocation now broadens to six distinct mathematical attacks listed in PLAN:
+universal A1, focused F construction, original-source collisions, iteration,
+full two-map geometry, and the joint C embedding constraint. The first five
+seek a universal closure mechanism or an actual counterexample; C is a
+restricted test case, not a substitute mission. Astra Low implements;
+Astra Max develops and audits decisive reasoning. Contract after a failed
+bridge or redundant control, protect a surviving proof, and redirect effort
+after a substantive checkpoint. Historical valid reviews remain valid.
+
+## The prospective chart proof
 
 The concrete Lane A route starts from the original polynomial Keller
 pair and its actual finite normalization. Every missing prime supplies an
@@ -175,7 +206,7 @@ complements for every `ell>=1`; the reverse étale map remains the JC2-facing
 question. The singular-cover adapter has passed with scoped repairs,
 so A2 is no longer a separate entrance obligation. The new conditional AR46
 Lean bridge has passed statement-fidelity review with its producers explicit.
-Current geometric proof time is on Lane C's degree-six nongraph survivor.
+The degree-six nongraph survivor is a scoped geometric test case.
 The low-node ambient descent has passed independent review: actual target
 automorphisms and the source line-count exclude one and two nodes on C1,
 including the former smallest candidate. It does not lift a curve-ring
@@ -185,11 +216,17 @@ genus. Divisor generation and a coefficient-basis lemma bound the formal
 Jacobian logarithm; no finite search or unsupported rank bound supplies the
 cutoff. Its source exclusion still requires an actual ambient presentation
 of C2; the reviewed countercontrol defeats an adapter using only the
-abstract ring and two intersections. The next joint theorem under review
+abstract ring and two intersections. The independently reviewed joint theorem
 uses both defining equations and their intersection number to construct a
 finite quadratic map, an ambient reflection and a lawful source descent.
-Its remaining joint embedded-line constraint is now the author's task.
-The joint theorem is not promoted yet; neither existing result excludes
+Its joint embedded-line constraint remains open after the attempted Pell
+family failed exact ring generation. The subsequent independently reviewed
+source theorem proves that this reflection cannot lift even to the finite
+normalizer or source field. Its fixed-axis preimage is irreducible, and the
+marked unramified prime forces an impossible fixed point for any lift.
+The two reflected covers have the full equal-sign paired monodromy and an
+irreducible degree-36 fibre product. Producing kernel invariance would give
+a contradiction, but no such producer is known. Neither theorem excludes
 the whole profile. A target reflection is not a supplied symmetry of the
 original Keller source.
 
