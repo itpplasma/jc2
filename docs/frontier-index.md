@@ -49,6 +49,8 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    │      actual-gluing 01 (determinant-one) + 02 (source-to-cap adapter) IPWS (Opus review);
       │    │      10+12k family excluded CONDITIONAL on Lin-Zaidenberg (CUSP) + unreviewed packets 07-09;
       │    │      open: irreducible coprime S_F with a b>=2-branch point, M<=mu/b (edge M=mu/2)
+      │    │      Thm Sigma: sum of point defects = mu-M-1 (= (B) pointwise); edge M=mu/2 needs cusps with
+      │    │      nonabelian local monodromy; B_4 edge covers fail Sigma by one   AP  R/gluing-two-branch/
       │    ├─ missing-sheet Euler identity R30_Y2 (used by 17): research/r30-general-polar-rules/  IPWS
       │    └─ coverage tree + Keller-to-divisor interface: research/final-assembly-20260921/01,05  AP
       │    ├─ 19: Ramanujam form, decidable tests T1 pi_1(X_(H,R))=1, T2 chi=1, T3 Z_can=S^3;
@@ -68,7 +70,7 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    research/a1-20260922/w16-kaliman/; universal source application FAIL-WITH-SCOPE:
       │    research/final-assembly-20260921/review-gap-luna-20260922/
       │    DT/DW, LOC, MU (mu <= min(deg P,deg Q)) IPWS (Opus); CUSP/S1/CAL CONDITIONAL on Lin-Zaidenberg
-      │    (statement QC, Doklady proof sketch only); DT/DW alone are bookkeeping; joint force only CAL (gcd 4) + conditional 7.4 class;
+      │    (Thm A QC p.1; Doklady sketch); DT/DW alone are bookkeeping; joint force only CAL (gcd 4) + conditional 7.4 class;
       │    gcd>=16 window feasible   R/w16-boundary-coupling/review-opus/review.md
       ├─ 3 A1 fixed degree: NO all-order lower bound (exact control)  IPWS  R/a1-fixed-degree/ -> terminal
       ├─ 4 degree realizability (G): mu+n+sum alpha_i zeta_i <= D; upper bounds only   IPWS  R/degree-realizability/
