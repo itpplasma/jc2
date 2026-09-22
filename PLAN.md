@@ -29,7 +29,7 @@ tasks in parallel, preserve completed work, and push checked batches regularly.
 
 | Task | Owner | Next decisive implication |
 |---|---|---|
-| Actual finite connection-orbit producer | parked after Max stop | Reopen only for a new actual-plane denominator or torsion argument; completion vanishing and the source-unit identity supply no producer |
+| Selected compact-orbit pole bounds | round-5 selection | Reviewed Kaliman reselection removes torsion from a rebuilt direction; uniformly bound finite-base pole orders of its positive compact orbit |
 | Surface counterexample hedge | parked after scope checks | Reopen only for a concrete genuinely mixed output outside every reviewed entrance class |
 | Exact CAS hints | Low workers assigned by proof owners | Reduce actual quotient classes or local principal parts with exact behavioral oracles; raw degree growth and finite cutoffs do not prove finiteness |
 | Big picture and new mechanisms | `big_picture_strategy_max` | Round 5 reassesses after the Max stop, selecting a coupled-adjoint checkpoint and a distinct surface construction test |
@@ -72,7 +72,17 @@ vanishes under completion and is not finite. The original plane and constant
 volume remain indispensable. The source-unit identity does not act on H.
 The [closed-image literature comparison](research/autonomous-20260922/closed-image-literature-low/audit.md)
 finds no polynomial adic adapter in Stein's accessible analytic statement;
-the full Stein proofs remain unread. Round 5 is now selecting new attacks.
+the full Stein proofs remain unread.
+
+The incoming [Kaliman restart](research/autonomous-20260922/connection-kaliman-restart/review-astra/review.md)
+now passes fresh review. A lawful target automorphism selects a direction
+with every original affine fibre irreducible. Rebuild all adjoints and the
+quotient there: H is torsion-free, and its positive compact orbit is nonzero
+under hypothetical noninvertibility. Its finiteness is exactly a uniform
+bound on pole orders at a fixed finite set of base values. This removes the
+torsion obligation for the selected direction; it does not preserve old
+genus or adjoints. Round 5 must assess this sharper producer alongside the
+new A1 root filter below, without reviving the failed completion shortcut.
 
 The quadratic/cyclic lattices and Briancon controls have separate failed
 hypotheses; never combine them into a joint source. A1, asymmetric C, scalar
@@ -266,8 +276,8 @@ radial-contraction and retained-pole controls.
 
 ## A1: literal chart integrality remains open
 
-The canonical/trace Max checkpoint produced no new source adapter. A1
-currently awaits a new concrete producer; the reviewed route is
+The canonical/trace Max checkpoint produced no new source adapter. The
+reviewed integrality route remains
 
 ```text
 noninvertible original Keller source
@@ -293,6 +303,17 @@ Jacobian jet do not suffice. The critical-value norm checkpoint already
 holds for a nonsingular monic first coordinate without a polynomial mate.
 AR46's nonsquare-leading/even-support premises have no universal producer.
 Do not repeat these mechanisms without new information.
+
+The incoming [source time-form theorem](research/route-A-20260922/A1-face-time-source-dd6f65e5/review-a1-astra/review.md),
+[actual W16 adapter](research/route-A-20260922/A1-face-time-source-dd6f65e5/review-adapter-astra/review.md)
+and independent exact oracle now pass. Every surviving common face has a
+root of multiplicity m>eta*g/(q+eta); at eta=q that root is uniquely larger
+than g/2. The theorem covers all correction layers and the equality boundary,
+using monicity on the original plane to account for the retained source line.
+The oversized-root residual and the (8,12) control survive. The explicit
+unbounded example family was already affine-line-excluded, so no strict
+novelty or enlargement of known classes is asserted. A useful next attack
+must exploit the surviving oversized root without unlawful coordinate changes.
 
 ## F: polynomial construction and retained poles
 

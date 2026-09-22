@@ -7226,3 +7226,21 @@ likewise supplies no polynomial adic adapter. Stein's accessible primary
 statement concerns entire functions in the compact-open topology; its full
 proof remains unread. Analytic convergence and polynomial descent would both
 need proof. Friedland's polynomial finiteness theorem assumes finiteness.
+
+
+## Rebuild an irreducible-fibre direction; retain oversized face roots — 22 September 2026
+
+The [Kaliman restart review](../research/autonomous-20260922/connection-kaliman-restart/review-astra/review.md)
+supplies torsion-freeness after a lawful target reselection, rebuilding the
+curve, marking, adjoints and connection. This retires torsion as a separate
+obligation for that existentially selected route, not for arbitrary old
+directions. Fixed denominator support is proved; uniform pole orders remain
+open and are exactly the finite-positive-orbit obligation.
+
+The [source time-form review](../research/route-A-20260922/A1-face-time-source-dd6f65e5/review-a1-astra/review.md)
+and [W16 adapter](../research/route-A-20260922/A1-face-time-source-dd6f65e5/review-adapter-astra/review.md)
+exclude faces whose every root satisfies (q+eta)m<=eta*g. Every actual
+survivor has an oversized root; the known (8,12) control remains. The
+all-degree sample family is already affine-line-excluded, so it does not
+establish strict new-class coverage. No universal integrality or descent
+producer follows from this necessary filter.

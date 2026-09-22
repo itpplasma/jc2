@@ -967,6 +967,38 @@ nodes:
   - research/route-A-20260922/AR46-712cac15-astra/review-luna-20260922/review.md
   - research/route-A-20260922/AR46-712cac15-astra/review-luna-20260922/independent_oracle.py
 
+- id: A_20260922_SOURCE_TIME_FORM_ROOT_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/route-A-20260922/A1-face-time-source-dd6f65e5/review-a1-astra/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on: []
+  statement: Let P be monic of original source y-degree d. For a Laurent shift with x=u^-q and positive rational weight eta, assume the scaled polynomial has nonnegative support and initial root multiplicities s_i. If (q+eta)*s_i<=eta*d for every root, P admits no constant-nonzero-Jacobian rational mate or mate in a finite algebraic extension.
+  result: Parameter onset bounds the source time form at every normalized branch by a simple pole, including equality. Original source monicity covers every finite-x place including x=0. A nonzero rational exact differential cannot have only simple poles; trace excludes finite algebraic mates.
+  boundary: No hypothesis forces the root bounds for every Keller source. Exact computation covers the stated examples only. The explicit unbounded example family is already excluded by an affine-source-line consumer; strict enlargement of historical excluded classes and novelty are not established.
+  files:
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/proof-1.md
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/proof-2.md
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/proof-3.md
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/check_exact.py
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/review-a1-astra/review.md
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/review-cas-astra/review.md
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/review-cas-astra/oracle.py
+- id: A_20260922_COMMON_FACE_OVERSIZED_ROOT_NECESSITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/route-A-20260922/A1-face-time-source-dd6f65e5/review-adapter-astra/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260922_SOURCE_TIME_FORM_ROOT_EXCLUSION
+  - A_20260922_W16_SAME_SOURCE_COMMON_FACE
+  statement: Every actual W16 common-face survivor H=u^(-eta*g)*h(u^eta*z) has a root of h of multiplicity strictly greater than eta*g/(q+eta). At eta=q this oversized root is unique and has multiplicity greater than g/2.
+  result: Actual source monicity and complete support give the preceding time-form theorem with f=h^a, d=a*g and root multiplicities a*m_i. Cancelling a proves the filter; singular-chart use retains its reviewed imported hypotheses.
+  boundary: The oversized-root residual, literal-ring integrality and lawful degree descent remain open. The (8,12) control survives. No strict novelty or universal A1 exclusion is claimed.
+  files:
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/proof-1.md
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/proof-2.md
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/proof-3.md
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/review-adapter-astra/review.md
+
 - id: A_20260922_W16_SAME_SOURCE_COMMON_FACE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-prompts-20260922/W16-DEGREE-COVERAGE/review-luna-20260922/review.md
@@ -1572,6 +1604,25 @@ nodes:
   - research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/check_compact_orbit.py
   - research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/review-astra/review.md
   - research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/review-astra/oracle.py
+
+- id: C_20260922_KALIMAN_CONNECTION_RESTART
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/connection-kaliman-restart/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND
+  - C_20260922_MARKED_ADJOINT_CONSTANT_DESCENT
+  - C_20260922_CONSTANT_ADJOINT_RESIDUES
+  - C_20260922_ADJOINT_CONNECTION_ORBIT_BOUNDS
+  - C_20260922_FINITE_CONNECTION_SUBMODULE_CONSUMER
+  statement: A lawful polynomial target automorphism selects an actual normalized pair with every original affine first-coordinate fibre irreducible. Rebuilding the Hamiltonian cokernel makes it torsion-free; under hypothetical noninvertibility its positive adjoint orbit is nonzero of generic rank at most 2g.
+  result: The selected direction has g>0. The literal positive orbit is finite exactly when its coordinates in a fixed generic basis have uniformly bounded pole orders at a fixed finite set of base values. The same target algebra and all four inverse identities are preserved by the target change.
+  boundary: Uniform pole-order bounds remain open. Old adjoints, genus, degree and quotient are not transported. The constructive Kaliman import reuses the exact prior primary-read review; no new primary proof audit or new rational-fibre theorem is claimed.
+  files:
+  - research/autonomous-20260922/connection-kaliman-restart/proof.md
+  - research/autonomous-20260922/connection-kaliman-restart/review-astra/review.md
+  - research/a1-20260922/w16-kaliman/adapter.md
+  - research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md
 
 - id: C_20260922_ADJOINT_CONNECTION_FINITE_ORBIT_PRODUCER
   status: OPEN

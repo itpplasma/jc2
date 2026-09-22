@@ -1,0 +1,24 @@
+{
+  "reviewed_commit": "8a19d0510736ece7e495411902871ebab507396b",
+  "proof_sha256": "6a7271b0fc0de39b5c861eaa69b6a0b7b9d840aa2d7cf525f7ff767523d62349",
+  "files": {
+    "research/autonomous-20260922/connection-kaliman-restart/proof.md": "6a7271b0fc0de39b5c861eaa69b6a0b7b9d840aa2d7cf525f7ff767523d62349",
+    "research/a1-20260922/w16-kaliman/adapter.md": "be3770e4b7069b4123a12e8c1d77a35dd9b0429ef74738742356bc508d42605b",
+    "research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md": "cf3aa29f0f419494924aeeee43100aab0b36851e630ea2fa61a64faa5f94257b",
+    "research/autonomous-20260922/adjoint-constancy-max/proof.md": "3798114a32682862286ccd86e564819bb96d79f2acab29989ea10b473126121d",
+    "research/autonomous-20260922/adjoint-constancy-max/review-astra/review.md": "14c66b420036011ff37e2ee679811a359451662646c4b8db442626a840656236",
+    "research/autonomous-20260922/constant-adjoint-residues-low/proof.md": "6ed9713791b02bd9021719580f3cd1a80de267cd3245af1befa4b5af06863c76",
+    "research/autonomous-20260922/constant-adjoint-residues-low/review-astra/review.md": "2be791e5e2504a7ec1fed9c33dfee9bfef5a15561ba0758faed8e0a931436082",
+    "research/autonomous-20260922/adjoint-connection-orbit-low/proof.md": "ef16346996748a917c16491dd3543c28e5a2007a69be76f6c485cd690f7057b6",
+    "research/autonomous-20260922/adjoint-connection-orbit-low/review-astra/review.md": "4a8061e0b43f2b5540b0b44c9a1e3dc4d979c8d85fc1146f4412f1f295612ed7",
+    "research/autonomous-20260922/finite-connection-consumer-low/proof.md": "0bb5e4879a0f4ba7a146345ad923df1e074dc009286213c2693397d8858a4820",
+    "research/autonomous-20260922/finite-connection-consumer-low/review-astra/review.md": "e02d3e09c3e2c0e662ae46aba41c57a0d0062ead132043c24ed55c3d97bf2cba",
+    "research/autonomous-20260922/unrestricted-producer-next/proof.md": "e9907bf6f9b11879eb5dd3bd9142f74433e5284fbe0a79865b430daaa631517f",
+    "research/autonomous-20260922/unrestricted-producer-next/review-astra/review.md": "e87ff4c68b03272c7565ee9fcdf4076853eff3f968879b1a8ab41eb958282be9",
+    "research/autonomous-20260922/log-module-exact-image-low/proof.md": "90446f63ad76ea439d47d5f9467ec56052f5a6aa1de9ab96ca05a2bc6f00291f",
+    "research/autonomous-20260922/log-module-exact-image-low/review-astra/review.md": "174618107ed3eb85d8f4424ec455b84d2c25702193f57de293f8deb84c323d1c",
+    "research/autonomous-20260922/universal-two-map-geometry-max/review-astra/review.md": "3125995e4b2cc4965981daf18f093f9d926a767ab7751b61c6023d7c39953d70"
+  },
+  "kaliman_primary_pdf_sha256_recorded_in_prior_review": "1b04d6b922f801976cbbcd093a6b89a94390bc749a5476be12ba0ba57aa979af",
+  "primary_pdf_available_locally": false
+}

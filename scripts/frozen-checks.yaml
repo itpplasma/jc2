@@ -4092,3 +4092,22 @@ C_20260922_LOCAL_COMPACT_ORBIT_COMPLETION_CONTROL:
   provenance: gate-run
   result: PASS
   seconds: 0.37
+
+A_20260922_SOURCE_TIME_FORM_ROOT_EXCLUSION:
+  cap_seconds: 60
+  command:
+  - python3 research/route-A-20260922/A1-face-time-source-dd6f65e5/check_exact.py
+  - python3 research/route-A-20260922/A1-face-time-source-dd6f65e5/review-cas-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/route-A-20260922/A1-face-time-source-dd6f65e5/check_exact.py: f3fcd7f5ef34b3b711242d9fd55fd79fc255a1e526c56dd0f96d512414da3e73
+    research/route-A-20260922/A1-face-time-source-dd6f65e5/proof-1.md: 10d911c5878716496fe7c67a2069c7eea09d7c40cddfabc3b2a36a1966d21bb1
+    research/route-A-20260922/A1-face-time-source-dd6f65e5/proof-2.md: 9f26ac98796a43f5b5019e980d38cedfe06d180e2262a67dc94285de6e727ae3
+    research/route-A-20260922/A1-face-time-source-dd6f65e5/proof-3.md: 1f5b603ae7b9bb0c8650c80735b0819c29f657b69e9723eeb3b89c062bbaeb5a
+    research/route-A-20260922/A1-face-time-source-dd6f65e5/review-a1-astra/review.md: 1cbfe4836fa93e812b5e32c93f9674803caf5aab91c6f1861cb60e72bc4031ac
+    research/route-A-20260922/A1-face-time-source-dd6f65e5/review-cas-astra/oracle.py: 989eca4bca04baeb2f42344b728c055e2647ff8a3be5c13c3b5e7a73aeeec6dc
+    research/route-A-20260922/A1-face-time-source-dd6f65e5/review-cas-astra/review.md: 942a8b6a96e3c2b8cb5c6d04297e9e779c9c4f8bf988bf365f2c2297b4596637
+  provenance: gate-run
+  result: PASS
+  seconds: 0.66

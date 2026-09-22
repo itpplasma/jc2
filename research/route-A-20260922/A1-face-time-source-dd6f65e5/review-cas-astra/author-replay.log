@@ -1,0 +1,6 @@
+Python 3.14.6; SymPy 1.14.0
+PASS: balanced family, global submersion Bezout, nonconstant boundary, and independent residue oracle (a=2..6)
+PASS: actual polynomial Keller pairs retained; wrong half-bound and nonmonic-source mutations rejected
+PASS: (8,12) and exact retained-pole rational controls have oversized roots and remain outside the exclusion
+PASS: C3 constant Jacobian and three-point collision; no curve-level theorem applied in dimension three
+PASS: all exact author controls. Not an independent review or proof of unrestricted A1.
