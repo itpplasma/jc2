@@ -1,0 +1,12 @@
+print("Critical value field check: c^2=-4/27 (from disc(x^3+x+c)=-4-27c^2=0).")
+S = singular
+S.eval('LIB "primdec.lib"; LIB "normal.lib";')
+S.eval('ring r=(0,b),(x,y),dp; minpoly = b^2+3;')
+S.eval('poly c = (2*b)/9;')
+S.eval('poly f = y^2-x^3-x-c; ideal I=f;')
+print("#components at critical c:", S.eval('size(primdecGTZ(I));'))
+S.eval('ring rp=(0,b),(x,y,z),dp; minpoly=b^2+3; poly c=(2*b)/9;')
+S.eval('poly F = y^2*z - x^3 - x*z^2 - c*z^3; ideal J=F;')
+print("genus(J) at critical c (projective):", S.eval('genus(J);'))
+S.eval('ideal Sng = std(J+jacob(F)); ideal Sr = std(radical(Sng));')
+print("singular locus (radical):", S.eval('Sr;'))

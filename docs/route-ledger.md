@@ -6,6 +6,22 @@ Historical entries below preserve the status language of their checkpoint;
 when they conflict with a later review, the current proof graph and `PLAN.md`
 win.
 
+## Connection finiteness retired as a producer, 22 September 2026
+
+The [no-slack theorem](../research/coord-20260922/no-slack-genus-drop/proof.md)
+passes a fresh Sonnet review. The compact H^1 local system of any plane
+pencil has no global invariants, because its resolution is rational. So a
+finite positive adjoint orbit, or trivial local monodromy on it at every
+finite value, is equivalent to V=0: the terminal contradiction, not an
+intermediate lemma. T_c=I on the whole local system iff the compact genus
+does not drop at c. Denominator bounds, local lattice certificates,
+retained-cycle detection and jet gates cannot close this lane unless they
+prove that directly. The [genus-drop budget](../research/coord-20260922/genus-drop-attack/proof.md)
+gives exact missing-curve and drop identities; its A_(m-1) local model
+satisfies every local Keller datum and still drops genus. Any exclusion
+must use global plane information, and must fail on the mate-free
+Briancon control, which drops genus.
+
 ## Primitive triad units and mixed critical family, 22 September 2026
 
 Fresh review upgrades each triad component's nonconstant unit to the specific

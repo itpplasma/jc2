@@ -23,18 +23,33 @@ also an exact-symplectic higher-dimensional control.
 
 ## Current proof queue
 
-Use only Astra: Low for all first attempts; Max when Low fails or for new
-strategy and planning. Authors never review themselves. Run distinct useful
-tasks in parallel, preserve completed work, and push checked batches regularly.
+Coordinator (Claude, user-appointed 22 September evening). Model policy by
+user override: Sonnet workers replace Astra Low; Opus replaces Astra Max.
+Authors never review themselves. The [fifth reassessment](research/coord-20260922/big-picture/round-5.md)
+supersedes round 4.
+
+**Connection lane has no slack.** The [reviewed no-slack theorem](research/coord-20260922/no-slack-genus-drop/proof.md)
+([Sonnet pass](research/coord-20260922/no-slack-genus-drop/review-sonnet/review.md))
+shows H^0(U,Lbar)=0 for every plane pencil, since the resolved surface is
+rational. Hence N_+ finite iff T_c|V=I at all finite c iff V=0, which is
+the terminal contradiction itself. T_c=I on Lbar iff no genus drop at c.
+Denominator, lattice, Euler-frame, jet and retained-detection packets for
+the connection finiteness producer are RETIRED as intermediate producers;
+do not start new ones. Section 7 of the compact note is
+[unsatisfiable](research/autonomous-20260922/connection-kaliman-restart/compact-intermediate-extension/review-sonnet/review.md).
+In a Kaliman direction JC2 is exactly: no finite fibre has a genus drop.
+Genus 0 and 1 are excluded; a counterexample needs g>=2 and total drop
+at least g+1 by the [genus-drop budget](research/coord-20260922/genus-drop-attack/proof.md),
+whose local model shows the contradiction must be global.
 
 | Task | Owner | Next decisive implication |
 |---|---|---|
-| Selected compact-orbit pole bounds | round-5 selection | Reviewed Kaliman reselection removes torsion from a rebuilt direction; uniformly bound finite-base pole orders of its positive compact orbit |
-| Surface counterexample hedge | parked after scope checks | Reopen only for a concrete genuinely mixed output outside every reviewed entrance class |
-| Exact CAS hints | Low workers assigned by proof owners | Reduce actual quotient classes or local principal parts with exact behavioral oracles; raw degree growth and finite cutoffs do not prove finiteness |
-| Big picture and new mechanisms | `big_picture_strategy_max` | Round 5 reassesses after the Max stop, selecting a coupled-adjoint checkpoint and a distinct surface construction test |
-| Lean intake and fresh review | `lean_double_cover_tangent_low` / controller | Actual quotient connection and zero kernel are pushed; formalize torsion-freeness of finite connection modules for the reviewed consumer |
-| Reviewed-result integration | controller | Preserve exact source obligations, scoped reviews and compact replay evidence |
+| Genus-drop sites in target language | round 6 Opus | Every drop site is a tangency/singular event of the non-properness curve S_F; exclude each site type with the mate |
+| Global inequality on the normalized compactification | round 6 Opus | Hodge index / Noether on the normalization of P1xP1 in C(x,y) against the exact budget identities |
+| Theorem A of the budget | round 6 Sonnet review | Rational-homology-manifold and unibranch A1 missing curves |
+| Briancon drop-site control | round 6 Sonnet CAS | Locate its genus-drop value and boundary data; every mate-free exclusion must fail there |
+| Orevkov/Chau calibration | round 6 Sonnet | Quote-check Orevkov 1990 at-infinity data and Chau 2003 Cor. 3; recover mu=3 from the budget |
+| Parked | none | Fixed-direction two-map/triad, F surface, C reflection, A1 oversized root, connection denominators |
 
 The [fourth Max reassessment](research/autonomous-20260922/big-picture-strategy/round-4.md)
 supersedes round 3. Constant marked descent and constant residues now pass.
