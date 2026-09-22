@@ -1,0 +1,7 @@
+L7 param: t^3 - 3*t , t^5 + 10*t^4 + 80*t^2 - 205*t
+  pt (-2, -114)
+  pt (322, -18906)
+  total Milnor number sum (should be 2*delta - (b-1) summed): 7
+  pi1: Finitely presented group < x0, x2 | x2^-1*x0^-1*(x2*x0)^2*x2*x0^-1*x2^-1*x0^-1, (x2*x0*x2)^2*x0^-2*x2^-2*x0^-1*x2*x0^-1*x2^-1*x0^-1*x2 >
+  abelian invariants: (0,)  ngens: 2
+L7 exit 0

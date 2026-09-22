@@ -1,0 +1,8 @@
+L5 param: t^3 - 3*t , t^5 - 5/2*t^4 + 5*t^2 - 5*t
+  pt (2, 6.5000000000000000?)
+  pt (-2, -1.5000000000000000?)
+  pt (1.3750000000000000?, 1.0312500000000000?)
+  total Milnor number sum (should be 2*delta - (b-1) summed): 7
+  pi1: Finitely presented group < x0, x1, x2 | x0*x1*x2^-1*x1^-1*x0^-1*x2^-1*x1^-1*x0*x1*x2, (x2*x1)^2*x2*(x1^-1*x2^-1)^2*x1^-1, x0*x1*x2^-1*x1^-1*x0^-1*x1*x2^-1*x1^-1*x0*x1*x2*x1^-1 >
+  abelian invariants: (0,)  ngens: 3
+L5 exit 0

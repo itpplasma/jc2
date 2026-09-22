@@ -1,0 +1,2 @@
+L6b t^3 , t^5 - 3*t^4 - 4*t^2 | #sing pts 3 tau total 6 | pi1 Finitely presented group < x0 |  >
+exit 0

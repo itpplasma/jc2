@@ -1,0 +1,3 @@
+C2 ngens 3 nonabelian transitive images idx<=10 [n, moved pts of meridian, cycles, |Im|]:
+[]
+exit 0

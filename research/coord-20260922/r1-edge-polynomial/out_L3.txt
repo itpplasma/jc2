@@ -1,0 +1,8 @@
+L3 param: t^3 - 3*t , t^5 - 9/4*t^4 + 13/2*t^2 - 9*t
+  pt (0, -0.75000000000000000?)
+  pt (-2, -3.7500000000000000?)
+  pt (0.10937500000000000?, 0.33691406250000000?)
+  total Milnor number sum (should be 2*delta - (b-1) summed): 6
+  pi1: Finitely presented group < x0 |  >
+  abelian invariants: (0,)  ngens: 1
+L3 exit 0

@@ -1,0 +1,2 @@
+L1b t^3 , t^5 - 7/3*t^4 - 4/3*t^2 | #sing pts 4 tau total 5 | pi1 Finitely presented group < x0 |  >
+exit 0

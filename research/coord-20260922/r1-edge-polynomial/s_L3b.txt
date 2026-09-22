@@ -1,0 +1,2 @@
+L3b t^3 - 3*t , t^5 - 14/5*t^4 + 16/5*t^2 - 1/5*t | #sing pts 3 tau total 6 | pi1 Finitely presented group < x0 |  >
+exit 0

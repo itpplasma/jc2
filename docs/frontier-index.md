@@ -96,6 +96,9 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    all KILLED (restatements or satisfied by controls); KEEP: control factory RK (rational
       │    Jacobian-one etale maps from open Omega ⊂ C^2 with NONABELIAN rho, e.g. tau_2∘(x+y^2,y)∘tau_2,
       │    monodromy D_4): any obstruction must name the extension over C^2 minus Omega   AP  R/unconventional/
+      │    r1 rk-controls-t123: G1 control, not counterex, Thm A fails  progress  R/r1-rk-controls-t123/
+      │    r1 edge-polynomial: (3,4) excl mu<=12 c.T123/09; (3,5)->5 curv L5 open  progr  R/r1-edge-polynomial/
+      │    r1 edge-scan-graph-duals: B_4 ok, (3,5) blkd no meridian labels  no-progr  R/edge-scan-graph-duals/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
