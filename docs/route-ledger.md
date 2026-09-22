@@ -6592,3 +6592,31 @@ realization. The live residual begins with a `(6,12)+(2,4)` hyperelliptic-
 nodal pair, or requires a larger actual core/source relation. The general
 `rho` tangent formula, overlap/leakage closer and recalled Abhyankar--Moh
 classification remain author/conditional.
+
+## Same-carrier W16 source admission, 22 September 2026
+
+Fresh independent reconstruction passes the global chart admission theorem
+for an actual selected partial open `V=X union M` that is connected affine,
+smooth and has reduced boundary `M=A1`. Normalizing the cyclic base change
+of the BGV fibration and selecting one boundary component gives the actual
+bundle chart
+
+    x=u^(-q),  y=u^n(c-beta(1/u)),  beta in w C[w].
+
+The target coordinates pull back to polynomials on the whole chart plane.
+The tame different and Keller two-form identity give `n=q+e` and
+
+    Jac_(c,u)(P o theta,Q o theta)=q*kappa*u^(e-1).
+
+The sign is positive in the displayed variable order. The proof retains the
+ramified line in the cyclic cover and makes no globally etale/free assertion.
+It also preserves the literal inclusion into the original normal source ring
+used by RL. Admission works at arbitrary residue degree; residue degree one
+is needed only to call the boundary map birational.
+
+This is a source adapter, not a source exclusion. It supplies positive chart
+degrees but not coprimality or another consumed degree class. Degree coverage
+is now the first open application bridge. Singular or non-`A1` selected
+partial opens and the selection of an admissible prime in mixed cells remain
+outside scope. The review deletes a generic Cartier-complement affineness
+claim and uses BGV Theorem 11.2(3.a)'s direct affine bundle-open construction.

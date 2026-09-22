@@ -856,34 +856,61 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/review-luna-20260922/followup-review.md
   - research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/review-prime-descent-luna-20260922/review.md
 
+- id: A_20260922_W16_SMOOTH_PARTIAL_SOURCE_ADMISSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260922/W16-SOURCE-ADMISSION/review-luna-20260922/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260921_ONE_PRIME_CHART_EQUIVALENCE
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    On the same actual smooth affine partial normalization V=X union M with
+    reduced M=A1, construct the global polynomial W16 chart and the literal
+    ring inclusion used by RL.
+  result: >-
+    After the normalized cyclic base change, a selected BGV bundle open gives
+    an actual chart plane with transition c=w^n*y+beta(w). Pullback of the
+    actual target coordinates is polynomial; the tame different and Keller
+    form identity give n=q+e and Jac_(c,u)=q*kappa*u^(e-1). The chart degrees
+    are positive, the RL inclusion uses the original normal source ring, and
+    no globally etale/free cover is asserted. The construction works for
+    arbitrary residue degree; degree one is used only for boundary
+    birationality.
+  boundary: >-
+    V must be connected affine and smooth with reduced A1 boundary, and the
+    BGV fibration must be applied to this same open embedding. Singular or
+    non-A1 selected partial opens and selection of an admissible prime remain
+    outside scope. The theorem supplies no coprimality or other chart-degree
+    coverage and therefore excludes no source cell by itself.
+  files:
+  - research/frontier-prompts-20260922/W16-SOURCE-ADMISSION/01-frontier.md
+  - research/frontier-prompts-20260922/W16-SOURCE-ADMISSION/02-proof.md
+  - research/frontier-prompts-20260922/W16-SOURCE-ADMISSION/check_controls.py
+  - research/frontier-prompts-20260922/W16-SOURCE-ADMISSION/03-checkpoint.md
+  - research/frontier-prompts-20260922/W16-SOURCE-ADMISSION/review-luna-20260922/review.md
+
 - id: A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE
   status: OPEN
   review: research/final-assembly-20260921/review-gap-luna-20260922/w16-rl-entrance-gap.md
   lane: UNBLOCK-SOURCE
   depends_on:
-  - A_20260921_ONE_PRIME_CHART_EQUIVALENCE
+  - A_20260922_W16_SMOOTH_PARTIAL_SOURCE_ADMISSION
   - A_20260922_NONCONSTANT_LEADING_COPRIME_CHART_EXCLUSION
   - A_20260922_CONSTANT_LEADING_46_CHART_INTEGRALITY
-  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
   statement: >-
-    For an actual surviving Keller source, produce on the same selected
-    partial normalization the global polynomial W16 chart with its monomial
-    Jacobian, and prove that its actual c-bidegrees enter a reviewed chart
-    exclusion class.
+    Prove that the actual positive c-bidegrees supplied by the reviewed W16
+    admission theorem enter a reviewed chart exclusion class.
   result: >-
-    Independent gap audit rejects source application at current scope while
-    preserving the algebraic suffix. The first missing implication is the
-    same-carrier passage from the BGV sphere-like A1-fibration to global
-    source coordinates, polynomial pullbacks and the exact theta chart. A
-    second independent gap is degree coverage: residue degree one or a
-    birational boundary map does not force coprime chart degrees. The pair
-    (c^2,c^4+c) is an exact control of that inference.
+    The same-carrier source-admission implication is now independently
+    passed at the smooth affine A1-boundary scope. Degree coverage remains
+    independent: residue degree one or a birational boundary map does not
+    force coprime chart degrees, as the pair (c^2,c^4+c) shows.
   boundary: >-
-    Once both producers are supplied, the reviewed chart-integrality and RL
-    contradiction apply. Selected higher-residue R4 primes and singular or
-    non-A1 R5 primes lie outside the literal entrance; R3, R6 and R7 need an
-    admissible-prime selection theorem. BGV Corollary 11.4(2), rather than
-    Corollary 11.8, is the direct quoted affineness input for E0.
+    Reviewed consumers cover coprime degrees, prime-degree pairs and
+    constant-leading (4,6)/(6,4). Nonconstant-leading composite-gcd and the
+    remaining constant-leading nondividing composite-gcd pairs are open.
+    Singular/non-A1 selected partial opens remain outside admission, while
+    multi-prime cells still need selection of a smooth A1 partial open.
   files:
   - research/final-assembly-20260921/06-coverage-refresh-20260922.md
   - research/final-assembly-20260921/review-gap-luna-20260922/w16-rl-entrance-gap.md
