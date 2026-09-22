@@ -91,7 +91,13 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │      X1: E=1 impossible if W=Gamma_j0 and m>mu/2 (Lin-Zaidenberg: group = intransitive local group);
       │      irreducible S_F with E=1 forces m=2, mu=4 (Nori range; mu=4 search empty). Euler identities
       │      REDUCE to (B)+RH: no integer contradiction there. OPEN: reducible W, or m<=mu/2.
-      │      NEXT: W = cusp u nodal cubic, shared (2,3) place, m_1=4, mu=8: pi_1 then S_8 search  R/excess-one/
+      │    E=1 mu=8 cusp u nodal cubic KILLED (AP+ECS): pi_1 = Z x B_3, nodal-cubic meridian CENTRAL,
+      │      a central meridian with a fixed sheet is trivial in a transitive group; Lemma D covers degenerate
+      │      positions; S_8 search: 30 homs, none transitive   R/excess-one-mu8/
+      │    PATTERN (all union kills so far): a ramified component with abelian complement group whose
+      │      meridian is CENTRAL in pi_1 of the union cannot carry ramification. Candidate uniform tool:
+      │      Oka-Sakamoto-type splitting of union complements (distinct leading data) + note-47 abelian
+      │      components. Open E=1: irreducible W with m<=mu/2, unions with no central meridian.
       │    TERMINAL: an ACTUAL algebraic curve S with (S,rho,R) passing T1,T2,T3 IS a counterexample
       │      (Riemann existence: finite covers are algebraic; Ramanujam: filled cover = A^2; etale
       │      A^2->A^2 has constant Jacobian). Other tests are prefilters. Covering route does not need
