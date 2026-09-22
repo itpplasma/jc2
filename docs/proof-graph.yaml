@@ -822,6 +822,38 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/CUBIC-cascade/review-luna-repair-20260921/final-review.md
   - research/unblock-round-20260920/torsion/workers-20260921/CUBIC-cascade/review-luna-repair-20260921/independent_oracle.py
 
+- id: A_20260922_NONCONSTANT_LEADING_COPRIME_CHART_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/review-luna-20260922/followup-review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260921_CONSTANT_LEADING_MONIC_CHART_INTEGRALITY
+  - A_20260921_CHART_RETAINED_RECIPROCAL_EXCLUSION
+  - A_20260921_CHART_LEGAL_C_DEGREE_DESCENT
+  statement: >-
+    For a polynomial chart pair of positive coprime Z-degrees with arbitrary
+    polynomial common leading factor and nonzero Jacobian in C[u], reduce to
+    the reviewed constant-leading theorem without changing the original chart
+    target ring, then apply the literal retained-reciprocal obstruction.
+  result: >-
+    The top Jacobian row factors the leading coefficients as alpha*h^d and
+    beta*h^N. A lowest-face valuation argument proves that every normalized
+    lower coefficient is polynomial. The injective substitution phi(V)=hZ
+    identifies C[At,Bt] with the original C[A,B] and fixes u, so the reviewed
+    monic integrality equation transfers back to the literal chart. This
+    excludes every positive coprime chart bidegree at the W16/RL entrance;
+    legal target-shear descent also excludes every (3,N) and (N,3) pair.
+  boundary: >-
+    The theorem does not produce the chart from an arbitrary Keller source.
+    Nondividing gcd(d,N)>=2 pairs, multiple missing primes, singular
+    normalizers and unrestricted JC2 remain open. The finite checker is a
+    behavioral control, not the proof.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/check_reduction.py
+  - research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/review-luna-20260922/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/review-luna-20260922/followup-review.md
+
 - id: A_20260921_LINEAR_COLLAR_BRACKET_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/numerics-20260921/routea-coframe/review-independent-991ceef1/review.md

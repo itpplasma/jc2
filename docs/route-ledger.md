@@ -6483,3 +6483,29 @@ or reducible support). The BGV chart remains a conditional imported adapter;
 no rational blowdown, index-one cover, based global action, cap, or source
 contradiction is manufactured from it. Index-four/five tables remain
 computational evidence only.
+
+## Arbitrary-leading coprime chart reduction, 22 September 2026
+
+Fresh independent reconstruction, followed by a focused audit of three exact
+repairs, passes the nonconstant-leading chart theorem at the literal W16/RL
+entrance. For positive coprime Z-degrees `d,N` and
+
+    J_(Z,u)(A,B)=rho(u) != 0,
+
+the highest Jacobian coefficient gives leading terms `alpha*h^d` and
+`beta*h^N`. After `V=hZ`, a lowest-face valuation argument proves that every
+normalized lower coefficient is polynomial. The injective substitution
+
+    phi:C[V,u] -> C[Z,u],  phi(V)=hZ,  phi(u)=u
+
+identifies the reduced generated ring with the original `C[A,B]`; hence the
+reviewed constant-leading monic equation for `u` transfers to the literal
+chart. Together with legal target-shear descent, this excludes all positive
+coprime bidegrees and all `(3,N)`/`(N,3)` pairs with arbitrary polynomial
+leading factor. The zero-degree boundary is separately covered by the
+reviewed low-degree RL/CI case.
+
+The theorem does not supply the W16 chart entrance. Nondividing
+`gcd(d,N)>=2`, multiple missing primes, singular normalizers and unrestricted
+JC2 remain open. The 20 exact checker rows are controls of the algebra, not a
+replacement for the proof audit.

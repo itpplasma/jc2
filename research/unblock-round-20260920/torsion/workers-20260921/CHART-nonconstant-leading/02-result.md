@@ -16,7 +16,8 @@ matching power of `h`: `A, B in C[hZ, u]` (Theorem 2). The proof is a
 lowest-weight-face argument at each root of `h`; it uses neither (AD), nor
 weighted homogeneity, nor a polynomial depression, nor the cascade. (2) Hence
 `(A,B) = (At,Bt) o (hZ,u)` with `(At,Bt)` a constant-leading coprime pair with
-`J = rho/h in C[u]\{0}` in the SAME ring `C[A,B]`, and the reviewed
+`J = rho/h in C[u]\{0}`; the injection `V -> hZ`, `u -> u` identifies its
+generated ring with the original `C[A,B]`, and the reviewed
 constant-leading theorem gives `u` integral over `C[A,B]` (Theorem 3). With
 RL: no Keller pair has a W16 chart pullback with coprime `c`-degrees, for any
 leading coefficient; via the reviewed divisibility descent the same holds for
@@ -94,8 +95,9 @@ none of them has a pole. Fix a root `u_0` of `h`, `t := u - u_0`, and let `v`
 be the `t`-adic valuation on `K subset C((t))`. Suppose some `alpha_i` or
 `beta_k` has `v < 0`.
 
-*Step 2 (weights and lowest faces).* Let `mu_A := max_{i<d} (-v(alpha_i))/(d-i)`
-(`v(0) = +infinity`), `mu_B := max_{k<N} (-v(beta_k))/(N-k)`, and
+*Step 2 (weights and lowest faces).* With `v(0)=+infinity`, let
+`mu_A := max({0} union {(-v(alpha_i))/(d-i): 0<=i<d, alpha_i!=0})`,
+`mu_B := max({0} union {(-v(beta_k))/(N-k): 0<=k<N, beta_k!=0})`, and
 `mu := max(mu_A, mu_B) > 0`, a rational number. Grade `C((t^(1/r)))[V]`
 (`r` a common denominator) by `w(t) = 1`, `w(V) = -mu`. For
 `F = sum phi_i V^i in K[V]` let `F^low` be the sum of the terms
@@ -161,10 +163,11 @@ nonconstant) leading coefficients. Then `u` is integral over `C[A,B]`.
 
 **Proof.** By Theorem 2, `A = At(hZ,u)`, `B = Bt(hZ,u)` with
 `At, Bt in C[V,u]`, `lc_V At = alpha`, `lc_V Bt = beta` constants, coprime
-`V`-degrees `(d,N)`, and `J_(V,u)(At,Bt) = rho/h in C[u]\{0}`. The subring
-`C[A,B] subset C[Z,u]` equals `C[At,Bt] subset C[V,u] = C[hZ,u]` (same
-elements), and integrality of `u` over it does not depend on the ambient
-ring. Scale `At -> At/alpha`, `Bt -> Bt/beta` (ring unchanged) and apply the
+`V`-degrees `(d,N)`, and `J_(V,u)(At,Bt) = rho/h in C[u]\{0}`. The injective
+map `phi:C[V,u] -> C[Z,u]`, `phi(V)=hZ`, `phi(u)=u`, identifies
+`C[At,Bt]` with the original `C[A,B]` and fixes `u`; applying `phi` to a
+monic integrality equation therefore transfers integrality without changing
+the source ring. Scale `At -> At/alpha`, `Bt -> Bt/beta` (ring unchanged) and apply the
 Jacobian-one automorphism `sigma: V -> V - at_(d-1)/d` of `C[V,u]` fixing
 `u` (`at_(d-1)` the `V^(d-1)` coefficient of `At/alpha`, a polynomial since
 the leading coefficient is now `1`); the Jacobian becomes
@@ -173,14 +176,17 @@ degrees and Jacobian in `C[u]\{0}`, so `u` is integral over
 `C[At o sigma, Bt o sigma] = sigma^*(C[At,Bt])` by CUBIC-cascade Theorem 2
 (for `d = 3` also Theorem 1'; for `min(d,N) <= 2` also CI). Since
 `sigma^*(u) = u` and `sigma^*` is a ring automorphism, `u` is integral over
-`C[At,Bt] = C[A,B]`. ∎
+`C[At,Bt]`, hence over `C[A,B]` through `phi`. ∎
 
 **Corollary 4.1 (RL, all leading coefficients).** There are no
 `P, Q in C[x,y]` whose W16 pullbacks `A = P o theta`, `B = Q o theta` lie in
-`C[c,u]`, have `J_(c,u)(A,B) in C[u]\{0}`, and have coprime `c`-degrees
+`C[c,u]`, have `J_(c,u)(A,B) in C[u]\{0}`, and have positive coprime `c`-degrees
 `(deg_y P, deg_y Q)`; in particular no Keller pair (`J = q kappa u^(n-q-1)`)
 has such a one-prime chart. Proof: Theorem 3 gives `u` integral over
-`C[A,B]`; Theorem RL (reviewed at scope) gives `u^q = 1/x in C[x,y]`. ∎
+`C[A,B]`; Theorem RL (reviewed at scope) gives `u^q = 1/x in C[x,y]`. If one
+`c`-degree is zero, coprimality forces the other to be one and the reviewed
+RL low-degree case applies directly; if both are zero, the Jacobian vanishes.
+Thus the same exclusion holds with zero degrees allowed in the wording. ∎
 
 **Corollary 4.2 (descent).** The same holds whenever the reviewed
 divisibility descent of packet 03 (`B -> B - lambda A^m` when `N = m d`, or
