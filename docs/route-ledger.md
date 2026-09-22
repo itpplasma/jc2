@@ -6438,3 +6438,26 @@ It is not one global source/action/cap or a Keller map, but it proves that
 target geometry plus the current scalar ledger cannot force positivity.
 Marked-cap entrance, cable recognition, shared nonordinary contacts, positive
 polar loss, nonpositive margins and the solid-torus branch remain open.
+
+## Paired Kulikov trace/period control, 22 September 2026
+
+Fresh independent reconstruction passes the explicit non-plane degree-three
+Kulikov control. Two global regular functions `h,g` have zero first trace and
+the complete quadratic trace matrix
+
+    (1/(12D))*[[2V*ell,W],[W,2U*ell]],  det=-1/(144D).
+
+The forms `h^2*Omega`, `h*g*Omega`, `g^2*Omega` have independent compact-tube
+periods and form a basis of `H2_dR(X)`. Yet
+
+    dh wedge dg=12*Phi(h,g)*Omega,
+
+and `(h,g)` contracts four retained affine lines. Thus global regularity,
+factoriality, constant units, an étale target coframe, paired trace poles and
+nonzero periods do not by themselves reconstruct the literal polynomial
+source coordinates.
+
+This is a control, not a Route-A exclusion: the surface is not `A2`, and the
+pair is not a Keller coordinate pair. The live plane theorem must use the two
+actual polynomial coordinates and their simultaneous generation/coframe
+compatibility. More non-plane examples are not the next discovery task.
