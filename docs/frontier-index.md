@@ -68,6 +68,9 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    unions (R/unions/, AP): Thm E end constellation + ledger; EXPLICIT END SURVIVORS
       │      (3,4) h=2 mu=10 and (2,3) h=3 mu=12 pass every test at infinity; next: realize as actual
       │      unions and test finite-distance conditions (node rule, T2 count, criterion 6.3, T1)
+      │    unions-realize (AP): (3,4) h=2 mu=10 KILLED uniformly (E6 point link Sigma(3,3,4), H_1 non-cyclic,
+      │      Cor 6.2 now IPWS); (2,3) h=3 mu=12 OPEN for three nodal cubics (+ cyclic A_2 cusp): needs T1
+      │      on pi_1 of the union into S_12 -- a pass would be a COUNTEREXAMPLE   R/unions-realize/
       │    TERMINAL: an ACTUAL algebraic curve S with (S,rho,R) passing T1,T2,T3 IS a counterexample
       │      (Riemann existence: finite covers are algebraic; Ramanujam: filled cover = A^2; etale
       │      A^2->A^2 has constant Jacobian). Other tests are prefilters. Covering route does not need
