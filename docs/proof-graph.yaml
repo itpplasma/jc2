@@ -1185,6 +1185,29 @@ nodes:
   - research/autonomous-20260922/rational-three-polar-model/obstruction.md
   - research/autonomous-20260922/rational-three-polar-model/review-astra/review.md
 
+- id: C_20260922_THREE_POLAR_RESIDUE_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/two-polar-source-sections/review-triad-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND
+  - C_20260922_TWO_POLAR_SOURCE_SECTIONS
+  statement: For an actual rational three-polar plane Keller source, produce a birational polynomial logarithmic-residue
+    triad on the original plane.
+  result: Relative dualizing residues, including non-Gorenstein triple fibres, produce nonzero A,B,B-A
+    with (A,B)=C[x,y], B*Jac(u,A)-A*Jac(u,B)=A*B*(B-A), and C(u,B/(B-A))=C(x,y). Every retained fibre
+    component carrying a mark supplies the no-common-zero source step. If any of A,B,B-A is a polynomial
+    coordinate, the identity forces a critical point of u.
+  boundary: The actual source also gives nonsingular u and its polynomial mate. A calibrated birational
+    unit-ideal triad satisfies the identity but has critical points. The general nonsingular-triad contradiction
+    remains open; this does not bound all rational polar counts or prove unrestricted JC2. The independent
+    review covers Sections 2-3, not a new literature audit.
+  provenance: Frozen base bcf9628d1b4e1b447a943d7a2cd02c7f06d7ccc3; proof SHA256 d17f755d65be4d4fa225700989a7aaffc0dcd36b5dc1aeebd1177cb846ce04fc;
+    patch SHA256 452d3afb1e9b023961526d817df8865e367c548139ea341e58e5a518f3bb6eb2.
+  files:
+  - research/autonomous-20260922/two-polar-source-sections/rational-residue-triad-max.md
+  - research/autonomous-20260922/two-polar-source-sections/review-triad-astra/review.md
+
 - id: C_20260922_DIRECTIONAL_SOURCE_PRODUCER
   status: OPEN
   review: pending
@@ -1192,6 +1215,7 @@ nodes:
   depends_on:
   - C_20260922_TWO_POLAR_SOURCE_EXCLUSION
   - C_20260922_ELLIPTIC_ONE_POLAR_EXCLUSION
+  - C_20260922_THREE_POLAR_RESIDUE_ADAPTER
   statement: Produce a target-coordinate direction in an excluded class, or exclude all surviving directional fibre types using the same original plane and both outputs.
   boundary: Rationality, small R_U and a uniform two-polar bound are not established. The elliptic one-polar case is independently excluded. The conic argument does not extend to three polar ends by assertion.
   files:

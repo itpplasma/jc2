@@ -29,7 +29,7 @@ tasks in parallel, preserve completed work, and push checked batches regularly.
 
 | Task | Owner | Next decisive implication |
 |---|---|---|
-| Rational-fibre source producer | `next_universal_strategy_max` | Derive a bound on mate-polar ends from the actual source; the two-polar case is now excluded |
+| Three-polar residue algebra | `next_universal_strategy_max` | Exclude the nonsingular birational unit-ideal triad, or falsify that stronger algebraic producer exactly |
 | Reviewed-result integration | controller | Keep the exact surviving producer and formal source obligations synchronized |
 
 The previous A1 polar-derivation, arbitrary bracket-pair, and C reflection
@@ -63,6 +63,24 @@ canonical torsion, even for smooth finite models. A new argument must use
 the original plane. The A1 canonical/trace attempt supplied no transfer
 to literal integrality. Do not combine conclusions on different
 carriers without an exact adapter.
+
+The [residue adapter](research/autonomous-20260922/two-polar-source-sections/rational-residue-triad-max.md)
+now has a [fresh scoped pass](research/autonomous-20260922/two-polar-source-sections/review-triad-astra/review.md).
+For the actual rational three-polar source it produces
+
+```text
+(A,B)=C[x,y],   t=B/(B-A),   C(u,t)=C(x,y),
+B Jac(u,A)-A Jac(u,B)=A B(B-A),   du nowhere zero.
+```
+
+It handles non-Gorenstein triple fibres by dualizing residues. The general
+polynomial contradiction is OPEN. A birational unit-ideal control satisfies
+the identity but has critical points, so nonsingularity is indispensable.
+The coordinate case is excluded. The Low algebra attempt reached a precise
+failure before Max continuation; no arbitrary split-puncture bound is used.
+The currently tested stronger bridge asks whether contracted curves of the
+resulting birational morphism force an affine-line component. This is a
+proposal, not an imported theorem or reviewed conclusion.
 
 The four interrupted jobs are finished and independently reviewed. Their
 [integration record](docs/route-ledger.md#recovered-source-de-rham-and-flow-controls-22-september-2026)

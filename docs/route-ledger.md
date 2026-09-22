@@ -6,6 +6,20 @@ Historical entries below preserve the status language of their checkpoint;
 when they conflict with a later review, the current proof graph and `PLAN.md`
 win.
 
+## Original-plane three-polar residue adapter, 22 September 2026
+
+Fresh independent review passes the relative-dualizing residue construction
+without global Gorensteinness. Every retained fibre component has a marked
+pole, so the two residue sections have no common zero on the original plane.
+Their coefficients A,B in the source volume frame are polynomials generating
+the unit ideal, with `B Jac(u,A)-A Jac(u,B)=AB(B-A)` and birational parameter
+`t=B/(B-A)`. Source nonsingularity and the actual polynomial mate remain
+part of the original carrier. A first-jet argument excludes any polynomial
+coordinate among A,B,B-A. The explicit control retaining the other algebraic
+properties has critical points; the general nonsingular obstruction is open.
+See `C_20260922_THREE_POLAR_RESIDUE_ADAPTER`. The review covers the theorem
+and its calibration, not a new audit of the historical polar-bound claims.
+
 ## Three-polar canonical controls, 22 September 2026
 
 Independent review passes two exact finite-normalization controls. The

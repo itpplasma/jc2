@@ -79,6 +79,16 @@ canonical-torsion producer must use that missing source hypothesis. Stop
 this geometric generalization at that precise failure; a useful continuation
 must add source-specific algebra or boundary incidence.
 
+The replacement for the failed three-polar canonical shortcut is now a
+reviewed actual-source residue adapter. It supplies a unit-ideal polynomial
+pair A,B, birational parameter B/(B-A), and an exact Hamiltonian identity.
+The open checkpoint is whether these conditions can hold with nonsingular
+u. This combines the whole-plane polynomial/coframe information with the
+complete marked fibre geometry; none of the older surface controls supplies
+the full adapter. The coordinate case is proved, the general case is not.
+A solution at this checkpoint removes three polar ends, while a rational
+polar bound or a universal target-direction producer remains separate.
+
 ## Hamiltonian, de Rham and variational questions
 
 The recovered reviews supported the previous five continuation jobs: universal
