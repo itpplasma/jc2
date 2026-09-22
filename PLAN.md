@@ -29,34 +29,40 @@ tasks in parallel, preserve completed work, and push checked batches regularly.
 
 | Task | Owner | Next decisive implication |
 |---|---|---|
-| Actual geometric adjoint unit-section producer | controller / `big_picture_strategy_max` | Constant descent now passes for the actual mate marking; select a geometric implication beyond a constant polynomial space generating the source unit ideal |
-| Surface counterexample hedge | parked after scope checks | Reopen only for a concrete genuinely mixed output outside every reviewed entrance class; the completed seed orbit supplies none |
-| Exact CAS hints | Low workers assigned by the proof owners | Check a specified family, identity or complete source ideal; finite cutoffs do not prove the producer |
-| Big picture and new mechanisms | `big_picture_strategy_max` | Round 4 is running after reviewed actual marked constancy; compare the new geometric producer against existing controls |
-| Lean intake and fresh review | `lean_double_cover_tangent_low` / controller | Full polynomial-base saturation is pushed; prove the faithful rational-base independence/descent used by fixed adjoints |
+| Actual finite connection-orbit producer | `connection_lattice_producer_max` | Escalate the precise Low stop: uniformly bound finite-base denominators and control torsion using the actual polynomial primitive and full source-unit adjoints |
+| Disconnected-fibre torsion checkpoint | `big_picture_strategy_max` | Derive the exact specialization jump map and test whether the actual source hypotheses constrain it; no universal torsion cancellation is proved |
+| Surface counterexample hedge | parked after scope checks | Reopen only for a concrete genuinely mixed output outside every reviewed entrance class |
+| Exact CAS hints | Low workers assigned by proof owners | Reduce actual quotient classes or local principal parts with exact behavioral oracles; raw degree growth and finite cutoffs do not prove finiteness |
+| Big picture and new mechanisms | `big_picture_strategy_max` | Round 4 selects the primitive-sensitive connection route; reassess after the denominator/torsion checkpoint |
+| Lean intake and fresh review | `lean_double_cover_tangent_low` / controller | Saturation and faithful rational-base independence are pushed; formalize the actual polynomial Poincare/kernel step in the reviewed finite-connection consumer |
 | Reviewed-result integration | controller | Preserve exact source obligations, scoped reviews and compact replay evidence |
 
-The [third Max reassessment](research/autonomous-20260922/big-picture-strategy/round-3.md)
-supersedes round 2's allocation. The new universal finite adjoint carrier
-makes the full marked coefficient matrix the first information priority.
-The [Low constancy attempt](research/autonomous-20260922/adjoint-constancy-low/checkpoint.md)
-then stopped at a precise gap: a fixed pencil resolution does not by itself
-make the moving horizontal conditions constant in the base parameter.
-The proposed rank-ten example also admits constant polynomial replacements;
-it is not a dependence countercontrol. The [Max continuation](research/autonomous-20260922/adjoint-constancy-max/review-astra/review.md)
-now passes for the full boundary and the actual polynomial mate marking.
-The next producer must use the resulting constant geometric adjoint space,
-not continue searching for parameter dependence at this reviewed scope.
-The frozen strategy names the Low owner at its cutoff; this table records
-the subsequent handoff. These priorities are not proof probabilities.
+The [fourth Max reassessment](research/autonomous-20260922/big-picture-strategy/round-4.md)
+supersedes round 3. Constant marked descent and constant residues now pass.
+The new full-boundary double-cover control rules out inferring a constant
+member from the geometric unit ideal without the actual primitive. Raw
+Hamiltonian stability is also impossible. The next route therefore uses
+relative cohomology H=C[x,y]/Jac(u,C[x,y]) and its corrected connection.
+Its [finite-submodule consumer](research/autonomous-20260922/finite-connection-consumer-low/review-astra/review.md)
+now passes: any finite connection-stable C[u]-submodule vanishes for an
+actual Keller pair. The nonzero orbit of the actual marked adjoints would
+contradict this if its C[u]-finiteness could be proved.
 
-The quadratic/cyclic lattices and Briancon calibration have separate failed
+The [Low quotient checkpoint](research/autonomous-20260922/adjoint-connection-orbit-low/review-astra/review.md)
+also passes. Positive generic iterates lie in complete-curve cohomology of
+rank at most 2g. Uniform finite-base denominator bounds and the localization
+kernel remain uncontrolled. This precise stop is escalated to Max. In genus
+zero the generic iterates vanish, but torsion from disconnected affine
+special fibres prevents a global conclusion. A connection alone does not
+make an infinite module torsion-free. The frozen round-4 plan predates the
+consumer/orbit passes; this queue records their subsequent review and handoff.
+
+The quadratic/cyclic lattices and Briancon controls have separate failed
 hypotheses; never combine them into a joint source. A1, asymmetric C, scalar
-secant moments, triad divisor counts and higher-genus numerical boundary
-mechanisms remain parked until a concrete source property survives their
-controls. Their conditional consumers remain available. Round 2's triad
-rank-count handoff and the new Low constancy observations are author-only;
-no source exclusion is promoted from those stops.
+secant moments, triad degree/count arguments and higher-genus numerical
+boundary mechanisms remain parked until a concrete source property survives
+their controls. Their conditional consumers remain available. Priorities
+are information choices, not proof probabilities.
 
 The previous A1 polar-derivation, arbitrary bracket-pair, and C reflection
 attempts stopped at precise unresolved bridges. No result from those attempts
@@ -196,6 +202,20 @@ contains 1, while its nonzero holomorphic volume has no rational primitive.
 It fails both rational-slice existence and base-field avoidance, so it cannot
 replace either hypothesis in the joint producer. It calibrates the finite
 adjoint computation beyond the earlier affine-line fibre families.
+
+The [Briancon double cover](research/autonomous-20260922/briancon-double-cover-low/review-astra/review.md)
+now defeats the stronger full-boundary unit-ideal implication. Its entire
+rank-six lattice is constant, saturated and generates the unit ideal while
+avoiding the base field. The separate rank-two marking at the sole volume
+pole even has zero residues. The volume has no rational primitive; full-E
+residues are variable. Neither marking supplies the actual mate hypothesis.
+
+The [Hamiltonian zero-overlap theorem](research/autonomous-20260922/adjoint-hamiltonian-stability-low/review-astra/review.md)
+proves W intersect delta(W)=0 for the full actual marked space. Its defect
+lies at finite missing ramification points. Passing to the quotient by exact
+forms removes raw higher-pole obstructions; the reviewed connection-orbit
+calculation above retains only genuine quotient evidence. No source unit,
+universal finiteness, or global torsion control follows yet.
 
 The [weighted secant calculation](research/autonomous-20260922/secant-residue-defect-low/review-astra/review.md)
 now separates constant-Jacobian source area from the sheared surface control.
@@ -379,6 +399,8 @@ and integrated at `jc2-formal@4f93ff8`; the full gate passed 1,219
 allowed-axiom reports. The complete polynomial-base saturation lemma is now
 reviewed and integrated at `jc2-formal@98bb396`; the full gate passed 1,223
 allowed-axiom reports. Geometric adjunction and identification with the actual
-marked lattice remain unformalized.
+marked lattice remain unformalized. Faithful rational-base independence is
+now reviewed and integrated at `jc2-formal@b008b55`; its full gate passed
+1,229 allowed-axiom reports.
 Their geometric and universal integrality producers remain explicit and open.
 Preserve trust-zero checks; a conditional build is not a solution submission.

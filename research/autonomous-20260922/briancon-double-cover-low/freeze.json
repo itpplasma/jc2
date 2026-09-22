@@ -1,0 +1,10 @@
+{
+  "base_commit": "28f19566fb3eeab8d2a34c99e74668c6b950328e",
+  "patch_sha256": "6bdfb5252d1425b4c1debd593b4213f895aae9a7b820e3906a450063e56af2d4",
+  "files": {
+    "research/autonomous-20260922/briancon-double-cover-low/proof.md": "0776cd58ecdfdf54dde79ed99764dc02f97455c05b75020f96da5da42150063e",
+    "research/autonomous-20260922/briancon-double-cover-low/check.py": "0d0fa73533852a14dd9554a41de8aad3d3e30aab6ec86b4eb8fd6d080f3fed36",
+    "research/autonomous-20260922/briancon-volume-low/checkpoint.md": "ae725f58c7565ae693a9b7ed470f39bab77846f9e166b9525c1020cc5dd713c0",
+    "research/autonomous-20260922/briancon-volume-low/review-astra/review.md": "97fb17f950bc793807a94b8e2728bee656598aa20f46cde9444f419c704a5ea5"
+  }
+}

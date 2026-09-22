@@ -1,0 +1,25 @@
+{
+  "base": "28f19566fb3eeab8d2a34c99e74668c6b950328e",
+  "patch_sha256": "d0fed0005e540e63b32dcb189831558eeb2ab44d195c48cca7872c86288a4c16",
+  "files": {
+    "research/autonomous-20260922/adjoint-connection-orbit-low/proof.md": "ef16346996748a917c16491dd3543c28e5a2007a69be76f6c485cd690f7057b6",
+    "research/autonomous-20260922/adjoint-connection-orbit-low/check.py": "bb33bd39bac1ffe9e491a254096c33dc933646c03fa38b2f8d181ffa672e70bd",
+    "research/autonomous-20260922/adjoint-connection-orbit-low/results.json": "8a16c3bb607c3f0a62a98199b3b46c876431bb1dca0e197da0006931b0cfe913"
+  },
+  "dependencies": {
+    "research/autonomous-20260922/adjoint-constancy-max/proof.md": "3798114a32682862286ccd86e564819bb96d79f2acab29989ea10b473126121d",
+    "research/autonomous-20260922/adjoint-constancy-max/review-astra/review.md": "14c66b420036011ff37e2ee679811a359451662646c4b8db442626a840656236",
+    "research/autonomous-20260922/constant-adjoint-residues-low/proof.md": "6ed9713791b02bd9021719580f3cd1a80de267cd3245af1befa4b5af06863c76",
+    "research/autonomous-20260922/constant-adjoint-residues-low/review-astra/review.md": "2be791e5e2504a7ec1fed9c33dfee9bfef5a15561ba0758faed8e0a931436082",
+    "research/autonomous-20260922/adjoint-hamiltonian-stability-low/proof.md": "7bf3d1ea5dab39a0b950048896abc3715d3b755468cdb1e25ecf21fde8ace905",
+    "research/autonomous-20260922/adjoint-hamiltonian-stability-low/review-astra/review.md": "5507da5e62c0509cabecaeba7721ac0b44959bb1274f8c50d50ef209ab2f60d9",
+    "research/autonomous-20260922/log-module-exact-image-low/proof.md": "90446f63ad76ea439d47d5f9467ec56052f5a6aa1de9ab96ca05a2bc6f00291f",
+    "research/autonomous-20260922/log-module-exact-image-low/review-astra/review.md": "174618107ed3eb85d8f4424ec455b84d2c25702193f57de293f8deb84c323d1c",
+    "research/autonomous-20260922/cas-rational-slice-full-space-low/proof.md": "ba57c639349948f3d640ca97039c29adacdbf9ee0bd5d9765482e53bfd78610e",
+    "research/autonomous-20260922/cas-rational-slice-full-space-low/review-astra/review.md": "cbe23b69bb3610ca9fb4f9b7b686a7b9e881ebc4f1f5d516069afb2949733120",
+    "research/autonomous-20260922/briancon-double-cover-low/proof.md": "0776cd58ecdfdf54dde79ed99764dc02f97455c05b75020f96da5da42150063e",
+    "research/autonomous-20260922/briancon-double-cover-low/review-astra/review.md": "1e96b458746f14575b4b82ad51d8ec0a0103b8bef7b690e0da1bc788762b0150",
+    "research/autonomous-20260922/unrestricted-producer-next/proof.md": "e9907bf6f9b11879eb5dd3bd9142f74433e5284fbe0a79865b430daaa631517f",
+    "research/autonomous-20260922/unrestricted-producer-next/review-astra/review.md": "e87ff4c68b03272c7565ee9fcdf4076853eff3f968879b1a8ab41eb958282be9"
+  }
+}

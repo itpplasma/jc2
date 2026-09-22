@@ -7176,3 +7176,23 @@ boundary divisor need not give a proper source ideal, even for a plane
 submersion and the full low-degree valuation space. The example has no
 rational primitive, and both complete marked lattices have ideal (x). Retire
 only the single-valuation implication; the full geometric producer remains open.
+
+
+## Complete adjoint controls and the corrected connection — 22 September 2026
+
+The [Briancon double-cover review](../research/autonomous-20260922/briancon-double-cover-low/review-astra/review.md)
+refutes full-boundary unit-ideal generation implying a constant adjoint when
+the actual primitive is absent. Its full-E rank-six space and rank-two
+volume-pole space are distinct; only the latter has constant residues.
+The [zero-overlap review](../research/autonomous-20260922/adjoint-hamiltonian-stability-low/review-astra/review.md)
+also retires raw Hamiltonian stability: W intersects delta(W) trivially.
+
+The [finite-submodule consumer](../research/autonomous-20260922/finite-connection-consumer-low/review-astra/review.md)
+passes for the literal actual-source Hamiltonian cokernel. Its nonzero
+finite stable submodule is still missing. The [quotient-orbit review](../research/autonomous-20260922/adjoint-connection-orbit-low/review-astra/review.md)
+bounds positive generic rank by 2g and supplies two separate unbounded
+denominator controls, each failing a different actual-source hypothesis.
+Retire raw derivative-pole growth as quotient evidence; local exactness,
+generic finite rank and generic horizontality do not control base
+denominators or torsion. Connected proper fibres do not imply connected
+original affine fibres. The next producer must address those global gaps.

@@ -1479,6 +1479,86 @@ nodes:
   - research/autonomous-20260922/single-pole-ideal-low/review-astra/review.md
   - research/autonomous-20260922/single-pole-ideal-low/review-astra/oracle.py
 
+- id: C_20260922_BRIANCON_DOUBLE_COVER_ADJOINT_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/briancon-double-cover-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_BRIANCON_FULL_LOG_LATTICE_CONTROL
+  statement: The nonsingular degree-sixteen plane polynomial obtained by the substitution X=x^2 in the Briancon polynomial has a genus-two generic fibre with five source punctures. Its
+    entire full-boundary adjoint space has a constant six-element polynomial basis, a saturated literal C[u]-lattice, source unit ideal and no nonzero base-field element.
+  result: The complete cover divisor and parity decomposition compute both full lattices. The separate marking of the sole double pole gives the entire rank-two space spanned by x and
+    p, also with unit ideal, base-field avoidance and zero residues. A rational primitive would have a sole simple pole on a genus-two curve, which is impossible.
+  boundary: This refutes full-boundary unit generation implying a constant member when the actual primitive is omitted. Constant residues belong only to the rank-two pole marking; the
+    full-boundary space has variable infinity residues. Neither marking is an actual polynomial-mate marking; no joint primitive/unit countercontrol or Keller pair is constructed.
+  files:
+  - research/autonomous-20260922/briancon-double-cover-low/proof.md
+  - research/autonomous-20260922/briancon-double-cover-low/review-astra/review.md
+  - research/autonomous-20260922/briancon-double-cover-low/check.py
+  - research/autonomous-20260922/briancon-double-cover-low/review-astra/oracle.py
+- id: C_20260922_ADJOINT_HAMILTONIAN_ZERO_OVERLAP
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/adjoint-hamiltonian-stability-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: For a smooth projective geometrically integral curve in characteristic zero, a nonconstant rational mate v and its complete reduced pole marking D, the full space W=H0(omega(D))/dv
+    satisfies W intersect (d/dv)(W)=0.
+  result: Any derivative that is logarithmic must be holomorphic, forcing its rational primitive constant; no nonzero constant times dv is logarithmic. Every nonzero coefficient has
+    a finite ramification principal part. For actual Keller sources those ramification points are missing from the affine source.
+  boundary: Raw Hamiltonian stability is refuted at full actual scope; no source class is excluded. The transverse derivative and corrected quotient connection are separate questions.
+    A finite-dimensional stable-space horizontal-section consumer remains valid but its premise cannot hold for nonzero W.
+  files:
+  - research/autonomous-20260922/adjoint-hamiltonian-stability-low/proof.md
+  - research/autonomous-20260922/adjoint-hamiltonian-stability-low/review-astra/review.md
+- id: C_20260922_FINITE_CONNECTION_SUBMODULE_CONSUMER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/finite-connection-consumer-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: For every actual normalized plane Keller pair, every finite C[u]-submodule of H=C[x,y]/Jac(u,C[x,y]) stable under the connection induced by Jac(-v,-) is zero.
+  result: Finite stable modules are torsion-free and embed into the actual generic curve Gauss-Manin connection. Scoped Deligne regularity, including infinity and nonproper morphisms,
+    makes such a module algebraically trivial on A1. A nonzero horizontal class contradicts polynomial Poincare on the original plane.
+  boundary: Producing a nonzero finite stable submodule remains open. The entire H need not be torsion-free just because it has a connection. The separately reviewed genus-zero checkpoint
+    supplies only generic horizontality and a conditional exclusion assuming connected original affine fibres; no new unconditional rational-fibre exclusion is asserted.
+  files:
+  - research/autonomous-20260922/finite-connection-consumer-low/proof.md
+  - research/autonomous-20260922/finite-connection-consumer-low/review-astra/review.md
+  - research/autonomous-20260922/finite-connection-consumer-low/genus-zero-checkpoint.md
+- id: C_20260922_ADJOINT_CONNECTION_ORBIT_BOUNDS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/adjoint-connection-orbit-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_CONSTANT_ADJOINT_RESIDUES
+  - C_20260922_BRIANCON_DOUBLE_COVER_ADJOINT_CONTROL
+  statement: For actual Keller adjoints, every positive iterate of the corrected connection has zero residues at all generic source punctures. The positive generic orbit has rank at
+    most 2g and the full generic orbit rank at most 2g+k-1.
+  result: 'The literal quotient connection is independent of the polynomial horizontal lift after its divergence correction. Separate exact quotient controls exhibit unbounded denominators:
+    a rational-primitive full space with proper source ideal, and the full-boundary Briancon double cover with unit ideal but no primitive and variable residues.'
+  boundary: Generic rank does not prove a finite C[u]-lattice or control the localization kernel. The two deficient controls remain separate; no counterexample to the combined actual-source
+    producer or universal source nonfiniteness is proved.
+  files:
+  - research/autonomous-20260922/adjoint-connection-orbit-low/proof.md
+  - research/autonomous-20260922/adjoint-connection-orbit-low/review-astra/review.md
+  - research/autonomous-20260922/adjoint-connection-orbit-low/check.py
+  - research/autonomous-20260922/adjoint-connection-orbit-low/review-astra/oracle.py
+- id: C_20260922_ADJOINT_CONNECTION_FINITE_ORBIT_PRODUCER
+  status: OPEN
+  review: pending
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_MARKED_ADJOINT_CONSTANT_DESCENT
+  - C_20260922_CONSTANT_ADJOINT_RESIDUES
+  - C_20260922_ADJOINT_CONNECTION_ORBIT_BOUNDS
+  - C_20260922_FINITE_CONNECTION_SUBMODULE_CONSUMER
+  statement: Use the same actual polynomial primitive, full marked adjoint space and source-unit ideal to produce a nonzero finite C[u]-module generated by the corrected connection orbit,
+    including finite-parameter denominator and localization-kernel control.
+  boundary: No uniform denominator bound, torsion cancellation or finite orbit has been established. Genus-zero generic horizontality does not remove torsion on disconnected original
+    affine fibres.
+  files:
+  - PLAN.md
+  - research/autonomous-20260922/big-picture-strategy/round-4.md
+
 - id: C_20260922_DIRECTIONAL_SOURCE_PRODUCER
   status: OPEN
   review: pending

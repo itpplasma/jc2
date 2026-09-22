@@ -4029,3 +4029,34 @@ C_20260922_SINGLE_BOUNDARY_IDEAL_CONTROL:
   provenance: gate-run
   result: PASS
   seconds: 0.38
+
+C_20260922_BRIANCON_DOUBLE_COVER_ADJOINT_CONTROL:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/briancon-double-cover-low/check.py
+  - python3 research/autonomous-20260922/briancon-double-cover-low/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/briancon-double-cover-low/check.py: 0d0fa73533852a14dd9554a41de8aad3d3e30aab6ec86b4eb8fd6d080f3fed36
+    research/autonomous-20260922/briancon-double-cover-low/proof.md: 0776cd58ecdfdf54dde79ed99764dc02f97455c05b75020f96da5da42150063e
+    research/autonomous-20260922/briancon-double-cover-low/review-astra/oracle.py: 69b46d45bf367c4c8d14e19e381bd62ef465604c73c9b1406beabc7a0a3cf51c
+    research/autonomous-20260922/briancon-double-cover-low/review-astra/review.md: 1e96b458746f14575b4b82ad51d8ec0a0103b8bef7b690e0da1bc788762b0150
+  provenance: gate-run
+  result: PASS
+  seconds: 0.38
+C_20260922_ADJOINT_CONNECTION_ORBIT_BOUNDS:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/adjoint-connection-orbit-low/check.py
+  - python3 research/autonomous-20260922/adjoint-connection-orbit-low/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/adjoint-connection-orbit-low/check.py: bb33bd39bac1ffe9e491a254096c33dc933646c03fa38b2f8d181ffa672e70bd
+    research/autonomous-20260922/adjoint-connection-orbit-low/proof.md: ef16346996748a917c16491dd3543c28e5a2007a69be76f6c485cd690f7057b6
+    research/autonomous-20260922/adjoint-connection-orbit-low/review-astra/oracle.py: 7d5e9e1cb7049e2c88ee584def6b6ae0a5e031b982491e58bb86b1999965a0a8
+    research/autonomous-20260922/adjoint-connection-orbit-low/review-astra/review.md: 4a8061e0b43f2b5540b0b44c9a1e3dc4d979c8d85fc1146f4412f1f295612ed7
+  provenance: gate-run
+  result: PASS
+  seconds: 1.18

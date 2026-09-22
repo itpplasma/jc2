@@ -503,3 +503,24 @@ geometric inputs, not new Keller-source theorems.
 | [Stacks 53.4, Lemmas 53.4.2--53.4.3](https://stacks.math.columbia.edu/tag/0E31) | Duality for the dualizing module of a proper Cohen--Macaulay curve; no global invertibility is assumed | Reduced connected source fibres and marked smooth points must be established |
 | [Stacks 30.22.1](https://stacks.math.columbia.edu/tag/07VK) | Proper cohomology/base change for the coherent base-flat sheaf | Constant fibre dimensions and the local PID argument produce the stated free module |
 | [Stacks 48.28.5](https://stacks.math.columbia.edu/tag/0E2X) | Open-local relative-duality construction | The retained smooth family and wedge with actual du identify coefficients in the original plane |
+
+
+### Regular Gauss--Manin subconnection input (22 September 2026)
+
+**DELIGNE-REGULAR-GAUSS-MANIN.** Pierre Deligne, *Equations différentielles
+à points singuliers réguliers*, LNM 163 (1970),
+[author-hosted scan](https://publications.ias.edu/sites/default/files/Number9.pdf),
+with the [April 1971 erratum](https://publications.ias.edu/sites/default/files/Erratum%20to%20SLN%20163.pdf).
+The finite-connection consumer author and independent reviewer checked
+II.6.13 (p.106), II.7.9 and proof through II.7.10 (pp.118--120), II.5.9
+(p.97), adjacent setup and the full erratum. These supply generic relative
+de Rham comparison, regularity for the stated smooth nonproper morphisms,
+and full faithfulness for regular algebraic connections. The erratum does
+not withdraw these conclusions. This is a scoped primary import, not a
+reproof of Deligne's dependency closure.
+
+The [reviewed source adapter](../research/autonomous-20260922/finite-connection-consumer-low/review-astra/review.md)
+identifies the actual generic Hamiltonian cokernel with curve de Rham H1.
+A finite stable submodule then inherits regularity at infinity. The import
+does not make the whole source cokernel finite or torsion-free; the adjoint
+orbit's finite-generation producer remains open.

@@ -8,6 +8,12 @@ mechanisms, superseding the Lane-A-only allocation. Historical evidence and
 the immutable target are unchanged. Unrestricted JC2 and universal A1 remain
 open.
 
+The current allocation is refined by the [fourth Max reassessment](../research/autonomous-20260922/big-picture-strategy/round-4.md):
+actual marked constancy and residue descent are reviewed, while full-boundary
+unit generation alone and raw Hamiltonian stability fail. The active producer
+is finiteness of the corrected adjoint connection orbit, including finite-base
+denominators and torsion. PLAN records later reviews and ownership.
+
 ## Work backward from the mission
 
 The goal is `x,y in C[P,Q]`, not merely local invertibility. This ring
