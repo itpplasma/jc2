@@ -144,6 +144,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    r2 r5-cone-pair-product: Thm M(r,s)=LxL, k-cones IPWS; kill COND  R/r2-r5-cone-pair-product/
       │    r2 r5-pencil-generation: pencil reduces Gen_P; (a)AP (b)COND (c)OPEN  R/r2-r5-pencil-generation/
       │    r2 r5-two-pair-immersed: 2-Puiseux pair GAP idx<=8 no nonab quot  R/r2-r5-two-pair-immersed/
+      │    r3 r6-union-reduction-k: Claim R_k all k AUTHOR-PROOF; mixed-type union case OPEN
+      │                                                             IPWS-scope  R/r3-r6-union-reduction-k/
+      │    r3 r6-retained-section-loops: (E)(N)(P) AP unreviewed; e_D=1 escape at nodes not excl  progress
+      │                                                                  R/r3-r6-retained-section-loops/
+      │    r3 r6-lit-domrina-oka: Domrina-Orevkov mu=4 result found; item2 applicability FAILS review
+      │                                                          claimed-excl  R/r3-r6-lit-domrina-oka/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
