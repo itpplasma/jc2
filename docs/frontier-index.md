@@ -78,6 +78,10 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │      With Neumann-Norbury Thm 2 (reduced one-place polynomial components + splice-path inequality,
       │      no nodality needed): E=0 excluded for all such S_F, e.g. unions of one-pair (r,s) curves.
       │      Thm 2 (heavy component costs excess) CONDITIONAL on Chau no-A^1 import. R/zero-excess-orevkov/
+      │    marked torus-branch (AP, external): T(p,q) prime-power totally ramified + marked H_1 => cyclic,
+      │      gcd(m,pq)=1; zero-excess without Lemma 5.2 for such branches; L5 (3,5) mu=6 EXCLUDED;
+      │      FOLD-CUSP CONTROL (s,t)->(s,t^3+st): excess 1 buys nonabelian S_3 on a smooth germ, so no
+      │      local cost bound >1: the universal step must be GLOBAL   R/marked-torus-branch/
       │      NEXT: excess cost of nonabelian local monodromy (running, R/excess-cost/)
       │    TERMINAL: an ACTUAL algebraic curve S with (S,rho,R) passing T1,T2,T3 IS a counterexample
       │      (Riemann existence: finite covers are algebraic; Ramanujam: filled cover = A^2; etale
