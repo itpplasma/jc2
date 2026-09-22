@@ -15486,6 +15486,45 @@ nodes:
     is not yet an available necessary condition for arbitrary Keller data.
   files:
   - research/unblock-round-20260920/torsion/03-coordinator-synthesis.md
+- id: FA_20260922_COVERAGE_REFRESH
+  status: REVIEWED-REPAIR-REQUIRED
+  review: research/final-assembly-20260921/review-coverage-refresh-luna-20260922/review.md
+  lane: FINAL-ASSEMBLY
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260921_R1_NODE_FREE_EXCLUSION
+  - C_20260921_HB_RESIDUE_BRANCH_GATE
+  - C_20260921_R1_I_LE_ONE_COMPOSITION
+  - C_20260921_ALL_COPRIME_CANONICAL_RIGIDITY
+  - C_20260921_GENERIC_INFINITY_NONPRIMITIVE_EXCLUSION
+  - C_20260922_SI_NINE_SHEET_FULL_COMPLEMENT_OBSTRUCTION
+  - C_20260922_SI_MPRIME2_BOUNDED_END_COVER_EXCLUSION
+  - C_20260921_PAIRWISE_DISJOINT_REDUCIBLE_EXCLUSION
+  - C_20260921_ALL_CONTACT_CUBIC_FIRST_E6_UNIONS
+  statement: >-
+    Re-split every hypothetical complete nonproper divisor by intrinsic
+    excess, multibranch structure, infinity type and actual source data, and
+    identify an exhaustive corrected set of unclosed source obligations.
+  result: >-
+    Independent audit passes scope checks K1--K4 and retains G0 as an open
+    root guard. The HB gate applies at arbitrary infinity; the I<=1
+    composition has its reviewed same-source dependencies; the I=1 contact
+    reduction is noncoprime; and canonical rigidity includes all branches at
+    multibranch points. After repair, the live residual is G0 plus R1--R7.
+    The source-data cells are made disjoint by testing hM>=3 first, then
+    residue degree >=2, then singular Y or non-A1 primes, then the smooth
+    one- and two-prime residue-one cells.
+  boundary: >-
+    The author refresh overclaimed the r=1 generic-infinity leaf: C/145--146
+    requires 2<=r<s, so r=1 remains in R6 until a separate descent is
+    reviewed. Its original 3p/f2/sg rows also overlapped. This node records
+    the corrected queue, not a coverage theorem or a JC2 conclusion. G0,
+    R1--R7 and the degree-one terminal premise remain open/conditional.
+  files:
+  - research/final-assembly-20260921/06-coverage-refresh-20260922.md
+  - research/final-assembly-20260921/07-integration-proposal-20260922.yaml
+  - research/final-assembly-20260921/review-coverage-refresh-luna-20260922/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

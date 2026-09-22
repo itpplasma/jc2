@@ -82,6 +82,12 @@ Fable parallel depth wave (22 September, after 712cac15), one exact target each,
 
 P0 items gate publication/application, not all exploratory work. Keep a small set of distinct P1 mechanisms active, with review capacity; do not launch one worker per table row. Prioritize an owned promising task through its next mathematical checkpoint before retasking its author. A new direct unrestricted argument or exact polynomial negative candidate can supersede this order under the same admission rules.
 
+### Reviewed coverage checkpoint (22 September)
+
+Fresh audit of `final-assembly/06-coverage-refresh-20260922.md` accepts K1--K4 at their recorded scopes and keeps the root interface G0 open. Two repairs govern the live queue. First, C/145--146 closes generic nonprimitive infinity only for `m'>=2` and `2<=r<s`; every `r=1` member remains in R6 unless the separate author descent is reviewed. Second, the rigid coprime source-data split is the following priority partition: `hM>=3` (R3); otherwise some `f_j>=2` (R4); otherwise singular `Y` or some `M_j` not `A1` (R5); otherwise the one-prime and two-prime smooth residue-one cells (R1 and R2, conditionally closed once their respective marked-cap entrances are proved). The reviewed canonical-rigidity inputs already include every normalization branch at a multibranch point, so G1 is a scope reading, not an additional theorem.
+
+The exact live red set is therefore G0 plus R1--R7: higher-excess one-prime cap entrance; simultaneous two-prime cap; at least three primes; residue degree at least two; singular normalization/non-`A1` prime; special infinity including `r=1`, arbitrary all-nonzero edges and the solid-torus slope branch; and arbitrary intersecting nongraph unions. The nine-sheet full-complement obstruction and bounded `(4,6)/(4,10)` exclusions narrow R6 but do not remove its source entrance, cable recognition or unbounded cases.
+
 ## 4. Retirements and conditional carry-over
 
 The old smooth one-prime coprime rank-zero job is complete at its full contract. The old I=2 polar-tail job may continue **only** after its owner identifies an actually uncovered class or a necessary hypothesis-removal step. Preserve its local conductor identity and controls; do not recompute them as new work.

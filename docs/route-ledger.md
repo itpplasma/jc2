@@ -6386,3 +6386,25 @@ torus. The unknot equality locus and its `F=-p` residual entry remain
 conditional on a new actual-source/cover slope restriction. This repair does
 not affect the bounded exclusions, the orientation calibration, or the
 previously reviewed Astra peripheral identities.
+
+## Coverage refresh repair and exact red set, 22 September 2026
+
+Fresh independent audit accepts the coverage refresh's K1--K4 scope readings
+and preserves G0 as an open root guard. The HB residue gate is genuinely
+arbitrary-infinity; the I=1 source reduction does not assume coprimality; the
+coprime I<=1 composition carries explicit reviewed same-source cap and
+local-normalizer dependencies; and canonical rigidity uses all normalization
+branches at a multibranch point.
+
+Two repairs are mandatory. C/145--146 assumes `2<=r<s`, so the `r=1` wall is
+not part of the reviewed generic-nonprimitive closure and remains in R6. Also
+the source-data rows are a priority partition, not the overlapping predicates
+printed in the author packet: first `hM>=3` (R3), then residue degree at least
+two (R4), then singular `Y` or a non-`A1` prime (R5), then the smooth
+residue-one one- and two-prime cells (R1/R2).
+
+With those corrections the exact live set is G0 plus R1--R7. R6 now records
+the nine-sheet full-complement obstruction and bounded `(4,6)/(4,10)`
+exclusions, but retains `r=1`, source entrance, general cable recognition,
+unbounded all-nonzero-edge cases and the solid-torus slope branch. This is
+reviewed queue bookkeeping, not a proof that every red cell is empty.
