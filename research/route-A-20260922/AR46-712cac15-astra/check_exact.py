@@ -62,7 +62,8 @@ def main() -> None:
     checks.append({'name':'universal resultant degree 14, LC -12288','result':'PASS'})
     zero('top-face resultant proof at z=1',s.resultant(4*w**3-3,16*w**4-16*w,w)+12288)
     nonzero('mutation: wrong resultant leading sign',res.LC()-12288)
-    # Specializations are controls only; the symbolic result above covers all K,L.\n    if s.Poly(res.as_expr().subs({K:0,L0:0}),z).LC()!=-12288:
+    # Specializations are controls only; the symbolic result above covers all K,L.
+    if s.Poly(res.as_expr().subs({K:0,L0:0}),z).LC()!=-12288:
         raise AssertionError('exceptional resultant specialization changed LC')
     checks.append({'name':'exceptional K=L=0 specialization','result':'PASS'})
 
@@ -104,7 +105,8 @@ def main() -> None:
            ('nonsquare contracted',u**3,u**2,s.Integer(0),s.Integer(0))]
     for name,H,Z,DD,ell0 in cases:
         VV=Z*c+DD; WW=s.cancel((VV**2-ell0)/H)
-        # This verifies polynomial divisibility, not merely rational equality.\n        s.Poly(WW,u,c,domain=s.QQ)
+        # This verifies polynomial divisibility, not merely rational equality.
+        s.Poly(WW,u,c,domain=s.QQ)
         FF=WW**2+VV; GG=WW**3+rat(3,2)*VV*WW+rat(3,8)*H
         JJ=s.diff(FF,u)*s.diff(GG,c)-s.diff(FF,c)*s.diff(GG,u)
         zero(f'{name}: monomial Jacobian',JJ+rat(3,8)*Z*s.diff(H,u))
