@@ -6438,3 +6438,48 @@ It is not one global source/action/cap or a Keller map, but it proves that
 target geometry plus the current scalar ledger cannot force positivity.
 Marked-cap entrance, cable recognition, shared nonordinary contacts, positive
 polar loss, nonpositive margins and the solid-torus branch remain open.
+
+## Paired Kulikov trace/period control, 22 September 2026
+
+Fresh independent reconstruction passes the explicit non-plane degree-three
+Kulikov control. Two global regular functions `h,g` have zero first trace and
+the complete quadratic trace matrix
+
+    (1/(12D))*[[2V*ell,W],[W,2U*ell]],  det=-1/(144D).
+
+The forms `h^2*Omega`, `h*g*Omega`, `g^2*Omega` have independent compact-tube
+periods and form a basis of `H2_dR(X)`. Yet
+
+    dh wedge dg=12*Phi(h,g)*Omega,
+
+and `(h,g)` contracts four retained affine lines. Thus global regularity,
+factoriality, constant units, an étale target coframe, paired trace poles and
+nonzero periods do not by themselves reconstruct the literal polynomial
+source coordinates.
+
+This is a control, not a Route-A exclusion: the surface is not `A2`, and the
+pair is not a Keller coordinate pair. The live plane theorem must use the two
+actual polynomial coordinates and their simultaneous generation/coframe
+compatibility. More non-plane examples are not the next discovery task.
+
+## Singular-normalizer and higher-residue admission, 22 September 2026
+
+Fresh independent reconstruction passes the exact admission filters for the
+R4/R5 complements. In the actual source frame, residue degree at least two
+forces every finite branch point of the missing-prime map to lie over a
+singular target branch. Conditional on the quoted BGV chart adapter, a
+singular missing component has a unique cyclic quotient point
+
+    1/g(1,-e mod g),  2<=g<=e-1,  gcd(g,e)=1,
+
+with `g` dividing every source-coordinate pole order and the relevant chart
+exponents. In particular index-two missing components are smooth. The
+several-prime/reducible source ledger and exact index-two/index-three local
+branch filters also pass independently.
+
+These are admission theorems, not exclusions. The surviving cells are S1
+(smooth higher-residue), S2 (singular quotient chart) and S3 (several primes
+or reducible support). The BGV chart remains a conditional imported adapter;
+no rational blowdown, index-one cover, based global action, cap, or source
+contradiction is manufactured from it. Index-four/five tables remain
+computational evidence only.

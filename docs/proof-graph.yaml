@@ -15567,6 +15567,75 @@ nodes:
   - research/final-assembly-20260921/07-integration-proposal-20260922.yaml
   - research/final-assembly-20260921/review-coverage-refresh-luna-20260922/review.md
 
+- id: A_20260922_PAIRED_KULIKOV_TRACE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/route-A-20260922/GT-712cac15-astra/review-paired-luna-20260922/review.md
+  lane: ROUTE-A
+  statement: >-
+    Test whether two global regular trace-zero functions, their full paired
+    trace system and source periods force the missing plane-coordinate
+    compatibility needed by the one-prime trace-regularity route.
+  result: >-
+    Fresh independent reconstruction passes the explicit degree-three
+    Kulikov control. The functions h,g are globally regular, their quadratic
+    trace matrix is (12D)^-1[[2V*ell,W],[W,2U*ell]] with determinant
+    -1/(144D), and h^2*Omega,hg*Omega,g^2*Omega form a basis of H2_dR(X) by
+    exact compact-tube periods. Nevertheless dh wedge dg=12*Phi(h,g)*Omega,
+    and (h,g) contracts four retained A1 fibres. Thus these trace/coframe and
+    cohomology data do not make h,g source coordinates.
+  boundary: >-
+    This is one explicit non-plane Kulikov surface, not X=A2 and not a plane
+    Keller pair. It does not refute literal polynomial-plane trace
+    regularity, produce chart entrance, close any coverage leaf or prove JC2.
+    It retires only the weakened implication that factoriality, constant
+    units, global étaleness and a paired trace/period system suffice without
+    the two actual polynomial source coordinates.
+  files:
+  - research/route-A-20260922/GT-712cac15-astra/01-global-etale-trace-control.md
+  - research/route-A-20260922/GT-712cac15-astra/02-paired-residue-basis.md
+  - research/route-A-20260922/GT-712cac15-astra/check_paired_residues.py
+  - research/route-A-20260922/GT-712cac15-astra/review-paired-luna-20260922/review.md
+  - research/route-A-20260922/GT-712cac15-astra/review-paired-luna-20260922/independent_oracle.py
+
+- id: C_20260922_SINGULAR_RESIDUE_ADMISSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/workers-20260921/ADM-singular-residue/review-luna-20260922/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_SOURCE_MERIDIONAL_INDEX_IDENTITY
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260921_HB_RESIDUE_BRANCH_GATE
+  statement: >-
+    Replace the higher-residue, singular-normalizer and several-prime coverage
+    labels by exact actual-source admission conditions and smallest surviving
+    source cells.
+  result: >-
+    Fresh independent reconstruction passes Theorems A--D. Residue degree
+    f>=2 forces ramification over singular normalization branches. Under the
+    quoted BGV chart adapter, a singular missing component has one quotient
+    point of type 1/g(1,-e mod g), with 2<=g<=e-1, gcd(g,e)=1, g dividing
+    every source-coordinate pole order and all beta exponents congruent to e
+    mod g; hence index-two components are smooth. The several-prime and
+    reducible ledgers have the stated directions. Exact local admission gives
+    index two only over (m,m+1) with f=1 and the listed index-three branch
+    families, with f<=2. The residual is the explicit admission cells S1
+    (smooth higher residue), S2 (singular quotient chart), and S3 (several
+    primes/reducible support).
+  boundary: >-
+    This filters but excludes no Keller source. The singular-chart assertions
+    are conditional on the quoted BGV sphere-like-surface adapter, not a
+    newly reviewed literature import or an affine Stein replacement. The
+    index-four/five tables are computational evidence only. S1--S3, their
+    same-frame global actions, cap/filling data and universal source
+    contradictions remain open.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/ADM-singular-residue/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/ADM-singular-residue/check_controls.py
+  - research/unblock-round-20260920/torsion/workers-20260921/ADM-singular-residue/local_admission.py
+  - research/unblock-round-20260920/torsion/workers-20260921/ADM-singular-residue/review-luna-20260922/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/ADM-singular-residue/review-luna-20260922/independent_oracle.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
