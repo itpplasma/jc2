@@ -6461,3 +6461,25 @@ This is a control, not a Route-A exclusion: the surface is not `A2`, and the
 pair is not a Keller coordinate pair. The live plane theorem must use the two
 actual polynomial coordinates and their simultaneous generation/coframe
 compatibility. More non-plane examples are not the next discovery task.
+
+## Singular-normalizer and higher-residue admission, 22 September 2026
+
+Fresh independent reconstruction passes the exact admission filters for the
+R4/R5 complements. In the actual source frame, residue degree at least two
+forces every finite branch point of the missing-prime map to lie over a
+singular target branch. Conditional on the quoted BGV chart adapter, a
+singular missing component has a unique cyclic quotient point
+
+    1/g(1,-e mod g),  2<=g<=e-1,  gcd(g,e)=1,
+
+with `g` dividing every source-coordinate pole order and the relevant chart
+exponents. In particular index-two missing components are smooth. The
+several-prime/reducible source ledger and exact index-two/index-three local
+branch filters also pass independently.
+
+These are admission theorems, not exclusions. The surviving cells are S1
+(smooth higher-residue), S2 (singular quotient chart) and S3 (several primes
+or reducible support). The BGV chart remains a conditional imported adapter;
+no rational blowdown, index-one cover, based global action, cap, or source
+contradiction is manufactured from it. Index-four/five tables remain
+computational evidence only.
