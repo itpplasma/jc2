@@ -29,11 +29,11 @@ tasks in parallel, preserve completed work, and push checked batches regularly.
 
 | Task | Owner | Next decisive implication |
 |---|---|---|
-| Actual finite connection-orbit producer | `connection_lattice_producer_max` | Escalate the precise Low stop: uniformly bound finite-base denominators and control torsion using the actual polynomial primitive and full source-unit adjoints |
+| Actual finite connection-orbit producer | parked after Max stop | Reopen only for a new actual-plane denominator or torsion argument; completion vanishing and the source-unit identity supply no producer |
 | Surface counterexample hedge | parked after scope checks | Reopen only for a concrete genuinely mixed output outside every reviewed entrance class |
 | Exact CAS hints | Low workers assigned by proof owners | Reduce actual quotient classes or local principal parts with exact behavioral oracles; raw degree growth and finite cutoffs do not prove finiteness |
-| Big picture and new mechanisms | `big_picture_strategy_max` | Round 4 selects the primitive-sensitive connection route; reassess after the denominator/torsion checkpoint |
-| Lean intake and fresh review | `lean_double_cover_tangent_low` / controller | Saturation and faithful rational-base independence are pushed; formalize the actual polynomial Poincare/kernel step in the reviewed finite-connection consumer |
+| Big picture and new mechanisms | `big_picture_strategy_max` | Round 5 reassesses after the Max stop, selecting a coupled-adjoint checkpoint and a distinct surface construction test |
+| Lean intake and fresh review | `lean_double_cover_tangent_low` / controller | Actual quotient connection and zero kernel are pushed; formalize torsion-freeness of finite connection modules for the reviewed consumer |
 | Reviewed-result integration | controller | Preserve exact source obligations, scoped reviews and compact replay evidence |
 
 The [fourth Max reassessment](research/autonomous-20260922/big-picture-strategy/round-4.md)
@@ -64,8 +64,15 @@ it does not remove it with the actual primitive and unit ideal. No separate
 genus-zero counting campaign is queued: the next proof must add source
 information beyond the existing vertical-divisor controls.
 The [Max torsion addendum](research/autonomous-20260922/big-picture-strategy/round-4-torsion-addendum.md)
-records this completed checkpoint; reactivate strategy after a substantive
-producer result or exact obstruction.
+records this completed checkpoint. The Max producer attempt subsequently
+stopped without a finite orbit. Its [reviewed compact-orbit control](research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/review-astra/review.md)
+has connected affine fibres, a regular primitive, the full marked unit ideal
+and constant residues on a punctured plane, yet its nonzero compact orbit
+vanishes under completion and is not finite. The original plane and constant
+volume remain indispensable. The source-unit identity does not act on H.
+The [closed-image literature comparison](research/autonomous-20260922/closed-image-literature-low/audit.md)
+finds no polynomial adic adapter in Stein's accessible analytic statement;
+the full Stein proofs remain unread. Round 5 is now selecting new attacks.
 
 The quadratic/cyclic lattices and Briancon controls have separate failed
 hypotheses; never combine them into a joint source. A1, asymmetric C, scalar
@@ -411,6 +418,11 @@ reviewed and integrated at `jc2-formal@98bb396`; the full gate passed 1,223
 allowed-axiom reports. Geometric adjunction and identification with the actual
 marked lattice remain unformalized. Faithful rational-base independence is
 now reviewed and integrated at `jc2-formal@b008b55`; its full gate passed
-1,229 allowed-axiom reports.
+1,229 allowed-axiom reports. Constructed polynomial Poincare and the Keller
+kernel equation are reviewed and integrated at `jc2-formal@2447b1b`.
+The actual Hamiltonian quotient, polynomial-base action, descended connection
+and zero kernel are reviewed and integrated at `jc2-formal@b62fe8e`; the full
+gate passed 1,241 allowed-axiom reports. Finite connection-module geometry
+and the nonzero finite-orbit producer remain outside the formalized scope.
 Their geometric and universal integrality producers remain explicit and open.
 Preserve trust-zero checks; a conditional build is not a solution submission.

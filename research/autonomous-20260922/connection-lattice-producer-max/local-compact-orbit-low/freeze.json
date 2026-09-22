@@ -1,0 +1,16 @@
+{
+  "base": "ac175fcebcbc6fe3acb0aca6195b57890360f42a",
+  "status": "AUTHOR-PROOF",
+  "files": {
+    "proof.md": "43ecfb58de4ecf88152552396feb917dd2b428efafa318d2adbdeda00e2cc171",
+    "check_compact_orbit.py": "bb300494922ee144284cc0bc5e4d699c904374e939a5a6eb85b2e2896130795d",
+    "results.json": "057825554757f39fbe80641c1d3d9054b64c3e3debc9256c684faa44b63a1106",
+    "candidate.patch": "4ec1cfaa185d705f169ebe7ffd7d3983429fbc53d1e04a7969fac07ca3c7082e"
+  },
+  "dependencies": {
+    "research/autonomous-20260922/fibre-torsion-dictionary-low/proof.md": "48748706975caecb55029228fca7159f5457459a9080800e3725011155d123a6",
+    "research/autonomous-20260922/fibre-torsion-dictionary-low/review-astra/review.md": "6501a63332658f10dbb674758c5b3fae06e99e750ce5200b1e0c01b6262f3d7f",
+    "research/autonomous-20260922/adjoint-connection-orbit-low/proof.md": "ef16346996748a917c16491dd3543c28e5a2007a69be76f6c485cd690f7057b6",
+    "research/autonomous-20260922/full-canonical-joint-low/checkpoint.md": "10db7886d69069f701f21e10d916aee956938e4b5b4eb9b9dd9dae363009a5ca"
+  }
+}

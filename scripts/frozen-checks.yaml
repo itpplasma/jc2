@@ -4076,3 +4076,19 @@ C_20260922_AFFINE_FIBRE_TORSION_DICTIONARY:
   provenance: gate-run
   result: PASS
   seconds: 2.32
+
+C_20260922_LOCAL_COMPACT_ORBIT_COMPLETION_CONTROL:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/check_compact_orbit.py
+  - python3 research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/check_compact_orbit.py: bb300494922ee144284cc0bc5e4d699c904374e939a5a6eb85b2e2896130795d
+    research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/proof.md: 43ecfb58de4ecf88152552396feb917dd2b428efafa318d2adbdeda00e2cc171
+    research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/review-astra/oracle.py: 83ae974be94be6bbd696f4185190ba08ca1897c43eb88dc94b97e5cb77027d67
+    research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/review-astra/review.md: 972df328032608890b879b3ddeecc556dbcfc253e5a2075a8a942a64837abb3c
+  provenance: gate-run
+  result: PASS
+  seconds: 0.37

@@ -450,6 +450,13 @@ without additional hypotheses. Their historical novelty remains unresolved.
 
 ### Resultants, integrality and differential operators
 
+The [closed-image comparison](../research/autonomous-20260922/closed-image-literature-low/audit.md)
+separates Stein's entire-function compact-open theorem from polynomial
+base-adic closedness. Neither analytic convergence nor polynomial descent
+is supplied by the accessible statement; the full Stein papers remain unread.
+Friedland 2001, Theorem 1 and Corollary 2 (pp.105–106), assume polynomial
+cokernel finiteness; the full-text comparison records its relation to JC2.
+
 | Work and canonical reference | Read depth and relevant conclusion | Does not give |
 |---|---|---|
 | T. Sakkalis, *On relations between Jacobians and resultants of polynomials in two variables*, Bull. Austral. Math. Soc. 47(3) (1993), 473–481; [10.1017/S0004972700015306](https://doi.org/10.1017/S0004972700015306) | Primary §4, Lemma 2/Proposition 1, pp.479–480 and proofs read: bijectivity gives linear coordinate resultants with constant leading coefficients and polynomial inversion | Keller-to-bijective or W16 literal-ring integrality producer |

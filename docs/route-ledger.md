@@ -7208,3 +7208,21 @@ by the corrected connection, although its logarithmic class is generically
 horizontal. Retire generic horizontality or finite generic rank as evidence
 of a finite literal orbit. The example has proper source ideal and no
 polynomial mate; the actual primitive-sensitive producer is still open.
+
+
+## Completion does not bound a compact connection orbit — 22 September 2026
+
+The [reviewed punctured-plane control](../research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/review-astra/review.md)
+has connected affine fibres, a regular primitive, the full mate-pole lattice
+generating the source unit ideal, and zero residues. Its cokernel is
+torsion-free, but the nonzero compact orbit is C[u,u^-1]e and disappears
+in u-adic completion. The full cokernel completion remains nonzero. Retire
+completion vanishing plus connectedness as a substitute for orbit finiteness
+in this enlarged category. The example loses the original plane, constant
+volume and constants-only source units; the actual Keller producer remains open.
+
+The [closed-image literature comparison](../research/autonomous-20260922/closed-image-literature-low/audit.md)
+likewise supplies no polynomial adic adapter. Stein's accessible primary
+statement concerns entire functions in the compact-open topology; its full
+proof remains unread. Analytic convergence and polynomial descent would both
+need proof. Friedland's polynomial finiteness theorem assumes finiteness.

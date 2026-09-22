@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "field": "Q",
+  "localization": "y invertible",
+  "rows": [
+    {
+      "n": 0,
+      "epsilon_n_a": "1/y",
+      "primitive": "-x/(3*y)",
+      "residual": "0",
+      "mutations_rejected": [
+        "1/5 instead of 1/6",
+        "opposite primitive sign"
+      ]
+    },
+    {
+      "n": 1,
+      "epsilon_n_a": "-1/(2*y**3)",
+      "primitive": "x/(6*y**3)",
+      "residual": "0",
+      "mutations_rejected": [
+        "1/5 instead of 1/6",
+        "opposite primitive sign"
+      ]
+    },
+    {
+      "n": 2,
+      "epsilon_n_a": "3/(4*y**5)",
+      "primitive": "-x/(4*y**5)",
+      "residual": "0",
+      "mutations_rejected": [
+        "1/5 instead of 1/6",
+        "opposite primitive sign"
+      ]
+    },
+    {
+      "n": 3,
+      "epsilon_n_a": "-15/(8*y**7)",
+      "primitive": "5*x/(8*y**7)",
+      "residual": "0",
+      "mutations_rejected": [
+        "1/5 instead of 1/6",
+        "opposite primitive sign"
+      ]
+    },
+    {
+      "n": 4,
+      "epsilon_n_a": "105/(16*y**9)",
+      "primitive": "-35*x/(16*y**9)",
+      "residual": "0",
+      "mutations_rejected": [
+        "1/5 instead of 1/6",
+        "opposite primitive sign"
+      ]
+    }
+  ],
+  "special_fibre_b_dv": "2/t",
+  "special_fibre_residue": 2
+}
