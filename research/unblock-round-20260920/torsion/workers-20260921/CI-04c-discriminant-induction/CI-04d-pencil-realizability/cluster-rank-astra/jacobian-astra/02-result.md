@@ -93,7 +93,8 @@ on the boundary since `omega_0` trivializes the canonical bundle on `X`.
 The augmented canonical labels satisfy `k_E=lambda_E-1`.
 
 At a generic smooth point of a boundary component use actual coordinates
-`(u,v)` with `E=(u=0)`. If its pole orders are `m,n`, write
+`(u,v)` with `E=(u=0)`. Define the actual Jacobian coefficient by
+`dP wedge dQ=J(P,Q) omega_0`. If the pole orders are `m,n`, write
 
 ```
 P=u^(-m) p(u,v),   Q=u^(-n) q(u,v),
@@ -116,7 +117,8 @@ Thus the Keller equation is the equality of functions
 
 The prescribed labels are only the orders which (3) would require.
 For example, on `v14` one has `m=n=0, lambda=5`, so (3) requires
-`p_u q_v-p_v q_u=kappa epsilon u^4`. On `v12` it requires order one.
+`p_u q_v-p_v q_u=kappa epsilon u^5`. On `v12`, where `lambda=2`, it
+requires order two.
 At a P-section, `m=0,n=2,lambda=-2`, its right side is a unit.
 These equalities retain the local functions and unit, not just their orders.
 

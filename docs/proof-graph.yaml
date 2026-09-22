@@ -307,6 +307,43 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/CI-04d-pencil-realizability/cluster-rank-astra/check_cohomology.py
   - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/CI-04d-pencil-realizability/cluster-rank-astra/review-luna-20260922/review.md
 
+- id: CI_20260922_DEGREE_99_FIXTURE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/CI-04d-pencil-realizability/cluster-rank-astra/jacobian-astra/review-luna-20260922/followup.md
+  lane: SPECIAL-INFINITY
+  depends_on:
+  - CI_20260922_SIMULTANEOUS_POLYNOMIAL_PENCIL_CONTROL
+  statement: >-
+    Decide whether any admissible simultaneous degree-99 CI-04c/04d pencil
+    pair can satisfy the literal constant-nonzero-Jacobian equation on the
+    retained affine plane.
+  result: >-
+    Fresh independent reconstruction passes the source-faithful application
+    of the imported GGHV degree floor. The exact polar coefficient on the
+    original infinity line is the ordinary total degree, so both components
+    have degree 99; their generic field degree is 16. A legal target
+    normalization lowers one component to degree at most 66 and never raises
+    the maximum. Thus a constant nonzero Jacobian would give a noninvertible
+    Keller pair below the imported degree floor, which is impossible.
+    Therefore every admissible pair has a nonzero nonconstant Jacobian and an
+    interior critical divisor. The repaired local coframe formula retains
+    that divisor, and an explicit family member has Jacobian divisible by
+    x*(x*y^3-1)^6.
+  boundary: >-
+    The exclusion imports GGHV arXiv:2204.14178v1 rather than reconstructing
+    its census. It is confined to this degree-99 marked-cluster fixture and
+    supplies no intrinsic all-degree coframe theorem or universal source
+    coverage. The explicit specialization is mechanism evidence, not the
+    uniform proof. Further coefficient solving on this fixture is retired;
+    P1-CJ must move to an uncovered degree/source class or a genuinely
+    all-degree invariant.
+  imported: GGHV22-125, primary-text QUOTED-CHECKED degree-floor statement
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/CI-04d-pencil-realizability/cluster-rank-astra/jacobian-astra/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/CI-04d-pencil-realizability/cluster-rank-astra/jacobian-astra/check_jacobian.py
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/CI-04d-pencil-realizability/cluster-rank-astra/jacobian-astra/review-luna-20260922/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/CI-04d-pencil-realizability/cluster-rank-astra/jacobian-astra/review-luna-20260922/followup.md
+
 - id: CI_20260921_TWO_WRITINGS_LINE_MONODROMY
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/unblock-round-20260920/torsion/workers-20260921/CW-two-writings/review-luna-20260921/followup-review.md
@@ -13486,6 +13523,40 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/framed-pair-adapter-astra/proof.md
   - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/framed-pair-adapter-astra/review-luna-20260922/review.md
   - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/framed-pair-adapter-astra/review-luna-20260922/followup.md
+
+- id: C_20260922_SI_BRIDGE_B_PERIPHERAL_REDUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/review-luna-20260922/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260922_SI_CHART_TRACE_IDENTITY
+  statement: >-
+    Under the literal smooth one-prime residue-one marked-cap contract and a
+    supplied actual two-Puiseux-pair cable end, compute the cap image and the
+    distinguished lifted cable block without changing the sheet action or
+    peripheral frame.
+  result: >-
+    Fresh independent reconstruction passes the signed identity
+    pi_*(lambda)=-ell_1-c_inf*m_1. With B=ma-c_inf it gives
+    N_*=e/gcd(e,B), A_*=B/gcd(e,B) and
+    h_*=A_*m_M-N_*lambda. The distinguished cable orbit contains at most
+    (m-1)e retained sheets. Filling the actual source tori forces a star of
+    genuine companion covers. The B=0 fibre-filling case has a separate
+    van Kampen restriction, and drilling the retained cores gives the exact
+    identity c_inf*n+e=sum_i lk(K_cap,R_i), all in the same marked frame.
+  boundary: >-
+    This is a conditional reduction, not a special-infinity exclusion. It
+    neither proves that every special-infinity source enters the smooth
+    one-prime marked-cap contract nor promotes general cable recognition.
+    The first open implication is the actual companion-cover edge-map or
+    retained-core linking computation that determines A_*n-N_* and hence
+    n+e. When B=0 the calculation must use simultaneous companion fillings;
+    division by B is invalid. The polynomial B=0 example is only a target
+    control and supplies no Keller source or cover.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/proof.md
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/check_peripheral.py
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/review-luna-20260922/review.md
 
 - id: C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER
   status: OPEN

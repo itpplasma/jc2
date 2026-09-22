@@ -6225,3 +6225,45 @@ This closes precisely the two-smooth-prime residue-one coprime class. Three or
 more primes, higher residue degree, singular normalization, reducible support,
 special/noncoprime infinity and unproved source-to-cap adapters remain open.
 No componentwise cap inference or split-link assumption is licensed.
+
+## CI degree-99 fixture exclusion, 22 September 2026
+
+The admissible CI-04c/04d marked-cluster family is now closed as a Keller
+candidate at imported scope. Fresh independent review confirms that the two
+polynomials have ordinary total degrees `(99,99)`, generic field degree 16,
+and admit a lawful target normalization with degree pair `(99,<=66)`. The
+primary-text-checked GGHV degree floor therefore excludes a constant nonzero
+Jacobian. Every pair in the family has a nonzero nonconstant Jacobian and an
+interior critical divisor.
+
+The optional coframe examples initially had two off-by-one exponents; the
+exact repair (`u^5` at `v14`, order two at `v12`) passes focused follow-up.
+An explicit specialization has Jacobian divisible by
+`x*(x*y^3-1)^6`, but that control is not the uniform proof. This result
+retires further coefficient searches on the fixed degree-99 fixture. It does
+not reconstruct the imported degree theorem, extend beyond its range, or
+provide unrestricted JC2 coverage.
+
+## Special-infinity Bridge-B peripheral reduction, 22 September 2026
+
+Fresh independent reconstruction passes the actual peripheral reduction under
+the literal smooth one-prime residue-one marked-cap contract and a supplied
+two-Puiseux-pair cable end. In one marked frame,
+
+    pi_*(lambda)=-ell_1-c_inf*m_1,
+    N_*=e/gcd(e,B),  A_*=B/gcd(e,B),
+    h_*=A_*m_M-N_*lambda,
+
+where `B=ma-c_inf`. The distinguished cable orbit has at most `(m-1)e`
+retained sheets. Restoring the actual source fillings forces a star of genuine
+companion covers; the fibre-filling case `B=0` has its own van Kampen
+restriction. Drilling retained cores also yields
+
+    c_inf*n+e=sum_i lk(K_cap,R_i).
+
+This does not compute `n+e` or exclude a source. The remaining implication is
+the actual companion-cover edge-map or retained-core linking calculation that
+determines `A_*n-N_*`; the `B=0` case must use simultaneous companion fillings
+and cannot divide by `B`. General special-infinity source entrance and cable
+recognition remain open. The named `B=0` polynomial is only a target control,
+not a Keller source.
