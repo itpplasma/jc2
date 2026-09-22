@@ -7113,3 +7113,25 @@ Neither is a new actual-Keller exclusion: these families already have a
 source affine-line consumer. Missing vertical components still prevent
 identifying the unrestricted polynomial intersection with a preferred
 canonical extension. The Low principal-part discussion remains author-only.
+
+
+## Universal finite adjoint carrier — 22 September 2026
+
+The [adjoint-carrier review](../research/autonomous-20260922/adjoint-carrier-low/review-astra/review.md)
+places every full marked logarithmic coefficient lattice in a finite,
+literal C[u]-carrier of source degree at most deg(u)-2. Finite-duality
+trace has the conductor direction, and total degree proves saturation
+without removing special-fibre components. The directional theorem's
+reviewed constant-field argument admits actual Keller coordinates. This
+replaces the need for a preferred vertical-extension identification when
+computing the coefficient intersection. Computing the marked kernel and
+forcing a unit section remain open; the containing monomial space itself
+is not generally logarithmic. No novelty claim is made for adjunction.
+
+The [Briancon full-lattice calibration](../research/autonomous-20260922/briancon-volume-low/review-astra/review.md)
+has a complete elliptic curve with three source punctures and a rank-three
+polynomial lattice containing 1. Its relative volume is nonzero holomorphic,
+so it has no rational slice. Both rational-slice existence and base-field
+avoidance fail; this cannot be combined with another carrier's properties
+to make a joint-hypothesis counterexample. The exact generic calculation
+is independent of the separately quoted all-fibres literature statements.

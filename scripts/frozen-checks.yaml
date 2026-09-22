@@ -3997,3 +3997,19 @@ C_20260922_CYCLIC_FULL_BOUNDARY_LATTICE:
   provenance: gate-run
   result: PASS
   seconds: 2.81
+
+C_20260922_BRIANCON_FULL_LOG_LATTICE_CONTROL:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/briancon-volume-low/check.py
+  - python3 research/autonomous-20260922/briancon-volume-low/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/briancon-volume-low/check.py: cb42721bb6f8ddd96b4aec55bdedc5cbe7421813a19277d1adc79bd3d36b72a4
+    research/autonomous-20260922/briancon-volume-low/checkpoint.md: ae725f58c7565ae693a9b7ed470f39bab77846f9e166b9525c1020cc5dd713c0
+    research/autonomous-20260922/briancon-volume-low/review-astra/oracle.py: a99b496b7a86b0aeb4f8a859c1d6d5eddec2d7f64be6cb141b3f6e890c789e97
+    research/autonomous-20260922/briancon-volume-low/review-astra/review.md: 97fb17f950bc793807a94b8e2728bee656598aa20f46cde9444f419c704a5ea5
+  provenance: gate-run
+  result: PASS
+  seconds: 0.45

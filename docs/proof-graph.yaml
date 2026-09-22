@@ -1389,6 +1389,33 @@ nodes:
   - research/autonomous-20260922/cyclic-full-lattice-low/review-astra/review.md
   - research/autonomous-20260922/cyclic-full-lattice-low/review-astra/oracle.py
 
+- id: C_20260922_FINITE_ADJOINT_CARRIER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/adjoint-carrier-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND
+  statement: For a nonsingular polynomial u of total degree d with geometrically integral generic fibre, every reduced source-boundary logarithmic coefficient space lies in the C(u)-span of source monomials of total degree at most d-2; its literal polynomial intersection lies in their saturated C[u]-span.
+  result: Finite duality and plane adjunction give the exact coefficient containment through singular infinity. Total degree proves saturation on every whole source fibre. The full marked polynomial lattice is a finite free matrix kernel over C[u]. The unchanged directional constant-field adapter supplies geometric integrality for actual Keller coordinates.
+  boundary: Neither the full marked subspace nor its defining matrix is computed universally. The ambient carrier need not be logarithmic and is generally larger; no unit section, rational slice, target-ring-linear projection or inversion follows. The geometric proof has its explicit integrality premise; its actual-source adapter is the separately reviewed dependency.
+  files:
+  - research/autonomous-20260922/adjoint-carrier-low/proof.md
+  - research/autonomous-20260922/adjoint-carrier-low/review-astra/review.md
+
+- id: C_20260922_BRIANCON_FULL_LOG_LATTICE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/briancon-volume-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: The original Briancon polynomial u=p^2*(s^2+y)-5*p*s/3-s/3, s=x*y+1 and p=x*s+1, has a geometrically integral elliptic generic completion with exactly three source punctures and relative volume minus three dp/w for the stated squarefree quartic.
+  result: The entire boundary-logarithmic coefficient lattice is the saturated C[u]-span of 1,p,6*p^2*s-8*p+4, so its source ideal is the unit ideal. Its volume is nonzero holomorphic, excluding every rational Hamiltonian slice. Independent elimination and original-source differentiation replay the complete curve and normalization.
+  boundary: This is a calibration, not a joint-hypothesis countercontrol or new Keller exclusion. It fails both rational-slice existence and base-field avoidance. All-fibre smoothness and irreducibility are separately QUOTED-CHECKED from Dimca-Sticlaru, not reconstructed and not needed by the generic or saturation proof.
+  files:
+  - research/autonomous-20260922/briancon-volume-low/checkpoint.md
+  - research/autonomous-20260922/briancon-volume-low/check.py
+  - research/autonomous-20260922/briancon-volume-low/review-astra/review.md
+  - research/autonomous-20260922/briancon-volume-low/review-astra/oracle.py
+
 - id: C_20260922_DIRECTIONAL_SOURCE_PRODUCER
   status: OPEN
   review: pending

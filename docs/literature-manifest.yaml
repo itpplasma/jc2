@@ -243,3 +243,11 @@ papers:
   doi: 10.1307/mmj/1114021083
   title: Automorphisms of affine surfaces with A1-fibrations (Michigan Math. J. 53, 2005; replaces the 1988 survey, obtained by the owner)
   priority: 3
+
+- key: dimca-sticlaru-2024-briancon
+  arxiv: "2406.19795v4"
+  cite: "Dimca and Sticlaru, arXiv:2406.19795v4, formula (1.5), Theorem 1.7"
+  url: https://arxiv.org/pdf/2406.19795v4
+  access: free (arXiv)
+  why: Exact Briancon polynomial and scoped all-fibres smoothness, irreducibility and generic Betti-number comparison for the full adjoint-lattice calibration.
+  priority: 2

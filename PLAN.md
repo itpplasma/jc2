@@ -29,11 +29,11 @@ tasks in parallel, preserve completed work, and push checked batches regularly.
 
 | Task | Owner | Next decisive implication |
 |---|---|---|
-| Full canonical space with a rational slice | controller / Max strategy | Reviewed quadratic and cyclic lattice obstructions are complete; choose an unrestricted source implication beyond these already excluded families |
+| Marked adjoint space over the base parameter | `adjoint_constancy_low` | Prove constant-field descent of the full geometric adjoint space inside the finite carrier, or give an exact original-source countercontrol with parameter-dependent constraints |
 | Surface submersion after the fixed-seed exclusion | controller / Max strategy | The entire automorphism orbit of U+U^2 V^2 now passes independent exclusion; choose a distinct mechanism for other seeds or genuine v-dependent outputs |
 | Exact CAS hints | Low workers assigned by the proof owners | Check a specified family, identity or complete source ideal; finite cutoffs do not prove the producer |
 | Big picture and new mechanisms | `big_picture_strategy_max` | Round 3 is running after the all-word exclusion and new full-lattice checkpoints; recommend exact tests and retire exhausted families |
-| Lean intake and fresh review | controller assigns distinct Low authors/reviewers | Keep proved dependencies current; the latest concrete double-cover criterion is integrated and verified |
+| Lean intake and fresh review | controller | Tangent differential is pushed; the low-degree injection into every literal fibre quotient passed fresh review and awaits the full integration gate |
 | Reviewed-result integration | controller | Preserve exact source obligations, scoped reviews and compact replay evidence |
 
 The [second Max reassessment](research/autonomous-20260922/big-picture-strategy/round-2.md)
@@ -151,6 +151,23 @@ not new Keller source exclusions; the families already meet an affine-line
 consumer. Outside them, extension across missing vertical components and
 the full-space unit-section producer remain unresolved. Enlarging these
 families alone is not the next universal checkpoint.
+
+The [finite adjoint carrier](research/autonomous-20260922/adjoint-carrier-low/review-astra/review.md)
+now gives an unrestricted degree-bounded container: for degree d, every
+full marked coefficient lattice lies in the saturated C[u]-span of monomials
+of total degree at most d-2, and is a finite matrix kernel there. Singular
+infinity and every special source fibre are included. The existing directional
+constant-field adapter supplies its geometric-integrality premise for Keller
+coordinates. This bypasses the need to identify a preferred vertical extension;
+it does not compute the marked adjoint matrix or produce a unit section.
+
+The [Briancon calibration](research/autonomous-20260922/briancon-volume-low/review-astra/review.md)
+now computes a complete elliptic curve with three source punctures and its
+entire rank-three polynomial lattice on the original plane. That lattice
+contains 1, while its nonzero holomorphic volume has no rational primitive.
+It fails both rational-slice existence and base-field avoidance, so it cannot
+replace either hypothesis in the joint producer. It calibrates the finite
+adjoint computation beyond the earlier affine-line fibre families.
 
 The [weighted secant calculation](research/autonomous-20260922/secant-residue-defect-low/review-astra/review.md)
 now separates constant-Jacobian source area from the sheared surface control.
@@ -319,7 +336,10 @@ critical-value lemma, and the rank-two module control are now integrated
 at `jc2-formal@2eebef7`. The signed-monomial field obstruction is now reviewed
 and formalized at `jc2-formal@81bfe08`. The actual double-cover derivative
 and critical-minor criterion is reviewed and formalized at `jc2-formal@bdc8825`;
-its full gate passed 1,211 allowed-axiom reports. Geometric primitive-unit
-transport and the surface differential-rank identification remain open in Lean.
+its actual differential on the tangent kernel is now reviewed and formalized
+at `jc2-formal@306bcb1`, with 1,215 allowed-axiom reports in the full gate.
+Geometric primitive-unit transport and geometric tangent-space identification
+remain open in Lean. The low-degree fibre-injection core of the adjoint carrier
+is under independent Lean development.
 Their geometric and universal integrality producers remain explicit and open.
 Preserve trust-zero checks; a conditional build is not a solution submission.

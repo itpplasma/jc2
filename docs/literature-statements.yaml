@@ -16,6 +16,28 @@
 
 statements:
 
+- id: DIMCA-STICLARU24-BRIANCON-FIBRES
+  paper: dimca-sticlaru-2024-briancon
+  cite: "arXiv:2406.19795v4, formula (1.5) and Theorem 1.7(1),(2),(5)"
+  url: https://arxiv.org/html/2406.19795v4
+  read: primary-statement
+  status: QUOTED-CHECKED
+  hypotheses: "The exact Briancon polynomial g=p^2*(s^2+y)-5*p*s/3-s/3, s=x*y+1 and p=x*s+1, over C; their auxiliary variable u denotes s^2+y."
+  statement: "Every fibre is smooth and irreducible, and the generic first Betti number is four."
+  caveats: "The all-fibre assertions are attributed there to ACL1994 and were not reconstructed here. The project's exact generic curve, three punctures, source volume and full lattice calculation are independently reviewed and do not need these special-fibre assertions."
+  uses: [C_20260922_BRIANCON_FULL_LOG_LATTICE_CONTROL]
+
+- id: STACKS-FINITE-DUALITY-PLANE-ADJUNCTION
+  paper: stacks-project
+  cite: "Section 48.11 Lemma 48.11.4 and Remark 48.11.5; Lemma 48.15.5; Section 53.9 Lemma 53.9.3 proof; Lemma 30.8.1"
+  url: https://stacks.math.columbia.edu/tag/0AWZ
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: "Finite normalization of an integral projective plane hypersurface over a characteristic-zero field; the normalization is a smooth curve and the hypersurface is Gorenstein. The regular immersion has codimension one."
+  statement: "Finite duality identifies pushed-forward canonical forms with Hom of the normalization algebra into the dualizing module; its counit is evaluation at one. Koszul adjunction gives the degree-d plane hypersurface dualizing sheaf O(d-3), and projective cohomology gives H1(P2,O(-2))=0."
+  caveats: "Adjunction source https://stacks.math.columbia.edu/tag/0BQZ; restriction sequence https://stacks.math.columbia.edu/tag/0BYA; exact cohomology vanishing https://stacks.math.columbia.edu/tag/01XS. The conductor direction, marked-divisor containment, literal coefficient normalization and source saturation are separate reviewed project arguments, not an imported JC2 theorem."
+  uses: [C_20260922_FINITE_ADJOINT_CARRIER]
+
 - id: GWOZDZIEWICZ93-INJECTIVE-LINE
   paper: gwozdziewicz-injectivity-one-line-1993
   cite: "Injectivity on one line, arXiv:alg-geom/9305008v1, Theorem 1.1 and proof, pp.1--2"
