@@ -16054,6 +16054,13 @@ nodes:
     source realization, or replace these filters by another universal
     T1/T2/T3 contradiction.
   result: >-
+    UPDATE 22 September (coordinator): actual-gluing packets 01 and 02 pass a
+    fresh Opus review with scope
+    (research/frontier-parallel-20260921/T123/actual-gluing/review-opus/review.md);
+    no Ramanujam/Fujita step is used. The 10+12k family is excluded conditional
+    on Lin-Zaidenberg (Lemma CUSP) and unreviewed packets 07-09. Open:
+    irreducible coprime S_F with a finite point of b>=2 branches and M<=mu/b,
+    including the edge M=mu/2.
     The surviving exterior-level residual may have trivial retained deck
     group, planar tree boundary, pairwise-coprime cone orders and allowed
     two-cone twisting residues. Piecewise embeddability in S3 does not

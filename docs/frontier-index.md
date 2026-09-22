@@ -46,6 +46,9 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    ├─ graph duals: research/frontier-parallel-20260921/UNIFORM/                IPWS/AP
       │    ├─ T1-T3 gluing: research/frontier-parallel-20260921/T123/, research/frontier-prompts-20260921/
       │    │      {T123-GLUING,INDEPENDENT-REVIEW}/; C_20260921_T123_GLUING_RESIDUAL   OPEN
+      │    │      actual-gluing 01 (determinant-one) + 02 (source-to-cap adapter) IPWS (Opus review);
+      │    │      10+12k family excluded CONDITIONAL on Lin-Zaidenberg (CUSP) + unreviewed packets 07-09;
+      │    │      open: irreducible coprime S_F with a b>=2-branch point, M<=mu/b (edge M=mu/2)
       │    ├─ missing-sheet Euler identity R30_Y2 (used by 17): research/r30-general-polar-rules/  IPWS
       │    └─ coverage tree + Keller-to-divisor interface: research/final-assembly-20260921/01,05  AP
       │    ├─ 19: Ramanujam form, decidable tests T1 pi_1(X_(H,R))=1, T2 chi=1, T3 Z_can=S^3;

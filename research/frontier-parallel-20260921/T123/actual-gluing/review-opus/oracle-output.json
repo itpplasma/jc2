@@ -1,0 +1,7 @@
+{
+ "packet02_cases": 2728,
+ "packet02_fail": 0,
+ "packet01_cases": 4000,
+ "packet01_fail": 0,
+ "negative_nonregular_detected": 3
+}
