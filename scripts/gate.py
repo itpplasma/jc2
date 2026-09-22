@@ -34,7 +34,6 @@ DEFAULT_JOBS = 8
 FAST_TIER_SECONDS = 60
 QUALIFYING_PREFIXES = ("PROVED-HERE", "INDEPENDENT", "AUTHOR", "EXACT", "CONDITIONAL",
                        "REFUTED")  # a refutation's witness must stay verified too
-LOG_TAIL_BYTES = 20000
 
 
 def node_files(node: dict) -> list[str]:
@@ -232,7 +231,7 @@ def run_entry(entry_id: str, entry: dict, cap: float) -> tuple[str, float, str]:
     elapsed = time.time() - start
     text = "\n".join(transcript)
     LOG_DIR.mkdir(parents=True, exist_ok=True)
-    (LOG_DIR / f"{entry_id}.log").write_text(text[-LOG_TAIL_BYTES:])
+    (LOG_DIR / f"{entry_id}.log").write_text(text)
     return result, elapsed, text
 
 
