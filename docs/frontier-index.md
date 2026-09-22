@@ -64,6 +64,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    unions (R/unions/, AP): Thm E end constellation + ledger; EXPLICIT END SURVIVORS
       │      (3,4) h=2 mu=10 and (2,3) h=3 mu=12 pass every test at infinity; next: realize as actual
       │      unions and test finite-distance conditions (node rule, T2 count, criterion 6.3, T1)
+      │    TERMINAL: an ACTUAL algebraic curve S with (S,rho,R) passing T1,T2,T3 IS a counterexample
+      │      (Riemann existence: finite covers are algebraic; Ramanujam: filled cover = A^2; etale
+      │      A^2->A^2 has constant Jacobian). Other tests are prefilters. Covering route does not need
+      │      the Kaliman/genus-drop chain (S_F, rho intrinsic).
+      │    FOUNDATION GAP: note 47 universal-group theorems and note 23 reduction are author-level;
+      │      review order in research/unblock-round-20260920/torsion/PROPOSED-STATUS-20260921.md never run.
       │    NOTE: the covering formulation is itself equivalent to JC2; progress = classifying
       │    admissible S_F families and deciding T1-T3 per family. Algebraic input candidate:
       │    rational cuspidal / polynomial curve theory (extraction running).

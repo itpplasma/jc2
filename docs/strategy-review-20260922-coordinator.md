@@ -131,3 +131,7 @@ for reviewed load-bearing results.
   be made fast is reported as not rerun.
 * Time budget: first-checkpoint tasks aim at 15 minutes for Sonnet and 25 for
   Opus; write the card first, then fill in only what the checkpoint needs.
+* Workflow harness: every agent in a workflow receives the user message that
+  triggered the launch, ranked above its computed task. Launch workflows only
+  from turns whose user message is a work instruction (22 September: a status
+  question hijacked five round-3 agents).
