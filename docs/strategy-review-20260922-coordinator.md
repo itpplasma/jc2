@@ -124,3 +124,10 @@ for reviewed load-bearing results.
 * Temporary Lean or review checkouts in /tmp are removed by the run that
   created them (`git worktree remove`, then delete package caches). On
   22 September 45 GB of stale jc2-formal copies filled the 48 GB /tmp.
+* Compute budget: no single script run over 2 minutes (hard `timeout 120`).
+  Specialize generic parameters to random rationals or a prime field and
+  check two values; shrink cases; prefer python/sympy or Singular to full Sage
+  function fields; never poll in a loop for a slow job. A check that cannot
+  be made fast is reported as not rerun.
+* Time budget: first-checkpoint tasks aim at 15 minutes for Sonnet and 25 for
+  Opus; write the card first, then fill in only what the checkpoint needs.
