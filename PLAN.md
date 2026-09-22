@@ -29,27 +29,31 @@ tasks in parallel, preserve completed work, and push checked batches regularly.
 
 | Task | Owner | Next decisive implication |
 |---|---|---|
-| Marked adjoint space over the base parameter | `adjoint_constancy_low` | Prove constant-field descent of the full geometric adjoint space inside the finite carrier, or give an exact original-source countercontrol with parameter-dependent constraints |
-| Surface submersion after the fixed-seed exclusion | controller / Max strategy | The entire automorphism orbit of U+U^2 V^2 now passes independent exclusion; choose a distinct mechanism for other seeds or genuine v-dependent outputs |
+| Marked adjoint space over the base parameter | `full_canonical_joint_max` | After the Low stop, resolve the moving-horizontal-adjoint descent bridge or produce a genuine parameter-dependent geometric kernel within the finite degree bound |
+| Surface counterexample hedge | parked after scope checks | Reopen only for a concrete genuinely mixed output outside every reviewed entrance class; the completed seed orbit supplies none |
 | Exact CAS hints | Low workers assigned by the proof owners | Check a specified family, identity or complete source ideal; finite cutoffs do not prove the producer |
-| Big picture and new mechanisms | `big_picture_strategy_max` | Round 3 is running after the all-word exclusion and new full-lattice checkpoints; recommend exact tests and retire exhausted families |
-| Lean intake and fresh review | controller | Tangent differential is pushed; the low-degree injection into every literal fibre quotient passed fresh review and awaits the full integration gate |
+| Big picture and new mechanisms | `big_picture_strategy_max` | Round 3 is frozen; reassess after the marked-adjoint checkpoint changes the available implication or a new source mechanism appears |
+| Lean intake and fresh review | controller | Tangent differential and low-degree fibre injection are pushed and fully verified; select the next real dependency from reviewed progress |
 | Reviewed-result integration | controller | Preserve exact source obligations, scoped reviews and compact replay evidence |
 
-The [second Max reassessment](research/autonomous-20260922/big-picture-strategy/round-2.md)
-supersedes round 1's active A1 priority. The two new Low attempts reached
-precise gaps and received distinct Max continuations. The fixed-seed
-automorphism continuation now passes independent review; the full-lattice
-continuation now has independently reviewed quadratic and cyclic lattice
-obstructions. The full-space test has
-universal reach; the automorphism test is a counterexample-construction hedge
-on one surface. These are priorities for information, not proof probabilities.
-A1, asymmetric C, scalar secant moments, triad divisor counts and higher-genus
-numerical boundary mechanisms have no active producer after their completed
-checkpoints. Their conditional consumers remain available; reopen them for a
-specific new source property that survives the corresponding controls.
-Round 2's triad rank-count handoff remains AUTHOR-PROOF, not a promoted
-source exclusion. The table above governs ownership after the frozen proposal.
+The [third Max reassessment](research/autonomous-20260922/big-picture-strategy/round-3.md)
+supersedes round 2's allocation. The new universal finite adjoint carrier
+makes the full marked coefficient matrix the first information priority.
+The [Low constancy attempt](research/autonomous-20260922/adjoint-constancy-low/checkpoint.md)
+then stopped at a precise gap: a fixed pencil resolution does not by itself
+make the moving horizontal conditions constant in the base parameter.
+The proposed rank-ten example also admits constant polynomial replacements;
+it is not a dependence countercontrol. Max now owns that exact continuation.
+The frozen strategy names the Low owner at its cutoff; this table records
+the subsequent handoff. These priorities are not proof probabilities.
+
+The quadratic/cyclic lattices and Briancon calibration have separate failed
+hypotheses; never combine them into a joint source. A1, asymmetric C, scalar
+secant moments, triad divisor counts and higher-genus numerical boundary
+mechanisms remain parked until a concrete source property survives their
+controls. Their conditional consumers remain available. Round 2's triad
+rank-count handoff and the new Low constancy observations are author-only;
+no source exclusion is promoted from those stops.
 
 The previous A1 polar-derivation, arbitrary bracket-pair, and C reflection
 attempts stopped at precise unresolved bridges. No result from those attempts
@@ -291,6 +295,13 @@ The bounded-coordinate proof uses Jung generation for actual automorphisms.
 Further word-length search in this orbit is retired; other seeds and genuine
 v-dependent outputs require a distinct argument.
 
+The [fresh VL scope audit](research/autonomous-20260922/odd-surface-polar-low/freshreview-astra/review.md)
+confirms that F=p(w)+xA(w)+beta(2v-1), deg A>deg p>=2, is already
+excluded by the general variable-leading theorem after minimal denominator
+clearing. Its narrower corollary was an insufficient scope test. This family
+is retired from mate searches; the author-only polar-resonance calculation
+is not promoted to a critical-point theorem.
+
 ## C: exact residual source geometry
 
 The reviewed degree-six immersed nongraph profile has a
@@ -339,7 +350,9 @@ and critical-minor criterion is reviewed and formalized at `jc2-formal@bdc8825`;
 its actual differential on the tangent kernel is now reviewed and formalized
 at `jc2-formal@306bcb1`, with 1,215 allowed-axiom reports in the full gate.
 Geometric primitive-unit transport and geometric tangent-space identification
-remain open in Lean. The low-degree fibre-injection core of the adjoint carrier
-is under independent Lean development.
+remain open in Lean. The low-degree fibre-injection core of the adjoint carrier is now reviewed
+and integrated at `jc2-formal@4f93ff8`; the full gate passed 1,219
+allowed-axiom reports. Geometric adjunction and full source-lattice saturation
+remain unformalized.
 Their geometric and universal integrality producers remain explicit and open.
 Preserve trust-zero checks; a conditional build is not a solution submission.

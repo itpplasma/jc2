@@ -7135,3 +7135,14 @@ so it has no rational slice. Both rational-slice existence and base-field
 avoidance fail; this cannot be combined with another carrier's properties
 to make a joint-hypothesis counterexample. The exact generic calculation
 is independent of the separately quoted all-fibres literature statements.
+
+
+## Genuine odd-term family already inside general VL — 22 September 2026
+
+A [fresh adapter audit](../research/autonomous-20260922/odd-surface-polar-low/freshreview-astra/review.md)
+places every F=p(w)+xA(w)+beta(2v-1), deg A=e>deg p>=2, in the
+previously reviewed general VL theorem. Minimal clearing x^(2e-1) gives
+constant highest-v coefficient, degree 2e and zero-fibre multiplicities e.
+All strict guards hold. Retire mate-exclusion work for this family; testing
+only the narrower literal corollary had falsely suggested new scope. The
+separate author polar calculation has no independent critical-point verdict.
