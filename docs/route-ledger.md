@@ -6511,3 +6511,27 @@ The theorem does not supply the W16 chart entrance. Nondividing
 `gcd(d,N)>=2`, multiple missing primes, singular normalizers and unrestricted
 JC2 remain open. The 20 exact checker rows are controls of the algebra, not a
 replacement for the proof audit.
+
+## W16/RL source-admission and degree-coverage audit, 22 September 2026
+
+A frozen independent gap audit passes the arbitrary-leading algebraic suffix
+but rejects its application to any whole source cell at present. There are
+two independent missing producers. First, the quoted BGV sphere-like
+`A1`-fibration on `Y_j=X union M_j` has not been carried, on that same
+partial normalization, to polynomial source coordinates and the global chart
+
+    theta(c,u)=(u^(-q),u^(q+e)(c-beta(1/u)))
+
+with polynomial `P o theta,Q o theta` and exact monomial Jacobian. This is the
+unreviewed W14 A.2--A.4 adapter; an abstract torsor trivialization is not by
+itself enough. Second, even after that adapter, no source theorem forces the
+actual c-bidegrees into a coprime or reviewed descent class. Residue degree
+one only makes the boundary parametrization birational: `(c^2,c^4+c)` is a
+literal birational degree-gcd-two control.
+
+The mechanism remains cross-cutting but conditional. R1 and R2 could consume
+both producers directly; R3, R6 and R7 first need selection of a smooth
+residue-one prime; a selected higher-residue R4 prime and a selected singular
+or non-`A1` R5 prime are outside the literal entrance. The audit also repairs
+the E0 citation: the direct affine-open statement is BGV Corollary 11.4(2),
+not Corollary 11.8. No source cell is excluded by this audit.

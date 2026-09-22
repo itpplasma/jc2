@@ -856,6 +856,38 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/review-luna-20260922/followup-review.md
   - research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/review-prime-descent-luna-20260922/review.md
 
+- id: A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE
+  status: OPEN
+  review: research/final-assembly-20260921/review-gap-luna-20260922/w16-rl-entrance-gap.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260921_ONE_PRIME_CHART_EQUIVALENCE
+  - A_20260922_NONCONSTANT_LEADING_COPRIME_CHART_EXCLUSION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    For an actual surviving Keller source, produce on the same selected
+    partial normalization the global polynomial W16 chart with its monomial
+    Jacobian, and prove that its actual c-bidegrees enter a reviewed chart
+    exclusion class.
+  result: >-
+    Independent gap audit rejects source application at current scope while
+    preserving the algebraic suffix. The first missing implication is the
+    same-carrier passage from the BGV sphere-like A1-fibration to global
+    source coordinates, polynomial pullbacks and the exact theta chart. A
+    second independent gap is degree coverage: residue degree one or a
+    birational boundary map does not force coprime chart degrees. The pair
+    (c^2,c^4+c) is an exact control of that inference.
+  boundary: >-
+    Once both producers are supplied, the reviewed chart-integrality and RL
+    contradiction apply. Selected higher-residue R4 primes and singular or
+    non-A1 R5 primes lie outside the literal entrance; R3, R6 and R7 need an
+    admissible-prime selection theorem. BGV Corollary 11.4(2), rather than
+    Corollary 11.8, is the direct quoted affineness input for E0.
+  files:
+  - research/final-assembly-20260921/06-coverage-refresh-20260922.md
+  - research/final-assembly-20260921/review-gap-luna-20260922/w16-rl-entrance-gap.md
+  - research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/review-independent-20260921-75bb5782/review.md
+
 - id: A_20260921_LINEAR_COLLAR_BRACKET_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/numerics-20260921/routea-coframe/review-independent-991ceef1/review.md
