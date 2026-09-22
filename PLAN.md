@@ -44,19 +44,21 @@ and no count over target lines in any coordinates can squeeze
 ([no-squeeze theorem](research/coord-20260922/coordinate-squeeze/proof.md)).
 Briançon drops genus at c=0,-16/9 without a mate. Progress needs
 information counts cannot see; see the strategy note.
+Round 7 closed every numerical lane with an explicit consistent witness
+(mu=3,g=2 coarse datum; (72,108),mu=6,g=2; a gcd>=16 reducible-S_F
+dictionary case; no A1 fixed-degree bound). The covering route is now the
+main line, restarted from the existing [torsion programme](research/unblock-round-20260920/torsion/19-universal-theorem-state.md).
 Genus 0 and 1 are excluded; a counterexample needs g>=2 and total drop
 at least g+1 by the [genus-drop budget](research/coord-20260922/genus-drop-attack/proof.md),
 whose local model shows the contradiction must be global.
 
 | Task | Owner | Next decisive implication |
 |---|---|---|
-| pi_1 covering obstruction | Opus author (running) | First falsifier: do topological rho with Keller cycle types and simply connected filling exist for small polynomial curves (B_3 into S_4, S_5)? Then exact mu=3, then one new restriction for arbitrary mu |
-| Same-source dictionary (central synthesis) | round 7 Opus | List constraints each side cannot derive from the other; if empty, stop; else seek a forbidden combination |
-| A1 fixed degree | round 7 Opus | All-order lower bound on the literal original-source polynomial degree of forced corrections |
-| Degree realizability | round 7 Opus | Must exclude an infinite class not already excluded by small degree |
-| Global inequality on the compactification | round 6 Opus (running) | Name the divisor and its Keller coefficients before any inequality |
-| Reviews, calibration, F hedge | round 7 Sonnet | A1 descent.md review; refined budget; F mixed-algebra submersion search |
-| Parked | none | Fixed-direction two-map/triad, C reflection, connection denominators, A1 scalar searches |
+| Covering route, note-47 residual list | Opus (lattice continuation running) | Decide T1-T3 of torsion note 19 on the reducible-S_F survivors of the other lanes; then unions of graph duals |
+| Algebraic input for coverings | next Sonnet literature + Opus | A restriction on the topology of unions of polynomial curves that Vitushkin-type configurations violate |
+| Realization of full survivors | next Opus | Attempt an algebraic realization of any configuration passing every test |
+| Repository atlas | Sonnet sweep (running) | Complete index of every programme and literature statement |
+| Parked | none | Degree realizability, compactification inequalities, A1 fixed degree, blind F search, fixed-direction two-map/triad, C reflection, connection denominators |
 
 The [fourth Max reassessment](research/autonomous-20260922/big-picture-strategy/round-4.md)
 supersedes round 3. Constant marked descent and constant residues now pass.

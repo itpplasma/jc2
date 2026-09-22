@@ -67,27 +67,29 @@ control). Admissible kinds:
   original-source degree; the first checkpoint is an all-order lower bound
   on the forced source correction degree (series growth alone is not one).
 
-## 4. Allocation
+## 4. Allocation (revised after round 7, base `ce1fc59f`)
 
-Revised after an external critique at `7aa88445`. The same-source
-dictionary is the central synthesis node: the pi_1, A1 and degree tasks
-each feed concrete invariants into it, rather than running as four
-separate universal programmes.
+Every numerical lane has now closed with an explicit consistent witness:
+the compactification relations admit a mu=3, g=2 coarse datum; the degree
+inequality (G) admits (a,b)=(72,108), mu=6, g=2; the W16 dictionary leaves a
+gcd>=16 configuration with reducible S_F; the A1 fixed-degree bound does not
+exist. Numbers alone cannot finish JC2. The only mechanism that excludes
+configurations the counts allow is the covering-space route, and its base is
+the existing torsion programme (`research/unblock-round-20260920/torsion/`,
+notes 19 and 47): a counterexample exists iff some (H,R) passes T1
+(pi_1 of the filled cover trivial), T2 (chi=1) and T3 (Z_can=S^3).
 
-| Rank | Task | Model | First checkpoint and gate |
+| Rank | Task | Share | First checkpoint |
 |---|---|---|---|
-| 1 | pi_1 covering obstruction | Opus author, Opus review | (0) Cheap falsifier first: enumerate transitive rho for small polynomial curves (cusp x^2=y^3, pi_1=B_3) into S_4, S_5 with Keller cycle types and simply connected filling. If such topological configurations exist, the route must name its algebraic input from the start. (A) Exact mu=3 proof in normalizer language, no carrier substitution. (B) One new restriction for arbitrary mu that does not reduce to (B), Riemann-Hurwitz or Euler; if substantial work yields only another multiplicity budget, stop. (C) The final argument uses algebraicity of S_F and the source A^2, not finite group theory alone. |
-| 2 | Same-source dictionary: W16 chart, missing-curve covering data, drop sites | Opus | First list, on each side, the proved constraints the other side cannot derive (W16: oversized root, common-face congruence; geometry: Z_i=A^1 unibranch, rational homology manifold, drop-site criterion). If both lists are empty, the dictionary is bookkeeping (T5) and stops. Then seek a forbidden combination. |
-| 3 | A1 fixed-degree obstruction | Opus | All-order lower bound f(k) on the LITERAL ORIGINAL-SOURCE POLYNOMIAL DEGREE of the forced correction, against the fixed bound D(P,Q). Laurent order, formal precision and chart degree do not count. |
-| 4 | Degree realizability | Opus | Gate: must exclude an infinite class not already excluded because degrees are small. A bare bound mu>M is not progress. |
-| 5 | Global inequality on the compactification | Opus hedge | Name D=sum a_i D_i and derive every a_i from Keller data before any inequality. |
-| hedge | F: regular submersion outside every class, then mate, exact bracket one, decode and certify | Sonnet | One exact submersion outside every class |
-| support | Literature full reads (Lê-Weber, Neumann-Norbury, Chau, Orevkov, Domrina); controls; reviews | Sonnet | Quoted statements on genus drop and pi_1 |
+| 1 | Covering route on the note-47 residual list: reducible unions, graph duals B_(r+1), non-ordinary members, m'>1 | 60% | Decide T1-T3 on the reducible-S_F survivors produced by other lanes (gcd>=16 dictionary case, (72,108) mu=6 tuple); then a universal statement for unions of graph duals |
+| 2 | Algebraic input for the covering route: links at infinity of unions of polynomial curves, Lin-Zaidenberg, rational cuspidal curve theory | 15% | Literature statements plus one restriction on reducible S_F topology that non-algebraic (Vitushkin) configurations violate |
+| 3 | Realization of full survivors | 10% | Any configuration passing every test is a counterexample candidate: attempt algebraic realization; failure names the missing algebraic input |
+| 4 | Filters from numerical lanes | 10% | Feed MU, (G), CUSP, (B), drop-site criterion into the covering search space; no new numerical packets |
+| support | Repository atlas and literature sweep; reviews | 5% | `docs/frontier-index.md` complete against every research directory and literature statement |
 
-Frontier effort, roughly: pi_1 30%, dictionary 25%, A1 fixed degree 20%,
-degree 10%, compactification 7%, F 5%, support 3%. Reviews are separate.
-
-Parked with reopening triggers: fixed-direction two-map/triad and C
+Parked with reopening triggers: degree realizability, compactification
+inequalities and A1 fixed degree (all closed with consistent witnesses);
+blind F searches; fixed-direction two-map/triad and C
 reflection (reopen only with a coverage argument into a Kaliman direction);
 connection denominators (reopen only with a Keller-specific monodromy
 ingredient); A1 oversized-root scalar searches. Lean work continues only
