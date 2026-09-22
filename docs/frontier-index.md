@@ -73,7 +73,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │      on pi_1 of the union into S_12 -- a pass would be a COUNTEREXAMPLE   R/unions-realize/
       │    mu12 nodal cubics (AP+ECS): pi_1 = Z^3 (cusp variant Z^2 x B_3), central meridians force
       │      no rho at all; Thm D covers every position -> both union end survivors DEAD (unreviewed);
-      │      independently also by zero-excess Thm 1 (R/zero-excess-orevkov/, review running)
+      │      independently also by zero-excess Thm 1
+      │    ZERO-EXCESS THEOREM (IPWS, Opus): E=0 and abelian Orevkov quotient O(S_F) => no Keller rho.
+      │      With Neumann-Norbury Thm 2 (reduced one-place polynomial components + splice-path inequality,
+      │      no nodality needed): E=0 excluded for all such S_F, e.g. unions of one-pair (r,s) curves.
+      │      Thm 2 (heavy component costs excess) CONDITIONAL on Chau no-A^1 import. R/zero-excess-orevkov/
+      │      NEXT: excess cost of nonabelian local monodromy (running, R/excess-cost/)
       │    TERMINAL: an ACTUAL algebraic curve S with (S,rho,R) passing T1,T2,T3 IS a counterexample
       │      (Riemann existence: finite covers are algebraic; Ramanujam: filled cover = A^2; etale
       │      A^2->A^2 has constant Jacobian). Other tests are prefilters. Covering route does not need

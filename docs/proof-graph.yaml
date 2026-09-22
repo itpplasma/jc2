@@ -17657,6 +17657,32 @@ nodes:
   files:
   - docs/strategy-review-20260922-coordinator.md
 
+- id: C_20260922_ZERO_EXCESS_OREVKOV_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/zero-excess-orevkov/review-opus/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  - C_20260922_PI1_COVERING_OBSTRUCTION
+  statement: >-
+    A noninvertible Keller map cannot have zero excess E=mu-1-sum m_i and an
+    abelian Orevkov quotient O(S_F) (local-commutator quotient of the
+    complement group).
+  result: >-
+    E=0 forces d_x=m_i at every missing point, hence smooth image branches by
+    Orevkov Lemma 5.2 and cyclic local orbit images, so rho factors through
+    O(S_F); a transitive abelian image with fixed sheets is trivial. Excludes
+    the (2,3),h=3,mu=12 and (3,4),h=2,mu=10 union end survivors; with
+    Neumann-Norbury Theorem 2 excludes E=0 for every reduced union of
+    one-place polynomial components satisfying their splice-path inequality.
+  boundary: >-
+    Positive excess can carry nonabelian local monodromy; the excess-cost
+    step is open. Theorem 2 of the packet is conditional on the Chau no-A^1
+    import. Lemma 5.2's proof and model comparison were not re-audited.
+  files:
+  - research/coord-20260922/zero-excess-orevkov/proof.md
+  - research/coord-20260922/zero-excess-orevkov/review-opus/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
