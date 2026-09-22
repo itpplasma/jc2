@@ -6620,3 +6620,24 @@ is now the first open application bridge. Singular or non-`A1` selected
 partial opens and the selection of an admissible prime in mixed cells remain
 outside scope. The review deletes a generic Cartier-complement affineness
 claim and uses BGV Theorem 11.2(3.a)'s direct affine bundle-open construction.
+
+## Selected-prime W16 coverage, 22 September 2026
+
+A follow-up independent audit reconciles W16 with the source partition. For
+every missing prime `M_j`, the actual-source interface and BGV Corollary
+11.4(1),(2) give
+
+    V_j=X union M_j connected affine normal,  (M_j)_red=A1.
+
+Thus smoothness of `V_j` is the only remaining W16 admission predicate;
+residue degree is unrestricted. R1 and R2, and every selected-smooth subcell
+of R3, R4, R6 and R7, are now degree-only for the chart route. In particular,
+smooth higher-residue primes enter W16, and the old “non-A1 missing prime”
+alternative is removed from R5.
+
+This is not universal selection. If `Y` is singular, there need not be a
+missing prime avoiding `Sing(Y)`. Index-one and index-two primes and the
+reviewed all-immersed sector provide scoped smoothness criteria; arbitrary
+singular multi-prime/reducible sources still need either a smooth-prime
+selection theorem or a singular-chart RL adapter. No source cell is excluded
+until its actual positive chart degrees enter a reviewed algebraic class.

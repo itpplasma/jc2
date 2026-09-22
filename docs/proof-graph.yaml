@@ -916,6 +916,37 @@ nodes:
   - research/final-assembly-20260921/review-gap-luna-20260922/w16-rl-entrance-gap.md
   - research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/review-independent-20260921-75bb5782/review.md
 
+- id: A_20260922_SELECTED_PRIME_W16_COVERAGE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/final-assembly-20260921/review-gap-luna-20260922/w16-selection-coverage-2fe2dca8.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260922_W16_SMOOTH_PARTIAL_SOURCE_ADMISSION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260922_SINGULAR_RESIDUE_ADMISSION
+  statement: >-
+    Identify exactly which actual source predicates automatically supply a
+    selected partial open to the reviewed W16 admission theorem.
+  result: >-
+    For every missing prime, the actual-source interface and BGV Corollary
+    11.4 give a connected affine normal partial open with reduced A1 boundary.
+    Smoothness is the only remaining W16 admission predicate, and residue
+    degree is unrestricted. Hence R1/R2 and every selected-smooth subcell of
+    R3/R4/R6/R7 are degree-only for the chart route. Index-one and index-two
+    selected primes satisfy reviewed smoothness criteria at their exact
+    scopes.
+  boundary: >-
+    No theorem selects a smooth prime in every singular multi-prime or
+    reducible source, and W16 does not cover a selected singular quotient
+    partial open. The non-A1-prime alternative is removed by BGV 11.4, but
+    singular Y remains live. No actual chart-degree coverage or source
+    exclusion follows.
+  files:
+  - research/final-assembly-20260921/review-gap-luna-20260922/w16-selection-coverage-2fe2dca8.md
+  - research/frontier-prompts-20260922/W16-SOURCE-ADMISSION/02-proof.md
+  - research/frontier-prompts-20260922/W16-SOURCE-ADMISSION/review-luna-20260922/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/ADM-singular-residue/review-luna-20260922/review.md
+
 - id: A_20260922_CONSTANT_LEADING_46_CHART_INTEGRALITY
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/unblock-round-20260920/torsion/workers-20260921/CHART-gcd2/review-luna-20260922/review.md
