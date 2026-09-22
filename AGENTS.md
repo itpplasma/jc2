@@ -8,7 +8,7 @@ Resolve the unrestricted problem in `docs/target.md`: all four polynomial invers
 
 A current exact theorem and its scoped review take precedence over stale queue text, aggregate graph commentary or a chat summary. Resolve conflicts by exposing the precise hypothesis/revision and using only the justified claim, not by counting PASS labels. This instruction update changes no mathematical status.
 
-## 2. Research selection: coverage first, then protected depth
+## 2. Research selection: Lane A first, protected depth
 
 At startup resolve live main, read PLAN and the selected dependency slice, and inspect the actual proof/review and closest controls. Cache that source-pinned dossier; refresh changed dependencies rather than rereading the repository every cycle. `scripts/proof_context.py` is an index, not a completeness certificate.
 
@@ -16,9 +16,19 @@ Before assigning a task, subtract the source classes already excluded at their *
 
 Every proposal must identify an exact missing implication, original carrier, new information beyond the closest control, named consumer, first meaningful checkpoint and owner. A new mechanism without an existing consumer may name a new explicit implication to the immutable target; do not reject innovation merely because the present graph lacks a box for it.
 
-Use the triage stages in `docs/idea-triage.md`. First test a cheap decisive falsifier when available; then give a surviving mechanism sustained proof time. Prefer removing a load-bearing hypothesis, proving an actual-source adapter, or excluding a genuinely uncovered class over another equivalent formulation, detector or larger finite table. Do not equate an unproved proposal with a refuted one.
+Use the triage stages in `docs/idea-triage.md`. First test a cheap decisive falsifier when available; then give a surviving mechanism sustained proof time. Prefer removing a central hypothesis, proving an actual-source adapter, or excluding a genuinely uncovered class over another equivalent formulation, detector or larger finite table. Do not equate an unproved proposal with a refuted one.
 
-PLAN selects a small portfolio of mathematically distinct mechanisms. Do not multiply workers to fill a quota, launch all bank entries, or switch methods after every failed calculation. Refresh priorities after a theorem, falsifier, failed adapter or ownership handoff—not merely after a commit or a requested status graph. Preserve an independent alternative to the currently successful mechanism.
+Lane A is the primary route because the actual smooth-source W16 chart and
+most of its degree algebra are now reviewed. Lane C remains a fully available
+alternative. A free research agent may take any unowned theorem-sized task in
+either lane after checking the current files and owner. Historical lane or
+model assignments do not reserve mathematics.
+
+Work in large mathematical chunks: one universal implication, one serious
+counterexample search, or one source adapter. Do not split a proof into
+microtasks, create status-only jobs, or interrupt a promising mechanism for
+routine reconciliation. Refresh priorities after a theorem, a decisive
+falsifier, a failed adapter or a real ownership handoff.
 
 ## 3. One original source and all the missing maps
 
@@ -36,19 +46,37 @@ For an actual Keller pair Q already exists. A mate-existence reformulation alone
 
 Codex and Fable/Claude use the SAME checkout on `main`; do not create a second Git worktree. Preserve the `CLAUDE.md` symlink. The independent T123 owner has a separate checkout whose contributions arrive through Git. Current PLAN and explicit handoffs override historical machine assignments.
 
-Existing authors retain their active files until a recorded handoff. Before cross-lane work refresh main and inspect ownership; agree a split before two authors work on the same adapter. A connector cannot see uncommitted work and must not infer idleness from the absence of a commit. The present documentation update launches no workers.
+Existing authors retain only their active files and exact theorem while they
+are writing. Everything else in Lane A or Lane C is open to any agent. Before
+starting, refresh main and inspect ownership; avoid two authors proving the
+same implication, but do not require a formal lane handoff for an unowned
+task. A connector cannot see uncommitted work and must not infer idleness from
+the absence of a commit.
 
 Never reset, clean, force-push, switch branches, or stash another process's work. Stage explicit owned paths only, never `git add .` or `git add -A`; inspect the staged diff immediately before committing because both HEAD and the shared index may change. Reconcile shared-checkout edits and incoming separate-checkout commits separately. Work on main; do not introduce a branch/PR workflow as a side effect.
 
 ## 5. Inventors, reviewers and evidence
 
-Astra is an inventor/author, not its own referee. Fresh Luna Max independently reconstructs substantive proofs, repairs and source applications. Existing Fable assignments remain owned; model identity or agreement does not establish correctness. A substantive new lemma supplied by a reviewer requires a second independent reconstruction before becoming an unconditional premise.
+Astra is an inventor/author, not its own referee. Fresh Luna Max independently
+reconstructs a substantive theorem before promotion. Fable/Claude and Codex
+may author in either Lane A or Lane C. Model identity or agreement does not
+establish correctness.
 
-The local/free-model discovery fanout remains DISABLED. Do not restart pools, queues, services or remote jobs from historical instructions. Credentials remain private. User-supplied external ideas may be ingested and triaged; ingestion does not authorize fanout or independent-review status.
+Review the decisive theorem, not every exploratory lemma or intermediate
+file. An author may continue through several lemmas and controls before
+freezing one coherent proof chunk. A reviewer may repair wording and
+nonessential presentation directly in its report. A new mathematical
+lemma invented during review needs one independent reconstruction, but it
+does not require a new packet hierarchy.
 
-Keep AUTHOR-PROOF, INDEPENDENT-PASS-WITH-SCOPE, CONDITIONAL, EXACT-COMPUTATION-SCOPED, QUOTED-CHECKED, REFUTED and OPEN separate. Intake priorities are not evidence statuses. Review proof validity, actual-source applicability, dependency closure, computation and novelty separately. An unchanged scoped review may be reused; a changed load-bearing map or new source application needs fresh review. Exploratory work may proceed on a visibly conditional premise while review runs, but no unconditional downstream promotion may do so.
+Keep AUTHOR-PROOF, INDEPENDENT-PASS-WITH-SCOPE, CONDITIONAL, EXACT-COMPUTATION-SCOPED, QUOTED-CHECKED, REFUTED and OPEN separate. Intake priorities are not evidence statuses. Review proof validity, actual-source applicability, dependency closure, computation and novelty separately. An unchanged scoped review may be reused; a changed decisive map or new source application needs fresh review. Exploratory work may proceed on a visibly conditional premise while review runs, but no unconditional downstream promotion may do so.
 
-Only the coordinator integrates authoritative status. Authors supply proposed entries and frozen provenance. If an adapter fails, retract its applications, preserving valid conditional mathematics. Do not repeatedly audit unchanged green algebra in place of proving the missing map.
+Only the coordinator integrates authoritative status. A proof needs a stable
+source revision and enough provenance to reproduce its decisive calculation;
+separate manifests, receipts, checkpoints and proposed graph fragments are
+optional unless they carry information not present in the proof or checker.
+If an adapter fails, preserve the valid conditional suffix and return to
+mathematics rather than producing another orchestration layer.
 
 ## 6. Exact computation and primary literature
 
@@ -58,10 +86,19 @@ A cutoff requires a theorem when used for universal exclusion. Timeout, modular 
 
 Read primary literature at the exact theorem/version/page and hypothesis level. Record read depth and the actual-source adapter; a strategy dossier does not promote the canonical registry. In trace arguments construct the actual oriented handlebody, framing and Chern pairing. Do not infer a trace from its outgoing boundary, sum one-knot inequalities over a link without a theorem, or assume a resolution/rational blowdown inherits the required Stein structure. Distinguish characteristic-p extension theorems from results over C. Novelty and correctness are independent.
 
-## 7. Lean, checkpoints and publication
+## 7. Lean and publication
 
 Formalization may build explicit conditional consumers in parallel. It must not hide an open source adapter in a project axiom, opaque provider or disconnected substitute carrier. Preserve the trust policy of `jc2-formal`; kernel-checking a consumer does not construct its geometric inputs.
 
-Commit meaningful proof, control or instruction checkpoints. Refresh main before publication, inspect changed dependencies and intended file SHAs, preserve concurrent work, and use current parents. For coordinated API edits prefer one tree/commit and a non-force ref update; if main advanced, reconcile and rebuild rather than overwrite. Verify remote ancestry and affected contents. An API commit is not a claimed shell `git push`.
+Commit and push theorem-sized chunks: a coherent proof or refutation, its
+decisive checker when needed, and the corresponding PLAN/graph change after
+review. Do not publish partial proof fragments, formatting-only sequences or
+one commit per artifact. The coordinator owns a short integration window;
+other writers should avoid pushing during it. If main advances, reconcile
+without overwriting concurrent work and then publish once.
 
-Run focused checks and the repository gate when a checkout is available. Connector-only documentation or author packets may be published with explicit unrun gate/Lean status and no proof promotion. Never invent runs, reviews, workers, timings or identifiers. At each checkpoint state the new implication or failure, exact scope, consumer, remaining gap and next decision. Forecast percentages, idea counts and green-node fractions are not completion evidence.
+Run checks proportional to the claim. A proof-only change does not need every
+repository ceremony; a promoted theorem needs its relevant oracle,
+independent audit and evidence-consistency check. Update the live PLAN and
+proof graph only when mathematical status changes. Never invent a run or
+review. Forecasts guide allocation but are not proof evidence.

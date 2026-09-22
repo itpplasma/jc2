@@ -1,45 +1,55 @@
-# JC2 execution workflow — BP24
+# JC2 research workflow — breakthrough phase
 
-`AGENTS.md` governs authority, roles and Git safety; `PLAN.md` alone schedules work; `../idea-triage.md` supplies the admission and stopping rules. This is the execution loop, not a second dashboard.
+`AGENTS.md` governs authority and safety. `PLAN.md` selects the mathematics.
+This workflow exists to protect long proof attempts, not to generate process
+artifacts.
 
-## 1. Freeze the smallest useful dossier
+## Start
 
-Resolve live main. Read the selected queue item, its owner, exact source proof/review, intended consumer and closest controls. Check local uncommitted changes when using the shared checkout; a connector cannot see them. Do not infer idleness or closure from a failed search. `scripts/proof_context.py` locates dependencies but cannot certify that none were omitted.
+Resolve live main, read the selected PLAN item, the exact theorem it consumes
+and the closest hostile control. Check active ownership. Freeze one compact
+working statement containing the original carrier, established inputs, first
+missing implication and a falsifier. Do not reread or re-audit unrelated
+history.
 
-Cache the source revision, quantified statement, original rings/maps, known and conditional inputs, first gap, discriminator, output paths and review boundary. Refresh only changed dependencies until a change affects the argument.
+## Work
 
-## 2. Subtract covered scope before discovery
+Pursue one theorem-sized implication for a sustained interval. Carry the
+actual source ring, normalization, selected prime, chart and literal maps
+through every algebraic or topological step. A computation must test a named
+identity, recurrence, obstruction or counterexample; a larger table is not a
+default next step.
 
-Match every hypothesis of the usable exclusion to the actual source. Mark the application closed only when those predicates are supplied. Do not send an author back into the smooth one-prime coprime rank-zero sector under the reviewed Stein/cap contract. Preserve I=2 and other local results for uncovered applications, but explicitly name their new source class or hypothesis-removal target.
+Agents may move freely between Lane A and Lane C when the target is unowned.
+Distinct parallel work means a proof, a structural falsifier or a genuinely
+different invariant. Do not split one derivation among several agents or
+create status tasks.
 
-Coverage is work on implications: original Keller source -> source predicates -> applicable theorem -> degree one/inverse. A new list of classes without the entrance maps is not coverage.
+## Freeze and review
 
-## 3. Probe, then protect depth
+Freeze a coherent proof or decisive refutation, not every intermediate
+lemma. The minimum review input is the exact statement, proof, dependencies
+and decisive executable certificate when one exists. Extra manifests,
+receipts and checkpoint documents are unnecessary unless they supply missing
+reproducibility information.
 
-Apply the admission card and select a distinct mechanism. Use a cheap falsifier where available, then work through a substantial proof checkpoint. DISCOVER, TEST, REPAIR, REVIEW and INTEGRATE have different outputs; do not repeatedly replace discovery with status auditing or breadth generation.
+One fresh reviewer reconstructs the decisive argument and source
+applicability. Wording repairs stay in the report. A changed mathematical
+bridge receives one follow-up reconstruction; unchanged algebra is not
+reviewed again.
 
-At a failed checkpoint preserve the strongest valid lemma, the first bad map, the exact control and a concrete reopening condition. Unsupported is not refuted. An alternative with a new direct target implication need not fit an old graph box.
+## Integrate and publish
 
-## 4. Carry the actual object through the calculation
+Integrate only a mathematical status change: theorem, counterexample,
+reusable obstruction or exact failure of a live mechanism. Update PLAN and
+the proof graph in the same commit. The route ledger changes only when a
+mechanism is established or retired.
 
-For algebra retain R inside S, K inside L, the normalization A and the literal maps; distinguish a polynomial automorphism, a rational chart and a completion. For topology retain the complete divisor, actual primes, all infinity points, positive meridians and a single based sheet frame. Generation and budgets must use that same frame.
+Publish one theorem-sized chunk during a short coordinator-owned integration
+window. Stage explicit files, run the relevant oracle and evidence check,
+reconcile current main without overwriting concurrent work, and push once.
+Do not publish proof fragments or one commit per artifact.
 
-For trace extensions first derive the compact core, attachments, framing/linking matrix, primitive divisor pairings and inherited Stein class. Then evaluate the appropriate invariant. For transport first construct the full labelled boundary family and compatible cover restrictions; then apply the pushout. For a finite passport derive its prime-orbit marking before assigning retained/missing labels. Each bridge must state what was lost or newly assumed.
-
-## 5. Compute and import with explicit boundaries
-
-Freeze source-to-equations, finite specification, certificate/code and interpretation. Use exact arithmetic for decisive claims and retain field, localization, saturation, denominators, exceptional cases, source/data hashes, real commands and exit status. Test positive/negative controls and meaningful mutations; distinguish an arithmetic checker from a topology or source-applicability proof.
-
-Before using a literature theorem record exact version/page, hypotheses, read depth and the map to the original source. The BP24 strategy contains specific trace, cabling, quotient, characteristic and compactification traps. A dossier is not canonical theorem promotion; novelty is a separate question.
-
-## 6. Independent reconstruction and formal handoff
-
-Freeze a candidate before fresh review. Review proof, source applicability, dependencies, computation and novelty separately. Reuse unchanged reviews; review changed load-bearing claims. A reviewer who invents a needed lemma has produced a new author claim requiring another reconstruction. Exploratory conditional work can continue, but unconditional application cannot outrun its premises.
-
-Give Lean small faithful contracts with exact carriers and explicit hypotheses. A kernel-checked conditional consumer does not construct its source data; no hidden JC2 provider or project axiom closes the gap.
-
-## 7. Integrate without queue duplication
-
-Report the new implication/control, exact scope, consumer, covered predicates, remaining gap and next decision. The coordinator replaces completed or invalid queue entries, retires tasks only at covered scope, and updates the canonical graph only on evidence. A finite work list is not a terminal-case theorem.
-
-Refresh remote main before writes, preserve concurrent work, stage only owned paths, and use latest parents/file SHAs. For coordinated API changes publish one tree/commit and a non-force ref update, retrying only after reconciliation. Verify remote content. Run targeted checks and the repository gate when available; otherwise state precisely what was not run. Completion remains the immutable unrestricted proof or exact negative certificate.
+After integration, continue directly with the next missing implication.
+Unrestricted JC2, not completion of every lane or documentation package, is
+the terminal condition.
