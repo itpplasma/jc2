@@ -1,0 +1,40 @@
+# Author proposal only. Coordinator owns canonical integration.
+# This file is not asserted to match every canonical graph schema field.
+proposal_status: AUTHOR-PROOF
+base_sha: 712cac157cef9397eb4439c141eb3b1bd7db293c
+nodes:
+  - proposed_id: A_20260922_AR46_EVEN_MAGNUS_INTEGRALITY
+    statement: >-
+      Quartic/sextic polynomial charts with nonzero univariate Jacobian and
+      only even formal-power coefficients have u integral over C[F,G], for
+      arbitrary nonzero polynomial leading factor h and arbitrary u-degree.
+    proof: proof.md Sections 3-6
+    status: AUTHOR-PROOF
+    consumer: reviewed literal retained-reciprocal normality theorem RL
+    boundary: No universal source-to-chart entrance; no trace regularity.
+  - proposed_id: A_20260922_AR46_NONSQUARE_LEADING_INTEGRALITY
+    statement: >-
+      In a quartic/sextic polynomial chart with J=rho(u) nonzero and leading
+      coefficients h^2,h^3, h nonsquare in C(u) implies the even sector and
+      hence u integral over C[F,G].
+    proof: proof.md Sections 1-2 and Theorem 2
+    depends_on: A_20260922_AR46_EVEN_MAGNUS_INTEGRALITY
+    status: AUTHOR-PROOF
+    boundary: Does not cover square h with nonzero odd formal-power terms.
+  - proposed_id: A_20260922_AR46_ISOLATED_ODD_EXCLUSION
+    statement: >-
+      A monic depressed quartic with polynomial u-coefficients cannot have
+      mate [F^(3/2)]_+ + epsilon*c + eta, epsilon nonzero constant,
+      with nonzero univariate Jacobian.
+    proof: proof.md Section 9
+    status: AUTHOR-PROOF
+    boundary: No fifth/third terms; rational coefficients not covered.
+unchanged_open:
+  - A_20260921_SINGLE_MISSING_TRACE_REGULARITY
+  - A_20260921_ONE_PRIME_CHART_EQUIVALENCE
+  - square-leading odd quartic/sextic sector
+  - general nondividing gcd-greater-than-one chart degrees
+  - general nonconstant-leading charts outside the proved quartic/sextic sector
+review_required: independent reconstruction of all new claims and source applications
+canonical_changes_made: false
+remote_commit_made: false
