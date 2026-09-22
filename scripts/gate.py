@@ -70,8 +70,67 @@ def load_frozen() -> dict:
     return yaml.load(FROZEN_PATH.read_text(), Loader=YAML_SAFE_LOADER) or {}
 
 
-def save_frozen(entries: dict) -> None:
-    FROZEN_PATH.write_text(yaml.dump(entries, sort_keys=True, width=100))
+def save_frozen(updates: dict) -> None:
+    """Replace only changed block entries, retaining unrelated registry bytes.
+
+    Reject aliases and ambiguous layouts rather than risk changing another
+    entry's meaning. Comments inside a rewritten entry belong to that entry;
+    comments between entries and all untouched entries remain byte-for-byte.
+    """
+    original = FROZEN_PATH.read_bytes() if FROZEN_PATH.exists() else b""
+    source = original.decode("utf-8")
+    tokens = list(yaml.scan(source, Loader=YAML_SAFE_LOADER))
+    if any(isinstance(token, (yaml.tokens.AnchorToken, yaml.tokens.AliasToken,
+                              yaml.tokens.DirectiveToken, yaml.tokens.DocumentEndToken))
+           for token in tokens):
+        raise ValueError("Cannot freeze registry with anchors, aliases, directives or document-end markers")
+    root = yaml.compose(source, Loader=YAML_SAFE_LOADER)
+    current = yaml.load(source, Loader=YAML_SAFE_LOADER) or {}
+    spans: dict[str, tuple[int, int]] = {}
+
+    def leaf_end(node: yaml.Node) -> int:
+        if isinstance(node, yaml.ScalarNode):
+            return node.end_mark.index
+        children = ([child for pair in node.value for child in pair]
+                    if isinstance(node, yaml.MappingNode) else node.value)
+        return max([node.start_mark.index] + [leaf_end(child) for child in children])
+
+    if root is not None:
+        if not isinstance(root, yaml.MappingNode) or root.flow_style:
+            raise ValueError("Cannot freeze registry: expected a block mapping")
+        for key, value in root.value:
+            if (not isinstance(key, yaml.ScalarNode) or key.tag != "tag:yaml.org,2002:str"
+                    or key.start_mark.column != 0 or key.value in spans
+                    or not isinstance(value, yaml.MappingNode)):
+                raise ValueError("Cannot freeze registry: ambiguous top-level entry")
+            end = leaf_end(value)
+            # Include the last content line, but not subsequent standalone comments.
+            if end and source[end - 1] != "\n":
+                newline = source.find("\n", end)
+                end = len(source) if newline < 0 else newline + 1
+            spans[key.value] = (key.start_mark.index, end)
+    changed = {key: value for key, value in updates.items()
+               if key not in current or current[key] != value}
+    result = source
+    replacements = []
+    for key, value in changed.items():
+        rendered = yaml.safe_dump({key: value}, sort_keys=True, width=100)
+        if key in spans:
+            start, end = spans[key]
+            replacements.append((start, end, rendered))
+        else:
+            if result and not result.endswith("\n"):
+                result += "\n"
+            result += rendered
+    for start, end, rendered in sorted(replacements, reverse=True):
+        result = result[:start] + rendered + result[end:]
+    expected = {**current, **updates}
+    if yaml.load(result, Loader=YAML_SAFE_LOADER) != expected:
+        raise ValueError("Cannot freeze registry: entry replacement changed unrelated data")
+    if FROZEN_PATH.exists() and FROZEN_PATH.read_bytes() != original:
+        raise RuntimeError("Registry changed while preparing freeze; retry")
+    if changed:
+        FROZEN_PATH.write_bytes(result.encode("utf-8"))
 
 
 def sha256_of(path: Path) -> str | None:
@@ -334,7 +393,7 @@ def main() -> int:
 
     if updates:
         frozen.update(updates)
-        save_frozen(frozen)
+        save_frozen(updates)
 
     validation_errors = validate_yaml_json()
     for e in validation_errors:

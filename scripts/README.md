@@ -39,6 +39,9 @@ digests of the graph node's own files plus the entry's `extra_files`
 not list), the run time, today's date and `provenance: gate-run`. A
 frozen entry reruns automatically the next time any of those files
 changes, even if nothing else about the entry was touched.
+Only changed registry entries are rewritten; unrelated entries and comments
+between entries retain their original bytes. Ambiguous layouts or YAML
+anchors/aliases fail explicitly instead of reserializing the whole registry.
 
 If a checker loads another file at runtime that the graph node does not
 declare in its own `files:` -- typically `importlib.util.spec_from_file_

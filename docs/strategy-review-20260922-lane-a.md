@@ -41,6 +41,16 @@ bridge or redundant control and protect a surviving proof.
 
 ## Hamiltonian, de Rham and variational questions
 
+The recovered reviews now support five distinct continuation jobs: universal
+A1 integrality, the two-map equality case, the residual C source reflection,
+a genuinely global Hamiltonian consequence, and arbitrary bracket-one pairs
+on the exact F surface. The first three are proof attempts; Hamiltonian work
+tests a different universal mechanism, and F retains the counterexample
+endpoint. C alone remains a restricted profile. The nonlinear C3 slice and
+whole-source primitive tests are bounded checks of specific proposed routes.
+PLAN carries current owners. Low attempts have isolated explicit gaps before
+the present Max escalations; that does not change the Low default.
+
 Normalize the actual Jacobian to one. The exact source identities are
 `dP wedge dQ=dx wedge dy` and `P dQ-x dy=dH` for a polynomial H on
 the whole plane. The two polynomial Hamiltonian translation lifts commute

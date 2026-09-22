@@ -1134,6 +1134,113 @@ nodes:
   - research/autonomous-20260922/universal-two-map-geometry-max/review-astra/review.md
   - research/autonomous-20260922/universal-two-map-geometry-max/review-astra/independent_oracle.py
 
+- id: F_20260922_POLYNOMIAL_COLLISION_COBOUNDARY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/backward-collision-inverse-max/review-astra/polynomial-coboundary-review.md
+  lane: GLOBAL-POLYNOMIALITY
+  depends_on:
+  - F_20260922_PLANAR_SECANT_CONTROL
+  statement: For the reviewed planar secant involution, exclude every whole-source polynomial
+    H satisfying H-tau*H=G, with no degree bound.
+  result: The formal double-pole lemma forces the top Y coefficient to vanish to its Y degree
+    at both finite poles. The global coefficient identity and parity then contradict a nonzero
+    polynomial. Nonzero scalar multiples, either sign, and equality of differentials are included.
+  boundary: The geometric relation remains a valid control at its prior scope, but cannot
+    be the full collision relation of a polynomial Keller pair. No universal source-primitive-to-injective-line
+    implication is proved.
+  provenance: Exact candidate base and patch digests are recorded in the scoped review; review
+    SHA-256 f35e674cb956270aa81ed4359f7bfccd46083ab1fed1ab7a14655d9d1c841b9a.
+  files:
+  - research/autonomous-20260922/backward-collision-inverse-max/polynomial-coboundary.md
+  - research/autonomous-20260922/backward-collision-inverse-max/review-astra/polynomial-coboundary-review.md
+  - research/autonomous-20260922/backward-collision-inverse-max/review-astra/polynomial_coboundary_oracle.py
+- id: F_20260922_DERHAM_COEFFICIENT_DESCENT_THRESHOLD
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/de-rham-feec-max/review-astra/review.md
+  lane: GLOBAL-POLYNOMIALITY
+  depends_on: []
+  statement: For an actual plane Keller inclusion R=C[P,Q] in S=C[x,y], distinguish complex-linear
+    de Rham retractions from R-linear cochain retractions.
+  result: Complex-linear contractions preserving the target complex exist automatically. An
+    R-linear cochain retraction exists exactly for polynomial automorphisms; its degree-zero
+    map is normalized field trace. Trace regularity and the stated prescribed radial preservation
+    imply all four inverse identities.
+  boundary: No argument constructs R-linearity, regular trace or prescribed radial preservation
+    from arbitrary linear projections. Contextual trace-kernel and infinity-defect results
+    retain their prior scope. Unrestricted JC2 remains OPEN.
+  provenance: Exact candidate base and patch digests are recorded in the scoped review; review
+    SHA-256 884bc92133a009e077d6b52cb165ba37588977310cbd404a21317240ac382ea6.
+  files:
+  - research/autonomous-20260922/de-rham-feec-max/proof.md
+  - research/autonomous-20260922/de-rham-feec-max/review-astra/review.md
+  - research/autonomous-20260922/de-rham-feec-max/review-astra/independent_oracle.py
+  - research/autonomous-20260922/de-rham-feec-max/review-astra/candidate.patch
+- id: F_20260922_VARIATIONAL_COMPACTNESS_CONTROLS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/variational-hamilton-jacobi-max/review-astra/review.md
+  lane: GLOBAL-POLYNOMIALITY
+  depends_on: []
+  statement: Test global mixed generating coordinates and variational compactness for the
+    actual polynomial Lagrangian graph of a plane Keller pair.
+  result: An explicit polynomial automorphism defeats every mixed linear projection. The stated
+    Palais-Smale condition is equivalent to properness; uniform real convexity forces affinity.
+    Exact symplectic cotangent lifts preserve higher-dimensional collisions.
+  boundary: These statements do not construct properness or global flow for an arbitrary plane
+    source. The conditional properness-to-polynomial-inverse argument survives. No nonlinear
+    generating construction is excluded.
+  provenance: Exact candidate base and patch digests are recorded in the scoped review; review
+    SHA-256 b4b2af5f38ef07552fe84753e040a26e9ef3ab75b07889f99a6b9a8f1a47d909.
+  files:
+  - research/autonomous-20260922/variational-hamilton-jacobi-max/proof.md
+  - research/autonomous-20260922/variational-hamilton-jacobi-max/check_exact.py
+  - research/autonomous-20260922/variational-hamilton-jacobi-max/review-astra/review.md
+  - research/autonomous-20260922/variational-hamilton-jacobi-max/review-astra/independent_oracle.py
+  - research/autonomous-20260922/variational-hamilton-jacobi-max/review-astra/candidate.patch
+- id: F_20260922_AUTONOMOUS_FLOW_AND_RECURRENCE_CONTROLS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/universal-iteration-max/review-astra/review.md
+  lane: GLOBAL-POLYNOMIALITY
+  depends_on: []
+  statement: Test whether a polynomial plane Keller map is an autonomous Hamiltonian time-one
+    map, or whether almost-everywhere recurrence forces completeness.
+  result: 'The automorphism (-x+y,-y) has no local autonomous holomorphic Hamiltonian time-one
+    representation: its unique fixed point must be an equilibrium, and its derivative has
+    no trace-zero logarithm. A polynomial Hamiltonian field has almost-everywhere pi-periodic
+    real trajectories but exceptional finite-time escape. The normalized time-dependent construction
+    is valid conditional on existence through time one for every initial point.'
+  boundary: The autonomous obstruction does not exclude time-dependent constructions or maps
+    normalized tangent to the identity. The all-initial-point existence step is open, and
+    no unrestricted inverse identities follow.
+  provenance: Exact candidate base and patch digests are recorded in the scoped review; review
+    SHA-256 52ef3fc88d62333b6c9374764fbb9cec8359c1496f92075ee81cfe82356da698.
+  files:
+  - research/autonomous-20260922/universal-iteration-max/proof.md
+  - research/autonomous-20260922/universal-iteration-max/review-astra/review.md
+- id: C_20260922_COMMON_ODD_CENTRE_PRESENTATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/c-joint-embedding-max/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_MU6_JOINT_QUADRATIC_REFLECTION
+  - C_20260922_MU6_HYPERELLIPTIC_SECTION_BOUND
+  statement: For the literal quotient coordinate pair C[c1,c2]=C[x,y^2], with coprime embedded
+    branch polynomials lambda_i(z-a_i)h_i(z)^2, assume both become odd after subtracting their
+    values at one common centre.
+  result: An index with nonzero central value has an actual marked ambient presentation Y^2=X
+    H(X)^2 with H squarefree and H(0) nonzero. The argument includes constant h and arbitrary
+    odd and embedding-partner degrees. The unchanged degree-six source reviews then exclude
+    that common-centre case.
+  boundary: A common odd centre is an additional assumption with no universal source derivation.
+    Asymmetric branch polynomials and the whole degree-six profile remain open.
+  provenance: Exact candidate base and patch digests are recorded in the scoped review; review
+    SHA-256 a79b49cde035fa4ade08bdb1f839a54a32bff023f51aadf16c96550ffece4d3b.
+  files:
+  - research/autonomous-20260922/c-joint-embedding-max/proof.md
+  - research/autonomous-20260922/c-joint-embedding-max/check.py
+  - research/autonomous-20260922/c-joint-embedding-max/review-astra/review.md
+  - research/autonomous-20260922/c-joint-embedding-max/review-astra/independent_oracle.py
+  - research/autonomous-20260922/c-joint-embedding-max/review-astra/candidate.patch
+
 - id: F_20260922_RATIONAL_REPAIR_INTERSECTION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260922/rational-deformation/review-luna/review.md

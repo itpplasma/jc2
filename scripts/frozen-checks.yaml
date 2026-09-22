@@ -3548,3 +3548,101 @@ R30_C0_BOUNDED_SOURCE_COHOMOLOGY:
     research/frontier-parallel-20260920/C0/e-residue-transport-20260920/check_bounded_representatives.py: aeb44fe8ac580ec6614a63913665b3faeecfd90ed0bf4854dc38aea3d00f23c8
   provenance: gate-run
   result: PASS
+C_20260922_COMMON_ODD_CENTRE_PRESENTATION:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/c-joint-embedding-max/review-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/c-joint-embedding-max/check.py: eec05bef92431ed20d43d14bd05abfc9f96d2097b767a17f40490e9e2fb63bd8
+    research/autonomous-20260922/c-joint-embedding-max/proof.md: 2c32fc1093748b44d415c0de05bd98b86148284df69c2383d6f7b0599560a36f
+    research/autonomous-20260922/c-joint-embedding-max/review-astra/candidate.patch: faa73769b814892865e91c81d289b1e404a93ef46ec99a7f3bb7008fed9ec660
+    research/autonomous-20260922/c-joint-embedding-max/review-astra/independent_oracle.py: d0fa398b273b25c9eab045cb6ef396234f4dc305333b182fcf5c924ccdf02f7b
+    research/autonomous-20260922/c-joint-embedding-max/review-astra/review.md: a79b49cde035fa4ade08bdb1f839a54a32bff023f51aadf16c96550ffece4d3b
+  provenance: gate-run
+  result: PASS
+  seconds: 0.91
+C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/universal-two-map-geometry-max/review-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/universal-two-map-geometry-max/01-directional-ramification-bound.md: aaf2125c0c8267ffc55cb64e2244a8b95f6cb206803ef0bdef97e4118aba3dac
+    research/autonomous-20260922/universal-two-map-geometry-max/review-astra/independent_oracle.py: 4190a2dce8aa23fa994c63985f040c31973a80a58ea719a2b5d79e9bc6703f7d
+    research/autonomous-20260922/universal-two-map-geometry-max/review-astra/review.md: 3125995e4b2cc4965981daf18f093f9d926a767ab7751b61c6023d7c39953d70
+  provenance: gate-run
+  result: PASS
+  seconds: 0.63
+F_20260922_C3_AFFINE_SLICE_OBSTRUCTION:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/f-bracket-counterexample-max/review-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/f-bracket-counterexample-max/check.sage: 4f083d69682978a7246fef585bf691540fbff39b11e9364feac28c80f5621ccd
+    research/autonomous-20260922/f-bracket-counterexample-max/proof.md: 8f37b0f57130cc209e7bf212d8f216c0b7550a5b470b37b78f41e2e6ffd45f65
+    research/autonomous-20260922/f-bracket-counterexample-max/review-astra/independent_oracle.py: c4aca90e143d64fc0745b118f7d87d3dd236156a294c876e49d0fab1d558a5cc
+    research/autonomous-20260922/f-bracket-counterexample-max/review-astra/review.md: e5252179e4afb0088ab5d566b94ef0de5fb18b40bd07d433837aeb33d87119a2
+  provenance: gate-run
+  result: PASS
+  seconds: 0.96
+F_20260922_DERHAM_COEFFICIENT_DESCENT_THRESHOLD:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/de-rham-feec-max/review-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/de-rham-feec-max/proof.md: 6dd79b6a675f7e9d03ac3219d1f68e152fde9adc66aae7de955ee1a2833ada00
+    research/autonomous-20260922/de-rham-feec-max/review-astra/candidate.patch: 3431340c45a5006ff415ae331be63ab852d678f9ba71029182500592b9590a7b
+    research/autonomous-20260922/de-rham-feec-max/review-astra/independent_oracle.py: 111a2e537242d4a1b1635e9fe9d0830962e2cc197cb36bc461542183c522e111
+    research/autonomous-20260922/de-rham-feec-max/review-astra/review.md: 884bc92133a009e077d6b52cb165ba37588977310cbd404a21317240ac382ea6
+  provenance: gate-run
+  result: PASS
+  seconds: 2.99
+F_20260922_PLANAR_SECANT_CONTROL:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/backward-collision-inverse-max/review-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/backward-collision-inverse-max/exact_oracle.py: 92bed9fd463ec0ec57be96f8f6f6925a4d04d47d0f4b6d61cc9350188a07376f
+    research/autonomous-20260922/backward-collision-inverse-max/proof.md: 0c89f694968f0dc3fed4b551c4c5d2c67fa69f05429cd2d80362e23b2f4095b9
+    research/autonomous-20260922/backward-collision-inverse-max/review-astra/independent_oracle.py: fb4b7affd33d948c21b50c36360e8a434ff7900af890d695e70d4bae5bbf6375
+    research/autonomous-20260922/backward-collision-inverse-max/review-astra/review.md: 62bd3f7aed014f8f0bd5de12f022eaf21644941f5d21a332df8c7a5259682a94
+  provenance: gate-run
+  result: PASS
+  seconds: 1.33
+F_20260922_POLYNOMIAL_COLLISION_COBOUNDARY:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/backward-collision-inverse-max/review-astra/polynomial_coboundary_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/backward-collision-inverse-max/polynomial-coboundary.md: dbce68b1427948421626116172d1156f40e5a8f9942ac57241bd7b3b158da3ec
+    research/autonomous-20260922/backward-collision-inverse-max/review-astra/polynomial-coboundary-review.md: f35e674cb956270aa81ed4359f7bfccd46083ab1fed1ab7a14655d9d1c841b9a
+    research/autonomous-20260922/backward-collision-inverse-max/review-astra/polynomial_coboundary_oracle.py: b72dda8c0ce4967c50cf343bc90751ac1bdd18ac3cc6b9bfca9e723fea426ae3
+  provenance: gate-run
+  result: PASS
+  seconds: 3.36
+F_20260922_VARIATIONAL_COMPACTNESS_CONTROLS:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/variational-hamilton-jacobi-max/review-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/variational-hamilton-jacobi-max/check_exact.py: 20f8cb78346689061141276811489ab326372e228ccd739a65699b1ce5141e0a
+    research/autonomous-20260922/variational-hamilton-jacobi-max/proof.md: 2b49a945ea7a828280c7ecb07ce611e767ae0fe2a866978cc26b4521c2ef206d
+    research/autonomous-20260922/variational-hamilton-jacobi-max/review-astra/candidate.patch: 17980f2377716477d78cdd011cb504902a7ff79e4e6b071dc9a19bd9e93315c7
+    research/autonomous-20260922/variational-hamilton-jacobi-max/review-astra/independent_oracle.py: 0328aa1b102b640f44d821499e87a8b27a95c35955535bed3141aa1f6eb9e65a
+    research/autonomous-20260922/variational-hamilton-jacobi-max/review-astra/review.md: b4b2af5f38ef07552fe84753e040a26e9ef3ab75b07889f99a6b9a8f1a47d909
+  provenance: gate-run
+  result: PASS
+  seconds: 0.6

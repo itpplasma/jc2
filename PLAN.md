@@ -29,11 +29,26 @@ tasks in parallel, preserve completed work, and push checked batches regularly.
 
 | Task | Owner | Next decisive implication |
 |---|---|---|
-| Hamiltonian completeness and dynamics | `finish_flow_argument_low` | Recover the interrupted autonomous-flow obstruction, freeze it, then obtain independent review |
-| Polynomial de Rham and FEEC | controller integration | Reconcile the completed scoped coefficient-descent review; the target-ring-linear producer remains open |
-| Variational/Hamilton-Jacobi geometry | controller integration | Reconcile the completed scoped compactness review; actual-source properness remains open |
-| Joint C embeddings | `finish_odd_center_review_low` | Complete the interrupted common-centre audit; no assumed symmetry producer for asymmetric cases |
-| Universal mechanism selection | `next_universal_strategy_max` | Use the recovered results and closest controls to select distinct theorem-sized attacks on the unrestricted target |
+| A1 literal-ring integrality | `a1_literal_integrality_max` | Overcome the exact polar target derivations and construct a monic relation or lawful all-degree descent |
+| Two-map equality case | `next_universal_strategy_max` | Use the actual plane embedding and two target directions to exclude the reviewed two-polar-section survivor |
+| C source reflection | `reflection_kernel_source_max` | Derive the required semilinear source-field symmetry from global plane data; unlabelled ring invariance is insufficient |
+| Hamiltonian global consequence | `hamiltonian_global_producer_low/hamiltonian_global_max` | Use both polynomial outputs and target lifts to control the actual time-dependent transport |
+| Arbitrary bracket-one pairs | `arbitrary_bracket_surface_max` | Use the unit Jacobian and two-chart gluing beyond full joint moments on the exact surface |
+| Nonlinear C3 slice | `nonlinear_paraboloid_max` | Construct or obstruct a polynomial plane cover of the exact paraboloid pullback; its double cover is under independent review |
+| Whole-source primitive control | `sheared_secants_max` | Settle all-line incidence for the sheared Danielewski cover using the full collision relation |
+
+These Max continuations follow concrete failed Low checkpoints. New tasks
+still begin on Low. In the two-map row, two polar ends do not mean that the
+retained generic fibre has only two punctures.
+
+The four interrupted jobs are finished and independently reviewed. Their
+[integration record](docs/route-ledger.md#recovered-source-de-rham-and-flow-controls-22-september-2026)
+preserves the precise limits: the polynomial collision primitive is extra
+source data; ordinary de Rham projections do not imply ring-linear descent;
+variational compactness and time-dependent completeness still need global
+proofs; common odd-centre descent leaves asymmetric branches open. Reuse
+these unchanged reviews and assign the next mathematical step, not their
+reconstruction, to fresh workers.
 
 The user's Hamiltonian/de Rham intuition supplies the new allocation. With
 Jacobian normalized to one, `dP wedge dQ=dx wedge dy` and
@@ -45,7 +60,7 @@ radial-contraction and retained-pole controls.
 
 ## A1: literal chart integrality remains open
 
-No active algebraic author. The reviewed route is
+The active algebraic owner is `a1_literal_integrality_max`. The reviewed route is
 
 ```text
 noninvertible original Keller source
@@ -78,8 +93,9 @@ The [reviewed rational-repair reduction](research/autonomous-20260922/rational-d
 asks for arbitrary bracket-one pairs in
 `B=C[P,v,W]/(P^2 W-v(v+4/27))`. A solution gives a plane Keller map of
 degree `3*delta`, with `delta>=4` after the two-chart refinement. This is
-not a reduction of every hypothetical Keller source to B. No author now
-owns a new arbitrary-pair mechanism.
+not a reduction of every hypothetical Keller source to B. The arbitrary-pair
+owner is `arbitrary_bracket_surface_max`; the nonlinear-slice task has a
+different exact surface and does not duplicate that endpoint.
 
 Closest controls: the [retained-pole scope gate](research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md),
 [power-trace control](research/a1-20260922/trace-power-control/review-luna-20260922/review.md),
@@ -110,6 +126,10 @@ excludes a lift of this target reflection to the finite normalizer or source
 field, without assuming preservation of the original plane. Paired monodromy
 is `S6 x_sign S6`; the reflected fibre product is irreducible of degree 36.
 Full kernel invariance still has no producer. The whole profile remains open.
+
+The [common odd-centre review](research/autonomous-20260922/c-joint-embedding-max/review-astra/review.md)
+excludes that symmetric branch case through an actual marked ambient
+presentation. Reflection work must address the remaining asymmetric case.
 
 ```sh
 python3 scripts/proof_context.py --node C_20260922_MU6_REFLECTION_NONLIFT --tree 1

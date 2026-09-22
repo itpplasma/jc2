@@ -6,6 +6,31 @@ Historical entries below preserve the status language of their checkpoint;
 when they conflict with a later review, the current proof graph and `PLAN.md`
 win.
 
+## Recovered source, de Rham and flow controls, 22 September 2026
+
+The [polynomial coboundary review](../research/autonomous-20260922/backward-collision-inverse-max/review-astra/polynomial-coboundary-review.md)
+proves that the all-line secant control has no whole-source polynomial
+primitive. It remains a geometric control, but cannot test an argument that
+uses this additional Keller-source datum.
+
+The [de Rham review](../research/autonomous-20260922/de-rham-feec-max/review-astra/review.md)
+separates automatically available complex-linear projections from target-ring
+linear retractions, which are equivalent to inversion. Ordinary exactness or
+commuting projections do not supply the missing multiplication compatibility.
+
+The [variational review](../research/autonomous-20260922/variational-hamilton-jacobi-max/review-astra/review.md)
+excludes universal mixed linear generating coordinates and identifies the
+stated compactness condition with properness. The
+[flow review](../research/autonomous-20260922/universal-iteration-max/review-astra/review.md)
+excludes an autonomous representation even for one affine automorphism and
+shows that almost-everywhere recurrence need not give completeness.
+Time-dependent constructions remain available with global existence explicit.
+
+The [common-centre review](../research/autonomous-20260922/c-joint-embedding-max/review-astra/review.md)
+excludes the common odd-centre case in the reviewed degree-six profile by
+constructing an actual marked ambient presentation. It supplies no symmetry
+for asymmetric branch polynomials. None of these results resolves JC2.
+
 ## Common-face norms and scalar power traces, 22 September 2026
 
 Two independent scoped reviews delimit weaker versions of the A1/F tasks.
