@@ -141,6 +141,9 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    r1 r4-tube-chain-n3: Gen_3 AP, 13 cusp types T; gap k+=0/k-=0  IPWS-scope  R/r1-r4-tube-chain-n3/
       │    r1 r4-weighted-product: Claim R AP+ECS (2,3),(2,5); gen COND, (3,4) fgpt  R/r1-r4-weighted-product/
       │    r1 r4-union-centrality-scan: 5 cases ok (CM), no rho search  progr  R/r4-union-centrality-scan/
+      │    r2 r5-cone-pair-product: Thm M(r,s)=LxL, k-cones IPWS; kill COND  R/r2-r5-cone-pair-product/
+      │    r2 r5-pencil-generation: pencil reduces Gen_P; (a)AP (b)COND (c)OPEN  R/r2-r5-pencil-generation/
+      │    r2 r5-two-pair-immersed: 2-Puiseux pair GAP idx<=8 no nonab quot  R/r2-r5-two-pair-immersed/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
