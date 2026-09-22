@@ -3759,3 +3759,81 @@ C_20260922_TWO_POLAR_SOURCE_EXCLUSION:
   provenance: gate-run
   result: PASS
   seconds: 0.42
+
+F_20260922_NONLINEAR_PARABOLOID_EXCLUSION:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/nonlinear-c3-paraboloid/review-astra/independent_oracle.py
+  - sage research/autonomous-20260922/nonlinear-c3-paraboloid/check-continuation.sage
+  - sage -python research/autonomous-20260922/nonlinear-c3-paraboloid/review-continuation-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/nonlinear-c3-paraboloid/check-continuation.sage: e4b2dd841a460926bf16612729b809519eecd47b6a0847d9be4cd2f6da953384
+    research/autonomous-20260922/nonlinear-c3-paraboloid/continuation-max.md: 17471399cacdb79e7c2d570b9f330cb7a0184c8795117f6b7fc63a85322c602b
+    research/autonomous-20260922/nonlinear-c3-paraboloid/cover.md: 74394cd94a73e75aadb4fb6bf1d73d72fd4a83f763e3d8d03cce3e7471a2c15b
+    research/autonomous-20260922/nonlinear-c3-paraboloid/review-astra/independent_oracle.py: 8a43ac8cf17412e6244910ab32fdfce2a3b8bbe8dbb79381fcc8a8621a1da7db
+    research/autonomous-20260922/nonlinear-c3-paraboloid/review-astra/review.md: f07e17029d0eb6707a7bb9798a81e9689f2db94711d1823c7e63b3735cb550bc
+    research/autonomous-20260922/nonlinear-c3-paraboloid/review-continuation-astra/independent_oracle.py: 22b5f0338f3d9494f26373926b20d17c959e8cd330707fbcdc5b6357a9be93ee
+    research/autonomous-20260922/nonlinear-c3-paraboloid/review-continuation-astra/review.md: 86e3e177c172bf2053fdf5dcea1d52a151685a5f7eae9fb7d5978f3c8c381d7c
+  provenance: gate-run
+  result: PASS
+  seconds: 3.36
+F_20260922_FROZEN_TRANSPORT_AND_EXACT_ACTION_CONTROLS:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/hamiltonian-global-producer/check_exact.py
+  - sage -python research/autonomous-20260922/hamiltonian-global-producer/review-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/hamiltonian-global-producer/check_exact.py: 382aaa36866269d63a55acd00699b3bacc343de49800cd88bfc8006ff530558e
+    research/autonomous-20260922/hamiltonian-global-producer/proof.md: 7814346311cf5d5ade5e8429621a6945a10f0a902b5263c834a52b1beb273feb
+    research/autonomous-20260922/hamiltonian-global-producer/review-astra/independent_oracle.py: 3006a7144ffa71d33ae1bcb2ec5e3f96012d20124ea1adc84b7244d931db816c
+    research/autonomous-20260922/hamiltonian-global-producer/review-astra/review.md: f64fc78052ed144eb19423b032f46cacee63e3f5491f5dff9918ac9f607d9d20
+  provenance: gate-run
+  result: PASS
+  seconds: 1.6
+F_20260922_SHEARED_COBOUNDARY_ALL_LINE_CONTROL:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/sheared-coboundary-secants/check_exact.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/sheared-coboundary-secants/check_exact.py: 5e18bbfc104ee93f5901ad1ce56354a74b7bef0dccfdfe8af1ba38cfd28d4e45
+    research/autonomous-20260922/sheared-coboundary-secants/proof.md: 5c503379b1a80583a345f7bcd145a4b7ade7c639baa780392b04bf2a684dbcfd
+    research/autonomous-20260922/sheared-coboundary-secants/review-astra/review.md: 536a5d8ae1c7ab8c32e174647c5edc113299751c90594a241c8d536fbf974bc3
+  provenance: gate-run
+  result: PASS
+  seconds: 3.51
+F_20260922_DANIELEWSKI_RATIONAL_TIME_EXCLUSION:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_exact.py
+  - sage -python research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-time-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_exact.py: 4f5db5ba72362f9d1f9ef0fdea4d2872ee75122b43edc36641c04e7debe1a334
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/proof.md: 86b744a4437fc41c710b35b360ea06458b8af2e63fb1b0aadd78872e4cfe8f9e
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-time-astra/independent_oracle.py: 6782426e0f885d7dac3a42b66fcdb6ebd4c41bdf29b3d839ac6bd8efb305bab5
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-time-astra/review.md: 025cf0284dd5f4c54ebf3893ea168234e3957a7c3bc3b35b54935fa8b0b6ab15
+  provenance: gate-run
+  result: PASS
+  seconds: 1.03
+F_20260922_DANIELEWSKI_RETAINED_LINE_EXCLUSION:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_boundary.py
+  - sage -python research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-boundary-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/boundary-line-obstruction.md: 1306f08e862c8dee911dbbd1d982d11145351a12ec76be799a83a066357b621d
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_boundary.py: bc5a62396f40f4865d5c9944655abf776baf4b9d4f627f2bfeaa74fcd387b6b4
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-boundary-astra/oracle.py: d65f440d16a84f7a311889e3ab8707e870a5fd9fcd0ea277e9a7b128fbf544aa
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-boundary-astra/review.md: afed61bacddfd7d3089039a135f868bbf608ec05b8b5a19f919f3552420e8368
+  provenance: gate-run
+  result: PASS
+  seconds: 1.19

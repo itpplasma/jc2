@@ -1169,11 +1169,131 @@ nodes:
   lane: UNBLOCK-GLOBAL
   depends_on:
   - C_20260922_TWO_POLAR_SOURCE_EXCLUSION
+  - C_20260922_ELLIPTIC_ONE_POLAR_EXCLUSION
   statement: Produce a target-coordinate direction in an excluded class, or exclude all surviving directional fibre types using the same original plane and both outputs.
-  boundary: Rationality, small R_U, a uniform two-polar bound, and an elliptic canonical-form adapter are not established. The conic argument does not extend to three polar ends by assertion.
+  boundary: Rationality, small R_U and a uniform two-polar bound are not established. The elliptic one-polar case is independently excluded. The conic argument does not extend to three polar ends by assertion.
   files:
   - PLAN.md
   - docs/strategy-review-20260922-lane-a.md
+
+- id: C_20260922_ELLIPTIC_ONE_POLAR_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/elliptic-one-polar/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND
+  - C_20260922_TWO_POLAR_SOURCE_SECTIONS
+  statement: Exclude genus one with exactly one actual mate-polar end for every polynomial target coordinate
+    of an original plane Keller pair.
+  result: The exhaustive smooth polar section forces every complete fibre integral, reduced and arithmetic
+    genus one. Their dualizing bundles are trivial, including nodes and cusps; relative duality and base
+    change give a global generator. On the entire original plane its volume coefficient is a constant
+    unit. The actual mate would have a regular differential on the complete generic elliptic curve, contradicting
+    its pole.
+  boundary: No Weierstrass contraction, smooth normalizer or pole-degree bound is assumed. Combined with
+    the two-polar exclusion, equality R_U=mu+1 can only have (g,k)=(0,3). No all-genus or unrestricted
+    exclusion is supplied; novelty remains unresolved.
+  files:
+  - research/autonomous-20260922/elliptic-one-polar/proof.md
+  - research/autonomous-20260922/elliptic-one-polar/review-astra/review.md
+- id: F_20260922_NONLINEAR_PARABOLOID_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/nonlinear-c3-paraboloid/review-continuation-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: Exclude every dominant algebraic plane map to the exact C3 paraboloid pullback c=b^2 or its
+    normalized square-root cover.
+  result: The cover review supplies smooth irreducibility and its full boundary. A globally regular nonzero
+    logarithmic two-form on the cover contradicts the polynomial Jacobian degree bound after a dominant
+    plane pullback. Coprimality in the plane UFD lifts every dominant map to the original surface to this
+    cover.
+  boundary: The cover and continuation reviews are both required. Only this precise nonlinear slice is
+    excluded, even allowing ramification. Arbitrary nonlinear slices and the distinct Danielewski bracket
+    endpoint remain open.
+  files:
+  - research/autonomous-20260922/nonlinear-c3-paraboloid/cover.md
+  - research/autonomous-20260922/nonlinear-c3-paraboloid/review-astra/review.md
+  - research/autonomous-20260922/nonlinear-c3-paraboloid/review-astra/independent_oracle.py
+  - research/autonomous-20260922/nonlinear-c3-paraboloid/continuation-max.md
+  - research/autonomous-20260922/nonlinear-c3-paraboloid/check-continuation.sage
+  - research/autonomous-20260922/nonlinear-c3-paraboloid/review-continuation-astra/review.md
+  - research/autonomous-20260922/nonlinear-c3-paraboloid/review-continuation-astra/independent_oracle.py
+- id: F_20260922_FROZEN_TRANSPORT_AND_EXACT_ACTION_CONTROLS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/hamiltonian-global-producer/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: Test frozen-time completeness and exact-action bounds for normalized polynomial inverse transport.
+  result: An actual plane automorphism has commuting locally nilpotent target lifts and polynomial Hamiltonians
+    but every frozen transport field has finite-time pole trajectories. Its genuine time-dependent inverse
+    remains polynomial. The exact C3 normalized transport has an explicit escaping branch; its polynomial
+    cotangent lift has zero action along the escaping zero-covector trajectory.
+  boundary: Frozen-time completeness is too strong even for automorphisms. Genuine plane time-dependent
+    escape is not constructed; completeness for all initial points remains a conditional inverse consumer.
+    Exact symplecticity and zero action alone fail in higher dimension.
+  files:
+  - research/autonomous-20260922/hamiltonian-global-producer/proof.md
+  - research/autonomous-20260922/hamiltonian-global-producer/check_exact.py
+  - research/autonomous-20260922/hamiltonian-global-producer/review-astra/review.md
+  - research/autonomous-20260922/hamiltonian-global-producer/review-astra/independent_oracle.py
+- id: F_20260922_SHEARED_COBOUNDARY_ALL_LINE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/sheared-coboundary-secants/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: Test whether a whole-source polynomial primitive forces a collision-free affine source line
+    for the exact full collision relation.
+  result: The explicit etale plane cover of P^2W=v(v+4/27), after a polynomial source shear, has the required
+    global primitive and a distinct full-output collision on every affine line. The residual cubic norm
+    proves the universal line assertion, including exceptional fibres and degenerate directions.
+  boundary: This is a smooth-surface target control with the original polynomial plane source. No polynomial
+    coordinate pair on the target plane, plane Keller counterexample, or universal source contradiction
+    is produced. The missing extra hypothesis must use the actual polynomial plane target.
+  files:
+  - research/autonomous-20260922/sheared-coboundary-secants/proof.md
+  - research/autonomous-20260922/sheared-coboundary-secants/check_exact.py
+  - research/autonomous-20260922/sheared-coboundary-secants/review-astra/review.md
+- id: F_20260922_DANIELEWSKI_RATIONAL_TIME_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-time-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - F_20260922_RATIONAL_REPAIR_INTERSECTION
+  statement: Exclude rational mates for the exact all-degree leading-coefficient classes in B_a=C[x,v,w]/(x^2w-v(v-a)),
+    a nonzero.
+  result: For normal-form w-degree M>=1, a leading coefficient equal to a nonzero constant, or lambda*v+b_M(x)
+    with nonzero constant lambda, forbids every rational constant-bracket mate. Finite-place parameter
+    onset includes repeated roots; field trace transfers the obstruction to the reviewed original cubic
+    plane cover.
+  boundary: The variable x-dependent general leading coefficient is not normalized into these classes.
+    Rational-time exclusions and their positive-genus conclusions are scoped; arbitrary bracket-one pairs
+    and universal JC2 remain open.
+  files:
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/proof.md
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_exact.py
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-time-astra/review.md
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-time-astra/independent_oracle.py
+- id: F_20260922_DANIELEWSKI_RETAINED_LINE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-boundary-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - F_20260922_TWO_CHART_AFFINE_EXTENSION_CONTROL
+  - F_20260922_DANIELEWSKI_RATIONAL_TIME_EXCLUSION
+  statement: Constrain both retained-line restrictions of every hypothetical regular constant-bracket
+    pair in B_a.
+  result: Each retained-line map is noninjective, and both output restrictions on each line have degree
+    at least two. Otherwise an actual polynomial plane chart and the injective-line theorem force the
+    chart composite to be an automorphism, contradicting the proper surface subring. Hence either output
+    in C[x,v], or of normal-form w-degree at most one, is excluded.
+  boundary: This uses both regular outputs, not an arbitrary rational mate. Polynomial target changes
+    preserve the exclusion, but no descent into these classes is supplied. The leading-coefficient refinement
+    uses the separately reviewed rational-time theorem.
+  files:
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/boundary-line-obstruction.md
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_boundary.py
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-boundary-astra/review.md
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-boundary-astra/oracle.py
 
 - id: F_20260922_POLYNOMIAL_COLLISION_COBOUNDARY
   status: INDEPENDENT-PASS-WITH-SCOPE

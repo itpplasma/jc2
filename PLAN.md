@@ -30,8 +30,8 @@ tasks in parallel, preserve completed work, and push checked batches regularly.
 | Task | Owner | Next decisive implication |
 |---|---|---|
 | Rational-fibre source producer | `next_universal_strategy_max` | Derive a bound on mate-polar ends from the actual source; the two-polar case is now excluded |
-| Elliptic one-polar case | `elliptic_one_polar_low` | Construct a faithful relative canonical-form argument for the other first survivor, including singular fibres |
-| A1 source algebra | `a1_cross_lane_strategy_max` | Use whole-plane canonical/trace information to produce literal integrality or an actual-source contradiction |
+| Formal algebra adapter | `formal_euler_noslice_low` | Construct the actual quotient derivation and Laurent evaluation for the reviewed no-slice consumer |
+| Rational three-polar model | `rational_three_polar_low` | Use the full relative model and actual mate beyond the two-polar conic argument |
 | Reviewed-result integration | controller | Publish frozen source exclusions and controls; integrate the concrete Laurent-Euler Lean suffix |
 
 The previous A1 polar-derivation, arbitrary bracket-pair, and C reflection
@@ -53,10 +53,13 @@ Singular normalizers and reducible special fibres are included.
 
 Thus a noninvertible source has `R_U>=mu+1` in every polynomial target
 coordinate. This removes an infinite actual-source class. It supplies no
-upper bound or direction in that class. The next value permits `(g,k)=(0,3)`
-or `(1,1)`. The rational-fibre and elliptic jobs test distinct producers;
-the source-canonical A1 job tests whether the new whole-plane information
-can help the literal-ring route. Do not combine conclusions on different
+upper bound or direction in that class. The [elliptic one-polar proof](research/autonomous-20260922/elliptic-one-polar/proof.md)
+and its [fresh review](research/autonomous-20260922/elliptic-one-polar/review-astra/review.md)
+also exclude `(g,k)=(1,1)`, using a global relative dualizing generator on
+the unchanged family, including cusps. The first equality `R_U=mu+1`
+therefore leaves only `(g,k)=(0,3)`. The rational-fibre job tests its
+source producer; the separate three-polar job tests an explicit relative model. The A1
+canonical/trace attempt did not supply a transfer to literal integrality. Do not combine conclusions on different
 carriers without an exact adapter.
 
 The four interrupted jobs are finished and independently reviewed. Their
@@ -78,7 +81,8 @@ radial-contraction and retained-pole controls.
 
 ## A1: literal chart integrality remains open
 
-The active algebraic owner is `a1_cross_lane_strategy_max`. The reviewed route is
+The canonical/trace Max checkpoint produced no new source adapter. A1
+currently awaits a new concrete producer; the reviewed route is
 
 ```text
 noninvertible original Keller source
@@ -113,8 +117,12 @@ asks for arbitrary bracket-one pairs in
 degree `3*delta`, with `delta>=4` after the two-chart refinement. This is
 not a reduction of every hypothetical Keller source to B. The arbitrary-pair
 Max attempt stopped at nondividing common powers in the weighted descent.
-No all-degree pair exclusion or explicit pair emerged. Incoming rational-time
-and retained-line exclusions receive separate scoped reviews.
+No all-degree pair exclusion or explicit pair emerged. The incoming [rational-time](research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-time-astra/review.md)
+and [retained-line](research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-boundary-astra/review.md)
+exclusions now have separate scoped passes. Both output restrictions on
+each retained line must have degree at least two; rational-mate exclusions
+cover the stated all-degree constant/linear-in-v leading-coefficient classes.
+No universal reduction into these classes is known.
 
 Closest controls: the [retained-pole scope gate](research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md),
 [power-trace control](research/a1-20260922/trace-power-control/review-luna-20260922/review.md),
@@ -128,8 +136,10 @@ gives non-Galois plane covers of the stated surfaces, not reverse maps.
 The [C3 affine-slice theorem](research/autonomous-20260922/f-bracket-counterexample-max/proof.md)
 has an [independent scoped pass](research/autonomous-20260922/f-bracket-counterexample-max/review-astra/review.md).
 Only the component `c=0,x=0` is dominated by A2, and its restriction is an
-automorphism. This excludes affine-hyperplane extraction from that map,
-not nonlinear slices or arbitrary bracket-one pairs.
+automorphism. The [nonlinear continuation](research/autonomous-20260922/nonlinear-c3-paraboloid/review-continuation-astra/review.md)
+also excludes every dominant plane map to the precise slice `c=b^2` by a
+regular logarithmic form and UFD lift. Other slices and arbitrary
+bracket-one pairs remain open.
 
 ## C: exact residual source geometry
 
@@ -169,7 +179,8 @@ proof graph and route ledger, not this queue. Context trees are indexes,
 not completeness certificates.
 
 In `../jc2-formal`, reviewed AR46 auxiliary-square descent and generic
-hyperelliptic coefficient rigidity are integrated. The latest full gate
-passed all 1,183 allowed-axiom reports in 43.20 seconds. Their actual-source,
+hyperelliptic coefficient rigidity are integrated. The concrete Laurent-Euler no-slice
+suffix is also integrated at `jc2-formal@8036c1e`; its full gate passed
+1,186 allowed-axiom reports. Their actual-source,
 geometric and universal integrality producers remain explicit and open.
 Preserve trust-zero checks; a conditional build is not a solution submission.

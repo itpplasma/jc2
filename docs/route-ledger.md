@@ -6,6 +6,33 @@ Historical entries below preserve the status language of their checkpoint;
 when they conflict with a later review, the current proof graph and `PLAN.md`
 win.
 
+## Elliptic one-polar exclusion and completed controls, 22 September 2026
+
+The fresh elliptic review excludes `(g_U,k_U)=(1,1)` in every target
+coordinate. One exhaustive smooth polar section forces integral reduced
+genus-one fibres; relative duality includes their nodal and cuspidal limits.
+A global dualizing generator restricts to constant source volume, making
+the polynomial mate's differential regular on the complete generic fibre,
+contrary to its pole. Thus the first surviving directional equality
+`R_U=mu+1` is only the rational three-polar case. No upper bound is produced.
+
+Separate reviewed controls retire the following exact shortcuts. The sheared
+Danielewski cover has a global polynomial primitive and collisions on every
+affine source line, so a plane-target producer is essential. Frozen transport
+completeness fails even for a plane automorphism; the explicit C3 transport
+and its zero-action cotangent lift escape. The precise C3 nonlinear slice
+`c=b^2` admits no dominant plane map, by a globally regular logarithmic form
+on its double cover and an explicit UFD lift. No general slice classification
+or plane counterexample follows.
+
+The incoming Danielewski packets also pass independent reconstruction.
+Rational-time exclusion covers their all-degree specified leading terms,
+including repeated finite roots, and transfers by field trace. The regular
+pair argument forces degree at least two for both output restrictions on
+both retained lines. Arbitrary bracket-one pairs and reduction to the proved
+classes remain open. Each result has its own graph node, frozen proof and
+scoped review; none is unrestricted JC2.
+
 ## Actual two-polar source exclusion, 22 September 2026
 
 Fresh independent source and conic audits together pass the exclusion of

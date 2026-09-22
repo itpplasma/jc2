@@ -44,8 +44,8 @@ bridge or redundant control and protect a surviving proof.
 The independently reviewed two-polar theorem now removes the actual-source
 class `g_U=0,k_U=2`, in every target coordinate and without a degree bound.
 This is the strongest new source exclusion in this wave. Prioritize its
-missing direction producer and the next elliptic one-polar case, with one
-separate A1 attempt using global source canonical/trace information. A1
+missing rational-direction producer; the elliptic one-polar case is now
+independently excluded as well. Keep one separate A1 attempt using global source canonical/trace information. A1
 remains a universal sufficient route; no success percentages are evidence.
 
 The useful connection is the literal inclusion of the same original plane
@@ -62,9 +62,17 @@ weighted descent still lacks the nondividing-power reduction. C reflection
 has no source lift producer. Keep these honest gaps visible and stop their
 failed mechanisms; do not spend a new wave polishing necessary identities.
 
+The sheared full-collision control now has a polynomial primitive yet no
+collision-free affine line. A new collision mechanism must use the actual
+polynomial plane target, beyond the primitive. Frozen transport completeness
+fails for an actual plane automorphism; genuine time-dependent completeness
+still lacks its producer. The exact nonlinear slice `c=b^2` cannot be
+dominated by the plane. These reviewed checkpoints stop those specific
+attempts while preserving their stronger conditional consumers.
+
 ## Hamiltonian, de Rham and variational questions
 
-The recovered reviews now support five distinct continuation jobs: universal
+The recovered reviews supported the previous five continuation jobs: universal
 A1 integrality, the two-map equality case, the residual C source reflection,
 a genuinely global Hamiltonian consequence, and arbitrary bracket-one pairs
 on the exact F surface. The first three are proof attempts; Hamiltonian work
