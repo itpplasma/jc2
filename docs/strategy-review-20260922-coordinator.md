@@ -98,10 +98,24 @@ for reviewed load-bearing results.
 * Tests T1-T5 of the [playbook](../research/coord-20260922/unblock-lessons/playbook.md)
   are answered before a mechanism gets a second packet.
 * Every general step names the line where it fails on the controls.
-* Decisive theorems get a fresh Opus reconstruction before promotion;
-  Sonnet reviews suffice for calibrations and controls.
+* At most one reviewer per result: a fresh Opus reviewer for a decisive
+  theorem, a fresh Sonnet reviewer otherwise. Strategy, literature and
+  computation-only packets get no review; their checks are their oracle.
 * Three no-gos on one mechanism within a day pause it for a written
   "what grew" note. A fresh Opus strategist rewrites this note after each
   substantive batch.
 * Push each finished packet; integrate authoritative status in PLAN and
   the proof graph.
+
+## 6. Efficiency rules for agents
+
+* Startup reading: `docs/frontier-index.md`, then only the files named in
+  the task; read the first 20 lines of any other file before reading more.
+* Every new packet opens with a card of at most 15 lines: claim, status,
+  base, depends-on IDs, controls and failing lines, first gap. Keep
+  `proof.md` under about 150 lines; long derivations and logs go to an
+  appendix file.
+* Tasks stop at their first checkpoint and report; continuation is a new,
+  explicitly assigned task.
+* The coordinator updates `docs/frontier-index.md` with each integration,
+  one line per result.

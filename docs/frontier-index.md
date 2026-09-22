@@ -1,0 +1,65 @@
+# Frontier index (read this first, then only your target files)
+
+Compact tree of the live JC2 frontier, 22 September 2026, base `4f3e39b7`.
+One line per result: status, graph ID, file. Read a file's first 20 lines
+(`sed -n 1,20p`) before reading more. Routing: `PLAN.md` (queue),
+`docs/strategy-review-20260922-coordinator.md` (why), this file (what).
+Status key: IPWS = INDEPENDENT-PASS-WITH-SCOPE, AP = AUTHOR-PROOF,
+ECS = EXACT-COMPUTATION-SCOPED, QC = QUOTED-CHECKED. R = research/coord-20260922.
+
+```text
+JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
+└─ Kaliman direction u: all affine u-fibres smooth irreducible     IPWS  C_20260922_KALIMAN_CONNECTION_RESTART
+   │    research/autonomous-20260922/connection-kaliman-restart/proof.md
+   ├─ JC2 <=> no finite fibre has compact genus drop              IPWS  C_20260922_COMPACT_MONODROMY_NO_SLACK   R/no-slack-genus-drop/proof.md
+   │   H^0(U,Lbar)=0 (resolution rational); T_c=I iff G_c=g; total drop >= g;
+   │   connection finiteness <=> V=0 (terminal, not a lemma)
+   ├─ genus 0 excluded (Razar/Friedland), genus 1 excluded (Friedland)   docs/irreducible-fiber-genus.md
+   ├─ Budget on finite normalizer X = C^2 ∪ Z                      IPWS  C_20260922_KELLER_GENUS_DROP_BUDGET      R/genus-drop-attack/proof.md
+   │   (A) Z_i ≅ A^1 disjoint unibranch; X rational homology manifold (needs X irreducible)
+   │   (B) mu-1 = sum m_i + sum_x (d_x - m_i)   [= Orevkov 1990 Lemma 4.2]
+   │   (C) deg(v | u=c) = mu, pole data constant in c (Chau import)
+   │   (D) 2 sum_c (g-g_c) = 2g-1+s+n+sum(r_p-1); g>=1; no drop iff invertible
+   │   (E) local A_{m-1} germ meets every local Keller datum and drops genus
+   ├─ Drop sites: Sigma_0 points, or tangency of L_c with pi(Z_i) branch, m_i>=2
+   │                                                               IPWS  C_20260922_DROP_SITE_CRITERION          R/drop-sites-target/proof.md
+   │   2delta=r-d+e(m-1), mu_x=(e-1)(m-1)-(d-m); local site exclusion <=> JC2
+   ├─ No counting squeeze in any target coordinate                IPWS  C_20260922_NO_COUNTING_SQUEEZE          R/coordinate-squeeze/proof.md
+   │   every count = chi(X)=1+s + RH(F^-1(L)->L) + RH(w∘nu_i)
+   ├─ mu=2,3 recovered from (B) + Abhyankar-Moh                   QC    A_20260922_OREVKOV_BUDGET_CALIBRATION    R/orevkov-chau-calibration/audit.md
+   └─ FRONTIER: exclude genus drop                                 OPEN  C_20260922_KALIMAN_GENUS_DROP_EXCLUSION
+      ├─ 1 pi_1 covering: rho: pi_1(C^2\S_F)->S_mu, Keller meridian cycle types,
+      │    simply connected filling; first test small topological realizations
+      │                                                            OPEN  C_20260922_PI1_COVERING_OBSTRUCTION     R/pi1-covering/
+      ├─ 2 same-source dictionary W16 <-> Z_i covering <-> drop sites (central)
+      │                                                            OPEN  C_20260922_SAME_SOURCE_DICTIONARY       R/w16-boundary-coupling/
+      ├─ 3 A1 fixed degree: literal source-degree lower bound for forced corrections
+      │                                                            OPEN  (A1 lane)                               R/a1-fixed-degree/
+      ├─ 4 degree realizability: must exclude an infinite class    OPEN                                          R/degree-realizability/
+      └─ 5 compactification inequality: name divisor first         OPEN                                          R/global-inequality/
+
+A1 lane: chart u integral over literal C[A,B]                      OPEN
+   ├─ singular chart, W16 same-source common face                 IPWS  A_20260922_W16_SAME_SOURCE_COMMON_FACE
+   ├─ oversized root m > eta r/(q+eta), unique only at eta=q      IPWS  research/route-A-20260922/A1-face-time-source-dd6f65e5/
+   ├─ source-area moments AM, controls SC                         IPWS  A_20260922_SOURCE_AREA_MOMENTS
+   └─ finite residue descent FD                                   AP    research/route-A-20260922/A1-source-area-moments-c4ddf3fa/descent.md
+
+F hedge: bracket-one pair on B = C[P,v,W]/(P^2 W - v(v+4/27)) gives a counterexample
+   of FIELD degree 3*delta (not polynomial degree); exclusion classes in PLAN.md F section.
+```
+
+## Controls every general step must fail on (name the line)
+
+| Control | What it has | What it lacks | File |
+|---|---|---|---|
+| Briançon u (deg 10) | submersion, all fibres irreducible, g=1, drops at 0 and -16/9 | a Keller mate | R/briancon-drop-site/README.md |
+| Punctured-plane pairs u=z^m+w^2+w^3, v=w on C* x C | mate, genus drop | the plane (chi=0) | R/genus-drop-attack/check_genus_drop_budget.sage |
+| C3 counterexample | constant Jacobian, smooth finite normalization | dimension two | docs/control-normalization.md |
+| u=x^2y^2+2xy+x^3 | g=1, drop at -1 | submersion, mate | R/no-slack-genus-drop/ |
+
+## Retired or parked (do not restart without the named trigger)
+
+Connection denominators, lattices, Euler frames, jet gates (trigger: a
+Keller-specific monodromy ingredient). Fixed-direction two-map/triad and C
+reflection (trigger: coverage into a Kaliman direction). A1 scalar trace,
+moment and finite-jet searches. Bare Hodge index. Pure line counts.

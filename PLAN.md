@@ -1,7 +1,7 @@
 # JC2 live plan
 
 22 September 2026. Unrestricted JC2 remains **OPEN**. This is the sole live
-queue. The [coordinator strategy](docs/strategy-review-20260922-coordinator.md) explains
+queue. Start from the one-page [frontier index](docs/frontier-index.md). The [coordinator strategy](docs/strategy-review-20260922-coordinator.md) explains
 selection; exact proofs and scoped reviews govern evidence. All lanes are
 available. One universal argument may bypass unfinished historical routes.
 
