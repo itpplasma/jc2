@@ -105,6 +105,9 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    r1 rk-controls-t123: G1 control, not counterex, Thm A fails  progress  R/r1-rk-controls-t123/
       │    r1 edge-polynomial: (3,4) excl mu<=12 c.T123/09; (3,5)->5 curv L5 open  progr  R/r1-edge-polynomial/
       │    r1 edge-scan-graph-duals: B_4 ok, (3,5) blkd no meridian labels  no-progr  R/edge-scan-graph-duals/
+      │    r2 union23-t1: (2,3)h=3 mu=12 killed on W_0,W_c generic strata; nongen OPEN  R/r2-union23-t1/
+      │    r2 l5-edge-sigma: L5 mu=6 EXCLUDED, Sigma=3 not d-1=2 at edge rep rho  IPWS  R/r2-l5-edge-sigma/
+      │    r2 brieskorn-screen: Lemma K* AP; H_1 exact 66/66; screen 12/63, misses residual R/r2-brieskorn-screen/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
