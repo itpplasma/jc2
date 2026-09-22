@@ -35,12 +35,19 @@ automatic: the normalized W16 leading factor is square, and even support
 has no source producer. Coefficient extraction alone is not target-ring
 integrality.
 
-The distinct geometric alternative is a global retained-pole cancellation
-theorem: derive a pole for an exact rational mate and prove that removing
-it polynomially forces a retained critical curve. The new joint-control
-packet proves this only in its displayed composition ansatz; a universal
-source adapter remains missing. Do not assign both alternatives unless
-they have distinct owners and theorem-sized questions.
+The distinct geometric alternative, tagged F in the
+[ranked idea handoff](research/idea-synthesis-20260922/README.md), needs a
+marked global polynomiality obstruction. The
+[reviewed scope gate](research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md)
+excludes every rational mate correction for the joint control's fixed first
+coordinate. Canceling a pole need not create ramification; it can move poles
+to other retained components. The conditional consumer now requires an
+exact rational mate regular near the entire same missing boundary and
+genuinely polar on the retained source. Its universal source construction is
+missing. Kaliman's target change preserves the W16 source at new degrees
+but kills the unmarked R28 torsion obstruction; a marked or joint invariant
+is essential. Do not assign both A1 alternatives without distinct owners
+and theorem-sized questions.
 
 Read the selected dependency tree, then its exact proof/review/control:
 

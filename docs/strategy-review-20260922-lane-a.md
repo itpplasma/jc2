@@ -105,11 +105,23 @@ Magnus coefficient recovers a multiple of the original coordinate
 original finiteness problem again. Coefficient extraction alone adds no
 new information.
 
-The distinct alternative is a global polynomiality theorem: construct an
-exact rational mate on the original source and show that every cancellation
-of its retained poles creates critical ramification. The present ansatz
-demonstrates this mechanism but supplies no adapter for arbitrary sources.
-A neighborhood of the missing boundary cannot detect those retained curves.
+The distinct alternative is a marked global polynomiality theorem. The
+[reviewed scope gate](../research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md)
+now excludes all rational mate corrections for the control's fixed first
+coordinate. Pole cancellation itself need not ramify: poles may move between
+retained components, or disappear in a coordinate example. The conditional
+consumer requires an exact rational mate regular near every point of the
+same missing boundary but genuinely polar on the retained source. A
+universal construction of that mate is the missing step.
+
+The [Kaliman adapter](../research/a1-20260922/w16-kaliman/adapter.md) preserves
+literal R and the selected W16 source, with arbitrary transformed degrees.
+It permits an irreducible-fibre presentation where the already reviewed
+R28 unmarked pole obstruction is zero for supplied rational mates. New
+information must retain the marking or other joint source data. The
+[idea synthesis](../research/idea-synthesis-20260922/README.md) separates
+this producer from the existing A0/C0, B0 and E consumers; no comparison
+map or degree-preserving descent is inferred.
 
 Test proposed lemmas against both the joint polynomial family and its
 exact-Jacobian rational model. The former separates finite local data from
