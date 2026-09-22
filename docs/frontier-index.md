@@ -49,7 +49,8 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    ├─ missing-sheet Euler identity R30_Y2 (used by 17): research/r30-general-polar-rules/  IPWS
       │    └─ coverage tree + Keller-to-divisor interface: research/final-assembly-20260921/01,05  AP
       │    ├─ 19: Ramanujam form, decidable tests T1 pi_1(X_(H,R))=1, T2 chi=1, T3 Z_can=S^3;
-      │    │      author only; T3 reverse rests on UNREAD Ramanujam 1971/Fujita 1982 (check running)
+      │    │      author only; Ramanujam 1971 QC (matches note 11 exactly); Fujita 1982 NOT CHECKED
+      │    │      (repo PDF is mislabeled Kaneko 1985); Mueller 1995 absent   R/literature-t3/audit.md
       │    │      evidence: ONE curve, (3,4) two-cusp B_4, 118 covers idx<=13 + 2 Burau: none passes two tests
       │    ├─ 47: universal-group theorems; most nonproper components have pi_1=Z (abelian, excluded)
       │    └─ residual: graph duals (B_(r+1)), non-ordinary members, m'>1, REDUCIBLE UNIONS,
@@ -83,7 +84,7 @@ F hedge: bracket-one pair on B = C[P,v,W]/(P^2 W - v(v+4/27)) gives a counterexa
 Read: Friedland Cor 5.2, Neumann-Norbury 1998 and 2000 (R/literature-genus-drop/audit.md; two senses
 of "trivial monodromy"), Kaliman 1993 (research/r18-literature-constraints/02-*), Orevkov 1986 N=3,
 Nori 1983 Prop 3.27, Lin 2004 Thms A,E,F,G, Jelonek 1993 (research/literature/01-*), Chau 1999 (02-*).
-Unread, do not cite as checked: Ramanujam 1971, Fujita 1982 (T3), Razar, Vitushkin, Kulikov,
+Ramanujam 1971 now QC (R/literature-t3/). Unread: Fujita 1982 (repo PDF mislabeled), Razar, Vitushkin, Kulikov,
 Mueller (torsion 44). Absent: rational cuspidal curves (Koras-Palka, Flenner-Zaidenberg, Tono).
 Hazard: the Kaliman automorphism changes degrees (research/r20-kaliman-transfer/, REFUTED with RNS).
 
