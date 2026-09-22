@@ -1,3 +1,21 @@
+A_20260922_RETAINED_POLE_SCOPE_GATE:
+  cap_seconds: 30
+  command:
+  - python3 research/a1-20260922/retained-pole-first-integrals/check_exact.py
+  - python3 research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/independent_oracle.py
+  cwd: .
+  expect: '(?s)PASS: 37 exact checks.*PASS-CLEAN-ROOM:'
+  files:
+    research/a1-20260922/retained-pole-first-integrals/check_exact.py: bffd8e06c4a42e6929a071d8af5355e12b134810704e339b9a3c3bd9756c858c
+    research/a1-20260922/retained-pole-first-integrals/proof.md: 8c38f39bffc43202b8ca66dbdb0090786e06dcd5dd79f9d9de9c552e6d0ad394
+    research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/independent_oracle.py: 3cf37fe4cf8cda5232b610ddd6cd7f9c640eb3ec9c058169aafc1b14df712fdd
+    research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md: cf3aa29f0f419494924aeeee43100aab0b36851e630ea2fa61a64faa5f94257b
+    research/a1-20260922/w16-kaliman/adapter.md: be3770e4b7069b4123a12e8c1d77a35dd9b0429ef74738742356bc508d42605b
+  result: PASS
+  seconds: 1.1
+  date: '2026-09-22'
+  provenance: scoped-gate-run
+
 C_20260920_BRAID_STRAND_IMAGE_OBSTRUCTION:
   cap_seconds: 30
   command:

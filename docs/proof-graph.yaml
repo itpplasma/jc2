@@ -1131,6 +1131,48 @@ nodes:
   - research/autonomous-20260922/danielewski-general/review-luna/review.md
   - research/autonomous-20260922/danielewski-general/review-luna/independent_oracle.sage
 
+- id: A_20260922_RETAINED_POLE_SCOPE_GATE
+  status: INDEPENDENT-PASS-WITH-SCOPED-REPAIR
+  review: research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260922_JOINT_PERIOD_JET_CONTROL
+  - A_20260922_W16_SAME_SOURCE_COMMON_FACE
+  - R28_COMPLETE_NATIVE_POLAR_TORSION
+  - R18_KALIMAN_IRREDUCIBLE_FIBRES
+  statement: >-
+    Classify every rational exact mate of the joint control's fixed first
+    coordinate, prove its complete retained-fibre obstruction, and identify
+    the whole-boundary condition and same-source target-change constraints
+    for a universal retained-pole mechanism.
+  result: >-
+    For k=1+s^2*t and P=s*k*(3*k-2), all rational mates are
+    Q0+h(P), Q0=t/(3*k-2)^2, h in C(P); none is polynomial.
+    The principal-part vector is (0,0,-4/27) at order two modulo the
+    diagonal, and the time class has annihilator (P^2). Pole cancellation
+    can preserve J=1 while moving poles, and the coordinate control can
+    polynomialize completely. When P on the same missing M is finite
+    nonconstant, two exact mates regular near all of M differ by C[P].
+    After the review-prescribed scaling (P,Q/kappa), Kaliman's target
+    automorphism preserves literal R and its selected W16 source at new
+    degrees. Its irreducible-fibre presentation has zero unmarked R28
+    torsion for supplied rational mates.
+  boundary: >-
+    The fixed-P construction search is excluded, not changed-P repairs or
+    arbitrary W16 sources. The marked statement is a conditional consumer;
+    no actual-source construction of its genuinely polar mate is supplied.
+    Generic-point boundary regularity is insufficient. The Kaliman adapter
+    does not preserve old degrees, common faces or RNS normalization, and
+    descent may lose irreducibility. No trace-class comparison map,
+    universal integrality, singular-source entrance or JC2 closure follows.
+    R28's general obstruction theory is reused, not claimed as new.
+  files:
+  - research/a1-20260922/retained-pole-first-integrals/proof.md
+  - research/a1-20260922/retained-pole-first-integrals/check_exact.py
+  - research/a1-20260922/w16-kaliman/adapter.md
+  - research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md
+  - research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/independent_oracle.py
+
 - id: A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE
   status: OPEN
   review: research/autonomous-20260922/singular-chart/review-luna/review.md
@@ -1142,6 +1184,7 @@ nodes:
   - A_20260922_MONOMIAL_J_COMPOSITE_GCD_CONTROLS
   - A_20260922_W16_SAME_SOURCE_COMMON_FACE
   - A_20260922_JOINT_PERIOD_JET_CONTROL
+  - A_20260922_RETAINED_POLE_SCOPE_GATE
   - A_20260922_AR46_QUARTIC_SEXTIC_INTEGRALITY
   - A_20260922_SELECTED_PRIME_W16_COVERAGE
   statement: >-

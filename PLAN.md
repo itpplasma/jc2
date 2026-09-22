@@ -78,6 +78,13 @@ already characterizes cancellation modulo a rational function of `P`.
 An actual Keller pair already has its polynomial mate, and an allowed
 irreducible-fiber normalization removes componentwise mismatch obstructions.
 The new theorem therefore needs joint source data beyond those criteria.
+The [reviewed scope gate](research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md)
+also rules out the claim that canceling a pole always creates ramification:
+it can move the pole to another retained component. Its marked consumer
+requires a genuinely polar exact mate regular near the **entire** same
+missing boundary; no source producer is known. The
+[idea handoff](research/idea-synthesis-20260922/README.md) indexes the
+historical consumers; this PLAN supersedes its allocation.
 
 The reviewed exact rational model gives a concrete retained-pole test.
 The deformation worker must vary more than its fixed first coordinate,
@@ -86,7 +93,7 @@ Jacobian. General birational and degree-changing modifications are distinct.
 The surface also appears in a BGV existence question. The
 [all-positive-exponent construction](research/autonomous-20260922/danielewski-general/proof.md)
 has now [passed independent review](research/autonomous-20260922/danielewski-general/review-luna/review.md):
-for every `ell>=1` over `C`, an étale plane map onto
+for every `ell>=1` over `C`, an étale plane map to
 `{P^(ell+1)W=V(V-a)}` omits exactly one point and has non-Galois degree
 `2*ell+1`. This answers BGV v1 Remark 25.5 at those exponents and field.
 It is not an adapter from every Keller source or a map back to the plane.

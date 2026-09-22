@@ -124,6 +124,25 @@ precisely bracket-one pairs in `B`; a solution would produce a plane Keller
 map of degree at least nine. This changes the construction target without
 reducing arbitrary Keller sources to this one surface.
 
+The complementary marked route is constrained by the
+[reviewed scope gate](../research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md)
+which excludes all rational mate corrections for the control's fixed first
+coordinate. Pole cancellation itself need not ramify: poles may move between
+retained components, or disappear in a coordinate example. The conditional
+consumer requires an exact rational mate regular near every point of the
+same missing boundary but genuinely polar on the retained source. A
+universal construction of that mate is the missing step.
+
+The [Kaliman adapter](../research/a1-20260922/w16-kaliman/adapter.md) preserves
+literal R and the selected W16 source, with arbitrary transformed degrees.
+It permits an irreducible-fibre presentation where the already reviewed
+R28 unmarked pole obstruction is zero for supplied rational mates. New
+information must retain the marking or other joint source data. The
+[idea synthesis](../research/idea-synthesis-20260922/README.md) separates
+this producer from the existing A0/C0, B0 and E consumers; no comparison
+map or degree-preserving descent is inferred. Its historical allocation
+does not override the current autonomous PLAN.
+
 Test proposed lemmas against both the joint polynomial family and its
 exact-Jacobian rational model. The former separates finite local data from
 the global identity; the latter separates that identity from polynomiality

@@ -6,6 +6,32 @@ Historical entries below preserve the status language of their checkpoint;
 when they conflict with a later review, the current proof graph and `PLAN.md`
 win.
 
+## Retained-pole scope gate, 22 September 2026
+
+The [independent review](../research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md)
+passes the complete fixed-P mate exclusion and marked-boundary consumer;
+its explicit scalar normalization repair to the Kaliman adapter is applied.
+For `P=s*k*(3*k-2)`, `k=1+s^2*t`, every rational exact mate is
+`t/(3*k-2)^2+h(P)`, and none is polynomial. This retires further
+fixed-P correction searches for that control, with no degree cutoff.
+
+Removing one pole can move it to the other retained fibre components
+without changing `J=1`; `(x,y+1/x)` also permits complete polynomialization.
+The blanket implication from pole removal to ramification is therefore
+refuted at that unrestricted scope. The general principal-part invariant
+was already reviewed in R28. A new conditional consumer retains every
+point of the same missing boundary: two mates regular near all of `M`,
+with `P|M` finite nonconstant, differ by a polynomial in `P`.
+
+Kaliman's target automorphism preserves literal `R` and the selected smooth
+W16 source while changing degrees. All first-coordinate fibres may be made
+irreducible, where the unmarked R28 finite-pole obstruction vanishes for
+supplied rational mates. A universal marked or joint source producer is
+still missing. No A1/A2 or JC2 closure, changed-P exclusion, old-RNS
+compatibility, or A0/C0 comparison map is claimed. The
+[ranked synthesis](../research/idea-synthesis-20260922/README.md) routes the
+historical proposals without opening an independent Lane C assignment.
+
 ## BP22 big-picture synthesis, 21 September 2026
 
 The proof architecture is now explicitly source-first. The reviewed full-germ meridional-index identity is shared by three alternative mechanisms: direct numerical source restriction, actual based/no-fixed-sheet geometry on the original carrier, and a quotient through which the same original source action provably factors. These mechanisms are alternatives; no route may silently replace the original source or inherit its Euler characteristic after deformation.
