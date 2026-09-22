@@ -1,6 +1,6 @@
 # Frontier index (read this first, then only your target files)
 
-Compact tree of the live JC2 frontier, 22 September 2026, base `4f3e39b7`.
+Compact tree of the live JC2 frontier, 22 September 2026, base `9a827f51`.
 One line per result: status, graph ID, file. Read a file's first 20 lines
 (`sed -n 1,20p`) before reading more. Routing: `PLAN.md` (queue),
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
@@ -29,20 +29,24 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
    ├─ mu=2,3 recovered from (B) + Abhyankar-Moh                   QC    A_20260922_OREVKOV_BUDGET_CALIBRATION    R/orevkov-chau-calibration/audit.md
    └─ FRONTIER: exclude genus drop                                 OPEN  C_20260922_KALIMAN_GENUS_DROP_EXCLUSION
       ├─ 1 pi_1 covering: rho: pi_1(C^2\S_F)->S_mu, Keller meridian cycle types,
-      │    simply connected filling; first test small topological realizations
-      │                                                            OPEN  C_20260922_PI1_COVERING_OBSTRUCTION     R/pi1-covering/
+      │    simply connected filling                                 OPEN  C_20260922_PI1_COVERING_OBSTRUCTION     R/pi1-covering/
+      │    ├─ no simply connected filling for conical branch curves (all degrees)   AP+ECS (Opus review running)
+      │    ├─ mu=3 in normalizer language from (B)+Chau Cor.3                         AP
+      │    ├─ Thm 5 p-rank: rank_p H_1(Sigma) <= s + local links; kills 13/28 B_4    AP
+      │    └─ next: full discriminant-form lattice test                               running  R/pi1-lattice/
       ├─ 2 same-source dictionary W16 <-> Z_i covering <-> drop sites (central)
       │                                                            OPEN  C_20260922_SAME_SOURCE_DICTIONARY       R/w16-boundary-coupling/
-      ├─ 3 A1 fixed degree: literal source-degree lower bound for forced corrections
-      │                                                            OPEN  (A1 lane)                               R/a1-fixed-degree/
-      ├─ 4 degree realizability: must exclude an infinite class    OPEN                                          R/degree-realizability/
-      └─ 5 compactification inequality: name divisor first         OPEN                                          R/global-inequality/
+      │    MU: mu <= min(deg P,deg Q); CUSP: S_F not irreducible ≅ C; gcd>=16 reducible-S_F case survives  AP
+      ├─ 3 A1 fixed degree: NO all-order lower bound (exact control)  IPWS  R/a1-fixed-degree/ -> terminal
+      ├─ 4 degree realizability (G): mu+n+sum alpha_i zeta_i <= D; upper bounds only   IPWS  R/degree-realizability/
+      └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
+                                                                   IPWS  R/global-inequality/
 
 A1 lane: chart u integral over literal C[A,B]                      OPEN
    ├─ singular chart, W16 same-source common face                 IPWS  A_20260922_W16_SAME_SOURCE_COMMON_FACE
    ├─ oversized root m > eta r/(q+eta), unique only at eta=q      IPWS  research/route-A-20260922/A1-face-time-source-dd6f65e5/
    ├─ source-area moments AM, controls SC                         IPWS  A_20260922_SOURCE_AREA_MOMENTS
-   └─ finite residue descent FD                                   AP    research/route-A-20260922/A1-source-area-moments-c4ddf3fa/descent.md
+   └─ finite residue descent FD (vacuous for actual Keller, M=0)  IPWS   research/route-A-20260922/A1-source-area-moments-c4ddf3fa/descent.md
 
 F hedge: bracket-one pair on B = C[P,v,W]/(P^2 W - v(v+4/27)) gives a counterexample
    of FIELD degree 3*delta (not polynomial degree); exclusion classes in PLAN.md F section.
