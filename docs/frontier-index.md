@@ -82,7 +82,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │      gcd(m,pq)=1; zero-excess without Lemma 5.2 for such branches; L5 (3,5) mu=6 EXCLUDED;
       │      FOLD-CUSP CONTROL (s,t)->(s,t^3+st): excess 1 buys nonabelian S_3 on a smooth germ, so no
       │      local cost bound >1: the universal step must be GLOBAL   R/marked-torus-branch/
-      │      NEXT: excess cost of nonabelian local monodromy (running, R/excess-cost/)
+      │    excess cost (AP): local dichotomy abelian <=> d_x=m_i <=> C_x smooth; nonabelian costs >=1 (sharp,
+      │      equality r_x=eps_x=1, 2-transitive deg m_i+1). G0: E=0 <=> every branch of S_F smooth.
+      │      G1: Thm 1 with quotient killing commutators only at all-smooth points. G3: E=1 has ONE singular
+      │      branch, 2-transitive local image. NO budget-free exclusion: W=(z^3+wz,w) passes all but budget
+      │      (source C^2 minus parabola, chi=0) -> the plane enters ONLY via (B).  R/excess-cost/
+      │      NEXT: E=1 ends with NN condition vs Euler identities (star),(RH-star) of drop-sites Thm 4
       │    TERMINAL: an ACTUAL algebraic curve S with (S,rho,R) passing T1,T2,T3 IS a counterexample
       │      (Riemann existence: finite covers are algebraic; Ramanujam: filled cover = A^2; etale
       │      A^2->A^2 has constant Jacobian). Other tests are prefilters. Covering route does not need
