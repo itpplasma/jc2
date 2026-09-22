@@ -69,15 +69,23 @@ control). Admissible kinds:
 
 ## 4. Allocation
 
-| Rank | Task | Model | First checkpoint |
+Revised after an external critique at `7aa88445`. The same-source
+dictionary is the central synthesis node: the pi_1, A1 and degree tasks
+each feed concrete invariants into it, rather than running as four
+separate universal programmes.
+
+| Rank | Task | Model | First checkpoint and gate |
 |---|---|---|---|
-| 1 | pi_1 covering obstruction | Opus author, Opus review | Exact covering theorem; recover Orevkov mu=3 inside it |
-| 2 | Degree realizability / mu lower bound | Opus | Strongest exact inequality vs (star) |
-| 3 | W16-boundary-drop coupling | Opus | Exact dictionary theorem with scope |
-| 4 | A1 fixed degree | Opus | All-order lower bound or exact control |
-| 5 | Global inequality on the normalized compactification | Opus (running) | Named divisor with Keller coefficients |
-| hedge | F mixed-algebra submersions; realize numerically consistent configurations | Sonnet | One exact submersion outside every class |
-| support | Literature full reads (Lê-Weber, Neumann-Norbury, Chau, Orevkov, Domrina) | Sonnet | Quoted statements on genus drop and pi_1 |
+| 1 | pi_1 covering obstruction | Opus author, Opus review | (0) Cheap falsifier first: enumerate transitive rho for small polynomial curves (cusp x^2=y^3, pi_1=B_3) into S_4, S_5 with Keller cycle types and simply connected filling. If such topological configurations exist, the route must name its algebraic input from the start. (A) Exact mu=3 proof in normalizer language, no carrier substitution. (B) One new restriction for arbitrary mu that does not reduce to (B), Riemann-Hurwitz or Euler; if substantial work yields only another multiplicity budget, stop. (C) The final argument uses algebraicity of S_F and the source A^2, not finite group theory alone. |
+| 2 | Same-source dictionary: W16 chart, missing-curve covering data, drop sites | Opus | First list, on each side, the proved constraints the other side cannot derive (W16: oversized root, common-face congruence; geometry: Z_i=A^1 unibranch, rational homology manifold, drop-site criterion). If both lists are empty, the dictionary is bookkeeping (T5) and stops. Then seek a forbidden combination. |
+| 3 | A1 fixed-degree obstruction | Opus | All-order lower bound f(k) on the LITERAL ORIGINAL-SOURCE POLYNOMIAL DEGREE of the forced correction, against the fixed bound D(P,Q). Laurent order, formal precision and chart degree do not count. |
+| 4 | Degree realizability | Opus | Gate: must exclude an infinite class not already excluded because degrees are small. A bare bound mu>M is not progress. |
+| 5 | Global inequality on the compactification | Opus hedge | Name D=sum a_i D_i and derive every a_i from Keller data before any inequality. |
+| hedge | F: regular submersion outside every class, then mate, exact bracket one, decode and certify | Sonnet | One exact submersion outside every class |
+| support | Literature full reads (Lê-Weber, Neumann-Norbury, Chau, Orevkov, Domrina); controls; reviews | Sonnet | Quoted statements on genus drop and pi_1 |
+
+Frontier effort, roughly: pi_1 30%, dictionary 25%, A1 fixed degree 20%,
+degree 10%, compactification 7%, F 5%, support 3%. Reviews are separate.
 
 Parked with reopening triggers: fixed-direction two-map/triad and C
 reflection (reopen only with a coverage argument into a Kaliman direction);

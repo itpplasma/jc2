@@ -50,12 +50,12 @@ whose local model shows the contradiction must be global.
 
 | Task | Owner | Next decisive implication |
 |---|---|---|
-| pi_1 covering obstruction | Opus author (running) | Exact covering theorem for rho: pi_1(C^2\S_F)->S_mu with Keller cycle types and simply connected filling; recover Orevkov mu=3; then exclude |
-| Degree realizability / mu lower bound | round 7 Opus | Lower bound on mu from polynomial degrees and S_F parametrizations against (star) |
-| W16-boundary-drop coupling | round 7 Opus | Exact dictionary between W16 chart data, missing-curve covering data and drop sites |
-| A1 fixed degree | round 7 Opus | All-order lower bound on the forced source correction degree |
-| Global inequality on the compactification | round 6 Opus (running) | Name the boundary divisor with Keller-specific coefficients |
-| Reviews and calibration | round 7 Sonnet | A1 descent.md review; refined budget mu-1=sum m_i nu_i+sum eps_p; F mixed-algebra submersion search |
+| pi_1 covering obstruction | Opus author (running) | First falsifier: do topological rho with Keller cycle types and simply connected filling exist for small polynomial curves (B_3 into S_4, S_5)? Then exact mu=3, then one new restriction for arbitrary mu |
+| Same-source dictionary (central synthesis) | round 7 Opus | List constraints each side cannot derive from the other; if empty, stop; else seek a forbidden combination |
+| A1 fixed degree | round 7 Opus | All-order lower bound on the literal original-source polynomial degree of forced corrections |
+| Degree realizability | round 7 Opus | Must exclude an infinite class not already excluded by small degree |
+| Global inequality on the compactification | round 6 Opus (running) | Name the divisor and its Keller coefficients before any inequality |
+| Reviews, calibration, F hedge | round 7 Sonnet | A1 descent.md review; refined budget; F mixed-algebra submersion search |
 | Parked | none | Fixed-direction two-map/triad, C reflection, connection denominators, A1 scalar searches |
 
 The [fourth Max reassessment](research/autonomous-20260922/big-picture-strategy/round-4.md)

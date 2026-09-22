@@ -17517,6 +17517,8 @@ nodes:
   - C_20260922_KELLER_GENUS_DROP_BUDGET
   - C_20260922_DROP_SITE_CRITERION
   - C_20260922_NO_COUNTING_SQUEEZE
+  - C_20260922_SAME_SOURCE_DICTIONARY
+  - C_20260922_PI1_COVERING_OBSTRUCTION
   statement: >-
     Terminal formulation: for a Keller pair in a Kaliman direction, no finite
     fibre has a compact genus drop; equivalently exclude the failure object
@@ -17540,8 +17542,11 @@ nodes:
     cycle types of a Keller map and simply connected filling C^2, for S_F a
     union of singular polynomial curves without line components.
   boundary: >-
-    Opus author assigned in research/coord-20260922/pi1-covering/. Must
-    recover Orevkov's mu=3 exclusion and fail on punctured-plane sources.
+    Opus author assigned in research/coord-20260922/pi1-covering/. This
+    forgets the algebra and so is stronger than JC2 for the pair; it may be
+    false. First falsifier: small topological realizations (B_3 into S_4,
+    S_5). Must recover Orevkov's mu=3 exclusion, fail on punctured-plane
+    sources, and finally use algebraicity of S_F.
   files:
   - docs/strategy-review-20260922-coordinator.md
 
@@ -17624,6 +17629,26 @@ nodes:
     repository's normalizer setting.
   files:
   - research/coord-20260922/orevkov-chau-calibration/audit.md
+
+- id: C_20260922_SAME_SOURCE_DICTIONARY
+  status: OPEN
+  review: pending
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  - C_20260922_DROP_SITE_CRITERION
+  - A_20260922_W16_SAME_SOURCE_COMMON_FACE
+  statement: >-
+    Central synthesis: an exact dictionary between the W16 chart data of a
+    missing prime and the covering data of the corresponding missing curve
+    Z_i, together with genus-drop sites, producing a forbidden combination.
+  boundary: >-
+    Part of the dictionary is definitional, since W16 charts start from the
+    same missing primes. It carries information only through constraints
+    proved on one side and not derivable on the other; that list is the
+    first checkpoint. The pi_1, A1 fixed-degree and degree tasks feed it.
+  files:
+  - docs/strategy-review-20260922-coordinator.md
 
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
