@@ -416,3 +416,21 @@ No universal residual has closed; every head still needs its producer.
   which would close the one-prime smooth part of H_B uniformly. Natural next
   extensions: several primes (a link trace; each `M_j` a 2-handle) and the
   cyclic-quotient case (orbifold/rational blow-down end).
+
+## 15. Pointer (22 September): coverage refresh supersedes the leaf bookkeeping above
+
+`06-coverage-refresh-20260922.md` re-derives the leaf table against the
+22 September graph (irreducible branch now split by the intrinsic excess
+`I=sum(mult(beta)-1)` and the presence of a multibranch point; all-unibranch
+and all-immersed irreducible divisors closed at any infinity by
+`C_20260921_R1_NODE_FREE_EXCLUSION` and `C_20260921_HB_RESIDUE_BRANCH_GATE`;
+coprime `I<=1` closed by `C_20260921_R1_I_LE_ONE_COMPOSITION`; the one-prime
+smooth residue-one coprime `I>=2` cell closed by the Stein trace only
+CONDITIONALLY on the marked-cap entrance, which `C_20260921_R1_CAP_CONTRACT_ADAPTER`
+derives at `I=1` only), lists the changed leaves, the hypothesis-versus-
+dichotomy subtraction of the Stein contract, checks K1--K5, the per-prime
+chart entrance, and the exact RED set R1--R7 + G0. Addendum 7's sentence
+"closes the smooth one-prime coprime R1 sector" is to be read with that
+cap-entrance condition. Proposed graph records: `07-integration-proposal-20260922.yaml`.
+H_A of section 2 now applies only to the coprime rigid `I>=2` cells, H_B to
+the nonprimitive/`r=1` cells with `I>=1`, H_C unchanged. Nothing promoted.
