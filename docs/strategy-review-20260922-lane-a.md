@@ -179,14 +179,19 @@ Current geometric proof time is on Lane C's degree-six nongraph survivor.
 The low-node ambient descent has passed independent review: actual target
 automorphisms and the source line-count exclude one and two nodes on C1,
 including the former smallest candidate. It does not lift a curve-ring
-element by assertion. The stronger section argument under review uses
+element by assertion. The stronger reviewed section argument uses
 the two mutual intersections to bound polynomial sections uniformly in the
 genus. Divisor generation and a coefficient-basis lemma bound the formal
 Jacobian logarithm; no finite search or unsupported rank bound supplies the
-cutoff. Its proposed source exclusion still requires an actual ambient
-presentation of C2. The author now tests that adapter against alternative
-embeddings of the same abstract curve ring. These are author-level attempts
-until review, not exclusions of the whole profile.
+cutoff. Its source exclusion still requires an actual ambient presentation
+of C2; the reviewed countercontrol defeats an adapter using only the
+abstract ring and two intersections. The next joint theorem under review
+uses both defining equations and their intersection number to construct a
+finite quadratic map, an ambient reflection and a lawful source descent.
+Its remaining joint embedded-line constraint is now the author's task.
+The joint theorem is not promoted yet; neither existing result excludes
+the whole profile. A target reflection is not a supplied symmetry of the
+original Keller source.
 
 The older two-stage special-infinity adapter remains unowned. Its reviewed
 Nori consumer excludes positive `B_infty-E_fin`; the author-level comparison

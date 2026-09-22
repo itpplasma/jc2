@@ -142,16 +142,21 @@ two-node C1 embedding, including the former `(6,12)+(2,4)` one-node candidate.
 A degree-two curve-ring element alone would not suffice. Any survivor in
 this immersed degree-six profile has at least three nodes on C1; the full
 profile stays open.
-The stronger uniform hyperelliptic-section argument is now frozen for
-`mu6_elliptic_review`, superseding a separate review of its elliptic special
-case. It derives `deg p<=6` from the two-intersection equation for every
-squarefree `h` with `h(0)!=0`, including exceptional constants and repeated
-roots of `X*h(X)^2-b`. Its source consumer would exclude C2 already in actual
-target coordinates `Y^2=X*h(X)^2`; all claims await independent review.
-The proof uses divisor generation and the formal Jacobian, not a group law
-on a higher-genus curve. `mu6_nodal_descent` now owns the remaining ambient
-adapter or an exact countercontrol for general C2 embeddings. An abstract
-degree-two ring element still supplies no target coordinate.
+The [uniform hyperelliptic-section bound](research/autonomous-20260922/mu6-hyperelliptic-sections/proof.md)
+has an [independent scoped pass](research/autonomous-20260922/mu6-hyperelliptic-sections/review-luna/review.md),
+superseding the elliptic special-case attempt. It proves `deg p<=6` for
+every squarefree `h` with `h(0)!=0`, arbitrary constants and repeated roots
+of `X*h(X)^2-b`. Its source consumer excludes C2 in actual target coordinates
+`Y^2=X*h(X)^2`. Use divisor generation only for the polynomial points needed.
+The [reviewed ambient countercontrol](research/autonomous-20260922/mu6-ambient-adapter/control.md)
+shows that the abstract ring and two intersections alone do not give a target
+coordinate; it is not a full source control. The distinct joint
+quadratic-map theorem is frozen for `mu6_joint_quadratic_review`: it would
+give a common ambient reflection and lawful descent to C1 degrees `(2m,km)`,
+with odd `m>=5`, odd `k>=3`, hence at least seven nodes. These claims remain
+author-level. `mu6_nodal_descent` now tests the resulting joint embedded-line
+pair of coprime almost-squares. Quotient shears do not automatically lift or
+preserve the marked components; no symmetry of the original source is assumed.
 The two-stage special-infinity
 source-to-margin attempt has finished its author-level checkpoint: an
 intersection comparison, not the needed sign theorem. No author currently
@@ -165,6 +170,8 @@ The controller may pivot without routine approval. Historical gaps stay open.
 In `../jc2-formal`, the AR46 auxiliary-square integrality bridge now has an
 independent scoped pass on the existing literal chart carrier. Its explicit
 integral auxiliary and nonconstant-polynomial hypotheses remain unproduced.
+`formal_hyperelliptic_rigidity` now formalizes the section theorem's generic
+polynomial coefficient-rigidity step, not its geometric or Jacobian premises.
 Preserve that
 repo's trust-zero policy, independent review, and explicit open producers;
 a clean conditional Lean build is not an unrestricted proof or submission.

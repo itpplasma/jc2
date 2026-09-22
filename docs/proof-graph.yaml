@@ -1490,6 +1490,43 @@ nodes:
   - research/autonomous-20260922/mu6-nodal-descent/review-luna/independent_oracle.py
   - research/autonomous-20260922/mu6-nodal-descent/review-luna/oracle-receipt.txt
 
+- id: C_20260922_MU6_HYPERELLIPTIC_SECTION_BOUND
+  status: INDEPENDENT-PASS-WITH-SCOPED-REPAIR
+  review: research/autonomous-20260922/mu6-hyperelliptic-sections/review-luna/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_MU6_NONGRAPH_PROFILE_REDUCTION
+  statement: >-
+    Bound all polynomial sections q^2=p*h(p)^2+t^2-b for squarefree h,
+    deg h>=1, h(0)!=0 and arbitrary b, then apply on an actual standard
+    target presentation of C2 in the reviewed degree-six profile.
+  result: >-
+    Every nonconstant p has degree at most six. Polynomial-point divisor
+    generation, a coefficient basis and formal Jacobian orders prove the
+    bound for every genus, including repeated roots of X*h(X)^2-b.
+    The actual-coordinate C2 equation Y^2=X*h(X)^2 then contradicts the
+    reviewed source line-count and bitangent consumer. The exact (6,9)
+    nodal-ring control has no ambient coordinate of restriction degree
+    below six, so abstract ring equality does not supply that presentation.
+    Review SHA-256
+    599fcffda1de2a6c5c837197bd310f65b6bb743a1ed34bf4c1adf1748aff311c;
+    independent oracle SHA-256
+    65ee10c4095d0b2308f4272e912534bde8c3c51bd05fd87117f6a1ed284d23f1.
+    Frozen bases and separate author patch pins are recorded in the review.
+  boundary: >-
+    Accept divisor generation here only for the polynomial sections used;
+    the unused broader C(K)-point sentence is not promoted. The source
+    exclusion requires genuine ambient coordinates, immersion, ordinary
+    nodes and the two smooth transverse intersections. The adapter control
+    is not a full source realization: its relabelled C1 companion fails
+    the line bound. No arbitrary-embedding, whole-profile or JC2 exclusion.
+  files:
+  - research/autonomous-20260922/mu6-hyperelliptic-sections/proof.md
+  - research/autonomous-20260922/mu6-ambient-adapter/control.md
+  - research/autonomous-20260922/mu6-hyperelliptic-sections/review-luna/review.md
+  - research/autonomous-20260922/mu6-hyperelliptic-sections/review-luna/independent_oracle.py
+  - research/autonomous-20260922/mu6-hyperelliptic-sections/review-luna/oracle-receipt.txt
+
 - id: A_20260921_LINEAR_COLLAR_BRACKET_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/numerics-20260921/routea-coframe/review-independent-991ceef1/review.md

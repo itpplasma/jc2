@@ -6821,3 +6821,17 @@ multi-node embeddings or the whole profile. The independent oracle checks
 positive one-/two-node curves, a high-degree shear, the hostile four-node
 control and the dropped-strictness mutation. See
 `C_20260922_MU6_LOW_NODE_AMBIENT_DESCENT`.
+
+## Uniform section bound and ambient-coordinate control, 22 September 2026
+
+Independent review proves `deg p<=6` for every polynomial section
+`q^2=p*h(p)^2+t^2-b`, with squarefree nonconstant `h`, `h(0)!=0` and any `b`.
+The coefficient basis and formal Jacobian argument cover all genera and
+repeated roots of `X*h(X)^2-b`; restrict the divisor-generation claim to
+the polynomial points used. The reviewed degree-six source is excluded
+when C2 has this actual ambient presentation. The companion exact control
+has the right abstract nodal ring and two intersections but no ambient
+coordinate of restriction degree below six. It retires that geometric
+adapter only, not a source-specific one or the whole profile. The independent
+positive, repeated-root and mutation oracle passes in under one second.
+See `C_20260922_MU6_HYPERELLIPTIC_SECTION_BOUND`.
