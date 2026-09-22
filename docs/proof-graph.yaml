@@ -1,12 +1,12 @@
 metadata:
-  version: lane-a-live-20260922
+  version: autonomous-live-20260922
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  coordinator_base: c09b0bb9736cc539cae319fd15c13e73a51c3f89
+  coordinator_base: f6a32fc40fafbd32a2098e8617a653afc511c728
   integration_note: docs/route-ledger.md
   ruling: PLAN.md
   work_allocation: AGENTS.md
-  coordination_rule: PLAN protects Lane A; Lane C receives only a named-consumer transfer after a Lane A result is frozen. Preserve active ownership and independent review; allocation is not evidence.
+  coordination_rule: PLAN assigns distinct useful tasks across all lanes and new mechanisms. Preserve protected theorem work, active-file ownership and independent review; allocation is not evidence.
   current_strategy: docs/strategy-review-20260922-lane-a.md
   rule: presence_on_main_is_not_evidence_promotion
   bp22_strategy_note: docs/strategy-review-20260921-bp22.md
@@ -14,7 +14,8 @@ metadata:
   completion_criterion_met: false
   primary_frontier: A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE
   previous_primary_frontier: C_20260920_UNIVERSAL_SOURCE_LABELLED_INCOMPATIBILITY
-  counterexample_frontier: POISSON_BRACKET_ONE
+  counterexample_frontier: F_20260922_DANIELEWSKI_BRACKET_ONE_PRODUCER
+  previous_counterexample_frontier: POISSON_BRACKET_ONE
   canonical_graph_note: 'This is the only graph. The R23-R26 sibling graphs were folded in on 18 September 2026 and moved to docs/history/; each imported node keeps its recorded status and carries imported_from. Presence on main is not evidence promotion: a node is promoted only by an independent review recorded in its review: field.'
   consolidated_from:
   - docs/history/proof-graph-r23.yaml
@@ -890,6 +891,43 @@ nodes:
   - research/frontier-prompts-20260922/W16-SOURCE-ADMISSION/03-checkpoint.md
   - research/frontier-prompts-20260922/W16-SOURCE-ADMISSION/review-luna-20260922/review.md
 
+- id: A_20260922_SINGULAR_PARTIAL_SOURCE_ADMISSION
+  status: INDEPENDENT-PASS-WITH-SCOPED-REPAIR
+  review: research/autonomous-20260922/singular-chart/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260922_SINGULAR_RESIDUE_ADMISSION
+  statement: >-
+    For any actual missing prime M of a plane Keller source, with
+    V=X union M connected affine normal and M_red=A1, construct the retained
+    chart on the normalized characteristic-zero Kummer cover without assuming
+    V smooth or restricting the residue degree.
+  result: >-
+    The independently repaired BGV adapter chooses an original source frame
+    and gives a whole affine chart lambda:A2_(c,u)->V with
+    x=u^(-q), y=u^(q+e)(c-beta(u^(-1))), beta in w C[w], and polynomial
+    A=P o lambda,B=Q o lambda in C[c,u]. It has
+    Jac_(u,c)(A,B)=-q*kappa*u^(e-1); the literal Laurent inclusion into the
+    original normal source ring makes every subsequently proved u-integrality
+    over C[A,B] yield the retained-reciprocal contradiction. Normality gives
+    the final step u^q=1/x not integral over C[x,y]. The review reuses, with
+    reconciled scope, the independently reviewed pole-coordinate and interior-
+    beta lemmas and the same-source common-face coordinate compatibility; the
+    latter's original smooth-node scope is unchanged. Frozen base
+    f6a32fc40fafbd32a2098e8617a653afc511c728; author SHA-256
+    28d11da5b7dcc9b1018842f6030abaf22325eba98639556f1804aa1bee3af324;
+    review SHA-256 47f7cad698f8624ea6aaac36a771c5a85c89bab709a188e052a8819d88516a27.
+  boundary: >-
+    This does not prove V smooth, make the Kummer cover a Keller source, or
+    prove universal literal-target-ring integrality. The cover can be ramified
+    over the original retained line. The quotient bound g<=e-1 applies only
+    for nontrivial g>=2; g=e=1 is not excluded. No source cell, inverse
+    identity, or unrestricted JC2 conclusion follows.
+  files:
+  - research/autonomous-20260922/singular-chart/01-singular-source-retained-chart.md
+  - research/autonomous-20260922/singular-chart/review-luna/review.md
+
 - id: A_20260922_AR46_QUARTIC_SEXTIC_INTEGRALITY
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/route-A-20260922/AR46-712cac15-astra/review-luna-20260922/review.md
@@ -1003,12 +1041,102 @@ nodes:
   - research/a1-20260922/frontier-max/review-luna-20260922/review.md
   - research/a1-20260922/frontier-max/review-luna-20260922/independent_oracle.py
 
+- id: F_20260922_RATIONAL_REPAIR_INTERSECTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/rational-deformation/review-luna/review.md
+  lane: RETAINED-POLE
+  depends_on:
+  - A_20260922_JOINT_PERIOD_JET_CONTROL
+  statement: >-
+    For the displayed rational Keller model, determine exactly which arbitrary
+    rational target-coordinate repairs pull back to polynomials, and reduce
+    them to the bracket-one endpoint on its explicit intermediate surface.
+  result: >-
+    With a=-4/27, the exact intersection is
+    S intersect K=B=C[P,v,W]/(P^2W-v(v+4/27)). The smooth surface Spec(B)
+    receives a degree-three etale map from A2 whose image is its complement
+    of (0,-4/27,0). Thus arbitrary rational target repairs, with unrestricted
+    denominators, are precisely arbitrary F,G in B with {F,G}=1. Every
+    hypothetical endpoint H:Spec(B)->A2 is nonproper and non-Galois, with
+    delta=[Frac(B):C(F,G)]>=3 and decoded plane degree 3delta>=9. This is the
+    BGV v1 l=1 finite-complement question and the old D0 covering surface,
+    not the old D0 pseudo-plane. Frozen base
+    f6a32fc40fafbd32a2098e8617a653afc511c728; proof SHA-256
+    72c587d216c01ad1c0457dae51b3545e79ae5ed379c00ce39634d3e2a91db0fd;
+    scope SHA-256 f487e8447ced495805bc1a2011e4c48a2067fbf2df0248b4f702c50457d5f26b;
+    review SHA-256 836c0fd04e2b6a66bf79efc5a77a53379b5cd457b682c02592c93fe91a39c1a3;
+    independent oracle SHA-256 e895f8a5c99621bd269dd3bfd09c946b363e7116c1d4883afe238fba35db85e9.
+  boundary: >-
+    This is a one-model rational-repair reduction only. It neither constructs
+    nor excludes the bracket-one map H, supplies an H theorem, generalizes to
+    arbitrary Keller sources, or proves unrestricted JC2. The separately
+    reviewed positive-ell cover family supplies no bracket-one endpoint.
+  files:
+  - research/autonomous-20260922/rational-deformation/proof.md
+  - research/autonomous-20260922/rational-deformation/02-scope-and-literature.md
+  - research/autonomous-20260922/rational-deformation/review-luna/review.md
+  - research/autonomous-20260922/rational-deformation/review-luna/independent_oracle.py
+
+- id: F_20260922_DANIELEWSKI_BRACKET_ONE_PRODUCER
+  status: OPEN
+  review: pending
+  lane: RETAINED-POLE
+  depends_on:
+  - F_20260922_RATIONAL_REPAIR_INTERSECTION
+  statement: >-
+    Construct or exclude a nonproper etale bracket-one morphism
+    H:Spec(C[P,v,W]/(P^2W-v(v+4/27)))->A2 on the reviewed rational-repair
+    surface.
+  result: >-
+    The reviewed reduction makes this a named endpoint: any producer has
+    non-Galois degree delta>=3 and decodes to a degree at least nine plane
+    Keller map; an exclusion would close rational target repairs only for the
+    displayed model.
+  boundary: >-
+    No construction or exclusion is known. This node is not a logical premise
+    of A1 and does not assert a source adapter or a theorem for arbitrary
+    Keller pairs.
+  files:
+  - research/autonomous-20260922/rational-deformation/proof.md
+  - research/autonomous-20260922/rational-deformation/02-scope-and-literature.md
+  - research/autonomous-20260922/rational-deformation/review-luna/review.md
+
+- id: F_20260922_DANIELEWSKI_ALL_POSITIVE_EXPONENTS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/danielewski-general/review-luna/review.md
+  lane: RETAINED-POLE
+  depends_on:
+  - F_20260922_RATIONAL_REPAIR_INTERSECTION
+  statement: >-
+    Extend the reviewed cubic covering model to every positive BGV exponent:
+    for each ell>=1 over C, construct a non-Galois etale map from A2 to
+    Y_(ell+1) with one-point complement.
+  result: >-
+    For every ell>=1, the explicit construction gives a polynomial etale map
+    A2->Y_(ell+1)={P^(ell+1)W=V(V-a)} whose image omits exactly (0,a,0),
+    has generic degree 2ell+1, and is non-Galois. Under the reviewed scaling,
+    this is BGV v1's S^2_(t-1,t^ell,C) and answers its Remark 25.5
+    finite-complement existence question at these positive exponents. It is
+    the family extension of the reviewed ell=1 cubic cover. Frozen proof
+    SHA-256 5f81066c5966ad9f9841f641a0fb1d8d80428b732ea79c05c962fef4186f7a3e;
+    review SHA-256 11f85e5bfb7be729ebf98a2e2b196685658600b1b7acf1ca82022fedfeeb07a7;
+    independent oracle SHA-256 bb29d56799b32dc747378cab4eea24bf6544ea4b7d9043248370937fb3366758.
+  boundary: >-
+    The theorem is over C and ell>=1 only. It makes no assertion for ell=0,
+    supplies no map Y_(ell+1)->A2 or bracket-one endpoint on these surfaces,
+    and gives no arbitrary-source adapter, Keller counterexample, or JC2
+    conclusion.
+  files:
+  - research/autonomous-20260922/danielewski-general/proof.md
+  - research/autonomous-20260922/danielewski-general/review-luna/review.md
+  - research/autonomous-20260922/danielewski-general/review-luna/independent_oracle.sage
+
 - id: A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE
   status: OPEN
-  review: research/final-assembly-20260921/review-gap-luna-20260922/w16-rl-entrance-gap.md
+  review: research/autonomous-20260922/singular-chart/review-luna/review.md
   lane: UNBLOCK-SOURCE
   depends_on:
-  - A_20260922_W16_SMOOTH_PARTIAL_SOURCE_ADMISSION
+  - A_20260922_SINGULAR_PARTIAL_SOURCE_ADMISSION
   - A_20260922_NONCONSTANT_LEADING_COPRIME_CHART_EXCLUSION
   - A_20260922_CONSTANT_LEADING_46_CHART_INTEGRALITY
   - A_20260922_MONOMIAL_J_COMPOSITE_GCD_CONTROLS
@@ -1018,16 +1146,17 @@ nodes:
   - A_20260922_SELECTED_PRIME_W16_COVERAGE
   statement: >-
     Prove universal literal-target-ring integrality, lawful degree descent,
-    or a direct exclusion for the actual smooth-source W16 charts with
-    exact monomial Jacobian; separately supply the remaining singular-source
-    entrance needed for unrestricted coverage.
+    or a direct exclusion for the actual-source retained charts with exact
+    monomial Jacobian.
   result: >-
-    The same-carrier source-admission and common-face reductions are
-    independently passed at the smooth affine A1-boundary scope. The source
-    normalization fixes pure-power leading coefficients and quantitative
-    restrictions on the mixed remainders; their integrality implication
-    remains open. Residue degree one or a birational boundary map does not
-    force coprime chart degrees, as the pair (c^2,c^4+c) shows.
+    The singular-source adapter now supplies the literal polynomial retained
+    chart for every actual missing prime at connected affine normal reduced-A1
+    scope, with arbitrary residue degree; it bypasses the separate smooth-A2
+    entrance. The same-source common-face result remains independently passed
+    only on its original smooth carrier. Universal literal-target-ring
+    integrality and lawful degree coverage remain open. Residue degree one or
+    a birational boundary map does not force coprime chart degrees, as the
+    pair (c^2,c^4+c) shows.
   boundary: >-
     Reviewed consumers cover coprime degrees, prime-degree pairs and
     constant-leading (4,6)/(6,4), and AR46 nonsquare-leading or even-Magnus
@@ -1037,14 +1166,16 @@ nodes:
     nonconstant-leading
     composite-gcd faces and the remaining constant-leading nondividing
     composite-gcd pairs are open.
-    Every selected missing prime already gives an affine normal partial
-    open with reduced A1 boundary at the reviewed BGV/source scope. Ambient
-    smoothness is the only remaining entrance predicate; no theorem selects
-    a smooth prime in every singular source.
+    The remaining A1 task is universal literal-target-ring integrality,
+    lawful degree descent, or a direct exclusion for the admitted polynomial
+    charts. The old smooth admission and selected-smooth coverage results
+    retain their recorded scopes and history; they are not broadened here.
   files:
   - docs/strategy-review-20260922-lane-a.md
   - research/final-assembly-20260921/06-coverage-refresh-20260922.md
   - research/final-assembly-20260921/review-gap-luna-20260922/w16-rl-entrance-gap.md
+  - research/autonomous-20260922/singular-chart/01-singular-source-retained-chart.md
+  - research/autonomous-20260922/singular-chart/review-luna/review.md
   - research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/review-independent-20260921-75bb5782/review.md
 
 - id: A_20260922_MONOMIAL_J_COMPOSITE_GCD_CONTROLS

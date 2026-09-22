@@ -12,7 +12,7 @@ Attack one theorem-sized implication for a sustained interval. First run a cheap
 
 Use numerical and computer-algebra exploration freely to discover structure and reject guesses; convert decisive patterns into exact certificates or proofs. Delegate routine computation and mechanical graph updates to cheap workers when useful, with the controller retaining mathematical promotion and strategic decisions.
 
-Use Terra Low for routine checks, Sol Low for proofs, Astra Low for central theorems, and Astra Max for the highest-value frontier; skip levels when warranted. Escalate with the compact packet, exact failed bridge, mechanisms tried, closest control, and success/falsification criterion—not a transcript. Use only enough agents for genuinely distinct work. Under the active Lane-A policy, freeze A1 work before a small natural transfer to a named Lane-C consumer; A2 waits on substantial A1 progress or a direct A1 adapter.
+Use Terra Low for routine checks, Sol Low for proofs, Astra Low for central theorems, and Astra Max for the highest-value frontier; skip levels when warranted. Escalate with the compact packet, exact failed bridge, mechanisms tried, closest control, and success/falsification criterion—not a transcript. All lanes and new mechanisms are available under the active user goal. Parallelize distinct useful attacks with the fastest adequate workers; contract after decisive failures and concentrate on surviving implications. There is no fixed agent count or lane prerequisite.
 
 Classify the result as `PROOF`, `COUNTEREXAMPLE`, `CONTROL`, `SURVIVING-MECHANISM`, or `DEAD-END`. State scope, consumer, mutations, residual class, and nonclaims. A failed adapter retains any valid conditional suffix.
 

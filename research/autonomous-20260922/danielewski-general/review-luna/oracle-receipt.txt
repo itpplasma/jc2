@@ -1,0 +1,33 @@
+Independent exact oracle receipt
+=================================
+Date: 2026-09-22
+Command: sage research/autonomous-20260922/danielewski-general/review-luna/independent_oracle.sage
+Script SHA-256: bb29d56799b32dc747378cab4eea24bf6544ea4b7d9043248370937fb3366758
+Sage: 10.9, Release 2026-05-04
+
+Result:
+negative control caught: non-root b destroys f(1)=0
+negative control caught: mutation k=s^(n+1)t+1 breaks surface equation
+negative control caught: mutation W -> W+1 breaks surface equation
+positive exact family passed: ell=1, degree=3
+negative control caught: non-root b destroys f(1)=0
+negative control caught: mutation k=s^(n+1)t+1 breaks surface equation
+negative control caught: mutation W -> W+1 breaks surface equation
+positive exact family passed: ell=2, degree=5
+negative control caught: non-root b destroys f(1)=0
+negative control caught: mutation k=s^(n+1)t+1 breaks surface equation
+negative control caught: mutation W -> W+1 breaks surface equation
+positive exact family passed: ell=3, degree=7
+negative control caught: non-root b destroys f(1)=0
+negative control caught: mutation k=s^(n+1)t+1 breaks surface equation
+negative control caught: mutation W -> W+1 breaks surface equation
+positive exact family passed: ell=4, degree=9
+negative control caught: non-root b destroys f(1)=0
+negative control caught: mutation k=s^(n+1)t+1 breaks surface equation
+negative control caught: mutation W -> W+1 breaks surface equation
+positive exact family passed: ell=5, degree=11
+negative control caught: non-root b destroys f(1)=0
+negative control caught: mutation k=s^(n+1)t+1 breaks surface equation
+negative control caught: mutation W -> W+1 breaks surface equation
+positive exact family passed: ell=6, degree=13
+PASS: independent positive/negative/mutation controls

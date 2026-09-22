@@ -1,25 +1,33 @@
-# JC2 live plan — exact global Lane A theorem
+# JC2 live plan — autonomous proof and falsification
 
 22 September 2026. Unrestricted JC2 remains **OPEN**. This is the sole live
 queue; exact proofs and scoped reviews govern mathematical status. The
 allocation rationale is [the current strategy](docs/strategy-review-20260922-lane-a.md).
+The user's updated goal opens every lane and new mechanisms to autonomous
+selection. Earlier Lane-A-only allocation is superseded; evidence is unchanged.
 
-## A1. Universal integrality on the admitted smooth source
+## A1. Universal integrality on the actual source chart
 
-Owner: controller for integration; one author per exact implication, with
-active-file ownership preserved. This task has protected priority.
+Owner: controller for selection and integration; no current algebraic author.
+The mixed-root/eliminant checkpoint still leaves the nonconstant retained-line
+leading coefficient. The coefficient-flow checkpoint recovered existing
+scalar-tail results. Neither produced a new integrality invariant; do not
+restart either calculation without a distinct mechanism.
 
 ```text
-original polynomial Keller pair
-  -> selected smooth affine partial normalizer V=X union M, M=A1
-  -> same-source W16 chart: x=u^-q, y=u^n c-u^n beta(u^-1), n=q+e
+hypothetical noninvertible polynomial Keller pair
+  -> any missing prime: affine normal V=X union M, M=A1
+  -> cyclic-cover chart: x=u^-q, y=u^n c-u^n beta(u^-1), n=q+e
   -> exact J_(c,u)(A,B)=q*kappa*u^(e-1)
   -> u integral over the literal C[A,B]                    [OPEN A1]
   -> retained-reciprocal contradiction                    [reviewed consumer]
 ```
 
-The entrance requires smoothness; it is not yet an entrance for every
-source. Within that entrance W16 accepts arbitrary residue degree.
+The [singular-chart adapter](research/autonomous-20260922/singular-chart/01-singular-source-retained-chart.md)
+passes at its [repaired scope](research/autonomous-20260922/singular-chart/review-luna/review.md):
+ambient smoothness and residue degree one are unnecessary. The cover chart
+is not a new Keller source. The separate A2 entrance obligation is bypassed;
+universal A1 remains open.
 
 The next theorem must produce a monic eliminant in the literal target
 ring, a lawful target degree descent covering every composite gcd, or a
@@ -35,12 +43,8 @@ automatic: the normalized W16 leading factor is square, and even support
 has no source producer. Coefficient extraction alone is not target-ring
 integrality.
 
-The distinct geometric alternative is a global retained-pole cancellation
-theorem: derive a pole for an exact rational mate and prove that removing
-it polynomially forces a retained critical curve. The new joint-control
-packet proves this only in its displayed composition ansatz; a universal
-source adapter remains missing. Do not assign both alternatives unless
-they have distinct owners and theorem-sized questions.
+The distinct global-polynomiality alternative is Lane F below. Its proof
+and deformation attacks have different owners from A1.
 
 Read the selected dependency tree, then its exact proof/review/control:
 
@@ -56,18 +60,71 @@ with any fixed finite Jacobian jet; it does not test exact Keller equality
 or refute a proved degree-dependent cutoff. Do not replace the exact
 identity by these weaker conditions.
 
-## A2. Singular-source entrance
+## F. Global polynomiality and retained poles
 
-Secondary, after substantial A1 progress or an A1 result that identifies
-its adapter. Prove that every remaining source admits a smooth selected
-prime, or construct a singular W16/retained-reciprocal analogue. Affineness,
-normality and reduced `A1` boundary do not imply ambient smoothness.
+The universal joint-source attempt has reached its checkpoint without a new
+producer: preserving `C[x,y]` under the Keller derivations does not prove
+preservation of the partial normalizer's ring. Reuse of linear trace or
+principal-part conditions supplies no new implication. A further universal
+attack needs a nonlinear invariant retaining joint polynomial source generation.
+The [rational-deformation theorem](research/autonomous-20260922/rational-deformation/proof.md)
+now has an [independent scoped pass](research/autonomous-20260922/rational-deformation/review-luna/review.md).
+It classifies every rational target modification whose pullback is polynomial
+as a pair in the explicit smooth surface ring below. Any bracket-one pair
+there gives a plane Keller map of degree `3*delta`, with `delta>=3`.
+They must change the missing global implication, not repeat fixed-coordinate
+pole cancellation. The [reviewed principal-part classification](research/r30-general-polar-rules/frontier-cross-domain-20260919/04-cyclic-bridge-and-component-principal-parts.md)
+already characterizes cancellation modulo a rational function of `P`.
+An actual Keller pair already has its polynomial mate, and an allowed
+irreducible-fiber normalization removes componentwise mismatch obstructions.
+The new theorem therefore needs joint source data beyond those criteria.
 
-## Transfers and integration
+The reviewed exact rational model gives a concrete retained-pole test.
+The deformation worker must vary more than its fixed first coordinate,
+retain the whole original plane, and check the field degree as well as the
+Jacobian. General birational and degree-changing modifications are distinct.
+The surface also appears in a BGV existence question. The
+[all-positive-exponent construction](research/autonomous-20260922/danielewski-general/proof.md)
+has now [passed independent review](research/autonomous-20260922/danielewski-general/review-luna/review.md):
+for every `ell>=1` over `C`, an étale plane map onto
+`{P^(ell+1)W=V(V-a)}` omits exactly one point and has non-Galois degree
+`2*ell+1`. This answers BGV v1 Remark 25.5 at those exponents and field.
+It is not an adapter from every Keller source or a map back to the plane.
+`retained_pole_frontier` now attacks the resulting full bracket-one problem
+on `B=C[P,v,W]/(P^2W-v(v+4/27))`, using the reviewed intersection
+theorem. The target is arbitrary mixed `F,G in B`, not another fixed-`P`
+repair or a larger finite search.
+Target moments are not automatically the periods of every generic fibre.
+No numerical success forecast is proof evidence.
 
-No independent Lane C assignment in this concentrated phase. After a Lane
-A result is frozen, one small transfer may address a named live C consumer;
-continue only if it supplies new information. Historical C gaps remain open.
+## A2. Entrance bypassed by the reviewed cover adapter
+
+No smooth-prime selection job remains necessary for this route. The reviewed
+adapter uses the smooth cyclic-cover chart directly, without proving `V`
+smooth. Its prerequisite repairs reuse reviewed lemmas; the quotient bound
+`g<=e-1` retains ADM's `g>=2` hypothesis and does not exclude `g=e=1`.
+Singularity classification and other routes may retain
+their own questions; they are not prerequisites to A1's literal consumer.
+
+## Other routes and integration
+
+Lane C, global geometry, exact counterexample mechanisms, and new routes are
+available without an A1 prerequisite. The two-stage special-infinity
+source-to-margin attempt has finished its author-level checkpoint: an
+intersection comparison, not the needed sign theorem. No author currently
+owns its continuation. Under the [reviewed source contract](research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/nori-source-continuation/proof.md),
+a new global source argument would need to exclude the residual
+`E_fin >= B_infty`, or a direct source contradiction there. Positive margins
+are already excluded; the exact cusp-plus-two-nodes control defeats any
+argument using only target resolution, local germs, and scalar counts.
+The controller may pivot without routine approval. Historical gaps stay open.
+
+In `../jc2-formal`, the AR46 auxiliary-square integrality bridge now has an
+independent scoped pass on the existing literal chart carrier. Its explicit
+integral auxiliary and nonconstant-polynomial hypotheses remain unproduced.
+Preserve that
+repo's trust-zero policy, independent review, and explicit open producers;
+a clean conditional Lean build is not an unrestricted proof or submission.
 
 Use only as many agents as distinct useful tasks require. Fan out for
 genuinely different mechanisms or parallel implementation, then contract;

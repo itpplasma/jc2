@@ -6717,3 +6717,36 @@ Magnus support and the degree pair itself remain separate predicates. The
 review promotes the chart theorem and conditional retained-reciprocal
 application, with no universal degree coverage or new whole source-cell
 exclusion. Abstract polynomial charts in the proved classes still exist.
+
+## Singular retained-chart source admission, 22 September 2026
+
+The independently repaired singular-chart adapter bypasses the separate
+smooth-`A2` entrance: for every actual missing prime with `V=X union M`
+connected affine normal and `M_red=A1`, at arbitrary residue degree, the
+characteristic-zero normalized Kummer cover supplies the whole chart
+`x=u^(-q)`, `y=u^(q+e)(c-beta(u^(-1)))`, polynomial pullbacks, monomial
+Jacobian, and the literal normality/RL consumer. It does not make `V` smooth
+or the cover Keller, and it supplies no universal chart integrality. The
+remaining A1 gap is exactly universal literal-target-ring integrality, lawful
+degree descent, or direct exclusion for these admitted polynomial charts.
+
+## Rational-repair intersection endpoint, 22 September 2026
+
+For one explicit rational Keller model, independent review passes the exact
+reduction `S intersect K=B=C[P,v,W]/(P^2W-v(v+4/27))`. Its degree-three etale
+plane cover has image `Spec(B)` minus `(0,-4/27,0)`, so arbitrary rational
+target pole repairs are exactly bracket-one pairs in `B`. Any such endpoint
+map is nonproper, non-Galois, and has `delta>=3` (decoded plane degree at
+least nine). This identifies the BGV v1 `l=1` finite-complement question and
+the old D0 covering surface, not the old D0 pseudo-plane. It neither builds
+nor excludes the endpoint map and has no arbitrary-source or JC2 consequence.
+
+## Positive-exponent BGV Danielewski covers, 22 September 2026
+
+Independent review passes the explicit family, over `C`, of non-Galois etale
+maps `A2 -> Y_(ell+1)` for every `ell>=1`, each of generic degree `2ell+1`
+and with image the complement of one point. Under the reviewed scaling these
+are exactly BGV v1's `S^2_(t-1,t^ell,C)`, answering Remark 25.5's
+finite-complement existence question at all positive exponents. There is no
+claim for `ell=0`, no reverse or bracket-one map, and no Keller-source or JC2
+consequence.

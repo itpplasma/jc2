@@ -1,0 +1,13 @@
+Independent oracle receipt (fresh audit, 2026-09-22)
+
+Interpreter: /Users/ert/code/infra/.venv/bin/python (Python 3.14.6)
+Script SHA-256: e895f8a5c99621bd269dd3bfd09c946b363e7116c1d4883afe238fba35db85e9
+Command:
+  /Users/ert/code/infra/.venv/bin/python research/autonomous-20260922/rational-deformation/review-luna/independent_oracle.py
+Output:
+  PASS: independent source, surface, exceptional-fibre, mutation, and cubic checks
+
+The oracle is intentionally separate from check_exact.py.  It checks the
+source relations, smoothness, both P=0 fibres including the omitted point,
+the P!=0 bad-root cases, the cubic discriminant, and two exact mutations
+(wrong W sign and a=0 singularity); it does not run a finite search.

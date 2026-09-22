@@ -1,31 +1,32 @@
-# Lane A strategy: exact equations and global polynomiality
+# JC2 strategy: exact equations and global polynomiality
 
-22 September 2026. Source base: `c09b0bb9736cc539cae319fd15c13e73a51c3f89`.
+22 September 2026. Source base: `f6a32fc40fafbd32a2098e8617a653afc511c728`.
 This is the current allocation rationale; [PLAN](../PLAN.md) alone assigns
-work. It supersedes BP24's allocation without changing historical evidence
-or the immutable target. Unrestricted JC2 and universal A1 remain open.
+work. The user's subsequent autonomous goal opens every lane and new
+mechanisms, superseding the Lane-A-only allocation. Historical evidence and
+the immutable target are unchanged. Unrestricted JC2 and universal A1 remain
+open.
 
 ## The prospective proof
 
-The strongest current route starts from the original polynomial Keller
-pair, uses its actual finite normalization, and selects a smooth affine
-partial open with one reduced `A1` boundary. The reviewed W16 construction
-then gives a literal polynomial chart. A universal integrality theorem for
-that chart would activate the reviewed retained-reciprocal contradiction.
-The singular-source entrance is a separate remaining coverage obligation.
+The concrete Lane A route starts from the original polynomial Keller
+pair and its actual finite normalization. Every missing prime supplies an
+affine normal partial open with one reduced `A1` boundary. The
+[reviewed singular-cover adapter](../research/autonomous-20260922/singular-chart/review-luna/review.md)
+then gives the literal polynomial chart without requiring that partial open
+to be smooth. Universal integrality for that chart would activate the
+reviewed retained-reciprocal contradiction.
 
 ```text
-arbitrary Keller source
-  ├─ admitted smooth selected partial normalizer
-  │    -> W16 chart + exact global Jacobian
-  │    -> universal literal-ring integrality [A1 open]
-  │    -> retained-reciprocal contradiction
-  └─ no admitted smooth selection
-       -> smooth-selection theorem or singular analogue [A2 open]
+hypothetical noninvertible Keller source
+  -> any missing prime / affine normal partial open
+  -> same-source cyclic-cover chart + exact Jacobian [reviewed]
+  -> universal literal-ring integrality [A1 open]
+  -> retained-reciprocal contradiction [reviewed]
 ```
 
-This is a forecast for allocating proof time, not evidence that either
-missing theorem exists in the proposed form. One universal mechanism may
+This is a forecast for allocating proof time, not evidence that the missing
+integrality theorem has been proved. One universal mechanism may
 bypass unfinished historical lanes; completing all graph nodes is not the
 objective.
 
@@ -105,11 +106,23 @@ Magnus coefficient recovers a multiple of the original coordinate
 original finiteness problem again. Coefficient extraction alone adds no
 new information.
 
-The distinct alternative is a global polynomiality theorem: construct an
-exact rational mate on the original source and show that every cancellation
-of its retained poles creates critical ramification. The present ansatz
-demonstrates this mechanism but supplies no adapter for arbitrary sources.
-A neighborhood of the missing boundary cannot detect those retained curves.
+Lane F is the distinct global-polynomiality alternative, pursued from both
+theorem and deformation directions. Its existing rational model tests poles
+on retained curves, but fixed-`P` cancellation is already classified by
+componentwise principal parts modulo `h(P)`. An actual Keller source already
+has a polynomial mate. Moreover, the reviewed irreducible-fiber reduction
+removes those componentwise differences while preserving the literal target
+ring. A universal Lane F theorem must therefore use additional joint source
+data or a different invariant; producing a rational mate is not the missing
+implication. The completed universal pole/coframe checkpoint supplied no new
+producer: source-polynomial derivations need not preserve the partial
+normalizer's ring. The deformation attack has instead reached a
+[reviewed surface-map problem](../research/autonomous-20260922/rational-deformation/review-luna/review.md).
+The exact polynomial intersection is
+`B=C[P,v,W]/(P^2W-v(v+4/27))`. All rational target repairs of this model are
+precisely bracket-one pairs in `B`; a solution would produce a plane Keller
+map of degree at least nine. This changes the construction target without
+reducing arbitrary Keller sources to this one surface.
 
 Test proposed lemmas against both the joint polynomial family and its
 exact-Jacobian rational model. The former separates finite local data from
@@ -132,7 +145,27 @@ interruptions, duplicate summaries and repeated control tables. Run checks
 proportional to the change, retain valid build caches, and never buy speed
 by skipping a mathematical oracle.
 
-Lane A remains protected. A2 follows substantial A1 progress. Lane C gets
-only a small named-consumer transfer after a Lane A result is frozen.
-Reconsider this allocation after a universal theorem, a decisive failure
-of its adapter, or new source information—not after an arbitrary timer.
+The active goal authorizes independent work on Lane C, the singular entrance,
+counterexample mechanisms, and new routes. A1's latest eliminant checkpoint
+still lacks a unit leading coefficient; another run needs a new invariant.
+Lane F's concrete surface reduction and all-positive-exponent construction
+have passed independent reviews. The latter gives non-Galois degree
+`2*ell+1` plane covers of BGV's surface `S^2_(t-1,t^ell,C)` with one-point
+complements for every `ell>=1`; the reverse étale map remains the JC2-facing
+question. The singular-cover adapter has passed with scoped repairs,
+so A2 is no longer a separate entrance obligation. The new conditional AR46
+Lean bridge has passed statement-fidelity review with its producers explicit.
+The geometric alternative is the
+two-stage special-infinity
+source-to-margin adapter. Its reviewed Nori consumer excludes positive
+`B_infty-E_fin`; the remaining theorem must use global source/coframe data
+absent from the exact negative-margin target/local/scalar control. It need
+not prove positivity if a different global contradiction closes that class.
+Its latest author-level comparison identifies the Nori margin with a corrected
+boundary self-intersection; the needed sign remains unproved.
+
+Freedom to choose a route does not make its missing hypothesis available:
+each assignment still needs an exact consumer and a test against the closest
+control. Reallocate after a theorem, a failed adapter, a decisive falsifier,
+or new source information. Use broad parallel exploration only when the
+questions are genuinely independent, then concentrate effort on the survivors.

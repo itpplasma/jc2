@@ -14,7 +14,7 @@ Cache this source-pinned dossier and refresh only changed dependencies. The cont
 
 ## Research policy
 
-Lane A has protected priority. Finish or freeze its A1 result before pursuing any natural transfer to a named Lane C consumer. Do not launch independent Lane C work. A2 is secondary until A1 makes substantial progress or directly exposes the A2 adapter. The live PLAN gives the exact frontier and ownership.
+The active user goal permits autonomous work on every lane and new mechanisms. The controller chooses pivots, strategy, and assignments by their prospect of proving or refuting the unrestricted target; no lane has an exclusive reservation or mandatory predecessor. Preserve sustained work on a surviving theorem, and expand parallelism only for genuinely distinct useful tasks. The live PLAN gives the exact frontier and ownership. Earlier Lane-A-only prompts no longer restrict allocation.
 
 Work in theorem-sized chunks: a universal implication, serious counterexample search, or actual-source adapter. Before a long proof, subtract classes already excluded at their full reviewed hypotheses, including the smooth one-prime residue-one coprime R1 rank-zero exclusion inside its reviewed marked-cap contract, and try the cheapest decisive falsifier. An extension names the removed hypothesis; an audit reopens a result only for a concrete defect or changed dependency. Every proposal states its exact implication, original carrier, information beyond the closest control, consumer, first meaningful checkpoint, and owner. An unproved idea is not refuted.
 
@@ -43,3 +43,5 @@ Never run, schedule, install, or resume work on any `faepop*` or `faepcr*` host 
 Publish theorem-sized chunks: the proof or refutation, decisive checker when needed, and coordinator-owned PLAN/graph update after review. The route ledger changes only when a mechanism is established or retired. Avoid proof fragments, formatting commits, and status artifacts. During the coordinator's integration window, other writers do not push. Reconcile an advanced main without overwriting concurrent work.
 
 Run checks proportional to the claim. Exact computation needs an independent behavioral oracle, not a second script copying the same characterization. Never invent a run or review. Forecasts guide allocation but are not evidence. Unrestricted JC2, not completion of every lane, is the stopping condition.
+
+Keep reviewed results and useful explicit conditional consumers current in `../jc2-formal`, following its local instructions and trust policy. Formal workers must shorten a real proof dependency, preserve source provenance, and leave missing producers explicit. Submission readiness requires the actual unconditional proof and its verified assembly, not scaffolding or a clean build.
