@@ -897,6 +897,7 @@ nodes:
   - A_20260922_W16_SMOOTH_PARTIAL_SOURCE_ADMISSION
   - A_20260922_NONCONSTANT_LEADING_COPRIME_CHART_EXCLUSION
   - A_20260922_CONSTANT_LEADING_46_CHART_INTEGRALITY
+  - A_20260922_MONOMIAL_J_COMPOSITE_GCD_CONTROLS
   statement: >-
     Prove that the actual positive c-bidegrees supplied by the reviewed W16
     admission theorem enter a reviewed chart exclusion class.
@@ -907,14 +908,51 @@ nodes:
     force coprime chart degrees, as the pair (c^2,c^4+c) shows.
   boundary: >-
     Reviewed consumers cover coprime degrees, prime-degree pairs and
-    constant-leading (4,6)/(6,4). Nonconstant-leading composite-gcd and the
-    remaining constant-leading nondividing composite-gcd pairs are open.
+    constant-leading (4,6)/(6,4); separated common content is also impossible
+    for an admitted W16 boundary. Genuinely mixed nonconstant-leading
+    composite-gcd faces and the remaining constant-leading nondividing
+    composite-gcd pairs are open.
     Singular/non-A1 selected partial opens remain outside admission, while
     multi-prime cells still need selection of a smooth A1 partial open.
   files:
   - research/final-assembly-20260921/06-coverage-refresh-20260922.md
   - research/final-assembly-20260921/review-gap-luna-20260922/w16-rl-entrance-gap.md
   - research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/review-independent-20260921-75bb5782/review.md
+
+- id: A_20260922_MONOMIAL_J_COMPOSITE_GCD_CONTROLS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/numerics-20260922/w16-monomial-degree/review-luna-followup-20260922/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260922_W16_SMOOTH_PARTIAL_SOURCE_ADMISSION
+  statement: >-
+    Determine what the literal monomial-Jacobian condition forces in the
+    first composite-gcd chart boxes, and isolate a theorem-level branch that
+    can be consumed by the actual W16 boundary map.
+  result: >-
+    If A=alpha+h^p f(Z) and B=beta+h^q g(Z), a nonzero monomial Jacobian
+    forces q f' g-p f g' to be constant and h to be a scalar monomial in u.
+    Hence the boundary contracts, contradicting the reviewed nonconstant W16
+    boundary map in the same admitted chart. Exact (4,6), (4,10) and (6,8)
+    witness families show that composite-gcd monomial-J pairs do exist; each
+    displayed family has an explicit monic integrality certificate. Fresh
+    independent oracles pass the lemma, certificates, mutations and finite
+    box specifications.
+  boundary: >-
+    The separated-content lemma does not force an arbitrary mixed common-H
+    face into that form. The finite scans return one representative for each
+    successful (A,r), not every point of its affine B-solution space, and are
+    not a universal exclusion. Actual degree coverage and unrestricted JC2
+    remain open.
+  files:
+  - research/numerics-20260922/w16-monomial-degree/01-theorem-control-handoff.md
+  - research/numerics-20260922/w16-monomial-degree/linear_monomial_scan.sage
+  - research/numerics-20260922/w16-monomial-degree/nonconstant46_scan.sage
+  - research/numerics-20260922/w16-monomial-degree/verify_controls.sage
+  - research/numerics-20260922/w16-monomial-degree/receipt.txt
+  - research/numerics-20260922/w16-monomial-degree/review-luna-20260922/review.md
+  - research/numerics-20260922/w16-monomial-degree/review-luna-20260922/independent_oracle.py
+  - research/numerics-20260922/w16-monomial-degree/review-luna-followup-20260922/review.md
 
 - id: A_20260922_SELECTED_PRIME_W16_COVERAGE
   status: INDEPENDENT-PASS-WITH-SCOPE

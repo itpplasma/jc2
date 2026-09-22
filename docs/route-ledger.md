@@ -6641,3 +6641,24 @@ reviewed all-immersed sector provide scoped smoothness criteria; arbitrary
 singular multi-prime/reducible sources still need either a smooth-prime
 selection theorem or a singular-chart RL adapter. No source cell is excluded
 until its actual positive chart degrees enter a reviewed algebraic class.
+
+## Composite-gcd monomial-J controls, 22 September 2026
+
+Exact scans of the first uncovered chart degrees refute the shortcut that a
+literal monomial Jacobian makes those boxes empty. Nonconstant-leading
+`(4,6)` and constant-leading `(4,10)` and `(6,8)` witnesses exist, and every
+displayed representative has an explicit monic integrality certificate.
+The scan counts one affine witness per successful `(A,r)` and is not an
+exhaustion of the corresponding solution spaces.
+
+The durable reviewed lemma is narrower. For separated common content
+
+    A=alpha+h(u)^p f(Z),  B=beta+h(u)^q g(Z),
+
+a nonzero monomial Jacobian forces `q f'g-p f g'` to be a nonzero constant
+and `h` to be a scalar monomial in `u`. Both boundary restrictions are then
+constant, so this branch cannot be the reviewed admitted W16 chart whose
+boundary map is finite and nonconstant. The remaining degree-coverage target
+is a genuinely mixed common-`H` face or a uniform monic approximate-root /
+resultant-leading theorem in the literal target ring. No source class or
+unrestricted JC2 is closed by these controls alone.
