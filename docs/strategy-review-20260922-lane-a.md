@@ -176,13 +176,17 @@ question. The singular-cover adapter has passed with scoped repairs,
 so A2 is no longer a separate entrance obligation. The new conditional AR46
 Lean bridge has passed statement-fidelity review with its producers explicit.
 Current geometric proof time is on Lane C's degree-six nongraph survivor.
-The low-node ambient descent is frozen for independent review: it constructs
-actual target automorphisms, rather than lifting a curve-ring element by
-assertion. The next distinct test uses the two mutual intersections, after
-normalizing a one-node second component, to obtain a polynomial-section
-equation on an elliptic surface. A uniform degree bound must be proved, not
-inferred from a finite search or finiteness of integral points. These are
-author-level attempts until review, not exclusions of the whole profile.
+The low-node ambient descent has passed independent review: actual target
+automorphisms and the source line-count exclude one and two nodes on C1,
+including the former smallest candidate. It does not lift a curve-ring
+element by assertion. The stronger section argument under review uses
+the two mutual intersections to bound polynomial sections uniformly in the
+genus. Divisor generation and a coefficient-basis lemma bound the formal
+Jacobian logarithm; no finite search or unsupported rank bound supplies the
+cutoff. Its proposed source exclusion still requires an actual ambient
+presentation of C2. The author now tests that adapter against alternative
+embeddings of the same abstract curve ring. These are author-level attempts
+until review, not exclusions of the whole profile.
 
 The older two-stage special-infinity adapter remains unowned. Its reviewed
 Nori consumer excludes positive `B_infty-E_fin`; the author-level comparison

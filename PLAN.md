@@ -133,24 +133,25 @@ their own questions; they are not prerequisites to A1's literal consumer.
 ## Other routes and integration
 
 Lane C, global geometry, exact counterexample mechanisms, and new routes are
-available without an A1 prerequisite. The local one-node target descent
-is frozen for `mu6_nodal_descent_review` and awaits publication after review.
-The author argument covers every one-node C1 embedding, including the
-`(6,12)+(2,4)` candidate, by actual
-target automorphisms and the reviewed source line-count. A degree-two ring
-element alone would not suffice. A frozen strict-bound extension tests
-the two-node class in the same review. Both remain author-level until
-independent reconstruction; the full degree-six profile stays open.
-The distinct local elliptic-section bound is also frozen, for
-`mu6_elliptic_review`, and awaits publication after review. It derives
-`deg p<=6` from the two-intersection equation, including exceptional constants, while allowing
-the four-node `(6,9)+(2,3)` target control. Its source application would
-exclude every one-node C2 case, conditionally on the first descent theorem
-and independent acceptance. `mu6_nodal_descent` now tests the higher-genus
-extension only for C2 already in actual target coordinates
-`Y^2=X*h(X)^2`, with squarefree `h` and `h(0)!=0`. It must use the Jacobian
-of the generic curve, not a fictitious group law on that curve. No ambient
-adapter from an arbitrary multi-node embedding is assumed.
+available without an A1 prerequisite. The
+[low-node ambient descent](research/autonomous-20260922/mu6-nodal-descent/proof.md)
+and its [two-node extension](research/autonomous-20260922/mu6-nodal-descent/02-two-node-extension.md)
+now have an [independent scoped pass](research/autonomous-20260922/mu6-nodal-descent/review-luna/review.md).
+Actual target automorphisms and the source line-count exclude every one- or
+two-node C1 embedding, including the former `(6,12)+(2,4)` one-node candidate.
+A degree-two curve-ring element alone would not suffice. Any survivor in
+this immersed degree-six profile has at least three nodes on C1; the full
+profile stays open.
+The stronger uniform hyperelliptic-section argument is now frozen for
+`mu6_elliptic_review`, superseding a separate review of its elliptic special
+case. It derives `deg p<=6` from the two-intersection equation for every
+squarefree `h` with `h(0)!=0`, including exceptional constants and repeated
+roots of `X*h(X)^2-b`. Its source consumer would exclude C2 already in actual
+target coordinates `Y^2=X*h(X)^2`; all claims await independent review.
+The proof uses divisor generation and the formal Jacobian, not a group law
+on a higher-genus curve. `mu6_nodal_descent` now owns the remaining ambient
+adapter or an exact countercontrol for general C2 embeddings. An abstract
+degree-two ring element still supplies no target coordinate.
 The two-stage special-infinity
 source-to-margin attempt has finished its author-level checkpoint: an
 intersection comparison, not the needed sign theorem. No author currently

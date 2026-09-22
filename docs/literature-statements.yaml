@@ -16,6 +16,28 @@
 
 statements:
 
+- id: SS09-ELLIPTIC-RANK-FIBRES
+  paper: schutt-shioda-2009-elliptic-surfaces
+  cite: "Elliptic Surfaces, arXiv:0907.0298v3, Table 1, p.14; Theorem 6.3, p.23; Corollary 6.13, p.29; Sections 8.4 and 8.8, pp.39 and 41"
+  url: https://arxiv.org/pdf/0907.0298v3
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "Relatively minimal elliptic surface with a section over C; local minimal Weierstrass equations for fibre classification; rationality for Picard number ten."
+  statement: "Shioda--Tate gives Mordell--Weil rank rho-2-sum(m_v-1). Rational elliptic surfaces have rho=10. The coefficient-valuation table determines the cited I1, I2 and IV* fibre types."
+  caveats: "Primary statements, valuation table and rational Picard calculation read, not a reconstruction of their foundations. A polynomial-section degree bound requires the separate global model and local logarithm argument; rank alone is insufficient."
+  uses: []
+
+- id: GBP12-AM-CONDUCTOR
+  paper: garcia-barroso-ploski-2012-branches
+  cite: "An approach to plane algebroid branches, arXiv:1208.0913v1, Theorem 6.4 and Corollary 6.5, printed pp.22--23; Theorem 3.2, p.12"
+  url: https://arxiv.org/pdf/1208.0913v1
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "An irreducible projective plane curve of degree n>1 with one branch at infinity of multiplicity n'; characteristic zero (or the stated permissibility condition on gcd(n,n'))."
+  statement: "The infinity-branch conductor satisfies c <= (n-1)^2-(n/d-1)(n-n'), where d=gcd(n,n'). The proof expresses the omitted terms as positive contributions from further characteristic generators."
+  caveats: "Statements and conductor-bound proof read, including the semigroup inequalities used for strictness; not an independent reconstruction of the entire paper. Affine smoothness is not assumed. Application to nodal-curve descent and to an actual Keller source is a separate local proof, not the embedding-line theorem."
+  uses: [C_20260922_MU6_LOW_NODE_AMBIENT_DESCENT]
+
 - id: FORSTN03-STEIN-ADJUNCTION
   paper: forstneric-stein-domains-complex-surfaces
   cite: "Forstneric, Stein domains in complex surfaces, J. Geom. Anal. 13 (2003), 77--94, Appendix Theorem II, pp. 91--92"

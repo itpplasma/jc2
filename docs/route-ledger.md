@@ -6808,3 +6808,16 @@ the hypothetical endpoint bound to `delta>=4`, and the fixed reviewed cubic
 decoder to degree at least twelve. See
 `F_20260922_TWO_CHART_AFFINE_EXTENSION_CONTROL`; the author and independent
 two-parameter/mutation checks both pass.
+
+## Low-node ambient descent, 22 September 2026
+
+Independent review excludes every one- and two-node C1 embedding in the
+reviewed degree-six nongraph profile. Actual target automorphisms reduce
+the minimum coordinate degree to at most four; reapplying the source
+line-count contradicts its lower bound six. Strictness of the conductor
+bound at gcd greater than one excludes the false two-node (6,9) equality
+case. This retires the former (6,12)+(2,4) one-node candidate, not all
+multi-node embeddings or the whole profile. The independent oracle checks
+positive one-/two-node curves, a high-degree shear, the hostile four-node
+control and the dropped-strictness mutation. See
+`C_20260922_MU6_LOW_NODE_AMBIENT_DESCENT`.

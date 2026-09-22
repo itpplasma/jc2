@@ -1444,8 +1444,10 @@ nodes:
     No passport or marked target pair is a Keller source realization, and the
     profile is not excluded. The general rho tangent formula, overlap/leakage
     closer and recalled Abhyankar--Moh residual classification remain
-    author/conditional. The live residual begins with a (6,12)+(2,4)
-    hyperelliptic-nodal pair or requires a larger actual core/source relation.
+    author/conditional. The later reviewed low-node ambient descent excludes
+    the one- and two-node C1 sectors, including the former (6,12)+(2,4)
+    one-node candidate. Larger-node actual-source realizations remain open;
+    see C_20260922_MU6_LOW_NODE_AMBIENT_DESCENT.
   files:
   - research/unblock-round-20260920/torsion/workers-20260921/RED-mu6-profile/02-result.md
   - research/unblock-round-20260920/torsion/workers-20260921/RED-mu6-profile/passport_search.py
@@ -1454,6 +1456,39 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/RED-mu6-profile/review-luna-20260922/review.md
   - research/unblock-round-20260920/torsion/workers-20260921/RED-mu6-profile/review-luna-20260922/independent_oracle.py
   - research/unblock-round-20260920/torsion/workers-20260921/RED-mu6-profile/review-luna-20260922/oracle-receipt.txt
+
+- id: C_20260922_MU6_LOW_NODE_AMBIENT_DESCENT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/mu6-nodal-descent/review-luna/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_MU6_NONGRAPH_PROFILE_REDUCTION
+  statement: >-
+    Exclude exactly one or two affine ordinary nodes on C1 in the reviewed
+    mu=6, ((2,1),(1,1)) actual Keller profile, at arbitrary initial degrees.
+  result: >-
+    The primary conductor bound and lawful ambient target shears descend
+    every one-node embedding to (2,3), and every two-node embedding to one
+    of (2,3), (2,5), (4,6). The strict omitted conductor term when gcd>1
+    removes the spurious two-node (6,9) equality case. Reapplying Lemma T
+    to the transformed original Keller pair contradicts projection degree
+    at most four. The former (6,12)+(2,4) one-node candidate is excluded.
+    Base 5fb673206e91347fda3b56266829a8f804c22e86; exact author patch pins
+    are in the review. Review SHA-256
+    d8794728a123f08cc85fb4dc52f99e72832fc101263865b9a16e52160732935b;
+    independent oracle SHA-256
+    384356515c15fb567b30769adf4e0f50983e50ad9e55a6f8996479e4df596ca7.
+  boundary: >-
+    Only the stated low-node source sectors are excluded. Three or more
+    nodes require further information; the four-node (6,9) target control
+    is outside this theorem. No abstract curve-ring element is promoted to
+    an ambient coordinate, and no whole-profile or unrestricted JC2 claim.
+  files:
+  - research/autonomous-20260922/mu6-nodal-descent/proof.md
+  - research/autonomous-20260922/mu6-nodal-descent/02-two-node-extension.md
+  - research/autonomous-20260922/mu6-nodal-descent/review-luna/review.md
+  - research/autonomous-20260922/mu6-nodal-descent/review-luna/independent_oracle.py
+  - research/autonomous-20260922/mu6-nodal-descent/review-luna/oracle-receipt.txt
 
 - id: A_20260921_LINEAR_COLLAR_BRACKET_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
