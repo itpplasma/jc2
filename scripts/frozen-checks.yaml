@@ -70,7 +70,15 @@ C_20260920_BRAID_STRAND_IMAGE_OBSTRUCTION:
   command:
   - python3 research/frontier-global-20260920/C/check_braid_strand_obstruction.py
   cwd: .
+  date: '2026-09-22'
   expect: 'PASS: strand-following Artin relations'
+  files:
+    research/frontier-global-20260920/C/22-braid-strand-image-obstruction.md: 205dffd6f24004504ababc53dc50b38af2548f38db3ba1f05bb0426d674a95b9
+    research/frontier-global-20260920/C/23-luna-review-braid-strand-obstruction.md: ded6efc1dba1a12a90824d0cbee0466b626390238f7157952f0c385ba4eb35ab
+    research/frontier-global-20260920/C/check_braid_strand_obstruction.py: 1bf82c83cfa9101f19ed0152753453d2178d5889352c46fee5c9a830537c0cf3
+  provenance: gate-run
+  result: PASS
+  seconds: 0.04
 
 C_20260920_NORMALIZATION_FILLED_END:
   cap_seconds: 30
@@ -78,21 +86,48 @@ C_20260920_NORMALIZATION_FILLED_END:
   - python3 research/frontier-global-20260920/C/check_normalization_filling.py
   - python3 research/frontier-global-20260920/C/check_filling_independent.py
   cwd: .
+  date: '2026-09-22'
   expect: 'PASS: identity, mixed-crossing mutation, localized negative control'
+  files:
+    research/frontier-global-20260920/C/03-normalization-filled-end.md: 0ad3c6510bf154b5c16f73513047477d8f5ed40586f0f339eb814abce6cfe302
+    research/frontier-global-20260920/C/04b-luna-independent-end-review.md: 07a61ab6f3a40e764e4c847dcf7afe3bac6c00f3ce14d9930f11ec5e5beb5f03
+    research/frontier-global-20260920/C/05-luna-review-filling-checker.md: ec0477a8dc60d1304535fb7b2611c97acb1a753ab2b30a158f4c213f60e8cd09
+    research/frontier-global-20260920/C/check_filling_independent.py: fa6aa37b696b1dd8e5aa7922d05c03539fa8c5ebff7d098be83b83afdb2583b4
+    research/frontier-global-20260920/C/check_normalization_filling.py: 018898ad49ac7ce39b470a0f36f4e8f258408838cf47de1bf8fc1bfc2d0b888c
+  provenance: gate-run
+  result: PASS
+  seconds: 0.52
 
 C_20260920_SIMULTANEOUS_NORI_LEDGER:
   cap_seconds: 30
   command:
   - python3 research/frontier-global-20260920/C/check_general_nori_ledger.py
   cwd: .
+  date: '2026-09-22'
   expect: 'PASS: 3 global-center rational profiles'
+  files:
+    research/frontier-global-20260920/C/06-general-nori-ledger.md: 0dd66023cc7de2b9f894f522599598f5f5455d22f56183c55fb9ebdc43a1d8fb
+    research/frontier-global-20260920/C/08-nori-orevkov-primary-scope.md: 28db56c6d80bddff32025e8dd964554acf2502980aaff88ccbc2b153284698c4
+    research/frontier-global-20260920/C/11-luna-review-general-nori-ledger.md: 645832324c61cdabbf5a4f0e303b81fea29ac90bd8c5121ee0645d815ae0218c
+    research/frontier-global-20260920/C/check_general_nori_ledger.py: 5d62961751c2e8cda6eeb2b27d1140eac5c5fcfe75b605fe241c74f9be818ba2
+  provenance: gate-run
+  result: PASS
+  seconds: 0.03
 
 C_20260920_TRANSLATED_NODAL_CUBICS:
   cap_seconds: 30
   command:
   - python3 research/frontier-global-20260920/C/check_translated_nodal_controls.py
   cwd: .
+  date: '2026-09-22'
   expect: 'PASS:'
+  files:
+    research/frontier-global-20260920/C/07-translated-nodal-controls.md: f22ccd8fb1c27d2abb53cbdf2b156ba191b80e90bec0fd9c6fcd7f79485a1674
+    research/frontier-global-20260920/C/12-luna-review-translated-nodal.md: 475f2cafc14fe4d77f64ad5780a30d51b12e961e6a4e65fd483e73bfe1f23d34
+    research/frontier-global-20260920/C/check_translated_nodal_controls.py: 37ce1275e0f4361e7ddaad21956754ccc61730332a56b75e29ec414ccc5d1ba0
+  provenance: gate-run
+  result: PASS
+  seconds: 0.23
 
 C_20260920_TRANSLATED_COPRIME_NODAL_EXCLUSION:
   cap_seconds: 30
@@ -100,14 +135,32 @@ C_20260920_TRANSLATED_COPRIME_NODAL_EXCLUSION:
   - python3 research/frontier-global-20260920/C/check_translated_coprime_intersections.py
   - python3 research/frontier-global-20260920/C/check_translated_nori_independent.py
   cwd: .
+  date: '2026-09-22'
   expect: 'PASS: independent coprime pair counts'
+  files:
+    research/frontier-global-20260920/C/15-translated-coprime-intersections.md: 1db1237c48d700b49ea534e0f3c71a49d36954b53c619d056b631905fb4f8e06
+    research/frontier-global-20260920/C/16-general-translated-nori.md: 4e19dd9c8d7432cf896538fbf252e201d38e915126f623723761000a381c83c5
+    research/frontier-global-20260920/C/18-luna-review-translated-coprime.md: 08666e9c0d8ac0a4b382a4427f2bb989d6b9710903ae484cd53970e2421cd238
+    research/frontier-global-20260920/C/check_translated_coprime_intersections.py: 25ade50b452f9e38d9177df463065f729a75610ecd463221b59f9ba658ecd0db
+    research/frontier-global-20260920/C/check_translated_nori_independent.py: f0a291762d6c3862ab4f827613251b7c604b6c623e1059996740dfce8a648771
+  provenance: gate-run
+  result: PASS
+  seconds: 0.43
 
 C_20260920_COMPLEMENT_INTERSECTION_LEDGER:
   cap_seconds: 30
   command:
   - python3 research/frontier-global-20260920/C/check_complement_intersection_ledger.py
   cwd: .
+  date: '2026-09-22'
   expect: 'PASS: exact complement rank identity'
+  files:
+    research/frontier-global-20260920/C/09-complement-intersection-ledger.md: c989fab506cf55fda01dce9a794cd238cf9861368228ba5893e8d85f9857ff64
+    research/frontier-global-20260920/C/13-luna-review-intersection-ledger.md: cf220dc145d71ee6ef4e03a9268a8b8e5a19ccdb360292c1796cf43628655328
+    research/frontier-global-20260920/C/check_complement_intersection_ledger.py: 258c9f1b820584a2f2a28a1e4120a8dec9eaba5296f8fca4320a50cf6790cc26
+  provenance: gate-run
+  result: PASS
+  seconds: 3.57
 
 R17_ASTRA_RATIONAL_MATE_CLASSIFICATION:
   cap_seconds: 600
@@ -377,17 +430,18 @@ R17_RNS_THREE_TERM_COMPONENT_EXCLUSION:
   command:
   - python3 research/r17-rns-terminal-solver-20260917/scripts/check_three_term.py
   cwd: .
-  date: '2026-09-17'
+  date: '2026-09-22'
   expect: '"status": "PASS"'
   files:
     research/general-pq-carry-20260911/r15/u2-arbitrary-degree-fibre/continuation/02-arbitrary-mixed-subring-classification.md: b01cae933309a244014dd7b832c5e4ed0641bb7c1ea6d209d41b9fb52b45e8c1
     research/r17-rns-terminal-solver-20260917/05-three-lower-term-theorem.md: 55e511d911a7d58b0db3987ab0c10eeae262e69b9483c30775ddf9e0d635b811
     research/r17-rns-terminal-solver-20260917/results/three-term-checks.json: e54d6bdadf21b9b855295d02e1d8a7e9d789f621688ebdc2bb2619537b7486d2
     research/r17-rns-terminal-solver-20260917/reviews/three-term-independent-review.md: b9def06e19d9e172e65b2b88649c879ed3c4333109c8f3829c1ef84cac3352e7
+    research/r17-rns-terminal-solver-20260917/reviews/three-term-luna-max-review.md: 6834d4ccbec50b0266fa3fc4ff06fc656c46f794ed63bf24c7f2961f9fac085a
     research/r17-rns-terminal-solver-20260917/scripts/check_three_term.py: 3a0b8cd293847ff410372772b6a77a736b4279273ac569d4a31cd205b3877ec1
   provenance: gate-run
   result: PASS
-  seconds: 1.85
+  seconds: 1.08
 R18_ANSATZ_ALGEBRA:
   cap_seconds: 600
   command:
@@ -690,13 +744,14 @@ R24_MULTIPLE_ROOT_LEAKAGE_JET_FILTER:
   command:
   - python3 research/r24-common-prefix/check_multiple_root_leakage_jet_filter.py
   cwd: .
-  date: '2026-09-19'
+  date: '2026-09-22'
   files:
     research/r24-common-prefix/07-multiple-root-leakage-jet-filter.md: 75fe3dc64dab46198d0e1e1da2fc26379339963d1ffb1f986ba20ab98a5887aa
-    research/r24-common-prefix/check_multiple_root_leakage_jet_filter.py: 193aa6099608abf6d04c2aa9c5395cb0274fdd3df244b0486e24c7066882ec52
+    research/r24-common-prefix/check_multiple_root_leakage_jet_filter.py: 8ceb58f9f011fa9522459fdab2d165036ed6e82c789a4d75abad1a6c915f0965
+    research/r24-common-prefix/review-20260920-luna-multiple-root-leakage-jet-filter.md: 00432618a4c079157990c8df15888bb0587a6673f2716cb066a02bc564c1ff33
   provenance: gate-run
   result: PASS
-  seconds: 0.42
+  seconds: 0.25
 R24_MULTIPLE_ROOT_LEAKAGE_JET_FILTER_LUNA_REVIEW:
   cap_seconds: 300
   command:
@@ -715,27 +770,28 @@ R24_DEEP_LEAKAGE_JET_EXCLUSION:
   command:
   - python3 research/r24-common-prefix/check_deep_leakage_jet_exclusion.py
   cwd: .
-  date: '2026-09-20'
-  expect: 'PASS deep leakage jets: ell>=2 image obstruction; representative kernels; sharp zeroth-jet controls'
+  date: '2026-09-22'
+  expect: 'PASS deep leakage jets: ell>=2 image obstruction; representative kernels; sharp zeroth-jet
+    controls'
   files:
     research/r24-common-prefix/08-deep-leakage-jet-exclusion.md: 96cb29809fb57d7242030cc9abc2342b7d762073359f43cc6cb4a2081a186268
     research/r24-common-prefix/check_deep_leakage_jet_exclusion.py: 2066e5a314fa2314c61226dce5e5cb41909e9dcaebd5b0cd85f133e515081767
     research/r24-common-prefix/review-20260920-luna-deep-leakage-jet-exclusion.md: 024c4cdb5455c188fd3ad2c4e7c4fde0d9b9303af8e074eabad70c83f5a4feaf
-  provenance: luna-independent-review
-  result: PASS-WITH-SCOPE
+  provenance: gate-run
+  result: PASS
+  seconds: 2.33
 R24_NATIVE_DEGENERATE_CUSP_CONTROL:
   cap_seconds: 300
   command:
   - python3 research/r24-common-prefix/check_native_degenerate_cusp_control.py
   cwd: .
-  date: '2026-09-20'
+  date: '2026-09-22'
   files:
     research/r24-common-prefix/04-native-degenerate-cusp-control.md: a767bf6b61e7de9aeb955bbd26d87013f3406afcab6af73f8e259eabc9925d52
     research/r24-common-prefix/check_native_degenerate_cusp_control.py: bd7087e88131912e325fb0c27a8f6c1fdfac896df265b4e5448aeb0700222e4b
-    research/r24-common-prefix/review-20260920-luna-native-degenerate-cusp-control.md: 2a966234cdb8bcca5dc3c4507174e24856687a1010db5108f4028500e3c85c55
-  provenance: luna-independent-review
+  provenance: gate-run
   result: PASS
-  seconds: 2.37
+  seconds: 16.07
 R24_NATIVE_FIRST_UNABSORBABLE_ROW:
   cap_seconds: 300
   command:
@@ -795,16 +851,17 @@ R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT:
   command:
   - python3 research/r24-common-prefix/check_global_prefix.py
   cwd: .
-  date: '2026-09-20'
+  date: '2026-09-22'
   expect: 'PASS: 660/660 exact checks'
   files:
-    research/r24-common-prefix/01-global-polynomial-prefix.md: 64c351aa8b245feac6bf38e5e731d507a479d1b45f1c590658adb19fe045cd4
+    research/r24-common-prefix/01-global-polynomial-prefix.md: 64c351aa8b245feac6bf38e5e731d507a479d1b45f1c590658adb19fe045cd4b
     research/r24-common-prefix/check_global_prefix.py: c2ecc972cd19d0954402b45896e1b68253bdd2c89c62139e36705595c3715fda
     research/r24-common-prefix/review-20260919-sonnet-global-polynomial-prefix.md: 81b6de0214b4c50f60c5f379a7fc2cbc1e574370d307febab24665eaa588cb1a
-    research/r24-common-prefix/review_20260919_sonnet_global_polynomial_prefix.py: 1c0cafee69618da0c922c9bea76733b8a152c5438e257499c052f3c1eab7226c
     research/r24-common-prefix/review-20260920-luna-global-polynomial-approximate-root.md: c2ae9616ea6bc32d6f46edeb677225bf1bcd835abccce82be44b5c367b7a9db6
-  provenance: luna-independent-review
+    research/r24-common-prefix/review_20260919_sonnet_global_polynomial_prefix.py: 1c0cafee69618da0c922c9bea76733b8a152c5438e257499c052f3c1eab7226c
+  provenance: gate-run
   result: PASS
+  seconds: 0.36
 R24_NATIVE_ARBITRARY_DEPTH_SATURATION:
   cap_seconds: 300
   command:
@@ -922,15 +979,17 @@ R27_Q3_ARBITRARY_DEPTH_SHADOW:
   command:
   - python3 research/r24-common-prefix/check_q3_arbitrary_depth_shadow.py
   cwd: .
-  date: '2026-09-19'
+  date: '2026-09-22'
   files:
     research/r24-common-prefix/09-q3-arbitrary-depth-shadow-and-submersion-pivot.md: bc39da6af2a4e38e98f763db6e3a24d9269fc173c624f25f3533b345cb19c2dc
     research/r24-common-prefix/check_q3_arbitrary_depth_shadow.py: 97f6216ab2a882e8f8eeaa38628a6a34ce79ae9619cd78a2bd8d29daaedc4fd5
     research/r24-common-prefix/review-20260919-sonnet-q3-arbitrary-depth-shadow.md: ecbd34f6d379df0399ad6f945ac2c7f7e080da088a63dd2853a8bc15c46e34dc
+    research/r24-common-prefix/review-20260920-luna-q3-arbitrary-depth-shadow.md: ceed9d867034979e526a9cd499f8aefa0e4be57ef398f0e95c1f53f061633870
     research/r24-common-prefix/review_20260919_sonnet_q3_arbitrary_depth_shadow.py: 26a38f4d3d744554c61d0c035775c39cf4a60b0bfe83a5d1448a0a3b7182a34a
+    research/r24-common-prefix/review_20260920_luna_q3_arbitrary_depth_shadow.py: dddc7db0bba20c56e2a04cbc4672ed3afd9d62e6c7c158adedd8d4b47c455b97
   provenance: gate-run
   result: PASS
-  seconds: 0.97
+  seconds: 0.95
 R27_Q3_ARBITRARY_DEPTH_SHADOW_LUNA_REVIEW:
   cap_seconds: 300
   command:
@@ -2686,20 +2745,21 @@ R30_GF3_SOURCE_FILLING_INTERFACE:
 R30_HURWITZ_TRANSPORT_DEPENDENCE_CONTROL:
   cap_seconds: 300
   command:
-  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-y4-hurwitz-transport/check_y4_hurwitz_transport.py --write-receipt
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-y4-hurwitz-transport/check_y4_hurwitz_transport.py
+    --write-receipt
   cwd: .
-  date: '2026-09-19'
+  date: '2026-09-22'
   expect: PASS_EXACT_SYNTHETIC_HURWITZ_DEPENDENCE_CONTROL
   files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/06-projection-rigidity-and-discriminant-budget.md: c6fb6cd4c8062e3664cd89318ee24913b8bae5985015b329229b6ff9060f7631
     research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-y4-hurwitz-transport/154-y4-hurwitz-transport.md: ca15fae8dcb706271ac0ef900c122788c74753b239e5c879530e55342aaf5720
     research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-y4-hurwitz-transport/check_y4_hurwitz_transport.py: 9516920281b1797aea95bfea415a4c2e06cad2620bfe710196323c49bb4e0966
     research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-y4-hurwitz-transport/y4-hurwitz-transport.json: 4f27b28f31ab5320ffab79d780046ad0b0262f3fa490c7f760dddf24cd16fc8a
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/156-y4-hurwitz-transport-review/156-y4-hurwitz-transport-review.md: 4e89d1bf8eff1c4c091177c6ed377dc962ccee26664b1b242f6c48a45a5e4751
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/06-projection-rigidity-and-discriminant-budget.md: c6fb6cd4c8062e3664cd89318ee24913b8bae5985015b329229b6ff9060f7631
-    research/r30-general-polar-rules/136-projection-rigidity-review/136-projection-rigidity-review.md: 41a4ed9db70234eafa64d61f0fd157c9c75f2e24a68956407f14ee03ef4ebbf8
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/156-y4-hurwitz-transport-review/156-y4-hurwitz-transport-review.md
+    : 4e89d1bf8eff1c4c091177c6ed377dc962ccee26664b1b242f6c48a45a5e4751
   provenance: gate-run
   result: PASS
-  seconds: 0.2
+  seconds: 0.04
 R30_Y4_ACTUAL_SOURCE_HURWITZ_ADAPTER_CONTROL:
   cap_seconds: 300
   command:
@@ -2750,15 +2810,20 @@ R30_Y4_LITERAL_FINITE_ETALE_S3_CONTROL:
   command:
   - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/164-y1-etale-quotient-control/check_y1_etale_quotient_control.py
   cwd: .
-  date: '2026-09-20'
+  date: '2026-09-22'
   expect: PASS_EXACT_LITERAL_Y1_FINITE_ETale_S3_CONTROL_WITH_SCOPE
   files:
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/164-y1-etale-quotient-control/164-y1-etale-quotient-control.md: fcf4272dcfcf1ce4f09370a114d9def8c67139ccf7f93c1b581a43038bb37789
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/164-y1-etale-quotient-control/check_y1_etale_quotient_control.py: 98560f8e90d6156885ac31cbe958a78678c11a863edf661106c8bbffec915e41
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/164-y1-etale-quotient-control/y1-etale-quotient-control.json: 86874f7cc31a23435a256bc702a5249baa9d4f5e1e3851fa6fbadfe7835a9509
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/165-y4-etale-quotient-review/165-y4-etale-quotient-review.md: 011201b9bad01d6eb351313027640176e08c1e7d5a1e5dda394779855c8682ae
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/164-y1-etale-quotient-control/164-y1-etale-quotient-control.md
+    : fcf4272dcfcf1ce4f09370a114d9def8c67139ccf7f93c1b581a43038bb37789
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/164-y1-etale-quotient-control/check_y1_etale_quotient_control.py
+    : 98560f8e90d6156885ac31cbe958a78678c11a863edf661106c8bbffec915e41
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/164-y1-etale-quotient-control/y1-etale-quotient-control.json
+    : 86874f7cc31a23435a256bc702a5249baa9d4f5e1e3851fa6fbadfe7835a9509
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/165-y4-etale-quotient-review/165-y4-etale-quotient-review.md
+    : 587916559639871bd39bc5c3c54a6585c6f98b42022de765e5cb36d2a7aaca0c
   provenance: gate-run
   result: PASS
+  seconds: 0.28
 R30_BOUNDARY_ALL_ORDER_LOCALIZED_NODE_CONTROL:
   cap_seconds: 300
   command:
@@ -2793,9 +2858,11 @@ R30_NATIVE_LOCAL_GLOBAL_ADAPTER_SCREEN:
   command:
   - python3 research/r30-general-polar-rules/156-y6-native-local-global-adapter/check_y6_native_local_global_adapter.py
   cwd: .
-  date: '2026-09-19'
+  date: '2026-09-22'
   expect: PASS_EXACT_NATIVE_ADAPTER_GAP_CONTROL
   files:
+    research/r30-general-polar-rules/140-q3-minimal-source-bridge/140-q3-minimal-source-bridge.md: b98e9f069d9514adc6a715514a545e178a293f372303fe490e30247253541663
+    research/r30-general-polar-rules/141-q3-minimal-source-bridge-review/141-q3-minimal-source-bridge-review.md: 74c504ebf5dd16309175eb6dd70278f671ce0a9831d94efd680c900ddb76f2cf
     research/r30-general-polar-rules/156-y6-native-local-global-adapter/156-y6-native-local-global-adapter.md: 98b03185d69fe934b6b483f19c5c705ac658d6c36b3e2f2b6ce2083f7c5cf5a0
     research/r30-general-polar-rules/156-y6-native-local-global-adapter/check_y6_native_local_global_adapter.py: e0f8048e7bda3d404c583eb5161a6bc9eb4fa2fe6be66b0b2cfdb7f8d9879a58
     research/r30-general-polar-rules/158-y6-native-local-global-review/158-y6-native-local-global-review.md: 15891d5a4b6e7e3c2a710a93b5582a4d54004b21b0f9711a7ca4625ffc28edcd
@@ -2905,14 +2972,16 @@ R30_Y1_COORDINATE_KUMMER_VANKAMPEN_ADAPTER_CONTROL:
   command:
   - python3 research/r30-general-polar-rules/165-y1-source-record-adapter/check_coordinate_kummer_vankampen_adapter.py
   cwd: .
+  date: '2026-09-22'
   expect: PASS_EXACT_SOURCE_FAITHFUL_COORDINATE_KUMMER_ADAPTER_WITH_SCOPE
   files:
+    research/r30-general-polar-rules/165-y1-delta-review/165-y1-delta-review.md: 88e8df3b9fde9757221d5a432994dbfbcba242cacc988dd11c397abf5838430b
     research/r30-general-polar-rules/165-y1-source-record-adapter/165-coordinate-kummer-vankampen-adapter.md: 54878e16fbb5b376bea948ac1aef3a0b4d80d326f5994257c38dc0b5b8c2459b
     research/r30-general-polar-rules/165-y1-source-record-adapter/check_coordinate_kummer_vankampen_adapter.py: 816821cff7fc50a3f5c00d3b998506e3bf1fa7330eacbf55980ca6b2d4b295e9
     research/r30-general-polar-rules/165-y1-source-record-adapter/coordinate-kummer-vankampen-receipt.json: 11806cd63ca745267715607996802bf7dcc21f0349af3f4d3bd00aa2f14765f6
-    research/r30-general-polar-rules/165-y1-delta-review/165-y1-delta-review.md: 3efd94e8b85ffc97d62119e3df68d24105ee096f3aca21e44131fa08f417f273
   provenance: gate-run
   result: PASS
+  seconds: 0.19
 
 R30_Y2_NONMONIC_VALUATION_ALGEBRA:
   cap_seconds: 300
@@ -2938,15 +3007,16 @@ R30_Y2_NONMONIC_VALUATION_FULL_REPLAY:
   command:
   - python3 research/r30-general-polar-rules/frontier-essential-jets-20260920/check_nonmonic_valuation_full.py
   cwd: .
-  date: '2026-09-20'
+  date: '2026-09-22'
   expect: PASS_EXACT_NONMONIC_GENERATOR_REPLAY
   files:
-    research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-survivor-valuation-algebra.md: e2f6fe1283ccd063e293c398d35ecf9419ee368eae206b234852d96ddc90554
     research/r30-general-polar-rules/frontier-essential-jets-20260920/check_nonmonic_valuation_full.py: 4742b4febfec51d284d36a2db4a054ea11ae8e5fd0c40374781e2847c2d34699
-    research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-valuation-full-replay-receipt.json: f2890e6b3eab60419b52bf592b866ed1ef42fd883f60ed9d540639a779e612f5
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-survivor-valuation-algebra.md: e2f6fe1283ccd063e293c398d35ecf9419ee368eae206b234852d96ddc90554e
     research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-valuation-full-replay-luna-review.md: a7673db17be96c83ae3405db6badb55e91a94e0d34cc4806c71bb48629246fe0
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-valuation-full-replay-receipt.json: f2890e6b3eab60419b52bf592b866ed1ef42fd883f60ed9d540639a779e612f5
   provenance: gate-run
   result: PASS
+  seconds: 0.49
 
 R30_Y2_CONDUCTOR_PRIMITIVE_REPLAY:
   cap_seconds: 300
@@ -3167,34 +3237,39 @@ R30_Y2_ALL_BRANCH_PERIODS:
   command:
   - python3 research/r30-general-polar-rules/frontier-essential-jets-20260920/check_all_branch_periods.py
   cwd: .
-  date: '2026-09-20'
+  date: '2026-09-22'
   expect: PASS_SCOPED_EXACT_IDENTITIES_ONLY 60 checks
   files:
-    research/r30-general-polar-rules/frontier-essential-jets-20260920/07-astra-multiboundary-positive-control.md: 87765dfc52d7519a3d66578cbeac4e98bad0214108b8aa968a92c4169c895d28
-    research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-odd-pole-family-and-explicit-moment-functional.md: 416ea39e3ac663fe06aa4e485c94e54b1677086e45c1493d2854f59046aa4194
+    research/r30-general-polar-rules/165-positive-transfer-review/165-positive-transfer-review.md: 3fb464f25934d009c9518183704a910cff706eece51c509d24d76f3cbaf465b6
     research/r30-general-polar-rules/frontier-essential-jets-20260920/07-all-branch-weighted-periods-and-blind-endpoint.md: 19027c98ca5b5f1a3b15076cdb133cb497bdf158e0d080e524bc4c6e910996db
-    research/r30-general-polar-rules/frontier-essential-jets-20260920/all-branch-period-verification.json: 39a4baec29bec8c1800b23e8955f2603c7e59e19f7b9e4626326f1a870c9b4be
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/07-astra-multiboundary-positive-control.md: 87765dfc52d7519a3d66578cbeac4e98bad0214108b8aa968a92c4169c895d28
     research/r30-general-polar-rules/frontier-essential-jets-20260920/check_all_branch_periods.py: 26d9859a25cea9351f84574063e104bffcf19cb841de61724bde8876af2730cd
-    research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-odd-pole-family-and-explicit-moment-functional-luna-review.md: c830bad124fa0e30ee1ed5b6884be9d9e461271a85ac84fc81bf1ea34dc74343
-    research/r30-general-polar-rules/165-positive-transfer-review/165-positive-transfer-review.md: 6dd15b5d4e9e7a761c519da67f803f83f3b2fe0cd8c6a036561b71114eebd63e
+    ? research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-odd-pole-family-and-explicit-moment-functional-luna-review.md
+    : c830bad124fa0e30ee1ed5b6884be9d9e461271a85ac84fc81bf1ea34dc74343
+    ? research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-odd-pole-family-and-explicit-moment-functional.md
+    : 416ea39e3ac663fe06aa4e485c94e54b1677086e45c1493d2854f59046aa4194
   provenance: gate-run
   result: PASS
+  seconds: 2.61
 
 R30_Y5_POSITIVE_TRANSFER_SCOPE:
   cap_seconds: 300
   command:
   - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/check_sc4_source_labelled_transfer.py
   cwd: .
-  date: '2026-09-20'
+  date: '2026-09-22'
   expect: PASS_EXACT_CONDITIONAL_SOURCE_LABELLED_ADAPTER_SCREEN
   files:
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/157-sc4-source-labelled-transfer.md: 6cfd5c774009855362610aa1442d2f15d47ed433b7daa45e549b7ba881346134
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/check_sc4_source_labelled_transfer.py: a2202b2460bce3da007cb0491b8d7624854ce09818ea45e976c39aec6b1e6cc4
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/sc4-source-labelled-transfer.json: 72fdbad0f2b51331442c0f8c921407c22508f37a3580c58f7a4b7c8a0cdb5d7a
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y5-source-realization-control/159-y5-source-realization-control.md: c1c40b57319ee46beaccef8ec80fc28fd568daa55e2c7610952e5a5b69f632db
-    research/r30-general-polar-rules/165-positive-transfer-review/165-positive-transfer-review.md: 6dd15b5d4e9e7a761c519da67f803f83f3b2fe0cd8c6a036561b71114eebd63e
+    research/r30-general-polar-rules/165-positive-transfer-review/165-positive-transfer-review.md: 3fb464f25934d009c9518183704a910cff706eece51c509d24d76f3cbaf465b6
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/157-sc4-source-labelled-transfer.md
+    : 6cfd5c774009855362610aa1442d2f15d47ed433b7daa45e549b7ba881346134
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/check_sc4_source_labelled_transfer.py
+    : a2202b2460bce3da007cb0491b8d7624854ce09818ea45e976c39aec6b1e6cc4
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y5-source-realization-control/159-y5-source-realization-control.md
+    : c1c40b57319ee46beaccef8ec80fc28fd568daa55e2c7610952e5a5b69f632db
   provenance: gate-run
   result: PASS
+  seconds: 0.19
 
 R30_Y1_ACTUAL_NONPROPER_SOURCE_RECORD_CONTROL:
   cap_seconds: 300
@@ -3295,19 +3370,26 @@ R30_Y2_RETAINED_IDEAL_PULLBACK_CONTROL:
   command:
   - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/check_retained_ideal_pullback.py
   cwd: .
-  date: '2026-09-20'
+  date: '2026-09-22'
   expect: PASS_EXACT_RETAINED_IDEAL_PULLBACK_CONTROL_WITH_SCOPE
   extra_files:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/y1-actual-nonproper-record.json
   files:
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/175-retained-ideal-pullback.md: 45e946ed1fcefc8b8609f649c501863402996fff7d92e5d3b075401a494d3de0
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/175-retained-ideal-pullback-review.md: 0a1befceadb7b02673bf33c55afa4e93397378130a1ef6b8b360cf0691f3e4ba
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/check_retained_ideal_pullback.py: e8487a5c7b7a03946c4f82a25e9f00e5fb0e6b97d462322d830012578dfea203
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/retained-ideal-pullback-receipt.json: d7e9c408b04c3ec9f64c03e888a7e7360d80ab41006cb0b14b979a806a2621c0
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/retained-ideal-pullback.json: bcfae16bb0c36767f2b82903f3e86290cb3858799394bd4fcfc0490fb1d30049
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/y1-actual-nonproper-record.json
+    : 0e22f603a87985982ccc17742d83916298fc0aaf891f8f44e2ebe980222a9ff2
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/175-retained-ideal-pullback-review.md
+    : 0a1befceadb7b02673bf33c55afa4e93397378130a1ef6b8b360cf0691f3e4ba
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/175-retained-ideal-pullback.md
+    : 45e946ed1fcefc8b8609f649c501863402996fff7d92e5d3b075401a494d3de0
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/check_retained_ideal_pullback.py
+    : e8487a5c7b7a03946c4f82a25e9f00e5fb0e6b97d462322d830012578dfea203
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/retained-ideal-pullback-receipt.json
+    : d7e9c408b04c3ec9f64c03e888a7e7360d80ab41006cb0b14b979a806a2621c0
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/retained-ideal-pullback.json
+    : bcfae16bb0c36767f2b82903f3e86290cb3858799394bd4fcfc0490fb1d30049
   provenance: gate-run
   result: PASS
-  seconds: 0.07
+  seconds: 0.2
 
 R30_Y2_LOW_INDEX_SOURCE_ADAPTER_NEGATIVE_CONTROL:
   cap_seconds: 300
@@ -3362,34 +3444,47 @@ R30_Y2_RETAINED_IDEAL_ORDINARY_POWERS_CONTROL:
   command:
   - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/check_retained_ideal_powers.py
   cwd: .
-  date: '2026-09-20'
+  date: '2026-09-22'
   expect: PASS_EXACT_RETAINED_IDEAL_ORDINARY_POWERS_WITH_SCOPE
   extra_files:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/y1-actual-nonproper-record.json
   files:
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/y1-actual-nonproper-record.json
+    : 0e22f603a87985982ccc17742d83916298fc0aaf891f8f44e2ebe980222a9ff2
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/176-retained-ideal-powers-luna-review.md
+    : 60e1dfcabd8acc4f00712be750ea4465f98bd70c6acbd6d113e36c8a170e4629
     research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/176-retained-ideal-powers.md: 67c46cfb6eb2befcf2df453dde4b4a49e04e804460b441c88db321f1d575ffaf
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/176-retained-ideal-powers-luna-review.md: 60e1dfcabd8acc4f00712be750ea4465f98bd70c6acbd6d113e36c8a170e4629
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/check_retained_ideal_powers.py: ba671586f4439cedca1a9979220c5242741bc04d5a64657e0d5d3ebb225d253a
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/retained-ideal-powers-receipt.json: 5ac32edf4858e7d379ba47ae453d953f6489d27ddc6c567449a5654bfc28412e
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/check_retained_ideal_powers.py
+    : ba671586f4439cedca1a9979220c5242741bc04d5a64657e0d5d3ebb225d253a
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/retained-ideal-powers-receipt.json
+    : 5ac32edf4858e7d379ba47ae453d953f6489d27ddc6c567449a5654bfc28412e
     research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/retained-ideal-powers.json: 8e61a64fc6fafcca3e865d34e3176d0cd271c214198fb1f7cf0dcb6f085ca141
   provenance: gate-run
   result: PASS
-  seconds: 0.00
+  seconds: 0.38
 
 R30_Y2_POSITIVE_SOURCE_DEGREE_INITIAL_DEFECT:
   cap_seconds: 300
   command:
   - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/check_positive_source_degree.py
   cwd: .
-  date: '2026-09-20'
+  date: '2026-09-22'
   expect: PASS_EXACT_POSITIVE_SOURCE_DEGREE_REPLAY_WITH_SCOPE
   files:
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/178-positive-source-degree-replay.md: 910c24a66244837cf7a4015d9100e7607eb308982f7ef77866053ee3f1f875ca
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/check_positive_source_degree.py: a451bf55a6cedddb9ecd483f5c0032272ae066c3870772eb27086361cf730e88
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/positive-source-degree-receipt.json: 4cbc670b2aca70158286c9ee71e2af3a1087cfc401418caaef9c055a45548a83
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/178-positive-source-degree-luna-review.md: e60e373bdead73ecdff9bde67d9777f99453758225fd05fa993555743672845c
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-positive-source-degree-initial-defect-luna-review.md
+    : 81eb9b1f767eef82175e26f35e2157e90c2ef34659ff69e829e1de4d3da2b50a
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-positive-source-degree-initial-defect.md: 61b1bf975ead570b7e776fe3f859c330bdd3288b10167711950996b5201ce177
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/178-positive-source-degree-luna-review.md
+    : e60e373bdead73ecdff9bde67d9777f99453758225fd05fa993555743672845c
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/178-positive-source-degree-replay.md
+    : 910c24a66244837cf7a4015d9100e7607eb308982f7ef77866053ee3f1f875ca
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/check_positive_source_degree.py
+    : a451bf55a6cedddb9ecd483f5c0032272ae066c3870772eb27086361cf730e88
+    ? research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/positive-source-degree-receipt.json
+    : 4cbc670b2aca70158286c9ee71e2af3a1087cfc401418caaef9c055a45548a83
   provenance: gate-run
   result: PASS
+  seconds: 0.38
 
 R30_U1_RELATIVE_POLAR_DELTA_REPLAY:
   cap_seconds: 300
@@ -3411,15 +3506,15 @@ D0_REFLECTION_ODD_ASYMMETRIC_CLOSURE:
   command:
   - python3 research/frontier-parallel-20260920/D0/check_reflection_odd_asymmetric.py
   cwd: .
-  date: '2026-09-20'
-  expect: "'status': 'PASS'"
+  date: '2026-09-22'
+  expect: '''status'': ''PASS'''
   files:
-    research/frontier-parallel-20260920/D0/06-reflection-odd-asymmetric-closure.md: 2a4ebc4f9411130157e114f80b8271feaf19124564150c904a0432c58de191b5
-    research/frontier-parallel-20260920/D0/06-reflection-odd-asymmetric-closure-luna-review.md: a708347cdea5fb6b720e1f7e0eed0f495584c886d7d315d6a9825f528fa81461
-    research/frontier-parallel-20260920/D0/check_reflection_odd_asymmetric.py: 41da882e45b402f0182d68e2552cd9dadf9ed26294ff2baa2a26fb1d31b17c92
     research/frontier-parallel-20260920/D0/06-reflection-odd-asymmetric-closure-receipt.json: a09f974458b6fc093bef9da041f064296777bee6a8a8a0014b1340dd40b87482
+    research/frontier-parallel-20260920/D0/06-reflection-odd-asymmetric-closure.md: 2a4ebc4f9411130157e114f80b8271feaf19124564150c904a0432c58de191b5
+    research/frontier-parallel-20260920/D0/check_reflection_odd_asymmetric.py: 41da882e45b402f0182d68e2552cd9dadf9ed26294ff2baa2a26fb1d31b17c92
   provenance: gate-run
   result: PASS
+  seconds: 0.59
 
 R30_A0_SOURCE_KERNEL_MATRIX_FACTORIZATION:
   cap_seconds: 180
@@ -3441,15 +3536,18 @@ R30_A0_TRACE_IMAGE_KERNEL_COHOMOLOGY:
   command:
   - PYTHONDONTWRITEBYTECODE=1 python3 research/frontier-parallel-20260920/A0/check_algebraic_trace_image_kernel.py
   cwd: .
-  date: '2026-09-20'
+  date: '2026-09-22'
   expect: 'PASS: A0-13 local trace-module, point-coinvariant, coframe, and mixed-pole controls'
   files:
     research/frontier-parallel-20260920/A0/13-algebraic-trace-image-and-kernel-cohomology.md: 797910eb4cf2399c55b8409ebbac1eceb58c4a4db26438f0b6db93c0eda8c839
-    research/frontier-parallel-20260920/A0/14-luna-review-algebraic-trace-image-and-kernel.md: 8b2d3d328fa902d4cc337d1e8c56a403ca2d1031057b756bd99a0826f831f297
-    research/frontier-parallel-20260920/A0/check_algebraic_trace_image_kernel.py: b82ec0790c1d580c7e7be3089924f6e37fe685ce409f4571c8b9c3e81cb9f900
     research/frontier-parallel-20260920/A0/14-algebraic-trace-receipt.json: dbafd0f4281c5b2926ab99622d76571a5c56cbef32b01710215d91ac420bd204
+    research/frontier-parallel-20260920/A0/14-luna-review-algebraic-trace-image-and-kernel.md: 8b2d3d328fa902d4cc337d1e8c56a403ca2d1031057b756bd99a0826f831f297
+    research/frontier-parallel-20260920/A0/14-luna-review-algebraic-trace-image.md: 0de221e932c54bf5b882c58b03ca67c3a4efaafe400241753586fbbd05c26b49
+    research/frontier-parallel-20260920/A0/14-trace-image-receipt.json: 6dffccd21e2a02186e4c1689a47afceeda114c014e6c35d7e3bc5defd9f69122
+    research/frontier-parallel-20260920/A0/check_algebraic_trace_image_kernel.py: b82ec0790c1d580c7e7be3089924f6e37fe685ce409f4571c8b9c3e81cb9f900
   provenance: gate-run
   result: PASS
+  seconds: 0.48
 
 R30_E_KFLAT_VALUE_ALGEBRA_CONTROL:
   cap_seconds: 180
@@ -3483,30 +3581,30 @@ R30_B0_NEGATIVE_FACE_RESONANCE_TEST:
   command:
   - PYTHONDONTWRITEBYTECODE=1 python3 research/frontier-parallel-20260920/B0/check_negative_face_rational_time.py
   cwd: .
-  date: '2026-09-20'
+  date: '2026-09-22'
   expect: 'PASS: independent B0 negative-face rational-time controls'
   files:
-    research/frontier-parallel-20260920/B0/13-forced-negative-potential-and-dominant-face-slice.md: f25a05899e0746a5ebca1cba474d165de976d090e70e461d1cdc393e9d722e95
     research/frontier-parallel-20260920/B0/14-negative-face-resonance-budget-and-exact-time-test.md: b71d72e5953e8269454326591bf3d816dfbd470da2497a836fd2bc2b55457bda
     research/frontier-parallel-20260920/B0/20-luna-review-negative-face-rational-time.md: 615501a9f08268880b01660a39bdb74c8a6029d99f350559250827fd5e8c77e2
     research/frontier-parallel-20260920/B0/check_negative_face_rational_time.py: a83e5a0e603f5f8ec6414c19b84be849a76caa0841bf33204c3a28c658dfb479
   provenance: gate-run
   result: PASS
+  seconds: 0.22
 
 R30_E_BOUNDARY_MONODROMY_FLAT_CORE:
   cap_seconds: 180
   command:
   - PYTHONDONTWRITEBYTECODE=1 python3 research/frontier-parallel-20260920/C0/e-residue-transport-20260920/check_finite_transport_and_monodromy.py
   cwd: .
-  date: '2026-09-20'
+  date: '2026-09-22'
   expect: 'PASS: independent finite-transport, polynomialization, and flat-core controls'
   files:
-    research/frontier-parallel-20260920/C0/e-residue-transport-20260920/01-finite-order-transport-and-polynomialization.md: 730ac6a21793dd41648639cef49409305c4ed954db7f67406bc6274ac2e0a724
     research/frontier-parallel-20260920/C0/e-residue-transport-20260920/02-boundary-monodromy-and-complete-flat-core.md: b8143be108c8ec94fbf486d125527fbe60f8c527326f8b80bbc685ec39fdb8f8
     research/frontier-parallel-20260920/C0/e-residue-transport-20260920/08-luna-review-finite-transport-monodromy.md: 8dcc6ac87a9b81e638e3b111387d5cefb26e1fc31c307f557eb14b88d3d186d7
     research/frontier-parallel-20260920/C0/e-residue-transport-20260920/check_finite_transport_and_monodromy.py: fde8ef4507b1084da61acd3954b3ef4fc85c7b765f73272bcbf44d3eec597ba3
   provenance: gate-run
   result: PASS
+  seconds: 0.24
 
 R30_E_DISTINGUISHED_SINGULAR_ENDPOINT:
   cap_seconds: 180
@@ -3564,3 +3662,468 @@ R30_C0_BOUNDED_SOURCE_COHOMOLOGY:
     research/frontier-parallel-20260920/C0/e-residue-transport-20260920/check_bounded_representatives.py: aeb44fe8ac580ec6614a63913665b3faeecfd90ed0bf4854dc38aea3d00f23c8
   provenance: gate-run
   result: PASS
+C_20260922_COMMON_ODD_CENTRE_PRESENTATION:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/c-joint-embedding-max/review-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/c-joint-embedding-max/check.py: eec05bef92431ed20d43d14bd05abfc9f96d2097b767a17f40490e9e2fb63bd8
+    research/autonomous-20260922/c-joint-embedding-max/proof.md: 2c32fc1093748b44d415c0de05bd98b86148284df69c2383d6f7b0599560a36f
+    research/autonomous-20260922/c-joint-embedding-max/review-astra/candidate.patch: faa73769b814892865e91c81d289b1e404a93ef46ec99a7f3bb7008fed9ec660
+    research/autonomous-20260922/c-joint-embedding-max/review-astra/independent_oracle.py: d0fa398b273b25c9eab045cb6ef396234f4dc305333b182fcf5c924ccdf02f7b
+    research/autonomous-20260922/c-joint-embedding-max/review-astra/review.md: a79b49cde035fa4ade08bdb1f839a54a32bff023f51aadf16c96550ffece4d3b
+  provenance: gate-run
+  result: PASS
+  seconds: 0.91
+C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/universal-two-map-geometry-max/review-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/universal-two-map-geometry-max/01-directional-ramification-bound.md: aaf2125c0c8267ffc55cb64e2244a8b95f6cb206803ef0bdef97e4118aba3dac
+    research/autonomous-20260922/universal-two-map-geometry-max/review-astra/independent_oracle.py: 4190a2dce8aa23fa994c63985f040c31973a80a58ea719a2b5d79e9bc6703f7d
+    research/autonomous-20260922/universal-two-map-geometry-max/review-astra/review.md: 3125995e4b2cc4965981daf18f093f9d926a767ab7751b61c6023d7c39953d70
+  provenance: gate-run
+  result: PASS
+  seconds: 0.63
+F_20260922_C3_AFFINE_SLICE_OBSTRUCTION:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/f-bracket-counterexample-max/review-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/f-bracket-counterexample-max/check.sage: 4f083d69682978a7246fef585bf691540fbff39b11e9364feac28c80f5621ccd
+    research/autonomous-20260922/f-bracket-counterexample-max/proof.md: 8f37b0f57130cc209e7bf212d8f216c0b7550a5b470b37b78f41e2e6ffd45f65
+    research/autonomous-20260922/f-bracket-counterexample-max/review-astra/independent_oracle.py: c4aca90e143d64fc0745b118f7d87d3dd236156a294c876e49d0fab1d558a5cc
+    research/autonomous-20260922/f-bracket-counterexample-max/review-astra/review.md: e5252179e4afb0088ab5d566b94ef0de5fb18b40bd07d433837aeb33d87119a2
+  provenance: gate-run
+  result: PASS
+  seconds: 0.96
+F_20260922_DERHAM_COEFFICIENT_DESCENT_THRESHOLD:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/de-rham-feec-max/review-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/de-rham-feec-max/proof.md: 6dd79b6a675f7e9d03ac3219d1f68e152fde9adc66aae7de955ee1a2833ada00
+    research/autonomous-20260922/de-rham-feec-max/review-astra/candidate.patch: 3431340c45a5006ff415ae331be63ab852d678f9ba71029182500592b9590a7b
+    research/autonomous-20260922/de-rham-feec-max/review-astra/independent_oracle.py: 111a2e537242d4a1b1635e9fe9d0830962e2cc197cb36bc461542183c522e111
+    research/autonomous-20260922/de-rham-feec-max/review-astra/review.md: 884bc92133a009e077d6b52cb165ba37588977310cbd404a21317240ac382ea6
+  provenance: gate-run
+  result: PASS
+  seconds: 2.99
+F_20260922_PLANAR_SECANT_CONTROL:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/backward-collision-inverse-max/review-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/backward-collision-inverse-max/exact_oracle.py: 92bed9fd463ec0ec57be96f8f6f6925a4d04d47d0f4b6d61cc9350188a07376f
+    research/autonomous-20260922/backward-collision-inverse-max/proof.md: 0c89f694968f0dc3fed4b551c4c5d2c67fa69f05429cd2d80362e23b2f4095b9
+    research/autonomous-20260922/backward-collision-inverse-max/review-astra/independent_oracle.py: fb4b7affd33d948c21b50c36360e8a434ff7900af890d695e70d4bae5bbf6375
+    research/autonomous-20260922/backward-collision-inverse-max/review-astra/review.md: 62bd3f7aed014f8f0bd5de12f022eaf21644941f5d21a332df8c7a5259682a94
+  provenance: gate-run
+  result: PASS
+  seconds: 1.33
+F_20260922_POLYNOMIAL_COLLISION_COBOUNDARY:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/backward-collision-inverse-max/review-astra/polynomial_coboundary_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/backward-collision-inverse-max/polynomial-coboundary.md: dbce68b1427948421626116172d1156f40e5a8f9942ac57241bd7b3b158da3ec
+    research/autonomous-20260922/backward-collision-inverse-max/review-astra/polynomial-coboundary-review.md: f35e674cb956270aa81ed4359f7bfccd46083ab1fed1ab7a14655d9d1c841b9a
+    research/autonomous-20260922/backward-collision-inverse-max/review-astra/polynomial_coboundary_oracle.py: b72dda8c0ce4967c50cf343bc90751ac1bdd18ac3cc6b9bfca9e723fea426ae3
+  provenance: gate-run
+  result: PASS
+  seconds: 3.36
+F_20260922_VARIATIONAL_COMPACTNESS_CONTROLS:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/variational-hamilton-jacobi-max/review-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/variational-hamilton-jacobi-max/check_exact.py: 20f8cb78346689061141276811489ab326372e228ccd739a65699b1ce5141e0a
+    research/autonomous-20260922/variational-hamilton-jacobi-max/proof.md: 2b49a945ea7a828280c7ecb07ce611e767ae0fe2a866978cc26b4521c2ef206d
+    research/autonomous-20260922/variational-hamilton-jacobi-max/review-astra/candidate.patch: 17980f2377716477d78cdd011cb504902a7ff79e4e6b071dc9a19bd9e93315c7
+    research/autonomous-20260922/variational-hamilton-jacobi-max/review-astra/independent_oracle.py: 0328aa1b102b640f44d821499e87a8b27a95c35955535bed3141aa1f6eb9e65a
+    research/autonomous-20260922/variational-hamilton-jacobi-max/review-astra/review.md: b4b2af5f38ef07552fe84753e040a26e9ef3ab75b07889f99a6b9a8f1a47d909
+  provenance: gate-run
+  result: PASS
+  seconds: 0.6
+
+C_20260922_TWO_POLAR_SOURCE_EXCLUSION:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/two-polar-source-sections/continuation-check.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/two-polar-source-sections/continuation-check.py: 414abe5f41ae9f90239892b3fa16b8214c598bedaef61877892acb04bec11932
+    research/autonomous-20260922/two-polar-source-sections/continuation-max.md: ceafae0abd0a5413649285b752207e55448639631b012919891a23fe78477717
+    research/autonomous-20260922/two-polar-source-sections/review-conic-astra/review.md: 056466b1f67d52cbf9bf7d53732874360ca183939d4476ab4dc37f8122920ea5
+    research/autonomous-20260922/two-polar-source-sections/review-source-astra/review.md: a9a49d50b460c2418d65996756458be2a106856d86a6139877901b6973469629
+  provenance: gate-run
+  result: PASS
+  seconds: 0.42
+
+F_20260922_NONLINEAR_PARABOLOID_EXCLUSION:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/nonlinear-c3-paraboloid/review-astra/independent_oracle.py
+  - sage research/autonomous-20260922/nonlinear-c3-paraboloid/check-continuation.sage
+  - sage -python research/autonomous-20260922/nonlinear-c3-paraboloid/review-continuation-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/nonlinear-c3-paraboloid/check-continuation.sage: e4b2dd841a460926bf16612729b809519eecd47b6a0847d9be4cd2f6da953384
+    research/autonomous-20260922/nonlinear-c3-paraboloid/continuation-max.md: 17471399cacdb79e7c2d570b9f330cb7a0184c8795117f6b7fc63a85322c602b
+    research/autonomous-20260922/nonlinear-c3-paraboloid/cover.md: 74394cd94a73e75aadb4fb6bf1d73d72fd4a83f763e3d8d03cce3e7471a2c15b
+    research/autonomous-20260922/nonlinear-c3-paraboloid/review-astra/independent_oracle.py: 8a43ac8cf17412e6244910ab32fdfce2a3b8bbe8dbb79381fcc8a8621a1da7db
+    research/autonomous-20260922/nonlinear-c3-paraboloid/review-astra/review.md: f07e17029d0eb6707a7bb9798a81e9689f2db94711d1823c7e63b3735cb550bc
+    research/autonomous-20260922/nonlinear-c3-paraboloid/review-continuation-astra/independent_oracle.py: 22b5f0338f3d9494f26373926b20d17c959e8cd330707fbcdc5b6357a9be93ee
+    research/autonomous-20260922/nonlinear-c3-paraboloid/review-continuation-astra/review.md: 86e3e177c172bf2053fdf5dcea1d52a151685a5f7eae9fb7d5978f3c8c381d7c
+  provenance: gate-run
+  result: PASS
+  seconds: 3.36
+F_20260922_FROZEN_TRANSPORT_AND_EXACT_ACTION_CONTROLS:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/hamiltonian-global-producer/check_exact.py
+  - sage -python research/autonomous-20260922/hamiltonian-global-producer/review-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/hamiltonian-global-producer/check_exact.py: 382aaa36866269d63a55acd00699b3bacc343de49800cd88bfc8006ff530558e
+    research/autonomous-20260922/hamiltonian-global-producer/proof.md: 7814346311cf5d5ade5e8429621a6945a10f0a902b5263c834a52b1beb273feb
+    research/autonomous-20260922/hamiltonian-global-producer/review-astra/independent_oracle.py: 3006a7144ffa71d33ae1bcb2ec5e3f96012d20124ea1adc84b7244d931db816c
+    research/autonomous-20260922/hamiltonian-global-producer/review-astra/review.md: f64fc78052ed144eb19423b032f46cacee63e3f5491f5dff9918ac9f607d9d20
+  provenance: gate-run
+  result: PASS
+  seconds: 1.6
+F_20260922_SHEARED_COBOUNDARY_ALL_LINE_CONTROL:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/sheared-coboundary-secants/check_exact.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/sheared-coboundary-secants/check_exact.py: 5e18bbfc104ee93f5901ad1ce56354a74b7bef0dccfdfe8af1ba38cfd28d4e45
+    research/autonomous-20260922/sheared-coboundary-secants/proof.md: 5c503379b1a80583a345f7bcd145a4b7ade7c639baa780392b04bf2a684dbcfd
+    research/autonomous-20260922/sheared-coboundary-secants/review-astra/review.md: 536a5d8ae1c7ab8c32e174647c5edc113299751c90594a241c8d536fbf974bc3
+  provenance: gate-run
+  result: PASS
+  seconds: 3.51
+F_20260922_DANIELEWSKI_RATIONAL_TIME_EXCLUSION:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_exact.py
+  - sage -python research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-time-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_exact.py: 4f5db5ba72362f9d1f9ef0fdea4d2872ee75122b43edc36641c04e7debe1a334
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/proof.md: 86b744a4437fc41c710b35b360ea06458b8af2e63fb1b0aadd78872e4cfe8f9e
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-time-astra/independent_oracle.py: 6782426e0f885d7dac3a42b66fcdb6ebd4c41bdf29b3d839ac6bd8efb305bab5
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-time-astra/review.md: 025cf0284dd5f4c54ebf3893ea168234e3957a7c3bc3b35b54935fa8b0b6ab15
+  provenance: gate-run
+  result: PASS
+  seconds: 1.03
+F_20260922_DANIELEWSKI_RETAINED_LINE_EXCLUSION:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_boundary.py
+  - sage -python research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-boundary-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/boundary-line-obstruction.md: 1306f08e862c8dee911dbbd1d982d11145351a12ec76be799a83a066357b621d
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_boundary.py: bc5a62396f40f4865d5c9944655abf776baf4b9d4f627f2bfeaa74fcd387b6b4
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-boundary-astra/oracle.py: d65f440d16a84f7a311889e3ab8707e870a5fd9fcd0ea277e9a7b128fbf544aa
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-boundary-astra/review.md: afed61bacddfd7d3089039a135f868bbf608ec05b8b5a19f919f3552420e8368
+  provenance: gate-run
+  result: PASS
+  seconds: 1.19
+
+F_20260922_VARIABLE_LEADING_TIME_EXCLUSION:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_variable_leading.py
+  - python3 research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-variable-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_variable_leading.py: 3f8f66c8d9e6e768bb1fdcede2b33e853868a4dd40700b328b4c559f9c18fdc6
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-variable-astra/independent_oracle.py: 1f4f0bd622cf34b2662983d4e684b6199e5eaae6976a39bb917e6610f547e48a
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-variable-astra/review.md: 70a2acc95ccd022e5224bc48969b5c7798128a06cfead31e1f8b962b0d7c7632
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/variable-leading-onset.md: ab24b1d2492a4cdc440a15187a00669a3c9d4ddde0d37dcb0fad1f311e77e80a
+  provenance: gate-run
+  result: PASS
+  seconds: 0.68
+
+F_20260922_AFFINE_SEPARATED_REGULAR_EXCLUSION:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_affine_separated.py
+  - python3 research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-affine-separated-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/affine-separated-exclusion.md: 8de48d8dd87602c83bc1f0c410e5dce2ff4ecdf454987923d8b1ba4a4730015b
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_affine_separated.py: 00c9d58351ded51a965ab65992e1e3ad732dbedbf93e2573ca096424e2439e3b
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-affine-separated-astra/oracle.py: c138ab3ebf94d4c6a5b61da1c583932c8d90dd3d4c9288f22b70e3a7e22b52d5
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-affine-separated-astra/review.md: 62a4f6939a0d756dfdabf946501505e5331181f6e1e446b991d3bd747ec24da5
+  provenance: gate-run
+  result: PASS
+  seconds: 0.72
+
+F_20260922_MIXED_CONSTANT_ODD_CRITICAL_FAMILY:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/cas-mixed-surface-pairs-low/constant_odd.py
+  - python3 research/autonomous-20260922/cas-mixed-surface-pairs-low/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/cas-mixed-surface-pairs-low/constant_odd.py: c4eaa128b6eab99770676670478612dd3923047bcc713b59e2b5e52318064d20
+    research/autonomous-20260922/cas-mixed-surface-pairs-low/report.md: eed71d834c720a0f30d3297a80b69345fc9753108daa8c1bea04552348c31679
+    research/autonomous-20260922/cas-mixed-surface-pairs-low/review-astra/oracle.py: f421428d5b03337132d7e3d50bb976326cf77821aa3729bbd6fc40ee82ff31bc
+    research/autonomous-20260922/cas-mixed-surface-pairs-low/review-astra/review.md: 18011e5cd45958879c25bb46bf863a9e1ef3e814b379a406fe1f1fdd197b1574
+  provenance: gate-run
+  result: PASS
+  seconds: 0.67
+
+C_20260922_HIGHER_GENUS_COUPLED_AND_BOUNDARY_CONTROLS:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/higher-genus-two-direction-max/check_control.py
+  - python3 research/autonomous-20260922/higher-genus-two-direction-max/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/higher-genus-two-direction-max/check_control.py: f85d0cc0be8fbd661a729d0b18af72c7f60403c628bd072ae043f1820d6c0ed4
+    research/autonomous-20260922/higher-genus-two-direction-max/proof.md: 3e3eb424261b18ed86404881d35541d6ace6f87f76c9048d2713c95afd86768a
+    research/autonomous-20260922/higher-genus-two-direction-max/review-astra/oracle.py: 13c1d60ce7136f27b40d9d631725f912d0a6eca0139ec82746195a738fcc9162
+    research/autonomous-20260922/higher-genus-two-direction-max/review-astra/review.md: 8e6bd31ec0361e13929aa8ca331bf43304379deec9d8ebbc4f685e8de12c8071
+  provenance: gate-run
+  result: PASS
+  seconds: 0.75
+
+F_20260922_QUADRATIC_X_SUBMERSION_BOUNDARY:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/surface-submersion-boundary-low/check.py
+  - python3 research/autonomous-20260922/surface-submersion-boundary-low/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/surface-submersion-boundary-low/check.py: 93be0ee0f5f782bd7586df7328c9341da87adc8bba9010155a60a8899de2b4b8
+    research/autonomous-20260922/surface-submersion-boundary-low/proof.md: 8eaefe63d3f523abc9b1b7900dc154dd905addbd8dc7656354df73c430765245
+    research/autonomous-20260922/surface-submersion-boundary-low/review-astra/oracle.py: e88a101de71d05b1202f6838467b667664644d83373eff8cca0cd58485d26bff
+    research/autonomous-20260922/surface-submersion-boundary-low/review-astra/review.md: 2a4ecc1227b8086d5f3db40ffaed5168bff27ae3e7defe11777a9cbed588dfaf
+  provenance: gate-run
+  result: PASS
+  seconds: 0.87
+
+F_20260922_SECANT_WEIGHTED_RESIDUE_DEFECT:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/secant-residue-defect-low/weighted_check.py
+  - sage -python research/autonomous-20260922/secant-residue-defect-low/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/secant-residue-defect-low/checkpoint.md: 9718bbeb6271636b9f72b384dcc6393ec0d3bbf0e1aa4b25e9c8cfbb8db8c7ee
+    research/autonomous-20260922/secant-residue-defect-low/review-astra/oracle.py: b6bc3d965919e1471b0329128bacad664f7fce2a8daba88f92de1096d77d3eb4
+    research/autonomous-20260922/secant-residue-defect-low/review-astra/review.md: 65cb02bd26bd528852cd913178e5a0ffe8e5564968dc617aad1e87e27d5bc555
+    research/autonomous-20260922/secant-residue-defect-low/weighted_check.py: 225a3f63afefec2d6a0e089eeb9d741be6010c88068ecb80b9cbf85f7cf2b6af
+  provenance: gate-run
+  result: PASS
+  seconds: 5.37
+
+C_20260922_FULL_LOG_SPACE_RATIONAL_SLICE_CONTROL:
+  cap_seconds: 120
+  command:
+  - python3 research/autonomous-20260922/cas-rational-slice-full-space-low/check.py
+  - python3 research/autonomous-20260922/cas-rational-slice-full-space-low/review-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/cas-rational-slice-full-space-low/check.py: 1fbfa217f1e697256659d62c4bfbedcb90ad0a592b10f4db6636d02f0d825806
+    research/autonomous-20260922/cas-rational-slice-full-space-low/proof.md: ba57c639349948f3d640ca97039c29adacdbf9ee0bd5d9765482e53bfd78610e
+    research/autonomous-20260922/cas-rational-slice-full-space-low/review-astra/independent_oracle.py: 19b6bab0dfa6e3f3946b4fb9d4159cf9e21a3aa70607613b142493d0dfa0e61b
+    research/autonomous-20260922/cas-rational-slice-full-space-low/review-astra/review.md: cbe23b69bb3610ca9fb4f9b7b686a7b9e881ebc4f1f5d516069afb2949733120
+  provenance: gate-run
+  result: PASS
+  seconds: 0.57
+
+F_20260922_CANONICAL_SECANT_FINITE_MOMENT_CONTROL:
+  cap_seconds: 120
+  command:
+  - python3 research/autonomous-20260922/secant-canonical-residue-max/check.py
+  - python3 research/autonomous-20260922/secant-canonical-residue-max/review-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/secant-canonical-residue-max/check.py: 97e09cd851313ef494c0bd4dc5f5e98edcbda9623a3b9a9c5140e5e346068634
+    research/autonomous-20260922/secant-canonical-residue-max/proof.md: bb5a75b9c442af422bd356364b8158361a91a3e584e8fcb17d25dfd81ed0487c
+    research/autonomous-20260922/secant-canonical-residue-max/review-astra/independent_oracle.py: b0909fb091281a11395200f7ffc107c473cb6cec363e9cede10640dc2794964a
+    research/autonomous-20260922/secant-canonical-residue-max/review-astra/review.md: a10d0221f3917a6864eb0867606d4d600977bfc1f939b244837743a475d8bca0
+  provenance: gate-run
+  result: PASS
+  seconds: 0.69
+
+F_20260922_ALL_WORDS_SUBMERSION_SEED_EXCLUSION:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/submersion-all-words-max/check.py
+  - python3 research/autonomous-20260922/submersion-all-words-max/review-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/submersion-all-words-max/check.py: bcc6bad441ebeb4a8f1d426ecc3bd1b60a9fcc9d0203bec714b792ffc6114822
+    research/autonomous-20260922/submersion-all-words-max/proof.md: f636c615604863fe1103ec00b2690c11fbcb65a3d875b81f36154e68d49228bf
+    research/autonomous-20260922/submersion-all-words-max/review-astra/independent_oracle.py: 7bf213c6700b380d348e9aa2043d5dcab4a785bc15ab9fcd579f96898c7fd775
+    research/autonomous-20260922/submersion-all-words-max/review-astra/review.md: b2077e7c95c2e654b62ea167844be4747b902f34028066724e338a53a0d26c49
+  provenance: gate-run
+  result: PASS
+  seconds: 0.61
+
+C_20260922_CYCLIC_FULL_BOUNDARY_LATTICE:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/cyclic-full-lattice-low/check.py
+  - python3 research/autonomous-20260922/cyclic-full-lattice-low/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/cyclic-full-lattice-low/check.py: 3e2c03388dd51327971aa05f3c7d6783c488d1f2264d50d914e8032b4fd1ef6d
+    research/autonomous-20260922/cyclic-full-lattice-low/proof.md: b0d3680a7d94627cecc11beb743a64611c90b09b3d8f1a99d454606c8e13b069
+    research/autonomous-20260922/cyclic-full-lattice-low/review-astra/oracle.py: 8faf48671a7df2f84a24dd421a6c90d1751d51e089b971e06ff398aa6fe78bcf
+    research/autonomous-20260922/cyclic-full-lattice-low/review-astra/review.md: 0c01a980fac7e5737f65e9713f0927a8c963ff6fbb34106c7ed33eb7cc779785
+  provenance: gate-run
+  result: PASS
+  seconds: 2.81
+
+C_20260922_BRIANCON_FULL_LOG_LATTICE_CONTROL:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/briancon-volume-low/check.py
+  - python3 research/autonomous-20260922/briancon-volume-low/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/briancon-volume-low/check.py: cb42721bb6f8ddd96b4aec55bdedc5cbe7421813a19277d1adc79bd3d36b72a4
+    research/autonomous-20260922/briancon-volume-low/checkpoint.md: ae725f58c7565ae693a9b7ed470f39bab77846f9e166b9525c1020cc5dd713c0
+    research/autonomous-20260922/briancon-volume-low/review-astra/oracle.py: a99b496b7a86b0aeb4f8a859c1d6d5eddec2d7f64be6cb141b3f6e890c789e97
+    research/autonomous-20260922/briancon-volume-low/review-astra/review.md: 97fb17f950bc793807a94b8e2728bee656598aa20f46cde9444f419c704a5ea5
+  provenance: gate-run
+  result: PASS
+  seconds: 0.45
+
+C_20260922_SINGLE_BOUNDARY_IDEAL_CONTROL:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/single-pole-ideal-low/checker.py
+  - python3 research/autonomous-20260922/single-pole-ideal-low/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/single-pole-ideal-low/checker.py: b501093ffc61f29ea5281f886c56497be8e59d9617edad2fa26bd88dfea7c26d
+    research/autonomous-20260922/single-pole-ideal-low/proof.md: b2a5ce45551e53c1ee3f257154394e9ccd0e7871507d7baed4b14dbb9402f6da
+    research/autonomous-20260922/single-pole-ideal-low/review-astra/oracle.py: ad32a385ac16bc6bfd8b900c2935f46eb82019d449f217f6db99b5ef7be70c62
+    research/autonomous-20260922/single-pole-ideal-low/review-astra/review.md: 4de0f43f75b4b689ca79039d3186cafbec8cd2d5224f8e8418908ad0f7dba279
+  provenance: gate-run
+  result: PASS
+  seconds: 0.38
+
+C_20260922_BRIANCON_DOUBLE_COVER_ADJOINT_CONTROL:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/briancon-double-cover-low/check.py
+  - python3 research/autonomous-20260922/briancon-double-cover-low/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/briancon-double-cover-low/check.py: 0d0fa73533852a14dd9554a41de8aad3d3e30aab6ec86b4eb8fd6d080f3fed36
+    research/autonomous-20260922/briancon-double-cover-low/proof.md: 0776cd58ecdfdf54dde79ed99764dc02f97455c05b75020f96da5da42150063e
+    research/autonomous-20260922/briancon-double-cover-low/review-astra/oracle.py: 69b46d45bf367c4c8d14e19e381bd62ef465604c73c9b1406beabc7a0a3cf51c
+    research/autonomous-20260922/briancon-double-cover-low/review-astra/review.md: 1e96b458746f14575b4b82ad51d8ec0a0103b8bef7b690e0da1bc788762b0150
+  provenance: gate-run
+  result: PASS
+  seconds: 0.38
+C_20260922_ADJOINT_CONNECTION_ORBIT_BOUNDS:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/adjoint-connection-orbit-low/check.py
+  - python3 research/autonomous-20260922/adjoint-connection-orbit-low/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/adjoint-connection-orbit-low/check.py: bb33bd39bac1ffe9e491a254096c33dc933646c03fa38b2f8d181ffa672e70bd
+    research/autonomous-20260922/adjoint-connection-orbit-low/proof.md: ef16346996748a917c16491dd3543c28e5a2007a69be76f6c485cd690f7057b6
+    research/autonomous-20260922/adjoint-connection-orbit-low/review-astra/oracle.py: 7d5e9e1cb7049e2c88ee584def6b6ae0a5e031b982491e58bb86b1999965a0a8
+    research/autonomous-20260922/adjoint-connection-orbit-low/review-astra/review.md: 4a8061e0b43f2b5540b0b44c9a1e3dc4d979c8d85fc1146f4412f1f295612ed7
+  provenance: gate-run
+  result: PASS
+  seconds: 1.18
+
+C_20260922_AFFINE_FIBRE_TORSION_DICTIONARY:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/fibre-torsion-dictionary-low/check.py
+  - python3 research/autonomous-20260922/fibre-torsion-dictionary-low/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/fibre-torsion-dictionary-low/check.py: 216f5899cdb9c1faba3ed9b797dc56a4531ecfbd00a5fd99e5766f46179d04df
+    research/autonomous-20260922/fibre-torsion-dictionary-low/proof.md: 48748706975caecb55029228fca7159f5457459a9080800e3725011155d123a6
+    research/autonomous-20260922/fibre-torsion-dictionary-low/review-astra/oracle.py: 36f0ea8b3a594d7f6fbba6245d09614081423b51b4b3fd5fc2a393edbddfdafa
+    research/autonomous-20260922/fibre-torsion-dictionary-low/review-astra/review.md: 6501a63332658f10dbb674758c5b3fae06e99e750ce5200b1e0c01b6262f3d7f
+  provenance: gate-run
+  result: PASS
+  seconds: 2.32
+
+C_20260922_LOCAL_COMPACT_ORBIT_COMPLETION_CONTROL:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/check_compact_orbit.py
+  - python3 research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/check_compact_orbit.py: bb300494922ee144284cc0bc5e4d699c904374e939a5a6eb85b2e2896130795d
+    research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/proof.md: 43ecfb58de4ecf88152552396feb917dd2b428efafa318d2adbdeda00e2cc171
+    research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/review-astra/oracle.py: 83ae974be94be6bbd696f4185190ba08ca1897c43eb88dc94b97e5cb77027d67
+    research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/review-astra/review.md: 972df328032608890b879b3ddeecc556dbcfc253e5a2075a8a942a64837abb3c
+  provenance: gate-run
+  result: PASS
+  seconds: 0.37
+
+A_20260922_SOURCE_TIME_FORM_ROOT_EXCLUSION:
+  cap_seconds: 60
+  command:
+  - python3 research/route-A-20260922/A1-face-time-source-dd6f65e5/check_exact.py
+  - python3 research/route-A-20260922/A1-face-time-source-dd6f65e5/review-cas-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/route-A-20260922/A1-face-time-source-dd6f65e5/check_exact.py: f3fcd7f5ef34b3b711242d9fd55fd79fc255a1e526c56dd0f96d512414da3e73
+    research/route-A-20260922/A1-face-time-source-dd6f65e5/proof-1.md: 10d911c5878716496fe7c67a2069c7eea09d7c40cddfabc3b2a36a1966d21bb1
+    research/route-A-20260922/A1-face-time-source-dd6f65e5/proof-2.md: 9f26ac98796a43f5b5019e980d38cedfe06d180e2262a67dc94285de6e727ae3
+    research/route-A-20260922/A1-face-time-source-dd6f65e5/proof-3.md: 1f5b603ae7b9bb0c8650c80735b0819c29f657b69e9723eeb3b89c062bbaeb5a
+    research/route-A-20260922/A1-face-time-source-dd6f65e5/review-a1-astra/review.md: 1cbfe4836fa93e812b5e32c93f9674803caf5aab91c6f1861cb60e72bc4031ac
+    research/route-A-20260922/A1-face-time-source-dd6f65e5/review-cas-astra/oracle.py: 989eca4bca04baeb2f42344b728c055e2647ff8a3be5c13c3b5e7a73aeeec6dc
+    research/route-A-20260922/A1-face-time-source-dd6f65e5/review-cas-astra/review.md: 942a8b6a96e3c2b8cb5c6d04297e9e779c9c4f8bf988bf365f2c2297b4596637
+  provenance: gate-run
+  result: PASS
+  seconds: 0.66

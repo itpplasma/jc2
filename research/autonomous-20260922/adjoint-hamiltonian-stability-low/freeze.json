@@ -1,0 +1,15 @@
+{
+  "base": "28f19566fb3eeab8d2a34c99e74668c6b950328e",
+  "proof_sha256": "7bf3d1ea5dab39a0b950048896abc3715d3b755468cdb1e25ecf21fde8ace905",
+  "patch_sha256": "379df5102451369b44d78659c19d74204ba2d82bf4331a85008372b24c28a0f9",
+  "dependencies": {
+    "research/autonomous-20260922/adjoint-constancy-max/proof.md": "3798114a32682862286ccd86e564819bb96d79f2acab29989ea10b473126121d",
+    "research/autonomous-20260922/adjoint-constancy-max/review-astra/review.md": "14c66b420036011ff37e2ee679811a359451662646c4b8db442626a840656236",
+    "research/autonomous-20260922/constant-adjoint-residues-low/proof.md": "6ed9713791b02bd9021719580f3cd1a80de267cd3245af1befa4b5af06863c76",
+    "research/autonomous-20260922/constant-adjoint-residues-low/review-astra/review.md": "2be791e5e2504a7ec1fed9c33dfee9bfef5a15561ba0758faed8e0a931436082",
+    "research/autonomous-20260922/cas-rational-slice-full-space-low/proof.md": "ba57c639349948f3d640ca97039c29adacdbf9ee0bd5d9765482e53bfd78610e",
+    "research/autonomous-20260922/cas-rational-slice-full-space-low/review-astra/review.md": "cbe23b69bb3610ca9fb4f9b7b686a7b9e881ebc4f1f5d516069afb2949733120",
+    "research/autonomous-20260922/unrestricted-producer-next/proof.md": "e9907bf6f9b11879eb5dd3bd9142f74433e5284fbe0a79865b430daaa631517f",
+    "research/autonomous-20260922/unrestricted-producer-next/review-astra/review.md": "e87ff4c68b03272c7565ee9fcdf4076853eff3f968879b1a8ab41eb958282be9"
+  }
+}

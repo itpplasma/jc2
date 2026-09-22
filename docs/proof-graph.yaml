@@ -2,7 +2,7 @@ metadata:
   version: autonomous-live-20260922
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  coordinator_base: f6a32fc40fafbd32a2098e8617a653afc511c728
+  coordinator_base: 0dd51d4ca81e2820c3aa1071427fe3afff118790
   integration_note: docs/route-ledger.md
   ruling: PLAN.md
   work_allocation: AGENTS.md
@@ -12,8 +12,8 @@ metadata:
   bp22_strategy_note: docs/strategy-review-20260921-bp22.md
   bp22_source_packet: research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md
   completion_criterion_met: false
-  primary_frontier: A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE
-  previous_primary_frontier: C_20260920_UNIVERSAL_SOURCE_LABELLED_INCOMPATIBILITY
+  primary_frontier: C_20260922_DIRECTIONAL_SOURCE_PRODUCER
+  previous_primary_frontier: A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE
   counterexample_frontier: F_20260922_DANIELEWSKI_BRACKET_ONE_PRODUCER
   previous_counterexample_frontier: POISSON_BRACKET_ONE
   canonical_graph_note: 'This is the only graph. The R23-R26 sibling graphs were folded in on 18 September 2026 and moved to docs/history/; each imported node keeps its recorded status and carries imported_from. Presence on main is not evidence promotion: a node is promoted only by an independent review recorded in its review: field.'
@@ -967,6 +967,38 @@ nodes:
   - research/route-A-20260922/AR46-712cac15-astra/review-luna-20260922/review.md
   - research/route-A-20260922/AR46-712cac15-astra/review-luna-20260922/independent_oracle.py
 
+- id: A_20260922_SOURCE_TIME_FORM_ROOT_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/route-A-20260922/A1-face-time-source-dd6f65e5/review-a1-astra/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on: []
+  statement: Let P be monic of original source y-degree d. For a Laurent shift with x=u^-q and positive rational weight eta, assume the scaled polynomial has nonnegative support and initial root multiplicities s_i. If (q+eta)*s_i<=eta*d for every root, P admits no constant-nonzero-Jacobian rational mate or mate in a finite algebraic extension.
+  result: Parameter onset bounds the source time form at every normalized branch by a simple pole, including equality. Original source monicity covers every finite-x place including x=0. A nonzero rational exact differential cannot have only simple poles; trace excludes finite algebraic mates.
+  boundary: No hypothesis forces the root bounds for every Keller source. Exact computation covers the stated examples only. The explicit unbounded example family is already excluded by an affine-source-line consumer; strict enlargement of historical excluded classes and novelty are not established.
+  files:
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/proof-1.md
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/proof-2.md
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/proof-3.md
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/check_exact.py
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/review-a1-astra/review.md
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/review-cas-astra/review.md
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/review-cas-astra/oracle.py
+- id: A_20260922_COMMON_FACE_OVERSIZED_ROOT_NECESSITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/route-A-20260922/A1-face-time-source-dd6f65e5/review-adapter-astra/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260922_SOURCE_TIME_FORM_ROOT_EXCLUSION
+  - A_20260922_W16_SAME_SOURCE_COMMON_FACE
+  statement: Every actual W16 common-face survivor H=u^(-eta*g)*h(u^eta*z) has a root of h of multiplicity strictly greater than eta*g/(q+eta). At eta=q this oversized root is unique and has multiplicity greater than g/2.
+  result: Actual source monicity and complete support give the preceding time-form theorem with f=h^a, d=a*g and root multiplicities a*m_i. Cancelling a proves the filter; singular-chart use retains its reviewed imported hypotheses.
+  boundary: The oversized-root residual, literal-ring integrality and lawful degree descent remain open. The (8,12) control survives. No strict novelty or universal A1 exclusion is claimed.
+  files:
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/proof-1.md
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/proof-2.md
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/proof-3.md
+  - research/route-A-20260922/A1-face-time-source-dd6f65e5/review-adapter-astra/review.md
+
 - id: A_20260922_W16_SAME_SOURCE_COMMON_FACE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-prompts-20260922/W16-DEGREE-COVERAGE/review-luna-20260922/review.md
@@ -1040,6 +1072,889 @@ nodes:
   - research/a1-20260922/frontier-max/check_exact.py
   - research/a1-20260922/frontier-max/review-luna-20260922/review.md
   - research/a1-20260922/frontier-max/review-luna-20260922/independent_oracle.py
+
+- id: F_20260922_C3_AFFINE_SLICE_OBSTRUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/f-bracket-counterexample-max/review-astra/review.md
+  lane: GLOBAL-POLYNOMIALITY
+  depends_on: []
+  statement: >-
+    Classify every component of every affine target-hyperplane preimage
+    of the displayed three-dimensional degree-three Keller counterexample
+    that admits a dominant morphism from the affine plane.
+  result: >-
+    Only c=0,x=0 is plane-dominated; the restricted map (z+4y^2,y) is an
+    automorphism. All other components have a nonconstant unit or a regular
+    logarithmic two-form whose pullback contradicts polynomial Jacobian
+    degrees. The proof covers arbitrary parametrization degrees and every
+    exceptional component. Base 4bf6992e6c5577dfd34301ce336bffeda775a045;
+    proof patch SHA-256 ae34a3085b5eec984e9ade650606bc485867cc1a3980a32c41798a35571e69e8.
+    Review SHA-256 e5252179e4afb0088ab5d566b94ef0de5fb18b40bd07d433837aeb33d87119a2;
+    independent oracle SHA-256 c4aca90e143d64fc0745b118f7d87d3dd236156a294c876e49d0fab1d558a5cc.
+  boundary: >-
+    No exclusion of nonlinear target slices, rational parametrizations,
+    or arbitrary bracket-one pairs on the deformation surface. A further
+    Keller parametrization of the exceptional plane could itself hide JC2;
+    its invertibility is not assumed. Novelty remains unassessed.
+  files:
+  - research/autonomous-20260922/f-bracket-counterexample-max/proof.md
+  - research/autonomous-20260922/f-bracket-counterexample-max/check.sage
+  - research/autonomous-20260922/f-bracket-counterexample-max/review-astra/review.md
+  - research/autonomous-20260922/f-bracket-counterexample-max/review-astra/independent_oracle.py
+
+- id: F_20260922_PLANAR_SECANT_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/backward-collision-inverse-max/review-astra/review.md
+  lane: GLOBAL-POLYNOMIALITY
+  depends_on: []
+  statement: >-
+    Test whether closed planar collision geometry, including full finite-class
+    equivalence, exact symplecticity and etale projections, forces one
+    collision-free source affine line.
+  result: >-
+    An explicit free rational involution on U={u(u^2-1)!=0} has graph closed
+    in A2 x A2. Adjoining the full diagonal gives a closed transitive etale
+    equivalence relation on the entire plane, with finite classes. Its
+    ordered and unordered secant maps are surjective and quasi-finite.
+    The source-area primitives differ by an exact regular form on the graph.
+    Independent quotient elimination proves all-line incidence by a monic
+    degree-20 polynomial; the ordered eliminant has degree 40.
+    Base 4bf6992e6c5577dfd34301ce336bffeda775a045; ordered two-file patch
+    SHA-256 6b1c8b120036e04ee99bfea281ad2899c62b134c704a611bb0b697baddf5602a.
+    Review SHA-256 62bd3f7aed014f8f0bd5de12f022eaf21644941f5d21a332df8c7a5259682a94;
+    independent oracle SHA-256 fb4b7affd33d948c21b50c36360e8a434ff7900af890d695e70d4bae5bbf6375.
+  boundary: >-
+    No polynomial Keller pair realizes the stated relation here. A primitive
+    on the graph is not a coboundary of a whole-source polynomial. The
+    projection morphisms are not finite, despite finite classes. The actual
+    injective-line consumer survives; these weaker geometric hypotheses do
+    not produce its line. This is not a JC2 counterexample.
+  files:
+  - research/autonomous-20260922/backward-collision-inverse-max/proof.md
+  - research/autonomous-20260922/backward-collision-inverse-max/exact_oracle.py
+  - research/autonomous-20260922/backward-collision-inverse-max/review-astra/review.md
+  - research/autonomous-20260922/backward-collision-inverse-max/review-astra/independent_oracle.py
+
+- id: C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/universal-two-map-geometry-max/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: >-
+    For every polynomial target coordinate U of every noninvertible original
+    plane Keller map, prove R_U=sum_i(e_i-1) f_i deg(U|C_i)>=mu, counting
+    every ramification prime of the actual finite normalization.
+  result: >-
+    Directional Riemann--Hurwitz gives R_U=mu+2g_U+k_U-2. Complete nonproper
+    support is finite over U, so the number k_U of mate-polar ends is constant
+    over all fibres. The value mu-1 forces rational generic fibre and one
+    polar end on every fibre, hence all fibres irreducible. Neumann--Norbury
+    applies on the original plane and yields inversion. Singular normalizers,
+    exceptional directions and arbitrary residue degrees are included.
+    Base 4bf6992e6c5577dfd34301ce336bffeda775a045; proof patch SHA-256
+    7d4e17699b36ffa09360a002bd1026266ff05fd37f9dc04947b7502423b40db1.
+    Review SHA-256 3125995e4b2cc4965981daf18f093f9d926a767ab7751b61c6023d7c39953d70;
+    oracle SHA-256 4190a2dce8aa23fa994c63985f040c31973a80a58ea719a2b5d79e9bc6703f7d.
+  boundary: >-
+    No upper bound forcing R_U<=mu-1 is supplied. Equality R_U=mu leaves
+    exactly g_U=0,k_U=2 and is not excluded. The older generic-linear bound
+    remains stronger at its scope. The negative-margin control was already
+    excluded as a connected cover; no new exclusion or novelty claim is made
+    for that application. Unrestricted JC2 remains OPEN.
+  files:
+  - research/autonomous-20260922/universal-two-map-geometry-max/01-directional-ramification-bound.md
+  - research/autonomous-20260922/universal-two-map-geometry-max/review-astra/review.md
+  - research/autonomous-20260922/universal-two-map-geometry-max/review-astra/independent_oracle.py
+
+- id: C_20260922_TWO_POLAR_SOURCE_SECTIONS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/two-polar-source-sections/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND
+  statement: In the actual-source equality case R_U=mu, construct both polar sections in the normalization of A1_U times P1_V.
+  result: The complete polar divisor is finite etale of degree two over A1, hence splits into two disjoint smooth sections. The generic fibre is P1 over C(U), its actual mate is Laurent with pole orders summing to mu, and its critical divisor is entirely missing from the retained source.
+  boundary: Two polar ends do not count all retained-fibre punctures. The punctured Laurent surface satisfies these conclusions; original-plane information is essential to exclude it.
+  files:
+  - research/autonomous-20260922/two-polar-source-sections/proof.md
+  - research/autonomous-20260922/two-polar-source-sections/review-astra/review.md
+
+- id: C_20260922_TWO_POLAR_SOURCE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/two-polar-source-sections/review-source-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_TWO_POLAR_SOURCE_SECTIONS
+  statement: Exclude genus zero with exactly two mate-polar ends for every polynomial target coordinate of an original plane Keller pair.
+  result: Every special-fibre component meets the original plane and a polar section. Reduced connected genus-zero fibres are smooth conics or two lines. The section divisor gives the global finite normalizer xi eta=h(u), including multiple roots. Its canonical form restricts to a constant source volume; the mate would be a slice of the Laurent Euler derivation, impossible. Consequently every noninvertible plane Keller source has R_U>=mu+1 in every target-coordinate direction.
+  boundary: The source review covers Sections 1-2; the independent conic review covers the full suffix at exactly that interface. No small-ramification direction or unrestricted inversion is produced. Next equality permits (g,k)=(0,3) or (1,1). Historical novelty is unresolved; the older generic-direction bound is not claimed improved.
+  provenance: Frozen base abd26e9aa9fcd5307e6dcbdd0e12f73a166cf45c; proof SHA256 ceafae0abd0a5413649285b752207e55448639631b012919891a23fe78477717; coherent patch SHA256 4762b9cda3d9ef5e5fa8fe3c3b26833985c24452eed1ce50c759a8e5745f9ccc. Both fresh scoped reviews are required together. The checker calibrates algebra, not global geometry.
+  files:
+  - research/autonomous-20260922/two-polar-source-sections/continuation-max.md
+  - research/autonomous-20260922/two-polar-source-sections/continuation-check.py
+  - research/autonomous-20260922/two-polar-source-sections/review-source-astra/review.md
+  - research/autonomous-20260922/two-polar-source-sections/review-conic-astra/review.md
+
+- id: C_20260922_THREE_POLAR_CANONICAL_CONTROLS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/rational-three-polar-model/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_TWO_POLAR_SOURCE_SECTIONS
+  statement: Test Gorensteinness and canonical torsion for three-polar finite-normalization families with
+    the reviewed retained-open geometry.
+  result: The Veronese quotient model has a non-Gorenstein triple fibre. A separate smooth degree-three
+    model, obtained by resolving v=u*t+(u-1)/t+(u-2)/(t-1), has three exhaustive smooth polar sections,
+    every fibre component retained generically, Pic(Y)=Z*H and K_Y=H of infinite order. Both are actual
+    finite normalizations with removed-image support finite over u.
+  boundary: Neither retained etale open is asserted to be the original plane. The first quotient model
+    cannot contain a Keller plane, by lifting its finite etale cover and the chain rule. These controls
+    refute family-only Gorenstein/canonical-torsion producers, not a source-specific producer, the canonical-torsion
+    consumer, or the whole rational-three-polar case.
+  provenance: Review freeze bcf9628d1b4e1b447a943d7a2cd02c7f06d7ccc3; proof SHA256 61e90303c1f443c33b490f050282ddc8e9e46401359824f7fd7a1ff0f2ac86c9;
+    coherent patch cbb071df396c8593bf4a5a23b52b4c80f44c4058fa852b0b18f384a2c7025b9a.
+  files:
+  - research/autonomous-20260922/rational-three-polar-model/obstruction.md
+  - research/autonomous-20260922/rational-three-polar-model/review-astra/review.md
+
+- id: C_20260922_THREE_POLAR_RESIDUE_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/two-polar-source-sections/review-triad-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND
+  - C_20260922_TWO_POLAR_SOURCE_SECTIONS
+  statement: For an actual rational three-polar plane Keller source, produce a birational polynomial logarithmic-residue
+    triad on the original plane.
+  result: Relative dualizing residues, including non-Gorenstein triple fibres, produce nonzero A,B,B-A
+    with (A,B)=C[x,y], B*Jac(u,A)-A*Jac(u,B)=A*B*(B-A), and C(u,B/(B-A))=C(x,y). Every retained fibre
+    component carrying a mark supplies the no-common-zero source step. If any of A,B,B-A is a polynomial
+    coordinate, the identity forces a critical point of u.
+  boundary: The actual source also gives nonsingular u and its polynomial mate. A calibrated birational
+    unit-ideal triad satisfies the identity but has critical points. The general nonsingular-triad contradiction
+    remains open; this does not bound all rational polar counts or prove unrestricted JC2. The independent
+    review covers Sections 2-3, not a new literature audit.
+  provenance: Frozen base bcf9628d1b4e1b447a943d7a2cd02c7f06d7ccc3; proof SHA256 d17f755d65be4d4fa225700989a7aaffc0dcd36b5dc1aeebd1177cb846ce04fc;
+    patch SHA256 452d3afb1e9b023961526d817df8865e367c548139ea341e58e5a518f3bb6eb2.
+  files:
+  - research/autonomous-20260922/two-polar-source-sections/rational-residue-triad-max.md
+  - research/autonomous-20260922/two-polar-source-sections/review-triad-astra/review.md
+
+- id: C_20260922_TRIAD_UNIT_OBSTRUCTION_AND_CONTRACTION_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/darboux-triad/review-contraction-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_THREE_POLAR_RESIDUE_ADAPTER
+  statement: Constrain every divisor component in a nonsingular polynomial residue triad and test the
+    proposed birational affine-line producer.
+  result: Every irreducible component of A*B*(B-A)=0 must have a nonconstant unit; the intrinsic derivation
+    proof handles all multiplicities and excludes affine-line components without a rectification theorem.
+    The map (x*(xy-1),[xy-1:y]) is a birational morphism from the whole plane with nonsingular first coordinate
+    and only one contracted curve, xy=1, isomorphic to C*. Its two missing curves and exact image verify
+    the Euler count.
+  boundary: The general assertion that such a birational morphism must contract an affine line is refuted.
+    The control does not contract all three specified projective fibres and is not a nonsingular residue
+    triad or Keller pair. A producer using that extra condition or the full Hamiltonian identity remains
+    open. The linked Low handoff is unreviewed background and is not a dependency of either reviewed proof.
+  provenance: Author base 08cd5b15e16ce2ead2d14c17cf7a79fda9b77767; proof SHA256 5eded084e5c5d53d658d935ac17d8927eff06f43499d6577afe41cf7f9da5dfe;
+    patch SHA256 307d0da0c62e148252376e8159c4ab23700545b510cc4260f9b1bf1dd9191819; fresh review SHA256
+    876fc7f5124dc75b4c5972e987d4fe33712097691fd0630849536939d486bc19.
+  files:
+  - research/autonomous-20260922/darboux-triad/contraction-countercontrol-max.md
+  - research/autonomous-20260922/darboux-triad/review-contraction-astra/review.md
+
+- id: C_20260922_HIGHER_GENUS_COUPLED_AND_BOUNDARY_CONTROLS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/higher-genus-two-direction-max/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND
+  - C_20260922_TWO_POLAR_SOURCE_SECTIONS
+  statement: For every g>=2 an explicit etale map on A1 times Gm has two transverse directions with irreducible fibres at every value, generic genus g and two exhaustive smooth polar sections. Separate ramified plane profiles satisfy the full unimodular boundary-class and effective-class numerical constraints.
+  result: The first control lacks the A2 boundary class-map isomorphism; the second has it but fails the exact canonical coefficients forced by the Keller condition. Conditionally on any noninvertible plane Keller source, polynomial target shears make the genera of both displayed directions arbitrarily large.
+  boundary: These are two distinct controls, not a single full-hypothesis counterexample. Neither excludes an actual Keller source or defeats a minimal-direction strategy. The geometric producer must use exact boundary coefficients and source applicability together.
+  files:
+  - research/autonomous-20260922/higher-genus-two-direction-max/proof.md
+  - research/autonomous-20260922/higher-genus-two-direction-max/check_control.py
+  - research/autonomous-20260922/higher-genus-two-direction-max/review-astra/review.md
+  - research/autonomous-20260922/higher-genus-two-direction-max/review-astra/oracle.py
+
+- id: F_20260922_QUADRATIC_X_SUBMERSION_BOUNDARY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/surface-submersion-boundary-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - F_20260922_DANIELEWSKI_RETAINED_LINE_EXCLUSION
+  statement: Every regular submersion F in C[x,w] on x^2*w=v*(v-1) with x-degree at most two has retained-line restriction degree at most one, without a bound on w-degree.
+  result: The double-cover branch test and an exhaustive rational critical-value root count exclude every such F whose retained restriction has degree at least two. The reviewed retained-line consumer therefore excludes any regular constant-bracket pair containing F in this class, without affine separation.
+  boundary: No theorem for arbitrary x-degree or genuine v-dependence, and no normalization of arbitrary pairs into this class. The unrestricted submersion proposal and bracket-pair producer remain open. Finite exact checks calibrate the proof rather than establish its unbounded scope.
+  files:
+  - research/autonomous-20260922/surface-submersion-boundary-low/proof.md
+  - research/autonomous-20260922/surface-submersion-boundary-low/check.py
+  - research/autonomous-20260922/surface-submersion-boundary-low/review-astra/review.md
+  - research/autonomous-20260922/surface-submersion-boundary-low/review-astra/oracle.py
+
+- id: C_20260922_LOG_MODULE_GENERIC_EXACT_IMAGE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/log-module-exact-image-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_ALL_GENUS_LOG_MODULE_AND_CONTROL
+  statement: On the actual generic complete fibre the logarithmic coefficient module has zero intersection with the rational Hamiltonian image. This additional property does not contradict the previously reviewed abstract module properties.
+  result: The nonsingular noncoordinate u=x+x^2*y^2, t=x*y and M=span_C[u](t,t^2-1) satisfy every listed module condition and generic rational exact-image avoidance. At the smooth fibre u=1 the second generator becomes a nonzero exact differential.
+  boundary: This is not a realization of a Keller logarithmic module. Uniform special-fibre cohomological injection remains open; singular dualizing forms can pull back with higher poles, so generic logarithmic exactness cannot supply that assertion.
+  files:
+  - research/autonomous-20260922/log-module-exact-image-low/proof.md
+  - research/autonomous-20260922/log-module-exact-image-low/review-astra/review.md
+
+- id: F_20260922_SECANT_WEIGHTED_RESIDUE_DEFECT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/secant-residue-defect-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - F_20260922_SHEARED_COBOUNDARY_ALL_LINE_CONTROL
+  statement: For the sheared surface control the generic two-output divided-difference scheme loses length 544 upon saturation to the full collision relation. The actual Keller source-area residue has numerator minus kappa divided by the ordered endpoint difference.
+  result: The transplanted Keller weight has nonzero removed-support residue, certified in characteristic zero by a guarded modular specialization with independent inverse-series replay. The control's true P^2-weight has zero local correction at each removed pair.
+  boundary: The correction distinguishes the control from the constant-Jacobian residue mechanism; it proves neither a universal Keller vanishing identity nor injectivity. Saturation and length are generic in the line parameters, and finite modular evidence is used only for the proved nonvanishing lift.
+  files:
+  - research/autonomous-20260922/secant-residue-defect-low/checkpoint.md
+  - research/autonomous-20260922/secant-residue-defect-low/weighted_check.py
+  - research/autonomous-20260922/secant-residue-defect-low/review-astra/review.md
+  - research/autonomous-20260922/secant-residue-defect-low/review-astra/oracle.py
+
+- id: C_20260922_LOG_MODULE_ALL_FIBRES_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/log-module-special-fibre-max/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_ALL_GENUS_LOG_MODULE_AND_CONTROL
+  - C_20260922_LOG_MODULE_GENERIC_EXACT_IMAGE_CONTROL
+  statement: In every rank m>=2, an explicit nonsingular noncoordinate polynomial on the plane and selected module satisfy all prior abstract module properties plus injection into de Rham cohomology on every source fibre, even against rational primitives.
+  result: A single constant invertible residue matrix works on every nonzero fibre and the complete reducible zero fibre. Uniform cohomological injection alone therefore does not contradict the abstract module properties.
+  boundary: The full canonical coefficient space contains 1, while the selected module does not; the source derivation has no rational slice. Fullness coupled with the actual polynomial mate remains essential and unproved. This control is not a Keller-module realization.
+  files:
+  - research/autonomous-20260922/log-module-special-fibre-max/proof.md
+  - research/autonomous-20260922/log-module-special-fibre-max/review-astra/review.md
+
+- id: C_20260922_FULL_LOG_SPACE_RATIONAL_SLICE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/cas-rational-slice-full-space-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: For every genus g>=1, the nonsingular polynomial u=x*(x^(g+1)*y-1)^2+x^(2*g+1) has an explicit rational Hamiltonian mate and full generic one-polar logarithmic coefficient space whose saturated polynomial lattice is the C[u]-span of x^(g+1),...,x^(2*g).
+  result: The complete hyperelliptic curve has genus g and exactly one mate pole. The full lattice generates the proper source ideal (x^(g+1)). Opposite pole coefficients on two zero-fibre components exclude every polynomial mate in this family.
+  boundary: This full-space and rational-slice control fails the actual Keller module's source-unit-ideal condition. It is distinct from the selected-module all-fibres control; the two cannot be combined into a full-hypothesis counterexample. No universal producer or novelty claim follows.
+  files:
+  - research/autonomous-20260922/cas-rational-slice-full-space-low/proof.md
+  - research/autonomous-20260922/cas-rational-slice-full-space-low/check.py
+  - research/autonomous-20260922/cas-rational-slice-full-space-low/review-astra/review.md
+  - research/autonomous-20260922/cas-rational-slice-full-space-low/review-astra/independent_oracle.py
+
+- id: F_20260922_CANONICAL_SECANT_FINITE_MOMENT_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/secant-canonical-residue-max/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - F_20260922_SECANT_WEIGHTED_RESIDUE_DEFECT
+  statement: A polynomial plane automorphism has nonzero cancelling diagonal and infinity canonical secant residues. On a punctured plane, an explicit exact-symplectic constant-Jacobian family has nonempty collision fibres invisible to every prescribed finite set of polynomial canonical moments.
+  result: The automorphism boundary residues are minus and plus one half. For P=x^2 and Q=y/(2*x)+x^(-2*r-1), the generic collision fibre has 2*r ordered points, all moments of total degree below 2*r-2 vanish, and the first surviving moment is 2/b^2. Scalar trace extends across escaping collisions for r>=2.
+  boundary: The invisible-collision carrier omits x=0 and its outputs and primitive are not whole-plane polynomials. Neither the full residue pairing nor a source-dependent separating degree bound is refuted. A global polynomial-source moment producer remains open.
+  files:
+  - research/autonomous-20260922/secant-canonical-residue-max/proof.md
+  - research/autonomous-20260922/secant-canonical-residue-max/check.py
+  - research/autonomous-20260922/secant-canonical-residue-max/review-astra/review.md
+  - research/autonomous-20260922/secant-canonical-residue-max/review-astra/independent_oracle.py
+
+- id: F_20260922_TWO_SHEAR_SUBMERSION_SEED_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/submersion-automorphism-seed-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - F_20260922_QUADRATIC_X_SUBMERSION_BOUNDARY
+  - F_20260922_DANIELEWSKI_RETAINED_LINE_EXCLUSION
+  statement: For U=w+p(x), V=x+q(U), F=U+U^r*V^n with arbitrary polynomial p,q, r>=2,n>=1 and normalized coefficient one, surface submersivity holds exactly when p=q=0 and n is 2*r or 2*r-2.
+  result: The all-degree Laurent proof includes every leading-cancellation and constant-factor case. Each surviving function restricts to w on both retained lines and cannot belong to a regular constant-bracket pair by the reviewed consumer.
+  boundary: Only this two-shear orientation and normalized seed are classified. Arbitrary polynomial automorphisms, other seeds and genuine v-dependent outputs remain open; no coefficient cutoff or universal surface-submersion theorem is asserted.
+  files:
+  - research/autonomous-20260922/submersion-automorphism-seed-low/checkpoint.md
+  - research/autonomous-20260922/submersion-automorphism-seed-low/review-astra/review.md
+
+- id: F_20260922_ALL_WORDS_SUBMERSION_SEED_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/submersion-all-words-max/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - F_20260922_DANIELEWSKI_RETAINED_LINE_EXCLUSION
+  statement: For every polynomial automorphism (U,V) of C[x,w], every surface submersion F=U+U^2*V^2 on x^2*w=v*(v-1) has retained restriction F(0,w) of degree one.
+  result: A bounded-coordinate lemma from Jung generation handles all automorphism words, affine frames and coefficient cancellations. The four endpoint orientations include both exceptional resonances. The retained-line consumer excludes every regular constant-bracket mate for this entire fixed-seed orbit.
+  boundary: Other seeds, arbitrary plane submersions and genuine v-dependent surface outputs remain open. Jung generation is imported for actual automorphisms only; no Keller normal form or universal source exclusion is claimed. Novelty is unresolved.
+  files:
+  - research/autonomous-20260922/submersion-all-words-max/proof.md
+  - research/autonomous-20260922/submersion-all-words-max/check.py
+  - research/autonomous-20260922/submersion-all-words-max/review-astra/review.md
+  - research/autonomous-20260922/submersion-all-words-max/review-astra/independent_oracle.py
+
+- id: C_20260922_QUADRATIC_FULL_LOG_LATTICE_OBSTRUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/full-canonical-joint-max/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: For every nonsingular u=a(x)*y^2+b(x)*y+c(x), a nonzero, admitting a rational Hamiltonian slice, the full mate-polar logarithmic coefficient space is zero or its saturated polynomial lattice generates a proper source ideal.
+  result: The complete double-cover calculation identifies all mate poles and a complete coefficient basis of y-degree at most one. Independence on every full source fibre proves saturation. In positive rank every coefficient is divisible by the nonconstant rad gcd(a,b).
+  boundary: This obstructs the relaxed same-plane fullness/rational-slice/unit-ideal conjunction only for this quadratic class and its polynomial source-coordinate transforms. It is not a new actual-Keller class exclusion. General missing-vertical-component extension and the unrestricted producer remain open; contextual principal-part observations are author-only.
+  files:
+  - research/autonomous-20260922/full-canonical-joint-max/proof.md
+  - research/autonomous-20260922/full-canonical-joint-max/review-astra/review.md
+
+- id: C_20260922_CYCLIC_FULL_BOUNDARY_LATTICE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/cyclic-full-lattice-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: For u=x*(x^n*y-a)^d+b*x^j with a,b nonzero, n>=1 and d,j>=2, the entire boundary-logarithmic coefficient lattice on the original plane is saturated over C[u] and generates exactly (x^n).
+  result: All cyclic characters and every gcd(d,j-1) infinity branch are included. The coefficient basis has y-degree below d, giving saturation across every fibre including zero. Any rational-mate polar marking is a subset of this complete boundary, so its coefficient ideal is also proper.
+  boundary: No rational mate existence, universal source normal form, new actual-Keller exclusion or novelty claim is established. The family already has an affine line in a source fibre. This is a full-lattice calculation, not a selected-module counterexample.
+  files:
+  - research/autonomous-20260922/cyclic-full-lattice-low/proof.md
+  - research/autonomous-20260922/cyclic-full-lattice-low/check.py
+  - research/autonomous-20260922/cyclic-full-lattice-low/review-astra/review.md
+  - research/autonomous-20260922/cyclic-full-lattice-low/review-astra/oracle.py
+
+- id: C_20260922_FINITE_ADJOINT_CARRIER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/adjoint-carrier-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND
+  statement: For a nonsingular polynomial u of total degree d with geometrically integral generic fibre, every reduced source-boundary logarithmic coefficient space lies in the C(u)-span of source monomials of total degree at most d-2; its literal polynomial intersection lies in their saturated C[u]-span.
+  result: Finite duality and plane adjunction give the exact coefficient containment through singular infinity. Total degree proves saturation on every whole source fibre. The full marked polynomial lattice is a finite free matrix kernel over C[u]. The unchanged directional constant-field adapter supplies geometric integrality for actual Keller coordinates.
+  boundary: Neither the full marked subspace nor its defining matrix is computed universally. The ambient carrier need not be logarithmic and is generally larger; no unit section, rational slice, target-ring-linear projection or inversion follows. The geometric proof has its explicit integrality premise; its actual-source adapter is the separately reviewed dependency.
+  files:
+  - research/autonomous-20260922/adjoint-carrier-low/proof.md
+  - research/autonomous-20260922/adjoint-carrier-low/review-astra/review.md
+
+- id: C_20260922_BRIANCON_FULL_LOG_LATTICE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/briancon-volume-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: The original Briancon polynomial u=p^2*(s^2+y)-5*p*s/3-s/3, s=x*y+1 and p=x*s+1, has a geometrically integral elliptic generic completion with exactly three source punctures and relative volume minus three dp/w for the stated squarefree quartic.
+  result: The entire boundary-logarithmic coefficient lattice is the saturated C[u]-span of 1,p,6*p^2*s-8*p+4, so its source ideal is the unit ideal. Its volume is nonzero holomorphic, excluding every rational Hamiltonian slice. Independent elimination and original-source differentiation replay the complete curve and normalization.
+  boundary: This is a calibration, not a joint-hypothesis countercontrol or new Keller exclusion. It fails both rational-slice existence and base-field avoidance. All-fibre smoothness and irreducibility are separately QUOTED-CHECKED from Dimca-Sticlaru, not reconstructed and not needed by the generic or saturation proof.
+  files:
+  - research/autonomous-20260922/briancon-volume-low/checkpoint.md
+  - research/autonomous-20260922/briancon-volume-low/check.py
+  - research/autonomous-20260922/briancon-volume-low/review-astra/review.md
+  - research/autonomous-20260922/briancon-volume-low/review-astra/oracle.py
+
+- id: C_20260922_CONNECTED_POLYNOMIAL_POLE_BOUNDARY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/two-map-pole-boundary-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND
+  statement: For an actual polynomial Keller pair on the unchanged plane, the reduced union of both pole fibres on a common smooth boundary resolution is connected, SNC and contains the strict original infinity line; its generic first-coordinate restriction is exactly the mate-pole marking.
+  result: Trivial Stein finite factors give connected projective pole fibres. Their common infinity component connects the union. Surface duality gives H1 of the boundary-twisted canonical sheaf equal to zero, and the general-fibre residue map is surjective.
+  boundary: Properness belongs only to the resolved projective morphisms. No affine Keller properness, constant coefficient space, unit section or inverse follows from this boundary lemma alone. Rational mates with affine poles are outside scope.
+  files:
+  - research/autonomous-20260922/two-map-pole-boundary-low/proof.md
+  - research/autonomous-20260922/two-map-pole-boundary-low/review-astra/review.md
+
+- id: C_20260922_MARKED_ADJOINT_CONSTANT_DESCENT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/adjoint-constancy-max/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_FINITE_ADJOINT_CARRIER
+  - C_20260922_CONNECTED_POLYNOMIAL_POLE_BOUNDARY
+  - C_20260922_ALL_GENUS_LOG_MODULE_AND_CONTROL
+  statement: The full logarithmic coefficient space equals C(u) times its constant polynomial subspace of degree at most deg(u)-2, and its literal source lattice equals C[u] times that subspace, for the full source boundary and for the complete polynomial-mate pole marking of an actual Keller pair.
+  result: Connected-boundary residue surjectivity and multiplication by u-t identify the complete geometric space with fixed global two-form numerators. The strict infinity valuation gives the degree bound, and whole-source saturation gives the lattice equality. The actual source-unit ideal is therefore generated by this finite constant polynomial space.
+  boundary: The geometric constant space is not computed universally, and unit-ideal generation does not force it to contain a nonzero constant. No unit-section producer, inverse identity or arbitrary rational-mate/marking theorem follows. The full source and mate-pole markings remain distinct.
+  files:
+  - research/autonomous-20260922/adjoint-constancy-max/proof.md
+  - research/autonomous-20260922/adjoint-constancy-max/review-astra/review.md
+
+- id: C_20260922_CONSTANT_ADJOINT_RESIDUES
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/constant-adjoint-residues-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_MARKED_ADJOINT_CONSTANT_DESCENT
+  - C_20260922_ALL_GENUS_LOG_MODULE_AND_CONTROL
+  - C_20260922_THREE_POLAR_RESIDUE_ADAPTER
+  statement: For every actual plane polynomial Keller pair and every polynomial in its fixed marked adjoint space U0, the residue at each complete mate-pole section is a complex constant,
+    in every genus.
+  result: Low-degree independence identifies every fixed adjoint with a global surface numerator. The actual normalizer supplies polynomial finite residues, while SNC adjunction at the
+    degree-one boundary section bounds the residue differential by an order-two pole at infinity. Canonical three-polar residue coefficients therefore belong to U0.
+  boundary: This supplies neither a unit member nor an inverse. The three-polar degree bounds already follow from the old exact triad identity, so no new triad restriction or excluded
+    source class is claimed. Higher-genus holomorphic residue kernels remain.
+  files:
+  - research/autonomous-20260922/constant-adjoint-residues-low/proof.md
+  - research/autonomous-20260922/constant-adjoint-residues-low/review-astra/review.md
+- id: C_20260922_SINGLE_BOUNDARY_IDEAL_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/single-pole-ideal-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: The nonsingular source polynomial u=x^5*y^2+(2*x^3-x^2)*y+x-1 has a residue-degree-one boundary divisor with volume order minus two whose complete positive-valuation degree-at-most-five
+    space excludes 1 but generates the source unit ideal.
+  result: The explicit single-valuation space has dimension seven and contains the unit certificate x^2*y*x-(x^3*y-1)=1. The generic rational curve has three source punctures; its full
+    volume-pole and full-boundary lattices are respectively C[u]*x and C[u]*x+C[u]*x*(x^3*y-1+x), both with source ideal (x). Independent Laurent linear algebra and differential computation
+    replay the example.
+  boundary: Only the single-boundary proper-ideal implication is refuted. Nonzero relative-volume residues exclude a rational primitive or polynomial Keller mate; the full geometric
+    source-module producer is not refuted. The volume-pole marking is not an actual mate marking.
+  files:
+  - research/autonomous-20260922/single-pole-ideal-low/proof.md
+  - research/autonomous-20260922/single-pole-ideal-low/checker.py
+  - research/autonomous-20260922/single-pole-ideal-low/review-astra/review.md
+  - research/autonomous-20260922/single-pole-ideal-low/review-astra/oracle.py
+
+- id: C_20260922_BRIANCON_DOUBLE_COVER_ADJOINT_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/briancon-double-cover-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_BRIANCON_FULL_LOG_LATTICE_CONTROL
+  statement: The nonsingular degree-sixteen plane polynomial obtained by the substitution X=x^2 in the Briancon polynomial has a genus-two generic fibre with five source punctures. Its
+    entire full-boundary adjoint space has a constant six-element polynomial basis, a saturated literal C[u]-lattice, source unit ideal and no nonzero base-field element.
+  result: The complete cover divisor and parity decomposition compute both full lattices. The separate marking of the sole double pole gives the entire rank-two space spanned by x and
+    p, also with unit ideal, base-field avoidance and zero residues. A rational primitive would have a sole simple pole on a genus-two curve, which is impossible.
+  boundary: This refutes full-boundary unit generation implying a constant member when the actual primitive is omitted. Constant residues belong only to the rank-two pole marking; the
+    full-boundary space has variable infinity residues. Neither marking is an actual polynomial-mate marking; no joint primitive/unit countercontrol or Keller pair is constructed.
+  files:
+  - research/autonomous-20260922/briancon-double-cover-low/proof.md
+  - research/autonomous-20260922/briancon-double-cover-low/review-astra/review.md
+  - research/autonomous-20260922/briancon-double-cover-low/check.py
+  - research/autonomous-20260922/briancon-double-cover-low/review-astra/oracle.py
+- id: C_20260922_ADJOINT_HAMILTONIAN_ZERO_OVERLAP
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/adjoint-hamiltonian-stability-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: For a smooth projective geometrically integral curve in characteristic zero, a nonconstant rational mate v and its complete reduced pole marking D, the full space W=H0(omega(D))/dv
+    satisfies W intersect (d/dv)(W)=0.
+  result: Any derivative that is logarithmic must be holomorphic, forcing its rational primitive constant; no nonzero constant times dv is logarithmic. Every nonzero coefficient has
+    a finite ramification principal part. For actual Keller sources those ramification points are missing from the affine source.
+  boundary: Raw Hamiltonian stability is refuted at full actual scope; no source class is excluded. The transverse derivative and corrected quotient connection are separate questions.
+    A finite-dimensional stable-space horizontal-section consumer remains valid but its premise cannot hold for nonzero W.
+  files:
+  - research/autonomous-20260922/adjoint-hamiltonian-stability-low/proof.md
+  - research/autonomous-20260922/adjoint-hamiltonian-stability-low/review-astra/review.md
+- id: C_20260922_FINITE_CONNECTION_SUBMODULE_CONSUMER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/finite-connection-consumer-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: For every actual normalized plane Keller pair, every finite C[u]-submodule of H=C[x,y]/Jac(u,C[x,y]) stable under the connection induced by Jac(-v,-) is zero.
+  result: Finite stable modules are torsion-free and embed into the actual generic curve Gauss-Manin connection. Scoped Deligne regularity, including infinity and nonproper morphisms,
+    makes such a module algebraically trivial on A1. A nonzero horizontal class contradicts polynomial Poincare on the original plane.
+  boundary: Producing a nonzero finite stable submodule remains open. The entire H need not be torsion-free just because it has a connection. The separately reviewed genus-zero checkpoint
+    supplies only generic horizontality and a conditional exclusion assuming connected original affine fibres; no new unconditional rational-fibre exclusion is asserted.
+  files:
+  - research/autonomous-20260922/finite-connection-consumer-low/proof.md
+  - research/autonomous-20260922/finite-connection-consumer-low/review-astra/review.md
+  - research/autonomous-20260922/finite-connection-consumer-low/genus-zero-checkpoint.md
+- id: C_20260922_ADJOINT_CONNECTION_ORBIT_BOUNDS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/adjoint-connection-orbit-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_CONSTANT_ADJOINT_RESIDUES
+  - C_20260922_BRIANCON_DOUBLE_COVER_ADJOINT_CONTROL
+  statement: For actual Keller adjoints, every positive iterate of the corrected connection has zero residues at all generic source punctures. The positive generic orbit has rank at
+    most 2g and the full generic orbit rank at most 2g+k-1.
+  result: 'The literal quotient connection is independent of the polynomial horizontal lift after its divergence correction. Separate exact quotient controls exhibit unbounded denominators:
+    a rational-primitive full space with proper source ideal, and the full-boundary Briancon double cover with unit ideal but no primitive and variable residues.'
+  boundary: Generic rank does not prove a finite C[u]-lattice or control the localization kernel. The two deficient controls remain separate; no counterexample to the combined actual-source
+    producer or universal source nonfiniteness is proved.
+  files:
+  - research/autonomous-20260922/adjoint-connection-orbit-low/proof.md
+  - research/autonomous-20260922/adjoint-connection-orbit-low/review-astra/review.md
+  - research/autonomous-20260922/adjoint-connection-orbit-low/check.py
+  - research/autonomous-20260922/adjoint-connection-orbit-low/review-astra/oracle.py
+- id: C_20260922_AFFINE_FIBRE_TORSION_DICTIONARY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/fibre-torsion-dictionary-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: For a nonsingular plane polynomial u with polynomial Hamiltonian kernel C[u], the (u-c)-annihilated part of H=C[x,y]/Jac(u,C[x,y]) is canonically the componentwise constants
+    of the original affine fibre modulo diagonal constants. Consequently H is torsion-free exactly when every original affine fibre is connected.
+  result: The explicit connecting map sends a fibre constant h to [Jac(u,h)/(u-c)]. The full-boundary Broughton control has lattice C[u]*x and a generically horizontal logarithmic class
+    whose corrected connection creates nonzero torsion of every order. Exact all-degree primitive certificates and an independent Laurent/component oracle verify the localization failure.
+  boundary: This identifies torsion but does not remove it for actual Keller sources. The control has a proper source ideal and only a rational primitive, and its full boundary is not
+    an actual mate marking. No finite actual orbit, jump-vanishing, new Keller exclusion or novelty claim follows.
+  files:
+  - research/autonomous-20260922/fibre-torsion-dictionary-low/proof.md
+  - research/autonomous-20260922/fibre-torsion-dictionary-low/check.py
+  - research/autonomous-20260922/fibre-torsion-dictionary-low/review-astra/review.md
+  - research/autonomous-20260922/fibre-torsion-dictionary-low/review-astra/oracle.py
+
+- id: C_20260922_LOCAL_COMPACT_ORBIT_COMPLETION_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: On R=C[x,y,y^-1], u=y^2-x^3 and v=x have connected affine fibres, a regular primitive and the entire mate-pole marked lattice C[u]/y generating the source unit ideal, with zero residues.
+  result: The Hamiltonian cokernel is torsion-free, but the nonzero compact class e=[1/y] has literal connection orbit C[u,u^-1]*e. This orbit is not finite and vanishes in u-adic completion; the completion of the full cokernel remains nonzero. Independent sixth-root scaling verifies the connection weight -1/(6u).
+  boundary: This refutes replacement of orbit finiteness by completion vanishing and connectedness on smooth affine surfaces. The source is punctured, has a nonconstant unit and has volume -2y dx wedge dy. It is not an actual plane Keller counterexample or a refutation retaining the original-plane and constant-volume hypotheses.
+  files:
+  - research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/proof.md
+  - research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/check_compact_orbit.py
+  - research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/review-astra/review.md
+  - research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/review-astra/oracle.py
+
+- id: C_20260922_KALIMAN_CONNECTION_RESTART
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/connection-kaliman-restart/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND
+  - C_20260922_MARKED_ADJOINT_CONSTANT_DESCENT
+  - C_20260922_CONSTANT_ADJOINT_RESIDUES
+  - C_20260922_ADJOINT_CONNECTION_ORBIT_BOUNDS
+  - C_20260922_FINITE_CONNECTION_SUBMODULE_CONSUMER
+  statement: A lawful polynomial target automorphism selects an actual normalized pair with every original affine first-coordinate fibre irreducible. Rebuilding the Hamiltonian cokernel makes it torsion-free; under hypothetical noninvertibility its positive adjoint orbit is nonzero of generic rank at most 2g.
+  result: The selected direction has g>0. The literal positive orbit is finite exactly when its coordinates in a fixed generic basis have uniformly bounded pole orders at a fixed finite set of base values. The same target algebra and all four inverse identities are preserved by the target change.
+  boundary: Uniform pole-order bounds remain open. Old adjoints, genus, degree and quotient are not transported. The constructive Kaliman import reuses the exact prior primary-read review; no new primary proof audit or new rational-fibre theorem is claimed.
+  files:
+  - research/autonomous-20260922/connection-kaliman-restart/proof.md
+  - research/autonomous-20260922/connection-kaliman-restart/review-astra/review.md
+  - research/a1-20260922/w16-kaliman/adapter.md
+  - research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md
+
+- id: C_20260922_ADJOINT_CONNECTION_FINITE_ORBIT_PRODUCER
+  status: OPEN
+  review: pending
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_MARKED_ADJOINT_CONSTANT_DESCENT
+  - C_20260922_CONSTANT_ADJOINT_RESIDUES
+  - C_20260922_ADJOINT_CONNECTION_ORBIT_BOUNDS
+  - C_20260922_FINITE_CONNECTION_SUBMODULE_CONSUMER
+  statement: Use the same actual polynomial primitive, full marked adjoint space and source-unit ideal to produce a nonzero finite C[u]-module generated by the corrected connection orbit,
+    including finite-parameter denominator and localization-kernel control.
+  boundary: No uniform denominator bound, torsion cancellation or finite orbit has been established. Genus-zero generic horizontality does not remove torsion on disconnected original
+    affine fibres. The Max attempt stopped without a producer; the source-unit identity does not act on the cokernel. The punctured-plane compact-orbit control also defeats completion vanishing as a substitute. Actual-source closedness and its finiteness adapter are both open.
+  files:
+  - PLAN.md
+  - research/autonomous-20260922/big-picture-strategy/round-4.md
+
+- id: C_20260922_DIRECTIONAL_SOURCE_PRODUCER
+  status: OPEN
+  review: pending
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_TWO_POLAR_SOURCE_EXCLUSION
+  - C_20260922_ELLIPTIC_ONE_POLAR_EXCLUSION
+  - C_20260922_THREE_POLAR_RESIDUE_ADAPTER
+  statement: Produce a target-coordinate direction in an excluded class, or exclude all surviving directional fibre types using the same original plane and both outputs.
+  boundary: Rationality, small R_U and a uniform two-polar bound are not established. The elliptic one-polar case is independently excluded. The conic argument does not extend to three polar ends by assertion.
+  files:
+  - PLAN.md
+  - docs/strategy-review-20260922-lane-a.md
+
+- id: C_20260922_ELLIPTIC_ONE_POLAR_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/elliptic-one-polar/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND
+  - C_20260922_TWO_POLAR_SOURCE_SECTIONS
+  statement: Exclude genus one with exactly one actual mate-polar end for every polynomial target coordinate
+    of an original plane Keller pair.
+  result: The exhaustive smooth polar section forces every complete fibre integral, reduced and arithmetic
+    genus one. Their dualizing bundles are trivial, including nodes and cusps; relative duality and base
+    change give a global generator. On the entire original plane its volume coefficient is a constant
+    unit. The actual mate would have a regular differential on the complete generic elliptic curve, contradicting
+    its pole.
+  boundary: No Weierstrass contraction, smooth normalizer or pole-degree bound is assumed. Combined with
+    the two-polar exclusion, equality R_U=mu+1 can only have (g,k)=(0,3). No all-genus or unrestricted
+    exclusion is supplied; novelty remains unresolved.
+  files:
+  - research/autonomous-20260922/elliptic-one-polar/proof.md
+  - research/autonomous-20260922/elliptic-one-polar/review-astra/review.md
+- id: F_20260922_NONLINEAR_PARABOLOID_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/nonlinear-c3-paraboloid/review-continuation-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: Exclude every dominant algebraic plane map to the exact C3 paraboloid pullback c=b^2 or its
+    normalized square-root cover.
+  result: The cover review supplies smooth irreducibility and its full boundary. A globally regular nonzero
+    logarithmic two-form on the cover contradicts the polynomial Jacobian degree bound after a dominant
+    plane pullback. Coprimality in the plane UFD lifts every dominant map to the original surface to this
+    cover.
+  boundary: The cover and continuation reviews are both required. Only this precise nonlinear slice is
+    excluded, even allowing ramification. Arbitrary nonlinear slices and the distinct Danielewski bracket
+    endpoint remain open.
+  files:
+  - research/autonomous-20260922/nonlinear-c3-paraboloid/cover.md
+  - research/autonomous-20260922/nonlinear-c3-paraboloid/review-astra/review.md
+  - research/autonomous-20260922/nonlinear-c3-paraboloid/review-astra/independent_oracle.py
+  - research/autonomous-20260922/nonlinear-c3-paraboloid/continuation-max.md
+  - research/autonomous-20260922/nonlinear-c3-paraboloid/check-continuation.sage
+  - research/autonomous-20260922/nonlinear-c3-paraboloid/review-continuation-astra/review.md
+  - research/autonomous-20260922/nonlinear-c3-paraboloid/review-continuation-astra/independent_oracle.py
+- id: F_20260922_FROZEN_TRANSPORT_AND_EXACT_ACTION_CONTROLS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/hamiltonian-global-producer/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: Test frozen-time completeness and exact-action bounds for normalized polynomial inverse transport.
+  result: An actual plane automorphism has commuting locally nilpotent target lifts and polynomial Hamiltonians
+    but every frozen transport field has finite-time pole trajectories. Its genuine time-dependent inverse
+    remains polynomial. The exact C3 normalized transport has an explicit escaping branch; its polynomial
+    cotangent lift has zero action along the escaping zero-covector trajectory.
+  boundary: Frozen-time completeness is too strong even for automorphisms. Genuine plane time-dependent
+    escape is not constructed; completeness for all initial points remains a conditional inverse consumer.
+    Exact symplecticity and zero action alone fail in higher dimension.
+  files:
+  - research/autonomous-20260922/hamiltonian-global-producer/proof.md
+  - research/autonomous-20260922/hamiltonian-global-producer/check_exact.py
+  - research/autonomous-20260922/hamiltonian-global-producer/review-astra/review.md
+  - research/autonomous-20260922/hamiltonian-global-producer/review-astra/independent_oracle.py
+- id: F_20260922_SHEARED_COBOUNDARY_ALL_LINE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/sheared-coboundary-secants/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: Test whether a whole-source polynomial primitive forces a collision-free affine source line
+    for the exact full collision relation.
+  result: The explicit etale plane cover of P^2W=v(v+4/27), after a polynomial source shear, has the required
+    global primitive and a distinct full-output collision on every affine line. The residual cubic norm
+    proves the universal line assertion, including exceptional fibres and degenerate directions.
+  boundary: This is a smooth-surface target control with the original polynomial plane source. No polynomial
+    coordinate pair on the target plane, plane Keller counterexample, or universal source contradiction
+    is produced. The missing extra hypothesis must use the actual polynomial plane target.
+  files:
+  - research/autonomous-20260922/sheared-coboundary-secants/proof.md
+  - research/autonomous-20260922/sheared-coboundary-secants/check_exact.py
+  - research/autonomous-20260922/sheared-coboundary-secants/review-astra/review.md
+- id: F_20260922_DANIELEWSKI_RATIONAL_TIME_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-time-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - F_20260922_RATIONAL_REPAIR_INTERSECTION
+  statement: Exclude rational mates for the exact all-degree leading-coefficient classes in B_a=C[x,v,w]/(x^2w-v(v-a)),
+    a nonzero.
+  result: For normal-form w-degree M>=1, a leading coefficient equal to a nonzero constant, or lambda*v+b_M(x)
+    with nonzero constant lambda, forbids every rational constant-bracket mate. Finite-place parameter
+    onset includes repeated roots; field trace transfers the obstruction to the reviewed original cubic
+    plane cover.
+  boundary: The variable x-dependent general leading coefficient is not normalized into these classes.
+    Rational-time exclusions and their positive-genus conclusions are scoped; arbitrary bracket-one pairs
+    and universal JC2 remain open.
+  files:
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/proof.md
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_exact.py
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-time-astra/review.md
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-time-astra/independent_oracle.py
+- id: F_20260922_VARIABLE_LEADING_TIME_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-variable-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - F_20260922_DANIELEWSKI_RATIONAL_TIME_EXCLUSION
+  statement: Exclude rational constant-bracket mates for the variable-leading classes of Theorem VL
+    and Corollary VL-B on the literal Danielewski surface.
+  result: For positive normal-form w-degree, the cleared leading coefficient L may be nonconstant
+    of arbitrary degree, provided L(0) is nonzero and every nonzero root has multiplicity at most
+    the cleared fibre degree N. All lower layers are arbitrary. The first-parameter-dependence proof
+    includes finite escaping branches; strict bounds give positive genus. The reviewed trace transfer
+    remains valid, and both leading coefficients of a surviving pair obey the joint multiplicity restriction.
+  boundary: Leading vanishing at zero and roots of multiplicity greater than N are not excluded.
+    No lawful normalization into this class, arbitrary surface-pair exclusion, or universal JC2 follows.
+    Novelty remains unresolved.
+  files:
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/variable-leading-onset.md
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_variable_leading.py
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-variable-astra/review.md
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-variable-astra/independent_oracle.py
+- id: F_20260922_AFFINE_SEPARATED_REGULAR_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-affine-separated-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - F_20260922_DANIELEWSKI_RETAINED_LINE_EXCLUSION
+  statement: On B_a with a nonzero, every regular output F expressible as A(x)H(v)+B(x) in its displayed rational field has no regular nonzero constant-bracket mate.
+  result: Rational separation and literal regularity reduce to a Laurent coefficient. If both retained-line degrees are at least two, an actual critical point is forced, with no degree, support, denominator or multiplicity bound.
+  boundary: Separation uses the displayed generators. No rational-mate exclusion or arbitrary-pair normalization follows. The rational-time theorem is not a dependency; novelty is unresolved.
+  files:
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/affine-separated-exclusion.md
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_affine_separated.py
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-affine-separated-astra/review.md
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-affine-separated-astra/oracle.py
+- id: C_20260922_TRIAD_PRIMITIVE_UNIT_AND_HYPERBOLA_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/three-contracted-fibres/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_THREE_POLAR_RESIDUE_ADAPTER
+  - C_20260922_TRIAD_UNIT_OBSTRUCTION_AND_CONTRACTION_CONTROL
+  statement: Every marked component of an exact nonsingular birational triad has the prescribed regular unit R=(tau/(u-c)^m)|E generating C(E), with monomial valuation of weights (1,m).
+  result: Birationality and exact Jacobian order force a degree-one unit. The complete additional argument excludes any whole marked polynomial lambda*(xy-1)^m for every m>=1.
+  boundary: This does not exclude arbitrary hyperbola factors or all triads. The three-fibre control passes the local unit test but has an extra contracted line; the global missing-divisor producer remains open.
+  files:
+  - research/autonomous-20260922/three-contracted-fibres/max-proof.md
+  - research/autonomous-20260922/three-contracted-fibres/review-astra/review.md
+- id: F_20260922_MIXED_CONSTANT_ODD_CRITICAL_FAMILY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/cas-mixed-surface-pairs-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: For every nonzero complex beta, F=w^2+x+x^3*w^3+beta*(2v-1) on x^2*w=v*(v-1) has an actual critical point in D(x) and no regular nonzero constant-bracket mate of any degree.
+  result: Exact parameter elimination gives a degree-19 polynomial with nonzero constant and leading coefficients independent of beta; finite-root guards reconstruct an actual critical point. An independent chart-gradient resultant verifies the certificate.
+  boundary: Only the final constant-odd-family section of the author report is promoted. Its finite 12+27 searches are unreviewed background. No arbitrary mixed-output or universal submersion exclusion, source adapter, or JC2 result follows; novelty is unresolved.
+  files:
+  - research/autonomous-20260922/cas-mixed-surface-pairs-low/report.md
+  - research/autonomous-20260922/cas-mixed-surface-pairs-low/constant_odd.py
+  - research/autonomous-20260922/cas-mixed-surface-pairs-low/review-astra/review.md
+  - research/autonomous-20260922/cas-mixed-surface-pairs-low/review-astra/oracle.py
+- id: C_20260922_ALL_GENUS_LOG_MODULE_AND_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/unrestricted-producer-next/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_TWO_POLAR_SOURCE_SECTIONS
+  - C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND
+  - C_20260922_THREE_POLAR_RESIDUE_ADAPTER
+  statement: For every actual target direction with r=g+k-1 positive, the logarithmic dualizing coefficient module is free of rank r over C[u], generates the source unit ideal, specializes injectively and is saturated, but has zero intersection with C(u).
+  result: Reduced singular and non-Gorenstein fibres are included. A nowhere-zero source section would contradict the mate in every genus. All these abstract module properties coexist on the plane in every rank r>=2 via span(y,...,y^(r-1),x*y^r-1).
+  boundary: The countercontrol is not a geometric Keller logarithmic module. It refutes only the module-properties-to-unit-section upgrade. No new genus class is excluded; the source-specific unit-section producer and JC2 remain open.
+  files:
+  - research/autonomous-20260922/unrestricted-producer-next/proof.md
+  - research/autonomous-20260922/unrestricted-producer-next/review-astra/review.md
+- id: F_20260922_DANIELEWSKI_RETAINED_LINE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-boundary-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - F_20260922_TWO_CHART_AFFINE_EXTENSION_CONTROL
+  - F_20260922_DANIELEWSKI_RATIONAL_TIME_EXCLUSION
+  statement: Constrain both retained-line restrictions of every hypothetical regular constant-bracket
+    pair in B_a.
+  result: Each retained-line map is noninjective, and both output restrictions on each line have degree
+    at least two. Otherwise an actual polynomial plane chart and the injective-line theorem force the
+    chart composite to be an automorphism, contradicting the proper surface subring. Hence either output
+    in C[x,v], or of normal-form w-degree at most one, is excluded.
+  boundary: This uses both regular outputs, not an arbitrary rational mate. Polynomial target changes
+    preserve the exclusion, but no descent into these classes is supplied. The leading-coefficient refinement
+    uses the separately reviewed rational-time theorem.
+  files:
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/boundary-line-obstruction.md
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_boundary.py
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-boundary-astra/review.md
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-boundary-astra/oracle.py
+
+- id: F_20260922_POLYNOMIAL_COLLISION_COBOUNDARY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/backward-collision-inverse-max/review-astra/polynomial-coboundary-review.md
+  lane: GLOBAL-POLYNOMIALITY
+  depends_on:
+  - F_20260922_PLANAR_SECANT_CONTROL
+  statement: For the reviewed planar secant involution, exclude every whole-source polynomial
+    H satisfying H-tau*H=G, with no degree bound.
+  result: The formal double-pole lemma forces the top Y coefficient to vanish to its Y degree
+    at both finite poles. The global coefficient identity and parity then contradict a nonzero
+    polynomial. Nonzero scalar multiples, either sign, and equality of differentials are included.
+  boundary: The geometric relation remains a valid control at its prior scope, but cannot
+    be the full collision relation of a polynomial Keller pair. No universal source-primitive-to-injective-line
+    implication is proved.
+  provenance: Exact candidate base and patch digests are recorded in the scoped review; review
+    SHA-256 f35e674cb956270aa81ed4359f7bfccd46083ab1fed1ab7a14655d9d1c841b9a.
+  files:
+  - research/autonomous-20260922/backward-collision-inverse-max/polynomial-coboundary.md
+  - research/autonomous-20260922/backward-collision-inverse-max/review-astra/polynomial-coboundary-review.md
+  - research/autonomous-20260922/backward-collision-inverse-max/review-astra/polynomial_coboundary_oracle.py
+- id: F_20260922_DERHAM_COEFFICIENT_DESCENT_THRESHOLD
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/de-rham-feec-max/review-astra/review.md
+  lane: GLOBAL-POLYNOMIALITY
+  depends_on: []
+  statement: For an actual plane Keller inclusion R=C[P,Q] in S=C[x,y], distinguish complex-linear
+    de Rham retractions from R-linear cochain retractions.
+  result: Complex-linear contractions preserving the target complex exist automatically. An
+    R-linear cochain retraction exists exactly for polynomial automorphisms; its degree-zero
+    map is normalized field trace. Trace regularity and the stated prescribed radial preservation
+    imply all four inverse identities.
+  boundary: No argument constructs R-linearity, regular trace or prescribed radial preservation
+    from arbitrary linear projections. Contextual trace-kernel and infinity-defect results
+    retain their prior scope. Unrestricted JC2 remains OPEN.
+  provenance: Exact candidate base and patch digests are recorded in the scoped review; review
+    SHA-256 884bc92133a009e077d6b52cb165ba37588977310cbd404a21317240ac382ea6.
+  files:
+  - research/autonomous-20260922/de-rham-feec-max/proof.md
+  - research/autonomous-20260922/de-rham-feec-max/review-astra/review.md
+  - research/autonomous-20260922/de-rham-feec-max/review-astra/independent_oracle.py
+  - research/autonomous-20260922/de-rham-feec-max/review-astra/candidate.patch
+- id: F_20260922_VARIATIONAL_COMPACTNESS_CONTROLS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/variational-hamilton-jacobi-max/review-astra/review.md
+  lane: GLOBAL-POLYNOMIALITY
+  depends_on: []
+  statement: Test global mixed generating coordinates and variational compactness for the
+    actual polynomial Lagrangian graph of a plane Keller pair.
+  result: An explicit polynomial automorphism defeats every mixed linear projection. The stated
+    Palais-Smale condition is equivalent to properness; uniform real convexity forces affinity.
+    Exact symplectic cotangent lifts preserve higher-dimensional collisions.
+  boundary: These statements do not construct properness or global flow for an arbitrary plane
+    source. The conditional properness-to-polynomial-inverse argument survives. No nonlinear
+    generating construction is excluded.
+  provenance: Exact candidate base and patch digests are recorded in the scoped review; review
+    SHA-256 b4b2af5f38ef07552fe84753e040a26e9ef3ab75b07889f99a6b9a8f1a47d909.
+  files:
+  - research/autonomous-20260922/variational-hamilton-jacobi-max/proof.md
+  - research/autonomous-20260922/variational-hamilton-jacobi-max/check_exact.py
+  - research/autonomous-20260922/variational-hamilton-jacobi-max/review-astra/review.md
+  - research/autonomous-20260922/variational-hamilton-jacobi-max/review-astra/independent_oracle.py
+  - research/autonomous-20260922/variational-hamilton-jacobi-max/review-astra/candidate.patch
+- id: F_20260922_AUTONOMOUS_FLOW_AND_RECURRENCE_CONTROLS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/universal-iteration-max/review-astra/review.md
+  lane: GLOBAL-POLYNOMIALITY
+  depends_on: []
+  statement: Test whether a polynomial plane Keller map is an autonomous Hamiltonian time-one
+    map, or whether almost-everywhere recurrence forces completeness.
+  result: 'The automorphism (-x+y,-y) has no local autonomous holomorphic Hamiltonian time-one
+    representation: its unique fixed point must be an equilibrium, and its derivative has
+    no trace-zero logarithm. A polynomial Hamiltonian field has almost-everywhere pi-periodic
+    real trajectories but exceptional finite-time escape. The normalized time-dependent construction
+    is valid conditional on existence through time one for every initial point.'
+  boundary: The autonomous obstruction does not exclude time-dependent constructions or maps
+    normalized tangent to the identity. The all-initial-point existence step is open, and
+    no unrestricted inverse identities follow.
+  provenance: Exact candidate base and patch digests are recorded in the scoped review; review
+    SHA-256 52ef3fc88d62333b6c9374764fbb9cec8359c1496f92075ee81cfe82356da698.
+  files:
+  - research/autonomous-20260922/universal-iteration-max/proof.md
+  - research/autonomous-20260922/universal-iteration-max/review-astra/review.md
+- id: C_20260922_COMMON_ODD_CENTRE_PRESENTATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/c-joint-embedding-max/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_MU6_JOINT_QUADRATIC_REFLECTION
+  - C_20260922_MU6_HYPERELLIPTIC_SECTION_BOUND
+  statement: For the literal quotient coordinate pair C[c1,c2]=C[x,y^2], with coprime embedded
+    branch polynomials lambda_i(z-a_i)h_i(z)^2, assume both become odd after subtracting their
+    values at one common centre.
+  result: An index with nonzero central value has an actual marked ambient presentation Y^2=X
+    H(X)^2 with H squarefree and H(0) nonzero. The argument includes constant h and arbitrary
+    odd and embedding-partner degrees. The unchanged degree-six source reviews then exclude
+    that common-centre case.
+  boundary: A common odd centre is an additional assumption with no universal source derivation.
+    Asymmetric branch polynomials and the whole degree-six profile remain open.
+  provenance: Exact candidate base and patch digests are recorded in the scoped review; review
+    SHA-256 a79b49cde035fa4ade08bdb1f839a54a32bff023f51aadf16c96550ffece4d3b.
+  files:
+  - research/autonomous-20260922/c-joint-embedding-max/proof.md
+  - research/autonomous-20260922/c-joint-embedding-max/check.py
+  - research/autonomous-20260922/c-joint-embedding-max/review-astra/review.md
+  - research/autonomous-20260922/c-joint-embedding-max/review-astra/independent_oracle.py
+  - research/autonomous-20260922/c-joint-embedding-max/review-astra/candidate.patch
 
 - id: F_20260922_RATIONAL_REPAIR_INTERSECTION
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -1515,8 +2430,10 @@ nodes:
     No passport or marked target pair is a Keller source realization, and the
     profile is not excluded. The general rho tangent formula, overlap/leakage
     closer and recalled Abhyankar--Moh residual classification remain
-    author/conditional. The live residual begins with a (6,12)+(2,4)
-    hyperelliptic-nodal pair or requires a larger actual core/source relation.
+    author/conditional. The later reviewed low-node ambient descent excludes
+    the one- and two-node C1 sectors, including the former (6,12)+(2,4)
+    one-node candidate. Larger-node actual-source realizations remain open;
+    see C_20260922_MU6_LOW_NODE_AMBIENT_DESCENT.
   files:
   - research/unblock-round-20260920/torsion/workers-20260921/RED-mu6-profile/02-result.md
   - research/unblock-round-20260920/torsion/workers-20260921/RED-mu6-profile/passport_search.py
@@ -1525,6 +2442,149 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/RED-mu6-profile/review-luna-20260922/review.md
   - research/unblock-round-20260920/torsion/workers-20260921/RED-mu6-profile/review-luna-20260922/independent_oracle.py
   - research/unblock-round-20260920/torsion/workers-20260921/RED-mu6-profile/review-luna-20260922/oracle-receipt.txt
+
+- id: C_20260922_MU6_LOW_NODE_AMBIENT_DESCENT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/mu6-nodal-descent/review-luna/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_MU6_NONGRAPH_PROFILE_REDUCTION
+  statement: >-
+    Exclude exactly one or two affine ordinary nodes on C1 in the reviewed
+    mu=6, ((2,1),(1,1)) actual Keller profile, at arbitrary initial degrees.
+  result: >-
+    The primary conductor bound and lawful ambient target shears descend
+    every one-node embedding to (2,3), and every two-node embedding to one
+    of (2,3), (2,5), (4,6). The strict omitted conductor term when gcd>1
+    removes the spurious two-node (6,9) equality case. Reapplying Lemma T
+    to the transformed original Keller pair contradicts projection degree
+    at most four. The former (6,12)+(2,4) one-node candidate is excluded.
+    Base 5fb673206e91347fda3b56266829a8f804c22e86; exact author patch pins
+    are in the review. Review SHA-256
+    d8794728a123f08cc85fb4dc52f99e72832fc101263865b9a16e52160732935b;
+    independent oracle SHA-256
+    384356515c15fb567b30769adf4e0f50983e50ad9e55a6f8996479e4df596ca7.
+  boundary: >-
+    Only the stated low-node source sectors are excluded. Three or more
+    nodes require further information; the four-node (6,9) target control
+    is outside this theorem. No abstract curve-ring element is promoted to
+    an ambient coordinate, and no whole-profile or unrestricted JC2 claim.
+  files:
+  - research/autonomous-20260922/mu6-nodal-descent/proof.md
+  - research/autonomous-20260922/mu6-nodal-descent/02-two-node-extension.md
+  - research/autonomous-20260922/mu6-nodal-descent/review-luna/review.md
+  - research/autonomous-20260922/mu6-nodal-descent/review-luna/independent_oracle.py
+  - research/autonomous-20260922/mu6-nodal-descent/review-luna/oracle-receipt.txt
+
+- id: C_20260922_MU6_HYPERELLIPTIC_SECTION_BOUND
+  status: INDEPENDENT-PASS-WITH-SCOPED-REPAIR
+  review: research/autonomous-20260922/mu6-hyperelliptic-sections/review-luna/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_MU6_NONGRAPH_PROFILE_REDUCTION
+  statement: >-
+    Bound all polynomial sections q^2=p*h(p)^2+t^2-b for squarefree h,
+    deg h>=1, h(0)!=0 and arbitrary b, then apply on an actual standard
+    target presentation of C2 in the reviewed degree-six profile.
+  result: >-
+    Every nonconstant p has degree at most six. Polynomial-point divisor
+    generation, a coefficient basis and formal Jacobian orders prove the
+    bound for every genus, including repeated roots of X*h(X)^2-b.
+    The actual-coordinate C2 equation Y^2=X*h(X)^2 then contradicts the
+    reviewed source line-count and bitangent consumer. The exact (6,9)
+    nodal-ring control has no ambient coordinate of restriction degree
+    below six, so abstract ring equality does not supply that presentation.
+    Review SHA-256
+    599fcffda1de2a6c5c837197bd310f65b6bb743a1ed34bf4c1adf1748aff311c;
+    independent oracle SHA-256
+    65ee10c4095d0b2308f4272e912534bde8c3c51bd05fd87117f6a1ed284d23f1.
+    Frozen bases and separate author patch pins are recorded in the review.
+  boundary: >-
+    Accept divisor generation here only for the polynomial sections used;
+    the unused broader C(K)-point sentence is not promoted. The source
+    exclusion requires genuine ambient coordinates, immersion, ordinary
+    nodes and the two smooth transverse intersections. The adapter control
+    is not a full source realization: its relabelled C1 companion fails
+    the line bound. No arbitrary-embedding, whole-profile or JC2 exclusion.
+  files:
+  - research/autonomous-20260922/mu6-hyperelliptic-sections/proof.md
+  - research/autonomous-20260922/mu6-ambient-adapter/control.md
+  - research/autonomous-20260922/mu6-hyperelliptic-sections/review-luna/review.md
+  - research/autonomous-20260922/mu6-hyperelliptic-sections/review-luna/independent_oracle.py
+  - research/autonomous-20260922/mu6-hyperelliptic-sections/review-luna/oracle-receipt.txt
+
+- id: C_20260922_MU6_JOINT_QUADRATIC_REFLECTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/mu6-joint-quadratic/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_MU6_NONGRAPH_PROFILE_REDUCTION
+  statement: >-
+    Two reduced irreducible plane curves with one place at infinity each
+    and finite intersection two define a finite flat quadratic map. Apply
+    its actual ambient reflection to the reviewed immersed degree-six profile.
+  result: >-
+    There are genuine target coordinates x,y with literal
+    C[f,g]=C[x,y^2]. The nodal A1 hypotheses give simultaneous parity,
+    quotient-line embeddings C[P_i(s),s H_i(s)^2]=C[s], and coprime
+    almost-square branch-line coordinates generating C[z]. Lawful target
+    shears and the reviewed source line-count force C1 degrees (2m,km),
+    with odd m>=5 and odd k>=3, hence at least seven intrinsic nodes.
+    The fresh audit reconstructs the original strong-triangle argument
+    and overturns the earlier contact objection; no author repair is needed.
+    Base 8f64b9b5b39a5c8edc00d0f447338cb81281fada; author patch SHA-256
+    ef10d286b31d46ca46fec8987bb373d285bedede60c8c502c50ac9783c730179.
+    Fresh review SHA-256
+    b2712796ae3b3dc56eee68e2316915a395e26cac581f9cc8662032b8f94acb15;
+    exact oracle SHA-256
+    2a2c39b593399b6f82b79476f24ec533ceb3a72046da7062a3713ca764529fe1.
+  boundary: >-
+    No lift of the target reflection to the original source or its field
+    is supplied. Quotient coordinate changes need not preserve the marked
+    components or lift to the target plane. The joint almost-square adapter,
+    complete degree-six profile and unrestricted JC2 remain OPEN. The earlier
+    review is preserved as audit history, not the controlling verdict.
+  files:
+  - research/autonomous-20260922/mu6-joint-quadratic/proof.md
+  - research/autonomous-20260922/mu6-joint-quadratic/review-astra/review.md
+  - research/autonomous-20260922/mu6-joint-quadratic/review-luna/review.md
+  - research/autonomous-20260922/mu6-joint-quadratic/review-luna/independent_oracle.py
+  - research/autonomous-20260922/mu6-joint-quadratic/review-luna/oracle-receipt.txt
+
+- id: C_20260922_MU6_REFLECTION_NONLIFT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/mu6-reflection-source/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_MU6_NONGRAPH_PROFILE_REDUCTION
+  - C_20260922_MU6_JOINT_QUADRATIC_REFLECTION
+  statement: >-
+    In the reviewed marked immersed degree-six profile, the common target
+    reflection does not lift to the finite normalizer or original source field.
+  result: >-
+    The finite branch projection permits filling every infinity end over
+    a small disc, proving the fixed-axis preimage smooth and irreducible.
+    A putative lift exchanges ramified node points and preserves the marked
+    unramified prime, whose fixed point gives a contradiction. No preservation
+    of the original plane or all missing primes is assumed. The full paired
+    monodromy is S6 x_sign S6; the reflected fibre product is integral of
+    degree 36, with irreducible normalization. Finite flatness excludes
+    vertical components, as detailed in the review.
+    Base 4bf6992e6c5577dfd34301ce336bffeda775a045; author patch SHA-256
+    c323730b644098f2feb2cfaec302912b5996cacd321cddb16dc5f42e92120497.
+    Review SHA-256
+    6dd7459210cb8b860fbf83080eb213446a6b001100dfdd22061455b5c0ff2863;
+    independent oracle SHA-256
+    7f4862a97f2af4e40203cab19e4b21715e1785088a6416441587d596bcddb9c9.
+  boundary: >-
+    Full monodromy-kernel invariance has no producer. The seven-node bound
+    is not needed here; the exact marked local node fibre is essential.
+    Neither the complete degree-six profile nor unrestricted JC2 is excluded.
+    A target symmetry alone never supplies the forbidden lift.
+  files:
+  - research/autonomous-20260922/mu6-reflection-source/proof.md
+  - research/autonomous-20260922/mu6-reflection-source/review-astra/review.md
+  - research/autonomous-20260922/mu6-reflection-source/review-astra/independent_oracle.py
 
 - id: A_20260921_LINEAR_COLLAR_BRACKET_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -2253,7 +3313,7 @@ nodes:
     and source-line interfaces remain separate dependencies. No singular-Y,
     multi-prime, reducible, special-infinity or universal R1 conclusion follows.
   files:
-  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/one-smooth-prime-cap.md
+  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/one-smooth-prime-cap.md
   - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/review-luna-79b4c117/review.md
   - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/03-marked-collar-repair.md
   - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-marked-cap-3bacfcbf/review.md
@@ -2714,7 +3774,7 @@ nodes:
     support has size at most e. If e=1 the meridian is the identity. One
     meridian normally generates the complement group of an irreducible affine
     curve, so the connected transitive source action would be trivial. The
-    independent oracle passes 1510 permutation, ledger and scope controls.
+    independent verifier passes 1510 permutation, ledger and scope controls.
     Composed with the reviewed six-sheet rational residual, this excludes the
     exact delta=31/1728 member at complete irreducible actual-source scope.
   boundary: >-
@@ -3467,6 +4527,7 @@ nodes:
 
 - id: C_20260921_SPLIT_HANDLE_UNIFORM_C4_COCYCLE
   status: AUTHOR-PROOF
+  review: pending
   depends_on:
   - C_20260921_MISSING_BRANCH_SEPARATION
   statement: For the exact split-handle presentation G_N, every finite transitive action satisfying the marked positive-node disjoint-support hypotheses admits a nonzero integral stabilizer cocycle killing every fixed-meridian retained filling loop.
@@ -3478,6 +4539,7 @@ nodes:
 
 - id: C_20260921_MARKED_RECOVERY_TREE_SUPPORT
   status: AUTHOR-PROOF
+  review: pending
   statement: Marked support propagation extends from spiders to arbitrary rooted recovery trees under literal based recovery memberships, with explicit protected-core controls.
   result: One protected root in a tree can be peeled completely; two protected centres leave the connecting core, and cycles leave their cyclic core. The theorem records exactly where support propagation succeeds and fails.
   boundary: No polynomial pencil is proved to produce the required based memberships. An unbased incidence graph is insufficient. Independent review pending.
@@ -3486,6 +4548,7 @@ nodes:
 
 - id: C_20260921_DISCONNECTED_TEMPLATE_SPLIT
   status: AUTHOR-PROOF
+  review: pending
   depends_on:
   - C_20260921_PARITY_SPECTRAL_TEMPLATE_REDUCTION
   - C_20260921_SPLIT_HANDLE_UNIFORM_C4_COCYCLE
@@ -3498,6 +4561,7 @@ nodes:
 
 - id: C_20260921_DECORATED_NODE_TRANSPORT
   status: AUTHOR-PROOF
+  review: pending
   statement: Under certified positive Hurwitz moves, actual retained labels transport together with their marked meridians and preserve the stated node-cover constraints.
   boundary: This is a scoped marked-node transport lemma, not a universal complex-wiring producer or complete source marking theorem. Independent review pending.
   files:
@@ -13999,6 +15063,10 @@ nodes:
   - UNBLOCK_20260920_RETAINED_PERIPHERAL_ORBIT_C3
   - UNBLOCK_20260920_MONODROMY_BOUNDARY_HOMOLOGY_BRIDGE
   - UNBLOCK_20260920_COVER_RANK_INTERSECTION_IDENTITY
+  - C_20260922_MU6_LOW_NODE_AMBIENT_DESCENT
+  - C_20260922_MU6_HYPERELLIPTIC_SECTION_BOUND
+  - C_20260922_MU6_JOINT_QUADRATIC_REFLECTION
+  - C_20260922_MU6_REFLECTION_NONLIFT
   statement: >-
     For every admissible Jelonek--Chau complete nonproper divisor with its full
     marked/source data, exclude every transitive degree-mu>1 cover satisfying
@@ -14014,7 +15082,12 @@ nodes:
     ordinary birational nonprimitive divisors at the stated generic-infinity
     scope (C/145--146). The generating-core source-Euler theorem C/149--151
     is the reusable union consumer and does not require a marked product or
-    mixed-kernel triviality.
+    mixed-kernel triviality. The degree-six nongraph slice now has reviewed
+    low-node exclusions, the actual-standard-coordinate section consumer,
+    and a common ambient reflection forcing at least seven C1 nodes.
+    The reflection cannot lift to the finite normalizer or source field;
+    the full paired monodromy is S6 x_sign S6. Kernel invariance remains open.
+    These added edges record scoped coverage, not universal closure.
   boundary: >-
     The root remains OPEN. The live C geometry is concentrated in
     higher/multiple or otherwise nonstandard nonordinary intrinsic
@@ -14933,8 +16006,8 @@ nodes:
   files:
   - research/frontier-global-20260920/C/273-reducible-generating-core.md
   - research/frontier-global-20260920/C/274-luna-review-reducible-generating-core.md
-  - research/frontier-global-20260920/C/275-pairwise-disjoint-reducible-exclusion.md
-  - research/frontier-global-20260920/C/276-luna-final-pairwise-disjoint-composition.md
+  - research/frontier-global-20260920/C/275-pairwise-disjoint-union-exclusion.md
+  - research/frontier-global-20260920/C/276-luna-final-pairwise-disjoint-union.md
   - research/frontier-global-20260920/C/278-rootunity-two-meridian-control.md
   - research/frontier-global-20260920/C/279-luna-review-rootunity-two-meridian-control.md
   - research/frontier-global-20260920/C/rootunity-zvk-20260921/02-certified-marked-generation-and-source.md

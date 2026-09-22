@@ -219,6 +219,9 @@ def audit():
     common_class = aggregate(common_coeff, classes)
     common_beta = multiplicities(common_coeff, s.ops)
     check("common divisor is effective", all(value >= 0 for value in common_coeff.values()), failures)
+    check("common divisor descends through v1 and v9",
+          pairing(common_class, classes["v1"]) == 0 and
+          pairing(common_class, classes["v9"]) == 0, failures)
     check("common divisor has 21 positive plane points", sum(b > 0 for b in common_beta.values()) == 21, failures)
     check("common divisor has no tail conditions", all(common_beta[name] == 0 for name in common_beta if name.startswith(("p", "q"))), failures)
     check("common square/canonical/mixed", (pairing(common_class, common_class), pairing(k, common_class),

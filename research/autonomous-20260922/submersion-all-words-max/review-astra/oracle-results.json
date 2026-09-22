@@ -1,0 +1,96 @@
+{
+  "ambient_cases": [
+    {
+      "name": "identity",
+      "submersion": false,
+      "retained_degree": "-oo",
+      "critical_basis": [
+        "v - 1/2",
+        "w + 2*x",
+        "x**3 - 1/8"
+      ]
+    },
+    {
+      "name": "swap",
+      "submersion": true,
+      "retained_degree": "1",
+      "critical_basis": [
+        "1"
+      ]
+    },
+    {
+      "name": "positive_resonance",
+      "submersion": true,
+      "retained_degree": "1",
+      "critical_basis": [
+        "1"
+      ]
+    },
+    {
+      "name": "positive_resonance_nonlinear_p",
+      "submersion": false,
+      "retained_degree": "1",
+      "critical_basis": [
+        "v - 1/2",
+        "w + 3*x**2",
+        "x**4 - 1/12"
+      ]
+    },
+    {
+      "name": "negative_resonance_constant_branch",
+      "submersion": false,
+      "retained_degree": "1",
+      "critical_basis": [
+        "v - 1/2",
+        "w*x**2 + 1/4"
+      ]
+    },
+    {
+      "name": "negative_resonance_shift",
+      "submersion": false,
+      "retained_degree": "2",
+      "critical_basis": [
+        "v - 1/2",
+        "w + 9/16",
+        "x + 2/3"
+      ]
+    },
+    {
+      "name": "negative_nonresonant_scale",
+      "submersion": true,
+      "retained_degree": "1",
+      "critical_basis": [
+        "1"
+      ]
+    },
+    {
+      "name": "bounded_U_wrong_end",
+      "submersion": false,
+      "retained_degree": "6",
+      "critical_basis": [
+        "v - 1/2",
+        "w + 256*x**11/3 - 32*x**8/3 - 64*x**6/3 - 14*x**3/3",
+        "x**13 - x**10/8 - x**8/4 - 7*x**5/128 - 3/1024"
+      ]
+    },
+    {
+      "name": "bounded_offset",
+      "submersion": false,
+      "retained_degree": "1",
+      "critical_basis": [
+        "v - 1/2",
+        "w - 4*x**2/3",
+        "x**4 + 3/16"
+      ]
+    }
+  ],
+  "coordinate_endpoint_checks": 36,
+  "coefficient_field": "QQ; critical ideals interpreted over C",
+  "ambient_variable_order": [
+    "v",
+    "w",
+    "x"
+  ],
+  "oracle_sha256": "7bf213c6700b380d348e9aa2043d5dcab4a785bc15ab9fcd579f96898c7fd775",
+  "scope": "Finite calibration only; no universal proof by enumeration"
+}

@@ -16,6 +16,116 @@
 
 statements:
 
+- id: STACKS-CONNECTED-BOUNDARY-RESIDUE-TOOLS
+  paper: stacks-project
+  cite: "Lemma 54.4.3; Lemma 50.17.1; Theorems 37.53.4 and 37.53.5; Lemma 48.27.1 and Remark 48.27.6; Lemma 30.5.2"
+  url: https://stacks.math.columbia.edu/tag/0FVU
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: "Point blowups resolving polynomial pencils on a smooth projective rational surface, proper morphisms to P1 with geometrically integral generic fibre, an invertible sheaf on the surface, and a flat field extension."
+  statement: "Resolution preserves the regular domain; smooth point blowups preserve H1(O). Stein factorization gives connected fibres and the finite normalization factor. Surface Serre duality pairs H1(O(-R)) with H1(omega(R)). Coherent cohomology commutes with a flat field extension."
+  caveats: "Primary tags 0C5H, 0FUC, 03H0/03H2, 0FVU and 02KH. Connectedness of the particular pole union, the exact mate marking, fixed polynomial numerator identification and source saturation are separately reviewed project arguments. No affine-map properness or JC2 theorem is imported."
+  uses: [C_20260922_CONNECTED_POLYNOMIAL_POLE_BOUNDARY, C_20260922_MARKED_ADJOINT_CONSTANT_DESCENT]
+
+- id: DIMCA-STICLARU24-BRIANCON-FIBRES
+  paper: dimca-sticlaru-2024-briancon
+  cite: "arXiv:2406.19795v4, formula (1.5) and Theorem 1.7(1),(2),(5)"
+  url: https://arxiv.org/html/2406.19795v4
+  read: primary-statement
+  status: QUOTED-CHECKED
+  hypotheses: "The exact Briancon polynomial g=p^2*(s^2+y)-5*p*s/3-s/3, s=x*y+1 and p=x*s+1, over C; their auxiliary variable u denotes s^2+y."
+  statement: "Every fibre is smooth and irreducible, and the generic first Betti number is four."
+  caveats: "The all-fibre assertions are attributed there to ACL1994 and were not reconstructed here. The project's exact generic curve, three punctures, source volume and full lattice calculation are independently reviewed and do not need these special-fibre assertions."
+  uses: [C_20260922_BRIANCON_FULL_LOG_LATTICE_CONTROL]
+
+- id: STACKS-FINITE-DUALITY-PLANE-ADJUNCTION
+  paper: stacks-project
+  cite: "Section 48.11 Lemma 48.11.4 and Remark 48.11.5; Lemma 48.15.5; Section 53.9 Lemma 53.9.3 proof; Lemma 30.8.1"
+  url: https://stacks.math.columbia.edu/tag/0AWZ
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: "Finite normalization of an integral projective plane hypersurface over a characteristic-zero field; the normalization is a smooth curve and the hypersurface is Gorenstein. The regular immersion has codimension one."
+  statement: "Finite duality identifies pushed-forward canonical forms with Hom of the normalization algebra into the dualizing module; its counit is evaluation at one. Koszul adjunction gives the degree-d plane hypersurface dualizing sheaf O(d-3), and projective cohomology gives H1(P2,O(-2))=0."
+  caveats: "Adjunction source https://stacks.math.columbia.edu/tag/0BQZ; restriction sequence https://stacks.math.columbia.edu/tag/0BYA; exact cohomology vanishing https://stacks.math.columbia.edu/tag/01XS. The conductor direction, marked-divisor containment, literal coefficient normalization and source saturation are separate reviewed project arguments, not an imported JC2 theorem."
+  uses: [C_20260922_FINITE_ADJOINT_CARRIER]
+
+- id: GWOZDZIEWICZ93-INJECTIVE-LINE
+  paper: gwozdziewicz-injectivity-one-line-1993
+  cite: "Injectivity on one line, arXiv:alg-geom/9305008v1, Theorem 1.1 and proof, pp.1--2"
+  url: https://arxiv.org/pdf/alg-geom/9305008
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: "A polynomial self-map of the affine plane over an algebraically closed field of characteristic zero, constant nonzero Jacobian, injective on one actual source affine line."
+  statement: "The map is a polynomial automorphism."
+  caveats: "The injective source line must be produced. This is plane-specific; generic lines avoid collisions even for a higher-dimensional counterexample."
+  uses: []
+
+- id: GBP12-ONE-PLACE-PENCIL-AND-EMBEDDING
+  paper: garcia-barroso-ploski-2012-branches
+  cite: "An approach to plane algebroid branches, arXiv:1208.0913v1, Theorem 2.2, pp.9--11; Theorem 6.9, p.24; Theorem 8.4 and Remark 8.5, p.32"
+  url: https://arxiv.org/pdf/1208.0913v1
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: "Plane branches relative to a smooth branch; permissible one-place-at-infinity curves; polynomial line embeddings. Characteristic zero suffices for permissibility."
+  statement: "Normalized branch contact has the strong triangle inequality. Translates of a one-place polynomial remain irreducible and equisingular at infinity. The two nonzero coordinate degrees of a polynomial line embedding divide one another."
+  caveats: "The contact denominators are intersections with the chosen smooth branch, not branch multiplicities. The embedding theorem requires actual ring generation. Neither finiteness of a joint map nor an ambient coordinate on a nodal curve is imported."
+  uses: [C_20260922_MU6_JOINT_QUADRATIC_REFLECTION]
+
+- id: LAMY-JUNG-AMALGAM
+  paper: lamy-geometric-jung
+  cite: "A geometric proof of Jung's Theorem, author's English translation, Theorem 2, p.1, and Section 4.2, p.15"
+  url: https://www.math.univ-toulouse.fr/~slamy/stock/jung_translation.pdf
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: "Polynomial automorphisms of the affine plane over C."
+  statement: "The automorphism group is the amalgamated product of the affine and triangular subgroups over their intersection."
+  caveats: "The finite-order shortening and involution linearization are supplied in the project proof. No symmetry of a Keller source is supplied by this group structure."
+  uses: [C_20260922_MU6_JOINT_QUADRATIC_REFLECTION]
+
+- id: STACKS-03GS-00R3-FINITE-SURFACE
+  paper: stacks-project
+  cite: "Theorem 29.57.1 and Lemma 29.57.3, tag 03GS; Lemma 10.128.1, tag 00R3"
+  url: https://stacks.math.columbia.edu/tag/03GS
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: "Separated quasi-finite finite-type morphisms for Zariski's Main Theorem; regular local base, Cohen--Macaulay source and the dimension formula for miracle flatness."
+  statement: "The quasi-finite morphism factors through an open immersion into a finite scheme. Miracle flatness applies under the stated local hypotheses."
+  caveats: "The application uses the actual finite normalization, normal-surface S2 and closed-fibre scheme lengths to prove finiteness. A single length-two fibre does not suffice. The flatness source is https://stacks.math.columbia.edu/tag/00R3."
+  uses: [C_20260922_MU6_JOINT_QUADRATIC_REFLECTION, C_20260922_MU6_REFLECTION_NONLIFT]
+
+- id: CHAU04-JUNG-GENERATION
+  paper: chau-2004-jung
+  cite: "A Simple Proof of Jung's Theorem on Polynomial Automorphisms of C2, arXiv:math/0408077v1, Automorphism Theorem, p.1; Section 4, p.5"
+  url: https://arxiv.org/pdf/math/0408077v1
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "Polynomial automorphisms of the complex affine plane."
+  statement: "Every such automorphism is generated by affine maps and triangular polynomial shears."
+  caveats: "The statement and its division-lemma proof were read. The alternating normal form and restriction-degree lower bound for the nodal control are separate project arguments, not conclusions about arbitrary plane curves."
+  uses: [C_20260922_MU6_HYPERELLIPTIC_SECTION_BOUND, F_20260922_ALL_WORDS_SUBMERSION_SEED_EXCLUSION]
+
+- id: SS09-ELLIPTIC-RANK-FIBRES
+  paper: schutt-shioda-2009-elliptic-surfaces
+  cite: "Elliptic Surfaces, arXiv:0907.0298v3, Table 1, p.14; Theorem 6.3, p.23; Corollary 6.13, p.29; Sections 8.4 and 8.8, pp.39 and 41"
+  url: https://arxiv.org/pdf/0907.0298v3
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "Relatively minimal elliptic surface with a section over C; local minimal Weierstrass equations for fibre classification; rationality for Picard number ten."
+  statement: "Shioda--Tate gives Mordell--Weil rank rho-2-sum(m_v-1). Rational elliptic surfaces have rho=10. The coefficient-valuation table determines the cited I1, I2 and IV* fibre types."
+  caveats: "Primary statements, valuation table and rational Picard calculation read, not a reconstruction of their foundations. A polynomial-section degree bound requires the separate global model and local logarithm argument; rank alone is insufficient."
+  uses: []
+
+- id: GBP12-AM-CONDUCTOR
+  paper: garcia-barroso-ploski-2012-branches
+  cite: "An approach to plane algebroid branches, arXiv:1208.0913v1, Theorem 6.4 and Corollary 6.5, printed pp.22--23; Theorem 3.2, p.12"
+  url: https://arxiv.org/pdf/1208.0913v1
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "An irreducible projective plane curve of degree n>1 with one branch at infinity of multiplicity n'; characteristic zero (or the stated permissibility condition on gcd(n,n'))."
+  statement: "The infinity-branch conductor satisfies c <= (n-1)^2-(n/d-1)(n-n'), where d=gcd(n,n'). The proof expresses the omitted terms as positive contributions from further characteristic generators."
+  caveats: "Statements and conductor-bound proof read, including the semigroup inequalities used for strictness; not an independent reconstruction of the entire paper. Affine smoothness is not assumed. Application to nodal-curve descent and to an actual Keller source is a separate local proof, not the embedding-line theorem."
+  uses: [C_20260922_MU6_LOW_NODE_AMBIENT_DESCENT, C_20260922_MU6_HYPERELLIPTIC_SECTION_BOUND]
+
 - id: FORSTN03-STEIN-ADJUNCTION
   paper: forstneric-stein-domains-complex-surfaces
   cite: "Forstneric, Stein domains in complex surfaces, J. Geom. Anal. 13 (2003), 77--94, Appendix Theorem II, pp. 91--92"
@@ -113,7 +223,7 @@ statements:
   hypotheses: Nonsingular complex algebraic variety.
   statement: Analytification identifies finite etale algebraic covers with finite topological covers.
   caveats: Does not assert that the normalized retained open is affine, smooth, or a plane.
-  uses: [C_20260920_NORMALIZATION_FILLED_END]
+  uses: [C_20260920_NORMALIZATION_FILLED_END, C_20260922_MU6_REFLECTION_NONLIFT]
 
 - id: JEL93-T15
   paper: jelonek-1993-nonproper

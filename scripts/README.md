@@ -3,6 +3,12 @@
 `python3 scripts/gate.py` reruns only what changed since the last frozen
 run, validates changed YAML/JSON, and rebuilds the proof map. Nonzero exit
 on any FAIL, TIMEOUT, validation error or map error.
+Output is compact by default; use `--verbose` for full per-node output.
+
+Within one gate invocation, repeated SHA-256 checks of the same unchanged
+file reuse a stat-validated digest; the post-run `--freeze` path rehashes its
+files so checker-written artifacts cannot leave stale recorded digests. This
+reduces the bookkeeping cost without changing which entries are rerun.
 
 Three tiers: default reruns an entry only if its recorded files hash
 differently or its recorded result was not PASS (else `FROZEN <id>`).
@@ -10,6 +16,16 @@ differently or its recorded result was not PASS (else `FROZEN <id>`).
 the rest. `--all` reruns everything regardless of digests. Also: `--only
 id1,id2`, `--list` (table only, nothing run), `--jobs N` (default 8),
 `--cap SECONDS` (default 300, overridden by an entry's own `cap_seconds`).
+
+The default output (`--summary`) prints counts by state instead of per-node frozen listings and
+the full table. Failed or timed-out checker names and gate errors remain
+visible. Evidence warning category counts are printed; full
+evidence diagnostics go to `scripts/gate-logs/evidence-consistency.log`.
+Failed evidence checks print the first five errors and the full log path.
+`--list --summary`
+shows counts and the names of entries that would run, without running checks.
+`--verbose` restores the detailed output. Output selection does not change
+exit statuses.
 
 To add an entry: give the node id in `scripts/frozen-checks.yaml` a
 `command` list (run from `research/general-pq-carry-20260911` unless
@@ -23,6 +39,9 @@ digests of the graph node's own files plus the entry's `extra_files`
 not list), the run time, today's date and `provenance: gate-run`. A
 frozen entry reruns automatically the next time any of those files
 changes, even if nothing else about the entry was touched.
+Only changed registry entries are rewritten; unrelated entries and comments
+between entries retain their original bytes. Ambiguous layouts or YAML
+anchors/aliases fail explicitly instead of reserializing the whole registry.
 
 If a checker loads another file at runtime that the graph node does not
 declare in its own `files:` -- typically `importlib.util.spec_from_file_
@@ -42,7 +61,8 @@ source.
 ## Evidence consistency check
 
 `python3 scripts/check_evidence_consistency.py` is a deterministic,
-offline cross-check between `docs/proof-graph.yaml` and `scripts/
+offline cross-check with bounded output by default (`--verbose` shows all
+diagnostics) between `docs/proof-graph.yaml` and `scripts/
 frozen-checks.yaml`: (a) ERROR if an INDEPENDENT-PASS node's `review:`
 field is not an existing file; (b) WARNING for every INDEPENDENT-PASS or
 EXACT-COMPUTATION-SCOPED node that has a `checker:` field or a `.py` in
@@ -73,6 +93,10 @@ default:
     python3 scripts/proof_context.py --frontier --deps 1
     python3 scripts/proof_context.py --node NODE_ID --deps 2
     python3 scripts/proof_context.py --node NODE_ID --list-files
+
+An implicit `--tree` uses depth zero; request an explicit depth to expand
+dependencies. Diagnostic output is bounded by default; use `--verbose` for
+full diagnostics.
 
 The drift check also keeps root AGENTS.md within a small size budget, requires
 task routing/progressive disclosure, and checks the active instruction/dashboard

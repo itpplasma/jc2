@@ -1,0 +1,10 @@
+{
+  "commit": "be68686ffc03d2acb42e447422ebb05849866d98",
+  "files": {
+    "proof.md": "cc1d75e39623ec3b0dfc6f354282bf2379cd9e92d525c784f1ac7df2c17e5362",
+    "proof-1.md": "10d911c5878716496fe7c67a2069c7eea09d7c40cddfabc3b2a36a1966d21bb1",
+    "proof-2.md": "9f26ac98796a43f5b5019e980d38cedfe06d180e2262a67dc94285de6e727ae3",
+    "proof-3.md": "1f5b603ae7b9bb0c8650c80735b0819c29f657b69e9723eeb3b89c062bbaeb5a",
+    "check_exact.py": "f3fcd7f5ef34b3b711242d9fd55fd79fc255a1e526c56dd0f96d512414da3e73"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "base": "4325beeadd75a458bee6605cbf735f556a929868",
+  "status": "AUTHOR-PROOF; independent review pending",
+  "files": {
+    "research/autonomous-20260922/submersion-all-words-max/proof.md": "f636c615604863fe1103ec00b2690c11fbcb65a3d875b81f36154e68d49228bf",
+    "research/autonomous-20260922/submersion-all-words-max/check.py": "bcc6bad441ebeb4a8f1d426ecc3bd1b60a9fcc9d0203bec714b792ffc6114822",
+    "research/autonomous-20260922/submersion-all-words-max/results.json": "a5949a69c13088c0a91f68d4057375b07c3094e8e5164515c744f1a74c8654b5"
+  },
+  "dependencies": {
+    "research/autonomous-20260922/surface-submersion-boundary-low/proof.md": "8eaefe63d3f523abc9b1b7900dc154dd905addbd8dc7656354df73c430765245",
+    "research/autonomous-20260922/surface-submersion-boundary-low/review-astra/review.md": "2a4ecc1227b8086d5f3db40ffaed5168bff27ae3e7defe11777a9cbed588dfaf"
+  },
+  "patch": "research/autonomous-20260922/submersion-all-words-max/candidate.patch",
+  "patch_sha256": "bc7bb009873c91662cd7429e70e995ab1eaa69a28e0c5836a81b44fee1f10172",
+  "patch_recipe": "Concatenate git diff --no-index --binary -- /dev/null PATH for files in listed insertion order; every expected exit code is 1.",
+  "external": {
+    "url": "https://arxiv.org/pdf/math/0408077v1",
+    "sha256": "b2c5815afad9af4c746d723f4a01b7d134834d952e19214d228096b246f15812",
+    "used": "Jung generation over C; page 1 Automorphism Theorem, section 4 page 5"
+  },
+  "validation": {
+    "command": "python3 research/autonomous-20260922/submersion-all-words-max/check.py",
+    "exit_code": 0,
+    "result": "8 plane seeds and 16 actual-chart ideals; finite corroboration only"
+  }
+}

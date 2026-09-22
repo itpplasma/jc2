@@ -40,6 +40,14 @@ opposite to the one the route needed.
 | Forstneric 2003 | J. Geom. Anal. 13, 77-94, `10.1007/BF02930998` | Full signed adjunction inequality for smoothly embedded closed oriented surfaces in Stein surfaces, including negative square and the homologically trivial sphere exception | Does not construct embedded representatives or prove their classes nonzero; those are source-specific obligations in the two-prime trace |
 | Bass, Connell, Wright 1982 | Bull. AMS 7, 287-330, `10.1090/S0273-0979-1982-15032-7` | Degree reduction, formal expansion, the standard survey reductions | No plane case |
 | Abhyankar, Moh 1973 I/II | J. reine angew. Math. 260, 47-83, `10.1515/crll.1973.260.47`; 261, 29-54, `10.1515/crll.1973.261.29` | Newton-Puiseux expansion, generalized Tschirnhausen transformation, approximate roots | The approximate-root apparatus alone does not close any Keller sector here; earlier repository routes using it stalled in remainder-degree bookkeeping |
+| García Barroso--Płoski 2012 | [arXiv:1208.0913v1](https://arxiv.org/pdf/1208.0913v1), Theorem 6.4 and Corollary 6.5, pp.22--23; Theorem 3.2, p.12 | Primary statements and conductor-bound proof read: upper bound for the infinity conductor, with positive later-generator corrections; registry `GBP12-AM-CONDUCTOR` | Applies to one-branch curves, not only smooth affine lines. The low-node ambient descent and original-source transfer are separate project arguments; no general Keller degree reduction is imported |
+| Schütt--Shioda 2009 | [arXiv:0907.0298v3](https://arxiv.org/pdf/0907.0298v3), Table 1, Corollary 6.13, §§8.4/8.8 | Primary fibre-valuation table, Shioda--Tate statement and rational-surface Picard calculation read; registry `SS09-ELLIPTIC-RANK-FIBRES` | These calculate section-group rank after verifying the actual minimal model. They do not themselves bound polynomial-section degrees; the local-logarithm and Keller-source adapters are separate |
+| Stacks, surface duality and connected fibres | [Stein factorization](https://stacks.math.columbia.edu/tag/03H0), [surface duality](https://stacks.math.columbia.edu/tag/0FVU), [flat base change](https://stacks.math.columbia.edu/tag/02KH) | Primary statements and proofs checked in the connected-boundary and marked-adjoint reviews; registry `STACKS-CONNECTED-BOUNDARY-RESIDUE-TOOLS` | The source pole union and exact constant numerator map are project applications. Projective connected fibres do not establish affine Keller properness |
+| Stacks, finite duality and plane adjunction | [Finite duality](https://stacks.math.columbia.edu/tag/0AWZ), [Koszul adjunction](https://stacks.math.columbia.edu/tag/0BQZ), [projective cohomology](https://stacks.math.columbia.edu/tag/01XS) | Primary statements and proofs checked in the finite-adjoint-carrier review; registry `STACKS-FINITE-DUALITY-PLANE-ADJUNCTION` | Supplies the imported geometric tools; the exact coefficient carrier and saturation are project arguments. It supplies no unit-section producer |
+| Chau 2004 | [arXiv:math/0408077v1](https://arxiv.org/pdf/math/0408077v1), Automorphism Theorem p.1 and §4 p.5 | Primary generation theorem and division-lemma proof read; registry `CHAU04-JUNG-GENERATION` | The nodal control's nonrectifiability uses a separately proved normal-form degree argument; no arbitrary curve-ring generator is an ambient coordinate |
+| García Barroso--Płoski, joint-curve inputs | Same v1, Theorems 2.2, 6.9, 8.4 and Remark 8.5 | Primary statements and proofs read: logarithmic branch contact, one-place pencil translates, and embedded-line degree divisibility; registry `GBP12-ONE-PLACE-PENCIL-AND-EMBEDDING` | Contact uses the chosen smooth branch. Joint-map finiteness and original-source transfer are project arguments, not imported conclusions |
+| Lamy, Jung amalgam | [Author's English translation](https://www.math.univ-toulouse.fr/~slamy/stock/jung_translation.pdf), Theorem 2 p.1 and §4.2 p.15 | Primary amalgam statement and proof read; registry `LAMY-JUNG-AMALGAM` | The project separately linearizes its actual target involution. No lift to a Keller source follows |
+| Stacks, finite-surface adapter | [Zariski's Main Theorem](https://stacks.math.columbia.edu/tag/03GS), [miracle flatness](https://stacks.math.columbia.edu/tag/00R3) | Primary statements and proofs read; registry `STACKS-03GS-00R3-FINITE-SURFACE` | Normality, dimension, scheme-length and no-omitted-point hypotheses must be checked on the actual normalization |
 | Moh 1975 | J. reine angew. Math. 278/279, 301-306, `10.1515/crll.1975.278-279.301` | Approximate roots of a polynomial - the tool of the ansatz | Not a Keller statement |
 | Moh 1980 | J. Algebra 65, 347-360, `10.1016/0021-8693(80)90224-0` | The algebraic form of approximate roots | - |
 | Moh 1982 | J. Math. Soc. Japan 34, 637-652, `10.2969/jmsj/03440637` | Two fundamental theorems on approximate roots; the likely source for the ansatz's obligation 1 | Obligation 1 is still ours to prove for the pair |
@@ -51,6 +59,7 @@ opposite to the one the route needed.
 | Abhyankar, van der Put, Heinzer, Sathaye 1994 | Proc. Indian Acad. Sci. Math. Sci. 104, 515-542, `10.1007/BF02867118` | Newton-Puiseux, Taylor-resultant and characteristic-pair remarks; the weight-(1,0) control `C=x^2y(y+1)^3`, `D=xy(y+1)` | - |
 | Oka 1983 | Kodai Math. J. 6, 419-433, `10.2996/kmj/1138036806` | Boundary obstructions; Cor. (6.2) support constraint; Rem. (6.4) critical-point filter | Its closing question (p. 432) was answered **against** the direction this repository needed; see section C |
 | García Barroso, Gwoździewicz 2010 | Ann. Inst. Fourier 60(2), 683-709, `10.5802/aif.2536` | Jacobian Newton polygons and polar invariants of plane branches; background language for the R30 branch-critical-value viewpoint | Its generic-polar/transversality setting is not the prescribed non-generic gradient polar used by R30; no Keller consequence is imported |
+| Dimca–Sticlaru 2024, Briançon fibres | [arXiv:2406.19795v4](https://arxiv.org/html/2406.19795v4), formula (1.5), Theorem 1.7(1),(2),(5) | Exact formula and theorem statements checked; all-fibre claims attributed to ACL1994, not reconstructed; registry `DIMCA-STICLARU24-BRIANCON-FIBRES` | The independent elliptic-volume/full-lattice calculation uses the original plane; it supplies no rational mate and fails base-field avoidance |
 | Briancon 1985 | **Unpublished manuscript**; the polynomial is printed in Artal Bartolo, Cassou-Nogues, Luengo, Cours Inst. Fourier S24 (1993), p. 12, and was read there | A critical-point-free polynomial with top homogeneous part `x^4y^6` | It is not a Keller pair: it supplies no second component, so it refutes a `P`-only critical-point inference and nothing more |
 | Artal Bartolo, Cassou-Nogues, Luengo 1993 | Cours Inst. Fourier S24, 11-23 (no DOI recorded) | Infinite families of critical-point-free polynomials in degrees 10, 16, `6n+4` | Shows no Newton-polygon classification of such polynomials exists |
 | Lê, Weber 1994 | Kodai Math. J. 17, 374-381, `10.2996/kmj/1138040028` | Geometric approach with "no critical point" as standing hypothesis; Keller implies each coordinate has no critical point | Only the paper's stated compactification/bamboo cases are excluded; the hypothesis alone is not a general Keller theorem |
@@ -67,7 +76,7 @@ opposite to the one the route needed.
 | Chau 1999 | Ann. Polon. Math. 71, 287-310, `10.4064/ap-71-3-287-310` | Non-zero constant Jacobian maps of `C^2`; nonproper-set structure | - |
 | Chau 2004 | Ann. Polon. Math. 84, 203-210, `10.4064/ap84-3-2` | Jacobian condition and the non-proper value set; the line-component theorem consumed by U2 and by the R17 first-face argument | The pinned statement is used at its exact scope; dicritical degree-ratio preservation does **not** imply the boundary parametrization is a power of one polynomial |
 | Kaliman 1993 | Proc. AMS 117, 45-51, `10.1090/S0002-9939-1993-1106179-7` | Reduction of JC2 to a target component whose every fibre is irreducible; repository statement KAL93-T1 is primary-text checked | The target change alters degree/Newton data, so it cannot be silently combined with an RNS/minimal-degree normalization |
-| Friedland 1999 | Ann. Polon. Math. 72, 219-249, `10.4064/ap-72-3-219-249` | Classical genus/monodromy restrictions used after the irreducible-fiber reduction; earlier audit associates these with Cor. 5.2 and credits Razar, Heitmann and Le--Weber. Apply genus-at-least-two only to a hypothetical noninvertible survivor | The previous unqualified genus-at-least-two sentence fails the polynomial-automorphism control. Its exact primary wording must be rechecked; E does not rely on that unqualified formulation. Genus zero is a positive degree-one case, not impossible. The genus>=2 case remains open |
+| Friedland 1999 | Ann. Polon. Math. 72, 219-249, `10.4064/ap-72-3-219-249`; [primary PDF](http://matwbn.icm.edu.pl/ksiazki/apm/apm72/apm7233.pdf) | Primary definitions pp.220,242, Theorems2.5/2.11 and Corollary5.2 checked: a NONINVERTIBLE plane Keller map whose every selected-component fibre is irreducible has generic compactified genus at least two | Friedland defines "Jacobian pair" to include noninvertibility. Neither generic rationality alone nor an irreducible-fibre normalization preserving the old polar data is proved by this statement |
 | Chau 2008 | Ann. Polon. Math. 93, 247-251, `10.4064/ap93-3-5`; https://www.impan.pl/en/publishing-house/journals-and-series/annales-polonici-mathematici/all/93/3/85382/plane-jacobian-conjecture-for-simple-polynomials | A Keller map is invertible when one component is simple: every compactification-boundary component maps with degree 0 or 1 | Simplicity of an arbitrary Keller component is not known |
 | Chau 2012 | Ann. Polon. Math. 105, 13-19, `10.4064/ap105-1-2`; https://geodesic.mathdoc.fr/articles/10.4064/ap105-1-2/ | Every polynomial C^2->C with irreducible fibres of the same genus is a coordinate; hence a counterexample cannot have all P-fibres irreducible of one constant genus | Does not exclude varying higher-genus fibres; any high-genus/infinity lane must start beyond this theorem |
 | McKay, Wang 1991 | Proc. AMS 111, 35, `10.2307/2047856` | Jacobian condition with two points at infinity | - |
@@ -325,7 +334,7 @@ Records resolved live through the Crossref or zbMATH Open APIs on 20 September 2
 | Ax 1968 | Ann. of Math. 88, 239-271, `10.2307/1970573` (bibliographic) | Injective polynomial maps of affine space are surjective | Not needed where a direct algebraic consumer exists |
 | Razar 1979 | Israel J. Math. 32, 97-106, `10.1007/bf02764906` (bibliographic) | Earliest genus bound for fibres of constant-Jacobian maps, credited by Friedland | Exact statement not read |
 | Pinchuk 1994 | Math. Z. 217, 1-4, `10.1007/bf02571929` (bibliographic) | Real counterexample with nowhere-vanishing nonconstant Jacobian: every plane mechanism must use constancy, not only nonvanishing | Not a complex statement |
-| Gwoździewicz 1993 | Bull. Soc. Sci. Lett. Łódź 43, Sér. Rech. Déform. 15, 59-60, zbMATH 0872.14006 (bibliographic) | Injectivity on one line implies automorphism | Exact hypotheses not read |
+| Gwoździewicz 1993 | [arXiv:alg-geom/9305008v1](https://arxiv.org/pdf/alg-geom/9305008), Theorem 1.1 and proof, pp.1--2 | A plane Keller map injective on one actual source affine line is a polynomial automorphism | Primary statement and full two-page proof read; existence of that line remains a source obligation, not a higher-dimensional theorem |
 | Rusek, Winiarski 1984 | Univ. Iagel. Acta Math. 24, 143-149, zbMATH 0551.32020 (bibliographic) | Inverse degree bound `deg F^-1 <= (deg F)^(n-1)`, with Bass-Connell-Wright; makes the B0 annihilator cutoff finite | - |
 | Adjamagbo, van den Essen 2007 | Acta Math. Vietnam. 32, 205-214, zbMATH 1137.14046 (bibliographic) | Equivalence of Dixmier, Jacobian and Poisson conjectures for all n | Not a fixed-dimension equivalence; see the critical-review response on BKK |
 | Tsuchimoto 2005 | Osaka J. Math. 42, 435-452, zbMATH 1105.16024 (bibliographic) | `JC_2n => DC_n` via p-curvature | No route from A_1 to plane inverses |
@@ -392,3 +401,137 @@ local equisingularity to the complete marked projective pair and normal-tube
 connector diagram remain part of the new author argument and require fresh
 review. None of the cited results proves the six-sheet source exclusion,
 AB4, universal special infinity, or JC2.
+
+## Source-topology dossier references
+
+The existing [source-topology dossier](c-topology-provenance.md) records the
+read depth, theorem statements, and application limits for these sources.
+Their titles and DOI metadata were checked against Crossref on 22 September
+2026; this registration does not expand their reviewed mathematical scope.
+
+- S. Nollet and F. Xavier, *On Kulikov's problem*, Archiv der Mathematik 89
+  (2007), 385--389, DOI [10.1007/s00013-007-2244-x](https://doi.org/10.1007/s00013-007-2244-x).
+- S. Nollet, L. R. Taylor, and F. Xavier, *Birationality of étale maps via
+  surgery*, J. reine angew. Math. 627 (2009), 83--95, DOI
+  [10.1515/CRELLE.2009.012](https://doi.org/10.1515/CRELLE.2009.012).
+- Z. Jelonek, *On the preimage of a sphere by a polynomial mapping*,
+  Manuscripta Mathematica 166 (2021), 271--276, published online in 2020,
+  DOI [10.1007/s00229-020-01239-6](https://doi.org/10.1007/s00229-020-01239-6).
+
+
+## Route-specific citation audit (22 September 2026)
+
+The following additions distinguish primary theorem reads from bibliographic
+or abstract checks. Exact statements, access limits and carrier comparisons
+are recorded in the [algebra/operator audit](../research/autonomous-20260922/literature-algebra-operators/audit.md),
+[surface/topology audit](../research/autonomous-20260922/literature-surfaces-topology/audit.md),
+and [current-paper audit](../research/autonomous-20260922/literature-current-2026/audit.md).
+These citations establish ancestry and scope; they do not promote an external
+proof or establish priority for a repository result.
+
+### Rational and elliptic fibres
+
+The [primary comparison](../research/autonomous-20260922/literature-rational-fibres/audit.md)
+records complete hypotheses, proof locations and version checks. Here k counts
+mate-polar ends; it need not equal the total number of punctures or dicriticals.
+
+| Work and canonical reference | Read depth and relevant conclusion | Does not give |
+|---|---|---|
+| A. Némethi and I. Sigray, *On the monodromy representation of polynomial maps in n variables*, Studia Sci. Math. Hungar. 39 (2002), 361–367; [10.1556/SScMath.39.2002.3-4.7](https://doi.org/10.1556/SScMath.39.2002.3-4.7) | Entire [author version](http://www.renyi.hu/~nemethi/sigray.dvi) read; §3 pp.5–6 requires EVERY fibre connected before Corollaries3.1–3.2. Rational fibres give inversion; generic elliptic fibres are impossible. Bibliography verified through the [author index](https://www.renyi.hu/~nemethi/pub.html) and Crossref DOI record | Abstract-level omission of the connectedness hypothesis cannot be used. The current g=1,k=1 source-integrality adapter meets it; reducible special fibres in g=0,k=2 or3 need not |
+| Lê Dũng Tráng, *Simple Rational Polynomials and the Jacobian Conjecture*, Publ. RIMS 44 (2008), 641–659; [10.2977/PRIMS/1210167339](https://doi.org/10.2977/PRIMS/1210167339) | [Primary §3.1/Theorem3.2/Corollary3.8](https://ems.press/content/serial-article-files/41042), pp.650–658 and decisive proof read: a rational AND simple component gives inversion; simplicity concerns every dicritical | Degree-one mate-polar sections alone do not establish simplicity on finite-mate horizontal components |
+| Nguyen Van Chau, *Pencils of irreducible rational curves and plane Jacobian conjecture*, Ann. Polon. Math. 101 (2011), 47–53; [10.4064/ap101-1-5](https://doi.org/10.4064/ap101-1-5) | [Full published text](https://www.impan.pl/shop/publication/transaction/download/product/85398), Theorem1, read: all pencil members aP+bQ=0 irreducible rational, with finite fibres, give inversion under Keller | One generic rational direction or three mate-polar ends do not establish the all-member hypothesis |
+| Nguyen Van Chau, *Jacobian Pairs of Two Rational Polynomials are Automorphisms*, Vietnam J. Math. 42 (2014), 401–406; [10.1007/s10013-014-0088-9](https://doi.org/10.1007/s10013-014-0088-9) | Publisher metadata and full linked [arXiv:0804.3172v3](https://arxiv.org/pdf/0804.3172v3), Theorem2/proof read: BOTH components have irreducible rational generic fibres | Rationality of only one component is insufficient; the v3 §5 two-polar assertion has no proof there. Earlier versions acknowledge serious mistakes; published-text comparison remains pending |
+| M. Razar, *Polynomial maps with constant Jacobian*, Israel J. Math. 32 (1979), 97–106 | Primary later bibliographies checked; original full text pending. Rational all-irreducible-fibres consumer is read with proof in Némethi–Sigray/Friedland | Do not label the original paper fully read or attribute an unchecked theorem number |
+| R. Heitmann, *On the Jacobian conjecture*, J. Pure Appl. Algebra 64 (1990), 35–72; [10.1016/0022-4049(90)90005-3](https://doi.org/10.1016/0022-4049(90)90005-3); corrigendum 90 (1993), 199–200, [10.1016/0022-4049(93)90130-L](https://doi.org/10.1016/0022-4049(93)90130-L) | Primary later bibliographies and Crossref records checked; Crossref resolves the page range to 35–72; original and corrigendum full texts pending | No import from an uncorrected original statement |
+| Lê Dũng Tráng and C. Weber, *Polynômes à fibres rationnelles et conjecture jacobienne à 2 variables*, C. R. Acad. Sci. Paris Sér. I Math. 320 (1995), 581–584 | Primary later bibliographies checked; original full text pending | The full proof actually read is the later rational/elliptic chain, not this original article |
+
+The reviewed elliptic-one-polar argument proves every completed fibre integral;
+its original affine fibres are nonempty irreducible opens. Thus it supplies the
+classical all-fibres-connected premise. Its differential contradiction is an
+alternative proof, not an established new elliptic exclusion. No checked
+statement here directly absorbs the rational two-/three-polar source classes
+without additional hypotheses. Their historical novelty remains unresolved.
+
+### Resultants, integrality and differential operators
+
+The [closed-image comparison](../research/autonomous-20260922/closed-image-literature-low/audit.md)
+separates Stein's entire-function compact-open theorem from polynomial
+base-adic closedness. Neither analytic convergence nor polynomial descent
+is supplied by the accessible statement; the full Stein papers remain unread.
+Friedland 2001, Theorem 1 and Corollary 2 (pp.105–106), assume polynomial
+cokernel finiteness; the full-text comparison records its relation to JC2.
+
+| Work and canonical reference | Read depth and relevant conclusion | Does not give |
+|---|---|---|
+| T. Sakkalis, *On relations between Jacobians and resultants of polynomials in two variables*, Bull. Austral. Math. Soc. 47(3) (1993), 473–481; [10.1017/S0004972700015306](https://doi.org/10.1017/S0004972700015306) | Primary §4, Lemma 2/Proposition 1, pp.479–480 and proofs read: bijectivity gives linear coordinate resultants with constant leading coefficients and polynomial inversion | Keller-to-bijective or W16 literal-ring integrality producer |
+| J.-T. Yu, *Remarks on the Jacobian Conjecture*, J. Algebra 188(1) (1997), 90–96; [10.1006/jabr.1996.6816](https://doi.org/10.1006/jabr.1996.6816) | Publisher abstract/metadata only: coordinate-minimal-relation coefficients have no common zero; associated one-coordinate algebra is flat over the target ring | A unit leading coefficient, finiteness, or transfer to the cyclic chart; full theorem text remains unread |
+| E. Formanek, *Two notes on the Jacobian Conjecture*, Arch. Math. 49 (1987), 286–291; [10.1007/BF01210711](https://doi.org/10.1007/BF01210711) | Bibliographic verification only; primary field-generation theorem/page still needs retrieval | No recalled field-generation statement is certified here; field generation alone would not imply literal integrality |
+| K. Adjamagbo and A. van den Essen, *A resultant criterion and formula for the inversion of a polynomial map in two variables*, J. Pure Appl. Algebra 64(1) (1990), 1–6; [10.1016/0022-4049(90)90002-Y](https://doi.org/10.1016/0022-4049(90)90002-Y) | Publisher metadata/abstract; credited in Sakkalis's introduction | Exact criterion not freshly read; no unconditional inversion import |
+| J. H. McKay and S. S.-S. Wang, *An inversion formula for two polynomials in two variables*, J. Pure Appl. Algebra 40 (1986), 245–257 | Bibliography checked in Sakkalis pp.473,481; original theorem text unread; unresolved DOI omitted | Historical resultant ancestry only |
+| Y. Stein, *On linear differential operators related to the Jacobian conjecture*, J. Pure Appl. Algebra 57(2) (1989), 175–186; [10.1016/0022-4049(89)90114-X](https://doi.org/10.1016/0022-4049(89)90114-X) | Official metadata; theorem text inaccessible in this pass. Friedland 2001 discusses its Hamiltonian-cokernel ancestry | No polynomial surjectivity or target-ring-linear splitting certified from this unread text |
+| Y. Stein, *Linear differential operators related to the Jacobian Conjecture have a closed image*, J. Analyse Math. 54 (1990), 237–245; [10.1007/BF02796150](https://doi.org/10.1007/BF02796150) | Publisher abstract: closed image on the Frechet algebra of entire functions for a plane Keller pair | Entire-function closedness is not polynomial surjectivity or a full-target-linear retraction; proof unread |
+| A. van den Essen, *Eulerian operators and the Jacobian conjecture*, Proc. AMS 118(2) (1993), 373–378; [10.1090/S0002-9939-1993-1129883-3](https://doi.org/10.1090/S0002-9939-1993-1129883-3) | Author-uploaded primary pp.375–378, Proposition 3.1 and §4 read: generic translation gives the nice class; the quotient module has the specified operator torsion-freeness properties | Torsion-freeness does not imply zero quotient or supply the de Rham projection |
+| J. Li, *A note on Poisson derivations*, Czechoslovak Math. J. 68(3) (2018), 657–660; [10.21136/CMJ.2017.0574-16](https://doi.org/10.21136/CMJ.2017.0574-16) | [Primary pp.659–660](https://dml.cz/bitstream/handle/10338.dmlcz/147359/CzechMathJ_68-2018-3_6.pdf), Theorem 2.1–Proposition 2.3 and proofs read: symplectic Poisson derivations are Hamiltonian; the plane slice/local-nilpotence implication is equivalent to JC2 | A slice does not establish local nilpotence or completeness; use the ordinary symplectic polynomial carrier |
+| Friedland 2001, expanded comparison to the existing entry | Primary Theorem 1/Corollary 2, pp.105–106: no critical points and finite generation of the Hamiltonian cokernel over C[f] give trivial monodromy; irreducibility of every fibre then gives a coordinate | Neither module finiteness nor linearity over the full two-coordinate target ring is automatic |
+
+### Surfaces, collisions and topology at infinity
+
+| Work and canonical reference | Read depth and relevant conclusion | Does not give |
+|---|---|---|
+| A. Dubouloz and K. Palka, *The Jacobian Conjecture fails for pseudo-planes*, Adv. Math. 339 (2018), 248–284; [10.1016/j.aim.2018.09.020](https://doi.org/10.1016/j.aim.2018.09.020) | [arXiv:1701.01425v2](https://arxiv.org/pdf/1701.01425v2), equation(1.1), Theorems A–C/Corollary1.2, pp.2–3, and Lemma2.16, p.9 read. Nonproper etale self-maps lift to the covers x^r y=z^k−1 | Self-maps of these surfaces are not maps from the surface to A2 |
+| A. Valette and G. Valette, *On the geometry of polynomial mappings at infinity*, Ann. Inst. Fourier 64(5) (2014), 2147–2163; [10.5802/aif.2907](https://doi.org/10.5802/aif.2907) | [Published Theorem3.2](https://www.numdam.org/item/10.5802/aif.2907.pdf), p.2159 and principal proof steps read: nonproperness is detected by H2 and intersection homology of the constructed N_F | No homology-vanishing producer; an arbitrary normalizer or filling is not N_F |
+| Z. Jelonek, *A note on the Jacobian Conjecture*, Colloq. Math. 170 (2022), 85–90; [10.4064/cm8671-12-2021](https://doi.org/10.4064/cm8671-12-2021) | Explicit [arXiv:2011.03472v3](https://arxiv.org/pdf/2011.03472v3), Theorems1.1–1.2 and plane proof read. Smooth nonproperness set implies surjectivity; a plane nonproperness curve cannot be without self-intersections | Does not exclude the nodal C profile. Published full text unread. The [v6 withdrawal notice](https://arxiv.org/abs/2011.03472) declares v4/v5 incorrect and v1–v3 correct: never import the latest abstract's disconnectedness claim |
+| S. Nollet and F. Xavier, *Holomorphic injectivity and the Hopf map*, Geom. Funct. Anal. 14 (2004), 1339–1351; [10.1007/s00039-004-0494-3](https://doi.org/10.1007/s00039-004-0494-3) | [arXiv:math/0501196v1](https://arxiv.org/pdf/math/0501196v1), Theorem1.1/Corollaries1.2–1.3 read: connected rational inverse images of every target line meeting the image characterize injectivity for the stated etale map | Generic-line information alone, or an arbitrary single source line, does not meet the quantifier |
+| V. Shpilrain and J.-T. Yu, *Polynomial retracts and the Jacobian conjecture*, Trans. AMS 352(1) (2000), 477–484; [10.1090/S0002-9947-99-02251-5](https://doi.org/10.1090/S0002-9947-99-02251-5) | [Published author-hosted PDF](https://shpilrain.ccny.cuny.edu/retracts.pdf), Theorem1.3 and Corollaries1.5/1.7, pp.478–479 read: a Keller component generating a retract, or a fixed nonconstant polynomial, gives inversion | The published formulation corrects the stronger preprint Conjecture R; nowhere-zero gradient alone does not force a retract. Electronic publication was 1999; DOI metadata resolved through Crossref |
+| V. Shpilrain and J.-T. Yu, *Test polynomials, retracts, and the Jacobian conjecture*, Contemp. Math. 369 (2005), 253–259 | [arXiv:math/0405179v1](https://arxiv.org/pdf/math/0405179v1), Theorems1–2/Corollary and relevant proofs read: test polynomials are outside every proper retract; the stated injective polynomial-endomorphism witness gives inversion | A rational inverse or collision coboundary is not that polynomial witness |
+
+The F carrier is exactly the Dubouloz–Palka cover with k=r=2:
+`x=P, z=1+27v/2, y=729W/4` transforms its equation into `x^2 y=z^2−1`.
+The required bracket-one map to A2 is still absent. This exact identification
+is a useful control and precludes novelty claims for the surface itself.
+
+### Current papers already used by the programme
+
+| Work and pinned source | Read depth and relevant conclusion | Does not give |
+|---|---|---|
+| A. Borisov, O. Gabber and A. Vasiu, *On endomorphisms of affine spaces and the Jacobian problem*, [arXiv:2609.05746v1](https://arxiv.org/pdf/2609.05746v1), 4 September 2026 | Primary Theorem11.2(p.52), Theorem16.8(p.72), Proposition16.15(p.78) and characteristic qualifications read. The surface theorem requires a connected normal affine surface containing A2 as an open subset with irreducible complement. Image stabilization applies under the stated quasi-finite or dimension/finite-missed-set hypotheses | Stabilization is not inversion. The live v1 is 175 pages, labeled Version356; the older local dossier's 176-page/hash/cache claims are not silently reassigned to it |
+| W. Zhang, *Keller maps and holonomic D-modules*, [arXiv:2609.10180v1](https://arxiv.org/html/2609.10180v1), 9 September 2026 | Primary Theorems1.1–1.3, Proposition2.3/Remark2.4/Example2.6 read. Arbitrary-extension uniqueness is characteristic p; Theorem1.3's holonomicity/finite-length conclusion is characteristic-free | Functorial extension uniqueness differs from arbitrary uniqueness in characteristic zero; finite length does not imply simplicity or polynomial inversion |
+
+Both current records had v1 only at this audit. Existing BGV dossiers and
+scoped reviews retain their own frozen provenance; this entry does not
+certify their entire arguments or correct their hashes retrospectively.
+
+
+### Relative logarithmic duality inputs (22 September 2026)
+
+The all-genus logarithmic-module author and fresh reviewer read the following
+primary Stacks statements/proofs at the exact scope recorded in
+`unrestricted-producer-next/proof.md` and its review. These are standard
+geometric inputs, not new Keller-source theorems.
+
+| Primary source | Imported interface | Remaining adapter |
+|---|---|---|
+| [Stacks 53.4, Lemmas 53.4.2--53.4.3](https://stacks.math.columbia.edu/tag/0E31) | Duality for the dualizing module of a proper Cohen--Macaulay curve; no global invertibility is assumed | Reduced connected source fibres and marked smooth points must be established |
+| [Stacks 30.22.1](https://stacks.math.columbia.edu/tag/07VK) | Proper cohomology/base change for the coherent base-flat sheaf | Constant fibre dimensions and the local PID argument produce the stated free module |
+| [Stacks 48.28.5](https://stacks.math.columbia.edu/tag/0E2X) | Open-local relative-duality construction | The retained smooth family and wedge with actual du identify coefficients in the original plane |
+
+
+### Regular Gauss--Manin subconnection input (22 September 2026)
+
+**DELIGNE-REGULAR-GAUSS-MANIN.** Pierre Deligne, *Equations différentielles
+à points singuliers réguliers*, LNM 163 (1970),
+[author-hosted scan](https://publications.ias.edu/sites/default/files/Number9.pdf),
+with the [April 1971 erratum](https://publications.ias.edu/sites/default/files/Erratum%20to%20SLN%20163.pdf).
+The finite-connection consumer author and independent reviewer checked
+II.6.13 (p.106), II.7.9 and proof through II.7.10 (pp.118--120), II.5.9
+(p.97), adjacent setup and the full erratum. These supply generic relative
+de Rham comparison, regularity for the stated smooth nonproper morphisms,
+and full faithfulness for regular algebraic connections. The erratum does
+not withdraw these conclusions. This is a scoped primary import, not a
+reproof of Deligne's dependency closure.
+
+The [reviewed source adapter](../research/autonomous-20260922/finite-connection-consumer-low/review-astra/review.md)
+identifies the actual generic Hamiltonian cokernel with curve de Rham H1.
+A finite stable submodule then inherits regularity at infinity. The import
+does not make the whole source cokernel finite or torsion-free; the adjoint
+orbit's finite-generation producer remains open.

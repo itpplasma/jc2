@@ -78,7 +78,7 @@ python3 research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discrimi
 ```
 
 Both commands exited zero and the final run printed `FAILS 0 []`. Its SHA256
-is `4282669558cca0b1a029bd159edb6352e06068b83066382b6794b02882732fe4`.
+is `19d856dccae737cc2ce6b78a385d51057d5e20ec67375686dbfdbc8841ff396f`.
 
 ## Pullback through the two contractions
 
@@ -119,6 +119,17 @@ The common old multiplicities are
 `v2,v3,v4,v5,v6,v7,v8,v9,v10,v11,v12,v13,v14`, and one at each `a_i`.
 The P class adds one at each `p_i1,p_i2`; the Q class adds one at each
 `q_i1,q_i2`.
+
+The blowup ledger is a valid smooth-boundary template once its 47 smooth
+centres are chosen with the stated noncollision conditions: every listed
+smooth or node operation is legal, and the two indicated `-1` contractions
+are contractions to smooth points preserving the retained affine plane.
+The retained model also makes the descent transparent: both classes, and
+their common maximum, are orthogonal to `v1` and `v9`, so they are pullbacks
+through the two contractions. Proper birational pushforward gives the same
+section spaces after descent. This is numerical/smooth-SNC realizability of
+the compactification template, not a simultaneous realization by two
+polynomial pencils.
 
 ## The common divisor and Riemann--Roch
 

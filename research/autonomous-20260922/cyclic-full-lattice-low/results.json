@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "dimension_and_all_boundary_order_cases": 154,
+  "ambient_cases": 27,
+  "negative_mutation": "omitting dx/x rejected in every case",
+  "arithmetic": "integers and symbolic Q[a,b,x,y]",
+  "universal_claim": "proved in proof.md, not by this sweep"
+}

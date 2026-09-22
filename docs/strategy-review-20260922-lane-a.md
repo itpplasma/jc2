@@ -1,13 +1,181 @@
-# JC2 strategy: exact equations and global polynomiality
+# JC2 strategy: recover the original polynomial coordinates
 
-22 September 2026. Source base: `f6a32fc40fafbd32a2098e8617a653afc511c728`.
+22 September 2026. Integration base: `0dd51d4ca81e2820c3aa1071427fe3afff118790`;
+individual results retain their exact review pins.
 This is the current allocation rationale; [PLAN](../PLAN.md) alone assigns
 work. The user's subsequent autonomous goal opens every lane and new
 mechanisms, superseding the Lane-A-only allocation. Historical evidence and
 the immutable target are unchanged. Unrestricted JC2 and universal A1 remain
 open.
 
-## The prospective proof
+The current allocation is refined by the [fourth Max reassessment](../research/autonomous-20260922/big-picture-strategy/round-4.md):
+actual marked constancy and residue descent are reviewed, while full-boundary
+unit generation alone and raw Hamiltonian stability fail. The active producer
+is finiteness of the corrected adjoint connection orbit, including finite-base
+denominators and torsion. PLAN records later reviews and ownership.
+
+## Work backward from the mission
+
+The goal is `x,y in C[P,Q]`, not merely local invertibility. This ring
+equality supplies a polynomial left inverse; algebraic independence then
+gives the right inverse identities as well. Sufficient global routes include
+degree one, integrality of the whole source ring followed by finite etale
+triviality, or a genuinely injective source line via the plane-specific
+Gwozdziewicz consumer. The counterexample route must exhibit exact polynomial
+coordinates, constant nonzero Jacobian and a collision or field-degree
+certificate. A formal inverse, rational chart or symmetric passport is not
+one of these outputs.
+
+The July 2026 [three-dimensional counterexample](control-normalization.md)
+is a mandatory negative test, not an open conjectural scenario. Its exact
+Jacobian is -2 and three distinct points collide; even its normalization is
+smooth and finite free. Hence local polynomiality, coframes, smoothness or
+dimension-independent iteration alone cannot prove inversion. The binary
+factor construction uses the nonzero resultant scaling character for degrees
+one and two. That particular normalization fails for equal degrees one and
+one; this does not rule out every plane counterexample mechanism.
+
+The first backward wave tested A1, focused F construction, collisions,
+iteration, full two-map geometry and joint C embeddings. The norm and
+iteration attempts reached checkpoints without closure; their surviving
+consumers remain available. The user's Hamiltonian/de Rham proposal now
+opens three distinct universal attacks below, while substantive controls and
+source results receive independent review. C remains a restricted test case,
+not a substitute mission. PLAN alone dispatches owners. Astra Low handles
+first attempts; Astra Max handles escalation and new strategy. Contract after a failed
+bridge or redundant control and protect a surviving proof.
+
+## Allocation after the two-polar exclusion
+
+The independently reviewed two-polar theorem now removes the actual-source
+class `g_U=0,k_U=2`, in every target coordinate and without a degree bound.
+This is the strongest new source exclusion in this wave. Prioritize its
+missing rational-direction producer; the elliptic one-polar case is now
+independently excluded as well. Keep one separate A1 attempt using global source canonical/trace information. A1
+remains a universal sufficient route, but its new canonical/trace attempt
+ended without a producer; no success percentages are evidence.
+
+The useful connection is the literal inclusion of the same original plane
+in its actual finite normalizer. In the two-polar case it turns a canonical
+two-form into a constant source volume and makes an Euler slice impossible.
+A1 needs literal integrality; de Rham supplies a conditional target-linear
+trace consumer. Transferring a canonical or trace argument between them
+requires a proved map on those exact rings. A surface control, fraction-field
+identity or finite jet cannot serve as that adapter.
+
+The previous polar-derivation stability attempt is stronger than integrality
+and fails already for integral ramified charts. The arbitrary bracket-pair
+weighted descent still lacks the nondividing-power reduction. C reflection
+has no source lift producer. Keep these honest gaps visible and stop their
+failed mechanisms; do not spend a new wave polishing necessary identities.
+
+The sheared full-collision control now has a polynomial primitive yet no
+collision-free affine line. A new collision mechanism must use the actual
+polynomial plane target, beyond the primitive. Frozen transport completeness
+fails for an actual plane automorphism; genuine time-dependent completeness
+still lacks its producer. The exact nonlinear slice `c=b^2` cannot be
+dominated by the plane. These reviewed checkpoints stop those specific
+attempts while preserving their stronger conditional consumers.
+
+The three-polar global-model checkpoint is now independently delimited:
+one finite model has a non-Gorenstein triple fibre; another is smooth with
+nontorsion canonical class. Both retain the section and finite-support
+geometry, but their retained opens are not the original plane. Hence a
+canonical-torsion producer must use that missing source hypothesis. Stop
+this geometric generalization at that precise failure; a useful continuation
+must add source-specific algebra or boundary incidence.
+
+The replacement for the failed three-polar canonical shortcut is now a
+reviewed actual-source residue adapter. It supplies a unit-ideal polynomial
+pair A,B, birational parameter B/(B-A), and an exact Hamiltonian identity.
+The open checkpoint is whether these conditions can hold with nonsingular
+u. This combines the whole-plane polynomial/coframe information with the
+complete marked fibre geometry; none of the older surface controls supplies
+the full adapter. The coordinate case is proved, the general case is not.
+A solution at this checkpoint removes three polar ends, while a rational
+polar bound or a universal target-direction producer remains separate.
+
+The next contraction checkpoint preserves a useful obstruction but rejects
+its broad producer. Every triad divisor component needs a nonconstant unit;
+affine-line components are impossible. Yet a birational morphism from A2 to
+A1 times P1 with nonsingular first coordinate can contract only a C* curve.
+A surviving proof must use the three specified contracted projective fibres,
+not merely source factoriality, rationality, a smooth target or Euler count.
+This refinement and the full nonsingular-triad contradiction remain open.
+
+The [22 September literature comparison](literature.md#route-specific-citation-audit-22-september-2026)
+changes the novelty assessment, not these scoped validity reviews. The
+elliptic-one-polar source adapter supplies the all-fibres-connected premise
+of Némethi–Sigray's classical exclusion. The checked rational/simple,
+both-rational and all-pencil-member theorems do not directly cover the
+remaining rational source hypotheses. Keep k as mate-polar ends, distinct
+from all punctures. Prioritize missing source producers over reproofs of
+classical consumers. None of the exact bridge candidates has a settled
+priority claim; primary-text access gaps remain explicit.
+
+## Current Max allocation and CAS feedback
+
+The [first dedicated Max reassessment](../research/autonomous-20260922/big-picture-strategy/round-1.md)
+keeps direct universal A1, the nearest triad source exclusion, and the
+original-plane boundary lattice as distinct proof attacks. Collision and C
+finish their current bounded global checkpoints. Module properties alone,
+larger elimination matrices and finite derivative-growth heuristics have
+specific controls; repeating them is not a new producer.
+
+For the F hedge, test regular submersivity and both retained-line degrees
+before solving for a mate. The exact mixed constant-odd family now has an
+independently reviewed all-parameter critical-point certificate. The stronger
+proposal that every submersion has retained degree at most one on one line
+is OPEN and may be false; an exact counterexample to it is a valuable search
+seed. CAS hints need exact replay and a proof of any all-degree inference.
+Keep independent Lean implementation/review in parallel, and rerun the Max
+assessment after substantive results rather than on a timer alone.
+
+## Hamiltonian, de Rham and variational questions
+
+The recovered reviews supported the previous five continuation jobs: universal
+A1 integrality, the two-map equality case, the residual C source reflection,
+a genuinely global Hamiltonian consequence, and arbitrary bracket-one pairs
+on the exact F surface. The first three are proof attempts; Hamiltonian work
+tests a different universal mechanism, and F retains the counterexample
+endpoint. C alone remains a restricted profile. The nonlinear C3 slice and
+whole-source primitive tests are bounded checks of specific proposed routes.
+PLAN carries current owners. Low attempts have isolated explicit gaps before
+the present Max escalations; that does not change the Low default.
+
+Normalize the actual Jacobian to one. The exact source identities are
+`dP wedge dQ=dx wedge dy` and `P dQ-x dy=dH` for a polynomial H on
+the whole plane. The two polynomial Hamiltonian translation lifts commute
+and form a basis everywhere. These are inputs, not global inverse identities.
+
+The dynamics task asks whether their joint polynomial origin forces enough
+completeness to recover an inverse. Along a translation lift, one output is
+constant and the other is its time coordinate. Local trajectory uniqueness
+does not prevent finite-time escape; recurrence requires an invariant
+finite-measure setting not supplied on the complex plane. A causal order or
+a global flow representation must not be assumed.
+
+The FEEC task separates exactness and linear cochain projections from
+preservation of coefficients in literal `C[P,Q]`. A source polynomial
+primitive is not automatically a target polynomial primitive. Existing
+radial-preservation/trace consumers do not produce their own hypotheses.
+No discretization cutoff, Hodge estimate or bounded projection is imported
+without its actual function space and coercivity assumptions.
+
+The variational task uses the exact Lagrangian graph of the original map.
+Its source projection is an isomorphism; global control of its target
+projection is precisely what must be proved. Hamilton--Jacobi charts may
+have mixed-projection singularities even for polynomial automorphisms.
+Convexity, properness and variational compactness need producers.
+
+The dimensional guard is stronger than volume alone. For any polynomial
+Keller map F, the cotangent map `(x,p)->(F(x),DF(x)^(-T)p)` is polynomial
+and preserves `p dx` exactly, since the inverse derivative is an adjugate
+divided by a nonzero constant. A collision of F persists at p=0. Applied
+to the actual C3 example, this gives an exact-symplectic C6 control;
+exactness and variational language alone cannot be a dimension-free proof.
+
+## The prospective chart proof
 
 The concrete Lane A route starts from the original polynomial Keller
 pair and its actual finite normalization. Every missing prime supplies an
@@ -175,14 +343,29 @@ complements for every `ell>=1`; the reverse étale map remains the JC2-facing
 question. The singular-cover adapter has passed with scoped repairs,
 so A2 is no longer a separate entrance obligation. The new conditional AR46
 Lean bridge has passed statement-fidelity review with its producers explicit.
-Current geometric proof time is on Lane C's degree-six nongraph survivor.
-The low-node ambient descent is frozen for independent review: it constructs
-actual target automorphisms, rather than lifting a curve-ring element by
-assertion. The next distinct test uses the two mutual intersections, after
-normalizing a one-node second component, to obtain a polynomial-section
-equation on an elliptic surface. A uniform degree bound must be proved, not
-inferred from a finite search or finiteness of integral points. These are
-author-level attempts until review, not exclusions of the whole profile.
+The degree-six nongraph survivor is a scoped geometric test case.
+The low-node ambient descent has passed independent review: actual target
+automorphisms and the source line-count exclude one and two nodes on C1,
+including the former smallest candidate. It does not lift a curve-ring
+element by assertion. The stronger reviewed section argument uses
+the two mutual intersections to bound polynomial sections uniformly in the
+genus. Divisor generation and a coefficient-basis lemma bound the formal
+Jacobian logarithm; no finite search or unsupported rank bound supplies the
+cutoff. Its source exclusion still requires an actual ambient presentation
+of C2; the reviewed countercontrol defeats an adapter using only the
+abstract ring and two intersections. The independently reviewed joint theorem
+uses both defining equations and their intersection number to construct a
+finite quadratic map, an ambient reflection and a lawful source descent.
+Its joint embedded-line constraint remains open after the attempted Pell
+family failed exact ring generation. The subsequent independently reviewed
+source theorem proves that this reflection cannot lift even to the finite
+normalizer or source field. Its fixed-axis preimage is irreducible, and the
+marked unramified prime forces an impossible fixed point for any lift.
+The two reflected covers have the full equal-sign paired monodromy and an
+irreducible degree-36 fibre product. Producing kernel invariance would give
+a contradiction, but no such producer is known. Neither theorem excludes
+the whole profile. A target reflection is not a supplied symmetry of the
+original Keller source.
 
 The older two-stage special-infinity adapter remains unowned. Its reviewed
 Nori consumer excludes positive `B_infty-E_fin`; the author-level comparison
@@ -201,3 +384,20 @@ each assignment still needs an exact consumer and a test against the closest
 control. Reallocate after a theorem, a failed adapter, a decisive falsifier,
 or new source information. Use broad parallel exploration only when the
 questions are genuinely independent, then concentrate effort on the survivors.
+
+## Second reassessment after exact controls — 22 September 2026
+
+The [compact Max round 2](../research/autonomous-20260922/big-picture-strategy/round-2.md)
+supersedes the earlier active A1 allocation. Independent reviews now validate
+the canonical finite-moment controls, the all-fibres selected-module control,
+the full-space rational-slice control, and the two-shear submersion classification.
+They fail different hypotheses and cannot be merged into a full-hypothesis control.
+
+Allocate the next universal attempt to the joint full canonical space, actual
+mate and source-unit-ideal condition. Allocate the construction hedge to the
+fixed submersion seed under arbitrary polynomial automorphisms. Both first Low
+attempts reached explicit bridges and have Max continuations in PLAN. Park
+repetitions of scalar moments, boundary counts, retained conductor orders and
+marked-source differential closure. Reopen any lane for a genuinely new exact
+source property; no parked mechanism is thereby proved false at full JC2 scope.
+The round-2 triad rank-count stop is still author-level. Unrestricted JC2 remains open.

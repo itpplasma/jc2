@@ -1,0 +1,6 @@
+{
+  "base": "e2ad3926e2704349bc53ca56a1b2c955060589e0",
+  "status": "OPEN FIRST-BAD-BRIDGE; MAX REQUESTED",
+  "proof_sha256": "f5707c0daa4a949e97cbff28afbd4d72f109d363a449e2527172102220d9348c",
+  "patch_sha256": "4bd3b70abc76b06cd757d4ba2ab9c21b7d79a4648b722125c3c6e5fef202921a"
+}
