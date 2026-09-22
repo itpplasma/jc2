@@ -1,0 +1,15 @@
+{
+  "base_commit": "28f19566fb3eeab8d2a34c99e74668c6b950328e",
+  "patch_sha256": "35219a44ad22a7cbe1be818fa183b3c462bb94b799a741b22d91907ee2228f48",
+  "files": {
+    "research/autonomous-20260922/fibre-torsion-dictionary-low/proof.md": "48748706975caecb55029228fca7159f5457459a9080800e3725011155d123a6",
+    "research/autonomous-20260922/fibre-torsion-dictionary-low/check.py": "216f5899cdb9c1faba3ed9b797dc56a4531ecfbd00a5fd99e5766f46179d04df"
+  },
+  "dependencies": {
+    "research/autonomous-20260922/finite-connection-consumer-low/proof.md": "0bb5e4879a0f4ba7a146345ad923df1e074dc009286213c2693397d8858a4820",
+    "research/autonomous-20260922/finite-connection-consumer-low/review-astra/review.md": "e02d3e09c3e2c0e662ae46aba41c57a0d0062ead132043c24ed55c3d97bf2cba",
+    "research/autonomous-20260922/adjoint-connection-orbit-low/proof.md": "ef16346996748a917c16491dd3543c28e5a2007a69be76f6c485cd690f7057b6",
+    "research/autonomous-20260922/adjoint-connection-orbit-low/review-astra/review.md": "4a8061e0b43f2b5540b0b44c9a1e3dc4d979c8d85fc1146f4412f1f295612ed7"
+  },
+  "evidence": "AUTHOR-PROOF; checker passed; independent review pending"
+}

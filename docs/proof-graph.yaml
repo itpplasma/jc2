@@ -1542,6 +1542,23 @@ nodes:
   - research/autonomous-20260922/adjoint-connection-orbit-low/review-astra/review.md
   - research/autonomous-20260922/adjoint-connection-orbit-low/check.py
   - research/autonomous-20260922/adjoint-connection-orbit-low/review-astra/oracle.py
+- id: C_20260922_AFFINE_FIBRE_TORSION_DICTIONARY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/fibre-torsion-dictionary-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: For a nonsingular plane polynomial u with polynomial Hamiltonian kernel C[u], the (u-c)-annihilated part of H=C[x,y]/Jac(u,C[x,y]) is canonically the componentwise constants
+    of the original affine fibre modulo diagonal constants. Consequently H is torsion-free exactly when every original affine fibre is connected.
+  result: The explicit connecting map sends a fibre constant h to [Jac(u,h)/(u-c)]. The full-boundary Broughton control has lattice C[u]*x and a generically horizontal logarithmic class
+    whose corrected connection creates nonzero torsion of every order. Exact all-degree primitive certificates and an independent Laurent/component oracle verify the localization failure.
+  boundary: This identifies torsion but does not remove it for actual Keller sources. The control has a proper source ideal and only a rational primitive, and its full boundary is not
+    an actual mate marking. No finite actual orbit, jump-vanishing, new Keller exclusion or novelty claim follows.
+  files:
+  - research/autonomous-20260922/fibre-torsion-dictionary-low/proof.md
+  - research/autonomous-20260922/fibre-torsion-dictionary-low/check.py
+  - research/autonomous-20260922/fibre-torsion-dictionary-low/review-astra/review.md
+  - research/autonomous-20260922/fibre-torsion-dictionary-low/review-astra/oracle.py
+
 - id: C_20260922_ADJOINT_CONNECTION_FINITE_ORBIT_PRODUCER
   status: OPEN
   review: pending

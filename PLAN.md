@@ -30,7 +30,6 @@ tasks in parallel, preserve completed work, and push checked batches regularly.
 | Task | Owner | Next decisive implication |
 |---|---|---|
 | Actual finite connection-orbit producer | `connection_lattice_producer_max` | Escalate the precise Low stop: uniformly bound finite-base denominators and control torsion using the actual polynomial primitive and full source-unit adjoints |
-| Disconnected-fibre torsion checkpoint | `big_picture_strategy_max` | Derive the exact specialization jump map and test whether the actual source hypotheses constrain it; no universal torsion cancellation is proved |
 | Surface counterexample hedge | parked after scope checks | Reopen only for a concrete genuinely mixed output outside every reviewed entrance class |
 | Exact CAS hints | Low workers assigned by proof owners | Reduce actual quotient classes or local principal parts with exact behavioral oracles; raw degree growth and finite cutoffs do not prove finiteness |
 | Big picture and new mechanisms | `big_picture_strategy_max` | Round 4 selects the primitive-sensitive connection route; reassess after the denominator/torsion checkpoint |
@@ -56,6 +55,17 @@ zero the generic iterates vanish, but torsion from disconnected affine
 special fibres prevents a global conclusion. A connection alone does not
 make an infinite module torsion-free. The frozen round-4 plan predates the
 consumer/orbit passes; this queue records their subsequent review and handoff.
+
+The [affine-fibre torsion dictionary](research/autonomous-20260922/fibre-torsion-dictionary-low/review-astra/review.md)
+now identifies H[u-c] exactly with component constants modulo diagonal
+constants. Its full Broughton control has a generically horizontal logarithmic
+class and an unbounded literal torsion orbit. This identifies the obstruction;
+it does not remove it with the actual primitive and unit ideal. No separate
+genus-zero counting campaign is queued: the next proof must add source
+information beyond the existing vertical-divisor controls.
+The [Max torsion addendum](research/autonomous-20260922/big-picture-strategy/round-4-torsion-addendum.md)
+records this completed checkpoint; reactivate strategy after a substantive
+producer result or exact obstruction.
 
 The quadratic/cyclic lattices and Briancon controls have separate failed
 hypotheses; never combine them into a joint source. A1, asymmetric C, scalar

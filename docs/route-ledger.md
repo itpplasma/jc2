@@ -7196,3 +7196,15 @@ Retire raw derivative-pole growth as quotient evidence; local exactness,
 generic finite rank and generic horizontality do not control base
 denominators or torsion. Connected proper fibres do not imply connected
 original affine fibres. The next producer must address those global gaps.
+
+
+## Affine component constants are exactly first-order torsion — 22 September 2026
+
+The [torsion dictionary](../research/autonomous-20260922/fibre-torsion-dictionary-low/review-astra/review.md)
+identifies H[u-c] with original affine-fibre constants modulo diagonal
+constants, under the stated nonsingularity and polynomial-kernel hypotheses.
+The full Broughton lattice supplies an exact infinite torsion tower generated
+by the corrected connection, although its logarithmic class is generically
+horizontal. Retire generic horizontality or finite generic rank as evidence
+of a finite literal orbit. The example has proper source ideal and no
+polynomial mate; the actual primitive-sensitive producer is still open.

@@ -4060,3 +4060,19 @@ C_20260922_ADJOINT_CONNECTION_ORBIT_BOUNDS:
   provenance: gate-run
   result: PASS
   seconds: 1.18
+
+C_20260922_AFFINE_FIBRE_TORSION_DICTIONARY:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/fibre-torsion-dictionary-low/check.py
+  - python3 research/autonomous-20260922/fibre-torsion-dictionary-low/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/fibre-torsion-dictionary-low/check.py: 216f5899cdb9c1faba3ed9b797dc56a4531ecfbd00a5fd99e5766f46179d04df
+    research/autonomous-20260922/fibre-torsion-dictionary-low/proof.md: 48748706975caecb55029228fca7159f5457459a9080800e3725011155d123a6
+    research/autonomous-20260922/fibre-torsion-dictionary-low/review-astra/oracle.py: 36f0ea8b3a594d7f6fbba6245d09614081423b51b4b3fd5fc2a393edbddfdafa
+    research/autonomous-20260922/fibre-torsion-dictionary-low/review-astra/review.md: 6501a63332658f10dbb674758c5b3fae06e99e750ce5200b1e0c01b6262f3d7f
+  provenance: gate-run
+  result: PASS
+  seconds: 2.32
