@@ -138,6 +138,9 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │                                                                    IPWS-scope  R/r3-nn-scope/
       │    r3 rk-singular-control: RK words G1-G5 all give smooth S_G, no singular unibranch found
       │                                                              no-progress  R/r3-rk-singular-control/
+      │    r1 r4-tube-chain-n3: Gen_3 AP, 13 cusp types T; gap k+=0/k-=0  IPWS-scope  R/r1-r4-tube-chain-n3/
+      │    r1 r4-weighted-product: Claim R AP+ECS (2,3),(2,5); gen COND, (3,4) fgpt  R/r1-r4-weighted-product/
+      │    r1 r4-union-centrality-scan: 5 cases ok (CM), no rho search  progr  R/r4-union-centrality-scan/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
