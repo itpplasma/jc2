@@ -1,6 +1,6 @@
 # State of the art, novelty and provenance
 
-Snapshot: 20 September 2026. This file records prior-art boundaries and
+Snapshot: 22 September 2026. This file records prior-art boundaries and
 publication/provenance policy. It is **not** a proof-status dashboard:
 `PLAN.md` remains authoritative for live mathematical status.
 
@@ -27,12 +27,15 @@ their exact scope**, not "new" without qualification.
 - **High-genus lower bound and invariant cycles.** Friedland, *Monodromy,
   differential equations and the Jacobian conjecture*, Ann. Polon. Math. 72
   (1999), 219--249, https://doi.org/10.4064/ap-72-3-219-249.
-  Corollary 5.2 says that for a Jacobian pair whose fibres of the selected
-  component are irreducible, monodromy on (H^1) has no nontrivial fixed
+  Corollary 5.2 says that for a NONINVERTIBLE plane Keller map whose fibres
+  of the selected component are irreducible, monodromy on (H^1) has no nontrivial fixed
   element and the compactified regular fibre has genus at least two. Friedland
   explicitly credits earlier genus bounds to Razar, Heitmann and Le--Weber.
-  Therefore our genus-0/1 exclusion is an independent rederivation/consumer,
-  not a novelty claim.
+  His definition of "Jacobian pair" includes noninvertibility (pp.220,242).
+  The reviewed elliptic-one-polar adapter proves all fibres irreducible and
+  therefore supplies this classical consumer; no new elliptic exclusion is
+  claimed. Reducible-fibre rational two-/three-polar classes need a separate
+  applicability comparison.
 - **Simple-polynomial criterion.** Nguyen Van Chau, *Plane Jacobian conjecture
   for simple polynomials*, Ann. Polon. Math. 93 (2008), 247--251,
   https://doi.org/10.4064/ap93-3-5.
@@ -48,6 +51,29 @@ their exact scope**, not "new" without qualification.
   monodromy machinery for atypical values including infinity. A high-genus
   route is new only if it proves a Keller-specific implication beyond these
   general interfaces and Friedland's invariant-cycle results.
+
+## Exact-bridge comparison, 22 September 2026
+
+The [canonical route audit](literature.md#route-specific-citation-audit-22-september-2026)
+now records rational-fibre, resultant, differential-operator, collision,
+pseudo-plane and topology-at-infinity precedents. These broad programmes are
+classical. Némethi–Sigray's full hypothesis is every fibre connected; the
+current elliptic-one-polar source adapter meets it. Dubouloz–Palka's cover
+with k=r=2 is isomorphic to the exact F surface, but its etale self-maps do
+not supply the required map to the plane. Jelonek's usable v3 is pinned
+separately from the withdrawn later claims.
+
+Five exact formulations remain NOVELTY-UNRESOLVED: the W16 same-source
+literal-integrality/retained-reciprocal chain; the three-mate-polar unit-ideal
+residue triad; the degree-six marked reflection/non-lift chain; the
+whole-plane collision coboundary obstruction; and the target-ring-linear
+de Rham projection consumer. This is not a priority claim, and several of
+these chains still lack their universal producer. In particular, absence of
+an identical statement in this bounded search is not evidence of novelty.
+
+Primary full-text access remains incomplete for Formanek, Yu, Stein and
+three historical rational-fibre originals. Their canonical entries state
+that limit. No remembered or abstract-only theorem closes a proof obligation.
 
 ## Current public plane frontier checked in this audit
 

@@ -97,6 +97,16 @@ A surviving proof must use the three specified contracted projective fibres,
 not merely source factoriality, rationality, a smooth target or Euler count.
 This refinement and the full nonsingular-triad contradiction remain open.
 
+The [22 September literature comparison](literature.md#route-specific-citation-audit-22-september-2026)
+changes the novelty assessment, not these scoped validity reviews. The
+elliptic-one-polar source adapter supplies the all-fibres-connected premise
+of Némethi–Sigray's classical exclusion. The checked rational/simple,
+both-rational and all-pencil-member theorems do not directly cover the
+remaining rational source hypotheses. Keep k as mate-polar ends, distinct
+from all punctures. Prioritize missing source producers over reproofs of
+classical consumers. None of the exact bridge candidates has a settled
+priority claim; primary-text access gaps remain explicit.
+
 ## Hamiltonian, de Rham and variational questions
 
 The recovered reviews supported the previous five continuation jobs: universal

@@ -31,7 +31,7 @@ tasks in parallel, preserve completed work, and push checked batches regularly.
 |---|---|---|
 | Unrestricted producer | `unrestricted_producer_strategy_max` | Test an all-genus source-canonical argument beyond the reviewed finite-model controls |
 | Three-polar residue algebra | `three_contracted_fibres_max` | Use the exact exceptional locus to exclude the nonsingular birational unit-ideal triad |
-| Primary literature comparison | four scoped Low auditors | Verify rational/elliptic overlap first; repair canonical algebra, surface, topology and current-paper citations |
+| Literature integration | controller | Record exact classical overlap and version caveats; keep unresolved novelty and access gaps explicit |
 | Reviewed-result integration | controller | Keep the exact surviving producer and formal source obligations synchronized |
 
 The previous A1 polar-derivation, arbitrary bracket-pair, and C reflection
@@ -56,7 +56,10 @@ coordinate. This removes an infinite actual-source class. It supplies no
 upper bound or direction in that class. The [elliptic one-polar proof](research/autonomous-20260922/elliptic-one-polar/proof.md)
 and its [fresh review](research/autonomous-20260922/elliptic-one-polar/review-astra/review.md)
 also exclude `(g,k)=(1,1)`, using a global relative dualizing generator on
-the unchanged family, including cusps. The first equality `R_U=mu+1`
+the unchanged family, including cusps. The [primary literature comparison](research/autonomous-20260922/literature-rational-fibres/audit.md)
+shows that its all-fibres-integral adapter already meets Némethi–Sigray
+and Friedland's classical elliptic exclusion. Preserve the adapter and valid
+alternative proof; do not claim a new elliptic case. The first equality `R_U=mu+1`
 therefore leaves only `(g,k)=(0,3)`. The rational-fibre job tests its
 source producer; the explicit three-polar model checkpoint is finished. Its
 [reviewed controls](research/autonomous-20260922/rational-three-polar-model/review-astra/review.md)
