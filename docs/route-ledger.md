@@ -6813,3 +6813,17 @@ are exactly BGV v1's `S^2_(t-1,t^ell,C)`, answering Remark 25.5's
 finite-complement existence question at all positive exponents. There is no
 claim for `ell=0`, no reverse or bracket-one map, and no Keller-source or JC2
 consequence.
+
+## Two-chart affine-extension control, 22 September 2026
+
+Independent review passes the explicit smooth extension of the entire
+Danielewski surface by one affine line, with both retained plane charts,
+disjoint boundary, an affine-line fibration and an exact form whose divisor
+is the added line. Thus those geometric properties do not obstruct an
+affine extension. The finite plane map and its exact coordinate pair are
+still absent; neither their existence nor impossibility is proved. The
+completion lemma stays conditional on BD. The direct plane charts sharpen
+the hypothetical endpoint bound to `delta>=4`, and the fixed reviewed cubic
+decoder to degree at least twelve. See
+`F_20260922_TWO_CHART_AFFINE_EXTENSION_CONTROL`; the author and independent
+two-parameter/mutation checks both pass.

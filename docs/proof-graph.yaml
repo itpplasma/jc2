@@ -1106,8 +1106,9 @@ nodes:
     B2 no-pair theorem, universal source adapter or JC2 conclusion follows.
     The regular second row is not closed. The old degree-two and new
     degree-three plane decoders remain different nonproper maps in the
-    opposite direction. Review-status prose and the explicitly reviewed
-    indexed Cassou generator clarification are the only post-freeze edits.
+    opposite direction. Post-freeze changes state review status, clarify the
+    indexed Cassou generators as explicitly reviewed, and reconcile the
+    incoming two-chart handoff; neither proof argument is changed.
   files:
   - research/a1-20260922/surface-scope-crosswalk/README.md
   - research/a1-20260922/cassou-ring-scope/01-primary-adapter-audit.md
@@ -1143,6 +1144,40 @@ nodes:
   - research/a1-20260922/cassou-ring-scope/01-primary-adapter-audit.md
   - research/a1-20260922/surface-scope-crosswalk/review-luna-20260922/review.md
 
+- id: F_20260922_TWO_CHART_AFFINE_EXTENSION_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/danielewski-bracket/review-luna/review.md
+  lane: RETAINED-POLE
+  depends_on:
+  - F_20260922_RATIONAL_REPAIR_INTERSECTION
+  statement: >-
+    Test whether two retained plane charts, disjoint affine-line boundary,
+    an affine-line fibration and an exact effective canonical form exclude
+    an affine extension of the rational-repair surface.
+  result: >-
+    For every a!=0, the explicit smooth affine Z' contains all of
+    Y={x^2w=v(v-a)}, has complement one affine line E, and carries an exact
+    regular form Omega' restricting to dx wedge dv/x^2 with divisor E.
+    Both plane-chart boundaries are disjoint unions of affine lines, and
+    the added line lies over a finite value of the global x-fibration.
+    The direct two-chart Keller compositions also give endpoint degree
+    delta>=4; at a=-4/27 the reviewed cubic decoding has degree at least 12.
+    Frozen base 6c96fd02c796b0ed6b586826d9a04dfbea4644c5; two-file patch
+    SHA-256 4e48658b46d978bd0add55f1053571796f01f876758e3a934f5bf718e81577d1;
+    review SHA-256 c3b18180ec098e4d5894d3c3bc9208a983278e4b8b20a324c413775f597307f4;
+    independent oracle SHA-256 2d7a08f1e1f4fb07399359a6e69663216518b823ef87d403910e9f4b589f762f.
+  boundary: >-
+    No finite Z'->A2 map or coordinate pair with dF wedge dG=Omega' is
+    supplied. Only the weakened geometric criterion is refuted. The
+    deduction of a fibration on a hypothetical finite normalization remains
+    conditional on the explicit BD boundary hypothesis; its primary source
+    was not verified. No bracket-one existence/exclusion or JC2 conclusion.
+  files:
+  - research/autonomous-20260922/danielewski-bracket/proof.md
+  - research/autonomous-20260922/danielewski-bracket/check.sage
+  - research/autonomous-20260922/danielewski-bracket/review-luna/review.md
+  - research/autonomous-20260922/danielewski-bracket/review-luna/independent_oracle.sage
+
 - id: F_20260922_DANIELEWSKI_BRACKET_ONE_PRODUCER
   status: OPEN
   review: pending
@@ -1150,16 +1185,20 @@ nodes:
   depends_on:
   - F_20260922_RATIONAL_REPAIR_INTERSECTION
   - F_20260922_B2_SURFACE_SCOPE_TRANSFER
+  - F_20260922_TWO_CHART_AFFINE_EXTENSION_CONTROL
   statement: >-
     Construct or exclude a nonproper etale bracket-one morphism
     H:Spec(C[P,v,W]/(P^2W-v(v+4/27)))->A2 on the reviewed rational-repair
     surface.
   result: >-
     The reviewed reduction makes this a named endpoint: any producer has
-    non-Galois degree delta>=3 and decodes to a degree at least nine plane
-    Keller map; an exclusion would close rational target repairs only for the
-    displayed model. F_20260922_B2_SURFACE_SCOPE_TRANSFER identifies the
-    same old B2 endpoint and records its inherited exclusion classes.
+    non-Galois degree delta>=4 and decodes to a degree at least twelve plane
+    Keller map, by the separate two-chart refinement. An exclusion would
+    close rational target repairs only for the displayed model. The reviewed
+    affine-extension control requires a continuation to use the actual
+    finite plane map, not just its fibration or canonical divisor.
+    F_20260922_B2_SURFACE_SCOPE_TRANSFER identifies the same old B2
+    endpoint and records its inherited exclusion classes.
   boundary: >-
     No construction or exclusion is known. This node is not a logical premise
     of A1 and does not assert a source adapter or a theorem for arbitrary
