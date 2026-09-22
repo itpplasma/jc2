@@ -12,8 +12,8 @@ metadata:
   bp22_strategy_note: docs/strategy-review-20260921-bp22.md
   bp22_source_packet: research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md
   completion_criterion_met: false
-  primary_frontier: A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE
-  previous_primary_frontier: C_20260920_UNIVERSAL_SOURCE_LABELLED_INCOMPATIBILITY
+  primary_frontier: C_20260922_DIRECTIONAL_SOURCE_PRODUCER
+  previous_primary_frontier: A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE
   counterexample_frontier: F_20260922_DANIELEWSKI_BRACKET_ONE_PRODUCER
   previous_counterexample_frontier: POISSON_BRACKET_ONE
   canonical_graph_note: 'This is the only graph. The R23-R26 sibling graphs were folded in on 18 September 2026 and moved to docs/history/; each imported node keeps its recorded status and carries imported_from. Presence on main is not evidence promotion: a node is promoted only by an independent review recorded in its review: field.'
@@ -1133,6 +1133,47 @@ nodes:
   - research/autonomous-20260922/universal-two-map-geometry-max/01-directional-ramification-bound.md
   - research/autonomous-20260922/universal-two-map-geometry-max/review-astra/review.md
   - research/autonomous-20260922/universal-two-map-geometry-max/review-astra/independent_oracle.py
+
+- id: C_20260922_TWO_POLAR_SOURCE_SECTIONS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/two-polar-source-sections/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND
+  statement: In the actual-source equality case R_U=mu, construct both polar sections in the normalization of A1_U times P1_V.
+  result: The complete polar divisor is finite etale of degree two over A1, hence splits into two disjoint smooth sections. The generic fibre is P1 over C(U), its actual mate is Laurent with pole orders summing to mu, and its critical divisor is entirely missing from the retained source.
+  boundary: Two polar ends do not count all retained-fibre punctures. The punctured Laurent surface satisfies these conclusions; original-plane information is essential to exclude it.
+  files:
+  - research/autonomous-20260922/two-polar-source-sections/proof.md
+  - research/autonomous-20260922/two-polar-source-sections/review-astra/review.md
+
+- id: C_20260922_TWO_POLAR_SOURCE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/two-polar-source-sections/review-source-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_TWO_POLAR_SOURCE_SECTIONS
+  statement: Exclude genus zero with exactly two mate-polar ends for every polynomial target coordinate of an original plane Keller pair.
+  result: Every special-fibre component meets the original plane and a polar section. Reduced connected genus-zero fibres are smooth conics or two lines. The section divisor gives the global finite normalizer xi eta=h(u), including multiple roots. Its canonical form restricts to a constant source volume; the mate would be a slice of the Laurent Euler derivation, impossible. Consequently every noninvertible plane Keller source has R_U>=mu+1 in every target-coordinate direction.
+  boundary: The source review covers Sections 1-2; the independent conic review covers the full suffix at exactly that interface. No small-ramification direction or unrestricted inversion is produced. Next equality permits (g,k)=(0,3) or (1,1). Historical novelty is unresolved; the older generic-direction bound is not claimed improved.
+  provenance: Frozen base abd26e9aa9fcd5307e6dcbdd0e12f73a166cf45c; proof SHA256 ceafae0abd0a5413649285b752207e55448639631b012919891a23fe78477717; coherent patch SHA256 4762b9cda3d9ef5e5fa8fe3c3b26833985c24452eed1ce50c759a8e5745f9ccc. Both fresh scoped reviews are required together. The checker calibrates algebra, not global geometry.
+  files:
+  - research/autonomous-20260922/two-polar-source-sections/continuation-max.md
+  - research/autonomous-20260922/two-polar-source-sections/continuation-check.py
+  - research/autonomous-20260922/two-polar-source-sections/review-source-astra/review.md
+  - research/autonomous-20260922/two-polar-source-sections/review-conic-astra/review.md
+
+- id: C_20260922_DIRECTIONAL_SOURCE_PRODUCER
+  status: OPEN
+  review: pending
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_TWO_POLAR_SOURCE_EXCLUSION
+  statement: Produce a target-coordinate direction in an excluded class, or exclude all surviving directional fibre types using the same original plane and both outputs.
+  boundary: Rationality, small R_U, a uniform two-polar bound, and an elliptic canonical-form adapter are not established. The conic argument does not extend to three polar ends by assertion.
+  files:
+  - PLAN.md
+  - docs/strategy-review-20260922-lane-a.md
 
 - id: F_20260922_POLYNOMIAL_COLLISION_COBOUNDARY
   status: INDEPENDENT-PASS-WITH-SCOPE

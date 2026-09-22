@@ -29,17 +29,35 @@ tasks in parallel, preserve completed work, and push checked batches regularly.
 
 | Task | Owner | Next decisive implication |
 |---|---|---|
-| A1 literal-ring integrality | `a1_literal_integrality_max` | Overcome the exact polar target derivations and construct a monic relation or lawful all-degree descent |
-| Two-map equality case | `next_universal_strategy_max` | Use the actual plane embedding and two target directions to exclude the reviewed two-polar-section survivor |
-| C source reflection | `reflection_kernel_source_max` | Derive the required semilinear source-field symmetry from global plane data; unlabelled ring invariance is insufficient |
-| Hamiltonian global consequence | `hamiltonian_global_producer_low/hamiltonian_global_max` | Use both polynomial outputs and target lifts to control the actual time-dependent transport |
-| Arbitrary bracket-one pairs | `arbitrary_bracket_surface_max` | Use the unit Jacobian and two-chart gluing beyond full joint moments on the exact surface |
-| Nonlinear C3 slice | `nonlinear_paraboloid_max` | Construct or obstruct a polynomial plane cover of the exact paraboloid pullback; its double cover is under independent review |
-| Whole-source primitive control | `sheared_secants_max` | Settle all-line incidence for the sheared Danielewski cover using the full collision relation |
+| Rational-fibre source producer | `next_universal_strategy_max` | Derive a bound on mate-polar ends from the actual source; the two-polar case is now excluded |
+| Elliptic one-polar case | `elliptic_one_polar_low` | Construct a faithful relative canonical-form argument for the other first survivor, including singular fibres |
+| A1 source algebra | `a1_cross_lane_strategy_max` | Use whole-plane canonical/trace information to produce literal integrality or an actual-source contradiction |
+| Reviewed-result integration | controller | Publish frozen source exclusions and controls; integrate the concrete Laurent-Euler Lean suffix |
 
-These Max continuations follow concrete failed Low checkpoints. New tasks
-still begin on Low. In the two-map row, two polar ends do not mean that the
-retained generic fibre has only two punctures.
+The previous A1 polar-derivation, arbitrary bracket-pair, and C reflection
+attempts stopped at precise unresolved bridges. No result from those attempts
+closes their lane. New attacks begin at Low; Max handles failed decisive
+checkpoints and new strategy. Completed authors stay idle unless assigned a
+concrete continuation. Two polar ends count mate poles, not all punctures.
+
+## Two-map: the first directional survivor is excluded
+
+The [new proof](research/autonomous-20260922/two-polar-source-sections/continuation-max.md)
+has separate fresh [source](research/autonomous-20260922/two-polar-source-sections/review-source-astra/review.md)
+and [conic](research/autonomous-20260922/two-polar-source-sections/review-conic-astra/review.md)
+passes. On the actual finite normalizer, genus zero with two mate-polar ends
+forces a global surface `xi eta=h(u)`. Its canonical form restricts to a
+constant multiple of source volume; the polynomial mate would give a
+nonzero constant in the image of Laurent Euler, which is impossible.
+Singular normalizers and reducible special fibres are included.
+
+Thus a noninvertible source has `R_U>=mu+1` in every polynomial target
+coordinate. This removes an infinite actual-source class. It supplies no
+upper bound or direction in that class. The next value permits `(g,k)=(0,3)`
+or `(1,1)`. The rational-fibre and elliptic jobs test distinct producers;
+the source-canonical A1 job tests whether the new whole-plane information
+can help the literal-ring route. Do not combine conclusions on different
+carriers without an exact adapter.
 
 The four interrupted jobs are finished and independently reviewed. Their
 [integration record](docs/route-ledger.md#recovered-source-de-rham-and-flow-controls-22-september-2026)
@@ -60,7 +78,7 @@ radial-contraction and retained-pole controls.
 
 ## A1: literal chart integrality remains open
 
-The active algebraic owner is `a1_literal_integrality_max`. The reviewed route is
+The active algebraic owner is `a1_cross_lane_strategy_max`. The reviewed route is
 
 ```text
 noninvertible original Keller source
@@ -94,8 +112,9 @@ asks for arbitrary bracket-one pairs in
 `B=C[P,v,W]/(P^2 W-v(v+4/27))`. A solution gives a plane Keller map of
 degree `3*delta`, with `delta>=4` after the two-chart refinement. This is
 not a reduction of every hypothetical Keller source to B. The arbitrary-pair
-owner is `arbitrary_bracket_surface_max`; the nonlinear-slice task has a
-different exact surface and does not duplicate that endpoint.
+Max attempt stopped at nondividing common powers in the weighted descent.
+No all-degree pair exclusion or explicit pair emerged. Incoming rational-time
+and retained-line exclusions receive separate scoped reviews.
 
 Closest controls: the [retained-pole scope gate](research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md),
 [power-trace control](research/a1-20260922/trace-power-control/review-luna-20260922/review.md),

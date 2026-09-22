@@ -6,6 +6,24 @@ Historical entries below preserve the status language of their checkpoint;
 when they conflict with a later review, the current proof graph and `PLAN.md`
 win.
 
+## Actual two-polar source exclusion, 22 September 2026
+
+Fresh independent source and conic audits together pass the exclusion of
+`g_U=0,k_U=2` for every polynomial target coordinate of an original plane
+Keller pair. The exhaustive polar sections and retention of every fibre
+component give the global normalizer `xi eta=h(u)`. Its canonical form,
+restricted to the whole plane, has constant unit coefficient; the mate
+would then be a Laurent-Euler slice. Negative and positive weights both
+have zero degree-zero derivative, a contradiction. Multiple roots of h,
+singular normalizers and reducible fibres are allowed.
+
+The every-direction lower bound is now `R_U>=mu+1`. This is not a produced
+upper bound and does not solve JC2. The next equality allows `(0,3)` and
+`(1,1)`. Older generic-direction estimates retain their original scope;
+historical novelty is unresolved. See graph nodes
+`C_20260922_TWO_POLAR_SOURCE_SECTIONS` and
+`C_20260922_TWO_POLAR_SOURCE_EXCLUSION` for frozen proofs and both reviews.
+
 ## Recovered source, de Rham and flow controls, 22 September 2026
 
 The [polynomial coboundary review](../research/autonomous-20260922/backward-collision-inverse-max/review-astra/polynomial-coboundary-review.md)

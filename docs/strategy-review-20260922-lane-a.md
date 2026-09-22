@@ -39,6 +39,29 @@ not a substitute mission. PLAN alone dispatches owners. Astra Low handles
 first attempts; Astra Max handles escalation and new strategy. Contract after a failed
 bridge or redundant control and protect a surviving proof.
 
+## Allocation after the two-polar exclusion
+
+The independently reviewed two-polar theorem now removes the actual-source
+class `g_U=0,k_U=2`, in every target coordinate and without a degree bound.
+This is the strongest new source exclusion in this wave. Prioritize its
+missing direction producer and the next elliptic one-polar case, with one
+separate A1 attempt using global source canonical/trace information. A1
+remains a universal sufficient route; no success percentages are evidence.
+
+The useful connection is the literal inclusion of the same original plane
+in its actual finite normalizer. In the two-polar case it turns a canonical
+two-form into a constant source volume and makes an Euler slice impossible.
+A1 needs literal integrality; de Rham supplies a conditional target-linear
+trace consumer. Transferring a canonical or trace argument between them
+requires a proved map on those exact rings. A surface control, fraction-field
+identity or finite jet cannot serve as that adapter.
+
+The previous polar-derivation stability attempt is stronger than integrality
+and fails already for integral ramified charts. The arbitrary bracket-pair
+weighted descent still lacks the nondividing-power reduction. C reflection
+has no source lift producer. Keep these honest gaps visible and stop their
+failed mechanisms; do not spend a new wave polishing necessary identities.
+
 ## Hamiltonian, de Rham and variational questions
 
 The recovered reviews now support five distinct continuation jobs: universal
