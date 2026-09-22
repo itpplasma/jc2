@@ -49,9 +49,14 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    ├─ missing-sheet Euler identity R30_Y2 (used by 17): research/r30-general-polar-rules/  IPWS
       │    └─ coverage tree + Keller-to-divisor interface: research/final-assembly-20260921/01,05  AP
       │    ├─ 19: Ramanujam form, decidable tests T1 pi_1(X_(H,R))=1, T2 chi=1, T3 Z_can=S^3;
-      │    │      B_4 (118 covers idx<=13, Burau 342): no cover passes two tests          author
+      │    │      author only; T3 reverse rests on UNREAD Ramanujam 1971/Fujita 1982 (check running)
+      │    │      evidence: ONE curve, (3,4) two-cusp B_4, 118 covers idx<=13 + 2 Burau: none passes two tests
       │    ├─ 47: universal-group theorems; most nonproper components have pi_1=Z (abelian, excluded)
-      │    └─ residual: graph duals (B_(r+1)), non-ordinary members, m'>1, REDUCIBLE UNIONS   OPEN
+      │    └─ residual: graph duals (B_(r+1)), non-ordinary members, m'>1, REDUCIBLE UNIONS,
+      │           T123 gluing (10+12k family, M=mu/2)                                  OPEN
+      │    NOTE: the covering formulation is itself equivalent to JC2; progress = classifying
+      │    admissible S_F families and deciding T1-T3 per family. Algebraic input candidate:
+      │    rational cuspidal / polynomial curve theory (extraction running).
       ├─ 2 same-source dictionary W16 <-> Z_i covering <-> drop sites (central)
       │                                                            OPEN  C_20260922_SAME_SOURCE_DICTIONARY       R/w16-boundary-coupling/
       │    feeders: research/frontier-prompts-20260922/, research/numerics-20260922/w16-monomial-degree/,
