@@ -1,7 +1,7 @@
 # JC2 live plan
 
 22 September 2026. Unrestricted JC2 remains **OPEN**. This is the sole live
-queue. The [strategy](docs/strategy-review-20260922-lane-a.md) explains
+queue. The [coordinator strategy](docs/strategy-review-20260922-coordinator.md) explains
 selection; exact proofs and scoped reviews govern evidence. All lanes are
 available. One universal argument may bypass unfinished historical routes.
 
@@ -38,18 +38,25 @@ the connection finiteness producer are RETIRED as intermediate producers;
 do not start new ones. Section 7 of the compact note is
 [unsatisfiable](research/autonomous-20260922/connection-kaliman-restart/compact-intermediate-extension/review-sonnet/review.md).
 In a Kaliman direction JC2 is exactly: no finite fibre has a genus drop.
+Round 6 proved two further limits with Sonnet passes: excluding drop sites
+locally is equivalent to JC2 ([criterion](research/coord-20260922/drop-sites-target/proof.md)),
+and no count over target lines in any coordinates can squeeze
+([no-squeeze theorem](research/coord-20260922/coordinate-squeeze/proof.md)).
+Briançon drops genus at c=0,-16/9 without a mate. Progress needs
+information counts cannot see; see the strategy note.
 Genus 0 and 1 are excluded; a counterexample needs g>=2 and total drop
 at least g+1 by the [genus-drop budget](research/coord-20260922/genus-drop-attack/proof.md),
 whose local model shows the contradiction must be global.
 
 | Task | Owner | Next decisive implication |
 |---|---|---|
-| Genus-drop sites in target language | round 6 Opus | Every drop site is a tangency/singular event of the non-properness curve S_F; exclude each site type with the mate |
-| Global inequality on the normalized compactification | round 6 Opus | Hodge index / Noether on the normalization of P1xP1 in C(x,y) against the exact budget identities |
-| Theorem A of the budget | round 6 Sonnet review | Rational-homology-manifold and unibranch A1 missing curves |
-| Briancon drop-site control | round 6 Sonnet CAS | Locate its genus-drop value and boundary data; every mate-free exclusion must fail there |
-| Orevkov/Chau calibration | round 6 Sonnet | Quote-check Orevkov 1990 at-infinity data and Chau 2003 Cor. 3; recover mu=3 from the budget |
-| Parked | none | Fixed-direction two-map/triad, F surface, C reflection, A1 oversized root, connection denominators |
+| pi_1 covering obstruction | Opus author (running) | Exact covering theorem for rho: pi_1(C^2\S_F)->S_mu with Keller cycle types and simply connected filling; recover Orevkov mu=3; then exclude |
+| Degree realizability / mu lower bound | round 7 Opus | Lower bound on mu from polynomial degrees and S_F parametrizations against (star) |
+| W16-boundary-drop coupling | round 7 Opus | Exact dictionary between W16 chart data, missing-curve covering data and drop sites |
+| A1 fixed degree | round 7 Opus | All-order lower bound on the forced source correction degree |
+| Global inequality on the compactification | round 6 Opus (running) | Name the boundary divisor with Keller-specific coefficients |
+| Reviews and calibration | round 7 Sonnet | A1 descent.md review; refined budget mu-1=sum m_i nu_i+sum eps_p; F mixed-algebra submersion search |
+| Parked | none | Fixed-direction two-map/triad, C reflection, connection denominators, A1 scalar searches |
 
 The [fourth Max reassessment](research/autonomous-20260922/big-picture-strategy/round-4.md)
 supersedes round 3. Constant marked descent and constant residues now pass.

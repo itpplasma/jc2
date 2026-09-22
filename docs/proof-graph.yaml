@@ -7,12 +7,12 @@ metadata:
   ruling: PLAN.md
   work_allocation: AGENTS.md
   coordination_rule: PLAN assigns distinct useful tasks across all lanes and new mechanisms. Preserve protected theorem work, active-file ownership and independent review; allocation is not evidence.
-  current_strategy: docs/strategy-review-20260922-lane-a.md
+  current_strategy: docs/strategy-review-20260922-coordinator.md
   rule: presence_on_main_is_not_evidence_promotion
   bp22_strategy_note: docs/strategy-review-20260921-bp22.md
   bp22_source_packet: research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md
   completion_criterion_met: false
-  primary_frontier: C_20260922_DIRECTIONAL_SOURCE_PRODUCER
+  primary_frontier: C_20260922_KALIMAN_GENUS_DROP_EXCLUSION
   previous_primary_frontier: A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE
   counterexample_frontier: F_20260922_DANIELEWSKI_BRACKET_ONE_PRODUCER
   previous_counterexample_frontier: POISSON_BRACKET_ONE
@@ -17444,7 +17444,7 @@ nodes:
   - research/coord-20260922/no-slack-genus-drop/review-sonnet/review.md
 
 - id: C_20260922_KELLER_GENUS_DROP_BUDGET
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/genus-drop-attack/review-sonnet/review.md
   lane: UNBLOCK-GLOBAL
   depends_on:
@@ -17462,8 +17462,10 @@ nodes:
     invertible. (E) an A_{m-1} tangency germ satisfies every local Keller
     datum and drops genus, so a contradiction must be global.
   boundary: >-
-    Sonnet review passes B-E conditional on Theorem A, whose rational homology
-    manifold argument still needs independent reconstruction. No global
+    Sonnet reviews pass B-E and, separately, Theorem A
+    (research/coord-20260922/genus-drop-attack/review-theoremA-sonnet/review.md)
+    with the added hypothesis that X is irreducible, automatic for the finite
+    normalizer. Opus reconstruction pending before promotion to a lane base. No global
     inequality contradicting (B) and (D5) is known.
   files:
   - research/coord-20260922/genus-drop-attack/proof.md
@@ -17505,6 +17507,123 @@ nodes:
   files:
   - research/route-A-20260922/A1-source-area-moments-c4ddf3fa/proof.md
   - research/route-A-20260922/A1-source-area-moments-c4ddf3fa/check_exact.py
+
+- id: C_20260922_KALIMAN_GENUS_DROP_EXCLUSION
+  status: OPEN
+  review: pending
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_COMPACT_MONODROMY_NO_SLACK
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  - C_20260922_DROP_SITE_CRITERION
+  - C_20260922_NO_COUNTING_SQUEEZE
+  statement: >-
+    Terminal formulation: for a Keller pair in a Kaliman direction, no finite
+    fibre has a compact genus drop; equivalently exclude the failure object
+    (normalizer X=C^2 ∪ Z, drop sites at Sigma_0 or tangencies with m_i>=2).
+  boundary: >-
+    Equivalent to JC2 for the pair. Local site exclusion, line counts and
+    mate-free arguments are proved insufficient. Admissible inputs are listed
+    in docs/strategy-review-20260922-coordinator.md: covering-space rigidity,
+    polynomial realizability, same-source coupling, A1 fixed degree.
+  files:
+  - docs/strategy-review-20260922-coordinator.md
+
+- id: C_20260922_PI1_COVERING_OBSTRUCTION
+  status: OPEN
+  review: pending
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  statement: >-
+    Exclude a transitive rho: pi_1(C^2 minus S_F) -> S_mu with the meridian
+    cycle types of a Keller map and simply connected filling C^2, for S_F a
+    union of singular polynomial curves without line components.
+  boundary: >-
+    Opus author assigned in research/coord-20260922/pi1-covering/. Must
+    recover Orevkov's mu=3 exclusion and fail on punctured-plane sources.
+  files:
+  - docs/strategy-review-20260922-coordinator.md
+
+- id: C_20260922_DROP_SITE_CRITERION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/drop-sites-target/review-sonnet/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  statement: >-
+    Exact special-line criterion and local drop formulas for genus-drop sites
+    in every linear target direction.
+  result: >-
+    Euler jump at c is sum 2 delta; x contributes exactly if x in Sigma_0 or
+    m_i>=2 and L_c is tangent to the branch pi(Z_i,x). Points at infinity,
+    m=1 curves and crossings contribute nothing. Local formulas
+    2delta=r-d+e(m-1), mu_x=(e-1)(m-1)-(d-m); 238-check oracle. Excluding
+    tangency sites is equivalent to JC2.
+  boundary: >-
+    One implication at embedding dimension >=4 is conditional on
+    Buchweitz-Greuel and unused. The review re-ran the author oracle rather
+    than a disjoint one.
+  files:
+  - research/coord-20260922/drop-sites-target/proof.md
+  - research/coord-20260922/drop-sites-target/review-sonnet/review.md
+
+- id: C_20260922_NO_COUNTING_SQUEEZE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/coordinate-squeeze/review-sonnet/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_COMPACT_MONODROMY_NO_SLACK
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  statement: >-
+    Per-coordinate tightness identity and the impossibility of any squeeze
+    from counts over target lines.
+  result: >-
+    sum_c rank(T_c-I)=2g_h+(n_h+s-1)-sum_c(kappa_c-1) in every target
+    coordinate; supply minus demand is independent of tangency data. Every
+    count is a combination of chi(X)=1+s and two Riemann-Hurwitz identities.
+  boundary: >-
+    Lemma 1(b) conditional on CHAU07-LINECOMP. Says nothing about integral
+    vanishing lattices or fundamental groups.
+  files:
+  - research/coord-20260922/coordinate-squeeze/proof.md
+  - research/coord-20260922/coordinate-squeeze/review-sonnet/review.md
+
+- id: C_20260922_BRIANCON_GENUS_DROP_CONTROL
+  status: EXACT-COMPUTATION-SCOPED
+  review: pending
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: >-
+    Briancon's degree-ten polynomial is a global submersion with all fibres
+    irreducible, generic genus one, and genus-zero fibres at c=0 and -16/9.
+  result: >-
+    Empty critical locus by three elimination methods; Singular genus on the
+    fibres; values agree with Neumann-Norbury. No Keller mate exists,
+    conditional on the reused alpha-regularity checkpoint.
+  boundary: >-
+    Pairing of each atypical value with its infinity site is not closed.
+    Mate-free control only.
+  files:
+  - research/coord-20260922/briancon-drop-site/README.md
+
+- id: A_20260922_OREVKOV_BUDGET_CALIBRATION
+  status: QUOTED-CHECKED
+  review: pending
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  statement: >-
+    Identify budget identity (B) with Orevkov 1990 Lemma 4.2 and recover the
+    mu=2 and mu=3 exclusions with one extra fact.
+  result: >-
+    Orevkov Theorem 1.1 and Chau 2003 Cor. 3 quote-checked; mu=3 follows
+    from (B) plus Abhyankar-Moh.
+  boundary: >-
+    The injectivity-of-restriction lemma at mu=3 is not written for the
+    repository's normalizer setting.
+  files:
+  - research/coord-20260922/orevkov-chau-calibration/audit.md
 
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
