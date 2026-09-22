@@ -52,7 +52,8 @@ def run(m):
             G = r - d + e*(m - 1)
             assert G % 2 == 0
             drop = G // 2      # one special point per critical value (values simple)
-            rows.append({'num_values': deg_cp, 'e': e, 'r': r, 'G': G, 'drop_per_value': drop})
+            rows.append({'num_values': deg_cp, 'e': e, 'r': r, 'G': G, 'drop_per_value': drop,
+                         'value_poly': str(cvpoly.as_expr())})
             sumG += deg_cp*G; sumr1 += deg_cp*(r - 1)
             sum_lambda += deg_cp*(e*m - d); sum_e1 += deg_cp*(e - 1)
             ok &= (drop <= g)                          # g_c >= 0
@@ -64,13 +65,15 @@ def run(m):
         # Hodge-adjunction for Zbar (Thm 3.1(d)): need (zeta+eta-2)/m < 2 zeta eta / mu
         eta = zeta     # both coordinates of S have degree 6 here
         hodge = mu*(zeta + eta - 2) < 2*m*zeta*eta
-        # slope inequality (S): s + n + c_inf + sum k_p <= 4g+6 ; k_p = m-1 = #curves of the
-        # A_{m-1}-type model at the cusp?  Only claimed for m=2 (A_2 point, k=2): see oracle.
-        k_cusp = 2 if m == 2 else None
+        # slope inequality (S): s + n + c_inf + sum k_p <= 4g+6 (t_fin = 0 since all g_c >= 1).
+        # The only singular point of X on Z is the cusp point, locally w^m = x^2 + y^3:
+        # A_2, D_4, E_6, E_8 for m = 2..5 (Milnor 2(m-1) checked by the oracle), and for
+        # ADE points the number k of exceptional curves equals the Milnor number.
+        k_cusp = 2*(m - 1)
         slope = None
-        if k_cusp is not None and g >= 2:
-            c_inf_max = 4*g + 6 - S_count - n - k_cusp
-            slope = c_inf_max
+        if g >= 2 and all(g - r['drop_per_value'] >= 1 for r in rows):
+            slope = 4*g + 6 - S_count - n - k_cusp      # admissible c_inf <= slope
+            ok &= slope >= 1
         ok &= D5 and suzuki and deligne and hodge
         out['dirs'][name] = {'zeta': zeta, 'n': n, 'g': g, 'rows': rows, 'sumG': sumG,
                              'D5': D5, 'suzuki': suzuki, 'deligne': deligne,

@@ -1,0 +1,14 @@
+// Independent CAS oracle (Singular): Jacobian identities and fibre genera.
+LIB "normal.lib";
+ring r = 0,(s,t),dp;
+poly K = 1+s2t;
+poly P1 = s*K*(3*K-2);
+poly G = K^2*(K-1);
+poly J = diff(P1,s)*diff(G,t)-diff(P1,t)*diff(G,s);
+"R1 Jac(P,G)-P^2 == 0:"; J - P1^2 == 0;
+"R1 genus of P=T for T=2, T=5/7:"; genus(P1-2); genus(P1-5/7);
+poly g = s3t+s;
+poly P2 = g^2+t;
+"R2 genus of P2=T for T=2, T=5/7:"; genus(P2-2); genus(P2-5/7);
+"R2 fibre P2=0 genus (special value):"; genus(P2);
+quit;

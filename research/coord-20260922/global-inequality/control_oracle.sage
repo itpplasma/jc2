@@ -1,17 +1,19 @@
 # ORACLE side of the numerical control (proof.md, Section 6).
 # Independent of control_predict.py: it never uses the formula G = r - d + e(m-1),
 # critical points of W o nu, or gcd(m,e).  It works with the implicit equation h of S
-# (Singular elimination), Singular milnor() in local ordering, Singular genus() of the
-# model curves {w^m = h|_{L_c}} over Q or over a number field, and Singular primdec.
+# (Singular elimination), Singular milnor() in local ordering, the discriminant of h
+# along each line family, and Singular genus() of the model curves {w^m = h|_{L_c}}
+# over Q (c = 0) and over F_p at roots of the irrational factor (good primes).
 # Reads control_predict.json and compares the per-value genus drops.
 import json
 S = singular
 S.lib('normal.lib'); S.lib('sing.lib'); S.lib('primdec.lib'); S.lib('elim.lib')
+S.eval('short=0;')
 pred = json.load(open('control_predict.json'))
 ok = True
 def check(flag, msg):
     global ok
-    print(('ok   ' if flag else 'FAIL ') + msg); ok = ok and bool(flag)
+    print(('ok   ' if flag else 'FAIL ') + msg, flush=True); ok = ok and bool(flag)
 
 # 1. implicit equation by elimination (not a resultant)
 S.eval('ring E=0,(s,u,v),dp;')
@@ -41,57 +43,65 @@ S.eval('ideal RQ = radical(Q);')
 check(S.eval('size(reduce(ideal(s,t), std(RQ)));') == '0' and
       S.eval('size(reduce(RQ, std(ideal(s,t))));') == '0', 'nu injective (only s=t=0 cusp)')
 
-# 4. model curves  C_c: w^m = h(L_c(y)),  L_c: a u + b v = c parametrised by y
+# 4. model curves  C_c: w^m = h(L_c(y)),  L_c: a u + b v = c parametrised by y.
+# (a) char 0: factor disc_y h(L_c(y)) (implicit equation, not the parametrisation);
+#     Teissier: ord_c disc = sum_y (mu_y + i_y - 1): a simple tangency gives 1, the line
+#     through the A_2 cusp transverse to its tangent gives 2 + 2 - 1 = 3.
+# (b) char 0: Singular genus() drop at the rational special value c = 0.
+# (c) char p: Singular genus() drop at the roots c0 in F_p of the irrational factor,
+#     for primes of good reduction (corroboration by reduction, stated as such).
 LINES = {'u': ('c', 'y'), 'v': ('y', 'c'), 'w=u+2v': ('c-2*y', 'y')}
-def genus_model(m, line, cval):
+def genus_model(m, line, cval, char=0):
     lu, lv = line
-    S.eval('ring M=0,(w,y),dp;')
+    S.eval('ring M=%d,(w,y),dp;' % char)
     S.eval('poly c = %s;' % cval)
     S.eval('map F = P, %s, %s;' % (lu, lv))
     S.eval('poly hh = F(h);')
     S.eval('ideal I = w^%d - hh;' % m)
     return Integer(S.eval('genus(I);'))
 
-def delta_model(m, line, fac):
-    # total delta invariant (over all geometric points) of the affine model curves
-    # w^m = h(L_c(y)) for c running over the roots of the irreducible factor fac(c)
-    lu, lv = line
-    S.eval('ring M3=0,(c,w,y),dp;')
-    S.eval('map F = P, %s, %s;' % (lu, lv))
-    S.eval('ideal I = w^%d - F(h), %s;' % (m, fac))
-    S.eval('list nor = normal(I, "withDelta");')
-    return Integer(S.eval('nor[3][2];'))
-
+Rc.<c> = QQ[]
 for rec in pred:
     m = rec['m']
     for name, line in LINES.items():
         d = rec['dirs'][name]
-        # special values: factor the discriminant of h|_{L_c} in y, as a polynomial in c
-        S.eval('ring D=0,(c,y),dp;')
+        S.eval('ring D=0,(c,y),dp; short=0;')
         S.eval('map F = P, %s, %s;' % line)
         S.eval('poly hh = F(h);')
         S.eval('poly dsc = resultant(hh, diff(hh,y), y);')
-        S.eval('list fl = factorize(dsc);')
-        nf = Integer(S.eval('size(fl[1]);'))
-        facs = []
-        for i in range(2, nf + 1):
-            facs.append((S.eval('print(fl[1][%d]);' % i).replace('\n', ''),
-                         Integer(S.eval('deg(fl[1][%d]);' % i)),
-                         Integer(S.eval('fl[2][%d];' % i))))
+        dsc = Rc(S.eval('print(subst(dsc,y,0));').replace('^', '**').replace('\n', ''))
+        fac = dsc.factor()
+        lin = [(f, e) for f, e in fac if f.degree() == 1]
+        big = [(f, e) for f, e in fac if f.degree() > 1]
+        check(lin == [(c, 3)] and len(big) == 1 and big[0][1] == 1 and big[0][0].degree() == 4,
+              'm=%d %s: disc = const * c^3 * (irreducible quartic)^1' % (m, name))
+        quart = big[0][0]
+        # predicted critical-value quartic must agree up to scalar
+        pq = [r for r in d['rows'] if r['num_values'] == 4][0]
+        # the critical-value polynomial of the parametrisation (prediction side) must be
+        # the irrational discriminant factor up to a scalar
+        pv = Rc(pq['value_poly'].replace('t', 'c'))
+        check(pv.monic() == quart.monic(), 'm=%d %s: critical values of W o nu = roots of disc factor'
+              % (m, name))
         g_gen = genus_model(m, line, '7/5')
-        check(delta_model(m, line, 'c-7/5') == 0, 'm=%d %s: generic model curve affine-smooth' % (m, name))
-        drops = []
-        for f, dg, mult in facs:
-            dl = delta_model(m, line, f)          # sum over the dg conjugate values
-            if dg == 1:                           # rational value: cross-check with genus()
-                root = QQ['c'](f.replace('^', '**')).roots()[0][0]
-                check(g_gen - genus_model(m, line, str(root)) == dl,
-                      'm=%d %s: genus drop = delta at c=%s' % (m, name, root))
-            check(dl % dg == 0, 'Galois-equal split of delta over the factor %s' % f)
-            drops.append((dg, mult, dl // dg))
-        # prediction: one row per irreducible factor, G/2 per value
-        pred_drops = sorted((r['num_values'], r['drop_per_value']) for r in d['rows'])
-        orac_drops = sorted((dg, dr) for (dg, mult, dr) in drops if dr != 0)
-        check(pred_drops == orac_drops,
-              'm=%d %s: model-curve drops %s vs predicted %s' % (m, name, orac_drops, pred_drops))
+        g0 = genus_model(m, line, '0')
+        pred0 = [r['drop_per_value'] for r in d['rows'] if r['num_values'] == 1][0]
+        check(g_gen - g0 == pred0, 'm=%d %s: char 0 genus drop at c=0 is %d (pred %d)'
+              % (m, name, g_gen - g0, pred0))
+        pred4 = pq['drop_per_value']
+        tested = 0
+        for p in primes(1009, 3000):
+            if (quart.leading_coefficient() * quart.discriminant() * dsc.leading_coefficient()) % p == 0:
+                continue
+            roots = quart.change_ring(GF(p)).roots()
+            if not roots:
+                continue
+            ggp = genus_model(m, line, '7', char=p)
+            for r0, _ in roots:
+                gcp = genus_model(m, line, str(r0), char=p)
+                check(ggp - gcp == pred4, 'm=%d %s: F_%d genus drop at root %s is %d (pred %d)'
+                      % (m, name, p, r0, ggp - gcp, pred4))
+            tested += 1
+            if tested == 2:
+                break
 print('ALL OK' if ok else 'FAIL')

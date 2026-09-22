@@ -13,14 +13,16 @@
       "e": 2,
       "r": 2,
       "G": 2,
-      "drop_per_value": 1
+      "drop_per_value": 1,
+      "value_poly": "t"
      },
      {
       "num_values": 4,
       "e": 2,
       "r": 2,
       "G": 2,
-      "drop_per_value": 1
+      "drop_per_value": 1,
+      "value_poly": "729*t**4 - 1069*t**3 + 532*t**2 + 140*t + 17"
      }
     ],
     "sumG": 10,
@@ -41,14 +43,16 @@
       "e": 2,
       "r": 2,
       "G": 2,
-      "drop_per_value": 1
+      "drop_per_value": 1,
+      "value_poly": "t"
      },
      {
       "num_values": 4,
       "e": 2,
       "r": 2,
       "G": 2,
-      "drop_per_value": 1
+      "drop_per_value": 1,
+      "value_poly": "46656*t**4 - 40336*t**3 - 46964*t**2 + 21317*t + 24352"
      }
     ],
     "sumG": 10,
@@ -69,14 +73,16 @@
       "e": 2,
       "r": 2,
       "G": 2,
-      "drop_per_value": 1
+      "drop_per_value": 1,
+      "value_poly": "t"
      },
      {
       "num_values": 4,
       "e": 2,
       "r": 2,
       "G": 2,
-      "drop_per_value": 1
+      "drop_per_value": 1,
+      "value_poly": "6561*t**4 - 24246*t**3 - 16875*t**2 + 86904*t + 123500"
      }
     ],
     "sumG": 10,
@@ -104,14 +110,16 @@
       "e": 2,
       "r": 1,
       "G": 2,
-      "drop_per_value": 1
+      "drop_per_value": 1,
+      "value_poly": "t"
      },
      {
       "num_values": 4,
       "e": 2,
       "r": 1,
       "G": 2,
-      "drop_per_value": 1
+      "drop_per_value": 1,
+      "value_poly": "729*t**4 - 1069*t**3 + 532*t**2 + 140*t + 17"
      }
     ],
     "sumG": 10,
@@ -119,7 +127,7 @@
     "suzuki": true,
     "deligne": "True",
     "hodge_adj": "True",
-    "c_inf_max_for_slope": null,
+    "c_inf_max_for_slope": "15",
     "total_drop": 5
    },
    "v": {
@@ -132,14 +140,16 @@
       "e": 2,
       "r": 1,
       "G": 2,
-      "drop_per_value": 1
+      "drop_per_value": 1,
+      "value_poly": "t"
      },
      {
       "num_values": 4,
       "e": 2,
       "r": 1,
       "G": 2,
-      "drop_per_value": 1
+      "drop_per_value": 1,
+      "value_poly": "46656*t**4 - 40336*t**3 - 46964*t**2 + 21317*t + 24352"
      }
     ],
     "sumG": 10,
@@ -147,7 +157,7 @@
     "suzuki": true,
     "deligne": "True",
     "hodge_adj": "True",
-    "c_inf_max_for_slope": null,
+    "c_inf_max_for_slope": "15",
     "total_drop": 5
    },
    "w=u+2v": {
@@ -160,14 +170,16 @@
       "e": 2,
       "r": 1,
       "G": 2,
-      "drop_per_value": 1
+      "drop_per_value": 1,
+      "value_poly": "t"
      },
      {
       "num_values": 4,
       "e": 2,
       "r": 1,
       "G": 2,
-      "drop_per_value": 1
+      "drop_per_value": 1,
+      "value_poly": "6561*t**4 - 24246*t**3 - 16875*t**2 + 86904*t + 123500"
      }
     ],
     "sumG": 10,
@@ -175,7 +187,7 @@
     "suzuki": true,
     "deligne": "True",
     "hodge_adj": "True",
-    "c_inf_max_for_slope": null,
+    "c_inf_max_for_slope": "15",
     "total_drop": 5
    }
   },
@@ -195,14 +207,16 @@
       "e": 2,
       "r": 2,
       "G": 4,
-      "drop_per_value": 2
+      "drop_per_value": 2,
+      "value_poly": "t"
      },
      {
       "num_values": 4,
       "e": 2,
       "r": 2,
       "G": 4,
-      "drop_per_value": 2
+      "drop_per_value": 2,
+      "value_poly": "729*t**4 - 1069*t**3 + 532*t**2 + 140*t + 17"
      }
     ],
     "sumG": 20,
@@ -210,7 +224,7 @@
     "suzuki": true,
     "deligne": "True",
     "hodge_adj": "True",
-    "c_inf_max_for_slope": null,
+    "c_inf_max_for_slope": "26",
     "total_drop": 10
    },
    "v": {
@@ -223,14 +237,16 @@
       "e": 2,
       "r": 2,
       "G": 4,
-      "drop_per_value": 2
+      "drop_per_value": 2,
+      "value_poly": "t"
      },
      {
       "num_values": 4,
       "e": 2,
       "r": 2,
       "G": 4,
-      "drop_per_value": 2
+      "drop_per_value": 2,
+      "value_poly": "46656*t**4 - 40336*t**3 - 46964*t**2 + 21317*t + 24352"
      }
     ],
     "sumG": 20,
@@ -238,7 +254,7 @@
     "suzuki": true,
     "deligne": "True",
     "hodge_adj": "True",
-    "c_inf_max_for_slope": null,
+    "c_inf_max_for_slope": "26",
     "total_drop": 10
    },
    "w=u+2v": {
@@ -251,14 +267,16 @@
       "e": 2,
       "r": 2,
       "G": 4,
-      "drop_per_value": 2
+      "drop_per_value": 2,
+      "value_poly": "t"
      },
      {
       "num_values": 4,
       "e": 2,
       "r": 2,
       "G": 4,
-      "drop_per_value": 2
+      "drop_per_value": 2,
+      "value_poly": "6561*t**4 - 24246*t**3 - 16875*t**2 + 86904*t + 123500"
      }
     ],
     "sumG": 20,
@@ -266,7 +284,7 @@
     "suzuki": true,
     "deligne": "True",
     "hodge_adj": "True",
-    "c_inf_max_for_slope": null,
+    "c_inf_max_for_slope": "26",
     "total_drop": 10
    }
   },
@@ -286,14 +304,16 @@
       "e": 2,
       "r": 1,
       "G": 4,
-      "drop_per_value": 2
+      "drop_per_value": 2,
+      "value_poly": "t"
      },
      {
       "num_values": 4,
       "e": 2,
       "r": 1,
       "G": 4,
-      "drop_per_value": 2
+      "drop_per_value": 2,
+      "value_poly": "729*t**4 - 1069*t**3 + 532*t**2 + 140*t + 17"
      }
     ],
     "sumG": 20,
@@ -301,7 +321,7 @@
     "suzuki": true,
     "deligne": "True",
     "hodge_adj": "True",
-    "c_inf_max_for_slope": null,
+    "c_inf_max_for_slope": "31",
     "total_drop": 10
    },
    "v": {
@@ -314,14 +334,16 @@
       "e": 2,
       "r": 1,
       "G": 4,
-      "drop_per_value": 2
+      "drop_per_value": 2,
+      "value_poly": "t"
      },
      {
       "num_values": 4,
       "e": 2,
       "r": 1,
       "G": 4,
-      "drop_per_value": 2
+      "drop_per_value": 2,
+      "value_poly": "46656*t**4 - 40336*t**3 - 46964*t**2 + 21317*t + 24352"
      }
     ],
     "sumG": 20,
@@ -329,7 +351,7 @@
     "suzuki": true,
     "deligne": "True",
     "hodge_adj": "True",
-    "c_inf_max_for_slope": null,
+    "c_inf_max_for_slope": "31",
     "total_drop": 10
    },
    "w=u+2v": {
@@ -342,14 +364,16 @@
       "e": 2,
       "r": 1,
       "G": 4,
-      "drop_per_value": 2
+      "drop_per_value": 2,
+      "value_poly": "t"
      },
      {
       "num_values": 4,
       "e": 2,
       "r": 1,
       "G": 4,
-      "drop_per_value": 2
+      "drop_per_value": 2,
+      "value_poly": "6561*t**4 - 24246*t**3 - 16875*t**2 + 86904*t + 123500"
      }
     ],
     "sumG": 20,
@@ -357,7 +381,7 @@
     "suzuki": true,
     "deligne": "True",
     "hodge_adj": "True",
-    "c_inf_max_for_slope": null,
+    "c_inf_max_for_slope": "31",
     "total_drop": 10
    }
   },
