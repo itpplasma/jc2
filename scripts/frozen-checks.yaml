@@ -4013,3 +4013,19 @@ C_20260922_BRIANCON_FULL_LOG_LATTICE_CONTROL:
   provenance: gate-run
   result: PASS
   seconds: 0.45
+
+C_20260922_SINGLE_BOUNDARY_IDEAL_CONTROL:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/single-pole-ideal-low/checker.py
+  - python3 research/autonomous-20260922/single-pole-ideal-low/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/single-pole-ideal-low/checker.py: b501093ffc61f29ea5281f886c56497be8e59d9617edad2fa26bd88dfea7c26d
+    research/autonomous-20260922/single-pole-ideal-low/proof.md: b2a5ce45551e53c1ee3f257154394e9ccd0e7871507d7baed4b14dbb9402f6da
+    research/autonomous-20260922/single-pole-ideal-low/review-astra/oracle.py: ad32a385ac16bc6bfd8b900c2935f46eb82019d449f217f6db99b5ef7be70c62
+    research/autonomous-20260922/single-pole-ideal-low/review-astra/review.md: 4de0f43f75b4b689ca79039d3186cafbec8cd2d5224f8e8418908ad0f7dba279
+  provenance: gate-run
+  result: PASS
+  seconds: 0.38

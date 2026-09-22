@@ -33,7 +33,7 @@ tasks in parallel, preserve completed work, and push checked batches regularly.
 | Surface counterexample hedge | parked after scope checks | Reopen only for a concrete genuinely mixed output outside every reviewed entrance class; the completed seed orbit supplies none |
 | Exact CAS hints | Low workers assigned by the proof owners | Check a specified family, identity or complete source ideal; finite cutoffs do not prove the producer |
 | Big picture and new mechanisms | `big_picture_strategy_max` | Round 4 is running after reviewed actual marked constancy; compare the new geometric producer against existing controls |
-| Lean intake and fresh review | controller | Tangent differential and low-degree fibre injection are pushed and fully verified; select the next real dependency from reviewed progress |
+| Lean intake and fresh review | `lean_double_cover_tangent_low` / controller | Full polynomial-base saturation is pushed; prove the faithful rational-base independence/descent used by fixed adjoints |
 | Reviewed-result integration | controller | Preserve exact source obligations, scoped reviews and compact replay evidence |
 
 The [third Max reassessment](research/autonomous-20260922/big-picture-strategy/round-3.md)
@@ -178,6 +178,16 @@ itself generates the source unit ideal. It remains unproved that this
 specific geometric space contains a nonzero constant. Abstract constant
 spaces such as span(x,xy-1) defeat that inference without further geometry.
 Arbitrary rational-mate markings are not included in this new theorem.
+
+The [constant-residue theorem](research/autonomous-20260922/constant-adjoint-residues-low/review-astra/review.md)
+now shows that every member of U0 has constant residues at every actual
+mate-pole section, in every genus. Its canonical three-polar degree bounds
+already follow from the existing triad identity; they do not reopen that
+attack. The [single-boundary control](research/autonomous-20260922/single-pole-ideal-low/review-astra/review.md)
+also rules out forcing a common source zero from just one negative-volume,
+degree-one boundary divisor. Its complete marked lattices have a proper
+ideal, and nonzero residues exclude a rational mate. The next producer must
+couple the full boundary constraints and the actual polynomial primitive.
 
 The [Briancon calibration](research/autonomous-20260922/briancon-volume-low/review-astra/review.md)
 now computes a complete elliptic curve with three source punctures and its
@@ -366,7 +376,9 @@ at `jc2-formal@306bcb1`, with 1,215 allowed-axiom reports in the full gate.
 Geometric primitive-unit transport and geometric tangent-space identification
 remain open in Lean. The low-degree fibre-injection core of the adjoint carrier is now reviewed
 and integrated at `jc2-formal@4f93ff8`; the full gate passed 1,219
-allowed-axiom reports. Geometric adjunction and full source-lattice saturation
-remain unformalized.
+allowed-axiom reports. The complete polynomial-base saturation lemma is now
+reviewed and integrated at `jc2-formal@98bb396`; the full gate passed 1,223
+allowed-axiom reports. Geometric adjunction and identification with the actual
+marked lattice remain unformalized.
 Their geometric and universal integrality producers remain explicit and open.
 Preserve trust-zero checks; a conditional build is not a solution submission.

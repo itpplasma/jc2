@@ -7160,3 +7160,19 @@ dependence searches at this scope. Arbitrary rational-mate markings remain
 outside the theorem; a constant geometric space generating the unit ideal
 still has no proved unit member. The next producer must use its actual
 adjoint equations, not abstract finite-space generation alone.
+
+
+## Constant adjoint residues and a single-boundary trap — 22 September 2026
+
+The [constant-residue review](../research/autonomous-20260922/constant-adjoint-residues-low/review-astra/review.md)
+proves that every actual fixed adjoint has constant residues at each complete
+mate-pole section, in every genus. This retains the canonical triad basis,
+but its degree bounds already follow from the old triad identity. Do not
+restart triad degree enumeration as a new consequence.
+
+The [single-boundary review](../research/autonomous-20260922/single-pole-ideal-low/review-astra/review.md)
+refutes a different shortcut: positive order at one degree-one, negative-volume
+boundary divisor need not give a proper source ideal, even for a plane
+submersion and the full low-degree valuation space. The example has no
+rational primitive, and both complete marked lattices have ideal (x). Retire
+only the single-valuation implication; the full geometric producer remains open.

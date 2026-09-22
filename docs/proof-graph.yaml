@@ -1444,6 +1444,41 @@ nodes:
   - research/autonomous-20260922/adjoint-constancy-max/proof.md
   - research/autonomous-20260922/adjoint-constancy-max/review-astra/review.md
 
+- id: C_20260922_CONSTANT_ADJOINT_RESIDUES
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/constant-adjoint-residues-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_MARKED_ADJOINT_CONSTANT_DESCENT
+  - C_20260922_ALL_GENUS_LOG_MODULE_AND_CONTROL
+  - C_20260922_THREE_POLAR_RESIDUE_ADAPTER
+  statement: For every actual plane polynomial Keller pair and every polynomial in its fixed marked adjoint space U0, the residue at each complete mate-pole section is a complex constant,
+    in every genus.
+  result: Low-degree independence identifies every fixed adjoint with a global surface numerator. The actual normalizer supplies polynomial finite residues, while SNC adjunction at the
+    degree-one boundary section bounds the residue differential by an order-two pole at infinity. Canonical three-polar residue coefficients therefore belong to U0.
+  boundary: This supplies neither a unit member nor an inverse. The three-polar degree bounds already follow from the old exact triad identity, so no new triad restriction or excluded
+    source class is claimed. Higher-genus holomorphic residue kernels remain.
+  files:
+  - research/autonomous-20260922/constant-adjoint-residues-low/proof.md
+  - research/autonomous-20260922/constant-adjoint-residues-low/review-astra/review.md
+- id: C_20260922_SINGLE_BOUNDARY_IDEAL_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/single-pole-ideal-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: The nonsingular source polynomial u=x^5*y^2+(2*x^3-x^2)*y+x-1 has a residue-degree-one boundary divisor with volume order minus two whose complete positive-valuation degree-at-most-five
+    space excludes 1 but generates the source unit ideal.
+  result: The explicit single-valuation space has dimension seven and contains the unit certificate x^2*y*x-(x^3*y-1)=1. The generic rational curve has three source punctures; its full
+    volume-pole and full-boundary lattices are respectively C[u]*x and C[u]*x+C[u]*x*(x^3*y-1+x), both with source ideal (x). Independent Laurent linear algebra and differential computation
+    replay the example.
+  boundary: Only the single-boundary proper-ideal implication is refuted. Nonzero relative-volume residues exclude a rational primitive or polynomial Keller mate; the full geometric
+    source-module producer is not refuted. The volume-pole marking is not an actual mate marking.
+  files:
+  - research/autonomous-20260922/single-pole-ideal-low/proof.md
+  - research/autonomous-20260922/single-pole-ideal-low/checker.py
+  - research/autonomous-20260922/single-pole-ideal-low/review-astra/review.md
+  - research/autonomous-20260922/single-pole-ideal-low/review-astra/oracle.py
+
 - id: C_20260922_DIRECTIONAL_SOURCE_PRODUCER
   status: OPEN
   review: pending

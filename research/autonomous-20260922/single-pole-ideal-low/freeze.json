@@ -1,0 +1,11 @@
+{
+  "base_commit": "53a8c37b25a604f17d7a0254739f8ebc0f7e2180",
+  "head_at_freeze": "53a8c37b25a604f17d7a0254739f8ebc0f7e2180",
+  "status": "AUTHOR-PROOF",
+  "files": {
+    "proof.md": "b2a5ce45551e53c1ee3f257154394e9ccd0e7871507d7baed4b14dbb9402f6da",
+    "checker.py": "b501093ffc61f29ea5281f886c56497be8e59d9617edad2fa26bd88dfea7c26d"
+  },
+  "patch_sha256": "2ebc16103fd49d77505dbeff3e32a492fd54dca94fdc2a8c73e98bdbe307832f",
+  "verification": "python3 checker.py: PASS; no independent review yet"
+}

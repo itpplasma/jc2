@@ -1,0 +1,15 @@
+{
+  "base_commit": "6e2009f43879cb7ca42826fbc6b2611b4dae53b5",
+  "proof_sha256": "6ed9713791b02bd9021719580f3cd1a80de267cd3245af1befa4b5af06863c76",
+  "patch_sha256": "fb51dbe2e6b548e958fa9f4877d05117d0ad26595f12240be0603f12cd945fd7",
+  "dependencies": {
+    "adjoint-constancy-max/proof.md": "3798114a32682862286ccd86e564819bb96d79f2acab29989ea10b473126121d",
+    "adjoint-constancy-max/review-astra/review.md": "14c66b420036011ff37e2ee679811a359451662646c4b8db442626a840656236",
+    "unrestricted-producer-next/proof.md": "e9907bf6f9b11879eb5dd3bd9142f74433e5284fbe0a79865b430daaa631517f",
+    "unrestricted-producer-next/review-astra/review.md": "e87ff4c68b03272c7565ee9fcdf4076853eff3f968879b1a8ab41eb958282be9",
+    "two-polar-source-sections/rational-residue-triad-max.md": "d17f755d65be4d4fa225700989a7aaffc0dcd36b5dc1aeebd1177cb846ce04fc",
+    "two-polar-source-sections/review-triad-astra/review.md": "aebb6f23a8e150cfbd54a30150d765ef2f1c66c03dc03135dbb365cef0859c07"
+  },
+  "status": "AUTHOR-PROOF; independent review pending",
+  "verification": "Mathematical derivation; prose checker PASS. No CAS or formal run."
+}
