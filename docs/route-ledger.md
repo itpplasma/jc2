@@ -6,6 +6,21 @@ Historical entries below preserve the status language of their checkpoint;
 when they conflict with a later review, the current proof graph and `PLAN.md`
 win.
 
+## Affine separation and all-genus logarithmic control, 22 September 2026
+
+Fresh review excludes every affine-separated regular output A(x)H(v)+B(x)
+on the exact Danielewski surface. The proof uses both retained-line degrees,
+literal regularity and an unavoidable critical point; it imposes no degree
+bound. It does not exclude arbitrary mixed outputs or rational mates. See
+`F_20260922_AFFINE_SEPARATED_REGULAR_EXCLUSION`.
+
+A separate all-genus source theorem constructs the rank g+k-1 logarithmic
+coefficient module, including singular non-Gorenstein fibres. Freeness,
+source generation, injective specialization, saturation and avoidance of
+base functions do not force a unit section: exact countercontrols preserve
+all these properties in every rank at least two. The geometric producer
+requires extra information. See `C_20260922_ALL_GENUS_LOG_MODULE_AND_CONTROL`.
+
 ## Variable-leading rational-time obstruction, 22 September 2026
 
 Fresh review extends the all-degree Danielewski exclusion to nonconstant

@@ -29,9 +29,14 @@ tasks in parallel, preserve completed work, and push checked batches regularly.
 
 | Task | Owner | Next decisive implication |
 |---|---|---|
-| Unrestricted producer | `unrestricted_producer_strategy_max` | Test an all-genus source-canonical argument beyond the reviewed finite-model controls |
-| Three-polar residue algebra | `three_contracted_fibres_max` | Use the exact exceptional locus to exclude the nonsingular birational unit-ideal triad |
-| Literature integration | controller | Record exact classical overlap and version caveats; keep unresolved novelty and access gaps explicit |
+| Big picture and new mechanisms | `big_picture_strategy_max` | Reassess all lanes after substantive batches; choose exact producers and decisive CAS tests |
+| Full coupled A1 | `a1_retained_divisor_max` | Contradict the forced retained-line leading divisor using the complete source/chart equations |
+| Three-polar residue algebra | `three_contracted_fibres_max` | Use the exact exceptional locus and local residue degree to exclude the nonsingular triad |
+| Higher-genus two directions | `higher_genus_two_direction_max` | Couple both complete Keller polar families beyond separate genus bounds |
+| Marked degree-six source | `c_marked_source_max` | Derive actual reflected denominator/marked-source invariance or exclude asymmetric embeddings |
+| Collision boundary | `collision_boundary_max` | Use both plane target equations in the global secant boundary obstruction |
+| Exact CAS hints | distinct Low triad, mixed-surface and derivation jobs | Produce exact controls or candidate lemmas; expand only for a changed question |
+| Lean implementation and review | separate Low authors/reviewers | Integrate source-conic transport, affine-separated critical lemma and log-module control |
 | Reviewed-result integration | controller | Keep the exact surviving producer and formal source obligations synchronized |
 
 The previous A1 polar-derivation, arbitrary bracket-pair, and C reflection
@@ -91,6 +96,13 @@ use all three specified contracted projective fibres or the full identity.
 The bounded author/review batch is complete; neither that refined producer
 nor the general nonsingular-triad contradiction has been proved.
 
+The [all-genus logarithmic module](research/autonomous-20260922/unrestricted-producer-next/review-astra/review.md)
+also has a scoped pass: rank g+k-1, source-unit-ideal generation, injective
+specialization and saturation, with no nonzero base-field element. These
+properties alone do not produce a unit section: exact source-plane controls
+exist in every rank at least two. The geometric unit-section producer stays
+open; further work needs information beyond those module properties.
+
 The four interrupted jobs are finished and independently reviewed. Their
 [integration record](docs/route-ledger.md#recovered-source-de-rham-and-flow-controls-22-september-2026)
 preserves the precise limits: the polynomial collision primitive is extra
@@ -149,7 +161,11 @@ Max attempt stopped at nondividing common powers in the weighted descent.
 No all-degree pair exclusion or explicit pair emerged. The incoming [rational-time](research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-time-astra/review.md)
 and [retained-line](research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-boundary-astra/review.md)
 exclusions now have separate scoped passes. Both output restrictions on
-each retained line must have degree at least two; rational-mate exclusions
+each retained line must have degree at least two. The [affine-separated theorem](research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-affine-separated-astra/review.md)
+now excludes every regular output expressible as A(x)H(v)+B(x) in the
+displayed rational coordinates, with no degree or denominator bound. Its
+critical-point proof is independent of the rational-time argument; no
+normalization of arbitrary mixed outputs is known. Rational-mate exclusions
 now also cover [nonconstant leading coefficients](research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-variable-astra/review.md)
 L with L(0) nonzero and each nonzero root multiplicity at most the cleared
 fibre degree N. Every lower layer is arbitrary. The proof includes escaping

@@ -3853,3 +3853,19 @@ F_20260922_VARIABLE_LEADING_TIME_EXCLUSION:
   provenance: gate-run
   result: PASS
   seconds: 0.68
+
+F_20260922_AFFINE_SEPARATED_REGULAR_EXCLUSION:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_affine_separated.py
+  - python3 research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-affine-separated-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/affine-separated-exclusion.md: 8de48d8dd87602c83bc1f0c410e5dce2ff4ecdf454987923d8b1ba4a4730015b
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_affine_separated.py: 00c9d58351ded51a965ab65992e1e3ad732dbedbf93e2573ca096424e2439e3b
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-affine-separated-astra/oracle.py: c138ab3ebf94d4c6a5b61da1c583932c8d90dd3d4c9288f22b70e3a7e22b52d5
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-affine-separated-astra/review.md: 62a4f6939a0d756dfdabf946501505e5331181f6e1e446b991d3bd747ec24da5
+  provenance: gate-run
+  result: PASS
+  seconds: 0.72

@@ -22,7 +22,7 @@ Work in theorem-sized chunks: a universal implication, serious counterexample se
 
 Use only Astra, per the user's latest instruction: Astra Low for every first attempt, including proofs and reviews; escalate to Astra Max when Low fails or for new strategy and planning. Review independence comes from a fresh agent and frozen inputs, not a different model family. An author must never review its own theorem. Preserve prior valid reviews; this allocation change does not alter evidence.
 
-Use only as many agents as the work needs. Parallelize genuinely distinct attacks or independent tasks; never spawn to fill capacity, enforce quotas, create status jobs, or split one derivation into busywork. Leave completed agents idle until a concrete useful task exists.
+Scale parallelism across genuinely distinct proof blockers, counterexample searches, exact CAS experiments, and Lean dependencies. Maintain a dedicated Astra Max big-picture task and refresh it after substantive batches: reassess the unrestricted target, compare all lanes, retire failed mechanisms, and assign a useful decisive test to each live blocker. Use Astra Low CAS and numerical jobs liberally to find educated hints, then replay promising claims exactly; finite searches are not proofs. Keep Lean implementation and fresh review running alongside research when they shorten real dependencies. Never spawn to fill capacity, enforce quotas, create status jobs, or split one derivation into busywork; leave completed agents idle until a concrete useful task exists.
 
 ## Evidence and control
 

@@ -1364,6 +1364,34 @@ nodes:
   - research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_variable_leading.py
   - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-variable-astra/review.md
   - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-variable-astra/independent_oracle.py
+- id: F_20260922_AFFINE_SEPARATED_REGULAR_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-affine-separated-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - F_20260922_DANIELEWSKI_RETAINED_LINE_EXCLUSION
+  statement: On B_a with a nonzero, every regular output F expressible as A(x)H(v)+B(x) in its displayed rational field has no regular nonzero constant-bracket mate.
+  result: Rational separation and literal regularity reduce to a Laurent coefficient. If both retained-line degrees are at least two, an actual critical point is forced, with no degree, support, denominator or multiplicity bound.
+  boundary: Separation uses the displayed generators. No rational-mate exclusion or arbitrary-pair normalization follows. The rational-time theorem is not a dependency; novelty is unresolved.
+  files:
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/affine-separated-exclusion.md
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_affine_separated.py
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-affine-separated-astra/review.md
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-affine-separated-astra/oracle.py
+- id: C_20260922_ALL_GENUS_LOG_MODULE_AND_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/unrestricted-producer-next/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_TWO_POLAR_SOURCE_SECTIONS
+  - C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND
+  - C_20260922_THREE_POLAR_RESIDUE_ADAPTER
+  statement: For every actual target direction with r=g+k-1 positive, the logarithmic dualizing coefficient module is free of rank r over C[u], generates the source unit ideal, specializes injectively and is saturated, but has zero intersection with C(u).
+  result: Reduced singular and non-Gorenstein fibres are included. A nowhere-zero source section would contradict the mate in every genus. All these abstract module properties coexist on the plane in every rank r>=2 via span(y,...,y^(r-1),x*y^r-1).
+  boundary: The countercontrol is not a geometric Keller logarithmic module. It refutes only the module-properties-to-unit-section upgrade. No new genus class is excluded; the source-specific unit-section producer and JC2 remain open.
+  files:
+  - research/autonomous-20260922/unrestricted-producer-next/proof.md
+  - research/autonomous-20260922/unrestricted-producer-next/review-astra/review.md
 - id: F_20260922_DANIELEWSKI_RETAINED_LINE_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-boundary-astra/review.md

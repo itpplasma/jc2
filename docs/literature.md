@@ -486,3 +486,17 @@ is a useful control and precludes novelty claims for the surface itself.
 Both current records had v1 only at this audit. Existing BGV dossiers and
 scoped reviews retain their own frozen provenance; this entry does not
 certify their entire arguments or correct their hashes retrospectively.
+
+
+### Relative logarithmic duality inputs (22 September 2026)
+
+The all-genus logarithmic-module author and fresh reviewer read the following
+primary Stacks statements/proofs at the exact scope recorded in
+`unrestricted-producer-next/proof.md` and its review. These are standard
+geometric inputs, not new Keller-source theorems.
+
+| Primary source | Imported interface | Remaining adapter |
+|---|---|---|
+| [Stacks 53.4, Lemmas 53.4.2--53.4.3](https://stacks.math.columbia.edu/tag/0E31) | Duality for the dualizing module of a proper Cohen--Macaulay curve; no global invertibility is assumed | Reduced connected source fibres and marked smooth points must be established |
+| [Stacks 30.22.1](https://stacks.math.columbia.edu/tag/07VK) | Proper cohomology/base change for the coherent base-flat sheaf | Constant fibre dimensions and the local PID argument produce the stated free module |
+| [Stacks 48.28.5](https://stacks.math.columbia.edu/tag/0E2X) | Open-local relative-duality construction | The retained smooth family and wedge with actual du identify coefficients in the original plane |
