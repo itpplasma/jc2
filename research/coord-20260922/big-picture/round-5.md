@@ -76,9 +76,11 @@ and Briançon's drop fibre is the closest control for any exclusion of drops.
   direction-selection mechanism carries that class into a Kaliman direction
   with g>=2. Reopen one only if Task 1 below reduces a genus-drop site to
   exactly that class.
-* The degree hedge stays parked. By Moh, any counterexample has
-  max-degree >100. Every F-lane search with plane degree 3*delta<=100, that
-  is delta<=33, is empty of new content. The (72,108) residue of GGHV is
+* The degree hedge stays parked. [ERRATUM, coordinator 22 Sep: the
+  reviewed decoder's 3*delta is the field/geometric degree [L:C(F,G)],
+  while Moh's bound concerns polynomial coordinate degree. The inference
+  "3*delta<=100 is empty" does not follow; keep a small F construction
+  effort.] By Moh, any counterexample has max-degree >100. The (72,108) residue of GGHV is
   crowded with outside work.
 
 ## 3. Big picture: where the unrestricted problem now sits

@@ -90,7 +90,7 @@ withdrawal (`fb5373ef`) followed from no convention sheet being written first.
 ## 3. Playbook: ordered moves when a lane stalls
 
 1. **State the blocker as one implication, with its quantifier order written out.** Name the original carrier. Stalls in S (`461e662d`) and S38 began as "decide/close X" with no falsifiable target (`19e5933e` fixed that).
-2. **Run the slack test (T1-T5).** Retire at once if T1 fails. Record the rejected repair and the reason, as `fec4b1d4` did.
+2. **Run the slack test (T1-T5).** If T1 finds an equivalence with the target, relabel the producer as a terminal formulation: stop funding it as a soft intermediate lemma, and fund it only for a named Keller-specific new ingredient. Equivalence alone does not refute it as a proof strategy. Record the rejected repair and the reason, as `fec4b1d4` did.
 3. **Try the cheapest decisive falsifier.** Use a named classical object (Kulikov, Briancon, Oka) or one computed member of the family (`7b10daa0`, `dbd5e3f4`). Ship it with an executable oracle.
 4. **Read the literature in full on the exact sub-question**, not the abstracts (`879244f5`, `40603d4d`). Check every audit claim against our own controls (A4).
 5. **After three or more no-gos on one producer, read them as a specification.** Ask which quantity grew and which single invariant failed. Then change the structure: swap the quantifier order (GS `47f4dcb`), or add a second recursive call with a common bound (SS `502b65a`). Do not add another single-invariant patch.
@@ -198,3 +198,12 @@ reducible-fibre checkpoint; C5 not queued. None is evidence; each is an unproved
 - **Status fields.** Keep review, formal and applicability status per theorem. Treat a passing checker
   as not advancing the review gate (SS `e75e04c` retractions).
 - **Plan hygiene.** Archive PLAN verbatim before a pivot (`1fad2bf0`; GS `notes/history/`).
+
+## Erratum (coordinator, 22 September 2026)
+
+The noninjective branch of the proposed Lin-Zaidenberg split is incomplete:
+t->(t^4,t^6) is generically two-to-one onto the unibranch cusp V^2=U^3.
+Enter Lin-Zaidenberg/Palka through the topology of the IMAGE curve, and
+track the factorization Z_i~A1 -h_i-> normalization of Gamma_j ~A1 -nu_j->
+Gamma_j in S_F: covering degree and ramification of h_i, identifications
+under nu_j, and intersections between components, separately.
