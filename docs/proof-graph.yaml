@@ -1163,6 +1163,28 @@ nodes:
   - research/autonomous-20260922/two-polar-source-sections/review-source-astra/review.md
   - research/autonomous-20260922/two-polar-source-sections/review-conic-astra/review.md
 
+- id: C_20260922_THREE_POLAR_CANONICAL_CONTROLS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/rational-three-polar-model/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_TWO_POLAR_SOURCE_SECTIONS
+  statement: Test Gorensteinness and canonical torsion for three-polar finite-normalization families with
+    the reviewed retained-open geometry.
+  result: The Veronese quotient model has a non-Gorenstein triple fibre. A separate smooth degree-three
+    model, obtained by resolving v=u*t+(u-1)/t+(u-2)/(t-1), has three exhaustive smooth polar sections,
+    every fibre component retained generically, Pic(Y)=Z*H and K_Y=H of infinite order. Both are actual
+    finite normalizations with removed-image support finite over u.
+  boundary: Neither retained etale open is asserted to be the original plane. The first quotient model
+    cannot contain a Keller plane, by lifting its finite etale cover and the chain rule. These controls
+    refute family-only Gorenstein/canonical-torsion producers, not a source-specific producer, the canonical-torsion
+    consumer, or the whole rational-three-polar case.
+  provenance: Review freeze bcf9628d1b4e1b447a943d7a2cd02c7f06d7ccc3; proof SHA256 61e90303c1f443c33b490f050282ddc8e9e46401359824f7fd7a1ff0f2ac86c9;
+    coherent patch cbb071df396c8593bf4a5a23b52b4c80f44c4058fa852b0b18f384a2c7025b9a.
+  files:
+  - research/autonomous-20260922/rational-three-polar-model/obstruction.md
+  - research/autonomous-20260922/rational-three-polar-model/review-astra/review.md
+
 - id: C_20260922_DIRECTIONAL_SOURCE_PRODUCER
   status: OPEN
   review: pending

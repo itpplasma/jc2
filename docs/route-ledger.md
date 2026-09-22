@@ -6,6 +6,20 @@ Historical entries below preserve the status language of their checkpoint;
 when they conflict with a later review, the current proof graph and `PLAN.md`
 win.
 
+## Three-polar canonical controls, 22 September 2026
+
+Independent review passes two exact finite-normalization controls. The
+Veronese quotient has a non-Gorenstein triple fibre. The smooth model
+resolving `v=u*t+(u-1)/t+(u-2)/(t-1)` has three exhaustive smooth polar
+sections, no contracted fibre component, and `Pic(Y)=Z H`, `K_Y=H` of
+infinite order. Their retained etale opens meet every fibre component and
+the removed-image support is finite over u, but neither open is asserted
+to be the original plane. The first model separately excludes a Keller
+plane by its finite-cover lift. These controls retire only the family-only
+Gorenstein and canonical-torsion inferences. The original-plane producer
+for the rational three-polar case remains open. See
+`C_20260922_THREE_POLAR_CANONICAL_CONTROLS`.
+
 ## Elliptic one-polar exclusion and completed controls, 22 September 2026
 
 The fresh elliptic review excludes `(g_U,k_U)=(1,1)` in every target

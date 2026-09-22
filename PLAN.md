@@ -30,9 +30,7 @@ tasks in parallel, preserve completed work, and push checked batches regularly.
 | Task | Owner | Next decisive implication |
 |---|---|---|
 | Rational-fibre source producer | `next_universal_strategy_max` | Derive a bound on mate-polar ends from the actual source; the two-polar case is now excluded |
-| Formal algebra adapter | `formal_euler_noslice_low` | Construct the actual quotient derivation and Laurent evaluation for the reviewed no-slice consumer |
-| Rational three-polar model | `rational_three_polar_low` | Use the full relative model and actual mate beyond the two-polar conic argument |
-| Reviewed-result integration | controller | Publish frozen source exclusions and controls; integrate the concrete Laurent-Euler Lean suffix |
+| Reviewed-result integration | controller | Keep the exact surviving producer and formal source obligations synchronized |
 
 The previous A1 polar-derivation, arbitrary bracket-pair, and C reflection
 attempts stopped at precise unresolved bridges. No result from those attempts
@@ -58,8 +56,12 @@ and its [fresh review](research/autonomous-20260922/elliptic-one-polar/review-as
 also exclude `(g,k)=(1,1)`, using a global relative dualizing generator on
 the unchanged family, including cusps. The first equality `R_U=mu+1`
 therefore leaves only `(g,k)=(0,3)`. The rational-fibre job tests its
-source producer; the separate three-polar job tests an explicit relative model. The A1
-canonical/trace attempt did not supply a transfer to literal integrality. Do not combine conclusions on different
+source producer; the explicit three-polar model checkpoint is finished. Its
+[reviewed controls](research/autonomous-20260922/rational-three-polar-model/review-astra/review.md)
+show that the family geometry alone forces neither Gorensteinness nor
+canonical torsion, even for smooth finite models. A new argument must use
+the original plane. The A1 canonical/trace attempt supplied no transfer
+to literal integrality. Do not combine conclusions on different
 carriers without an exact adapter.
 
 The four interrupted jobs are finished and independently reviewed. Their
@@ -180,7 +182,7 @@ not completeness certificates.
 
 In `../jc2-formal`, reviewed AR46 auxiliary-square descent and generic
 hyperelliptic coefficient rigidity are integrated. The concrete Laurent-Euler no-slice
-suffix is also integrated at `jc2-formal@8036c1e`; its full gate passed
-1,186 allowed-axiom reports. Their actual-source,
+suffix and concrete conic-quotient derivation/intertwining are integrated
+at `jc2-formal@8342f0a`; its full gate passed 1,190 allowed-axiom reports. Their actual-source,
 geometric and universal integrality producers remain explicit and open.
 Preserve trust-zero checks; a conditional build is not a solution submission.

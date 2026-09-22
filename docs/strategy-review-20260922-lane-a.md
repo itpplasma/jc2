@@ -46,7 +46,8 @@ class `g_U=0,k_U=2`, in every target coordinate and without a degree bound.
 This is the strongest new source exclusion in this wave. Prioritize its
 missing rational-direction producer; the elliptic one-polar case is now
 independently excluded as well. Keep one separate A1 attempt using global source canonical/trace information. A1
-remains a universal sufficient route; no success percentages are evidence.
+remains a universal sufficient route, but its new canonical/trace attempt
+ended without a producer; no success percentages are evidence.
 
 The useful connection is the literal inclusion of the same original plane
 in its actual finite normalizer. In the two-polar case it turns a canonical
@@ -69,6 +70,14 @@ fails for an actual plane automorphism; genuine time-dependent completeness
 still lacks its producer. The exact nonlinear slice `c=b^2` cannot be
 dominated by the plane. These reviewed checkpoints stop those specific
 attempts while preserving their stronger conditional consumers.
+
+The three-polar global-model checkpoint is now independently delimited:
+one finite model has a non-Gorenstein triple fibre; another is smooth with
+nontorsion canonical class. Both retain the section and finite-support
+geometry, but their retained opens are not the original plane. Hence a
+canonical-torsion producer must use that missing source hypothesis. Stop
+this geometric generalization at that precise failure; a useful continuation
+must add source-specific algebra or boundary incidence.
 
 ## Hamiltonian, de Rham and variational questions
 
