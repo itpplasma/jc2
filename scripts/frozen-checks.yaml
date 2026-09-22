@@ -3885,3 +3885,35 @@ F_20260922_MIXED_CONSTANT_ODD_CRITICAL_FAMILY:
   provenance: gate-run
   result: PASS
   seconds: 0.67
+
+C_20260922_HIGHER_GENUS_COUPLED_AND_BOUNDARY_CONTROLS:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/higher-genus-two-direction-max/check_control.py
+  - python3 research/autonomous-20260922/higher-genus-two-direction-max/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/higher-genus-two-direction-max/check_control.py: f85d0cc0be8fbd661a729d0b18af72c7f60403c628bd072ae043f1820d6c0ed4
+    research/autonomous-20260922/higher-genus-two-direction-max/proof.md: 3e3eb424261b18ed86404881d35541d6ace6f87f76c9048d2713c95afd86768a
+    research/autonomous-20260922/higher-genus-two-direction-max/review-astra/oracle.py: 13c1d60ce7136f27b40d9d631725f912d0a6eca0139ec82746195a738fcc9162
+    research/autonomous-20260922/higher-genus-two-direction-max/review-astra/review.md: 8e6bd31ec0361e13929aa8ca331bf43304379deec9d8ebbc4f685e8de12c8071
+  provenance: gate-run
+  result: PASS
+  seconds: 0.75
+
+F_20260922_QUADRATIC_X_SUBMERSION_BOUNDARY:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/surface-submersion-boundary-low/check.py
+  - python3 research/autonomous-20260922/surface-submersion-boundary-low/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/surface-submersion-boundary-low/check.py: 93be0ee0f5f782bd7586df7328c9341da87adc8bba9010155a60a8899de2b4b8
+    research/autonomous-20260922/surface-submersion-boundary-low/proof.md: 8eaefe63d3f523abc9b1b7900dc154dd905addbd8dc7656354df73c430765245
+    research/autonomous-20260922/surface-submersion-boundary-low/review-astra/oracle.py: e88a101de71d05b1202f6838467b667664644d83373eff8cca0cd58485d26bff
+    research/autonomous-20260922/surface-submersion-boundary-low/review-astra/review.md: 2a4ecc1227b8086d5f3db40ffaed5168bff27ae3e7defe11777a9cbed588dfaf
+  provenance: gate-run
+  result: PASS
+  seconds: 0.87

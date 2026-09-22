@@ -1232,6 +1232,37 @@ nodes:
   - research/autonomous-20260922/darboux-triad/contraction-countercontrol-max.md
   - research/autonomous-20260922/darboux-triad/review-contraction-astra/review.md
 
+- id: C_20260922_HIGHER_GENUS_COUPLED_AND_BOUNDARY_CONTROLS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/higher-genus-two-direction-max/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND
+  - C_20260922_TWO_POLAR_SOURCE_SECTIONS
+  statement: For every g>=2 an explicit etale map on A1 times Gm has two transverse directions with irreducible fibres at every value, generic genus g and two exhaustive smooth polar sections. Separate ramified plane profiles satisfy the full unimodular boundary-class and effective-class numerical constraints.
+  result: The first control lacks the A2 boundary class-map isomorphism; the second has it but fails the exact canonical coefficients forced by the Keller condition. Conditionally on any noninvertible plane Keller source, polynomial target shears make the genera of both displayed directions arbitrarily large.
+  boundary: These are two distinct controls, not a single full-hypothesis counterexample. Neither excludes an actual Keller source or defeats a minimal-direction strategy. The geometric producer must use exact boundary coefficients and source applicability together.
+  files:
+  - research/autonomous-20260922/higher-genus-two-direction-max/proof.md
+  - research/autonomous-20260922/higher-genus-two-direction-max/check_control.py
+  - research/autonomous-20260922/higher-genus-two-direction-max/review-astra/review.md
+  - research/autonomous-20260922/higher-genus-two-direction-max/review-astra/oracle.py
+
+- id: F_20260922_QUADRATIC_X_SUBMERSION_BOUNDARY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/surface-submersion-boundary-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - F_20260922_DANIELEWSKI_RETAINED_LINE_EXCLUSION
+  statement: Every regular submersion F in C[x,w] on x^2*w=v*(v-1) with x-degree at most two has retained-line restriction degree at most one, without a bound on w-degree.
+  result: The double-cover branch test and an exhaustive rational critical-value root count exclude every such F whose retained restriction has degree at least two. The reviewed retained-line consumer therefore excludes any regular constant-bracket pair containing F in this class, without affine separation.
+  boundary: No theorem for arbitrary x-degree or genuine v-dependence, and no normalization of arbitrary pairs into this class. The unrestricted submersion proposal and bracket-pair producer remain open. Finite exact checks calibrate the proof rather than establish its unbounded scope.
+  files:
+  - research/autonomous-20260922/surface-submersion-boundary-low/proof.md
+  - research/autonomous-20260922/surface-submersion-boundary-low/check.py
+  - research/autonomous-20260922/surface-submersion-boundary-low/review-astra/review.md
+  - research/autonomous-20260922/surface-submersion-boundary-low/review-astra/oracle.py
+
 - id: C_20260922_DIRECTIONAL_SOURCE_PRODUCER
   status: OPEN
   review: pending

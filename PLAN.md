@@ -115,6 +115,14 @@ properties alone do not produce a unit section: exact source-plane controls
 exist in every rank at least two. The geometric unit-section producer stays
 open; further work needs information beyond those module properties.
 
+The [coupled higher-genus controls](research/autonomous-20260922/higher-genus-two-direction-max/review-astra/review.md)
+now pass independent review. A1 times Gm supports both complete two-polar
+families in every genus at least two. Separate ramified plane profiles satisfy
+the boundary lattice and effective-class counts but violate the exact Keller
+canonical coefficients. Neither control is a plane Keller pair. Target shears
+would make both genera arbitrarily large for any hypothetical counterexample,
+so a useful small-genus argument must select a direction or impose minimality.
+
 The four interrupted jobs are finished and independently reviewed. Their
 [integration record](docs/route-ledger.md#recovered-source-de-rham-and-flow-controls-22-september-2026)
 preserves the precise limits: the polynomial collision primitive is extra
@@ -209,6 +217,14 @@ also excludes every dominant plane map to the precise slice `c=b^2` by a
 regular logarithmic form and UFD lift. Other slices and arbitrary
 bracket-one pairs remain open.
 
+The [submersion theorem](research/autonomous-20260922/surface-submersion-boundary-low/review-astra/review.md)
+excludes every v-free output F in C[x,w] of x-degree at most two from a
+bracket-one pair, with unrestricted w-degree. It uses the branch restriction
+and a complete rational critical-value count, removing affine separation
+within this class. Higher x-degree and genuine v-dependence remain open;
+the next structural test is the full algebraic polar curve, not a larger
+bounded mate search.
+
 ## C: exact residual source geometry
 
 The reviewed degree-six immersed nongraph profile has a
@@ -251,6 +267,8 @@ hyperelliptic coefficient rigidity are integrated. The concrete Laurent-Euler no
 suffix and concrete conic-quotient derivation/intertwining are integrated
 at `jc2-formal@8342f0a`. Source-conic Hamiltonian transport, the univariate
 critical-value lemma, and the rank-two module control are now integrated
-at `jc2-formal@2eebef7`; its full gate passed 1,198 allowed-axiom reports.
+at `jc2-formal@2eebef7`. The signed-monomial field obstruction is now reviewed
+and formalized at `jc2-formal@81bfe08`; its full gate passed 1,203 allowed-axiom
+reports. The geometric primitive-unit transport remains open in Lean.
 Their geometric and universal integrality producers remain explicit and open.
 Preserve trust-zero checks; a conditional build is not a solution submission.

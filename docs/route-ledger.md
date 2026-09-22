@@ -7020,3 +7020,22 @@ the contradiction. Paired monodromy is exactly `S6 x_sign S6`, giving the
 irreducible degree-36 reflected fibre product. This sharpens the conditional
 symmetry consumer; it does not produce kernel invariance or exclude the
 profile. Twelve exact controls pass. See `C_20260922_MU6_REFLECTION_NONLIFT`.
+
+## Coupled higher-genus controls and submersion exclusion — 22 September 2026
+
+The [higher-genus proof](../research/autonomous-20260922/higher-genus-two-direction-max/proof.md)
+and its [fresh review](../research/autonomous-20260922/higher-genus-two-direction-max/review-astra/review.md)
+establish an infinite nonplane etale control with two complete polar families,
+separate full-plane ramified boundary profiles, and conditional shear inflation.
+Rational boundary trees, all-fibre irreducibility, constant polar counts and
+numerical divisor classes do not separately supply the original-plane Keller
+obstruction. Exact canonical coefficients and all source hypotheses must be
+retained together; neither control is a JC2 counterexample.
+
+The [submersion proof](../research/autonomous-20260922/surface-submersion-boundary-low/proof.md)
+and [fresh review](../research/autonomous-20260922/surface-submersion-boundary-low/review-astra/review.md)
+exclude bracket pairs containing any v-free output of x-degree at most two,
+with arbitrary w-degree, by the unchanged retained-line consumer. This is
+an infinite class without the affine-separation assumption. The unrestricted
+submersion proposal remains open. Exact ambient Jacobian minors provide
+an independent computational oracle for the proof's branch and root-count cases.
