@@ -13622,6 +13622,39 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/check_zero_edge.py
   - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/review-zero-edge-luna-20260922/review.md
 
+- id: C_20260922_SI_NINE_SHEET_END_ACTION_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/review-nine-sheet-luna-20260922/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260922_SI_NONZERO_B_ZERO_EDGE_EXCLUSION
+  statement: >-
+    Test whether the complete two-pair end action, all peripheral lattices,
+    retained fillings and marked source-sphere cap alone force a strict
+    transverse violation in the surviving all-X_j!=0 branch.
+  result: >-
+    Fresh independent reconstruction passes an exact countercontrol. The
+    birational polynomial target
+    p=t^12+t^7,
+    q=t^16+(4/3)t^11+(2/9)t^6-(4/81)t
+    has end C_(4,23)(T(3,4)). A transitive nine-sheet action of its full
+    cable/companion amalgam realizes one missing e=2 orbit, seven retained
+    sheets, every edge lattice and filling, and a literal source-sphere cap.
+    The cap knot is the unknot, n=-3, X=15 and S_edge=3, so
+    n+e=-1=2*tau(unknot)-1. Thus the complete end/action/cap package permits
+    equality and does not force the desired strict contradiction.
+  boundary: >-
+    This is an actual end-action control, not a Keller-source realization.
+    Extension across the finite target singularities, a finite normalization
+    containing the original polynomial plane, the finite-branch source
+    Euler/defect ledger and a globally regular Keller coframe are absent.
+    The next valid producer must use one of those original-source inputs;
+    further end-only inequalities cannot refute this control.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/nine-sheet-control.md
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/check_nine_sheet.py
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/review-nine-sheet-luna-20260922/review.md
+
 - id: C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER
   status: OPEN
   review: pending
