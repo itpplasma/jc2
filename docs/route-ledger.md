@@ -6,6 +6,25 @@ Historical entries below preserve the status language of their checkpoint;
 when they conflict with a later review, the current proof graph and `PLAN.md`
 win.
 
+## Primitive triad units and mixed critical family, 22 September 2026
+
+Fresh review upgrades each triad component's nonconstant unit to the specific
+primitive unit generating its function field. Its valuation is monomial of
+weights (1,m); every whole marked polynomial lambda*(xy-1)^m is excluded.
+The complete missing target divisor is still essential: the three-fibre
+control passes this local test and has an additional contracted line. See
+`C_20260922_TRIAD_PRIMITIVE_UNIT_AND_HYPERBOLA_EXCLUSION`.
+
+The Low CAS/Max strategy collaboration produced an exact infinite mixed
+family outside the separated and variable-leading entrances. For nonzero
+beta, F=w^2+x+x^3*w^3+beta*(2v-1) always has a critical point on the actual
+surface. Fresh review independently eliminates the direct chart gradients,
+checking every parameter and finite-root guard. All regular mate degrees
+are thereby excluded for this family. Finite exploratory searches are not
+promoted. The next hedge tests actual submersivity before any mate search;
+the universal boundary-degree producer remains open. See
+`F_20260922_MIXED_CONSTANT_ODD_CRITICAL_FAMILY`.
+
 ## Affine separation and all-genus logarithmic control, 22 September 2026
 
 Fresh review excludes every affine-separated regular output A(x)H(v)+B(x)

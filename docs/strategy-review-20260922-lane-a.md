@@ -107,6 +107,24 @@ from all punctures. Prioritize missing source producers over reproofs of
 classical consumers. None of the exact bridge candidates has a settled
 priority claim; primary-text access gaps remain explicit.
 
+## Current Max allocation and CAS feedback
+
+The [first dedicated Max reassessment](../research/autonomous-20260922/big-picture-strategy/round-1.md)
+keeps direct universal A1, the nearest triad source exclusion, and the
+original-plane boundary lattice as distinct proof attacks. Collision and C
+finish their current bounded global checkpoints. Module properties alone,
+larger elimination matrices and finite derivative-growth heuristics have
+specific controls; repeating them is not a new producer.
+
+For the F hedge, test regular submersivity and both retained-line degrees
+before solving for a mate. The exact mixed constant-odd family now has an
+independently reviewed all-parameter critical-point certificate. The stronger
+proposal that every submersion has retained degree at most one on one line
+is OPEN and may be false; an exact counterexample to it is a valuable search
+seed. CAS hints need exact replay and a proof of any all-degree inference.
+Keep independent Lean implementation/review in parallel, and rerun the Max
+assessment after substantive results rather than on a timer alone.
+
 ## Hamiltonian, de Rham and variational questions
 
 The recovered reviews supported the previous five continuation jobs: universal

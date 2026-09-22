@@ -39,6 +39,13 @@ tasks in parallel, preserve completed work, and push checked batches regularly.
 | Lean implementation and review | separate Low authors/reviewers | Integrate source-conic transport, affine-separated critical lemma and log-module control |
 | Reviewed-result integration | controller | Keep the exact surviving producer and formal source obligations synchronized |
 
+The [Max reassessment](research/autonomous-20260922/big-picture-strategy/round-1.md)
+keeps A1 as the direct universal route, the triad as the nearest source-class
+exclusion, the original-plane boundary lattice as the broad alternative, and
+F as a submersion-first counterexample hedge. Its author-level probes are
+allocation proposals, not promoted theorems. Refresh this assessment after
+substantive proof/CAS batches; every live blocker gets a falsifiable next test.
+
 The previous A1 polar-derivation, arbitrary bracket-pair, and C reflection
 attempts stopped at precise unresolved bridges. No result from those attempts
 closes their lane. New attacks begin at Low; Max handles failed decisive
@@ -93,8 +100,13 @@ shows that every component of `AB(B-A)=0` must have a nonconstant unit.
 A source-plane birational morphism need not contract an affine line: the
 exact countercontrol contracts only a copy of `C*`. The next producer must
 use all three specified contracted projective fibres or the full identity.
-The bounded author/review batch is complete; neither that refined producer
-nor the general nonsingular-triad contradiction has been proved.
+The [primitive-unit continuation](research/autonomous-20260922/three-contracted-fibres/review-astra/review.md)
+now passes independent review: each contracted component has the prescribed
+unit R=(tau/(u-c)^m)|E generating its entire function field, and its valuation
+is monomial of weights (1,m). This excludes every whole marked polynomial
+lambda(xy-1)^m, m>=1. General hyperbola factors and the complete missing-divisor
+configuration remain open; the three-fibre control still has an extra
+contracted line. The next useful triad test is global, not another local sweep.
 
 The [all-genus logarithmic module](research/autonomous-20260922/unrestricted-producer-next/review-astra/review.md)
 also has a scoped pass: rank g+k-1, source-unit-ideal generation, injective
@@ -172,6 +184,13 @@ fibre degree N. Every lower layer is arbitrary. The proof includes escaping
 branches at finite zeros of L; an independent discriminant oracle checks that
 case. Leading vanishing at zero and excessive common multiplicities remain
 outside the theorem. No universal reduction into these classes is known.
+The [mixed-family critical-point certificate](research/autonomous-20260922/cas-mixed-surface-pairs-low/review-astra/review.md)
+also excludes every regular mate for F=w^2+x+x^3w^3+beta(2v-1), beta nonzero,
+on x^2w=v(v-1), without any mate-degree bound. This exact family is outside
+the separated and leading-guard entrances. Search first for an actual regular
+submersion with both retained-line degrees at least two; a critical point
+rejects all mate degrees immediately. The proposed universal submersion
+boundary-degree statement remains OPEN.
 
 Closest controls: the [retained-pole scope gate](research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md),
 [power-trace control](research/a1-20260922/trace-power-control/review-luna-20260922/review.md),
@@ -230,6 +249,8 @@ not completeness certificates.
 In `../jc2-formal`, reviewed AR46 auxiliary-square descent and generic
 hyperelliptic coefficient rigidity are integrated. The concrete Laurent-Euler no-slice
 suffix and concrete conic-quotient derivation/intertwining are integrated
-at `jc2-formal@8342f0a`; its full gate passed 1,190 allowed-axiom reports. Their actual-source,
-geometric and universal integrality producers remain explicit and open.
+at `jc2-formal@8342f0a`. Source-conic Hamiltonian transport, the univariate
+critical-value lemma, and the rank-two module control are now integrated
+at `jc2-formal@2eebef7`; its full gate passed 1,198 allowed-axiom reports.
+Their geometric and universal integrality producers remain explicit and open.
 Preserve trust-zero checks; a conditional build is not a solution submission.

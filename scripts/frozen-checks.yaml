@@ -3869,3 +3869,19 @@ F_20260922_AFFINE_SEPARATED_REGULAR_EXCLUSION:
   provenance: gate-run
   result: PASS
   seconds: 0.72
+
+F_20260922_MIXED_CONSTANT_ODD_CRITICAL_FAMILY:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/cas-mixed-surface-pairs-low/constant_odd.py
+  - python3 research/autonomous-20260922/cas-mixed-surface-pairs-low/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/cas-mixed-surface-pairs-low/constant_odd.py: c4eaa128b6eab99770676670478612dd3923047bcc713b59e2b5e52318064d20
+    research/autonomous-20260922/cas-mixed-surface-pairs-low/report.md: eed71d834c720a0f30d3297a80b69345fc9753108daa8c1bea04552348c31679
+    research/autonomous-20260922/cas-mixed-surface-pairs-low/review-astra/oracle.py: f421428d5b03337132d7e3d50bb976326cf77821aa3729bbd6fc40ee82ff31bc
+    research/autonomous-20260922/cas-mixed-surface-pairs-low/review-astra/review.md: 18011e5cd45958879c25bb46bf863a9e1ef3e814b379a406fe1f1fdd197b1574
+  provenance: gate-run
+  result: PASS
+  seconds: 0.67

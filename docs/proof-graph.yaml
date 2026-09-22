@@ -1378,6 +1378,32 @@ nodes:
   - research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_affine_separated.py
   - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-affine-separated-astra/review.md
   - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-affine-separated-astra/oracle.py
+- id: C_20260922_TRIAD_PRIMITIVE_UNIT_AND_HYPERBOLA_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/three-contracted-fibres/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_THREE_POLAR_RESIDUE_ADAPTER
+  - C_20260922_TRIAD_UNIT_OBSTRUCTION_AND_CONTRACTION_CONTROL
+  statement: Every marked component of an exact nonsingular birational triad has the prescribed regular unit R=(tau/(u-c)^m)|E generating C(E), with monomial valuation of weights (1,m).
+  result: Birationality and exact Jacobian order force a degree-one unit. The complete additional argument excludes any whole marked polynomial lambda*(xy-1)^m for every m>=1.
+  boundary: This does not exclude arbitrary hyperbola factors or all triads. The three-fibre control passes the local unit test but has an extra contracted line; the global missing-divisor producer remains open.
+  files:
+  - research/autonomous-20260922/three-contracted-fibres/max-proof.md
+  - research/autonomous-20260922/three-contracted-fibres/review-astra/review.md
+- id: F_20260922_MIXED_CONSTANT_ODD_CRITICAL_FAMILY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/cas-mixed-surface-pairs-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: For every nonzero complex beta, F=w^2+x+x^3*w^3+beta*(2v-1) on x^2*w=v*(v-1) has an actual critical point in D(x) and no regular nonzero constant-bracket mate of any degree.
+  result: Exact parameter elimination gives a degree-19 polynomial with nonzero constant and leading coefficients independent of beta; finite-root guards reconstruct an actual critical point. An independent chart-gradient resultant verifies the certificate.
+  boundary: Only the final constant-odd-family section of the author report is promoted. Its finite 12+27 searches are unreviewed background. No arbitrary mixed-output or universal submersion exclusion, source adapter, or JC2 result follows; novelty is unresolved.
+  files:
+  - research/autonomous-20260922/cas-mixed-surface-pairs-low/report.md
+  - research/autonomous-20260922/cas-mixed-surface-pairs-low/constant_odd.py
+  - research/autonomous-20260922/cas-mixed-surface-pairs-low/review-astra/review.md
+  - research/autonomous-20260922/cas-mixed-surface-pairs-low/review-astra/oracle.py
 - id: C_20260922_ALL_GENUS_LOG_MODULE_AND_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260922/unrestricted-producer-next/review-astra/review.md
