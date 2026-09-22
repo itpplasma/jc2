@@ -7057,3 +7057,31 @@ unit-denominator guards justify characteristic-zero nonvanishing from a
 modular specialization. The control's own volume has zero local corrections.
 This admits a stronger residue mechanism beyond the earlier collision controls;
 a universal global residue constraint is still missing and is not promoted.
+
+## Full canonical space and limits of moment detectors — 22 September 2026
+
+The [all-fibres module control](../research/autonomous-20260922/log-module-special-fibre-max/review-astra/review.md)
+passes independent review in every rank at least two. Uniform cohomological
+injection, even against rational primitives, does not make the abstract module
+axioms contradictory. This selected module omits the coefficient 1 in the
+full canonical space, and its derivation has no rational slice.
+
+The [full-space rational-slice control](../research/autonomous-20260922/cas-rational-slice-full-space-low/review-astra/review.md)
+also passes in every genus at least one. Here both fullness and a rational
+Hamiltonian mate hold, but the complete saturated lattice generates the proper
+source ideal (x^(g+1)); opposite zero-fibre pole coefficients exclude polynomial
+mates. These are separate controls with different failed hypotheses. A producer
+must use fullness, the actual mate and global source generation jointly.
+
+The [canonical secant review](../research/autonomous-20260922/secant-canonical-residue-max/review-astra/review.md)
+validates nonzero diagonal and infinity terms even for a plane automorphism,
+and an infinite punctured-plane constant-Jacobian family defeating every fixed
+finite polynomial-moment detector. Scalar trace extension does not force
+properness. Whole-plane polynomial regularity and a proved source-dependent
+separating bound remain possible inputs; neither is produced by these controls.
+
+The [two-shear seed review](../research/autonomous-20260922/submersion-automorphism-seed-low/review-astra/review.md)
+classifies the entire normalized family at arbitrary shear degrees, including
+all leading cancellations. It supplies no retained-degree-at-least-two
+submersion seed. The next attempt removes the automorphism-word restriction;
+another coefficient cutoff is not the task.

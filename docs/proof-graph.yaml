@@ -1291,6 +1291,63 @@ nodes:
   - research/autonomous-20260922/secant-residue-defect-low/review-astra/review.md
   - research/autonomous-20260922/secant-residue-defect-low/review-astra/oracle.py
 
+- id: C_20260922_LOG_MODULE_ALL_FIBRES_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/log-module-special-fibre-max/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_ALL_GENUS_LOG_MODULE_AND_CONTROL
+  - C_20260922_LOG_MODULE_GENERIC_EXACT_IMAGE_CONTROL
+  statement: In every rank m>=2, an explicit nonsingular noncoordinate polynomial on the plane and selected module satisfy all prior abstract module properties plus injection into de Rham cohomology on every source fibre, even against rational primitives.
+  result: A single constant invertible residue matrix works on every nonzero fibre and the complete reducible zero fibre. Uniform cohomological injection alone therefore does not contradict the abstract module properties.
+  boundary: The full canonical coefficient space contains 1, while the selected module does not; the source derivation has no rational slice. Fullness coupled with the actual polynomial mate remains essential and unproved. This control is not a Keller-module realization.
+  files:
+  - research/autonomous-20260922/log-module-special-fibre-max/proof.md
+  - research/autonomous-20260922/log-module-special-fibre-max/review-astra/review.md
+
+- id: C_20260922_FULL_LOG_SPACE_RATIONAL_SLICE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/cas-rational-slice-full-space-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: For every genus g>=1, the nonsingular polynomial u=x*(x^(g+1)*y-1)^2+x^(2*g+1) has an explicit rational Hamiltonian mate and full generic one-polar logarithmic coefficient space whose saturated polynomial lattice is the C[u]-span of x^(g+1),...,x^(2*g).
+  result: The complete hyperelliptic curve has genus g and exactly one mate pole. The full lattice generates the proper source ideal (x^(g+1)). Opposite pole coefficients on two zero-fibre components exclude every polynomial mate in this family.
+  boundary: This full-space and rational-slice control fails the actual Keller module's source-unit-ideal condition. It is distinct from the selected-module all-fibres control; the two cannot be combined into a full-hypothesis counterexample. No universal producer or novelty claim follows.
+  files:
+  - research/autonomous-20260922/cas-rational-slice-full-space-low/proof.md
+  - research/autonomous-20260922/cas-rational-slice-full-space-low/check.py
+  - research/autonomous-20260922/cas-rational-slice-full-space-low/review-astra/review.md
+  - research/autonomous-20260922/cas-rational-slice-full-space-low/review-astra/independent_oracle.py
+
+- id: F_20260922_CANONICAL_SECANT_FINITE_MOMENT_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/secant-canonical-residue-max/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - F_20260922_SECANT_WEIGHTED_RESIDUE_DEFECT
+  statement: A polynomial plane automorphism has nonzero cancelling diagonal and infinity canonical secant residues. On a punctured plane, an explicit exact-symplectic constant-Jacobian family has nonempty collision fibres invisible to every prescribed finite set of polynomial canonical moments.
+  result: The automorphism boundary residues are minus and plus one half. For P=x^2 and Q=y/(2*x)+x^(-2*r-1), the generic collision fibre has 2*r ordered points, all moments of total degree below 2*r-2 vanish, and the first surviving moment is 2/b^2. Scalar trace extends across escaping collisions for r>=2.
+  boundary: The invisible-collision carrier omits x=0 and its outputs and primitive are not whole-plane polynomials. Neither the full residue pairing nor a source-dependent separating degree bound is refuted. A global polynomial-source moment producer remains open.
+  files:
+  - research/autonomous-20260922/secant-canonical-residue-max/proof.md
+  - research/autonomous-20260922/secant-canonical-residue-max/check.py
+  - research/autonomous-20260922/secant-canonical-residue-max/review-astra/review.md
+  - research/autonomous-20260922/secant-canonical-residue-max/review-astra/independent_oracle.py
+
+- id: F_20260922_TWO_SHEAR_SUBMERSION_SEED_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/submersion-automorphism-seed-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - F_20260922_QUADRATIC_X_SUBMERSION_BOUNDARY
+  - F_20260922_DANIELEWSKI_RETAINED_LINE_EXCLUSION
+  statement: For U=w+p(x), V=x+q(U), F=U+U^r*V^n with arbitrary polynomial p,q, r>=2,n>=1 and normalized coefficient one, surface submersivity holds exactly when p=q=0 and n is 2*r or 2*r-2.
+  result: The all-degree Laurent proof includes every leading-cancellation and constant-factor case. Each surviving function restricts to w on both retained lines and cannot belong to a regular constant-bracket pair by the reviewed consumer.
+  boundary: Only this two-shear orientation and normalized seed are classified. Arbitrary polynomial automorphisms, other seeds and genuine v-dependent outputs remain open; no coefficient cutoff or universal surface-submersion theorem is asserted.
+  files:
+  - research/autonomous-20260922/submersion-automorphism-seed-low/checkpoint.md
+  - research/autonomous-20260922/submersion-automorphism-seed-low/review-astra/review.md
+
 - id: C_20260922_DIRECTIONAL_SOURCE_PRODUCER
   status: OPEN
   review: pending

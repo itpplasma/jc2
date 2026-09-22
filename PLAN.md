@@ -29,22 +29,24 @@ tasks in parallel, preserve completed work, and push checked batches regularly.
 
 | Task | Owner | Next decisive implication |
 |---|---|---|
-| Big picture and new mechanisms | `big_picture_strategy_max` | Reassess all lanes after substantive batches; choose exact producers and decisive CAS tests |
-| Full coupled A1 | `a1_retained_divisor_max` | Contradict the forced retained-line leading divisor using the complete source/chart equations |
-| Three-polar residue algebra | `three_contracted_fibres_max` | Use the exact exceptional locus and local residue degree to exclude the nonsingular triad |
-| Higher-genus two directions | `higher_genus_two_direction_max` | Couple both complete Keller polar families beyond separate genus bounds |
-| Marked degree-six source | `c_marked_source_max` | Derive actual reflected denominator/marked-source invariance or exclude asymmetric embeddings |
-| Collision boundary | `collision_boundary_max` | Use both plane target equations in the global secant boundary obstruction |
-| Exact CAS hints | distinct Low triad, mixed-surface and derivation jobs | Produce exact controls or candidate lemmas; expand only for a changed question |
-| Lean implementation and review | separate Low authors/reviewers | Integrate source-conic transport, affine-separated critical lemma and log-module control |
-| Reviewed-result integration | controller | Keep the exact surviving producer and formal source obligations synchronized |
+| Full canonical space with a rational slice | `full_canonical_joint_max` | After the Low stop, construct a same-plane control or obstruct the full saturated canonical lattice generating the source unit ideal |
+| Surface submersion under arbitrary automorphisms | `submersion_all_words_max` | After the Low stop, resolve arbitrary affine frames and all triangular words for the fixed seed U+U^2 V^2, or produce an exact retained-degree-at-least-two seed |
+| Exact CAS hints | Low workers assigned by the proof owners | Check a specified family, identity or complete source ideal; finite cutoffs do not prove the producer |
+| Big picture and new mechanisms | `big_picture_strategy_max` | Round 2 is complete; reassess after these substantive checkpoints or a concrete new mechanism |
+| Lean intake and fresh review | controller assigns distinct Low authors/reviewers | Keep proved dependencies current; the latest concrete double-cover criterion is integrated and verified |
+| Reviewed-result integration | controller | Preserve exact source obligations, scoped reviews and compact replay evidence |
 
-The [Max reassessment](research/autonomous-20260922/big-picture-strategy/round-1.md)
-keeps A1 as the direct universal route, the triad as the nearest source-class
-exclusion, the original-plane boundary lattice as the broad alternative, and
-F as a submersion-first counterexample hedge. Its author-level probes are
-allocation proposals, not promoted theorems. Refresh this assessment after
-substantive proof/CAS batches; every live blocker gets a falsifiable next test.
+The [second Max reassessment](research/autonomous-20260922/big-picture-strategy/round-2.md)
+supersedes round 1's active A1 priority. The two new Low attempts reached
+precise gaps and now have distinct Max continuations. The full-space test has
+universal reach; the automorphism test is a counterexample-construction hedge
+on one surface. These are priorities for information, not proof probabilities.
+A1, asymmetric C, scalar secant moments, triad divisor counts and higher-genus
+numerical boundary mechanisms have no active producer after their completed
+checkpoints. Their conditional consumers remain available; reopen them for a
+specific new source property that survives the corresponding controls.
+Round 2's triad rank-count handoff remains AUTHOR-PROOF, not a promoted
+source exclusion. The table above governs ownership after the frozen proposal.
 
 The previous A1 polar-derivation, arbitrary bracket-pair, and C reflection
 attempts stopped at precise unresolved bridges. No result from those attempts
@@ -127,8 +129,13 @@ The [generic exact-image continuation](research/autonomous-20260922/log-module-e
 adds valid avoidance of rational Hamiltonian primitives, but a nonsingular
 noncoordinate polynomial supplies an exact module control satisfying even
 that property. Its cohomological injection fails at one smooth special fibre.
-Uniform special-fibre avoidance is a new test, with singular dualizing poles
-an explicit obstacle; generic avoidance is not a producer.
+The [all-fibres control](research/autonomous-20260922/log-module-special-fibre-max/review-astra/review.md)
+now defeats uniform cohomological injection as an abstract producer in every
+rank at least two. Its selected module lacks fullness and any rational slice.
+The [full-space rational-slice family](research/autonomous-20260922/cas-rational-slice-full-space-low/review-astra/review.md)
+has those two properties in every positive genus, but its entire saturated
+lattice generates the proper ideal (x^(g+1)). The next test must combine
+fullness, the mate and source-unit-ideal generation on the same plane.
 
 The [weighted secant calculation](research/autonomous-20260922/secant-residue-defect-low/review-astra/review.md)
 now separates constant-Jacobian source area from the sheared surface control.
@@ -136,7 +143,12 @@ The control's excess two-output collision scheme has a nonzero residue
 correction for the Keller weight, but zero correction for its own volume
 weight. Both the source identity and exact nonvanishing certificate are
 reviewed. A global weighted-residue obstruction for actual Keller sources
-remains the decisive missing implication.
+remains the decisive missing implication. The [new canonical controls](research/autonomous-20260922/secant-canonical-residue-max/review-astra/review.md)
+show why scalar trace extension and every fixed finite moment list are
+insufficient on the punctured-plane carrier. Even an actual polynomial
+automorphism has nonzero cancelling diagonal and infinity contributions.
+Further moment scans are parked until a concrete global polynomial-source
+restriction is supplied.
 
 The four interrupted jobs are finished and independently reviewed. Their
 [integration record](docs/route-ledger.md#recovered-source-de-rham-and-flow-controls-22-september-2026)
@@ -238,7 +250,10 @@ bracket-one pair, with unrestricted w-degree. It uses the branch restriction
 and a complete rational critical-value count, removing affine separation
 within this class. Higher x-degree and genuine v-dependence remain open;
 the next structural test is the full algebraic polar curve, not a larger
-bounded mate search.
+bounded mate search. The [two-shear seed classification](research/autonomous-20260922/submersion-automorphism-seed-low/review-astra/review.md)
+now also passes for arbitrary shear degrees: every surviving submersion in
+that family has retained degree one. The active continuation addresses all
+polynomial automorphisms of a fixed seed, including affine-frame cancellation.
 
 ## C: exact residual source geometry
 
@@ -283,7 +298,9 @@ suffix and concrete conic-quotient derivation/intertwining are integrated
 at `jc2-formal@8342f0a`. Source-conic Hamiltonian transport, the univariate
 critical-value lemma, and the rank-two module control are now integrated
 at `jc2-formal@2eebef7`. The signed-monomial field obstruction is now reviewed
-and formalized at `jc2-formal@81bfe08`; its full gate passed 1,203 allowed-axiom
-reports. The geometric primitive-unit transport remains open in Lean.
+and formalized at `jc2-formal@81bfe08`. The actual double-cover derivative
+and critical-minor criterion is reviewed and formalized at `jc2-formal@bdc8825`;
+its full gate passed 1,211 allowed-axiom reports. Geometric primitive-unit
+transport and the surface differential-rank identification remain open in Lean.
 Their geometric and universal integrality producers remain explicit and open.
 Preserve trust-zero checks; a conditional build is not a solution submission.

@@ -378,3 +378,20 @@ each assignment still needs an exact consumer and a test against the closest
 control. Reallocate after a theorem, a failed adapter, a decisive falsifier,
 or new source information. Use broad parallel exploration only when the
 questions are genuinely independent, then concentrate effort on the survivors.
+
+## Second reassessment after exact controls — 22 September 2026
+
+The [compact Max round 2](../research/autonomous-20260922/big-picture-strategy/round-2.md)
+supersedes the earlier active A1 allocation. Independent reviews now validate
+the canonical finite-moment controls, the all-fibres selected-module control,
+the full-space rational-slice control, and the two-shear submersion classification.
+They fail different hypotheses and cannot be merged into a full-hypothesis control.
+
+Allocate the next universal attempt to the joint full canonical space, actual
+mate and source-unit-ideal condition. Allocate the construction hedge to the
+fixed submersion seed under arbitrary polynomial automorphisms. Both first Low
+attempts reached explicit bridges and have Max continuations in PLAN. Park
+repetitions of scalar moments, boundary counts, retained conductor orders and
+marked-source differential closure. Reopen any lane for a genuinely new exact
+source property; no parked mechanism is thereby proved false at full JC2 scope.
+The round-2 triad rank-count stop is still author-level. Unrestricted JC2 remains open.

@@ -3933,3 +3933,35 @@ F_20260922_SECANT_WEIGHTED_RESIDUE_DEFECT:
   provenance: gate-run
   result: PASS
   seconds: 5.37
+
+C_20260922_FULL_LOG_SPACE_RATIONAL_SLICE_CONTROL:
+  cap_seconds: 120
+  command:
+  - python3 research/autonomous-20260922/cas-rational-slice-full-space-low/check.py
+  - python3 research/autonomous-20260922/cas-rational-slice-full-space-low/review-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/cas-rational-slice-full-space-low/check.py: 1fbfa217f1e697256659d62c4bfbedcb90ad0a592b10f4db6636d02f0d825806
+    research/autonomous-20260922/cas-rational-slice-full-space-low/proof.md: ba57c639349948f3d640ca97039c29adacdbf9ee0bd5d9765482e53bfd78610e
+    research/autonomous-20260922/cas-rational-slice-full-space-low/review-astra/independent_oracle.py: 19b6bab0dfa6e3f3946b4fb9d4159cf9e21a3aa70607613b142493d0dfa0e61b
+    research/autonomous-20260922/cas-rational-slice-full-space-low/review-astra/review.md: cbe23b69bb3610ca9fb4f9b7b686a7b9e881ebc4f1f5d516069afb2949733120
+  provenance: gate-run
+  result: PASS
+  seconds: 0.57
+
+F_20260922_CANONICAL_SECANT_FINITE_MOMENT_CONTROL:
+  cap_seconds: 120
+  command:
+  - python3 research/autonomous-20260922/secant-canonical-residue-max/check.py
+  - python3 research/autonomous-20260922/secant-canonical-residue-max/review-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/secant-canonical-residue-max/check.py: 97e09cd851313ef494c0bd4dc5f5e98edcbda9623a3b9a9c5140e5e346068634
+    research/autonomous-20260922/secant-canonical-residue-max/proof.md: bb5a75b9c442af422bd356364b8158361a91a3e584e8fcb17d25dfd81ed0487c
+    research/autonomous-20260922/secant-canonical-residue-max/review-astra/independent_oracle.py: b0909fb091281a11395200f7ffc107c473cb6cec363e9cede10640dc2794964a
+    research/autonomous-20260922/secant-canonical-residue-max/review-astra/review.md: a10d0221f3917a6864eb0867606d4d600977bfc1f939b244837743a475d8bca0
+  provenance: gate-run
+  result: PASS
+  seconds: 0.69
