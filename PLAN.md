@@ -37,6 +37,13 @@ with the reviewed mixed common face
 The first useful checkpoint is a universal algebraic invariant or descent
 step that survives the closest controls, not another degree table.
 
+The [reviewed common-face norm](research/a1-20260922/common-face-invariant/review-luna-20260922/review.md)
+is monic on every finite thickening of the full face, including multiplicities.
+The same-source `(8,12)` control already satisfies those relations while `u`
+remains nonintegral. A continuation must use the remaining exact coupled
+equations to obtain a global zero identity; additional face norms alone do
+not supply that step.
+
 The reviewed AR46 quartic/sextic invariant-resultant mechanism is a model
 for such an output. Its nonsquare-leading/even-support hypotheses are not
 automatic: the normalized W16 leading factor is square, and even support
@@ -67,6 +74,11 @@ producer: preserving `C[x,y]` under the Keller derivations does not prove
 preservation of the partial normalizer's ring. Reuse of linear trace or
 principal-part conditions supplies no new implication. A further universal
 attack needs a nonlinear invariant retaining joint polynomial source generation.
+The [reviewed power-trace control](research/a1-20260922/trace-power-control/review-luna-20260922/review.md)
+hides the fixed retained pole from any prescribed finite number of scalar
+power traces, together with all target moments and any fixed Jacobian jet.
+Its target derivation has retained critical-curve poles, so it does not
+test the Keller trace-kernel complex or replace the missing module map.
 The [rational-deformation theorem](research/autonomous-20260922/rational-deformation/proof.md)
 now has an [independent scoped pass](research/autonomous-20260922/rational-deformation/review-luna/review.md).
 It classifies every rational target modification whose pullback is polynomial

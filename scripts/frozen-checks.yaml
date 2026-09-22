@@ -1,3 +1,36 @@
+A_20260922_COMMON_FACE_NORM_LIFT_CONTROL:
+  cap_seconds: 30
+  command:
+  - python3 research/a1-20260922/common-face-invariant/check_exact.py
+  - python3 research/a1-20260922/common-face-invariant/review-luna-20260922/independent_oracle.py
+  cwd: .
+  expect: (?s)PASS-EXACT-COMMON-FACE-NORM.*PASS-INDEPENDENT-MATRIX-NORM
+  files:
+    research/a1-20260922/common-face-invariant/proof.md: a1aacee9342e7094ae2e04b738d646daec02f5b66fa183301343e6a55e2aade1
+    research/a1-20260922/common-face-invariant/check_exact.py: 10b977d1bae6c7c71ee3d611d03a51ea99c3c60ae93050a1112fb24da4261bc8
+    research/a1-20260922/common-face-invariant/review-luna-20260922/review.md: 6d8719b8ca3de1fd7537c39b8b42dacac26d97355fbbeb275e142924156a22a6
+    research/a1-20260922/common-face-invariant/review-luna-20260922/independent_oracle.py: 08ec2fc44c225cd61e7343b3105cacb7e93b653c99b44218caeb48641e7bbdc3
+  result: PASS
+  seconds: 21.1
+  date: '2026-09-22'
+  provenance: scoped-gate-run
+A_20260922_DELAYED_TRACE_POWER_CONTROL:
+  cap_seconds: 30
+  command:
+  - python3 research/a1-20260922/trace-power-control/check_exact.py
+  - python3 research/a1-20260922/trace-power-control/review-luna-20260922/independent_oracle.py
+  cwd: .
+  expect: '(?s)PASS: 68 exact.*PASS-CLEAN-ROOM: 79'
+  files:
+    research/a1-20260922/trace-power-control/proof.md: 8d1d5334e86bf95e5cfbbba10cec2a27dfcf626e06ff5e796f156aa3300451ab
+    research/a1-20260922/trace-power-control/check_exact.py: 95aa9cdc1ee2f6ade268d9c989af77578eee41dc29c5f9feec6c8cb7da4d8719
+    research/a1-20260922/trace-power-control/review-luna-20260922/review.md: be8be75c04b3d2a42f2959c91c3ae017b0a1316be2d6cf7bcb3aaa831cc01f56
+    research/a1-20260922/trace-power-control/review-luna-20260922/independent_oracle.py: 1b96173d0132a0c9d1d76c14e9c262764c60a787d7aaa08436d11cd4d9ca81c0
+  result: PASS
+  seconds: 2.2
+  date: '2026-09-22'
+  provenance: scoped-gate-run
+
 A_20260922_RETAINED_POLE_SCOPE_GATE:
   cap_seconds: 30
   command:

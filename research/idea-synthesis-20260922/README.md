@@ -1,16 +1,17 @@
 # Lane A and the retained-pole proposal
 
-22 September 2026. Source base: `f6a32fc40fafbd32a2098e8617a653afc511c728`.
+22 September 2026. Initial source base: `f6a32fc4`; reconciled with incoming
+reviewed results at `6c96fd02c796b0ed6b586826d9a04dfbea4644c5`.
 Reader: the next research author choosing an exact implication.
 This is idea triage, not mathematical promotion or a second work queue.
 [PLAN](../../PLAN.md) alone assigns work; unrestricted JC2 remains open.
 
 The user's proposed Lane F identifies a useful common question: which
 global polynomiality condition is lost when local or rational models are
-substituted for the original source? The existing PLAN already includes
-this geometric alternative to A1 integrality. Keep **F as a mechanism tag
-inside that alternative**, with one missing source adapter, rather than
-counting A0, C0, D0 and E as independent evidence that it will work.
+substituted for the original source? PLAN now gives **F its own section**.
+Its universal obstruction and the focused surface construction have distinct
+missing implications; A0, C0, D0 and E are tools and consumers, not independent
+evidence that the shared obstruction will be resolved.
 
 ## Priority decisions
 
@@ -20,14 +21,20 @@ percentages are allocation opinions; no calibrated estimates support them.
 
 | Rank / idea | Intake | Information required | Next useful checkpoint |
 |---|---|---|---|
-| 1. **A1-EXACT**: invariant or descent from the full coupled Jacobian equations | P1 / DEPTH | Exact equality, all corrections, literal target ring; arbitrary composite gcd | A conserved quantity yielding a monic eliminant, or a legal strictly decreasing move with all exceptional cases |
-| 2. **F-MARKED**: a rational mate regular near the entire missing boundary but polar on the retained source | P1 / ADAPTER-NEEDED | Same source and all boundary points, beyond generic-point regularity | Construct the mate independently of the already supplied polynomial mate, and prove an unavoidable retained pole; the conditional uniqueness consumer is available below |
-| 3. **F-TRACE**: relate the reviewed trace-kernel class to a marked source obstruction | P2 / PROBE | An explicit map between different modules, with all retained and missing primes | Compute that map and its kernel on the actual joint control; identify which exact Keller premise removes the control's coframe poles |
-| 4. **D0-CHANGE**: change the first coordinate or use a genuinely new pseudo-plane construction | P2 / PROBE | Exact constant Jacobian and regularity on the complete source | Name a repair class outside the fixed-P exclusion and the reviewed old ansätze before searching |
-| 5. **A2-ENTRANCE**: smooth selection or a singular W16 analogue | P1 / ADAPTER-NEEDED, secondary | Actual singular normalizer and retained plane source | Supply the precise entrance needed by an A1 result; source affineness alone is insufficient |
-| 6. **C-BASED**: actual labelled generation or transport | P3 / PARKED under current allocation | Common connectors, all words and retained markings, original source budget | Reopen only after a frozen A result supplies a named new C hypothesis |
-| 7. **E-BOUND**: bounded polarized Hamiltonian lift | P3 / ADAPTER-NEEDED | Bounds at infinity in addition to the reviewed finite-boundary lift | Produce the missing bounded solution of the existing polarized equation |
-| 8. **T123-GLUE / E-SYMMETRY** | P3 / PARKED, separate mechanisms | Actual filling maps / an actual affine-fibre symmetry | Preserve their conditional consumers; no new A1 adapter is presently supplied |
+| 1. **A1-EXACT**: invariant or descent from the full coupled Jacobian equations | P1 / DEPTH | Exact equality, all corrections, literal target ring; arbitrary composite gcd | A global monic eliminant, or a legal strictly decreasing move with all exceptional cases; the source entrance now covers singular partial normalizers |
+| 2. **F-SURFACE / D0-CHANGE**: the complete rational-repair endpoint | P1 / DEPTH; assigned in PLAN | Arbitrary mixed `F,G` in `B=C[P,v,W]/(P^2W-v(v+4/27))` with bracket one | Construct or exclude such a pair without fixing one coordinate; the intersection theorem exhausts rational target modifications of this model |
+| 3. **F-MARKED**: a rational mate regular near the entire missing boundary but polar on the retained source | P2 / ADAPTER-NEEDED | Same source and all boundary points, beyond generic-point regularity | Construct the polar mate independently of the already supplied polynomial mate; uniqueness alone gives no construction |
+| 4. **F-TRACE**: relate the reviewed trace-kernel class to a marked source obstruction | P2 / PROBE | An explicit map between different modules, with all retained and missing primes | Compute the map and its kernel using the globally regular Keller derivations; scalar trace tests alone do not supply it |
+| 5. **C-BASED / C-SIGN**: actual labelled generation or source-global sign | P2 / ADAPTER-NEEDED; unassigned here | Common connectors and original source budget, or a global exclusion of the residual `E_fin>=B_infty` | Name information beyond the existing target-germ and scalar-count control; follow current PLAN ownership |
+| 6. **E-BOUND**: bounded polarized Hamiltonian lift | P3 / ADAPTER-NEEDED | Bounds at infinity in addition to the reviewed finite-boundary lift | Produce the missing bounded solution of the existing polarized equation |
+| 7. **T123-GLUE / E-SYMMETRY** | P3 / reserve, separate mechanisms | Actual filling maps / an actual affine-fibre symmetry | Preserve their conditional consumers; no new adapter is supplied here |
+
+**A2-ENTRANCE is banked for this route.** The incoming
+[singular-chart review](../autonomous-20260922/singular-chart/review-luna/review.md)
+supplies the cyclic-cover chart at its exact repaired scope. It bypasses
+smooth-prime selection; it does not prove the partial normalizer smooth.
+All routes are available under the incoming PLAN, which supersedes this
+handoff's earlier allocation restrictions. Rankings above do not assign work.
 
 B0 contact/ramification is a named potential consumer of F-TRACE or
 F-MARKED, pending an identification of the **same** divisors and defect.
@@ -81,10 +88,46 @@ vanishes. A source-universal F argument must use the marking or new joint
 data, rather than assume a reducible-fibre obstruction always exists.
 Returning to smaller degrees may lose the irreducible-fibre property.
 
+The incoming [intersection theorem and scoped review](../autonomous-20260922/rational-deformation/review-luna/review.md)
+now identify `C[s,t] intersect C(P,Q0)` with the surface ring `B` in rank 2.
+A bracket-one pair in `B` would give a plane Keller counterexample of degree
+`3*delta>=9`; it must define a nonproper, non-Galois map from that surface
+to the plane. The [generalized covers](../autonomous-20260922/danielewski-general/review-luna/review.md)
+construct maps **from** the plane to every stated positive-exponent BGV
+surface over `C`, with one-point complement. They do not construct the
+reverse map. The cubic surface is the old D0 covering surface under the
+reviewed coordinate identification; its complete rational-intersection
+property is the new reason to prioritize arbitrary mixed coordinates there.
+
+## Two additional scope tests
+
+The [common-face norm review](../a1-20260922/common-face-invariant/review-luna-20260922/review.md)
+passes a monic resultant on the complete face and all its finite thickenings.
+An explicit degree-67 relation in the `(8,12)` same-source control already
+has that property, while `u` is not integral over the literal target ring.
+The remaining task is a **global zero identity**, using the exact coupled
+Jacobian equations; another resultant on a thicker face does not supply it.
+
+The [power-trace review](../a1-20260922/trace-power-control/review-luna-20260922/review.md)
+passes a simultaneous control with the first `r` traces of `Q0^j` zero,
+all target moments, any fixed normalized-J jet, and the unchanged retained
+pole class. The first nonzero power trace is known exactly. This concerns
+the rational mate's scalar powers, not arbitrary source-weighted traces or
+the polynomial Keller trace-kernel complex. Its target derivation is polar
+on retained critical curves. F-TRACE must retain the actual module and its
+regular derivation action; bounded scalar traces cannot replace that map.
+
+Both controls are non-Keller and leave the exact global problem open.
+The integration applies only the reviewers' minor clarifications: the
+inclusive jet choice is `2m>=h+1`, the resultant differs from the usual
+characteristic polynomial by `(-1)^g`, and one heading was renamed.
+The reviews retain their original frozen hashes.
+
 ## Admission cards for the next author
 
-**A1-EXACT.** Owner: the author assigned by PLAN. Carrier: the same smooth
-admitted `V=X union M`, with literal chart ring `C[A,B]`. Start from the
+**A1-EXACT.** Owner: the author assigned by PLAN. Carrier: the cyclic chart
+of the same admitted `V=X union M`, with literal chart ring `C[A,B]`;
+smoothness downstairs is no longer needed. Start from the
 reviewed common face and the exact congruence
 `J(A_+,B_+)=q*kappa*u^(-q-1) mod H^(min(a,b)-1)`.
 The [joint control](../a1-20260922/frontier-max/proof.md) lacks this
@@ -113,10 +156,13 @@ plane control and the exact-J rational control separately. If it only sums
 components or maps to the zero unmarked module after Kaliman, redesign it.
 Consumers: A1; B0 only after an additional exact defect identification.
 
-**D0-CHANGE.** Owner: construction author when assigned. The fixed model
+**F-SURFACE / D0-CHANGE.** Owner: `retained_pole_frontier` under current PLAN.
+Use the reviewed surface intersection above. The fixed model
 has no polynomial mate at any degree, so another `h(P)` search is closed.
 A changed-P family must retain exact `J=1` and be regular on the entire
-plane before a collision is relevant. The alternative pseudo-plane ring
+plane before a collision is relevant. Every rational change of this model
+is already covered by the mixed-coordinate problem in `B`; no duplicate
+constructor assignment is opened here. The alternative pseudo-plane ring
 is `R_n=C[u,q,r]/(q^n-u-u^2r)`. Its reviewed decoder is one construction
 route, not a universal representation of plane counterexamples. First
 checkpoint: a new full-parameter obstruction or exact candidate outside
@@ -160,8 +206,8 @@ upgrade historical `KILL` labels to mathematical refutations.
 | CV-02; CI-05 | A1-EXACT if a legal degree/complexity descent is actually constructed. Kaliman changes the presentation and gives no decreasing invariant by itself. |
 | CV-10; CR-12 | D0-CHANGE. The newly excluded fixed-P repair is removed from the search space. |
 | CV-11; CI-02/07 | B0 or other ramification consumers, requiring an actual new source relation and unchanged divisor conventions. |
-| CR-06; CV-01/05/07; EN-09 | A2 source entrance or classification, secondary under PLAN. Index covers and resolutions need their own descent to the original source. |
-| CT-01/02/04/06; external Transport 1/5 | One common-boundary/covering-cocycle task, presently parked. A tree-shaped diagram alone fails to construct the common boundary. |
+| CR-06; CV-01/05/07; EN-09 | A1's singular-source chart entrance is supplied at repaired scope; classification for other consumers is separate. Index covers and resolutions need their own descent to the original source. |
+| CT-01/02/04/06; external Transport 1/5 | One common-boundary/covering-cocycle task, unassigned here. A tree-shaped diagram alone fails to construct the common boundary. |
 | CC-03/08; external Coupled 1/12 + Universal 1 | Existing word/pole-cycle coupling. Keep one actual frame and its source budget; no new F sublane is created. |
 | External Universal 4 | Existing joint P/Q pole-section task. Its desired determinant identity is an open producer, not an established transfer. |
 | CC-01; CV-03/06; CR-07; CI-09 | Capacity/finite-classification tools only after a new source row or proved quantitative bounds. More optimization of the same rows adds no source information. |
@@ -193,16 +239,40 @@ every historical file or cited paper has been independently audited.
   zero or one on every component of a complete compactification boundary.
 
 These readings narrow application claims. They do not supply the missing
-global F producer, re-review the literature proofs, or close A1/A2.
+global F producer or re-review the literature proofs. The separate incoming
+singular-chart review supplies A1's entrance; integrality remains open.
+
+Three older algebraic proposals were checked again against their exact scope:
+
+- **Meromorphic Jacobian identities.** Abhyankar–Assi's
+  [primary text](https://arxiv.org/html/math/0209159), identity (2.1) and
+  Sections 7–8, was read alongside the repository's existing full-text
+  audit. The identity applies, but the needed universal vanishing/divisibility
+  statements are conjectures in that paper. Reusing them does not close A1.
+- **Approximate-root descent.** The reviewed
+  [R24 polynomial prefix](../r24-common-prefix/01-global-polynomial-prefix.md)
+  lies in the original source only through its stated support window and
+  squarefree-face hypotheses. It is not proved to lie in `C[P,Q]`.
+  Lee–Li's [primary IV paper](https://arxiv.org/html/2408.01279v1) and the
+  [existing dictionary](../magnus-adapter-20260910/dictionary.md) likewise
+  distinguish corner restrictions from a legal target descent.
+- **Key-form compactification.** The
+  [reviewed sole-boundary obstruction](../r30-general-polar-rules/132-primitive-boundary-adapter-review/132-primitive-boundary-adapter-review.md)
+  already excludes making the selected finite-target valuation the only
+  boundary of a proper compactification of the same plane. A new application
+  must retain the other boundary divisors or supply a different exact adapter.
 
 ## Integration checks
 
-The scoped gate ran the 37-check source replay and the separate Luna
-oracle successfully; their source hashes are in `scripts/frozen-checks.yaml`.
-Prose and relative-link validation passed. The global gate remains failing
-on existing drift: 33 distinct findings occur both against the unchanged
-HEAD contents and with this patch, with no new finding after staging the
-owned files. The separate graph-integrity check likewise has seven existing
-dependency errors and no new error or warning. These adjacent issues were
-preserved rather than changing other agents' files or unrelated claims.
-Neither validator is a mathematical closure certificate.
+Both new author checkers and independent verifiers passed: 28 norm checks,
+68 trace checks, the independent multiplication-matrix norm, and 79 independent
+trace checks. Their observed scoped runs and current file hashes are recorded
+in `scripts/frozen-checks.yaml`. Strict evidence consistency has zero errors
+and the same two pre-existing exploratory warnings. Prose and relative-link
+checks passed.
+
+The full gate still fails on inherited structural drift. Against merged base
+`6c96fd02`, its findings are unchanged apart from line shifts; the separate
+graph audit retains its seven errors and 87 warnings, with none added. These
+adjacent issues and unrelated files were preserved. Independent review and
+exact checks certify only the stated controls, not mathematical closure.

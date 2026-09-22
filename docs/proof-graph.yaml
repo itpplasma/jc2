@@ -1173,6 +1173,67 @@ nodes:
   - research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md
   - research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/independent_oracle.py
 
+- id: A_20260922_COMMON_FACE_NORM_LIFT_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/a1-20260922/common-face-invariant/review-luna-20260922/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260922_W16_SAME_SOURCE_COMMON_FACE
+  statement: >-
+    Derive the full repeated-factor common-face norm from the original
+    normalized W16 source and test whether its monic relations on every
+    finite face thickening imply global literal-target-ring integrality.
+  result: >-
+    Exact J forces the translation T to have positive top exponent. The
+    cleared resultant Res_z(H,Abar-X), with the required chart u factor,
+    is monic in u and annihilates u modulo H_ch. Its rth power does so
+    modulo H_ch^r for every r>=1. The reviewed same-source (8,12) control
+    has an explicit degree-67 monic relation on the full face but u remains
+    nonintegral over C[A,B]. Independent resultant and multiplication-matrix
+    calculations retain the triple factor and verify the control.
+  boundary: >-
+    The control is non-Keller and fails the exact coupled congruence. Only
+    the implication from monic relations on all finite face thickenings to
+    global integrality is refuted. The equations may depend on r. No single
+    fixed equation on every thickening, universal integrality, or new source
+    exclusion is asserted. The exact coupled equations may supply a further
+    global lift; the norm by itself does not.
+  files:
+  - research/a1-20260922/common-face-invariant/proof.md
+  - research/a1-20260922/common-face-invariant/check_exact.py
+  - research/a1-20260922/common-face-invariant/review-luna-20260922/review.md
+  - research/a1-20260922/common-face-invariant/review-luna-20260922/independent_oracle.py
+
+- id: A_20260922_DELAYED_TRACE_POWER_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/a1-20260922/trace-power-control/review-luna-20260922/review.md
+  lane: RETAINED-POLE
+  depends_on:
+  - A_20260922_JOINT_PERIOD_JET_CONTROL
+  - A_20260922_RETAINED_POLE_SCOPE_GATE
+  statement: >-
+    Test scalar field power traces of the distinguished rational exact mate
+    against the fixed retained polar class on the same joint control family.
+  result: >-
+    For K=C(P,Q_m) subset E=C(P,v) subset L=C(P,k), the tower degrees are
+    m+1 and three. Tr_L/K(Q0^j)=0 for 1<=j<m, while its mth power trace is
+    3*m*a^m/P^(2m). One member realizes any prescribed finite trace count
+    and normalized-J jet order together with all target moments and the
+    unchanged nonzero retained polar class. The full characteristic polynomial
+    has target denominators; the lifted target derivation has genuine simple
+    poles on retained critical curves.
+  boundary: >-
+    This is a non-Keller control, with no polynomial target-derivation action
+    on the source ring. It neither gives an A0/C0 module comparison nor
+    tests the Keller trace-kernel complex. It concerns powers of Q0, not
+    arbitrary source-multiplied traces, all powers for one fixed field degree,
+    or a degree-dependent cutoff. No unrestricted A1 or JC2 claim follows.
+  files:
+  - research/a1-20260922/trace-power-control/proof.md
+  - research/a1-20260922/trace-power-control/check_exact.py
+  - research/a1-20260922/trace-power-control/review-luna-20260922/review.md
+  - research/a1-20260922/trace-power-control/review-luna-20260922/independent_oracle.py
+
 - id: A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE
   status: OPEN
   review: research/autonomous-20260922/singular-chart/review-luna/review.md
@@ -1185,6 +1246,8 @@ nodes:
   - A_20260922_W16_SAME_SOURCE_COMMON_FACE
   - A_20260922_JOINT_PERIOD_JET_CONTROL
   - A_20260922_RETAINED_POLE_SCOPE_GATE
+  - A_20260922_COMMON_FACE_NORM_LIFT_CONTROL
+  - A_20260922_DELAYED_TRACE_POWER_CONTROL
   - A_20260922_AR46_QUARTIC_SEXTIC_INTEGRALITY
   - A_20260922_SELECTED_PRIME_W16_COVERAGE
   statement: >-

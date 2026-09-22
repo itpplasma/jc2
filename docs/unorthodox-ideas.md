@@ -7,21 +7,22 @@ status comes from exact proofs/reviews and `proof-graph.yaml`.
 
 The [current synthesis and admission cards](../research/idea-synthesis-20260922/README.md)
 rank the proposed retained-pole hybrid, connect historical consumers, and
-deduplicate the banks below. **F** names the geometric A1 alternative
-already in PLAN. A source pole, target trace pole, and cohomology class
-require explicit comparison maps; their similar descriptions are not an
+deduplicate the banks below. **F** now has its own PLAN section, with a
+concrete mixed-coordinate surface endpoint. A source pole, target trace pole,
+and cohomology class require explicit comparison maps; their similar descriptions are not an
 established unification. Success percentages are not evidence ratings.
 
 ## Highest-information ideas
 
 | Idea | Priority / disposition | First checkpoint |
 |---|---|---|
-| A1-EXACT | P1 / DEPTH; protected | Monic literal-ring eliminant or lawful all-degree descent using the exact coupled equations |
-| F-MARKED | P1 / ADAPTER-NEEDED | Produce a genuinely polar rational exact mate regular near the entire same missing boundary |
+| A1-EXACT | P1 / DEPTH | Monic literal-ring eliminant or lawful all-degree descent using the exact coupled equations |
+| F-SURFACE / D0-CHANGE | P1 / DEPTH; assigned in PLAN | Construct or exclude arbitrary mixed bracket-one coordinates in the reviewed surface ring |
+| F-MARKED | P2 / ADAPTER-NEEDED | Produce a genuinely polar rational exact mate regular near the entire same missing boundary |
 | F-TRACE | P2 / PROBE | Explicit map and kernel between the reviewed trace class and a specified marked source obstruction |
-| D0-CHANGE | P2 / PROBE | New first coordinate or construction class outside the fixed-model all-mate exclusion |
-| A2-ENTRANCE | P1 / ADAPTER-NEEDED; secondary | Smooth selection or the singular analogue required by an A1 theorem |
-| C-BASED, T123-GLUE | P3 / PARKED under PLAN | A new actual-source adapter to the preserved topology/gluing consumers |
+| A2-ENTRANCE | Banked at repaired scope | The incoming singular-source cover adapter bypasses smooth-prime selection for A1 |
+| C-BASED / C-SIGN | P2 / ADAPTER-NEEDED; unassigned here | A new source relation beyond the existing target-germ and scalar-count control |
+| T123-GLUE | P3 / reserve | Actual attaching maps and a global loss bound |
 | E-BOUND, E-SYMMETRY | P3 / reserve | The bounded polarized solution / actual affine-fibre symmetry, respectively |
 
 The [fixed-model scope gate](../research/a1-20260922/retained-pole-first-integrals/proof.md)
@@ -32,6 +33,20 @@ the prescribed scalar normalization repair is applied. Fixed-P corrections are e
 Jacobian. The general principal-part criterion was already reviewed in
 R28. The new useful question retains all boundary points and the original
 source; neither mate existence nor unmarked torsion alone is new progress.
+
+The incoming [surface intersection review](../research/autonomous-20260922/rational-deformation/review-luna/review.md)
+exhausts rational target changes of the focused model by
+`B=C[P,v,W]/(P^2W-v(v+4/27))`. A bracket-one pair in this ring would give
+a plane counterexample of degree at least nine. The reviewed maps from the
+plane to these surfaces do not give the needed maps back. Preserve the
+active `retained_pole_frontier` ownership in PLAN.
+
+Two further [reviewed scope tests](../research/idea-synthesis-20260922/README.md#two-additional-scope-tests)
+rule out weaker shortcuts: monic relations on every finite common-face
+thickening do not imply global integrality, and any fixed number of scalar
+power traces can miss the retained pole in the joint non-Keller family.
+Exact coupled Jacobian equations and the Keller module action remain outside
+those controls.
 
 ## Two separate banks
 
@@ -56,12 +71,12 @@ This update does not claim a new independent mathematical audit of every bank en
 | Mechanism family | Current disposition and required change |
 |---|---|
 | Smooth one-prime residue-one coprime rank-zero/I=2 | Superseded as an exclusion task **inside the complete reviewed Stein/cap contract**. Keep local lemmas; continuation must remove a named hypothesis or address a source not covered by that contract. |
-| Special-infinity and multi-prime Stein extensions | Preserve exact existing source-adapter results and ownership. PLAN currently bars independent Lane C assignments; cabling formulas/link matrices without actual attachments are only probes. |
-| Singular-normalizer / higher-residue variants | Adapter-first candidates. BGV classification, index covers and rational blowdowns do not by themselves extend the smooth Stein theorem. |
+| Special-infinity and multi-prime Stein extensions | Preserve exact existing source-adapter results and ownership. The residual source-global sign remains open; cabling formulas/link matrices without actual attachments are only probes. |
+| Singular-normalizer / higher-residue variants | The reviewed cyclic-cover adapter supplies A1's chart entrance. This does not automatically extend the separate smooth Stein theorem. |
 | CT-01/02 and external transport proposals | One common-boundary/cocycle gap; a tree-shaped diagram does not construct it. Preserve frozen results and their exact open adapter. |
 | CC / CW / joint pole sections | Couple actual words, primes, source ledger and infinity from the start. The degree-seven realization's marking failure is a reviewed control, not a remaining relabelling problem. |
 | Theorem 34 / cubic cascade / AR46 | Reuse the current scoped reviews. Universal mixed composite-gcd integrality remains open; W16 does not automatically supply AR46's nonsquare-leading or even-support hypotheses. |
-| AT / A0 / C0 / E / D0 | Group tools around an explicit missing map. R28 already classifies supplied rational-time principal parts; the fixed current P admits no polynomial mate. A changed P or marked-source producer is a different task. |
+| AT / A0 / C0 / E / D0 | Group tools around an explicit missing map. The fixed current P admits no polynomial mate; arbitrary rational changes now have the complete surface-ring endpoint above. Marked-source and trace comparisons remain separate tasks. |
 | Fibre periods / boundary moments / jets | Distinguish their objects. The joint A1 control tests all boundary target moments plus any fixed jet, not exact Keller equality, every fibrewise class, or a proved degree-dependent cutoff. |
 | BP23 CI-03 pencil flow | Retired mechanism; keep the pole/escaping-cycle dictionary. CI-04's repaired Theorem E is a distinct structural result, not the missing joint contradiction. |
 | Capacity and scalar probes | Only a named changed row/invariant or a decisive dual certificate earns another run. Preserve equality cases. |

@@ -6,6 +6,24 @@ Historical entries below preserve the status language of their checkpoint;
 when they conflict with a later review, the current proof graph and `PLAN.md`
 win.
 
+## Common-face norms and scalar power traces, 22 September 2026
+
+Two independent scoped reviews delimit weaker versions of the A1/F tasks.
+The [full-face norm](../research/a1-20260922/common-face-invariant/review-luna-20260922/review.md)
+gives monic equations modulo every finite thickening. The reviewed `(8,12)`
+source control satisfies them but its retained reciprocal is not integral.
+This retires that implication alone; the control fails the exact coupled
+Jacobian equations, which could still provide a global lift.
+
+The [power-trace family](../research/a1-20260922/trace-power-control/review-luna-20260922/review.md)
+has any prescribed initial number of zero traces of its rational exact mate,
+all target moments and arbitrary fixed normalized-J jets, while its retained
+polar class remains nonzero. Its first nonzero trace is computed exactly.
+The lifted target derivation has poles on retained critical curves; the
+example therefore does not contradict the Keller trace-kernel theorem.
+Neither control excludes arbitrary mixed bracket-one pairs on the incoming
+Danielewski endpoint or proves A1. Existing owners and exact consumers remain.
+
 ## Retained-pole scope gate, 22 September 2026
 
 The [independent review](../research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md)
