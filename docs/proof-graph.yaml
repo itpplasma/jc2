@@ -1263,6 +1263,34 @@ nodes:
   - research/autonomous-20260922/surface-submersion-boundary-low/review-astra/review.md
   - research/autonomous-20260922/surface-submersion-boundary-low/review-astra/oracle.py
 
+- id: C_20260922_LOG_MODULE_GENERIC_EXACT_IMAGE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/log-module-exact-image-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_ALL_GENUS_LOG_MODULE_AND_CONTROL
+  statement: On the actual generic complete fibre the logarithmic coefficient module has zero intersection with the rational Hamiltonian image. This additional property does not contradict the previously reviewed abstract module properties.
+  result: The nonsingular noncoordinate u=x+x^2*y^2, t=x*y and M=span_C[u](t,t^2-1) satisfy every listed module condition and generic rational exact-image avoidance. At the smooth fibre u=1 the second generator becomes a nonzero exact differential.
+  boundary: This is not a realization of a Keller logarithmic module. Uniform special-fibre cohomological injection remains open; singular dualizing forms can pull back with higher poles, so generic logarithmic exactness cannot supply that assertion.
+  files:
+  - research/autonomous-20260922/log-module-exact-image-low/proof.md
+  - research/autonomous-20260922/log-module-exact-image-low/review-astra/review.md
+
+- id: F_20260922_SECANT_WEIGHTED_RESIDUE_DEFECT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/secant-residue-defect-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - F_20260922_SHEARED_COBOUNDARY_ALL_LINE_CONTROL
+  statement: For the sheared surface control the generic two-output divided-difference scheme loses length 544 upon saturation to the full collision relation. The actual Keller source-area residue has numerator minus kappa divided by the ordered endpoint difference.
+  result: The transplanted Keller weight has nonzero removed-support residue, certified in characteristic zero by a guarded modular specialization with independent inverse-series replay. The control's true P^2-weight has zero local correction at each removed pair.
+  boundary: The correction distinguishes the control from the constant-Jacobian residue mechanism; it proves neither a universal Keller vanishing identity nor injectivity. Saturation and length are generic in the line parameters, and finite modular evidence is used only for the proved nonvanishing lift.
+  files:
+  - research/autonomous-20260922/secant-residue-defect-low/checkpoint.md
+  - research/autonomous-20260922/secant-residue-defect-low/weighted_check.py
+  - research/autonomous-20260922/secant-residue-defect-low/review-astra/review.md
+  - research/autonomous-20260922/secant-residue-defect-low/review-astra/oracle.py
+
 - id: C_20260922_DIRECTIONAL_SOURCE_PRODUCER
   status: OPEN
   review: pending

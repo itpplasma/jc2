@@ -7039,3 +7039,21 @@ with arbitrary w-degree, by the unchanged retained-line consumer. This is
 an infinite class without the affine-separation assumption. The unrestricted
 submersion proposal remains open. Exact ambient Jacobian minors provide
 an independent computational oracle for the proof's branch and root-count cases.
+
+## Generic exact-image control and secant volume residue — 22 September 2026
+
+The [fresh exact-image review](../research/autonomous-20260922/log-module-exact-image-low/review-astra/review.md)
+validates generic logarithmic avoidance of every rational Hamiltonian primitive.
+It also validates a nonsingular noncoordinate plane control with all prior
+module properties and this stronger property. Generic avoidance alone is
+retired as a unit-section producer. Uniform fibrewise cohomological avoidance
+is a separate open test; singular dualizing poles prevent automatic extension.
+
+The [fresh secant review](../research/autonomous-20260922/secant-residue-defect-low/review-astra/review.md)
+validates the generic saturation length defect 544, the actual Keller
+source-area numerator, and a nonzero correction when that weight is applied
+to the sheared surface control. Independent inverse-series computation and
+unit-denominator guards justify characteristic-zero nonvanishing from a
+modular specialization. The control's own volume has zero local corrections.
+This admits a stronger residue mechanism beyond the earlier collision controls;
+a universal global residue constraint is still missing and is not promoted.

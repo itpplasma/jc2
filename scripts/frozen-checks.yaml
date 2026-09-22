@@ -3917,3 +3917,19 @@ F_20260922_QUADRATIC_X_SUBMERSION_BOUNDARY:
   provenance: gate-run
   result: PASS
   seconds: 0.87
+
+F_20260922_SECANT_WEIGHTED_RESIDUE_DEFECT:
+  cap_seconds: 300
+  command:
+  - sage -python research/autonomous-20260922/secant-residue-defect-low/weighted_check.py
+  - sage -python research/autonomous-20260922/secant-residue-defect-low/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/secant-residue-defect-low/checkpoint.md: 9718bbeb6271636b9f72b384dcc6393ec0d3bbf0e1aa4b25e9c8cfbb8db8c7ee
+    research/autonomous-20260922/secant-residue-defect-low/review-astra/oracle.py: b6bc3d965919e1471b0329128bacad664f7fce2a8daba88f92de1096d77d3eb4
+    research/autonomous-20260922/secant-residue-defect-low/review-astra/review.md: 65cb02bd26bd528852cd913178e5a0ffe8e5564968dc617aad1e87e27d5bc555
+    research/autonomous-20260922/secant-residue-defect-low/weighted_check.py: 225a3f63afefec2d6a0e089eeb9d741be6010c88068ecb80b9cbf85f7cf2b6af
+  provenance: gate-run
+  result: PASS
+  seconds: 5.37

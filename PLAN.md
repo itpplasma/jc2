@@ -123,6 +123,21 @@ canonical coefficients. Neither control is a plane Keller pair. Target shears
 would make both genera arbitrarily large for any hypothetical counterexample,
 so a useful small-genus argument must select a direction or impose minimality.
 
+The [generic exact-image continuation](research/autonomous-20260922/log-module-exact-image-low/review-astra/review.md)
+adds valid avoidance of rational Hamiltonian primitives, but a nonsingular
+noncoordinate polynomial supplies an exact module control satisfying even
+that property. Its cohomological injection fails at one smooth special fibre.
+Uniform special-fibre avoidance is a new test, with singular dualizing poles
+an explicit obstacle; generic avoidance is not a producer.
+
+The [weighted secant calculation](research/autonomous-20260922/secant-residue-defect-low/review-astra/review.md)
+now separates constant-Jacobian source area from the sheared surface control.
+The control's excess two-output collision scheme has a nonzero residue
+correction for the Keller weight, but zero correction for its own volume
+weight. Both the source identity and exact nonvanishing certificate are
+reviewed. A global weighted-residue obstruction for actual Keller sources
+remains the decisive missing implication.
+
 The four interrupted jobs are finished and independently reviewed. Their
 [integration record](docs/route-ledger.md#recovered-source-de-rham-and-flow-controls-22-september-2026)
 preserves the precise limits: the polynomial collision primitive is extra
