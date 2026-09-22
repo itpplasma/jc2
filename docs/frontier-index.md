@@ -35,6 +35,11 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    ├─ Thm 4: resolved core simply connected, negative definite; Sigma QHS      IPWS
       │    ├─ Thm 5 p-rank prefilter; weaker than torsion note 19 tests T1-T3          IPWS  research/unblock-round-20260920/torsion/
       │    └─ next: full discriminant-form lattice test                               running  R/pi1-lattice/
+      │    BASE PROGRAMME (read first): research/unblock-round-20260920/torsion/
+      │    ├─ 19: Ramanujam form, decidable tests T1 pi_1(X_(H,R))=1, T2 chi=1, T3 Z_can=S^3;
+      │    │      B_4 (118 covers idx<=13, Burau 342): no cover passes two tests          author
+      │    ├─ 47: universal-group theorems; most nonproper components have pi_1=Z (abelian, excluded)
+      │    └─ residual: graph duals (B_(r+1)), non-ordinary members, m'>1, REDUCIBLE UNIONS   OPEN
       ├─ 2 same-source dictionary W16 <-> Z_i covering <-> drop sites (central)
       │                                                            OPEN  C_20260922_SAME_SOURCE_DICTIONARY       R/w16-boundary-coupling/
       │    MU: mu <= min(deg P,deg Q); CUSP: S_F not irreducible ≅ C; gcd>=16 reducible-S_F case survives  AP
