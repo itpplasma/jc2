@@ -434,3 +434,37 @@ chart entrance, and the exact RED set R1--R7 + G0. Addendum 7's sentence
 cap-entrance condition. Proposed graph records: `07-integration-proposal-20260922.yaml`.
 H_A of section 2 now applies only to the coprime rigid `I>=2` cells, H_B to
 the nonprimitive/`r=1` cells with `I>=1`, H_C unchanged. Nothing promoted.
+
+## 16. Addendum 8 (22 September, after cdcea283): the parallel depth wave
+
+Author-level results (same-model reviews where noted), all in
+`torsion/workers-20260921/`:
+
+* `CHART-nonconstant-leading/` (reviewed PASS): every coprime chart bidegree
+  is closed for ANY leading coefficient (reduction to the constant-leading
+  case in the same ring); with the reviewed descent, all `(p,N),(N,p)`,
+  `p` prime. Keller conclusion conditional on the chart entrance E0--E4.
+* `CHART-gcd2/` (review running): constant-leading `(4,6)/(6,4)` closed;
+  Lemma E reduces `J ∈ C[u]` to a truncated fractional-power series of `A`
+  with constant tail coefficients; the class is nonempty, so the uniform
+  Newton-polygon lemma (`CHART-gcd2-uniform/`, running) is the exact bridge
+  to the whole constant-leading `gcd>=2` branch.
+* `ADM-singular-residue/`: admission theorems: residue degree `>=2` forces a
+  singular branch under every branch point; singular `Y_j` iff the chart gcd
+  `g>=2` with `2<=g<=e-1`, so index-2 primes have smooth `Y_j`; several
+  primes via the ledger and Chau's multibranch fact; sectors S1--S3 with
+  smallest instances.
+* `SI-bridge-B/`: exhaustive end-cover enumeration for `(4,6),(4,10)`
+  (`mu<=8`) excludes every candidate (transverse bound or non-`S^3` filling);
+  exact residual formula for the all-nonzero-edge branch.
+* `RED-mu6-profile/`: the smallest H_C profile survives all finite
+  conditions but is structurally beyond the two-node consumer (transposition
+  local groups); tangent-line deficit lemma; one exact marked realization
+  excluded by bitangent lines; residual: hyperelliptic-nodal components with
+  `m_1 min(d,e) >= 6`, smallest `(6,12)+(2,4)`.
+* `final-assembly/06-coverage-refresh-20260922.md`: exact RED set R1--R7.
+
+Net effect on the RED set: R6's chart sub-branch shrank to `gcd>=2`
+nondividing (constant leading) plus the entrance; R4/R5 now carry exact
+admission conditions; R7's smallest instance moved to `(6,12)+(2,4)`.
+JC2 remains OPEN.
