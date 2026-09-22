@@ -22,9 +22,11 @@ automorphisms `B -> B - lambda A^m`, `B -> B + c`, which preserve `C[A,B]`,
 
 Equivalent forms used below (proved in `02-result.md` §1): (i) the map
 `(Z,u) -> (A,B)` is finite; (ii) `Res_Z(A - X, B - Y) in C[X,Y][u]` has a
-constant nonzero leading `u`-coefficient; (iii) for every `X_0 in C` and every
-Puiseux root `Z_i(u)` of `A - X_0` at `u = infinity`,
-`deg_u A_Z(Z_i(u),u) <= deg J + 1`.
+constant nonzero leading `u`-coefficient.  A sufficient branch criterion used
+in Lemma D is stronger: for every `X_0 in C` and every Puiseux root `Z_i(u)`
+of `A - X_0` at `u = infinity`, one has
+`deg J - deg_u A_Z(Z_i(u),u) > -1`, and
+`deg_u Disc_Z(A-X_0)` is independent of `X_0`.
 
 Consumer: Theorem RL (`research/route-A-20260921/CI-37e70a97-astra/01-…`,
 reviewed at scope: `u` integral over `C[A,B] ⊂ theta(C[x,y])` contradicts

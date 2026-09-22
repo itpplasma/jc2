@@ -6535,3 +6535,31 @@ residue-one prime; a selected higher-residue R4 prime and a selected singular
 or non-`A1` R5 prime are outside the literal entrance. The audit also repairs
 the E0 citation: the direct affine-open statement is BGV Corollary 11.4(2),
 not Corollary 11.8. No source cell is excluded by this audit.
+
+## Constant-leading `(4,6)/(6,4)` chart integrality, 22 September 2026
+
+Fresh independent reconstruction passes Theorem 46. For `A,B in C[u][Z]`
+of degrees `(4,6)` or `(6,4)`, with at least one nonzero constant leading
+coefficient and `J(A,B)=rho(u) != 0`, the parameter `u` is integral over
+`C[A,B]`.
+
+The proof handles the vanishing top-face resultant rather than assuming it
+away. A fractional-power expansion expresses `B` in powers of `A^(1/4)` and
+reduces the Jacobian condition to constancy of two Laurent coefficients. A
+complete Newton leading-order argument leaves three types. Their root-cluster
+splitting gives
+
+    deg rho - deg A_Z(Z_i) > -1
+
+on every root branch of every `A-X_0`, while the discriminant degree is
+independent of `X_0`; the resultant then has constant nonzero leading
+`u`-coefficient. Exact Sage replays reproduce the three types and an explicit
+family with resultant degree 30 and discriminant degree 18, but the universal
+hand proof, not the enumeration, carries the theorem.
+
+The review repairs one target-text overstatement: branch positivity alone is
+not equivalent to integrality, and the strict inequality plus discriminant
+independence must be retained. The theorem is conditional on a literal
+constant-leading chart. Nonconstant-leading gcd-two charts, all larger
+nondividing composite-gcd pairs, source admission and actual degree coverage
+remain open.

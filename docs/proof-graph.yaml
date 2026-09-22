@@ -863,6 +863,7 @@ nodes:
   depends_on:
   - A_20260921_ONE_PRIME_CHART_EQUIVALENCE
   - A_20260922_NONCONSTANT_LEADING_COPRIME_CHART_EXCLUSION
+  - A_20260922_CONSTANT_LEADING_46_CHART_INTEGRALITY
   - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
   statement: >-
     For an actual surviving Keller source, produce on the same selected
@@ -887,6 +888,38 @@ nodes:
   - research/final-assembly-20260921/06-coverage-refresh-20260922.md
   - research/final-assembly-20260921/review-gap-luna-20260922/w16-rl-entrance-gap.md
   - research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/review-independent-20260921-75bb5782/review.md
+
+- id: A_20260922_CONSTANT_LEADING_46_CHART_INTEGRALITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/workers-20260921/CHART-gcd2/review-luna-20260922/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260921_CHART_RETAINED_RECIPROCAL_EXCLUSION
+  statement: >-
+    Prove that every constant-leading polynomial chart pair of Z-degrees
+    (4,6) or (6,4) with nonzero Jacobian in C[u] makes u integral over its
+    generated ring.
+  result: >-
+    Fractional-power expansion reduces the Jacobian condition to two constant
+    Laurent coefficients. In the common-top-face case, a complete leading-
+    order classification gives exactly three Newton types; their root-cluster
+    exponents make every branch degree positive and the discriminant degree
+    independent of the level X_0. The resultant therefore has constant
+    nonzero leading u-coefficient. The finite-top-face case follows from the
+    nonzero isobaric resultant. Independent reconstruction passes both cases,
+    the root-cluster assembly and the exact controls.
+  boundary: >-
+    This is conditional on the literal polynomial chart and a constant
+    leading coefficient. Nonconstant-leading gcd-two charts, all other
+    nondividing composite-gcd bidegrees, source admission, degree coverage,
+    singular normalizers and unrestricted JC2 remain open. The explicit
+    (4,6) family has nonmonomial Jacobian and is a control, not a source.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/CHART-gcd2/01-target-and-bridge.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CHART-gcd2/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CHART-gcd2/newton46.sage
+  - research/unblock-round-20260920/torsion/workers-20260921/CHART-gcd2/candidate46.sage
+  - research/unblock-round-20260920/torsion/workers-20260921/CHART-gcd2/review-luna-20260922/review.md
 
 - id: A_20260921_LINEAR_COLLAR_BRACKET_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
