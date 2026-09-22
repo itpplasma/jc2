@@ -63,7 +63,9 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    feeders: research/frontier-prompts-20260922/, research/numerics-20260922/w16-monomial-degree/,
       │    research/a1-20260922/w16-kaliman/; universal source application FAIL-WITH-SCOPE:
       │    research/final-assembly-20260921/review-gap-luna-20260922/
-      │    MU: mu <= min(deg P,deg Q); CUSP: S_F not irreducible ≅ C; gcd>=16 reducible-S_F case survives  AP
+      │    DT/DW, LOC, MU (mu <= min(deg P,deg Q)) IPWS (Opus); CUSP/S1/CAL CONDITIONAL on Lin-Zaidenberg
+      │    (unread); DT/DW alone are bookkeeping; joint force only CAL (gcd 4) + conditional 7.4 class;
+      │    gcd>=16 window feasible   R/w16-boundary-coupling/review-opus/review.md
       ├─ 3 A1 fixed degree: NO all-order lower bound (exact control)  IPWS  R/a1-fixed-degree/ -> terminal
       ├─ 4 degree realizability (G): mu+n+sum alpha_i zeta_i <= D; upper bounds only   IPWS  R/degree-realizability/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
