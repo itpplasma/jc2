@@ -119,3 +119,6 @@ for reviewed load-bearing results.
   explicitly assigned task.
 * The coordinator updates `docs/frontier-index.md` with each integration,
   one line per result.
+* Temporary Lean or review checkouts in /tmp are removed by the run that
+  created them (`git worktree remove`, then delete package caches). On
+  22 September 45 GB of stale jc2-formal copies filled the 48 GB /tmp.
