@@ -13558,6 +13558,40 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/check_peripheral.py
   - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/review-luna-20260922/review.md
 
+- id: C_20260922_SI_B0_COMPANION_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/companion-b0-continuation/review-luna-20260922/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260922_SI_BRIDGE_B_PERIPHERAL_REDUCTION
+  statement: >-
+    In the neutral cable-slope branch B=0, retain the actual companion covers
+    and labelled edge maps and compute the source framing strongly enough to
+    test the reviewed transverse bound.
+  result: >-
+    Fresh independent reconstruction passes the actual transfer, rational
+    longitude, edge-fibre and framing identities. Fibre filling the
+    distinguished cable block produces meridian spheres in the actual source
+    S3 and decomposes K_cap into solid-torus pieces and mirror torus knots.
+    If u is the number of solid-torus pieces and G the sum of the nontrivial
+    genera, the same edge maps give n+e=2G+2u-1 and tau(K_cap)=-G. Since at
+    least one companion piece exists, the difference from the required bound
+    n+e<=2*tau(K_cap)-1 is 4G+2u>0. Thus B=0 is impossible at every degree
+    within the stated contract.
+  boundary: >-
+    The theorem consumes the literal smooth one-prime residue-one marked-cap
+    contract and a supplied actual two-Puiseux-pair cable end. It proves no
+    source entrance or general cable recognition. The B!=0 case remains open:
+    determine A_*n-N_* from the same labelled companion edge maps, retaining
+    the zero-X_j alternative, or compute the actual retained-core linking
+    sum. Deeper iterated cables, higher residue, multiple primes and singular
+    normalizations remain outside scope.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/companion-b0-continuation/proof.md
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/companion-b0-continuation/check_companion.py
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/companion-b0-continuation/review-luna-20260922/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/companion-b0-continuation/review-luna-20260922/independent_oracle.py
+
 - id: C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER
   status: OPEN
   review: pending

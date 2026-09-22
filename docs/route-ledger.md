@@ -6267,3 +6267,25 @@ determines `A_*n-N_*`; the `B=0` case must use simultaneous companion fillings
 and cannot divide by `B`. General special-infinity source entrance and cable
 recognition remain open. The named `B=0` polynomial is only a target control,
 not a Keller source.
+
+## Special-infinity neutral-slope exclusion, 22 September 2026
+
+The `B=0` branch of Bridge B now independently passes at the literal smooth
+one-prime residue-one marked-cap and supplied two-pair cable scope. Keeping
+the actual companion covers, retained leaves and labelled edge maps gives the
+transfer and framing identities; the fibre filling produces meridian spheres
+in the actual source `S3`. Consequently
+
+    K_cap = K_1 # ... # K_t,
+    n+e = 2G+2u-1,
+    tau(K_cap) = -G,
+
+where the nontrivial summands are mirror torus knots of total genus `G` and
+`u` counts solid-torus pieces. Since `t>=1`, the transverse inequality fails
+by `4G+2u>0`. This excludes `B=0` at every degree within that contract.
+
+The promotion does not supply the marked-cap entrance or general cable
+recognition. The live Bridge-B branch is `B!=0`: compute `A_*n-N_*` from the
+same companion edge maps or the retained-core linking sum, retaining the
+zero-`X_j` alternative. Deeper cables and the higher-residue, several-prime
+and singular-normalizer cases remain open.
