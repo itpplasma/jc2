@@ -13727,6 +13727,48 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/SI-bridge-B/review-luna-20260922/review.md
   - research/unblock-round-20260920/torsion/workers-20260921/SI-bridge-B/review-luna-20260922/independent_oracle.py
 
+- id: C_20260922_SI_SOURCE_COUPLED_NORI_MARGIN
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/nori-source-continuation/review-luna-20260922/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260920_SIMULTANEOUS_NORI_LEDGER
+  - C_20260921_SOURCE_MERIDIONAL_INDEX_IDENTITY
+  - C_20260921_HB_RESIDUE_BRANCH_GATE
+  - C_20260922_SI_BRIDGE_B_PERIPHERAL_REDUCTION
+  statement: >-
+    Couple the actual smooth one-prime residue-one source ledger to the full
+    finite and infinity resolution of an irreducible two-characteristic-stage
+    special-infinity target, and identify a source-forced positive Nori
+    margin without a degree cutoff.
+  result: >-
+    Fresh independent reconstruction passes the exact infinity sums and
+    margin C_final^2-2n=B_infty-E_fin, with B_infty=mr+beta-1. The local
+    source surplus equals the Milnor number of a generic inverse target line.
+    On the maximal source-index face every such loss vanishes, so each
+    missing point has rank one and a branch of multiplicity m_gamma has exact
+    pair (m_gamma,m_gamma(e-1)+1) and resolution cost e*m_gamma. If finite
+    singularities are nodes or isolated unibranch germs, then
+    E_fin=e(I+h); hence B_infty>e(I+h) excludes the source in every degree.
+    The one multiplicity-two germ plus nodes has mu=2e, exact cusp
+    (2,2e-1), and margin B_infty-mu.
+  boundary: >-
+    Requires the actual smooth one-prime residue-one source, maximal
+    source-index equality, supplied two-stage infinity data, and the stated
+    finite singularity types. It does not construct marked-cap entrance or
+    cable recognition and does not cover shared nonordinary contacts,
+    positive polar loss, nonpositive margin, multiple/higher-residue primes
+    or singular Y. An exact degree-six target with compatible separate local
+    germs and scalar ledger has B_infty=4, E_fin=6 and margin -2; it is not a
+    global finite source, complement action, cap or Keller map, but it
+    refutes scalar-forced positivity.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/nori-source-continuation/proof.md
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/nori-source-continuation/check_nori_source.py
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/nori-source-continuation/review-luna-20260922/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/nori-margin-scan-sol/result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/nori-margin-scan-sol/independent_oracle.py
+
 - id: C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER
   status: OPEN
   review: pending
