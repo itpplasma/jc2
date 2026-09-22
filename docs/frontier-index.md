@@ -2,7 +2,7 @@
 
 Compact tree of the live JC2 frontier, 22 September 2026, base `9a827f51`.
 One line per result: status, graph ID, file. Read a file's first 20 lines
-(`sed -n 1,20p`) before reading more. Routing: `PLAN.md` (queue),
+(`sed -n 1,20p`) before reading more. Routing: `docs/repo-atlas.md` (every programme, by theme), `PLAN.md` (queue),
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
 Status key: IPWS = INDEPENDENT-PASS-WITH-SCOPE, AP = AUTHOR-PROOF,
 ECS = EXACT-COMPUTATION-SCOPED, QC = QUOTED-CHECKED. R = research/coord-20260922.
@@ -14,8 +14,10 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
    ├─ JC2 <=> no finite fibre has compact genus drop              IPWS  C_20260922_COMPACT_MONODROMY_NO_SLACK   R/no-slack-genus-drop/proof.md
    │   H^0(U,Lbar)=0 (resolution rational); T_c=I iff G_c=g; total drop >= g;
    │   connection finiteness <=> V=0 (terminal, not a lemma)
-   ├─ genus 0 excluded (Razar/Friedland), genus 1 excluded (Friedland)   docs/irreducible-fiber-genus.md
+   ├─ genus 0 excluded (Friedland; Razar unread), genus 1 excluded (Friedland)   docs/irreducible-fiber-genus.md
    ├─ Budget on finite normalizer X = C^2 ∪ Z                      IPWS  C_20260922_KELLER_GENUS_DROP_BUDGET      R/genus-drop-attack/proof.md
+   │   refinement of (B): R/budget-refinement/ (AP); calibration mu=2,3 vs Orevkov: R/orevkov-chau-calibration/;
+   │   controls R/genus-drop-controls/; 8-9 Sep budget corpus: docs/repo-atlas.md section B
    │   (A) Z_i ≅ A^1 disjoint unibranch; X rational homology manifold (needs X irreducible)
    │   (B) mu-1 = sum m_i + sum_x (d_x - m_i)   [= Orevkov 1990 Lemma 4.2]
    │   (C) deg(v | u=c) = mu, pole data constant in c (Chau import)
@@ -36,12 +38,25 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    ├─ Thm 5 p-rank prefilter; weaker than torsion note 19 tests T1-T3          IPWS  research/unblock-round-20260920/torsion/
       │    └─ next: full discriminant-form lattice test                               running  R/pi1-lattice/
       │    BASE PROGRAMME (read first): research/unblock-round-20260920/torsion/
+      │    ├─ 10 Kaliman fibre connectivity; 11 Ramanujam equiv.; 17 T3 Seifert crit.; 44 Mueller; 48 open  author
+      │    ├─ inputs: research/unblock-round-20260920/boundary-torsion/ (C3P IPWS, LF, NC, torus-link)
+      │    ├─ worked residual: research/frontier-global-20260920/C/ (131 nodes, 6 OPEN tips, B4/E6/E8,
+      │    │      special infinity, reducible nongraph unions)                        IPWS/AP
+      │    ├─ pi_1=Z floor: 2delta_bad<=s-2 (coprime)  research/frontier-parallel-20260921/TEMPLATE-REPAIR/  IPWS
+      │    ├─ graph duals: research/frontier-parallel-20260921/UNIFORM/                IPWS/AP
+      │    ├─ T1-T3 gluing: research/frontier-parallel-20260921/T123/, research/frontier-prompts-20260921/
+      │    │      {T123-GLUING,INDEPENDENT-REVIEW}/; C_20260921_T123_GLUING_RESIDUAL   OPEN
+      │    ├─ missing-sheet Euler identity R30_Y2 (used by 17): research/r30-general-polar-rules/  IPWS
+      │    └─ coverage tree + Keller-to-divisor interface: research/final-assembly-20260921/01,05  AP
       │    ├─ 19: Ramanujam form, decidable tests T1 pi_1(X_(H,R))=1, T2 chi=1, T3 Z_can=S^3;
       │    │      B_4 (118 covers idx<=13, Burau 342): no cover passes two tests          author
       │    ├─ 47: universal-group theorems; most nonproper components have pi_1=Z (abelian, excluded)
       │    └─ residual: graph duals (B_(r+1)), non-ordinary members, m'>1, REDUCIBLE UNIONS   OPEN
       ├─ 2 same-source dictionary W16 <-> Z_i covering <-> drop sites (central)
       │                                                            OPEN  C_20260922_SAME_SOURCE_DICTIONARY       R/w16-boundary-coupling/
+      │    feeders: research/frontier-prompts-20260922/, research/numerics-20260922/w16-monomial-degree/,
+      │    research/a1-20260922/w16-kaliman/; universal source application FAIL-WITH-SCOPE:
+      │    research/final-assembly-20260921/review-gap-luna-20260922/
       │    MU: mu <= min(deg P,deg Q); CUSP: S_F not irreducible ≅ C; gcd>=16 reducible-S_F case survives  AP
       ├─ 3 A1 fixed degree: NO all-order lower bound (exact control)  IPWS  R/a1-fixed-degree/ -> terminal
       ├─ 4 degree realizability (G): mu+n+sum alpha_i zeta_i <= D; upper bounds only   IPWS  R/degree-realizability/
@@ -58,6 +73,15 @@ F hedge: bracket-one pair on B = C[P,v,W]/(P^2 W - v(v+4/27)) gives a counterexa
    of FIELD degree 3*delta (not polynomial degree); exclusion classes in PLAN.md F section.
 ```
 
+## Literature on the live frontier (full map: docs/repo-atlas.md section N)
+
+Read: Friedland Cor 5.2, Neumann-Norbury 1998 and 2000 (R/literature-genus-drop/audit.md; two senses
+of "trivial monodromy"), Kaliman 1993 (research/r18-literature-constraints/02-*), Orevkov 1986 N=3,
+Nori 1983 Prop 3.27, Lin 2004 Thms A,E,F,G, Jelonek 1993 (research/literature/01-*), Chau 1999 (02-*).
+Unread, do not cite as checked: Ramanujam 1971, Fujita 1982 (T3), Razar, Vitushkin, Kulikov,
+Mueller (torsion 44). Absent: rational cuspidal curves (Koras-Palka, Flenner-Zaidenberg, Tono).
+Hazard: the Kaliman automorphism changes degrees (research/r20-kaliman-transfer/, REFUTED with RNS).
+
 ## Controls every general step must fail on (name the line)
 
 | Control | What it has | What it lacks | File |
@@ -73,3 +97,6 @@ Connection denominators, lattices, Euler frames, jet gates (trigger: a
 Keller-specific monodromy ingredient). Fixed-direction two-map/triad and C
 reflection (trigger: coverage into a Kaliman direction). A1 scalar trace,
 moment and finite-jet searches. Bare Hodge index. Pure line counts.
+Fixed-degree GGV/approximate-root lineage research/general-pq-carry-20260911/ -> r16-r29
+(R25 descent fails, R26 demoted); R30 frontier-* no-gos; 20 Sep A0-E tracks; 9 Sep strategy screen
+(trigger: a new degree-level invariant). Full list: docs/repo-atlas.md.
