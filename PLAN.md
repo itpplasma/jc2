@@ -1,7 +1,7 @@
 # JC2 live plan
 
 22 September 2026. Unrestricted JC2 remains **OPEN**. This is the sole live
-queue. Start from the one-page [frontier index](docs/frontier-index.md). The [coordinator strategy](docs/strategy-review-20260922-coordinator.md) explains
+queue. Start from the one-page [frontier index](docs/frontier-index.md). DC2 and HC4 are [parked as routes to JC2](docs/lifts-cannot-escape-jc2-20260922.md): their lifts are blind to mu, so their hard core is JC2. The [coordinator strategy](docs/strategy-review-20260922-coordinator.md) explains
 selection; exact proofs and scoped reviews govern evidence. All lanes are
 available. One universal argument may bypass unfinished historical routes.
 

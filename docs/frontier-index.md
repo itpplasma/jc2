@@ -112,3 +112,5 @@ moment and finite-jet searches. Bare Hodge index. Pure line counts.
 Fixed-degree GGV/approximate-root lineage research/general-pq-carry-20260911/ -> r16-r29
 (R25 descent fails, R26 demoted); R30 frontier-* no-gos; 20 Sep A0-E tracks; 9 Sep strategy screen
 (trigger: a new degree-level invariant). Full list: docs/repo-atlas.md.
+DC2 (Dixmier A_2) and HC4 (Hessian, 4 variables): lifts are etale-local and blind to mu; their hard
+core is JC2 (docs/lifts-cannot-escape-jc2-20260922.md). Trigger: a lift invariant separating mu=1 from mu>=2.

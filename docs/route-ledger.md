@@ -6,6 +6,15 @@ Historical entries below preserve the status language of their checkpoint;
 when they conflict with a later review, the current proof graph and `PLAN.md`
 win.
 
+## DC2 and HC4 parked as routes to JC2, 22 September 2026
+
+The [assessment](lifts-cannot-escape-jc2-20260922.md) records the evidence
+from dc2 `982f7b2` and hc4 `55e0239`: every DC2 lift invariant (AA1,
+Hochschild vanishing) holds for noninvertible Keller lifts, and the doubled
+HC4 sector at rank 7 is JC2 with no new invariant. Lifts carry only
+etale-local data and cannot see mu. Reopen only for a lift invariant that
+separates mu=1 from mu>=2.
+
 ## Connection finiteness retired as a producer, 22 September 2026
 
 The [no-slack theorem](../research/coord-20260922/no-slack-genus-drop/proof.md)
