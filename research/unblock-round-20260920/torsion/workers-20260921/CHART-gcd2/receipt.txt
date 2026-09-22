@@ -1,0 +1,204 @@
+# receipt.txt -- CHART-gcd2 worker, 22 September 2026, main 712cac157cef9397eb4439c141eb3b1bd7db293c
+# All runs: cd /mnt/storage/claude-scratch/jc2/chart-gcd2 && timeout <s> sage <script> <args> 2>&1 | grep -v sagemath/sage/issues
+# SageMath 10.9 (python 3.14), sympy 1.14.0 (unused), msolve/GAP available (unused). Wall times as printed (cpu).
+# sha256 of the scripts as run (final on-disk versions; candidate46/family46/expansion_radical were re-run after their last edit):
+#   c09f8dcc039af1ba82c591e73509d6aa78dbb722ebb27eb102353739136045ba  candidate46.sage
+#   d6aced01391bedfda10d3d14fd25755baf5af4f8aa3a2fd66fc78bbd57f5a147  expansion46.sage
+#   ba84a76273020d3cfe7842ef4f7575e84c08bfeb052f28b967a0a841f1b845e5  expansion_radical.sage
+#   0a456543cb7cd5cfaa0f231dc91f693ba326ba40ebb9fef6a4b8c09396e92442  family46.sage
+#   76538a651e55c5f32ce77316b3ff127aee7671e262ae83daf65704f3921bf806  k_formulas.sage
+#   47f68afdfd31a7eca5482e214a9aa76396b46431e5075f33eb451ec99390aaa0  newton46.sage
+#   c7c022aaaa0718b25c6488b499eecbd7b03deddb22af203e5a1b82330b3f90cb  search46.sage
+#   823cb6c43124ec6905b51f58451c98dc4031d0f7388eacc748f180f521b291f4  t4_reduced.sage
+
+== search46.sage 1   (timeout 480; full-box search, H = Z^2 + u; no Lemma E) ==
+t=1 w=1/2  #A-vars=5 #B-vars=15 #eqs=16
+minimal associated primes: 1  (cpu 0.0s)
+--- component 0: dim 5, 15 generators
+    a0_1 - a2_0
+    a1_0
+    a1_1
+    b0_1 - b2_0
+    b0_2 - b4_0
+    b0_3 - 1
+    b1_0
+    b1_1
+    b1_2
+    b2_1 - 2*b4_0
+    b2_2 - 3
+    b3_0
+    b3_1
+    b4_1 - 3
+    b5_0
+    J mod component: 0 (excluded)
+
+== search46.sage 2   (timeout 480; H = Z^2 + u^2) ==
+t=2 w=1  #A-vars=9 #B-vars=27 #eqs=36
+minimal associated primes: 1  (cpu 0.1s)
+--- component 0: dim 6, 45 generators
+    a2_0*b0_1 - a0_1*b2_0
+    a2_0*b0_2 - a2_0*b2_0 - 1/2*a0_1*b2_1
+    a2_0*b0_3 - 1/3*a0_1*b2_2 - 4/3*a0_1*b4_0
+    b0_2*b2_0 - b2_0^2 - 1/2*b0_1*b2_1
+    b0_3*b2_0 - 1/3*b0_1*b2_2 - 4/3*b0_1*b4_0
+    a2_0*b2_1 - 2*a0_1*b4_0
+    b0_3*b2_1 - 2/3*b0_2*b2_2 - 8/3*b0_2*b4_0 + 4*b2_0*b4_0 + 2/3*b0_1*b4_1
+    b2_0*b2_1 - 2*b0_1*b4_0
+    b2_1^2 - 4*b0_2*b4_0 + 4*b2_0*b4_0
+    a2_0*b2_2 - 2*a2_0*b4_0 - a0_1*b4_1
+    b2_0*b2_2 - 2*b2_0*b4_0 - b0_1*b4_1
+    b2_1*b2_2 - 2*b2_1*b4_0 - 2*b0_2*b4_1 + 6*b0_1
+    b2_2^2 - 4*b4_0^2 - 3*b0_3*b4_1 + 6*b0_2 - 6*b2_0
+    b0_3*b4_0 - b2_1*b4_0 - 1/3*b0_2*b4_1 + b0_1
+    b2_2*b4_0 - 2*b4_0^2 - 3*b0_2 + 3*b2_0
+    a2_0*b4_1 - 3*a0_1
+    b2_0*b4_1 - 3*b0_1
+    b2_1*b4_1 - 6*b0_2 + 6*b2_0
+    b2_2*b4_1 - 9*b0_3 + 6*b2_1
+    b4_0*b4_1 - 3/2*b2_1
+    b4_1^2 - 3*b2_2 + 6*b4_0
+    a0_2 - a2_0 - 1/3*b2_2 + 2/3*b4_0
+    a0_3 - 2/3*b4_1
+    a1_0
+    a1_1
+    a1_2
+    a2_1 - 2/3*b4_1
+    b0_4 - b2_2 + b4_0
+    b0_5 - b4_1
+    b0_6 - 1
+    b1_0
+    b1_1
+    b1_2
+    b1_3
+    b1_4
+    b1_5
+    b2_3 - 2*b4_1
+    b2_4 - 3
+    b3_0
+    b3_1
+    b3_2
+    b3_3
+    b4_2 - 3
+    b5_0
+    b5_1
+    J mod component: 0 (excluded)
+
+== search46.sage 3 / 4: minimal_associated_primes did not finish within 480 s (killed; no output) ==
+
+== expansion46.sage 3 4 2 3   (timeout 300; (3,4) control through Lemma E) ==
+(d,N)=(3,4) bounds=[2, 3]  vars=9  eqs=5
+minimal associated primes: 3 (cpu 0.0s)
+--- component 0: dim 4; J mod component: 0 (excluded by hypothesis)
+--- component 1: dim 5; J mod component: ['4/9*a1_0^2*a1_1 + 2/3*a1_0*a1_1*c2', '8/9*a1_0*a1_1^2 + 8/9*a1_0^2*a1_2 + 2/3*a1_1^2*c2 + 4/3*a1_0*a1_2*c2', '4/9*a1_1^3 + 8/3*a1_0*a1_1*a1_2 + 2*a1_1*a1_2*c2', '16/9*a1_1^2*a1_2 + 16/9*a1_0*a1_2^2 + 4/3*a1_2^2*c2', '20/9*a1_1*a1_2^2', '8/9*a1_2^3']
+     a0_0 + 3/4*c1
+     a0_1
+     a0_2
+     a0_3
+--- component 2: dim 6; J mod component: ['-4/3*a0_0*a0_1 - a0_1*c1', '-4/3*a0_1^2 - 8/3*a0_0*a0_2 - 2*a0_2*c1', '-4*a0_1*a0_2 - 4*a0_0*a0_3 - 3*a0_3*c1', '-8/3*a0_2^2 - 16/3*a0_1*a0_3', '-20/3*a0_2*a0_3', '-4*a0_3^2']
+     a1_0 + 3/2*c2
+     a1_1
+     a1_2
+identity check at random point: J(A,B) - [B]_+-cascade Jacobian; Z-degree of J: 1 ; J(Z^0 part) == d*ct'?  True
+
+== expansion_radical.sage 4 6 top=1   (timeout 300) ==
+(d,N)=(4,6) g=2 top=1 bounds=[0, 1, 1] vars=9 eqs=6 maxdeg=4
+groebner basis: 24 elements (cpu 0.0s); 1 in I: False
+minimal associated primes: 1 (cpu 0.0s)
+  component 0: dim 3, J on it: 0
+RESULT: J vanishes identically on every component => True (True: no pair with J != 0 in this box; False: a pair with J != 0 exists in the box)
+
+== expansion_radical.sage 4 6 top=2   (timeout 400) ==
+(d,N)=(4,6) g=2 top=2 bounds=[1, 2, 3] vars=13 eqs=12 maxdeg=4
+groebner basis: 266 elements (cpu 1.2s); 1 in I: False
+minimal associated primes: 1 (cpu 2.0s)
+  component 0: dim 4, J on it: 0
+RESULT: J vanishes identically on every component => True (True: no pair with J != 0 in this box; False: a pair with J != 0 exists in the box)
+
+== expansion_radical.sage 4 6 top=3 / top=4: Groebner basis did not finish within 280-450 s (killed; no output) ==
+
+== k_formulas.sage   (timeout 200) ==
+K1 = [Z^-1]Theta = 5/16*q^3*c5 + 5/32*a1^2*c5 + 5/8*q*r*c5 + 3/8*q^2*c3 + 3/4*a1*r + 3/4*r*c3 + 1/2*a1*c2 + 1/2*q*c1
+K2 = [Z^-2]Theta = -5/32*q^2*a1*c5 - 3/8*q*a1^2 + 5/16*a1*r*c5 - 3/8*q*a1*c3 + 3/8*r^2 + 1/2*r*c2 + 1/4*a1*c1
+K3 = [Z^-3]Theta = -5/128*q^4*c5 - 15/64*q*a1^2*c5 - 5/32*q^2*r*c5 - 1/16*q^3*c3 - 1/16*a1^3 - 3/4*q*a1*r + 5/32*r^2*c5 - 3/32*a1^2*c3 - 3/8*q*r*c3 - 1/2*q*a1*c2 - 1/8*q^2*c1 + 1/4*r*c1
+det(grad K1, grad K2, grad K3) = (1/32768) * (125*q^6*c5^3 + 2100*q^5*a1*c5^2 + 2875*q^3*a1^2*c5^3 - 1250*q^4*r*c5^3 + 900*q^5*c5^2*c3 + 7200*q^4*a1^2*c5 + 1350*q^2*a1^3*c5^2 + 1200*q^3*a1*r*c5^2 - 375*a1^4*c5^3 + 2250*q*a1^2*r*c5^3 + 1500*q^2*r^2*c5^3 + 7560*q^4*a1*c5*c3 + 4350*q^2*a1^2*c5^2*c3 - 4800*q^3*r*c5^2*c3 + 1800*q^4*c5*c3^2 + 5600*q^3*a1*c5^2*c2 - 1000*q^4*c5^2*c1 + 7200*q^3*r^2*c5 - 900*a1^3*r*c5^2 + 3600*q*a1*r^2*c5^2 + 1000*r^3*c5^3 + 5184*q^3*a1^2*c3 + 2520*q*a1^3*c5*c3 + 1500*a1^2*r*c5^2*c3 + 1200*q*r^2*c5^2*c3 + 4320*q^3*a1*c3^2 + 2520*q*a1^2*c5*c3^2 - 4320*q^2*r*c5*c3^2 + 864*q^3*c3^3 - 1920*q^2*a1^2*c5*c2 + 9600*q^3*r*c5*c2 - 2000*a1^3*c5^2*c2 + 4800*q*a1*r*c5^2*c2 + 4800*q^2*a1*c5*c3*c2 + 3200*q^3*c5*c2^2 - 5760*q^3*a1*c5*c1 + 1800*q*a1^2*c5^2*c1 + 2400*q^2*r*c5^2*c1 - 3360*q^3*c5*c3*c1 + 864*a1^5 - 6912*q*a1^3*r - 2160*a1^2*r^2*c5 + 2880*q*r^3*c5 + 2592*a1^4*c3 - 10368*q*a1^2*r*c3 + 5184*q^2*r^2*c3 + 4320*a1*r^2*c5*c3 + 2592*a1^3*c3^2 - 5184*q*a1*r*c3^2 + 1440*r^2*c5*c3^2 + 864*a1^2*c3^3 - 1728*q*r*c3^3 - 4608*q*a1^3*c2 - 6720*a1^2*r*c5*c2 + 3840*q*r^2*c5*c2 - 4608*q*a1^2*c3*c2 + 6912*q^2*r*c3*c2 + 1920*a1*r*c5*c3*c2 - 3520*a1^2*c5*c2^2 + 1280*q*r*c5*c2^2 + 2304*q^2*c3*c2^2 + 2304*q^2*a1^2*c1 + 1680*a1^3*c5*c1 + 2400*r^2*c5^2*c1 - 2880*q^2*a1*c3*c1 + 1680*a1^2*c5*c3*c1 + 960*q*r*c5*c3*c1 - 1728*q^2*c3^2*c1 + 3840*q*a1*c5*c2*c1 + 960*q^2*c5*c1^2 - 6912*a1*r^3 - 3456*r^3*c3 - 13824*a1*r^2*c2 - 4608*r^2*c3*c2 - 9216*a1*r*c2^2 - 1536*r*c3*c2^2 - 2048*a1*c2^3 + 4608*a1^2*r*c1 + 2304*q*r^2*c1 + 5760*a1*r*c3*c1 + 1152*r*c3^2*c1 + 3072*a1^2*c2*c1 + 3072*q*r*c2*c1 + 3072*a1*c3*c2*c1 + 1024*q*c2^2*c1 - 2304*q*a1*c1^2 + 1920*r*c5*c1^2 + 512*c1^3)
+Hankel check: True True True True
+
+== newton46.sage   (timeout 450; exhaustive tie-line enumeration, Lemma N certificate) ==
+exact candidate (a,b) points: 62
+survivors (zero pattern indices in [c5,c3,c2,c1], a, b, degK1top, degK2top, degK3top, K3top nonzero, K3top unit on V):
+  zero=[] a=5/2 b=7/2 d1=6 d2=7 d3=8 K3top!=0:True K3top-unit:True  leading relations: [be^3 + 5/12*c5*al, al^2 - be^2, al*be + 5/12*c5]
+  zero=[3] a=5/2 b=7/2 d1=6 d2=7 d3=8 K3top!=0:True K3top-unit:True  leading relations: [be^3 + 5/12*c5*al, al^2 - be^2, al*be + 5/12*c5, c1]
+  zero=[2] a=5/2 b=7/2 d1=6 d2=7 d3=8 K3top!=0:True K3top-unit:True  leading relations: [be^3 + 5/12*c5*al, al^2 - be^2, al*be + 5/12*c5, c2]
+  zero=[2, 3] a=5/2 b=7/2 d1=6 d2=7 d3=8 K3top!=0:True K3top-unit:True  leading relations: [be^3 + 5/12*c5*al, al^2 - be^2, al*be + 5/12*c5, c2, c1]
+  zero=[1] a=5/2 b=7/2 d1=6 d2=7 d3=8 K3top!=0:True K3top-unit:True  leading relations: [be^3 + 5/12*c5*al, al^2 - be^2, al*be + 5/12*c5, c3]
+  zero=[1, 3] a=5/2 b=7/2 d1=6 d2=7 d3=8 K3top!=0:True K3top-unit:True  leading relations: [be^3 + 5/12*c5*al, al^2 - be^2, al*be + 5/12*c5, c3, c1]
+  zero=[1, 2] a=5/2 b=7/2 d1=6 d2=7 d3=8 K3top!=0:True K3top-unit:True  leading relations: [be^3 + 5/12*c5*al, al^2 - be^2, al*be + 5/12*c5, c3, c2]
+  zero=[1, 2, 3] a=5/2 b=7/2 d1=6 d2=7 d3=8 K3top!=0:True K3top-unit:True  leading relations: [be^3 + 5/12*c5*al, al^2 - be^2, al*be + 5/12*c5, c3, c2, c1]
+  zero=[0] a=3/2 b=5/2 d1=4 d2=5 d3=6 K3top!=0:True K3top-unit:True  leading relations: [be^3 + 1/2*c3*al, al^2 - be^2, al*be + 1/2*c3, c5]
+  zero=[0, 3] a=3/2 b=5/2 d1=4 d2=5 d3=6 K3top!=0:True K3top-unit:True  leading relations: [be^3 + 1/2*c3*al, al^2 - be^2, al*be + 1/2*c3, c5, c1]
+  zero=[0, 2] a=3/2 b=5/2 d1=4 d2=5 d3=6 K3top!=0:True K3top-unit:True  leading relations: [be^3 + 1/2*c3*al, al^2 - be^2, al*be + 1/2*c3, c5, c2]
+  zero=[0, 2, 3] a=3/2 b=5/2 d1=4 d2=5 d3=6 K3top!=0:True K3top-unit:True  leading relations: [be^3 + 1/2*c3*al, al^2 - be^2, al*be + 1/2*c3, c5, c2, c1]
+  zero=[0, 1] a=1/2 b=3/2 d1=2 d2=3 d3=4 K3top!=0:True K3top-unit:True  leading relations: [be^3 + 2/3*c1*al, al^2 - be^2, al*be + 2/3*c1, c5, c3]
+  zero=[0, 1, 2] a=1/2 b=3/2 d1=2 d2=3 d3=4 K3top!=0:True K3top-unit:True  leading relations: [be^3 + 2/3*c1*al, al^2 - be^2, al*be + 2/3*c1, c5, c3, c2]
+
+== t4_reduced.sage 1   (timeout 420; w=2, m=1) ==
+m=1 vars=11 eqs=10
+saturated ideal (cpu 0.0s): 1 in it: True
+
+== t4_reduced.sage 3   (timeout 450; w=2, m=3) ==
+m=3 vars=16 eqs=18
+saturated ideal (cpu 11.4s): 1 in it: False
+components: 2
+  comp 0 dim 2: K3' == 0 on it: False
+     r_5^2 - 1/2*c3
+     q2
+     q1 + 2*r_5
+     q0
+     a1_0
+     a1_1
+     a1_2
+     a1_3 + r_5
+     r_0 + 2/3*c2
+     r_1
+     r_2 + c3
+     r_3
+     r_4
+     c1
+  comp 1 dim 2: K3' == 0 on it: False
+     r_5^2 + 1/2*c3
+     q2
+     q1 + 2*r_5
+     q0
+     a1_0
+     a1_1
+     a1_2
+     a1_3 - r_5
+     r_0 + 2/3*c2
+     r_1
+     r_2 - c3
+     r_3
+     r_4
+     c1
+
+== candidate46.sage   (timeout 300; explicit member lambda=1, c2=0) ==
+A = u^8 + 2*Z^2*u^4 - 3*u^5 + Z^4 - Z*u^3 - 4*Z^2*u + 2*u^2
+B = u^12 + 3*Z^2*u^8 - 9/2*u^9 + 3*Z^4*u^4 - 3/2*Z*u^7 - 21/2*Z^2*u^5 + Z^6 - 3/2*Z^3*u^3 + 51/8*u^6 - 6*Z^4*u + 6*Z*u^4 + 9*Z^2*u^2 + 2*Z^3 - 7/2*u^3 - 6*Z*u
+J(A,B) = (-3/4) * u^2 * (u^3 - 2) * (40*u^6 - 61*u^3 + 16)    Z-degree: 0
+Res_Z(A-X,B-Y): u-degree 30  leading u-coefficient: 1/2
+=> finite (u integral over C[A,B]) iff this leading coefficient is a nonzero constant: True
+Disc_Z(A-X): u-degree 18  leading u-coefficient: 512
+degree in u of Res at (X0,Y0)=(3,-7): 30 (generic fibre size if finite)
+
+== family46.sage   (timeout 300; the m=3 family symbolically) ==
+J(A,B) = (-3/4) * lam^2 * u^2 * (u^3 - 2*lam) * (40*u^6 + (-61*lam)*u^3 + 16*lam^2)
+K1 (must be constant): -lam^2*c2
+rho = -4 K3' - K1 a2' equals J: True    -4 K3' alone equals J: False
+deg rho = 11  (m+3)w-1 with m=3,w=2 = 11
+J coefficients (index: value):
+   u^2: (24) * lam^5
+   u^5: (-207/2) * lam^4
+   u^8: (423/4) * lam^3
+   u^11: (-30) * lam^2
+monomial J possible with lam != 0 ?  False
+
+== t4_reduced.sage 5   (timeout 480; w=2, m=5, 21 unknowns): killed by timeout, exit 124, no output ==
