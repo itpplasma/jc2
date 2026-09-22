@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Author regression tests, not an independent mathematics review."""
 import unittest
-from proof_context import index_nodes, diagnostics, dependency_closure
+from proof_context import index_nodes, diagnostics, dependency_closure, render_tree
 
 class Integrity(unittest.TestCase):
     def node(self,name,status='OPEN',deps=None):
@@ -41,5 +41,30 @@ class Integrity(unittest.TestCase):
         a=self.node('A'); a['depends_on']='B'
         with self.assertRaisesRegex(ValueError,'list'):
             diagnostics({'nodes':[a]},index_nodes({'nodes':[a]}))
+    def test_tree_marks_shared_subtree_and_depth_limit(self):
+        # Hand-built DAG oracle: A has two routes to the same scoped source D.
+        data={'nodes':[self.node('A','OPEN',['B','C']),
+                       self.node('B','AUTHOR-PROOF',['D']),
+                       self.node('C','CONDITIONAL',['D']),
+                       self.node('D','INDEPENDENT-PASS-WITH-SCOPE')]}
+        text=render_tree({'A'},index_nodes(data),2)
+        self.assertIn('`D` [INDEPENDENT-PASS-WITH-SCOPE]',text)
+        self.assertIn('↩ see `D`',text)
+        shallow=render_tree({'A'},index_nodes(data),0)
+        self.assertIn('2 direct / 3 total dependency node(s) omitted at depth limit',shallow)
+    def test_tree_marks_cycles_and_rejects_hidden_unknown_dependency(self):
+        cyclic=index_nodes({'nodes':[self.node('A',deps=['B']),self.node('B',deps=['A'])]})
+        self.assertIn('↻ cycle to `A`',render_tree({'A'},cyclic,-1))
+        self_cycle=index_nodes({'nodes':[self.node('A',deps=['A'])]})
+        self.assertIn('↻ cycle to `A`',render_tree({'A'},self_cycle,-1))
+        unknown=index_nodes({'nodes':[self.node('A',deps=['B']),self.node('B',deps=['MISSING'])]})
+        with self.assertRaisesRegex(ValueError,'MISSING'):
+            render_tree({'A'},unknown,0)
+    def test_tree_prints_recorded_source_and_review(self):
+        node=self.node('A')
+        node.update(file='research/proof.md',review='research/review.md')
+        text=render_tree({'A'},index_nodes({'nodes':[node]}),0)
+        self.assertIn('source: `research/proof.md`',text)
+        self.assertIn('review: `research/review.md`',text)
 
 if __name__=='__main__': unittest.main()

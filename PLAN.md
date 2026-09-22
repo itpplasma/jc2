@@ -1,105 +1,82 @@
-# JC2 live plan — Lane A breakthrough phase
+# JC2 live plan — exact global Lane A theorem
 
-22 September 2026. **Unrestricted JC2 remains OPEN.** This is the sole live
-queue. Exact proofs and scoped independent reviews govern status.
+22 September 2026. Unrestricted JC2 remains **OPEN**. This is the sole live
+queue; exact proofs and scoped reviews govern mathematical status. The
+allocation rationale is [the current strategy](docs/strategy-review-20260922-lane-a.md).
 
-## Decision
+## A1. Universal integrality on the admitted smooth source
 
-Lane A is primary. The reviewed same-source W16 construction now supplies an
-actual polynomial chart for every selected smooth affine partial
-normalization with reduced boundary `A1`, and the retained-reciprocal
-contradiction is available once the chart variable is integral over the
-literal target ring. Coprime degrees, prime-degree descent and several first
-composite cases are reviewed. This concentration makes a universal degree
-theorem the best current breakthrough target.
+Owner: controller for integration; one author per exact implication, with
+active-file ownership preserved. This task has protected priority.
 
-Lane C remains an unrestricted alternative, not a lower-status territory.
-Any free agent may work in A or C after checking current ownership. Choose the
-task with the strongest route to a universal theorem; do not manufacture work
-to keep every lane active.
+```text
+original polynomial Keller pair
+  -> selected smooth affine partial normalizer V=X union M, M=A1
+  -> same-source W16 chart: x=u^-q, y=u^n c-u^n beta(u^-1), n=q+e
+  -> exact J_(c,u)(A,B)=q*kappa*u^(e-1)
+  -> u integral over the literal C[A,B]                    [OPEN A1]
+  -> retained-reciprocal contradiction                    [reviewed consumer]
+```
 
-## Lane A: primary route
+The entrance requires smoothness; it is not yet an entrance for every
+source. Within that entrance W16 accepts arbitrary residue degree.
 
-The reviewed chain is
+The next theorem must produce a monic eliminant in the literal target
+ring, a lawful target degree descent covering every composite gcd, or a
+different universal contradiction using the same original source. Start
+with the reviewed mixed common face
+`Abar=H^a+A_+, Bbar=H^b+B_+` and the **exact** coupled Jacobian equations.
+The first useful checkpoint is a universal algebraic invariant or descent
+step that survives the closest controls, not another degree table.
 
-    actual Keller source
-      -> selected smooth partial open V=X union M
-      -> literal W16 polynomial chart (c,u)
-      -> Jac(A,B)=constant*u^(e-1)
-      -> u integral over C[A,B]
-      -> retained-reciprocal contradiction.
+The reviewed AR46 quartic/sextic invariant-resultant mechanism is a model
+for such an output. Its nonsquare-leading/even-support hypotheses are not
+automatic: the normalized W16 leading factor is square, and even support
+has no source producer. Coefficient extraction alone is not target-ring
+integrality.
 
-The first three arrows and the last arrow pass at their recorded scopes. The
-live work is the fourth arrow and its source coverage.
+The distinct geometric alternative is a global retained-pole cancellation
+theorem: derive a pole for an exact rational mate and prove that removing
+it polynomially forces a retained critical curve. The new joint-control
+packet proves this only in its displayed composition ansatz; a universal
+source adapter remains missing. Do not assign both alternatives unless
+they have distinct owners and theorem-sized questions.
 
-### A1. Universal composite-gcd degree theorem
+Read the selected dependency tree, then its exact proof/review/control:
 
-Owner: any available Lane A author; preserve active-file ownership.
+```sh
+python3 scripts/proof_context.py --frontier --tree
+python3 scripts/proof_context.py --node A_20260922_W16_SAME_SOURCE_COMMON_FACE --deps 1 --list-files
+```
 
-Prove that an admitted W16 chart with monomial Jacobian makes `u` integral
-over the literal `C[A,B]`, or legally reduces to a reviewed degree class.
-The current reduction has a mixed common face
+The tree is an index of scoped records, not a proof-closure certificate.
+The [joint period/jet control](research/a1-20260922/frontier-max/proof.md)
+has passed at its repaired scope in the [independent review](research/a1-20260922/frontier-max/review-luna-20260922/review.md). It tests all target moments together
+with any fixed finite Jacobian jet; it does not test exact Keller equality
+or refute a proved degree-dependent cutoff. Do not replace the exact
+identity by these weaker conditions.
 
-    Abar=H^a+A_+,  Bbar=H^b+B_+,
+## A2. Singular-source entrance
 
-with sharp source-derived weight bounds and interacting remainders. Separated
-common content is reviewed and impossible because it contracts the boundary.
-Exact composite-gcd survivors are integral, so nonexistence of polynomial
-pairs is false and is not the target.
+Secondary, after substantial A1 progress or an A1 result that identifies
+its adapter. Prove that every remaining source admits a smooth selected
+prime, or construct a singular W16/retained-reciprocal analogue. Affineness,
+normality and reduced `A1` boundary do not imply ambient smoothness.
 
-The immediate checkpoint is the independently reviewed scope of AR46 and the
-same-source common-face theorem. Continue from their strongest valid common
-statement. The desired large-chunk output is one of:
+## Transfers and integration
 
-- a universal monic approximate-root/resultant theorem in the literal ring;
-- a legal degree descent covering all composite gcds; or
-- an exact full-hypothesis nonintegral counterexample that redirects Lane A.
+No independent Lane C assignment in this concentrated phase. After a Lane
+A result is frozen, one small transfer may address a named live C consumer;
+continue only if it supplies new information. Historical C gaps remain open.
 
-Do not enlarge finite degree boxes unless the run tests a named invariant
-needed by one of these statements.
+Use only as many agents as distinct useful tasks require. Fan out for
+genuinely different mechanisms or parallel implementation, then contract;
+do not create jobs, duplicate reviews, or status artifacts to fill slots.
+Protect a promising proof through a coherent theorem-sized checkpoint.
 
-### A2. Singular-source entrance
-
-After substantial progress on A1, prove either that every remaining source
-has a smooth selected prime or that the singular quotient partial open has a
-W16/RL analogue. W16 already accepts arbitrary residue degree. Affineness,
-normality and reduced `A1` boundary are automatic for each selected prime;
-smoothness is the remaining predicate.
-
-A2 may run in parallel only when it has an owner and a concrete universal
-adapter. It must not displace A1 with another source classification.
-
-## Lane C: free alternative
-
-Lane C authors may pursue either remaining global obstruction:
-
-- the `mu=6`, `((2,1),(1,1))` nongraph residual, beginning with the
-  hyperelliptic-nodal `(6,12)+(2,4)` sector or a larger actual source core;
-- the special-infinity all-nonzero/solid-torus residual through an
-  original-source relation unavailable to the finite local controls.
-
-The next useful C output is a source-global theorem. More finite passports,
-independent rewhiskering or scalar-ledger reformulations are not scheduled.
-
-## Coverage
-
-Coverage is maintained as a dependency table, not a separate research lane.
-When A1 or a C theorem passes, update exactly which source predicates enter
-it and identify the complement. Do not launch a broad final-assembly task
-until a new theorem changes that complement.
-
-## Working cadence
-
-- Work through a coherent theorem-sized chunk before review or integration.
-- Use one author, one genuinely distinct falsifier when useful, and one fresh
-  reviewer for the frozen decisive result.
-- Keep exploratory calculations in the owning research directory. Persist
-  only proofs, exact counterexamples, reusable controls and decisive reviews.
-- Update PLAN, the proof graph and route ledger together only when status
-  changes.
-- Bundle publication into one coordinated push; avoid partial-file and
-  formatting-only commit sequences.
-
-Completion remains the unrestricted four inverse identities or an exact
-characteristic-zero counterexample with a rigorous noninvertibility
-certificate.
+Only the controller promotes a frozen theorem after fresh independent
+reconstruction and relevant exact checks. Update the affected graph slice
+and this queue once, preserve valid conditional suffixes, and publish a
+coherent integration chunk. Completion still means all four unrestricted
+inverse identities or an exact characteristic-zero counterexample with a
+rigorous noninvertibility certificate.

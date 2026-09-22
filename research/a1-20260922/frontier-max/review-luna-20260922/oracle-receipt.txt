@@ -1,0 +1,20 @@
+Frozen inputs:
+  proof.md SHA-256 4b825d72d9144b3ac3ef0bf9496d0ed1fe551e4d5fc6f9575cd29df716dea605
+  check_exact.py SHA-256 bd1d0bffc0d47b858e6e5b2a88beb1f5708b721fc22f6a46c46fb9a72f58f95a
+  base c09b0bb9736cc539cae319fd15c13e73a51c3f89
+
+Supplied checker replay:
+  /Users/ert/code/infra/.venv/bin/python research/a1-20260922/frontier-max/check_exact.py
+  PASS-EXACT-BOUNDED-REPLAY; SymPy 1.14.0; 131 checks; exit 0.
+
+Clean-room oracle:
+  /Users/ert/code/infra/.venv/bin/python research/a1-20260922/frontier-max/review-luna-20260922/independent_oracle.py
+  PASS-EXACT-CLEAN-ROOM; SymPy 1.14.0; 138 checks; exit 0.
+  Oracle SHA-256 32075a3d90adbc2899403144d9a9a8eb31c6df09fbf2b517e6fcd522342c5e1e
+
+The clean-room script does not import the supplied checker. It rederives the
+surface charts, one-variable factorization and Jacobians for m=1..4, bounded
+all-target moments and a nonzero-moment mutation, finite target maps including
+ell=14, normalized source chart/common face and composite gcd, the face
+congruence restriction, and the rational retained-pole criterion with positive
+and negative f(a) controls.

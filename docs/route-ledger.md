@@ -6662,3 +6662,58 @@ boundary map is finite and nonconstant. The remaining degree-coverage target
 is a genuinely mixed common-`H` face or a uniform monic approximate-root /
 resultant-leading theorem in the literal target ring. No source class or
 unrestricted JC2 is closed by these controls alone.
+
+## Same-source common face and nonlinear remainders, 22 September 2026
+
+The W16 degree-coverage packet passes independent reconstruction at its
+selected smooth partial-open scope. A generic linear choice on the original
+source gives leading coefficients `u^(nd),u^(nN)`, `n=q+e`, and
+`deg beta<n+q`. In the overlap coordinate `z=u^n c`, the first common face
+has the reviewed weight, multiplicity and boundary-degree bounds recorded
+in `A_20260922_W16_SAME_SOURCE_COMMON_FACE`. If neither reduced degree is
+one, both remainders must interact before weight `(d+N-1)*eta-q`; their
+Jacobian is the prescribed Laurent unit modulo a positive power of `H`.
+
+The exact `(8,12)` source control attains the common face and boundary bounds
+while failing the monomial Jacobian. Its polynomial common root is neither
+a polynomial chart coordinate nor a generator containing the full pair.
+Those two inferences are refuted; the full monomial-Jacobian integrality
+problem remains open. The supplied checker and independent control oracle
+were replayed successfully at integration with SymPy 1.14.0. The proof and
+checker still match the scoped review's frozen hashes.
+
+## Joint period/finite-jet control, 22 September 2026
+
+`research/a1-20260922/frontier-max/proof.md`, independently reconstructed in
+`research/a1-20260922/frontier-max/review-luna-20260922/review.md`, gives an
+actual smooth partial-normalizer family on the reviewed W16 source chart. It
+has all polynomial target moments zero and, for each fixed requested order, a
+simultaneous nonzero-constant normalized Jacobian jet, unbounded composite
+degree gcd, and literal `u` nonintegrality. The supplied exact replay has 131
+checks and the clean-room oracle has 138; the all-parameter claims remain
+proof-derived. The repair uses the `z=0` nonunit product argument, not merely
+nonconstant Jacobian. It retires only the weaker route based on the conjunction
+of all moments, degree-independent fixed finite jets, and the displayed
+common-face/degree data. It neither refutes a degree-dependent cutoff nor
+supplies a Keller pair, full A1 counterexample/closure, or a reduction of
+arbitrary charts to its rational retained-pole ansatz.
+
+## AR46 nonsquare and even-Magnus integrality, 22 September 2026
+
+Fresh Luna reconstruction passes the quartic/sextic AR46 theorem for arbitrary
+nonzero univariate Jacobian. A nonsquare common leading factor forces even
+Magnus support. In the complete even sector, including square leading
+factors, conserved identities yield a resultant with constant leading
+coefficient. Its auxiliary invariant is a nonconstant polynomial in `u`
+integral over the literal target ring, so `u` is integral as well. The review
+also passes the polynomial normal form, monomial-Jacobian classification and
+the separate isolated linear odd-term exclusion with polynomial centered
+coefficients. The supplied and independently reconstructed exact algebra
+checks pass.
+
+The actual source-normalized `(4,6)` chart has `h=u^(2n)`, a square; the
+nonsquare theorem therefore does not supply its missing implication. Even
+Magnus support and the degree pair itself remain separate predicates. The
+review promotes the chart theorem and conditional retained-reciprocal
+application, with no universal degree coverage or new whole source-cell
+exclusion. Abstract polynomial charts in the proved classes still exist.

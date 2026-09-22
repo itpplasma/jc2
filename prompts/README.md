@@ -1,7 +1,3 @@
-# prompts/
+# Archived prompts
 
-`PLAN.md` is the only live instruction in this repository; there is no live prompt here.
-
-The former continuation prompts `continue-frontier.md`, `final-attack-cx.md` and `residual-escape-globalization.md` describe retired routes and are archived verbatim in `../docs/history/prompts/`.
-
-Read an archived prompt as history, next to the route-ledger entry that retired it; never as an assignment.
+No prompt here is live. `PLAN.md` is the sole task queue; use `docs/frontier-agent-prompt.md` only as a generic wrapper around its current assignment. Retired prompts are preserved in `docs/history/prompts/` and must be read with the route-ledger entry that retired them.

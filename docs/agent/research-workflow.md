@@ -1,55 +1,25 @@
-# JC2 research workflow — breakthrough phase
+# Research workflow
 
-`AGENTS.md` governs authority and safety. `PLAN.md` selects the mathematics.
-This workflow exists to protect long proof attempts, not to generate process
-artifacts.
+`AGENTS.md` governs authority and safety; `PLAN.md` selects the mathematics. This file describes one research cycle.
 
 ## Start
 
-Resolve live main, read the selected PLAN item, the exact theorem it consumes
-and the closest hostile control. Check active ownership. Freeze one compact
-working statement containing the original carrier, established inputs, first
-missing implication and a falsifier. Do not reread or re-audit unrelated
-history.
+Resolve live `main`, inspect ownership, and read the selected PLAN item. Use `python3 scripts/proof_context.py --node NODE_ID --tree N` to load only its dependency slice, then inspect the exact theorem, scoped review, and closest hostile control. Freeze a compact packet: quantified claim, actual carrier, established inputs, consumer, first unsupported implication, decisive falsifier, source revision, and paths.
 
-## Work
+## Discover
 
-Pursue one theorem-sized implication for a sustained interval. Carry the
-actual source ring, normalization, selected prime, chart and literal maps
-through every algebraic or topological step. A computation must test a named
-identity, recurrence, obstruction or counterexample; a larger table is not a
-default next step.
+Attack one theorem-sized implication for a sustained interval. First run a cheap exact falsifier when available; survival admits proof work but is not proof. Carry literal maps and source data through each step. Computation tests a named identity, obstruction, or mechanism and must point toward a universal theorem. Do not respond to failure by merely increasing a cutoff.
 
-Agents may move freely between Lane A and Lane C when the target is unowned.
-Distinct parallel work means a proof, a structural falsifier or a genuinely
-different invariant. Do not split one derivation among several agents or
-create status tasks.
+Use numerical and computer-algebra exploration freely to discover structure and reject guesses; convert decisive patterns into exact certificates or proofs. Delegate routine computation and mechanical graph updates to cheap workers when useful, with the controller retaining mathematical promotion and strategic decisions.
 
-## Freeze and review
+Use Terra Low for routine checks, Sol Low for proofs, Astra Low for central theorems, and Astra Max for the highest-value frontier; skip levels when warranted. Escalate with the compact packet, exact failed bridge, mechanisms tried, closest control, and success/falsification criterion—not a transcript. Use only enough agents for genuinely distinct work. Under the active Lane-A policy, freeze A1 work before a small natural transfer to a named Lane-C consumer; A2 waits on substantial A1 progress or a direct A1 adapter.
 
-Freeze a coherent proof or decisive refutation, not every intermediate
-lemma. The minimum review input is the exact statement, proof, dependencies
-and decisive executable certificate when one exists. Extra manifests,
-receipts and checkpoint documents are unnecessary unless they supply missing
-reproducibility information.
+Classify the result as `PROOF`, `COUNTEREXAMPLE`, `CONTROL`, `SURVIVING-MECHANISM`, or `DEAD-END`. State scope, consumer, mutations, residual class, and nonclaims. A failed adapter retains any valid conditional suffix.
 
-One fresh reviewer reconstructs the decisive argument and source
-applicability. Wording repairs stay in the report. A changed mathematical
-bridge receives one follow-up reconstruction; unchanged algebra is not
-reviewed again.
+## Review
 
-## Integrate and publish
+Freeze the coherent decisive theorem, dependencies, and executable certificate if any. Fresh Luna Max independently reconstructs substantive mathematics and source applicability; it does not explore, summarize, or inherit the author's reasoning. Wording repairs may remain in the review. A new mathematical bridge needs reconstruction; unchanged reviewed algebra does not.
 
-Integrate only a mathematical status change: theorem, counterexample,
-reusable obstruction or exact failure of a live mechanism. Update PLAN and
-the proof graph in the same commit. The route ledger changes only when a
-mechanism is established or retired.
+## Integrate
 
-Publish one theorem-sized chunk during a short coordinator-owned integration
-window. Stage explicit files, run the relevant oracle and evidence check,
-reconcile current main without overwriting concurrent work, and push once.
-Do not publish proof fragments or one commit per artifact.
-
-After integration, continue directly with the next missing implication.
-Unrestricted JC2, not completion of every lane or documentation package, is
-the terminal condition.
+Only the coordinator promotes evidence and edits PLAN, proof graph, or route ledger. Integrate a theorem, counterexample, reusable obstruction, or exact failure—not activity. During the integration window, stage owned paths explicitly, inspect the index, run the relevant oracle and evidence check, and push one coherent chunk. Continue with the next missing implication.

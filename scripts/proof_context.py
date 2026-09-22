@@ -106,6 +106,71 @@ def compact_node(node: dict[str, Any]) -> dict[str, Any]:
     return {key:node[key] for key in DISPLAY_FIELDS if key in node}
 
 
+def one_line(value: Any) -> str:
+    """Keep a graph statement readable without changing its recorded text."""
+    return ' '.join(str(value).split())
+
+
+def source_path(node: dict[str, Any]) -> str | None:
+    """Return one recorded source path; the full list remains in normal output."""
+    if node.get('file'):
+        return str(node['file'])
+    files = node.get('files', []) or []
+    return str(files[0]) if files else None
+
+
+def descendants(node_id: str, nodes: dict[str, dict[str, Any]]) -> set[str]:
+    """All strict dependencies, used only to state a tree depth limit honestly."""
+    return dependency_closure(set(dependencies(nodes[node_id])), nodes, -1) - {node_id}
+
+
+def render_tree(roots: set[str], nodes: dict[str, dict[str, Any]], depth: int) -> str:
+    """Render a compact dependency forest; -1 means no depth limit.
+
+    Validate the complete selected closure first, so a shallow display cannot
+    conceal an unknown dependency.  A repeated DAG node is a reference, while
+    an edge to an ancestor is reported as a cycle rather than treated as proof
+    closure.
+    """
+    if depth < -1:
+        raise ValueError('tree depth must be -1 or nonnegative')
+    dependency_closure(roots, nodes, -1)
+    rendered: set[str] = set()
+    lines = ['# Proof-context dependency tree',
+             'Recorded statuses are scoped evidence, not proof closure.']
+
+    def emit(node_id: str, level: int, ancestors: set[str]) -> None:
+        indent = '  ' * level
+        node = nodes[node_id]
+        if node_id in rendered:
+            lines.append(f'{indent}- ↩ see `{node_id}`')
+            return
+        rendered.add(node_id)
+        statement = one_line(node.get('statement') or node.get('result') or '(no statement recorded)')
+        lines.append(f'{indent}- `{node_id}` [{node.get("status", "(no status)")}] — {statement}')
+        source = source_path(node)
+        if source:
+            lines.append(f'{indent}  - source: `{source}`')
+        if node.get('review'):
+            lines.append(f'{indent}  - review: `{node["review"]}`')
+        deps = dependencies(node)
+        if not deps:
+            return
+        if depth != -1 and level >= depth:
+            omitted = descendants(node_id, nodes)
+            lines.append(f'{indent}  - … {len(deps)} direct / {len(omitted)} total dependency node(s) omitted at depth limit')
+            return
+        for dep in deps:
+            if dep in ancestors | {node_id}:
+                lines.append(f'{indent}  - ↻ cycle to `{dep}`')
+            else:
+                emit(dep, level + 1, ancestors | {node_id})
+
+    for root in sorted(roots):
+        emit(root, 0, set())
+    return '\n'.join(lines)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--graph',type=Path,default=GRAPH_PATH)
@@ -115,11 +180,17 @@ def main() -> int:
     parser.add_argument('--status')
     parser.add_argument('--deps',type=int,default=0)
     parser.add_argument('--all-deps',action='store_true',help='visit all ancestors; unknown ids fail')
+    parser.add_argument('--tree',nargs='?',const=2,type=int,metavar='DEPTH',
+                        help='render a compact Markdown dependency tree (default depth: 2)')
     parser.add_argument('--validate',action='store_true',help='report layout/index defects; exit 2 while defects remain')
     parser.add_argument('--list-files',action='store_true')
     args = parser.parse_args()
     if args.deps < 0:
         parser.error('--deps must be nonnegative; use --all-deps')
+    if args.tree is not None and args.tree < 0:
+        parser.error('--tree depth must be nonnegative; use --all-deps for the complete tree')
+    if args.tree is not None and args.deps:
+        parser.error('--tree selects its own depth; do not combine it with --deps')
     try:
         data = load_graph(args.graph)
         nodes = index_nodes(data)
@@ -138,6 +209,9 @@ def main() -> int:
             selected.update(k for k,v in nodes.items() if v.get('status')==args.status)
         if not selected:
             parser.error('select --frontier, --counterexample-frontier, --node, --status, or --validate')
+        if args.tree is not None:
+            print(render_tree(selected,nodes,-1 if args.all_deps else args.tree))
+            return 0
         selected = dependency_closure(selected,nodes,-1 if args.all_deps else args.deps)
         origins = {node_id:container for container,node_id,_ in records(data)}
         if args.list_files:

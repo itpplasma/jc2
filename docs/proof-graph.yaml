@@ -1,18 +1,19 @@
 metadata:
-  version: r51-live-20260921
+  version: lane-a-live-20260922
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  coordinator_base: e02e8a88b1ad1aa20cda08f965c65fb2c2ffaf5e
+  coordinator_base: c09b0bb9736cc539cae319fd15c13e73a51c3f89
   integration_note: docs/route-ledger.md
   ruling: PLAN.md
   work_allocation: AGENTS.md
-  coordination_rule: Cross-lane work is authorized for Codex, Fable and T123 under the recorded ownership and independent-review rules; task reassignment does not promote theorem status.
+  coordination_rule: PLAN protects Lane A; Lane C receives only a named-consumer transfer after a Lane A result is frozen. Preserve active ownership and independent review; allocation is not evidence.
+  current_strategy: docs/strategy-review-20260922-lane-a.md
   rule: presence_on_main_is_not_evidence_promotion
   bp22_strategy_note: docs/strategy-review-20260921-bp22.md
   bp22_source_packet: research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md
   completion_criterion_met: false
-  primary_frontier: C_20260920_UNIVERSAL_SOURCE_LABELLED_INCOMPATIBILITY
-  previous_primary_frontier: AUDIT_20260920_E_NONZERO_RESIDUE_PRODUCER
+  primary_frontier: A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE
+  previous_primary_frontier: C_20260920_UNIVERSAL_SOURCE_LABELLED_INCOMPATIBILITY
   counterexample_frontier: POISSON_BRACKET_ONE
   canonical_graph_note: 'This is the only graph. The R23-R26 sibling graphs were folded in on 18 September 2026 and moved to docs/history/; each imported node keeps its recorded status and carries imported_from. Presence on main is not evidence promotion: a node is promoted only by an independent review recorded in its review: field.'
   consolidated_from:
@@ -889,6 +890,119 @@ nodes:
   - research/frontier-prompts-20260922/W16-SOURCE-ADMISSION/03-checkpoint.md
   - research/frontier-prompts-20260922/W16-SOURCE-ADMISSION/review-luna-20260922/review.md
 
+- id: A_20260922_AR46_QUARTIC_SEXTIC_INTEGRALITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/route-A-20260922/AR46-712cac15-astra/review-luna-20260922/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260921_CHART_RETAINED_RECIPROCAL_EXCLUSION
+  proof_depends_on: []
+  applicability_depends_on:
+  - A_20260921_CHART_RETAINED_RECIPROCAL_EXCLUSION
+  statement: >-
+    For polynomial chart pairs F,G of c-degrees (4,6) and nonzero
+    J_(u,c)(F,G)=rho(u), prove u integral over literal C[F,G] when the
+    normalized leading factor h in lc(F)=h^2,lc(G)=h^3 is nonsquare in
+    C(u), or when G has only even Magnus support. Classify the even sector
+    with monomial Jacobian and exclude the isolated linear odd monic sector.
+  result: >-
+    Kummer symmetry forces even support for nonsquare h. In the even sector,
+    conserved coefficient identities give a universal resultant of degree
+    14 with constant leading coefficient -12288. It makes an auxiliary
+    H=q_aux^2 integral and then a nonconstant polynomial in u. Polynomial
+    descent gives F=W^2+V, G=W^3+(3/2)VW+(3/8)H, V^2=HW+ell and a
+    degree-four monic equation for H, hence u-integrality. For monomial
+    rho, Z=lc_c(V) and H are monomials and rho=-3ZH'/8. The separate
+    monic isolated-odd theorem follows from a nonsquare sextic composition
+    obstruction over C[u]. Both exact checkers pass at the frozen revision.
+  boundary: >-
+    Abstract pairs in these classes exist; only the literal actual-source
+    application with RL is excluded. The source-normalized (4,6) chart has
+    h=u^(2n), which is square, and W16 supplies neither even Magnus support
+    nor degree (4,6). Nonconstant square-leading odd modes, higher degrees,
+    actual degree coverage and unrestricted JC2 remain open. The isolated
+    odd theorem requires polynomial centered coefficients. Novelty is unresolved.
+  files:
+  - research/route-A-20260922/AR46-712cac15-astra/proof.md
+  - research/route-A-20260922/AR46-712cac15-astra/check_exact.py
+  - research/route-A-20260922/AR46-712cac15-astra/handoff.md
+  - research/route-A-20260922/AR46-712cac15-astra/review-luna-20260922/review.md
+  - research/route-A-20260922/AR46-712cac15-astra/review-luna-20260922/independent_oracle.py
+
+- id: A_20260922_W16_SAME_SOURCE_COMMON_FACE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260922/W16-DEGREE-COVERAGE/review-luna-20260922/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260922_W16_SMOOTH_PARTIAL_SOURCE_ADMISSION
+  statement: >-
+    On the same admitted smooth partial normalization, choose linear source
+    coordinates and its actual W16 fibration so the chart leading coefficients
+    are u^(nd),u^(nN), where d,N are the ordinary source degrees and n=q+e.
+    Derive the first Laurent common face and its nonlinear remainder bounds.
+  result: >-
+    The source choice gives deg beta<n+q and Laurent coefficient pole bounds
+    ord alpha_i>=-q(d-i). For wt(u)=1,wt(z)=-eta, with z=u^n c,
+    q/(d+N-1)<eta<=q and the initial forms are H^a,H^b, where
+    g=gcd(d,N),a=d/g,b=N/g. The zero multiplicity m of H satisfies
+    1<=m<g and m(n+eta)>=eta*g. Boundary degrees are at most
+    floor(q*d/(2q+e)),floor(q*N/(2q+e)). When a,b>=2 both remainders
+    are nonzero, their relative weight gaps sum to at most
+    (d+N-1)*eta-q, and their Jacobian is q*kappa*u^(-q-1) modulo
+    H^(min(a,b)-1). The exact (8,12) non-Keller source control attains
+    the face and boundary bounds but has nonmonomial Jacobian.
+  boundary: >-
+    These are necessary same-source restrictions, not universal integrality
+    or degree coverage. The polynomial common root need not be a chart
+    coordinate or contain the full pair in its generated ring. The normalized
+    chart may have larger degrees than an earlier chosen fibration. No new
+    source class is excluded and no division by u in C[A,B] is licensed.
+  files:
+  - research/frontier-prompts-20260922/W16-DEGREE-COVERAGE/02-result.md
+  - research/frontier-prompts-20260922/W16-DEGREE-COVERAGE/01-frontier.md
+  - research/frontier-prompts-20260922/W16-DEGREE-COVERAGE/check_controls.py
+  - research/frontier-prompts-20260922/W16-DEGREE-COVERAGE/03-checkpoint.md
+  - research/frontier-prompts-20260922/W16-DEGREE-COVERAGE/review-luna-20260922/review.md
+  - research/frontier-prompts-20260922/W16-DEGREE-COVERAGE/review-luna-20260922/independent_oracle.py
+
+- id: A_20260922_JOINT_PERIOD_JET_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPED-REPAIR
+  review: research/a1-20260922/frontier-max/review-luna-20260922/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260922_W16_SAME_SOURCE_COMMON_FACE
+  statement: >-
+    On the reviewed same-source W16 chart, construct one actual smooth partial
+    normalizer family for every fixed finite normalized-J jet order which has all
+    polynomial target moments zero, a nonzero constant normalized jet,
+    unbounded composite source-degree gcd, and nonintegral literal chart
+    variable u; identify the exact-global-J failure and the retained-pole
+    polynomiality criterion in the displayed rational ansatz.
+  result: >-
+    The actual smooth surface V is an open of the finite normalizer for every
+    member. All target polynomial moments vanish simultaneously; after target
+    rescaling the normalized jet is a nonzero constant through any prescribed
+    fixed order; and l divisible by 14 gives unbounded composite gcd. The
+    normal-source argument proves u is not integral over the literal target
+    ring. The controls are non-Keller: on z=0, E_old is a nonunit Laurent
+    polynomial with constant term one, E_tar also has constant term one, and
+    their product cannot be the constant required by the exact global
+    congruence. In the rational retained-pole ansatz with f(0)=0, Q_f is
+    polynomial exactly when f(a)=0; constant nonzero Jacobian then fails.
+  boundary: >-
+    This is control/provenance for A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE,
+    not an exclusion. It retires only the weaker conjunction of all polynomial
+    moments, degree-independent fixed finite normalized jets, and the displayed
+    common-face/degree data as an integrality route. It does not refute a
+    degree-dependent cutoff, prove a full A1 counterexample or closure, select
+    an arbitrary admitted chart into the rational ansatz, or replace the exact
+    pointwise global Jacobian and source-polynomiality hypotheses.
+  files:
+  - research/a1-20260922/frontier-max/proof.md
+  - research/a1-20260922/frontier-max/check_exact.py
+  - research/a1-20260922/frontier-max/review-luna-20260922/review.md
+  - research/a1-20260922/frontier-max/review-luna-20260922/independent_oracle.py
+
 - id: A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE
   status: OPEN
   review: research/final-assembly-20260921/review-gap-luna-20260922/w16-rl-entrance-gap.md
@@ -898,23 +1012,37 @@ nodes:
   - A_20260922_NONCONSTANT_LEADING_COPRIME_CHART_EXCLUSION
   - A_20260922_CONSTANT_LEADING_46_CHART_INTEGRALITY
   - A_20260922_MONOMIAL_J_COMPOSITE_GCD_CONTROLS
+  - A_20260922_W16_SAME_SOURCE_COMMON_FACE
+  - A_20260922_JOINT_PERIOD_JET_CONTROL
+  - A_20260922_AR46_QUARTIC_SEXTIC_INTEGRALITY
+  - A_20260922_SELECTED_PRIME_W16_COVERAGE
   statement: >-
-    Prove that the actual positive c-bidegrees supplied by the reviewed W16
-    admission theorem enter a reviewed chart exclusion class.
+    Prove universal literal-target-ring integrality, lawful degree descent,
+    or a direct exclusion for the actual smooth-source W16 charts with
+    exact monomial Jacobian; separately supply the remaining singular-source
+    entrance needed for unrestricted coverage.
   result: >-
-    The same-carrier source-admission implication is now independently
-    passed at the smooth affine A1-boundary scope. Degree coverage remains
-    independent: residue degree one or a birational boundary map does not
+    The same-carrier source-admission and common-face reductions are
+    independently passed at the smooth affine A1-boundary scope. The source
+    normalization fixes pure-power leading coefficients and quantitative
+    restrictions on the mixed remainders; their integrality implication
+    remains open. Residue degree one or a birational boundary map does not
     force coprime chart degrees, as the pair (c^2,c^4+c) shows.
   boundary: >-
     Reviewed consumers cover coprime degrees, prime-degree pairs and
-    constant-leading (4,6)/(6,4); separated common content is also impossible
-    for an admitted W16 boundary. Genuinely mixed nonconstant-leading
+    constant-leading (4,6)/(6,4), and AR46 nonsquare-leading or even-Magnus
+    (4,6) charts; separated common content is also impossible for an admitted
+    W16 boundary. The normalized actual leading factor is square, so AR46's
+    nonsquare hypothesis supplies no automatic source coverage. Mixed
+    nonconstant-leading
     composite-gcd faces and the remaining constant-leading nondividing
     composite-gcd pairs are open.
-    Singular/non-A1 selected partial opens remain outside admission, while
-    multi-prime cells still need selection of a smooth A1 partial open.
+    Every selected missing prime already gives an affine normal partial
+    open with reduced A1 boundary at the reviewed BGV/source scope. Ambient
+    smoothness is the only remaining entrance predicate; no theorem selects
+    a smooth prime in every singular source.
   files:
+  - docs/strategy-review-20260922-lane-a.md
   - research/final-assembly-20260921/06-coverage-refresh-20260922.md
   - research/final-assembly-20260921/review-gap-luna-20260922/w16-rl-entrance-gap.md
   - research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/review-independent-20260921-75bb5782/review.md
