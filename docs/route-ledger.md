@@ -6386,3 +6386,55 @@ torus. The unknot equality locus and its `F=-p` residual entry remain
 conditional on a new actual-source/cover slope restriction. This repair does
 not affect the bounded exclusions, the orientation calibration, or the
 previously reviewed Astra peripheral identities.
+
+## Coverage refresh repair and exact red set, 22 September 2026
+
+Fresh independent audit accepts the coverage refresh's K1--K4 scope readings
+and preserves G0 as an open root guard. The HB residue gate is genuinely
+arbitrary-infinity; the I=1 source reduction does not assume coprimality; the
+coprime I<=1 composition carries explicit reviewed same-source cap and
+local-normalizer dependencies; and canonical rigidity uses all normalization
+branches at a multibranch point.
+
+Two repairs are mandatory. C/145--146 assumes `2<=r<s`, so the `r=1` wall is
+not part of the reviewed generic-nonprimitive closure and remains in R6. Also
+the source-data rows are a priority partition, not the overlapping predicates
+printed in the author packet: first `hM>=3` (R3), then residue degree at least
+two (R4), then singular `Y` or a non-`A1` prime (R5), then the smooth
+residue-one one- and two-prime cells (R1/R2).
+
+With those corrections the exact live set is G0 plus R1--R7. R6 now records
+the nine-sheet full-complement obstruction and bounded `(4,6)/(4,10)`
+exclusions, but retains `r=1`, source entrance, general cable recognition,
+unbounded all-nonzero-edge cases and the solid-torus slope branch. This is
+reviewed queue bookkeeping, not a proof that every red cell is empty.
+
+## Source-coupled two-pair Nori margin, 22 September 2026
+
+Fresh independent reconstruction passes an all-degree exclusion at a genuine
+actual-source scope. For an irreducible two-characteristic-stage target with
+degrees `(mr,ms)`, the literal two Euclidean infinity blocks give
+
+    B_infty=mr+beta-1,
+    C_final^2-2n=B_infty-E_fin.
+
+At a smooth one-prime residue-one missing germ, the source index surplus is
+exactly the Milnor number of a generic inverse target line. On the maximal
+source-index face this loss vanishes, forcing rank one. A target branch of
+multiplicity `m_gamma` then has exact characteristic pair
+`(m_gamma,m_gamma(e-1)+1)` and linear resolution cost `e*m_gamma`.
+Consequently, when every finite nonnode is an isolated unibranch germ,
+
+    E_fin=e(I+h),
+
+and `B_infty>e(I+h)` excludes the actual source without a degree cutoff. With
+one multiplicity-two germ and at least one node, `mu=2e`, the cusp is exactly
+`(2,2e-1)`, and the margin is `B_infty-mu`.
+
+The theorem is not universal R6 coverage. A checked degree-six polynomial
+target has one `(3,4)` cusp, two nodes, `B_infty=4`, `E_fin=6` and margin
+`-2`, while its separate local germs and scalar source ledger are compatible.
+It is not one global source/action/cap or a Keller map, but it proves that
+target geometry plus the current scalar ledger cannot force positivity.
+Marked-cap entrance, cable recognition, shared nonordinary contacts, positive
+polar loss, nonpositive margins and the solid-torus branch remain open.
