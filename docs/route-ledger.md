@@ -6501,9 +6501,11 @@ normalized lower coefficient is polynomial. The injective substitution
 identifies the reduced generated ring with the original `C[A,B]`; hence the
 reviewed constant-leading monic equation for `u` transfers to the literal
 chart. Together with legal target-shear descent, this excludes all positive
-coprime bidegrees and all `(3,N)`/`(N,3)` pairs with arbitrary polynomial
-leading factor. The zero-degree boundary is separately covered by the
-reviewed low-degree RL/CI case.
+coprime bidegrees and all `(p,N)`/`(N,p)` pairs for prime `p`, with arbitrary
+polynomial leading factor. A separate fresh audit checks that a descent chain
+cannot terminate at degree zero when `p>=2`; it therefore reaches a positive
+degree coprime to `p`. The zero-degree boundary of the original coprime
+statement is separately covered by the reviewed low-degree RL/CI case.
 
 The theorem does not supply the W16 chart entrance. Nondividing
 `gcd(d,N)>=2`, multiple missing primes, singular normalizers and unrestricted

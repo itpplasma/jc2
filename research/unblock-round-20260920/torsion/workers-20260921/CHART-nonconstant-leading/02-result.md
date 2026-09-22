@@ -190,15 +190,15 @@ Thus the same exclusion holds with zero degrees allowed in the wording. ∎
 
 **Corollary 4.2 (descent).** The same holds whenever the reviewed
 divisibility descent of packet 03 (`B -> B - lambda A^m` when `N = m d`, or
-symmetrically) ends at a coprime pair; in particular for all `(3,N)` and
-`(N,3)`, `N >= 1`, with any leading coefficients. Proof: each descent step is a
+symmetrically) ends at a coprime pair; in particular for all `(p,N)` and
+`(N,p)`, `N >= 1` and `p` prime, with any leading coefficients. Proof: each descent step is a
 polynomial target shear preserving `C[A,B]`, `J`, and the chart origin; it
 strictly lowers `N`, and the leading-coefficient form (1.1) is recomputed
 from Step 0 for the new pair. If a step reaches `Z`-degree `0`, the new
 component is a nonconstant polynomial in `u` alone (`J != 0`), and `u` is
 integral over `C[A,B]` directly; for `d >= 2` this cannot happen
-(CUBIC-cascade section 3). For `d = 3` the chain ends at `3 !| N'`,
-`N' >= 1`. ∎
+(CUBIC-cascade section 3). For `d = p` prime the chain therefore ends at a
+positive degree `N'` with `p !| N'`, so `gcd(p,N')=1` and Theorem 3 applies. ∎
 
 **Corollary 4.3 (actual charts, informational).** For a chart pullback with
 coprime `c`-degrees, Theorem 2 and (2.1) give `h | rho = -q u^(e-1)`, so

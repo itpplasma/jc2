@@ -842,7 +842,8 @@ nodes:
     identifies C[At,Bt] with the original C[A,B] and fixes u, so the reviewed
     monic integrality equation transfers back to the literal chart. This
     excludes every positive coprime chart bidegree at the W16/RL entrance;
-    legal target-shear descent also excludes every (3,N) and (N,3) pair.
+    legal target-shear descent also excludes every (p,N) and (N,p) pair for
+    prime p.
   boundary: >-
     The theorem does not produce the chart from an arbitrary Keller source.
     Nondividing gcd(d,N)>=2 pairs, multiple missing primes, singular
@@ -853,6 +854,7 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/check_reduction.py
   - research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/review-luna-20260922/review.md
   - research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/review-luna-20260922/followup-review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/review-prime-descent-luna-20260922/review.md
 
 - id: A_20260921_LINEAR_COLLAR_BRACKET_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
