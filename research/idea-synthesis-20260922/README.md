@@ -1,7 +1,8 @@
 # Lane A and the retained-pole proposal
 
 22 September 2026. Initial source base: `f6a32fc4`; reconciled with incoming
-reviewed results at `6c96fd02c796b0ed6b586826d9a04dfbea4644c5`.
+reviewed results at `6c96fd02c796b0ed6b586826d9a04dfbea4644c5`, then
+the source-pinned surface/chart audit based on `5fb67320`.
 Reader: the next research author choosing an exact implication.
 This is idea triage, not mathematical promotion or a second work queue.
 [PLAN](../../PLAN.md) alone assigns work; unrestricted JC2 remains open.
@@ -122,6 +123,28 @@ The integration applies only the reviewers' minor clarifications: the
 inclusive jet choice is `2m>=h+1`, the resultant differs from the usual
 characteristic polynomial by `(-1)^g`, and one heading was renamed.
 The reviews retain their original frozen hashes.
+
+## Surface exclusions and a simple-pole ring tool
+
+The [fresh B2/Cassou review](../a1-20260922/surface-scope-crosswalk/review-luna-20260922/review.md)
+passes two useful transfers. The surface behind F is exactly old B2, so
+its reviewed exclusions already apply to every nonzero constant pencil
+member. Both weight signs and at least three nonzero weight levels must
+survive. A regular coframe and an exact symplectic form are already present;
+the missing condition is a pair of polynomial coordinates with bracket one.
+The [crosswalk](../a1-20260922/surface-scope-crosswalk/README.md) records
+the exact guards and the 2009 literature overlap.
+
+For A1, [Cassou-Nogues 2001](../a1-20260922/cassou-ring-scope/01-primary-adapter-audit.md)
+gives finite source-intersection generators for every `q=1` chart after a
+lawful source shear. The same `A,B,u,c` remain. This is P2 / CONDITIONAL
+within A1-EXACT, with no separate owner: derive information from the exact
+Jacobian that passes from the source intersection to literal `C[A,B]`.
+The smooth `(8,12)` control already has this source-ring description.
+General `q>1,g<q` charts are not covered, and no target integrality follows
+from the finite description alone. The review also corrects the indexed
+generator display; other post-freeze edits only state review status and
+replace one prose phrase.
 
 ## Admission cards for the next author
 

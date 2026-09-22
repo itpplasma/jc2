@@ -44,6 +44,13 @@ remains nonintegral. A continuation must use the remaining exact coupled
 equations to obtain a global zero identity; additional face norms alone do
 not supply that step.
 
+The [reviewed Cassou-Nogues adapter](research/a1-20260922/cassou-ring-scope/01-primary-adapter-audit.md)
+gives finite source-intersection generators for every `q=1` chart after a
+lawful source shear, preserving the same `A,B,u,c`. It is a tool within A1:
+the generated source intersection is not identified with literal `C[A,B]`.
+The smooth `(8,12)` control already has such generators; exact Jacobian
+information is still needed, and general `q>1,g<q` coverage is absent.
+
 The reviewed AR46 quartic/sextic invariant-resultant mechanism is a model
 for such an output. Its nonsquare-leading/even-support hypotheses are not
 automatic: the normalized W16 leading factor is square, and even support
@@ -113,6 +120,12 @@ It is not an adapter from every Keller source or a map back to the plane.
 on `B=C[P,v,W]/(P^2W-v(v+4/27))`, using the reviewed intersection
 theorem. The target is arbitrary mixed `F,G in B`, not another fixed-`P`
 repair or a larger finite search.
+The [reviewed B2 crosswalk](research/a1-20260922/surface-scope-crosswalk/README.md)
+transfers the old fixed-coordinate, halfspace and guarded mixed-family
+exclusions to this exact surface. Every nonzero constant pencil member of
+a possible pair must have both weight signs and at least three nonzero
+weight levels. The ring already has a free differential module and an
+exact symplectic form; neither condition supplies a pair of exact rows.
 Target moments are not automatically the periods of every generic fibre.
 No numerical success forecast is proof evidence.
 

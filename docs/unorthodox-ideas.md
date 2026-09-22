@@ -41,6 +41,16 @@ a plane counterexample of degree at least nine. The reviewed maps from the
 plane to these surfaces do not give the needed maps back. Preserve the
 active `retained_pole_frontier` ownership in PLAN.
 
+The [reviewed surface crosswalk](../research/a1-20260922/surface-scope-crosswalk/README.md)
+identifies this endpoint with the old B2 problem and transfers its reviewed
+exclusions to every nonzero constant pencil member. Arbitrary mixed pairs
+remain open; module freeness and an exact symplectic form already hold.
+Within A1, the [Cassou-Nogues tool](../research/a1-20260922/cassou-ring-scope/01-primary-adapter-audit.md)
+is P2 / CONDITIONAL: every `q=1` source chart admits its finite intersection
+generators after a lawful shear. The next step must use exact Jacobian
+information to reach literal target-ring integrality. It is an imported
+tool for A1, not a separate lane or universal source reduction.
+
 Two further [reviewed scope tests](../research/idea-synthesis-20260922/README.md#two-additional-scope-tests)
 rule out weaker shortcuts: monic relations on every finite common-face
 thickening do not imply global integrality, and any fixed number of scalar

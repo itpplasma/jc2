@@ -6,6 +6,25 @@ Historical entries below preserve the status language of their checkpoint;
 when they conflict with a later review, the current proof graph and `PLAN.md`
 win.
 
+## B2 scope transfer and simple-pole chart rings, 22 September 2026
+
+The [fresh scoped review](../research/a1-20260922/surface-scope-crosswalk/review-luna-20260922/review.md)
+identifies F's surface with the old B2 Poisson ring. It transfers the old
+exclusions at their full hypotheses: every nonzero constant pencil member
+of a possible pair must have both signs and at least three nonzero weight
+levels. A free differential module and exact symplectic form already exist
+there; neither supplies two exact coordinate differentials. This retires
+those weaker replacements, not the arbitrary mixed-pair problem. A 2009
+Dubouloz abstract discusses the same surface-to-plane question.
+
+The [Cassou-Nogues adapter](../research/a1-20260922/cassou-ring-scope/01-primary-adapter-audit.md)
+imports finite source-intersection generators for all actual `q=1` charts,
+after a source shear preserving literal `S,R` and `A,B,u,c`. At general
+`q`, the same shear works exactly in the stated `g=q` subclass. This is
+an available A1 tool, not a target-ring integrality theorem. The genuine
+smooth `(8,12)` control already lies in this generating-ring scope and is
+non-Keller. No new mixed-pair or A1 assignment is opened by this audit.
+
 ## Common-face norms and scalar power traces, 22 September 2026
 
 Two independent scoped reviews delimit weaker versions of the A1/F tasks.

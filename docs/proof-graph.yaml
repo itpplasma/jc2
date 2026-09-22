@@ -1077,12 +1077,79 @@ nodes:
   - research/autonomous-20260922/rational-deformation/review-luna/review.md
   - research/autonomous-20260922/rational-deformation/review-luna/independent_oracle.py
 
+- id: F_20260922_B2_SURFACE_SCOPE_TRANSFER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/a1-20260922/surface-scope-crosswalk/review-luna-20260922/review.md
+  lane: RETAINED-POLE
+  depends_on:
+  - F_20260922_RATIONAL_REPAIR_INTERSECTION
+  - D0_TWO_LAYER_POISSON_EXCLUSION
+  - D0_BALANCED_THREE_LAYER_POISSON_EXCLUSION
+  statement: >-
+    Identify the rational-repair surface with the old B2 Poisson ring and
+    transfer the exact reviewed exclusions without broadening their scope.
+  result: >-
+    For a=-4/27, q=P,w=v/a,r=W/a^2 identifies the rings and
+    {f,g}_old=a{f,g}_B. Every nonzero constant pencil member of a possible
+    bracket-one pair, including after a regular Poisson shear, must have
+    both strict weight signs and at least three distinct nonzero weights.
+    The differential module already has the regular coframe
+    (dq,(2w-1)dr-4r dw), and omega=dq wedge dw/q^2 is exact. Those
+    conditions therefore give no obstruction by themselves. The exact
+    equation x^2z=y^2-1 appears in Dubouloz's 2009 workshop abstract;
+    that is historical overlap, not an imported nonexistence theorem.
+    Frozen base 5fb673206e91347fda3b56266829a8f804c22e86; ordered
+    two-file addition-patch SHA-256
+    ecb1d3bce090a3239b83db6d6640b4b44fb9f9e03f1d3580cbd284d141989826.
+  boundary: >-
+    No reduction of every mixed pencil to an excluded family, arbitrary
+    B2 no-pair theorem, universal source adapter or JC2 conclusion follows.
+    The regular second row is not closed. The old degree-two and new
+    degree-three plane decoders remain different nonproper maps in the
+    opposite direction. Review-status prose and the explicitly reviewed
+    indexed Cassou generator clarification are the only post-freeze edits.
+  files:
+  - research/a1-20260922/surface-scope-crosswalk/README.md
+  - research/a1-20260922/cassou-ring-scope/01-primary-adapter-audit.md
+  - research/a1-20260922/surface-scope-crosswalk/review-luna-20260922/review.md
+  - research/a1-20260922/surface-scope-crosswalk/review-luna-20260922/independent_oracle.py
+
+- id: A_20260922_CASSOU_SIMPLE_POLE_RING_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/a1-20260922/surface-scope-crosswalk/review-luna-20260922/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260922_SINGULAR_PARTIAL_SOURCE_ADMISSION
+  statement: >-
+    Apply Cassou-Nogues 2001 Theorems 1-2 to every actual q=1 chart by a
+    lawful source shear, and state the exact remaining general-q scope.
+  result: >-
+    The original-source change y_new=y+h(x) changes beta(w) to
+    beta(w)-w^n h(w^q), preserving the same literal S,R and A,B,u,c.
+    For q=1 it removes all beta terms of degree at least n=e+1, giving
+    the finite generating description of theta(S) intersect C[c,u]
+    with paper parameters N=1,m=e+1,k=0. For general q, this shear gives
+    the paper's support exactly when g=gcd(q,{n-j:b_j!=0})=q.
+    The primary theorem, support sign, zero coefficients and k=0 were
+    checked independently. The corrected indexed generator display is
+    explicitly covered by the review's final clarification.
+  boundary: >-
+    This is a source-intersection description, not equality with literal
+    C[A,B] or integrality over that ring. It covers no general q>1,g<q
+    chart. The q=2,e=1,beta=t+t^4 example defeats only the raw support
+    inference; it is not a full Keller-source example. The genuine smooth
+    q=1,e=2 control has these source generators and is still non-Keller.
+  files:
+  - research/a1-20260922/cassou-ring-scope/01-primary-adapter-audit.md
+  - research/a1-20260922/surface-scope-crosswalk/review-luna-20260922/review.md
+
 - id: F_20260922_DANIELEWSKI_BRACKET_ONE_PRODUCER
   status: OPEN
   review: pending
   lane: RETAINED-POLE
   depends_on:
   - F_20260922_RATIONAL_REPAIR_INTERSECTION
+  - F_20260922_B2_SURFACE_SCOPE_TRANSFER
   statement: >-
     Construct or exclude a nonproper etale bracket-one morphism
     H:Spec(C[P,v,W]/(P^2W-v(v+4/27)))->A2 on the reviewed rational-repair
@@ -1091,7 +1158,8 @@ nodes:
     The reviewed reduction makes this a named endpoint: any producer has
     non-Galois degree delta>=3 and decodes to a degree at least nine plane
     Keller map; an exclusion would close rational target repairs only for the
-    displayed model.
+    displayed model. F_20260922_B2_SURFACE_SCOPE_TRANSFER identifies the
+    same old B2 endpoint and records its inherited exclusion classes.
   boundary: >-
     No construction or exclusion is known. This node is not a logical premise
     of A1 and does not assert a source adapter or a theorem for arbitrary
@@ -1248,6 +1316,7 @@ nodes:
   - A_20260922_RETAINED_POLE_SCOPE_GATE
   - A_20260922_COMMON_FACE_NORM_LIFT_CONTROL
   - A_20260922_DELAYED_TRACE_POWER_CONTROL
+  - A_20260922_CASSOU_SIMPLE_POLE_RING_ADAPTER
   - A_20260922_AR46_QUARTIC_SEXTIC_INTEGRALITY
   - A_20260922_SELECTED_PRIME_W16_COVERAGE
   statement: >-
