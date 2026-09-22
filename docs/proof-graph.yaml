@@ -13692,6 +13692,41 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/finite-singularity-data-sol/result.md
   - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/full-source-extension/review-luna-20260922/review.md
 
+- id: C_20260922_SI_MPRIME2_BOUNDED_END_COVER_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/workers-20260921/SI-bridge-B/review-luna-20260922/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260922_SI_BRIDGE_B_PERIPHERAL_REDUCTION
+  - C_20260922_SI_B0_COMPANION_EXCLUSION
+  - C_20260922_SI_NONZERO_B_ZERO_EDGE_EXCLUSION
+  statement: >-
+    Enumerate and decide every transitive end cover of all levels of the
+    two-pair (4,6) and (4,10) ends for mu<=6 with all 2<=e<mu, and for
+    mu in {7,8} with e<=4, under the literal smooth one-prime residue-one
+    marked-cap contract.
+  result: >-
+    Fresh independent enumeration reproduces all permutation classes,
+    Lambda filters, filling homology and orientation signs. Exactly seven
+    classes have H_1(dW_X)=0. Four are S3-consistent and violate the reviewed
+    transverse inequality; the other three have fundamental group of order
+    120 and so cannot be the actual source end. Thus no source-consistent
+    cover survives in the stated bounded range.
+  boundary: >-
+    This is a bounded exact exclusion, not an all-degree theorem or source
+    entrance. Three high (4,10) levels require generated input absent from
+    the frozen author packet but independently rebuilt by the reviewer.
+    The same audit rejects author Proposition 6.1 in the K_cap=U branch:
+    non-T2xI does not prevent the ambient JSJ piece from being a solid torus,
+    where Seifert-fibration uniqueness fails. The divisibility |B| divides e
+    and n=F+sign(B)e/|B| survive only with the extra non-solid-torus
+    hypothesis; the unknot equality locus remains open.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-bridge-B/02-result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-bridge-B/receipt.txt
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-bridge-B/review-luna-20260922/review.md
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-bridge-B/review-luna-20260922/independent_oracle.py
+
 - id: C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER
   status: OPEN
   review: pending

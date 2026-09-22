@@ -6361,3 +6361,28 @@ Source entrance, a finite normalization containing the polynomial plane, the
 Euler/defect ledger, the Keller coframe and general cable recognition remain
 open. The incoming `(4,6)/(4,10)` end-cover enumeration remains author-level
 until independent review.
+
+## Bridge-B `(4,6)/(4,10)` bounded covers and solid-torus gap, 22 September 2026
+
+Fresh independent replay passes the bounded permutation and filling
+enumeration for all levels in the exact range `mu<=6`, `2<=e<mu`, and
+`mu in {7,8}`, `e<=4`. Seven classes have vanishing filling homology. Four
+are source-`S3` consistent and violate the reviewed transverse inequality;
+three have filled fundamental group of order 120. Hence no source-consistent
+cover in this bounded range survives. Three `(4,10)` levels were omitted from
+the frozen generated input and were independently rebuilt by the reviewer;
+this is a reproducibility defect in the author packet, not a contrary row.
+
+The same audit finds the first invalid bridge in author Proposition 6.1. Its
+Seifert-fibration uniqueness argument does not apply when `K_cap=U`, because
+the ambient knot exterior is a solid torus. A nontrivial cable space with a
+cone can lie inside that solid torus while `C_*(ret)` is not `T2xI`; the outer
+fibre can have longitude coefficient greater than one. Consequently
+
+    |B| divides e,   n=F+sign(B)e/|B|
+
+is proved by that argument only when the ambient JSJ piece is not a solid
+torus. The unknot equality locus and its `F=-p` residual entry remain
+conditional on a new actual-source/cover slope restriction. This repair does
+not affect the bounded exclusions, the orientation calibration, or the
+previously reviewed Astra peripheral identities.
