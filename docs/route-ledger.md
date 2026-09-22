@@ -7097,3 +7097,19 @@ resonances; every surviving submersion has retained degree one. Increasing
 word length in this orbit is retired. Other seeds and genuine v-dependent
 outputs remain open. This imports Jung generation only for actual plane
 automorphisms and supplies no normal form for arbitrary Keller pairs.
+
+
+## Full lattices beyond the first hyperelliptic family — 22 September 2026
+
+The [quadratic review](../research/autonomous-20260922/full-canonical-joint-max/review-astra/review.md)
+computes the entire mate-polar logarithmic coefficient lattice for every
+nonsingular polynomial quadratic in one source coordinate with a rational
+Hamiltonian slice. Positive rank forces a common factor rad gcd(a,b).
+The [cyclic review](../research/autonomous-20260922/cyclic-full-lattice-low/review-astra/review.md)
+computes the larger full-boundary lattice in all degrees d,j for
+u=x(x^n*y-a)^d+b*x^j; its exact source ideal is (x^n). Both saturation
+arguments retain every special fibre and use source degree below deg_y u.
+Neither is a new actual-Keller exclusion: these families already have a
+source affine-line consumer. Missing vertical components still prevent
+identifying the unrestricted polynomial intersection with a preferred
+canonical extension. The Low principal-part discussion remains author-only.

@@ -29,7 +29,7 @@ tasks in parallel, preserve completed work, and push checked batches regularly.
 
 | Task | Owner | Next decisive implication |
 |---|---|---|
-| Full canonical space with a rational slice | `full_canonical_joint_max` | After the Low stop, construct a same-plane control or obstruct the full saturated canonical lattice generating the source unit ideal |
+| Full canonical space with a rational slice | controller / Max strategy | Reviewed quadratic and cyclic lattice obstructions are complete; choose an unrestricted source implication beyond these already excluded families |
 | Surface submersion after the fixed-seed exclusion | controller / Max strategy | The entire automorphism orbit of U+U^2 V^2 now passes independent exclusion; choose a distinct mechanism for other seeds or genuine v-dependent outputs |
 | Exact CAS hints | Low workers assigned by the proof owners | Check a specified family, identity or complete source ideal; finite cutoffs do not prove the producer |
 | Big picture and new mechanisms | `big_picture_strategy_max` | Round 3 is running after the all-word exclusion and new full-lattice checkpoints; recommend exact tests and retire exhausted families |
@@ -40,7 +40,8 @@ The [second Max reassessment](research/autonomous-20260922/big-picture-strategy/
 supersedes round 1's active A1 priority. The two new Low attempts reached
 precise gaps and received distinct Max continuations. The fixed-seed
 automorphism continuation now passes independent review; the full-lattice
-continuation has a quadratic-family theorem under fresh review. The full-space test has
+continuation now has independently reviewed quadratic and cyclic lattice
+obstructions. The full-space test has
 universal reach; the automorphism test is a counterexample-construction hedge
 on one surface. These are priorities for information, not proof probabilities.
 A1, asymmetric C, scalar secant moments, triad divisor counts and higher-genus
@@ -138,6 +139,18 @@ The [full-space rational-slice family](research/autonomous-20260922/cas-rational
 has those two properties in every positive genus, but its entire saturated
 lattice generates the proper ideal (x^(g+1)). The next test must combine
 fullness, the mate and source-unit-ideal generation on the same plane.
+
+The [quadratic full-lattice theorem](research/autonomous-20260922/full-canonical-joint-max/review-astra/review.md)
+now handles arbitrary u=a(x)y^2+b(x)y+c(x) with a rational slice. Every
+positive-rank full lattice has a common source factor rad gcd(a,b).
+The [cyclic boundary calculation](research/autonomous-20260922/cyclic-full-lattice-low/review-astra/review.md)
+computes the larger entire-boundary lattice for u=x(x^n y-a)^d+b x^j,
+all d,j>=2: its source ideal is exactly (x^n), including every infinity
+branch and every special fibre. These are structural full-space results,
+not new Keller source exclusions; the families already meet an affine-line
+consumer. Outside them, extension across missing vertical components and
+the full-space unit-section producer remain unresolved. Enlarging these
+families alone is not the next universal checkpoint.
 
 The [weighted secant calculation](research/autonomous-20260922/secant-residue-defect-low/review-astra/review.md)
 now separates constant-Jacobian source area from the sheared surface control.

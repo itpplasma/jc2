@@ -3981,3 +3981,19 @@ F_20260922_ALL_WORDS_SUBMERSION_SEED_EXCLUSION:
   provenance: gate-run
   result: PASS
   seconds: 0.61
+
+C_20260922_CYCLIC_FULL_BOUNDARY_LATTICE:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/cyclic-full-lattice-low/check.py
+  - python3 research/autonomous-20260922/cyclic-full-lattice-low/review-astra/oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/cyclic-full-lattice-low/check.py: 3e2c03388dd51327971aa05f3c7d6783c488d1f2264d50d914e8032b4fd1ef6d
+    research/autonomous-20260922/cyclic-full-lattice-low/proof.md: b0d3680a7d94627cecc11beb743a64611c90b09b3d8f1a99d454606c8e13b069
+    research/autonomous-20260922/cyclic-full-lattice-low/review-astra/oracle.py: 8faf48671a7df2f84a24dd421a6c90d1751d51e089b971e06ff398aa6fe78bcf
+    research/autonomous-20260922/cyclic-full-lattice-low/review-astra/review.md: 0c01a980fac7e5737f65e9713f0927a8c963ff6fbb34106c7ed33eb7cc779785
+  provenance: gate-run
+  result: PASS
+  seconds: 2.81

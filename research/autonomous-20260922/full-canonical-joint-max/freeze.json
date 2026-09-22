@@ -1,0 +1,16 @@
+{
+  "base": "4325beeadd75a458bee6605cbf735f556a929868",
+  "status": "AUTHOR-PROOF; fresh independent review required",
+  "patch_sha256": "561d6991085fd7b69720461b2fc116e3baa8125560c97a1b5052bdfed2da6de5",
+  "proof_sha256": "149e146d183715c6242333696ac7c924e50fc4a7715834763918ccbbebe9acd3",
+  "context_sha256": {
+    "research/autonomous-20260922/full-canonical-joint-low/checkpoint.md": "10db7886d69069f701f21e10d916aee956938e4b5b4eb9b9dd9dae363009a5ca",
+    "research/autonomous-20260922/full-canonical-joint-low/freeze.json": "5faaa7b1d34004a93b9707a59a19c9833e2e321aa4d410a9730a417ec2f24388",
+    "research/autonomous-20260922/log-module-special-fibre-max/proof.md": "bde5aab39764a1b4aefa18c12da7f3212a070c3ebaf5ac6048b87735ab2d2f8e",
+    "research/autonomous-20260922/log-module-special-fibre-max/review-astra/review.md": "5d234ddb2cdd39f134443203948b0eb0026bcc00ec13d9fc62d86f0ff50a6c64",
+    "research/autonomous-20260922/cas-rational-slice-full-space-low/proof.md": "ba57c639349948f3d640ca97039c29adacdbf9ee0bd5d9765482e53bfd78610e",
+    "research/autonomous-20260922/cas-rational-slice-full-space-low/review-astra/review.md": "cbe23b69bb3610ca9fb4f9b7b686a7b9e881ebc4f1f5d516069afb2949733120",
+    "research/autonomous-20260922/unrestricted-producer-next/proof.md": "e9907bf6f9b11879eb5dd3bd9142f74433e5284fbe0a79865b430daaa631517f",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5"
+  }
+}

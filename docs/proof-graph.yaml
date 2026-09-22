@@ -1363,6 +1363,32 @@ nodes:
   - research/autonomous-20260922/submersion-all-words-max/review-astra/review.md
   - research/autonomous-20260922/submersion-all-words-max/review-astra/independent_oracle.py
 
+- id: C_20260922_QUADRATIC_FULL_LOG_LATTICE_OBSTRUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/full-canonical-joint-max/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: For every nonsingular u=a(x)*y^2+b(x)*y+c(x), a nonzero, admitting a rational Hamiltonian slice, the full mate-polar logarithmic coefficient space is zero or its saturated polynomial lattice generates a proper source ideal.
+  result: The complete double-cover calculation identifies all mate poles and a complete coefficient basis of y-degree at most one. Independence on every full source fibre proves saturation. In positive rank every coefficient is divisible by the nonconstant rad gcd(a,b).
+  boundary: This obstructs the relaxed same-plane fullness/rational-slice/unit-ideal conjunction only for this quadratic class and its polynomial source-coordinate transforms. It is not a new actual-Keller class exclusion. General missing-vertical-component extension and the unrestricted producer remain open; contextual principal-part observations are author-only.
+  files:
+  - research/autonomous-20260922/full-canonical-joint-max/proof.md
+  - research/autonomous-20260922/full-canonical-joint-max/review-astra/review.md
+
+- id: C_20260922_CYCLIC_FULL_BOUNDARY_LATTICE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/cyclic-full-lattice-low/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: For u=x*(x^n*y-a)^d+b*x^j with a,b nonzero, n>=1 and d,j>=2, the entire boundary-logarithmic coefficient lattice on the original plane is saturated over C[u] and generates exactly (x^n).
+  result: All cyclic characters and every gcd(d,j-1) infinity branch are included. The coefficient basis has y-degree below d, giving saturation across every fibre including zero. Any rational-mate polar marking is a subset of this complete boundary, so its coefficient ideal is also proper.
+  boundary: No rational mate existence, universal source normal form, new actual-Keller exclusion or novelty claim is established. The family already has an affine line in a source fibre. This is a full-lattice calculation, not a selected-module counterexample.
+  files:
+  - research/autonomous-20260922/cyclic-full-lattice-low/proof.md
+  - research/autonomous-20260922/cyclic-full-lattice-low/check.py
+  - research/autonomous-20260922/cyclic-full-lattice-low/review-astra/review.md
+  - research/autonomous-20260922/cyclic-full-lattice-low/review-astra/oracle.py
+
 - id: C_20260922_DIRECTIONAL_SOURCE_PRODUCER
   status: OPEN
   review: pending
