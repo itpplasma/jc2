@@ -80,6 +80,11 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       ├─ 6 iteration: exact dictionary for missing data of F^n (S_{F^n}=union F^k(S_F)); growth collapses to
       │    mu<=lambda (already in research/keller-iteration-discrepancy-20260909.md); pseudo-planes satisfy it
       │    -> needs pi_1=1 or Lin-Zaidenberg input                                      AP  R/iterates/
+      ├─ 7 unconventional triage (13 mechanisms): Hamiltonian C^2-action, isoperiodic translation
+      │    surfaces, Palais, fibre products, deformations, actions, Arakelov, p-adic, Euler-Jacobi, DC_1:
+      │    all KILLED (restatements or satisfied by controls); KEEP: control factory RK (rational
+      │    Jacobian-one etale maps from open Omega ⊂ C^2 with NONABELIAN rho, e.g. tau_2∘(x+y^2,y)∘tau_2,
+      │    monodromy D_4): any obstruction must name the extension over C^2 minus Omega   AP  R/unconventional/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
