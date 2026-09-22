@@ -1,0 +1,12 @@
+{
+  "base": "6e2009f43879cb7ca42826fbc6b2611b4dae53b5",
+  "status": "AUTHOR-PROOF",
+  "proof_sha256": "ea3b8434b8e5efaa0cdda218053fe0d688427300aaeba63d3a2a037b95d9b2c5",
+  "patch_sha256": "f330d4c3f47cb48cd9b2cae480f405d3bccfbf3e3192b8c760cdf7f950dbe542",
+  "dependencies": {
+    "research/autonomous-20260922/universal-two-map-geometry-max/01-directional-ramification-bound.md": "aaf2125c0c8267ffc55cb64e2244a8b95f6cb206803ef0bdef97e4118aba3dac",
+    "research/autonomous-20260922/universal-two-map-geometry-max/review-astra/review.md": "3125995e4b2cc4965981daf18f093f9d926a767ab7751b61c6023d7c39953d70",
+    "research/autonomous-20260922/adjoint-carrier-low/proof.md": "39cc7b962a141b70c35ce5d4cb67de776b9d51dab2d22240bcbdb0fde72f7cc2",
+    "research/autonomous-20260922/adjoint-carrier-low/review-astra/review.md": "a2721bb321e4e7ccb6a64b8ff82ca05b5fb21a49a5ada462682ab6639d77e5c7"
+  }
+}

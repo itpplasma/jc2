@@ -1,0 +1,17 @@
+{
+  "base": "6e2009f43879cb7ca42826fbc6b2611b4dae53b5",
+  "status": "AUTHOR-PROOF; independent review required",
+  "patch_sha256": "9966ee6de1bc6b619de26d9a19d14bbf949acf9d3efa02a54189f97e5323b0bb",
+  "proof_sha256": "3798114a32682862286ccd86e564819bb96d79f2acab29989ea10b473126121d",
+  "context_sha256": {
+    "research/autonomous-20260922/adjoint-carrier-low/proof.md": "39cc7b962a141b70c35ce5d4cb67de776b9d51dab2d22240bcbdb0fde72f7cc2",
+    "research/autonomous-20260922/adjoint-carrier-low/review-astra/review.md": "a2721bb321e4e7ccb6a64b8ff82ca05b5fb21a49a5ada462682ab6639d77e5c7",
+    "research/autonomous-20260922/adjoint-constancy-low/checkpoint.md": "f5707c0daa4a949e97cbff28afbd4d72f109d363a449e2527172102220d9348c",
+    "research/autonomous-20260922/adjoint-constancy-low/freeze.json": "64f75ed5525ce64535556f7636d37188bfbb105655d61d7913f09ee5dad310d2",
+    "research/autonomous-20260922/universal-two-map-geometry-max/01-directional-ramification-bound.md": "aaf2125c0c8267ffc55cb64e2244a8b95f6cb206803ef0bdef97e4118aba3dac",
+    "research/autonomous-20260922/universal-two-map-geometry-max/review-astra/review.md": "3125995e4b2cc4965981daf18f093f9d926a767ab7751b61c6023d7c39953d70",
+    "research/autonomous-20260922/two-map-pole-boundary-low/proof.md": "ea3b8434b8e5efaa0cdda218053fe0d688427300aaeba63d3a2a037b95d9b2c5",
+    "research/autonomous-20260922/briancon-volume-low/review-astra/review.md": "97fb17f950bc793807a94b8e2728bee656598aa20f46cde9444f419c704a5ea5",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5"
+  }
+}

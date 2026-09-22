@@ -29,10 +29,10 @@ tasks in parallel, preserve completed work, and push checked batches regularly.
 
 | Task | Owner | Next decisive implication |
 |---|---|---|
-| Marked adjoint space over the base parameter | `full_canonical_joint_max` | After the Low stop, resolve the moving-horizontal-adjoint descent bridge or produce a genuine parameter-dependent geometric kernel within the finite degree bound |
+| Actual geometric adjoint unit-section producer | controller / `big_picture_strategy_max` | Constant descent now passes for the actual mate marking; select a geometric implication beyond a constant polynomial space generating the source unit ideal |
 | Surface counterexample hedge | parked after scope checks | Reopen only for a concrete genuinely mixed output outside every reviewed entrance class; the completed seed orbit supplies none |
 | Exact CAS hints | Low workers assigned by the proof owners | Check a specified family, identity or complete source ideal; finite cutoffs do not prove the producer |
-| Big picture and new mechanisms | `big_picture_strategy_max` | Round 3 is frozen; reassess after the marked-adjoint checkpoint changes the available implication or a new source mechanism appears |
+| Big picture and new mechanisms | `big_picture_strategy_max` | Round 4 is running after reviewed actual marked constancy; compare the new geometric producer against existing controls |
 | Lean intake and fresh review | controller | Tangent differential and low-degree fibre injection are pushed and fully verified; select the next real dependency from reviewed progress |
 | Reviewed-result integration | controller | Preserve exact source obligations, scoped reviews and compact replay evidence |
 
@@ -43,7 +43,10 @@ The [Low constancy attempt](research/autonomous-20260922/adjoint-constancy-low/c
 then stopped at a precise gap: a fixed pencil resolution does not by itself
 make the moving horizontal conditions constant in the base parameter.
 The proposed rank-ten example also admits constant polynomial replacements;
-it is not a dependence countercontrol. Max now owns that exact continuation.
+it is not a dependence countercontrol. The [Max continuation](research/autonomous-20260922/adjoint-constancy-max/review-astra/review.md)
+now passes for the full boundary and the actual polynomial mate marking.
+The next producer must use the resulting constant geometric adjoint space,
+not continue searching for parameter dependence at this reviewed scope.
 The frozen strategy names the Low owner at its cutoff; this table records
 the subsequent handoff. These priorities are not proof probabilities.
 
@@ -164,6 +167,17 @@ infinity and every special source fibre are included. The existing directional
 constant-field adapter supplies its geometric-integrality premise for Keller
 coordinates. This bypasses the need to identify a preferred vertical extension;
 it does not compute the marked adjoint matrix or produce a unit section.
+
+The [constant marked-space theorem](research/autonomous-20260922/adjoint-constancy-max/review-astra/review.md)
+now removes parameter dependence for the actual Keller marking. The full
+space is C(u) times a fixed polynomial space U0 of degree at most deg(u)-2,
+and its complete source lattice is C[u] U0. The two pole fibres form a
+[connected boundary](research/autonomous-20260922/two-map-pole-boundary-low/review-astra/review.md);
+surface duality and residue give the exact fixed numerator map. Hence U0
+itself generates the source unit ideal. It remains unproved that this
+specific geometric space contains a nonzero constant. Abstract constant
+spaces such as span(x,xy-1) defeat that inference without further geometry.
+Arbitrary rational-mate markings are not included in this new theorem.
 
 The [Briancon calibration](research/autonomous-20260922/briancon-volume-low/review-astra/review.md)
 now computes a complete elliptic curve with three source punctures and its

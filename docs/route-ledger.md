@@ -7146,3 +7146,17 @@ constant highest-v coefficient, degree 2e and zero-fibre multiplicities e.
 All strict guards hold. Retire mate-exclusion work for this family; testing
 only the narrower literal corollary had falsely suggested new scope. The
 separate author polar calculation has no independent critical-point verdict.
+
+
+## Actual marked adjoints descend to constant coefficients — 22 September 2026
+
+The [connected-pole-boundary review](../research/autonomous-20260922/two-map-pole-boundary-low/review-astra/review.md)
+and [constant-adjoint review](../research/autonomous-20260922/adjoint-constancy-max/review-astra/review.md)
+close the moving-parameter descent bridge for the full source boundary and
+the actual polynomial Keller mate marking. The complete literal lattice
+is C[u] U0 for a fixed source polynomial space of degree at most deg(u)-2.
+The source-unit ideal therefore comes from U0 itself. Retire parameter-
+dependence searches at this scope. Arbitrary rational-mate markings remain
+outside the theorem; a constant geometric space generating the unit ideal
+still has no proved unit member. The next producer must use its actual
+adjoint equations, not abstract finite-space generation alone.

@@ -16,6 +16,17 @@
 
 statements:
 
+- id: STACKS-CONNECTED-BOUNDARY-RESIDUE-TOOLS
+  paper: stacks-project
+  cite: "Lemma 54.4.3; Lemma 50.17.1; Theorems 37.53.4 and 37.53.5; Lemma 48.27.1 and Remark 48.27.6; Lemma 30.5.2"
+  url: https://stacks.math.columbia.edu/tag/0FVU
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: "Point blowups resolving polynomial pencils on a smooth projective rational surface, proper morphisms to P1 with geometrically integral generic fibre, an invertible sheaf on the surface, and a flat field extension."
+  statement: "Resolution preserves the regular domain; smooth point blowups preserve H1(O). Stein factorization gives connected fibres and the finite normalization factor. Surface Serre duality pairs H1(O(-R)) with H1(omega(R)). Coherent cohomology commutes with a flat field extension."
+  caveats: "Primary tags 0C5H, 0FUC, 03H0/03H2, 0FVU and 02KH. Connectedness of the particular pole union, the exact mate marking, fixed polynomial numerator identification and source saturation are separately reviewed project arguments. No affine-map properness or JC2 theorem is imported."
+  uses: [C_20260922_CONNECTED_POLYNOMIAL_POLE_BOUNDARY, C_20260922_MARKED_ADJOINT_CONSTANT_DESCENT]
+
 - id: DIMCA-STICLARU24-BRIANCON-FIBRES
   paper: dimca-sticlaru-2024-briancon
   cite: "arXiv:2406.19795v4, formula (1.5) and Theorem 1.7(1),(2),(5)"
