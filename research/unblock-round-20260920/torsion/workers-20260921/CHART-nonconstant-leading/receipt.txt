@@ -1,0 +1,286 @@
+# receipt.txt -- CHART-nonconstant-leading (Fable/Claude, 2026-09-22T03:04Z)
+# HEAD at freeze: d61389352c380d24675088dfed67eca81696e42f; start 712cac157cef9397eb4439c141eb3b1bd7db293c
+# python: Python 3.14.7; sympy: 1.14.0
+# scratch: /mnt/storage/claude-scratch/jc2/chart-nonconstant-leading ; all commands run in that directory
+# NOTE: 'terminal branches' counts include duplicates before de-duplication; the per-branch
+#       lines are de-duplicated. --polyonly stops after the polynomiality stage (decides h^i | a_i).
+
+## 1. Independent oracle
+$ timeout 300 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/check_reduction.py
+[PASS] C1 lc_c(P o theta) = u^(na) P_a(u^-q), (q,n)=(1,3)
+[PASS] C1 lc_c(P o theta) = u^(na) P_a(u^-q), (q,n)=(2,5)
+[PASS] C1 lc_c(P o theta) = u^(na) P_a(u^-q), (q,n)=(3,7)
+[PASS] C2 h=u: J in C[u]\0, h|rho, Res = c*h^s*m^k, lc_u const
+      Res factors: [(u, 12)]  m-degree_u: 12  lc_u Res = 2
+[PASS] C2 h=u + 1: J in C[u]\0, h|rho, Res = c*h^s*m^k, lc_u const
+      Res factors: [(u + 1, 12)]  m-degree_u: 12  lc_u Res = 2
+[PASS] C2 h=u**2 + 1: J in C[u]\0, h|rho, Res = c*h^s*m^k, lc_u const
+      Res factors: [(u**2 + 1, 12)]  m-degree_u: 12  lc_u Res = 2
+[PASS] C2 h=u*(u - 1): J in C[u]\0, h|rho, Res = c*h^s*m^k, lc_u const
+      Res factors: [(u, 12), (u - 1, 12)]  m-degree_u: 12  lc_u Res = 2
+[PASS] C3 [V^0] J(A^low,B^low) = 0 when both V^0-coefficients vanish
+[PASS] C4 A is a polynomial with h=u^2, u^4 !| a_2, u^2 !| a_1
+[PASS] C4 N=4, deg_u b_k <= 12: every B with J Z-free has J = 0 (no mate)
+[PASS] C4 N=5, deg_u b_k <= 12: every B with J Z-free has J = 0 (no mate)
+[PASS] C5 Laurent mate: J = -u^2 g0' in C[u], a_0 has a pole (hypothesis load-bearing)
+[PASS] C6 J not in C[u]: reduction fails (u !| a_1) -- Jacobian hypothesis load-bearing
+[PASS] C7 gcd=2 face control: J(H^2,H^3)=0 with zero V^0-coefficients and a pole
+[PASS] C8 CI (AD) control h=u^2: J = -5 u^6, reduction holds, u integral (Res lc const)
+[PASS] C9 leading-order test passes: [W^0] A0^{4/3} = 0 for A0 = W^3 + W^2 + q0 W
+[PASS] C9 h=u^3, u^6 !| a_2, N=4, deg_u b_k <= 14: no mate (every Z-free J is 0)
+[PASS] C10 oracle sanity: reduced (3,4) pair with h=u+1 has mates with J != 0
+[PASS] C11 (4,5) h=u+1 polynomiality-stage branch (h^3 !| a_3): no mate, deg_u b_k <= 10
+[PASS] C12 (5,7) h=u polynomiality-stage branch (u^4 !| a_4): no mate, deg_u b_k <= 8
+ALL PASS
+
+## 2. Cascade runs (full pipeline: polynomiality + Jacobian stage; --integral = Lemma R on a random integer specialisation)
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 3 4 2 u --integral > v2_34_u.txt
+d=3 N=4 D=2 h=u: 20 terminal branches
+  branches with h^i|a_i TRUE : 6
+  branches with h^i|a_i FALSE: 0
+  h | rho lines              : 4 True, 0 False
+  Lemma R lc_u constant      : 4 True, 0 False
+  |     h | rho: True
+  |     lc_u Res_Z(A-X,B-Y) = -3  constant: True
+  |   branch: {a2_2: 3*a0_1/a1_2, a1_1: a0_0*a1_2/a0_1 + 2*a0_1**2/a1_2**2 + 3*a1_2*c1/(4*a0_1)}
+  | --
+  |     h | rho: True
+  |     lc_u Res_Z(A-X,B-Y) = 31250/729  constant: True
+  |   branch: {}
+  | --
+  |     h | rho: True
+
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 3 4 2 u+1 --integral > v2_34_up1.txt
+d=3 N=4 D=2 h=u + 1: 56 terminal branches
+  branches with h^i|a_i TRUE : 11
+  branches with h^i|a_i FALSE: 0
+  h | rho lines              : 8 True, 0 False
+  Lemma R lc_u constant      : 8 True, 0 False
+  |     h | rho: True
+  |     lc_u Res_Z(A-X,B-Y) = -3  constant: True
+  |   branch: {a2_1: 6*a0_1/a1_2, a2_0: 3*a0_1/a1_2, a1_0: a0_0*a1_2/a0_1 + 2*a0_1**2/a1_2**2 + 3*a1_2*c1/(4*a0_1), a2_2: 3*a0_1/a1_2, a1_1: a0_0*a1_2/a0_1 + 2*a0_1**2/a1_2**2 + a1_2 + 3*a1_2*c1/(4*a0_1)}
+  | --
+  |     h | rho: True
+  |     lc_u Res_Z(A-X,B-Y) = 31250/729  constant: True
+  |   branch: {a1_0: a1_1}
+  | --
+  |     h | rho: True
+
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 3 4 2 u\*\(u-1\) --integral > v2_34_uu1.txt
+d=3 N=4 D=2 h=u*(u - 1): 8 terminal branches
+  branches with h^i|a_i TRUE : 3
+  branches with h^i|a_i FALSE: 0
+  h | rho lines              : 2 True, 0 False
+  Lemma R lc_u constant      : 2 True, 0 False
+  |     h | rho: True
+  |     lc_u Res_Z(A-X,B-Y) = -3  constant: True
+  |   branch: {a1_1: 3*c2/2, a1_2: -3*c2/2}
+  | --
+  |     h | rho: True
+  |     lc_u Res_Z(A-X,B-Y) = -625/27  constant: True
+
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 3 4 ansatz u\*\*2 a2=u\*\*2\*\(p0+p1\*u+p2\*u\*\*2\)\;a1=q0+q1\*u+q2\*u\*\*2\;a0=r0+r1\*u --integral > v2_34_u2.txt
+d=3 N=4 a2=u**2*(p0+p1*u+p2*u**2);a1=q0+q1*u+q2*u**2;a0=r0+r1*u h=u**2: 12 terminal branches
+  branches with h^i|a_i TRUE : 2
+  branches with h^i|a_i FALSE: 0
+  h | rho lines              : 1 True, 0 False
+  Lemma R lc_u constant      : 1 True, 0 False
+  |     h | rho: True
+  |     lc_u Res_Z(A-X,B-Y) = -3  constant: True
+
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 3 4 ansatz u\*\*3 a2=u\*\*5\*\(1+p1\*u\)\;a1=u\*\(q0+q1\*u+q2\*u\*\*2\)\;a0=r0+r1\*u --integral > v2_34_u3.txt
+d=3 N=4 a2=u**5*(1+p1*u);a1=u*(q0+q1*u+q2*u**2);a0=r0+r1*u h=u**3: 0 terminal branches
+  branches with h^i|a_i TRUE : 0
+  branches with h^i|a_i FALSE: 0
+  h | rho lines              : 0 True, 0 False
+  Lemma R lc_u constant      : 0 True, 0 False
+
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 3 5 2 u --integral > v2_35_u.txt
+d=3 N=5 D=2 h=u: 1 terminal branches
+  branches with h^i|a_i TRUE : 1
+  branches with h^i|a_i FALSE: 0
+  h | rho lines              : 0 True, 0 False
+  Lemma R lc_u constant      : 0 True, 0 False
+
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 4 5 2 u --integral > run_45_u_v2.txt
+d=4 N=5 D=2 h=u: 120 terminal branches
+  branches with h^i|a_i TRUE : 4
+  branches with h^i|a_i FALSE: 0
+  h | rho lines              : 2 True, 0 False
+  Lemma R lc_u constant      : 2 True, 0 False
+  |     h | rho: True
+  |     lc_u Res_Z(A-X,B-Y) = 3125/256  constant: True
+  |   branch: {a2_2: -12*c3/5, a1_1: -8*c2/5}
+  | --
+  |     h | rho: True
+  |     lc_u Res_Z(A-X,B-Y) = 243/256  constant: True
+
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 4 5 2 u+1 --integral > run_45_up1_D2.txt
+d=4 N=5 D=2 h=u + 1: 44 terminal branches
+  branches with h^i|a_i TRUE : 6
+  branches with h^i|a_i FALSE: 0
+  h | rho lines              : 2 True, 0 False
+  Lemma R lc_u constant      : 2 True, 0 False
+  |     h | rho: True
+  |     lc_u Res_Z(A-X,B-Y) = 1/256  constant: True
+  |   branch: {a2_2: -12*c3/5, a2_1: -24*c3/5, a2_0: -12*c3/5, a1_1: -8*c2/5, a1_0: -8*c2/5}
+  | --
+  |     h | rho: True
+  |     lc_u Res_Z(A-X,B-Y) = 243/256  constant: True
+  |   branch: {a2_0: a2_2, a1_0: a1_1, a2_1: 2*a2_2}
+
+## 2b. Same runs with the FIRST branching version (no vanishing-denominator branches; superseded, kept for the record)
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 3 4 2 u --integral > run_34_u.txt
+d=3 N=4 D=2 h=u: 12 terminal branches
+  branches with h^i|a_i TRUE : 4
+  branches with h^i|a_i FALSE: 0
+  h | rho lines              : 3 True, 0 False
+  Lemma R lc_u constant      : 3 True, 0 False
+  |     h | rho: True
+  |     lc_u Res_Z(A-X,B-Y) = -3  constant: True
+  |   branch: {a2_2: 3*a0_1/a1_2, a1_1: a0_0*a1_2/a0_1 + 2*a0_1**2/a1_2**2 + 3*a1_2*c1/(4*a0_1)}
+  | --
+  |     h | rho: True
+  |     lc_u Res_Z(A-X,B-Y) = 31250/729  constant: True
+  |   branch: {a1_1: a2_2**2/3 - 3*c2/2}
+  | --
+  |     h | rho: True
+
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 3 4 2 u+1 --integral > run_34_up1.txt
+d=3 N=4 D=2 h=u + 1: 24 terminal branches
+  branches with h^i|a_i TRUE : 5
+  branches with h^i|a_i FALSE: 0
+  h | rho lines              : 4 True, 0 False
+  Lemma R lc_u constant      : 4 True, 0 False
+  |     h | rho: True
+  |     lc_u Res_Z(A-X,B-Y) = -3  constant: True
+  |   branch: {a2_1: 6*a0_1/a1_2, a2_0: 3*a0_1/a1_2, a1_0: a0_0*a1_2/a0_1 + 2*a0_1**2/a1_2**2 + 3*a1_2*c1/(4*a0_1), a2_2: 3*a0_1/a1_2, a1_1: a0_0*a1_2/a0_1 + 2*a0_1**2/a1_2**2 + a1_2 + 3*a1_2*c1/(4*a0_1)}
+  | --
+  |     h | rho: True
+  |     lc_u Res_Z(A-X,B-Y) = 31250/729  constant: True
+  |   branch: {a2_1: 2*a2_2, a2_0: a2_2, a1_0: a2_2**2/3 - 3*c2/2, a1_1: a2_2**2/3 - 3*c2/2}
+  | --
+  |     h | rho: True
+
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 3 4 2 u\*\(u-1\) --integral > run_34_uu1.txt
+d=3 N=4 D=2 h=u*(u - 1): 8 terminal branches
+  branches with h^i|a_i TRUE : 3
+  branches with h^i|a_i FALSE: 0
+  h | rho lines              : 2 True, 0 False
+  Lemma R lc_u constant      : 2 True, 0 False
+  |     h | rho: True
+  |     lc_u Res_Z(A-X,B-Y) = -3  constant: True
+  |   branch: {a1_1: 3*c2/2, a1_2: -3*c2/2}
+  | --
+  |     h | rho: True
+  |     lc_u Res_Z(A-X,B-Y) = -625/27  constant: True
+
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 3 4 ansatz u\*\*2 a2=u\*\*2\*\(p0+p1\*u+p2\*u\*\*2\)\;a1=q0+q1\*u+q2\*u\*\*2\;a0=r0+r1\*u --integral > run_34_u2.txt
+d=3 N=4 a2=u**2*(p0+p1*u+p2*u**2);a1=q0+q1*u+q2*u**2;a0=r0+r1*u h=u**2: 12 terminal branches
+  branches with h^i|a_i TRUE : 2
+  branches with h^i|a_i FALSE: 0
+  h | rho lines              : 1 True, 0 False
+  Lemma R lc_u constant      : 1 True, 0 False
+  |     h | rho: True
+  |     lc_u Res_Z(A-X,B-Y) = -3  constant: True
+
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 3 4 ansatz u\*\*3 a2=u\*\*5\*\(1+p1\*u\)\;a1=u\*\(q0+q1\*u+q2\*u\*\*2\)\;a0=r0+r1\*u --integral > run_34_u3.txt
+d=3 N=4 a2=u**5*(1+p1*u);a1=u*(q0+q1*u+q2*u**2);a0=r0+r1*u h=u**3: 0 terminal branches
+  branches with h^i|a_i TRUE : 0
+  branches with h^i|a_i FALSE: 0
+  h | rho lines              : 0 True, 0 False
+  Lemma R lc_u constant      : 0 True, 0 False
+
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 3 5 2 u --integral > run_35_u.txt
+d=3 N=5 D=2 h=u: 1 terminal branches
+  branches with h^i|a_i TRUE : 1
+  branches with h^i|a_i FALSE: 0
+  h | rho lines              : 0 True, 0 False
+  Lemma R lc_u constant      : 0 True, 0 False
+
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 4 5 2 u --integral > run_45_u.txt
+d=4 N=5 D=2 h=u: 120 terminal branches
+  branches with h^i|a_i TRUE : 4
+  branches with h^i|a_i FALSE: 0
+  h | rho lines              : 2 True, 0 False
+  Lemma R lc_u constant      : 2 True, 0 False
+  |     h | rho: True
+  |     lc_u Res_Z(A-X,B-Y) = 3125/256  constant: True
+  |   branch: {a2_2: -12*c3/5, a1_1: -8*c2/5}
+  | --
+  |     h | rho: True
+  |     lc_u Res_Z(A-X,B-Y) = 243/256  constant: True
+
+## 3. Polynomiality stage only (--polyonly): a NECESSARY-condition filter. For d = 3 every branch
+##    satisfies h^i | a_i; for d >= 4 it admits branches violating it (a_{d-1}, a_{d-2} free), which
+##    the remaining Z^1..Z^{d-2} Jacobian conditions kill (oracle checks C11, C12 above).
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 3 5 3 u --polyonly > run_35_u_D3_poly.txt
+d=3 N=5 D=3 h=u: 1 terminal branches (polynomiality stage only; Jacobian stage skipped)
+  branches with h^i|a_i TRUE : 1
+  branches with h^i|a_i FALSE: 0
+  h | rho lines              : 0 True, 0 False
+  Lemma R lc_u constant      : 0 True, 0 False
+
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 3 4 4 u\*\*2 --polyonly > run_34_u2_D4_poly.txt
+d=3 N=4 D=4 h=u**2: 30 terminal branches (polynomiality stage only; Jacobian stage skipped)
+  branches with h^i|a_i TRUE : 30
+  branches with h^i|a_i FALSE: 0
+  h | rho lines              : 0 True, 0 False
+  Lemma R lc_u constant      : 0 True, 0 False
+
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 3 7 3 u --polyonly > run_37_u_D3_poly.txt
+d=3 N=7 D=3 h=u: 2 terminal branches (polynomiality stage only; Jacobian stage skipped)
+  branches with h^i|a_i TRUE : 2
+  branches with h^i|a_i FALSE: 0
+  h | rho lines              : 0 True, 0 False
+  Lemma R lc_u constant      : 0 True, 0 False
+
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 4 5 2 u+1 --polyonly > run_45_up1_D2_poly.txt
+d=4 N=5 D=2 h=u + 1: 9 terminal branches (polynomiality stage only; Jacobian stage skipped)
+  branches with h^i|a_i TRUE : 5
+  branches with h^i|a_i FALSE: 4
+  h | rho lines              : 0 True, 0 False
+  Lemma R lc_u constant      : 0 True, 0 False
+
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 4 5 3 u+1 --polyonly > run_45_up1_D3_poly.txt
+  (no output: run did not finish within its timeout)
+
+$ timeout 480 python3 /home/ert/proj/jc2/research/unblock-round-20260920/torsion/workers-20260921/CHART-nonconstant-leading/cascade_nonconstant.py 5 7 2 u --polyonly > run_57_u_D2_poly.txt
+d=5 N=7 D=2 h=u: 60 terminal branches (polynomiality stage only; Jacobian stage skipped)
+  branches with h^i|a_i TRUE : 30
+  branches with h^i|a_i FALSE: 30
+  h | rho lines              : 0 True, 0 False
+  Lemma R lc_u constant      : 0 True, 0 False
+
+## 4. Exit codes recorded by the batch scripts (runs.sh, runs2.sh, runs3.sh; exit=124 = killed by timeout, no output;
+##    'u3 exit=1' is the first h=u^3 attempt
+##    that crashed on an algebraic parameter before the extension=True patch; rerun above exit 0)
+u2 exit=0
+u3 exit=1
+35u exit=0
+34up1 exit=0
+45u exit=0
+34uu1 exit=0
+35uD3 exit=0
+34u2D4 exit=0
+37uD3 exit=0
+35uD3poly exit=0
+45up1D3 exit=124
+45up1D2poly exit=0
+57uD2 exit=0
+45up1D2poly(v2) exit=0
+45up1D2full(v2) exit=124
+45up1D2full(v2,480s) exit=0
+v2_34_u exit=0
+45uD2full(v2) exit=0
+v2_34_up1 exit=0
+v2_34_uu1 exit=0
+v2_34_u2 exit=0
+v2_34_u3 exit=0
+v2_35_u exit=0
+
+## 5. Superseded/aborted attempts (not evidence): a first version of cascade_nonconstant.py using
+##    sympy.solve on the whole system exceeded 120 s and was killed; the first generalised version
+##    returned whole u-polynomials as conditions and was killed; a (3,5) D=3 full-pipeline run returned
+##    0 terminal branches because the heuristic nonlinear Jacobian-stage branching lost branches
+##    (the --polyonly rerun above shows the single polynomiality branch with full divisibility).
