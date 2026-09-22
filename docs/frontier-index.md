@@ -14,7 +14,7 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
    ├─ JC2 <=> no finite fibre has compact genus drop              IPWS  C_20260922_COMPACT_MONODROMY_NO_SLACK   R/no-slack-genus-drop/proof.md
    │   H^0(U,Lbar)=0 (resolution rational); T_c=I iff G_c=g; total drop >= g;
    │   connection finiteness <=> V=0 (terminal, not a lemma)
-   ├─ genus 0 excluded (Friedland; Razar unread), genus 1 excluded (Friedland)   docs/irreducible-fiber-genus.md
+   ├─ genus 0 excluded (Razar 1979 Thm 3 QC; Friedland), genus 1 excluded (Friedland)   docs/irreducible-fiber-genus.md
    ├─ Budget on finite normalizer X = C^2 ∪ Z                      IPWS  C_20260922_KELLER_GENUS_DROP_BUDGET      R/genus-drop-attack/proof.md
    │   refinement of (B): R/budget-refinement/ (AP); calibration mu=2,3 vs Orevkov: R/orevkov-chau-calibration/;
    │   controls R/genus-drop-controls/; 8-9 Sep budget corpus: docs/repo-atlas.md section B
@@ -53,7 +53,8 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    └─ coverage tree + Keller-to-divisor interface: research/final-assembly-20260921/01,05  AP
       │    ├─ 19: Ramanujam form, decidable tests T1 pi_1(X_(H,R))=1, T2 chi=1, T3 Z_can=S^3;
       │    │      author only; Ramanujam 1971 QC (matches note 11 exactly); Fujita 1982 NOT CHECKED
-      │    │      (repo PDF is mislabeled Kaneko 1985); Mueller 1995 absent   R/literature-t3/audit.md
+      │    │      (now QC: Cor 2.5 p.513 matches note 11); Mueller 1995 QC: note 44's list is WRONG
+      │    │      (misses PGL3(2),PGL3(3),PGL4(2),PGammaL3(4),PGL5(2); spurious A_4) -> repair   R/literature-t3/audit-2.md
       │    │      evidence: ONE curve, (3,4) two-cusp B_4, 118 covers idx<=13 + 2 Burau: none passes two tests
       │    ├─ 47: universal-group theorems; most nonproper components have pi_1=Z (abelian, excluded)
       │    └─ residual: graph duals (B_(r+1)), non-ordinary members, m'>1, REDUCIBLE UNIONS,
@@ -67,7 +68,7 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    research/a1-20260922/w16-kaliman/; universal source application FAIL-WITH-SCOPE:
       │    research/final-assembly-20260921/review-gap-luna-20260922/
       │    DT/DW, LOC, MU (mu <= min(deg P,deg Q)) IPWS (Opus); CUSP/S1/CAL CONDITIONAL on Lin-Zaidenberg
-      │    (unread); DT/DW alone are bookkeeping; joint force only CAL (gcd 4) + conditional 7.4 class;
+      │    (statement QC, Doklady proof sketch only); DT/DW alone are bookkeeping; joint force only CAL (gcd 4) + conditional 7.4 class;
       │    gcd>=16 window feasible   R/w16-boundary-coupling/review-opus/review.md
       ├─ 3 A1 fixed degree: NO all-order lower bound (exact control)  IPWS  R/a1-fixed-degree/ -> terminal
       ├─ 4 degree realizability (G): mu+n+sum alpha_i zeta_i <= D; upper bounds only   IPWS  R/degree-realizability/
