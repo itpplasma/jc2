@@ -6,6 +6,21 @@ Historical entries below preserve the status language of their checkpoint;
 when they conflict with a later review, the current proof graph and `PLAN.md`
 win.
 
+## Triad component units and contraction control, 22 September 2026
+
+Fresh review proves that every component of `AB(B-A)=0` in a nonsingular
+unit-ideal triad has a nonconstant unit. The proof works intrinsically on
+the actual smooth fibre component and includes arbitrary multiplicities.
+In particular there is no affine-line component. The proposed broader
+producer of such a component is refuted by the whole-plane birational map
+`(x(xy-1),[xy-1:y])`: its first coordinate is nonsingular and its only
+contracted curve is `xy=1`, a copy of C*. The exact image includes the two
+missing curves explaining the Euler count. This is not a triad: only one
+of its three specified projective fibres is contracted. A producer using
+all three fibres or the full Jacobian identity remains open. The linked
+Low handoff is retained as unreviewed background, not promoted evidence.
+See `C_20260922_TRIAD_UNIT_OBSTRUCTION_AND_CONTRACTION_CONTROL`.
+
 ## Original-plane three-polar residue adapter, 22 September 2026
 
 Fresh independent review passes the relative-dualizing residue construction

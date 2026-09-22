@@ -1,6 +1,6 @@
 # JC2 strategy: recover the original polynomial coordinates
 
-22 September 2026. Integration base: `4bf6992e6c5577dfd34301ce336bffeda775a045`;
+22 September 2026. Integration base: `0dd51d4ca81e2820c3aa1071427fe3afff118790`;
 individual results retain their exact review pins.
 This is the current allocation rationale; [PLAN](../PLAN.md) alone assigns
 work. The user's subsequent autonomous goal opens every lane and new
@@ -88,6 +88,14 @@ complete marked fibre geometry; none of the older surface controls supplies
 the full adapter. The coordinate case is proved, the general case is not.
 A solution at this checkpoint removes three polar ends, while a rational
 polar bound or a universal target-direction producer remains separate.
+
+The next contraction checkpoint preserves a useful obstruction but rejects
+its broad producer. Every triad divisor component needs a nonconstant unit;
+affine-line components are impossible. Yet a birational morphism from A2 to
+A1 times P1 with nonsingular first coordinate can contract only a C* curve.
+A surviving proof must use the three specified contracted projective fibres,
+not merely source factoriality, rationality, a smooth target or Euler count.
+This refinement and the full nonsingular-triad contradiction remain open.
 
 ## Hamiltonian, de Rham and variational questions
 

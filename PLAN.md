@@ -21,7 +21,7 @@ Jacobian, collisions and smooth finite free normalization. Coframes and
 smoothness alone do not imply inversion. Its polynomial cotangent lift is
 also an exact-symplectic higher-dimensional control.
 
-## Current parallel work
+## Current proof queue
 
 Use only Astra: Low for all first attempts; Max when Low fails or for new
 strategy and planning. Authors never review themselves. Run distinct useful
@@ -78,9 +78,13 @@ polynomial contradiction is OPEN. A birational unit-ideal control satisfies
 the identity but has critical points, so nonsingularity is indispensable.
 The coordinate case is excluded. The Low algebra attempt reached a precise
 failure before Max continuation; no arbitrary split-puncture bound is used.
-The currently tested stronger bridge asks whether contracted curves of the
-resulting birational morphism force an affine-line component. This is a
-proposal, not an imported theorem or reviewed conclusion.
+The [next reviewed checkpoint](research/autonomous-20260922/darboux-triad/review-contraction-astra/review.md)
+shows that every component of `AB(B-A)=0` must have a nonconstant unit.
+A source-plane birational morphism need not contract an affine line: the
+exact countercontrol contracts only a copy of `C*`. The next producer must
+use all three specified contracted projective fibres or the full identity.
+The bounded author/review batch is complete; neither that refined producer
+nor the general nonsingular-triad contradiction has been proved.
 
 The four interrupted jobs are finished and independently reviewed. Their
 [integration record](docs/route-ledger.md#recovered-source-de-rham-and-flow-controls-22-september-2026)

@@ -2,7 +2,7 @@ metadata:
   version: autonomous-live-20260922
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  coordinator_base: f43084fb6918dff2ad4623461d145d5da48d1c9d
+  coordinator_base: 0dd51d4ca81e2820c3aa1071427fe3afff118790
   integration_note: docs/route-ledger.md
   ruling: PLAN.md
   work_allocation: AGENTS.md
@@ -1207,6 +1207,30 @@ nodes:
   files:
   - research/autonomous-20260922/two-polar-source-sections/rational-residue-triad-max.md
   - research/autonomous-20260922/two-polar-source-sections/review-triad-astra/review.md
+
+- id: C_20260922_TRIAD_UNIT_OBSTRUCTION_AND_CONTRACTION_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/darboux-triad/review-contraction-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - C_20260922_THREE_POLAR_RESIDUE_ADAPTER
+  statement: Constrain every divisor component in a nonsingular polynomial residue triad and test the
+    proposed birational affine-line producer.
+  result: Every irreducible component of A*B*(B-A)=0 must have a nonconstant unit; the intrinsic derivation
+    proof handles all multiplicities and excludes affine-line components without a rectification theorem.
+    The map (x*(xy-1),[xy-1:y]) is a birational morphism from the whole plane with nonsingular first coordinate
+    and only one contracted curve, xy=1, isomorphic to C*. Its two missing curves and exact image verify
+    the Euler count.
+  boundary: The general assertion that such a birational morphism must contract an affine line is refuted.
+    The control does not contract all three specified projective fibres and is not a nonsingular residue
+    triad or Keller pair. A producer using that extra condition or the full Hamiltonian identity remains
+    open. The linked Low handoff is unreviewed background and is not a dependency of either reviewed proof.
+  provenance: Author base 08cd5b15e16ce2ead2d14c17cf7a79fda9b77767; proof SHA256 5eded084e5c5d53d658d935ac17d8927eff06f43499d6577afe41cf7f9da5dfe;
+    patch SHA256 307d0da0c62e148252376e8159c4ab23700545b510cc4260f9b1bf1dd9191819; fresh review SHA256
+    876fc7f5124dc75b4c5972e987d4fe33712097691fd0630849536939d486bc19.
+  files:
+  - research/autonomous-20260922/darboux-triad/contraction-countercontrol-max.md
+  - research/autonomous-20260922/darboux-triad/review-contraction-astra/review.md
 
 - id: C_20260922_DIRECTIONAL_SOURCE_PRODUCER
   status: OPEN
