@@ -87,7 +87,11 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │      G1: Thm 1 with quotient killing commutators only at all-smooth points. G3: E=1 has ONE singular
       │      branch, 2-transitive local image. NO budget-free exclusion: W=(z^3+wz,w) passes all but budget
       │      (source C^2 minus parabola, chi=0) -> the plane enters ONLY via (B).  R/excess-cost/
-      │      NEXT: E=1 ends with NN condition vs Euler identities (star),(RH-star) of drop-sites Thm 4
+      │    E=1 (AP): structure S (nu_i=1, k_j0=1, rho through pi_1(C^2\W), W = ramified components);
+      │      X1: E=1 impossible if W=Gamma_j0 and m>mu/2 (Lin-Zaidenberg: group = intransitive local group);
+      │      irreducible S_F with E=1 forces m=2, mu=4 (Nori range; mu=4 search empty). Euler identities
+      │      REDUCE to (B)+RH: no integer contradiction there. OPEN: reducible W, or m<=mu/2.
+      │      NEXT: W = cusp u nodal cubic, shared (2,3) place, m_1=4, mu=8: pi_1 then S_8 search  R/excess-one/
       │    TERMINAL: an ACTUAL algebraic curve S with (S,rho,R) passing T1,T2,T3 IS a counterexample
       │      (Riemann existence: finite covers are algebraic; Ramanujam: filled cover = A^2; etale
       │      A^2->A^2 has constant Jacobian). Other tests are prefilters. Covering route does not need
