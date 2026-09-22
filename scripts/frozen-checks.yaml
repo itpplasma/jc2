@@ -3837,3 +3837,19 @@ F_20260922_DANIELEWSKI_RETAINED_LINE_EXCLUSION:
   provenance: gate-run
   result: PASS
   seconds: 1.19
+
+F_20260922_VARIABLE_LEADING_TIME_EXCLUSION:
+  cap_seconds: 60
+  command:
+  - python3 research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_variable_leading.py
+  - python3 research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-variable-astra/independent_oracle.py
+  cwd: .
+  date: '2026-09-22'
+  files:
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_variable_leading.py: 3f8f66c8d9e6e768bb1fdcede2b33e853868a4dd40700b328b4c559f9c18fdc6
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-variable-astra/independent_oracle.py: 1f4f0bd622cf34b2662983d4e684b6199e5eaae6976a39bb917e6610f547e48a
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-variable-astra/review.md: 70a2acc95ccd022e5224bc48969b5c7798128a06cfead31e1f8b962b0d7c7632
+    research/autonomous-20260922/danielewski-all-degree-time-obstruction/variable-leading-onset.md: ab24b1d2492a4cdc440a15187a00669a3c9d4ddde0d37dcb0fad1f311e77e80a
+  provenance: gate-run
+  result: PASS
+  seconds: 0.68

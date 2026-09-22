@@ -1343,6 +1343,27 @@ nodes:
   - research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_exact.py
   - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-time-astra/review.md
   - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-time-astra/independent_oracle.py
+- id: F_20260922_VARIABLE_LEADING_TIME_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-variable-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on:
+  - F_20260922_DANIELEWSKI_RATIONAL_TIME_EXCLUSION
+  statement: Exclude rational constant-bracket mates for the variable-leading classes of Theorem VL
+    and Corollary VL-B on the literal Danielewski surface.
+  result: For positive normal-form w-degree, the cleared leading coefficient L may be nonconstant
+    of arbitrary degree, provided L(0) is nonzero and every nonzero root has multiplicity at most
+    the cleared fibre degree N. All lower layers are arbitrary. The first-parameter-dependence proof
+    includes finite escaping branches; strict bounds give positive genus. The reviewed trace transfer
+    remains valid, and both leading coefficients of a surviving pair obey the joint multiplicity restriction.
+  boundary: Leading vanishing at zero and roots of multiplicity greater than N are not excluded.
+    No lawful normalization into this class, arbitrary surface-pair exclusion, or universal JC2 follows.
+    Novelty remains unresolved.
+  files:
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/variable-leading-onset.md
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/check_variable_leading.py
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-variable-astra/review.md
+  - research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-variable-astra/independent_oracle.py
 - id: F_20260922_DANIELEWSKI_RETAINED_LINE_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-boundary-astra/review.md

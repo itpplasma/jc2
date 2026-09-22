@@ -6,6 +6,19 @@ Historical entries below preserve the status language of their checkpoint;
 when they conflict with a later review, the current proof graph and `PLAN.md`
 win.
 
+## Variable-leading rational-time obstruction, 22 September 2026
+
+Fresh review extends the all-degree Danielewski exclusion to nonconstant
+cleared leading coefficients L with L(0) nonzero and every nonzero root
+multiplicity at most the cleared fibre degree N. The proof treats escaping
+branches over finite zeros of L and every place of the complete generic
+curve. All lower layers and the degree of L are unrestricted. The independent
+discriminant oracle confirms a genus-one case with a constant escaping polar
+prefix. Field trace transfers the rational-mate obstruction through the
+unchanged decoder. A surviving pair must have leading vanishing at zero or
+excessive common normalized multiplicities; no descent eliminating these
+alternatives is proved. See `F_20260922_VARIABLE_LEADING_TIME_EXCLUSION`.
+
 ## Triad component units and contraction control, 22 September 2026
 
 Fresh review proves that every component of `AB(B-A)=0` in a nonsingular

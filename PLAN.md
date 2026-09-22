@@ -29,7 +29,9 @@ tasks in parallel, preserve completed work, and push checked batches regularly.
 
 | Task | Owner | Next decisive implication |
 |---|---|---|
-| Three-polar residue algebra | `next_universal_strategy_max` | Exclude the nonsingular birational unit-ideal triad, or falsify that stronger algebraic producer exactly |
+| Unrestricted producer | `unrestricted_producer_strategy_max` | Test an all-genus source-canonical argument beyond the reviewed finite-model controls |
+| Three-polar residue algebra | `three_contracted_fibres_max` | Use the exact exceptional locus to exclude the nonsingular birational unit-ideal triad |
+| Primary literature comparison | four scoped Low auditors | Verify rational/elliptic overlap first; repair canonical algebra, surface, topology and current-paper citations |
 | Reviewed-result integration | controller | Keep the exact surviving producer and formal source obligations synchronized |
 
 The previous A1 polar-derivation, arbitrary bracket-pair, and C reflection
@@ -145,8 +147,12 @@ No all-degree pair exclusion or explicit pair emerged. The incoming [rational-ti
 and [retained-line](research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-boundary-astra/review.md)
 exclusions now have separate scoped passes. Both output restrictions on
 each retained line must have degree at least two; rational-mate exclusions
-cover the stated all-degree constant/linear-in-v leading-coefficient classes.
-No universal reduction into these classes is known.
+now also cover [nonconstant leading coefficients](research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-variable-astra/review.md)
+L with L(0) nonzero and each nonzero root multiplicity at most the cleared
+fibre degree N. Every lower layer is arbitrary. The proof includes escaping
+branches at finite zeros of L; an independent discriminant oracle checks that
+case. Leading vanishing at zero and excessive common multiplicities remain
+outside the theorem. No universal reduction into these classes is known.
 
 Closest controls: the [retained-pole scope gate](research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md),
 [power-trace control](research/a1-20260922/trace-power-control/review-luna-20260922/review.md),
