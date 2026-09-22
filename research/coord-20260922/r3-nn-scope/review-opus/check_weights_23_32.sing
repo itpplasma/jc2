@@ -1,0 +1,14 @@
+// NN weights (2,3),(3,2): deg x=6, deg y=4, need deg_t(x^2-y^3+...) = 3 exactly
+ring r = 0,(t,a2,a1,b5,b4,b3,b2,b1,c1,c2,c3,c4,w),dp;
+poly y = t^4+a2*t^2+a1*t;
+poly x = t^6+b5*t^5+b4*t^4+b3*t^3+b2*t^2+b1*t;
+poly Y2 = x^2-y^3+c1*x*y+c2*y^2+c3*x+c4*y;
+matrix C = coeffs(Y2,t);   // C[k+1,1] = coeff of t^k
+ideal I; int k;
+print(nrows(C)); for (k=4; k<=nrows(C)-1; k++) { I = I, C[k+1,1]; }
+I = I, w*C[4,1]-1;
+ring s = 0,(a2,a1,b5,b4,b3,b2,b1,c1,c2,c3,c4,w),dp;
+ideal I = imap(r,I);
+ideal G = std(I);
+print(dim(G)); if (dim(G)>=0) { print(size(G)); }
+quit;
