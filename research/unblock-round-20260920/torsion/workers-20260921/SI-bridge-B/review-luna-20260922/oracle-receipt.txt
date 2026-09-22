@@ -1,0 +1,32 @@
+SI-bridge-B independent review receipt
+Date: 2026-09-22
+Frozen author commit: ea151dafb46dab0ae0e2e10a9834a976f5c4fab6
+
+Environment:
+  Python 3.14.6
+  SageMath 10.9
+  GAP 4.14.0 (through Sage)
+
+Independent oracle:
+  python3 independent_oracle.py
+  Output: raw/valid/transitive/Lambda/classes
+    C23_7 mu=7 e=4: 661500 / 68 / 6 / 6 / 6
+    C25_5 mu=5 e=2: 300 / 7 / 6 / 6 / 3
+    C25_17 mu=5 e=2: 300 / 7 / 6 / 6 / 3
+    mutation C23_5 mu=6 e=4: 113400 / 19 / 9 / 8 / 1
+    mutation with Lambda exponent 2g+1: 113400 / 19 / 9 / 0 / 0
+
+Packet replays (with an extended temporary knots.g containing C25_17):
+  enum_reps.py C23_7 mu=7 e=4: raw=661500 valid=68 transitive=6 lambda_ok=6 classes=6
+  fill_reps.g C23_7: one H1(dW_X)=0 class, n=-1, n+e=3
+  enum_reps.py C25_5 mu=5 e=2: raw=300 valid=7 transitive=6 lambda_ok=6 classes=3
+  fill_reps.g C25_5: three H1(dW_X)=0 classes, n=1, n+e=3, pi1(E)=Z
+  enum_reps.py C25_17 mu=5 e=2: raw=300 valid=7 transitive=6 lambda_ok=6 classes=3
+  survivor_analysis.g C25_17: three classes, n=-1, n+e=1, |pi1(dW_X)|=120
+
+All decisive calculations used exact integer/permutation/GAP operations. The
+bounded coset table is an exact termination result when it returns an order;
+timeouts/undecided tables were not treated as proofs of triviality.
+
+Independent oracle SHA256:
+  0b804268553f6c4e5cdefa06acd3dd2ba3f4046a0b34f1792727ea1e073ebd1b
