@@ -13655,6 +13655,43 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/check_nine_sheet.py
   - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/review-nine-sheet-luna-20260922/review.md
 
+- id: C_20260922_SI_NINE_SHEET_FULL_COMPLEMENT_OBSTRUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/full-source-extension/review-luna-20260922/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260922_SI_NINE_SHEET_END_ACTION_CONTROL
+  statement: >-
+    Decide whether the frozen nine-sheet action extends from the actual end
+    of its explicit polynomial target to the full affine curve complement,
+    retaining the literal finite normalization, infinity resolution, based
+    connector and meridian orientations.
+  result: >-
+    Fresh independent reconstruction passes the exact obstruction. The
+    off-diagonal pair scheme is reduced of degree 90, with fixed-point-free
+    partner involution, no triple images and transverse tangents, so the
+    affine curve has exactly 45 ordinary nodes. Its literal fourteen-step
+    infinity resolution has multiplicities [4]*10+[1]*4 and strict-transform
+    self-intersection 92. Nori Proposition 3.27 applies with strict margin
+    92>2*45, making the affine complement group infinite cyclic. Hence the
+    based end inclusion kills w=m_0*m_1^-4 by linking number, whereas the
+    frozen nine-sheet action sends w to the nontrivial cycle (0 1 5 6 3).
+    Therefore that action does not extend to the full finite complement.
+  boundary: >-
+    This excludes the explicit nine-sheet equality control, not every
+    all-nonzero Bridge-B action and not a Keller source class. It supplies no
+    finite normalization containing the original polynomial plane, source
+    Euler/defect ledger, globally regular Keller coframe, marked-cap entrance
+    or general cable recognition. The reusable scoped consumer is that an
+    actual irreducible nodal compactification transverse to the complete
+    infinity boundary, with Ctilde^2>2*nodes, forces every extending based
+    end action to factor through linking number.
+  files:
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/full-source-extension/proof.md
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/full-source-extension/check_extension.py
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/finite-singularity-data-sol/result.md
+  - research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/b-nonzero-continuation/full-source-extension/review-luna-20260922/review.md
+
 - id: C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER
   status: OPEN
   review: pending

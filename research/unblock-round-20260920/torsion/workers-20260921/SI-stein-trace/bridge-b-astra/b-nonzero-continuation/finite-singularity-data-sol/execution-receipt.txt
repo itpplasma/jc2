@@ -41,7 +41,7 @@ Frozen input/output hashes before adding this receipt
 -----------------------------------------------------
 cf861a98b5cb0b5ccbf3f03cb1a10ac264eb5953fd35ce75735a6ea7508560ae  check_finite_singularities.py
 d74affdf2b721e8b271f5a51523c9b7f3f8460815441dd67040195546e9e7c23  singular_oracle.sing
-63d131ee936e734720a8d1e1211e39820553147e63791f5e7e075a262d0aa58b  result.md
+d4c0adeb20b67369aac60727d6e7d3c3e62666b373096768cfd4849e7e709972  result.md
 
 Interpretation boundary
 -----------------------

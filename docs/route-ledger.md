@@ -6333,3 +6333,31 @@ normalization containing the polynomial plane, the source Euler/defect ledger
 and the global Keller coframe are absent. The remaining special-infinity task
 must use one of those original-source inputs rather than another end-only
 inequality.
+
+## Nine-sheet full-complement extension obstruction, 22 September 2026
+
+Fresh independent reconstruction closes the extension question for the
+explicit nine-sheet equality control. Exact pair-scheme and tangent
+calculations give 45 ordinary affine nodes and no triple fibre. The literal
+fourteen-step resolution at infinity has multiplicities `[4]*10+[1]*4`, so
+the strict transform has square `92`. Nori Proposition 3.27 applies with
+strict margin `92>2*45`; because the complete infinity boundary has complement
+`C^2`, the affine curve-complement group is abelian, hence infinite cyclic by
+normal meridian generation and the defining-polynomial winding map.
+
+The inherited based end inclusion therefore factors through linking number
+and kills
+
+    w=m_0*m_1^(-4).
+
+The frozen nine-sheet action sends the same word to the nontrivial cycle
+`(0 1 5 6 3)`. It cannot extend to the full finite complement. No
+node-by-node rewhiskering or guessed relator is used.
+
+This removes one hostile end-only equality control, not the universal
+all-nonzero Bridge-B branch. The reusable conditional mechanism is the strict
+Nori/linking factorization for actual irreducible nodal compactifications.
+Source entrance, a finite normalization containing the polynomial plane, the
+Euler/defect ledger, the Keller coframe and general cable recognition remain
+open. The incoming `(4,6)/(4,10)` end-cover enumeration remains author-level
+until independent review.
