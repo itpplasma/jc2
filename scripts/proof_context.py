@@ -16,7 +16,7 @@ DEPENDENCY_FIELDS = ('depends_on','proof_depends_on','applicability_depends_on')
 
 
 def load_graph(path: Path = GRAPH_PATH) -> dict[str, Any]:
-    data = yaml.safe_load(path.read_text(encoding='utf-8'))
+    data = yaml.load(path.read_text(encoding='utf-8'), Loader=getattr(yaml, 'CSafeLoader', yaml.SafeLoader))
     if not isinstance(data, dict):
         raise ValueError(f'{path} did not parse to a mapping')
     return data
@@ -102,6 +102,17 @@ def dependency_closure(selected: set[str], nodes: dict[str, dict[str, Any]], dep
     return result
 
 
+def concise_diagnostics(report: dict[str, Any]) -> dict[str, Any]:
+    """Keep graph-wide defects bounded without hiding their counts."""
+    out = dict(report)
+    for key in ('misplaced_node_records', 'unknown_dependencies', 'unknown_metadata_roots'):
+        values = report[key]
+        out[key] = {'count': len(values), 'sample': dict(list(values.items())[:3])
+                    if isinstance(values, dict) else values[:3]}
+    out['details'] = 'Use --validate --verbose for all graph diagnostics.'
+    return out
+
+
 def compact_node(node: dict[str, Any]) -> dict[str, Any]:
     return {key:node[key] for key in DISPLAY_FIELDS if key in node}
 
@@ -180,10 +191,11 @@ def main() -> int:
     parser.add_argument('--status')
     parser.add_argument('--deps',type=int,default=0)
     parser.add_argument('--all-deps',action='store_true',help='visit all ancestors; unknown ids fail')
-    parser.add_argument('--tree',nargs='?',const=2,type=int,metavar='DEPTH',
-                        help='render a compact Markdown dependency tree (default depth: 2)')
+    parser.add_argument('--tree',nargs='?',const=0,type=int,metavar='DEPTH',
+                        help='render a compact Markdown dependency tree (default depth: 0; use --tree N for dependencies)')
     parser.add_argument('--validate',action='store_true',help='report layout/index defects; exit 2 while defects remain')
     parser.add_argument('--list-files',action='store_true')
+    parser.add_argument('--verbose',action='store_true',help='include all graph-wide diagnostics')
     args = parser.parse_args()
     if args.deps < 0:
         parser.error('--deps must be nonnegative; use --all-deps')
@@ -195,8 +207,9 @@ def main() -> int:
         data = load_graph(args.graph)
         nodes = index_nodes(data)
         report = diagnostics(data,nodes)
+        displayed_report = report if args.verbose else concise_diagnostics(report)
         if args.validate:
-            print(yaml.safe_dump(report,sort_keys=False,width=100).rstrip())
+            print(yaml.safe_dump(displayed_report,sort_keys=False,width=100).rstrip())
             return 2 if any(report[k] for k in ('misplaced_node_records','unknown_dependencies','unknown_metadata_roots')) else 0
         metadata = data.get('metadata',{}) or {}
         selected = set(args.node)
@@ -225,7 +238,7 @@ def main() -> int:
             for path in sorted(paths): print(path)
             return 0
         summary = {'graph':str(args.graph),'repository_status':metadata.get('repository_status'),
-                   'primary_frontier':metadata.get('primary_frontier'),'integrity':report,
+                   'primary_frontier':metadata.get('primary_frontier'),'integrity':displayed_report,
                    'selected_nodes':[dict(compact_node(nodes[k]),record_container=origins[k]) for k in sorted(selected)]}
         print(yaml.safe_dump(summary,sort_keys=False,width=100).rstrip())
         return 0

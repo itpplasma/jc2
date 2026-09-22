@@ -13,7 +13,7 @@ f1db26218b3ece65c00408004d763989ced6458641f41a1d37584dfc33abb238  check_class_re
 
 INDEPENDENT ORACLE
 source: review-luna-20260922/independent_oracle.py
-SHA256: 4282669558cca0b1a029bd159edb6352e06068b83066382b6794b02882732fe4
+SHA256: 19d856dccae737cc2ce6b78a385d51057d5e20ec67375686dbfdbc8841ff396f
 commands:
   python3 -m py_compile review-luna-20260922/independent_oracle.py
   python3 -B review-luna-20260922/independent_oracle.py
@@ -22,11 +22,12 @@ metrics: F^2=0, K.F=12, F_P.F_Q=16, T0^2=16, K.T0=-4,
   essential=53, smooth-essential=47, prescribed-nodes=6, smooth-total=102
 checks: 141 blowups/142 vertices; pullback u=99,v=72; 37 positive points;
   sum beta=309, sum beta^2=9801; 16 tail conditions per class;
-  T0 RR Euler characteristic=11; 5050 coefficients/5055 nominal conditions;
+  common descent through v1/v9; T0 RR Euler characteristic=11;
+  5050 coefficients/5055 nominal conditions;
   predecessor closure and positive/negative/mutation controls.
 
 AUTHOR CONSISTENCY CHECK (not independent)
-command: python3 -B CI-04d-pencil-realizability/check_class_reconstruction.py
+command: python3 -B research/unblock-round-20260920/torsion/workers-20260921/CI-04c-discriminant-induction/CI-04d-pencil-realizability/check_class_reconstruction.py
 status: exit zero; output FAILS 0 []; author input oracle hash matched 67a49753574c3e71426d68a34fc447fa0ad5895fa39003a938b6d4c78806eb9d
 
 EARLIER CI-04C COMPLEMENT RUN

@@ -22,6 +22,8 @@ from pathlib import Path
 
 import yaml
 
+YAML_SAFE_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+
 REPO = Path(__file__).resolve().parent.parent
 GRAPH_PATH = REPO / "docs" / "proof-graph.yaml"
 FROZEN_PATH = REPO / "scripts" / "frozen-checks.yaml"
@@ -51,7 +53,7 @@ def qualifies(node: dict) -> bool:
 
 
 def load_graph_nodes() -> dict[str, list[str]]:
-    data = yaml.safe_load(GRAPH_PATH.read_text())
+    data = yaml.load(GRAPH_PATH.read_text(), Loader=YAML_SAFE_LOADER)
     out: dict[str, list[str]] = {}
     for n in data.get("nodes", []):
         if not is_live(n) or not qualifies(n):
@@ -65,7 +67,7 @@ def load_graph_nodes() -> dict[str, list[str]]:
 def load_frozen() -> dict:
     if not FROZEN_PATH.exists():
         return {}
-    return yaml.safe_load(FROZEN_PATH.read_text()) or {}
+    return yaml.load(FROZEN_PATH.read_text(), Loader=YAML_SAFE_LOADER) or {}
 
 
 def save_frozen(entries: dict) -> None:
@@ -89,13 +91,42 @@ def check_set(graph_files: list[str], entry: dict | None) -> list[str]:
     return sorted(files)
 
 
-def current_digests(files: list[str]) -> dict[str, str | None]:
-    return {f: sha256_of(REPO / f) for f in files}
+def current_digests(
+    files: list[str],
+    cache: dict[str, tuple[tuple[int, int, int, int, int] | None, str | None]] | None = None,
+) -> dict[str, str | None]:
+    """Hash the requested files, reusing unchanged files within one gate pass.
+
+    The stat signature is checked before reusing a digest so an in-progress
+    edit does not silently make a later entry inherit an older file hash. The
+    cache is used only while deciding which entries to run; post-run freezing
+    deliberately requests fresh digests because checkers may write artifacts.
+    """
+    out: dict[str, str | None] = {}
+    for f in files:
+        path = REPO / f
+        try:
+            stat = path.stat()
+            signature = (stat.st_dev, stat.st_ino, stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns)
+        except FileNotFoundError:
+            signature = None
+        if cache is not None and f in cache and cache[f][0] == signature:
+            out[f] = cache[f][1]
+            continue
+        digest = sha256_of(path)
+        out[f] = digest
+        if cache is not None:
+            cache[f] = (signature, digest)
+    return out
 
 
-def digests_match(entry: dict, files: list[str]) -> bool:
+def digests_match(
+    entry: dict,
+    files: list[str],
+    cache: dict[str, tuple[tuple[int, int, int, int, int] | None, str | None]] | None = None,
+) -> bool:
     recorded = entry.get("files", {})
-    current = current_digests(files)
+    current = current_digests(files, cache)
     if set(recorded.keys()) != set(current.keys()):
         return False
     return all(recorded[f] == current[f] for f in files)
@@ -185,7 +216,7 @@ def run_evidence_consistency() -> tuple[bool, str]:
     are printed but never do (run with --strict separately to also fail on
     active-class WARNINGs, e.g. before a release)."""
     proc = subprocess.run(
-        [sys.executable, str(REPO / "scripts" / "check_evidence_consistency.py")],
+        [sys.executable, str(REPO / "scripts" / "check_evidence_consistency.py"), "--verbose"],
         cwd=REPO, capture_output=True, text=True, timeout=60,
     )
     return proc.returncode == 0, proc.stdout + proc.stderr
@@ -197,7 +228,7 @@ def validate_yaml_json() -> list[str]:
         path = REPO / f
         try:
             if f.endswith((".yaml", ".yml")):
-                yaml.safe_load(path.read_text())
+                yaml.load(path.read_text(), Loader=YAML_SAFE_LOADER)
             else:
                 json.loads(path.read_text())
         except Exception as exc:
@@ -222,6 +253,9 @@ def main() -> int:
     ap.add_argument("--only", help="comma-separated list of node ids to consider")
     ap.add_argument("--fast", action="store_true", help="smoke tier: only entries frozen at <60s")
     ap.add_argument("--list", action="store_true", help="print the table without running anything")
+    output = ap.add_mutually_exclusive_group()
+    output.add_argument("--summary", action="store_true", default=True, help="print state counts (default)")
+    output.add_argument("--verbose", dest="summary", action="store_false", help="print full per-node output and diagnostics")
     ap.add_argument("--jobs", type=int, default=DEFAULT_JOBS)
     ap.add_argument("--cap", type=float, default=DEFAULT_CAP, help="per-entry seconds cap")
     args = ap.parse_args()
@@ -237,6 +271,7 @@ def main() -> int:
 
     to_run: list[str] = []
     rows: dict[str, tuple[str, float]] = {}
+    digest_cache: dict[str, tuple[tuple[int, int, int, int, int] | None, str | None]] = {}
 
     for nid in known_ids:
         entry = frozen[nid]
@@ -244,7 +279,7 @@ def main() -> int:
         frozen_ok = (
             not args.all
             and entry.get("result") == "PASS"
-            and digests_match(entry, files)
+            and digests_match(entry, files, digest_cache)
         )
         if args.fast and entry.get("seconds", 1e9) >= FAST_TIER_SECONDS:
             rows[nid] = ("SKIPPED-SLOW", entry.get("seconds", 0.0))
@@ -257,7 +292,12 @@ def main() -> int:
     if args.list:
         for nid in to_run:
             rows[nid] = ("WOULD-RUN", frozen.get(nid, {}).get("seconds", 0.0))
-        print_table(rows, unfrozen)
+        if args.summary:
+            print_summary(rows, unfrozen)
+            for nid in to_run:
+                print(f"WOULD-RUN {nid}")
+        else:
+            print_table(rows, unfrozen)
         return 0
 
     updates: dict[str, dict] = {}
@@ -271,7 +311,8 @@ def main() -> int:
                 nid = futures[fut]
                 result, elapsed, _text = fut.result()
                 rows[nid] = (result, elapsed)
-                print(f"RAN     {nid} {result} {elapsed:.1f}s", flush=True)
+                if not args.summary or result != "PASS":
+                    print(f"RAN     {nid} {result} {elapsed:.1f}s", flush=True)
                 if args.freeze and result == "PASS":
                     files = check_set(graph_nodes[nid], frozen[nid])
                     updates[nid] = {
@@ -283,12 +324,13 @@ def main() -> int:
                         "provenance": "gate-run",
                     }
 
-    for nid in known_ids:
-        if nid in rows and rows[nid][0] == "FROZEN":
-            print(f"FROZEN  {nid}")
+    if not args.summary:
+        for nid in known_ids:
+            if nid in rows and rows[nid][0] == "FROZEN":
+                print(f"FROZEN  {nid}")
 
-    for nid in unfrozen:
-        print(f"UNFROZEN {nid} (no scripts/frozen-checks.yaml entry; checker not gated)")
+        for nid in unfrozen:
+            print(f"UNFROZEN {nid} (no scripts/frozen-checks.yaml entry; checker not gated)")
 
     if updates:
         frozen.update(updates)
@@ -308,9 +350,29 @@ def main() -> int:
         print(drift_out.strip())
 
     evidence_ok, evidence_out = run_evidence_consistency()
-    print(evidence_out.strip())
+    if args.summary:
+        LOG_DIR.mkdir(parents=True, exist_ok=True)
+        evidence_log = LOG_DIR / "evidence-consistency.log"
+        evidence_log.write_text(evidence_out)
+        evidence_lines = evidence_out.splitlines()
+        for line in evidence_lines:
+            if line.startswith(("ERRORS:", "WARNINGS:")):
+                print(line)
+        error_lines = [line for line in evidence_lines if line.lstrip().startswith("ERROR ")]
+        for line in error_lines[:5]:
+            print(line)
+        if len(error_lines) > 5:
+            print(f"  ... {len(error_lines) - 5} more evidence errors in log")
+        if not evidence_ok and not error_lines:
+            print("\n".join(evidence_lines[-5:]))
+        print(f"Evidence diagnostics: {evidence_log}")
+    else:
+        print(evidence_out.strip())
 
-    print_table(rows, unfrozen)
+    if args.summary:
+        print_summary(rows, unfrozen)
+    else:
+        print_table(rows, unfrozen)
 
     failed = [nid for nid, (state, _s) in rows.items() if state in ("FAIL", "TIMEOUT")]
     ok = not failed and not validation_errors and map_ok and drift_ok and evidence_ok
@@ -327,6 +389,17 @@ def main() -> int:
         if not drift_ok:
             print("  structural drift check failed (scripts/drift_check.py)")
     return 0 if ok else 1
+
+
+def print_summary(rows: dict[str, tuple[str, float]], unfrozen: list[str]) -> None:
+    counts: dict[str, int] = {}
+    for state, _seconds in rows.values():
+        counts[state] = counts.get(state, 0) + 1
+    if unfrozen:
+        counts["UNFROZEN"] = len(unfrozen)
+    print("Gate states: " + (", ".join(f"{state}={count}" for state, count in sorted(counts.items())) or "no entries"))
+    if unfrozen:
+        print("UNFROZEN entries have no registry entry; their checkers are not gated.")
 
 
 def print_table(rows: dict[str, tuple[str, float]], unfrozen: list[str]) -> None:

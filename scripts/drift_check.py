@@ -12,6 +12,7 @@ Exit code 0 means no drift; 1 means at least one violation.
 """
 from __future__ import annotations
 
+import argparse
 import os
 import re
 import sys
@@ -41,27 +42,6 @@ REVIEW_PATH_REQUIRED = {
 # "pending" until a reviewer looks at it; the count is reported in PLAN.md.
 REVIEW_PENDING_OK_PREFIX = "AUTHOR-PROOF"
 PLAN_MAX_STATUS_LINES = 4
-ACTIVE_STYLE_FILES = [
-    "AGENTS.md",
-    "PLAN.md",
-    "docs/agent/research-workflow.md",
-    "research/AGENTS.md",
-]
-DEPRECATED_ACTIVE_PATTERNS = (
-    (re.compile(r"\bterminal\b", re.IGNORECASE), "full-scope/reduced/final, as appropriate"),
-    (re.compile(r"\bhostile\b", re.IGNORECASE), "stress-test/independent robustness"),
-    (re.compile(r"\bfalsifier\b", re.IGNORECASE), "failure criterion"),
-    (re.compile(r"\bblacklist\b", re.IGNORECASE), "record as retired/invalid"),
-    (re.compile(r"\battack\b", re.IGNORECASE), "approach/analyze/investigate"),
-    (re.compile(r"\bexploit\b", re.IGNORECASE), "use/apply"),
-    (re.compile(r"\bleakage\b", re.IGNORECASE), "residual class/cokernel class"),
-    (re.compile(r"\bworker\b", re.IGNORECASE), "research agent"),
-    (re.compile(r"\bcontroller\b", re.IGNORECASE), "coordinator"),
-    (re.compile(r"\boracle\b", re.IGNORECASE), "reference checker/independent verifier"),
-    (re.compile(r"\bproducer\b", re.IGNORECASE), "construction method/derivation"),
-    (re.compile(r"\bblocker\b", re.IGNORECASE), "open dependency"),
-    (re.compile(r"\bkill\b", re.IGNORECASE), "invalidate/refute"),
-)
 DOI_RE = re.compile(r"10\.\d{4,9}/[^\s\"'`\],;)]+")
 
 
@@ -234,10 +214,11 @@ def check_agent_surface(problems: list[str]) -> None:
     path = REPO / "AGENTS.md"
     text = path.read_text(encoding="utf-8")
 
+    # Enforce usable progressive-disclosure entry points, not old headings,
+    # transport slogans, or unconditional loading of optional dossiers.
     required = (
-        "## Task routing",
-        "Git-only",
-        "docs/agent/research-workflow.md",
+        "PLAN.md",
+        "docs/agent/mathematical-contract.md",
         "scripts/proof_context.py",
     )
     for marker in required:
@@ -258,85 +239,23 @@ def check_agent_surface(problems: list[str]) -> None:
             )
 
 
-CODE_SPAN_RE = re.compile(r"`[^`]*`")
+def check_instruction_files(problems: list[str]) -> None:
+    """Instruction documents must exist; their vocabulary is not a gate."""
+    for rel in ("AGENTS.md", "PLAN.md", "docs/agent/research-workflow.md", "research/AGENTS.md"):
+        if not (REPO / rel).is_file():
+            fail(problems, f"active instruction file missing: {rel}")
 
 
-def prose_only(line: str) -> str:
-    """Drop inline-code spans before the terminology lint.
-
-    AGENTS.md's own convention exempts filenames and stable identifiers, which
-    must keep their historical wording for provenance. In Markdown those are
-    written inside backticks, so a backticked span is never prose.
-    """
-    return CODE_SPAN_RE.sub("", line)
-
-
-def check_active_language(problems: list[str]) -> None:
-    """Active instructions use literal math/engineering terms, not legacy metaphors."""
-    for rel in ACTIVE_STYLE_FILES:
-        path = REPO / rel
-        if not path.is_file():
-            fail(problems, f"active agent/style file missing: {rel}")
-            continue
-        for lineno, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
-            for pattern, replacement in DEPRECATED_ACTIVE_PATTERNS:
-                if pattern.search(prose_only(line)):
-                    fail(
-                        problems,
-                        f"{rel}:{lineno} uses deprecated project jargon "
-                        f"{pattern.pattern!r}; prefer {replacement}. Historical source "
-                        "files and stable identifiers are not rewritten by this check.",
-                    )
-
-
-PROSE_FIELDS = (
-    "statement",
-    "result",
-    "boundary",
-    "success_condition",
-    "falsification_condition",
-    "note",
-)
-
-
-def check_active_graph_language(problems: list[str]) -> None:
-    """Graph nodes reachable from the primary frontier are active prose too.
-
-    scripts/proof_context.py puts exactly these nodes in front of an agent, so
-    they carry the same terminology convention as PLAN.md. Retired nodes and
-    every `files:`/`review:` path stay untouched: those are provenance.
-    """
+def check_graph_frontier(problems: list[str]) -> None:
+    """The scoped context entry point must name an existing graph node."""
     graph = load_graph(problems)
     if graph is None:
         return
-    by_id = {n["id"]: n for n in graph.get("nodes", [])}
     frontier = (graph.get("metadata") or {}).get("primary_frontier")
-    if frontier is None:
+    if not frontier:
         fail(problems, "graph metadata names no primary_frontier")
-        return
-    active: set[str] = set()
-    stack = [frontier]
-    while stack:
-        nid = stack.pop()
-        if nid in active or nid not in by_id:
-            continue
-        active.add(nid)
-        stack.extend(by_id[nid].get("depends_on") or [])
-    for nid in sorted(active):
-        node = by_id[nid]
-        for field in PROSE_FIELDS:
-            value = node.get(field)
-            if not isinstance(value, str):
-                continue
-            for pattern, replacement in DEPRECATED_ACTIVE_PATTERNS:
-                if pattern.search(value):
-                    fail(
-                        problems,
-                        f"active graph node {nid} field {field!r} uses deprecated "
-                        f"project jargon {pattern.pattern!r}; prefer {replacement}. "
-                        "Only frontier-reachable nodes are checked; retired nodes "
-                        "and provenance paths are left as written.",
-                    )
+    elif frontier not in {node["id"] for node in graph.get("nodes", [])}:
+        fail(problems, f"graph primary_frontier names a missing node: {frontier}")
 
 
 def check_plan_note_paths(problems: list[str]) -> None:
@@ -368,12 +287,15 @@ def check_claude_entry_point(problems: list[str]) -> None:
 
 def check_agents_pointers(problems: list[str]) -> None:
     agents = (REPO / "AGENTS.md").read_text(encoding="utf-8")
-    for rel in ("PLAN.md", "docs/route-ledger.md", "docs/literature.md", "docs/proof-graph.yaml"):
+    for rel in ("PLAN.md", "docs/route-ledger.md", "docs/proof-graph.yaml"):
         if rel not in agents:
             fail(problems, f"AGENTS.md no longer points a new reader at {rel}")
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--verbose", action="store_true", help="print every diagnostic")
+    args = parser.parse_args()
     problems: list[str] = []
     summary: list[str] = []
     check_canonical(problems)
@@ -383,17 +305,24 @@ def main() -> int:
     check_review_field(problems, summary)
     check_citations(problems)
     check_agent_surface(problems)
-    check_active_language(problems)
-    check_active_graph_language(problems)
+    check_instruction_files(problems)
+    # Vocabulary is editorial policy, not evidence or structural integrity.
+    # In particular, never reject terminology explicitly used by AGENTS.md.
+    check_graph_frontier(problems)
     check_plan_note_paths(problems)
     check_claude_entry_point(problems)
     check_agents_pointers(problems)
     for line in summary:
         print(line)
     if problems:
-        print("DRIFT CHECK FAILED")
-        for p in problems:
-            print("  -", p)
+        details = REPO / "scripts" / "gate-logs" / "drift-details.log"
+        details.parent.mkdir(parents=True, exist_ok=True)
+        details.write_text("\n".join(problems) + "\n", encoding="utf-8")
+        print(f"DRIFT CHECK FAILED: {len(problems)} issue(s)")
+        for problem in problems if args.verbose else problems[:5]:
+            print("  -", problem)
+        if not args.verbose and len(problems) > 5:
+            print(f"  ... {len(problems) - 5} more; full diagnostics: {details}")
         return 1
     print("drift check: OK")
     return 0

@@ -17,7 +17,8 @@ scripts/frozen-checks.yaml. No network access; no checker execution.
     scripts/README.md); this is the one explicit, documented override
     mechanism and it is printed whenever used.
 (c) --strict makes ERRORs and any *active*-class WARNING exit 1. Demoted
-    and exploratory WARNINGs are always printed but never fail --strict.
+    and exploratory WARNINGs are counted but never fail --strict.
+    Diagnostics are sampled by default; --verbose prints every item.
 
 This script never edits docs/proof-graph.yaml or scripts/frozen-checks.yaml.
 """
@@ -43,7 +44,7 @@ QUALIFYING_STATUSES = ("INDEPENDENT-PASS", "EXACT-COMPUTATION-SCOPED")
 
 
 def load_graph() -> tuple[dict, list[dict]]:
-    data = yaml.safe_load(GRAPH_PATH.read_text())
+    data = yaml.load(GRAPH_PATH.read_text(), Loader=getattr(yaml, 'CSafeLoader', yaml.SafeLoader))
     nodes = data.get("nodes", [])
     return data, nodes
 
@@ -51,7 +52,7 @@ def load_graph() -> tuple[dict, list[dict]]:
 def load_frozen() -> dict:
     if not FROZEN_PATH.exists():
         return {}
-    return yaml.safe_load(FROZEN_PATH.read_text()) or {}
+    return yaml.load(FROZEN_PATH.read_text(), Loader=getattr(yaml, 'CSafeLoader', yaml.SafeLoader)) or {}
 
 
 def node_checker_files(n: dict) -> list[str]:
@@ -97,6 +98,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--strict", action="store_true",
                      help="exit 1 on ERRORs or active-class WARNINGs")
+    ap.add_argument("--verbose", action="store_true", help="print every diagnostic and override")
     args = ap.parse_args()
 
     _, nodes = load_graph()
@@ -148,8 +150,10 @@ def main() -> int:
          "exploratory": exploratory_warn}[cls].append(nid)
 
     print(f"ERRORS: {len(errors)}")
-    for e in errors:
+    for e in errors if args.verbose else errors[:3]:
         print(f"  ERROR {e}")
+    if not args.verbose and len(errors) > 3:
+        print(f"  ... {len(errors) - 3} more errors; use --verbose")
 
     total_warn = len(active_warn) + len(demoted_warn) + len(exploratory_warn)
     print(f"WARNINGS: {total_warn} "
@@ -157,12 +161,16 @@ def main() -> int:
           f"exploratory={len(exploratory_warn)})")
     for label, ids in (("active", active_warn), ("demoted", demoted_warn),
                        ("exploratory", exploratory_warn)):
-        for nid in sorted(ids):
+        for nid in sorted(ids) if args.verbose else sorted(ids)[:3]:
             print(f"  WARNING [{label}] {nid}: qualifying status but no frozen PASS entry")
+        if not args.verbose and len(ids) > 3:
+            print(f"  ... {len(ids) - 3} more {label} warnings; use --verbose")
     if override_used:
-        print("OVERRIDES APPLIED (evidence_class_overrides in scripts/frozen-checks.yaml):")
-        for line in sorted(override_used):
+        print(f"OVERRIDES APPLIED: {len(override_used)} (evidence_class_overrides in scripts/frozen-checks.yaml)")
+        for line in sorted(override_used) if args.verbose else sorted(override_used)[:3]:
             print(f"  {line}")
+        if not args.verbose and len(override_used) > 3:
+            print(f"  ... {len(override_used) - 3} more overrides; use --verbose")
 
     if errors:
         return 1

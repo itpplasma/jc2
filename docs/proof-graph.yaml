@@ -2,7 +2,7 @@ metadata:
   version: autonomous-live-20260922
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  coordinator_base: f6a32fc40fafbd32a2098e8617a653afc511c728
+  coordinator_base: f43084fb6918dff2ad4623461d145d5da48d1c9d
   integration_note: docs/route-ledger.md
   ruling: PLAN.md
   work_allocation: AGENTS.md
@@ -1040,6 +1040,99 @@ nodes:
   - research/a1-20260922/frontier-max/check_exact.py
   - research/a1-20260922/frontier-max/review-luna-20260922/review.md
   - research/a1-20260922/frontier-max/review-luna-20260922/independent_oracle.py
+
+- id: F_20260922_C3_AFFINE_SLICE_OBSTRUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/f-bracket-counterexample-max/review-astra/review.md
+  lane: GLOBAL-POLYNOMIALITY
+  depends_on: []
+  statement: >-
+    Classify every component of every affine target-hyperplane preimage
+    of the displayed three-dimensional degree-three Keller counterexample
+    that admits a dominant morphism from the affine plane.
+  result: >-
+    Only c=0,x=0 is plane-dominated; the restricted map (z+4y^2,y) is an
+    automorphism. All other components have a nonconstant unit or a regular
+    logarithmic two-form whose pullback contradicts polynomial Jacobian
+    degrees. The proof covers arbitrary parametrization degrees and every
+    exceptional component. Base 4bf6992e6c5577dfd34301ce336bffeda775a045;
+    proof patch SHA-256 ae34a3085b5eec984e9ade650606bc485867cc1a3980a32c41798a35571e69e8.
+    Review SHA-256 e5252179e4afb0088ab5d566b94ef0de5fb18b40bd07d433837aeb33d87119a2;
+    independent oracle SHA-256 c4aca90e143d64fc0745b118f7d87d3dd236156a294c876e49d0fab1d558a5cc.
+  boundary: >-
+    No exclusion of nonlinear target slices, rational parametrizations,
+    or arbitrary bracket-one pairs on the deformation surface. A further
+    Keller parametrization of the exceptional plane could itself hide JC2;
+    its invertibility is not assumed. Novelty remains unassessed.
+  files:
+  - research/autonomous-20260922/f-bracket-counterexample-max/proof.md
+  - research/autonomous-20260922/f-bracket-counterexample-max/check.sage
+  - research/autonomous-20260922/f-bracket-counterexample-max/review-astra/review.md
+  - research/autonomous-20260922/f-bracket-counterexample-max/review-astra/independent_oracle.py
+
+- id: F_20260922_PLANAR_SECANT_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/backward-collision-inverse-max/review-astra/review.md
+  lane: GLOBAL-POLYNOMIALITY
+  depends_on: []
+  statement: >-
+    Test whether closed planar collision geometry, including full finite-class
+    equivalence, exact symplecticity and etale projections, forces one
+    collision-free source affine line.
+  result: >-
+    An explicit free rational involution on U={u(u^2-1)!=0} has graph closed
+    in A2 x A2. Adjoining the full diagonal gives a closed transitive etale
+    equivalence relation on the entire plane, with finite classes. Its
+    ordered and unordered secant maps are surjective and quasi-finite.
+    The source-area primitives differ by an exact regular form on the graph.
+    Independent quotient elimination proves all-line incidence by a monic
+    degree-20 polynomial; the ordered eliminant has degree 40.
+    Base 4bf6992e6c5577dfd34301ce336bffeda775a045; ordered two-file patch
+    SHA-256 6b1c8b120036e04ee99bfea281ad2899c62b134c704a611bb0b697baddf5602a.
+    Review SHA-256 62bd3f7aed014f8f0bd5de12f022eaf21644941f5d21a332df8c7a5259682a94;
+    independent oracle SHA-256 fb4b7affd33d948c21b50c36360e8a434ff7900af890d695e70d4bae5bbf6375.
+  boundary: >-
+    No polynomial Keller pair realizes the stated relation here. A primitive
+    on the graph is not a coboundary of a whole-source polynomial. The
+    projection morphisms are not finite, despite finite classes. The actual
+    injective-line consumer survives; these weaker geometric hypotheses do
+    not produce its line. This is not a JC2 counterexample.
+  files:
+  - research/autonomous-20260922/backward-collision-inverse-max/proof.md
+  - research/autonomous-20260922/backward-collision-inverse-max/exact_oracle.py
+  - research/autonomous-20260922/backward-collision-inverse-max/review-astra/review.md
+  - research/autonomous-20260922/backward-collision-inverse-max/review-astra/independent_oracle.py
+
+- id: C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260922/universal-two-map-geometry-max/review-astra/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: >-
+    For every polynomial target coordinate U of every noninvertible original
+    plane Keller map, prove R_U=sum_i(e_i-1) f_i deg(U|C_i)>=mu, counting
+    every ramification prime of the actual finite normalization.
+  result: >-
+    Directional Riemann--Hurwitz gives R_U=mu+2g_U+k_U-2. Complete nonproper
+    support is finite over U, so the number k_U of mate-polar ends is constant
+    over all fibres. The value mu-1 forces rational generic fibre and one
+    polar end on every fibre, hence all fibres irreducible. Neumann--Norbury
+    applies on the original plane and yields inversion. Singular normalizers,
+    exceptional directions and arbitrary residue degrees are included.
+    Base 4bf6992e6c5577dfd34301ce336bffeda775a045; proof patch SHA-256
+    7d4e17699b36ffa09360a002bd1026266ff05fd37f9dc04947b7502423b40db1.
+    Review SHA-256 3125995e4b2cc4965981daf18f093f9d926a767ab7751b61c6023d7c39953d70;
+    oracle SHA-256 4190a2dce8aa23fa994c63985f040c31973a80a58ea719a2b5d79e9bc6703f7d.
+  boundary: >-
+    No upper bound forcing R_U<=mu-1 is supplied. Equality R_U=mu leaves
+    exactly g_U=0,k_U=2 and is not excluded. The older generic-linear bound
+    remains stronger at its scope. The negative-margin control was already
+    excluded as a connected cover; no new exclusion or novelty claim is made
+    for that application. Unrestricted JC2 remains OPEN.
+  files:
+  - research/autonomous-20260922/universal-two-map-geometry-max/01-directional-ramification-bound.md
+  - research/autonomous-20260922/universal-two-map-geometry-max/review-astra/review.md
+  - research/autonomous-20260922/universal-two-map-geometry-max/review-astra/independent_oracle.py
 
 - id: F_20260922_RATIONAL_REPAIR_INTERSECTION
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -2327,7 +2420,7 @@ nodes:
     and source-line interfaces remain separate dependencies. No singular-Y,
     multi-prime, reducible, special-infinity or universal R1 conclusion follows.
   files:
-  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/one-smooth-prime-cap.md
+  - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/one-smooth-prime-cap.md
   - research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/boundary-retained-f08caaf8/review-luna-79b4c117/review.md
   - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/03-marked-collar-repair.md
   - research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-marked-cap-3bacfcbf/review.md
@@ -2788,7 +2881,7 @@ nodes:
     support has size at most e. If e=1 the meridian is the identity. One
     meridian normally generates the complement group of an irreducible affine
     curve, so the connected transitive source action would be trivial. The
-    independent oracle passes 1510 permutation, ledger and scope controls.
+    independent verifier passes 1510 permutation, ledger and scope controls.
     Composed with the reviewed six-sheet rational residual, this excludes the
     exact delta=31/1728 member at complete irreducible actual-source scope.
   boundary: >-
@@ -3541,6 +3634,7 @@ nodes:
 
 - id: C_20260921_SPLIT_HANDLE_UNIFORM_C4_COCYCLE
   status: AUTHOR-PROOF
+  review: pending
   depends_on:
   - C_20260921_MISSING_BRANCH_SEPARATION
   statement: For the exact split-handle presentation G_N, every finite transitive action satisfying the marked positive-node disjoint-support hypotheses admits a nonzero integral stabilizer cocycle killing every fixed-meridian retained filling loop.
@@ -3552,6 +3646,7 @@ nodes:
 
 - id: C_20260921_MARKED_RECOVERY_TREE_SUPPORT
   status: AUTHOR-PROOF
+  review: pending
   statement: Marked support propagation extends from spiders to arbitrary rooted recovery trees under literal based recovery memberships, with explicit protected-core controls.
   result: One protected root in a tree can be peeled completely; two protected centres leave the connecting core, and cycles leave their cyclic core. The theorem records exactly where support propagation succeeds and fails.
   boundary: No polynomial pencil is proved to produce the required based memberships. An unbased incidence graph is insufficient. Independent review pending.
@@ -3560,6 +3655,7 @@ nodes:
 
 - id: C_20260921_DISCONNECTED_TEMPLATE_SPLIT
   status: AUTHOR-PROOF
+  review: pending
   depends_on:
   - C_20260921_PARITY_SPECTRAL_TEMPLATE_REDUCTION
   - C_20260921_SPLIT_HANDLE_UNIFORM_C4_COCYCLE
@@ -3572,6 +3668,7 @@ nodes:
 
 - id: C_20260921_DECORATED_NODE_TRANSPORT
   status: AUTHOR-PROOF
+  review: pending
   statement: Under certified positive Hurwitz moves, actual retained labels transport together with their marked meridians and preserve the stated node-cover constraints.
   boundary: This is a scoped marked-node transport lemma, not a universal complex-wiring producer or complete source marking theorem. Independent review pending.
   files:
@@ -15016,8 +15113,8 @@ nodes:
   files:
   - research/frontier-global-20260920/C/273-reducible-generating-core.md
   - research/frontier-global-20260920/C/274-luna-review-reducible-generating-core.md
-  - research/frontier-global-20260920/C/275-pairwise-disjoint-reducible-exclusion.md
-  - research/frontier-global-20260920/C/276-luna-final-pairwise-disjoint-composition.md
+  - research/frontier-global-20260920/C/275-pairwise-disjoint-union-exclusion.md
+  - research/frontier-global-20260920/C/276-luna-final-pairwise-disjoint-union.md
   - research/frontier-global-20260920/C/278-rootunity-two-meridian-control.md
   - research/frontier-global-20260920/C/279-luna-review-rootunity-two-meridian-control.md
   - research/frontier-global-20260920/C/rootunity-zvk-20260921/02-certified-marked-generation-and-source.md

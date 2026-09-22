@@ -394,3 +394,19 @@ local equisingularity to the complete marked projective pair and normal-tube
 connector diagram remain part of the new author argument and require fresh
 review. None of the cited results proves the six-sheet source exclusion,
 AB4, universal special infinity, or JC2.
+
+## Source-topology dossier references
+
+The existing [source-topology dossier](c-topology-provenance.md) records the
+read depth, theorem statements, and application limits for these sources.
+Their titles and DOI metadata were checked against Crossref on 22 September
+2026; this registration does not expand their reviewed mathematical scope.
+
+- S. Nollet and F. Xavier, *On Kulikov's problem*, Archiv der Mathematik 89
+  (2007), 385--389, DOI [10.1007/s00013-007-2244-x](https://doi.org/10.1007/s00013-007-2244-x).
+- S. Nollet, L. R. Taylor, and F. Xavier, *Birationality of étale maps via
+  surgery*, J. reine angew. Math. 627 (2009), 83--95, DOI
+  [10.1515/CRELLE.2009.012](https://doi.org/10.1515/CRELLE.2009.012).
+- Z. Jelonek, *On the preimage of a sphere by a polynomial mapping*,
+  Manuscripta Mathematica 166 (2021), 271--276, published online in 2020,
+  DOI [10.1007/s00229-020-01239-6](https://doi.org/10.1007/s00229-020-01239-6).

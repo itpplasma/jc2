@@ -29,14 +29,49 @@ factor construction uses the nonzero resultant scaling character for degrees
 one and two. That particular normalization fails for equal degrees one and
 one; this does not rule out every plane counterexample mechanism.
 
-Allocation now broadens to six distinct mathematical attacks listed in PLAN:
-universal A1, focused F construction, original-source collisions, iteration,
-full two-map geometry, and the joint C embedding constraint. The first five
-seek a universal closure mechanism or an actual counterexample; C is a
-restricted test case, not a substitute mission. Astra Low implements;
-Astra Max develops and audits decisive reasoning. Contract after a failed
-bridge or redundant control, protect a surviving proof, and redirect effort
-after a substantive checkpoint. Historical valid reviews remain valid.
+The first backward wave tested A1, focused F construction, collisions,
+iteration, full two-map geometry and joint C embeddings. The norm and
+iteration attempts reached checkpoints without closure; their surviving
+consumers remain available. The user's Hamiltonian/de Rham proposal now
+opens three distinct universal attacks below, while substantive controls and
+source results receive independent review. C remains a restricted test case,
+not a substitute mission. PLAN alone dispatches owners. Astra Low handles
+first attempts; Astra Max handles escalation and new strategy. Contract after a failed
+bridge or redundant control and protect a surviving proof.
+
+## Hamiltonian, de Rham and variational questions
+
+Normalize the actual Jacobian to one. The exact source identities are
+`dP wedge dQ=dx wedge dy` and `P dQ-x dy=dH` for a polynomial H on
+the whole plane. The two polynomial Hamiltonian translation lifts commute
+and form a basis everywhere. These are inputs, not global inverse identities.
+
+The dynamics task asks whether their joint polynomial origin forces enough
+completeness to recover an inverse. Along a translation lift, one output is
+constant and the other is its time coordinate. Local trajectory uniqueness
+does not prevent finite-time escape; recurrence requires an invariant
+finite-measure setting not supplied on the complex plane. A causal order or
+a global flow representation must not be assumed.
+
+The FEEC task separates exactness and linear cochain projections from
+preservation of coefficients in literal `C[P,Q]`. A source polynomial
+primitive is not automatically a target polynomial primitive. Existing
+radial-preservation/trace consumers do not produce their own hypotheses.
+No discretization cutoff, Hodge estimate or bounded projection is imported
+without its actual function space and coercivity assumptions.
+
+The variational task uses the exact Lagrangian graph of the original map.
+Its source projection is an isomorphism; global control of its target
+projection is precisely what must be proved. Hamilton--Jacobi charts may
+have mixed-projection singularities even for polynomial automorphisms.
+Convexity, properness and variational compactness need producers.
+
+The dimensional guard is stronger than volume alone. For any polynomial
+Keller map F, the cotangent map `(x,p)->(F(x),DF(x)^(-T)p)` is polynomial
+and preserves `p dx` exactly, since the inverse derivative is an adjugate
+divided by a nonzero constant. A collision of F persists at p=0. Applied
+to the actual C3 example, this gives an exact-symplectic C6 control;
+exactness and variational language alone cannot be a dimension-free proof.
 
 ## The prospective chart proof
 
