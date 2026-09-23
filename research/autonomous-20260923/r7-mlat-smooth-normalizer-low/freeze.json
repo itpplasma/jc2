@@ -1,0 +1,13 @@
+{
+  "base_commit": "54160ece15327b437a31a1dc068340a863087f0b",
+  "patch_sha256": "bfbe820b0e475b5b031c388deec681bbcf44a16bb948b55f4e977251fdce0c87",
+  "proof_sha256": "5fd48dafc7cd21fca9f92ef80688f684ca3c1549a9da90c962f72d4f42a4d406",
+  "input_sha256": {
+    "research/coord-20260922/genus-drop-attack/proof.md": "6f59a9ac5f01bfb142130fbb7e36b3631a40b13a0b5e07672c8397b9a9cf7b79",
+    "research/coord-20260922/genus-drop-attack/review-theoremA-sonnet/review.md": "f9f74db9a04fa10a0b497263d9d0d2831889ad983094cd1ed23a7b0e59153e35",
+    "research/coord-20260922/bb3-s1s3-excess-one-review/review.md": "2dbc98ae95f894e23a42f9ad4665c474fc85ec5e73873c3f2e1fae9494374efd",
+    "research/coord-20260922/zero-excess-orevkov/review-opus/review.md": "aba494daa94c065618ccba68faebb9f74b3dba62a20a34a6b4c60463f4d7d882",
+    "research/autonomous-20260923/lat-multiple-missing-low/proof.md": "1c29e9d751b79d06113d79c9967de0a995446369e933026a25ba320f200f6040",
+    "research/autonomous-20260923/lat-multiple-missing-low/review-luna/review.md": "335b8ecc7c41afc46f7f602c3f30fe786697b1eed51ea8d8b87eb0eddc9aea8c"
+  }
+}

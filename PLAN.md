@@ -292,6 +292,14 @@ docs/frontier-index.md.
   boundary-basis pairing proves this without a sole-missing-curve
   assumption. Producing the link germs and their same-Zi placement
   from a residual R7 passport remains OPEN.
+- Updated 23 September: C_20260923_R7_MLAT_SMOOTH_NORMALIZER_CONTROL
+  is fresh Luna IPWS and closes that placement route on the exact
+  excess-one, index-two, odd A_(n-1)-cusp carrier. Its full finite
+  normalizer is smooth: zero-excess germs are cyclic smooth covers,
+  and the unique three-sheet S3 cusp germ is a smooth cubic fold.
+  Thus all finite link groups vanish, including in the mu=6 two-
+  transposition cell; MLAT cannot exclude this source profile.
+  Global complement/source information is still needed for R7.
 - Updated 23 September: C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION excludes the
   actual one-prime R5(ii) solid-torus sector (t<=1), all D>=2 and degrees, by an all-degree
   trace reduction and two Stein contradictions. C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION

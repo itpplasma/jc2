@@ -7884,6 +7884,16 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   live ([proof](../research/autonomous-20260923/r7-delta-components-low/proof.md),
   [Luna review](../research/autonomous-20260923/r7-delta-components-low/review-luna/review.md)).
 
+- **Finite-link MLAT placement is vacuous in the excess-one cusp carrier.**
+  In the actual index-two, odd A_(n-1)-cusp carrier, every local germ
+  of the full normalizer is smooth: zero-excess germs are cyclic and
+  the unique positive three-sheet germ is a smooth cubic fold. All
+  finite link groups vanish, including at mu=6 with two marked
+  transposition components and unrestricted tube transport. MLAT
+  remains useful on other source profiles; this one needs a global
+  complement or retained-plane obstruction ([proof](../research/autonomous-20260923/r7-mlat-smooth-normalizer-low/proof.md),
+  [Luna review](../research/autonomous-20260923/r7-mlat-smooth-normalizer-low/review-luna/review.md)).
+
 - **Nodal residual curve data alone do not close NQ by Euler counting.**
   The exact normalized-curve formula is chi(T)=n-sum e_b over
   finite-target missing places. An everywhere-etale map from C* x A1

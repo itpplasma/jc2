@@ -18669,6 +18669,35 @@ nodes:
   - research/autonomous-20260923/lat-multiple-missing-low/candidate.patch
   - research/autonomous-20260923/lat-multiple-missing-low/freeze.json
   - research/autonomous-20260923/lat-multiple-missing-low/review-luna/review.md
+- id: C_20260923_R7_MLAT_SMOOTH_NORMALIZER_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r7-mlat-smooth-normalizer-low/review-luna/review.md
+  lane: R7
+  depends_on:
+  - C_20260923_COMPONENTWISE_MULTIPLE_MISSING_LAT
+  statement: >-
+    Test finite-link placement as an MLAT exclusion mechanism on the
+    actual-plane excess-one carrier whose unique positive point has
+    generic index two, a three-sheet local orbit, and an odd A_(n-1)
+    cusp image; include the mu=6, H=S3, two-transposition profile.
+  result: >-
+    Every zero-excess local orbit is cyclic over one smooth branch,
+    hence has a smooth normalizer germ. At the positive point the
+    unique transitive S3 transposition action forces n=3k, k odd,
+    and its normal extension is the smooth cubic model
+    (u,z) -> (u,z³-3u^k z). Thus the full finite normalizer is smooth
+    and all local link discriminant groups vanish. At mu=6 the two
+    index-two missing curves exhaust the source Euler budget; arbitrary
+    tubular transport on fixed sheets cannot create link factors.
+  boundary: >-
+    This retires finite-link/MLAT placement only on the stated
+    excess-one cusp carrier. It neither constructs nor excludes its
+    actual Keller realization; other R7 carriers, row 8c and JC2 open.
+  files:
+  - research/autonomous-20260923/r7-mlat-smooth-normalizer-low/proof.md
+  - research/autonomous-20260923/r7-mlat-smooth-normalizer-low/candidate.patch
+  - research/autonomous-20260923/r7-mlat-smooth-normalizer-low/freeze.json
+  - research/autonomous-20260923/r7-mlat-smooth-normalizer-low/review-luna/review.md
 - id: C_20260923_R6_GENERIC_410_J1_E5_E9_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r6-generic-410-cap-low/review-luna/review.md
