@@ -131,6 +131,9 @@ for reviewed load-bearing results.
   be made fast is reported as not rerun.
 * Time budget: first-checkpoint tasks aim at 15 minutes for Sonnet and 25 for
   Opus; write the card first, then fill in only what the checkpoint needs.
+* Fable (user, 23 September): Opus is usually stronger and always cheaper. Use Fable sparingly, only for
+  one-off consultations that need broader background or different knowledge, such as an independent
+  strategy check or a literature sweep. Never use it as a routine worker or reviewer.
 * Workflow harness: every agent in a workflow receives the user message that
   triggered the launch, ranked above its computed task. Launch workflows only
   from turns whose user message is a work instruction (22 September: a status
