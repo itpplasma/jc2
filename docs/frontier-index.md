@@ -160,6 +160,11 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │                                                              R/w3r2-t123-35-edge-curve/
       │    w3r2 mixed-type-union-oracle: 2/4 pairs PRODUCT (ECS,2 seeds); controls ok, 2 pairs untested
       │                                                         progress  R/w3r2-mixed-type-union-oracle/
+      │    w3r3 cusp-pencil-profile-abelian: pi_1=Z all d>=2 (route A, IPWS); rt B open  claimed-excl
+      │                                             R/w3r3-w3r3-cusp-pencil-profile-abelian/
+      │    w3r3 pd-zvk-oracle: ZvK oracle pi_1=Z d=4,5 (4 seeds)  claimed-excl  R/w3r3-pd-zvk-oracle/
+      │    w3r3 mixed-infinity-product-lit: no lit thm; 2 more pairs PRODUCT (ECS)  no-progress
+      │                                             R/w3r3-mixed-infinity-product-lit/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
