@@ -28,13 +28,13 @@ m_0=2d-h_C,\qquad h_0=3d-h_C.
 
 This is the load-bearing factor three: on the boundary orbit where (h_C) is trivial, (h_0) acts as (d^3). If the (d)-orbit has length (L_i), then (q_i=\gcd(L_i,3)\in\{1,3\}) cycles of (h_0) each have length (n_i=L_i/q_i). Centrality of (h_0) in the torus-knot group makes that fibre-cycle length the same throughout the connected companion cover. Its (r_i) other boundary orbits match the purely retained cable leaves; each such leaf is an unbranched connected cover of the filled companion solid torus and has degree (n_i). Thus its full degree is (D_i=L_i+r_i n_i=n_i(q_i+r_i)). This counts all leaves and does not discard their sheets.
 
-The incidence argument is consistent: after meridional filling, every cable component except (C_*) is an unbranched connected cover of the companion solid torus, hence a solid torus with one outer boundary and therefore a leaf. Cutting the filled source (S^3) along the lifted splice tori has a tree incidence graph; every companion component has one edge to (C_*). Filling its purely retained leaf boundaries produces (Q_i\subset S^3) with one torus boundary. Its orbifold base is genus zero and has at most one cone of either order 2 or 5, by the same torsion-free homology restriction. Its orbifold Euler characteristic is (1-a_2/2-4a_5/5). The raw companion cover has degree (D_i) over (D^2(2,5)), and attaching each of its (r_i) retained leaves fills an ordinary base disk. Therefore
+The incidence argument is consistent: after meridional filling, every cable component except (C_*) is an unbranched connected cover of the companion solid torus, hence a solid torus with one outer boundary and therefore a leaf. Cutting the filled source (S^3) along the lifted splice tori has a tree incidence graph; every companion component has one edge to (C_*). Filling its purely retained leaf boundaries produces (Q_i\subset S^3) with one torus boundary. Its orbifold base is genus zero and has at most one cone of either order 2 or 5, by the same torsion-free homology restriction. Its orbifold Euler characteristic is (1-a_2/2-4a_5/5). The companion cover has total degree (D_i=n_i(q_i+r_i)), but fibre degree (n_i), so its orbifold-base covering degree is (D_i/n_i=q_i+r_i). Attaching each of its (r_i) retained leaves fills an ordinary base disk. Therefore
 
 \[
-1-a_2/2-4a_5/5=-3D_i/10+r_i,
+1-a_2/2-4a_5/5=-3D_i/(10n_i)+r_i=-3(q_i+r_i)/10+r_i,
 \]
 
-which is exactly (7r_i=10+3q_i-5a_2-8a_5).
+which is exactly (7r_i=10+3q_i-5a_2-8a_5). This correction to the displayed degree factor leaves the verdict and the resulting record exhaustion unchanged.
 
 For (q=1), this forces (r=0,(a_2,a_5)=(1,1)), (D=L=n\le10). The central fibre is a full (D)-cycle. In the torus-knot group $<x,y\mid x^2=y^5=h_0>)$, both (x) and (y) commute with that cycle and so are powers of it. Existence of its square and fifth root forces $gcd(D,10)=1$; together with (3\nmid L), the only values through 10 are (D=L=1,7).
 
