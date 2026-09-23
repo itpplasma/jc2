@@ -1,13 +1,13 @@
 # Coverage refresh g (23 September 2026): RED cells after bb6, cr1 and the row-8c chart round
 
-Base: `main@17939892` (= origin/main at writing). Predecessor: `13-coverage-refresh-20260923f.md`
+Base: `main@baea9c09` (origin/main at merge). Predecessor: `13-coverage-refresh-20260923f.md`
 with its post-base corrections; this file supersedes FA/08-13 as the current map. It is a
 coverage record. It changes no graph status and promotes only what a scoped review states. Key:
 IPWS = INDEPENDENT-PASS-WITH-SCOPE, AP = AUTHOR-PROOF, ECS = EXACT-COMPUTATION-SCOPED. `R/` =
 `research/coord-20260922/`, `AU/` = `research/autonomous-20260923/`, `CN/` =
 `research/connector-20260923/`, `FA/` = `research/final-assembly-20260921/`. Inputs: FA/13, the
 eight `R/bb6-*` packets with their `review-opus/`, `R/cr1-synthesis.md`, the w11r* packets (no
-change since FA/10), and the parallel commits `beb26c00..17939892`. JC2 remains OPEN.
+change since FA/10), and the parallel commits `beb26c00..baea9c09`. JC2 remains OPEN.
 
 ## 1. What moved since FA/13 (reviewed items first)
 
@@ -21,6 +21,7 @@ change since FA/10), and the parallel commits `beb26c00..17939892`. JC2 remains 
 | Theorem ST, Prop. VL8 | IPWS (Opus); VL8 ECS | C={y^2=x^3}, D equal-kappa (2,3) partner: strata S5n,S5c,S4n,S4c,S3n excluded at every mu; (V), (L) excluded at mu<=8 only | `R/bb6-r7-equal-kappa-strata/` |
 | R6(a') I=2 (4,6) instance | IPWS (Opus) | every birational special (4,6) curve with two finite mult-2 branches is C_(s,m,k); pi_1=Z off the 13-polynomial set E and on the calibration curve; the mu=9 (e=4,c=2,J=2,L=0) ledger survivor excluded there | `R/bb6-r6a-i2-46-instance/` |
 | Special (4,10) j=3/a2=17, all e | IPWS (Luna); e=5 also IPWS (Opus, bb6) | uniform cover bound r/q<=2/3, delta_inf=24 and e<=12; G=1,2,5 symbolically, e=10 separately; literal j=3 marked end at the smooth one-prime cap contract | `CN/r6-c25-a17-e5/`, `R/bb6-r6b-a17e5-review/` |
+| Shared-end (2,3)/(2,7) pair | IPWS (Luna); SE/Lemma G also Luna IPWS | two-active source of exactly these types sharing their end, any affine contact and Y; 14 exact presentation strata give (B) | `AU/r7-shared-end-23-27-low/` |
 | R4 higher-residue cap adapter | IPWS (Luna), interface | actual peripheral lattice for e=3, f=2; not an exclusion | `AU/r4-f2-cap-adapter-low/` |
 | cr1 round | AP; route ledger | Hodge/IH, pushforward Fuchs, Frobenius counts, SH channel: proved no-gos (R-blind); node-wise valuative (V) no-go; (O) o_N=1 gives follow-up "N over central node => 3\|p_N" | `R/cr1-synthesis.md` |
 
@@ -50,8 +51,9 @@ open" is superseded inside the chart (p_2=4, 6 <=7 at pN=38).
   other degree types ((4,14), (6,9), ...), I=2.
 * **R6(c).** (4,14) s=7, p=t^4+4t family excluded off the 29 irrational bad values [Opus IPWS];
   8 of the 29 are Z at ECS level only (unreviewed); a=28/3 single-oracle. No class argument.
-* **R7.** New closures [Opus IPWS]: ramified part exactly two shared-end (2,3) cubics outside
-  III*; equal-kappa strata S5n..S3n against a cuspidal C at every mu; (V), (L) at mu<=8 (ECS).
+* **R7.** New closures [Opus IPWS; (2,7) Luna IPWS]: ramified part exactly two shared-end (2,3)
+  cubics outside III*, or a shared-end (2,3)/(2,7) pair; equal-kappa strata S5n..S3n against
+  a cuspidal C at every mu; (V), (L) at mu<=8 (ECS).
   Earlier closures (CP, S3, S4, SP, SP_k, Lemma F at r_0=r_1=2, Theorem K, one-fibre and
   generating cores, S= at distinct kappa, P at e=1 and (10,15), T*) unchanged. Open: III* at
   mu>=9 and nodal III*; shared-end pairs of other types; k>=3 with a shared end; g>=2 and
@@ -88,8 +90,8 @@ open" is superseded inside the chart (p_2=4, 6 <=7 at pN=38).
   (4,14) s=7 family (the 8 quadratic-orbit values are ECS-only); a=28/3; p=t^4+ct^2+bt; other
   types; any I>=3 member.
 * **R7.** (i) Shared ends: equal-kappa III* ((V) D=C+(0,d), (L) y^2=x^3+q1x+q0) at mu>=9, and
-  III* with nodal members (sample pi_1=Z^2, no stratum theorem); (2,3) vs (1,3) and (2,3) vs
-  (2,7); k>=3 with a shared end ((B_k)). Smallest: (V) at mu=9. (ii) Equal kappa beyond (2,3):
+  III* with nodal members (sample pi_1=Z^2, no stratum theorem); (2,3) vs (1,3) ((2,3)/(2,7) is
+  closed); k>=3 with a shared end ((B_k)). Smallest: (V) at mu=9. (ii) Equal kappa beyond (2,3):
   g>=2, smallest (2,3) vs (4,6); both-noncoprime pairs. (iii) E=0 AM chains, smallest
   (k,m,e)=(3,9,3), degrees (18,27). (iv) mu=6, H=S_3 datum with r_0>=3, smallest Gamma_0 of
   type (3,4) with an A_2 cusp against a (2,s) partner. (v) Sole-active supports (H3): smallest
@@ -126,9 +128,8 @@ at mu<=8 (52 and 10 noncommuting degree-<=6 quotients); budget plus Lemma F is n
 contradictory on (L) at general mu.
 **R7 sole-active (H3).** Local fixed-core and tube shortcuts retired (Luna controls). Naive
 cycle-type filter (bb6 ECS): passes on all three smallest supports; it ignores kappa, (B), T1.
-**R7 E=0 chains.** Unchanged (Theorem P e=1 only; Henon parity; mod-p slices; (3,9,3) timeout).
-**R4 f=2.** LC-k passports; the cap adapter (IPWS) gives only the peripheral lattice (the
-degree-12 finite-map control passes it).
+**R7 E=0 chains.** Unchanged (Theorem P e=1; Henon parity; mod-p slices; (3,9,3) timeout).
+**R4 f=2.** LC-k passports; cap adapter (IPWS): peripheral lattice only (degree-12 control passes).
 
 ## 5. Six most promising next attacks (ranked by reach toward unrestricted JC2)
 
@@ -153,8 +154,8 @@ degree-12 finite-map control passes it).
 4. **General shared-end (B) and (B_k).** Mechanism: degenerate the generic translate C_2+w along
    the common asymptotic direction through an equisingular family, product at the limit by
    Oka-Sakamoto, constancy by Lemma I; then k>=3 components with one shared end. Checkpoint:
-   (2,3) vs (1,3) and (2,3) vs (2,7). Team: **connector / Sol / Astra** (general theorem);
-   **Claude** (exact ZvK on the two checkpoint pairs). Reach: R7(i), row 8c (a),(c).
+   (2,3) vs (1,3), (2,5) vs (2,5), by the (2,3)/(2,7) strata method. Team: **connector / Sol /
+   Astra** (general theorem); **Claude** (exact ZvK strata). Reach: R7(i), row 8c (a),(c).
 5. **R6(b) beyond j=3 as a class.** Mechanism: restate the uniform cover bound r/q<=2/3 and the
    delta budget as one lemma parametrised by the characteristic sequence at infinity, compute
    delta_inf and the finite cusp budget for special (4,10) j!=3 and generic (4,10), and replace
@@ -167,7 +168,6 @@ degree-12 finite-map control passes it).
    Team: **connector / Astra Low** (CAS); **Claude** (fresh review of the bb6 ECS packet).
 
 Lower reach: (Kp), (Kc); (3,9,3) elimination; mu=6 r_0>=3; admissible sole-active filter.
-
 ## 6. Records owed, and non-claims
 
 Graph nodes owed (IPWS): bb6 C3/R8c, shared-end (2,3)/(2,3) outside III*, ST and VL8, R6(a') I=2

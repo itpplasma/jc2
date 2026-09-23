@@ -27,6 +27,12 @@ the pN=38 AM-stuck family) is excluded with arbitrary mate degree, and
 pN<=180 together with qN<=176 is excluded by the published 108 bound.
 The RED pN=38 entry below is superseded only inside this chart; universal
 chart production and sources outside the simultaneous box remain open.
+Fresh Luna reviews also pass Theorem SE/Lemma G and the new full
+two-active shared-end (2,3)/(2,7) exclusion, including arbitrary affine
+contacts and finite normalizer Y. Its fourteen exact global presentation
+strata supply the generic commuting-normal-closures hypothesis. The R7
+shared-end RED entry below is superseded for this type pair only; other
+shared-end pairs and general R7 remain open.
 
 ## 1. What moved since FA/12 (reviewed items first)
 

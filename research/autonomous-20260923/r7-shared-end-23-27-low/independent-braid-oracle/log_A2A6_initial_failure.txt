@@ -1,0 +1,14 @@
+A2A6 affine mutual x-resultant degree 14 squarefree True
+roots done 22
+dmin 0.00044696304006824894 cl 0.0004469619980027689 x0 (0.3238600848671491-4.977655225056312j)
+loop 0 pt 0j braidlen 21
+Traceback (most recent call last):
+  File "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/bm_oracle.py", line 150, in <module>
+    main(sys.argv[1], sys.argv[2])
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/bm_oracle.py", line 83, in main
+    word = track(path, y0, roots)
+  File "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/bm_oracle.py", line 113, in track
+    h /= 2; assert h > 1e-13, 'step underflow'; continue
+                   ^^^^^^^^^
+AssertionError: step underflow

@@ -127,6 +127,14 @@ docs/frontier-index.md.
   A coherent five-sheet neighborhood cover moves the common fixed core by a genuine
   cross-branch longitude; it cannot extend over the full plane complement. The actual
   Keller-source global relation needed to preserve the original core remains open.
+- Updated 23 September: C_20260923_R7_SHARED_END_23_27_EXCLUSION is Luna IPWS
+  for an actual two-active-component plane Keller source with complete
+  ramified support of types (2,3) and (2,7), sharing their unique end.
+  The infinity contact is always seven; fourteen exhaustive own-singularity
+  strata have certified global presentations with commuting component
+  meridian normal closures. Reviewed Theorem SE transports this to arbitrary
+  affine contacts and finite normalizer Y. Other shared-end type pairs,
+  additional active components and general R7 remain open.
 - Updated 23 September: C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION excludes the
   actual one-prime R5(ii) solid-torus sector (t<=1), all D>=2 and degrees, by an all-degree
   trace reduction and two Stein contradictions. C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION

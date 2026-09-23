@@ -1,0 +1,27 @@
+A1A6 affine mutual x-resultant degree 14 squarefree True
+roots done 23
+dmin 0.014133895845596576 cl 0.007870596975217553 x0 (6.246510900633341-10.00874679779265j)
+loop 0 pt (-0.5162+0j) braidlen 33
+loop 1 pt (-0.2381+0j) braidlen 41
+loop 2 pt (0.0108+0j) braidlen 26
+loop 3 pt (0.0563+0j) braidlen 25
+loop 4 pt (0.1244+0j) braidlen 26
+loop 5 pt (0.9492+0j) braidlen 20
+loop 6 pt (1+0j) braidlen 18
+loop 7 pt (1.2199+0j) braidlen 21
+loop 8 pt (1.7483+0j) braidlen 22
+loop 9 pt (-2.353-1.1216j) braidlen 22
+loop 10 pt (-2.353+1.1216j) braidlen 38
+loop 11 pt (-0.8433-3.2842j) braidlen 14
+loop 12 pt (-0.8433+3.2842j) braidlen 26
+loop 13 pt (-0.5099-0.1567j) braidlen 25
+loop 14 pt (-0.5099+0.1567j) braidlen 31
+loop 15 pt (-0.4683-0.0071j) braidlen 26
+loop 16 pt (-0.4683+0.0071j) braidlen 32
+loop 17 pt (-0.0988-0.334j) braidlen 25
+loop 18 pt (-0.0988+0.334j) braidlen 39
+loop 19 pt (1.25-0.5489j) braidlen 10
+loop 20 pt (1.25+0.5489j) braidlen 30
+loop 21 pt (3.3716-0.3012j) braidlen 10
+loop 22 pt (3.3716+0.3012j) braidlen 24
+A1A6 x0 (6.246510900633341-10.00874679779265j) strands 10 comp [0, 1, 1, 1, 1, 1, 1, 0, 1, 0] discpts 23 r 0.00262 rels 97 maxlen 86

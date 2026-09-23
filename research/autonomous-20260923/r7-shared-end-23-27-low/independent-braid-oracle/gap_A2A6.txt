@@ -1,0 +1,9 @@
+research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/\
+pres_A2A6.g abinv [ 0, 0 ] simplified rels
+[ f7*f3^-1*f7^-1*f3, f2*f7*f2^-1*f7^-1, f1*f2^-1*f1^-1*f2, f3*f1^-1*f3^-1*f1,
+  f7*f1*f7^-1*f1^-1*f7^-1*f1, f2*f7*f1*f7^-1*f2^-2*f7*f1^-1*f7^-1*f2,
+  (f2*f3)^3*f2*(f3^-1*f2^-1)^3*f3^-1 ]
+  C1 meridians [ f1, f7 ] C2 meridians
+[ f2, f3, f2*f3*f2^-1, f2*f3*f2*f3^-1*f2^-1,
+  f7*f2*f3*f7^-1*f2*f3*f2^-1*f3^-1*f2^-1 ]
+  lowindex [ 1, 3, 5, 9, 7, 28, 47 ] both-nontrivial 37 cross-noncommuting 0

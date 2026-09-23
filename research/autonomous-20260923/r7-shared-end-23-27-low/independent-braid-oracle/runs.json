@@ -1,0 +1,242 @@
+[
+  {
+    "command": [
+      "timeout",
+      "120",
+      "sage",
+      "-python",
+      "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/bm_oracle.py",
+      "A2A6",
+      "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/unused_failure.g"
+    ],
+    "env": {
+      "BMA": "5/17",
+      "BMB": "-3/19",
+      "BMV": "1",
+      "BM_PARAMETER": "0"
+    },
+    "log": "log_A2A6_initial_failure.txt",
+    "exit_code": 1,
+    "seconds": 2.425
+  },
+  {
+    "command": [
+      "timeout",
+      "120",
+      "sage",
+      "-python",
+      "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/bm_oracle.py",
+      "A2A6",
+      "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/unused_failure.g"
+    ],
+    "env": {
+      "BMA": "2",
+      "BMB": "0",
+      "BMV": "1",
+      "BM_PARAMETER": "0"
+    },
+    "log": "log_A2A6_projection_failure.txt",
+    "exit_code": 1,
+    "seconds": 1.313
+  },
+  {
+    "command": [
+      "timeout",
+      "120",
+      "sage",
+      "-python",
+      "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/bm_oracle.py",
+      "A2A6",
+      "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/pres_A2A6.g"
+    ],
+    "env": {
+      "BMA": "2",
+      "BMB": "0",
+      "BMV": "1"
+    },
+    "log": "log_A2A6.txt",
+    "exit_code": 0,
+    "seconds": 1.685
+  },
+  {
+    "command": [
+      "timeout",
+      "120",
+      "sage",
+      "--gap",
+      "-q",
+      "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/run_A2A6.g"
+    ],
+    "env": {
+      "BMA": "2",
+      "BMB": "0",
+      "BMV": "1"
+    },
+    "log": "gap_A2A6.txt",
+    "exit_code": 0,
+    "seconds": 0.562
+  },
+  {
+    "command": [
+      "timeout",
+      "120",
+      "sage",
+      "--gap",
+      "-q",
+      "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/export_A2A6.g"
+    ],
+    "env": {
+      "BMA": "2",
+      "BMB": "0",
+      "BMV": "1"
+    },
+    "log": "words_A2A6.txt",
+    "exit_code": 0,
+    "seconds": 0.524
+  },
+  {
+    "command": [
+      "timeout",
+      "120",
+      "sage",
+      "-python",
+      "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/bm_oracle.py",
+      "A1A6",
+      "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/pres_A1A6.g"
+    ],
+    "env": {
+      "BMA": "2",
+      "BMB": "0",
+      "BMV": "1"
+    },
+    "log": "log_A1A6.txt",
+    "exit_code": 0,
+    "seconds": 1.613
+  },
+  {
+    "command": [
+      "timeout",
+      "120",
+      "sage",
+      "--gap",
+      "-q",
+      "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/run_A1A6.g"
+    ],
+    "env": {
+      "BMA": "2",
+      "BMB": "0",
+      "BMV": "1"
+    },
+    "log": "gap_A1A6.txt",
+    "exit_code": 0,
+    "seconds": 0.541
+  },
+  {
+    "command": [
+      "timeout",
+      "120",
+      "sage",
+      "--gap",
+      "-q",
+      "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/export_A1A6.g"
+    ],
+    "env": {
+      "BMA": "2",
+      "BMB": "0",
+      "BMV": "1"
+    },
+    "log": "words_A1A6.txt",
+    "exit_code": 0,
+    "seconds": 0.515
+  },
+  {
+    "command": [
+      "timeout",
+      "120",
+      "sage",
+      "-python",
+      "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/bm_oracle.py",
+      "cusp",
+      "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/pres_cusp.g"
+    ],
+    "env": {
+      "BMA": "2",
+      "BMB": "0",
+      "BMV": "1"
+    },
+    "log": "log_cusp.txt",
+    "exit_code": 0,
+    "seconds": 0.493
+  },
+  {
+    "command": [
+      "timeout",
+      "120",
+      "sage",
+      "--gap",
+      "-q",
+      "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/run_cusp.g"
+    ],
+    "env": {
+      "BMA": "2",
+      "BMB": "0",
+      "BMV": "1"
+    },
+    "log": "gap_cusp.txt",
+    "exit_code": 0,
+    "seconds": 0.528
+  },
+  {
+    "command": [
+      "timeout",
+      "120",
+      "sage",
+      "-python",
+      "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/bm_oracle.py",
+      "parallel",
+      "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/pres_parallel.g"
+    ],
+    "env": {
+      "BMA": "2",
+      "BMB": "0",
+      "BMV": "1"
+    },
+    "log": "log_parallel.txt",
+    "exit_code": 0,
+    "seconds": 0.5
+  },
+  {
+    "command": [
+      "timeout",
+      "120",
+      "sage",
+      "--gap",
+      "-q",
+      "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/run_parallel.g"
+    ],
+    "env": {
+      "BMA": "2",
+      "BMB": "0",
+      "BMV": "1"
+    },
+    "log": "gap_parallel.txt",
+    "exit_code": 0,
+    "seconds": 1.037
+  },
+  {
+    "command": [
+      "timeout",
+      "120",
+      "python3",
+      "/Users/ert/proj/jc2/research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/verify_words.py"
+    ],
+    "env": {
+      "BMA": "2",
+      "BMB": "0",
+      "BMV": "1"
+    },
+    "log": "word_certificate.json",
+    "exit_code": 0,
+    "seconds": 0.024
+  }
+]

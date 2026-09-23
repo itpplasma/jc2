@@ -1,0 +1,4 @@
+research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/\
+pres_cusp.g abinv [ 0 ] simplified rels [ f2*f1*f2*f1^-1*f2^-1*f1^-1 ]
+  C1 meridians [ f1, f2 ] C2 meridians [  ]
+  lowindex [ 1, 1, 2, 3, 2, 8, 7 ] both-nontrivial 0 cross-noncommuting 0
