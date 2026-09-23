@@ -18425,6 +18425,41 @@ nodes:
   - research/autonomous-20260923/r6-j5-cap-companion-low/proof.md
   - research/autonomous-20260923/r6-j5-cap-companion-low/freeze.json
   - research/autonomous-20260923/r6-j5-cap-companion-low/review-luna/review.md
+
+- id: C_20260923_R6_SPECIAL_410_J5_FULL_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r6-j5-cap-companion-low/composition/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
+  - C_20260921_R1_NODE_FREE_EXCLUSION
+  - C_20260923_R6_SPECIAL_410_J5_NON4_INDEX_EXCLUSION
+  statement: >-
+    Exclude the entire actual complete irreducible A1-normalized plane
+    Keller nonproper-divisor sector of degrees (4,10), intrinsic I=1,
+    and literal first odd infinity exponent j=5 (marked a2=15),
+    without an assumed bound on normal index e.
+  result: >-
+    In the finite-multibranch case the reviewed degree-free source
+    entrance gives a cusp (2,2e-1). The independently reviewed C410
+    polynomial-curve ceiling at j>=5 gives 2e-1<=11, hence 2<=e<=6.
+    The reviewed all-level low-index theorem excludes e=2,3,4; the
+    separately Luna-reviewed marked-cap theorem excludes e=5,6.
+    The reviewed node-free theorem excludes the complementary
+    everywhere-unibranch case. The source, cusp and infinity indices
+    are matched in the fresh composition review.
+  boundary: >-
+    Requires the complete irreducible actual plane Keller-source and
+    its reviewed normalization/cap interfaces. Other (4,10) infinity
+    levels, other degree profiles, I>=2, reducible support, R7, row 8c,
+    and unrestricted JC2 remain open. The cap theorem by itself still
+    leaves indices divisible by four; this composition uses C410 to
+    show that e=4 is the only one in its range.
+  files:
+  - research/autonomous-20260923/r6-j5-cap-companion-low/composition/proof.md
+  - research/autonomous-20260923/r6-j5-cap-companion-low/composition/candidate.patch
+  - research/autonomous-20260923/r6-j5-cap-companion-low/composition/freeze.json
+  - research/autonomous-20260923/r6-j5-cap-companion-low/composition/review-luna/review.md
 - id: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r6-i2-sp-producer-low/review-luna/review.md

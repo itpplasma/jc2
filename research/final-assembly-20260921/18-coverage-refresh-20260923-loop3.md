@@ -40,8 +40,8 @@ packet since FA/14. The untracked `R/bb8-*` dirs are bl1 twins. JC2 remains OPEN
   the reviewer's argument, so U12 is evidence-grade, not IPWS. c=0 residue: pi_1=B_3, LC fails there.
   7 other residue curves + s=0, ids 7, 8, the other 6 genuine E strata, multiplicity-3 I=2, I>=3, gcd(m',j)>1 open.
 * **R6(b).** (4,6) I=1 and special (4,10) j=3 CLOSED. Special j=5 CLOSED by composition: C410's e<=6 [Opus IPWS],
-  e<=4 and e not divisible by 4 [Luna IPWS]; the composition (same e=mu/2, same cap contract) needs a coordinator
-  check. Generic (4,10): e in 2..9 by C410 (e=9 the unique (2,17) curve).
+  e<=4 and e not divisible by 4 [Luna IPWS]; the fresh Luna-reviewed full-sector composition checks the same
+  e=mu/2, cap and finite-cusp contracts. Generic (4,10): e in 2..9 by C410 (e=9 the unique (2,17) curve).
 * **R6 depth>=2, R6(c).** Unchanged (depth>=2 gated by row 8c; (c): Q2 closed, Q3, Q4, 8 values single-oracle).
 * **R7.** Nodal III* at two components: U5 u U7 closed [N3, Opus+Luna IPWS]; mixed line b=-2/3 closed off
   27e0^2 in {-1,-2} [Thm M, Opus IPWS] (e0=0 is Thm L). With Thm V and Thm L, every III* shared-end pair of two
@@ -80,7 +80,7 @@ packet since FA/14. The untracked `R/bb8-*` dirs are bl1 twins. JC2 remains OPEN
   (pi_1=B_3), then the other residue curves c in {-2, 8/81, 4/3, -32, -3/4, -12} and s=0, then ids 7, 8, then the
   other 6 genuine strata; multiplicity-3 I=2; I>=3; gcd(m',j)>1.
 * **R6 depth>=2.** g=2 primitive end; per-piece inequality for level-1 subtrees.
-* **R6(b).** (i) special j=5: empty pending the composition check; (ii) generic (4,10), I=1, e in 2..9, smallest e=2;
+* **R6(b).** (i) special j=5: CLOSED by fresh Luna-reviewed full-sector composition; (ii) generic (4,10), I=1, e in 2..9, smallest e=2;
   (iii) (4,14), (6,9), ...; (iv) I=2 of any type.
 * **R6(c).** Q3 (6) and Q4 (11) of the (4,14) s=7 family; 8 quadratic-orbit values single-oracle; a=28/3;
   p=t^4+ct^2+bt; other types; I>=3.

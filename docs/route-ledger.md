@@ -7394,6 +7394,16 @@ degree sum beyond D_i<=5L_i/3. Thus e=5,6 are closed independently
 of the C410 ceiling. With e<=4 reviewed elsewhere, e=8 is the first
 index left at this end; the full j=5 level remains open.
 
+The full literal j=5 (4,10), I=1 sector is now closed at the actual
+complete irreducible plane-source contract by a fresh Luna-reviewed
+composition. The degree-free entrance identifies the finite cusp as
+(2,2e-1); reviewed C410 bounds its exponent by eleven, so e<=6.
+The all-level low-index result removes e=2..4, and the marked-cap
+theorem removes e=5,6. The separate node-free theorem covers no
+finite multibranch point. This retires e=8 as an actual j=5 source
+candidate; it remains a valid abstract cap control outside C410's
+polynomial (4,10) admission. Other levels and I>=2 are unaffected.
+
 At the separate exact E1 chart, a Luna-reviewed joint leading-form
 argument identifies the standard (2,3)-corner A0=(d/2,G-d/2) when
 d is even and 2d-2<=G<=2d+1. The GGHV17 necessary table then removes
