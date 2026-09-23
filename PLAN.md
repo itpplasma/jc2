@@ -146,9 +146,17 @@ docs/frontier-index.md.
   fresh Luna IPWS for complete two-active shared-end (2,3)/(2,3)
   ramified support outside III*. Twelve exact global presentations certify
   commuting normal closures after generic translation, and Theorem SE
-  excludes the actual source for arbitrary affine contact and Y. III*
-  fails the constant-contact premise and remains open, as do other
-  shared-end types and additional active components.
+  excludes the actual source for arbitrary affine contact and Y. This
+  theorem does not cover III*; the separate (V) theorem below closes
+  its vertical cusp pair, while (L), nodal III* and other shared ends remain.
+- Updated 23 September: C_20260923_R7_V_ALL_DEGREE_EXCLUSION closes the
+  vertical cuspidal III* pair C:y^2=x^3, D:(y-d)^2=x^3, d nonzero,
+  at every field degree and finite normalizer. Claude's Z/3-cover
+  presentation and an independent six-strand based-node proof received
+  Opus and Luna passes respectively. In either proof, the three actual
+  mutual-node support conditions force the two active component images
+  onto disjoint invariant sheet sets, contradicting transitivity. The
+  mechanism does not cover (L), nodal III*, or additional active curves.
 - Updated 23 September: C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION excludes the
   actual one-prime R5(ii) solid-torus sector (t<=1), all D>=2 and degrees, by an all-degree
   trace reduction and two Stein contradictions. C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION

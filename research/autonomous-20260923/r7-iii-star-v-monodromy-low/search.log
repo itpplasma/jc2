@@ -1,0 +1,15 @@
+SIMPLIFIED Group( [ x1, x2, x3, x5 ] ) RELS 
+[ x2*x1*x2^-1*x1^-1, x5^-1*x3*x5*x3^-1, x3*x1*x3*x1^-1*x3^-1*x1^-1, 
+  x5^-1*x2*x5*x2*x5^-1*x2^-1, 
+  x3^-1*x2^-1*x1*x5*x1^-1*x2*x3*x2^-1*x1*x5^-1*x1^-1*x2 ]
+Syntax warning: Unbound global variable in research/autonomous-20260923/r7-iii\
+-star-v-monodromy-low/search.g:8
+ hom:=FactorCosetAction(Hs,U);; im:=List(gens,x->Image(hom,Image(iso,x)));;
+                                                       ^^^
+Syntax warning: Unbound global variable in research/autonomous-20260923/r7-iii\
+-star-v-monodromy-low/search.g:22
+  Print("SURVIVOR ",im," ORDER ",Size(H)," COMMUTE ",ForAll(GeneratorsOfGroup(\
+NC),g->ForAll(GeneratorsOfGroup(ND),h->g*h=h*g)),"\n");
+                                                                              \
+                                ^^
+COUNTS [ 124, 88, 0 ]

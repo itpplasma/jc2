@@ -7481,3 +7481,18 @@ cells themselves stay open. Coordinator integration of reviewed or exact packets
 
 Rule from 23 September: an attack that fails must, where possible, return a no-go model or an
 equivalence proof for its route. Such proofs are recorded here and save later work.
+
+- **R7 vertical cuspidal III* (V): three based mutual-node supports close the sector at every
+  degree.** The reviewed plane-source local rule gives disjoint C/D supports at each of the
+  three nodes. Two independent presentations turn those three conditions into disjoint
+  invariant component supports, contradicting transitivity when both components are active.
+  The Z/3-cover proof has an Opus pass; the six-strand exact-transport proof has a fresh Luna
+  pass. This is specific to complete active support C:y^2=x^3 and D:(y-d)^2=x^3, d!=0;
+  (L), nodal III* and additional active curves remain open
+  ([Opus proof](../research/coord-20260922/bb7-iii-v-nodal-commutation/proof.md),
+  [independent Luna review](../research/autonomous-20260923/r7-iii-star-v-monodromy-low/review-luna/review.md)).
+- **Transfer the node-support-only commutation shortcut to (L): false at that scope.**
+  The reviewed bb6 degree-six actions pass the two mutual-node disjointness conditions
+  but have noncommuting component normal closures. Any (L) exclusion needs another
+  actual-source input, such as a budget; the (V) three-node argument does not apply
+  ([scope and control](../research/coord-20260922/bb7-iii-v-nodal-commutation/proof.md)).

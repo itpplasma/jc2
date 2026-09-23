@@ -18773,8 +18773,10 @@ nodes:
     actual Keller source. An independent numerical braid calculation
     corroborates, but is not the certified computation.
   boundary: >-
-    III* has changing infinity contact under generic translation and
-    remains open, including its (V)/(L) controls. The result requires
+    III* has changing infinity contact under generic translation, so this
+    theorem does not cover it. Its (V) subcase is excluded independently
+    by C_20260923_R7_V_ALL_DEGREE_EXCLUSION; (L) and nodal III* remain open.
+    The result requires
     exactly these two active components and does not produce a row-8c
     leaf or cover other shared-end types, more active components, or
     unrestricted JC2. Quoted equisingular transport is inherited from
@@ -18785,6 +18787,42 @@ nodes:
   - research/coord-20260922/bb6-shared-end-cubic-pairs/review-opus/review.md
   - research/coord-20260922/bb6-shared-end-cubic-pairs/review-luna/review.md
   - research/coord-20260922/bb6-shared-end-cubic-pairs/review-luna/exact-replay.log
+
+- id: C_20260923_R7_V_ALL_DEGREE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r7-iii-star-v-monodromy-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on: []
+  statement: >-
+    Exclude every actual plane Keller map whose complete active target
+    support is C:y^2=x^3 and D:(y-d)^2=x^3 for d nonzero, the vertical
+    cuspidal III* stratum (V), at every degree, excess and finite normalizer.
+  result: >-
+    The three affine mutual nodes impose disjoint support for each correctly
+    based local C/D meridian pair by the reviewed plane-source Theorem A
+    contract. Claude's hand-derived Z/3-cover presentation, reviewed by
+    Opus, and an independent exact six-strand Sage presentation, reviewed
+    by Luna, both show that these three conditions force the two component
+    meridian images onto disjoint invariant sheet sets. Both are active,
+    contradicting transitivity in every finite degree. The six-strand
+    proof has an exact word-transport certificate and a negative mutation
+    control; the finite degree-nine census is corroboration only.
+  boundary: >-
+    The independent six-strand proof uses the repository's exact Sage 10.9
+    braid-monodromy source contract; the Luna review reproduces its carrier
+    byte-for-byte and checks conjugator ambiguity. The actual-source step
+    uses Theorem A at the reviewed normalizer scope. The two-node (L)
+    stratum does not satisfy the same node-only implication; nodal III*,
+    additional active components and unrestricted JC2 remain open.
+  files:
+  - research/coord-20260922/bb7-iii-v-nodal-commutation/proof.md
+  - research/coord-20260922/bb7-iii-v-nodal-commutation/review-opus/review.md
+  - research/coord-20260922/bb6-r7-equal-kappa-strata/V_c1.g
+  - research/autonomous-20260923/r7-iii-star-v-monodromy-low/proof.md
+  - research/autonomous-20260923/r7-iii-star-v-monodromy-low/certificate.g
+  - research/autonomous-20260923/r7-iii-star-v-monodromy-low/check_transport.py
+  - research/autonomous-20260923/r7-iii-star-v-monodromy-low/freeze.json
+  - research/autonomous-20260923/r7-iii-star-v-monodromy-low/review-luna/review.md
 - id: C_20260923_R5_CUSPIDAL_M_STEIN_TRACE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/w8r2-r5-singular-stein-trace/review-opus/review.md
