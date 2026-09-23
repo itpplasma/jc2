@@ -7357,6 +7357,14 @@ boundary changes retaining the valuation. The control has zero
 Jacobian and no row-8c cable, so actual Keller chart admission remains
 open; a producer must use the missing cable or Keller information.
 
+At the reviewed NQ/TD original-plane contract, Proposition K7 is now
+Opus+Luna IPWS: the target key root P^3-lambda Q^2, its nonconstant
+Jacobian -2lambda J(P,Q)Q, and the retained L0 monomial jointly
+exclude h_N=7 without the E2 degree identity. This establishes a
+specific successful key-root mechanism. It does not promote the
+conditional general-h Lemma L0 or produce NQ from arbitrary row-8c
+data.
+
 In the odd-s composite source-degree packet, the old inference
 "Puiseux-regular depressed coefficients imply a regular f-derivative"
 is false in a ramified coefficient field. The newly Luna-reviewed

@@ -275,6 +275,13 @@ docs/frontier-index.md.
   Target-map descent is still unproved for reducible branches. This does
   not shorten the coordinate/E1 consumer, which already tolerates side
   branches, or produce the stub from row-8c cable data.
+- Updated 23 September: C_20260923_ROW8C_NQ_H7_KEYROOT_EXCLUSION is
+  Opus+fresh Luna IPWS at the actual original-plane NQ/TD contract,
+  without v_E2=-deg_u. The target key root R=P^3-lambda Q^2 has
+  Jacobian -2lambda J(P,Q)Q; its permitted N weights contradict the
+  u^2 term forced on the retained line L0. Hence h_N=7 is excluded.
+  The general-h lemma remains CONDITIONAL, and production of NQ from
+  arbitrary row-8c source data remains OPEN.
 - Updated 23 September: C_20260923_ROW8C_AM_STUCK_14_21_EXCLUSION excludes the first
   genuinely proper-power AM-stuck marked face with N poles (14,21). The E1/N data
   force P quadratic with a square coefficient having a simple root; the exact generic

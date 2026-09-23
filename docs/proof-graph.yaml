@@ -19284,6 +19284,31 @@ nodes:
   - research/autonomous-20260923/row8c-am-stuck-quadratic-low/proof.md
   - research/autonomous-20260923/row8c-am-stuck-quadratic-low/freeze.json
   - research/autonomous-20260923/row8c-am-stuck-quadratic-low/review-luna/review.md
+- id: C_20260923_ROW8C_NQ_H7_KEYROOT_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bl2-r8c-b1-target-keyroot-descent/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  statement: >-
+    An actual original-plane Keller pair realizing the NQ/TD (N) leaf
+    (3,7,4) cannot have h_N=7, equivalently N pole pair (14,21),
+    without assuming the additional E2 chart identity v_E2=-deg_u.
+  result: >-
+    Twig equations and noncontraction of L0={f=0} force the leading
+    forms P~f^6u^2, Q~f^9u^3 and Q(0,u) affine of degree one.
+    For R=P^3-lambda Q^2, the exact Keller identity
+    J(P,R)=-2lambda J(P,Q)Q allows v_N(R) only -22,-28,-35.
+    The surviving u^2 term of R(0,u) and TD's strict lower bound
+    instead give -42<v_N(R)<=-38, a contradiction.
+  boundary: >-
+    The NQ original-plane twig and line L0 must be produced from an
+    actual row-8c source. The conditional general-h Lemma L0 needs
+    extra primitivity and degree hypotheses. This theorem extends the
+    earlier marked-chart (14,21) exclusion by dropping the E2 degree
+    identity, but does not close h_N>=8 or unrestricted JC2.
+  files:
+  - research/coord-20260922/bl2-r8c-b1-target-keyroot-descent/proof.md
+  - research/coord-20260922/bl2-r8c-b1-target-keyroot-descent/review-opus/review.md
+  - research/coord-20260922/bl2-r8c-b1-target-keyroot-descent/review-luna/review.md
 - id: C_20260923_ROW8C_E2_EXTRA_LEAF_CONTRACTION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna/review.md
