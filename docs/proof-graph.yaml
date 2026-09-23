@@ -20597,6 +20597,72 @@ nodes:
   - research/autonomous-20260923/row8c-third-leading-integral-max/oracle-results.txt
   - research/autonomous-20260923/row8c-third-leading-integral-max/review-luna/review.md
   - research/autonomous-20260923/row8c-third-leading-integral-max/review-luna/independent_oracle.py
+- id: C_20260923_ROW8C_ROOT_GI1_GI2_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/astra-row8c-global-bridge/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_NONMONOMIAL_LEADING_INTEGRAL_OBSTRUCTION
+  - C_20260923_ROW8C_SECOND_LEADING_INTEGRAL_OBSTRUCTION
+  statement: >-
+    Test whether GI1/GI2, original polynomial support, marked E/M
+    data and arbitrarily long named-chart jets alone make an extra
+    integral-multiplicity leading root a finite-target missing place.
+  result: >-
+    An explicit original-polynomial family for every N and nonzero
+    lambda has the exact marked E/M data, nodal M restriction and a
+    visible integral-multiplicity root d=1/4. Both outputs pass GI1
+    and GI2, and their E/M jets agree to any prescribed finite order
+    for large N. Yet every valuation centered over d has at least
+    one output with negative value, so none maps to the finite target.
+    Its Jacobian is nonconstant.
+  boundary: >-
+    This retires only the inference from the listed weaker data.
+    It is not a Keller source or a counterexample to the full-J
+    root-to-prime theorem; row-8c admission remains open.
+  files:
+  - research/autonomous-20260923/astra-row8c-global-bridge/proof.md
+  - research/autonomous-20260923/astra-row8c-global-bridge/check.py
+  - research/autonomous-20260923/astra-row8c-global-bridge/candidate.patch
+  - research/autonomous-20260923/astra-row8c-global-bridge/freeze.json
+  - research/autonomous-20260923/astra-row8c-global-bridge/review-luna/review.md
+  - research/autonomous-20260923/astra-row8c-global-bridge/review-luna/independent_oracle.py
+  - research/autonomous-20260923/astra-row8c-global-bridge/review-luna/independent_oracle.log
+- id: C_20260923_ROW8C_ROOT_TO_ACTUAL_MISSING_PRIME
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/astra-row8c-global-bridge/positive/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260923_ROW8C_NONMONOMIAL_LEADING_INTEGRAL_OBSTRUCTION
+  statement: >-
+    For an original plane Keller pair in a toric t=xy,
+    B=x^(m+1)y^m chart, produce an actual finite-normalizer missing
+    prime from each nonzero root of an output's polar D0-leading
+    coefficient, and determine its ramification order.
+  result: >-
+    The full Jacobian equation makes the original two-form a unit at
+    each root and forces a genuine projective base point, even when
+    the mate is more polar. Resolution cannot map an exceptional
+    curve dominantly to target infinity because its two-form order
+    would be -2e-1<0; contracting the whole connected fibre would
+    descend the map across the base point. An affine dicritical must
+    exist. The same finite normalization retains it as a missing
+    prime of index e>=2. Distinct roots give distinct primes.
+  boundary: >-
+    The reviewed GI1 visible fractional-root theorem can force an
+    additional prime, but the repaired a=B^6(B-1)^4 face is not
+    visible and the row-8c contract allows multiple primes. This
+    theorem gives no prime-count upper bound, placement, chart
+    admission, or unrestricted JC2 proof.
+  files:
+  - research/autonomous-20260923/astra-row8c-global-bridge/positive/proof.md
+  - research/autonomous-20260923/astra-row8c-global-bridge/positive/check.py
+  - research/autonomous-20260923/astra-row8c-global-bridge/positive/candidate.patch
+  - research/autonomous-20260923/astra-row8c-global-bridge/positive/source-inputs.patch
+  - research/autonomous-20260923/astra-row8c-global-bridge/positive/freeze.json
+  - research/autonomous-20260923/astra-row8c-global-bridge/positive/review-luna/review.md
+  - research/autonomous-20260923/astra-row8c-global-bridge/positive/review-luna/independent_oracle.py
 - id: C_20260923_ZERO_CORRECTION_CYCLIC_GERM
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r4-zero-correction-review-luna/review.md

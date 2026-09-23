@@ -10,6 +10,10 @@ win.
 
 The [reviewed GI3-GI7 packet](../research/autonomous-20260923/row8c-third-leading-integral-max/proof.md) gives an exact third inverse-coefficient condition on the original-plane first-free carrier and E/M-preserving polynomial layers satisfying GI1-GI7 for the corrected leading face. These finite primitive tests alone cannot exclude that carrier. The construction does not supply a Keller mate; an all-layer obstruction, a global source bound, or a source-admission theorem can still work.
 
+## Root-to-prime bridge requires the full Keller equation, 23 September 2026
+
+The [reviewed original-polynomial control](../research/autonomous-20260923/astra-row8c-global-bridge/proof.md) passes GI1/GI2 and every prescribed finite E/M jet cutoff while an extra leading root has no finite-target valuation above it. Its Jacobian is not constant. The [separately reviewed full-J theorem](../research/autonomous-20260923/astra-row8c-global-bridge/positive/proof.md) repairs this exact bridge: a nonzero polar D0-leading root is a genuine base point whose unit two-form forces an actual missing prime of index at least two. Root count alone does not exclude a row-8c source because several missing primes are allowed; the next producer must constrain their placement, indices, or total number.
+
 ## DC2 and HC4 parked as routes to JC2, 22 September 2026
 
 The [assessment](lifts-cannot-escape-jc2-20260922.md) records the evidence

@@ -1,0 +1,23 @@
+{
+  "status": "AUTHOR-PROOF; independent review required",
+  "base_commit": "7a64bc9b6f2e787069f13407053c52b011b05fa5",
+  "candidate_patch_sha256": "a9b11d22f03d67749255e64f7bdf2ebcbc1da0865076ee6263fff5bc41adc576",
+  "source_inputs_patch_sha256": "49812291249db02db8b26cf63ae62a2b8773b462b495d0dd4dc6f659a1c0d5a4",
+  "files": {
+    "research/autonomous-20260923/astra-row8c-global-bridge/positive/proof.md": "5475210e4623e5d75538d038c66aa852841208350eafed203b144bd0dd36ee1e",
+    "research/autonomous-20260923/astra-row8c-global-bridge/positive/check.py": "da4ee1c38f8bbc01b748e4d7349452981135af9b9f5ef304bec7cc3400234f81"
+  },
+  "source_sha256": {
+    "research/autonomous-20260923/astra-row8c-global-bridge/proof.md": "79c9de568a2e9e6f3a2b1362eca29ff77ab7188bc5696af484f01ac28e550467",
+    "research/autonomous-20260923/row8c-actual-chart-admission-low/single-leaf-proof.md": "e9e8adf57ab2b43ff94ffa1f39280e80fddf3479d85e55c77ccf5f701441ba03",
+    "research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna/review.md": "51d38ab1888651f3dd651981bb9f09efa28dc1178b3816093cb2893fda4f1ad8",
+    "research/frontier-global-20260920/C/201-actual-keller-source-interface.md": "1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be",
+    "research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md": "ae6dd997fc7d5bbb31089c180ebe8ea44fa075c15ccb6de70f799d93dafb7236",
+    "research/autonomous-20260923/row8c-nonmonomial-poleone-max/proof.md": "8ef56944104b3bcd7ea63129ab71ab360b5b903a76292dd51e502ee4f380997f",
+    "research/autonomous-20260923/row8c-nonmonomial-poleone-max/review-luna/review.md": "1210c2e65a543f782a503bc4d7a4a97cc4d6075db591ee41682800e425a4e5bf",
+    "research/final-assembly-20260921/22-coverage-refresh-20260923-loopC1.md": "a76167f16fd11a3b60d394d8a645a3fd8b38a26df9d6d57efff3f9bac59dbe22",
+    "research/coord-20260922/w11r2-row8c-source-bezout-size/proof.md": "9b25dbe88abdb9e48763f8e6b516644506c89083be33e0d65501afb594043065",
+    "research/coord-20260922/cr1-valuative-tree-jacobian/proof.md": "b607f6bfd0b14e88d01cd7b64579f0ff5b5cd28bd1ff9f1bba99f8172f7fffc4"
+  },
+  "check_exit_code": 0
+}

@@ -1,0 +1,20 @@
+{
+  "status": "AUTHOR-PROOF; independent review required",
+  "base_commit": "7a64bc9b6f2e787069f13407053c52b011b05fa5",
+  "candidate_patch_sha256": "49812291249db02db8b26cf63ae62a2b8773b462b495d0dd4dc6f659a1c0d5a4",
+  "files": {
+    "research/autonomous-20260923/astra-row8c-global-bridge/proof.md": "79c9de568a2e9e6f3a2b1362eca29ff77ab7188bc5696af484f01ac28e550467",
+    "research/autonomous-20260923/astra-row8c-global-bridge/check.py": "edad2d2ce3feebc858e0a0cd4c5e4fbfd662d191ecd5bcd8b36c143a94057f6d"
+  },
+  "source_sha256": {
+    "research/autonomous-20260923/row8c-stub-producer-low/proof.md": "c95c95e05b2590a45f86ed789867decc7fe9b041785d66225f657342551f7a6e",
+    "research/autonomous-20260923/row8c-stub-producer-low/review-luna/review.md": "e947a15e1cc8989c4fc7b2e9fefe25212565798661a47c0fb82d1ce3a3c562e6",
+    "research/autonomous-20260923/row8c-nonmonomial-poleone-max/proof.md": "8ef56944104b3bcd7ea63129ab71ab360b5b903a76292dd51e502ee4f380997f",
+    "research/autonomous-20260923/row8c-nonmonomial-poleone-max/review-luna/review.md": "1210c2e65a543f782a503bc4d7a4a97cc4d6075db591ee41682800e425a4e5bf",
+    "research/autonomous-20260923/row8c-second-leading-integral-low/proof.md": "c5c710ff56dfb97cb99b176c489c1a963163431beec419e5c073f6e9f2d81c4c",
+    "research/autonomous-20260923/row8c-second-leading-integral-low/review-luna/review.md": "b39207dacf39a9e27afb16c190a468bad83326322ba4cd8b74400fa01c62c293",
+    "research/autonomous-20260923/row8c-multichart-support-low/proof.md": "fa4a5afe6f85d0016fa791e0cc4e0744db19efb6af79b8e2a0045ec4e5a11c28",
+    "research/autonomous-20260923/row8c-multichart-support-low/review-luna/review.md": "ca519fa9d9dda8f21bd70777c252b360af269bbd139608c8a34e5afa52bab30d"
+  },
+  "check_exit_code": 0
+}

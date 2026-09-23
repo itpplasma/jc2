@@ -674,6 +674,18 @@ docs/frontier-index.md.
   original-polynomial E/M-preserving layers solve GI4-GI7 too.
   This blocks exclusion by those finite tests alone; it gives no
   polynomial mate, all-layer solution, or row-8c admission.
+- Updated 23 September: C_20260923_ROW8C_ROOT_TO_ACTUAL_MISSING_PRIME
+  is fresh Luna IPWS on the original plane. Each nonzero root of an
+  output's polar D0-leading coefficient is a genuine projective base
+  point; the full Keller two-form forces an affine exceptional curve,
+  hence a distinct missing prime of index at least two in the same
+  finite normalizer. The paired reviewed non-Keller control
+  C_20260923_ROW8C_ROOT_GI1_GI2_CONTROL passes GI1/GI2 and marked
+  E/M data but has no finite-target valuation over its extra root.
+  The visible fractional-root corollary can force an additional prime,
+  but the repaired a=B^6(B-1)^4 face is not visible and the general
+  row-8c contract permits multiple primes. Count, placement, and
+  chart admission remain OPEN.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;
