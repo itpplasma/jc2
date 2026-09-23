@@ -238,6 +238,15 @@ docs/frontier-index.md.
   iteration over such leaves. This repairs extra free leaves at E2,
   but the corridor and markings needed for bb2/NQ chart production
   from an arbitrary row-8c source remain OPEN.
+- Updated 23 September: C_20260923_ROW8C_SHORT_STUB_COORDINATE_E1_BOUND
+  is fresh Luna IPWS. On a full actual A2 boundary, the shorter stub
+  M(-1)-E1(-1)-E2 with M leaf and E1 valence two gives a basepoint-free
+  rational pencil and a global source coordinate f; E2 is its section.
+  With kappa_M=2, a lawful complementary coordinate supplies the E1
+  degree estimate deg S<=p_E1(S)+4deg_u S, without E3/N or contracting
+  branches. This shortens the chart entrance needed for the degree
+  consumer. Producing even this stub from arbitrary residual cable
+  data, and identifying the N valuation, remain OPEN.
 - Updated 23 September: C_20260923_ROW8C_AM_STUCK_14_21_EXCLUSION excludes the first
   genuinely proper-power AM-stuck marked face with N poles (14,21). The E1/N data
   force P quadratic with a square coefficient having a simple root; the exact generic

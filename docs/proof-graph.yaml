@@ -19317,6 +19317,43 @@ nodes:
   files:
   - research/autonomous-20260923/row8c-actual-chart-admission-low/single-leaf-proof.md
   - research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna/review.md
+- id: C_20260923_ROW8C_SHORT_STUB_COORDINATE_E1_BOUND
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna-short-stub/review.md
+  lane: UNBLOCK-SOURCE
+  applicability_depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    On a full boundary-blowup completion of the original affine plane,
+    a short chain M(-1)-E1(-1)-E2 with M a leaf and E1 of full boundary
+    valence two makes the pencil |M+E1| restrict to a global polynomial
+    coordinate f on X=A2, regardless of all other boundary branches.
+    If the original affine volume form has order two along M, there
+    is a complementary global coordinate u such that every S in C[f,u]
+    of u-degree r and E1 pole at most p has total degree at most p+4r.
+  result: >-
+    Z=M+E1 is a reduced connected self-intersection-zero fibre with
+    trivial normal line bundle, so |Z| is a basepoint-free P1 pencil.
+    E2 is its unique horizontal boundary component and a section;
+    a smooth finite fibre meets X as an embedded A1. The
+    Abhyankar--Moh--Suzuki theorem makes f itself a polynomial
+    coordinate. Adjunction gives kappa_E1=1. With z=1/f, a lawful
+    polynomial shear of a complementary coordinate yields
+    lambda=f^3*u-a*f^2-b*f with valuation zero and transcendental
+    E1 residue. Coefficientwise Laurent control then gives
+    deg S<=p+4deg_u S in those same global coordinates.
+  boundary: >-
+    This is conditional on the actual algebraic short stub, which
+    cable-cover data do not yet produce. It does not identify the N
+    valuation, supply full bb2/NQ markings, or prove inversion.
+    The optional model checker calibrates the valuation but is not
+    proof evidence. The surface pencil and A1 embedding theorem
+    do not transfer to the three-dimensional control. Proof SHA256
+    2ebc63f5c03263bb6d67061e6530a548a206321e791f99658433023cd840273f.
+  files:
+  - research/autonomous-20260923/row8c-actual-chart-admission-low/short-stub-coordinate.md
+  - research/autonomous-20260923/row8c-actual-chart-admission-low/check_short_stub_model.py
+  - research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna-short-stub/review.md
 - id: C_20260923_ROW8C_E1_POLE_DEGREE_TRANSFER
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/connector-20260923/row8c-pole-degree-transfer/review-luna/review.md

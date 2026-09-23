@@ -7547,3 +7547,14 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   ([proof](../research/coord-20260922/bl1-r7-L-deck-budget-lemma/proof.md),
   [Luna review](../research/coord-20260922/bl1-r7-L-deck-budget-lemma/review-luna/review.md),
   [finite control](../research/autonomous-20260923/r7-iii-star-l-full-budget-low/review-luna/review.md)).
+- **The short actual M--E1--E2 stub already gives a source coordinate.**
+  With M(-1) a leaf and E1(-1) of full boundary valence two,
+  |M+E1| is a rational pencil with E2 its only horizontal boundary
+  component. An embedded smooth A1 fibre and Abhyankar--Moh--Suzuki
+  make its parameter a global polynomial coordinate f. If kappa_M=2,
+  adjunction and a lawful complementary-coordinate shear give the
+  E1 pole-to-degree estimate deg S<=p_E1(S)+4deg_u S. No E3/N twig or
+  target-map contraction is needed for this consumer. Producing the
+  short stub from arbitrary row-8c cable data remains open
+  ([proof](../research/autonomous-20260923/row8c-actual-chart-admission-low/short-stub-coordinate.md),
+  [Luna review](../research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna-short-stub/review.md)).

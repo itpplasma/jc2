@@ -1,0 +1,16 @@
+{
+  "base": "808de983330604939de64f046a728bc165ff8099",
+  "patch_sha256": "a08507d654b44338c650afde126573608e218a25835a84cfb30d1c17ef7bfd13",
+  "file_sha256": {
+    "research/autonomous-20260923/row8c-actual-chart-admission-low/short-stub-coordinate.md": "2ebc63f5c03263bb6d67061e6530a548a206321e791f99658433023cd840273f",
+    "research/autonomous-20260923/row8c-actual-chart-admission-low/check_short_stub_model.py": "5a36f2fe9e383b744d0882529fd652ee14664be82031650d41e618c919de2d2e"
+  },
+  "source_sha256": {
+    "research/frontier-global-20260920/C/201-actual-keller-source-interface.md": "1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be",
+    "research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md": "ae6dd997fc7d5bbb31089c180ebe8ea44fa075c15ccb6de70f799d93dafb7236",
+    "research/coord-20260922/bb3-r8c-keller-leading-forms/review-opus/review.md": "850b71d2797ed18b46c9ed40d3552b6614289a08fa3b81d80485d08ccd30b30b",
+    "research/coord-20260922/bb2-r8c-A-morrow-ramanujam/proof.md": "8ab0769f6e93e737933954428a86c7290315e5d5c33a97275c23a80a36ce64e6",
+    "research/connector-20260923/row8c-pole-degree-transfer/proof.md": "8806409f09fc1a55cd8b477dcce102234d482a373b98f4cecf23050182bd37e6"
+  },
+  "status": "AUTHOR-PROOF; fresh independent review required"
+}
