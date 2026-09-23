@@ -493,6 +493,16 @@ U+U^2 V^2, including arbitrary affine frames and both coefficient resonances.
 The bounded-coordinate proof uses Jung generation for actual automorphisms.
 Further word-length search in this orbit is retired; other seeds and genuine
 coupled v-dependent outputs require a distinct argument.
+The same reviewed bounded-coordinate lemma and branch criterion give a
+direct broader corollary: a plane coordinate `F∈C[x,w]` that is a
+submersion on this surface is affine in `x` or affine in `w`. This does
+not classify noncoordinate plane submersions or `z`-dependent outputs.
+An [asymmetric submersion control](research/autonomous-20260923/f-universal-submersion-low/review-astra/review.md)
+has retained degrees `(2,1)`; its independent exact critical ideal is
+the unit ideal and its direct conic proof agrees. Thus a submersion can
+have nonlinear restriction on one retained line. The needed simultaneous
+`(≥2,≥2)` implication, including the all-degree `z`-independent branch
+normal form, remains OPEN.
 
 The [fresh VL scope audit](research/autonomous-20260922/odd-surface-polar-low/freshreview-astra/review.md)
 confirms that F=p(w)+xA(w)+beta(2v-1), deg A>deg p>=2, is already

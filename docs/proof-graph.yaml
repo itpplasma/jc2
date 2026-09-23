@@ -2358,6 +2358,35 @@ nodes:
   - research/autonomous-20260923/f-unbounded-quadratic-deformation-low/frozen.patch
   - research/autonomous-20260923/f-unbounded-quadratic-deformation-low/review-astra/review.md
 
+- id: F_20260923_ASYMMETRIC_SUBMERSION_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/f-universal-submersion-low/review-astra/review.md
+  lane: RETAINED-POLE
+  depends_on:
+  - F_20260922_B2_SURFACE_SCOPE_TRANSFER
+  statement: >-
+    On S: z²-1=4x²w, F=1+w²/2+z(w+w²/2)+2xw² is a regular
+    submersion with retained restrictions 1+w+w² and 1-w, of degrees
+    (2,1).
+  result: >-
+    A direct stationary-conic argument proves that dF never vanishes.
+    Independent exact ambient Jacobian-minor elimination gives the unit
+    ideal. Removing 2xw² creates a verified actual critical point while
+    preserving both retained restrictions.
+  boundary: >-
+    This refutes only the stronger claim that each retained degree is at
+    most one. It has no regular bracket mate by the existing retained-line
+    obstruction and does not decide simultaneous degrees at least two.
+  files:
+  - research/autonomous-20260923/f-universal-submersion-low/README.md
+  - research/autonomous-20260923/f-universal-submersion-low/check.py
+  - research/autonomous-20260923/f-universal-submersion-low/results.txt
+  - research/autonomous-20260923/f-universal-submersion-low/candidate.patch
+  - research/autonomous-20260923/f-universal-submersion-low/freeze.json
+  - research/autonomous-20260923/f-universal-submersion-low/review-astra/review.md
+  - research/autonomous-20260923/f-universal-submersion-low/review-astra/oracle.py
+  - research/autonomous-20260923/f-universal-submersion-low/review-astra/results.txt
+
 - id: F_20260922_DANIELEWSKI_ALL_POSITIVE_EXPONENTS
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260922/danielewski-general/review-luna/review.md
