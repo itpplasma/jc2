@@ -55,6 +55,13 @@ docs/frontier-index.md.
   a polynomial automorphism with cubic P has nonsquare discriminant.
   Any cubic row-8c argument needs extra marked-source hypotheses; producing
   a global chart alone also does not force deg_u P=2.
+- Updated 23 September: C_20260923_ROW8C_E1_POLE_DEGREE_TRANSFER is Luna IPWS
+  in the exact global original-plane bb2 chart: deg S<=a+4deg_u S at E1 pole a.
+  Heitmann's gcd bound and fixed-output descent exclude pN<=47 (including
+  the pN=38 AM-stuck family), and qN<=43, without bounding the mate degree.
+  The separately reviewed C_20260923_ROW8C_TWO_OUTPUT_DEGREE_BOX uses the
+  published 108 lower bound to exclude pN<=180 together with qN<=176.
+  Universal production of this marked chart and general row 8c remain open.
 - Updated 23 September: the special-infinity (4,6), I=1 cell is excluded at Luna-reviewed scope
   by C_20260923_R6_SPECIAL_46_I1_EXCLUSION. This removes that cell from R6(b)'s residual list;
   I>=2, other types, depth>=2 and row 8c remain open.

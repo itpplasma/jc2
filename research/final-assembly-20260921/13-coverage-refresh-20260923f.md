@@ -21,6 +21,12 @@ only for this end level. Other special levels, generic infinity and R6 remain op
 The Luna-reviewed R4 f=2 smooth-prime cap adapter now supplies the actual
 peripheral lattice and preserves all other source pieces. It is a necessary
 interface only: the full covering/filling contradiction is still RED.
+Fresh Luna reviews now pass the exact-global-chart E1 degree transfer and
+its two-output extension. At that chart/twig contract, pN<=47 (including
+the pN=38 AM-stuck family) is excluded with arbitrary mate degree, and
+pN<=180 together with qN<=176 is excluded by the published 108 bound.
+The RED pN=38 entry below is superseded only inside this chart; universal
+chart production and sources outside the simultaneous box remain open.
 
 ## 1. What moved since FA/12 (reviewed items first)
 

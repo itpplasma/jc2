@@ -19010,6 +19010,62 @@ nodes:
   - research/autonomous-20260923/row8c-am-stuck-quadratic-low/proof.md
   - research/autonomous-20260923/row8c-am-stuck-quadratic-low/freeze.json
   - research/autonomous-20260923/row8c-am-stuck-quadratic-low/review-luna/review.md
+- id: C_20260923_ROW8C_E1_POLE_DEGREE_TRANSFER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260923/row8c-pole-degree-transfer/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_E1_FACE_CORNER_DEFECT_CONTROL
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    In an exact normalized original-plane chart C[f,u] with the corrected E1
+    beta-dependent parameter and the reviewed bb2 twig, transfer E1 pole
+    order to ordinary source degree and test the first nonquadratic row-8c
+    marked patterns with an arbitrary-degree Keller mate.
+  result: >-
+    If S has E1 pole at most a, deg S<=a+4deg_u S in the same global
+    polynomial coordinates. Heitmann's gcd>=16 bound and fixed-output
+    leading-form descent imply that a plane Keller pair with one output
+    degree below 32 is invertible, without a bound on the other output.
+    Hence the marked noninvertible twig cannot have pN<=47 or qN<=43;
+    in particular every pN=38 pattern in this chart is excluded.
+  boundary: >-
+    This is a chart-scoped actual-plane implication. It does not establish
+    that every residual row-8c source has this global chart or twig. The
+    parent proof's claimed 40-case checker was not present at its frozen
+    source revision and was not used by the independent review. General
+    row 8c and unrestricted JC2 remain open.
+  files:
+  - research/connector-20260923/row8c-pole-degree-transfer/proof.md
+  - research/connector-20260923/row8c-pole-degree-transfer/review-luna/review.md
+
+- id: C_20260923_ROW8C_TWO_OUTPUT_DEGREE_BOX
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260923/row8c-pole-degree-transfer/review-luna/two-output-review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_E1_POLE_DEGREE_TRANSFER
+  statement: >-
+    In the same exact original-plane chart and twig, combine the E1
+    degree transfer for both outputs with the published lower bound 108
+    on the maximum degree of a noninvertible plane Keller pair.
+  result: >-
+    The actual twig identities give deg S<=a+4 floor((pN+4a)/7).
+    At E1 pole orders (2,3), pN<=180 and qN<=176 force output degrees
+    at most (106,107), contradicting the Guccione-Guccione-Horruitiner-
+    Valqui lower bound. Every proportional pole pair (2h,3h) with h<=58
+    is excluded at this same chart contract.
+  boundary: >-
+    The published lower bound is quoted at its primary theorem statement;
+    its full proof is not independently audited here. Both pole bounds
+    must hold together. The checker is diagnostic and does not prove the
+    universal transfer. Chart universality, sources outside the box,
+    general row 8c and unrestricted JC2 remain open.
+  files:
+  - research/connector-20260923/row8c-pole-degree-transfer/two-output-extension.md
+  - research/connector-20260923/row8c-pole-degree-transfer/check_degree_transfer.py
+  - research/connector-20260923/row8c-pole-degree-transfer/check-summary.json
+  - research/connector-20260923/row8c-pole-degree-transfer/review-luna/two-output-review.md
 - id: C_20260923_ROW8C_TWO_LEVEL_Q_TRANSPORT_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/row8c-two-level-transport-low/review-luna/review.md
