@@ -1,0 +1,61 @@
+{
+  "rational_kernel_cases": 40,
+  "corrected_beta4_parameter": "L",
+  "positive_controls": [
+    {
+      "mate_power": 2,
+      "jacobian": 1,
+      "after_shear": "u"
+    },
+    {
+      "mate_power": 17,
+      "jacobian": 1,
+      "after_shear": "u"
+    },
+    {
+      "mate_power": 61,
+      "jacobian": 1,
+      "after_shear": "u"
+    }
+  ],
+  "bounds": {
+    "pN38": 26,
+    "pN47": 30,
+    "pN48": 34,
+    "qN57": 39,
+    "pN180": 106,
+    "qN176": 107,
+    "h58": [
+      70,
+      107
+    ],
+    "h59": [
+      74,
+      111
+    ]
+  },
+  "status": "PASS; exact checks only, not an independent review",
+  "script_sha256": "6794e0ee8bcfeddeea581c66be7a6a565c9d4136c5024f161a6b938d5b4590f7",
+  "python": "3.13.5",
+  "sympy": "1.14.0",
+  "oracle_domain": "exact rationals (matrix rref), characteristic zero",
+  "case_grid": {
+    "a": [
+      2,
+      3
+    ],
+    "r": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "beta": [
+      "0",
+      "f^2",
+      "f^4",
+      "f+2f^3-3f^4"
+    ]
+  }
+}
