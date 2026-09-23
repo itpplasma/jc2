@@ -15,6 +15,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   bn3-review-nodal-props-d-e-r: Prop D IPWS; rest unreviewed R/bn3-review-nodal-props-d-e-r/
   bn3-chart-c42-swapped-edge-return: C42 excl s1-3 IPWS; last d24 cell R/bn3-chart-c42-swapped-edge-return/
   bn3-chart-c48-lower-corner-return: C48a-e excl s1-3 IPWS; d24 closed R/bn3-chart-c48-lower-corner-return/
+  POST-FA24 SA9 REVIEWED UPDATE: C_20260923_R7_COPRIME_SUPPORT_INFINITY_OBSTRUCTION and C_20260923_R7_SOLE_ACTIVE_TRIGONAL_MU9_EXCLUSION are fresh scoped reviews closing the actual sole-active r=3, mu=9 source, with inactive decorations allowed. FA/24's older AP/review-owed label for this cell is superseded. Higher mu, other R7 and JC2 remain OPEN. R/connector-20260923/r7-mu9-infinity-obstruction/
   FRAME-FREE DEFECT REDUCTION 23 Sep: C_20260923_FRAME_FREE_DEFECT_REDUCTION is fresh Astra IPWS for the complete irreducible active-support, nodes/unibranch source contract. A transitive common-tube generated action has D<=0, while the actual Keller action has D=1+u>=1. The proposed bypass FF(C), asserting D<=0 for every transitive node-rule action of the FULL complement group, remains OPEN; computations of cyclic groups and finite-index scans are author/ECS, not covered by this review. Research/coord-20260922/existential-generation/.
   bn2-adm-b-lemma-c: OPEN, chain route no-go (Lemma A) R/bn2-adm-b-lemma-c-third-divisor-keller/
   bn2-adm-a-step-e: OPEN; E7 excl. via Lemma N; reduced to Lemma Z R/bn2-adm-a-step-e-global-etale/

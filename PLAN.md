@@ -322,6 +322,16 @@ docs/frontier-index.md.
   their two even-order discriminant groups contradict the reviewed
   source-lattice embedding in Q/Z. This closes PIN's A6 datum, not
   arbitrary sole-active R7 supports or general R7.
+- Updated 23 September: C_20260923_R7_SOLE_ACTIVE_TRIGONAL_MU9_EXCLUSION
+  is now independently reviewed at the actual original-plane source.
+  In a sole-active normalization of projection degree three at mu=9,
+  the source budget forces one 4-cycle meridian and two six-sheet cusp
+  orbits. The separately reviewed coprime-support infinity theorem
+  excludes either cusp of type 6a on the same polynomial curve; the
+  reviewed all-order SA8 lattice result excludes the remaining
+  (6b,6b) pair. This closes the mu=9 trigonal sole-active sector,
+  including inactive nonproper components, but not mu>=10, higher
+  projection degree, general R7 or JC2.
 - Updated 23 September: C_20260923_COMPONENTWISE_MULTIPLE_MISSING_LAT
   is fresh Luna IPWS on the actual plane normalizer with any number of
   disjoint missing curves. For each fixed missing Zi, the sum of its

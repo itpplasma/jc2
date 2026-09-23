@@ -18804,6 +18804,58 @@ nodes:
   - research/autonomous-20260923/r7-a6-all-n-link-low/candidate.patch
   - research/autonomous-20260923/r7-a6-all-n-link-low/freeze.txt
   - research/autonomous-20260923/r7-a6-all-n-link-low/review-luna/review.md
+- id: C_20260923_R7_COPRIME_SUPPORT_INFINITY_OBSTRUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260923/r7-mu9-infinity-obstruction/review-luna/review.md
+  lane: R7
+  statement: >-
+    For a polynomially parametrized irreducible plane curve with a
+    transitive representation of its full affine complement group,
+    constrain the based fibre-basis product from the same curve's
+    braid at infinity when generic meridian support is coprime to mu.
+  result: >-
+    The finite-image centralizer is trivial. A monic degree-r
+    projection with other parametrization degree d coprime to r
+    gives c^d=1 for the geometric fibre-basis product c. At r=3,
+    mu=9, all meridians 4-cycles and one transverse type-6a cusp,
+    the same basis has c of type (6,3), order six, contradicting
+    3 not dividing d after target shear.
+  boundary: >-
+    This is a full-complement representation theorem and conditional
+    type-6a obstruction, not by itself an actual Keller-source
+    classification or exclusion. The same-source SA9 composition is
+    reviewed separately.
+  files:
+  - research/connector-20260923/r7-mu9-infinity-obstruction/infinity-obstruction.md
+  - research/connector-20260923/r7-mu9-infinity-obstruction/review-luna/review.md
+  - research/connector-20260923/r7-mu9-infinity-obstruction/review-luna/independent_s9_oracle.py
+- id: C_20260923_R7_SOLE_ACTIVE_TRIGONAL_MU9_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260923/r7-mu9-infinity-obstruction/review-luna/sa9-composition-review.md
+  lane: R7
+  depends_on:
+  - C_20260923_R7_COPRIME_SUPPORT_INFINITY_OBSTRUCTION
+  - C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE
+  statement: >-
+    Exclude the actual original-plane Keller source of field degree
+    mu=9 with exactly one active branch component whose normalization
+    has a degree-three polynomial target projection, allowing inactive
+    nonproper components.
+  result: >-
+    Reviewed source budgets force a generic 4-cycle, u=0 and two
+    distinct six-sheet transverse cusps. The infinity obstruction
+    excludes every type-6a cusp on the same W and representation.
+    The already reviewed SA8 all-order componentwise lattice argument
+    excludes the remaining type-6b/type-6b pair.
+  boundary: >-
+    Higher field degrees, larger projection degree, several active
+    components, arbitrary R7 and unrestricted JC2 remain open.
+  files:
+  - research/connector-20260923/r7-mu9-infinity-obstruction/proof.md
+  - research/connector-20260923/r7-mu9-infinity-obstruction/check.py
+  - research/connector-20260923/r7-mu9-infinity-obstruction/oracle.cpp
+  - research/connector-20260923/r7-mu9-infinity-obstruction/review-luna/sa9-composition-review.md
+  - research/coord-20260922/bm3-r7v-sole-active-r3-mu8-4cycle/review-opus/review.md
 - id: C_20260923_COMPONENTWISE_MULTIPLE_MISSING_LAT
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/lat-multiple-missing-low/review-luna/review.md
