@@ -28,7 +28,7 @@ or denominator clearing beyond those displayed equations.
 The primary-text-checked [GGHV 2022, Theorem 2.1](https://arxiv.org/abs/2204.14178)
 states that a noninvertible plane Keller pair has maximum component degree
 at least 125, except possibly degree pair `(72,108)` or its reversal.
-The local copy `research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf`
+The canonical local copy `literature/gghv-2022-degree.pdf`
 has this statement on printed page 2. In particular, a complex Keller pair
 of degrees at most `(4,6)` would be a polynomial automorphism. But the
 displayed ansatz has
