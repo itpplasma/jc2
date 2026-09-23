@@ -18038,6 +18038,32 @@ nodes:
   - research/autonomous-20260923/r6-special-infinity-max/pin.json
   - research/autonomous-20260923/r6-special-infinity-max/review-luna/review.md
 
+- id: C_20260923_R6_GENERIC_46_I1_E5_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r6-generic-46-i1-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
+  - C_20260922_SI_BRIDGE_B_PERIPHERAL_REDUCTION
+  statement: >-
+    Exclude an actual complete irreducible degree-(4,6) plane Keller
+    nonproper divisor at generic infinity, intrinsic finite excess I=1,
+    a finite multibranch point and missing normal index e=5 (mu=10).
+  result: >-
+    The literal generic corner has marked end C_(2,11)(T(2,3)) and cap
+    slope 8*m_M-5*lambda. In the actual completed source S3, one cable
+    alternative contains a one-boundary D2(2,8) piece with 2-torsion;
+    the other contains a connected-boundary degree-ten trefoil cover,
+    every possible base of which has torsion or first Betti number above
+    one. Either contradicts H1=Z for a one-torus-boundary submanifold of S3.
+  boundary: >-
+    Only this generic-infinity e=5 cell is closed. Generic e>=6, other
+    degree types, I>=2, reducible support and unrestricted JC2 remain open.
+  files:
+  - research/autonomous-20260923/r6-generic-46-i1-low/proof.md
+  - research/autonomous-20260923/r6-generic-46-i1-low/freeze.json
+  - research/autonomous-20260923/r6-generic-46-i1-low/review-luna/review.md
+
 - id: C_20260922_COMPACT_MONODROMY_NO_SLACK
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/no-slack-genus-drop/review-sonnet/review.md

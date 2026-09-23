@@ -83,6 +83,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   R6 special-infinity (4,6), I=1 CLOSED (Luna IPWS): new cusp bound e<=4 plus reviewed bounded
     end-cover census excludes multibranch; reviewed node-free theorem excludes the complement
     (C_20260923_R6_SPECIAL_46_I1_EXCLUSION). I>=2 and other degree types stay OPEN.
+  independent R6 generic-infinity (4,6), I=1 e=5 CLOSED (Luna IPWS): the literal C_(2,11)(T(2,3)) marked end has two cable-cover alternatives; each gives a one-boundary submanifold incompatible with the actual source S3 (C_20260923_R6_GENERIC_46_I1_E5_EXCLUSION). e=6..9, other types and I>=2 remain OPEN.
     CLOSED (Theorem G); R5(ii) hM=1: t<=1 CLOSED (C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION)
     and t=2 CLOSED (C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION), both Luna IPWS at the
     non-special coprime marked-end scope, all degrees. Every multiprime mixture is also CLOSED

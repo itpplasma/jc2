@@ -1,0 +1,48 @@
+{
+  "status": "AUTHOR-PROOF",
+  "base_commit": "bc70f47eb81bd924429686c7fdc4c50a576f1903",
+  "proof_sha256": "510a80940dd62c2ac0c287295aa26b08e79f08b9f07348736540480343270388",
+  "patch_sha256": "d7fa98ca432a33cc50ca98b4ab739fb0204b4c2c5839b18618faf0d5c887e975",
+  "inputs": [
+    {
+      "path": "research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/01-source-extension.md",
+      "sha256": "50f7eaac9a864824dd018b9a301e64c2cf08122ec590de9ba8529f92d1e04d0e",
+      "blob": "529ff685c31791fc422416e1b77c0643c2bcca6f"
+    },
+    {
+      "path": "research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md",
+      "sha256": "4a75a08f183606c093c358a87f1317ac4f3b9a496fca775f40dc1862a80f62cf",
+      "blob": "2ece5022abf3eec6fd01d6fb119874c88eedbbbe"
+    },
+    {
+      "path": "research/coord-20260922/w7r3-r6a-cap-si-scope-audit/proof.md",
+      "sha256": "20cbeb70aa677dd3cb9dc02f997c90b2ffd3001dea770e1e30a16ad19fa602ad",
+      "blob": "d7e40aea8803c682f459c021b44cc3d233eb94ec"
+    },
+    {
+      "path": "research/coord-20260922/w7r3-r6a-cap-si-scope-audit/review-opus/review.md",
+      "sha256": "ee2e16bf1d34170fdc77fa40db70aab8332e613871c57ee273d9f8a163091e68",
+      "blob": "ed7500bfbf44eae5cbb5952d204157267f16fcf0"
+    },
+    {
+      "path": "research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/proof.md",
+      "sha256": "41a1668098eb7b2bde38d7d0f14bcdf80aa0b0726c830da3f53f3de9a78a3aab",
+      "blob": "cee5d0feaa6557c3fa571b03a71c5b37fe7aa121"
+    },
+    {
+      "path": "research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/review-luna-20260922/review.md",
+      "sha256": "ea40ba017e1c305795edde231d1a00acf855791b4c04cc9ca464402be49ebbbf",
+      "blob": "802b27b5a509b06a25f43f9bb763d191ce0503c2"
+    },
+    {
+      "path": "research/autonomous-20260923/r6-special-infinity-max/proof.md",
+      "sha256": "8f5589472f0417de7eb82d4a92481effb39c1209cdf21806fb408fcde8bf7069",
+      "blob": "ed3c27492d360782f2d4f7a6922d1b4905788b42"
+    },
+    {
+      "path": "research/autonomous-20260923/r6-special-infinity-max/review-luna/review.md",
+      "sha256": "86b8414249a55936d576034db2a5c037eab92befb75191b0b0acd3ef7c82218e",
+      "blob": "5ec85ddd58b471f78394717f54059d498ebe0b3b"
+    }
+  ]
+}

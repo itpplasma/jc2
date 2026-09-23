@@ -23,21 +23,20 @@ also an exact-symplectic higher-dimensional control.
 
 ## Current proof queue
 
-**Coordinator state (23 September, 10:50).** JC2 is OPEN. The residual map is
-[FA/08](research/final-assembly-20260921/08-coverage-refresh-20260923.md) plus the top block of
+**Coordinator state (23 September).** JC2 is OPEN. The residual map is
+[FA/12](research/final-assembly-20260921/12-coverage-refresh-20260923e.md), with its post-base correction, plus the top block of
 docs/frontier-index.md.
 - Reviewed closures since 22 September:
   - G0: the non-properness set is a complete divisor with A1-normalized components;
   - R1-R3: smooth Y, residue one, any hM, any I;
   - R4: the coprime irreducible part;
   - R5: cuspidal M (Theorem G);
+  - R5(ii): every non-special coprime irreducible marked-end sector, including all-singular
+    H>=3 (C_20260923_R5_ALL_SINGULAR_MULTIPRIME_LSPACE_EXCLUSION, Luna IPWS);
   - R7: the R_k product sector (Theorem K);
   - R6(a'): the all-depth end clauses.
 - Open:
-  - R5(ii) Y singular: the entire non-special coprime irreducible marked-end sector is
-    excluded for every number and mixture of missing primes; special and reducible ends
-    remain in their R6/R7 coverage cells;
-  - R6 depth>=2, I=1 nonprimitive generic infinity (including (4,6) e=5..9), the full
+  - R6 depth>=2, I=1 nonprimitive generic infinity (including (4,6) e=6..9), the full
     protected-rigid I>=2 class R6(c), I>=2 special-infinity SP1/SP3 producers, and other
     R6(b) degree types; the irreducible r=1 wall descends to existing r>=2 cells
     (C_20260923_IRREDUCIBLE_R1_WALL_DESCENT, Luna IPWS);
@@ -49,6 +48,9 @@ docs/frontier-index.md.
 - Updated 23 September: the special-infinity (4,6), I=1 cell is excluded at Luna-reviewed scope
   by C_20260923_R6_SPECIAL_46_I1_EXCLUSION. This removes that cell from R6(b)'s residual list;
   I>=2, other types, depth>=2 and row 8c remain open.
+- Updated 23 September: C_20260923_R6_GENERIC_46_I1_E5_EXCLUSION excludes the first
+  generic-infinity (4,6), I=1 multibranch source at e=5, mu=10, by the actual
+  S3 cable/trefoil-cover embedding obstruction. Other e values and R6 remain open.
 - Updated 23 September: the Luna-reviewed R7 attached-collapse corridor theorem
   C_20260923_R7_ATTACHED_COLLAPSE_CORRIDOR_EXCLUSION excludes exactly two active components with
   separated moving clusters and one shared B1 normal-tube frame, including an infinite equal-(4,7)
