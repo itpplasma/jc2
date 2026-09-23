@@ -6,6 +6,14 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL (23 Sep, after bb4 + reviewed all-H R5 closure + audit): research/final-assembly-20260921/12-coverage-refresh-20260923e.md (see post-base corrections) = RED row 8c ((N)/(1,9) j=2 mu>54 (U0)/(Kc)/(Kp); (N) leaf AM-stuck sub-cell; nodal o=3; j>=3; SP excludes separated-end two-ramified realisations), R6 (depth>=2, (b) other degree types at I=1 (H1), (c) as a class (H2), (a') I>=2), R7 (shared-end/>=3 ramified, equal kappa, E=0 chains, sole-active (H3)), R4 f=2. The irreducible (4,6), I=1 R6(b) source profile is CLOSED at its reviewed special/generic contracts; R5(ii) is CLOSED at the irreducible non-special coprime marked-end contract. Special/reducible ends remain in R6/R7.
+  bb5 ends-check-sp-s4: S3 shared [0:1:0]; S4 sep; leaves a-c not well-posed yet R/bb5-ends-check-sp-s4/
+  bb5 shared-end-product: Thm SE excludes (2,3)/(2,5) shared-end pair; unreviewed R/bb5-shared-end-product/
+  bb5 r8c-am-stuck: Lemma QK+Thm(B) exclude row-8c (N) deg_u P=2; P>=3 OPEN R/bb5-r8c-am-stuck/
+  bb5 r5ii-all-singular-donaldson: H>=2 all-singular excl, reviewed R/bb5-r5ii-all-singular-donaldson/
+  bb5 r6b-small-presentations: 4-gen pres moves wall idx3->6; idx10 OPEN R/bb5-r6b-small-presentations/
+  bb5 r7-s3-falsifier: no result recorded R/bb5-r7-s3-falsifier/
+  bb5 r7-equal-kappa-zvk: 17 exact equal-kappa pi_1 pts; mu=6 H=S_3 excluded R/bb5-r7-equal-kappa-zvk/
+  bb5 r6c-class-statement: (4,14)s=7 family pi_1=Z off deg-32 set E R/bb5-r6c-class-statement/
   bb4 r8c-am-reduction-twig: AM1(a)-(c) Opus+Luna IPWS at the reviewed (N) leaf; primitive N-leading forms excluded, AM-stuck proper-power sub-cell OPEN R/bb4-r8c-am-reduction-twig/
   bb4 r8c-two-level-u: (S),(K) IPWS-free; pattern (1,2,3) still OPEN, no review R/bb4-r8c-two-level-u/
   bb4 r5ii-hm2-sigma-premise: corner-2 obstr excl 1587 IPWS; hM=2 OPEN R/bb4-r5ii-hm2-sigma-premise/

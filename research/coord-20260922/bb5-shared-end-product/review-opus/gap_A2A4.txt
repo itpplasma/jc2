@@ -1,0 +1,9 @@
+pres_A2A4.g abinv [ 0, 0 ] simplified rels 
+[ f1*f7*f1^-1*f7^-1, f4*f2*f4^-1*f2^-1, f4*f7*f4^-1*f7^-1, f2*f1^-1*f2^-1*f1, 
+  f7*f2^-1*f7^-1*f2^-1*f7*f2, (f4*f1)^2*(f4^-1*f1^-1)^2*f4^-1*f1, 
+  f7^-1*f1^-1*f4*f1*f2^-1*f7^-1*f2*f1^-1*f4^-1*f1*f7*f2, 
+  f1*f7^-1*f4*f1^-1*f4^-1*f1*f4^-1*f1^-1*f2^-1*f7*f1*f4*f1^-1*f2*f4*f1*f4^-1*f\
+1^-1*f7*f2^-1 ]
+  C1 meridians [ f2, f7 ] C2 meridians [ f1, f4, f1^-1*f4*f1, f1*f4*f1^-1 ]
+  lowindex [ 1, 3, 5, 9, 12, 38, 22 ] both-nontrivial 37 cross-noncommuting 0
+EXIT 0
