@@ -2123,6 +2123,28 @@ nodes:
   - research/autonomous-20260922/rational-deformation/02-scope-and-literature.md
   - research/autonomous-20260922/rational-deformation/review-luna/review.md
 
+- id: F_20260923_THREE_WEIGHT_POLAR_CRITICAL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/f-three-weight-polar/review-astra/review.md
+  lane: RETAINED-POLE
+  depends_on:
+  - F_20260922_B2_SURFACE_SCOPE_TRANSFER
+  statement: >-
+    On x^2 w=v(v-1), every F=w^n+alpha*x+beta*x^2+h(2v-1),
+    n>=2, alpha*beta!=0, h in C[z], has an actual critical point in x!=0.
+  result: >-
+    The full polar curve and its projective normalization force a zero of
+    F_z away from every omitted point. No regular nonzero-constant-bracket
+    mate exists for this three-nonzero-weight family. Exact ambient-minor
+    controls include positive and mutated submersion cases.
+  boundary: >-
+    The result does not normalize arbitrary outputs, exclude every bracket-one
+    pair on the surface, or prove an original-plane Keller conclusion.
+  files:
+  - research/autonomous-20260923/f-three-weight-polar/proof.md
+  - research/autonomous-20260923/f-three-weight-polar/check_ambient.py
+  - research/autonomous-20260923/f-three-weight-polar/review-astra/review.md
+
 - id: F_20260922_DANIELEWSKI_ALL_POSITIVE_EXPONENTS
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260922/danielewski-general/review-luna/review.md

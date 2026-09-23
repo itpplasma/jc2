@@ -179,6 +179,7 @@ G. Surfaces and the F hedge
 ├─ r/autonomous-20260922/ danielewski-{bracket,general,all-degree-time-obstruction}, rational-deformation,
 │   nonlinear-c3-paraboloid, surface-submersion-boundary-low, submersion-{automorphism-seed-low,
 │   all-words-max}, odd-surface-polar-low, cas-mixed-surface-pairs-low (PLAN F section)  PASS  M
+├─ r/autonomous-20260923/f-three-weight-polar/ mixed (-2n,1,2) family: full polar critical point   IPWS  M
 ├─ R/f-mixed-search/ 72 bounded candidates, not a nonexistence proof                   ECS  M [MISSING]
 ├─ r/a1-20260922/{trace-power-control,retained-pole-first-integrals}/ F exclusion classes   M
 ├─ r/frontier-parallel-20260920/E-SPECIAL/ geometric symmetry certificate frozen, unintegrated  L

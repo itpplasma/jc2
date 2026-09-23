@@ -234,6 +234,7 @@ A1 lane: chart u integral over literal C[A,B]                      OPEN
 
 F hedge: bracket-one pair on B = C[P,v,W]/(P^2 W - v(v+4/27)) gives a counterexample
    of FIELD degree 3*delta (not polynomial degree); exclusion classes in PLAN.md F section.
+   └─ three-weight mixed polar family (-2n,1,2) excluded by critical point  IPWS  F_20260923_THREE_WEIGHT_POLAR_CRITICAL
 ```
 
 ## Literature on the live frontier (full map: docs/repo-atlas.md section N)

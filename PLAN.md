@@ -429,7 +429,13 @@ bracket-one pair, with unrestricted w-degree. It uses the branch restriction
 and a complete rational critical-value count, removing affine separation
 within this class. Higher x-degree and genuine v-dependence remain open;
 the next structural test is the full algebraic polar curve, not a larger
-bounded mate search. The [two-shear seed classification](research/autonomous-20260922/submersion-automorphism-seed-low/review-astra/review.md)
+bounded mate search. The [three-weight polar theorem](research/autonomous-20260923/f-three-weight-polar/review-astra/review.md)
+now finds an actual critical point for every
+`F=w^n+alpha*x+beta*x^2+h(2v-1)`, `n>=2`, `alpha*beta!=0`, with arbitrary
+polynomial `h`. It reaches the one-negative/two-positive-weight residual
+left by D0's balanced theorem, including members outside the rational-time
+leading guard. This is one family, not a normalization of arbitrary pair
+members. The [two-shear seed classification](research/autonomous-20260922/submersion-automorphism-seed-low/review-astra/review.md)
 now also passes for arbitrary shear degrees: every surviving submersion in
 that family has retained degree one. The [all-word theorem](research/autonomous-20260922/submersion-all-words-max/review-astra/review.md)
 now excludes the entire polynomial-automorphism orbit of the fixed seed
