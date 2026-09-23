@@ -7796,3 +7796,15 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   other types, I>=2, reducible support and JC2 remain open
   ([proof](../research/autonomous-20260923/r6-j9-cap-low/proof.md),
   [review](../research/autonomous-20260923/r6-j9-cap-low/review-luna/review.md)).
+
+- **The first h_N=19 NQ triple is excluded on the marked contraction.**
+  The NQ morphism identifies the actual E2 as the ordinary blow-up at
+  the intersection of its completed Gamma line with infinity. Pulling
+  back the reviewed global relation y'=c f^5u+beta(f) shows that E2
+  order is exactly negative u-degree for every original polynomial.
+  The (0,4,0) triple therefore has a quadratic source coordinate P;
+  the reviewed Keller theorem makes the pair invertible, contrary to
+  this survivor. The other two h_N=19 triples, nodal nonexistence and
+  admission from arbitrary row-8c data remain open
+  ([proof](../research/autonomous-20260923/row8c-nq-e2-adapter-low/proof.md),
+  [Luna review](../research/autonomous-20260923/row8c-nq-e2-adapter-low/review-luna/review.md)).

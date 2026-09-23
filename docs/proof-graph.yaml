@@ -19713,6 +19713,38 @@ nodes:
   - research/autonomous-20260923/row8c-h19-first-survivor-low/check.json
   - research/autonomous-20260923/row8c-h19-first-survivor-low/freeze.json
   - research/autonomous-20260923/row8c-h19-first-survivor-low/review-luna/review.md
+- id: C_20260923_ROW8C_NQ_E2_TRANSPORT_H19_FIRST_TRIPLE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-nq-e2-adapter-low/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_NQ_H19_NODAL_LINE_CONTROL
+  - C_20260923_QUADRATIC_SOURCE_COORDINATE_INVERSE
+  statement: >-
+    Transport the marked E2 through the exact same-morphism NQ
+    contraction to the original polynomial source C[f,u], and exclude
+    the h_N=19 twig triple (0,4,0) on that carrier.
+  result: >-
+    Contracting E2 makes the images of H and E3 meet transversely.
+    The reviewed NQ morphism pulls the infinity line back to H's
+    image, so the projection formula excludes exceptional curves near
+    that intersection. Hence marked E2 is the ordinary blow-up of
+    Gamma intersect infinity in P2. In a generic exceptional chart,
+    f=1/v and u=c^(-1)(v^4/s-v^5 beta(1/v)); its nonzero leading
+    s coefficient gives ord_E2(R)=-deg_u R for every nonzero original
+    polynomial. The (0,4,0) twig gives deg_u P=2, and the reviewed
+    quadratic source-coordinate Keller theorem forces inversion,
+    contradicting the noninvertible NQ survivor.
+  boundary: >-
+    Requires the reviewed same NQ contraction, its morphism to P2,
+    coordinate relation y'=c f^5u+beta(f), and actual original source.
+    It does not produce NQ from arbitrary row 8c, exclude the other
+    h19 triples (1,2,1),(2,0,2), or prove unrestricted JC2.
+  files:
+  - research/autonomous-20260923/row8c-nq-e2-adapter-low/proof.md
+  - research/autonomous-20260923/row8c-nq-e2-adapter-low/frozen.patch
+  - research/autonomous-20260923/row8c-nq-e2-adapter-low/freeze.json
+  - research/autonomous-20260923/row8c-nq-e2-adapter-low/review-luna/review.md
 - id: C_20260923_ROW8C_E2_EXTRA_LEAF_CONTRACTION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna/review.md

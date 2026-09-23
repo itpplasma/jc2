@@ -1,0 +1,17 @@
+{
+  "base": "9a1d5c937df1c6ef7fab93ac37c5d21e8663d9d5",
+  "patch_sha256": "123b161c4db25290f05bdb96ec09f942f951e7c3983d8bb9a23edd422367f067",
+  "proof_sha256": "517debb95bd2aea53d370c5ff2f558c650407b56b1659d5d17920b47b8b2ac51",
+  "inputs": {
+    "research/coord-20260922/bb3-r8c-keller-leading-forms/proof.md": "6c4090fad60d2cb85b88d5cfba6124fa2418cd8c5b9677294bafd7a1c08864df",
+    "research/coord-20260922/bb3-r8c-keller-leading-forms/review-opus/review.md": "850b71d2797ed18b46c9ed40d3552b6614289a08fa3b81d80485d08ccd30b30b",
+    "research/coord-20260922/bl1-r8c-b1-valuative-adjacency/proof.md": "6eacc80d91c561ad538b79f1e7cb69a8c6752be14658670bf2a4cb3d8b695a3f",
+    "research/coord-20260922/bl1-r8c-b1-valuative-adjacency/review-opus/review.md": "1e0f01079841a3da2bcab9f01473f30fe1c6e1b64c23079f395c2cb38c8c1105",
+    "research/autonomous-20260923/row8c-e1-face-low/proof.md": "d6a77daacbc64aa116a770dbbaa542c7d14ff9a37b7d7ee62f552775195a3413",
+    "research/autonomous-20260923/row8c-e1-face-low/review-luna/review.md": "ed7d23ccccebbff0e9bfbbd1e5a4301e50ed46bd98e3c037a7afc3ff88330c40",
+    "research/autonomous-20260923/row8c-h19-first-survivor-low/proof.md": "e75ff8650c61d204cd678b90f7e3c1a5e1485a3956e03e4a5cd8183daa9f093b",
+    "research/autonomous-20260923/row8c-h19-first-survivor-low/review-luna/review.md": "f332f8511d762192267bf2cc6dfd53fa216863b58dfdef69d97ccdcfa3578e1b",
+    "research/autonomous-20260923/quadratic-keller-classification-low/proof.md": "02ccbdba4b99a6c01a22db2177c39906a6d5d9a000e1d80861d440b80d663248",
+    "research/autonomous-20260923/quadratic-keller-classification-low/review-luna/review.md": "247f4700eabf9bcbbb2579956e4fd9ebc698971594ce11404e2eff431708dc90"
+  }
+}

@@ -372,6 +372,14 @@ docs/frontier-index.md.
   Jacobian jet cannot exclude this case. The next checkpoint needs
   global polynomiality together with actual E1/M data; h_N=19 and
   admission of arbitrary row-8c sources to NQ remain OPEN.
+- Updated 23 September: C_20260923_ROW8C_NQ_E2_TRANSPORT_H19_FIRST_TRIPLE
+  is fresh Luna IPWS on the same-morphism NQ contraction. The marked
+  E2 is the ordinary blow-up of the intersection of the completed
+  Gamma line with infinity, so ord_E2(R)=-deg_u R for every original
+  polynomial R in C[f,u]. The h_N=19 triple (0,4,0) then has P of
+  exact u-degree two and is excluded by the reviewed quadratic Keller
+  theorem. The triples (1,2,1),(2,0,2), nodal nonexistence and
+  admission of arbitrary row-8c sources to NQ remain OPEN.
 - Updated 23 September: C_20260923_ROW8C_D22_STANDARD_CORNER_FILTER
   is fresh Luna IPWS on the exact E1 chart. For d=22, the joint
   leading-form theorem makes A0=(11,G-11); the GGHV17 table excludes
