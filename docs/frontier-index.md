@@ -154,6 +154,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │                                                        claimed-excl  R/w3r1-l1-stable-letter-adapter/
       │    w3r1 l1-cusp-node-profile-scan: P2,P3 pi_1=Z exact, excluded; nonab stage unreached
       │                                                       claimed-excl  R/w3r1-l1-cusp-node-profile-scan/
+      │    w3r2 pb-defect-formula: MV formula matches oracle d=2,3; d=5,u=1 Delta_PB=0 not excl  progress
+      │                                                              R/w3r2-pb-defect-formula/
+      │    w3r2 t123-35-edge-curve: 13 idx<=8 actions fail label-free filters, no survivor  claimed-excl
+      │                                                              R/w3r2-t123-35-edge-curve/
+      │    w3r2 mixed-type-union-oracle: 2/4 pairs PRODUCT (ECS,2 seeds); controls ok, 2 pairs untested
+      │                                                         progress  R/w3r2-mixed-type-union-oracle/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
