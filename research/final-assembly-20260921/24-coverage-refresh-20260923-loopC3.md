@@ -29,7 +29,7 @@ and `R/bo1-*` are not used as evidence here. JC2 remains OPEN.
 | Step E, embedded A1 fibre | AP, no computation | (G) embedded A1 components of F^-1(T), T=F(M), are the proper smooth sheets; (D) T is smooth, a cuspidal or a nodal (2,3) cubic. S4 is impossible for smooth or cuspidal T; nodal T needs property (P) | `R/bn3-adm-step-e-embedded-a1-fibre/` |
 | m-sensitive projection | AP + ECS (two routes per table) | on SNC completions a, o, A(D'), R are m-independent along L..E, M; only b=m, D11^2=-(m+1) and the pairings alpha(D) see m. Lemma S (projection identity), Cor S1, no-go N. E_m admission for m>=2 OPEN | `R/bn3-adm-m-sensitive-projection-formula/` |
 | Lemma W, crossing weight | AP + ECS | nu d_x - beta_x <= (m_i-1)(pi^*C.Z_i)_x; the version without (m_h-1) is false (cyclic germ (z1^3,z2)). Sharp: model M''_d attains it, so no dicritical weight bound kills the nodal case | `R/bn3-nodal-dicritical-crossing-weight/` |
-| Theorem E, FF(C) | AP (E) + ECS scans | any generating tube frame forces D(rho)<=0, while a Keller rho has D=1+u>=1; the covering bypass reduces to FF(C). N37/N49/N411s2/N413s8 have pi_1=Z; max D=0 on every nonabelian curve scanned (bounded index) | `R/existential-generation/` |
+| Theorem E, FF(C) | Astra IPWS (6b65ff22, after base) + ECS scans | any generating tube frame forces D(rho)<=0, while a Keller rho has D=1+u>=1; the covering bypass reduces to FF(C). N37/N49/N411s2/N413s8 have pi_1=Z; max D=0 on every nonabelian curve scanned (bounded index) | `R/existential-generation/` |
 | HPC campaign B | ECS only (22:40 collect, no SEED) | III* nodal: no rho through mu<=20 at all 35 points, both projections; (-5,5), (-16/3,4) are Z^2 by two projections; open points 6, 20 clean to mu=24, point 13 to mu=22. Sole-active: mu=9 only (6b,6b), excluded by SA8; mu 10-11 only 7.7.7+7.7.7; 25 PRE-LAT orbits mu 8-14. R6(a') index 9: ids 1-7, 9-12 only C9 (F1); id8 10 classes fail only the unreviewed ledger FC | `R/hpc-monodromy/README.md` |
 
 ## 2. Refreshed status of every open cell
@@ -59,7 +59,7 @@ and `R/bo1-*` are not used as evidence here. JC2 remains OPEN.
   shape is retired, IPWS) plus S4, now closed-negative for smooth/cuspidal T (AP) and OPEN for nodal T.
 * **R4 f=2.** mu=11: r<=3 closed; **r=4 reduced to the all-noncoordinate unit-ideal triad [Luna IPWS]**, at most two
   root pairs [Astra IPWS]; r>=5 open; mu>=12 open.
-* **Covering bypass.** Theorem E (AP) reduces generation to FF(C); FF(C) is OPEN for nonabelian class curves at
+* **Covering bypass.** Theorem E (Astra IPWS, 6b65ff22) reduces generation to FF(C); FF(C) is OPEN for nonabelian class curves at
   unbounded mu (max D=0 in every scan so far, ECS).
 
 ## 3. New exact RED set (smallest instances are record minima, not certified minima)
@@ -138,10 +138,10 @@ LOC node filter (ECS): clean to mu=20-24 at all points; no mu-uniform bound, so 
    regression on C42, C45, C48a-e and d<=22. Team: **Astra Low / HPC** (census, Slurm); **Claude** (per-cell E1
    returns, regression); **connector / Astra Max** (uniform SLE producer and E1 contract). Also owed: review of the
    h_N>=87 consumer step.
-3. **FF(C) for nonabelian class curves (covering bypass).** Theorem E (AP) makes FF(C) the single statement that
-   would bypass most rho searches. Mechanism: fresh review of Theorem E first; then a G-level generating frame per
+3. **FF(C) for nonabelian class curves (covering bypass).** Theorem E (Astra IPWS) makes FF(C) the single statement that
+   would bypass most rho searches. Mechanism: a G-level generating frame per
    equisingular stratum from thimble relations (as W2 Thm T for 19 no-fold types), tested against the fold W (D=0)
-   and the 3D control; HPC campaign C scans for a D>=1 counterexample. Team: **Astra Max** (review, then thimble
+   and the 3D control; HPC campaign C scans for a D>=1 counterexample. Team: **Astra Max** (thimble
    proof); **Claude / HPC** (campaign C scan, two engines).
 4. **R7(v): promote mu=9 and run LAT at mu 10-14.** Mechanism: fresh review of SA9 + INF (contract in
    `C/r7-mu9-infinity-obstruction/README.md`); implement LAT/MLAT on the cusp-pair link H1 for the 25 PRE-LAT orbits,
@@ -162,7 +162,7 @@ LOC node filter (ECS): clean to mu=20-24 at all points; no mu-uniform bound, so 
   form (Lemma W sharp); smooth/cuspidal-T S4 as an admission producer. Record the per-cell E1 return as established
   for all d=24 cells. The frontier-index path `R/bn2-adm-boundary-oracle-controls-2to4/` is still wrong (untracked
   `R/bo1-...`).
-* **Evidence only (AP/ECS, unreviewed):** SA9 + INF, Step E (G,D), Lemma S, Lemma W, Theorem E, HPC campaign B, the
+* **Evidence only (AP/ECS, unreviewed):** SA9 + INF, Step E (G,D), Lemma S, Lemma W, the FF scans, HPC campaign B, the
   C42 regression table, the C48 s.5 hint, h_N>=87, the C414 D1 enumeration, Props E, R, R', T.
 * **Scope.** The d>=26 floor imports the printed standard-pair tables and the d=24 E1 contract. HPC rho searches are
   exhaustive per mu only. Minima are record minima. Chart and NQ statements inherit the open admission adapter.
