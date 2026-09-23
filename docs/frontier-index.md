@@ -248,6 +248,7 @@ F hedge: bracket-one pair on B = C[P,v,W]/(P^2 W - v(v+4/27)) gives a counterexa
    of FIELD degree 3*delta (not polynomial degree); exclusion classes in PLAN.md F section.
    └─ every additive phi(w)+f(x)+h(2v-1) output excluded; three-weight case subsumed  IPWS  F_20260923_ADDITIVE_POTENTIAL_EXCLUSION
    └─ bimonic mixed A(x,w)+h(2v-1), deg_x A<=2deg_w A+2 excluded  IPWS  F_20260923_MIXED_RECTANGLE_POLAR
+   └─ middle degrees for each fixed bimonic A: finitely many leading h-coefficients remain unexcluded  IPWS  F_20260923_POLAR_RESONANCE_FINITE
 ```
 
 ## Literature on the live frontier (full map: docs/repo-atlas.md section N)

@@ -443,6 +443,11 @@ mixed terms and all `h` are allowed. For `m>2n+2`, it excludes
 critical-free example without the two constant extremes blocks dropping
 that two-sided polar guard wholesale; its retained restrictions are
 constant, so it is not a bracket-one candidate.
+The [finite-resonance continuation](research/autonomous-20260923/f-polar-resonance/review-astra/review.md)
+now removes all but finitely many leading coefficients of `h` at each
+middle degree `2n<deg h<m-1`, for every fixed bimonic `A`; the lower
+coefficients are unrestricted. The exceptional leading-coefficient
+hyperplanes and arbitrary mixed outputs remain open.
 The [two-shear seed classification](research/autonomous-20260922/submersion-automorphism-seed-low/review-astra/review.md)
 now also passes for arbitrary shear degrees: every surviving submersion in
 that family has retained degree one. The [all-word theorem](research/autonomous-20260922/submersion-all-words-max/review-astra/review.md)

@@ -2200,6 +2200,32 @@ nodes:
   - research/autonomous-20260923/f-mixed-rectangle/check_ambient.py
   - research/autonomous-20260923/f-mixed-rectangle/review-astra/review.md
 
+- id: F_20260923_POLAR_RESONANCE_FINITE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/f-polar-resonance/review-astra/review.md
+  lane: RETAINED-POLE
+  depends_on:
+  - F_20260923_MIXED_RECTANGLE_POLAR
+  statement: >-
+    On x^2w=v(v-1), fix A(x,w) with nonzero constant extreme x^m,w^n
+    coefficients, m,n>=2, and an integer 2n<d<m-1. Outside an explicit
+    finite set of leading coefficients, every degree-d h(2v-1) makes
+    F=A+h have an actual critical point, regardless of lower h coefficients.
+  result: >-
+    The complete polar double cover has finitely many infinite places.
+    At each, h' and the fixed polar term can cancel their leading poles
+    for at most one leading coefficient; all finite omitted places are
+    poles unless a retained critical point already exists. Outside the
+    resulting finite set, a zero of F_z lies in the actual chart.
+  boundary: >-
+    Exceptional leading-coefficient hyperplanes, non-bimonic outputs,
+    arbitrary pair normalization, and unrestricted JC2 remain open.
+    Finite ambient-minor examples are behavioral controls only.
+  files:
+  - research/autonomous-20260923/f-polar-resonance/proof.md
+  - research/autonomous-20260923/f-polar-resonance/check_ambient.py
+  - research/autonomous-20260923/f-polar-resonance/review-astra/review.md
+
 - id: F_20260922_DANIELEWSKI_ALL_POSITIVE_EXPONENTS
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260922/danielewski-general/review-luna/review.md
