@@ -173,6 +173,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │                                             R/w4r1-bmy-target-slack-oracle/
       │    w4r1 mixed-type-union-product: case(c) graph PRODUCT (AUTHOR-PROOF,QC); r,r'>=2 open  progress
       │                                             R/w4r1-mixed-type-union-product/
+      │    w4r2 bmy-interpolated-local-cost: vacuity refuted, fold-cusp Lhat=0; cost>=2 open  no-progress
+      │                                             R/w4r2-bmy-interpolated-local-cost/
+      │    w4r2 gen-p-general-degree: star-union Lemma S,S',X author-level; (R4),oracle missing  progress
+      │                                             R/w4r2-gen-p-general-degree/
+      │    w4r2 edge-multibranch-scan: placeholder only, no scan run                            OPEN
+      │                                             R/w4r2-edge-multibranch-scan/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
