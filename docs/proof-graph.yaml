@@ -18553,6 +18553,34 @@ nodes:
   - research/autonomous-20260923/row8c-quadratic-critical-low/proof.md
   - research/autonomous-20260923/row8c-quadratic-critical-low/freeze.json
   - research/autonomous-20260923/row8c-quadratic-critical-low/review-luna/review.md
+- id: C_20260923_ROW8C_JOINT_MATE_QUADRATIC_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-joint-mate-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_ROW8C_E1_FACE_CORNER_DEFECT_CONTROL
+  - C_20260923_ROW8C_QUADRATIC_SUBMERSION_CONTROL
+  statement: >-
+    In the exact original marked bb2 plane chart with the first
+    non-extremal z=(0,3,1) twig, arbitrary lawful beta and both
+    polynomial coordinates regular at the same M, no polynomial
+    Keller mate exists, regardless of the mate's degree.
+  result: >-
+    The E1/E2/E3/N data give P=A(f)u^2+B(f)u+C(f) with deg A=8,
+    ord_0 A>=5 and B(0) nonzero. Leading-u Jacobian descent makes A a
+    square. On the quadratic generic P-fibre, the mate differential
+    equation removes all finite poles of its odd coefficient; same-M
+    regularity removes its infinity pole, forcing zero and contradicting
+    the nonzero Jacobian.
+  boundary: >-
+    The algebraic theorem applies to this exact marked plane chart.
+    Production of that chart for every actual residual row-8c source,
+    other non-extremal patterns, general row 8c and unrestricted JC2
+    remain open.
+  files:
+  - research/autonomous-20260923/row8c-joint-mate-low/proof.md
+  - research/autonomous-20260923/row8c-joint-mate-low/freeze.json
+  - research/autonomous-20260923/row8c-joint-mate-low/review-luna/review.md
 - id: C_20260923_R7_RK_PRODUCT_SECTOR_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/w9r3-rk-product-fibre-cap-census/review-opus/review.md

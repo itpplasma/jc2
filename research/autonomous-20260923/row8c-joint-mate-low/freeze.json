@@ -1,0 +1,10 @@
+{
+  "base_commit": "bc23880c997662400e5386959a6b1d0b6f54e868",
+  "proof_sha256": "b4726d358805907429074c9123d016e6e24abc9b0c5269a36a74d43ca64379d7",
+  "patch_sha256": "ed695789a5f1fed08a9835d56d4781c530487222d93d5cd0d04e5265611e0bb3",
+  "files": [
+    "research/autonomous-20260923/row8c-joint-mate-low/proof.md"
+  ],
+  "status": "AUTHOR-PROOF; fresh independent review required",
+  "scope": "Algebraic theorem and marked z=(0,3,1) adapter conditional on the exact original plane chart; not a universal structure theorem."
+}
