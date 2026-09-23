@@ -16238,6 +16238,37 @@ nodes:
   - research/connector-20260923/multi-active-fixed-core/proof.md
   - research/connector-20260923/multi-active-fixed-core/review-luna/review.md
 
+- id: C_20260923_FRAME_FREE_DEFECT_REDUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/existential-generation/review-astra/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE
+  - C_20260923_MULTI_ACTIVE_FIXED_CORE
+  - C_20260921_HEAVY_R1_TUBE_FRAME_OBSTRUCTION
+  statement: >-
+    For a complete irreducible active branch support with ordinary nodes
+    and other unibranch singularities, compare the support defect of
+    genuine common-tube local-group generation with the actual saturated
+    original-plane Keller source.
+  result: >-
+    A transitive common-tube generated action has D<=0 by a union bound
+    on generic-meridian fixed sheets. For the actual Keller action,
+    the reviewed saturated Euler identity and disjoint node factors give
+    D=1+u>0, including inactive decorations and singular Y. Hence the
+    proposed frame-free inequality FF(C) for every transitive node-rule
+    action of the full complement group would exclude this source.
+  boundary: >-
+    FF(C) itself is OPEN and is sufficient, not proved necessary. The
+    review does not certify arbitrary rewhiskered connectors, the packet's
+    group computations or finite-index scans, or reducible support.
+    The Euler interpretation concerns the degree-mu finite normal
+    extension, not a Galois normal closure.
+  files:
+  - research/coord-20260922/existential-generation/proof.md
+  - research/coord-20260922/existential-generation/review-astra/review.md
+  - research/coord-20260922/existential-generation/review-astra/freeze.json
+
 - id: C_20260923_COLLAPSED_ACTIVE_TARGET_FIBRE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/connector-20260923/multi-active-fixed-core/review-luna/collapsed-active-fibre.md

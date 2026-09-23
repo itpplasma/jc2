@@ -1,0 +1,57 @@
+{
+  "base_commit": "e25c225c6b34c47c9b0c9150b872b2d4ffe896b2",
+  "candidate_is_committed": true,
+  "patch": "none; immutable committed inputs",
+  "sources": [
+    {
+      "path": "research/coord-20260922/existential-generation/proof.md",
+      "sha256": "07c2a10bea912464160c9b7132cb4fe079c92cc2a7428d9ccce58234bc3e6507",
+      "git_blob": "13eb184891355244a46cd0cbf02521cb4065954d"
+    },
+    {
+      "path": "research/connector-20260923/multi-active-saturation/proof.md",
+      "sha256": "a69d636543c0633466ed9b95d8bd51c69d27df39edcfd27027b5bdd24766f313",
+      "git_blob": "bf8a5e4033e98aad7ec6500974f6dd46bc6d71c5"
+    },
+    {
+      "path": "research/connector-20260923/multi-active-saturation/review-luna/review.md",
+      "sha256": "164bac83509d7e11aefca123b0bb129ab2603732942ae4e69e8e794132cebe49",
+      "git_blob": "b73cdb3b9f4b907ebd66c05737b483d2871c8173"
+    },
+    {
+      "path": "research/connector-20260923/multi-active-fixed-core/proof.md",
+      "sha256": "8ba3f7a3886b516b8e0c0d2cccd83a49e3a56f2a301ce30fc42fb086dc9c8e43",
+      "git_blob": "9fe023a694c76963f28af6509869958d5f0e19a8"
+    },
+    {
+      "path": "research/connector-20260923/multi-active-fixed-core/review-luna/review.md",
+      "sha256": "67a852638944fcf45a865466c1aaff0e5134d67de3fc864288aeabbbbfd0dfb8",
+      "git_blob": "cc4a99d47948dc4dde609b29e6211eb5ac610c91"
+    },
+    {
+      "path": "research/connector-20260923/source-preserving-descent/01-etale-saturation.md",
+      "sha256": "7ae8b0d594bcdac199036ddf0599947455bf57937e6f3f6f01a8fe0bd14179cc",
+      "git_blob": "63efbb076aae89ee6cbb1b7f80c3c1f734daf6e5"
+    },
+    {
+      "path": "research/connector-20260923/source-preserving-descent/review-luna/review.md",
+      "sha256": "b78c292cdc550ba8e3b3eaa3179eeaf71e66d154b5f08df18fd171cc1fd3cc32",
+      "git_blob": "70cc3e6e1db9b7e6d80018329b58e0b5e63e0625"
+    },
+    {
+      "path": "research/frontier-global-20260920/C/284-heavy-r1-tube-frame-repair.md",
+      "sha256": "0b8fd3a76e5f10bb5c67e5be6bcb7afd6270934c3f7b97477d3bfcddeadef2b7",
+      "git_blob": "5b6ef6cfd829196cf6b0be27109cab67eb2967c1"
+    },
+    {
+      "path": "research/frontier-global-20260920/C/285-luna-review-heavy-r1-tube-frame-repair.md",
+      "sha256": "8b660150b97f41c134d3faba158238cc0a92088de52894d516062d6362848bc5",
+      "git_blob": "3a7fc90f2db6bde6ed054361d7d7de2bfe991e02"
+    },
+    {
+      "path": "docs/control-normalization.md",
+      "sha256": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+      "git_blob": "2e7ca8cbaeb78daf2ee75763272b9ac87f7ecda1"
+    }
+  ]
+}
