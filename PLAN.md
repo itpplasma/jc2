@@ -31,6 +31,16 @@ transitive action, excluding this complete active support, including inactive
 decorations. Other id7 parameters and R6(a′) remain open
 (`C_20260923_R6A_ID7_Q1_ALL_INDEX_EXCLUSION`).
 
+**Frame-free checkpoint (23 September).** For the explicit nonabelian curve
+`p=t^3+t^2`, `q=6t^5+5t^4+10t^3+10t^2`, the full marked complement group
+has two cusp subgroups that share a meridian and generate the group. This
+proves `FF(C)` at every finite index for that curve, beyond its earlier finite
+scan (`C_20260923_FRAME_FREE_C25_ALL_INDEX`). The general `FF(C)` statement
+and its extension to live R7 trigonal profiles remain open. Test the shared
+meridian generation mechanism on the `mu=10` trigonal profile using its
+complete affine complement relations; a neighborhood-group action is not a
+falsifier.
+
 **Coordinator state (23 September).** JC2 is OPEN. The residual map is
 [FA/23](research/final-assembly-20260921/23-coverage-refresh-20260923-loopC2.md), plus the top block of
 docs/frontier-index.md.

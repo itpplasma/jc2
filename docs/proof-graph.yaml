@@ -21969,6 +21969,40 @@ nodes:
   - research/autonomous-20260923/astra-review-ffc-id7-q1/source-check.sage
   - research/autonomous-20260923/astra-review-ffc-id7-q1/source-check.log
 
+- id: C_20260923_FRAME_FREE_C25_ALL_INDEX
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/ffc-c25-all-index-low/review-astra/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_FRAME_FREE_DEFECT_REDUCTION
+  statement: >-
+    Prove the frame-free support inequality at every finite index for
+    the explicit curve p=t^3+t^2,
+    q=6t^5+5t^4+10t^3+10t^2, with A4 and A2 cusps and one ordinary node.
+  result: >-
+    A fresh certified braid replay gives its full affine complement
+    presentation and an explicit free-basis conversion to the frozen
+    marked presentation. Its A4 and A2 local subgroups share a meridian
+    a and together generate the entire group G=<a,b,c>. For every
+    transitive action on mu>1 letters, inclusion-exclusion gives
+    mu<=|supp(a)|+delta_A4+delta_A2, hence D<=0 at all indices.
+    An exact six-sheet nonabelian action attains D=0.
+  boundary: >-
+    This is one curve, not universal FF, a general trigonal transport
+    theorem, or a new unrestricted Keller exclusion. The full-group
+    topology uses Sage/sirocco certified braid continuation; the
+    optional automated isomorphism script timed out, while the review
+    supplies a direct basis-and-relations proof.
+  files:
+  - research/autonomous-20260923/ffc-c25-all-index-low/proof.md
+  - research/autonomous-20260923/ffc-c25-all-index-low/candidate.patch
+  - research/autonomous-20260923/ffc-c25-all-index-low/freeze.json
+  - research/autonomous-20260923/ffc-c25-all-index-low/check.py
+  - research/autonomous-20260923/ffc-c25-all-index-low/check.log
+  - research/autonomous-20260923/ffc-c25-all-index-low/review-astra/review.md
+  - research/autonomous-20260923/ffc-c25-all-index-low/review-astra/recomputed.g
+  - research/autonomous-20260923/ffc-c25-all-index-low/review-astra/topology.log
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
