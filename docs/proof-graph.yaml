@@ -18275,6 +18275,27 @@ nodes:
   files:
   - docs/strategy-review-20260922-coordinator.md
 
+- id: C_20260923_SP_SEPARATED_TWO_RAMIFIED_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bb4-cex-realize-survivors/review-opus/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  statement: >-
+    Theorem SP: no plane Keller map has a ramified branch locus consisting of exactly two irreducible
+    components C_1, C_2 whose projective closures share no point of L_inf (separated ends). This holds
+    for any contacts, any singularities of C_i, any normal Y and any number of missing curves.
+  result: >-
+    (F) By Theorem A, local monodromy at a mutual point factors through P_1 x P_2, and no sheet is moved
+    by both local meridians. A small transverse translate (Kleiman) with equisingular boundary isotopy
+    transports the monodromy. Oka-Sakamoto gives a product, Bezout gives a mutual point, and Lemma U'
+    contradicts transitivity. Corollary: every w11r2 k=2 separated configuration is unrealisable,
+    including the mu=27 survivors with singular Y.
+  boundary: >-
+    Shared ends and three or more ramified components are not covered. Whether the row-8c leaves force
+    separated ends is unchecked.
+  files:
+  - research/coord-20260922/bb4-cex-realize-survivors/proof.md
 - id: C_20260923_R5_CUSPIDAL_M_STEIN_TRACE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/w8r2-r5-singular-stein-trace/review-opus/review.md
