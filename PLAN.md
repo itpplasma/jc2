@@ -75,6 +75,11 @@ docs/frontier-index.md.
   map shows why a tube longitude may carry an unacquired crossing factor despite a retained
   sheet. This is a non-Keller control; the actual-source producer of those local groups remains
   open for general R7.
+- Updated 23 September: C_20260923_R7_FIXED_CORE_SETWISE_LOCAL_CONTROL also retires
+  setwise preservation inferred from local tube data and the saturated scalar ledger.
+  A coherent five-sheet neighborhood cover moves the common fixed core by a genuine
+  cross-branch longitude; it cannot extend over the full plane complement. The actual
+  Keller-source global relation needed to preserve the original core remains open.
 - Updated 23 September: C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION excludes the
   actual one-prime R5(ii) solid-torus sector (t<=1), all D>=2 and degrees, by an all-degree
   trace reduction and two Stein contradictions. C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION

@@ -16333,6 +16333,33 @@ nodes:
   - research/autonomous-20260923/r7-connector-producer-low/freeze.json
   - research/autonomous-20260923/r7-connector-producer-low/review-luna/review.md
 
+- id: C_20260923_R7_FIXED_CORE_SETWISE_LOCAL_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r7-fixed-core-setwise-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_MULTI_ACTIVE_FIXED_CORE
+  statement: >-
+    Test whether coherent normal-tube frames, disjoint local branch
+    factors and the saturated scalar fixed-core Euler ledger force
+    unacquired R7 cross-branch longitudes to preserve the original
+    componentwise common fixed-sheet core setwise.
+  result: >-
+    They do not. For a genuine neighborhood of the polynomial curves
+    y=0 and y=x^2-1, a connected five-sheet finite analytic normal
+    cover has local folds (12) and (34), common core {5}, and a based
+    cross-branch longitude (35) moving that core. The two nodes,
+    coherent frame transitions and formal scalar ledger are exact.
+  boundary: >-
+    The action does not extend over the abelian full-plane complement
+    and is no Keller normalizer. It retires only the local-data-plus-ledger
+    inference. Actual-source global core invariance, R7 and JC2 remain open.
+  files:
+  - research/autonomous-20260923/r7-fixed-core-setwise-low/proof.md
+  - research/autonomous-20260923/r7-fixed-core-setwise-low/check.py
+  - research/autonomous-20260923/r7-fixed-core-setwise-low/freeze.json
+  - research/autonomous-20260923/r7-fixed-core-setwise-low/review-luna/review.md
+
 - id: C_20260921_DEEPEST_WEIGHTED_FOREST_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/303-luna-review-deepest-weighted-forest.md

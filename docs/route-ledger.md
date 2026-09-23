@@ -7408,6 +7408,16 @@ cells themselves stay open. Coordinator integration of reviewed or exact packets
   monodromy or ball-level source information
   ([proof](../research/autonomous-20260923/r6-i2-sp-producer-low/proof.md),
   [Luna review](../research/autonomous-20260923/r6-i2-sp-producer-low/review-luna/review.md)).
+- **Local R7 tube data plus scalar Euler force setwise preservation of the common
+  fixed core:** false. For a genuine neighborhood of `y=0` and `y=x^2-1`,
+  coherent based frames and disjoint local folds admit a connected five-sheet
+  analytic normal cover with componentwise core `{5}` and cross-branch
+  longitude `(35)` moving it. The formal saturated ledger is compatible,
+  but the nonabelian neighborhood action does not extend over the abelian
+  full plane complement. This retires only the local shortcut, not the
+  actual Keller-source global-invariance producer
+  ([proof](../research/autonomous-20260923/r7-fixed-core-setwise-low/proof.md),
+  [Luna review](../research/autonomous-20260923/r7-fixed-core-setwise-low/review-luna/review.md)).
 
 Rule from 23 September: an attack that fails must, where possible, return a no-go model or an
 equivalence proof for its route. Such proofs are recorded here and save later work.
