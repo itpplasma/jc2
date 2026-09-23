@@ -7954,3 +7954,13 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   attack, while leaving the pointwise equations and actual NQ
   branchwise conductor/contact producer open ([proof](../research/autonomous-20260923/campaign-row8c-nodal/proof.md),
   [Astra review](../research/autonomous-20260923/campaign-row8c-nodal/review-astra/review.md)).
+
+- **Finite GI tests and original polynomiality do not terminate the
+  inverse-coordinate tower.** In the marked first-free carrier, the
+  GI8 residue kills one finite representative, but legal original
+  layers repair GI8 through GI10 without changing E/M. A finite
+  original polynomial has an infinite inverse-Z Laurent expansion
+  in an exact degree-seven field-extension control. This retires
+  finite-test or original-polynomial-termination shortcuts, not a
+  full-J all-order/global support argument ([proof](../research/autonomous-20260923/campaign_row8c_alllayer/proof.md),
+  [Astra review](../research/autonomous-20260923/campaign_row8c_alllayer/review-astra/review.md)).

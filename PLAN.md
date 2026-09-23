@@ -69,6 +69,15 @@ indices cancel locally; that scalar route cannot exclude NQ. The live
 producer is the branchwise conductor and line-contact data on the actual
 NQ completion, which could still contradict the pointwise equations.
 
+**First-free GI tower (23 September).** Fresh Astra review verifies a GI8
+residue obstruction for one finite representative, followed by legal
+original-polynomial corrections preserving E/M data through GI10
+(`C_20260923_ROW8C_GI8_GI10_FINITE_REPAIR`). The finite tests do not
+exclude the marked first-free carrier. A finite original polynomial can
+have an infinite inverse-`Z` expansion, so the required producer is an
+all-order compatibility/global support theorem using the full Keller
+identity, not a termination claim from original polynomiality alone.
+
 **Coordinator state (23 September).** JC2 is OPEN. The residual map is
 [FA/23](research/final-assembly-20260921/23-coverage-refresh-20260923-loopC2.md), plus the top block of
 docs/frontier-index.md.

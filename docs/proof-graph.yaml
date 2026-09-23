@@ -22141,6 +22141,40 @@ nodes:
   - research/autonomous-20260923/campaign-row8c-nodal/review-astra/oracle.py
   - research/autonomous-20260923/campaign-row8c-nodal/review-astra/oracle.log
 
+- id: C_20260923_ROW8C_GI8_GI10_FINITE_REPAIR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/campaign_row8c_alllayer/review-astra/review.md
+  lane: ROW8C
+  depends_on:
+  - C_20260923_ROW8C_GI3_GI7_MARKED_REPAIR
+  statement: >-
+    Continue the first-free original-plane GI primitive tests past
+    GI7 and test whether original polynomiality forces termination
+    of the inverse-Z Laurent series.
+  result: >-
+    The frozen finite representative fails GI8 by a nonzero exact
+    residue. An allowed a0=lambda*B(B-1) original-polynomial layer
+    cancels it while preserving GI1-GI7 and marked E/M data; an
+    a1=mu+nu*B^2 layer then repairs GI9 and GI10. An independent
+    degree-seven field-extension argument gives a finite original
+    polynomial Q0 whose inverse-Z Laurent expansion is infinite.
+  boundary: >-
+    The repairs prove exact primitive tests only through GI10 and
+    construct no Keller mate or all-order solution. The infinite-tail
+    example is non-Keller. A full-J all-order/global support theorem,
+    actual row-8c admission and JC2 remain open.
+  files:
+  - research/autonomous-20260923/campaign_row8c_alllayer/proof.md
+  - research/autonomous-20260923/campaign_row8c_alllayer/candidate.patch
+  - research/autonomous-20260923/campaign_row8c_alllayer/freeze.json
+  - research/autonomous-20260923/campaign_row8c_alllayer/check.py
+  - research/autonomous-20260923/campaign_row8c_alllayer/independent_oracle.py
+  - research/autonomous-20260923/campaign_row8c_alllayer/check-results.txt
+  - research/autonomous-20260923/campaign_row8c_alllayer/independent-oracle-results.txt
+  - research/autonomous-20260923/campaign_row8c_alllayer/review-astra/review.md
+  - research/autonomous-20260923/campaign_row8c_alllayer/review-astra/oracle.py
+  - research/autonomous-20260923/campaign_row8c_alllayer/review-astra/oracle-results.txt
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

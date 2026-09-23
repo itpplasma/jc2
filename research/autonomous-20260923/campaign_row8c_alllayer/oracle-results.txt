@@ -1,0 +1,47 @@
+Exact bounded checks for the frozen row-8c coefficient scope
+=============================================================
+
+Run from repository root, base checkout a0d4852ddcf61ae5a54efc71c3ff89e1dc7ffc7a,
+with Python 3 and SymPy. Each command was bounded by `timeout 120`.
+
+1. Lagrange-coefficient recurrence and residue check
+
+Command:
+  timeout 120 python3 research/autonomous-20260923/campaign_row8c_alllayer/check.py
+Exit: 0 (9.2 s)
+Output:
+  GI8 base residue at w=-1: 2087716639/793437161472
+  GI8 residue after a0 repair: 0; GI7 correction is polynomial
+  GI9 residue after a1=mu repair: 0
+  GI10 residue after a1=mu+nu*B^2 and -y: 0
+
+2. Independent coefficient-matching series reversion
+
+This script solves s=tau*g(u*tau) coefficient by coefficient using truncated
+convolution; it does not evaluate the Lagrange formula for v_n. Exact rational
+arithmetic yields:
+
+Command:
+  timeout 120 python3 research/autonomous-20260923/campaign_row8c_alllayer/independent_oracle.py
+Exit: 0 (51.5 s)
+Output:
+  direct reversion GI8: residues at w=-1,0 are (0,0)
+  direct reversion GI9: residues at w=-1,0 are (0,0)
+  direct reversion GI10: residues at w=-1,0 are (0,0)
+  direct reversion unrepaired GI8 residue at w=-1: 2087716639/793437161472
+
+The other two points above B=0 are obtained by w -> zeta*w, zeta^3=1;
+because B is fixed and u=B*w^2, their residues are the displayed residue
+multiplied by a nonzero root-of-unity factor. The only other possible poles on
+P^1_w are above B=1 (w=0) and infinity. Thus the zero repaired residues at
+w=-1,0 imply exactness for GI8-GI10 on this rational line.
+
+Exploratory failure retained for context: an earlier SymPy nested `series()`
+inversion was interrupted after about 90 seconds (exit 130) while expanding
+with algebraic assumptions. It was not used as evidence; the finite-array
+coefficient-matching oracle above completed within the time bound.
+
+Scope: GI8 rejects the particular frozen finite representative without a0;
+the displayed polynomial a0 repair restores it, and the exact a1 parameters
+also repair GI9 and GI10. No claim is made for GI11 or later, a Keller mate,
+an all-order solution, or a global support bound.

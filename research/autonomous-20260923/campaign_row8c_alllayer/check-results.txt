@@ -1,0 +1,4 @@
+GI8 base residue at w=-1: 2087716639/793437161472
+GI8 residue after a0 repair: 0; GI7 correction is polynomial
+GI9 residue after a1=mu repair: 0
+GI10 residue after a1=mu+nu*B^2 and -y: 0
