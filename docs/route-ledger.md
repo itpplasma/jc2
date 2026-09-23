@@ -7390,6 +7390,16 @@ cells themselves stay open. Coordinator integration of reviewed or exact packets
   use the joint P,Q conditions
   ([proof](../research/autonomous-20260923/row8c-quadratic-critical-low/proof.md),
   [Luna review](../research/autonomous-20260923/row8c-quadratic-critical-low/review-luna/review.md)).
+- **Q-only transport mismatch at the row-8c j=2 (1,2,3) checkpoint:** false.
+  A connected 54-sheet cover of the marked P2 cable space has inner R9/R9/M36,
+  the corrected multi-piece d=2 lattice, and exact V-meridian transport to
+  the pinned d=3 slope (23,15). The older single-piece d=2 lattice fails an
+  exact phase condition, but the corrected cover admits unknotted and knotted
+  topological S3 completions. Exclusion of Kp now needs the complementary
+  P1/P2 covering pieces in the same source; Kc needs a separate collapsed-piece
+  argument. This control is not a Keller source
+  ([proof](../research/autonomous-20260923/row8c-two-level-transport-low/proof.md),
+  [Luna review](../research/autonomous-20260923/row8c-two-level-transport-low/review-luna/review.md)).
 - **R7 tube membership plus a retained sheet forces connector acquisition:** false.
   In the finite degree-five map `(s,t) -> (s,t(t^2-1)^2+st)`, a node has
   disjoint local factors `(12)` and `(34)` with sheet five retained.

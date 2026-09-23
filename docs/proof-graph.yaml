@@ -18844,6 +18844,33 @@ nodes:
   - research/autonomous-20260923/row8c-am-stuck-quadratic-low/proof.md
   - research/autonomous-20260923/row8c-am-stuck-quadratic-low/freeze.json
   - research/autonomous-20260923/row8c-am-stuck-quadratic-low/review-luna/review.md
+- id: C_20260923_ROW8C_TWO_LEVEL_Q_TRANSPORT_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-two-level-transport-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on: []
+  statement: >-
+    The j=2 row-8c (1,2,3) marked Q-side cable-cover data, including
+    the reviewed V meridian, inner R9/R9/M36 filling menu and pinned d=3
+    lattice, do not force a transport mismatch with slope (23,15).
+  result: >-
+    An explicit transitive 54-sheet cover of the P2 cable space has
+    outer lattices <(9,0),(3,1)>, <(18,0),(14,1)> and <(9,0),(1,3)>.
+    The marked V filling and a regular d=2 filling leave a solid torus
+    whose primitive d=3 meridian maps exactly to (23,15). Both unknotted
+    and knotted topological S3 completions exist. A phase obstruction
+    excludes only the older single-piece d=2 lattice <(18,0),(0,1)>.
+  boundary: >-
+    The witness is a Q-side cable-space cover and topological completion,
+    not a complementary P1/P2 covering decomposition or an algebraic
+    Keller source. Actual Kp admission, Kc, larger j, general row 8c
+    and unrestricted JC2 remain open.
+  files:
+  - research/autonomous-20260923/row8c-two-level-transport-low/proof.md
+  - research/autonomous-20260923/row8c-two-level-transport-low/verify.py
+  - research/autonomous-20260923/row8c-two-level-transport-low/witness.json
+  - research/autonomous-20260923/row8c-two-level-transport-low/freeze.json
+  - research/autonomous-20260923/row8c-two-level-transport-low/review-luna/review.md
 - id: C_20260923_QUADRATIC_SOURCE_COORDINATE_INVERSE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/quadratic-keller-classification-low/review-luna/review.md

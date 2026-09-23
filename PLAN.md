@@ -46,6 +46,10 @@ docs/frontier-index.md.
 - Shared blocker: row 8c, the central fibre degree one (e_j | k_j). The [route ledger](docs/route-ledger.md)
   retires the collar-form per-side Euler identity and the central-deck shortcut at their stated scopes.
   A new attempt must use additional ball-level source information or source-specific monodromy.
+- Updated 23 September: C_20260923_ROW8C_TWO_LEVEL_Q_TRANSPORT_CONTROL gives a Luna-reviewed
+  degree-54 Q-side cover of the j=2 (1,2,3) cable pattern whose marked meridian
+  transports to the pinned (23,15) slope. Q-side transport mismatch alone cannot
+  exclude this pattern; its complementary P1/P2 cover, Kc, and Keller admission remain open.
 - Updated 23 September: the special-infinity (4,6), I=1 cell is excluded at Luna-reviewed scope
   by C_20260923_R6_SPECIAL_46_I1_EXCLUSION. This removes that cell from R6(b)'s residual list;
   I>=2, other types, depth>=2 and row 8c remain open.
