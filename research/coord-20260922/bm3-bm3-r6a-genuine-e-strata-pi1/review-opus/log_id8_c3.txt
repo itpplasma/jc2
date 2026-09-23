@@ -1,0 +1,3 @@
+id8-c3 implicit F degs 6 4 squarefree True nfactors 1
+id8-c3 ngens 4 rels ['x3^-1*x0*x3*x0^-1', 'x2*x3^-1*x2^-1*x3^-1*x2*x3', 'x1*x3*x1^-1*x3^-1*x1^-1*x3', 'x2^-1*x0*x2*x0*x2^-1*x0^-1', 'x1^-1*x0^-1*x2*x0*x1*x0^-1*x2^-1*x0', 'x1^-1*x3^-1*x2*x3*x1*x3^-1*x2^-1*x3'] abinv [0]
+id8-c3 index<=7 class counts [(1, 1), (2, 1), (3, 2), (4, 9), (5, 2), (6, 20), (7, 7)]

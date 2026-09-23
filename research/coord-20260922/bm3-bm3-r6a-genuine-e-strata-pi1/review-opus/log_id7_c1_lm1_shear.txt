@@ -1,0 +1,3 @@
+id7-c1-lm1-shear2/7 implicit F degs 6 4 squarefree True nfactors 1
+id7-c1-lm1-shear2/7 ngens 2 rels ['x5^-2*x2^3*x5^-1', 'x2^-1*x5^-1*x2*x5*x2*x5^-1'] abinv [0]
+id7-c1-lm1-shear2/7 index<=7 class counts [(1, 1), (2, 1), (3, 1), (4, 2), (5, 1), (6, 3), (7, 1)]

@@ -6,6 +6,15 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL (23 Sep loop B2, after bm2 + post-19 Luna closures): research/final-assembly-20260921/20-coverage-refresh-20260923-loopB2.md = RED row 8c ((N)/(1,9) j=2 mu>54 (U0)/(Kc)/(Kp); shared III* cubics only at residual Delta E points, artefact components, 2 isolated Z^2 pts; (B_k) k>=3; (b1) NQ exact carrier h_N>=77 (Luna IPWS), smallest h_N=77 d=22 G44 (88,132) twig (10,1,0), then d>=24 h_N>=80, h_N=209 twig (10,34,0); NQ production OPEN; (b2) chart d>=22 without H5-std (Luna IPWS, printed-table trust), smallest d=22 G=44 (88,132) corner (11,33), reduced to polynomial A,B (22,33) J=-kappa x, no exclusion; nonmonomial coordinate production and chart admission OPEN; nodal o=3; j>=3), R6 ((a') residue c=-12 (C9 witness, no packet), ids 7,8, 6 strata, mult-3 I=2, I>=3; c=-2,4/3,-32,-3/4,8/81 CLOSED (Opus IPWS); depth>=2; (b) (4,10) I=1 CLOSED all j, open (4,14),(6,9), I=2; (c) Q3/Q4, 8 values), R7 (nodal III*: Delta off E and order-4 pt CLOSED, smallest open MTnN1 b=-8/9 (A4); singular partners, (B_k), equal kappa, E=0 chains, mu=6 r_0>=3; sole-active 3-cycles CLOSED (SA7+CB Opus IPWS), smallest r=3 mu=8 4-cycle), R4 f=2 (mu=11 r>=3; mu>=12). R5(ii) CLOSED. Supersedes 19.
+  bm3-r8c-g44-moh-intersection: G44 OPEN, IM/k-test ECS silent R/bm3-bm3-r8c-g44-moh-intersection/
+  bm3-r8c-g44-nq-twig-key-root: h77 NOT excl, K7 fails; h209 untch R/bm3-bm3-r8c-g44-nq-twig-key-root/
+  bm3-r8c-g44-bracket-x-descent-cas: depth1-2 no excl; 3-4 unreached R/bm3-r8c-g44-bracket-x-descent-cas/
+  bm3-r7-nodal-e-points-ob-euler: Lemma LG excl N1/N2 IPWS; rest open R/bm3-bm3-r7-nodal-e-points-ob-euler/
+  bm3-r7v-sole-active-r3-mu8-4cycle: SA8 closes mu=8 IPWS; mu=9 open R/bm3-r7v-sole-active-r3-mu8-4cycle/
+  bm3-r6b-4-14-cusp-ceiling: C414 ceiling IPWS s1-3; 20 cells, s4 COND R/bm3-bm3-r6b-4-14-cusp-ceiling/
+  bm3-r6a-c-minus12-census: c=-12 excl ECS IPWS; 1 sample pt only R/bm3-r6a-c-minus12-census/
+  bm3-r6a-genuine-e-strata-pi1: id7 excl FAILS rev (c=1 not generic) R/bm3-r6a-genuine-e-strata-pi1/
+  bm3-r6c-414-orbit-representatives: sound step ok; oracle/pi_1 open R/bm3-r6c-414-orbit-representatives/
   bm2-r8c-b1-h19-suzuki-pencil: Euler count retired NG-E; h19 OPEN R/bm2-r8c-b1-h19-suzuki-pencil/
   bm2-review-r8c-b1-props-uns: U/N/S,ctrl(b) IPWS no bad bridge; h19-28 OPEN R/bm2-review-r8c-b1-props-uns/
   bm2-r8c-b2-d10-corner-transfer: d=10 G=18,20,21 excl IPWS; G<2d-2 OPEN R/bm2-r8c-b2-d10-corner-transfer/

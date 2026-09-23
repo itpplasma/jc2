@@ -1,0 +1,1 @@
+E=Set(vector(4,i,[14-7*a-12*c|a<-[0,1];c<-[0,1]][i])); m=0; for(q=1,400,foreach(E,x,if((5*q+x)%9==0&&5*q+x>=0,m=max(m,((5*q+x)/9)/q)))); print("gp E=",E," max r/q=",m); for(r=1,100,if(setsearch(E,9*r-15*r),print("q=3r hit ",r))); print("q=3r hits none checked"); quit
