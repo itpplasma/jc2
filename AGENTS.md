@@ -20,10 +20,9 @@ Work backward from the four inverse identities or the exact counterexample certi
 
 Work in theorem-sized chunks: a universal implication, serious counterexample search, or actual-source adapter. Before a long proof, subtract classes already excluded at their full reviewed hypotheses, including the smooth one-prime residue-one coprime R1 rank-zero exclusion inside its reviewed marked-cap contract, and try the cheapest decisive falsifier. An extension names the removed hypothesis; an audit reopens a result only for a concrete defect or changed dependency. Every proposal states its exact implication, original carrier, information beyond the closest control, consumer, first meaningful checkpoint, and owner. An unproved idea is not refuted. A proof that a route CANNOT work is a first-class deliverable: when an attack fails, return where possible a counter-model, a control realising every hypothesis, or an equivalence with JC2 itself, stating exactly which implication it retires, and record it in `docs/route-ledger.md`. Such no-go proofs save later work and count as progress.
 
-Use Sol Medium for the main conversation/controller surface: route work,
-track the queue, read compact worker reports, and integrate reviewed results.
-The controller does not substitute its own mathematical verdict for a fresh
-proof review. Luna Max is the default execution and independent-review model.
+The controller routes work, tracks the queue, and integrates reviewed results;
+it does not substitute its own verdict for a fresh proof review. Luna Max is
+the default execution and independent-review model.
 Keep a Luna worker on a live theorem while it has a concrete next step.
 Escalate a specific stalled proof, failed source adapter, or repeated review defect to
 Sol XHigh with the first gap and closest control; use Astra Max if that repair

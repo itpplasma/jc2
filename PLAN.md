@@ -5,10 +5,10 @@ queue. Start from the compact [frontier index](docs/frontier-index.md). DC2 and 
 selection; exact proofs and scoped reviews govern evidence. All lanes are
 available. One universal argument may bypass unfinished historical routes.
 
-**Current agent rules (24 September).** Sol Medium is the main
-conversation/controller surface for routing, queue state, and integration;
-it promotes mathematics only from exact evidence and an independent review.
-Luna Max is the default for proof execution and fresh independent review.
+**Current agent rules (24 September).** The controller owns routing, queue
+state and integration, and promotes mathematics only from exact evidence and
+an independent review. Luna Max is the default for proof execution and fresh
+independent review.
 Keep a Luna author on a live theorem while it has a concrete next step.
 Escalate a specific stalled derivation,
 source adapter, or review defect to Sol XHigh with its first gap and hostile
