@@ -1,0 +1,20 @@
+{
+  "base_commit": "666b06a1d2b84b54bdfa1777c71d510552dc25e9",
+  "patch_sha256": "5aef39275614b607569b44764200e7e02940fe869dd6b954a92a095aacb99178",
+  "files": {
+    "research/autonomous-20260923/r5-hmge3-smooth-cap-low/proof.md": "82f9695395d7e5f52dbe0efc953c5d5a74cf64d13b7192986a493406cdfed924",
+    "research/connector-20260923/y-normalizer-constraints/central_fibre_residue.md": "3e726c3dae81c2c82ed985dbd0ff54f4b2fd73ed1cfd062ce75d7a59ea9009b4",
+    "research/connector-20260923/y-normalizer-constraints/review-opus/review.md": "47880b5c19b241728b0dc5499801385294a4ae4f2c5ba13626f084d6fbfebe4b",
+    "research/autonomous-20260923/r5-hm2-t0-stein-low/proof.md": "94bab1a1192b63c66dd81ccdcd4bca1606b09b1212dd4177bca1f9625cd15093",
+    "research/autonomous-20260923/r5-hm2-t0-stein-low/review-luna/review.md": "2bc8e2500a899e8b5b04025593e89a3ebfa4ea592b5da75cb520aa5be23ae568",
+    "research/coord-20260922/bb1-r5ii-multiprime-singular/proof.md": "64be9bf92c1a5df6b7df6e5056872405be4cbcf3518d1326c3c3a09a1a4b05a3",
+    "research/coord-20260922/bb1-r5ii-multiprime-singular/review-opus/review.md": "dad0517e84cb3dabfe2d344a3059304c9039708fd3f01672896fe8df115cad01",
+    "research/coord-20260922/w7r3-r2-r3-multiprime-cap-adapter/proof.md": "7903847d68615981ef644af30280b8113e536b706bde990708b2584a4d960707",
+    "research/coord-20260922/w7r3-r2-r3-multiprime-cap-adapter/review-opus/review.md": "1dfd0173a26c15e731a8b0751479410600c70aa1785a964ab0820b16177afdbc",
+    "research/coord-20260922/w7r3-r3-multiprime-stein-trace/proof.md": "cf172fab20554a37c2a931e622fefa4c50a68ac3c82742597b52102485d13ff9",
+    "research/coord-20260922/w7r3-r3-multiprime-stein-trace/review-opus/review.md": "f2a967713dd055b6313c4ea2439990718ed387c9ca8489ef866817a5ad4398ef",
+    "research/autonomous-20260923/r5-positive-loss-max/proof.md": "328646fa2a8e510b6e69c7451ab6f2ab7dc03a5cb951ce181b4106389c5dd666",
+    "research/autonomous-20260923/r5-positive-loss-max/review-luna/review.md": "7664863161b3ac9129b86249c9ad072ec33eaf40bdef3a5b36e5c07521fa813e"
+  },
+  "computation": "None: uniform inequalities and source construction."
+}

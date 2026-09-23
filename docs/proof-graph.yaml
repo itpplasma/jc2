@@ -18351,6 +18351,34 @@ nodes:
   - research/autonomous-20260923/r5-hm2-t0-stein-low/proof.md
   - research/autonomous-20260923/r5-hm2-t0-stein-low/freeze.json
   - research/autonomous-20260923/r5-hm2-t0-stein-low/review-luna/review.md
+- id: C_20260923_R5_MULTIPRIME_SMOOTH_CAP_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r5-hmge3-smooth-cap-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_R4_COPRIME_RESIDUE_ONE
+  - C_20260923_R5_TWO_PRIME_ONE_SINGULAR_EXCLUSION
+  statement: >-
+    No actual plane Keller source with an irreducible non-special coprime
+    marked T(r,s) end, H>=3 missing A1 primes, at least one singular
+    missing prime and at least one smooth missing prime exists, at any
+    degree or cyclic quotient orders.
+  result: >-
+    Theorem R supplies the same residue-one marked outer fibre at all
+    corners. Finitely many disjoint quotient caps and all normal handles
+    assemble on the original B4/S3 and enter one Stein deformation. The
+    signed all-H Euler identity retains H-2 after singular-index
+    cancellation. One smooth cap has a nontrivial capped surface, including
+    zero square by nonzero cross-pairing, and violates Stein adjunction.
+  boundary: >-
+    This closes mixed singular/smooth H>=3 only at the stated actual-source
+    contract; with the reviewed H=2 result it closes every mixed such
+    sector. All-singular multiprime sources, special or reducible ends,
+    and unrestricted JC2 remain open.
+  files:
+  - research/autonomous-20260923/r5-hmge3-smooth-cap-low/proof.md
+  - research/autonomous-20260923/r5-hmge3-smooth-cap-low/freeze.json
+  - research/autonomous-20260923/r5-hmge3-smooth-cap-low/review-luna/review.md
 - id: C_20260923_IRREDUCIBLE_R1_WALL_DESCENT
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-prompts-20260921/COVERAGE-ASSEMBLY/branch-normal-41532917-astra/review-luna/r1-wall-review.md

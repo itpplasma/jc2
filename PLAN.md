@@ -34,8 +34,8 @@ docs/frontier-index.md.
   - R7: the R_k product sector (Theorem K);
   - R6(a'): the all-depth end clauses.
 - Open:
-  - R5(ii) Y singular: the non-special coprime one-prime and mixed two-prime sectors are
-    excluded; two singular missing primes and hM>=3 remain open;
+  - R5(ii) Y singular: the non-special coprime one-prime and all mixed singular/smooth
+    sectors are excluded; all-singular sources with at least two missing primes remain open;
   - R6 depth>=2, I=1 nonprimitive generic infinity (including (4,6) e=5..9), the full
     protected-rigid I>=2 class R6(c), I>=2 special-infinity SP1/SP3 producers, and other
     R6(b) degree types; the irreducible r=1 wall descends to existing r>=2 cells
@@ -66,7 +66,13 @@ docs/frontier-index.md.
   missing primes, one singular and one smooth, at all Seifert patterns and degrees under the
   same marked end. Theorem R supplies the two fibre-degree-one corner inputs; the actual
   simultaneous trace embeds in a Stein surface, where its smooth cap violates adjunction.
-  Two singular primes and hM>=3 remain open.
+  The remaining multiprime cases are updated below.
+- Updated 23 September: C_20260923_R5_MULTIPRIME_SMOOTH_CAP_EXCLUSION extends the mixed
+  exclusion to every H>=3 with at least one singular and one smooth missing prime, with
+  arbitrary quotient orders. The simultaneous actual-source trace and signed all-H Euler
+  equation put one smooth cap in a Stein surface; its adjunction inequality fails. Combined
+  with the two-prime theorem, every mixed singular/smooth non-special coprime R5(ii) source
+  is excluded. All-singular H>=2, special and reducible ends remain open.
 - Updated 23 September: C_20260923_ROW8C_E3_CUSP_INFINITY_TRANSPORT proves that the same
   index-three missing-prime cycle at an isolated global (2,3) cusp is fixed by its weighted
   infinity fibre. The reviewed w10r3 marking therefore excludes the cuspidal attachment of
