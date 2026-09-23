@@ -1,0 +1,8 @@
+{
+  "status": "PASS; exact finite-support diagnostics only",
+  "support_trials": 6348,
+  "hypothesis_admitted": 4484,
+  "positive_terminal_poles": 0,
+  "controls": 14,
+  "script_sha256": "80b71a18d78600d6c251b257f2f3d930f3bffb6ca41a9f3ba041b097ce9fd622"
+}
