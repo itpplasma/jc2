@@ -111,16 +111,16 @@ irreducible component of `A_F` can be parametrized by a polynomial map
     xi -> (A xi^(m d) + lower order terms, B xi^(m e) + lower order terms)
 
 for some positive integer `m` (Chau's (2)), and (Corollary 2) `A_F` is a curve
-with one point at infinity whose branches at infinity have Newton--Puiseux
-series `u = c v^(d/e) + ...` with `c^d = B^d/A^e`.
+with one point at infinity. The latter also follows directly from the
+displayed common leading terms.
 
 Consequences recorded for the coverage tree: (i) every component is the
 image of a polynomial map `A1->A2`; (ii) the leading coefficients `A,B` are
 nonzero, so the coordinate degrees of Chau's parametrization are exactly
 `(md, me)`; (iii) the coprime type `(d,e)` is the SAME for all components
 and equals the degree ratio of `(P,Q)` (in the sense `deg P:deg Q = d:e`);
-(iv) all components pass through one common point at infinity with the
-common slope class `c^d=B^d/A^e`. Item (iii)--(iv) is stronger than the
+(iv) all components pass through one common point at infinity: `[0:1:0]` if
+`d<e`, `[1:0:0]` if `d>e`, and `[A:B:0]` if `d=e`. Item (iii)--(iv) is stronger than the
 per-component types `(r_i,s_i)` used in `01`; the tree remains valid with
 `r_i=d`, `s_i=e` for all `i` (after the single coordinate swap making
 `d<=e`, applied to all components at once).
