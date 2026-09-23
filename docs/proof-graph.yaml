@@ -16207,6 +16207,35 @@ nodes:
   - research/connector-20260923/multi-active-fixed-core/proof.md
   - research/connector-20260923/multi-active-fixed-core/review-luna/review.md
 
+- id: C_20260923_COLLAPSED_ACTIVE_TARGET_FIBRE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260923/multi-active-fixed-core/review-luna/collapsed-active-fibre.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  - C_20260921_ONE_FIBRE_R2_SOURCE_EXCLUSION
+  - C_20260923_MULTI_ACTIVE_FIXED_CORE
+  statement: >-
+    For an actual plane Keller map of degree greater than one, no fibre
+    of the full finite normalizer is supported at a single source point.
+    Consequently the complete active branch support cannot have a finite
+    target-coordinate fibre supported at one target point, even with
+    multiple normalization preimages and arbitrary inactive components.
+  result: >-
+    The reviewed all-boundary budget bounds every individual local fibre
+    length by mu-1. A collapsed active target fibre makes one local
+    complement group surject onto the transitive global monodromy action,
+    which would force a singleton normalizer fibre. Supplied polynomial
+    twist templates with a common root/value are therefore excluded.
+  boundary: >-
+    This does not produce a collapsed fibre for an arbitrary active support,
+    remove all R5-R7 cells, or prove unrestricted JC2. The e*f/b branchwise
+    refinement is independently checked but Lemma N needs only the older
+    whole-boundary budget.
+  files:
+  - research/connector-20260923/multi-active-fixed-core/collapsed-active-fibre.md
+  - research/connector-20260923/multi-active-fixed-core/review-luna/collapsed-active-fibre.md
+
 - id: C_20260921_DEEPEST_WEIGHTED_FOREST_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/303-luna-review-deepest-weighted-forest.md

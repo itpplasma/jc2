@@ -32,6 +32,12 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
     Common pure-power projections for all active components work despite arbitrary inactive decorations.
     Multi-active fixed core (C_20260923_MULTI_ACTIVE_FIXED_CORE, Luna IPWS): componentwise tube factors
     fix >=1+u sheets; global invariance/generation is OPEN, and orbit transport needs index >=1+u.
+    Collapsed active target fibre (C_20260923_COLLAPSED_ACTIVE_TARGET_FIBRE, Luna IPWS): no full-normalizer
+    singleton fibre for mu>1; a one-point fibre of the complete active support is impossible even if
+    it has several normalization preimages/components and arbitrary inactive decorations.
+    Independent Sol/Astra R4-R7 mechanisms now in work: R4 residue-cover/source-ring transport;
+    R5 singular positive-loss source constraint; R6 special-infinity marked collar/cap adapter;
+    R7 matched local generation or fixed-core invariance. No new cell closure is asserted.
     G0 CLOSED (IPWS, R/g0-closure-review/). R1-R3 (smooth, residue-one, coprime irreducible, every hM>=1)
     excluded at SP scope: hM=1 IPWS; hM>=2 = CAP_hM (IPWS) + two-prime / T_hM consumers (IPWS), clause match
     in 08 s.3, coordinator record pending. Left: positive-loss singular Y (R5), f_j=1 (R4; Theorem R AP);

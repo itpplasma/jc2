@@ -61,12 +61,18 @@ Current split, updated 23 September 11:50:
   lock. Suppose a blocker has seen two rounds without progress or two refuted routes: currently row 8c,
   the R5(ii) edge bound, and R7 active supports without a common fibre. Then EITHER team may attack it
   in parallel, using a DIFFERENT mechanism. Before starting, name the mechanism in one line in the
-  frontier index, so that parallel attacks differ in method and are not copies. Each team's result is
-  reviewed by the other team (or by a fresh reviewer from the other model family). If both teams
+  frontier index, so that parallel attacks differ in method and are not copies. Each new decisive
+  result receives a fresh independent Luna review under the user's latest model instruction;
+  cross-team checks may add evidence. If both teams
   succeed, keep the stronger scope. Ordinary cells stay split.
 - Open question for the connector: which active supports admit a common totally ramified fibre?
-  Every active support with one component does. If the other cases can be covered by product theorems,
-  R7 closes without row 8c.
+  One component removes only the shared-fibre compatibility condition;
+  existence of a collapsed normalization or target fibre is still unproved.
+  If the other cases can be covered by product theorems, R7 closes without row 8c.
+- Latest user direction: Sol/Astra also pursues independent positive R4-R7
+  attacks in parallel with Claude, reading his current state but verifying any
+  unreviewed bridge before use. File ownership and Luna review gates remain
+  separate; either agent may pivot to a different mechanism.
 - Earlier split (still valid for the rest): Claude takes the covering-route residual cells R1-R7 and G0 of
   [FA/06](research/final-assembly-20260921/06-coverage-refresh-20260922.md) section 9, plus their reviews.
 - Sol/Astra keeps the lanes it holds (A1-EXACT, F-SURFACE/D0-CHANGE, autonomous-20260922,
@@ -204,6 +210,12 @@ independently passes the common-fibre case and proves a separate conditional
 consumer: componentwise branch factors, based in their own normal tubes, fix
 at least `1+u` sheets. A global invariance or generation producer is still
 needed; the orbit-index bound measures that missing transport cost.
+The [collapsed active-fibre review](research/connector-20260923/multi-active-fixed-core/review-luna/collapsed-active-fibre.md)
+also passes: the reviewed whole-boundary budget forbids a singleton fibre of
+the full normalizer when `mu>1`. Thus the complete active branch support
+cannot have a finite projection fibre supported at one target point, even
+with several normalization preimages per component or inactive decorations.
+This still leaves the producer of such a fibre on arbitrary residual curves open.
 
 The [Luna-reviewed index-three residue-cover bound](docs/audits/cubic-ramification-luna-20260923.md)
 proves that every actual `e=3` missing component has global residue degree
