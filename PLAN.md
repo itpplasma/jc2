@@ -5,6 +5,12 @@ queue. Start from the one-page [frontier index](docs/frontier-index.md). DC2 and
 selection; exact proofs and scoped reviews govern evidence. All lanes are
 available. One universal argument may bypass unfinished historical routes.
 
+**Current model routing (24 September).** Use Luna Max for all tasks. Escalate
+an assigned task to Sol XHigh if Luna Max fails, then to Astra Max if Sol XHigh
+fails. Independent review still requires a fresh agent and frozen inputs;
+historical reviews keep their recorded scope. The older allocation below is
+history.
+
 ## Work backward from the target
 
 For the original Keller pair, prove `C[P,Q]=C[x,y]`: recover both source
