@@ -19871,6 +19871,37 @@ nodes:
   - research/autonomous-20260923/row8c-nq-e2-adapter-low/frozen.patch
   - research/autonomous-20260923/row8c-nq-e2-adapter-low/freeze.json
   - research/autonomous-20260923/row8c-nq-e2-adapter-low/review-luna/review.md
+- id: C_20260923_ROW8C_NQ_E1_TRANSPORT_H19_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-nq-e1-transport-h19-low/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_NQ_E2_TRANSPORT_H19_FIRST_TRIPLE
+  - C_20260923_ROW8C_COPRIME_DEGREE_FLOOR
+  statement: >-
+    Transport the actual E1 marking through the exact same-morphism
+    original-plane NQ/TD contraction and exclude all three h_N=19
+    twig triples for a noninvertible Keller map on that carrier.
+  result: >-
+    After the reviewed inverse E2 blow-up at Gamma intersect infinity,
+    inverse E1 is the ordinary blow-up of the marked H/E2 crossing.
+    Its residue lambda=y'/f² is transcendental and its f-pole is one.
+    A global polynomial shear normalizes deg beta<=4 while preserving
+    E2 u-degrees. Every original polynomial R then obeys
+    deg R<=p+4deg_u R when ord_E1(R)>=-p. Reviewed TD(iv) and Theorem T
+    give deg_u(P,Q)=(d,3d/2), gcd of ordinary degrees G>=16 and
+    32<=deg P<=2+4d; hence d>=8. The h19 triples have d=2,4,6,
+    so none is a noninvertible Keller source on this NQ carrier.
+  boundary: >-
+    Requires the exact reviewed NQ morphism and original source C[f,u].
+    It does not produce that carrier from arbitrary row-8c data,
+    exclude h_N>=20, or prove unrestricted JC2. Stronger common-chart
+    consequences need their own scoped composition and review.
+  files:
+  - research/autonomous-20260923/row8c-nq-e1-transport-h19-low/proof.md
+  - research/autonomous-20260923/row8c-nq-e1-transport-h19-low/candidate.patch
+  - research/autonomous-20260923/row8c-nq-e1-transport-h19-low/freeze.json
+  - research/autonomous-20260923/row8c-nq-e1-transport-h19-low/review-luna/review.md
 - id: C_20260923_ROW8C_NODAL_MISSING_PLACE_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/row8c-nodal-second-component-low/review-luna/review.md

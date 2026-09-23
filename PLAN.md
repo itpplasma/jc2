@@ -400,6 +400,14 @@ docs/frontier-index.md.
   exact u-degree two and is excluded by the reviewed quadratic Keller
   theorem. The triples (1,2,1),(2,0,2), nodal nonexistence and
   admission of arbitrary row-8c sources to NQ remain OPEN.
+- Updated 23 September: C_20260923_ROW8C_NQ_E1_TRANSPORT_H19_EXCLUSION
+  supersedes the h19 residual on that exact carrier (fresh Luna IPWS).
+  The next inverse blow-up is the actual marked E1; a global source
+  shear gives deg R<=p+4deg_u R at E1 pole p without a false monomial
+  valuation of u. TD/T then forces deg_u P>=8, whereas the three h19
+  triples have degrees 2,4,6. All h19 triples are CLOSED on the exact
+  same-morphism NQ/TD original-plane carrier. The h_N>=20 range and
+  arbitrary row-8c admission remain OPEN.
 - Updated 23 September: C_20260923_ROW8C_NODAL_MISSING_PLACE_CONTROL
   retires an Euler/properness argument from the nodal residual curve's
   two line intersections and unramified normalization alone. The exact

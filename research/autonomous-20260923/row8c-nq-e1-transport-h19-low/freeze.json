@@ -1,0 +1,26 @@
+{
+  "base": "2acd3a8459d16680dd7132de5cc06fc106198415",
+  "candidate_patch_sha256": "27ab8a4473657a23c7025a7aaac7fe73e832c0d88e90b4b2a560c1313e48b279",
+  "proof_sha256": "db81da20d6f357e832780d54cf34241c6aae5afe45b8479fdac6e144aaab8d52",
+  "sources": {
+    "research/coord-20260922/bb3-r8c-keller-leading-forms/proof.md": "6c4090fad60d2cb85b88d5cfba6124fa2418cd8c5b9677294bafd7a1c08864df",
+    "research/coord-20260922/bb3-r8c-keller-leading-forms/review-opus/review.md": "850b71d2797ed18b46c9ed40d3552b6614289a08fa3b81d80485d08ccd30b30b",
+    "research/coord-20260922/bl1-r8c-b1-valuative-adjacency/proof.md": "6eacc80d91c561ad538b79f1e7cb69a8c6752be14658670bf2a4cb3d8b695a3f",
+    "research/coord-20260922/bl1-r8c-b1-valuative-adjacency/review-opus/review.md": "1e0f01079841a3da2bcab9f01473f30fe1c6e1b64c23079f395c2cb38c8c1105",
+    "research/coord-20260922/bb7-c3-faber-prime-degree/proof.md": "4c860ea1de5d19a4d9f1e8fe14a43714ee6f58559eb6bb6af499abadcfa00365",
+    "research/coord-20260922/bb7-c3-faber-prime-degree/review-opus/review.md": "4d5eea60a406abfe3b12b0cf9873df251657931b3698424d114b467e5f6c4d0a",
+    "research/coord-20260922/bb7-c3-faber-prime-degree/review-luna/review.md": "8395c4fc961cd7d11062bfbad3c5d9d15427636fd2be0c82587fe1c631793df3",
+    "research/autonomous-20260923/row8c-nq-e2-adapter-low/proof.md": "517debb95bd2aea53d370c5ff2f558c650407b56b1659d5d17920b47b8b2ac51",
+    "research/autonomous-20260923/row8c-nq-e2-adapter-low/review-luna/review.md": "6c616ca8ee9ec34a4c891c030746c1ab8bd8fe54cd01523a05c08b74c019c8ec",
+    "research/autonomous-20260923/row8c-actual-chart-admission-low/short-stub-coordinate.md": "2ebc63f5c03263bb6d67061e6530a548a206321e791f99658433023cd840273f",
+    "research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna-short-stub/review.md": "0bfc821f6212f4bbe1e2f71f8733c550d2fd16d8cf1a0ec0de95946f0c91e286",
+    "research/autonomous-20260923/row8c-e1-face-low/proof.md": "d6a77daacbc64aa116a770dbbaa542c7d14ff9a37b7d7ee62f552775195a3413",
+    "research/autonomous-20260923/row8c-e1-face-low/review-luna/review.md": "ed7d23ccccebbff0e9bfbbd1e5a4301e50ed46bd98e3c037a7afc3ff88330c40",
+    "research/autonomous-20260923/row8c-h19-first-survivor-low/proof.md": "e75ff8650c61d204cd678b90f7e3c1a5e1485a3956e03e4a5cd8183daa9f093b",
+    "research/autonomous-20260923/row8c-h19-first-survivor-low/review-luna/review.md": "f332f8511d762192267bf2cc6dfd53fa216863b58dfdef69d97ccdcfa3578e1b",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+    "docs/literature-statements.yaml": "c2f37059002cc9374f328c8a2dda4e1b94e504bc18fe9276089684ff7ed2782b"
+  },
+  "status": "AUTHOR-PROOF; independent review required",
+  "checks": "Direct exact symbolic derivation in proof; no computational theorem or new test claimed."
+}
