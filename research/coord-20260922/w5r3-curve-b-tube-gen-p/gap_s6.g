@@ -1,0 +1,28 @@
+CountTrans := function(n)
+  local Sn, elts, cnt, x1,x2,x3,x0, gens;
+  Sn := SymmetricGroup(n);
+  elts := AsList(Sn);
+  cnt := 0;
+  for x1 in elts do
+    for x3 in elts do
+      if x1*x3 <> x3*x1 then continue; fi;
+      for x2 in elts do
+        if not (x2*x3*x2^-1*x3^-1*x2^-1*x3 = ()) then continue; fi;
+        if not (x2*x1*x2*x1^-1*x2^-1*x1^-1 = ()) then continue; fi;
+        for x0 in elts do
+          if not (x2^-1*x0*x2*x0*x2^-1*x0^-1 = ()) then continue; fi;
+          if not (x2^-1*x1^-1*x2*x0*x2^-1*x1*x2*x0^-1 = ()) then continue; fi;
+          if not (x3^-1*x2^-1*x1^-1*x0*x3^-1*x1*x2*x1^-1*x3*x0^-1*x1*x2 = ()) then continue; fi;
+          gens := [x0,x1,x2,x3];
+          if IsTransitive(Group(gens), [1..n]) then
+            cnt := cnt + 1;
+          fi;
+        od;
+      od;
+    od;
+  od;
+  return cnt;
+end;
+r6 := CountTrans(6);
+Print("S6 shear0 transitive homs: ", r6, "\n");
+QUIT;

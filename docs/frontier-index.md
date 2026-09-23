@@ -197,6 +197,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │                                             R/w5r2-multibranch-retained-count/
       │    w5r2 smooth-branch-nonabelian-scan: 2-tacnode ansatz forces uncontrolled 8-pt locus  no-progress
       │                                             R/w5r2-smooth-branch-nonabelian-scan/
+      │    w5r3 curve-b-tube-gen-p: U_rho for curve B OPEN, sirocco counts agree, oracle not built  progress
+      │                                             R/w5r3-curve-b-tube-gen-p/
+      │    w5r3 node-term-rho-absorption: N1 model built, all local counts satisfied, rho(v)!=1 open  progress
+      │                                             R/w5r3-node-term-rho-absorption/
+      │    w5r3 class1-nonabelian-local-screen: deg-5 sibling family certified, sirocco timed out  no-progress
+      │                                             R/w5r3-class1-nonabelian-local-screen/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
