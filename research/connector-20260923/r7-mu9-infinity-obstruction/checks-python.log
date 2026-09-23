@@ -1,0 +1,8 @@
+raw 51840 classes 108 sec 0.736
+{'size': 36, 'product': (6, 3), 'types': {'U7ord7n[7]': 21, 'other': 6, 'U6ord3n[3]': 3, 'node': 6}, 'y_fixed': 0}
+{'size': 28, 'product': (7, 2), 'types': {'U7ord7n[7]': 14, 'node': 6, 'other': 8}, 'y_fixed': 1}
+{'size': 16, 'product': (8, 1), 'types': {'U7ord7n[7]': 7, 'U6ord5n[5]': 5, 'node': 4}, 'y_fixed': 1}
+{'size': 28, 'product': (5, 4), 'types': {'U7ord7n[7]': 21, 'other': 4, 'node': 2, 'U6ord5n[5]': 1}, 'y_fixed': 1}
+centralizer and full-twist checks: 108 classes PASS
+dropped-hypothesis controls: PASS
+sum 108 secs 0.747
