@@ -18295,6 +18295,38 @@ nodes:
   - research/autonomous-20260923/row8c-missing-cycle-transport-low/review-luna/review.md
   - research/coord-20260922/w11r3-row8c-cusp-orbit-lemma/review-opus/review.md
   - research/coord-20260922/w10r3-row8c-source-linking-transfer/review-opus/review.md
+- id: C_20260923_ROW8C_NODAL_E3_PERIPHERAL_ACTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-nodal-same-cycle-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260923_ROW8C_E3_CUSP_INFINITY_TRANSPORT
+  statement: >-
+    For an actual plane Keller finite normalizer with a globally degree-(2,3)
+    component having an isolated ordinary node, a residue-one index-three
+    missing prime over that component, and its marked positive knot-peripheral
+    weighted fibre, the fibre acts as the meridian three-cycle on the same
+    selected missing-prime sheet cluster.
+  result: >-
+    A thin tube in the polynomial normal frame for (t^2,t^3-3t) carries the
+    same prime through both node preimages. Every deleted-base loop fixes its
+    selected cycle, so the section longitude acts trivially there. Linking
+    with the component is two for that longitude and six for the weighted
+    fibre, giving h=lambda*m^4; at normal index three this is the meridian
+    action of order three. The cusp-triviality mechanism therefore gives no
+    exclusion of the marked nodal (N)/(1,9) o=3 attachment.
+  boundary: >-
+    This conditional calculation does not realize a noninvertible Keller
+    source or identify an arbitrary full-link JSJ fibre with the marked
+    component-peripheral class. General row 8c and unrestricted JC2 remain
+    open. It retires only an unchanged extension of the cuspidal
+    trivial-action step to nodes, not other source-specific nodal arguments.
+  files:
+  - research/autonomous-20260923/row8c-nodal-same-cycle-low/proof.md
+  - research/autonomous-20260923/row8c-nodal-same-cycle-low/freeze.json
+  - research/autonomous-20260923/row8c-nodal-same-cycle-low/candidate.patch
+  - research/autonomous-20260923/row8c-nodal-same-cycle-low/review-luna/review.md
 - id: C_20260923_R7_RK_PRODUCT_SECTOR_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/w9r3-rk-product-fibre-cap-census/review-opus/review.md

@@ -8,6 +8,10 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   TRUE RESIDUAL (23 Sep c): research/final-assembly-20260921/10-coverage-refresh-20260923c.md = RED row 8c (gate; (1,9) j=2 two patterns),
   bb1 r8c-B-cusp-monodromy: (1,9) j=2 leaf 7->2 patterns; Lemma B,O AUTHOR-PROOF R/bb2-r8c-B-cusp-monodromy/
   independent row8c test: same-M index-three cusp-to-infinity weighted-fibre transport is Luna IPWS; the marked cuspidal (N)/(1,9) o=3 attachment is excluded (C_20260923_ROW8C_E3_CUSP_INFINITY_TRANSPORT); nodal/general row 8c remains OPEN.
+  independent row8c nodal test: Luna IPWS +4 framing, h=lambda*m^4 acts as the selected meridian 3-cycle; this permits the marked nodal o=3 action but supplies no Keller realization (C_20260923_ROW8C_NODAL_E3_PERIPHERAL_ACTION).
+  independent R7 tree-corridor test: extend the reviewed two-active attached-collapse theorem through a rooted tree of active components, reusing each parent's meridian in its own normal tube and charging each branch factor once; first check generation in one frame and whether the tree geometry has an explicit polynomial witness.
+  independent R5 hM=2 t=0 test: at one singular and one smooth missing prime, rebuild the simultaneous marked trace and test whether the smooth cap is an essential unknot sphere with n+|c1|=0, contradicting Stein adjunction; conditional H2/row8c inputs must stay explicit.
+  independent R5 hM=1 t=2 composition test: use reviewed Theorem R's global central-fibre identity to discharge the old row8c premise at the complete coprime end, then reconstruct the cable trace and primary positive-braid tau input in the reviewed conditional T2 argument.
   bb1 r8c-A-plumbing-check: EXACT-COMP k>0 subgrid PASS, k<=0 out-of-scope R/bb2-r8c-A-plumbing-check/
   bb1 r8c-A-morrow-ramanujam: REFUTED (mechanism); row 8c OPEN, model not Keller R/bb2-r8c-A-morrow-ramanujam/
   bb1 r5ii-equivariant-germ: F1 germ exists AUTHOR-PROOF; g=13 non-qh edge open R/bb2-r5ii-equivariant-germ/

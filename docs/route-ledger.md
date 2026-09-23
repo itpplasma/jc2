@@ -7365,6 +7365,14 @@ cells themselves stay open. Coordinator integration of reviewed or exact packets
   divisor in bb2-r8c-B-cusp-monodromy §2 counts them and is unaffected
   ([proof](../research/autonomous-20260923/row8c-fable-b-route-control-low/proof.md),
   [Luna review](../research/autonomous-20260923/row8c-fable-b-route-control-low/review-luna/review.md)).
+- **Cuspidal same-cycle triviality does not extend unchanged to a node:** the reviewed
+  actual-source peripheral calculation for an isolated nodal global (2,3) component gives
+  `h=lambda*m^4`, with `lambda` trivial on the same index-three missing-prime cycle. Thus
+  `h` acts as the meridian 3-cycle, compatible with the marked `(N)/(1,9)` value `o=3`.
+  This is conditional on that source and marking, not a Keller realization or a refutation
+  of other nodal exclusions
+  ([proof](../research/autonomous-20260923/row8c-nodal-same-cycle-low/proof.md),
+  [Luna review](../research/autonomous-20260923/row8c-nodal-same-cycle-low/review-luna/review.md)).
 
 Rule from 23 September: an attack that fails must, where possible, return a no-go model or an
 equivalence proof for its route. Such proofs are recorded here and save later work.

@@ -56,6 +56,10 @@ docs/frontier-index.md.
   infinity fibre. The reviewed w10r3 marking therefore excludes the cuspidal attachment of
   the separated (N)/(1,9) o=3 leaf. Nodal attachments, arbitrary full-link fibre markings,
   and row 8c as a whole remain open.
+- Updated 23 September: C_20260923_ROW8C_NODAL_E3_PERIPHERAL_ACTION computes the opposite
+  nodal framing in the same selected-prime scope: the weighted fibre is lambda*m^4 and acts
+  as the meridian 3-cycle. The cusp-triviality route cannot exclude the nodal (N) attachment;
+  its existence as a Keller source and general row 8c remain open.
 - Running: the self-steering workflow v10 (w10r*); its integrator pushes each round.
 
 **Parallel coordinators (23 September).** Two agents work this repository in parallel: Claude (this
