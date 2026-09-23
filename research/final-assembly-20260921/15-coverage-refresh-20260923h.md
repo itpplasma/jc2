@@ -17,6 +17,7 @@ post-base block; no new `CN/` packet). JC2 remains OPEN.
 | Theorem C_cop | IPWS (Opus+Luna; C_20260923_COPRIME_SOURCE_U_DEGREE_INVERSE) | unconditional, general plane: P,Q in C[f,u], J=k in C*, d=deg_u P>=2, Q~=Q-E(P) of least u-degree n; gcd(d,n)=1 => P=h(au+b(f))+lam f, Q=E(P)+s(au+b(f)), an automorphism. Hence deg_u P or deg_u Q prime => automorphism | `R/bb7-c3-faber-prime-degree/` |
 | Theorem T | IPWS (Opus+Luna), chart-scoped; C_20260923_ROW8C_COPRIME_DEGREE_FLOOR | exact bb2 chart, E1 pole p1=2: a noninvertible pair has g=gcd(d,n)>=4, r=d/g>=2, 16<=G<=4g+1 (G=gcd(deg P,deg Q~)); residual d = 8,10,12,14,15,16,18,...; d=9 and every prime excluded; smallest d=8: g=4, r=2, n=4 mod 8, G in {16,17}, deg P in {32,34}, A=c alpha(f)^2. s.5 (composite d outside the chart does not reduce) is a planning remark, not reviewed | same |
 | Refined d=8 floor | IPWS (Luna; C_20260923_ROW8C_D8_REFINED_DEGREE_FLOOR) | In the same exact chart, G=17 is excluded by primary-checked ABH94 plus C_cop; G=16,s=1 by the reviewed fixed-output <32 theorem; G=16,s=3,5,7 by primary-checked GGHV22. Any remaining d=8 pair has G=16, s=n/4 odd >=9, deg P=32, deg Q~=16s>=144; (32,144) is the first numerical survivor, not a realization | `research/autonomous-20260923/d8-g17-prime-gcd-source-low/`, `research/autonomous-20260923/composite-degree-46-descent-low/`, `research/autonomous-20260923/d8-g16-gghv-bound-low/` |
+| Target-only nondividing degree no-go | IPWS (Luna; C_20260923_NONDIVIDING_TARGET_DEGREE_INVARIANCE) | For u-degrees d<N with neither dividing the other, every target polynomial automorphism leaves sorted u-degrees at least (d,N) and divisible by gcd(d,N). Thus the residual (8,4s), odd s>=9, cannot reach C_cop through target-only descent; no Keller exclusion follows | `research/autonomous-20260922/a1-approximate-root-descent-low/`, `research/autonomous-20260923/target-degree-nondividing-review-luna/` |
 | Theorem V, Lemma NC | IPWS (Opus+Luna, independent x- and six-strand presentations) | R7 III* stratum (V): ramified part exactly C u D, C={y^2=x^3}, D=C+(0,d), excluded at every mu, excess, Y. No-go: "(*) at the mutual nodes => commuting normal closures" is false on (L) (bb6 mu=6 K1 survivors, image order 48) | `R/bb7-iii-v-nodal-commutation/`, `research/autonomous-20260923/r7-iii-star-v-monodromy-low/` |
 | (L) support-only budget control | IPWS (Luna) | Degree-nine transitive two-active representation of the literal (L) presentation satisfies both based mutual-node conditions and the D self-node condition, but support sum is 8<9. Cusp excess >=3 violates the actual-source budget; (L) Keller exclusion remains OPEN | `research/autonomous-20260923/r7-iii-star-l-support-budget-low/` |
 | Lemma T, Lemma F, Cor. SF | IPWS (Opus) | exactly two ramified A^1-normalised components with a shared end, C_2 smooth, leading ratios distinct: excluded at any affine contact and Y (Lemma F: pi_1 = pi_1(C^2-C_1) x Z at generic translates; Lemma I contact formula reconstructed). Reach: (2,3)/(1,3) at two components | `R/bb7-r4f2-mu11-shared/` |
@@ -141,14 +142,14 @@ at mu=11 SF + SP + Lemma T close all but singular D', conditional on the unrevie
    nearest to Mbar); by Thm OC this excludes the whole (N) leaf. First: a fresh review of Thm OC.
    Control: graded C x C* pair. Team: **connector / Sol / Astra Max** (adjacency theorem);
    **Claude** (review of Thm OC, then an independent attempt). Reach: row 8c (b), R6 depth>=2 gate.
-2. **Composite u-degree beyond C_cop, starting at in-chart d=8 (duplicated).** Mechanism: find
-   an explicit polynomial transformation of both outputs that preserves their constant
-   Jacobian and gives coprime reduced u-degrees. An automatic approximate-root replacement
-   is false even for a tame Keller automorphism (reviewed control). The first numerical
-   target is d=8, A=c alpha^2, G=16, s=n/4 odd >=9, deg P=32 and deg Q~>=144;
-   run an exact GF(p) linear mate solve with increasing deg Q~ as a diagnostic only.
-   Checkpoint: d=8, g=4, s=9. Team: **Claude** (lawful approximate-root lemma); **Astra Low** (CAS mate
-   solve, independent oracle). Reach: row 8c (b2); any chart-free version is universal progress.
+2. **Composite u-degree beyond C_cop, starting at in-chart d=8.** A reviewed
+   nondividing-degree lemma rules out target-only polynomial descent to
+   coprime u-degrees at (8,4s), odd s>=9. Seek a polynomial source change
+   with chart control, literal-output integrality, or a direct joint-Jacobian
+   contradiction. First numerical target: d=8, A=c alpha^2, G=16,
+   s=n/4 odd >=9, deg P=32 and deg Q~>=144. Checkpoint: d=8, g=4,
+   s=9; prove an actual-source divisibility that the closest controls lack.
+   An exact GF(p) mate solve is diagnostic only. Reach: row 8c (b2).
 3. **R7 (L) at every mu by the y->-y deck orbit plus a budget input (duplicated).** Mechanism:
    (L) and C are invariant under y->-y and the two mutual nodes form one orbit; run the Theorem V
    pattern on the Z/2 quotient (Reidemeister-Schreier) and retain the full actual-source cusp

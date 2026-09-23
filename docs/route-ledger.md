@@ -7514,3 +7514,14 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   this control does not refute an extra-hypothesis chart argument
   ([proof](../research/autonomous-20260923/approx-root-auto-transfer-control/proof.md),
   [Luna review](../research/autonomous-20260923/approx-root-auto-transfer-control/review-luna/review.md)).
+- **Target-only polynomial descent at nondividing source degrees: impossible.**
+  For positive u-degrees d<N with neither dividing the other, the
+  Jung--van der Kulk normal form shows that every target polynomial
+  automorphism leaves sorted u-degrees at least (d,N) and both divisible
+  by gcd(d,N). Therefore the exact first chart residual (8,4s), odd s>=9,
+  cannot be transformed to coprime u-degrees by target changes alone.
+  This is a reviewed route no-go, not an exclusion of Keller sources;
+  source-coordinate changes, literal-output integrality and a direct
+  joint contradiction remain open
+  ([proof](../research/autonomous-20260922/a1-approximate-root-descent-low/result.md),
+  [Luna review](../research/autonomous-20260923/target-degree-nondividing-review-luna/review.md)).

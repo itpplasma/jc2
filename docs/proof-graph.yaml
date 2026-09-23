@@ -19539,6 +19539,37 @@ nodes:
   files:
   - research/autonomous-20260923/approx-root-auto-transfer-control/proof.md
   - research/autonomous-20260923/approx-root-auto-transfer-control/review-luna/review.md
+- id: C_20260923_NONDIVIDING_TARGET_DEGREE_INVARIANCE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/target-degree-nondividing-review-luna/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: >-
+    If F,G have positive degrees d<N in one source variable over a
+    characteristic-zero coefficient field, and neither d nor N divides
+    the other, every polynomial automorphism of the two-dimensional
+    target leaves the sorted output degrees D<=E with D>=d, E>=N,
+    and both D,E divisible by gcd(d,N).
+  result: >-
+    The Jung--van der Kulk affine/elementary normal form reduces the
+    question to degree growth under swap-triangular factors. The only
+    nonlinear leading-degree cancellation would require N=k*d, which
+    the hypothesis excludes. Affine cancellations preserve a lower-degree
+    component. Thus the row-8c d=8,n=4s, odd s>=9 cell cannot acquire
+    coprime source-u-degrees by a target polynomial automorphism alone.
+  boundary: >-
+    The fresh Luna review covers only the degree lemma and its
+    divisibility consequence in the author packet, with proof SHA256
+    ebffe512d38ab38cbb965811d100d8533f671f24173a8c99e98af49ec3096bc4;
+    Lamy's Jung translation Theorems 1--2 supplies the normal form.
+    The (8,4) tame control is outside the nondividing hypothesis.
+    This retires target-only descent to C_cop at (8,4s), not source
+    changes, literal-output integrality, a joint Keller contradiction,
+    the residual chart cell, or unrestricted JC2. The author packet's
+    separate W16/root-control sections were not reviewed here.
+  files:
+  - research/autonomous-20260922/a1-approximate-root-descent-low/result.md
+  - research/autonomous-20260923/target-degree-nondividing-review-luna/review.md
 - id: C_20260923_R7_RK_PRODUCT_SECTOR_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/w9r3-rk-product-fibre-cap-census/review-opus/review.md

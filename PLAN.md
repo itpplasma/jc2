@@ -261,8 +261,13 @@ docs/frontier-index.md.
   an exclusion of d=8; chart universality remains open.
   C_20260923_APPROX_ROOT_AUTO_TRANSFER_CONTROL separately retires the
   unqualified approximate-root replacement as a route to C_cop; the
-  remaining descent must transform both outputs polynomially and keep
-  their constant Jacobian.
+  remaining descent must use additional source information and keep
+  the constant Jacobian. C_20260923_NONDIVIDING_TARGET_DEGREE_INVARIANCE
+  (fresh Luna IPWS) proves that every target polynomial automorphism
+  preserves the gcd-4 divisibility and the degree floor of the first
+  residual (8,4s), odd s>=9. Target-only descent to C_cop is therefore
+  retired at this exact nondividing cell; source-coordinate changes,
+  literal-output integrality, or a direct joint Keller contradiction remain.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;
