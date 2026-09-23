@@ -300,6 +300,10 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    w10r2 deck-quotient-a1-fibration: ckpt REFUTED; LemV/8c OPEN R/w10r2-deck-quotient-a1-fibration/
       │    w10r2 edge-r2-census: (3,5) mu=10 L4 no edge action, 43/45 deg10 grps OPEN R/w10r2-edge-r2-census/
       │    w10r2 a1-fibration-literature-qc: MSF QC; Platonic unread OPEN R/w10r2-a1-fibration-literature-qc/
+      │    w10r3 row8c-source-linking-transfer: AP+ECS linking transfer excl w9r3(N) leaf only; 8c OPEN
+                                              R/w10r3-row8c-source-linking-transfer/
+      │    w10r3 edge-mu10-meridian-enumeration: exhaustive GAP search: L4,L7,L5 zero sols at mu=10 OPEN
+                                              R/w10r3-edge-mu10-meridian-enumeration/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
