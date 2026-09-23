@@ -50,8 +50,17 @@ coordinator, covering route) and a Sol/Astra (Codex) agent. Sync rules for both:
   for the task's objects, so no result is derived twice;
 - record each learning taken from the other agent as one line in docs/frontier-index.md.
 
-Current split, open to revision by explicit handoff:
-- Claude takes the covering-route residual cells R1-R7 and G0 of
+Current split, updated 23 September 11:50:
+- The connector and Sol/Astra take R7 with several active components. They own the fixed-core and
+  common-fibre route (research/connector-20260923/multi-active-fixed-core/, Theorem A PASS and Theorem B
+  PASS in Luna review), which goes around row 8c through generation. Claude does not start R7
+  multi-active tasks. Claude reviews on request and feeds counterexample searches.
+- Claude takes R5(ii) (singular Y), R6 (special infinity: depth >= 2, (b), (c), and the SP1/SP3
+  producers) and row 8c itself (Fable consultation running: research/coord-20260922/fable-row8c/).
+- Open question for the connector: which active supports admit a common totally ramified fibre?
+  Every active support with one component does. If the other cases can be covered by product theorems,
+  R7 closes without row 8c.
+- Earlier split (still valid for the rest): Claude takes the covering-route residual cells R1-R7 and G0 of
   [FA/06](research/final-assembly-20260921/06-coverage-refresh-20260922.md) section 9, plus their reviews.
 - Sol/Astra keeps the lanes it holds (A1-EXACT, F-SURFACE/D0-CHANGE, autonomous-20260922,
   docs/unorthodox-ideas.md).
