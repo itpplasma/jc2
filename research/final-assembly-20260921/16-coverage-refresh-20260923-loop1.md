@@ -7,7 +7,7 @@ promotes only what a scoped review states. Key: IPWS = INDEPENDENT-PASS-WITH-SCO
 ECS = EXACT-COMPUTATION-SCOPED, QC = QUOTED-CHECKED, `R/` = `research/coord-20260922/`. Inputs: FA/15, the
 nine bl1 results (`R/bl1-*` with `review-opus/`; three packets sit in the untracked `R/bb8-*` twins),
 `R/dig/crosswalk.md`, `R/cr1-synthesis.md`, the w11r* packets (unchanged since FA/10) and the commits
-`35209b2a..123b8214`; no new `research/connector-20260923/` packet since FA/14. JC2 remains OPEN.
+`35209b2a..808de983`; no new `research/connector-20260923/` packet since FA/14. JC2 remains OPEN.
 
 ## 1. What moved since FA/15 (reviewed items first)
 
@@ -18,6 +18,7 @@ nine bl1 results (`R/bl1-*` with `review-opus/`; three packets sit in the untrac
 | bb7 (O)-check, Thm OC(a)-(c), Cor. | IPWS (bl1 reviewer, then fresh Opus) | same leaf/chart (0), A0(0)!=0: no twig vertex lies over v_c; node-location forcing is equivalent to emptiness of the leaf, so that route is retired as CIRCULAR. Defect: the E1 ray (-1,3) is not universal (registry E1-face control); a(E1)=2 still holds | `R/bl1-review-thm-oc/` |
 | Theorem PIN | IPWS (Opus, own braid oracle; two corrections) | bb7 SA3 datum (sole ramified W, W^nu=A^1, r=3, mu=6, image A_6): u=0, two simple critical places are A_2m cusps, 3 does not divide d, rho(g1g2g3) a 5-cycle, 5 \| d. Excluded: every d not divisible by 5, and d=5 (A_4-cusp stratum by theory, generic stratum ECS single engine + numerical oracle) | `R/bl1-r7v-sole-active-a6-curve/` |
 | bb6 R1, R2 (R4 f=2, mu=11) | IPWS for R1 and R2 except one sub-claim (Opus) | boundary exactly E(3,2) over D={x^2=y^3} plus E'(2,1) over one D'!=D, D' A^1-normalised with one place at infinity; ramified part exactly D u D'. "D' has only smooth branches" is CONDITIONAL on Thm ZC (AP). Hence "mu=11, smooth D'" is now IPWS (via SP, Lemma T, SF/SE) | `R/bl1-review-bb6-r4f2-r1r2/` |
+| E2 extra-leaf contraction (post-base, 91e4019c) | IPWS (Luna; C_20260923_ROW8C_E2_EXTRA_LEAF_CONTRACTION) | full actual A2 boundary M(-1)-E1(-1)-E2: every extra irreducible E2 leaf is a (-1)-curve, target-contracted when kappa_M=2; finitely many removable, preserving X and other valuations. Restores the bb2 twig only if corridor, weights and markings already hold; abstract cable admission OPEN | `research/autonomous-20260923/row8c-actual-chart-admission-low/` |
 | (L) mu=9 second oracle | REFUTED on review | Sage default vertical projection is non-generic (both mutual nodes on one vertical line); the presentation has index-4 count 9, not 11. The bb7 mu=9,10 GAP runs stay single-oracle ECS; now moot by Thm L | `R/bl1-r7-L-rho-second-oracle/` |
 
 Unreviewed, evidence only. S0 (ECS) + mechanism A (CONDITIONAL on QC GGV17 Prop 5.20, Cor 7.9, Thm 7.11,
@@ -46,9 +47,7 @@ E1 p1=2 chart; TD(iv): v_E2=-deg_u plus the two-output box), the first in-chart 
   curve [Opus IPWS]. E now has an exact 13-component census (ECS, unreviewed), 9 genuine strata undecided.
   Also open: multiplicity-3 I=2 branches, I>=3, other types, SP1/SP3 at special infinity, gcd(m',j)>1.
 * **R6 depth>=2.** OPEN, unchanged (g=2 per-piece inequality; row 8c is its gate).
-* **R6(b).** Unchanged from FA/15: (4,6) I=1 and special (4,10) I=1 j=3 CLOSED; census ECS only.
-* **R6(c).** Unchanged: Q2 closed via F6 [IPWS]; Q3 (6), Q4 (11) uncomputed; 8 quadratic values
-  single-oracle; no class argument.
+* **R6(b), R6(c).** Unchanged from FA/15 ((b): (4,6) I=1 and special (4,10) j=3 CLOSED; (c): Q2 closed).
 * **R7.** New closures [Opus IPWS]: stratum (L) at every mu when the ramified part is exactly C u D_a
   (Thm L); sole-active A_6 datum at every d not divisible by 5 and at d=5 (PIN). With Thm V, both
   equal-kappa III* strata with cuspidal C are now closed at two ramified components. Open: nodal III*;
@@ -58,7 +57,7 @@ E1 p1=2 chart; TD(iv): v_E2=-deg_u plus the two-output box), the first in-chart 
   (N) leaf: every realisation that is not (2:3)-proportional on the twig is excluded [TD, IPWS]; the
   node-location route is circular [OC, IPWS]. Chart: odd d excluded and (r,s)=(2,3) [TD(iv), IPWS chart];
   refined d=8 floor [IPWS chart]; first cell d=18, (72,108) only by the unreviewed combination above.
-  Chart universality OPEN.
+  Chart universality OPEN; extra E2 leaves contract [Luna IPWS]; corridor, weights, markings open.
 * **R4 f=2** (inside R6/R7). mu=11: boundary pinned [R1 IPWS]; smooth D' closed [IPWS]; D' in the (V) or
   (L) orbit against D closed [Thm V, Thm L, IPWS]; D' with a cuspidal branch is excluded only
   CONDITIONALLY on ZC; other singular D' open; mu>=12 open.
@@ -134,7 +133,8 @@ branch" has no local proof; it needs ZC's plane endpoint input.
    R=P^3-lambda Q^2 (and its successors) and run TD's twig-path + (V) argument on the new pair
    (P,R), seeking either a strict descent of h_N or a twig vertex over a node of the next curve with
    a(D)!=o a(D'). Decisive check: the argument must fail on graded C x C* and on Morrow/Ramanujam
-   (no mate) at a named line. First checkpoint: h_N=7 off the chart. Team: **connector / Sol / Astra
+   (no mate) at a named line. First checkpoint: h_N=7 off the chart; in parallel, chart admission
+   (corridor, weights, markings after the reviewed E2-leaf contraction). Team: **connector / Sol / Astra
    Max** (general descent); **Claude** (independent attempt plus the h_N=7 exact instance).
    Reach: row 8c (b) entire, R6 depth>=2 gate.
 2. **Row 8c (b2): certify the combination, then attack (72,108) in the chart.** First a fresh review
