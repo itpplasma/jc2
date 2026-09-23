@@ -19961,6 +19961,10 @@ nodes:
 
 - id: C_20260923_ROW8C_D8_REFINED_DEGREE_FLOOR
   status: INDEPENDENT-PASS-WITH-SCOPE
+  adjudication: >-
+    Coordinator adjudication 23 Sep (research/final-assembly-20260921/adjudication-20260923/adjudication.md): the GGHV22 step for s=3,5,7 is replaced by Theorem G16
+    (B=G=16 makes the pair automatically minimal; the only trust point is the [ALG] table of arXiv:1708.07936). The G=17
+    and s=1 parts keep their IPWS scope. The reviewed in-chart floor is d=10, G=18, degrees (36,54).
   review: research/autonomous-20260923/d8-g16-gghv-bound-low/review-luna/review.md
   lane: UNBLOCK-SOURCE
   proof_depends_on:
@@ -19998,7 +20002,11 @@ nodes:
   - research/autonomous-20260923/d8-g16-gghv-bound-low/review-luna/review.md
 
 - id: C_20260923_ROW8C_D18_FIRST_CHART_CELL
-  status: INDEPENDENT-PASS-WITH-SCOPE
+  status: CONDITIONAL
+  adjudication: >-
+    Coordinator adjudication 23 Sep (research/final-assembly-20260921/adjudication-20260923/adjudication.md): GGHV22 Thm 2.1 is proved only for standard (m,n)-pairs, so the Luna
+    pass rested on an unsupported all-counterexamples reading (bl2 FAIL at (c) stands). Downgraded to CONDITIONAL on
+    (H5-std) (Thm 2.1 for every standard pair) and on a fresh review of lemma R-NM (adjudication s.1).
   review: research/autonomous-20260923/row8c-d18-combination-review-luna/review.md
   lane: UNBLOCK-SOURCE
   proof_depends_on:
