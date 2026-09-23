@@ -309,6 +309,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
                                               R/w10r3-row8c-source-linking-transfer/
       │    w10r3 edge-mu10-meridian-enumeration: exhaustive GAP search: L4,L7,L5 zero sols at mu=10 OPEN
                                               R/w10r3-edge-mu10-meridian-enumeration/
+      │    w11r1 row8c-linking-positivity: (P-weak) summed only; componentwise lk>=0 FALSE; 8c OPEN
+                                              R/w11r1-row8c-linking-positivity/
+      │    w11r1 row8c-per-side-euler: (Z) collar vanishing AP; collar (E) REFUTED; 8c OPEN
+                                              R/w11r1-row8c-per-side-euler/
+      │    w11r1 edge35-mu10-census-review: L8,L9 zero sols indep-confirmed mu=10; C1 open IPWS-scope
+                                              R/w11r1-edge35-mu10-census-review/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
