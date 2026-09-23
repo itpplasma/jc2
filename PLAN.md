@@ -23,6 +23,14 @@ also an exact-symplectic higher-dimensional control.
 
 ## Current proof queue
 
+**Fresh reviewed cross-lane update (23 September).** The exact R6(a′) id7
+quadratic orbit `81c^2-296c+272=0` has full affine complement group `Z` by
+two projection computations and a free-word certificate. Its two ordinary
+nodes violate the reviewed disjoint-support rule for every nontrivial
+transitive action, excluding this complete active support, including inactive
+decorations. Other id7 parameters and R6(a′) remain open
+(`C_20260923_R6A_ID7_Q1_ALL_INDEX_EXCLUSION`).
+
 **Coordinator state (23 September).** JC2 is OPEN. The residual map is
 [FA/23](research/final-assembly-20260921/23-coverage-refresh-20260923-loopC2.md), plus the top block of
 docs/frontier-index.md.

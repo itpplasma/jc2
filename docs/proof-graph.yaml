@@ -21935,6 +21935,40 @@ nodes:
   - research/coord-20260922/zero-excess-orevkov/proof.md
   - research/coord-20260922/zero-excess-orevkov/review-opus/review.md
 
+- id: C_20260923_R6A_ID7_Q1_ALL_INDEX_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/astra-review-ffc-id7-q1/review.md
+  lane: R6
+  depends_on:
+  - C_20260923_MULTI_ACTIVE_FIXED_CORE
+  statement: >-
+    Exclude as complete active support the literal R6(a') id7 quadratic
+    orbit with 81c^2-296c+272=0 at every nontrivial field degree,
+    allowing reviewed inactive decorations.
+  result: >-
+    Certified braid computations in two independent projections give
+    the full affine complement group Z. A free-word certificate proves
+    the first marked presentation cyclic. Independent normalization
+    checks locate two ordinary nodes. Every nontrivial transitive action
+    of Z gives each meridian full support, contradicting the reviewed
+    disjoint branch-support rule at either node on an actual Keller source.
+  boundary: >-
+    The exceptional local germ has two branches, so the nodes/unibranch
+    FF Euler formula is not used. This excludes only the two conjugate
+    q1 parameter values when the curve is the complete active support;
+    it does not close other id7 parameters, give an NG thimble adapter,
+    or prove JC2. The topology relies on Sage/sirocco certified braids.
+  files:
+  - research/autonomous-20260923/astra-ffc-id7/result.md
+  - research/autonomous-20260923/astra-ffc-id7/freeze.json
+  - research/autonomous-20260923/astra-ffc-id7/frozen.patch
+  - research/autonomous-20260923/astra-ffc-id7/certificate.py
+  - research/autonomous-20260923/astra-ffc-id7/q1-marked.g
+  - research/autonomous-20260923/astra-review-ffc-id7-q1/review.md
+  - research/autonomous-20260923/astra-review-ffc-id7-q1/review-inputs.json
+  - research/autonomous-20260923/astra-review-ffc-id7-q1/source-check.sage
+  - research/autonomous-20260923/astra-review-ffc-id7-q1/source-check.log
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
