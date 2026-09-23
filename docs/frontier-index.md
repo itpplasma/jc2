@@ -286,6 +286,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
                                               R/w9r3-jsj-missing-slope-chart/
       │    w9r3 rk-product-fibre-cap-census: Thm K AP, COND on w9r2 Thm O(c); no contra IPWS-scope
                                               R/w9r3-rk-product-fibre-cap-census/
+      │    w10r1 deck-sigma-preserves-x: sigma(X)=X unproved; Danielewski ctrl vacuous OPEN
+                                              R/w10r1-deck-sigma-preserves-x/
+      │    w10r1 edge-omitted-value: M=mu/2 mbranch omits F; 3 R5 tuples, 2 excl by r=3 census OPEN
+                                              R/w10r1-edge-omitted-value/
+      │    w10r1 literature-qc-owed: 4/5 lit MATCH; Gordon-Luecke 1989 NOT FOUND, status unchanged
+                                              R/w10r1-literature-qc-owed/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
