@@ -206,6 +206,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │                                             R/w5r3-node-term-rho-absorption/
       │    w5r3 class1-nonabelian-local-screen: deg-5 sibling family certified, sirocco timed out  no-progress
       │                                             R/w5r3-class1-nonabelian-local-screen/
+      │    w6r1 graph-dual-clean-star: uniform h_sym star/CLEAN-CHAIN r=3..5, gap (R'') r>=10  CONDITIONAL
+      │                                             R/w6r1-graph-dual-clean-star/
+      │    w6r1 single-cusp-node-term: k=1 Lemma1'/Prop A AUTHOR-PROOF; E6/E8 F_s thimble kill OPEN  progress
+      │                                             R/w6r1-single-cusp-node-term/
+      │    w6r1 rigid-38-cusp-a8-genp: A_8 tube-frame relation compute times out, GC survival open  OPEN
+      │                                             R/w6r1-rigid-38-cusp-a8-genp/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
