@@ -131,6 +131,9 @@ for reviewed load-bearing results.
   be made fast is reported as not rerun.
 * Time budget: first-checkpoint tasks aim at 15 minutes for Sonnet and 25 for
   Opus; write the card first, then fill in only what the checkpoint needs.
+* HPC (user, 23 September): heavy computations go to Slurm on acluster and scluster (the CAS env jc2cas: msolve,
+  Singular, GAP), as massively parallel arrays, including jobs that run for days. The 120-second cap applies to local
+  runs only. Campaign packets: research/coord-20260922/hpc-algebra/ and hpc-monodromy/. Never use faepop* or faepcr*.
 * Literature tasks read docs/literature.md and docs/state-of-art-and-novelty.md FIRST. On 23 September a literature agent dismissed arXiv:2608.00222 as 'project output', although docs/literature.md already recorded it.
 * No-go proofs are deliverables (user, 23 September). When an attack fails, return a counter-model or an
   equivalence proof showing why the route cannot work, and record it in docs/route-ledger.md. Every brief asks
