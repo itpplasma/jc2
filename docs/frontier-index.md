@@ -4,6 +4,7 @@ Compact tree of the live JC2 frontier, 22 September 2026, base `9a827f51`.
 One line per result: status, graph ID, file. Read a file's first 20 lines
 (`sed -n 1,20p`) before reading more. Routing: `docs/repo-atlas.md` (every programme, by theme), `PLAN.md` (queue),
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
+  REGISTRY: docs/results-registry.md (claim-level; grep before any task)
 Status key: IPWS = INDEPENDENT-PASS-WITH-SCOPE, AP = AUTHOR-PROOF,
 ECS = EXACT-COMPUTATION-SCOPED, QC = QUOTED-CHECKED. R = research/coord-20260922.
 
