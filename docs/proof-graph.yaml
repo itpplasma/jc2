@@ -22003,6 +22003,42 @@ nodes:
   - research/autonomous-20260923/ffc-c25-all-index-low/review-astra/recomputed.g
   - research/autonomous-20260923/ffc-c25-all-index-low/review-astra/topology.log
 
+- id: C_20260923_R6_414_FULL_I1_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/astra-r6-414-ege5-uniform/review-astra/review.md
+  lane: R6
+  depends_on:
+  - C_20260923_R6_414_SMALL_GCD_ACTUAL_SOURCE_EXCLUSION
+  - C_20260923_R6_414_E3_ACTUAL_SOURCE_EXCLUSION
+  - C_20260923_R6_414_E4_ACTUAL_SOURCE_EXCLUSION
+  - C_20260923_R6_PRIME_ACTUAL_SOURCE_BRIDGE_EXCLUSION
+  - C_20260922_SI_BRIDGE_B_PERIPHERAL_REDUCTION
+  statement: >-
+    Exclude every actual complete irreducible plane Keller nonproper
+    divisor with birational polynomial normalization degrees (4,14)
+    and intrinsic finite branch excess I=1, at every normal index.
+  result: >-
+    The reviewed source entrance, degree ceiling and complementary
+    exclusions leave eleven e>=5 cells. On every distinguished edge
+    of the same original-source cable component, the regular cable
+    fibre has exact order N=e/gcd(e,17-j). The common edge lattice
+    forces N|L_i and q_i|Nj. The rational companion and S3 cap
+    equations then exclude all eleven cells; the sole determinant-only
+    star at (j,e)=(5,8) has L_i=5 and N=2. Existing reviewed
+    small-gcd, e=3 and e=4 theorems close the remaining indices.
+  boundary: >-
+    Exact fibre order is asserted only on distinguished C_* edges,
+    not on separate retained solid-torus leaves. No I>=2, other
+    degree-profile, reducible-support, depth>=2, row-8c or JC2
+    exclusion follows.
+  files:
+  - research/autonomous-20260923/astra-r6-414-ege5-uniform/proof.md
+  - research/autonomous-20260923/astra-r6-414-ege5-uniform/oracle.py
+  - research/autonomous-20260923/astra-r6-414-ege5-uniform/oracle-results.json
+  - research/autonomous-20260923/astra-r6-414-ege5-uniform/freeze.json
+  - research/autonomous-20260923/astra-r6-414-ege5-uniform/candidate.patch
+  - research/autonomous-20260923/astra-r6-414-ege5-uniform/review-astra/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

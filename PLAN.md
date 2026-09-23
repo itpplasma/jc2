@@ -197,6 +197,14 @@ docs/frontier-index.md.
   the other levels, including the B=0 fibre filling at j=17, have no
   admissible star. The G>=3 residual falls from 17 to 11 cells, all
   with e>=5. Other e, I>=2, degree types and general R6 remain OPEN.
+- Updated 23 September: C_20260923_R6_414_FULL_I1_EXCLUSION is fresh Astra
+  IPWS for the entire actual complete irreducible (4,14), I=1 profile at
+  every normal index. The new same-source edge theorem gives N|L_i and
+  q_i|Nj on every distinguished companion edge, with N=e/gcd(e,17-j).
+  Its full cap and companion equations exclude all eleven residual e>=5
+  cells; the reviewed small-gcd, e=3 and e=4 theorems cover the rest.
+  This supersedes the preceding eleven-cell residual. I>=2, other degree
+  profiles, R6 depth>=2 and general row 8c remain OPEN.
 - Updated 23 September: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL retires the
   I=1 scalar one-prime squeeze at I=2. A consistent two-prime e=4,c=2,mu=9
   ledger and exact special (4,6) two-cusp/four-node target curve survive it.
