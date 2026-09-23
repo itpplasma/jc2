@@ -18775,6 +18775,38 @@ nodes:
   - research/autonomous-20260923/campaign-r6-414-g3/review-luna/review.md
   - research/autonomous-20260923/campaign-r6-414-g3/review-luna/independent_oracle.py
   - research/autonomous-20260923/campaign-r6-414-g3/review-luna/independent_oracle.log
+- id: C_20260923_R6_414_E4_ACTUAL_SOURCE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/campaign-r6-414-e4/review-astra/review.md
+  lane: R6
+  depends_on:
+  - C_20260923_R6_414_SMALL_GCD_ACTUAL_SOURCE_EXCLUSION
+  - C_20260923_R6_PRIME_ACTUAL_SOURCE_BRIDGE_EXCLUSION
+  - C_20260922_SI_BRIDGE_B_PERIPHERAL_REDUCTION
+  statement: >-
+    Exclude every actual complete irreducible plane Keller source with
+    birational nonproper-divisor degrees (4,14), finite excess I=1 and
+    normal index e=4, at all literal odd infinity levels j.
+  result: >-
+    Reviewed source entrance and small-gcd exclusion leave six G=4
+    levels j=1,5,9,13,17,21. The complete original S3 cap/companion
+    star has an arithmetic profile only at j=5,13,21, where one
+    companion has q=4,r=3. The same marked edge stabilizer contains
+    h_C and n_i h_0; its index forces q_i to divide j, impossible.
+    The j=17 B=0 fibre filling is handled separately and has no
+    admissible star. All six cells are excluded.
+  boundary: >-
+    The separate reviewed G<=2 theorem removes the other e=4 levels.
+    Eleven G>=3 cells remain at e>=5. No I>=2, other degree profile,
+    reducible-source, general R6 or JC2 exclusion follows.
+  files:
+  - research/autonomous-20260923/campaign-r6-414-e4/proof.md
+  - research/autonomous-20260923/campaign-r6-414-e4/candidate.patch
+  - research/autonomous-20260923/campaign-r6-414-e4/freeze.json
+  - research/autonomous-20260923/campaign-r6-414-e4/e4_oracle.py
+  - research/autonomous-20260923/campaign-r6-414-e4/e4_oracle.log
+  - research/autonomous-20260923/campaign-r6-414-e4/review-astra/review.md
+  - research/autonomous-20260923/campaign-r6-414-e4/review-astra/oracle-results.json
 - id: C_20260923_R7_SOLE_ACTIVE_A6_ALL_DEGREE_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r7-a6-all-n-link-low/review-luna/review.md

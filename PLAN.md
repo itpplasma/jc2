@@ -171,6 +171,14 @@ docs/frontier-index.md.
   contradict the complete original-S3 companion sheet and Euler
   equations; j=17 uses Bridge B's B=0 fibre filling. Seventeen
   G>=3 cells remain, all with e>=4. Other R6 types and JC2 stay OPEN.
+- Updated 23 September: C_20260923_R6_414_E4_ACTUAL_SOURCE_EXCLUSION
+  is fresh Astra IPWS for the same actual (4,14), I=1 carrier at e=4.
+  The six remaining levels j=1,5,9,13,17,21 all fail the complete
+  marked source S3 star. At j=5,13,21 the only arithmetic companion
+  profile has q=4, while the same splice-edge lattice forces q|j;
+  the other levels, including the B=0 fibre filling at j=17, have no
+  admissible star. The G>=3 residual falls from 17 to 11 cells, all
+  with e>=5. Other e, I>=2, degree types and general R6 remain OPEN.
 - Updated 23 September: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL retires the
   I=1 scalar one-prime squeeze at I=2. A consistent two-prime e=4,c=2,mu=9
   ledger and exact special (4,6) two-cusp/four-node target curve survive it.
