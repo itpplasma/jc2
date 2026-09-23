@@ -19871,6 +19871,36 @@ nodes:
   - research/autonomous-20260923/row8c-nq-e2-adapter-low/frozen.patch
   - research/autonomous-20260923/row8c-nq-e2-adapter-low/freeze.json
   - research/autonomous-20260923/row8c-nq-e2-adapter-low/review-luna/review.md
+- id: C_20260923_ROW8C_NODAL_MISSING_PLACE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-nodal-second-component-low/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_NQ_H19_NODAL_LINE_CONTROL
+  statement: >-
+    Test whether the nodal residual curve's closedness, two transverse
+    intersections with its source line, unramified normalization map,
+    and even degree-two line function alone force properness or an
+    Euler contradiction.
+  result: >-
+    For a smooth affine curve T with nonconstant unramified map of
+    degree n to A1, Riemann-Hurwitz gives chi(T)=n-sum e_b over
+    finite-target missing places. An explicit everywhere-etale map
+    on C* x A1 has a complete nodal source line, residual closed
+    curve meeting it twice transversely, branch exchange and an
+    unramified nonproper normalization map. Its two omitted finite
+    places each have index two, so the proposed curve/Euler inference
+    is false even with a degree-two line function.
+  boundary: >-
+    The control is not an original-plane Keller pair: its source has
+    a nonconstant unit, and its displayed Jacobian is not constant.
+    Actual NQ restrictions on omitted places, h19 exclusion, NQ
+    production and JC2 remain open.
+  files:
+  - research/autonomous-20260923/row8c-nodal-second-component-low/proof.md
+  - research/autonomous-20260923/row8c-nodal-second-component-low/frozen.patch
+  - research/autonomous-20260923/row8c-nodal-second-component-low/freeze.json
+  - research/autonomous-20260923/row8c-nodal-second-component-low/review-luna/review.md
 - id: C_20260923_ROW8C_E2_EXTRA_LEAF_CONTRACTION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna/review.md
@@ -19999,6 +20029,35 @@ nodes:
   - research/autonomous-20260923/row8c-stub-producer-low/proof.md
   - research/autonomous-20260923/row8c-stub-producer-low/freeze.json
   - research/autonomous-20260923/row8c-stub-producer-low/review-luna/review.md
+- id: C_20260923_ROW8C_FORMAL_KELLER_NONSTUB_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-twoform-boundary-low/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_SHORT_STUB_PRODUCTION_CONTROL
+  statement: >-
+    Test whether canonical volume data, exact formal Keller identity
+    along the whole marked original-A2 retained line, nodal degree-(2,3)
+    restriction, transverse normal degree three, or arbitrary fixed
+    original-polynomial Jacobian jets force the marked short stub.
+  result: >-
+    On the reviewed nonstub original-A2 boundary, explicit formal
+    functions P,Q in C[c][[a]] satisfy dP wedge dQ=dx wedge dy,
+    restrict to the immersed nodal (c²,c³+eta c), and have normal
+    degree three. Original polynomials in G=x²y(x^5y³-1) and H=x³y²
+    approximate them to each order N, with Jacobian error valuation
+    at least N-3. Yet the intrinsic M valuation has no coordinate
+    pole one, as the reviewed nonstub control proves.
+  boundary: >-
+    Formal data and fixed finite jets only. The polynomial approximants
+    do not have a proved globally constant Jacobian; the actual finite
+    Keller normalizer, cable cover and marked peripherals are absent.
+    Universal row-8c chart admission and JC2 remain open.
+  files:
+  - research/autonomous-20260923/row8c-twoform-boundary-low/proof.md
+  - research/autonomous-20260923/row8c-twoform-boundary-low/frozen.patch
+  - research/autonomous-20260923/row8c-twoform-boundary-low/freeze.json
+  - research/autonomous-20260923/row8c-twoform-boundary-low/review-luna/review.md
 - id: C_20260923_ZERO_CORRECTION_CYCLIC_GERM
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r4-zero-correction-review-luna/review.md

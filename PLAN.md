@@ -400,6 +400,13 @@ docs/frontier-index.md.
   exact u-degree two and is excluded by the reviewed quadratic Keller
   theorem. The triples (1,2,1),(2,0,2), nodal nonexistence and
   admission of arbitrary row-8c sources to NQ remain OPEN.
+- Updated 23 September: C_20260923_ROW8C_NODAL_MISSING_PLACE_CONTROL
+  retires an Euler/properness argument from the nodal residual curve's
+  two line intersections and unramified normalization alone. The exact
+  formula is chi(T)=n-sum e_b over finite-target missing places. A
+  globally etale C* x A1 control has all those curve properties and
+  two such missing places. It is not an original-plane Keller source;
+  actual NQ boundary restrictions on those places remain OPEN.
 - Updated 23 September: C_20260923_ROW8C_D22_STANDARD_CORNER_FILTER
   is fresh Luna IPWS on the exact E1 chart. For d=22, the joint
   leading-form theorem makes A0=(11,G-11); the GGHV17 table excludes
@@ -505,6 +512,13 @@ docs/frontier-index.md.
   polynomial coordinate of pole order one. The model has zero
   Jacobian and lacks the row-8c cable; actual Keller chart admission
   remains OPEN and must use that extra information.
+- Updated 23 September: C_20260923_ROW8C_FORMAL_KELLER_NONSTUB_CONTROL
+  strengthens only that narrow control: on the same original-A2
+  non-stub boundary an exact formal Keller pair exists along the whole
+  retained line, with a nodal (2,3) image and normal degree three.
+  Original polynomials match its Jacobian to any prescribed boundary
+  jet. None has been proved to have a globally constant Jacobian or
+  the actual row-8c finite cover; the global admission problem remains.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;

@@ -7863,3 +7863,25 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   nodal Delta components still need exact proof
   ([proof](../research/autonomous-20260923/r7-order4-pencil-ob-low/proof.md),
   [Luna review](../research/autonomous-20260923/r7-order4-pencil-ob-low/review-luna/review.md)).
+
+- **Nodal residual curve data alone do not close NQ by Euler counting.**
+  The exact normalized-curve formula is chi(T)=n-sum e_b over
+  finite-target missing places. An everywhere-etale map from C* x A1
+  has a closed nodal residual curve, two transverse source-line
+  intersections, branch exchange and a degree-two line function, yet
+  its normalized curve omits two finite places. The actual original
+  C[f,u] NQ boundary must restrict those places; this control is not
+  a Keller counterexample or an h19 exclusion
+  ([proof](../research/autonomous-20260923/row8c-nodal-second-component-low/proof.md),
+  [Luna review](../research/autonomous-20260923/row8c-nodal-second-component-low/review-luna/review.md)).
+
+- **Formal Keller data on an original-A2 nonstub boundary remain insufficient.**
+  The reviewed nonstub valuation supports an exact formal two-form
+  identity on its entire retained line, an immersed nodal (2,3)
+  restriction, transverse normal degree three and original-polynomial
+  approximants matching every fixed Jacobian jet. It still has no
+  polynomial coordinate with pole one at M. Global constant Jacobian
+  and the actual finite-cover markings are absent, so only the
+  local/formal stub-production route is retired
+  ([proof](../research/autonomous-20260923/row8c-twoform-boundary-low/proof.md),
+  [Luna review](../research/autonomous-20260923/row8c-twoform-boundary-low/review-luna/review.md)).

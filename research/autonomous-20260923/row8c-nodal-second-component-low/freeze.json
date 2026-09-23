@@ -1,0 +1,13 @@
+{
+  "base": "8405747c9dff3006d04e67b096a7469248a11717",
+  "patch_sha256": "59416a0b9308f58c6a6e4996b07b54570c5b3eb1e6b5232fed1cbc8618f20c73",
+  "proof_sha256": "6ed11167d43a2abdf726685c05c0e007bbc2b5cba4c3eba6b633e9db1cf4d348",
+  "sources": {
+    "research/autonomous-20260923/row8c-h19-first-survivor-low/proof.md": "e75ff8650c61d204cd678b90f7e3c1a5e1485a3956e03e4a5cd8183daa9f093b",
+    "research/autonomous-20260923/row8c-h19-first-survivor-low/review-luna/review.md": "f332f8511d762192267bf2cc6dfd53fa216863b58dfdef69d97ccdcfa3578e1b",
+    "research/autonomous-20260923/row8c-nq-e2-adapter-low/proof.md": "517debb95bd2aea53d370c5ff2f558c650407b56b1659d5d17920b47b8b2ac51",
+    "research/autonomous-20260923/row8c-nq-e2-adapter-low/review-luna/review.md": "6c616ca8ee9ec34a4c891c030746c1ab8bd8fe54cd01523a05c08b74c019c8ec",
+    "research/coord-20260922/bm1-r8c-b1-degree-two-line/proof.md": "f8ff4f2ed42f189da44afc1e0623d974bd003381ce74de3f13e4eb4f2bd55799",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5"
+  }
+}
