@@ -57,6 +57,12 @@ docs/frontier-index.md.
   any finite rooted tree whose whole-component clusters generate in one frame and whose child
   corridors follow their actual parent normal tubes. A three-component cusp star satisfies the
   target geometry; no result makes this contract automatic for residual R7 supports.
+- Updated 23 September: C_20260923_R7_TUBE_LONGITUDE_CONTROL proves a based tube-completion
+  criterion: the connector is acquired if its generic meridian and every encircled puncture's
+  full local group are already acquired in the same frame. A finite degree-five polynomial
+  map shows why a tube longitude may carry an unacquired crossing factor despite a retained
+  sheet. This is a non-Keller control; the actual-source producer of those local groups remains
+  open for general R7.
 - Updated 23 September: C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION excludes the
   actual one-prime R5(ii) solid-torus sector (t<=1), all D>=2 and degrees, by an all-degree
   trace reduction and two Stein contradictions. C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION
