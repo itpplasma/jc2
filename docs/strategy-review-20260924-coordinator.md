@@ -76,8 +76,10 @@ all-exponent for its local type but covers only the three named census
 orbits at that census's recorded scope.
 
 The reviewed odd full-product cusp theorem now removes a wider local
-class when its exact monodromy hypotheses hold. Its next consumer is a
-source-placement statement, not another finite exponent scan. The
+class when its exact monodromy hypotheses hold. A reviewed central-fibre
+extension supplies the necessary saturation `N/gcd(N,n)=2e-N` even when
+fibre monodromy is nontrivial; saturated actions survive. Its next
+consumer is a source-placement statement, not another finite exponent scan. The
 row-8c split face already forces two distinct actual index-three primes
 with vector `(2,3)` each, but the Q54 cap witness has no source-preserving
 adapter that places both in one complete marked frame. A depth-two cap

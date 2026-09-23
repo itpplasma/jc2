@@ -22652,13 +22652,43 @@ nodes:
   boundary: >-
     No arbitrary R7 source admission, other active local branches,
     s=1 profile, or nontrivial central-fibre action is excluded.
-    The separate central-fibre extension remains author proof pending
-    independent review; neither result proves JC2.
+    The separate central-fibre extension is reviewed at its own scope;
+    neither result proves JC2.
   files:
   - research/connector-20260924/odd-cycle-cusp-obstruction/proof.md
   - research/connector-20260924/odd-cycle-cusp-obstruction/check.py
   - research/connector-20260924/odd-cycle-cusp-obstruction/verification.json
   - research/connector-20260924/odd-cycle-cusp-obstruction/review-luna-max/review.md
+
+- id: C_20260924_R7_ODD_FULL_PRODUCT_CENTRAL_SATURATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260924/odd-cycle-cusp-obstruction/review-central-luna-max/review.md
+  lane: R7
+  depends_on:
+  - C_20260923_COMPONENTWISE_MULTIPLE_MISSING_LAT
+  statement: >-
+    For odd N,n, two single e-cycle meridians in a transitive T(2,n)
+    local action whose product c is one N-cycle, the central fibre h=c^n
+    has order d=N/gcd(N,n). Its orbit quotient has r+4g=(2e-N)/d,
+    and the complete actual meridian-filled branched link cover has
+    dim_F2 H1=2g+r-1.
+  result: >-
+    The long meridian filling creates an odd-order d fibre, while the
+    order-two cone supplies r odd positive. Hence finite cyclic local
+    link homology on an actual plane Keller normalizer forces
+    d=2e-N. Nontrivial central-fibre actions violating this equality
+    are excluded at the exact complete single-cusp profile.
+  boundary: >-
+    Equality is a necessary survival condition only: an explicit
+    nine-sheet central-three action satisfies it and has trivial H1
+    in tested exponents. The theorem does not admit arbitrary R7
+    passports to the full-product, single-cycle isolated-cusp class.
+    The broader odd-orbit parity author proof awaits separate review.
+  files:
+  - research/connector-20260924/odd-cycle-cusp-obstruction/central-extension.md
+  - research/connector-20260924/odd-cycle-cusp-obstruction/central_check.py
+  - research/connector-20260924/odd-cycle-cusp-obstruction/central-verification.json
+  - research/connector-20260924/odd-cycle-cusp-obstruction/review-central-luna-max/review.md
 
 - id: C_20260924_ROW8C_FORMAL_CUSP_ORDER_TWO_OBSTRUCTION
   status: INDEPENDENT-PASS-WITH-SCOPE

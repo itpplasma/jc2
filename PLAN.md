@@ -82,8 +82,11 @@ complete branched-link cover has mod-two homology rank at least two,
 contradicting actual-plane componentwise MLAT. When `N` is odd prime and
 `(N+1)/2<e<N`, fibre triviality is automatic. This removes every exponent
 within that exact local class; it does not admit arbitrary R7 sources to
-the class. A separate central-fibre extension is AUTHOR-PROOF pending
-independent review.
+the class. A fresh Luna Max review also passes
+`C_20260924_R7_ODD_FULL_PRODUCT_CENTRAL_SATURATION`: without assuming
+`c^n=1`, the central-fibre order `d=N/gcd(N,n)` must equal `2e-N` on an
+actual source. The saturated exceptions survive this test. A broader
+odd-orbit cycle-count theorem is AUTHOR-PROOF pending its own review.
 
 **R7 degree-eleven trigonal closure (23 September).** A fresh review
 excludes every complete irreducible active support with

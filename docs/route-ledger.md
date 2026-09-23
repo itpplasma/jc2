@@ -15,8 +15,12 @@ the regular fibre acts trivially, and `2e-N>1`. Its exact genus and
 mod-two homology formulas use the actual meridian fillings; no Euler
 twist is guessed. Prime `N` with `(N+1)/2<e<N` gives automatic fibre
 triviality. This is a local source-conditional exclusion, not arbitrary
-R7 admission. A proposed nontrivial-central-fibre extension is still
-under independent review.
+R7 admission. The [reviewed central-fibre extension](../research/connector-20260924/odd-cycle-cusp-obstruction/review-central-luna-max/review.md)
+removes the trivial-fibre assumption for this full-product single-cycle
+class: an actual source requires `N/gcd(N,n)=2e-N`. Its explicit nine-sheet
+central-three action survives, so this condition is a sharp test, not a
+blanket cusp exclusion. The broader odd-orbit parity packet is still
+author proof pending a separate review.
 
 The [reviewed seven-sheet theorem](../research/coord-20260922/bp1-r7v-lat-engine-mu10/review-luna-max/review.md)
 computes a finite noncyclic branched-link `H_1` for every admissible
