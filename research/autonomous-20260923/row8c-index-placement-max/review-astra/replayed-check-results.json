@@ -1,0 +1,275 @@
+{
+  "Q54_placement_calibration": {
+    "Q_cap_indices": [
+      9,
+      18,
+      36
+    ],
+    "T_leaf_cap_already_marked_requires_actual_source_identification": true,
+    "additional_M3_numerically_allowed_only_at_T_among_neighbours": true,
+    "complete_complementary_cover_constructed": false,
+    "outer_tori": [
+      {
+        "adjacent_cap_indices": [
+          3,
+          6,
+          12
+        ],
+        "h1_order": 3,
+        "h2_order": 9,
+        "torus": "T"
+      },
+      {
+        "adjacent_cap_indices": [
+          72
+        ],
+        "h1_order": 18,
+        "h2_order": 9,
+        "torus": "2"
+      },
+      {
+        "adjacent_cap_indices": [
+          27,
+          54,
+          108
+        ],
+        "h1_order": 27,
+        "h2_order": 9,
+        "torus": "3"
+      }
+    ]
+  },
+  "Q_pole_mutation": {
+    "Q_order": -1,
+    "form_order": -2,
+    "rejected": true,
+    "required_form_order": 2
+  },
+  "constant_coordinate_control": {
+    "delta_P": 0,
+    "delta_Q": 1,
+    "e": 3
+  },
+  "nodal_first_blowup": {
+    "generic_P_endpoints": 2,
+    "implicit_pullback": "-t**3*(4*t**6 + 3*t**3*z**2 + 8*t**3 + 4*z**2 + 4)/4",
+    "new_form_order": 2,
+    "normal_index_from_implicit_target": 3,
+    "original_polynomial_Keller_source": false,
+    "parent_form_order": 1,
+    "projection_degrees": [
+      2,
+      3
+    ]
+  },
+  "original_polynomial_repaired_E_face": {
+    "K_L_M_unrestricted_in_check": true,
+    "global_Keller_identity_asserted": false,
+    "principal_part": "s**2*(s - 1)**2",
+    "root_multiplicities": [
+      2,
+      2
+    ]
+  },
+  "rational_full_volume_controls": [
+    {
+      "a": 1,
+      "e": 2,
+      "extraction_length": 1,
+      "f": 1,
+      "generic_P_endpoints": 1,
+      "h": 1,
+      "k": 0,
+      "r": 1
+    },
+    {
+      "a": 1,
+      "e": 2,
+      "extraction_length": 1,
+      "f": 1,
+      "generic_P_endpoints": 2,
+      "h": 2,
+      "k": 0,
+      "r": 2
+    },
+    {
+      "a": 1,
+      "e": 2,
+      "extraction_length": 1,
+      "f": 1,
+      "generic_P_endpoints": 4,
+      "h": 4,
+      "k": 0,
+      "r": 4
+    },
+    {
+      "a": 1,
+      "e": 3,
+      "extraction_length": 2,
+      "f": 1,
+      "generic_P_endpoints": 1,
+      "h": 1,
+      "k": 0,
+      "r": 2
+    },
+    {
+      "a": 1,
+      "e": 3,
+      "extraction_length": 2,
+      "f": 1,
+      "generic_P_endpoints": 2,
+      "h": 2,
+      "k": 0,
+      "r": 4
+    },
+    {
+      "a": 1,
+      "e": 3,
+      "extraction_length": 2,
+      "f": 1,
+      "generic_P_endpoints": 4,
+      "h": 4,
+      "k": 0,
+      "r": 8
+    },
+    {
+      "a": 1,
+      "e": 6,
+      "extraction_length": 5,
+      "f": 1,
+      "generic_P_endpoints": 1,
+      "h": 1,
+      "k": 0,
+      "r": 5
+    },
+    {
+      "a": 1,
+      "e": 6,
+      "extraction_length": 5,
+      "f": 1,
+      "generic_P_endpoints": 2,
+      "h": 2,
+      "k": 0,
+      "r": 10
+    },
+    {
+      "a": 1,
+      "e": 6,
+      "extraction_length": 5,
+      "f": 1,
+      "generic_P_endpoints": 4,
+      "h": 4,
+      "k": 0,
+      "r": 20
+    },
+    {
+      "a": 1,
+      "e": 3,
+      "extraction_length": 1,
+      "f": 1,
+      "generic_P_endpoints": 1,
+      "h": 1,
+      "k": 1,
+      "r": 1
+    },
+    {
+      "a": 1,
+      "e": 3,
+      "extraction_length": 1,
+      "f": 1,
+      "generic_P_endpoints": 2,
+      "h": 2,
+      "k": 1,
+      "r": 2
+    },
+    {
+      "a": 1,
+      "e": 3,
+      "extraction_length": 1,
+      "f": 1,
+      "generic_P_endpoints": 4,
+      "h": 4,
+      "k": 1,
+      "r": 4
+    },
+    {
+      "a": 1,
+      "e": 4,
+      "extraction_length": 2,
+      "f": 1,
+      "generic_P_endpoints": 1,
+      "h": 1,
+      "k": 1,
+      "r": 2
+    },
+    {
+      "a": 1,
+      "e": 4,
+      "extraction_length": 2,
+      "f": 1,
+      "generic_P_endpoints": 2,
+      "h": 2,
+      "k": 1,
+      "r": 4
+    },
+    {
+      "a": 1,
+      "e": 4,
+      "extraction_length": 2,
+      "f": 1,
+      "generic_P_endpoints": 4,
+      "h": 4,
+      "k": 1,
+      "r": 8
+    },
+    {
+      "a": 1,
+      "e": 7,
+      "extraction_length": 5,
+      "f": 1,
+      "generic_P_endpoints": 1,
+      "h": 1,
+      "k": 1,
+      "r": 5
+    },
+    {
+      "a": 1,
+      "e": 7,
+      "extraction_length": 5,
+      "f": 1,
+      "generic_P_endpoints": 2,
+      "h": 2,
+      "k": 1,
+      "r": 10
+    },
+    {
+      "a": 1,
+      "e": 7,
+      "extraction_length": 5,
+      "f": 1,
+      "generic_P_endpoints": 4,
+      "h": 4,
+      "k": 1,
+      "r": 20
+    }
+  ],
+  "residue_degree_calibration_only": [
+    {
+      "f": 2,
+      "generic_fibre_points": 6,
+      "target_degree": 3
+    },
+    {
+      "f": 3,
+      "generic_fibre_points": 6,
+      "target_degree": 2
+    },
+    {
+      "f": 2,
+      "generic_fibre_points": 8,
+      "target_degree": 4
+    }
+  ],
+  "scope": "exact calibrations, not source existence",
+  "status": "PASS"
+}

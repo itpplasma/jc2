@@ -22204,6 +22204,72 @@ nodes:
   - research/autonomous-20260923/row8c-fullj-admission-low/review-astra/independent_oracle.py
   - research/autonomous-20260923/row8c-fullj-admission-low/review-astra/oracle-results.json
 
+- id: C_20260923_ACTUAL_ROOT_MULTIPLICITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md
+  lane: ROW8C
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Count a leading P-root at a smooth boundary point of the original
+    Keller plane with nonnegative source-volume order on the same finite
+    target normalizer, retaining all residue and projection degrees.
+  result: >-
+    If dx wedge dy has order k>=0, P has generic pole r and t^r P
+    has a root of multiplicity h at p, then
+    h=sum_Z v_Z(t) f_Z deg(P|W_Z) over every actual missing prime
+    centered at p. A P-dicritical has Q finite by the full Keller
+    two-form, so each summand belongs to the actual normalizer.
+    Every such prime has e_Z>=(k+1)v_Z(t)+v_Z(u)>=k+2.
+    Constant-P primes contribute zero. The same identity applies to Q.
+  boundary: >-
+    No general index upper bound, automatic source chart, prime
+    placement, row-8c exclusion or JC2 follows.
+  files:
+  - research/autonomous-20260923/row8c-index-placement-max/proof.md
+  - research/autonomous-20260923/row8c-index-placement-max/check.py
+  - research/autonomous-20260923/row8c-index-placement-max/check-results.json
+  - research/autonomous-20260923/row8c-index-placement-max/candidate.patch
+  - research/autonomous-20260923/row8c-index-placement-max/freeze.json
+  - research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md
+  - research/autonomous-20260923/row8c-index-placement-max/review-astra/independent_oracle.py
+  - research/autonomous-20260923/row8c-index-placement-max/review-astra/oracle-results.json
+
+- id: C_20260923_ROW8C_SPLIT_FIRST_FREE_PRIMES
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md
+  lane: ROW8C
+  depends_on:
+  - C_20260923_ACTUAL_ROOT_MULTIPLICITY
+  - C_20260923_ROW8C_GI8_GI10_FINITE_REPAIR
+  statement: >-
+    Apply root multiplicity to the exact original-plane first-free
+    E face with P pole two, Q pole three, and leading
+    P coefficient [s(s-1)]^2.
+  result: >-
+    Full J forces Q-leading coefficient lambda[s(s-1)]^3.
+    Two distinct E roots force two actual missing primes with e>=3.
+    Thus this face is incompatible with a complete R4 {3,2} prime
+    budget or a sole-active R7 meridian with at most one long cycle.
+    Under the additional same-coordinate complete active projection
+    bound deg(P|W)>=2, the second prime is the first exceptional,
+    with e=3,f=1. Q54 placement has only a conditional deeper-piece
+    consequence under its literal marked-cap contract.
+  boundary: >-
+    No arbitrary row-8c source is shown to enter this face or to
+    satisfy the projection/marked-cap hypotheses. Q54 is not excluded;
+    JC2 remains open.
+  files:
+  - research/autonomous-20260923/row8c-index-placement-max/application.md
+  - research/autonomous-20260923/row8c-index-placement-max/proof.md
+  - research/autonomous-20260923/row8c-index-placement-max/check.py
+  - research/autonomous-20260923/row8c-index-placement-max/check-results.json
+  - research/autonomous-20260923/row8c-index-placement-max/candidate.patch
+  - research/autonomous-20260923/row8c-index-placement-max/freeze.json
+  - research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md
+  - research/autonomous-20260923/row8c-index-placement-max/review-astra/independent_oracle.py
+  - research/autonomous-20260923/row8c-index-placement-max/review-astra/oracle-results.json
+
 - id: C_20260923_R6_69_I1_SHARED_EDGE_PARTIAL_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r6-69-shared-edge-low/review-astra/review.md

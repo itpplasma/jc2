@@ -7974,6 +7974,20 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   must enter any such producer ([proof](../research/autonomous-20260923/row8c-fullj-admission-low/proof.md),
   [Astra review](../research/autonomous-20260923/row8c-fullj-admission-low/review-astra/review.md)).
 
+- **Leading-root multiplicity counts actual finite-normalizer primes.**
+  At a smooth nonnegative-volume boundary point on the original Keller
+  plane, the generic P-pencil and full two-form give
+  `h=sum_Z v_Z(t) f_Z deg(P|W_Z)` and
+  `e_Z>=(k+1)v_Z(t)+v_Z(u)`. On the exact repaired first-free face
+  `P_E=[s(s-1)]²`, two E roots force two distinct primes of index at
+  least three. This rejects that face under a complete `{3,2}` R4
+  budget or a sole-active R7 meridian with only one long cycle. The
+  original polynomial source still has to produce this face, and Q54
+  still needs same-source marked-cap placement; the theorem does not
+  exclude arbitrary row 8c ([proof](../research/autonomous-20260923/row8c-index-placement-max/proof.md),
+  [application](../research/autonomous-20260923/row8c-index-placement-max/application.md),
+  [Astra review](../research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md)).
+
 - **The `(4,14)` shared-edge squeeze is not uniform in degree type.**
   Its `(6,9), I=1` analogue still excludes `G=1` and the full
   `j=1,7,13,17` levels on the actual source. A degree-three trefoil

@@ -64,6 +64,21 @@ rational control has arbitrary index and depth. The remaining row-8c
 producer must use original polynomiality to bound or place the actual
 prime; this result does not admit an arbitrary source to NQ or TD/T.
 
+**Actual root-multiplicity producer (23 September).** Fresh Astra review
+proves that a leading root of multiplicity `h` at a smooth nonnegative-volume
+source boundary point satisfies
+`h=sum_Z v_Z(t) f_Z deg(P|W_Z)` on the SAME finite normalizer, and every
+contributing missing prime has `e_Z>=(k+1)v_Z(t)+v_Z(u)` when the source
+form has order `k` (`C_20260923_ACTUAL_ROOT_MULTIPLICITY`). On the exact
+repaired first-free face `P_E=[s(s-1)]^2`, the Keller mate has leading
+`Q_E=lambda[s(s-1)]^3`: two distinct actual primes of index at least three
+are forced. This excludes that face under a complete `{3,2}` R4 prime
+budget or a sole-active R7 meridian with at most one long cycle. A
+same-coordinate active projection bound `deg(P|W)>=2` makes the second
+prime the first exceptional, with `e=3,f=1`
+(`C_20260923_ROW8C_SPLIT_FIRST_FREE_PRIMES`). Arbitrary row-8c admission,
+the projection bound, and Q54 marked placement remain open.
+
 **Fresh reviewed cross-lane update (23 September).** The exact R6(a′) id7
 quadratic orbit `81c^2-296c+272=0` has full affine complement group `Z` by
 two projection computations and a free-word certificate. Its two ordinary

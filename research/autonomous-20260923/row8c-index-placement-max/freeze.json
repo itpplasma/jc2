@@ -1,0 +1,59 @@
+{
+  "application_claim": "Split first-free E face forces two distinct primes of index at least 3; minimum active P-projection degree 2 forces the second first exceptional of exact index 3",
+  "base_commit": "4da77022870789282966614411f775bd970e53a6",
+  "check_command": "timeout 120 python3 research/autonomous-20260923/row8c-index-placement-max/check.py",
+  "check_final_exit_code": 0,
+  "check_initial_exit_code": 1,
+  "check_initial_failure": "SymPy structural equality, repaired by checking the exact zero difference",
+  "context_sha256": {
+    "PLAN.md": "3134ae1a18322bcc1640d1cc6000e7d3720c0125d43b997e32dbed621cc2270b",
+    "docs/frontier-index.md": "d01d2d37365222d921df84c9642bb335d2ab8d5c69b2fa5162c3b4bc46227dfd",
+    "docs/repo-atlas.md": "5dccc8e081a74f1f59fa9f48bca6e7fe1a18259ed99ffa4ed67043d595b95065",
+    "docs/results-registry.md": "1c87b196ce23c3e48c0f4c1a8cbf9b1d0c3138992bb1f0c1492c1f77fc87bfca",
+    "research/final-assembly-20260921/24-coverage-refresh-20260923-loopC3.md": "0c5f134508c5dcd27a93940d0419fe8619efd74a9a4161c494d9ac03a02f283d"
+  },
+  "files_sha256": {
+    "research/autonomous-20260923/row8c-index-placement-max/application.md": "97b0d5a1cd44ed1f49b8e9a5e5b3269c9516c217fa0a4458851af82f388e67fe",
+    "research/autonomous-20260923/row8c-index-placement-max/check-log.txt": "0d5ea89bb223c35cd64a524345ebb8dde2718cd2076a93884812faacb8fc17e1",
+    "research/autonomous-20260923/row8c-index-placement-max/check-results.json": "b3fe39860f25acb626f61e83f302981ccc6c8cec5fb01eb7bbc1fac3d1dc9b33",
+    "research/autonomous-20260923/row8c-index-placement-max/check.py": "e602ea44fa27c13ec97469654cd4dfe9555d605de686752e5a1b25be3f8577da",
+    "research/autonomous-20260923/row8c-index-placement-max/proof.md": "6ff59b33f4e5d55d2f11903a922d7e0d495b11e8ec6a66d628937beed787ff88"
+  },
+  "general_claim": "Actual-normalizer leading-root multiplicity identity and positive-boundary index bound",
+  "nonclaims": [
+    "arbitrary row8c admission",
+    "Q54 contradiction",
+    "unrestricted JC2"
+  ],
+  "patch_sha256": {
+    "application.patch": "733627686cdcc3f7ca1e8a16017f604751e1f69bdb94751420b970bdf73ff895",
+    "candidate.patch": "d007cecfe637a9c1a680fe9bd46f867c45604a50a7108c5bfae840a01b64405f",
+    "general.patch": "6a049355a16cc624a31040b62b55bf688ab6fd242f707d3f5267b9be9589a384",
+    "source-inputs.patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "role": "author; no authoritative state, Git index, or Git references changed",
+  "source_sha256": {
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+    "research/autonomous-20260923/astra-root-prime-r7-soleactive/proof.md": "7d77c9183eefda76ab95a6bdd9ae9ec094168f76dc122a573309c91fca56b8ae",
+    "research/autonomous-20260923/astra-root-prime-r7-soleactive/review-astra/review.md": "7ca65328a9dfa7bd57aa98ff13e04a2482e76acc5370d8de0fb48548a6abff77",
+    "research/autonomous-20260923/astra-row8c-global-bridge/positive/proof.md": "5475210e4623e5d75538d038c66aa852841208350eafed203b144bd0dd36ee1e",
+    "research/autonomous-20260923/astra-row8c-global-bridge/positive/review-luna/review.md": "b82239615e7a86849f6ec7e4dde542298a606806bdc4e6991c7802089887c4c5",
+    "research/autonomous-20260923/campaign_row8c_alllayer/review-astra/review.md": "cbb99b4bd632022da3f658b7c47442a0a6dec6aa0f32a9ba79ec60139b92c7a6",
+    "research/autonomous-20260923/r4-root-prime-crosslane-low/proof.md": "832708eb7e53b864f8abff13428b18952c250687ecc054225218c4a3731d05a3",
+    "research/autonomous-20260923/r4-root-prime-crosslane-low/review-astra/review.md": "50c53dc2b2c9e1d40f524d6f72cd855d511952cd14e0506a29d1d06a8f8780d6",
+    "research/autonomous-20260923/row8c-fullj-admission-low/proof.md": "f43d5360f6542f3de4c3a261683454b21afd1107888797930294ac7575985873",
+    "research/autonomous-20260923/row8c-fullj-admission-low/review-astra/review.md": "8163406dd9a09ddec734ca96317c9d312dee96ed504b9b60d0682e0b24dbf5ec",
+    "research/autonomous-20260923/row8c-nonmonomial-poleone-max/proof.md": "8ef56944104b3bcd7ea63129ab71ab360b5b903a76292dd51e502ee4f380997f",
+    "research/autonomous-20260923/row8c-nonmonomial-poleone-max/review-luna/review.md": "1210c2e65a543f782a503bc4d7a4a97cc4d6075db591ee41682800e425a4e5bf",
+    "research/autonomous-20260923/row8c-third-leading-integral-max/proof.md": "4adb9c74615957399abb06adb461ea5321fb68524860c6a7269a739152d4d8cb",
+    "research/autonomous-20260923/row8c-third-leading-integral-max/review-luna/review.md": "15355e3e72a28e6860902c4100ee466dd0ce9bebf2e4abfa93be8238c5beb43d",
+    "research/autonomous-20260923/row8c-two-level-transport-low/proof.md": "9a7c4f5bf5ca8ba282d405a11614533f5fcbf55b9e45af1fbb2a8fa9516867b0",
+    "research/autonomous-20260923/row8c-two-level-transport-low/review-luna/review.md": "f0184002170bb0edc9319cf6dc1fd74304d9dda4dee326b10aeb02b2a4a690fc",
+    "research/autonomous-20260923/row8c-two-level-transport-low/witness.json": "af7c18c45739168f2840b8dbb5b6c047208c1edeab62775d4e44ca30398f41cf",
+    "research/coord-20260922/bb3-r8c-B-orbit-bound/proof.md": "380ea65aad71492293ac483a3bc6b69b1da84d185618d53dc0563306c40fa447",
+    "research/coord-20260922/bb3-r8c-B-orbit-bound/review-opus/review.md": "090e55060c0afebedcf2aee8e1c1f4b561587e3d87a0c12870e51072c3fc7ddb",
+    "research/frontier-global-20260920/C/201-actual-keller-source-interface.md": "1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be",
+    "research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md": "ae6dd997fc7d5bbb31089c180ebe8ea44fa075c15ccb6de70f799d93dafb7236"
+  },
+  "status": "AUTHOR-PROOF; fresh independent review required"
+}
