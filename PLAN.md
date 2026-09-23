@@ -74,6 +74,17 @@ IPWS for a smooth formal cusp chart with regular outputs and pure
 order-two source Jacobian. No reviewed arbitrary row-8c source admission
 supplies those hypotheses. R7, row 8c and JC2 remain OPEN.
 
+**Odd full-product cusp links (24 September).** A fresh Luna Max review
+passes `C_20260924_R7_ODD_FULL_PRODUCT_CUSP_LAT`: for an odd-sheet
+`T(2,n)` cusp action with two single `e`-cycle meridians, full-product
+`N`-cycle, trivial regular-fibre monodromy `c^n=1`, and `2e-N>1`, the
+complete branched-link cover has mod-two homology rank at least two,
+contradicting actual-plane componentwise MLAT. When `N` is odd prime and
+`(N+1)/2<e<N`, fibre triviality is automatic. This removes every exponent
+within that exact local class; it does not admit arbitrary R7 sources to
+the class. A separate central-fibre extension is AUTHOR-PROOF pending
+independent review.
+
 **R7 degree-eleven trigonal closure (23 September).** A fresh review
 excludes every complete irreducible active support with
 `p=t^3+t^2`, `deg q<=11`, `q'=hp'`, and two genuinely unibranch

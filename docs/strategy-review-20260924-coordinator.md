@@ -74,3 +74,13 @@ primes, boundary positions, and polynomial charts globally, while allowing
 direct pre-admission exclusions. The reviewed seven-sheet LAT theorem is
 all-exponent for its local type but covers only the three named census
 orbits at that census's recorded scope.
+
+The reviewed odd full-product cusp theorem now removes a wider local
+class when its exact monodromy hypotheses hold. Its next consumer is a
+source-placement statement, not another finite exponent scan. The
+row-8c split face already forces two distinct actual index-three primes
+with vector `(2,3)` each, but the Q54 cap witness has no source-preserving
+adapter that places both in one complete marked frame. A depth-two cap
+remains compatible with the stated local constraints. Pursue that adapter
+or a global depth-two bound; do not infer a Q54 contradiction by matching
+prime and cap names.

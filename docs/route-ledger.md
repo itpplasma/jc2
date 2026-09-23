@@ -8,6 +8,16 @@ win.
 
 ## Seven-sheet LAT established; smooth cusp formal obstruction, 24 September 2026
 
+The [reviewed odd full-product cusp theorem](../research/connector-20260924/odd-cycle-cusp-obstruction/review-luna-max/review.md)
+extends the local-link obstruction to odd local sheet number `N` and all
+compatible odd cusp exponents when the full product is an `N`-cycle,
+the regular fibre acts trivially, and `2e-N>1`. Its exact genus and
+mod-two homology formulas use the actual meridian fillings; no Euler
+twist is guessed. Prime `N` with `(N+1)/2<e<N` gives automatic fibre
+triviality. This is a local source-conditional exclusion, not arbitrary
+R7 admission. A proposed nontrivial-central-fibre extension is still
+under independent review.
+
 The [reviewed seven-sheet theorem](../research/coord-20260922/bp1-r7v-lat-engine-mu10/review-luna-max/review.md)
 computes a finite noncyclic branched-link `H_1` for every admissible
 `T(2,n)` exponent `n=7 mod 14` in the two-5-cycle, seven-sheet local

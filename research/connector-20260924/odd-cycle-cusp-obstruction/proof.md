@@ -113,7 +113,8 @@ preserves. Coprimality forces that length to be one.
 
 In particular, for odd prime N and (N+1)/2<e<N, EVERY such full-product
 (2,n)-cusp orbit is excluded, without specifying n. This includes the
-five-/seven-sheet profiles and arbitrary larger odd prime local degrees.
+(7,5) profile and arbitrary larger odd prime local degrees; the threshold
+profiles (5,3) and (7,4) are outside this strict inequality.
 Composite N without this coprimality condition is not covered by this
 argument. The nontrivial-centre extension is a separate obligation.
 

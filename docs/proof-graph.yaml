@@ -22631,6 +22631,35 @@ nodes:
   - research/coord-20260922/bp1-r7v-lat-engine-mu10/route_gap_census.g
   - research/coord-20260922/bp1-r7v-lat-engine-mu10/review-luna-max/review.md
 
+- id: C_20260924_R7_ODD_FULL_PRODUCT_CUSP_LAT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260924/odd-cycle-cusp-obstruction/review-luna-max/review.md
+  lane: R7
+  depends_on:
+  - C_20260923_COMPONENTWISE_MULTIPLE_MISSING_LAT
+  statement: >-
+    For odd N and odd n, a connected T(2,n) cusp action on N sheets
+    with two single e-cycle meridians, full-product N-cycle c, and
+    trivial regular-fibre action c^n=1 has branched-link cover M with
+    r+4g=2e-N and dim_F2 H1(M;F2)=2g+r-1, where r is odd and positive.
+  result: >-
+    The exact Seifert base cover and actual meridian-cycle fillings
+    give these formulas without choosing an Euler twist. If 2e-N>1,
+    H1(M;F2) has rank at least two, contradicting reviewed componentwise
+    MLAT on an actual plane Keller normalizer with this complete single
+    cusp local profile. If e<N and gcd(N,N-e)=1, centrality forces c^n=1;
+    this applies in particular to odd prime N with (N+1)/2<e<N.
+  boundary: >-
+    No arbitrary R7 source admission, other active local branches,
+    s=1 profile, or nontrivial central-fibre action is excluded.
+    The separate central-fibre extension remains author proof pending
+    independent review; neither result proves JC2.
+  files:
+  - research/connector-20260924/odd-cycle-cusp-obstruction/proof.md
+  - research/connector-20260924/odd-cycle-cusp-obstruction/check.py
+  - research/connector-20260924/odd-cycle-cusp-obstruction/verification.json
+  - research/connector-20260924/odd-cycle-cusp-obstruction/review-luna-max/review.md
+
 - id: C_20260924_ROW8C_FORMAL_CUSP_ORDER_TWO_OBSTRUCTION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/bp1-r8c-adm-boundary-mmp-cuspidal/review-luna-max/review.md
