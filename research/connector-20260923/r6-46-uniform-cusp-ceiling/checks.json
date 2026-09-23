@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "scope": "algebraic cusp lemma and controls only",
+  "checks": {
+    "jet_obstruction": "22*A**3*B*C/3",
+    "independent_resultant_saturation": "unit ideal for A*B*E != 0",
+    "resultant_low_coefficients": [
+      "0",
+      "0",
+      "-2*A*C + D",
+      "-A**2*C - A*D - 4*B*C + 3*E",
+      "-A**2*D - 2*A*B*C + 2*A*E - 4*B*D"
+    ],
+    "symmetric_difference_identities": true,
+    "sharp_control": {
+      "field_gcd": "s - t",
+      "unique_origin_preimage_gcd": "t**2",
+      "local_conductor": 8,
+      "cusp": "(2,9)",
+      "infinity_relation": "-3"
+    },
+    "nonbirational_control_degree": 2,
+    "order_four_case": {
+      "t5": "2*a",
+      "t7_after_a_zero": "2*c"
+    }
+  }
+}
