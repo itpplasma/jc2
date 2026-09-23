@@ -5,7 +5,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 (`sed -n 1,20p`) before reading more. Routing: `docs/repo-atlas.md` (every programme, by theme), `PLAN.md` (queue),
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
-  TRUE RESIDUAL (23 Sep d): research/final-assembly-20260921/11-coverage-refresh-20260923d.md = RED row 8c (gate; j=2 mu>54 multi-piece W_k; (N) leaf z!=0; nodal o=3), R5(ii) hM=1 t=2 COND + hM>=2, R6, R7, R4 f=2;
+  TRUE RESIDUAL (23 Sep d, plus new R5 reviews below): research/final-assembly-20260921/11-coverage-refresh-20260923d.md = RED row 8c (j=2 mu>54 multi-piece W_k; (N) leaf z!=0; nodal o=3), R5(ii) hM>=2, R6, R7, R4 f=2; the non-special coprime one-prime R5(ii) sector is now CLOSED.
   bb1 r8c-keller-leading-forms: (N)-leaf extremal sub-cell excl AUTHOR-PROOF R/bb3-r8c-keller-leading-forms/
   bb1 r8c-B-orbit-bound: j=2 patterns excl at mu=54 IPWS; mu>54 OPEN R/bb3-r8c-B-orbit-bound/
   bb1 r8c-B-review: IPWS for (B),(O),(J2); j=2 leaf 2 patterns open R/bb3-r8c-B-review/
@@ -21,7 +21,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   independent row8c nodal test: Luna IPWS +4 framing, h=lambda*m^4 acts as the selected meridian 3-cycle; this permits the marked nodal o=3 action but supplies no Keller realization (C_20260923_ROW8C_NODAL_E3_PERIPHERAL_ACTION).
   independent R7 tree corridor: Luna IPWS excludes any actual finite rooted tree satisfying whole-cluster generation in one frame and parent normal-tube compatibility; a three-component polynomial cusp star realizes the target geometry, not Keller data (C_20260923_R7_ATTACHED_COLLAPSE_TREE_EXCLUSION). General R7 remains OPEN.
   independent R5 hM=2 t=0 test: at one singular and one smooth missing prime, rebuild the simultaneous marked trace and test whether the smooth cap is an essential unknot sphere with n+|c1|=0, contradicting Stein adjunction; conditional H2/row8c inputs must stay explicit.
-  independent R5 hM=1 t=2 composition test: use reviewed Theorem R's global central-fibre identity to discharge the old row8c premise at the complete coprime end, then reconstruct the cable trace and primary positive-braid tau input in the reviewed conditional T2 argument.
+  independent R5 hM=1 t=2 composition: Luna IPWS excludes the actual two-cone case by Theorem R's marked end fibre, cable trace, Stein/MPV inequality and positive-braid tau. Combined with t<=1, the non-special coprime one-prime singular sector is CLOSED (C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION).
   bb1 r8c-A-plumbing-check: EXACT-COMP k>0 subgrid PASS, k<=0 out-of-scope R/bb2-r8c-A-plumbing-check/
   bb1 r8c-A-morrow-ramanujam: REFUTED (mechanism); row 8c OPEN, model not Keller R/bb2-r8c-A-morrow-ramanujam/
   bb1 r5ii-equivariant-germ: F1 germ exists AUTHOR-PROOF; g=13 non-qh edge open R/bb2-r5ii-equivariant-germ/
@@ -32,7 +32,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   bb1 r6b-budget-coupling: COND, Lemma W AUTHOR-PROOF; chirality/transitivity gaps R/bb2-r6b-budget-coupling/
   bb1 r5ii-census-c1-review: INDEP-PASS (3,5) mu=10 split; L5/L7 rho unrerun R/bb2-r5ii-census-c1-review/
   bb1 w11r2-bezout-review: progress checkpoint, see file for scoped review R/bb2-w11r2-bezout-review/
-    R5(ii) (hM=1 t=2 COND on row 8c; hM>=2), R6(a') I>=2, R6 depth>=2, R6(b), R6(c), R7 (multi-active, non-(N), E=0 e>=3, E=1 mu=6)
+    R5(ii) (hM>=2), R6(a') I>=2, R6 depth>=2, R6(b), R6(c), R7 (multi-active, non-(N), E=0 e>=3, E=1 mu=6)
   R1-R3 CLOSED (IPWS composition review 23 Sep, R/../final-assembly-20260921/review-08-composition-opus/):
     smooth Y, smooth residue-one missing primes, any number hM, any I.
   R4 coprime-irreducible part CLOSED (IPWS): residue degree is always one (connector Theorem R,
@@ -57,8 +57,9 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   R6 special-infinity (4,6), I=1 CLOSED (Luna IPWS): new cusp bound e<=4 plus reviewed bounded
     end-cover census excludes multibranch; reviewed node-free theorem excludes the complement
     (C_20260923_R6_SPECIAL_46_I1_EXCLUSION). I>=2 and other degree types stay OPEN.
-    CLOSED (Theorem G); R5(ii) hM=1: t<=1 CLOSED (C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION, Luna IPWS),
-    all D>=2 and degrees; t=2 remains COND on row 8c. hM>=2 stays OPEN.
+    CLOSED (Theorem G); R5(ii) hM=1: t<=1 CLOSED (C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION)
+    and t=2 CLOSED (C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION), both Luna IPWS at the
+    non-special coprime marked-end scope, all degrees. hM>=2 stays OPEN.
     shared blocker = row 8c (central fibre o=1, e_j|k_j) for R6 depth>=2 and multi-active R7.
     A1 cyclic-chart surplus (IPWS): B>=#Sing(Y), so zero loss forces smooth Y; BGV Cor 11.4(1)
     makes each actual missing M_j itself A1. Local cuspidal-M controls do not supply a global R5 case.

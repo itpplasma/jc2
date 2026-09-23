@@ -34,8 +34,8 @@ docs/frontier-index.md.
   - R7: the R_k product sector (Theorem K);
   - R6(a'): the all-depth end clauses.
 - Open:
-  - R5(ii) Y singular: one-prime t<=1 is now excluded below; t=2 remains conditional on row 8c,
-    and multiple-prime positive-loss sources remain open;
+  - R5(ii) Y singular: the non-special coprime one-prime sector is excluded; multiple-prime
+    positive-loss sources remain open;
   - R6 depth>=2, (b), (c), I>=2 special-infinity SP1/SP3 producers, and other degree types;
   - R7: several active components, mixed types or equal kappa, E=0 U1*.
 - Shared blocker: row 8c, the central fibre degree one (e_j | k_j). The [route ledger](docs/route-ledger.md)
@@ -54,7 +54,10 @@ docs/frontier-index.md.
   target geometry; no result makes this contract automatic for residual R7 supports.
 - Updated 23 September: C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION excludes the
   actual one-prime R5(ii) solid-torus sector (t<=1), all D>=2 and degrees, by an all-degree
-  trace reduction and two Stein contradictions. The t=2 and multiple-prime cells remain.
+  trace reduction and two Stein contradictions. C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION
+  excludes t=2 using Theorem R's marked end fibre and the reviewed cable/Stein argument. An S3
+  Seifert filling has t<=2, so together these close the one-prime singular sector at the same
+  non-special coprime source contract; multiple-prime R5(ii) remains open.
 - Updated 23 September: C_20260923_ROW8C_E3_CUSP_INFINITY_TRANSPORT proves that the same
   index-three missing-prime cycle at an isolated global (2,3) cusp is fixed by its weighted
   infinity fibre. The reviewed w10r3 marking therefore excludes the cuspidal attachment of

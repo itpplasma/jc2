@@ -18292,6 +18292,36 @@ nodes:
   - research/autonomous-20260923/r5-positive-loss-max/proof.md
   - research/autonomous-20260923/r5-positive-loss-max/freeze.json
   - research/autonomous-20260923/r5-positive-loss-max/review-luna/review.md
+- id: C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r5-hm1-t2-composition-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_R4_COPRIME_RESIDUE_ONE
+  - C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION
+  statement: >-
+    No actual plane Keller source with an irreducible non-special coprime
+    marked T(r,s) end, exactly one missing prime, singular finite normalizer,
+    and two genuine cones in its pulled-back Seifert piece V0 exists, at
+    any degree or positive loss. Together with the t<=1 theorem this closes
+    the one-prime singular R5(ii) sector at this exact source contract.
+  result: >-
+    Theorem R gives identity monodromy of the actual complete-end fibre and
+    residue degree one, discharging the prior row-8c fibre premise on the
+    marked missing torus. The signed Euler and transfer relations determine
+    the cable trace on the original source ball. Its Stein embedding and
+    the MPV inequality conflict with positive-braid tau in both chiralities.
+    Since a Seifert filling of S3 has at most two genuine cones, t<=1 and
+    t=2 exhaust this one-prime source sector.
+  boundary: >-
+    This does not apply to several missing primes, a special or reducible
+    nonproper end, an arbitrary JSJ fibre, or unrestricted JC2. The result
+    imports its marked collar and Stein/MPV adapters only at their reviewed
+    same-source scopes.
+  files:
+  - research/autonomous-20260923/r5-hm1-t2-composition-low/proof.md
+  - research/autonomous-20260923/r5-hm1-t2-composition-low/freeze.json
+  - research/autonomous-20260923/r5-hm1-t2-composition-low/review-luna/review.md
 - id: C_20260923_ROW8C_E3_CUSP_INFINITY_TRANSPORT
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/row8c-missing-cycle-transport-low/review-luna/review.md
