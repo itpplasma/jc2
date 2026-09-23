@@ -19936,6 +19936,76 @@ nodes:
   - research/autonomous-20260923/row8c-nq-e1-transport-h19-low/candidate.patch
   - research/autonomous-20260923/row8c-nq-e1-transport-h19-low/freeze.json
   - research/autonomous-20260923/row8c-nq-e1-transport-h19-low/review-luna/review.md
+- id: C_20260923_ROW8C_NQ_H24_ELEMENTARY_FLOOR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260923/nq-e1-chart-transport/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_NQ_E1_TRANSPORT_H19_EXCLUSION
+  statement: >-
+    On the exact same-morphism original-plane NQ/TD carrier,
+    noninvertibility forces h_N>=24 without a standard-pair census.
+  result: >-
+    The transported E1 pole bound gives deg P<=2+4d, with
+    d=deg_u P=2+2m1. The quoted Heitmann gcd floor implies any plane
+    Keller map whose fixed first output has degree below 32 is
+    invertible by repeated degree-dividing target subtraction.
+    Therefore d>=8, m1>=3, and the NQ twig formula
+    h_N=3+7m1+4m2+m3 gives h_N>=24.
+  boundary: >-
+    Requires the exact same NQ contraction, original polynomial ring,
+    and constant Jacobian. Arbitrary row-8c admission and JC2 remain open.
+  files:
+  - research/connector-20260923/nq-e1-chart-transport/proof.md
+  - research/connector-20260923/nq-e1-chart-transport/review-luna/review.md
+- id: C_20260923_ROW8C_NQ_COMMON_CHART_H77_FLOOR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260923/nq-e1-chart-transport/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_NQ_H24_ELEMENTARY_FLOOR
+  - C_20260923_ROW8C_COMMON_CHART_D22_FIRST_CELL
+  statement: >-
+    On the exact same-morphism original-plane NQ/TD carrier, the
+    transported actual E1 and E2 markings supply the full common
+    TD/T chart; noninvertibility forces h_N>=77.
+  result: >-
+    The actual second inverse blow-up gives the E1 residue and all
+    Laurent coefficient bounds, while reviewed E2 supplies u-degree.
+    The reviewed common-chart theorem gives even d>=22. At d=22,
+    ordinary degrees are (88,132), and the top source monomials
+    f^66u^22 and f^99u^33 force N poles at least (154,231).
+    Hence h_N>=77. For d>=24 the twig formula already gives h_N>=80.
+    At h_N=77 the only triples are (10,0,4) and (10,1,0).
+  boundary: >-
+    Only the exact reconstructed NQ original source and its same
+    morphism are admitted. No arbitrary row-8c source is proved to
+    enter NQ or the common chart; h_N=77 and JC2 remain open.
+  files:
+  - research/connector-20260923/nq-e1-chart-transport/proof.md
+  - research/connector-20260923/nq-e1-chart-transport/review-luna/review.md
+- id: C_20260923_ROW8C_NQ_G44_TWIG_REFINEMENT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260923/nq-e1-chart-transport/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_NQ_COMMON_CHART_H77_FLOOR
+  - C_20260923_ROW8C_G44_ORIGINAL_EDGES
+  statement: >-
+    If the exact NQ/common-chart carrier reaches d=22,G=44, combine
+    its actual N and E3 valuations with the reviewed G44 lower edge.
+  result: >-
+    In the standard translated frame V=f+lambda0, the lower face
+    forces the top u coefficients. If lambda0=0, the sole twig is
+    h_N=77 and (m1,m2,m3)=(10,1,0). If lambda0 is nonzero, exact
+    N/E3 poles force h_N=209 and (10,34,0). The previous numerical
+    h_N=77 triple (10,0,4) is excluded at this composed scope.
+  boundary: >-
+    Neither remaining twig is excluded. The lower-edge theorem and
+    exact NQ admission are essential; arbitrary row 8c and JC2 open.
+  files:
+  - research/connector-20260923/nq-e1-chart-transport/proof.md
+  - research/connector-20260923/nq-e1-chart-transport/review-luna/review.md
 - id: C_20260923_ROW8C_NODAL_MISSING_PLACE_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/row8c-nodal-second-component-low/review-luna/review.md
