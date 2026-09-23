@@ -18205,6 +18205,34 @@ nodes:
   - research/autonomous-20260923/r6-generic-46-i1-low/composition/freeze.json
   - research/autonomous-20260923/r6-generic-46-i1-low/composition/review-luna/review.md
 
+- id: C_20260923_R6_46_UNIFORM_CUSP_CEILING
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260923/r6-46-uniform-cusp-ceiling/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
+  statement: >-
+    A birational polynomial parametrization of plane-curve degrees (4,6)
+    has no finite branch of type (2,N) with odd N at least eleven,
+    regardless of its infinity coefficients.
+  result: >-
+    Formal square-parameter jets force the other output to equal a series
+    in the order-two output through degree ten. The three possible orders
+    of the degree-four coordinate reduce to even nonbirational outputs
+    or the nonzero coefficient (22/3)*a^3*b*h2. An explicit birational
+    (2,9) curve shows sharpness. In the separately reviewed actual I=1
+    multibranch source entrance N=2e-1, hence e>=6 is impossible.
+  boundary: >-
+    The algebraic ceiling does not itself supply the actual-source
+    entrance, marked cap or low-index exclusions. The (4,6) source cell
+    was separately closed by a reviewed composition; other degrees,
+    I>=2, reducible support and unrestricted JC2 remain open.
+  files:
+  - research/connector-20260923/r6-46-uniform-cusp-ceiling/proof.md
+  - research/connector-20260923/r6-46-uniform-cusp-ceiling/check_cusp_46.py
+  - research/connector-20260923/r6-46-uniform-cusp-ceiling/checks.json
+  - research/connector-20260923/r6-46-uniform-cusp-ceiling/review-luna/review.md
+
 - id: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r6-i2-sp-producer-low/review-luna/review.md

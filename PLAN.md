@@ -65,6 +65,11 @@ docs/frontier-index.md.
   cell is now Luna IPWS; with the separate special-infinity theorem, both
   infinity alternatives in this R6(b) source profile are closed. Other R6 degree
   types, I>=2 and depth remain open.
+- Updated 23 September: C_20260923_R6_46_UNIFORM_CUSP_CEILING is a separate
+  Luna-reviewed algebraic theorem: a birational polynomial (4,6) curve has no
+  finite (2,N) branch with odd N>=11, without any infinity hypothesis. It gives
+  an independent exclusion of the actual multibranch I=1 source for e>=6,
+  shortening this degree-frame proof; the sharp (2,9) control survives.
 - Updated 23 September: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL retires the
   I=1 scalar one-prime squeeze at I=2. A consistent two-prime e=4,c=2,mu=9
   ledger and exact special (4,6) two-cusp/four-node target curve survive it.
