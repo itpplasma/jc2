@@ -16271,6 +16271,41 @@ nodes:
   - research/autonomous-20260923/r7-reducible-generation-max/freeze.json
   - research/autonomous-20260923/r7-reducible-generation-max/review-luna/review.md
 
+- id: C_20260923_R7_ATTACHED_COLLAPSE_TREE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r7-tree-corridor-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_R7_ATTACHED_COLLAPSE_CORRIDOR_EXCLUSION
+  - C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE
+  - C_20260923_MULTI_ACTIVE_FIXED_CORE
+  statement: >-
+    No actual plane Keller pair of degree greater than one has a finite
+    rooted tree of active branch components satisfying the exact corridor
+    contract: whole-component clusters generate the complement group in
+    one based frame, child attachment paths follow their actual parent's
+    smooth normal tube, and stem corrections use only earlier local groups.
+    Arbitrary inactive decorations and singular finite normalizers are allowed.
+  result: >-
+    The moving clusters give ordinary based generation. At each child,
+    the repeated smooth-parent meridian already belongs to the acquired
+    local image, so the child's branch factor is the only new finite
+    monodromy support. The saturated source budget charges each component
+    once and leaves at least 1+u fixed sheets, contradicting transitivity.
+    An explicit three-component polynomial cusp star satisfies the geometric
+    corridor contract, with its semicircle stem correction in the root group.
+  boundary: >-
+    The target-curve example is not a Keller realization. An arbitrary
+    incidence tree need not satisfy the based corridor contract; no theorem
+    supplies it for all residual R7 supports. General R7 and unrestricted
+    JC2 remain open.
+  files:
+  - research/autonomous-20260923/r7-tree-corridor-low/proof.md
+  - research/autonomous-20260923/r7-tree-corridor-low/check_geometry.py
+  - research/autonomous-20260923/r7-tree-corridor-low/oracle.json
+  - research/autonomous-20260923/r7-tree-corridor-low/freeze.json
+  - research/autonomous-20260923/r7-tree-corridor-low/review-luna/review.md
+
 - id: C_20260921_DEEPEST_WEIGHTED_FOREST_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/303-luna-review-deepest-weighted-forest.md

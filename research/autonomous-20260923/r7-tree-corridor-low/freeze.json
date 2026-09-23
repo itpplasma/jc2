@@ -1,0 +1,92 @@
+{
+  "status": "AUTHOR-PROOF; independent review required",
+  "owner": "r7_tree_corridor_low",
+  "base_commit": "cfc6e0915d2db4322cc1991bc7ce360f79e82db5",
+  "patch": {
+    "path": "research/autonomous-20260923/r7-tree-corridor-low/candidate.patch",
+    "sha256": "5de9a7d8ddb6c503d66cd6758dbdef7b386fc8544073c4da28c73a3f191076ad"
+  },
+  "files": [
+    {
+      "path": "research/autonomous-20260923/r7-tree-corridor-low/proof.md",
+      "sha256": "b5dba3a4b03f70b84bb9f3706c774a767a38fba29e73ddd4405daf2d72f2a230"
+    },
+    {
+      "path": "research/autonomous-20260923/r7-tree-corridor-low/check_geometry.py",
+      "sha256": "5391e3dccf008e609ffe16b44669d25899a25afcf29cd9e70b8b27f465901a1f"
+    },
+    {
+      "path": "research/autonomous-20260923/r7-tree-corridor-low/oracle.json",
+      "sha256": "b0871b62d882bc6f2d7df189661fd202f05cc53779c0f849e237e49abb378b0e"
+    }
+  ],
+  "dependencies_unchanged_from_base": [
+    {
+      "path": "research/autonomous-20260923/r7-reducible-generation-max/proof.md",
+      "sha256": "5a94b66face9ef7761f47f8bc04e40e997f31668c0c5abf16a077968c2235f04"
+    },
+    {
+      "path": "research/autonomous-20260923/r7-reducible-generation-max/review-luna/review.md",
+      "sha256": "dd40aaf663a7eb721ebb2beab0cfced17c6ff75abe1e1ac4d38251c56f84af27"
+    },
+    {
+      "path": "research/connector-20260923/multi-active-saturation/proof.md",
+      "sha256": "a69d636543c0633466ed9b95d8bd51c69d27df39edcfd27027b5bdd24766f313"
+    },
+    {
+      "path": "research/connector-20260923/multi-active-saturation/review-luna/review.md",
+      "sha256": "164bac83509d7e11aefca123b0bb129ab2603732942ae4e69e8e794132cebe49"
+    },
+    {
+      "path": "research/connector-20260923/multi-active-fixed-core/proof.md",
+      "sha256": "8ba3f7a3886b516b8e0c0d2cccd83a49e3a56f2a301ce30fc42fb086dc9c8e43"
+    },
+    {
+      "path": "research/connector-20260923/multi-active-fixed-core/review-luna/review.md",
+      "sha256": "67a852638944fcf45a865466c1aaff0e5134d67de3fc864288aeabbbbfd0dfb8"
+    },
+    {
+      "path": "research/connector-20260923/source-preserving-descent/01-etale-saturation.md",
+      "sha256": "7ae8b0d594bcdac199036ddf0599947455bf57937e6f3f6f01a8fe0bd14179cc"
+    },
+    {
+      "path": "research/connector-20260923/source-preserving-descent/02-active-core.md",
+      "sha256": "e9b661f2b42578c4602f376d1c5657614638913f49afe27c0561b7544c3d4752"
+    },
+    {
+      "path": "research/connector-20260923/source-preserving-descent/review-luna/review.md",
+      "sha256": "b78c292cdc550ba8e3b3eaa3179eeaf71e66d154b5f08df18fd171cc1fd3cc32"
+    },
+    {
+      "path": "research/frontier-global-20260920/C/305-luna-review-asynchronous-cluster-core.md",
+      "sha256": "9a9cac715ffb65a2fe8fab1de034c2c8fee6a9b2d39c74980ce6789666a654f3"
+    },
+    {
+      "path": "research/frontier-global-20260920/C/285-luna-review-heavy-r1-tube-frame-repair.md",
+      "sha256": "8b660150b97f41c134d3faba158238cc0a92088de52894d516062d6362848bc5"
+    },
+    {
+      "path": "docs/control-normalization.md",
+      "sha256": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5"
+    }
+  ],
+  "executions": [
+    {
+      "command": "timeout 120 /Users/ert/code/infra/.venv/bin/python research/autonomous-20260923/r7-tree-corridor-low/check_geometry.py",
+      "exit_code": 0,
+      "result": "33 exact implicit-equation checks at epsilon=1/16"
+    }
+  ],
+  "review_checkpoints": [
+    "Tree parent-tube compatibility identifies each repeated parent meridian inside an earlier actual based local image.",
+    "Moving whole-cluster disks with only acquired-group stem corrections give ordinary generation in the same frame.",
+    "Each selected component branch factor consumes one generic support plus one distinct nonnegative local defect.",
+    "The explicit three-component polynomial star and small semicircle supply all geometry, especially the K0-only stem correction."
+  ],
+  "non_claims": [
+    "arbitrary incidence trees automatically satisfy the corridor contract",
+    "arbitrary R7 or unrestricted JC2",
+    "Keller realization of the polynomial witness",
+    "abstract local complement group product"
+  ]
+}
