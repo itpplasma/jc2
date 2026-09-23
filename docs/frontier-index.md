@@ -295,6 +295,9 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
                                               R/w10r1-edge-omitted-value/
       │    w10r1 literature-qc-owed: 4/5 lit MATCH; Gordon-Luecke 1989 NOT FOUND, status unchanged
                                               R/w10r1-literature-qc-owed/
+      │    w10r2 deck-quotient-a1-fibration: ckpt REFUTED; LemV/8c OPEN R/w10r2-deck-quotient-a1-fibration/
+      │    w10r2 edge-r2-census: (3,5) mu=10 L4 no edge action, 43/45 deg10 grps OPEN R/w10r2-edge-r2-census/
+      │    w10r2 a1-fibration-literature-qc: MSF QC; Platonic unread OPEN R/w10r2-a1-fibration-literature-qc/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
