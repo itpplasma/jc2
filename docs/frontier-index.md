@@ -167,6 +167,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    w3r3 pd-zvk-oracle: ZvK oracle pi_1=Z d=4,5 (4 seeds)  claimed-excl  R/w3r3-pd-zvk-oracle/
       │    w3r3 mixed-infinity-product-lit: no lit thm; 2 more pairs PRODUCT (ECS)  no-progress
       │                                             R/w3r3-mixed-infinity-product-lit/
+      │    w4r1 keller-orbifold-bmy: (**) mixture form author-proof, BMY src part-checked; no excl  progress
+      │                                             R/w4r1-keller-orbifold-bmy/
+      │    w4r1 bmy-target-slack-oracle: setup+2 checks only; ZD computation unstarted  no-progress
+      │                                             R/w4r1-bmy-target-slack-oracle/
+      │    w4r1 mixed-type-union-product: case(c) graph PRODUCT (AUTHOR-PROOF,QC); r,r'>=2 open  progress
+      │                                             R/w4r1-mixed-type-union-product/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
