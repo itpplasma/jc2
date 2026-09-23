@@ -18398,6 +18398,33 @@ nodes:
   - research/connector-20260923/r6-c25-a17-e5/extension_checks.json
   - research/connector-20260923/r6-c25-a17-e5/review-luna/extension-review.md
 
+- id: C_20260923_R6_SPECIAL_410_J5_NON4_INDEX_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r6-j5-cap-companion-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  statement: >-
+    Exclude every actual irreducible (4,10), I=1 finite-multibranch
+    plane Keller source with the literal special j=5 end
+    C_(2,15)(T(2,5)) and normal index e not divisible by four,
+    under the reviewed smooth residue-one marked-cap contract.
+  result: >-
+    The actual cap has B=8 and G=gcd(e,8). For G=1 or 2,
+    integral homology in source S3 removes genus and inherited
+    order-two cones from the distinguished filled cable.
+    The source-star equation leaves either one ordinary even-degree
+    companion cover, forbidden by the torus-knot centralizer, or
+    two companion edges whose total degree 2e contradicts the
+    uniform bound D_i<=5L_i/3. Every retained leaf is counted.
+    In particular e=5 and e=6 are excluded without C410.
+  boundary: >-
+    Indices divisible by four, other j levels, generic infinity,
+    I>=2, reducible support and unrestricted JC2 remain open.
+    This uses the actual-source marked cap, not an abstract cover
+    realizability assumption.
+  files:
+  - research/autonomous-20260923/r6-j5-cap-companion-low/proof.md
+  - research/autonomous-20260923/r6-j5-cap-companion-low/freeze.json
+  - research/autonomous-20260923/r6-j5-cap-companion-low/review-luna/review.md
 - id: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r6-i2-sp-producer-low/review-luna/review.md

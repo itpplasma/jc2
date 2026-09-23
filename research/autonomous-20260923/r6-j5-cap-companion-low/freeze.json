@@ -1,0 +1,16 @@
+{
+  "base": "449cc90a950189edc0ea7d86792fc857dd7a512b",
+  "patch_sha256": "aee667eb3567f0ccc1df18f7a1a67ea3b9d4df049a1f03c8eaff3eb408217139",
+  "proof_sha256": "2c56cc1e0931f2f8388947ab6460d52ade295b10ae9b4ef95fe4f07e2c2c6f9b",
+  "dependencies_sha256": {
+    "research/connector-20260923/r6-c25-a17-e5/extension.md": "a9d31b2a73ab74b55376af42c43957dd7d9bd83c54ed4318ec337214f995306c",
+    "research/connector-20260923/r6-c25-a17-e5/review-luna/extension-review.md": "0ba1334c479935494d2b133d71c8ef71ec53c6766bcb0b0b5f1dd6568cae37a0",
+    "research/connector-20260923/r6-c25-a17-e5/proof.md": "f1f80297377142b9e5209e6eae42f9fe5dbd1828cdc18d13cf56e8bc67063aa6",
+    "research/connector-20260923/r6-c25-a17-e5/review-luna/review.md": "1a3459516f62a14eabef551dd2c4fa3bc55e9e00c4cf7931deebd3a8b4e16d05",
+    "research/coord-20260922/bb3-r6b-lemma-w-all-types/review-opus/review.md": "b5ec6d5f948a9ec06af8bf3c8cbb8b351ccc6a949dd4618ae76bcb5d2f602565",
+    "research/coord-20260922/w7r3-r6a-cap-si-scope-audit/proof.md": "20cbeb70aa677dd3cb9dc02f997c90b2ffd3001dea770e1e30a16ad19fa602ad",
+    "research/coord-20260922/w7r3-r6a-cap-si-scope-audit/review-opus/review.md": "ee2e16bf1d34170fdc77fa40db70aab8332e613871c57ee273d9f8a163091e68",
+    "research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/proof.md": "41a1668098eb7b2bde38d7d0f14bcdf80aa0b0726c830da3f53f3de9a78a3aab",
+    "research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/review-luna-20260922/review.md": "ea40ba017e1c305795edde231d1a00acf855791b4c04cc9ca464402be49ebbbf"
+  }
+}

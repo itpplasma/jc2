@@ -93,6 +93,14 @@ docs/frontier-index.md.
   separate, and the infinity delta budget proves e<=12. The node-free
   complement is excluded by its separate reviewed theorem. Other special
   levels, generic (4,10), I>=2 and general R6 remain open.
+- Updated 23 September: C_20260923_R6_SPECIAL_410_J5_NON4_INDEX_EXCLUSION
+  is fresh Luna IPWS at the literal (4,10), I=1, j=5/a2=15
+  finite-multibranch marked cap. The full source-S3 cable and
+  companion assembly excludes every e not divisible by four,
+  including first residual e=5,6, without using C410. Together
+  with the reviewed e<=4 exclusion, the first remaining index at
+  this end is e=8; divisible-by-four indices and other j levels
+  remain OPEN.
 - Updated 23 September: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL retires the
   I=1 scalar one-prime squeeze at I=2. A consistent two-prime e=4,c=2,mu=9
   ledger and exact special (4,6) two-cusp/four-node target curve survive it.
