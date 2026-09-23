@@ -956,6 +956,34 @@ nodes:
   - research/a1-20260923/cyclic-chart-local-surplus/frozen.patch
   - research/a1-20260923/cyclic-chart-local-surplus/review-astra/review.md
 
+- id: A_20260923_CHART_TAIL_DICTIONARY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/a1-20260923/chart-tail-dictionary-low/review-astra/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260922_SINGULAR_PARTIAL_SOURCE_ADMISSION
+  statement: >-
+    For the same actual missing prime of a plane Keller finite normalizer,
+    the local cyclic-chart stabilizer g equals the determinant alpha of
+    its rooted finite type-4 source arm, and beta_tail*e is -1 modulo g.
+  result: >-
+    The proper resolved source factors through the actual finite normalizer,
+    contracting exactly the finite type-4 arm at this prime. The link of
+    its minimal chain has homology order alpha, while the chart link has
+    order g. Integral surface adjunction gives
+    alpha*a_1=beta_tail*e+1. The rooted g=5,e=7 fan has chain [3,2],
+    fixing beta_tail=2; reversal fails the congruence.
+  boundary: >-
+    This source dictionary does not export the target collar basis or
+    establish a signed cap equation, new Keller exclusion, chart
+    integrality, or unrestricted JC2. It uses the reviewed actual-source
+    arm in actual-gluing/02 at its scoped Borisov premise.
+  files:
+  - research/a1-20260923/chart-tail-dictionary-low/proof.md
+  - research/a1-20260923/chart-tail-dictionary-low/freeze.json
+  - research/a1-20260923/chart-tail-dictionary-low/frozen.patch
+  - research/a1-20260923/chart-tail-dictionary-low/review-astra/review.md
+
 - id: A_20260922_AR46_QUARTIC_SEXTIC_INTEGRALITY
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/route-A-20260922/AR46-712cac15-astra/review-luna-20260922/review.md

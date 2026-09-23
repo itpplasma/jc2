@@ -141,6 +141,7 @@ E. A1 / charts / literal integrality
 ├─ r/a1-20260922/ cassou-ring-scope, frontier-max, retained-pole-first-integrals, trace-power-control  M (PLAN-linked)
 ├─ r/autonomous-20260922/singular-chart/ literal retained chart from singular normalizers  PASS  M
 ├─ r/a1-20260923/cyclic-chart-local-surplus/ quotient Milnor surplus; zero loss smooth Y   IPWS  M
+├─ r/a1-20260923/chart-tail-dictionary-low/ actual chart stabilizer = rooted source-tail determinant   IPWS  M
 ├─ r/route-A-20260921/ AG/AP/CA/CI/RE/SF/TA/WM-astra, trace-regularity, shear-first-trace; consumed  L/M
 ├─ r/numerics-20260921/{routea-coframe,routea-pluecker,hc-*,r1-polar-tail}/ reviewed checks        L/M
 ├─ r/frontier-parallel-20260920/A0/ (+ root A0_obstruction.md, untracked) Track A trace pole  L RET

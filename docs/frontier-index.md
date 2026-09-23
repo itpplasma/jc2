@@ -262,6 +262,7 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
 A1 lane: chart u integral over literal C[A,B]                      OPEN
    ├─ singular chart, W16 same-source common face                 IPWS  A_20260922_W16_SAME_SOURCE_COMMON_FACE
    ├─ local quotient surplus: b_z=(mu(H)+g_z-1)/g_z, B>=#Sing(Y); zero loss smooth Y  IPWS  A_20260923_CYCLIC_CHART_LOCAL_SURPLUS
+   ├─ same-prime chart/tail: g=alpha, beta_tail*e≡-1 mod g; cap marking still open  IPWS  A_20260923_CHART_TAIL_DICTIONARY
    ├─ oversized root m > eta r/(q+eta), unique only at eta=q      IPWS  research/route-A-20260922/A1-face-time-source-dd6f65e5/
    ├─ source-area moments AM, controls SC                         IPWS  A_20260922_SOURCE_AREA_MOMENTS
    └─ finite residue descent FD (vacuous for actual Keller, M=0)  IPWS   research/route-A-20260922/A1-source-area-moments-c4ddf3fa/descent.md

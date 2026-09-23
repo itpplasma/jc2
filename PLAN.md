@@ -345,6 +345,12 @@ Stein consumers still require their own entry hypotheses; positive-loss
 singular sources remain open. BGV Corollary 11.4(1), as imported by the
 reviewed chart, also makes every missing component itself `A1`; a local
 cuspidal-boundary model is not a global missing-component admission.
+The [same-source chart-to-tail dictionary](research/a1-20260923/chart-tail-dictionary-low/review-astra/review.md)
+identifies the chart stabilizer `g` with the determinant `alpha` of the
+rooted finite source arm and proves `beta_tail*e≡−1 (mod g)` in that
+orientation. It uses the reviewed actual-source arm and does not export
+the target collar basis or the signed cap equation. The latter remains
+a separate covering-route producer.
 Read its exact same-source common-face dossier with
 
 ```sh
