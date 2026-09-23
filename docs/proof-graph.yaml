@@ -18560,6 +18560,41 @@ nodes:
   - research/autonomous-20260923/r7-a6-all-n-link-low/candidate.patch
   - research/autonomous-20260923/r7-a6-all-n-link-low/freeze.txt
   - research/autonomous-20260923/r7-a6-all-n-link-low/review-luna/review.md
+- id: C_20260923_COMPONENTWISE_MULTIPLE_MISSING_LAT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/lat-multiple-missing-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  statement: >-
+    For a normal irreducible affine surface Y containing the original
+    A2 as a dense open subset, with pairwise disjoint missing curves
+    Z1,...,Zr, the direct sum of local exceptional discriminant groups
+    at singular points on each fixed Zi embeds in Q/Z. This applies
+    to every actual plane Keller normalizer under reviewed Theorem A.
+  result: >-
+    Compact exceptional fibres over points of Zi meet neither another
+    strict Zj nor infinity. In a smooth compactification, every strict
+    missing curve, exceptional component and infinity component forms
+    the full integral boundary basis of H2, whose pairing is
+    unimodular because the open source is A2. A sum of rational dual
+    classes over one Zi pairs integrally with the entire basis once
+    its Zi pairing is integral, and therefore has integral exceptional
+    coefficients. The injection follows. In particular two even
+    finite discriminant factors at distinct points on one Zi are
+    impossible despite arbitrary other missing curves.
+  boundary: >-
+    This is a necessary source-lattice theorem, not a producer of
+    singular points, local link factors, or their placement on one
+    missing curve. Two reviewed even A6 link groups obstruct a source
+    only when independently placed on that same Zi. For r missing
+    curves the product injection lands in (Q/Z)^r; no unrestricted
+    R7 or JC2 conclusion follows.
+  files:
+  - research/autonomous-20260923/lat-multiple-missing-low/proof.md
+  - research/autonomous-20260923/lat-multiple-missing-low/candidate.patch
+  - research/autonomous-20260923/lat-multiple-missing-low/freeze.json
+  - research/autonomous-20260923/lat-multiple-missing-low/review-luna/review.md
 - id: C_20260923_R6_GENERIC_410_J1_E5_E9_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r6-generic-410-cap-low/review-luna/review.md

@@ -247,6 +247,14 @@ docs/frontier-index.md.
   their two even-order discriminant groups contradict the reviewed
   source-lattice embedding in Q/Z. This closes PIN's A6 datum, not
   arbitrary sole-active R7 supports or general R7.
+- Updated 23 September: C_20260923_COMPONENTWISE_MULTIPLE_MISSING_LAT
+  is fresh Luna IPWS on the actual plane normalizer with any number of
+  disjoint missing curves. For each fixed missing Zi, the sum of its
+  singular-point discriminant groups still embeds in Q/Z, so two
+  even finite link groups on that Zi are impossible. The full
+  boundary-basis pairing proves this without a sole-missing-curve
+  assumption. Producing the link germs and their same-Zi placement
+  from a residual R7 passport remains OPEN.
 - Updated 23 September: C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION excludes the
   actual one-prime R5(ii) solid-torus sector (t<=1), all D>=2 and degrees, by an all-degree
   trace reduction and two Stein contradictions. C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION

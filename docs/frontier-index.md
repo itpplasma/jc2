@@ -25,6 +25,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   bl3-r8c-b1-hN8-9-oracle: h_N=8,9 data infeasible(Q1), 2eng EXACT-COMP IPWS R/bl3-r8c-b1-hN8-9-twig-oracle/
   bl3-r7-iii-star-mixed: Thm M pi_1=ZxB_3 b=-2/3, silent 2 genuine pts IPWS R/bl3-r7-iii-star-mixed-line-b23/
   bl3-r7v-a6-d10: A_6 d=10,20 prior EX; uniform H_1 now closes PIN at all d (fresh Luna IPWS) R/autonomous-20260923/r7-a6-all-n-link-low/
+  lat-multiple-missing-low: componentwise discriminant injection into Q/Z for every fixed missing Zi even with other disjoint missing curves (C_20260923_COMPONENTWISE_MULTIPLE_MISSING_LAT, fresh Luna IPWS); same-Zi link producer for residual R7 OPEN R/autonomous-20260923/lat-multiple-missing-low/
   bl3-review-c410: Thm C410 (4,10) N<=17 sharp, N<=13 j>=3, N<=11 j>=5 IPWS R/bl3-review-c410-cusp-ceiling/
   bl3-r6a-u12: id-12/U12 9-curve bdry reproduced; residue curves nonab open R/bl3-r6a-u12-independent-check/
   bl3-review-thm-d: Thm D chart dictionary IPWS; G3 and G1' now Luna IPWS, exact admitted D18 cell excluded; old d18-first implication COND on H5, new d22 chart floor IPWS without H5 R/autonomous-20260923/common-chart-first-d22-low/

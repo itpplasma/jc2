@@ -7769,3 +7769,16 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   open
   ([proof](../research/autonomous-20260923/r6-j13-zero-b-low/proof.md),
   [review](../research/autonomous-20260923/r6-j13-zero-b-low/review-luna/review.md)).
+
+- **LAT survives several disjoint missing curves componentwise.**
+  In the actual plane normalizer, the exceptional fibres over singular
+  points on one Zi meet no other strict Zj or infinity component.
+  The complete boundary divisor of a smooth compactification gives a
+  unimodular integral H2 basis. Dual classes on one Zi therefore embed
+  their full direct sum of local discriminant groups in Q/Z. Two even
+  finite link factors on that same Zi contradict this source lattice,
+  irrespective of other missing curves. Supplying actual finite link
+  groups and same-Zi placement is the remaining producer; the theorem
+  alone does not exclude general R7
+  ([proof](../research/autonomous-20260923/lat-multiple-missing-low/proof.md),
+  [Luna review](../research/autonomous-20260923/lat-multiple-missing-low/review-luna/review.md)).
