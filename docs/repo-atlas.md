@@ -187,6 +187,7 @@ G. Surfaces and the F hedge
 ├─ r/autonomous-20260923/f-polar-resonance/ middle-degree h: finite leading-coefficient exceptions for fixed bimonic A   IPWS  M
 ├─ r/autonomous-20260923/f-fractional-resonance-family/ all h critical for x^(3k)+x^(3k-1)w+w²+x, k>=3   IPWS  M
 ├─ r/autonomous-20260923/f-hostile-deformation-low/ xp(z)+h(z)+w²q(z): degree-bounded coupled deformation critical   IPWS  M
+├─ r/autonomous-20260923/f-unbounded-quadratic-deformation-low/ same form, arbitrary p/q degrees under root and high-h guards   IPWS  M
 ├─ R/f-mixed-search/ 72 bounded candidates, not a nonexistence proof                   ECS  M [MISSING]
 ├─ r/a1-20260922/{trace-power-control,retained-pole-first-integrals}/ F exclusion classes   M
 ├─ r/frontier-parallel-20260920/E-SPECIAL/ geometric symmetry certificate frozen, unintegrated  L

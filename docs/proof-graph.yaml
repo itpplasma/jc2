@@ -2333,6 +2333,31 @@ nodes:
   - research/autonomous-20260923/f-hostile-deformation-low/frozen.patch
   - research/autonomous-20260923/f-hostile-deformation-low/review-astra/review.md
 
+- id: F_20260923_UNBOUNDED_QUADRATIC_DEFORMATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/f-unbounded-quadratic-deformation-low/review-astra/review.md
+  lane: RETAINED-POLE
+  depends_on:
+  - F_20260922_B2_SURFACE_SCOPE_TRANSFER
+  statement: >-
+    On z²-1=4x²w, F=x p(z)+h(z)+w²q(z) has an actual x-nonzero critical
+    point when p is nonzero squarefree with p(1)p(-1) nonzero, q is nonzero
+    with root multiplicities at most four away from ±1 and two at ±1,
+    d=deg h>=2, and 5d>deg q+4+4deg p.
+  result: >-
+    The degree-five horizontal polar curve has at most deg q zeros escaping
+    at shared finite roots; unshared finite omissions are poles. The strict
+    high-h inequality makes the infinity pole divisor exceed this budget,
+    forcing an actual chart critical point and excluding a regular mate.
+    The theorem subsumes the bounded-degree hostile deformation packet.
+  boundary: >-
+    High-multiplicity q, nonsquarefree p, arbitrary mixed outputs, and a
+    normalization from general plane Keller pairs remain open.
+  files:
+  - research/autonomous-20260923/f-unbounded-quadratic-deformation-low/proof.md
+  - research/autonomous-20260923/f-unbounded-quadratic-deformation-low/frozen.patch
+  - research/autonomous-20260923/f-unbounded-quadratic-deformation-low/review-astra/review.md
+
 - id: F_20260922_DANIELEWSKI_ALL_POSITIVE_EXPONENTS
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260922/danielewski-general/review-luna/review.md

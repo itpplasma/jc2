@@ -476,6 +476,15 @@ retained-line corrections of the exact critical-free hostile output and
 genuinely coupled `z`-dependent `q`; at most one polar zero can escape at
 a shared double root. Other compensations and arbitrary mixed outputs
 remain open.
+The [unbounded-degree continuation](research/autonomous-20260923/f-unbounded-quadratic-deformation-low/review-astra/review.md)
+supersedes those degree ceilings: `p` may have any squarefree degree and
+`q` any degree if its root multiplicities are at most four away from
+`±1` and at most two there, `deg h=d≥2`, and
+`5d>deg q+4+4deg p`. At most `deg q` polar zeros escape at shared roots;
+the infinity pole count forces an actual chart critical point. A
+calibration with `deg p=5`, `deg q=3`, `deg h=8` lies outside the stated
+variable-leading entrance. High-multiplicity `q`, nonsquarefree `p`,
+and general mixed outputs remain open.
 The [two-shear seed classification](research/autonomous-20260922/submersion-automorphism-seed-low/review-astra/review.md)
 now also passes for arbitrary shear degrees: every surviving submersion in
 that family has retained degree one. The [all-word theorem](research/autonomous-20260922/submersion-all-words-max/review-astra/review.md)

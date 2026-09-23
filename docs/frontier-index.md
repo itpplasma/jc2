@@ -13,6 +13,8 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
     R6 (special infinity, incl. R4 there), R7 (reducible C, incl. R4 there).
     A1 cyclic-chart surplus (IPWS): B>=#Sing(Y), so zero loss forces smooth Y; BGV Cor 11.4(1)
     makes each actual missing M_j itself A1. Local cuspidal-M controls do not supply a global R5 case.
+    Incoming w8r2 Theorem G assumes smooth Y and cuspidal missing M; BGV Cor 11.4(1) makes that
+    actual-source premise empty, so its scoped exclusion does not close a further R5 cell.
     Incoming source-preserving descent (research/connector-20260923/source-preserving-descent/) is AUTHOR-PROOF:
     it fills index-one primes while retaining the marked original plane and excludes one active component
     only with the stated branch-factor generation; its README leaves R5-R7 open pending review.
@@ -280,6 +282,7 @@ F hedge: bracket-one pair on B = C[P,v,W]/(P^2 W - v(v+4/27)) gives a counterexa
    └─ middle degrees for each fixed bimonic A: finitely many leading h-coefficients remain unexcluded  IPWS  F_20260923_POLAR_RESONANCE_FINITE
    └─ A=x^(3k)+x^(3k-1)w+w²+x, k>=3: every h gives actual critical point, including resonance  IPWS  F_20260923_FRACTIONAL_RESONANCE_FAMILY
    └─ x p(z)+h(z)+w²q(z), squarefree deg p<=4, deg q<=2, deg h>=5: chart critical point  IPWS  F_20260923_HOSTILE_DEFORMATION_CRITICAL
+   └─ same F, arbitrary p/q degrees under root-multiplicity and 5deg h>deg q+4+4deg p guards  IPWS  F_20260923_UNBOUNDED_QUADRATIC_DEFORMATION
 ```
 
 ## Literature on the live frontier (full map: docs/repo-atlas.md section N)
