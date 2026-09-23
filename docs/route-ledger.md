@@ -7340,6 +7340,15 @@ Target-morphism descent for a reducible branch and production of the stub
 from arbitrary row-8c cable data remain open. The coordinate/E1 degree
 bound already tolerates those branches, so this is not chart admission.
 
+A Luna-reviewed original-A2 blowup control has a retained A1 leaf with
+volume order two and dependent regular outputs of degrees (2,3), yet
+its normalized valuation has no polynomial coordinate of pole order
+one. Since the short-stub pencil would produce such a coordinate,
+those weaker source-geometric data do not force the stub even after
+boundary changes retaining the valuation. The control has zero
+Jacobian and no row-8c cable, so actual Keller chart admission remains
+open; a producer must use the missing cable or Keller information.
+
 In the odd-s composite source-degree packet, the old inference
 "Puiseux-regular depressed coefficients imply a regular f-derivative"
 is false in a ramified coefficient field. The newly Luna-reviewed

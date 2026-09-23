@@ -341,6 +341,13 @@ docs/frontier-index.md.
   Repeated-root full divisibility, literal-output integrality, and
   any inverse or exclusion remain open. This lemma is a positive
   necessary condition for its broader source-degree class.
+- Updated 23 September: C_20260923_ROW8C_SHORT_STUB_PRODUCTION_CONTROL
+  is Luna IPWS as a narrow route kill. Original-A2 boundary geometry,
+  volume order two and dependent outputs of retained degrees (2,3)
+  do not produce the short stub: an explicit retained valuation has no
+  polynomial coordinate of pole order one. The model has zero
+  Jacobian and lacks the row-8c cable; actual Keller chart admission
+  remains OPEN and must use that extra information.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;

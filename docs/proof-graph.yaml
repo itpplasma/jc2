@@ -19386,6 +19386,32 @@ nodes:
   - research/autonomous-20260923/row8c-actual-chart-admission-low/branch-extension.md
   - research/autonomous-20260923/row8c-actual-chart-admission-low/branch-freeze.json
   - research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna-branch/review.md
+- id: C_20260923_ROW8C_SHORT_STUB_PRODUCTION_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-stub-producer-low/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  statement: >-
+    Original-A2 boundary geometry with a retained A1 leaf of volume
+    order two and dependent regular outputs of retained degrees (2,3)
+    and adjacent pole orders (2,3) does not force the short stub
+    M(-1) leaf--E1(-1) valence two--E2, even after modifications
+    preserving the retained normalized divisorial valuation.
+  result: >-
+    An explicit boundary blowup has a retained leaf M with v_M(x)=-3,
+    v_M(y)=5 and regular G=x^2y(x^5y^3-1) restricting to a coordinate
+    on M minus boundary. The coordinate valuations at M are exactly
+    {0,5} union {-3d:d>=1} by Jung generation. The reviewed stub
+    theorem would supply a polynomial coordinate of M-pole order one,
+    impossible for this valuation.
+  boundary: >-
+    The outputs G^2,G^3 are dependent and have zero Jacobian. The model
+    lacks a finite Keller normalizer, cable covering and full row-8c
+    markings. Only the weaker source-geometric stub-production route is
+    retired; actual row-8c chart admission remains open.
+  files:
+  - research/autonomous-20260923/row8c-stub-producer-low/proof.md
+  - research/autonomous-20260923/row8c-stub-producer-low/freeze.json
+  - research/autonomous-20260923/row8c-stub-producer-low/review-luna/review.md
 - id: C_20260923_ZERO_CORRECTION_CYCLIC_GERM
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r4-zero-correction-review-luna/review.md
