@@ -1,0 +1,59 @@
+{
+  "status": "AUTHOR-PROOF; not independently reviewed",
+  "base_commit": "98bc6dc2197fc0f0b75e731c8288b781e6f709aa",
+  "frozen_utc": "2026-09-23T16:55:35.916466+00:00",
+  "proof_sha256": "536aef7757d13c678a8e5142a1681e7e5d5daa7233a6a1151116cf912c266c4d",
+  "candidate_patch_sha256": "13b8b5dbb2a44befe59d188514305d50d9706d84ff5f2abd2db1d69f849ab219",
+  "source_inputs_patch_sha256": "0002d83bc5c7c1ad49d724d28747184651524dcbd84435ebd56531b34298ddfc",
+  "scope": "Exact common original-plane d=18 chart; supplies G1 prime polygon and edge input only. No numerical degree floor or universal admission.",
+  "sources": {
+    "research/coord-20260922/bl2-r8c-72-108-leading-form/proof.md": {
+      "sha256": "288e8ba953ae3dc82ac6f2b387cc46b784911d1d04be74e7db4f059836970f40",
+      "in_base": true
+    },
+    "research/coord-20260922/bl3-review-thm-d-72-108/review.md": {
+      "sha256": "dae43eeab37c509bb6d3c7758fd53f488b518dbd2cb8bff8cfe25ed8f7d56647",
+      "in_base": true
+    },
+    "research/autonomous-20260923/d18-corner-bridge-reconciliation-luna/review.md": {
+      "sha256": "db25a62559c785bb03986fb1d1e949a084cc66a14b31798df55f4f7fef9e9a5d",
+      "in_base": false
+    },
+    "research/autonomous-20260923/d18-g3-weighted-jacobian-low/proof.md": {
+      "sha256": "3bae0b34d2ae9cf1b909147b0063f8e38f21164546d38a53813fb3bc11ea2acf",
+      "in_base": false
+    },
+    "research/autonomous-20260923/d18-g3-weighted-jacobian-low/review-luna-repair/review.md": {
+      "sha256": "8774fc0c9600aa8dde90865846b3afc03a9494938d3ed3a3c0dcb2219b67776e",
+      "in_base": false
+    },
+    "research/autonomous-20260923/row8c-line-injectivity-floor-low/proof.md": {
+      "sha256": "5aabe44b3a358dfaef990b08a7a1524f0e65e59b1a21cc802aa9d467b9266853",
+      "in_base": true
+    },
+    "research/autonomous-20260923/row8c-line-injectivity-floor-low/review-luna/review.md": {
+      "sha256": "fca347ff5847200fbf7d5d95f4671822cc0d89a35e5683c050ff2a8678d1874a",
+      "in_base": true
+    },
+    "research/autonomous-20260923/row8c-line-injectivity-floor-low/sources/gwozdziewicz-1993-v1.pdf": {
+      "sha256": "4cce6a7334640ea47036b1fb8c676e28da7946dbd15d0a48868b30d94c68585a",
+      "in_base": true
+    },
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf": {
+      "sha256": "8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60",
+      "in_base": false
+    },
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1708.07936v1.pdf": {
+      "sha256": "e04e3bfd88c62346c467ec7c32f5bb236cdcb2ee4796525408c0c8d68632fcdb",
+      "in_base": false
+    },
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf": {
+      "sha256": "ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd",
+      "in_base": false
+    },
+    "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources/1605.09430v2.pdf": {
+      "sha256": "c3828c7911619aff1c3ffa86bdb00f3822ab30c4f4af23f6abdb2baff6a4afab",
+      "in_base": false
+    }
+  }
+}

@@ -407,9 +407,12 @@ docs/frontier-index.md.
   The d=18, G=36 cell has u-degrees (18,27) and ordinary degrees
   (72,108). C_20260923_ROW8C_D18_G3_SLOPE_ONE_BRIDGE now gives a
   positive Luna-reviewed Keller consequence there: beta4=0 and
-  [f^2]b17=0, using GGV's universal no-slope-one theorem. The
-  separate G1' full upper-corner bridge, this cell's exclusion, and
-  admission of arbitrary row-8c sources to the chart remain OPEN.
+  [f^2]b17=0, using GGV's universal no-slope-one theorem.
+  C_20260923_ROW8C_D18_CHART_CELL_EXCLUSION now closes this exact
+  admitted cell: a fresh Luna review validates the G1' original-frame
+  polygon/edge bridge and its GGHV22 Proposition 4.1 to Corollary 5.7
+  contradiction. It does not supply the conditional numerical floor
+  or admit arbitrary row-8c sources to this chart; those remain OPEN.
 - Updated 23 September: C_20260923_ODD_S_FIRST_COEFFICIENT_DIVISIBILITY
   remains Luna IPWS on a newly reviewed corrected proof for every original-plane Keller pair with
   deg_u(P,Q)=(8,4s), odd s>0, and nonconstant square leading

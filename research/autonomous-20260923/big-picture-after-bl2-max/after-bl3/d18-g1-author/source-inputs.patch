@@ -1,0 +1,336 @@
+--- /dev/null
++++ b/research/autonomous-20260923/d18-corner-bridge-reconciliation-luna/review.md
+@@ -0,0 +1,54 @@
++# Independent reconciliation: the (72,108), d=18 corner bridge
++
++**Verdict.** Theorem D passes at its stated exact chart scope. Corollary D remains conditional: the available source text does not establish that every standard GGV17 (2,3)-pair with `A0=(9,27)` has the full upper corner set used in GGHV22 Proposition 4.1. The missing bridge is the relevant directional/successor window, not global minimality. In the chart this window is equivalent to two coefficient equalities, but neither is proved from the Keller condition in the reviewed material.
++
++This reconciles the Luna and Opus reviews as follows. Luna is right that GGHV17 Theorem 2.20 is stated for every standard pair and does not require this chart pair to be globally minimal. Opus identifies the remaining defect correctly: that chain result and the printed GGHV17 table give the lower chain, whereas GGHV22 Proposition 4.1 also uses an upper corner and an edge form. The per-pair application of that extra corner conclusion has not been shown from standardness and `A0` alone.
++
++## Frozen inputs
++
++- Checkout base when this review was written: `0bc7d6ac4b29d13c93fce9924191c6689d026378` (`origin/main`, “Exclude non-four indices at the R6 j5 marked cap”). The shared checkout advanced during the review; no branch or index changes were made by this reviewer.
++- Theorem D proof SHA-256: `288e8ba953ae3dc82ac6f2b387cc46b784911d1d04be74e7db4f059836970f40`.
++- Luna review SHA-256: `671921f69cf920e7c39888b9d630a8051cbb6c0e6c1560851cf6ad412ebd46c4`.
++- Opus proof SHA-256: `2e1858bd6cdd7d955a66a5d08d4dff7bc5a01c9005b3c61250246fb0121e2216`.
++- Opus review SHA-256: `dae43eeab37c509bb6d3c7758fd53f488b518dbd2cb8bff8cfe25ed8f7d56647`.
++- GGV17, arXiv:1401.1784v3, local PDF SHA-256: `8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60`.
++- GGHV17, arXiv:1708.07936v1, local PDF SHA-256: `e04e3bfd88c62346c467ec7c32f5bb236cdcb2ee4796525408c0c8d68632fcdb`.
++- GGHV22, arXiv:2204.14178v1, local PDF SHA-256: `ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd`.
++
++The proof and review files were hashed at this checkout and match their frozen hashes above. No claim here depends on the repository's untracked research directories as implicit evidence; the cited source PDFs are individually hashed.
++
++## First decisive bridge
++
++The chart calculation establishes `l_{1,1}(P)=b f^54 u^18`, `l_{1,1}(Q)=b' f^81 u^27`, `deg_u(P,Q)=(18,27)`, and the pair is a GGV17 (2,3)-pair in coordinates `x=u,y=f`. After the translation from GGV17 Proposition 5.20 it is standard, with `A0=(9,27)`. These statements use the exact chart hypotheses, the Keller bracket, and the chart degree assumptions. They do not use minimality.
++
++The primary GGV17 text supports the standard-pair portion of the Luna argument: Theorem 2.20 (printed pp. 12–14) begins “For each standard (m,n)-pair.” The GGHV17 §6 table (printed p. 28) contains the row `A0=(9,27), A1=(9,24), A2=(11/3,8), (m,n)=(2,3)`. But the table's displayed chain does not state the additional upper corner `(0,9)` or the edge between `(9,27)` and `(0,9)`. GGHV22 Proposition 4.1 (printed p. 5) asserts those corners for “the case (9,27)” and says the edge has form `y^9(xy^2-alpha_1)^9`, citing GGV17 Corollary 7.4.
++
++GGV17 Corollary 7.4 (printed p. 42) is indeed formulated for an arbitrary (m,n)-pair, not just a minimal pair. It is not an unconditional corner statement: it assumes a selected direction `(rho0,sigma0)` in `Dir(P)` with positive valuation, a matching scaled start `m^-1 st(P)=n^-1 st(Q)` in the stated lattice, the inequality `b<a/l`, and a further condition on the homogeneous element `F`. It then yields power forms for directions below that selected direction. GGHV22's short proof does not verify these hypotheses for every standard pair with `A0=(9,27)`, nor explain why the upper-edge direction is always available. In particular, the standard-pair start and the displayed lower chain do not supply the strict successor window used to locate that upper edge.
++
++For this chart, the relevant GGV17 Corollary 5.21(4) window is
++
++`(-1,1) < Succ_P(1,0), Succ_Q(1,0) < (-1,0)`.
++
++The chart envelope makes the P-side lower inequality equivalent to absence of support on `i=36+k`, where `k=deg_u` and `i=deg_f`. Direct coefficient extraction gives the coefficient on that line at `u^k f^(36+k)`:
++
++`binom(17,k)[f^2]b17 * beta4^(17-k) + binom(18,k)b * beta4^(18-k)`, for `0<=k<=18`.
++
++If `beta4 != 0`, vanishing at `k=0` forces `[f^2]b17=-b*beta4`, while the `k=1` coefficient then equals `b*beta4^17 != 0`. If `beta4=0`, the `k=17` coefficient is `[f^2]b17`. Thus the strict P-side window is equivalent to
++
++`beta4=0` and `[f^2]b17=0`.
++
++The Q-side follows from the chart's proportional top forms as in the Opus review. This verifies the exact G3 criterion, not its truth for a Keller chart pair. Standardness after `f -> f+lambda` instead gives the order condition on the translated `u^18` coefficient; it does not establish these two equalities. The coefficient test is therefore not a proof that Corollary D applies.
++
++I find no statement in the printed sources that lets one infer these two vanishings from “standard (2,3)-pair, `A0=(9,27)`” alone. Nor does the chart leading data establish them. Consequently, the Luna review's unconditional local corner claim overstates what its cited chain theorem and Corollary 7.4 supply. The Opus review's narrowed first-gap diagnosis is the correct one. This is a scope gap, not a demonstrated counterexample to the per-pair corner claim; no standard Keller pair violating G3 has been constructed here.
++
++## Separate verdicts and retained suffix
++
++**Theorem D — INDEPENDENT-PASS-WITH-SCOPE.** The exact chart-to-standard-pair dictionary is valid under the stated chart hypotheses. The leading forms, degree data, envelope, `A0=(9,27)`, and standardization survive this reconciliation. The chart row is the `(9,27),(2,3)` row, not the `(8,28),(3,2)` row; the degree-72 top-form multiplicities differ, so the latter is excluded in affine frames.
++
++**Corollary D — CONDITIONAL.** GGHV22 Theorem 5.1 rules out the exact polygon and edge configuration stated in its hypotheses. The implication from this chart pair to that configuration remains conditional on the GGHV22 Proposition 4.1 corner adapter, specifically the unproved per-pair upper-edge/successor bridge (equivalently the chart equalities above at the cited GGV17 window). Theorem 2.1 is not a substitute: its universal numerical degree filter cannot be applied per arbitrary counterexample under target shears. No unconditional exclusion of the (72,108) chart cell follows from the reviewed inputs.
++
++The valid suffix is therefore the chart calculation and identification of its standard row. The cited finite-system contradiction remains intact once its polygonal hypotheses have been supplied; the missing step is solely the adapter into those hypotheses. The FA/16 cell combination remains outside both reviews, so this review makes no claim that `d=18` is the first or only residual chart degree.
++
++## Scope and actions
++
++This reconciliation was read-only apart from creating this review file. No authority file, PLAN, graph, result registry, shared status, or git index was changed. No commit or push was made.
+--- /dev/null
++++ b/research/autonomous-20260923/d18-g3-weighted-jacobian-low/proof.md
+@@ -0,0 +1,165 @@
++# A weighted Keller constraint in the d=18 chart
++
++Status: AUTHOR-PROOF; independent review pending. The algebraic lemma proves
++one half of G3; the primary-source corollary below proves all of G3.
++Neither result supplies the remaining G1' upper-corner bridge or excludes
++the (72,108) cell.
++
++## Exact implication and carrier
++
++Work in the original polynomial ring C[f,u], with J=P_f Q_u-P_u Q_f
++in C*, and suppose the common TD/T chart has
++
++    L=f^3 u+f^(-2) beta(f), deg beta<=4,
++    P=sum_{j=0}^{18} b_j(f)L^j, maxexp_f b_j<=2,
++    Q=sum_{j=0}^{27} c_j(f)L^j, maxexp_f c_j<=3,
++    deg_u(P,Q)=(18,27), deg(P,Q)=(72,108).
++
++The coefficients b_j,c_j are finite Laurent polynomials. The bounds are
++the E1 pole bounds p1=2,q1=3 on the same marked chart, not an assumption
++that ordinary degrees determine Q's E1 pole. They are part of the common
++TD chart contract (TD proof section 2, Step 1 explicitly uses q1=3).
++
++Then
++
++    [f^2] b_17=0, [f^3] c_26=0, [f^2] c_26=0.
++
++Write beta4=[f^4]beta. The weight w(f)=1,w(u)=-1 leading forms are
++
++    in_w(P)=b f^36(fu+beta4)^18,
++    in_w(Q)=c f^54(fu+beta4)^27,  b,c nonzero.
++
++Thus the algebraic lemma reduces the reviewed G3 criterion to beta4=0.
++The separate primary-source corollary below establishes that equality.
++The consumer is Cor D's missing successor-window bridge, not JC2 directly.
++The original information beyond the J=0 Morrow control is the constant
++nonzero Jacobian, used to annihilate all positive weighted bracket parts.
++
++## Proof
++
++First use total degree, for which L has top term f^3u of degree 4;
++its remaining part has degree at most 2. In P, degrees 74 and 73 can
++only come from the f^2 and f^1 terms of b18 times (f^3u)^18.
++Their absence implies maxexp b18<=0. Degree 72 is then uniquely
++b f^54u^18, with b=[f^0]b18 nonzero. Terms j<=17 have degree<=70.
++
++Likewise Q's potential degrees 111,110,109 occur successively only
++from [f^3]c27,[f^2]c27,[f^1]c27 times (f^3u)^27.
++For degree109 a beta factor from the degree111 summand could contribute,
++but its coefficient has already vanished. Terms j<=26 have degree<=107.
++Thus maxexp c27<=0, and degree108 is uniquely c f^81u^27 with c nonzero.
++
++Put T=fu, S=T+beta4. Under w, both f^3u and beta4 f^2 have weight2,
++and every other term of L has smaller weight. Consequently
++
++    in_w(P)=f^36 H(T), H=S^17(b S+a), a=[f^2]b17.
++
++Indeed j18 has maximum weight36, j17 maximum36, and j<=16 maximum34.
++The coefficient of T18 is b, so this leading form cannot cancel.
++For Q the maximum possible weight is55, uniquely supplied by j26 and
++[f^3]c26. If z=[f^3]c26 is nonzero, then in_w(Q)=z f^55 S^26.
++All j<=25 have weight<=53; j27 has weight<=54.
++
++For any H,K in C[T] and integers r,s, direct differentiation gives
++
++    J(f^r H(fu),f^s K(fu))=f^(r+s)(r H K'-s H' K).
++
++This calculation takes place in C[f,f^-1,u]; its embedding is injective,
++so it also tests identities in the original polynomial ring. Derivatives
++lower weight by w(f) and w(u), whose sum is zero. Therefore the component
++of weight r+s in J(P,Q) is precisely the bracket of their leading forms;
++all lower components of P or Q give smaller weight, despite negative
++weights being allowed.
++
++If z is nonzero, the coefficient of T43 in
++36 H (z S26)'-55 H' z S26 is
++
++    b z (36*26-55*18)=-54 b z,
++
++which is nonzero. This would give J a nonzero weight91 component,
++contrary to J being constant. Hence z=0.
++
++Q now has weight54 with
++
++    in_w(Q)=f^54 K(T), K=S^26(c S+d), d=[f^2]c26.
++
++No hidden weight54 term survives from c26 of f-degree3, because z=0;
++the terms of L below weight2 cannot produce a competing weight54 term
++once that coefficient is zero. Again j<=25 has weight<=53.
++
++The weight90 bracket must vanish, so 2 H K'-3 H' K=0.
++In C(T), this says (K^2/H^3)'=0. Characteristic zero implies
++K^2=C H^3 for a nonzero constant C. If a is nonzero, H has order17
++at S=0 (b is nonzero); the right side then has odd order51, whereas
++K^2 has even order. This is impossible. Hence a=0. Now H=b S18,
++so K^2 is a nonzero scalar times S54, and K is a scalar times S27.
++The displayed form for K forces d=0. This proves the claim.
++
++## Cheapest control for the algebraic lemma
++
++For any beta4 in C*, take beta=beta4 f4 and
++
++    P0=f36(fu+beta4)^18=L18,
++    Q0=f54(fu+beta4)^27=L27.
++
++These are polynomials with exactly the stated u-degrees and ordinary
++degrees, both chart coefficient upper bounds, a=z=d=0, and beta4 nonzero.
++Their bracket is identically zero. They do not have the exact E1 poles
++2,3 or the nonzero Keller bracket, and are NOT a counterexample to G3
++on actual sources. They show only that the proved leading-form identity
++K^2=C H^3 does not itself force beta4=0. Any next step must use further
++terms, the exact poles or other actual-source information.
++
++Nothing here claims the full upper polygon of GGHV22 Proposition 4.1,
++its per-pair transfer, source admission for arbitrary row8c, or JC2.
++The plane-specific step is the two-variable Jacobian/one-variable
++rational-function reduction; it makes no dimension-free claim.
++
++## Full G3 via the slope-one theorem
++
++Guccione, Guccione, Valqui, arXiv:1605.09430v2, Corollary 1.6, printed
++page 5, states that a polynomial Keller P has no Newton-polygon edge of
++slope 1. Its L is K[x,y] (introduction, page 1), K has characteristic zero,
++and its bracket is in K*. No minimality, standardness, degree reduction,
++or table-completeness assumption occurs in Corollary 1.6. I read its
++statement and short proof on page 5, and the defining convention on
++page 1. The theorem is imported as QUOTED-CHECKED, not reproved here.
++The local PDF is
++research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources/1605.09430v2.pdf;
++primary URL: https://arxiv.org/pdf/1605.09430v2 .
++
++Apply it in the actual polynomial coordinates x=u,y=f; the bracket is
++-J, still a nonzero constant. The original weight36 face is f36 H(T),
++where H=(T+beta4)^17(b(T+beta4)+a) has degree18. All support lies on or
++below the exposed line i-k=36. If H is nonmonomial, this exposed face has
++at least two support points and is a genuine Newton edge of slope1,
++contrary to Corollary 1.6. The origin, if included in the Newton-polygon
++convention, lies strictly below the line and does not change that face.
++Therefore H is a monomial, necessarily b T18. If beta4!=0, H has a root
++of multiplicity at least17 at the nonzero point T=-beta4, impossible for
++b T18. Thus beta4=0, and then H=T17(bT+a) forces a=0. This proves full G3
++using only P's chart envelope and a polynomial Keller mate, without Q's
++E1 bound or the preceding weighted Jacobian lemma. No assertion about
++the constant coefficient of H is needed.
++The weighted lemma still adds the explicit Q-coefficient vanishings.
++
++The conclusion is the two equalities comprising G3 in the reviewed chart
++criterion. G1', the transfer of the full upper corner set and edge data
++needed by GGHV22 Proposition 4.1, remains an independent unsupplied step.
++The forbidden-slope theorem must not be silently promoted to that full
++polygon conclusion. No exclusion of the degree cell is asserted.
++
++## Source pinning and self-check
++
++Read inputs: bl2-r8c-72-108-leading-form/proof.md; its review-luna/review.md;
++bl3-review-thm-d-72-108/review.md; d18-corner-bridge-reconciliation-luna/review.md;
++bl1-r8c-b1-valuative-adjacency/proof.md, and the common chart coefficient
++contract as explicitly stated above. Paths are under research/coord-20260922
++except the reconciliation under research/autonomous-20260923.
++
++Self-check: the weight55 alternative is treated before assuming w(Q)=54;
++the f3*c26 beta3 contribution disappears with c26's f3 coefficient;
++negative weights do not invalidate top-component differentiation;
++ordinary-degree eliminations are sequential; exact q1=3 is retained as
++an explicit premise. This is an author check, not an independent review.
++No numerical experiment or finite search is used as proof.
+--- /dev/null
++++ b/research/autonomous-20260923/d18-g3-weighted-jacobian-low/review-luna-repair/review.md
+@@ -0,0 +1,108 @@
++# Independent Luna review: repaired D18 G3 proof
++
++**VERDICT: PASS**
++
++## Frozen inputs
++
++Reviewed `proof.md` with SHA-256
++`3bae0b34d2ae9cf1b909147b0063f8e38f21164546d38a53813fb3bc11ea2acf`,
++and the frozen `candidate.patch` with SHA-256
++`c57dab3e7682f3403823636810a8d05a7b331ab40c3f1c04b9aeab4e95ab69b8`.
++The stated base `cd38ce690f49f54f976d10c424cb0df70f7a04f8` exists in the
++checkout. The cited local primary PDF has SHA-256
++`c3828c7911619aff1c3ffa86bdb00f3822ab30c4f4af23f6abdb2baff6a4afab`.
++I independently read its Corollary 1.6 and proof (arXiv:1605.09430v2,
++printed p. 5), the preceding definition of `L`, the exact chart proof and
++its prior review, and the D18 corner-bridge reconciliation.
++
++## Reviewed scope
++
++Under the stated common original-plane chart hypotheses in `C[f,u]`,
++including the finite Laurent expansions, E1 exponent bounds, exact
++u-degrees `(18,27)`, ordinary degrees `(72,108)`, and constant nonzero
++Jacobian, the proof establishes
++
++`beta4 = [f^4] beta = 0`, `[f^2] b17 = 0`,
++`[f^3] c26 = 0`, and `[f^2] c26 = 0`.
++
++The first two are precisely the local G3 equalities needed for the
++successor-window criterion in the existing D18 chart review. This is a
++conditional chart result: it applies to a pair already admitted to the
++specified D18 chart/cell. It does not establish chart admission from an
++arbitrary row-8c source.
++
++## Findings
++
++The total-degree eliminations are valid. In `P`, the degree-74 and
++degree-73 terms successively force the `f^2` and `f^1` coefficients of
++`b18` to vanish, leaving a nonzero constant coefficient `b`; no term
++with `j <= 17` reaches degree 72. The same descending argument in `Q`
++forces the `f^3`, `f^2`, and `f^1` coefficients of `c27` to vanish and
++leaves its nonzero constant coefficient `c` at degree 108. The possible
++degree-109 contribution involving a beta term is covered by the already
++vanished degree-111 coefficient.
++
++For weight `w(f)=1, w(u)=-1`, the chart terms have weight at most 2,
++with equality only from `f^3u` and `beta4 f^2`. The coefficient bounds
++and the just-proved top-coefficient vanishings therefore give the stated
++weight-36 P face and show that its full support lies in `i-k <= 36`.
++Its face polynomial is
++`H(T)=(T+beta4)^17(b(T+beta4)+a)`, `T=fu`, `a=[f^2]b17`, with degree
++18 and leading coefficient `b != 0`. Thus a nonmonomial `H` really is
++a nontrivial exposed Newton edge in coordinates `(x,y)=(u,f)`; the
++orientation is slope `+1`.
++
++The endpoint issue in the earlier review is repaired. It is not necessary
++that the constant term of `H` be nonzero. If `beta4 != 0`, `H` has a root
++at the nonzero value `T=-beta4`; hence it cannot be the only monomial of
++degree 18. If `beta4=0` but `a != 0`, then
++`H=T^17(bT+a)` is also nonmonomial. Consequently, if either desired G3
++equality fails, the exposed face is a genuine slope-one edge.
++
++The primary-source import applies at exactly this strength. Corollary 1.6
++states that for `P,Q` in `L=K[x^{1/l},x^{-1/l},y]` with bracket in
++`K^*`, the Newton polygon of `P` has no edge of slope 1. Taking `l=1`,
++`K=C`, `x=u`, `y=f` satisfies its hypotheses; the sign change in the
++bracket is immaterial. The corollary is in §1, before the paper's later
++minimal-pair and standard-pair restrictions. It requires neither
++minimality nor standardness. It rules out the edge above and forces `H`
++to be a monomial. Degree 18 then makes `H=bT^18`; its factorization gives
++`beta4=0` and then `a=0`. No unproved endpoint or full-polygon claim is
++used.
++
++The separate weighted-Jacobian coefficient calculation also checks out.
++If `z=[f^3]c26` is nonzero, the unique weight-55 Q face is
++`z f^55(T+beta4)^26`. Its bracket with the weight-36 P face has nonzero
++`T^43` coefficient `-54bz`, contradicting that `J` is constant. Thus
++`z=0`. At weight 54, the P and Q face bracket must vanish and gives
++`2HK'-3H'K=0`. Since `H,K` are nonzero, this is equivalent in `C(T)`
++to `(K^2/H^3)'=0`, hence `K^2=C H^3`. If `a != 0`, the orders at
++`T=-beta4` are respectively even and 51, impossible. With `a=0`, the
++identity forces `K` to be a scalar multiple of `(T+beta4)^27`, so the
++displayed form of `K` forces `d=[f^2]c26=0`. This part uses the explicit
++Q-side E1 bound `q1=3`; it is sound but not needed for G3 once
++Corollary 1.6 is used.
++
++## Audit card
++
++**FIRST BAD BRIDGE:** none in the frozen repaired proof.
++
++**REPLACEMENT ARGUMENT:** the source's slope-one corollary applies to the
++actual polynomial Keller pair in coordinates `(u,f)`. A nonzero root of
++`H` when `beta4 != 0` (or the two-term form when `beta4=0,a!=0`) proves
++the face is nonmonomial without assuming its constant endpoint occurs.
++
++**CONDITIONAL SUFFIX THAT SURVIVES:** the four coefficient vanishings
++hold in the specified chart/cell. They establish G3 for this cell only.
++
++**UNNECESSARY DEPENDENCIES:** the weighted-Jacobian derivation and
++`q1=3` are unnecessary for G3, but independently establish the two
++Q-coefficient vanishings under the stated stronger chart contract.
++
++**NON-CLAIMS:** no G1' upper-corner transfer, no application of GGHV22
++Proposition 4.1 to this pair, no exclusion of the `(72,108)` cell, no
++universal row-8c chart admission, and no unrestricted JC2 proof.
++
++**REOPENING CONDITION:** none for the reviewed G3 result. Any D18 cell
++exclusion must still independently establish the G1' full upper-corner
++bridge identified in the corner-bridge reconciliation.
