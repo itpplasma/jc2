@@ -19354,6 +19354,38 @@ nodes:
   - research/autonomous-20260923/row8c-actual-chart-admission-low/short-stub-coordinate.md
   - research/autonomous-20260923/row8c-actual-chart-admission-low/check_short_stub_model.py
   - research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna-short-stub/review.md
+- id: C_20260923_ROW8C_SHORT_STUB_SIDE_BRANCH_CONTRACTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna-branch/review.md
+  lane: UNBLOCK-SOURCE
+  proof_depends_on:
+  - C_20260923_ROW8C_SHORT_STUB_COORDINATE_E1_BOUND
+  applicability_depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Given the full original-A2 completion with M(-1) leaf--E1(-1)
+    of valence two--E2, every connected side branch T attached only
+    to E2 has negative-definite unimodular intersection lattice and
+    can be contracted on the smooth source while preserving X=A2,
+    other fibres and marked divisorial valuations. A pure negative E8
+    side branch cannot occur on this actual source.
+  result: >-
+    The isotropic fibre M+E1 and full-boundary unimodularity give the
+    lattice claims. The short-stub pencil has E2 as section and each
+    nonempty branch lies in a finite fibre with one retained affine
+    line. K.F=-2 and adjunction force a branch (-1)-curve; iteration
+    supplies smooth source contractions until the branch disappears.
+  boundary: >-
+    This is source-side branch removal after the short stub is given.
+    The actual Keller target map descends through the contraction only
+    if it is constant on the branch; this is not proved for reducible
+    branches. The theorem does not produce the short stub from arbitrary
+    row-8c cable data or identify the N valuation, so it does not close
+    chart admission or unrestricted JC2.
+  files:
+  - research/autonomous-20260923/row8c-actual-chart-admission-low/branch-extension.md
+  - research/autonomous-20260923/row8c-actual-chart-admission-low/branch-freeze.json
+  - research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna-branch/review.md
 - id: C_20260923_ZERO_CORRECTION_CYCLIC_GERM
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r4-zero-correction-review-luna/review.md

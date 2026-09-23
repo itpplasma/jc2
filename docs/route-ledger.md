@@ -7322,6 +7322,14 @@ multi-branch R4 partners and mu>=12; no whole-R4 exclusion follows.
 Each item retires exactly the implication named, with its counter-model or its equivalence proof. The
 cells themselves stay open. Coordinator integration of reviewed or exact packets.
 
+The reviewed short-stub side-branch theorem rules out a pure negative E8
+branch and contracts every connected E2 side branch on the original source
+once that stub is present. Lattice unimodularity alone would allow E8;
+the rational pencil and canonical degree supply the decisive (-1)-curve.
+Target-morphism descent for a reducible branch and production of the stub
+from arbitrary row-8c cable data remain open. The coordinate/E1 degree
+bound already tolerates those branches, so this is not chart admission.
+
 - **3-manifold covering alone cannot force central fibre degree one.** Counter-model: a degree-48 cover
   of the (2,3)|(2,3) link exterior with total space S^3 and a compatible JSJ lift, with fibre degree
   o=2 on every missing piece ([research/coord-20260922/bb1-r8c-graph-manifold-covers/](research/coord-20260922/bb1-r8c-graph-manifold-covers/proof.md),

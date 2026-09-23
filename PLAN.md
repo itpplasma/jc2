@@ -255,6 +255,14 @@ docs/frontier-index.md.
   branches. This shortens the chart entrance needed for the degree
   consumer. Producing even this stub from arbitrary residual cable
   data, and identifying the N valuation, remain OPEN.
+- Updated 23 September: C_20260923_ROW8C_SHORT_STUB_SIDE_BRANCH_CONTRACTION
+  is fresh Luna IPWS, conditional on that short stub. Every connected
+  E2 side branch has negative-definite unimodular lattice, contains a
+  source (-1)-curve, and can be removed by source contractions that
+  preserve X and other marked valuations; a pure E8 branch is impossible.
+  Target-map descent is still unproved for reducible branches. This does
+  not shorten the coordinate/E1 consumer, which already tolerates side
+  branches, or produce the stub from row-8c cable data.
 - Updated 23 September: C_20260923_ROW8C_AM_STUCK_14_21_EXCLUSION excludes the first
   genuinely proper-power AM-stuck marked face with N poles (14,21). The E1/N data
   force P quadratic with a square coefficient having a simple root; the exact generic

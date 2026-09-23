@@ -1,0 +1,7 @@
+{
+  "base": "0e45682c7cd22def94ad3639b283b066cdb3e710",
+  "patch_sha256": "14c17cf71c9d625b082d19893ffbbfccdf040e087dee55653d1228307f5770fb",
+  "proof_sha256": "066bb497b06edb50d4af0d3d38a93d3c597fea9283d26e8ff229ce49011a1719",
+  "dependency_sha256": "2ebc63f5c03263bb6d67061e6530a548a206321e791f99658433023cd840273f",
+  "status": "AUTHOR-PROOF; short-stub theorem dependency; independent review required"
+}
