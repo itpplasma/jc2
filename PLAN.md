@@ -54,6 +54,19 @@ Original-source disjoint branch supports rule out the nodal components.
 Exceptional points use exact local generation and previously reviewed
 line/order-four exclusions. Other R7 support types and row 8c remain open.
 
+**R7 literal shared-end cubic-pair closure (24 September).** Fresh Astra
+review excludes the generic nodal III* locus `Ω={e(3b+2)ABT≠0}` as complete
+active support at every nontrivial degree, with inactive decorations:
+the full projective pair has constant contact tree, so its marked affine
+complement transports from the certified `π1=Z²` anchor, and original-source
+nodal branch disjointness rules out activity
+(`C_20260924_R7_NODAL_III_OMEGA_EXCLUSION`). A separate reviewed
+five-cell composition with Delta, U5, the cusp line, (L), (V), and the
+existing outside-III* theorem closes the **entire literal two distinct
+shared-end `(2,3)/(2,3)` cubic-pair class**
+(`C_20260924_R7_SHARED_END_CUBIC_PAIR_FULL_EXCLUSION`). It does not admit
+arbitrary R7 sources to this class or close other shared ends.
+
 **R6(b) `(6,9), I=1` partial closure (23 September).** The reviewed
 same-source trefoil cable calculation excludes `gcd(e,14-j)=1` and the
 entire literal levels `j=1,7,13,17` at every normal index
@@ -448,24 +461,26 @@ docs/frontier-index.md.
   OB makes their supports disjoint, and the connector relations force
   their unions to coincide with all sheets. The component support
   sum is then mu, contradicting the reviewed source Euler bound
-  mu-1. The three remaining nodal Delta components are still only
-  sampled Z² controls; general R7 and row 8c remain OPEN.
+  mu-1. Its then-remaining Delta components were subsequently closed
+  by C_20260923_R7_NODAL_III_DELTA_EXCLUSION; general R7 and row 8c
+  remain OPEN.
 - Updated 23 September: C_20260923_R7_NODAL_DELTA_NODE_TANGENCY_A4_CONTROL
   is fresh Luna IPWS at the exact residual nodal point b=-8/9,
   e=4i/27. Its two-cubic affine complement surjects onto nonabelian
   A4, so the sampled Z² calculations cannot be extended unchanged
   across the whole Delta component. The partner is tangent to one
   branch of the first cubic's node. This is an unmarked complement
-  control, not an actual Keller-source exclusion; generic Delta
-  strata and marked OB/Euler analysis remain OPEN.
+  control, not itself an actual Keller-source exclusion. The later
+  reviewed Delta theorem uses separate marked local generation there.
 - Updated 23 September: C_20260923_R7_NODAL_III_STAR_U5_U7_EXCLUSION
   is Luna IPWS at the complete two-ramified-component nodal III*
   support on U5 or U7, with extra unramified missing curves allowed.
   An exact real-wiring and compact-isotopy proof replaces N3's
   numerically guarded sample braids and gives pi1=Z^2 across both
   strata. The reviewed Theorem A self-node support rule then excludes
-  the source at every degree. Nodal Delta, other partners and k>=3
-  ramified supports remain OPEN.
+  the source at every degree. Its then-open nodal Delta and generic partner
+  strata are covered by the later reviewed Delta and Ω theorems;
+  other partners and k>=3 ramified supports remain OPEN.
 - Updated 23 September: C_20260923_R7_SOLE_ACTIVE_A6_ALL_DEGREE_EXCLUSION
   is fresh Luna IPWS for the entire actual sole-active A6 PIN datum,
   including reduced d>=25. Each of its two T(2,n), n=3 mod 6 cusp

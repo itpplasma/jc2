@@ -8031,3 +8031,18 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   ([proof](../research/autonomous-20260923/campaign-r7-delta/proof.md),
   [Astra review](../research/autonomous-20260923/campaign-r7-delta/review-astra/review.md),
   [correction addendum](../research/autonomous-20260923/campaign-r7-delta/review-astra/addendum-v2.md)).
+
+- **Full projective-pair transport removes projection artifacts in the
+  generic nodal III* family.** On `Ω={e(3b+2)ABT≠0}`, exact
+  resultant/discriminant and infinity equations give one constant
+  embedded contact tree. Simultaneous resolution transports the
+  certified full marked `Z²` complement through the old x-projection
+  collision curves. Actual-source nodal branch disjointness excludes
+  the pair; the separate five-cell composition with reviewed Delta,
+  U5, M, L, V and outside-III* results closes the entire literal
+  two-distinct-shared-end `(2,3)/(2,3)` cubic-pair class. This does
+  not close other R7 supports or arbitrary admission
+  ([Ω proof](../research/autonomous-20260924/r7-cubic-pair-omega-transport-low/proof.md),
+  [composition](../research/autonomous-20260924/r7-cubic-pair-omega-transport-low/composition.md),
+  [Astra review](../research/autonomous-20260924/r7-cubic-pair-omega-transport-low/review-astra/review.md),
+  [addendum](../research/autonomous-20260924/r7-cubic-pair-omega-transport-low/review-astra/addendum-v2.md)).

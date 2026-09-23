@@ -22479,6 +22479,71 @@ nodes:
   - research/autonomous-20260923/campaign-r7-delta/review-astra/check_v2.py
   - research/autonomous-20260923/campaign-r7-delta/review-astra/v2-input-check.json
 
+- id: C_20260924_R7_NODAL_III_OMEGA_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260924/r7-cubic-pair-omega-transport-low/review-astra/addendum-v2.md
+  lane: R7
+  depends_on:
+  - C_20260923_R7_NODAL_III_DELTA_EXCLUSION
+  - C_20260923_R7_NODAL_III_STAR_U5_U7_EXCLUSION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Exclude the complete active support of the exact two-nodal-cubic
+    pair C1:y^2=x(x+1)^2 and C2:(y-e)^2=(x-b)(x+1+b/2)^2 on
+    Omega={e(3b+2)A B T nonzero}, at every nontrivial degree.
+  result: >-
+    The full projective pair including infinity has two free self-nodes,
+    three transverse mutual crossings, and infinity contacts (3,3,6)
+    throughout connected Omega. A simultaneous embedded resolution
+    transports marked full affine complements from the certified N3
+    anchor, giving pi1=Z^2. Original-source node branch disjointness
+    then contradicts activity, with inactive decorations allowed.
+    Old x-projection artifact curves inside Omega are covered.
+  boundary: >-
+    No constancy across Delta tangencies, e=0 or cusp-line boundaries,
+    other active supports, or unrestricted JC2 is asserted.
+  files:
+  - research/autonomous-20260924/r7-cubic-pair-omega-transport-low/proof.md
+  - research/autonomous-20260924/r7-cubic-pair-omega-transport-low/check.py
+  - research/autonomous-20260924/r7-cubic-pair-omega-transport-low/check.log
+  - research/autonomous-20260924/r7-cubic-pair-omega-transport-low/omega.patch
+  - research/autonomous-20260924/r7-cubic-pair-omega-transport-low/omega-freeze.json
+  - research/autonomous-20260924/r7-cubic-pair-omega-transport-low/review-astra/review.md
+  - research/autonomous-20260924/r7-cubic-pair-omega-transport-low/review-astra/addendum-v2.md
+  - research/autonomous-20260924/r7-cubic-pair-omega-transport-low/review-astra/oracle.py
+
+- id: C_20260924_R7_SHARED_END_CUBIC_PAIR_FULL_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260924/r7-cubic-pair-omega-transport-low/review-astra/addendum-v2.md
+  lane: R7
+  depends_on:
+  - C_20260924_R7_NODAL_III_OMEGA_EXCLUSION
+  - C_20260923_R7_NODAL_III_DELTA_EXCLUSION
+  - C_20260923_R7_NODAL_III_STAR_U5_U7_EXCLUSION
+  - C_20260923_R7_SHARED_END_CUBIC_PAIR_EXCLUSION
+  statement: >-
+    Exclude every complete active pair of two distinct literal
+    shared-end (2,3)/(2,3) polynomial cubics, at every nontrivial
+    original-plane Keller degree, with arbitrary inactive decorations.
+  result: >-
+    The normalized nodal III* parameter plane has an exhaustive
+    five-cell partition: Delta, Omega, e=0 off Delta, cusp line off
+    Delta, and their e=0 intersection. The new Omega theorem and
+    reviewed Delta, U5, M and L results exclude these cells.
+    Reviewed outside-III* shared-end and both-cuspidal V exclusions
+    complete the literal two-distinct-cubic class.
+  boundary: >-
+    This neither admits arbitrary R7 data to these literal curves
+    nor excludes other shared-end types, three or more active
+    components, separated ends or unrestricted JC2.
+  files:
+  - research/autonomous-20260924/r7-cubic-pair-omega-transport-low/composition.md
+  - research/autonomous-20260924/r7-cubic-pair-omega-transport-low/composition.patch
+  - research/autonomous-20260924/r7-cubic-pair-omega-transport-low/composition-freeze.json
+  - research/autonomous-20260924/r7-cubic-pair-omega-transport-low/proof.md
+  - research/autonomous-20260924/r7-cubic-pair-omega-transport-low/review-astra/review.md
+  - research/autonomous-20260924/r7-cubic-pair-omega-transport-low/review-astra/addendum-v2.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
