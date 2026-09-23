@@ -22075,6 +22075,40 @@ nodes:
   - research/autonomous-20260923/astra-r7-trigonal-marked/review-astra/recomputed.g
   - research/autonomous-20260923/astra-r7-trigonal-marked/review-astra/topology.log
 
+- id: C_20260923_ROW8C_SLE_GATE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/astra-sle-uniform-chart-max/review-astra/review.md
+  lane: ROW8C
+  statement: >-
+    Test whether literal E1 poles, common-chart degree data, a
+    polynomial last-face auxiliary and a complete admissible GGHV
+    necessary chain with terminal (2,3) force the strict b>2a
+    hypothesis of the reviewed SLE exclusion.
+  result: >-
+    The explicit non-Keller pair t=X^7Y^4, R=Y(t-1)^5,
+    P=R^2+X^2, Q=R^3+X^3 has d=42,G=56, edge eta=(-4,7),
+    unique polynomial auxiliary F=XY(t-1)(7t-8)/16, literal E1
+    poles (2,3), and a complete admissible chain from (21,35) to
+    (27/7,5) with terminal (2,3). Here b<2a and the prescribed
+    centre shear turns the original edge into monomials. Separately,
+    GGV Theorem 7.6(8) rules out q=1 at actual type-II corners.
+  boundary: >-
+    The full Jacobian is nonconstant, no actual terminal type-I
+    Keller pair or global G0 certificate is constructed, and this
+    does not refute an SLE gate derived from the full Keller
+    hypothesis. It excludes only the weaker listed-premise shortcut;
+    arbitrary admitted-chart exclusion, row-8c admission and JC2
+    remain open.
+  files:
+  - research/autonomous-20260923/astra-sle-uniform-chart-max/proof.md
+  - research/autonomous-20260923/astra-sle-uniform-chart-max/check.py
+  - research/autonomous-20260923/astra-sle-uniform-chart-max/check.log
+  - research/autonomous-20260923/astra-sle-uniform-chart-max/freeze.json
+  - research/autonomous-20260923/astra-sle-uniform-chart-max/frozen.patch
+  - research/autonomous-20260923/astra-sle-uniform-chart-max/review-astra/review.md
+  - research/autonomous-20260923/astra-sle-uniform-chart-max/review-astra/oracle.py
+  - research/autonomous-20260923/astra-sle-uniform-chart-max/review-astra/oracle.log
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

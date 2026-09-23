@@ -51,6 +51,15 @@ interface (`C_20260923_R7_TRIGONAL_TWO_A6_DEG10_EXCLUSION`). The live
 `mu=10` permutation profile has no proved admission to this degree-ten
 curve class; higher-degree trigonal supports remain open.
 
+**Chart shortcut control (23 September).** A fresh Astra-reviewed exact
+non-Keller `d=42,G=56` pair satisfies the literal E1 poles, polynomial
+last-face auxiliary and complete admissible GGHV arithmetic chain with
+terminal `(2,3)`, yet its edge slope has `b<2a` and the required centre
+shear destroys that edge (`C_20260923_ROW8C_SLE_GATE_CONTROL`). Thus these
+data alone cannot force the strict SLE gate or a uniform admitted-chart
+exclusion. The full constant-Jacobian/global-certificate producer remains
+open; actual type-II corners separately have `q>1`.
+
 **Coordinator state (23 September).** JC2 is OPEN. The residual map is
 [FA/23](research/final-assembly-20260921/23-coverage-refresh-20260923-loopC2.md), plus the top block of
 docs/frontier-index.md.

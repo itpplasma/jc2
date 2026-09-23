@@ -1,0 +1,50 @@
+{
+  "result": "PASS: explicit non-Keller necessary-chain and auxiliary-face escape",
+  "degree_data": {
+    "d": 42,
+    "g": 21,
+    "G": 56,
+    "ordinary": [
+      112,
+      168
+    ]
+  },
+  "edge": {
+    "eta": [
+      -4,
+      7
+    ],
+    "p": 3,
+    "q": 7,
+    "SLE_b_gt_2a": false
+  },
+  "chain": {
+    "A0": [
+      21,
+      35
+    ],
+    "A0prime": [
+      1,
+      0
+    ],
+    "A1": [
+      "27/7",
+      5
+    ],
+    "length": 1
+  },
+  "E1_orders": [
+    -2,
+    -3
+  ],
+  "auxiliary_identity": true,
+  "full_Jacobian_constant": false,
+  "mutated_auxiliary_rejected": true,
+  "wrong_terminal_multiplicity_rejected": true,
+  "nonclaims": [
+    "Keller pair",
+    "actual terminal type-I face",
+    "full G0 certificate",
+    "JC2"
+  ]
+}

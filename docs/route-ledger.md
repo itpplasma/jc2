@@ -7934,3 +7934,13 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   boundary support may still make Orevkov-style multichart elimination
   effective ([proof](../research/autonomous-20260923/row8c-multichart-support-low/proof.md),
   [Luna review](../research/autonomous-20260923/row8c-multichart-support-low/review-luna/review.md)).
+
+- **Necessary chart chains do not force the strict SLE shear gate.**
+  An explicit non-Keller `d=42,G=56` pair has literal E1 poles, a unique
+  polynomial last-face auxiliary and a complete admissible GGHV chain
+  ending with `(2,3)`, but its edge has `b<2a` and the centre shear
+  destroys it. This retires the proposed automatic gate from those
+  listed premises alone. The full Keller identity and global G0
+  certificate could still force an appropriate gate; actual type-II
+  `q=1` is independently impossible ([proof](../research/autonomous-20260923/astra-sle-uniform-chart-max/proof.md),
+  [Astra review](../research/autonomous-20260923/astra-sle-uniform-chart-max/review-astra/review.md)).

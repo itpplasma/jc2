@@ -1,0 +1,41 @@
+{
+  "verdict": "PASS WITH SCOPE",
+  "reviewer": "astra_review_sle_uniform_chart",
+  "candidate_base": "4e601b78827b83f23b7fc3112a83a352ccf6854a",
+  "candidate_patch_sha256": "c4302deb5b39f2874173cff7f3722d972b90d9f179802c5bc0e1b607cdf874ba",
+  "files": [
+    {
+      "path": "research/autonomous-20260923/astra-sle-uniform-chart-max/freeze.json",
+      "sha256": "8183665c7bc12eefd4a2e6650f57c77fa7993465720d3aa3e931d64a400b266d"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-sle-uniform-chart-max/frozen.patch",
+      "sha256": "c4302deb5b39f2874173cff7f3722d972b90d9f179802c5bc0e1b607cdf874ba"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-sle-uniform-chart-max/proof.md",
+      "sha256": "107060333a9cf640f956ddff45c9551c9687b9f4fe36a8f2b47f38e4953ebc45"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-sle-uniform-chart-max/check.py",
+      "sha256": "13ea66bfb86054df3a4d57bb81439e526ff570be972af9744f135e0ef755e65c"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-sle-uniform-chart-max/check.log",
+      "sha256": "b1e9f2b0195fa5cc0fdf381fe0ed448494aff621ad925e5203ad039ecd485bfc"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-sle-uniform-chart-max/review-astra/review.md",
+      "sha256": "953fca2551734eaeeea41e1ce5f2e5b336168f76912d9efc2fbe89638a3f143d"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-sle-uniform-chart-max/review-astra/oracle.py",
+      "sha256": "eeaeebb59b54e2c937d00c61716334ae75fddd929db5045fdf30d6844175e32e"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-sle-uniform-chart-max/review-astra/oracle.log",
+      "sha256": "3164015061685f35ab071e4d5c5bb69b7b013efda945b47b51d128e578b72a0a"
+    }
+  ],
+  "oracle_exit_code": 0
+}
