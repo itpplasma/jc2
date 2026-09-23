@@ -7308,6 +7308,15 @@ cone count and S3 filling to an f=2 exclusion. A full target-piece cover,
 all complementary boundary lattices and actual filling markings are still
 needed; the degree-twelve polynomial control remains non-Keller.
 
+The fresh Luna-reviewed zero-correction theorem uses the original-plane
+endpoint chain to make a b=0 missing-prime germ smooth and cyclic; the
+finite normal cusp double cover shows that finite flatness alone cannot
+do this. Independently, the reviewed Orevkov Lemma 5.2 adapter identifies
+his contracted source with the full finite normalizer. For the degree-eleven
+R4 E'(2,1) prime, b'=0 and k=1 give ell=e'=2, so cuspidal individual D'
+branches are excluded by the original lemma. Retain the nodal and tangent
+multi-branch R4 partners and mu>=12; no whole-R4 exclusion follows.
+
 ## Row-8c and bypass routes retired by explicit no-go models: 23 September 2026
 
 Each item retires exactly the implication named, with its counter-model or its equivalence proof. The

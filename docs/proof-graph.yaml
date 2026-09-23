@@ -19354,6 +19354,68 @@ nodes:
   - research/autonomous-20260923/row8c-actual-chart-admission-low/short-stub-coordinate.md
   - research/autonomous-20260923/row8c-actual-chart-admission-low/check_short_stub_model.py
   - research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna-short-stub/review.md
+- id: C_20260923_ZERO_CORRECTION_CYCLIC_GERM
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r4-zero-correction-review-luna/review.md
+  lane: R4
+  applicability_depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    For a missing prime of the full finite normalization of an original
+    plane Keller map, zero local correction b=ell-e*k at a normalization
+    point forces the finite normal germ to be a smooth cyclic fold:
+    the selected source and image branches are smooth, k=1, ell=e, and
+    the map is analytically (u,w) -> (u^e,w) along that branch.
+  result: >-
+    Orevkov's actual-plane resolution supplies a terminal dicritical
+    curvette on a linear exceptional chain, whose complement group is
+    cyclic. Zero correction makes the selected branch the whole reduced
+    preimage in its local finite summand; its unramified complement is
+    a connected finite cover. A singular plane-branch knot group cannot
+    contain a finite-index cyclic subgroup. The smooth-branch cover is
+    uniquely cyclic, giving the asserted analytic model. The ordinary
+    cusp double-cover germ shows why finite flatness alone is insufficient.
+  boundary: >-
+    The theorem concerns the actual original-plane boundary and one
+    selected local branch. Distinct smooth branches may collide or be
+    tangent. It does not exclude positive-correction points or prove a
+    polynomial inverse. The reviewer withdrew an earlier cusp objection
+    because that cusp does not satisfy the full endpoint-arrow premise.
+  files:
+  - docs/zero-correction-cyclic-germs.md
+  - research/autonomous-20260923/r4-zero-correction-review-luna/review.md
+- id: C_20260923_R4_OREVKOV_52_SMOOTH_BRANCH_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r4-orevkov-l52-adapter-low/review-luna/review.md
+  lane: R4
+  applicability_depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    On the original plane Keller carrier, local fiber length ell=e at
+    a missing-prime point invokes Orevkov's original Lemma 5.2 and makes
+    the selected image branch smooth, even if the finite normalizer is
+    singular. In the reviewed degree-eleven R4 f=2 carrier, the second
+    prime E' has e'=2, residue degree one and b'=0 everywhere, so every
+    individual branch of D' is smooth.
+  result: >-
+    The Stein factor of the resolved original-plane map over the affine
+    target is canonically the full finite normalizer Y. Orevkov's local
+    multiplicity is ell, including at singular Y points, while his
+    generic multiplicity along the selected prime is e, not e times
+    residue degree. The reviewed R4 R1/R2 data give local k=1 and
+    ell=e'k+b'=2, meeting the original equality hypothesis directly.
+  boundary: >-
+    This discharges the cuspidal-branch subclaim previously conditional
+    on ZC; it does not assert that D' is globally smooth or that its
+    normalization is injective. Nodal and tangent intersections of
+    smooth branches remain possible, as do mu>=12 and unrestricted JC2.
+    The original Orevkov lemma has no global degree-three restriction.
+  files:
+  - research/coord-20260922/bl1-review-bb6-r4f2-r1r2/review.md
+  - research/autonomous-20260923/r4-orevkov-l52-adapter-low/proof.md
+  - research/autonomous-20260923/r4-orevkov-l52-adapter-low/freeze.json
+  - research/autonomous-20260923/r4-orevkov-l52-adapter-low/sources/jc86.pdf
+  - research/autonomous-20260923/r4-orevkov-l52-adapter-low/review-luna/review.md
 - id: C_20260923_ROW8C_E1_POLE_DEGREE_TRANSFER
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/connector-20260923/row8c-pole-degree-transfer/review-luna/review.md

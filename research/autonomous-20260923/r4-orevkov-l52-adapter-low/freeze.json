@@ -1,0 +1,18 @@
+{
+  "base": "16d879d4b1305d3b4bcb72c3a07e047fc79f33df",
+  "status": "AUTHOR-PROOF",
+  "primary_url": "https://www.math.univ-toulouse.fr/~orevkov/jc86.pdf",
+  "hashes": {
+    "research/autonomous-20260923/r4-orevkov-l52-adapter-low/proof.md": "3a728e01923758c4388c21cb2f2780fea219f4d05feff0b605f5ac1157173c62",
+    "research/autonomous-20260923/r4-orevkov-l52-adapter-low/sources/jc86.pdf": "f80d4a7d7e04987ce7dece58f33cff20ea9210183ca3ffd4488f39a2147532db",
+    "research/autonomous-20260923/r4-orevkov-l52-adapter-low/sources/jc86.txt": "63ccad55a888cdc3d29a15cd8f6cc5c22a40915e4462532b33f47d4d8f75a663"
+  },
+  "input_hashes": {
+    "research/coord-20260922/bl1-review-bb6-r4f2-r1r2/review.md": "8cd406d72830cd893e27e39a15a1831d2b84145135a01bc971c596a1e430d6bf",
+    "docs/cubic-ramification-and-residue-cover-bound.md": "a35f88a044655dc693d8e5127b4dcdc28bef2e54f95b7fc598ac81756fc28a7f",
+    "docs/zero-correction-cyclic-germs.md": "3b8452189a68878f8ea5bc0593e8bac913e15ba31bd7800ec7da5a20345ab8da",
+    "research/autonomous-20260923/r4-zero-correction-review-luna/review.md": "84226a5badfee2551fce33e5d7f3575d04384931273f126f79f4080dd4bec49d",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5"
+  },
+  "patch_sha256": "472a3f46ddb04049b659e96b13559718e619634714c99df61be3f0542789d0ac"
+}

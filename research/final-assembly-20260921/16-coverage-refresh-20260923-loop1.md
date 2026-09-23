@@ -17,7 +17,7 @@ nine bl1 results (`R/bl1-*` with `review-opus/`; three packets sit in the untrac
 | Theorem TD | IPWS (Opus, own Laurent oracle) | NQ contract of the (N) leaf (3,7,4), all z, z', p_N: no valuation on the closed twig [E1,N] lies over v_c; F_* maps the twig into the direction x=lambda=A0(0)^3 at v_c. EXCLUDED: every realisation with 3p_D!=2q_D at some twig vertex. Residual: (2:3)-proportional, Morrow-shaped, in_N P=c m^2, in_N Q=c' m^3, h_N>=7. (iv), chart contract (v_E2=-deg_u, two-output box): (deg_u P,deg_u Q)=h_2(2,3), Q already u-minimal, n=3d/2, g=d/2, r=2; odd d excluded; h_N>=59 | `R/bl1-r8c-b1-valuative-adjacency/` |
 | bb7 (O)-check, Thm OC(a)-(c), Cor. | IPWS (bl1 reviewer, then fresh Opus) | same leaf/chart (0), A0(0)!=0: no twig vertex lies over v_c; node-location forcing is equivalent to emptiness of the leaf, so that route is retired as CIRCULAR. Defect: the E1 ray (-1,3) is not universal (registry E1-face control); a(E1)=2 still holds | `R/bl1-review-thm-oc/` |
 | Theorem PIN | IPWS (Opus, own braid oracle; two corrections) | bb7 SA3 datum (sole ramified W, W^nu=A^1, r=3, mu=6, image A_6): u=0, two simple critical places are A_2m cusps, 3 does not divide d, rho(g1g2g3) a 5-cycle, 5 \| d. Excluded: every d not divisible by 5, and d=5 (A_4-cusp stratum by theory, generic stratum ECS single engine + numerical oracle) | `R/bl1-r7v-sole-active-a6-curve/` |
-| bb6 R1, R2 (R4 f=2, mu=11) | IPWS for R1 and R2 except one sub-claim (Opus) | boundary exactly E(3,2) over D={x^2=y^3} plus E'(2,1) over one D'!=D, D' A^1-normalised with one place at infinity; ramified part exactly D u D'. "D' has only smooth branches" is CONDITIONAL on Thm ZC (AP). Hence "mu=11, smooth D'" is now IPWS (via SP, Lemma T, SF/SE) | `R/bl1-review-bb6-r4f2-r1r2/` |
+| bb6 R1, R2 and Orevkov 5.2 adapter (R4 f=2, mu=11) | IPWS (Opus R1/R2, fresh Luna ZC and direct original-lemma adapter) | boundary exactly E(3,2) over D={x^2=y^3} plus E'(2,1) over one D'!=D, D' A^1-normalised with one place at infinity; ramified part exactly D u D'. Every individual D' branch is smooth: k=1 and b'=0 give ell=e'=2, so Orevkov's original lemma applies on the same finite normalizer. Smooth D' is closed via SP, Lemma T, SF/SE; distinct smooth branches may still meet | `R/bl1-review-bb6-r4f2-r1r2/`, `research/autonomous-20260923/r4-orevkov-l52-adapter-low/` |
 | E2 extra-leaf contraction (post-base, 91e4019c) | IPWS (Luna; C_20260923_ROW8C_E2_EXTRA_LEAF_CONTRACTION) | full actual A2 boundary M(-1)-E1(-1)-E2: every extra irreducible E2 leaf is a (-1)-curve, target-contracted when kappa_M=2; finitely many removable, preserving X and other valuations. Restores the bb2 twig only if corridor, weights and markings already hold; abstract cable admission OPEN | `research/autonomous-20260923/row8c-actual-chart-admission-low/` |
 | Short-stub coordinate and E1 transfer | IPWS (Luna; C_20260923_ROW8C_SHORT_STUB_COORDINATE_E1_BOUND) | on a full original-A2 boundary, M(-1) leaf--E1(-1) valence two--E2 already gives a polynomial coordinate f via a rational pencil, regardless of further branches. If kappa_M=2, a lawful complement u gives deg S<=p_E1(S)+4deg_u S. No E3/N twig or target blowdown needed for this degree consumer; the stub itself and N valuation are not produced from abstract cable data | `research/autonomous-20260923/row8c-actual-chart-admission-low/` |
 | First common-chart degree cell | IPWS (Luna; C_20260923_ROW8C_D18_FIRST_CHART_CELL) | TD(iv) and T share the exact marked original-plane chart. Their reduced degree ratio (2,3), Heitmann lower bound and reviewed GGHV22/ABH94 filters exclude d<18 there. First numerical survivor: u-degrees (18,27), ordinary degrees (72,108), the GGHV exceptional pair. Neither existence nor arbitrary-source chart admission follows | `research/autonomous-20260923/row8c-d18-combination-review-luna/` |
@@ -61,9 +61,10 @@ E1 p1=2 chart; TD(iv): v_E2=-deg_u plus the two-output box), the first in-chart 
   node-location route is circular [OC, IPWS]. Chart: odd d excluded and (r,s)=(2,3) [TD(iv), IPWS chart];
   refined d=8 floor [IPWS chart]; first numerical common-chart cell d=18, (72,108) [fresh Luna IPWS].
   Chart universality OPEN; extra E2 leaves contract [Luna IPWS]; corridor, weights, markings open.
-* **R4 f=2** (inside R6/R7). mu=11: boundary pinned [R1 IPWS]; smooth D' closed [IPWS]; D' in the (V) or
-  (L) orbit against D closed [Thm V, Thm L, IPWS]; D' with a cuspidal branch is excluded only
-  CONDITIONALLY on ZC; other singular D' open; mu>=12 open.
+* **R4 f=2** (inside R6/R7). mu=11: boundary pinned [R1 IPWS]; every D' branch smooth
+  [Orevkov 5.2 adapter, Luna IPWS], so cuspidal branches are excluded; globally smooth D' closed
+  [IPWS]; D' in the (V) or (L) orbit against D closed [Thm V, Thm L, IPWS].
+  Collisions and tangencies of distinct smooth D' branches remain open; mu>=12 open.
 
 ## 3. New exact RED set (smallest instances are record minima, not certified minima)
 
@@ -96,8 +97,9 @@ E1 p1=2 chart; TD(iv): v_E2=-deg_u plus the two-output box), the first in-chart 
   Gamma_0 of type (3,4) with an A_2 cusp against a (2,s) partner. (v) Sole-active A_6 datum: smallest
   d=10, W=(t^3-3t,q), q'=(t^2-1)h, deg h=7, 4 parameters after moves, two A_2-type cusps at t=+-1,
   transverse two-branch collisions, rho(g1g2g3) of type (1,5); then d=20, 25, ...; r(W)>=4.
-* **R4 f=2.** Smallest: mu=11 with D' carrying a cuspidal branch (closed only under ZC), then nodal
-  quartic partners against D={x^2=y^3}; mu>=12.
+* **R4 f=2.** Smallest: mu=11 with D' having intersecting smooth branches, beginning with nodal
+  quartic partners against D={x^2=y^3}; mu>=12. Cuspidal individual branches are excluded
+  by the reviewed original-lemma adapter.
 
 ## 4. Hard blockers: mechanisms tried and how each failed
 
@@ -126,8 +128,10 @@ carries an A_6 rep passing every group filter and dies only by the Euler budget 
 a component directly (it needs a curve inside it), and no Lemma LC/ZvK step was attempted.
 **R6(b), R6(c).** Unchanged from FA/15 s.4 (census gives budgets, not exclusions; number-field ZvK
 timed out at orbit degrees 4, 6, 11; F6 only transports).
-**R4 f=2.** The germ w^2=x^2-y^3 (e=2, k=1, ell=2, b=0 over a cusp) shows that "b'=0 => smooth
-branch" has no local proof; it needs ZC's plane endpoint input.
+**R4 f=2.** The germ w^2=x^2-y^3 (e=2, k=1, ell=2, b=0 over a cusp) shows that finite
+normality and zero correction alone do not force a smooth branch. The reviewed ZC proof uses
+the actual plane endpoint input; the independent R4 adapter invokes Orevkov's original
+ell=e lemma on the same finite normalizer. Neither excludes collisions of smooth branches.
 
 ## 5. Six most promising next attacks (ranked by reach toward unrestricted JC2)
 

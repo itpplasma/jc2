@@ -24,7 +24,7 @@ also an exact-symplectic higher-dimensional control.
 ## Current proof queue
 
 **Coordinator state (23 September).** JC2 is OPEN. The residual map is
-[FA/15](research/final-assembly-20260921/15-coverage-refresh-20260923h.md), plus the top block of
+[FA/16](research/final-assembly-20260921/16-coverage-refresh-20260923-loop1.md), plus the top block of
 docs/frontier-index.md.
 - Reviewed closures since 22 September:
   - G0: the non-properness set is a complete divisor with A1-normalized components;
@@ -115,6 +115,14 @@ docs/frontier-index.md.
   two distance-one fillings still yields S3. Thus the selected lattice,
   this cone filter and S3 filling alone do not exclude R4 f=2; the full
   complementary covering and actual filling slopes remain the next bridge.
+- Updated 23 September: C_20260923_ZERO_CORRECTION_CYCLIC_GERM now has a fresh
+  Luna review at its actual-plane scope. More narrowly and independently,
+  C_20260923_R4_OREVKOV_52_SMOOTH_BRANCH_ADAPTER identifies Orevkov's Stein
+  factor with the project's full finite normalizer and matches local
+  multiplicity ell to his hypothesis. In the reviewed mu=11 R4 carrier,
+  E'(2,1) has k=1 and b'=0, so every D' branch is smooth. Cuspidal
+  branches are excluded there; nodes, tangencies between distinct smooth
+  branches, and mu>=12 remain OPEN.
 - Updated 23 September: the Luna-reviewed R7 attached-collapse corridor theorem
   C_20260923_R7_ATTACHED_COLLAPSE_CORRIDOR_EXCLUSION excludes exactly two active components with
   separated moving clusters and one shared B1 normal-tube frame, including an infinite equal-(4,7)
