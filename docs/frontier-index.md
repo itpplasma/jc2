@@ -6,6 +6,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL (23 Sep, after bb5 + R6/row-8c connector round): research/final-assembly-20260921/13-coverage-refresh-20260923f.md (see post-base correction) = RED row 8c (one ramified component or shared-end realisations only; separated ends fall to SP/SP_k: (N)/(1,9) j=2 mu>54 (U0)/(Kc)/(Kp); AM-stuck beyond the reviewed global-chart p_N<=47 and two-output (p_N<=180,q_N<=176) exclusions, plus marked-chart universality; nodal o=3; j>=3), R6 (depth>=2; (a') I>=2, smallest I=2 (4,6) mu=9; (b) special (4,10) levels beyond j=3/a2=17, generic (4,10), other types; (c) as a class, (4,14) s=7 29 bad values), R7 (shared ends outside (2,3)/(2,5), equal kappa (V)/(L) strata, mu=6 datum r_0>=3, E=0 chains, sole-active (H3)), R4 f=2. R5(ii) CLOSED at the non-special coprime marked-end contract; (4,6) I=1 R6(b) profile CLOSED; special (4,10) j=3/a2=17 CLOSED at all indices.
+  DIG: research/coord-20260922/dig/crosswalk.md (existing tools per open cell; read before any task)
   bb6 shared-end-cubic-pairs: (2,3)/(2,3) shared-end excl outside III*; IPWS R/bb6-shared-end-cubic-pairs/
   bb6 r8c-cubic-fibre-qk: Thm C3 excl row-8c deg_u=3 AM-stuck slice; IPWS R/bb6-r8c-cubic-fibre-qk/
   bb6 r6b-a17e5-review: IPWS confirms special (4,10) e=5 a2=17 excl at cap contract R/bb6-r6b-a17e5-review/
@@ -14,7 +15,6 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   bb6 r6c-4-14-bad-values: 4/7 Galois orbits of 29 bad values pi_1=Z; 21 timed out R/bb6-r6c-4-14-bad-values/
   bb6 r6a-i2-46-instance: mu=9 (4,6) I=2 instance excl off bad set E; IPWS R/bb6-r6a-i2-46-instance/
   bb6 r4-f2-smallest: budget pins mu=11 f=2 split to 8+2; no source built (OPEN) R/bb6-r4-f2-smallest/
-  DIG: research/coord-20260922/dig/crosswalk.md (existing tools per open cell; read before any task)
   cr1 hodge-ih-purity: no-go, AUTHOR-PROOF unrev, excludes no RED cell R/cr1-hodge-ih-purity/
   cr1 valuative-tree-jacobian: (V)/(T) done; excl needs global N-vs-node fix R/cr1-valuative-tree-jacobian/
   cr1 pushforward-connection-fuchs: no-go AUTHOR-PROOF, only known facts R/cr1-pushforward-connection-fuchs/
