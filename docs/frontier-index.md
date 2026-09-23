@@ -229,6 +229,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
                                              R/w7r1-immersed-polycurve-nonabelian-search/
       │    w7r1 r7-e1-reducible-w: Thm P excl. E=1 reducible W, non-shared pt-at-inf; shared-pt case OPEN
                                              R/w7r1-r7-e1-reducible-w/
+      │    w7r2 r1-yside-fibration-cap: CAP/SP4' I=1 AUTHOR-PROOF, indep-pass-scope; I>=2 SP1-3 OPEN  progress
+                                             R/w7r2-r1-yside-fibration-cap/
+      │    w7r2 r6-46-joint-family-codim: NB_2 codim=4 on (4,6) stratum, 2 methods; codim-1 ctrl gap  progress
+                                             R/w7r2-r6-46-joint-family-codim/
+      │    w7r2 r7-mu6-reflection-rectified: Lemma R AUTHOR-PROOF via AMS; (6,9) pi_1=Z; m>=5 unif  OPEN
+                                             R/w7r2-r7-mu6-reflection-rectified/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
