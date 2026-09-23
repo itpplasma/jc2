@@ -95,6 +95,10 @@ The full-depth `g44, k=3` system also timed out. The repaired C gate checks an
 explicit target-`c=1` polynomial witness for `xk, k=3`, the solver's `xk, k=2`
 positive control, affine invariance, and full depth for both `k=3` systems.
 An `UNKNOWN(TIMEOUT)` remains unknown; it is never promoted to emptiness.
+The repaired gate passed at 00:20 CEST on 24 September. C arrays `21758230`
+(k=3..8) and `21758231` (k=9..11) were submitted on acluster and initially
+queued for priority; their exact progress is in the remote `C/jobs.tsv` and
+`C/*/result.json` files.
 
 ## Jobs, runtimes, resume
 
