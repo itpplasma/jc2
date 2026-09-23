@@ -36,7 +36,8 @@ docs/frontier-index.md.
   - R7: the R_k product sector (Theorem K);
   - R6(a'): the all-depth end clauses.
 - Open:
-  - R6 depth>=2, I=1 nonprimitive generic infinity (including (4,6) e=6..9), the full
+  - R6 depth>=2, I=1 nonprimitive generic infinity outside the reviewed (4,6)
+    e=5..9 cells, the full
     protected-rigid I>=2 class R6(c), I>=2 special-infinity SP1/SP3 producers, and other
     R6(b) degree types; the irreducible r=1 wall descends to existing r>=2 cells
     (C_20260923_IRREDUCIBLE_R1_WALL_DESCENT, Luna IPWS);
@@ -50,7 +51,12 @@ docs/frontier-index.md.
   I>=2, other types, depth>=2 and row 8c remain open.
 - Updated 23 September: C_20260923_R6_GENERIC_46_I1_E5_EXCLUSION excludes the first
   generic-infinity (4,6), I=1 multibranch source at e=5, mu=10, by the actual
-  S3 cable/trefoil-cover embedding obstruction. Other e values and R6 remain open.
+  S3 cable/trefoil-cover embedding obstruction. The e=6..9 extension follows below.
+- Updated 23 September: C_20260923_R6_GENERIC_46_I1_E6_E9_EXCLUSION extends that
+  actual-source obstruction to generic (4,6), I=1 at e=6,7,8,9; its odd-index
+  argument holds at every odd e>=3. The e=6 and e=8 cases retain all companion
+  covers and fillings. The lower-index bounded-cover composition is being checked
+  separately; other R6 degree types, I>=2 and depth remain open.
 - Updated 23 September: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL retires the
   I=1 scalar one-prime squeeze at I=2. A consistent two-prime e=4,c=2,mu=9
   ledger and exact special (4,6) two-cusp/four-node target curve survive it.

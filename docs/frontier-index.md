@@ -87,7 +87,8 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   R6 special-infinity (4,6), I=1 CLOSED (Luna IPWS): new cusp bound e<=4 plus reviewed bounded
     end-cover census excludes multibranch; reviewed node-free theorem excludes the complement
     (C_20260923_R6_SPECIAL_46_I1_EXCLUSION). I>=2 and other degree types stay OPEN.
-  independent R6 generic-infinity (4,6), I=1 e=5 CLOSED (Luna IPWS): the literal C_(2,11)(T(2,3)) marked end has two cable-cover alternatives; each gives a one-boundary submanifold incompatible with the actual source S3 (C_20260923_R6_GENERIC_46_I1_E5_EXCLUSION). e=6..9, other types and I>=2 remain OPEN.
+  independent R6 generic-infinity (4,6), I=1 e=5 CLOSED (Luna IPWS): the literal C_(2,11)(T(2,3)) marked end has two cable-cover alternatives; each gives a one-boundary submanifold incompatible with the actual source S3 (C_20260923_R6_GENERIC_46_I1_E5_EXCLUSION).
+  independent R6 generic-infinity (4,6), I=1 e=6..9 CLOSED (Luna IPWS): the uniform even-degree trefoil-cover obstruction plus actual companion/filling accounting excludes e=6,7,8,9, with the odd-index argument extending to every odd e>=3 (C_20260923_R6_GENERIC_46_I1_E6_E9_EXCLUSION). Lower-index bounded-cover composition is separate; other types and I>=2 remain OPEN.
   independent R6 I=2 scalar-control (Luna IPWS): the I=1 one-prime counting squeeze does not extend by scalar ledger and separate local germs; e=4,c=2,mu=9 survives and an exact special (4,6) curve has two cusps/four nodes (C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL). This is no global Keller cover or protected-rigid source; SP1/SP3 remain OPEN.
     CLOSED (Theorem G); R5(ii) hM=1: t<=1 CLOSED (C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION)
     and t=2 CLOSED (C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION), both Luna IPWS at the

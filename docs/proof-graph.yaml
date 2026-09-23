@@ -18142,6 +18142,34 @@ nodes:
   - research/autonomous-20260923/r6-generic-46-i1-low/freeze.json
   - research/autonomous-20260923/r6-generic-46-i1-low/review-luna/review.md
 
+- id: C_20260923_R6_GENERIC_46_I1_E6_E9_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r6-generic-46-i1-low/extension/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_R6_GENERIC_46_I1_E5_EXCLUSION
+  - C_20260922_SI_BRIDGE_B_PERIPHERAL_REDUCTION
+  statement: >-
+    Exclude actual plane Keller sources with a complete irreducible
+    generic-infinity degree-(4,6) nonproper divisor, intrinsic finite
+    excess I=1, a finite multibranch point, and missing normal index
+    e in {6,7,8,9}.
+  result: >-
+    The actual C_(2,11)(T(2,3)) end has cap data governed by
+    gcd(e,8). Every even-degree connected-boundary trefoil cover
+    embedded in S3 violates its one-boundary homology constraint.
+    Odd e gives cable torsion or this cover; e=6 exhausts a two-companion
+    degree budget; e=8 uses the exact peripheral relation to rule out
+    retained leaves. The odd-index argument holds for all odd e>=3.
+  boundary: >-
+    This packet does not prove the e<=9 upper bound or lower-index
+    bounded-cover composition. Other degree types, I>=2, reducible
+    support, depth>=2 and unrestricted JC2 remain open.
+  files:
+  - research/autonomous-20260923/r6-generic-46-i1-low/extension/proof.md
+  - research/autonomous-20260923/r6-generic-46-i1-low/extension/freeze.json
+  - research/autonomous-20260923/r6-generic-46-i1-low/extension/review-luna/review.md
+
 - id: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r6-i2-sp-producer-low/review-luna/review.md
