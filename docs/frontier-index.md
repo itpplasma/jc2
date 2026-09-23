@@ -270,6 +270,9 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
                                               R/w8r3-r6a-cable-end-residue-one/
       │    w8r3 r7-e1-shared-infinity-search: 2 shared-inf pairs mu=5,6,7 both P*-kills, no survivor  OPEN
                                               R/w8r3-r7-e1-shared-infinity-search/
+      │    w9r1 r6a-recursive-descent-review: Thm E(1)-(3) IPWS,(2) COND R/w9r1-r6a-recursive-descent-review/
+      │    w9r1 r5-hm1-cable-stein-trace: t=2,D=1 excl;t<=1&D>=2 OPEN AP R/w9r1-r5-hm1-cable-stein-trace/
+      │    w9r1 r7-reducible-stein-trace: rows 0-7d ok/comp; 8c false OPEN R/w9r1-r7-reducible-stein-trace/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
