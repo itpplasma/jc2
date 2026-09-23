@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "family_cases": 8201,
+  "assertions": 237683,
+  "counts": {
+    "Cabling": 3067,
+    "Framing": 30731,
+    "Lift": 6272,
+    "Mutation": 4,
+    "Newton": 12,
+    "Resultant": 8,
+    "Separation": 181179,
+    "Termination": 16410
+  },
+  "examples": [
+    {
+      "M": 8,
+      "N": 12,
+      "gcd_chain": [4,2,1],
+      "characteristic": [2,3],
+      "betas": [6,23,89],
+      "cables": [
+        {"winding":2,"meridian":11,"exponent":1,"beta":23},
+        {"winding":2,"meridian":43,"exponent":3,"beta":89}
+      ]
+    },
+    {
+      "M": 12,
+      "N": 18,
+      "gcd_chain": [6,2,1],
+      "characteristic": [4,5],
+      "betas": [6,50,195],
+      "cables": [
+        {"winding":3,"meridian":16,"exponent":2,"beta":50},
+        {"winding":2,"meridian":95,"exponent":5,"beta":195}
+      ]
+    },
+    {
+      "M": 16,
+      "N": 24,
+      "gcd_chain": [8,4,2,1],
+      "characteristic": [4,6,7],
+      "betas": [6,23,89,349],
+      "cables": [
+        {"winding":2,"meridian":11,"exponent":1,"beta":23},
+        {"winding":2,"meridian":43,"exponent":3,"beta":89},
+        {"winding":2,"meridian":171,"exponent":7,"beta":349}
+      ]
+    },
+    {
+      "M": 32,
+      "N": 48,
+      "gcd_chain": [16,8,4,2,1],
+      "characteristic": [8,12,14,15],
+      "betas": [6,23,89,349,1381],
+      "cables": [
+        {"winding":2,"meridian":11,"exponent":1,"beta":23},
+        {"winding":2,"meridian":43,"exponent":3,"beta":89},
+        {"winding":2,"meridian":171,"exponent":7,"beta":349},
+        {"winding":2,"meridian":683,"exponent":15,"beta":1381}
+      ]
+    }
+  ]
+}
