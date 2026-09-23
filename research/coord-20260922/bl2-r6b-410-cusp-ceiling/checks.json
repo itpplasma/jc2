@@ -1,0 +1,77 @@
+{
+ "status": "PASS",
+ "checks": {
+  "row13_gcd": "2",
+  "det_rows13_15": "-646*b**2*(20*b + 3)/5",
+  "gcd_minors_13_15_17": "b**2",
+  "G_j3_N15_unit": true,
+  "G_j5_N13_unit": true,
+  "a1_on_N15_line": "221/(3*(80*b**2 + 88*b + 85))",
+  "extremal_2_17": {
+   "N_involution": 17,
+   "conductor_resultant": 16,
+   "field_gcd": "s - t",
+   "origin_gcd": "t**2",
+   "a1,a3,a5": [
+    "1105/1104",
+    "26410241825/24220311552",
+    "388053486157084375/118080412978249728"
+   ],
+   "j": 1
+  },
+  "sharp_j3_2_13": {
+   "N_involution": 13,
+   "conductor_resultant": 12,
+   "field_gcd": "s - t",
+   "origin_gcd": "t**2",
+   "a1,a3,a5": [
+    "0",
+    "-11/40",
+    "741/6400"
+   ],
+   "j": 3
+  },
+  "sharp_j5_2_11": {
+   "N_involution": 11,
+   "conductor_resultant": 10,
+   "field_gcd": "s - t",
+   "origin_gcd": "t**2",
+   "a1,a3,a5": [
+    "0",
+    "0",
+    "13/8640"
+   ],
+   "j": 5
+  },
+  "q_examples": {
+   "j3_N13": "2*t**10 + 5*t**9 + 11*t**8/2 + 3*t**7 + t**6",
+   "j5_N11": "72*t**10/5 - 12*t**9 - 19*t**8/4 + 3*t**7 + t**6"
+  },
+  "case_a0_involution": "-t exactly",
+  "case_ordp4": {
+   "3": [
+    5,
+    "4*d3"
+   ],
+   "5": [
+    7,
+    "4*d5"
+   ],
+   "7": [
+    9,
+    "4*d7"
+   ],
+   "9": [
+    11,
+    "4*d9"
+   ]
+  },
+  "case_ordp3": "N=3",
+  "case_p3zero_infinity": "a1=-2/5 p4 c9; a3|c9=0 = -2/5 p4 c7",
+  "nonbirational_even_control": {
+   "q": "t**10 + 3*t**8 + 2*t**6 + t**4",
+   "order": "None",
+   "field_degree": 2
+  }
+ }
+}
