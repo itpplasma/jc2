@@ -18115,6 +18115,32 @@ nodes:
   - research/autonomous-20260923/r6-generic-46-i1-low/freeze.json
   - research/autonomous-20260923/r6-generic-46-i1-low/review-luna/review.md
 
+- id: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r6-i2-sp-producer-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
+  statement: >-
+    Test whether the reviewed I=1 scalar source-counting squeeze, with
+    separately realizable local germs and chart-tail congruences, forces
+    one missing prime at intrinsic excess I=2.
+  result: >-
+    It does not. The exact I=2 ledger admits e=4,c=2,J=2,L=0,mu=9
+    with two missing residue-one primes and nonnegative cusp/node source
+    counts. Separate finite cusp and node germs realize the local labels.
+    An exact special degree-(4,6) curve has two ordinary cusps and four
+    transverse nodes, calibrating the target geometry.
+  boundary: >-
+    No compatible global cover, protected-rigid membership or Keller
+    source is constructed. Only the scalar/local one-prime inference is
+    retired; the actual I=2 SP1/SP3 producer, R6 and JC2 remain open.
+  files:
+  - research/autonomous-20260923/r6-i2-sp-producer-low/proof.md
+  - research/autonomous-20260923/r6-i2-sp-producer-low/freeze.json
+  - research/autonomous-20260923/r6-i2-sp-producer-low/check.py
+  - research/autonomous-20260923/r6-i2-sp-producer-low/review-luna/review.md
+
 - id: C_20260922_COMPACT_MONODROMY_NO_SLACK
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/no-slack-genus-drop/review-sonnet/review.md

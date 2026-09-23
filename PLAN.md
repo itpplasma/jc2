@@ -51,6 +51,10 @@ docs/frontier-index.md.
 - Updated 23 September: C_20260923_R6_GENERIC_46_I1_E5_EXCLUSION excludes the first
   generic-infinity (4,6), I=1 multibranch source at e=5, mu=10, by the actual
   S3 cable/trefoil-cover embedding obstruction. Other e values and R6 remain open.
+- Updated 23 September: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL retires the
+  I=1 scalar one-prime squeeze at I=2. A consistent two-prime e=4,c=2,mu=9
+  ledger and exact special (4,6) two-cusp/four-node target curve survive it.
+  No complete cover or protected-rigid source is constructed; SP1/SP3 stay open.
 - Updated 23 September: C_20260923_R4_TORUS_CUSP_RESIDUE_SIGNATURE and its reviewed
   actual-source consumer extend the torus-cusp link restriction to every local residue
   degree k. Theorem G permits at most one bad cusp value on each actual missing prime;

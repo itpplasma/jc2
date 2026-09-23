@@ -7399,6 +7399,15 @@ cells themselves stay open. Coordinator integration of reviewed or exact packets
   prescribed frame. This control is not a Keller source
   ([proof](../research/autonomous-20260923/r7-connector-producer-low/proof.md),
   [Luna review](../research/autonomous-20260923/r7-connector-producer-low/review-luna/review.md)).
+- **The I=1 scalar one-prime squeeze extends to I=2:** false. At I=2 the exact
+  source ledger permits `e=4,c=2,J=2,L=0,mu=9`, two missing residue-one
+  primes, and nonnegative cusp/node counts. A special degree-(4,6) target
+  curve realizes two cusps and four nodes, while separate finite germs
+  realize the local source labels. These data do not glue a global cover,
+  so the actual SP1/SP3 producer remains open; it needs same-frame global
+  monodromy or ball-level source information
+  ([proof](../research/autonomous-20260923/r6-i2-sp-producer-low/proof.md),
+  [Luna review](../research/autonomous-20260923/r6-i2-sp-producer-low/review-luna/review.md)).
 
 Rule from 23 September: an attack that fails must, where possible, return a no-go model or an
 equivalence proof for its route. Such proofs are recorded here and save later work.
