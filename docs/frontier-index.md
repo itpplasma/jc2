@@ -6,6 +6,15 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL (23 Sep loop B3, after bm3 + G44 actual-pole return): research/final-assembly-20260921/21-coverage-refresh-20260923-loopB3.md = RED row 8c ((N)/(1,9) j=2 mu>54 (U0)/(Kc)/(Kp); shared III* cubics only at residual E points, artefact components, 2 Z^2 pts; (B_k) k>=3; G44 EXCLUDED (Luna IPWS), (b2) exact chart even d>=24, smallest d=24 cells unlisted; (b1) exact NQ h_N>=80; admission adapter OPEN (multi-root nonmonomial faces); nodal o=3; j>=3), R6 ((a') c=-12 CLOSED (Opus IPWS, ECS); open id7 off c=1 orbit, id8, ids 2,3,4,9,10,11, mult-3 I=2, I>=3; depth>=2; (b) (4,14) I=1: C414 ceiling IPWS s1-3, j=15,19 CLOSED, 20 cells if s4 holds, smallest (5,3),(11,3),(17,3); (6,9), I=2; (c) Q3/Q4, a=28/3, 4 quadratic orbits single-oracle), R7 (MTnN1, MTnN2 CLOSED (Lemma LG, Opus IPWS); open remaining E pts, artefact meetings b=0,-1,-2; cubic pair + vertical lines CLOSED; singular partners, (B_k), equal kappa, E=0 chains, mu=6 r_0>=3; sole-active r=3 mu=8 CLOSED (SA8), smallest r=3 mu=9 (6a,6a)/(6a,6b)), R4 f=2 (mu=11 r>=4; mu>=12). R5(ii) CLOSED. Supersedes 20.
+  bn1-adm-a1-fibre-coordinate: (i)/(iii) retired; (ii) E-pole wrong, OPEN R/bn1-adm-a1-fibre-coordinate/
+  bn1-adm-boundary-mmp: Lemma C/T proved; MMP->v_E collapse, OPEN R/bn1-adm-boundary-mmp-classification/
+  bn1-adm-controls-boundary-oracle: ctrl(1) ECS agree; (2)-(4) unreached R/bn1-adm-controls-boundary-oracle/
+  bn1-adm-multiroot-second-layer: layers 1-3 OK; nullity unbounded, OPEN R/bn1-adm-multiroot-second-layer/
+  bn1-nodal-vh-global-geometry: Prop D/E proved; crossing-bound OPEN R/bn1-nodal-vh-global-geometry/
+  bn1-nodal-identity-system-keyroot: id-system no-go; nodal OPEN R/bn1-nodal-identity-system-keyroot/
+  bn1-chart-d24-cells: d=24 cells (G=42,45,48) exact; E1 pole OPEN R/bn1-chart-d24-cell-list-pole-return/
+  bn1-chart-2k3k-uniform: Thm C1 proved IPWS; S~x^k FALSE, layer2 OPEN R/bn1-chart-2k3k-uniform-lemma/
+  bn1-chart-2k3k-cas: S=x^k solved k=2..5; other 6 shapes NO VERDICT R/bn1-chart-2k3k-fullspace-cas/
   bm3-r8c-g44-moh-intersection: G44 OPEN, IM/k-test ECS silent R/bm3-bm3-r8c-g44-moh-intersection/
   bm3-r8c-g44-nq-twig-key-root: h77 NOT excl, K7 fails; h209 untch R/bm3-bm3-r8c-g44-nq-twig-key-root/
   bm3-r8c-g44-bracket-x-descent-cas: depth1-2 no excl; 3-4 unreached R/bm3-r8c-g44-bracket-x-descent-cas/
