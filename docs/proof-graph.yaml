@@ -22237,6 +22237,45 @@ nodes:
   - research/autonomous-20260923/r6-69-shared-edge-low/review-astra/oracle.py
   - research/autonomous-20260923/r6-69-shared-edge-low/review-astra/oracle-results.json
 
+- id: C_20260923_R7_TRIGONAL_DEG11_TACNODE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r7-trigonal-degree11-low/review-astra/review.md
+  lane: R7
+  depends_on:
+  - C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION
+  - C_20260923_MULTI_ACTIVE_FIXED_CORE
+  - C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE
+  - C_20260923_R7_TRIGONAL_TWO_A6_DEG10_EXCLUSION
+  statement: >-
+    Exclude the complete irreducible active support class with
+    p=t^3+t^2, q'=h*p', deg(q)<=11, birationality and two genuinely
+    unibranch critical-image cusps of transverse order at least seven.
+  result: >-
+    Every degree-eleven member is target-equivalent to R+aQ. Exact
+    collision equations leave nodal A6+A6 or A6+A8 strata and four
+    A6+A6+A3-tacnode strata. At each tacnode the full affine group of
+    a nearby nodal member is the special group's same-frame quotient
+    by the commutator of its two branch meridians, preserving both
+    marked cusp groups. The reviewed actual Keller source makes these
+    meridians commute; the nodal shared-meridian generation bound
+    gives D<=0 while the saturated original-source Euler equation
+    gives D=1+u>0. The degree-ten subcase is separately reviewed.
+  boundary: >-
+    The tacnode quotient inequality requires commuting branch
+    meridians; unrestricted FF for arbitrary tacnode actions is not
+    proved. Neither general live-R7 admission to this class, higher
+    q degree nor JC2 follows.
+  files:
+  - research/autonomous-20260923/r7-trigonal-degree11-low/proof.md
+  - research/autonomous-20260923/r7-trigonal-degree11-low/check.py
+  - research/autonomous-20260923/r7-trigonal-degree11-low/results.json
+  - research/autonomous-20260923/r7-trigonal-degree11-low/local_action_check.py
+  - research/autonomous-20260923/r7-trigonal-degree11-low/candidate.patch
+  - research/autonomous-20260923/r7-trigonal-degree11-low/freeze.json
+  - research/autonomous-20260923/r7-trigonal-degree11-low/review-astra/review.md
+  - research/autonomous-20260923/r7-trigonal-degree11-low/review-astra/oracle.py
+  - research/autonomous-20260923/r7-trigonal-degree11-low/review-astra/oracle-results.json
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

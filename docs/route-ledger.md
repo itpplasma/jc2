@@ -7983,3 +7983,14 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   use that global gluing or a different source condition
   ([proof](../research/autonomous-20260923/r6-69-shared-edge-low/proof.md),
   [Astra review](../research/autonomous-20260923/r6-69-shared-edge-low/review-astra/review.md)).
+
+- **A tacnode action with separated branch supports descends to its
+  nearby nodal marked complement.** In the degree-eleven two-cusp
+  trigonal family, the special full affine group maps to the nearby
+  nodal group by imposing the commutator of the two tangent branch
+  meridians in one fixed fibre frame. Actual Keller branch separation
+  supplies that commutator, preserving the two cusp groups and the
+  original-source Euler budget. This closes the four tacnodal
+  parameters, not arbitrary tacnode representations or higher-degree
+  supports ([proof](../research/autonomous-20260923/r7-trigonal-degree11-low/proof.md),
+  [Astra review](../research/autonomous-20260923/r7-trigonal-degree11-low/review-astra/review.md)).

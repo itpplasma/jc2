@@ -1,0 +1,17 @@
+{
+  "result": "PASS",
+  "jet_rank": 4,
+  "collision_rank": 6,
+  "normal_form_R": "10206*t**11 + 89397*t**8 + 129492*t**7 - 100408*t**5 - 50204*t**4",
+  "collision_residual": "-18*a*u**3 - 36*a*u**2 - 25*a*u - 6*a - 378*u**4 + 378*u**3 + 1638*u**2 + 1309*u + 330",
+  "exceptional_quartic": "8*a**4 - 2464*a**3 + 278075*a**2 - 13605438*a + 243913131",
+  "quartic_stratum": "two A6, one A3 tacnode, two nodes",
+  "upgrade_parameters": [
+    55,
+    99
+  ],
+  "nonunibranch_endpoint_parameters": [
+    57,
+    97
+  ]
+}

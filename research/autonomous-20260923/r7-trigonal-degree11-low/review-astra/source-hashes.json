@@ -1,0 +1,22 @@
+{
+  "research/autonomous-20260923/r7-trigonal-degree11-low/proof.md": "ce44910d05a9feaef4902ee9496560891e207db3d56e6f14d986fae7ac3f1048",
+  "research/autonomous-20260923/r7-trigonal-degree11-low/check.py": "fcb36248e6e4a8fd080c9fd4fd0a8a19e314d6e98d5f78051de00f07e0730083",
+  "research/autonomous-20260923/r7-trigonal-degree11-low/local_action_check.py": "1723190222ded02ffbd567604d83127a3be45dfd4dea04c9a4fc970fabf11632",
+  "research/autonomous-20260923/r7-trigonal-degree11-low/results.json": "180321eaab3b1f76e8839a6879dcbccdd96e9e8abe81a418d47a7b90652d19c0",
+  "research/autonomous-20260923/r7-trigonal-degree11-low/check.py.log": "3eaae03eeecdec95bd6da8f903a2fae2bbcefded9b412f3b57b5a888f3338af9",
+  "research/autonomous-20260923/r7-trigonal-degree11-low/local_action_check.py.log": "bd016595f4cf222305a85265b41ebb485ec5fa14a13e91a852aafc5f88260764",
+  "research/autonomous-20260923/astra-r7-trigonal-marked/proof.md": "e1fba164c7a0fc234bb7f0d8a251af1a1192f3651a9a1b18269a73feede7bcf7",
+  "research/autonomous-20260923/astra-r7-trigonal-marked/review-astra/review.md": "94b02c7cbb1a6132192600a5549ac4c35931bbb9f7aa6171290b18639d846eda",
+  "research/frontier-global-20260920/C/244-real-trigonal-middle-node-transport.md": "14a7f31002af45c8984655d15d608c81e321aab8459ba7abec0b2500152113b7",
+  "research/frontier-global-20260920/C/245-luna-review-real-trigonal-node-transport.md": "0ca1b04e4caf323e4d662b304a5c0718fc910aee3de43bad5996aad6facf27c9",
+  "research/frontier-global-20260920/C/258-complex-two-cusp-trigonal-deformation.md": "36167982f0e95ce1c919928a2a5fc79970edba465252871853dbf0ffa45ae3a1",
+  "research/frontier-global-20260920/C/259-luna-review-complex-trigonal-deformation.md": "10c562936f7f4398c167b833f79177e106a656f15a486f2adcaf4740e78b8ef5",
+  "research/frontier-global-20260920/C/260-luna-final-complex-trigonal-composition.md": "5d56c5becdfd14141cfa4c3015b2fa8224d3d54ae1d91b6aca9c4523bdb772df",
+  "research/connector-20260923/multi-active-fixed-core/proof.md": "8ba3f7a3886b516b8e0c0d2cccd83a49e3a56f2a301ce30fc42fb086dc9c8e43",
+  "research/connector-20260923/multi-active-fixed-core/review-luna/review.md": "67a852638944fcf45a865466c1aaff0e5134d67de3fc864288aeabbbbfd0dfb8",
+  "research/connector-20260923/multi-active-saturation/proof.md": "a69d636543c0633466ed9b95d8bd51c69d27df39edcfd27027b5bdd24766f313",
+  "research/connector-20260923/multi-active-saturation/review-luna/review.md": "164bac83509d7e11aefca123b0bb129ab2603732942ae4e69e8e794132cebe49",
+  "research/frontier-parallel-20260921/T123/higher-singularities/01-local-branch-budget.md": "2a871f323347a6389a026b7ae11ee23964342f169a0ed5a40394cc0d89a15a87",
+  "research/frontier-global-20260920/C/126-luna-review-t123-branch-separation.md": "6bfe38cca99e767a51f7e40a375e3cc380ac8a3215eed668cca2c63748389065",
+  "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5"
+}

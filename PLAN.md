@@ -23,6 +23,16 @@ also an exact-symplectic higher-dimensional control.
 
 ## Current proof queue
 
+**R7 degree-eleven trigonal closure (23 September).** A fresh review
+excludes every complete irreducible active support with
+`p=t^3+t^2`, `deg q<=11`, `q'=hp'`, and two genuinely unibranch
+critical image cusps of transverse order at least seven, including
+inactive decorations (`C_20260923_R7_TRIGONAL_DEG11_TACNODE_EXCLUSION`).
+Four exceptional tacnodes are handled by an exact marked quotient to
+the nearby nodal complement; the actual-source branch separation
+supplies its commuting meridians. Admission of arbitrary live R7
+sources to this polynomial class and higher `q` degrees remain open.
+
 **R6(b) `(6,9), I=1` partial closure (23 September).** The reviewed
 same-source trefoil cable calculation excludes `gcd(e,14-j)=1` and the
 entire literal levels `j=1,7,13,17` at every normal index
