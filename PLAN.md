@@ -92,7 +92,7 @@ docs/frontier-index.md.
   original-source assembly excludes gcd(e,10)=1,2,5; the e=10 case is
   separate, and the infinity delta budget proves e<=12. The node-free
   complement is excluded by its separate reviewed theorem. Other special
-  levels, generic (4,10), I>=2 and general R6 remain open.
+  levels, I>=2 and general R6 remain open; generic (4,10) closes below.
 - Updated 23 September: C_20260923_R6_SPECIAL_410_J5_NON4_INDEX_EXCLUSION
   is fresh Luna IPWS at the literal (4,10), I=1, j=5/a2=15
   finite-multibranch marked cap. The full source-S3 cable and
@@ -105,7 +105,16 @@ docs/frontier-index.md.
   actual source entrance: j=5 forces e<=6, while e=2..4 and e=5,6
   are already excluded. A fresh Luna review passes the composition,
   including its node-free complement. The whole (4,10), I=1, j=5
-  source sector is CLOSED; generic j=1, other types and I>=2 remain open.
+  source sector is CLOSED; other end levels, other types and I>=2 remain open.
+- Updated 23 September: C_20260923_R6_GENERIC_410_J1_FULL_EXCLUSION
+  closes the whole actual complete irreducible A1-normalized (4,10),
+  I=1 generic j=1/a2=19 sector. Reviewed C410 bounds the source
+  cusp 2e-1 by 17, hence e<=9; the reviewed all-level theorem removes
+  e<=4, and the fresh Luna-reviewed marked-cap argument removes
+  e=5..9, including the degree-15 companion at e=9 by a symbolic
+  fibre-shift obstruction. The node-free complement is separately
+  reviewed. Special j=3 and j=5 are also closed; other levels and
+  I>=2 remain open.
 - Updated 23 September: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL retires the
   I=1 scalar one-prime squeeze at I=2. A consistent two-prime e=4,c=2,mu=9
   ledger and exact special (4,6) two-cusp/four-node target curve survive it.

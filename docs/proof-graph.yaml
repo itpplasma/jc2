@@ -18489,6 +18489,66 @@ nodes:
   - research/autonomous-20260923/r7-a6-all-n-link-low/candidate.patch
   - research/autonomous-20260923/r7-a6-all-n-link-low/freeze.txt
   - research/autonomous-20260923/r7-a6-all-n-link-low/review-luna/review.md
+- id: C_20260923_R6_GENERIC_410_J1_E5_E9_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r6-generic-410-cap-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  statement: >-
+    Exclude the actual complete irreducible A1-normalized (4,10),
+    I=1, finite-multibranch plane Keller source with generic literal
+    j=1/a2=19 marked end at every normal index e=5 through 9.
+  result: >-
+    The actual C_(2,19)(T(2,5)) cap has B=12. Source S3 homology,
+    orbifold Euler and the exact peripheral Hermite lattice rule
+    exclude e=5,6,7,8. At e=9 the sole arithmetic companion record
+    requires a degree-15 cover with five central 3-cycles. Its
+    fibre-shift character gives tau(m0)=2 modulo 3, while the two
+    retained orbits and the order-three outer marking force
+    tau(m0)=0. Thus the required locally marked cover does not exist.
+  boundary: >-
+    This cap theorem alone supplies no upper index bound and uses the
+    reviewed actual-source smooth residue-one CAP-SI/Bridge B contract.
+    Other infinity levels, I>=2, reducible support and JC2 remain open.
+  files:
+  - research/autonomous-20260923/r6-generic-410-cap-low/proof.md
+  - research/autonomous-20260923/r6-generic-410-cap-low/check_monodromy.py
+  - research/autonomous-20260923/r6-generic-410-cap-low/checks.json
+  - research/autonomous-20260923/r6-generic-410-cap-low/candidate.patch
+  - research/autonomous-20260923/r6-generic-410-cap-low/freeze.json
+  - research/autonomous-20260923/r6-generic-410-cap-low/review-luna/review.md
+
+- id: C_20260923_R6_GENERIC_410_J1_FULL_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r6-generic-410-cap-low/composition/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
+  - C_20260921_R1_NODE_FREE_EXCLUSION
+  - C_20260923_R6_GENERIC_410_J1_E5_E9_EXCLUSION
+  statement: >-
+    Exclude the entire actual complete irreducible A1-normalized
+    plane Keller nonproper-divisor sector of degree frame (4,10),
+    intrinsic I=1 and generic literal j=1/a2=19 infinity end,
+    without any assumed upper bound on the normal index.
+  result: >-
+    The reviewed degree-free source entrance gives a finite cusp
+    (2,2e-1) in the multibranch case. Reviewed C410 bounds its
+    exponent by 17, so 2<=e<=9. The reviewed all-level low-index
+    theorem excludes e=2,3,4, and the separately Luna-reviewed
+    generic marked cap excludes e=5 through 9. The reviewed
+    node-free theorem handles the complementary all-unibranch case.
+    The fresh composition review matches the literal source,
+    cusp and infinity indices across these inputs.
+  boundary: >-
+    Other (4,10) infinity levels, other degree frames, I>=2,
+    reducible support, general R6 and unrestricted JC2 remain open.
+  files:
+  - research/autonomous-20260923/r6-generic-410-cap-low/composition/proof.md
+  - research/autonomous-20260923/r6-generic-410-cap-low/composition/candidate.patch
+  - research/autonomous-20260923/r6-generic-410-cap-low/composition/freeze.json
+  - research/autonomous-20260923/r6-generic-410-cap-low/composition/inputs.json
+  - research/autonomous-20260923/r6-generic-410-cap-low/composition/review-luna/review.md
+
 - id: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r6-i2-sp-producer-low/review-luna/review.md

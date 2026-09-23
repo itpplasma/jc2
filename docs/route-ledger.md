@@ -7705,3 +7705,15 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   upper-corner transfer is still needed before excluding that cell
   ([proof](../research/autonomous-20260923/d18-g3-weighted-jacobian-low/proof.md),
   [fresh Luna review](../research/autonomous-20260923/d18-g3-weighted-jacobian-low/review-luna-repair/review.md)).
+- **The generic (4,10), I=1, j=1 R6 sector is excluded.**
+  The actual-source finite cusp has exponent 2e-1, and reviewed
+  C410 bounds it by 17. Reviewed low-index cases cover e<=4;
+  a fresh Luna-reviewed cap theorem covers e=5..9. Its last case
+  uses the degree-15 T(2,5) fibre-shift character: the group
+  relation gives tau(m0)=2 modulo 3, while the actual two retained
+  orbits and order-three outer cable fibre give tau(m0)=0.
+  The node-free complement is independently excluded. This closes
+  only this literal generic (4,10), I=1 source contract; special
+  levels other than the separately closed j=3,5 and I>=2 remain open
+  ([cap proof](../research/autonomous-20260923/r6-generic-410-cap-low/proof.md),
+  [composition review](../research/autonomous-20260923/r6-generic-410-cap-low/composition/review-luna/review.md)).

@@ -1,0 +1,41 @@
+{
+  "base_commit": "98bc6dc2197fc0f0b75e731c8288b781e6f709aa",
+  "inputs": {
+    "research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/01-source-extension.md": {
+      "sha256": "50f7eaac9a864824dd018b9a301e64c2cf08122ec590de9ba8529f92d1e04d0e",
+      "git_blob_at_base": "529ff685c31791fc422416e1b77c0643c2bcca6f"
+    },
+    "research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md": {
+      "sha256": "4a75a08f183606c093c358a87f1317ac4f3b9a496fca775f40dc1862a80f62cf",
+      "git_blob_at_base": "2ece5022abf3eec6fd01d6fb119874c88eedbbbe"
+    },
+    "research/coord-20260922/bl2-r6b-410-cusp-ceiling/proof.md": {
+      "sha256": "730745bc339eba4c51f7a879a63a6d53ac132f13c5098f95ef3cc81456029e96",
+      "git_blob_at_base": "9aaf2ee581a701aea551d3f04fd0741c9bf8992d"
+    },
+    "research/coord-20260922/bl3-review-c410-cusp-ceiling/review.md": {
+      "sha256": "a9926b64e06f42e6656474dc601238104c622525b294f84f3db1291a5a467a25",
+      "git_blob_at_base": "11759525954e28d7495b5d48c1f9c63fe2c45f10"
+    },
+    "research/coord-20260922/bb3-r6b-lemma-w-all-types/review-opus/review.md": {
+      "sha256": "b5ec6d5f948a9ec06af8bf3c8cbb8b351ccc6a949dd4618ae76bcb5d2f602565",
+      "git_blob_at_base": "b23c3a3ea270e2576ab924259f543f30e6db7d94"
+    },
+    "research/autonomous-20260923/r6-generic-410-cap-low/proof.md": {
+      "sha256": "78bdb3ec6f657b2d8d6dc37a52b91b4c5790a4bc91a1ddde2ffe010ddf454931",
+      "git_blob_at_base": null
+    },
+    "research/autonomous-20260923/r6-generic-410-cap-low/review-luna/review.md": {
+      "sha256": "d6232736e005a6b80197ec48b1b6789ba861042e8f6171215faa905e3b01aa3a",
+      "git_blob_at_base": null
+    },
+    "research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/node-free-exclusion.md": {
+      "sha256": "44121edffac84f0a5ce18981e91e928cff39db8ca89bc83ebcd1585ae17e0085",
+      "git_blob_at_base": "477c1dc34ecbdbf5dc4078cb9a020c13ca451f91"
+    },
+    "research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/review-node-free-694ae756/review.md": {
+      "sha256": "370ee80e307a49ee7b89cd51c39d9ec9aba27ea674740b1768a3b835317e5796",
+      "git_blob_at_base": "1c6f86d6fadc538dec0509553fb8f177c5ac544f"
+    }
+  }
+}
