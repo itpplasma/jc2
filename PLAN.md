@@ -190,7 +190,14 @@ docs/frontier-index.md.
   C_20260923_R4_R3_LOCAL_ORBIT_CONTROL (fresh Luna IPWS) shows why
   the same count stops at r=3: a type-3^2 cusp braid pair is transitive
   on eight sheets and three transpositions connect the other three.
-  The next r=3 attack needs global complement or actual-source data.
+  Orbit counting alone leaves r=3 and needs global complement or
+  actual-source data.
+- Updated 23 September: C_20260923_R4_MU11_R3_GLOBAL_SOURCE_EXCLUSION
+  supplies that actual-source obstruction (fresh Luna IPWS).
+  In the same degree-eleven carrier, R_y=8+r; r=3 gives R_y=mu,
+  contradicting the reviewed every-coordinate two-polar source theorem.
+  Together with the orbit bound, the residual mu=11 partner has r>=4
+  with arbitrary x-degree, contact and singularities. Mu>=12 remains OPEN.
 - Updated 23 September: the Luna-reviewed R7 attached-collapse corridor theorem
   C_20260923_R7_ATTACHED_COLLAPSE_CORRIDOR_EXCLUSION excludes exactly two active components with
   separated moving clusters and one shared B1 normal-tube frame, including an infinite equal-(4,7)

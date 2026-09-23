@@ -20481,6 +20481,36 @@ nodes:
   - research/autonomous-20260923/r4-r3-local-orbit-low/check.py
   - research/autonomous-20260923/r4-r3-local-orbit-low/results.json
   - research/autonomous-20260923/r4-r3-local-orbit-low/review-luna/review.md
+- id: C_20260923_R4_MU11_R3_GLOBAL_SOURCE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r4-mu11-r3-global-source-low/review-luna/review.md
+  lane: R4
+  depends_on:
+  - C_20260923_R4_MU11_VERTICAL_ORBIT_BOUND
+  - C_20260922_TWO_POLAR_SOURCE_EXCLUSION
+  statement: >-
+    Exclude vertical degree r=3 for the partner D' in the reviewed
+    actual degree-eleven R4 carrier with complete support
+    D={x²=y³} union D', missing primes E(3,2) and E'(2,1).
+  result: >-
+    In the same original-plane Keller pair, the directional finite
+    ramification over y is R_y=(3-1)*2*2+(2-1)*1*r=8+r.
+    For r=3 this equals mu=11. The reviewed every-coordinate
+    two-polar source theorem excludes R_y=mu for a noninvertible
+    plane Keller map. Thus the degree-eleven carrier has r>=4
+    after the separately reviewed orbit bound. A generic-curve
+    reconstruction gives genus zero and two mate-polar ends,
+    preserving the seven finite omitted points and all fixed sheets.
+  boundary: >-
+    No restriction on partner x-degree, contact or singularity is
+    imposed. The abstract transitive r=3 local action remains valid
+    as a control but has no actual Keller realization here. The
+    sectors r>=4, mu>=12 and unrestricted JC2 remain open.
+  files:
+  - research/autonomous-20260923/r4-mu11-r3-global-source-low/proof.md
+  - research/autonomous-20260923/r4-mu11-r3-global-source-low/candidate.patch
+  - research/autonomous-20260923/r4-mu11-r3-global-source-low/freeze.json
+  - research/autonomous-20260923/r4-mu11-r3-global-source-low/review-luna/review.md
 - id: C_20260923_ROW8C_E1_POLE_DEGREE_TRANSFER
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/connector-20260923/row8c-pole-degree-transfer/review-luna/review.md
