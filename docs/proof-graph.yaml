@@ -21101,6 +21101,45 @@ nodes:
   - research/autonomous-20260923/row8c-g44-bracketx-consumer-low/freeze.json
   - research/autonomous-20260923/row8c-g44-bracketx-consumer-low/review-luna/review.md
   - research/autonomous-20260923/row8c-g44-bracketx-consumer-low/review-luna/independent_oracle.py
+- id: C_20260923_ROW8C_G44_E1_POLE_RETURN_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/claude-g44-e1-return-luna-review/review-original.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_COMMON_CHART_D22_FIRST_CELL
+  - C_20260923_ROW8C_G44_ORIGINAL_EDGES
+  - C_20260923_ROW8C_G44_POLYNOMIAL_REDUCTION
+  - C_20260923_ROW8C_NQ_COMMON_CHART_H77_FLOOR
+  statement: >-
+    Exclude the sole d=22,G=44 cell of the exact original-plane common
+    TD/T chart by returning its upper-root reciprocal polynomial
+    presentation to the actual E1 divisorial valuation.
+  result: >-
+    In the same translated source frame X=f+lambda,Y=u, the actual
+    E1 order has nu(X)=-1, nu(Y)>=2, nu(P)=-2 and
+    res(X²Y)=-b3. The maximum (1,-2) face
+    c[X(X²Y-r)]^22 and 0<2<22 force r=-b3. Thus
+    x=X^-1 and y=X³(Y-rX^-2) are E1-regular. The separately
+    reviewed polynomial consumer gives A(x,y) in C[x,y] with
+    A(X^-1,X³(Y-rX^-2))=P, making P E1-regular, contrary
+    to nu(P)=-2. A separately reviewed last-crossed-edge argument
+    derives the same contradiction from 22 dividing the actual
+    E1 pole 2 in the integral Laurent carrier. Hence the admitted
+    common chart has even d>=24.
+    On the separately admitted same-morphism NQ carrier this gives
+    h_N>=80 and excludes both d22 twigs, h_N=77 and h_N=209.
+  boundary: >-
+    The original E1 valuation, its f4-coefficient vanishing, the
+    two reviewed G44 edges and entire reciprocal polynomiality are
+    essential. This does not produce either chart for arbitrary
+    row-8c sources, exclude d>=24, or settle JC2.
+  files:
+  - research/connector-20260923/g44-e1-return-obstruction/proof.md
+  - research/connector-20260923/g44-e1-return-obstruction/power-pole-filter.md
+  - research/connector-20260923/g44-e1-return-obstruction/check_power_pole.py
+  - research/connector-20260923/g44-e1-return-obstruction/power-pole-checks.json
+  - research/autonomous-20260923/claude-g44-e1-return-luna-review/review-original.md
+  - research/autonomous-20260923/claude-g44-e1-return-luna-review/review-power-pole.md
 - id: C_20260923_ROW8C_D22_STANDARD_CORNER_FILTER
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/row8c-d22-corner-low/review-luna/review.md

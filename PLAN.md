@@ -448,7 +448,8 @@ docs/frontier-index.md.
   C_20260923_ROW8C_NQ_COMMON_CHART_H77_FLOOR). At d=22,G=44, the
   reviewed lower edge leaves only h_N=77, twig (10,1,0), when the
   source translation is zero, or h_N=209, twig (10,34,0), otherwise
-  (C_20260923_ROW8C_NQ_G44_TWIG_REFINEMENT). Neither twig is excluded.
+  (C_20260923_ROW8C_NQ_G44_TWIG_REFINEMENT). The later reviewed G44
+  actual-pole return excludes both twigs.
   Producing this exact NQ carrier from arbitrary row-8c data remains
   the major OPEN entrance.
 - Updated 23 September: C_20260923_ROW8C_NODAL_MISSING_PLACE_CONTROL
@@ -531,8 +532,9 @@ docs/frontier-index.md.
   scoped standard-case theorems remove d=14/16 and d=18,G33, while
   the reviewed G3/G1' theorem removes exact d=18,G36. The sole d=22
   numerical survivor has u-degrees (22,33), ordinary degrees
-  (88,132), and standard corner (11,33). Its exclusion and admission
-  of arbitrary row-8c sources to this chart remain OPEN.
+  (88,132), and standard corner (11,33). The separately reviewed
+  actual-pole theorem below excludes that cell; admission of
+  arbitrary row-8c sources to this chart remains OPEN.
 - Updated 23 September: C_20260923_ROW8C_G44_ORIGINAL_EDGES and
   C_20260923_ROW8C_G44_POLYNOMIAL_REDUCTION are fresh Luna IPWS at
   that exact admitted d=22,G44 chart. The standard chain and GGV
@@ -540,9 +542,10 @@ docs/frontier-index.md.
   upper-root Laurent shear followed by the reciprocal substitution
   yields polynomial outputs A,B of degrees (22,33), bracket -kappa*x,
   and top forms y^6(y-alpha*x)^16, y^9(y-alpha*x)^24. This is a
-  necessary presentation, not a new Keller pair or G44 exclusion;
-  the published four-corner consumer does not yet apply. G44 and
-  arbitrary row-8c chart admission remain OPEN.
+  necessary presentation, not a new Keller pair or an exclusion by
+  itself; the published four-corner consumer does not apply here.
+  The separate actual-pole theorem below excludes G44, while
+  arbitrary row-8c chart admission remains OPEN.
 - Updated 23 September: C_20260923_ROW8C_G44_BRACKETX_COLUMN_FACE_CONTROL
   is fresh Luna IPWS at that exact admitted chart. A repaired successor
   argument, allowing one necessary constant translation, gives
@@ -551,7 +554,22 @@ docs/frontier-index.md.
   A quadratic-field polynomial pair satisfies the full bracket-x
   identity and face equation with degrees (22,33), so a face-only
   exclusion is false. Its ordinary top forms do not match the required
-  G44 binomials; their exact compatibility is the next OPEN consumer.
+  G44 binomials; the separate actual E1 pole-return theorem below now
+  excludes the cell without a bracket-x classification.
+- Updated 23 September: C_20260923_ROW8C_G44_E1_POLE_RETURN_EXCLUSION
+  is fresh Luna IPWS for the exact admitted d=22,G44 cell. The
+  maximum upper face forces its root to equal the original E1
+  residue; the reviewed reciprocal variables are then E1-regular,
+  so their polynomial output cannot have the actual E1 pole two.
+  Consequently the exact common TD/T chart has even d>=24, and
+  the separately admitted same-morphism NQ carrier has h_N>=80;
+  both d22 twigs h_N=77 and 209 are excluded. Universal
+  row-8c admission to either carrier remains OPEN.
+  A second fresh-reviewed derivation on the same exact carrier
+  uses GGV17 edge powers in the integral Laurent ring: the last
+  crossed edge would make the actual E1 pole divisible by 22,
+  contradicting its value two. Exact finite-support diagnostics
+  check the envelope arithmetic but are not the proof.
 - Updated 23 September: C_20260923_ODD_S_FIRST_COEFFICIENT_DIVISIBILITY
   remains Luna IPWS on a newly reviewed corrected proof for every original-plane Keller pair with
   deg_u(P,Q)=(8,4s), odd s>0, and nonconstant square leading
