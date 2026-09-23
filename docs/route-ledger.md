@@ -7327,6 +7327,14 @@ cannot give the required transitive cover. This bypasses the
 conditional Q24 all-degree ZvK packet at the R4 consumer. It says
 nothing for r>=3 or mu>=12.
 
+An exact Luna-reviewed counter-model shows the orbit method's threshold
+is sharp at r=3. Two type-3^2 cusp meridians satisfy aba=bab and act
+transitively on the eight local sheets; three transpositions then join
+the other three. A separate F3^2 matrix action reproduces the braid
+pair. This rules out only a group-only r=3 extension of VOB, not an
+actual degree-eleven Keller source or a contradiction from additional
+global complement relations.
+
 ## Row-8c and bypass routes retired by explicit no-go models: 23 September 2026
 
 Each item retires exactly the implication named, with its counter-model or its equivalence proof. The

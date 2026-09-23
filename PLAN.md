@@ -131,6 +131,10 @@ docs/frontier-index.md.
   degree-one or -two vertical partner, including nodal (4,2), is
   excluded without an x-degree or contact restriction. Partners of
   vertical degree at least three and mu>=12 remain OPEN.
+  C_20260923_R4_R3_LOCAL_ORBIT_CONTROL (fresh Luna IPWS) shows why
+  the same count stops at r=3: a type-3^2 cusp braid pair is transitive
+  on eight sheets and three transpositions connect the other three.
+  The next r=3 attack needs global complement or actual-source data.
 - Updated 23 September: the Luna-reviewed R7 attached-collapse corridor theorem
   C_20260923_R7_ATTACHED_COLLAPSE_CORRIDOR_EXCLUSION excludes exactly two active components with
   separated moving clusters and one shared B1 normal-tube frame, including an infinite equal-(4,7)

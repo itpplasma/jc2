@@ -19504,6 +19504,33 @@ nodes:
   - research/autonomous-20260923/r4-vertical-orbit-bound-low/proof.md
   - research/autonomous-20260923/r4-vertical-orbit-bound-low/freeze.json
   - research/autonomous-20260923/r4-vertical-orbit-bound-low/review-luna/review.md
+- id: C_20260923_R4_R3_LOCAL_ORBIT_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r4-r3-local-orbit-low/review-luna/review.md
+  lane: R4
+  statement: >-
+    Two degree-eleven R4 cusp meridians of type 3^2 1^5 can act
+    transitively on their common eight-sheet summand while obeying the
+    cusp braid relation; three partner transpositions can then make
+    the full eleven-sheet action transitive.
+  result: >-
+    The explicit pair (1 2 3)(4 5 6), (2 7 5)(3 4 8) has type
+    3^2 1^2, satisfies aba=bab and generates a transitive action on
+    eight letters. The independent F3^2 action of two elementary
+    matrices supplies the same behavior. Adding transpositions
+    (1 9),(1 10),(1 11) connects the other three letters.
+  boundary: >-
+    This retires only extension of the reviewed vertical-orbit bound
+    to r=3 from meridian types, their braid relation and orbit count.
+    It is not a representation of the whole target complement or an
+    actual Keller map. Additional global and source relations may
+    still exclude r=3; the reviewed r<=2 exclusion remains intact.
+  files:
+  - research/autonomous-20260923/r4-r3-local-orbit-low/proof.md
+  - research/autonomous-20260923/r4-r3-local-orbit-low/freeze.json
+  - research/autonomous-20260923/r4-r3-local-orbit-low/check.py
+  - research/autonomous-20260923/r4-r3-local-orbit-low/results.json
+  - research/autonomous-20260923/r4-r3-local-orbit-low/review-luna/review.md
 - id: C_20260923_ROW8C_E1_POLE_DEGREE_TRANSFER
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/connector-20260923/row8c-pole-degree-transfer/review-luna/review.md
