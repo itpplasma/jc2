@@ -6,6 +6,15 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL (23 Sep loop C1, after bn1 + small-gcd/second-integral/lower-edge reviews): research/final-assembly-20260921/22-coverage-refresh-20260923-loopC1.md = RED row 8c ((N)/(1,9) j=2 mu>54 (U0)/(Kc)/(Kp); shared III* cubics only at residual E points, artefact components, 2 Z^2 pts; (B_k) k>=3; (b2) exact chart even d>=24, d=24 cells listed (AP+ECS): C42 (84,126) A0=(12,30), C45 (90,135) length-1 chain, C48a-e (96,144), per-cell E1 return OPEN; (b1) exact NQ h_N>=80, nodal normal form beyond carrier OPEN; admission adapter OPEN (multi-root faces, corrected h; mechanism (a) A1-fibre inadmissible, c3 no-go); nodal o=3; j>=3), R6 ((a') open id7 off c=1 orbit, id8, ids 2,3,4,9,10,11, mult-3 I=2, I>=3; depth>=2; (b) (4,14) I=1: G<=2 CLOSED all j (Luna IPWS), residue exactly 20 G>=3 cells, smallest (5,3),(11,3),(17,3); (6,9), I=2; (c) Q3/Q4, a=28/3, 4 quadratic orbits single-oracle), R7 (remaining E pts, artefact meetings b=0,-1,-2, singular partners, (B_k), equal kappa, E=0 chains, mu=6 r_0>=3; sole-active smallest r=3 mu=9 (6a,6a)/(6a,6b)), R4 f=2 (mu=11 r>=4; mu>=12). R5(ii) CLOSED. Supersedes 21.
+  bn2-adm-b-lemma-c: OPEN, chain route no-go (Lemma A) R/bn2-adm-b-lemma-c-third-divisor-keller/
+  bn2-adm-a-step-e: OPEN; E7 excl. via Lemma N; reduced to Lemma Z R/bn2-adm-a-step-e-global-etale/
+  bn2-adm-boundary-oracle: ctrl(2) 2 routes, Lemma T fails S1 R/bn2-adm-boundary-oracle-controls-2to4/
+  bn2-nodal-galois-euler: Galois S_3 forced; Euler route no-go R/bn2-nodal-galois-euler-triple-cover/
+  bn2-nodal-keyroot-bound: (R)/(R') AUTHOR-PROOF; pullback route no-go R/bn2-nodal-keyroot-crossing-bound/
+  bn2-chart-c45-e1: C45 excluded, bn1 face refuted; IPWS review ok R/bn2-chart-c45-e1-return/
+  bn2-chart-2k3k-e0: uniform-layer no-go; e=0 reduced to open (H) R/bn2-chart-2k3k-e0-uniform-layer/
+  bn2-review-d24-cells: IPWS ok; census {C42,C45,C48} confirmed R/bn2-review-d24-cell-list/
+  bn2-crossfamily-g3-c48: Part1 confirmed; Part2(a) OPEN as flagged R/bn2-crossfamily-g3-slope-one-c48/
   bn1-adm-a1-fibre-coordinate: (i)/(iii) retired; (ii) E-pole wrong, OPEN R/bn1-adm-a1-fibre-coordinate/
   bn1-adm-boundary-mmp: Lemma C/T proved; MMP->v_E collapse, OPEN R/bn1-adm-boundary-mmp-classification/
   bn1-adm-controls-boundary-oracle: ctrl(1) ECS agree; (2)-(4) unreached R/bn1-adm-controls-boundary-oracle/
