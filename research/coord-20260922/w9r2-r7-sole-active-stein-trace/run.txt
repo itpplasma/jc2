@@ -1,0 +1,15 @@
+PASS critical curve R: x=y^2 (smooth, param t->(t^2,t) bijective)
+PASS B = image of R is the (2,3) cusp v^2 = 4 u^3
+PASS generic fibre count mu = 3
+PASS over generic B point: one double root (e=2) + one simple (n^U=1)
+PASS over the cusp: one triple point on R (n^U=0, b=1)
+PASS chi(U) formula mu-e-Delta = 0 equals chi(A2)-chi(R) = 1-1
+PASS d_U = mu - e = retained sheets over generic B
+PASS X -> U -> X identity
+PASS U -> X -> U identity
+PASS diagonal equation is swap-antiinvariant; fixed set {p=q} = diagonal (removed): swap free on U
+PASS div(w) on P1xP1 = F1 + F2 - Diag (bidegrees (1,1)-(1,1))
+PASS Lefschetz number of tau on U: 1 + tr = 0 (free action consistent)
+PASS chi(U) = 1+u = 2 and o=2 | 1+u
+PASS tau(M) = {w = 0} lies in X (retained): w(p, q=oo) = 0
+ALL PASS

@@ -273,6 +273,9 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    w9r1 r6a-recursive-descent-review: Thm E(1)-(3) IPWS,(2) COND R/w9r1-r6a-recursive-descent-review/
       │    w9r1 r5-hm1-cable-stein-trace: t=2,D=1 excl;t<=1&D>=2 OPEN AP R/w9r1-r5-hm1-cable-stein-trace/
       │    w9r1 r7-reducible-stein-trace: rows 0-7d ok/comp; 8c false OPEN R/w9r1-r7-reducible-stein-trace/
+      │    w9r2 r7-sole-active-stein-trace: tau(X)=X unproved OPEN R/w9r2-r7-sole-active-stein-trace/
+      │    w9r2 r5-hm1-exceptional-fibre-lens: 177 survive OPEN R/w9r2-r5-hm1-exceptional-fibre-lens/
+      │    w9r2 jsj-source-torus-compression: e_j|k_j open OPEN R/w9r2-jsj-source-torus-compression/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
