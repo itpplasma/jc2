@@ -1,0 +1,4 @@
+resultant -4*x^3 - 71/9*x^2 - 362/81*x + 361/729
+discriminant -305935616/531441
+line C2 y^2 - 2*y + 28/27
+PASS: two polynomial parametrizations and elimination agree

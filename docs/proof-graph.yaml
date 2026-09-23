@@ -19187,6 +19187,48 @@ nodes:
   - research/autonomous-20260923/n3-certified-topology-low/proof.md
   - research/autonomous-20260923/n3-certified-topology-low/freeze.json
   - research/autonomous-20260923/n3-certified-topology-low/review-luna/review.md
+- id: C_20260923_R7_VERTICAL_NODE_THREE_ACTIVE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r7-three-active-ob-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  statement: >-
+    Exclude at every degree the exact active support C1:y²=x(x+1)²,
+    C2:(y-1)²=(x+2/3)³, L:x=-1, up to affine change, with inactive
+    components only at the reviewed purity scope.
+  result: >-
+    The active line meets the two C1 node branches in an ordinary
+    triple point and meets C2 in two ordinary nodes. A complete affine
+    vertical-fibre presentation retains the line lasso. Quotienting
+    by the commutator of the two C1 branch meridians restores exactly
+    the missing pair-complement node relation and makes the line
+    meridian central, giving the marked pair group times Z_L. The
+    actual-normalizer one-branch theorem supplies that commutator in
+    every finite monodromy action. Reviewed pair centrality makes the
+    two C1 branch images equal; their disjoint supports force both
+    trivial, contradicting the stipulated ramified C1 support.
+  boundary: >-
+    The result covers only this exact three-active arrangement and
+    reviewed inactive-component purity. It does not assert a product
+    for the unquotiented complement, exclude arbitrary k>=3 active
+    supports, or prove unrestricted JC2. The generic-projection Sage
+    oracle corroborates the marked group; one earlier timeout is
+    recorded as incomplete and supplies no evidence.
+  files:
+  - research/autonomous-20260923/r7-three-active-ob-low/proof.md
+  - research/autonomous-20260923/r7-three-active-ob-low/check_generic.sage
+  - research/autonomous-20260923/r7-three-active-ob-low/check_geometry.sage
+  - research/autonomous-20260923/r7-three-active-ob-low/check_marked.sage
+  - research/autonomous-20260923/r7-three-active-ob-low/generic.log
+  - research/autonomous-20260923/r7-three-active-ob-low/generic_data.txt
+  - research/autonomous-20260923/r7-three-active-ob-low/geometry.log
+  - research/autonomous-20260923/r7-three-active-ob-low/marked.log
+  - research/autonomous-20260923/r7-three-active-ob-low/marked-incomplete.log
+  - research/autonomous-20260923/r7-three-active-ob-low/runs.json
+  - research/autonomous-20260923/r7-three-active-ob-low/candidate.patch
+  - research/autonomous-20260923/r7-three-active-ob-low/freeze.json
+  - research/autonomous-20260923/r7-three-active-ob-low/review-luna/review.md
 - id: C_20260923_R7_L_SUPPORT_ONLY_BUDGET_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r7-iii-star-l-support-budget-low/review-luna/review.md

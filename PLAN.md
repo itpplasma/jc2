@@ -668,6 +668,15 @@ the full normalizer when `mu>1`. Thus the complete active branch support
 cannot have a finite projection fibre supported at one target point, even
 with several normalization preimages per component or inactive decorations.
 This still leaves the producer of such a fibre on arbitrary residual curves open.
+The fresh Luna-reviewed C_20260923_R7_VERTICAL_NODE_THREE_ACTIVE_EXCLUSION
+excludes one exact three-active support at every degree: the nodal cubic
+`y^2=x(x+1)^2`, the cusp cubic `(y-1)^2=(x+2/3)^3`, and the active
+vertical line `x=-1`. At their ordinary triple point OB makes the two
+nodal-cubic branch meridians commute. The complete retained-line group
+then becomes the pair complement times a central line meridian, and the
+reviewed pair theorem makes those two branch images equal. Their
+disjoint supports force the cubic unramified. This does not cover
+arbitrary three-active supports or general R7.
 
 The [Luna-reviewed index-three residue-cover bound](docs/audits/cubic-ramification-luna-20260923.md)
 proves that every actual `e=3` missing component has global residue degree

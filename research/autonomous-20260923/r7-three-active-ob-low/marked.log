@@ -1,0 +1,12 @@
+target Finitely presented group < x0, x1, x3, x4 | x1^-1*x0*x1*x0^-1, x3*x4*x3^-1*x4^-1, x3^-1*x1*x3*x1^-1, x0*x4*x0^-1*x4^-1, x4*x1*x4^-1*x1^-1, x0*x3*x0*x3^-1*x0^-1*x3^-1 >
+strand 0 component 1 image x0
+strand 1 component 0 image x1
+strand 2 component 0 image x1
+strand 3 component 1 image x3
+strand 4 component 2 image x4
+strand 5 component 0 image x1
+strand 6 component 1 image x0
+C1 triple images x0^-1*x1^-1*x4^-1*x3^-1*x1*x3*x4*x1*x0 x0^-1*x1^-1*x4^-1*x3^-1*x1^-2*x0^-1*x1*x3*x1*x3^-1*x1^-1*x0*x1^2*x3*x4*x1*x0
+MUTATION: adding one retained L meridian changes the marked value
+PASS: marked C1 images collect to central x1; L remains central x4
+NEGATIVE CONTROL: triple relation permits noncommuting branch meridians without OB

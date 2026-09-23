@@ -1,0 +1,27 @@
+{
+  "base": "3b450b37f4eb5cf7e227326eb9d2e531506301ee",
+  "status": "AUTHOR-PROOF; fresh review pending",
+  "patch_sha256": "52491949b283d59736cff78cdb72a99a8be408c259073cbe97127eb698e0e089",
+  "files": {
+    "research/autonomous-20260923/r7-three-active-ob-low/proof.md": "d0a7040985fa47e02d747bad04f6f448f0fc0d1c1e1af0ce0e248dbbdde4e66c",
+    "research/autonomous-20260923/r7-three-active-ob-low/check_generic.sage": "500980a0a0f3006aa8d4b170ad216d5fb0e95de8f76e0131d7bf1dc603ea7e84",
+    "research/autonomous-20260923/r7-three-active-ob-low/generic.log": "7971196306f39cfeedaa7de6037a3c7fc89c9fa5fad1a4e79b29522944cf48f0",
+    "research/autonomous-20260923/r7-three-active-ob-low/generic_data.txt": "f4d9c585472d493a6f5338dd95dc0c28662323fc7dbfe14995b0c2259595b18b",
+    "research/autonomous-20260923/r7-three-active-ob-low/check_geometry.sage": "72591d6a41f38166b38fdf8e109b847bf90ba5d294fec9b4fe11bd255d2f963c",
+    "research/autonomous-20260923/r7-three-active-ob-low/geometry.log": "cf0fb7cecd1ded876fa31a87ab0d76e31da1e358d2bcba1525af9e904ae01d0e",
+    "research/autonomous-20260923/r7-three-active-ob-low/check_marked.sage": "28130bd478e7e7632aec2164c10f506c429ffc6cfa2e1eb4146b1a1dad9808d4",
+    "research/autonomous-20260923/r7-three-active-ob-low/marked.log": "6cf054640ae801bdc3a8fc1092c69fdd8415a88d76521e712d7f9cf36e4fe24a",
+    "research/autonomous-20260923/r7-three-active-ob-low/marked-incomplete.log": "1cba2baee7d368e0aee037aadc10620597c61526145d929fcff8f6dc1c78a62f",
+    "research/autonomous-20260923/r7-three-active-ob-low/runs.json": "7df194c50134e32bebec71b6ea91eae10154842187944c6f3966fb0bc7ea7246"
+  },
+  "sources": {
+    "research/coord-20260922/genus-drop-attack/proof.md": "6f59a9ac5f01bfb142130fbb7e36b3631a40b13a0b5e07672c8397b9a9cf7b79",
+    "research/coord-20260922/genus-drop-attack/review-theoremA-sonnet/review.md": "f9f74db9a04fa10a0b497263d9d0d2831889ad983094cd1ed23a7b0e59153e35",
+    "research/coord-20260922/bm1-r7-iii-star-e0-special-deck/proof.md": "8e8492522a4f6737b3bcc62664181e93f50a4fc54d73024b3cc37c3f09d081bb",
+    "research/coord-20260922/bm1-r7-iii-star-e0-special-deck/review-opus/review.md": "339244f394682d490494dbd2bb2ac4f02b05d166e87f53931bf107b9b728e8b2",
+    "research/coord-20260922/bl3-r7-iii-star-mixed-line-b23/proof.md": "aa943e779f5370ca82b6b55e138414f345234c504468b0f9c6c0e6d6a6774cc1",
+    "research/coord-20260922/bl3-r7-iii-star-mixed-line-b23/review-opus/review.md": "c9a11b2954558becc634defa607732e6935b57612bcfcd52b01dd3414bfb890c",
+    "research/coord-20260922/w4r1-mixed-type-union-product/proof.md": "090baf31e3b14c5a37b151341ff699d6a880497bce216fe0e1911505b20a9f29",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5"
+  }
+}

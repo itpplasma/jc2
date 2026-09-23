@@ -7808,3 +7808,16 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   admission from arbitrary row-8c data remain open
   ([proof](../research/autonomous-20260923/row8c-nq-e2-adapter-low/proof.md),
   [Luna review](../research/autonomous-20260923/row8c-nq-e2-adapter-low/review-luna/review.md)).
+
+- **One exact three-active R7 support is excluded at all degrees.**
+  Add the active line x=-1 through the node of C1:y²=x(x+1)²
+  to the reviewed pair with C2:(y-1)²=(x+2/3)³. The full affine
+  presentation retains the line lasso and every connector. Actual
+  OB makes the C1 node branches commute; after this quotient the
+  group is the pair complement times a central line meridian.
+  Reviewed pair centrality then makes the two C1 branch images equal,
+  while OB makes their supports disjoint, so C1 cannot be active.
+  This exact support is closed with reviewed inactive decorations;
+  arbitrary three-active R7 supports remain open
+  ([proof](../research/autonomous-20260923/r7-three-active-ob-low/proof.md),
+  [Luna review](../research/autonomous-20260923/r7-three-active-ob-low/review-luna/review.md)).

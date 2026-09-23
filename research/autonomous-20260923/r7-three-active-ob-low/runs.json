@@ -1,0 +1,28 @@
+[
+  {
+    "script": "check_generic.sage",
+    "projection": "X=x+3y/7",
+    "timeout_seconds": 120,
+    "exit_code": 0,
+    "log": "generic.log"
+  },
+  {
+    "script": "check_geometry.sage",
+    "timeout_seconds": 120,
+    "exit_code": 0,
+    "log": "geometry.log"
+  },
+  {
+    "script": "check_marked.sage (initial unrestricted equality version)",
+    "timeout_seconds": 120,
+    "exit_code": 124,
+    "log": "marked-incomplete.log",
+    "interpretation": "No successful equality claim; replaced by explicit central collection"
+  },
+  {
+    "script": "check_marked.sage",
+    "timeout_seconds": 120,
+    "exit_code": 0,
+    "log": "marked.log"
+  }
+]
