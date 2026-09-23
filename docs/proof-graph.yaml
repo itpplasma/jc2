@@ -18351,6 +18351,33 @@ nodes:
   - research/autonomous-20260923/r5-hm2-t0-stein-low/proof.md
   - research/autonomous-20260923/r5-hm2-t0-stein-low/freeze.json
   - research/autonomous-20260923/r5-hm2-t0-stein-low/review-luna/review.md
+- id: C_20260923_IRREDUCIBLE_R1_WALL_DESCENT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-prompts-20260921/COVERAGE-ASSEMBLY/branch-normal-41532917-astra/review-luna/r1-wall-review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_G0_COMPLETE_DIVISOR_A1_NORMALIZED
+  - C_20260921_COORDINATE_DISJOINT_UNION_EXCLUSION
+  statement: >-
+    For an actual plane Keller map with complete nonempty irreducible
+    nonproper divisor and birational polynomial normalization, a smaller
+    coprime coordinate degree r=1 is not a separate residual case. Legal
+    target shears and swaps reduce it to a line or to a new r>=2 cell.
+  result: >-
+    When the smaller coordinate degree divides the larger, a triangular
+    target shear cancels the leading term and strictly lowers the degree
+    sum while preserving the Keller pair, its function-field degree and
+    the complete divisor. Iteration terminates. A line terminal is
+    incompatible with mu>1; otherwise the transformed source is classified
+    afresh in the existing r>=2 coverage tree.
+  boundary: >-
+    The descent does not close the terminal r>=2 cell or preserve its old
+    infinity/Puiseux labels. It does not apply componentwise to reducible
+    support; such cases remain in R7. Unrestricted JC2 remains open.
+  files:
+  - research/frontier-prompts-20260921/COVERAGE-ASSEMBLY/branch-normal-41532917-astra/r1-wall-closure.md
+  - research/frontier-prompts-20260921/COVERAGE-ASSEMBLY/branch-normal-41532917-astra/review-opus-r1-wall/review.md
+  - research/frontier-prompts-20260921/COVERAGE-ASSEMBLY/branch-normal-41532917-astra/review-luna/r1-wall-review.md
 - id: C_20260923_ROW8C_E3_CUSP_INFINITY_TRANSPORT
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/row8c-missing-cycle-transport-low/review-luna/review.md

@@ -38,7 +38,8 @@ docs/frontier-index.md.
     excluded; two singular missing primes and hM>=3 remain open;
   - R6 depth>=2, I=1 nonprimitive generic infinity (including (4,6) e=5..9), the full
     protected-rigid I>=2 class R6(c), I>=2 special-infinity SP1/SP3 producers, and other
-    R6(b) degree types; the r=1 wall awaits its independent descent review;
+    R6(b) degree types; the irreducible r=1 wall descends to existing r>=2 cells
+    (C_20260923_IRREDUCIBLE_R1_WALL_DESCENT, Luna IPWS);
   - R7: several active components, mixed types or equal kappa, E=0 U1*, and sole-active
     supports outside the reviewed generating, one-fibre and Theorem K contracts.
 - Shared blocker: row 8c, the central fibre degree one (e_j | k_j). The [route ledger](docs/route-ledger.md)
@@ -77,7 +78,8 @@ docs/frontier-index.md.
   its existence as a Keller source and general row 8c remain open.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
-  conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above.
+  conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;
+  its irreducible r=1 wall is now a reviewed descent into the remaining cells.
 - Running: the self-steering workflow v10 (w10r*); its integrator pushes each round.
 
 **Parallel coordinators (23 September).** Two agents work this repository in parallel: Claude (this

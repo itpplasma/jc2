@@ -11,8 +11,8 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
     (H1) I=1 nonprimitive at GENERIC infinity, e.g. (4,6) with e=5..9. The (4,6) I=1 closure covers special infinity ONLY;
     (H2) R6(c) restored as the full class 'protected-rigid nonprimitive I>=2', not just instances;
     (H3) R7 SOLE-ACTIVE cell (exactly one ramified component, not Y smooth/f=1): tau(X)=X gap, row 8c insufficient;
-    (H4) the r=1 wall: CLOSED as a separate residual (Opus IPWS, irreducible D; the descent terminates at r'>=2 in existing cells,
-      a line terminal is covered by C/242); an r=1 line component in reducible D stays in R7.
+    (H4) the r=1 wall: CLOSED as a separate residual (Opus and Luna IPWS, C_20260923_IRREDUCIBLE_R1_WALL_DESCENT;
+      irreducible D descends to r'>=2 existing cells or a line); an r=1 component in reducible D stays in R7.
     Stale audit items: the tau=g and Seifert pull-back QCs exist (w10r1-literature-qc-owed); the S1/S3 review
     is committed (7d6dc351); its conditional one-prime t=2 item is now closed by the Luna-reviewed composition above.
     Owed: BGV QCs into docs/literature-statements.yaml (Sol/Astra proposal file).
@@ -32,6 +32,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   independent row8c non-extremal (N) test: before an AM reduction, validate or refute the proposed E1-face normal form for arbitrary beta in the lawful source coordinates; then use the E3 Jacobian Newton face and J|L0=1 on the first surviving horizontal-zero pattern z=(0,3,1), pN=19. Distinct from the reviewed extremal NQ exclusion; no status claim.
   independent R7 tree corridor: Luna IPWS excludes any actual finite rooted tree satisfying whole-cluster generation in one frame and parent normal-tube compatibility; a three-component polynomial cusp star realizes the target geometry, not Keller data (C_20260923_R7_ATTACHED_COLLAPSE_TREE_EXCLUSION). General R7 remains OPEN.
   independent R5 hM=2 mixed-prime test: Luna IPWS excludes exactly one singular and one smooth missing prime at all t by the actual simultaneous trace and smooth-cap Stein adjunction (C_20260923_R5_TWO_PRIME_ONE_SINGULAR_EXCLUSION); both-singular and hM>=3 remain OPEN.
+  independent R5 hM>=3 smooth-cap test: for arbitrary singular quotient orders with at least one smooth missing prime, rebuild the simultaneous all-prime source trace and test whether that smooth cap violates Stein adjunction using the reviewed hM−2 Euler term; first checkpoint is the exact signed all-hM formula and same-source multi-singularity Stein embedding. No status claim.
   independent R5 hM=1 t=2 composition: Luna IPWS excludes the actual two-cone case by Theorem R's marked end fibre, cable trace, Stein/MPV inequality and positive-braid tau. Combined with t<=1, the non-special coprime one-prime singular sector is CLOSED (C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION).
   bb1 r8c-A-plumbing-check: EXACT-COMP k>0 subgrid PASS, k<=0 out-of-scope R/bb2-r8c-A-plumbing-check/
   bb1 r8c-A-morrow-ramanujam: REFUTED (mechanism); row 8c OPEN, model not Keller R/bb2-r8c-A-morrow-ramanujam/
