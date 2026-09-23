@@ -172,6 +172,11 @@ cost contradicts transitivity. The reviewed `C_*` cusp generator therefore
 excludes that active curve even with arbitrary inactive components and a
 singular normalizer. Producing generation for the surviving nodal R7 curves,
 reducing multiple active components, and excluding singular-Y R5 remain open.
+The [one-fibre active-core transfer](research/connector-20260923/one-fibre-active-core/review-luna/review.md)
+is Luna-reviewed: a sole active branch with a polynomial normalization whose
+one target-coordinate fibre has a single point also generates the required
+local group. Hence that configuration is excluded with arbitrary inactive
+components. General active curves still need a generation producer.
 
 The [Luna-reviewed index-three residue-cover bound](docs/audits/cubic-ramification-luna-20260923.md)
 proves that every actual `e=3` missing component has global residue degree

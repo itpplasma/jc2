@@ -16127,6 +16127,32 @@ nodes:
   - research/connector-20260923/source-preserving-descent/check_descent.py
   - research/connector-20260923/source-preserving-descent/review-luna/review.md
 
+- id: C_20260923_ONE_FIBRE_ACTIVE_CORE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260923/one-fibre-active-core/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_SOURCE_PRESERVING_ACTIVE_CORE
+  - C_20260921_ONE_FIBRE_R2_SOURCE_EXCLUSION
+  statement: >-
+    For an actual plane Keller pair, suppose the sole active branch curve
+    has a finite birational polynomial normalization with one fibre of a
+    target coordinate supported at one parameter point. Then the pair is
+    invertible, even if the complete nonproper divisor has arbitrary
+    inactive components and the finite normalizer is singular.
+  result: >-
+    The collapsed fibre makes the local complement group surject onto the
+    global complement group. Its single branch factor is therefore the
+    transitive monodromy image, contradicting the positive fixed-sheet
+    budget on the source-preserving etale saturation for degree greater
+    than one. Degree one yields all four polynomial inverse identities.
+  boundary: >-
+    This does not produce a collapsed fibre for an arbitrary active curve,
+    handle several active components, or prove unrestricted JC2.
+  files:
+  - research/connector-20260923/one-fibre-active-core/proof.md
+  - research/connector-20260923/one-fibre-active-core/review-luna/review.md
+
 - id: C_20260921_DEEPEST_WEIGHTED_FOREST_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/303-luna-review-deepest-weighted-forest.md
