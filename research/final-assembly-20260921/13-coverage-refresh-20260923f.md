@@ -9,6 +9,12 @@ AUTHOR-PROOF, COND = CONDITIONAL, ECS = EXACT-COMPUTATION-SCOPED. `R/` = `resear
 `review-opus/`, the w11r* packets (no change since FA/10), and the parallel commits
 `67c72709..5991d07e`. JC2 remains OPEN.
 
+Post-base correction (23 September, fresh Luna IPWS):
+`C_20260923_R6_SPECIAL_410_A17_E5_EXCLUSION` excludes the actual special
+(4,10), I=1, a2=17, e=5, mu=10 marked end by a complete source-S3
+cable/companion assembly. The AP/review-owed and RED e=5 entries below are
+superseded. Special (4,10) e>=6, generic infinity and other R6 cells remain open.
+
 ## 1. What moved since FA/12 (reviewed items first)
 
 | item | status | scope actually reviewed | file |

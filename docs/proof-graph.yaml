@@ -18233,6 +18233,39 @@ nodes:
   - research/connector-20260923/r6-46-uniform-cusp-ceiling/checks.json
   - research/connector-20260923/r6-46-uniform-cusp-ceiling/review-luna/review.md
 
+- id: C_20260923_R6_SPECIAL_410_A17_E5_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260923/r6-c25-a17-e5/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
+  - C_20260922_SI_BRIDGE_B_PERIPHERAL_REDUCTION
+  statement: >-
+    Exclude the actual plane Keller source with complete irreducible
+    degree-(4,10) nonproper divisor, intrinsic I=1, special first odd
+    end exponent j=3 (cable C_(2,17)(T(2,5))), normal index e=5
+    and covering degree mu=10 at the literal smooth one-prime
+    residue-one marked-cap contract.
+  result: >-
+    The actual marked cap has fibre lift 2*m_M-lambda. In source S3,
+    the distinguished cable lift has only three possible outer-boundary
+    profiles. Every other cable lift is a retained solid-torus leaf.
+    Integral one-boundary homology, exact companion orbifold Euler
+    characteristic and permutation-root constraints leave companion
+    (L,D) records (1,1), (3,5) and (7,7). None has the total boundary
+    and degree sums required by the source star, excluding the end.
+  boundary: >-
+    The independent review covers the self-contained symbolic proof and
+    actual source/cap admission. The author checker was committed later
+    and was run by the coordinator, but was not independently reviewed.
+    Other (4,10) ends or indices, I>=2, other R6 cells and unrestricted
+    JC2 remain open.
+  files:
+  - research/connector-20260923/r6-c25-a17-e5/proof.md
+  - research/connector-20260923/r6-c25-a17-e5/check_c25_e5.py
+  - research/connector-20260923/r6-c25-a17-e5/checks.json
+  - research/connector-20260923/r6-c25-a17-e5/review-luna/review.md
+
 - id: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r6-i2-sp-producer-low/review-luna/review.md
