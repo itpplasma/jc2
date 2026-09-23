@@ -1,0 +1,22 @@
+{
+  "status": "PASS (exact diagnostics, not independent mathematical review)",
+  "chart_cases": 36,
+  "finite_support_matrix_cases": [
+    {"D": 2, "unknowns": 12, "constraints": 1, "translation": 0, "root_numerator": 1, "root_denominator": 1},
+    {"D": 2, "unknowns": 12, "constraints": 1, "translation": 2, "root_numerator": 1, "root_denominator": 1},
+    {"D": 2, "unknowns": 12, "constraints": 1, "translation": 0, "root_numerator": -2, "root_denominator": 3},
+    {"D": 2, "unknowns": 12, "constraints": 1, "translation": 2, "root_numerator": -2, "root_denominator": 3},
+    {"D": 3, "unknowns": 24, "constraints": 3, "translation": 0, "root_numerator": 1, "root_denominator": 1},
+    {"D": 3, "unknowns": 24, "constraints": 3, "translation": 2, "root_numerator": 1, "root_denominator": 1},
+    {"D": 3, "unknowns": 24, "constraints": 3, "translation": 0, "root_numerator": -2, "root_denominator": 3},
+    {"D": 3, "unknowns": 24, "constraints": 3, "translation": 2, "root_numerator": -2, "root_denominator": 3},
+    {"D": 4, "unknowns": 40, "constraints": 6, "translation": 0, "root_numerator": 1, "root_denominator": 1},
+    {"D": 4, "unknowns": 40, "constraints": 6, "translation": 2, "root_numerator": 1, "root_denominator": 1},
+    {"D": 4, "unknowns": 40, "constraints": 6, "translation": 0, "root_numerator": -2, "root_denominator": 3},
+    {"D": 4, "unknowns": 40, "constraints": 6, "translation": 2, "root_numerator": -2, "root_denominator": 3}
+  ],
+  "control_checks": 16,
+  "arithmetic": {"G44_u_degrees": [22, 33], "after_exclusion_min_even_d": 24, "NQ_min_m1": 11, "NQ_lower_bound": 80},
+  "sympy_version": "1.14.0",
+  "script_sha256": "e2b36daf7d40c2d49be82cabb550f1109ae59c9fd58bff8f57d38cf72e265412"
+}
