@@ -16236,6 +16236,41 @@ nodes:
   - research/connector-20260923/multi-active-fixed-core/collapsed-active-fibre.md
   - research/connector-20260923/multi-active-fixed-core/review-luna/collapsed-active-fibre.md
 
+- id: C_20260923_R7_ATTACHED_COLLAPSE_CORRIDOR_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r7-reducible-generation-max/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_SOURCE_PRESERVING_ACTIVE_CORE
+  - C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE
+  - C_20260923_MULTI_ACTIVE_FIXED_CORE
+  statement: >-
+    An actual plane Keller map of degree greater than one cannot have exactly
+    two active branch components satisfying the attached-collapse corridor
+    hypotheses of the proof: separated moving whole-component clusters, a
+    B1-only collapse at one end, a B2 collapse attached to a smooth B1 branch
+    at the other, and one prescribed B1 normal-tube basepoint path. Arbitrary
+    additional inactive nonproper-divisor components are allowed.
+  result: >-
+    Moving disks and a stem generate the global complement group from two
+    based local groups. In the actual finite monodromy image at the attached
+    point, the smooth B1 meridian and the B2 branch factor have disjoint
+    source-prime supports. The same B1 tube places that meridian in the first
+    local group, so the weighted source budget counts B1 only once and leaves
+    at least 1+u common fixed sheets, contradicting transitivity. An explicit
+    infinite equal-(4,7)-type, equal-kappa family satisfies the corridor.
+  boundary: >-
+    The family is target geometry, not a Keller realization. No universal
+    corridor producer, abstract local-group product, arbitrary R7 exclusion,
+    or unrestricted JC2 proof is asserted. The exact M=2 computation checks
+    the geometry independently but does not certify source applicability.
+  files:
+  - research/autonomous-20260923/r7-reducible-generation-max/proof.md
+  - research/autonomous-20260923/r7-reducible-generation-max/check_geometry.py
+  - research/autonomous-20260923/r7-reducible-generation-max/oracle.json
+  - research/autonomous-20260923/r7-reducible-generation-max/freeze.json
+  - research/autonomous-20260923/r7-reducible-generation-max/review-luna/review.md
+
 - id: C_20260921_DEEPEST_WEIGHTED_FOREST_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/303-luna-review-deepest-weighted-forest.md

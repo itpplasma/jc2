@@ -42,6 +42,10 @@ docs/frontier-index.md.
 - Updated 23 September: the special-infinity (4,6), I=1 cell is excluded at Luna-reviewed scope
   by C_20260923_R6_SPECIAL_46_I1_EXCLUSION. This removes that cell from R6(b)'s residual list;
   I>=2, other types, depth>=2 and row 8c remain open.
+- Updated 23 September: the Luna-reviewed R7 attached-collapse corridor theorem
+  C_20260923_R7_ATTACHED_COLLAPSE_CORRIDOR_EXCLUSION excludes exactly two active components with
+  separated moving clusters and one shared B1 normal-tube frame, including an infinite equal-(4,7)
+  target-curve family and arbitrary inactive decorations. It does not close general R7.
 - Running: the self-steering workflow v10 (w10r*); its integrator pushes each round.
 
 **Parallel coordinators (23 September).** Two agents work this repository in parallel: Claude (this
@@ -213,6 +217,12 @@ independently passes the common-fibre case and proves a separate conditional
 consumer: componentwise branch factors, based in their own normal tubes, fix
 at least `1+u` sheets. A global invariance or generation producer is still
 needed; the orbit-index bound measures that missing transport cost.
+The [attached-collapse corridor review](research/autonomous-20260923/r7-reducible-generation-max/review-luna/review.md)
+passes a distinct two-active producer: moving disks generate the complement
+in one based frame, and the actual B1 tube absorbs its repeated smooth
+meridian at a B2 cusp attachment. The reviewed source budget then excludes
+that corridor even with inactive decorations. Arbitrary R7 still needs a
+corridor, fixed-core invariance, or another global producer.
 The [collapsed active-fibre review](research/connector-20260923/multi-active-fixed-core/review-luna/collapsed-active-fibre.md)
 also passes: the reviewed whole-boundary budget forbids a singleton fibre of
 the full normalizer when `mu>1`. Thus the complete active branch support

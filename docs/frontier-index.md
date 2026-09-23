@@ -48,6 +48,9 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
     Common pure-power projections for all active components work despite arbitrary inactive decorations.
     Multi-active fixed core (C_20260923_MULTI_ACTIVE_FIXED_CORE, Luna IPWS): componentwise tube factors
     fix >=1+u sheets; global invariance/generation is OPEN, and orbit transport needs index >=1+u.
+    R7 attached-collapse corridor (C_20260923_R7_ATTACHED_COLLAPSE_CORRIDOR_EXCLUSION, Luna IPWS):
+    exactly two active components excluded when separated moving clusters meet an attached B2 collapse
+    along one B1 normal tube. An infinite equal-(4,7), equal-kappa family fits; arbitrary R7 stays OPEN.
     Collapsed active target fibre (C_20260923_COLLAPSED_ACTIVE_TARGET_FIBRE, Luna IPWS): no full-normalizer
     singleton fibre for mu>1; a one-point fibre of the complete active support is impossible even if
     it has several normalization preimages/components and arbitrary inactive decorations.

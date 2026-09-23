@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "checks": 64,
+  "field": "QQ",
+  "parameter": {
+    "M": 2
+  },
+  "discriminant_B1": "-256*x**19*(x + 64)**2",
+  "discriminant_B2": "-256*(x - 1)**21",
+  "mutual_resultant_degree": 27,
+  "open_interval_root_counts": {
+    "disc1": 0,
+    "disc2": 0,
+    "mutual": 0
+  },
+  "endpoint_orders_at_0_and_1": {
+    "disc1": [
+      19,
+      0
+    ],
+    "disc2": [
+      0,
+      21
+    ],
+    "mutual": [
+      0,
+      4
+    ]
+  },
+  "gradient_B1_at_attachment": [
+    "-247",
+    "52"
+  ],
+  "contact_order": 4,
+  "non_claims": [
+    "based isotopy",
+    "source applicability",
+    "universal geometry"
+  ]
+}
