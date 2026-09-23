@@ -1,0 +1,33 @@
+// Opus oracle (Singular, local orderings): ell, e, k, b for ZC controls.
+LIB "primdec.lib";
+// (M) mate-lacking control pi(u,w)=(u^2,w^2): smooth germ, E={u=0}, C={r=0}.
+ring Rl = 0,(u,w),ds;
+ideal Fib = u2, w2;                       // fibre over the origin, local ring at z=0
+print("[mate] ell(z) = " + string(vdim(std(Fib))));
+ring Rg = 0,(u,w),dp;
+ideal FC = u2, w2-4;                      // fibre over the generic point (0,4) of C
+list pd = primdecGTZ(FC);
+int i; string outs = "";
+for (i=1; i<=size(pd); i++) { outs = outs + " [" + string(pd[i][2]) + "] length " + string(vdim(std(pd[i][1]))) + ";"; }
+print("[mate] fibre over (0,4) in C:" + outs);
+print("[mate] => k=2 points of E, each length e=2, b=4-2*2=0, yet k!=1: fails ZC l.68 (ramified along {w=0} not in E)");
+// (S6) X0={w^2=r^3-s^2}: fibre length at origin, and over generic point (t^2,t^3) of C0 (t=2)
+ring Sl = 0,(r,s,w),ds;
+ideal X0 = w2-r3+s2;
+ideal X0o = w2-r3+s2, r, s;
+print("[s6] ell(0) = " + string(vdim(std(X0o))));
+ring Sg = 0,(r,s,w),dp;
+ideal X0g = w2-r3+s2;
+ideal FCg = w2-r3+s2, r-4, s-8;
+FCg = std(FCg);
+print("[s6] fibre over (4,8) in C0: radical " + string(radical(FCg)) + ", length " + string(vdim(FCg)) + " => e=2, k=1, b=0");
+ideal J = jacob(w2-r3+s2), w2-r3+s2;
+print("[s6] singular locus of X0: " + string(radical(std(J))));
+// (Y) smooth cyclic model (u^3,w): ell, fibre over generic point of C
+ring Yl = 0,(u,w),ds;
+ideal Ym = u3, w;
+print("[model] (u^3,w): ell(0) = " + string(vdim(std(Ym))));
+ring Yg = 0,(u,w),dp;
+ideal Yg5 = u3, w-5;
+print("[model] fibre over (0,5): length " + string(vdim(std(Yg5))) + ", one point => e=3,k=1,b=0");
+quit;

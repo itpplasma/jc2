@@ -6,6 +6,15 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL (23 Sep loop 1, after bl1): research/final-assembly-20260921/16-coverage-refresh-20260923-loop1.md = RED row 8c (one ramified component or shared-end realisations: (N)/(1,9) j=2 mu>54 (U0)/(Kc)/(Kp); shared III* cubics at two components reduce to nodal III* ((V) Thm V, (L) Thm L), k>=3 open; (b1) only the (2:3)-proportional Morrow-shaped twig data survive Thm TD (Opus IPWS), JSJ-adjacency route circular (OC IPWS); (b2) common exact chart: (r,s)=(2,3), odd d out (TD(iv) IPWS), first numerical cell d=18 (72,108) by Luna-reviewed T/GGHV22/ABH combination; nodal o=3; j>=3), R6 ((a') 9 genuine E strata (ECS census, no pi_1), I>=3; depth>=2; (b) (4,10) j>=5, generic (4,10), I=2; (c) Q3/Q4, 8 quadratic values single-oracle), R7 ((L) CLOSED all mu (Thm L, Opus+Luna IPWS); nodal III*, singular shared-end partners, (B_k), g>=2 equal kappa, E=0 chains, mu=6 r_0>=3; sole-active A_6: only 5|d, d>=10 open (PIN IPWS), smallest d=10), R4 f=2 (mu=11: R1 IPWS, each D' branch smooth by Orevkov adapter, smooth D' and (V)/(L)-orbit D' closed; nodal/tangent D' remains; mu>=12). R5(ii) CLOSED. Supersedes 15.
+  bl2-review-chart-combination-72-108: FAIL(c); needs GGV17 min R/bl2-review-chart-combination-72-108/
+  bl2-r8c-72-108-leading-form: Thm D AUTHOR-PROOF 2-engine; cell CONDITIONAL R/bl2-r8c-72-108-leading-form/
+  bl2-r8c-b1-target-keyroot-descent: K7 h_N=7 excl AUTHOR; L0 gen h COND R/bl2-r8c-b1-target-keyroot-descent/
+  bl2-r8c-b1-hN7-graded-oracle: h_N=7: 2 data, Jacobian vanishes, EXACT R/bl2-r8c-b1-hN7-graded-oracle/
+  bl2-r7-nodal-iii-star-deck-lemma: Thm N3 excl off Delta all mu IPWS R/bl2-r7-nodal-iii-star-deck-lemma/
+  bl2-r7v-rational-fibre-adapter: RF pins A_6 fibres AUTHOR-PROOF; not excl R/bl2-r7v-rational-fibre-adapter/
+  bl2-review-thm-zc: fresh review IPWS confirmed, no blocker R/bl2-review-thm-zc/
+  bl2-r6a-E-stratum12-pi1: pi_1=Z 2pts x2proj IPWS; full ext open R/bl2-r6a-E-stratum12-pi1/
+  bl2-r6b-410-cusp-ceiling: (4,10) N<=17 AUTHOR-PROOF; neither cell excl R/bl2-r6b-410-cusp-ceiling/
   bl1-review-thm-oc: IPWS bb7 (O)-check & Thm OC(a)-(c); JSJ-adj A fails everywhere R/bl1-review-thm-oc/
   bl1-r8c-b1-valuative-adjacency: Thm TD excl v_c-adj on twig; Morrow open R/bl1-r8c-b1-valuative-adjacency/
   bl1-r8c-composite-udegree-corner: S0 d=8 COND/GGV; deg A<=deg_u P open R/bl1-r8c-composite-udegree-corner/
