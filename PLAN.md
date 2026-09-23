@@ -519,6 +519,15 @@ docs/frontier-index.md.
   Original polynomials match its Jacobian to any prescribed boundary
   jet. None has been proved to have a globally constant Jacobian or
   the actual row-8c finite cover; the global admission problem remains.
+- Updated 23 September: C_20260923_ROW8C_ADJACENT_COORDINATE_ENTRANCE
+  is fresh Luna IPWS. For the actual original-A2 marked M/E pair with
+  E poles (2,3), M-regular Keller outputs, and M volume order two, a
+  global E-pole-one coordinate yields the exact same-divisor chart and
+  degree transfer even without E self-intersection or valence bounds.
+  If E is monomial in any global coordinate frame, Keller line
+  injectivity forces that coordinate entrance: all opposite-sign
+  weights (-m,m+2) with odd m>=3 are impossible. The nonmonomial
+  coordinate producer from arbitrary row-8c source data remains OPEN.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;

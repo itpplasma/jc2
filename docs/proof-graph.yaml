@@ -20058,6 +20058,42 @@ nodes:
   - research/autonomous-20260923/row8c-twoform-boundary-low/frozen.patch
   - research/autonomous-20260923/row8c-twoform-boundary-low/freeze.json
   - research/autonomous-20260923/row8c-twoform-boundary-low/review-luna/review.md
+- id: C_20260923_ROW8C_ADJACENT_COORDINATE_ENTRANCE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-admission-max/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_SHORT_STUB_COORDINATE_E1_BOUND
+  - C_20260923_ROW8C_SHORT_STUB_PRODUCTION_CONTROL
+  statement: >-
+    For an actual original-A2 Keller source with a boundary (-1)-leaf M,
+    adjacent divisor E, volume order two at M, E poles (2,3), and
+    both outputs regular at M: a global coordinate f with v_E(f)=-1
+    produces the exact same-E/M chart and pole-degree estimate without
+    E self-intersection or valence assumptions. If E is monomial in
+    some global coordinate frame, the Keller pair forces such an f.
+  result: >-
+    Adjunction gives volume order one at E. The pole-one coordinate
+    yields a residue parameter lambda and a global polynomial shear;
+    the same marked M is its free blow-up, with exact chart
+    y'=f^5u+beta(f), deg beta<=4. Every original polynomial R obeys
+    deg R<=p+4deg_u R when v_E(R)>=-p. For monomial E the primitive
+    weights are (-m,m+2), m odd. If m>=3, P is constant and Q affine
+    with nonzero slope on the complete line y=0; line injectivity
+    forces inversion, contradicting M-regularity. Thus m=1 and f
+    exists. In particular the reviewed (-3,5) nonstub control has no
+    actual Keller upgrade retaining these marked poles and regularity.
+  boundary: >-
+    The monomial hypothesis or an independently supplied global
+    pole-one coordinate is essential. Arbitrary row-8c data have not
+    been shown to produce either; E2/N markings, common TD/T admission,
+    general row 8c and JC2 remain open.
+  files:
+  - research/autonomous-20260923/row8c-admission-max/proof.md
+  - research/autonomous-20260923/row8c-admission-max/candidate.patch
+  - research/autonomous-20260923/row8c-admission-max/source-inputs.patch
+  - research/autonomous-20260923/row8c-admission-max/freeze.json
+  - research/autonomous-20260923/row8c-admission-max/review-luna/review.md
 - id: C_20260923_ZERO_CORRECTION_CYCLIC_GERM
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r4-zero-correction-review-luna/review.md

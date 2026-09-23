@@ -1,0 +1,42 @@
+{
+  "status": "AUTHOR-PROOF; independent Luna review requested",
+  "base_commit": "2acd3a8459d16680dd7132de5cc06fc106198415",
+  "candidate_patch_sha256": "31ee8c01843ed9849431c2e968ad682333a333d7f03fa055b3409191c6672d0c",
+  "source_inputs_patch_sha256": "7fa5534cee44ce3d5bbb7f67195f2485df4a9d1d0a5bd4812b2b20faea2c1947",
+  "proof_sha256": "c66f37f63c04976d25c0c60faba70d84ef578d2b1026f0108baefc785cda5513",
+  "sources_sha256": {
+    "research/autonomous-20260923/row8c-actual-chart-admission-low/short-stub-coordinate.md": "2ebc63f5c03263bb6d67061e6530a548a206321e791f99658433023cd840273f",
+    "research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna-short-stub/review.md": "0bfc821f6212f4bbe1e2f71f8733c550d2fd16d8cf1a0ec0de95946f0c91e286",
+    "research/autonomous-20260923/row8c-stub-producer-low/proof.md": "c95c95e05b2590a45f86ed789867decc7fe9b041785d66225f657342551f7a6e",
+    "research/autonomous-20260923/row8c-stub-producer-low/review-luna/review.md": "e947a15e1cc8989c4fc7b2e9fefe25212565798661a47c0fb82d1ce3a3c562e6",
+    "research/autonomous-20260923/row8c-line-injectivity-floor-low/proof.md": "5aabe44b3a358dfaef990b08a7a1524f0e65e59b1a21cc802aa9d467b9266853",
+    "research/autonomous-20260923/row8c-line-injectivity-floor-low/review-luna/review.md": "fca347ff5847200fbf7d5d95f4671822cc0d89a35e5683c050ff2a8678d1874a",
+    "research/autonomous-20260923/row8c-line-injectivity-floor-low/sources/gwozdziewicz-1993-v1.pdf": "4cce6a7334640ea47036b1fb8c676e28da7946dbd15d0a48868b30d94c68585a",
+    "research/autonomous-20260923/row8c-line-injectivity-floor-low/sources/gwozdziewicz-1993-v1.txt": "61d80d90079911b93e6a06b72756e13cbee448e98d92eea491253b40e3e03935",
+    "research/autonomous-20260923/row8c-twoform-boundary-low/proof.md": "8d7d24aae5aa07c0b066bb03c8af2e4f725ab58386b48f987752b4869bb8f3b6",
+    "research/autonomous-20260923/row8c-twoform-boundary-low/review-luna/review.md": "ad716567a2e9dc530efce398f3b3b67db22cca9a96950e47f5550f2fe68b45bd",
+    "research/autonomous-20260923/common-chart-first-d22-low/proof.md": "fcec9565af4e4de24c08b0fe952ae3ea9d8ce3d9b74bdd924349c6d57df40c37",
+    "research/autonomous-20260923/common-chart-first-d22-low/review-luna/review.md": "90a14469a808525b1ef2d313c003095df25498c43f92c52a1d409c3f7cb8f19a",
+    "research/final-assembly-20260921/19-coverage-refresh-20260923-loopB1.md": "96165e44caf16c8f67c0ff7d25ae86a6514696c9e659082267effafc4cbbb4f4",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+  },
+  "replay": "At base_commit apply source-inputs.patch, then candidate.patch. No Git index or authority files were changed by this worker.",
+  "scope": "Pole-one source-coordinate entrance supplies exact marked E/M chart without E weight/valence assumptions. Global Keller data forces the entrance in the monomial adjacent-divisor sector. No universal row8c, E2/N producer, TD/T, or JC2 claim.",
+  "non_load_bearing_calibration": {
+    "attempt_1_exit_code": 1,
+    "attempt_1_reason": "SymPy structural equality asserted an unsimplified Jacobian expression equals zero; the preceding direct volume and G-chart identities passed.",
+    "attempt_2_exit_code": 0,
+    "repair": "Factor the same exact symbolic Jacobian expression before equality comparison.",
+    "coefficient_field": "Q(l), rational functions in a,b,c,w,x,y",
+    "results": {
+      "dx_wedge_dy_D0": "-da wedge db",
+      "E_coefficient": "-a",
+      "M_coefficient": "-a^2",
+      "G_E": "(c-l)/a",
+      "G_M": "w",
+      "Jacobian_G2_G3": "0"
+    },
+    "proof_role": "Calibration only. All decisive identities and the universal mathematical arguments are written explicitly in proof.md."
+  }
+}
