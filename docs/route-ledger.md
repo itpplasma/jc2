@@ -7740,3 +7740,17 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   reducible supports remain open
   ([proof](../research/autonomous-20260923/r6-j7-cap-low/proof.md),
   [review](../research/autonomous-20260923/r6-j7-cap-low/review-luna/review.md)).
+
+- **The literal R6 (4,10), I=1, j=13 source sector is closed.**
+  For the actual complete irreducible divisor, C410 bounds the
+  finite-multibranch index by e<=6. The literal cable has B=0; filling
+  its fibre inside the actual S3 gives b=v=0 by integral homology.
+  Its companion slope h0=13d-6hC and L<=2e<=12 force q=1 on every
+  outer orbit. Euler equations and complete sheet totals leave one
+  ordinary degree-2e T(2,5) companion, whose full even fibre cycle
+  cannot be a square in its centralizer. The reviewed node-free
+  theorem covers the other branch. This closes this marked source
+  sector only; other ends, I>=2, reducible supports and JC2 remain
+  open
+  ([proof](../research/autonomous-20260923/r6-j13-zero-b-low/proof.md),
+  [review](../research/autonomous-20260923/r6-j13-zero-b-low/review-luna/review.md)).

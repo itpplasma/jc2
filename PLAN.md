@@ -24,7 +24,7 @@ also an exact-symplectic higher-dimensional control.
 ## Current proof queue
 
 **Coordinator state (23 September).** JC2 is OPEN. The residual map is
-[FA/16](research/final-assembly-20260921/16-coverage-refresh-20260923-loop1.md), plus the top block of
+[FA/19](research/final-assembly-20260921/19-coverage-refresh-20260923-loopB1.md), plus the top block of
 docs/frontier-index.md.
 - Reviewed closures since 22 September:
   - G0: the non-properness set is a complete divisor with A1-normalized components;
@@ -122,6 +122,14 @@ docs/frontier-index.md.
   companion sheets. Reviewed C410 gives e<=6 for the multibranch
   source; reviewed e<=4 and node-free results exhaust the rest.
   Other j levels, I>=2, reducible support and general R6 remain open.
+- Updated 23 September: C_20260923_R6_SPECIAL_410_J13_FULL_EXCLUSION
+  is fresh Luna IPWS for the entire actual complete irreducible
+  (4,10), I=1, literal j=13/a2=7 sector. Reviewed C410 bounds
+  the multibranch source to e<=6. At B=0, direct fibre-filling
+  homology in the actual S3, the full companion-sheet count and
+  h0=13d-6hC force one impossible even-degree ordinary companion.
+  The reviewed node-free theorem covers the complement. Other j
+  levels, I>=2, reducible support and general R6 remain open.
 - Updated 23 September: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL retires the
   I=1 scalar one-prime squeeze at I=2. A consistent two-prime e=4,c=2,mu=9
   ledger and exact special (4,6) two-cusp/four-node target curve survive it.

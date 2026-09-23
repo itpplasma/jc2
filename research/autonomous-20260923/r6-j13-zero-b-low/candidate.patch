@@ -1,0 +1,278 @@
+diff --git a/research/autonomous-20260923/r6-j13-zero-b-low/proof.md b/research/autonomous-20260923/r6-j13-zero-b-low/proof.md
+new file mode 100644
+index 00000000..e6261469
+--- /dev/null
++++ b/research/autonomous-20260923/r6-j13-zero-b-low/proof.md
+@@ -0,0 +1,157 @@
++# The special (4,10), I=1, literal j=13 sector is empty
++
++23 September 2026. AUTHOR-PROOF; independent review required. Author only;
++no authoritative status changes. Frozen revision and patch are in freeze.json.
++
++## Claim and source
++
++No plane polynomial Keller map over C has complete nonempty irreducible
++nonproper divisor D with birational polynomial normalization of exact
++coordinate degrees (4,10), intrinsic finite excess I=1, and literal first
++odd infinity index j=13. The new marked-cap argument excludes every
++2<=e<=6 simultaneously, including the remaining e=5,6 cases.
++
++Keep R=C[P,Q] inside S=C[x,y], its actual finite normalizer Y, original
++X=Spec S, all retained and missing labels, and one connector frame. The
++normalizing polynomials p(t),q(t) belong to the target curve, not the Keller
++pair. Birationality means C(p,q)=C(t). Intrinsic I is the sum of branch
++multiplicity minus one over finite analytic branches.
++
++Reviewed inputs, with exact paths and hashes in inputs.json:
++
++* The slack-one source extension, sections 0--3 and Luna full review:
++  the finite-multibranch case gives mu=2e, e>=2, smooth Y, sole missing
++  residue-one M=A1 of index e, and an isolated finite cusp (2,2e-1).
++* CAP-SI and its scope audit identify the literal cable parameter a=20-j.
++* Bridge B, sections 0--5 and Luna review: signed cap, every retained
++  filling, cable Euler equation, and full source-star decomposition.
++* The a17/e5 proof, sections 1--4, and Luna review: one-boundary S3
++  homology, companion Euler accounting and ordinary companion obstruction.
++  These companion statements concern T(2,5); we recompute the outer slope.
++* C410 and its independent review give finite cusp exponent <=11 if j>=5.
++* The node-free exclusion and its review exclude the all-finite-unibranch
++  alternative without an end or degree restriction.
++
++## Infinity delta and index cutoff
++
++The same literal parameter is u=q^(-1/10), with p=u^(-4)A(u). Scale the
++leading coefficient of A to one. At j=13 its even part is a unit E(u^2),
++and A(u)=E(u^2)+c*u^13+O(u^14), c!=0. In the projective chart at infinity,
++X=p/q=u^6 A(u), Y=1/q=u^10. Set s=u A(u)^(1/6), so X=s^6.
++Modulo the first odd correction, this is an odd invertible change of
++parameter; its inverse has even correction of order 14 with nonzero
++coefficient -c/6. Therefore Y(s) has leading exponent 10, no odd term
++before exponent 23, and coefficient -10c/6 at exponent 23. Lower even
++terms do not change the gcd chain 6,2,1. The characteristic sequence is
++(6,10,23), and its semigroup generators are (6,10,43), since the last
++semigroup generator is 3*10+(23-10)=43.
++
++The Apery set modulo 6 is (0,43,20,63,10,53). Its sum is 189, so its
++number of gaps is 189/6-5/2=29. Equivalently the conductor is
++(3-1)*10+(2-1)*43-6+1=58. Hence delta_infinity=29. Degree ten and rational
++normalization give total delta 36, leaving finite delta 7. The isolated
++cusp contributes e-1 and the distinct multibranch point at least one;
++this independently gives e<=7.
++
++For the actual cutoff used below, reviewed C410 applies to the same p,q
++and same literal j=13>=5. Its bound 2e-1<=11 gives e<=6. Thus we do not
++mistake the delta-only bound e<=7 for the sharper cusp bound. The delta
++calculation is a consistency check, not needed by the cap contradiction.
++
++## Zero-B filling: direct H1 calculation
++
++Here a=7, c_inf=2(2-1)(5-1)+(7-1)=14 and B=2a-c_inf=0.
++Bridge B gives G=e, N=1, A_cap=0 and h_*=-lambda. This is a fibre
++filling, not a cone of order zero or a regular Seifert filling.
++
++Let C_* contain the missing peripheral orbit, and k its retained tori.
++Each retained boundary has degree one, 0<=k<=e, D_*=e+k. After restoring
++these retained tubes, the Seifert base has genus b, one missing boundary,
++t>=1 outer boundaries, and v order-two cones. Its Euler equation is
++
++    4b+2(t-1)+v=e-k.                                  (1)
++
++Fill the missing boundary by lambda, obtaining W inside the actual S3.
++In a Seifert presentation this sets h_*=1. The base product relation
++eliminates the missing boundary generator. Each cone relation becomes
++z_i^2=1; the 2b handle and t outer boundary generators remain free. Thus
++
++    H1(W;Z)=Z^(2b+t) direct-sum (Z/2)^v.                (2)
++
++Every compact connected submanifold of S3 with t torus boundaries has
++H1=Z^t (the reviewed separating-torus Mayer--Vietoris argument applies
++also to reducible W). Consequently b=v=0, and (1) gives
++
++    k=e-2(t-1).                                       (3)
++
++This is the actual zero-B filling calculation. No positive-cone formula
++has been continued through zero, and no Seifert structure is asserted
++for W after its fibre filling.
++
++## Complete companions and the literal splice slope
++
++Keep every inverse image of the companion torus. Its incidence graph in
++S3 is a tree. All cable pieces other than C_* fill to solid-torus leaves.
++Each raw companion therefore has exactly one edge to C_*. Restore its
++retained leaves to obtain the one-boundary Seifert submanifold Q_i of S3.
++Write L_i for its distinguished edge degree, n_i for its fibre degree,
++q_i=L_i/n_i, and r_i for its retained leaf count. All its leaves have
++degree n_i and fill regularly. The complete sheet equations are
++
++    D_i=n_i(q_i+r_i), sum L_i=e+k, sum D_i=2e.         (4)
++
++Homology of Q_i allows genus zero and at most one cone each of orders
++2 and 5. Write their indicators a2,a5 in {0,1}. Its Euler equation is
++
++    1-a2/2-4a5/5=-3(q_i+r_i)/10+r_i,
++    7r_i=3q_i+10-5a2-8a5.                            (5)
++
++On the target splice torus use the positive meridian m0 and preferred
++longitude ell0. The literal fibres and a unimodular complementary curve
++are
++
++    hC=7m0+2ell0, d=4m0+ell0, h0=10m0+ell0=13d-6hC.
++
++The determinant of (d,hC) is one. Since N=1, hC acts trivially on the
++whole distinguished cable orbit. Each outer orbit of size L_i is
++therefore a single d-cycle. Its companion fibre is d^13, giving
++
++    n_i=L_i/gcd(L_i,13), q_i=gcd(L_i,13).              (6)
++
++For 2<=e<=6, each 1<=L_i<=e+k<=2e<=12. Thus q_i=1. The four right sides
++of (5) are 13,8,5,0; the only nonnegative multiple of seven is zero.
++It follows that r_i=0 and (a2,a5)=(1,1) for every companion. Hence D_i=L_i.
++Equation (4) forces k=e, and then (3) forces t=1.
++
++The sole companion is an ordinary one-boundary degree-2e cover of the
++T(2,5) exterior, with no retained leaves. Its fibre acts as a full 2e
++cycle, since q=1. The torus-knot group has x^2=y^5=h0. A square root x
++of a full even cycle would commute with that cycle; its centralizer is
++the cyclic group it generates. The congruence 2a=1 modulo 2e has no
++solution. This contradiction excludes all 2<=e<=6.
++
++## Composition, controls and exact scope
++
++If the complete D has a finite multibranch point, the reviewed source
++entrance and C410 yield exactly the marked source and 2<=e<=6 just
++excluded. Otherwise the separately reviewed node-free theorem excludes
++D. This proves the claimed entire literal j=13 source sector.
++
++The decisive dimension-two inputs are the actual S3 source boundary and
++a rational plane-curve cusp bound. The three-dimensional control in
++docs/control-normalization.md has neither this S3 decomposition nor this
++plane-curve contract. This argument does not imply its invertibility.
++
++The nearest surviving local companion record q=3,r=2,a2=1,a5=0 satisfies
++(5), and is not ruled out by Euler accounting alone. It is excluded here
++by the actual slope and L<=12. At L=13 the changed slope allows q=13
++and (5) allows r=7,a2=a5=0; that is an arithmetic control, not a cover
++or Keller realization. Thus neither q=1 nor this proof is asserted at
++unbounded e. The independent H1 calculation agrees with the reviewed
++Bridge B free-product calculation at B=0.
++
++No I>=2, reducible support, other end, arbitrary-degree cap theorem or
++unrestricted JC2 conclusion is claimed. Review must check the zero-fibre
++H1 presentation, the slope 13, all retained sheets, and the shared-source
++C410/node-free composition. No independent review has been performed by
++this author.
+diff --git a/research/autonomous-20260923/r6-j13-zero-b-low/check.py b/research/autonomous-20260923/r6-j13-zero-b-low/check.py
+new file mode 100644
+index 00000000..0c63b2a1
+--- /dev/null
++++ b/research/autonomous-20260923/r6-j13-zero-b-low/check.py
+@@ -0,0 +1,38 @@
++"""Independent finite arithmetic checks; no topology or source admission verifier."""
++from fractions import Fraction as F
++from math import gcd
++
++# Count semigroup gaps directly, independent of the displayed Apery formula.
++values={6*a+10*b+43*c for a in range(40) for b in range(25) for c in range(6)}
++gaps=[i for i in range(150) if i not in values]
++assert len(gaps)==29 and max(gaps)==57
++
++# Direct permutation cycle traversal, without a gcd-order formula.
++for L in range(1,14):
++    unseen=set(range(L)); sizes=[]
++    while unseen:
++        start=next(iter(unseen)); x=start; n=0
++        while x in unseen:
++            unseen.remove(x); n+=1; x=(x+13)%L
++        sizes.append(n)
++    assert len(sizes)==gcd(L,13)
++    if L<=12:
++        assert sizes==[L]
++
++# Compare rational orbifold Euler characteristics, not rearranged integer eq.
++def records(q):
++    return [(r,a,b) for r in range(20) for a in (0,1) for b in (0,1)
++            if 1-F(a,2)-F(4*b,5)==-F(3*(q+r),10)+r]
++assert records(1)==[(0,1,1)]
++assert (2,1,0) in records(3)  # known positive local control
++assert (7,0,0) in records(13) # cutoff matters
++
++# Exhaust the full source degree totals once q=1 is derived.
++for e in range(2,7):
++    possibilities=[(k,t) for k in range(e+1) for t in range(1,e+2)
++                   if 2*(t-1)==e-k and e+k==2*e]
++    assert possibilities==[(e,1)]
++    assert not any((2*a)%(2*e)==1 for a in range(2*e))
++# Odd-degree positive control for the same root congruence.
++assert (2*4)%7==1
++print('PASS: semigroup gaps, literal slope permutations, Euler controls, source totals, roots')
+diff --git a/research/autonomous-20260923/r6-j13-zero-b-low/inputs.json b/research/autonomous-20260923/r6-j13-zero-b-low/inputs.json
+new file mode 100644
+index 00000000..28fc9fec
+--- /dev/null
++++ b/research/autonomous-20260923/r6-j13-zero-b-low/inputs.json
+@@ -0,0 +1,65 @@
++{
++  "base_commit": "b454c04101e9c9720838376d6b28ececc89c9d8f",
++  "inputs": {
++    "research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/01-source-extension.md": {
++      "sha256": "50f7eaac9a864824dd018b9a301e64c2cf08122ec590de9ba8529f92d1e04d0e",
++      "git_blob_at_base": "529ff685c31791fc422416e1b77c0643c2bcca6f"
++    },
++    "research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md": {
++      "sha256": "4a75a08f183606c093c358a87f1317ac4f3b9a496fca775f40dc1862a80f62cf",
++      "git_blob_at_base": "2ece5022abf3eec6fd01d6fb119874c88eedbbbe"
++    },
++    "research/coord-20260922/bl2-r6b-410-cusp-ceiling/proof.md": {
++      "sha256": "730745bc339eba4c51f7a879a63a6d53ac132f13c5098f95ef3cc81456029e96",
++      "git_blob_at_base": "9aaf2ee581a701aea551d3f04fd0741c9bf8992d"
++    },
++    "research/coord-20260922/bl3-review-c410-cusp-ceiling/review.md": {
++      "sha256": "a9926b64e06f42e6656474dc601238104c622525b294f84f3db1291a5a467a25",
++      "git_blob_at_base": "11759525954e28d7495b5d48c1f9c63fe2c45f10"
++    },
++    "research/coord-20260922/bb3-r6b-lemma-w-all-types/review-opus/review.md": {
++      "sha256": "b5ec6d5f948a9ec06af8bf3c8cbb8b351ccc6a949dd4618ae76bcb5d2f602565",
++      "git_blob_at_base": "b23c3a3ea270e2576ab924259f543f30e6db7d94"
++    },
++    "research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/node-free-exclusion.md": {
++      "sha256": "44121edffac84f0a5ce18981e91e928cff39db8ca89bc83ebcd1585ae17e0085",
++      "git_blob_at_base": "477c1dc34ecbdbf5dc4078cb9a020c13ca451f91"
++    },
++    "research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/review-node-free-694ae756/review.md": {
++      "sha256": "370ee80e307a49ee7b89cd51c39d9ec9aba27ea674740b1768a3b835317e5796",
++      "git_blob_at_base": "1c6f86d6fadc538dec0509553fb8f177c5ac544f"
++    },
++    "research/coord-20260922/w7r3-r6a-cap-si-scope-audit/proof.md": {
++      "sha256": "20cbeb70aa677dd3cb9dc02f997c90b2ffd3001dea770e1e30a16ad19fa602ad",
++      "git_blob_at_base": "d7e40aea8803c682f459c021b44cc3d233eb94ec"
++    },
++    "research/coord-20260922/w7r3-r6a-cap-si-scope-audit/review-opus/review.md": {
++      "sha256": "ee2e16bf1d34170fdc77fa40db70aab8332e613871c57ee273d9f8a163091e68",
++      "git_blob_at_base": "ed7500bfbf44eae5cbb5952d204157267f16fcf0"
++    },
++    "research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/proof.md": {
++      "sha256": "41a1668098eb7b2bde38d7d0f14bcdf80aa0b0726c830da3f53f3de9a78a3aab",
++      "git_blob_at_base": "cee5d0feaa6557c3fa571b03a71c5b37fe7aa121"
++    },
++    "research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/review-luna-20260922/review.md": {
++      "sha256": "ea40ba017e1c305795edde231d1a00acf855791b4c04cc9ca464402be49ebbbf",
++      "git_blob_at_base": "802b27b5a509b06a25f43f9bb763d191ce0503c2"
++    },
++    "research/connector-20260923/r6-c25-a17-e5/proof.md": {
++      "sha256": "f1f80297377142b9e5209e6eae42f9fe5dbd1828cdc18d13cf56e8bc67063aa6",
++      "git_blob_at_base": "3934e0d5dc4d4f6048468c2e21574c389c4529e4"
++    },
++    "research/connector-20260923/r6-c25-a17-e5/extension.md": {
++      "sha256": "a9d31b2a73ab74b55376af42c43957dd7d9bd83c54ed4318ec337214f995306c",
++      "git_blob_at_base": "6e935885ac234ffc691e980673fae39878585071"
++    },
++    "research/connector-20260923/r6-c25-a17-e5/review-luna/review.md": {
++      "sha256": "1a3459516f62a14eabef551dd2c4fa3bc55e9e00c4cf7931deebd3a8b4e16d05",
++      "git_blob_at_base": "000b9ceb8d897597ecc80a14b8650886f485c78d"
++    },
++    "research/connector-20260923/r6-c25-a17-e5/review-luna/extension-review.md": {
++      "sha256": "0ba1334c479935494d2b133d71c8ef71ec53c6766bcb0b0b5f1dd6568cae37a0",
++      "git_blob_at_base": "3c612a52499c4a0baa1bade5c305280f91757b5f"
++    }
++  }
++}
