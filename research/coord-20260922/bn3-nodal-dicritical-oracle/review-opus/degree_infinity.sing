@@ -1,0 +1,29 @@
+// Independent oracle: affine fibre count vdim (Singular std, char 32003 and char 0),
+// and local intersection multiplicity of projective closures at [f:u:z]=[1:0:0]
+// (chart f=1, local ordering ds). Bezout check: affine + infinity = dP*dQ.
+int nm; int i;
+list xs=list(1234,777,31); list ys=list(4321,5,1999);
+for(nm=1;nm<=4;nm++){
+ ring A=32003,(f,u),dp;
+ poly P; poly Q;
+ if(nm==1){P=u^2+f; Q=u^3+u;}
+ if(nm==2){P=u^2+f*u; Q=u^3+u+f^2;}
+ if(nm==3){P=u^2+f^2; Q=u^3+u+f*u^2;}
+ if(nm==4){P=u^2+f*u^2; Q=u^3+u+f^2*u;}
+ int dP=deg(P); int dQ=deg(Q);
+ list aff;
+ for(i=1;i<=3;i++){ aff=insert(aff,vdim(std(ideal(P-xs[i],Q-ys[i])))); }
+ // homogenize with z and pass to chart f=1, local at (u,z)=(0,0)
+ ring B=32003,(f,u,z),dp;
+ poly Ph=homog(imap(A,P)-1234*var(1)^0,z); poly Qh=homog(imap(A,Q)-4321,z);
+ ring Lc=32003,(u,z),ds;
+ map s=B,1,u,z;
+ poly Pl=s(Ph); poly Ql=s(Qh);
+ int loc=vdim(std(ideal(Pl,Ql)));
+ // points at infinity: common zeros of top forms (z=0 slice)
+ ring T=32003,(f,u),dp;
+ poly Pt=jet(imap(A,P),dP)-jet(imap(A,P),dP-1); poly Qt=jet(imap(A,Q),dQ)-jet(imap(A,Q),dQ-1);
+ "M"+string(nm)+": dP,dQ="+string(dP)+","+string(dQ)+" Bezout="+string(dP*dQ)+" affine vdim at 3 pts="+string(aff[1])+","+string(aff[2])+","+string(aff[3])+" I_[1:0:0]="+string(loc)+" gcd(top)="+string(gcd(Pt,Qt));
+ kill A; kill B; kill Lc; kill T;
+}
+quit;
