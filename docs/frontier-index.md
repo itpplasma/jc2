@@ -5,7 +5,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 (`sed -n 1,20p`) before reading more. Routing: `docs/repo-atlas.md` (every programme, by theme), `PLAN.md` (queue),
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
-  TRUE RESIDUAL (23 Sep b): research/final-assembly-20260921/09-coverage-refresh-20260923b.md = RED row 8c (gate),
+  TRUE RESIDUAL (23 Sep c): research/final-assembly-20260921/10-coverage-refresh-20260923c.md = RED row 8c (gate; (1,9) j=2 two patterns),
   bb1 r8c-B-cusp-monodromy: (1,9) j=2 leaf 7->2 patterns; Lemma B,O AUTHOR-PROOF R/bb2-r8c-B-cusp-monodromy/
   bb1 r8c-A-plumbing-check: EXACT-COMP k>0 subgrid PASS, k<=0 out-of-scope R/bb2-r8c-A-plumbing-check/
   bb1 r8c-A-morrow-ramanujam: REFUTED (mechanism); row 8c OPEN, model not Keller R/bb2-r8c-A-morrow-ramanujam/
