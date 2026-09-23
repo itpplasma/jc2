@@ -1,0 +1,12 @@
+// Route 1: generic fibre count d of the first-free control F=(P,Q) over GF(32003), vdim of a GB.
+LIB "primdec.lib";
+ring r=32003,(x,y),dp;
+poly B=x^3*y^2; poly W=x^2*y; poly S=x*(1-B)+W^3*(B-1)^2;
+poly P=S^2-y; poly Q=S^3+S-3/2*x*y;
+int i; list pts=list(list(17,-5),list(123,4567));
+for(i=1;i<=size(pts);i++){
+  ideal I=P-pts[i][1],Q-pts[i][2];
+  ideal G=std(I); ideal R=radical(I);
+  print("pt "+string(pts[i])+" vdim="+string(vdim(G))+" vdim(radical)="+string(vdim(std(R))));
+}
+quit;

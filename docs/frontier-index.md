@@ -6,6 +6,15 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL (23 Sep loop C2, after bn2 + C45/(4,14) e=3/GI3-GI7 reviews): research/final-assembly-20260921/23-coverage-refresh-20260923-loopC2.md = RED row 8c ((N)/(1,9) j=2 mu>54 (U0)/(Kc)/(Kp); shared III* cubics only at residual E points, artefact components, 2 Z^2 pts; (B_k) k>=3; (b2) exact chart even d>=24, d=24 cells IPWS, C45 EXCLUDED (Opus IPWS), open C42 (84,126) A0=(12,30) and C48a-e (96,144) A0=(12,36); (b1) exact NQ h_N>=80, nodal normal form OPEN (Galois/Euler and crossing-count routes retired, AP); admission OPEN (finite primitive tests GI1-GI7 retired IPWS; chain data blind to m; Step E -> Lemma Z); nodal o=3; j>=3), R6 ((a') open id7 off c=1 orbit, id8, ids 2,3,4,9,10,11, mult-3 I=2, I>=3; depth>=2; (b) (4,14) I=1: G<=2 and e=3 CLOSED (Luna IPWS), residue exactly 17 cells all e>=4, smallest (1,4),(5,4),(9,4),(13,4),(17,4),(21,4); (6,9), I=2; (c) Q3/Q4, a=28/3, 4 quadratic orbits single-oracle), R7 (remaining E pts, artefact meetings b=0,-1,-2, singular partners, (B_k), equal kappa, E=0 chains, mu=6 r_0>=3; sole-active r=3 mu=9 (6a,*) AP-excluded by INF, review owed; then mu>=10), R4 f=2 (mu=11 r>=4; mu>=12). R5(ii) CLOSED. Conflict: bo1 layer-3 NO vs reviewed GI3 (see FA/23 s.6). Supersedes 22.
+  bn3-adm-e7-lemma-z-jet-search: c7 NG proved IPWS; Lemma Z OPEN R/bn3-adm-e7-lemma-z-jet-search/
+  bn3-adm-step-e-embedded-a1-fibre: S4 no-go smooth/cusp; nodal OPEN AP R/bn3-adm-step-e-embedded-a1-fibre/
+  bn3-adm-m-sensitive-projection-formula: Lemma S AP; E_m OPEN R/bn3-adm-m-sensitive-projection-formula/
+  bn3-adm-bo1-gi3-layer3-reconcile: bo1 misid; v3 matches GI3 IPWS R/bn3-adm-bo1-gi3-layer3-reconcile/
+  bn3-nodal-dicritical-crossing-weight: Lemma W true w/(m-1); no kill R/bn3-nodal-dicritical-crossing-weight/
+  bn3-nodal-dicritical-oracle: oracle built; s4 FAIL, s1-3 IPWS R/bn3-nodal-dicritical-oracle/
+  bn3-review-nodal-props-d-e-r: Prop D IPWS; rest unreviewed R/bn3-review-nodal-props-d-e-r/
+  bn3-chart-c42-swapped-edge-return: C42 excl s1-3 IPWS; last d24 cell R/bn3-chart-c42-swapped-edge-return/
+  bn3-chart-c48-lower-corner-return: C48a-e excl s1-3 IPWS; d24 closed R/bn3-chart-c48-lower-corner-return/
   KEY REFORMULATION 23 Sep (research/coord-20260922/existential-generation/, author, UNREVIEWED): generation is frame-blind (Theorem E).
     The covering bypass reduces to FF(C): every transitive node-rule action of pi_1(C^2-C) has defect D<=0, while a Keller rho has D=1+u>=1.
     Every nonabelian curve scanned so far has max D=0. The dirty-basis curves N37/N49/N411s2/N413s8 have pi_1=Z. HPC campaign C scans FF(C) at scale.
