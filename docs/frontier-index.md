@@ -154,6 +154,9 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │                                                        claimed-excl  R/w3r1-l1-stable-letter-adapter/
       │    w3r1 l1-cusp-node-profile-scan: P2,P3 pi_1=Z exact, excluded; nonab stage unreached
       │                                                       claimed-excl  R/w3r1-l1-cusp-node-profile-scan/
+      │    CROSSWALK coord Gen_P/node-term == 21-Sep R1 CLEAN-CHAIN/dirty bases: Thm T closes 19 no-fold
+      │      types incl (4,5)=curve B; STRAIGHT-ARM refuted; (3,8) A2+A8 closed; N1 (mu=4) dead by Domrina
+      │      READ BEFORE ANY GENERATION TASK                               R/relation-r1-programme/
       │    w3r1 l1-lit-oka-domrina: Oka-Sakamoto allows reducible C1,C2, inclusion-induced => multi-class
       │      URT unconditional (QC); Domrina 2000 thm: no mu=4 Keller map (QC p.1)  R/w3r1-l1-lit-oka-domrina/
       │    w3r2 pb-defect-formula: MV formula matches oracle d=2,3; d=5,u=1 Delta_PB=0 not excl  progress
