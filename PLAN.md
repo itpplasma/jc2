@@ -509,8 +509,11 @@ gives a direct regular-pair obstruction for every deck-even
 `F∈C[x,w]` of positive `w`-degree: if its highest `w`-coefficient is
 `f_M(x)`, then `f_M=c h(x)^(2^(1+nu_2(M)))` with `h(0)=0`; its highest
 `x`-degree is even, and that coefficient vanishes at `w=0`. Both
-equations hold for mates of unbounded degree, and two branch-compatible
-families beyond the reviewed leading-coefficient entrance are excluded.
+equations hold for mates of unbounded degree. A
+[fresh scope correction](research/autonomous-20260923/f-vfree-leading-power/scope-review-astra/review.md)
+shows that both displayed branch-compatible examples were already
+excluded by the *full* reviewed VL theorem after minimal clearing; they
+establish no additional exclusion beyond that theorem.
 This does not classify deck-even submersions, rule out all deck-even
 pair members, or normalize arbitrary mixed outputs.
 

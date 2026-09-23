@@ -2374,18 +2374,26 @@ nodes:
     bracket. The highest-w equation gives
     f_M^(2N+1)=c(x d_N)^(2M); the highest-x equation gives
     a_L^(2(J+1))=c'(w b_J²)^L. Valuations prove the claimed power and
-    parity restrictions for arbitrary mate degree. Two branch-compatible
-    classes with nonlinear retained restrictions fail one axis each.
+    parity restrictions for arbitrary mate degree. The displayed examples
+    fail one axis each, but both are already excluded by the full reviewed
+    VL rational-time theorem after minimal clearing.
   boundary: >-
     This is a regular-mate exclusion on the literal F surface. It does
     not classify submersions, exclude rational mates or deck-mixed F, or
-    normalize all Keller-pair outputs into the deck-even class.
+    normalize all Keller-pair outputs into the deck-even class. The scope
+    corrigendum supersedes the original review's incorrect full-VL overlap
+    claim; no additional excluded class beyond full VL is established by
+    the two examples.
   files:
   - research/autonomous-20260923/f-vfree-leading-power/proof.md
   - research/autonomous-20260923/f-vfree-leading-power/check.py
   - research/autonomous-20260923/f-vfree-leading-power/review-astra/frozen.patch
   - research/autonomous-20260923/f-vfree-leading-power/review-astra/freeze.json
   - research/autonomous-20260923/f-vfree-leading-power/review-astra/review.md
+  - research/autonomous-20260923/f-vfree-leading-power/scope-corrigendum.md
+  - research/autonomous-20260923/f-vfree-leading-power/scope-review-astra/frozen.patch
+  - research/autonomous-20260923/f-vfree-leading-power/scope-review-astra/freeze.json
+  - research/autonomous-20260923/f-vfree-leading-power/scope-review-astra/review.md
 
 - id: F_20260923_ASYMMETRIC_SUBMERSION_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
