@@ -251,6 +251,16 @@ docs/frontier-index.md.
   is corroboration only. Nodal III*, other shared-end partners and
   k>=3 active components remain open; R4 f=2 mu=11 (L)-orbit D' is closed
   when its ramified part is exactly this pair.
+- Updated 23 September: C_20260923_R7_NODAL_III_ORDER4_EXCLUSION is
+  fresh Luna IPWS for the isolated nodal III* order-four pair
+  C1:y²=x(x+1)², C2:y²=(x+4/3)(x+1/3)², at every degree with
+  inactive components allowed. A certified marked presentation and
+  independent connector tracker identify both node pairs. Actual
+  OB makes their supports disjoint, and the connector relations force
+  their unions to coincide with all sheets. The component support
+  sum is then mu, contradicting the reviewed source Euler bound
+  mu-1. The three remaining nodal Delta components are still only
+  sampled Z² controls; general R7 and row 8c remain OPEN.
 - Updated 23 September: C_20260923_R7_NODAL_III_STAR_U5_U7_EXCLUSION
   is Luna IPWS at the complete two-ramified-component nodal III*
   support on U5 or U7, with extra unramified missing curves allowed.

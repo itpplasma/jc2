@@ -1,0 +1,58 @@
+{
+  "certified_c0.g": {
+    "all_relators": 16,
+    "node_supports": [
+      [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    ],
+    "transitive": true,
+    "Euler_slack": -1
+  },
+  "numerical.g": {
+    "all_relators": 12,
+    "node_supports": [
+      [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "transitive": true,
+    "Euler_slack": -1
+  },
+  "abstract_S4_actions_checked": 25,
+  "negative_controls": "duplicate-branch OB and disconnected transports detected"
+}

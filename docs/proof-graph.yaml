@@ -19224,6 +19224,53 @@ nodes:
   - research/autonomous-20260923/n3-certified-topology-low/proof.md
   - research/autonomous-20260923/n3-certified-topology-low/freeze.json
   - research/autonomous-20260923/n3-certified-topology-low/review-luna/review.md
+- id: C_20260923_R7_NODAL_III_ORDER4_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r7-order4-pencil-ob-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  statement: >-
+    Exclude at every degree the isolated nodal III* order-four pair
+    C1:y²=x(x+1)² and C2:y²=(x+4/3)(x+1/3)², up to affine change,
+    with inactive nonproper components at reviewed purity scope.
+  result: >-
+    The two disjoint cubics are fibres of H=y²-x(x+1)². A complete
+    certified affine projection gives marked node pairs (b,c),(d,e)
+    and connector relations e=(bc^-1)d(bc^-1)^-1 and
+    b=(de^-1)c(de^-1)^-1. Actual OB makes each pair's supports
+    disjoint. The connectors force their support unions equal;
+    transitivity makes that union all mu sheets. Each component
+    meridian then moves mu/2 sheets, so their support sum is mu.
+    The reviewed whole-source Euler budget gives mu-1 at least
+    m_C1+m_C2 at least mu, a contradiction even with inactive
+    components. An exact S4 action satisfies OB and the relators but
+    fails the Euler bound, showing that both inputs are essential.
+  boundary: >-
+    Only this isolated pair and affine images are excluded. The three
+    residual nodal Delta components, other R7 supports and JC2 remain
+    open. The frozen manifest's base is 9a1d5c93; the proof header's
+    earlier 3b450b37 label is stale, as the reviewer independently
+    reconstructed the patch and source pins at the manifest base.
+  files:
+  - research/autonomous-20260923/r7-order4-pencil-ob-low/proof.md
+  - research/autonomous-20260923/r7-order4-pencil-ob-low/certified.sage
+  - research/autonomous-20260923/r7-order4-pencil-ob-low/certified_c0.g
+  - research/autonomous-20260923/r7-order4-pencil-ob-low/certified.log
+  - research/autonomous-20260923/r7-order4-pencil-ob-low/tracker.py
+  - research/autonomous-20260923/r7-order4-pencil-ob-low/numerical.g
+  - research/autonomous-20260923/r7-order4-pencil-ob-low/numerical.log
+  - research/autonomous-20260923/r7-order4-pencil-ob-low/check.py
+  - research/autonomous-20260923/r7-order4-pencil-ob-low/check.json
+  - research/autonomous-20260923/r7-order4-pencil-ob-low/word_reduction.py
+  - research/autonomous-20260923/r7-order4-pencil-ob-low/word-reduction.json
+  - research/autonomous-20260923/r7-order4-pencil-ob-low/census.py
+  - research/autonomous-20260923/r7-order4-pencil-ob-low/census-certified-4.log
+  - research/autonomous-20260923/r7-order4-pencil-ob-low/census-numerical-4.log
+  - research/autonomous-20260923/r7-order4-pencil-ob-low/runs.json
+  - research/autonomous-20260923/r7-order4-pencil-ob-low/candidate.patch
+  - research/autonomous-20260923/r7-order4-pencil-ob-low/freeze.json
+  - research/autonomous-20260923/r7-order4-pencil-ob-low/review-luna/review.md
 - id: C_20260923_R7_VERTICAL_NODE_THREE_ACTIVE_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r7-three-active-ob-low/review-luna/review.md

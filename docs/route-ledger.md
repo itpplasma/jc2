@@ -7850,3 +7850,16 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   Other degree types, I>=2, reducible support and JC2 remain open
   ([proof](../research/autonomous-20260923/r6-remaining-j-uniform-low/proof.md),
   [Luna review](../research/autonomous-20260923/r6-remaining-j-uniform-low/review-luna/review.md)).
+
+- **The isolated nodal III* order-four pair is closed at every degree.**
+  Its two cubics are disjoint fibres of the same polynomial pencil.
+  A certified marked presentation identifies both self-node meridian
+  pairs and two connector relations. Actual OB makes each pair's
+  moved supports disjoint; the connectors make their unions equal
+  and transitivity makes that union all sheets. The two component
+  supports therefore sum to mu, contrary to the reviewed original
+  source bound mu-1 even with inactive components. A transitive S4
+  action shows OB alone would be insufficient. The other three
+  nodal Delta components still need exact proof
+  ([proof](../research/autonomous-20260923/r7-order4-pencil-ob-low/proof.md),
+  [Luna review](../research/autonomous-20260923/r7-order4-pencil-ob-low/review-luna/review.md)).
