@@ -277,6 +277,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │    w9r2 r7-sole-active-stein-trace: tau(X)=X unproved OPEN R/w9r2-r7-sole-active-stein-trace/
       │    w9r2 r5-hm1-exceptional-fibre-lens: 177 survive OPEN R/w9r2-r5-hm1-exceptional-fibre-lens/
       │    w9r2 jsj-source-torus-compression: e_j|k_j open OPEN R/w9r2-jsj-source-torus-compression/
+      │    w9r3 central-deck-campbell: phi=tau|X is RK, Jac=1 AP; tau(X)=X unproved OPEN
+                                              R/w9r3-central-deck-campbell/
+      │    w9r3 jsj-missing-slope-chart: slope formula AP; L3-kill claim REFUTED by local model OPEN
+                                              R/w9r3-jsj-missing-slope-chart/
+      │    w9r3 rk-product-fibre-cap-census: Thm K AP, COND on w9r2 Thm O(c); no contra IPWS-scope
+                                              R/w9r3-rk-product-fibre-cap-census/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 

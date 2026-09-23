@@ -1,0 +1,8 @@
+(2,5) ordered double-pt params=4 (expect (r-1)(s-1)=4), repeated-root deg=0, cusp deg=0, a=rs-2delta=6 vs r+s-1=6
+(3,5) ordered double-pt params=8 (expect (r-1)(s-1)=8), repeated-root deg=0, cusp deg=0, a=rs-2delta=7 vs r+s-1=7
+(2,7) ordered double-pt params=6 (expect (r-1)(s-1)=6), repeated-root deg=0, cusp deg=0, a=rs-2delta=8 vs r+s-1=8
+(3,4) ordered double-pt params=6 (expect (r-1)(s-1)=6), repeated-root deg=0, cusp deg=0, a=rs-2delta=6 vs r+s-1=6
+sign -1/A survivors: 19 distinct (hM,e,uC,t): [(1, (4,), 1, 0), (1, (6,), 1, 0), (1, (7,), 1, 0), (1, (8,), 1, 0), (1, (9,), 1, 0), (1, (10,), 1, 0), (1, (11,), 1, 0), (1, (12,), 1, 0), (1, (13,), 1, 0), (1, (14,), 1, 0), (1, (15,), 1, 0), (1, (16,), 1, 0)]
+  mu==rs for all: True  E==-1/A: True
+sign +1/A (sensitivity) survivors: 19 [(1, (4,), 1, 0), (1, (6,), 1, 0), (1, (7,), 1, 0), (1, (8,), 1, 0), (1, (9,), 1, 0), (1, (10,), 1, 0)]
+framing: complement meridian = +-m for all A>=3, both signs -> Q_MM=0
