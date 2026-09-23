@@ -1,0 +1,15 @@
+{"L": 0, "branches": 1, "live_min": 0, "live_max": 0, "resid_max": 0, "t": 0.1}
+{"L": 1, "branches": 1, "live_min": 10, "live_max": 10, "resid_max": 0, "t": 0.1}
+{"L": 2, "branches": 1, "live_min": 16, "live_max": 16, "resid_max": 0, "t": 0.1}
+{"L": 3, "branches": 1, "live_min": 22, "live_max": 22, "resid_max": 0, "t": 0.1}
+{"L": 4, "branches": 1, "live_min": 26, "live_max": 26, "resid_max": 0, "t": 0.2}
+{"L": 5, "branches": 6, "live_min": 28, "live_max": 30, "resid_max": 0, "t": 0.3}
+{"L": 6, "branches": 4, "live_min": 29, "live_max": 32, "resid_max": 0, "t": 0.5}
+{"L": 7, "branches": 6, "live_min": 32, "live_max": 34, "resid_max": 0, "t": 0.7}
+{"L": 8, "branches": 6, "live_min": 31, "live_max": 34, "resid_max": 1, "t": 1.3}
+{"L": 9, "branches": 6, "live_min": 32, "live_max": 34, "resid_max": 0, "t": 2.0}
+{"L": 10, "branches": 6, "live_min": 30, "live_max": 33, "resid_max": 1, "t": 3.9}
+{"L": 11, "branches": 12, "live_min": 27, "live_max": 31, "resid_max": 3, "t": 6.2}
+{"L": 12, "branches": 9, "live_min": 25, "live_max": 30, "resid_max": 6, "t": 14.2}
+{"L": 13, "branches": 16, "live_min": 22, "live_max": 29, "resid_max": 10, "t": 23.7}
+{"L": 14, "branches": 16, "live_min": 18, "live_max": 28, "resid_max": 15, "t": 90.8}
