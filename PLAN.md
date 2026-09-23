@@ -23,6 +23,24 @@ also an exact-symplectic higher-dimensional control.
 
 ## Current proof queue
 
+**Coordinator state (23 September, 10:50).** JC2 is OPEN. The residual map is
+[FA/08](research/final-assembly-20260921/08-coverage-refresh-20260923.md) plus the top block of
+docs/frontier-index.md.
+- Reviewed closures since 22 September:
+  - G0: the non-properness set is a complete divisor with A1-normalized components;
+  - R1-R3: smooth Y, residue one, any hM, any I;
+  - R4: the coprime irreducible part;
+  - R5: cuspidal M (Theorem G);
+  - R7: the R_k product sector (Theorem K);
+  - R6(a'): the all-depth end clauses.
+- Open:
+  - R5(ii) Y singular: t<=1, D>=2 survivors at the edge mu=2e;
+  - R6 depth>=2, (b), (c), and the SP1/SP3 producers;
+  - R7: several active components, mixed types or equal kappa, E=0 U1*.
+- Shared blocker: row 8c, the central fibre degree one (e_j | k_j). The live routes are a per-side source
+  Euler identity, and the central deck transformation preserving X.
+- Running: the self-steering workflow v10 (w10r*); its integrator pushes each round.
+
 **Parallel coordinators (23 September).** Two agents work this repository in parallel: Claude (this
 coordinator, covering route) and a Sol/Astra (Codex) agent. Sync rules for both:
 - `git fetch` and merge origin/main before every launch, integration and commit;
