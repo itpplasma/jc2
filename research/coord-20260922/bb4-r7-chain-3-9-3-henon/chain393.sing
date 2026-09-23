@@ -1,0 +1,25 @@
+int p = 32003;
+ring R = p, (a2,a1,a0,b2,b1,b0,e2,e1,e0,h0,h1,h2,h3,h4,h5,h6,h7,h8,h9,h10,h11,h12,s), dp;
+
+poly E = s^3 + e2*s^2 + e1*s + e0;
+poly B = E^3 + b2*E^2 + b1*E + b0;
+poly X = s + B;
+poly A = X^3 + a2*X^2 + a1*X + a0;
+poly Y = A + E;
+poly H = s^13 + h12*s^12 + h11*s^11 + h10*s^10 + h9*s^9 + h8*s^8 + h7*s^7 + h6*s^6 + h5*s^5 + h4*s^4 + h3*s^3 + h2*s^2 + h1*s + h0;
+poly F = Y - s*H^2;
+
+// extract coefficients w.r.t. s
+matrix C = coeffs(F, s);
+int n = nrows(C);
+ideal I;
+int i;
+for (i=1; i<=n; i=i+1) { I = I, C[i,1]; }
+I = simplify(I,2);
+
+ideal G = std(I);
+string res = "dim=" + string(dim(G)) + " ncols(G)=" + string(ncols(G));
+write(":w /tmp/chain393_result.txt", res);
+if (size(G)==1 and G[1]==1) { write(":a /tmp/chain393_result.txt", " UNIT IDEAL (no solution mod p)"); }
+else { write(":a /tmp/chain393_result.txt", " NONTRIVIAL (solutions exist mod p, need squarefree/leading-coeff check)"); }
+exit;
