@@ -1,0 +1,111 @@
+{
+  "status": "AUTHOR-PROOF; independent review pending",
+  "base_commit": "602882fdcca26424199ba4f2d0246aef7f6ff7c0",
+  "observed_head_at_freeze": "15837cbd7ba5d3fab714bdf1a3cc8b463457a1e5",
+  "observed_origin_main": "15837cbd7ba5d3fab714bdf1a3cc8b463457a1e5",
+  "files": {
+    "proof.md": "8f5589472f0417de7eb82d4a92481effb39c1209cdf21806fb408fcde8bf7069",
+    "appendix.md": "67b2de39ee508a18457140ab67d5e7d6aa442f1fb048d5545f0d7e83a825960d",
+    "check.py": "ec31c3c74a4874731798bf4a0b37f1c03adfb4bb3a51076e9019dfb12165c719",
+    "checks.json": "e6a98e20a62f9af2854caf0baf21f0c7f47ee2aaf40b0e8ce05702c0fbe904be"
+  },
+  "patch_sha256": "8124d52dcbb0898de1bffffc5acd168341c87ad68d3bbd0a0f25ffcc03aaddd2",
+  "inputs": [
+    {
+      "path": "research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/proof.md",
+      "git_blob": "a8558e4c9406377d6f2f6934d29f9a583833ccaf",
+      "sha256": "14e7c4bd0d3a7f244e71eb03786586ff81fe31119c5c58e9ad540e8ca67eaa52"
+    },
+    {
+      "path": "research/frontier-prompts-20260921/R1-TUBE/review-source-index-663c97d4/review.md",
+      "git_blob": "72afc79a8156e14bacf812cb9314b1f71faa94a1",
+      "sha256": "0418272bd6c603598b177519b265059812ad60e49dba023f7a03cd5d669216a1"
+    },
+    {
+      "path": "research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/01-source-extension.md",
+      "git_blob": "529ff685c31791fc422416e1b77c0643c2bcca6f",
+      "sha256": "50f7eaac9a864824dd018b9a301e64c2cf08122ec590de9ba8529f92d1e04d0e"
+    },
+    {
+      "path": "research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md",
+      "git_blob": "2ece5022abf3eec6fd01d6fb119874c88eedbbbe",
+      "sha256": "4a75a08f183606c093c358a87f1317ac4f3b9a496fca775f40dc1862a80f62cf"
+    },
+    {
+      "path": "research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/local-normalizer.md",
+      "git_blob": "cd9bb273768f1a657691c8fcca858b40a0bf8102",
+      "sha256": "3e0c56e5fe563281174f782cae1d661588ec4e3d21b22236d8e35ecdf0ac2ced"
+    },
+    {
+      "path": "research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/global-line-reduction.md",
+      "git_blob": "f45135d96a8eb8c921cbe779a37d6ff9f3c587cf",
+      "sha256": "f0e220e640a72a384d3e4cd0aa27bb039020efd0be15866141af447f6768cf45"
+    },
+    {
+      "path": "research/frontier-prompts-20260921/R1-TUBE/review-global-line-51b82ecf/review.md",
+      "git_blob": "9137717cd8ff428bff3d9de1b8a032a1e022c0e5",
+      "sha256": "5ad0bfccf2dc5c00e7fa37e538b6e37c97e4a4c540abe749a2bec6487ca1d0cc"
+    },
+    {
+      "path": "research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/one-smooth-prime-cap.md",
+      "git_blob": "d0e458e2b18374ae5333b21acf825d74c21951d4",
+      "sha256": "682b653b8dc8e793ce60ec3dcfae37f0582b6d7aa9be573c5fb49ef85058197a"
+    },
+    {
+      "path": "research/coord-20260922/w7r3-r6a-cap-si-scope-audit/proof.md",
+      "git_blob": "d7e40aea8803c682f459c021b44cc3d233eb94ec",
+      "sha256": "20cbeb70aa677dd3cb9dc02f997c90b2ffd3001dea770e1e30a16ad19fa602ad"
+    },
+    {
+      "path": "research/coord-20260922/w7r3-r6a-cap-si-scope-audit/review-opus/review.md",
+      "git_blob": "ed7500bfbf44eae5cbb5952d204157267f16fcf0",
+      "sha256": "ee2e16bf1d34170fdc77fa40db70aab8332e613871c57ee273d9f8a163091e68"
+    },
+    {
+      "path": "research/unblock-round-20260920/torsion/workers-20260921/SI-bridge-B/02-result.md",
+      "git_blob": "79d50b9aed6935422484b308d5e31cfda6a73717",
+      "sha256": "2d88a69e005ccebc755ec90099eb60f7374f5bc480bfe4fdf84e6e12f6bef7cb"
+    },
+    {
+      "path": "research/unblock-round-20260920/torsion/workers-20260921/SI-bridge-B/review-luna-20260922/review.md",
+      "git_blob": "157e89ded408c5cd58b33465be0aacdee75ae410",
+      "sha256": "299c75ea4998dd24d2a681b57a8964442ec9b22e6560e7fb1809d41ad2a0e433"
+    },
+    {
+      "path": "research/unblock-round-20260920/torsion/workers-20260921/SI-bridge-B/receipt.txt",
+      "git_blob": "2264eaa96d8af53e811827fb476e0730eb7c7334",
+      "sha256": "6c1bacbe500e25b1269e89432fd82089a1ead4a625ee3385964fac7cc49ab068"
+    },
+    {
+      "path": "research/frontier-global-20260920/C/201-actual-keller-source-interface.md",
+      "git_blob": "6b172e8fac3217a752b022708681d8a88e5a352f",
+      "sha256": "1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be"
+    },
+    {
+      "path": "research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md",
+      "git_blob": "e6c763738a67c59bb47d75887cf32fa24b9e2dea",
+      "sha256": "ae6dd997fc7d5bbb31089c180ebe8ea44fa075c15ccb6de70f799d93dafb7236"
+    },
+    {
+      "path": "research/frontier-global-20260920/C/126-luna-review-t123-branch-separation.md",
+      "git_blob": "ee7313cd1d7a4da094d91d0278128519ec0edad7",
+      "sha256": "6bfe38cca99e767a51f7e40a375e3cc380ac8a3215eed668cca2c63748389065"
+    },
+    {
+      "path": "research/frontier-global-20260920/C/287-intersecting-union-source-core-budget.md",
+      "git_blob": "0cdd83ccdd375743d361b5ec4d14ff4182b9513d",
+      "sha256": "ec5748361dc1cc66558ca64043289bf564d46aa13a6c20b2f1565b91b468652f"
+    },
+    {
+      "path": "research/frontier-global-20260920/C/288-luna-review-intersecting-union-source-core-budget.md",
+      "git_blob": "db6f86eafde5aef79f1e3ad05f3a415339578f3e",
+      "sha256": "f4c1140baaa8bc2fdb2399a28952ac213934b7706a53c75d4dc14321559105a7"
+    }
+  ],
+  "verification": {
+    "command": "timeout 120 python3 research/autonomous-20260923/r6-special-infinity-max/check.py",
+    "exit_code": 0,
+    "method": "saturated symmetric divided-difference resultant, exact rational controls, affine-invariance identity",
+    "existing_end_census_rerun": false
+  }
+}

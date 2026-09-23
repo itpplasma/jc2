@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "field": "QQ",
+  "high_cusp_saturation": [
+    "1"
+  ],
+  "infinity_level_indices": [
+    3,
+    5,
+    7,
+    9
+  ],
+  "controls": [
+    {
+      "case": "sharp_special",
+      "infinity_relation": "0",
+      "field_degree": 1,
+      "local_conductor": 6,
+      "partner_resultant": "-t**6*(56*t**6 + 168*t**5 + 284*t**4 + 276*t**3 + 218*t**2 + 126*t + 63)/27"
+    },
+    {
+      "case": "generic_high_cusp",
+      "infinity_relation": "-3",
+      "field_degree": 1,
+      "local_conductor": 8,
+      "partner_resultant": "t**8*(441*t**6 + 1260*t**5 + 2122*t**4 + 2208*t**3 + 1696*t**2 + 858*t + 286)/27"
+    },
+    {
+      "case": "nonbirational_even",
+      "infinity_relation": "0",
+      "field_degree": 2,
+      "local_conductor": null,
+      "partner_resultant": "0"
+    },
+    {
+      "case": "order_three",
+      "infinity_relation": "0",
+      "field_degree": 1,
+      "local_conductor": 2,
+      "partner_resultant": "-t**2*(7*t**10 + 21*t**9 + 16*t**8 - 2*t**7 + 7*t**6 + 16*t**5 - 4*t**4 - 8*t**3 + 4*t**2 - 4)/8"
+    },
+    {
+      "case": "order_four",
+      "infinity_relation": "0",
+      "field_degree": 1,
+      "local_conductor": 4,
+      "partner_resultant": "-t**4*(2*t**8 + 2*t**5 + 4*t**4 + t**2 + 2*t + 2)"
+    }
+  ]
+}

@@ -28,6 +28,9 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   bb1 r5ii-edge-mu30: w10r3 search infeasible at mu=30 (~1e19x); no verdict R/bb1-r5ii-edge-mu30/
   bb1 r5ii-multiprime-singular: Lemma S IPWS; hM=2 1587 survivors OPEN R/bb1-r5ii-multiprime-singular/
   bb1 r6-sp-producers: SP1/SP3/SP4 hold all I=1 incl (4,6); needs comp check R/bb1-r6-sp-producers/
+  R6 special-infinity (4,6), I=1 CLOSED (Luna IPWS): new cusp bound e<=4 plus reviewed bounded
+    end-cover census excludes multibranch; reviewed node-free theorem excludes the complement
+    (C_20260923_R6_SPECIAL_46_I1_EXCLUSION). I>=2 and other degree types stay OPEN.
     CLOSED (Theorem G); R5(ii) hM=1: t=2 excluded COND, t<=1,D>=2 has 177 survivors (first at the EDGE mu=2e=6);
     shared blocker = row 8c (central fibre o=1, e_j|k_j) for R6 depth>=2 and multi-active R7.
     A1 cyclic-chart surplus (IPWS): B>=#Sing(Y), so zero loss forces smooth Y; BGV Cor 11.4(1)

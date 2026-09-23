@@ -17913,6 +17913,34 @@ nodes:
   - research/autonomous-20260923/r4-residue-degree-max/check.py
   - research/autonomous-20260923/r4-residue-degree-max/review-luna/review.md
 
+- id: C_20260923_R6_SPECIAL_46_I1_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r6-special-infinity-max/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
+  - C_20260921_R1_NODE_FREE_EXCLUSION
+  - C_20260922_SI_MPRIME2_BOUNDED_END_COVER_EXCLUSION
+  statement: >-
+    Exclude the actual complete irreducible A1-normalized special-infinity
+    degree-(4,6) Keller divisor with intrinsic finite excess I=1.
+  result: >-
+    In the multibranch case the reviewed source entrance gives mu=2e and
+    a cusp of type (2,2e-1). The new special-infinity coefficient lemma
+    forces e at most four, and every resulting positive cable end lies
+    in the reviewed bounded cover exclusion. The complementary unibranch
+    case is excluded by the reviewed node-free theorem.
+  boundary: >-
+    This closes only the special-infinity (4,6), I=1 cell. It does not
+    cover I at least two, another infinity degree type, reducible support,
+    general R6(b)/(c), row 8c, or unrestricted JC2.
+  files:
+  - research/autonomous-20260923/r6-special-infinity-max/proof.md
+  - research/autonomous-20260923/r6-special-infinity-max/appendix.md
+  - research/autonomous-20260923/r6-special-infinity-max/check.py
+  - research/autonomous-20260923/r6-special-infinity-max/pin.json
+  - research/autonomous-20260923/r6-special-infinity-max/review-luna/review.md
+
 - id: C_20260922_COMPACT_MONODROMY_NO_SLACK
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/no-slack-genus-drop/review-sonnet/review.md
