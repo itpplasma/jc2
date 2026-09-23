@@ -150,6 +150,10 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │                                                                  R/r3-r6-retained-section-loops/
       │    r3 r6-lit-domrina-oka: Domrina-Orevkov mu=4 result found; item2 applicability FAILS review
       │                                                          claimed-excl  R/r3-r6-lit-domrina-oka/
+      │    w3r1 l1-stable-letter-adapter: adapter AP model action; general-d marked action open
+      │                                                        claimed-excl  R/w3r1-l1-stable-letter-adapter/
+      │    w3r1 l1-cusp-node-profile-scan: P2,P3 pi_1=Z exact, excluded; nonab stage unreached
+      │                                                       claimed-excl  R/w3r1-l1-cusp-node-profile-scan/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
