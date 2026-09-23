@@ -504,6 +504,16 @@ have nonlinear restriction on one retained line. The needed simultaneous
 `(≥2,≥2)` implication, including the all-degree `z`-independent branch
 normal form, remains OPEN.
 
+The [two-axis leading theorem](research/autonomous-20260923/f-vfree-leading-power/review-astra/review.md)
+gives a direct regular-pair obstruction for every deck-even
+`F∈C[x,w]` of positive `w`-degree: if its highest `w`-coefficient is
+`f_M(x)`, then `f_M=c h(x)^(2^(1+nu_2(M)))` with `h(0)=0`; its highest
+`x`-degree is even, and that coefficient vanishes at `w=0`. Both
+equations hold for mates of unbounded degree, and two branch-compatible
+families beyond the reviewed leading-coefficient entrance are excluded.
+This does not classify deck-even submersions, rule out all deck-even
+pair members, or normalize arbitrary mixed outputs.
+
 The [fresh VL scope audit](research/autonomous-20260922/odd-surface-polar-low/freshreview-astra/review.md)
 confirms that F=p(w)+xA(w)+beta(2v-1), deg A>deg p>=2, is already
 excluded by the general variable-leading theorem after minimal denominator

@@ -2358,6 +2358,35 @@ nodes:
   - research/autonomous-20260923/f-unbounded-quadratic-deformation-low/frozen.patch
   - research/autonomous-20260923/f-unbounded-quadratic-deformation-low/review-astra/review.md
 
+- id: F_20260923_VFREE_TWO_AXIS_LEADING
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/f-vfree-leading-power/review-astra/review.md
+  lane: RETAINED-POLE
+  depends_on:
+  - F_20260922_B2_SURFACE_SCOPE_TRANSFER
+  statement: >-
+    On S: z²-1=4x²w, let a deck-even F in C[x,w] have positive w-degree
+    M and a regular bracket-one mate. Its highest w-coefficient is a
+    2^(1+nu_2(M))-th power of a polynomial vanishing at x=0. Its highest
+    x-degree is even and the associated coefficient vanishes at w=0.
+  result: >-
+    Projecting the mate to its deck-odd part zD preserves the constant
+    bracket. The highest-w equation gives
+    f_M^(2N+1)=c(x d_N)^(2M); the highest-x equation gives
+    a_L^(2(J+1))=c'(w b_J²)^L. Valuations prove the claimed power and
+    parity restrictions for arbitrary mate degree. Two branch-compatible
+    classes with nonlinear retained restrictions fail one axis each.
+  boundary: >-
+    This is a regular-mate exclusion on the literal F surface. It does
+    not classify submersions, exclude rational mates or deck-mixed F, or
+    normalize all Keller-pair outputs into the deck-even class.
+  files:
+  - research/autonomous-20260923/f-vfree-leading-power/proof.md
+  - research/autonomous-20260923/f-vfree-leading-power/check.py
+  - research/autonomous-20260923/f-vfree-leading-power/review-astra/frozen.patch
+  - research/autonomous-20260923/f-vfree-leading-power/review-astra/freeze.json
+  - research/autonomous-20260923/f-vfree-leading-power/review-astra/review.md
+
 - id: F_20260923_ASYMMETRIC_SUBMERSION_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/f-universal-submersion-low/review-astra/review.md

@@ -292,6 +292,7 @@ F hedge: bracket-one pair on B = C[P,v,W]/(P^2 W - v(v+4/27)) gives a counterexa
    └─ A=x^(3k)+x^(3k-1)w+w²+x, k>=3: every h gives actual critical point, including resonance  IPWS  F_20260923_FRACTIONAL_RESONANCE_FAMILY
    └─ x p(z)+h(z)+w²q(z), squarefree deg p<=4, deg q<=2, deg h>=5: chart critical point  IPWS  F_20260923_HOSTILE_DEFORMATION_CRITICAL
    └─ same F, arbitrary p/q degrees under root-multiplicity and 5deg h>deg q+4+4deg p guards  IPWS  F_20260923_UNBOUNDED_QUADRATIC_DEFORMATION
+   └─ deck-even F∈C[x,w]: top w coefficient forced high even power; top x degree even  IPWS  F_20260923_VFREE_TWO_AXIS_LEADING
    └─ asymmetric submersion: retained degrees (2,1), so only simultaneous >=2 claim survives  IPWS control  F_20260923_ASYMMETRIC_SUBMERSION_CONTROL
 ```
 
