@@ -183,6 +183,7 @@ G. Surfaces and the F hedge
 ├─ r/autonomous-20260923/f-additive-potential/ all additive phi(w)+f(x)+h(2v-1) excluded   IPWS  M
 ├─ r/autonomous-20260923/f-mixed-rectangle/ bimonic A(x,w)+h(z): all h if m<=2n+2   IPWS  M
 ├─ r/autonomous-20260923/f-polar-resonance/ middle-degree h: finite leading-coefficient exceptions for fixed bimonic A   IPWS  M
+├─ r/autonomous-20260923/f-fractional-resonance-family/ all h critical for x^(3k)+x^(3k-1)w+w²+x, k>=3   IPWS  M
 ├─ R/f-mixed-search/ 72 bounded candidates, not a nonexistence proof                   ECS  M [MISSING]
 ├─ r/a1-20260922/{trace-power-control,retained-pole-first-integrals}/ F exclusion classes   M
 ├─ r/frontier-parallel-20260920/E-SPECIAL/ geometric symmetry certificate frozen, unintegrated  L

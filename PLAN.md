@@ -448,6 +448,12 @@ now removes all but finitely many leading coefficients of `h` at each
 middle degree `2n<deg h<m-1`, for every fixed bimonic `A`; the lower
 coefficients are unrestricted. The exceptional leading-coefficient
 hyperplanes and arbitrary mixed outputs remain open.
+The [fractional-resonance theorem](research/autonomous-20260923/f-fractional-resonance-family/review-astra/review.md)
+closes an infinite family inside that exception: for every `k>=3` and
+every `h`, `F=x^(3k)+x^(3k-1)w+w²+x+h(2v-1)` has an actual critical
+point. At the only possible leading resonance `deg h=2k`, a fixed
+half-integer polar pole survives every lower coefficient. This does
+not normalize arbitrary pair members or close the general middle band.
 The [two-shear seed classification](research/autonomous-20260922/submersion-automorphism-seed-low/review-astra/review.md)
 now also passes for arbitrary shear degrees: every surviving submersion in
 that family has retained degree one. The [all-word theorem](research/autonomous-20260922/submersion-all-words-max/review-astra/review.md)
