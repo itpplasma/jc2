@@ -1,0 +1,5 @@
+[cE_3s24m] F built in 0.0s, deg_y=4, deg_x=6
+[cE_3s24m] default(y-proj): 5.5s, ngens=4, nrels=6, abinv=[0]
+[cE_3s24m] default(y-proj): rels=['x3^-1*x1*x3*x1^-1', 'x2^-1*x1^-1*x2*x1', 'x1*x0*x1*x0^-1*x1^-1*x0^-1', 'x3^-1*x2^-1*x0^-1*x2*x3*x0*x2*x3*x2^-1*x0^-1', 'x3^-1*x2^-1*x0*x2*x3*x2^-1*x0*x2*x3^-1*x2^-1*x0^-1*x2', 'x3^-1*x2^-1*x0^-1*x1^-1*x2*x3^-1*x2^-1*x0^-1*x1*x0*x2*x3*x2^-1*x0*x2^2']
+[cE_3s24m] shear X->X-1/3*Y: 8.0s, ngens=1, nrels=0, abinv=[0]
+[cE_3s24m] shear X->X-1/3*Y: rels=[]

@@ -1,0 +1,3 @@
+{"L": 0, "branches": 1, "live_min": 0, "live_max": 0, "resid_max": 0, "t": 0.1}
+{"L": 1, "branches": 1, "live_min": 1, "live_max": 1, "resid_max": 0, "t": 0.1}
+{"L": 2, "branches": 1, "live_min": 3, "live_max": 3, "resid_max": 0, "t": 0.1}

@@ -1,0 +1,7 @@
+vars 1316 Lmax 218 ncv 52 0.1
+0 neq 0 nsubs 0 resid 0 ok live 0 0.1
+1 neq 0 nsubs 0 resid 0 ok live 22 0.1
+2 neq 11 nsubs 6 resid 0 ok live 40 0.4
+3 neq 15 nsubs 11 resid 0 ok live 58 0.8
+4 neq 11 nsubs 11 resid 0 branch live 82 1.1
+['p_1_43 + 500001*p_11_54*p_12_55', 'p_0_42 + 750002*p_11_54^2']

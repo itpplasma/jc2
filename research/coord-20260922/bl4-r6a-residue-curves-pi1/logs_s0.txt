@@ -1,0 +1,5 @@
+[s0_m1] F built in 0.0s, deg_y=4, deg_x=6
+[s0_m1] default(y-proj): 6.4s, ngens=2, nrels=1, abinv=[0]
+[s0_m1] default(y-proj): rels=['x1*x0*x1*x0^-1*x1^-1*x0^-1']
+[s0_m1] shear X->X-1/3*Y: 0.8s, ngens=2, nrels=1, abinv=[0]
+[s0_m1] shear X->X-1/3*Y: rels=['x1*x0*x1*x0^-1*x1^-1*x0^-1']
