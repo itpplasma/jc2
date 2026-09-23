@@ -1,11 +1,24 @@
 # Frontier index (read this first, then only your target files)
 
-Compact tree of the live JC2 frontier, 22 September 2026, base `9a827f51`.
-One line per result: status, graph ID, file. Read a file's first 20 lines
-(`sed -n 1,20p`) before reading more. Routing: `docs/repo-atlas.md` (every programme, by theme), `PLAN.md` (queue),
-`docs/strategy-review-20260922-coordinator.md` (why), this file (what).
+Live entrypoint, 24 September 2026. **JC2 and row 8c remain OPEN.** Read
+`PLAN.md` for the current queue, `docs/proof-graph.yaml` through
+`python3 scripts/proof_context.py --frontier --tree` for dependencies,
+`docs/route-ledger.md` for failed mechanisms, `docs/repo-atlas.md` for
+past programmes, and `docs/literature.md` for cited prior work. This file
+retains dated snapshots below; later reviewed updates supersede older
+residual counts. Read only the entries relevant to the assigned node.
+
+Current red producers: same-source polynomial/covering dictionary; a
+universal FF(C) covering theorem or exhaustive R4 f=2, R6 and R7 closure;
+arbitrary row-8c source admission and global exclusion within those
+families. The reviewed `(4,14), I=1` R6 class and literal shared-end
+`(2,3)/(2,3)` cubic pairs are closed. The seven-sheet LAT result closes
+only its stated local profile. These are route dependencies, not a claim
+that every route must be finished to prove JC2.
+
+Historical tree below: one line per result, with status, graph ID and file.
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
-  TRUE RESIDUAL (23 Sep loop C3, after bn3 + root-to-prime + HPC B): research/final-assembly-20260921/24-coverage-refresh-20260923-loopC3.md = RED row 8c ((N)/(1,9) j=2 mu>54 (U0)/(Kc)/(Kp); III* cubics at residual E pts/artefact comps; (B_k) k>=3; (b2) exact chart: ALL d=24 cells EXCLUDED (C42, C45, C48a-e Opus IPWS), floor even d>=26, smallest open d=26 G=51-53 (beyond [ALG] scope); (b1) NQ h_N>=80 (h_N>=87 consumer unreviewed), nodal form OPEN (Prop D IPWS; Lemma W sharp, no kill); admission OPEN (root->actual e>=2 prime IPWS but several primes allowed; bo1 vs GI3 conflict RESOLVED IPWS, GI3 stands; Lemma Z OPEN, c7 shape retired IPWS; S4 nodal T OPEN); nodal o=3; j>=3), R6 ((a') id8 (FC only), id7 off c=1, ids 2,3,4,9,10,11 (HPC F1-clean, constancy unproved), mult-3 I=2, I>=3; depth>=2; (b) (4,14) I=1 17 cells e>=4, smallest (1,4),(5,4),(9,4),(13,4),(17,4),(21,4); (6,9), I=2; (c) Q3/Q4, a=28/3), R7 (sole-active mu=9 AP(SA9)+ECS, review owed; then r=3 mu=10 7.7.7+7.7.7, 25 PRE-LAT orbits mu<=14; III* clean to mu 20-24 (ECS); singular partners, equal kappa, E=0 chains, mu=6 r_0>=3), R4 f=2 (mu=11 r=4 all-noncoordinate triad (Luna IPWS reduction); r>=5; mu>=12), FF(C) (Theorem E reduction IPWS; FF(C) OPEN). R5(ii) CLOSED. Supersedes 23.
+  FA24 BASELINE RESIDUAL (23 Sep loop C3; superseded by reviewed updates below, after bn3 + root-to-prime + HPC B): research/final-assembly-20260921/24-coverage-refresh-20260923-loopC3.md = RED row 8c ((N)/(1,9) j=2 mu>54 (U0)/(Kc)/(Kp); III* cubics at residual E pts/artefact comps; (B_k) k>=3; (b2) exact chart: ALL d=24 cells EXCLUDED (C42, C45, C48a-e Opus IPWS), floor even d>=26, smallest open d=26 G=51-53 (beyond [ALG] scope); (b1) NQ h_N>=80 (h_N>=87 consumer unreviewed), nodal form OPEN (Prop D IPWS; Lemma W sharp, no kill); admission OPEN (root->actual e>=2 prime IPWS but several primes allowed; bo1 vs GI3 conflict RESOLVED IPWS, GI3 stands; Lemma Z OPEN, c7 shape retired IPWS; S4 nodal T OPEN); nodal o=3; j>=3), R6 ((a') id8 (FC only), id7 off c=1, ids 2,3,4,9,10,11 (HPC F1-clean, constancy unproved), mult-3 I=2, I>=3; depth>=2; (b) (4,14) I=1 17 cells e>=4, smallest (1,4),(5,4),(9,4),(13,4),(17,4),(21,4); (6,9), I=2; (c) Q3/Q4, a=28/3), R7 (sole-active mu=9 AP(SA9)+ECS, review owed; then r=3 mu=10 7.7.7+7.7.7, 25 PRE-LAT orbits mu<=14; III* clean to mu 20-24 (ECS); singular partners, equal kappa, E=0 chains, mu=6 r_0>=3), R4 f=2 (mu=11 r=4 all-noncoordinate triad (Luna IPWS reduction); r>=5; mu>=12), FF(C) (Theorem E reduction IPWS; FF(C) OPEN). R5(ii) CLOSED. Supersedes 23.
   R7 SEVEN-SHEET LAT REVIEWED UPDATE (24 Sep): C_20260924_R7_SEVEN_SHEET_ALL_EXPONENT_LAT is Luna Max IPWS for every seven-sheet two-5-cycle T(2,n) cusp pair, n=7 mod 14: finite noncyclic H1 contradicts the actual source MLAT. The recorded HPC item-2 PRE-LAT orbits 7978,8073 (mu=10) and 1805 (mu=11) are excluded conditional on that census's ECS scope. Other sole-active sources and R7 remain OPEN. R/bp1-r7v-lat-engine-mu10/.
   ROW8C SMOOTH-CUSP REVIEWED UPDATE (24 Sep): C_20260924_ROW8C_FORMAL_CUSP_ORDER_TWO_OBSTRUCTION is Luna Max IPWS only for regular outputs on a smooth local cusp chart (w²,w³) with pure order-two Jacobian. No reviewed adapter supplies this chart for arbitrary row-8c sources; nodal and general row 8c remain OPEN. R/bp1-r8c-adm-boundary-mmp-cuspidal/.
   bn3-adm-e7-lemma-z-jet-search: c7 NG proved IPWS; Lemma Z OPEN R/bn3-adm-e7-lemma-z-jet-search/

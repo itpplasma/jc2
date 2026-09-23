@@ -1,7 +1,11 @@
 # Repository atlas
 
-Complete programme index of `research/`, `docs/` and the literature apparatus,
-22 September 2026, base `b2b8e751`. Nine cataloguer slices are in
+Historical programme index of `research/`, `docs/` and the literature apparatus,
+compiled 22 September 2026 at base `b2b8e751`. Entries and `[MISSING]`
+labels describe that snapshot; they are not current proof status. For the
+current queue use `PLAN.md`; for exact status use the proof graph and the
+scoped proof/review. Search this atlas before starting a new mechanism.
+Nine cataloguer slices are in
 `research/coord-20260922/atlas/*.md` (details, grep counts, node lists); this
 file is the single tree. One line per programme: name, path, status,
 stopped-at, relevance. Status key as in `docs/frontier-index.md` (IPWS, AP,
