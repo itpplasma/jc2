@@ -6,6 +6,9 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL: research/final-assembly-20260921/06-coverage-refresh-20260922.md section 9 = cells R1-R7 + G0
+  G0 CLOSED (IPWS, 23 Sep): nonproper set = pi(Z), complete divisor, A1-normalized components, from
+    genus-drop Theorem A; no Jelonek/Chau needed. Stronger coprime-type package still on Chau 2004 T1
+    R/g0-closure-review/
     (reviewed consumers, no producers). Coord rounds w3-w6 mostly re-derived CLOSED cells (curve B,
     graph duals C/84-85, L5, B_4, N1): every new task must name its FA/06 cell. Assessment:
     research/coord-20260922/registry/assessment.md

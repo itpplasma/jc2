@@ -17657,6 +17657,32 @@ nodes:
   files:
   - docs/strategy-review-20260922-coordinator.md
 
+- id: C_20260923_G0_COMPLETE_DIVISOR_A1_NORMALIZED
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/g0-closure-review/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  statement: >-
+    Interface item G0 of FA/06 section 1.6: for a Keller map with mu>1 the
+    nonproper set S_F equals pi(Z) for the finite normalizer X = C^2 u Z; it is
+    a complete reduced one-dimensional divisor, and every component has
+    normalization A^1.
+  result: >-
+    Closed from Theorem A of the genus-drop budget packet (normalization of each
+    Z_i is A^1, Z_i unibranch; reviewed) plus two elementary steps proved in the
+    review: nonproper set = pi(Z) (finiteness of pi and density of C^2 in X),
+    and Lueroth/finiteness for the image normalization. Uses no Jelonek or Chau
+    import and is not circular (Theorem A needs only a normal affine X
+    containing C^2 as an open set).
+  boundary: >-
+    The stronger package (common coprime type (d,e), coordinate degrees
+    (m'd,m'e), one point at infinity) still rests on quoted Chau 2004 Theorem 1
+    plus Fable's Lemma 4 in FA/05. R19_NONPROPER_PRIMARY is unchanged: its
+    statement is about a different goal.
+  files:
+  - research/coord-20260922/g0-closure-review/review.md
+  - research/coord-20260922/genus-drop-attack/proof.md
 - id: C_20260922_ZERO_EXCESS_OREVKOV_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/zero-excess-orevkov/review-opus/review.md
