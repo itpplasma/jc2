@@ -39,6 +39,16 @@ also an exact-symplectic higher-dimensional control.
 
 ## Current proof queue
 
+**Exact (K) cusp subclass excluded (24 September).** A fresh Luna Max
+review passes `C_20260924_ROW8C_K_CUSP_ACTUAL_SOURCE_EXCLUSION` on the
+literal original-plane `(K)+Keller` carrier. The finite cusp point on
+its smooth boundary leaf has regular outputs restricting to `(w²,w³)`
+and a pure order-two Jacobian, contradicting the reviewed formal cusp
+lemma. This removes the cuspidal `(K)` subclass. Production of `(K)`
+from arbitrary row-8c data, the nodal subclass, row 8c and JC2 remain
+OPEN. The proof and review are in
+`research/coord-20260922/bp1-r8c-k-cusp-adapter/`.
+
 **Seven-sheet LAT and smooth cusp checkpoint (24 September).**
 `C_20260924_R7_SEVEN_SHEET_ALL_EXPONENT_LAT` is fresh Luna Max IPWS:
 every seven-sheet `T(2,n)` cusp link formed by two 5-cycle meridians has

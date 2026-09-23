@@ -22,6 +22,13 @@ regular output restriction is the cusp `(w²,w³)`. Its source-admission
 predicate is not established for general row 8c, so this is a
 conditional tool rather than a row-8c exclusion.
 
+A [fresh Luna review](../research/coord-20260922/bp1-r8c-k-cusp-adapter/review-luna-max/review.md)
+now supplies that adapter on the **literal `(K)` carrier**: the finite
+cusp point lies on the smooth leaf away from every other boundary
+component, so Keller gives the forbidden pure order-two Jacobian.
+Thus the cuspidal `(K)` subclass is excluded. Arbitrary row-8c sources
+are not known to enter `(K)`; the nodal `(K)` subclass remains open.
+
 ## Resolved-pencil root entrance retired for R4, 24 September 2026
 
 The [reviewed original-source theorem](../research/autonomous-20260923/r4-special-boundary-root-max/proof.md) shows that, with no `u`-constant missing prime, a mate base point on any model where `u` is resolved must lie on the source-volume polar support. This covers special fibres and crossings in the complete R4 two-prime carrier, so further blowups of its ruled model cannot by themselves produce a holomorphic-volume RM root. On an unresolved model, volume order `k>=2` is impossible; `k=1` is saturated by the first `E(3,2)` exceptional with exact `(4,6)` poles and roots. A rational constant-Jacobian control survives locally but fails original-plane polynomiality. A global contraction or incidence theorem forcing an incompatible root is still open; R4 is not excluded. [Independent review](../research/autonomous-20260923/r4-special-boundary-root-max/review-astra/review.md).

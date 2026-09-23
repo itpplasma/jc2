@@ -22655,6 +22655,29 @@ nodes:
   - research/coord-20260922/bp1-r8c-adm-boundary-mmp-cuspidal/review-luna-max/review.md
   - research/coord-20260922/bp1-r8c-adm-boundary-mmp-cuspidal/review-luna-max/oracle.py
 
+- id: C_20260924_ROW8C_K_CUSP_ACTUAL_SOURCE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-r8c-k-cusp-adapter/review-luna-max/review.md
+  lane: ROW8C-ADMISSION
+  depends_on:
+  - C_20260924_ROW8C_FORMAL_CUSP_ORDER_TWO_OBSTRUCTION
+  statement: >-
+    An original-plane Keller source cannot carry the exact (K) smooth
+    boundary leaf M with order-two source volume and a cuspidal cubic
+    restriction F|M° in the degree-(at most 2, at most 3) parametrization.
+  result: >-
+    The cusp has a finite preimage on M°. The degree bounds and
+    primitivity normalize its restriction to (w^2,w^3) by affine changes.
+    At that smooth point the outputs are regular and Keller gives a
+    t^2-unit Jacobian, contradicting the reviewed all-orders cusp lemma.
+  boundary: >-
+    This excludes only the cuspidal subclass after the literal (K)
+    carrier has been produced. Arbitrary row-8c admission to (K), the
+    nodal case, row 8c, and JC2 remain OPEN.
+  files:
+  - research/coord-20260922/bp1-r8c-k-cusp-adapter/proof.md
+  - research/coord-20260922/bp1-r8c-k-cusp-adapter/review-luna-max/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
