@@ -1,6 +1,6 @@
 # JC2 live plan
 
-22 September 2026. Unrestricted JC2 remains **OPEN**. This is the sole live
+24 September 2026. Unrestricted JC2 remains **OPEN**. This is the sole live
 queue. Start from the one-page [frontier index](docs/frontier-index.md). DC2 and HC4 are [parked as routes to JC2](docs/lifts-cannot-escape-jc2-20260922.md): their lifts are blind to mu, so their hard core is JC2. The [coordinator strategy](docs/strategy-review-20260922-coordinator.md) explains
 selection; exact proofs and scoped reviews govern evidence. All lanes are
 available. One universal argument may bypass unfinished historical routes.
@@ -861,10 +861,23 @@ docs/frontier-index.md.
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;
   its irreducible r=1 wall is now a reviewed descent into the remaining cells.
-- Running: the self-steering workflow v10 (w10r*); its integrator pushes each round.
+- Historical: the Fable self-steering workflow v10 (w10r*) is not an active
+  controller while Fable is unavailable; Codex owns integration and pushes.
 
-**Parallel coordinators (23 September).** Two agents work this repository in parallel: Claude (this
-coordinator, covering route) and a Sol/Astra (Codex) agent. Sync rules for both:
+**Active ownership (24 September).** Fable/Claude is unavailable. Codex is
+the sole controller for the live queue across **all lanes**, including
+R4–R7, row 8c, A1 and alternate routes. Codex owns assignments,
+authoritative status, integration, review routing and Git synchronization;
+workers return evidence and do not self-promote. The prior lane reservations
+and handoffs below are historical and no longer restrict work. Preserve
+their reviewed results and all unrelated shared-checkout edits. If Fable
+returns, reconcile its exact commits and work in progress before assigning
+overlapping files. Use the current `AGENTS.md` Astra allocation for new
+authors, reviews and escalations.
+
+**Historical parallel coordinators (23 September; superseded).** Two agents
+worked this repository in parallel: Claude (covering route) and a Sol/Astra
+(Codex) agent. Their former sync rules were:
 - `git fetch` and merge origin/main before every launch, integration and commit;
 - stage explicit paths only; never overwrite or revert the other agent's files or uncommitted edits;
 - before starting a task, read the other agent's commits since your last sync
@@ -872,7 +885,7 @@ coordinator, covering route) and a Sol/Astra (Codex) agent. Sync rules for both:
   for the task's objects, so no result is derived twice;
 - record each learning taken from the other agent as one line in docs/frontier-index.md.
 
-Current split, updated 23 September 11:50:
+Former split, recorded 23 September 11:50:
 - The connector and Sol/Astra take R7 with several active components. They own the fixed-core and
   common-fibre route (research/connector-20260923/multi-active-fixed-core/, Theorem A PASS and Theorem B
   PASS in Luna review), which goes around row 8c through generation. Claude does not start R7
@@ -891,11 +904,11 @@ Current split, updated 23 September 11:50:
   One component removes only the shared-fibre compatibility condition;
   existence of a collapsed normalization or target fibre is still unproved.
   If the other cases can be covered by product theorems, R7 closes without row 8c.
-- Latest user direction: Sol/Astra also pursues independent positive R4-R7
+- Then-current user direction: Sol/Astra also pursues independent positive R4-R7
   attacks in parallel with Claude, reading his current state but verifying any
   unreviewed bridge before use. File ownership and Luna review gates remain
   separate; either agent may pivot to a different mechanism.
-- Earlier split (still valid for the rest): Claude takes the covering-route residual cells R1-R7 and G0 of
+- Earlier split (no longer active): Claude took the covering-route residual cells R1-R7 and G0 of
   [FA/06](research/final-assembly-20260921/06-coverage-refresh-20260922.md) section 9, plus their reviews.
 - Sol/Astra keeps the lanes it holds (A1-EXACT, F-SURFACE/D0-CHANGE, autonomous-20260922,
   docs/unorthodox-ideas.md).
@@ -908,7 +921,8 @@ Shared must-reads: the [registry](docs/results-registry.md), its
 [assessment](research/coord-20260922/registry/assessment.md), and the
 [R1 crosswalk](research/coord-20260922/relation-r1-programme/README.md).
 
-Coordinator (Claude, user-appointed 22 September evening). Current user model
+Historical coordinator (Claude, user-appointed 22 September evening; superseded
+by active ownership above). Previous user model
 policy: Astra Low first authorship attempts, Astra Max for escalation and
 strategy, and fresh Luna agents for independent reviews. Earlier valid
 reviews retain their scope. Authors never review themselves. The [fifth reassessment](research/coord-20260922/big-picture/round-5.md)
