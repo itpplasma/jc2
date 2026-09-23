@@ -18605,6 +18605,79 @@ nodes:
   - research/autonomous-20260923/r6-remaining-j-uniform-low/freeze.json
   - research/autonomous-20260923/r6-remaining-j-uniform-low/inputs.json
   - research/autonomous-20260923/r6-remaining-j-uniform-low/review-luna/review.md
+- id: C_20260923_R6_PRIME_SIGNED_CAP_FILTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r6-prime-signed-consumer-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260922_SI_BRIDGE_B_PERIPHERAL_REDUCTION
+  statement: >-
+    Under the full actual smooth one-prime residue-one marked-cap
+    contract with literal end C_(2,a)(T(2,s)), a positive odd, s an
+    odd prime at least five, exclude every source with signed
+    B=a-2s+3 nonzero and gcd(e,B)<=2, for all normal indices e>=2.
+  result: >-
+    The signed cap fibre and all retained companion covers give
+    4b+2(t-1)+v=G-k and complete sheet and orbifold equations.
+    An embedded S3 piece has planar base and at most one inherited
+    cone. For G=1 an impossible even ordinary companion remains;
+    for G=2 the three complete possibilities give the same
+    obstruction, D<2L, or the forbidden q=3r record. Negative B and
+    regular signed cap orders are included. Exact polynomial-curve
+    controls realize the (4,14), I=1, j=15 and j=19 data without
+    supplying a Keller source.
+  boundary: >-
+    This is a passed conditional theorem under the marked-cap
+    contract. The original packet's direct actual-source Theorem C
+    failed review because its cited source extension did not supply
+    that contract. The separately reviewed source bridge below
+    repairs this interface for the stated prime family. Larger G,
+    B=0, composite s, I>=2 and general R6 remain open.
+  files:
+  - research/autonomous-20260923/r6-prime-signed-consumer-low/proof.md
+  - research/autonomous-20260923/r6-prime-signed-consumer-low/check.py
+  - research/autonomous-20260923/r6-prime-signed-consumer-low/check.json
+  - research/autonomous-20260923/r6-prime-signed-consumer-low/candidate.patch
+  - research/autonomous-20260923/r6-prime-signed-consumer-low/inputs.json
+  - research/autonomous-20260923/r6-prime-signed-consumer-low/freeze.json
+  - research/autonomous-20260923/r6-prime-signed-consumer-low/review-luna/review.md
+  - research/autonomous-20260923/r6-prime-signed-consumer-low/review-luna/oracle.py
+- id: C_20260923_R6_PRIME_ACTUAL_SOURCE_BRIDGE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r6-prime-actual-source-bridge-max/review-luna/review.md
+  lane: R6
+  depends_on:
+  - C_20260923_R6_PRIME_SIGNED_CAP_FILTER
+  - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
+  - C_20260921_R1_NODE_FREE_EXCLUSION
+  - C_20260922_SI_BRIDGE_B_PERIPHERAL_REDUCTION
+  statement: >-
+    Exclude the actual complete irreducible A1-normalized plane
+    Keller nonproper-divisor source of birational polynomial degrees
+    (4,2s), intrinsic finite excess I=1, odd prime s>=5, with
+    literal first odd infinity index j=2s+1 or j=2s+5.
+  result: >-
+    The infinity-free SP1/SP3 producer supplies smooth Y, one
+    omitted A1 of residue one and index e, and mu=2e on the same
+    source. CAP-SI constructs its literal two-pair cable, while
+    boundary-only resolution, a fixed full-corner collar and the
+    source S3 filling give the signed longitude and every retained
+    companion required by Bridge B. Here a=4s-j and B=2s+3-j
+    equals +2 or -2, so G=gcd(e,B)<=2 at every e>=2. The
+    independently passed signed cap filter excludes both levels.
+    In particular (4,14), I=1, j=15 and j=19 are closed.
+  boundary: >-
+    The prior source-interface failure is repaired only for this
+    exact complete irreducible I=1 prime-companion carrier.
+    Other j levels, other degree profiles, I>=2, reducible support,
+    general R6 and JC2 remain open.
+  files:
+  - research/autonomous-20260923/r6-prime-actual-source-bridge-max/proof.md
+  - research/autonomous-20260923/r6-prime-actual-source-bridge-max/candidate.patch
+  - research/autonomous-20260923/r6-prime-actual-source-bridge-max/source-inputs.patch
+  - research/autonomous-20260923/r6-prime-actual-source-bridge-max/inputs.json
+  - research/autonomous-20260923/r6-prime-actual-source-bridge-max/freeze.json
+  - research/autonomous-20260923/r6-prime-actual-source-bridge-max/review-luna/review.md
 - id: C_20260923_R7_SOLE_ACTIVE_A6_ALL_DEGREE_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r7-a6-all-n-link-low/review-luna/review.md

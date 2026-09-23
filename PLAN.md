@@ -149,6 +149,15 @@ docs/frontier-index.md.
   the separately reviewed j=1,3,5,7,9,13 the literal (4,10), I=1
   degree profile has no remaining odd j; other degree types, I>=2,
   reducible support and general R6 remain OPEN.
+- Updated 23 September: C_20260923_R6_PRIME_SIGNED_CAP_FILTER
+  passed fresh Luna review only under its literal marked-cap contract;
+  the first direct actual-source composition failed at that interface.
+  C_20260923_R6_PRIME_ACTUAL_SOURCE_BRIDGE_EXCLUSION repairs it with
+  the same-source SP1/SP3 producer, CAP-SI and Bridge B (fresh Luna
+  IPWS). Thus actual complete irreducible (4,2s), I=1, prime s>=5
+  sources cannot have j=2s+1 or 2s+5 at any normal index. In
+  particular (4,14), j=15 and j=19 are CLOSED. Other j and
+  I>=2 sectors remain OPEN.
 - Updated 23 September: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL retires the
   I=1 scalar one-prime squeeze at I=2. A consistent two-prime e=4,c=2,mu=9
   ledger and exact special (4,6) two-cusp/four-node target curve survive it.
