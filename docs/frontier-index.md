@@ -185,6 +185,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │                                             R/w4r3-nonnode-multibranch-scan/
       │    w4r3 gen-p-exact-oracle: sirocco braid_monodromy oracle setup; base-pt corresp. unresolved  OPEN
       │                                             R/w4r3-gen-p-exact-oracle/
+      │    w5r1 rational-t1-theorem0-general: RT1 AUTHOR-PROOF(Alex.dual); step(ii) bound wrong way  progress
+      │                                             R/w5r1-rational-t1-theorem0-general/
+      │    w5r1 lit-libgober-twisted-divisibility: CF div. read direct; surjectivity not found  no-progress
+      │                                             R/w5r1-lit-libgober-twisted-divisibility/
+      │    w5r1 class2-nonabelian-rt1-scan: deg(4,5) tacnode+4node cert., pi_1=Z, no survivor  no-progress
+      │                                             R/w5r1-class2-nonabelian-rt1-scan/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
