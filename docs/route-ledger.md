@@ -7355,6 +7355,16 @@ cells themselves stay open. Coordinator integration of reviewed or exact packets
   ([bb2-r7-theoremS-nontransverse](research/coord-20260922/bb2-r7-theoremS-nontransverse/proof.md), reviewed).
 - **Plumbing-chain reformulation (A) alone does not exclude o>1:** every o is realised by some chain
   ([bb2-r8c-A-plumbing-check](research/coord-20260922/bb2-r8c-A-plumbing-check/proof.md), exact on the k>0 grid).
+- **Fable (B)'s cusp-only component-curve product does not follow from étaleness alone:** the reviewed
+  local finite-map control `(u,v)->(u^e,v)` on `X={u!=0}` loses `e` retained sheets of the test curve
+  `C_1={v=0}` at its smooth crossing with the missing-prime image `C_2={u^e=0}`. Its completed
+  curve cover has an omitted finite `e`-cycle there. The control does not make `C_1` a component of
+  the complete nonproper divisor and is not a Keller pair; it retires only the cusp-only inference
+  from étaleness, not an actual-Keller theorem. A repaired curve-cover product includes every
+  cross-component puncture. Claude's distinct polynomial test-curve product over the *complete*
+  divisor in bb2-r8c-B-cusp-monodromy §2 counts them and is unaffected
+  ([proof](../research/autonomous-20260923/row8c-fable-b-route-control-low/proof.md),
+  [Luna review](../research/autonomous-20260923/row8c-fable-b-route-control-low/review-luna/review.md)).
 
 Rule from 23 September: an attack that fails must, where possible, return a no-go model or an
 equivalence proof for its route. Such proofs are recorded here and save later work.

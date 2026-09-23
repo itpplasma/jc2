@@ -1,0 +1,29 @@
+{
+  "status": "AUTHOR-PROOF; no independent review",
+  "base_commit": "3b8ef97fd9b250577e907ddcf91b54b62565b45d",
+  "patch": "candidate.patch",
+  "patch_sha256": "af28cc35acf9fff0514a8da3c2496fdee35e07bfbdc3e6a315b082b03d4c3683",
+  "patch_scope": "new proof.md, check.py, check-results.json only; freeze.json and candidate.patch excluded from recursive patch",
+  "files": {
+    "research/autonomous-20260923/row8c-fable-b-route-control-low/proof.md": "13d64886ef353df827816f4c1b1dd1528e5710670f0ef19b5f9b2555bc9e1dab",
+    "research/autonomous-20260923/row8c-fable-b-route-control-low/check.py": "5631f38ca7d1486e17f4dc2db69592ce59a08a5e11fe2f5279b91eccf5d14d16",
+    "research/autonomous-20260923/row8c-fable-b-route-control-low/check-results.json": "6c7ba2940c2e334d52465ed2ec21dc78532377467c685aeb275c966e47b6bc5f"
+  },
+  "dependencies": {
+    "research/coord-20260922/fable-row8c/advice.md": "b67783a587e594f59ed5c0f4613542a1d0be0a3cfcfbdf5fd1f036d78d88c094",
+    "research/coord-20260922/pi1-covering/proof.md": "d1dac4920c1ab851a854f0575800880d0f7023df889bc6ca613f30df9701eeaf",
+    "research/coord-20260922/pi1-covering/review-opus/review.md": "5940f6d1af6c4847aac8808c0c3c32f0472bde425d6dec11d2f591bf6c95a3d6",
+    "research/coord-20260922/bb2-r8c-B-cusp-monodromy/proof.md": "4920013a50daabeec4730c5a3a1963f7100a9e108435baf5ab2a4c8e3170f9c0",
+    "docs/agent/mathematical-contract.md": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5"
+  },
+  "checks": {
+    "exact_oracle": "python3 research/autonomous-20260923/row8c-fable-b-route-control-low/check.py; exit 0",
+    "prose": "check-headings.py proof.md; PASS"
+  },
+  "nonclaims": [
+    "No actual Keller counterexample",
+    "No refutation of bb2 polynomial test-curve product (B)/(O)",
+    "No authoritative integration or independent review"
+  ]
+}
