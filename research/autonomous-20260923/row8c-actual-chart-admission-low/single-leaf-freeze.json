@@ -1,0 +1,13 @@
+{
+  "base": "5808ce0a0fff3be9221cfc5b51e5dbba77f22382",
+  "proof_sha256": "e9e8adf57ab2b43ff94ffa1f39280e80fddf3479d85e55c77ccf5f701441ba03",
+  "patch_sha256": "e7df6b027253236bc5bff92203954db6a3befb6c8475004338dc8b347be5a203",
+  "source_sha256": {
+    "research/frontier-global-20260920/C/201-actual-keller-source-interface.md": "1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be",
+    "research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md": "ae6dd997fc7d5bbb31089c180ebe8ea44fa075c15ccb6de70f799d93dafb7236",
+    "research/coord-20260922/bb3-r8c-keller-leading-forms/review-opus/review.md": "850b71d2797ed18b46c9ed40d3552b6614289a08fa3b81d80485d08ccd30b30b",
+    "research/connector-20260923/row8c-pole-degree-transfer/proof.md": "8806409f09fc1a55cd8b477dcce102234d482a373b98f4cecf23050182bd37e6",
+    "research/connector-20260923/row8c-pole-degree-transfer/review-luna/review.md": "7a56a632c522c754dc943e57daac2677db876091ac9b6f6d24b8f67f55b768a8"
+  },
+  "status": "AUTHOR-PROOF; independent review required"
+}

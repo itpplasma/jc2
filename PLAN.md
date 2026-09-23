@@ -219,6 +219,15 @@ docs/frontier-index.md.
   its mate equation impossible. Claude's reviewed AM1 independently excludes that same
   primitive-form NQ subcase; this is not a new residual closure. Whether every actual
   residual row-8c source supplies this chart is a separate OPEN adapter.
+- Updated 23 September: C_20260923_ROW8C_E2_EXTRA_LEAF_CONTRACTION
+  is fresh Luna IPWS on a full actual A2 boundary with M(-1) a leaf,
+  E1(-1) of valence two, and H a leaf attached only to E2. Full-boundary
+  unimodularity and signature force H^2=-1; adjunction and the Keller
+  target map force it to be target-contracted too. Its blowdown retains
+  X, S3 and every other boundary valuation. The review permits finite
+  iteration over such leaves. This repairs extra free leaves at E2,
+  but the corridor and markings needed for bb2/NQ chart production
+  from an arbitrary row-8c source remain OPEN.
 - Updated 23 September: C_20260923_ROW8C_AM_STUCK_14_21_EXCLUSION excludes the first
   genuinely proper-power AM-stuck marked face with N poles (14,21). The E1/N data
   force P quadratic with a square coefficient having a simple root; the exact generic
