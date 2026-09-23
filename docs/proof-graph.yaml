@@ -19347,6 +19347,41 @@ nodes:
   - research/autonomous-20260923/r7-three-active-ob-low/candidate.patch
   - research/autonomous-20260923/r7-three-active-ob-low/freeze.json
   - research/autonomous-20260923/r7-three-active-ob-low/review-luna/review.md
+- id: C_20260923_R7_RETAINED_NODAL_FIBRES_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r7-retained-nodal-fibres-ob-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_R7_VERTICAL_NODE_THREE_ACTIVE_EXCLUSION
+  statement: >-
+    Exclude at every degree the exact active support formed by
+    C1:y²=x(x+1)², C2:(y-1)²=(x+2/3)³ and any finite set of active
+    vertical lines x=a with a outside {0,-2/3}, allowing inactive
+    decorations only at the reviewed purity scope.
+  result: >-
+    In one based affine F4 presentation, each retained line has its
+    own free base lasso. Every retained exceptional fibre is an
+    ordinary node of the pair; its transported full-twist relations
+    are equivalent to the two local branch meridians commuting.
+    Actual-source OB supplies those commutators, restoring all pair
+    relations and giving the marked quotient G_pair times F(A), with
+    no relations among distinct line lassos. The two C1 self-node
+    meridians have equal images by reviewed pair centrality and
+    disjoint supports by OB, so C1 would be unramified. A direct S4
+    oracle checks the local restoration and nonproduct controls only;
+    the all-finite-A implication is the presentation argument.
+  boundary: >-
+    Lines at x=0 or -2/3 have different local braids and are not
+    covered. Arbitrary extra active curves, general R7 and JC2 remain
+    open. No transitivity of the pair subgroup or finite-degree census
+    is assumed.
+  files:
+  - research/autonomous-20260923/r7-retained-nodal-fibres-ob-low/proof.md
+  - research/autonomous-20260923/r7-retained-nodal-fibres-ob-low/check.py
+  - research/autonomous-20260923/r7-retained-nodal-fibres-ob-low/check.log
+  - research/autonomous-20260923/r7-retained-nodal-fibres-ob-low/candidate.patch
+  - research/autonomous-20260923/r7-retained-nodal-fibres-ob-low/freeze.json
+  - research/autonomous-20260923/r7-retained-nodal-fibres-ob-low/review-luna/review.md
 - id: C_20260923_R7_L_SUPPORT_ONLY_BUDGET_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r7-iii-star-l-support-budget-low/review-luna/review.md

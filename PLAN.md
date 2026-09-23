@@ -757,6 +757,14 @@ then becomes the pair complement times a central line meridian, and the
 reviewed pair theorem makes those two branch images equal. Their
 disjoint supports force the cubic unramified. This does not cover
 arbitrary three-active supports or general R7.
+The fresh Luna-reviewed C_20260923_R7_RETAINED_NODAL_FIBRES_EXCLUSION
+extends this exact pair to any finite set of active vertical lines
+away from x=0 and x=-2/3, with the reviewed inactive purity scope.
+Actual OB restores every omitted nodal pair relation in one based
+presentation, leaving a free group on the retained line lassos; the
+central C1 meridian then contradicts its activity at every degree.
+The two exceptional cusp/tangency fibres, other active curves and
+general R7 remain OPEN.
 
 The [Luna-reviewed index-three residue-cover bound](docs/audits/cubic-ramification-luna-20260923.md)
 proves that every actual `e=3` missing component has global residue degree

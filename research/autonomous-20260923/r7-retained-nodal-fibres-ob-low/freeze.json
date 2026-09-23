@@ -1,0 +1,25 @@
+{
+  "base": "304052a51d8063b6c28fc9f23179b5c07962497d",
+  "patch_sha256": "5ebd966151f77156db1df72e630dc537c84a9131dad9a85b8643f8234e460904",
+  "files": {
+    "research/autonomous-20260923/r7-retained-nodal-fibres-ob-low/proof.md": "00258d4ab371eb681dadd77bd377ab56578a13dfecc4302da1f4a29d874ec08a",
+    "research/autonomous-20260923/r7-retained-nodal-fibres-ob-low/check.py": "7ff16bf074b6ec3a3e9ad2c047e2c2e597de953dab82478ba809d8ea140891fa",
+    "research/autonomous-20260923/r7-retained-nodal-fibres-ob-low/check.log": "e3cc732310b0f7ae1ffc2249b39392b9979e9669339238182da43865bdb9f76a"
+  },
+  "inputs": {
+    "research/autonomous-20260923/r7-three-active-ob-low/proof.md": "d0a7040985fa47e02d747bad04f6f448f0fc0d1c1e1af0ce0e248dbbdde4e66c",
+    "research/autonomous-20260923/r7-three-active-ob-low/review-luna/review.md": "ccf2cb05fd095b76666506bef0f581b65784e24c77d433c6fdd4834b301110bb",
+    "research/coord-20260922/genus-drop-attack/proof.md": "6f59a9ac5f01bfb142130fbb7e36b3631a40b13a0b5e07672c8397b9a9cf7b79",
+    "research/coord-20260922/genus-drop-attack/review-theoremA-sonnet/review.md": "f9f74db9a04fa10a0b497263d9d0d2831889ad983094cd1ed23a7b0e59153e35",
+    "research/coord-20260922/bm1-r7-iii-star-e0-special-deck/proof.md": "8e8492522a4f6737b3bcc62664181e93f50a4fc54d73024b3cc37c3f09d081bb",
+    "research/coord-20260922/bm1-r7-iii-star-e0-special-deck/review-opus/review.md": "339244f394682d490494dbd2bb2ac4f02b05d166e87f53931bf107b9b728e8b2",
+    "research/coord-20260922/bl3-r7-iii-star-mixed-line-b23/proof.md": "aa943e779f5370ca82b6b55e138414f345234c504468b0f9c6c0e6d6a6774cc1",
+    "research/coord-20260922/bl3-r7-iii-star-mixed-line-b23/review-opus/review.md": "c9a11b2954558becc634defa607732e6935b57612bcfcd52b01dd3414bfb890c",
+    "research/coord-20260922/w4r1-mixed-type-union-product/proof.md": "090baf31e3b14c5a37b151341ff699d6a880497bce216fe0e1911505b20a9f29"
+  },
+  "run": {
+    "command": "python3 research/autonomous-20260923/r7-retained-nodal-fibres-ob-low/check.py",
+    "exit_code": 0
+  },
+  "status": "AUTHOR-PROOF; independent review pending"
+}
