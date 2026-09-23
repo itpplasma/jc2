@@ -19623,6 +19623,36 @@ nodes:
   - research/autonomous-20260923/d8-g16-gghv-bound-low/proof.md
   - research/autonomous-20260923/d8-g16-gghv-bound-low/review-luna/review.md
 
+- id: C_20260923_ROW8C_D18_FIRST_CHART_CELL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-d18-combination-review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  proof_depends_on:
+  - C_20260923_ROW8C_COPRIME_DEGREE_FLOOR
+  statement: >-
+    Combine the reviewed Theorem TD(iv) and Theorem T on their common
+    exact original-plane bb2 chart, including v_E2=-deg_u and E1 pole
+    p1=2, to locate the first numerically possible noninvertible cell.
+  result: >-
+    TD(iv) gives deg_u(P,Q)=(2h,3h), with Q already u-minimal;
+    Theorem T gives ordinary degrees (2G,3G), 16<=G<=2d+1
+    for d=2h. The reviewed GGHV22 small-degree adapter excludes
+    every G<=41 except G=36, its (72,108) exception. The
+    primary-checked ABH94 adapter excludes prime G>=42. Therefore
+    G=36 or composite G>=42. The first possible u-degree is
+    d=18, with (deg_u P,deg_u Q)=(18,27), g=9 and ordinary
+    degrees (72,108). This is a necessary floor, not a realization.
+  boundary: >-
+    The Luna review reconstructs the same-coordinate chart match and
+    reduced-mate orientation. It relies on scoped primary-checked
+    GGHV22/ABH94 statements, not a fresh audit of their full proofs.
+    No arbitrary row-8c source is shown to possess this chart; the
+    GGHV exceptional pair (72,108) remains open, as do higher cells
+    and unrestricted JC2.
+  files:
+  - research/coord-20260922/bl1-r8c-b1-valuative-adjacency/proof.md
+  - research/coord-20260922/bl1-r8c-b1-valuative-adjacency/review-opus/review.md
+  - research/autonomous-20260923/row8c-d18-combination-review-luna/review.md
 - id: C_20260923_APPROX_ROOT_AUTO_TRANSFER_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/approx-root-auto-transfer-control/review-luna/review.md

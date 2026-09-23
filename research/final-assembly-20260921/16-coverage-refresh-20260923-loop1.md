@@ -20,6 +20,7 @@ nine bl1 results (`R/bl1-*` with `review-opus/`; three packets sit in the untrac
 | bb6 R1, R2 (R4 f=2, mu=11) | IPWS for R1 and R2 except one sub-claim (Opus) | boundary exactly E(3,2) over D={x^2=y^3} plus E'(2,1) over one D'!=D, D' A^1-normalised with one place at infinity; ramified part exactly D u D'. "D' has only smooth branches" is CONDITIONAL on Thm ZC (AP). Hence "mu=11, smooth D'" is now IPWS (via SP, Lemma T, SF/SE) | `R/bl1-review-bb6-r4f2-r1r2/` |
 | E2 extra-leaf contraction (post-base, 91e4019c) | IPWS (Luna; C_20260923_ROW8C_E2_EXTRA_LEAF_CONTRACTION) | full actual A2 boundary M(-1)-E1(-1)-E2: every extra irreducible E2 leaf is a (-1)-curve, target-contracted when kappa_M=2; finitely many removable, preserving X and other valuations. Restores the bb2 twig only if corridor, weights and markings already hold; abstract cable admission OPEN | `research/autonomous-20260923/row8c-actual-chart-admission-low/` |
 | Short-stub coordinate and E1 transfer | IPWS (Luna; C_20260923_ROW8C_SHORT_STUB_COORDINATE_E1_BOUND) | on a full original-A2 boundary, M(-1) leaf--E1(-1) valence two--E2 already gives a polynomial coordinate f via a rational pencil, regardless of further branches. If kappa_M=2, a lawful complement u gives deg S<=p_E1(S)+4deg_u S. No E3/N twig or target blowdown needed for this degree consumer; the stub itself and N valuation are not produced from abstract cable data | `research/autonomous-20260923/row8c-actual-chart-admission-low/` |
+| First common-chart degree cell | IPWS (Luna; C_20260923_ROW8C_D18_FIRST_CHART_CELL) | TD(iv) and T share the exact marked original-plane chart. Their reduced degree ratio (2,3), Heitmann lower bound and reviewed GGHV22/ABH94 filters exclude d<18 there. First numerical survivor: u-degrees (18,27), ordinary degrees (72,108), the GGHV exceptional pair. Neither existence nor arbitrary-source chart admission follows | `research/autonomous-20260923/row8c-d18-combination-review-luna/` |
 | (L) mu=9 second oracle | REFUTED on review | Sage default vertical projection is non-generic (both mutual nodes on one vertical line); the presentation has index-4 count 9, not 11. The bb7 mu=9,10 GAP runs stay single-oracle ECS; now moot by Thm L | `R/bl1-r7-L-rho-second-oracle/` |
 
 Unreviewed, evidence only. S0 (ECS) + mechanism A (CONDITIONAL on QC GGV17 Prop 5.20, Cor 7.9, Thm 7.11,
@@ -33,13 +34,13 @@ Appelgate-Onishi sources unavailable (not guessed). R6(a') bad-locus census (ECS
 `R/bb8-r6a-E-strata-zvk/`: E is 13 absolutely irreducible surfaces over Q (two oracles), 4 artefacts
 (s, m, s^2-4m, 2s^2+m), 9 genuine strata; no pi_1 step run.
 
-**Coordinator combination (unreviewed, owed a fresh review before use).** TD(iv) (IPWS, chart) gives
+**Coordinator combination (fresh Luna IPWS; C_20260923_ROW8C_D18_FIRST_CHART_CELL).** TD(iv) (IPWS, chart) gives
 (r,s)=(2,3) for every in-chart pair, so deg P=2G, deg Q~=deg Q=3G. With Theorem T (G<=2d+1, IPWS chart),
 HEIT90 (G>=16), GGHV22-125 (3G<125 impossible unless (2G,3G)=(72,108)) and ABH94-T36 (G not prime), the
 in-chart survivors are G=36 or composite G>=42, so d>=18. At d=8, TD(iv) forces n=12 (s=3), which the
-reviewed refined floor (s odd >=9) already excludes. If the two chart contracts coincide (T: exact bb2
+reviewed refined floor (s odd >=9) already excludes. The fresh Luna review verifies that the chart contracts coincide (T: exact bb2
 E1 p1=2 chart; TD(iv): v_E2=-deg_u plus the two-output box), the first in-chart cell is d=18, g=9,
-(deg_u P,deg_u Q)=(18,27), (deg P,deg Q)=(72,108): the GGHV exceptional pair. Not yet promoted.
+(deg_u P,deg_u Q)=(18,27), (deg P,deg Q)=(72,108): the GGHV exceptional pair. This is a necessary numerical floor on the common chart, not a realization or arbitrary-source admission.
 
 ## 2. Refreshed status of every open cell
 
@@ -57,7 +58,7 @@ E1 p1=2 chart; TD(iv): v_E2=-deg_u plus the two-output box), the first in-chart 
 * **Row 8c** (o=1, e_j | k_j). OPEN. Everywhere: prime or coprime u-degree is an automorphism [C_cop].
   (N) leaf: every realisation that is not (2:3)-proportional on the twig is excluded [TD, IPWS]; the
   node-location route is circular [OC, IPWS]. Chart: odd d excluded and (r,s)=(2,3) [TD(iv), IPWS chart];
-  refined d=8 floor [IPWS chart]; first cell d=18, (72,108) only by the unreviewed combination above.
+  refined d=8 floor [IPWS chart]; first numerical common-chart cell d=18, (72,108) [fresh Luna IPWS].
   Chart universality OPEN; extra E2 leaves contract [Luna IPWS]; corridor, weights, markings open.
 * **R4 f=2** (inside R6/R7). mu=11: boundary pinned [R1 IPWS]; smooth D' closed [IPWS]; D' in the (V) or
   (L) orbit against D closed [Thm V, Thm L, IPWS]; D' with a cuspidal branch is excluded only
@@ -75,7 +76,7 @@ E1 p1=2 chart; TD(iv): v_E2=-deg_u plus the two-output box), the first in-chart 
   twig data survive TD, in_N P=c m^2, in_N Q=c' m^3, h_N>=7 (h_N>=59 in the chart); smallest honest
   instance h_N=7 off the chart. (b2) in the chart: even d>=8, (r,s)=(2,3), n=3d/2, g=d/2;
   reviewed-level record: d=8 needs G=16, deg P=32 and s odd >=9 while TD(iv) gives s=3, i.e. d=8 is
-  empty once the two chart contracts are matched; smallest by the unreviewed combination: d=18, g=9,
+  empty once the two chart contracts are matched [fresh Luna IPWS]; smallest numerically possible: d=18, g=9,
   G=36, (deg P,deg Q)=(72,108), leading u-coefficients c phi(f)^2, c' phi(f)^3; next G>=42 at d>=22.
   (c) Marked nodal (N)/(1,9) o=3 attachment, shared-end sub-case. (d) j>=3; row 8c off the leaf.
 * **R6(a').** Smallest: the special (4,6) two-cusp mu=9 survivor on the 9 genuine strata of E; first

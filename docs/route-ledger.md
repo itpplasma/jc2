@@ -7558,3 +7558,12 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   short stub from arbitrary row-8c cable data remains open
   ([proof](../research/autonomous-20260923/row8c-actual-chart-admission-low/short-stub-coordinate.md),
   [Luna review](../research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna-short-stub/review.md)).
+- **The common marked row-8c chart first permits d=18.**
+  Theorem TD(iv) fixes reduced source-u-degree ratio (2,3), and
+  Theorem T gives total degrees (2G,3G) with 16<=G<=2d+1.
+  On that same original-plane chart, the reviewed GGHV22/ABH94
+  filters leave G=36 or composite G>=42. Thus d<18 is excluded
+  there; the first numerical survivor has u-degrees (18,27) and
+  total degrees (72,108), the GGHV exceptional pair. Neither that
+  pair nor arbitrary chart admission is resolved
+  ([Luna review](../research/autonomous-20260923/row8c-d18-combination-review-luna/review.md)).

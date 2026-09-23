@@ -296,6 +296,14 @@ docs/frontier-index.md.
   residual (8,4s), odd s>=9. Target-only descent to C_cop is therefore
   retired at this exact nondividing cell; source-coordinate changes,
   literal-output integrality, or a direct joint Keller contradiction remain.
+- Updated 23 September: C_20260923_ROW8C_D18_FIRST_CHART_CELL is fresh
+  Luna IPWS for the common exact bb2 chart of Theorem TD(iv) and T.
+  TD fixes reduced u-degrees in ratio (2,3), so the reviewed degree
+  filters leave G=36 or composite G>=42. The first numerically possible
+  noninvertible chart cell is u-degrees (18,27), ordinary degrees
+  (72,108), the GGHV22 exceptional pair. This is not a realization,
+  does not admit arbitrary row-8c sources to the chart, and leaves
+  the actual (72,108) joint Keller obstruction open.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;
