@@ -12,6 +12,12 @@ Read only this hierarchy at startup:
 
 Cache this source-pinned dossier and refresh only changed dependencies, including after compaction. Tools must be fast and emit compact output by default; full listings and transcripts require an explicit verbose option. Keep detailed logs on disk, retain failure exit codes and actionable summaries, and use incremental checks without weakening their scope. Filter large reads before returning them to the controller. Do not repeatedly dump the graph, plan, or agent roster. The context script is an index, not a completeness certificate; use `--frontier --tree --all-deps` only when complete closure is needed. Read `docs/agent/mathematical-contract.md` only when its transfer, computation, literature, or formalization trigger applies. The current dated strategy named by PLAN explains route choice; older strategies and prompts are history. `docs/proof-graph.yaml` records evidence, `docs/route-ledger.md` controls and retirements, and `docs/idea-triage.md` admission. A current exact theorem and its scoped review outrank stale summaries.
 
+Before a bounded computation or new literature import, check whether an
+existing theorem already settles the literal carrier. Use `docs/literature.md`,
+`docs/literature-statements.yaml`, and the canonical PDFs in `literature/`;
+check that directory before downloading a paper or citing a research copy.
+Keep research-local PDF copies when they freeze a packet's provenance.
+
 ## Research policy
 
 The active user goal permits autonomous work on every lane and new mechanisms. The controller chooses pivots, strategy, and assignments by their prospect of proving or refuting the unrestricted target; no lane has an exclusive reservation or mandatory predecessor. Preserve sustained work on a surviving theorem, and expand parallelism only for genuinely distinct useful tasks. The live PLAN gives the exact frontier and ownership. Earlier Lane-A-only prompts no longer restrict allocation.
