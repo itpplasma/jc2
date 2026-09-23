@@ -9,6 +9,11 @@ IPWS = INDEPENDENT-PASS-WITH-SCOPE, AP = AUTHOR-PROOF, ECS = EXACT-COMPUTATION-S
 eight `R/bb6-*` packets with their `review-opus/`, `R/cr1-synthesis.md`, the w11r* packets (no
 change since FA/10), and the parallel commits `beb26c00..baea9c09`. JC2 remains OPEN.
 
+Post-base correction: the fresh Luna-reviewed R4 f=2 cap cone filter
+(`C_20260923_R4_F2_CAP_CONE_FILTER_CONTROL`) adds a necessary actual-source
+S3 restriction, but an exact six-sheet collar cover survives it. R4 f=2
+remains RED pending the full complementary cover and actual filling slopes.
+
 ## 1. What moved since FA/13 (reviewed items first)
 
 | item | status | scope actually reviewed | file |

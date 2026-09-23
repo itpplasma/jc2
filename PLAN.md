@@ -24,7 +24,7 @@ also an exact-symplectic higher-dimensional control.
 ## Current proof queue
 
 **Coordinator state (23 September).** JC2 is OPEN. The residual map is
-[FA/12](research/final-assembly-20260921/12-coverage-refresh-20260923e.md), with its post-base correction, plus the top block of
+[FA/14](research/final-assembly-20260921/14-coverage-refresh-20260923g.md), with its post-base correction, plus the top block of
 docs/frontier-index.md.
 - Reviewed closures since 22 September:
   - G0: the non-properness set is a complete divisor with A1-normalized components;
