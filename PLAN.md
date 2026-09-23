@@ -93,6 +93,14 @@ docs/frontier-index.md.
   separate, and the infinity delta budget proves e<=12. The node-free
   complement is excluded by its separate reviewed theorem. Other special
   levels, generic (4,10), I>=2 and general R6 remain open.
+- Updated 23 September: C_20260923_R6_SPECIAL_410_J5_NON4_INDEX_EXCLUSION
+  is fresh Luna IPWS at the literal (4,10), I=1, j=5/a2=15
+  finite-multibranch marked cap. The full source-S3 cable and
+  companion assembly excludes every e not divisible by four,
+  including first residual e=5,6, without using C410. Together
+  with the reviewed e<=4 exclusion, the first remaining index at
+  this end is e=8; divisible-by-four indices and other j levels
+  remain OPEN.
 - Updated 23 September: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL retires the
   I=1 scalar one-prime squeeze at I=2. A consistent two-prime e=4,c=2,mu=9
   ledger and exact special (4,6) two-cusp/four-node target curve survive it.
@@ -303,6 +311,14 @@ docs/frontier-index.md.
   automorphism. Thus noninvertibility forces h_N>=19, superseding
   the earlier h>=10 floor. Production of NQ from arbitrary row-8c
   cable data, and the h_N>=19 residual, remain OPEN.
+- Updated 23 September: C_20260923_ROW8C_NQ_H19_NODAL_LINE_CONTROL
+  is Luna IPWS at the first h_N=19 survivor. Only three twig triples
+  remain, all with p3=10 and a nodal cubic restriction of the full
+  source line. An exact formal Keller solution and polynomial
+  truncations show that simultaneous N/E3 support plus any finite
+  Jacobian jet cannot exclude this case. The next checkpoint needs
+  global polynomiality together with actual E1/M data; h_N=19 and
+  admission of arbitrary row-8c sources to NQ remain OPEN.
 - Updated 23 September: C_20260923_ROW8C_D22_STANDARD_CORNER_FILTER
   is fresh Luna IPWS on the exact E1 chart. For d=22, the joint
   leading-form theorem makes A0=(11,G-11); the GGHV17 table excludes

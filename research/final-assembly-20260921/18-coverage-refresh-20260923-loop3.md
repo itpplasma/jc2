@@ -1,6 +1,6 @@
 # Coverage refresh 18 (23 September 2026, loop 3): RED cells after the bl3 blocker blitz
 
-Base: `main@ecd59f9d` (origin/main at writing). Predecessor: `17-coverage-refresh-20260923-loop2.md` (base
+Base: `main@0bc7d6ac` (origin/main at writing; incoming 6e2b76ea, 0bc7d6ac folded in). Predecessor: `17-coverage-refresh-20260923-loop2.md` (base
 f027aad8). This file supersedes FA/08-17 as the current map. It is a coverage record: it changes no graph status
 and promotes only what a scoped review states. Key: IPWS = INDEPENDENT-PASS-WITH-SCOPE, AP = AUTHOR-PROOF,
 ECS = EXACT-COMPUTATION-SCOPED, QC = QUOTED-CHECKED, `R/` = `research/coord-20260922/`, `A/` =
@@ -28,6 +28,8 @@ packet since FA/14. The untracked `R/bb8-*` dirs are bl1 twins. JC2 remains OPEN
 | U12 independent check | ECS (checker, own elimination + genuine shears x'=x+cy) | U12's 9-curve boundary reproduced EXACTLY; pi_1=Z at a third point (1,2,18) by two genuine projections; the residue point (1,0,6) (c=0) has pi_1=<x0,x1\|x1x0x1=x0x1x0>=B_3, nonabelian, so Lemma LC cannot reach c=0 | `R/bl3-r6a-u12-independent-check/` |
 | R4 mu=11 vertical orbit bound | Luna IPWS (C_20260923_R4_MU11_VERTICAL_ORBIT_BOUND) | on D={x^2=y^3}, E'(2,1) carrier, r=deg(y\|D'^nu)<=2 cannot make the 11-sheet monodromy transitive; no smoothness or contact hypothesis; nodal (4,2) partners fall | `A/r4-vertical-orbit-bound-low/` |
 | R4 r=3 route control | Luna IPWS (C_20260923_R4_R3_LOCAL_ORBIT_CONTROL) | an abstract transitive 11-sheet action with two 3^2 1^2 cusp meridians and three transpositions exists, so orbit counting alone cannot exclude r=3 | `A/r4-r3-local-orbit-low/` |
+| NQ h19 classification + finite-jet control | Luna IPWS (C_20260923_ROW8C_NQ_H19_NODAL_LINE_CONTROL) | at h_N=19 only (0,4,0), (1,2,1), (2,0,2) survive, all p3=10, N-leading monomials u^2, u^3, immersed nodal L0 restriction (u^2, u^3+eta u). An exact C[[f]][u] Keller pair with the same supports, polynomial to every finite jet, shows **support plus finitely many jets cannot decide h19**; not a polynomial realization | `A/row8c-h19-first-survivor-low/` |
+| R6 special (4,10) j=5, non-4 indices | Luna IPWS (C_20260923_R6_SPECIAL_410_J5_NON4_INDEX_EXCLUSION) | actual marked-cap contract, I=1, literal j=5 (a2=15): every e not divisible by 4 excluded (S3 source-star equations: odd-degree companion or D_i<=5L_i/3 violated), incl. e=5, 6, without C410; e<=4 already reviewed. With C410's e<=6 [Opus IPWS] the j=5 cell is empty | `A/r6-j5-cap-companion-low/` |
 
 ## 2. Refreshed status of every open cell
 
@@ -37,8 +39,9 @@ packet since FA/14. The untracked `R/bb8-*` dirs are bl1 twins. JC2 remains OPEN
   routes (reviewer elimination + checker elimination, genuine projections); the generic-pattern constancy step is
   the reviewer's argument, so U12 is evidence-grade, not IPWS. c=0 residue: pi_1=B_3, LC fails there.
   7 other residue curves + s=0, ids 7, 8, the other 6 genuine E strata, multiplicity-3 I=2, I>=3, gcd(m',j)>1 open.
-* **R6(b).** (4,6) I=1 and special (4,10) j=3 CLOSED. C410 [Opus IPWS] reduces the open indices to e in 2..6
-  (special j=5) and e in 2..9 (generic; e=9 is the unique (2,17) curve). No cell excluded.
+* **R6(b).** (4,6) I=1 and special (4,10) j=3 CLOSED. Special j=5 CLOSED by composition: C410's e<=6 [Opus IPWS],
+  e<=4 and e not divisible by 4 [Luna IPWS]; the composition (same e=mu/2, same cap contract) needs a coordinator
+  check. Generic (4,10): e in 2..9 by C410 (e=9 the unique (2,17) curve).
 * **R6 depth>=2, R6(c).** Unchanged (depth>=2 gated by row 8c; (c): Q2 closed, Q3, Q4, 8 values single-oracle).
 * **R7.** Nodal III* at two components: U5 u U7 closed [N3, Opus+Luna IPWS]; mixed line b=-2/3 closed off
   27e0^2 in {-1,-2} [Thm M, Opus IPWS] (e0=0 is Thm L). With Thm V and Thm L, every III* shared-end pair of two
@@ -67,7 +70,7 @@ packet since FA/14. The untracked `R/bb8-*` dirs are bl1 twins. JC2 remains OPEN
   Shared-end two (2,3) cubics in III*: nodal Delta (off b=-2/3), 2 isolated Z^2 points, 27e0^2 in {-1,-2} on
   b=-2/3. k>=3: (B_k).
   (b1) NQ contract: smallest **h_N=19, (p_N,q_N)=(38,57), twig data (0,4,0), (1,2,1), (2,0,2), m_N=u**, where
-  (P,Q)|L0 can be the nodal-cubic parametrisation (u^2, u^3+eu) (non-injective on L0, so the line floor stops);
+  (P,Q)|L0 is the immersed nodal cubic (u^2, u^3+eu) (line floor stops; support+finite jets provably insufficient);
   next h_N=21, 22, 24-26, 28-30 (K8/K9 table), all h_N>30; plus NQ production from an arbitrary source.
   (b2) chart, reviewed floor: smallest **d=10, (deg_u P,deg_u Q)=(10,15), G=18, (deg P,deg Q)=(36,54)**, then
   (40,60), (42,63) at d=10, then d=12. Under MOH83-DEG100: d=18, (68,102), (70,105), (72,108). Under (H5):
@@ -77,7 +80,7 @@ packet since FA/14. The untracked `R/bb8-*` dirs are bl1 twins. JC2 remains OPEN
   (pi_1=B_3), then the other residue curves c in {-2, 8/81, 4/3, -32, -3/4, -12} and s=0, then ids 7, 8, then the
   other 6 genuine strata; multiplicity-3 I=2; I>=3; gcd(m',j)>1.
 * **R6 depth>=2.** g=2 primitive end; per-piece inequality for level-1 subtrees.
-* **R6(b).** (i) special (4,10), I=1, j=5, e in 2..6; (ii) generic (4,10), I=1, e in 2..9; smallest e=2 in both;
+* **R6(b).** (i) special j=5: empty pending the composition check; (ii) generic (4,10), I=1, e in 2..9, smallest e=2;
   (iii) (4,14), (6,9), ...; (iv) I=2 of any type.
 * **R6(c).** Q3 (6) and Q4 (11) of the (4,14) s=7 family; 8 quadratic-orbit values single-oracle; a=28/3;
   p=t^4+ct^2+bt; other types; I>=3.
@@ -122,19 +125,18 @@ index 7 only).
 discriminant groups at the Z-points (EX, Opus IPWS): decisive whenever every cusp (2,n) of W has n<=39 (computed,
 3 engines). Fails as a theorem beyond: needs "H_1(link_n) finite of even order" for all n=3 mod 6; the transfer
 sketch (odd-degree map onto the A_1 germ) gives nonzero H^1(link;F_2) but not finiteness.
-**R6(a') I=2.** New: independent elimination confirms the U12 boundary; genuine projections confirm pi_1=Z at a
-third point. Failure mode: at c=0 pi_1=B_3 (trefoil group), so every abelian consumer (LC) is dead there; a Thm L
-style deck/RS relation with the cusp group is the untried candidate.
-**R6(b), R6(c).** C410 reviewed: shrinks both (b) cells, excludes neither (final determinant has roots). (c) unchanged.
-**R4 f=2.** New: vertical orbit count (VOB, Luna IPWS) closes r<=2; the r=3 control (Luna IPWS) shows an abstract
-transitive action exists, so orbit counting alone fails at r=3: a complete complement representation is needed.
-
+**R6(a') I=2.** New: U12 boundary and pi_1=Z at a third point confirmed independently. Fails at c=0: pi_1=B_3, so
+every abelian consumer (LC) is dead there; a Thm L style deck/RS relation with the cusp group is untried.
+**R6(b), R6(c).** C410 ceiling alone excludes no cell (final determinant has roots); j=5 needed the S3 companion
+equations. (c) unchanged. **R4 f=2.** Vertical orbit count (VOB) closes r<=2; at r=3 an abstract transitive
+action exists (control), so a complete complement representation is needed.
 ## 5. Six most promising next attacks (ranked by reach toward unrestricted JC2)
 
 1. **Row 8c (b1): h_N=19 and the induction h_N>=19 (duplicated).** Mechanism: at p_N=38 the L0 restriction is
-   the nodal cubic (u^2, u^3+eu), e!=0 (e=0 is injective, hence closed by the line floor). Combine the K7/L0* key
-   root R=P^3-lambda Q^2, whose L0 restriction -e u^2(2u^2+e) no longer cancels to zero, with a one-double-point
-   version of the line-injectivity argument; then Lemma PP's successor key polynomial for proper powers.
+   the immersed nodal cubic (u^2, u^3+eu), e!=0. The h19 control proves that supports plus finitely many jets
+   cannot decide, so the input must be global: a one-double-point version of the Gwozdziewicz line argument (the
+   node's two preimages on L0 against global polynomiality), fed by the K7 key root R=P^3-lambda Q^2 with
+   R|L0=-e u^2(2u^2+e); then Lemma PP's successor key polynomial for proper powers.
    Controls: the graded C x C* pair must fail at polynomiality, Morrow (J=0) at the Jacobian step. Checkpoint:
    the three h=19 data (0,4,0), (1,2,1), (2,0,2) exactly. Team: **Claude** (h=19 instances);
    **connector / Sol / Astra Max** (general h with successor key roots). Reach: (b1) at the NQ contract, R6 depth>=2.
@@ -166,15 +168,13 @@ transitive action exists, so orbit counting alone fails at r=3: a complete compl
 
 ## 6. Records owed, scope notes, and non-claims
 
-Graph nodes owed (IPWS): Thm G16 (with the [ALG] trust point), Props K8/K9 + Lemma W/L0*/PP (NQ contract; merge
-with C_..._NQ_H8_H9_SUPPORT_EXCLUSION), Thm M (b=-2/3 off E*), LAT/CONN/EX (A_6 at d=10, 20), Thm C410, Thm D
-(Cor D CONDITIONAL on (G1'), (G3)), Lemma R (reviewer recommends IPWS; Moh cell exclusion CONDITIONAL on
-MOH83-DEG100), U12 as ECS. Carried from FA/17: K7 and N3 nodes, ZC and Orevkov L2.1 rows, D18/D8 reconciliation.
+Graph nodes owed (IPWS): Thm G16 ([ALG] trust point), K8/K9 + Lemma W/L0*/PP (merge with C_..._H8_H9_...), Thm M
+(b=-2/3 off E*), LAT/CONN/EX (A_6 at d=10, 20), Thm C410, Thm D (Cor D CONDITIONAL on (G1'), (G3)), Lemma R
+(reviewer recommends IPWS; Moh cell exclusion CONDITIONAL on MOH83-DEG100), U12 as ECS. Carried from FA/17: K7 and
+N3 nodes, ZC and Orevkov L2.1 rows, D18/D8 reconciliation.
 Scope note (coordinator): C_20260923_ROW8C_D22_STANDARD_CORNER_FILTER imports the GGHV17=[ALG] table; the G16
 review finds that table's chain theory assumes "(P,Q), m, n as in GGV17 Cor 5.21", i.e. a minimal pair. At d=22
 the pair is minimal only if B=G. The d22 row should carry the same (H5)/(G1') condition until attack 3 settles it.
 Route ledger: record the line-injectivity, support-window, minimal-pair (G16), central-meridian (M) and
-lattice (EX) mechanisms as established at their scopes; retire "Moh's search as a per-pair quantifier" and
-"orbit counting at R4 r=3".
-Non-claims: AP/ECS is evidence only; minima are record minima; in-chart and NQ-contract statements inherit the
-open production/universality adapters (attack 4). JC2 remains OPEN.
+lattice (EX) mechanisms as established; retire "Moh's search as a per-pair quantifier", "orbit counting at R4 r=3".
+Non-claims: AP/ECS is evidence only; minima are record minima; chart/NQ statements inherit open adapters. JC2 OPEN.
