@@ -80,6 +80,10 @@ docs/frontier-index.md.
   parameter and defect-free horizontal-zero counts proposed for a non-extremal (N) reduction.
   The corrected residue face and E2 degree valuation survive. The first open pattern
   z=(0,3,1) now has a concrete global quadratic-in-u critical-point checkpoint.
+- Updated 23 September: C_20260923_ROW8C_QUADRATIC_SUBMERSION_CONTROL refutes that
+  P-only critical-point checkpoint: an exact marked z=(0,3,1) polynomial P is a global
+  submersion. Its M-regular mates all contract the same source line, so it is not a Keller
+  example. A joint P,Q argument remains necessary for the open non-extremal pattern.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;

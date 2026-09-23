@@ -7382,6 +7382,14 @@ cells themselves stay open. Coordinator integration of reviewed or exact packets
   Keller-specific reduction
   ([proof](../research/autonomous-20260923/row8c-e1-face-low/proof.md),
   [Luna review](../research/autonomous-20260923/row8c-e1-face-low/review-luna/review.md)).
+- **P-only critical-point exclusion of the first non-extremal row-8c pattern:** false.
+  On the lawful beta=l f^2 marked source, P=f^8u^2+bu+c has z=(0,3,1), is regular and
+  nonconstant on M, and has no affine critical point. Its rational critical-value derivative
+  has no zero away from f=0, where P remains a submersion. This does not realize Keller data:
+  every M-regular polynomial mate is constant with P on u=0. A successful exclusion must
+  use the joint P,Q conditions
+  ([proof](../research/autonomous-20260923/row8c-quadratic-critical-low/proof.md),
+  [Luna review](../research/autonomous-20260923/row8c-quadratic-critical-low/review-luna/review.md)).
 
 Rule from 23 September: an attack that fails must, where possible, return a no-go model or an
 equivalence proof for its route. Such proofs are recorded here and save later work.

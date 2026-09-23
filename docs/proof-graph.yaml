@@ -18475,6 +18475,29 @@ nodes:
   - research/autonomous-20260923/row8c-e1-face-low/check.py
   - research/autonomous-20260923/row8c-e1-face-low/freeze.json
   - research/autonomous-20260923/row8c-e1-face-low/review-luna/review.md
+- id: C_20260923_ROW8C_QUADRATIC_SUBMERSION_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-quadratic-critical-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_ROW8C_E1_FACE_CORNER_DEFECT_CONTROL
+  statement: >-
+    The first non-extremal marked row-8c pattern z=(0,3,1), corrected
+    E1/M regularity, and nonconstant P on the source line do not force
+    the polynomial P to have an affine critical point.
+  result: >-
+    On the lawful beta=l f^2 marked source, P=f^8u^2+bu+c (l,b nonzero)
+    has p=(2,2,5,19), z=(0,3,1), is regular and nonconstant on M, and
+    is a global submersion. Every polynomial Q regular at the same M
+    has Q(f,0) constant, so this control cannot be Keller data.
+  boundary: >-
+    This retires only the P-only quadratic critical-value inference.
+    A joint P,Q argument could still exclude actual Keller realizations;
+    general row 8c and unrestricted JC2 remain open.
+  files:
+  - research/autonomous-20260923/row8c-quadratic-critical-low/proof.md
+  - research/autonomous-20260923/row8c-quadratic-critical-low/freeze.json
+  - research/autonomous-20260923/row8c-quadratic-critical-low/review-luna/review.md
 - id: C_20260923_R7_RK_PRODUCT_SECTOR_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/w9r3-rk-product-fibre-cap-census/review-opus/review.md
