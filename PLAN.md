@@ -57,6 +57,13 @@ Current split, updated 23 September 11:50:
   multi-active tasks. Claude reviews on request and feeds counterexample searches.
 - Claude takes R5(ii) (singular Y), R6 (special infinity: depth >= 2, (b), (c), and the SP1/SP3
   producers) and row 8c itself (Fable consultation running: research/coord-20260922/fable-row8c/).
+- DELIBERATE DUPLICATION ON HARD BLOCKERS (user rule, 23 September). The split is the default, not a
+  lock. Suppose a blocker has seen two rounds without progress or two refuted routes: currently row 8c,
+  the R5(ii) edge bound, and R7 active supports without a common fibre. Then EITHER team may attack it
+  in parallel, using a DIFFERENT mechanism. Before starting, name the mechanism in one line in the
+  frontier index, so that parallel attacks differ in method and are not copies. Each team's result is
+  reviewed by the other team (or by a fresh reviewer from the other model family). If both teams
+  succeed, keep the stronger scope. Ordinary cells stay split.
 - Open question for the connector: which active supports admit a common totally ramified fibre?
   Every active support with one component does. If the other cases can be covered by product theorems,
   R7 closes without row 8c.
