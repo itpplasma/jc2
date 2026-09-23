@@ -6,6 +6,15 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL (23 Sep loop 2, after bl2): research/final-assembly-20260921/17-coverage-refresh-20260923-loop2.md = RED row 8c (one ramified component or shared-end realisations: (N)/(1,9) j=2 mu>54 (U0)/(Kc)/(Kp); shared III* cubics at two components only on nodal Delta and mixed b=-2/3 ((V) Thm V, (L) Thm L, nodal Thm N3 off Delta, Opus IPWS), k>=3 (B_k) open; (b1) NQ contract: h_N>=19 by the full-line adapter (Luna IPWS), NQ production from arbitrary source open; (b2) chart: (r,s)=(2,3), odd d out (TD(iv) IPWS); bl2 review FAILS per-pair GGHV22 (shear counter-model; needs GGV17 4.7 minimality), so D18 cell and d=8 s=3,5,7 step REOPENED (reconciliation owed): reviewed floor d=8 (32,48); under (H5) d=18 (72,108) = GGHV discarded (9,27) (Thm D, AP); nodal o=3; j>=3), R6 ((a') id-12 pi_1=Z at 2 pts IPWS, U12 ext reviewer ECS, 8 residue curves + 8 other E strata, I>=3; depth>=2; (b) j=5 e<=6, generic e<=9 if C410 (AP) passes, I=2; (c) Q3/Q4, 8 quadratic values single-oracle), R7 (nodal III* on Delta/b=-2/3, singular shared-end partners, (B_k), g>=2 equal kappa, E=0 chains, mu=6 r_0>=3; sole-active A_6: 5|d, d>=10, fibres pinned by RF (AP), smallest d=10), R4 f=2 (mu=11: colliding/tangent smooth D' branches; mu>=12). R5(ii) CLOSED. Supersedes 16.
+  bl3-r8c-b2-g16-minimal: Thm G16 excl d=32, AP, [ALG] table unrev R/bl3-r8c-b2-g16-minimal-by-heitmann/
+  bl3-r8c-b2-heitmann-moh: Lemma R AP; excl COND on MOH83-DEG100 R/bl3-r8c-b2-heitmann-moh-orbit-minimal/
+  bl3-r8c-b1-keyroot-hN8: h_N=8,9 excl NQ/TD 2eng; h=14 escape; h<=30 IPWS R/bl3-r8c-b1-keyroot-hN8/
+  bl3-r8c-b1-hN8-9-oracle: h_N=8,9 data infeasible(Q1), 2eng EXACT-COMP IPWS R/bl3-r8c-b1-hN8-9-twig-oracle/
+  bl3-r7-iii-star-mixed: Thm M pi_1=ZxB_3 b=-2/3, silent 2 genuine pts IPWS R/bl3-r7-iii-star-mixed-line-b23/
+  bl3-r7v-a6-d10: A_6 excl d=10,20 both RF; H_1(link) finiteness open IPWS R/bl3-r7v-a6-d10-dual-tree/
+  bl3-review-c410: Thm C410 (4,10) N<=17 sharp, N<=13 j>=3, N<=11 j>=5 IPWS R/bl3-review-c410-cusp-ceiling/
+  bl3-r6a-u12: id-12/U12 9-curve bdry reproduced; residue curves nonab open R/bl3-r6a-u12-independent-check/
+  bl3-review-thm-d: Thm D 72,108 IPWS; Cor D COND on refined (G1') and (G3) R/bl3-review-thm-d-72-108/
   bl2-review-chart-combination-72-108: FAIL(c); needs GGV17 min R/bl2-review-chart-combination-72-108/
   bl2-r8c-72-108-leading-form: Thm D AUTHOR-PROOF 2-engine; cell CONDITIONAL R/bl2-r8c-72-108-leading-form/
   bl2-r8c-b1-target-keyroot-descent: K7 h_N=7 excluded on NQ/TD without E2 identity (C_20260923_ROW8C_NQ_H7_KEYROOT_EXCLUSION, Opus+Luna IPWS); L0 general h CONDITIONAL; NQ production OPEN R/bl2-r8c-b1-target-keyroot-descent/
