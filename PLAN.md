@@ -880,6 +880,15 @@ independently passes the common-fibre case and proves a separate conditional
 consumer: componentwise branch factors, based in their own normal tubes, fix
 at least `1+u` sheets. A global invariance or generation producer is still
 needed; the orbit-index bound measures that missing transport cost.
+The fresh Astra-reviewed C_20260923_FRAME_FREE_DEFECT_REDUCTION makes the
+irreducible active-support alternative precise. On an actual original-plane
+source with nodes and unibranch singularities, the common-tube local-group
+defect is `D=1+u>0`; any transitive common-tube generating action has `D<=0`.
+Thus the proposed full-complement-group statement `FF(C)` would exclude
+such a source without constructing a tube frame. `FF(C)` is OPEN: the
+finite-index scans and cyclic-group claims in its author packet are outside
+this review, and neighbourhood-group models show node/local data alone
+cannot prove it. This route does not cover general reducible active support.
 The [attached-collapse corridor review](research/autonomous-20260923/r7-reducible-generation-max/review-luna/review.md)
 passes a distinct two-active producer: moving disks generate the complement
 in one based frame, and the actual B1 tube absorbs its repeated smooth
