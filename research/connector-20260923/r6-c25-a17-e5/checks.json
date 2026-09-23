@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scope": "necessary cover equations and independent local permutation control",
+  "cable_cases": [[1,3,0,0],[3,2,0,0],[5,1,0,0]],
+  "companion_rows": [
+    {"L":1,"n":1,"q":1,"r":0,"a2":1,"a5":1,"degree":1},
+    {"L":3,"n":1,"q":3,"r":2,"a2":1,"a5":0,"degree":5},
+    {"L":7,"n":7,"q":1,"r":0,"a2":1,"a5":1,"degree":7}
+  ],
+  "global_assemblies": 0,
+  "local_q3_actions": 5,
+  "local_q3_witness": {
+    "x":[0,3,4,1,2],
+    "y":[1,2,3,4,0],
+    "meridian":[1,2,0,3,4]
+  },
+  "peripheral_basis_determinant": 1,
+  "two_cone_torsion": 2
+}
