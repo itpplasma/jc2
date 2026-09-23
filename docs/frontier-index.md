@@ -70,6 +70,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
     This restricts R6/R7 but does not exclude their f=2 cell.
     R4 f=2 geometry-only collapsed-fibre adapter REFUTED by a Luna-reviewed finite-map control
     (C_20260923_R4_RESIDUE_COLLAPSE_CONTROL); its original-plane cost fails, so the actual R6/R7 f=2 cell stays OPEN.
+    R4 LC-k local torus-cusp signature and actual-source passports (Luna IPWS): arbitrary local residue k obeys alpha*e=beta*((p+q)k-1); on an actual M, at most one bad cusp value occurs, index-four smooth/ordinary-cusp components have f=1, and odd-prime cusp passports constrain f and cost (C_20260923_R4_TORUS_CUSP_RESIDUE_SIGNATURE; C_20260923_R4_TORUS_CUSP_SOURCE_PASSPORTS). General R4 f=2 remains OPEN.
   v9 (23 Sep): R7 R_k sector CLOSED (Theorem K, IPWS, R/w9r3-rk-product-fibre-cap-census/); R5 cuspidal M
   bb1 r8c-linking-uniform: (1,9) deg-27 excluded; deg-27j j>=2 open, no rev R/bb1-r8c-linking-uniform/
   bb1 r8c-graph-manifold-covers: S3+JSJ claim REFUTED, ctr-model; row 8c OPEN R/bb1-r8c-graph-manifold-covers/

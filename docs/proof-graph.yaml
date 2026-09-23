@@ -18010,6 +18010,57 @@ nodes:
   - research/autonomous-20260923/r4-residue-degree-max/check.py
   - research/autonomous-20260923/r4-residue-degree-max/review-luna/review.md
 
+- id: C_20260923_R4_TORUS_CUSP_RESIDUE_SIGNATURE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260923/torus-cusp-residue/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on: []
+  statement: >-
+    For a smooth finite surface germ with one smooth ramification curve
+    of index e and local residue degree k over a one-Puiseux-pair branch
+    (p,q), determine necessary peripheral and local-degree signatures.
+  result: >-
+    The regular fibre has orbit length c=k*beta, beta divides e, and
+    the marked source S3 fibration has at most one inherited cone alpha
+    dividing p or q. Local linking transfer and exterior orbifold Euler
+    give alpha*e=beta*((p+q)*k-1) and
+    N=p*q*e*k^2/((p+q)*k-1), with the stated surplus formula.
+  boundary: >-
+    These are necessary signatures only. Smoothness of the source germ
+    and its sole ramification curve, and one Puiseux pair, are essential;
+    no global Keller source or unrestricted JC2 is excluded.
+  files:
+  - research/connector-20260923/torus-cusp-residue/proof.md
+  - research/connector-20260923/torus-cusp-residue/check.py
+  - research/connector-20260923/torus-cusp-residue/review-luna/review.md
+
+- id: C_20260923_R4_TORUS_CUSP_SOURCE_PASSPORTS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260923/torus-cusp-residue/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_R4_TORUS_CUSP_RESIDUE_SIGNATURE
+  - C_20260922_SINGULAR_RESIDUE_ADMISSION
+  - C_20260921_SOURCE_MERIDIONAL_INDEX_IDENTITY
+  statement: >-
+    Apply the arbitrary-k torus-cusp signature to an actual missing
+    prime of a plane Keller normalizer using the reviewed ADM/BGV
+    quotient uniformizer and whole polynomial residue map.
+  result: >-
+    Theorem G permits at most one bad torus-cusp normalization value
+    per actual missing prime. Under the smooth/ordinary-cusp branch
+    profile, index four forces f=1 and smoothness along the prime.
+    Odd-prime ordinary-cusp passports force a pure-power residue map
+    and explicit necessary degree and source-cost formulas.
+  boundary: >-
+    The ADM/BGV actual-source contract and stated branch profiles are
+    required. These necessary restrictions do not close general R4 f=2,
+    other image branches, R6/R7 or unrestricted JC2.
+  files:
+  - research/connector-20260923/torus-cusp-residue/source-applications.md
+  - research/connector-20260923/torus-cusp-residue/check.py
+  - research/connector-20260923/torus-cusp-residue/review-luna/review.md
+
 - id: C_20260923_R6_SPECIAL_46_I1_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r6-special-infinity-max/review-luna/review.md

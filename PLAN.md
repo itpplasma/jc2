@@ -51,6 +51,12 @@ docs/frontier-index.md.
 - Updated 23 September: C_20260923_R6_GENERIC_46_I1_E5_EXCLUSION excludes the first
   generic-infinity (4,6), I=1 multibranch source at e=5, mu=10, by the actual
   S3 cable/trefoil-cover embedding obstruction. Other e values and R6 remain open.
+- Updated 23 September: C_20260923_R4_TORUS_CUSP_RESIDUE_SIGNATURE and its reviewed
+  actual-source consumer extend the torus-cusp link restriction to every local residue
+  degree k. Theorem G permits at most one bad cusp value on each actual missing prime;
+  F4 forces f=1 for an index-four component with only smooth/ordinary-cusp branches,
+  and odd-prime passports restrict the whole residue map. These are necessary
+  signatures, not an exclusion of the remaining R4 f=2 source.
 - Updated 23 September: the Luna-reviewed R7 attached-collapse corridor theorem
   C_20260923_R7_ATTACHED_COLLAPSE_CORRIDOR_EXCLUSION excludes exactly two active components with
   separated moving clusters and one shared B1 normal-tube frame, including an infinite equal-(4,7)
