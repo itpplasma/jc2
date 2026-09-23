@@ -17,7 +17,7 @@ established unification. Success percentages are not evidence ratings.
 | Idea | Priority / disposition | First checkpoint |
 |---|---|---|
 | A1-EXACT | P1 / DEPTH | Monic literal-ring eliminant or lawful all-degree descent using the exact coupled equations |
-| F-SURFACE / D0-CHANGE | P1 / DEPTH; assigned in PLAN | Construct or exclude arbitrary mixed bracket-one coordinates in the reviewed surface ring |
+| F-SURFACE / D0-CHANGE | P1 / DEPTH; currently unassigned | Construct or exclude arbitrary mixed bracket-one coordinates in the reviewed surface ring, beyond the affine-extension control |
 | F-MARKED | P2 / ADAPTER-NEEDED | Produce a genuinely polar rational exact mate regular near the entire same missing boundary |
 | F-TRACE | P2 / PROBE | Explicit map and kernel between the reviewed trace class and a specified marked source obstruction |
 | A2-ENTRANCE | Banked at repaired scope | The incoming singular-source cover adapter bypasses smooth-prime selection for A1 |
@@ -37,9 +37,11 @@ source; neither mate existence nor unmarked torsion alone is new progress.
 The incoming [surface intersection review](../research/autonomous-20260922/rational-deformation/review-luna/review.md)
 exhausts rational target changes of the focused model by
 `B=C[P,v,W]/(P^2W-v(v+4/27))`. A bracket-one pair in this ring would give
-a plane counterexample of degree at least nine. The reviewed maps from the
-plane to these surfaces do not give the needed maps back. Preserve the
-active `retained_pole_frontier` ownership in PLAN.
+a plane counterexample of degree at least twelve by the incoming
+[two-chart refinement](../research/autonomous-20260922/danielewski-bracket/review-luna/review.md).
+That attempt also returned an affine-extension control; it supplies no
+finite map to the plane or coordinate pair. PLAN currently leaves F
+unassigned and records the separate active C work.
 
 The [reviewed surface crosswalk](../research/a1-20260922/surface-scope-crosswalk/README.md)
 identifies this endpoint with the old B2 problem and transfers its reviewed

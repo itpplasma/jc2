@@ -2,7 +2,8 @@
 
 22 September 2026. Initial source base: `f6a32fc4`; reconciled with incoming
 reviewed results at `6c96fd02c796b0ed6b586826d9a04dfbea4644c5`, then
-the source-pinned surface/chart audit based on `5fb67320`.
+the source-pinned surface/chart audit based on `5fb67320` and the incoming
+two-chart checkpoint `f933fb8b`.
 Reader: the next research author choosing an exact implication.
 This is idea triage, not mathematical promotion or a second work queue.
 [PLAN](../../PLAN.md) alone assigns work; unrestricted JC2 remains open.
@@ -23,7 +24,7 @@ percentages are allocation opinions; no calibrated estimates support them.
 | Rank / idea | Intake | Information required | Next useful checkpoint |
 |---|---|---|---|
 | 1. **A1-EXACT**: invariant or descent from the full coupled Jacobian equations | P1 / DEPTH | Exact equality, all corrections, literal target ring; arbitrary composite gcd | A global monic eliminant, or a legal strictly decreasing move with all exceptional cases; the source entrance now covers singular partial normalizers |
-| 2. **F-SURFACE / D0-CHANGE**: the complete rational-repair endpoint | P1 / DEPTH; assigned in PLAN | Arbitrary mixed `F,G` in `B=C[P,v,W]/(P^2W-v(v+4/27))` with bracket one | Construct or exclude such a pair without fixing one coordinate; the intersection theorem exhausts rational target modifications of this model |
+| 2. **F-SURFACE / D0-CHANGE**: the complete rational-repair endpoint | P1 / DEPTH; currently unassigned | Arbitrary mixed `F,G` in `B=C[P,v,W]/(P^2W-v(v+4/27))` with bracket one | Use the actual finite plane map and coordinate pair beyond the reviewed affine-extension control; the intersection theorem exhausts rational target modifications of this model |
 | 3. **F-MARKED**: a rational mate regular near the entire missing boundary but polar on the retained source | P2 / ADAPTER-NEEDED | Same source and all boundary points, beyond generic-point regularity | Construct the polar mate independently of the already supplied polynomial mate; uniqueness alone gives no construction |
 | 4. **F-TRACE**: relate the reviewed trace-kernel class to a marked source obstruction | P2 / PROBE | An explicit map between different modules, with all retained and missing primes | Compute the map and its kernel using the globally regular Keller derivations; scalar trace tests alone do not supply it |
 | 5. **C-BASED / C-SIGN**: actual labelled generation or source-global sign | P2 / ADAPTER-NEEDED; unassigned here | Common connectors and original source budget, or a global exclusion of the residual `E_fin>=B_infty` | Name information beyond the existing target-germ and scalar-count control; follow current PLAN ownership |
@@ -92,8 +93,14 @@ Returning to smaller degrees may lose the irreducible-fibre property.
 The incoming [intersection theorem and scoped review](../autonomous-20260922/rational-deformation/review-luna/review.md)
 now identify `C[s,t] intersect C(P,Q0)` with the surface ring `B` in rank 2.
 A bracket-one pair in `B` would give a plane Keller counterexample of degree
-`3*delta>=9`; it must define a nonproper, non-Galois map from that surface
-to the plane. The [generalized covers](../autonomous-20260922/danielewski-general/review-luna/review.md)
+`3*delta>=12` by the incoming
+[two-chart refinement](../autonomous-20260922/danielewski-bracket/review-luna/review.md);
+it must define a nonproper, non-Galois map from that surface to the plane.
+That refinement also supplies a smooth affine extension with two retained
+charts, disjoint boundary, a fibration and an exact effective canonical
+form. These conditions alone leave the finite map and coordinate pair
+unproduced; the completion deduction retains its conditional BD hypothesis.
+The [generalized covers](../autonomous-20260922/danielewski-general/review-luna/review.md)
 construct maps **from** the plane to every stated positive-exponent BGV
 surface over `C`, with one-point complement. They do not construct the
 reverse map. The cubic surface is the old D0 covering surface under the
@@ -143,8 +150,8 @@ Jacobian that passes from the source intersection to literal `C[A,B]`.
 The smooth `(8,12)` control already has this source-ring description.
 General `q>1,g<q` charts are not covered, and no target integrality follows
 from the finite description alone. The review also corrects the indexed
-generator display; other post-freeze edits only state review status and
-replace one prose phrase.
+generator display; other post-freeze edits state review status, replace one
+prose phrase and reconcile the incoming two-chart handoff.
 
 ## Admission cards for the next author
 
@@ -179,7 +186,8 @@ plane control and the exact-J rational control separately. If it only sums
 components or maps to the zero unmarked module after Kaliman, redesign it.
 Consumers: A1; B0 only after an additional exact defect identification.
 
-**F-SURFACE / D0-CHANGE.** Owner: `retained_pole_frontier` under current PLAN.
+**F-SURFACE / D0-CHANGE.** Owner: currently unassigned under PLAN after the
+reviewed two-chart checkpoint; no new assignment is made here.
 Use the reviewed surface intersection above. The fixed model
 has no polynomial mate at any degree, so another `h(P)` search is closed.
 A changed-P family must retain exact `J=1` and be regular on the entire

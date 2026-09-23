@@ -102,14 +102,23 @@ target pole repair equivalent to an arbitrary bracket-one pair in this B
 ([proof](../../autonomous-20260922/rational-deformation/proof.md), [review](../../autonomous-20260922/rational-deformation/review-luna/review.md)).
 It does not make the old support exclusions exhaustive.  The surviving gap is
 an arbitrary mixed pair outside the listed classes, with both signs in both
-coordinates and no proved shear/finite-layer reduction.  `retained_pole_frontier`
-owns that endpoint in `PLAN.md`.
+coordinates and no proved shear/finite-layer reduction. Current ownership
+is in `PLAN.md`; the incoming `f933fb8b` checkpoint leaves it unassigned.
 
 The old decoder has generic degree two at `n=2` and misses a curve; the
 new cubic decoder has one-point complement. Their opposite direction
 `A2 -> Spec(B2)` must not be confused with the required map back to `A2`.
 The new finite-complement result does not convert either map to a finite
 map, and supplies no finite-cover transfer for cohomology.
+
+The incoming [two-chart review](../../autonomous-20260922/danielewski-bracket/review-luna/review.md)
+strengthens the boundary of this handoff: even a smooth affine extension
+with both plane charts, disjoint added boundary, a fibration and an exact
+effective canonical form exists. A continuation still needs the actual
+finite plane map and coordinate pair. Its independent chart argument also
+raises the endpoint degree to `delta>=4`, with cubic decoding degree at
+least twelve. Its separate completion deduction remains conditional on BD.
+This paragraph reconciles the incoming result; it changes no proof above.
 
 ## Literature and next useful implications
 
@@ -131,11 +140,11 @@ That is an exponent-one equation, not the displayed B2 equation. The
 preview loses several mathematical expressions; no theorem from it is
 imported here. A title or the word Danielewski supplies no missing adapter.
 
-The useful choices for the assigned F author are consequently:
+The useful choices for a future F author are consequently:
 
 | Intake | Exact implication and carrier | Information beyond controls / first checkpoint |
 |---|---|---|
-| P1 / DEPTH, existing owner | Exclude or construct an arbitrary bracket-one pencil in B2 | Use full polynomial membership and the coupled bracket identity; a new all-degree relation on genuinely mixed layers, or a certified pair outside every reviewed class |
+| P1 / DEPTH, currently unassigned | Exclude or construct an arbitrary bracket-one pencil in B2 | Use full polynomial membership and the coupled bracket identity beyond the affine-extension control; a new all-degree relation on genuinely mixed layers, or a certified pair outside every reviewed class |
 | P2 / PROBE, no separate assignment | Prove a lawful target change or surface automorphism puts some pencil member in an excluded class | Name a strictly decreasing invariant and cover zero coefficients; no classification of all submersions or such reduction is presently supplied |
 | P2 / CONDITIONAL TOOL | Reuse the [Cassou-Nogues chart-ring description](../cassou-ring-scope/01-primary-adapter-audit.md) for the entire A1 `q=1` subclass, after lawful source shear | Exploit the exact Jacobian to pass from the explicitly generated source intersection to integrality over literal `C[A,B]`; neither equality of these rings nor universal `q` coverage is supplied |
 | Retired replacement | Fixed-coordinate repairs, extra finite thickenings, free coframes or `[omega]=0` alone | Existing exact controls or displayed identities already satisfy these tests |

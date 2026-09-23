@@ -5,7 +5,7 @@ F_20260922_B2_SURFACE_SCOPE_TRANSFER:
   cwd: .
   expect: 'PASS: surface, coframe, chart, Cassou support, and gcd-direction checks'
   files:
-    research/a1-20260922/surface-scope-crosswalk/README.md: 934ab5bfb251a1a7620bd481063e5c149378f9788c9c130129fdb28eaa17430a
+    research/a1-20260922/surface-scope-crosswalk/README.md: 61ac761f2e27a520838b038aaee1f5cbc03a333f5905ea17e520e8ccb74d798e
     research/a1-20260922/cassou-ring-scope/01-primary-adapter-audit.md: 5133279a7850d490196c6b9c2f226d24d18b6d7f94441423cef9bc5f7d41ff96
     research/a1-20260922/surface-scope-crosswalk/review-luna-20260922/review.md: 70e31b39ff2777e0eff3986e67c4b04b942d90bbfe204dfd0c857092a9a71db4
     research/a1-20260922/surface-scope-crosswalk/review-luna-20260922/independent_oracle.py: c8b27e7323d75b6ba8e6f68b2fb9956fdd731853a495ebc4f4abcc54cb62e772
