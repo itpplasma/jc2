@@ -1,0 +1,18 @@
+{
+  "status": "AUTHOR-PROOF; fresh independent review required",
+  "base": "53cf1978c801f8b4d43b9276d4b0f0bab1cd9a12",
+  "patch": "candidate.patch",
+  "patch_sha256": "f954e51aa96bea9e630a037aa88f2feabf3f4ed4ecb31cf9e977fa69f07374bf",
+  "proof_sha256": "8615a653b6ca69c523a214d2c3e62304f77e5126482b80f64c6cc0592b6bf218",
+  "dependencies": {
+    "docs/cubic-ramification-and-residue-cover-bound.md": "a35f88a044655dc693d8e5127b4dcdc28bef2e54f95b7fc598ac81756fc28a7f",
+    "docs/audits/cubic-ramification-luna-20260923.md": "fab03e23aafc0840d3d5a5d1900107b432b8980cc2264dc28f03751ed4b82818",
+    "research/coord-20260922/bb6-r4-f2-smallest/proof.md": "763f8ea4d35cdf5ec0125004837fa896b3e725fbcdbb00d74d32aa4d3b89c086",
+    "research/coord-20260922/bl1-review-bb6-r4f2-r1r2/review.md": "8cd406d72830cd893e27e39a15a1831d2b84145135a01bc971c596a1e430d6bf",
+    "research/autonomous-20260923/r4-orevkov-l52-adapter-low/review-luna/review.md": "682a4c755bc84979519606284b4b710658f530e06bfc1834f8651b4f91ab5fa5",
+    "research/autonomous-20260923/r4-nodal-quartic-source-low/proof.md": "99baed0310894a7390835a797fd1ffbc4c569237cc1ec945b15f15612df65f40",
+    "research/autonomous-20260923/r7-connector-producer-low/proof.md": "18d0900d7d81871e50e6c3b040cd490218a7fbac0b689022578edc5208650361",
+    "research/autonomous-20260923/r7-fixed-core-setwise-low/proof.md": "4ba472c104dc33e811391921de2f7f16e951247c8fe3ea706388cd35d085dd40",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5"
+  }
+}

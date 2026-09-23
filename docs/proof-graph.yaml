@@ -19448,6 +19448,36 @@ nodes:
   - research/autonomous-20260923/r4-orevkov-l52-adapter-low/freeze.json
   - research/autonomous-20260923/r4-orevkov-l52-adapter-low/sources/jc86.pdf
   - research/autonomous-20260923/r4-orevkov-l52-adapter-low/review-luna/review.md
+- id: C_20260923_R4_MU11_VERTICAL_ORBIT_BOUND
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r4-vertical-orbit-bound-low/review-luna/review.md
+  lane: R4
+  proof_depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    In the reviewed degree-eleven R4 carrier with D={x^2=y^3}, one
+    E(3,2) prime and one E'(2,1) prime, the normalization of D' cannot
+    have vertical degree 1 or 2 in y. No bound on its x-degree, contact
+    with D, or singularities is imposed.
+  result: >-
+    The finite map has an eight-sheet analytic summand over the cusp.
+    Both D meridians can be included in one vertical-fibre generating
+    basis with connectors inside the same cusp neighborhood; together
+    they fix the other three sheets pointwise, leaving at least four
+    orbits. Each of the r vertical D' meridians is a transposition and
+    merges at most two orbits. For r<=2 the full complement monodromy
+    is nontransitive, contrary to the connected degree-eleven cover.
+  boundary: >-
+    This excludes every partner with 1<=deg(y|D'^nu)<=2 on this actual
+    degree-eleven carrier, including nodal (4,2) partners and partners
+    through the cusp. The horizontal degree-zero case has a separate
+    smooth-partner exclusion. Vertical degree >=3 and mu>=12 remain
+    open. The result does not depend on the conditional all-degree Q24
+    presentation or prove unrestricted JC2.
+  files:
+  - research/autonomous-20260923/r4-vertical-orbit-bound-low/proof.md
+  - research/autonomous-20260923/r4-vertical-orbit-bound-low/freeze.json
+  - research/autonomous-20260923/r4-vertical-orbit-bound-low/review-luna/review.md
 - id: C_20260923_ROW8C_E1_POLE_DEGREE_TRANSFER
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/connector-20260923/row8c-pole-degree-transfer/review-luna/review.md

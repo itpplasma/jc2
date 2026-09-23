@@ -123,6 +123,14 @@ docs/frontier-index.md.
   E'(2,1) has k=1 and b'=0, so every D' branch is smooth. Cuspidal
   branches are excluded there; nodes, tangencies between distinct smooth
   branches, and mu>=12 remain OPEN.
+- Updated 23 September: C_20260923_R4_MU11_VERTICAL_ORBIT_BOUND is fresh
+  Luna IPWS on the same degree-eleven R4 carrier. A generic vertical
+  fibre generates the complement group; the two cusp meridians fix a
+  common three-sheet complement, and each D' vertical meridian is one
+  transposition. Transitivity forces deg(y|D'^nu)>=3. Thus every
+  degree-one or -two vertical partner, including nodal (4,2), is
+  excluded without an x-degree or contact restriction. Partners of
+  vertical degree at least three and mu>=12 remain OPEN.
 - Updated 23 September: the Luna-reviewed R7 attached-collapse corridor theorem
   C_20260923_R7_ATTACHED_COLLAPSE_CORRIDOR_EXCLUSION excludes exactly two active components with
   separated moving clusters and one shared B1 normal-tube frame, including an infinite equal-(4,7)
