@@ -635,6 +635,16 @@ docs/frontier-index.md.
   Keller mate. A finite scan needs a global support bound derived
   from additional boundary data or the full Keller equation; neither
   row-8c admission nor a counterexample follows.
+- Updated 23 September: C_20260923_ROW8C_SECOND_LEADING_INTEGRAL_OBSTRUCTION
+  is fresh Luna IPWS on the first-free original-plane carrier. The
+  full Keller equation makes every coefficient v_n of the inverse
+  t(Z,B) expansion satisfy an algebraic primitive test v_n dB/B.
+  For r=6 and a=B^6(B-1)^4, the E/support-allowed next layer is
+  b=B^3(B-1)^3h(B), and the second test is exactly
+  3h'(0)=h(0). This excludes the prior h=-2B control for every
+  later output layer and mate degree. The corrected h=-(B+3)/2
+  passes while preserving E/M data, so GI2 is a new necessary
+  all-tail filter, not a universal admission or exclusion.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;

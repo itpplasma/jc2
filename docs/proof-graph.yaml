@@ -20466,6 +20466,40 @@ nodes:
   - research/autonomous-20260923/row8c-multichart-support-low/check.py
   - research/autonomous-20260923/row8c-multichart-support-low/freeze.json
   - research/autonomous-20260923/row8c-multichart-support-low/review-luna/review.md
+- id: C_20260923_ROW8C_SECOND_LEADING_INTEGRAL_OBSTRUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-second-leading-integral-low/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_NONMONOMIAL_LEADING_INTEGRAL_OBSTRUCTION
+  - C_20260923_ROW8C_MULTICHART_SUPPORT_BOUND_CONTROL
+  statement: >-
+    Extract the second and all subsequent inverse-series coefficient
+    primitive conditions from the full global Keller identity on the
+    first-free original-plane nonmonomial carrier.
+  result: >-
+    If P=t^-r a(B)+t^(-r+1)b(B)+... is an actual original polynomial
+    Keller output, write Z=P^(1/r), K=C(B,a^(1/r)) and
+    t=sum_(n>=1)v_n(B)Z^-n. Then every v_n dB/B has a primitive in K;
+    in particular v_2=b a^(2/r)/(r a) is independent of later
+    output layers and mate degree. For m=2,c=1,ell=0,r=6 and
+    a=B^6(B-1)^4, the original support and E-pole-two conditions
+    force b=B^3(B-1)^3 h(B). The second primitive exists exactly
+    when 3h'(0)=h(0). Thus every h failing this equality has no
+    polynomial Keller mate at any degree, regardless of later terms.
+    The former GI-surviving h=-2B fails by residue 1/3.
+  boundary: >-
+    A corrected h=-(B+3)/2 satisfies the second condition while
+    preserving the named E-leading and M-restriction data; no Keller
+    mate is asserted for it. GI2 does not itself exclude the full
+    first-free carrier, bound support, or admit arbitrary row-8c sources.
+  files:
+  - research/autonomous-20260923/row8c-second-leading-integral-low/proof.md
+  - research/autonomous-20260923/row8c-second-leading-integral-low/check.py
+  - research/autonomous-20260923/row8c-second-leading-integral-low/frozen.patch
+  - research/autonomous-20260923/row8c-second-leading-integral-low/freeze.json
+  - research/autonomous-20260923/row8c-second-leading-integral-low/review-luna/review.md
+  - research/autonomous-20260923/row8c-second-leading-integral-low/review-luna/independent_oracle.py
 - id: C_20260923_ZERO_CORRECTION_CYCLIC_GERM
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r4-zero-correction-review-luna/review.md
