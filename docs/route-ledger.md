@@ -7973,3 +7973,13 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   data alone cannot bound the index or force FIRST. Original polynomiality
   must enter any such producer ([proof](../research/autonomous-20260923/row8c-fullj-admission-low/proof.md),
   [Astra review](../research/autonomous-20260923/row8c-fullj-admission-low/review-astra/review.md)).
+
+- **The `(4,14)` shared-edge squeeze is not uniform in degree type.**
+  Its `(6,9), I=1` analogue still excludes `G=1` and the full
+  `j=1,7,13,17` levels on the actual source. A degree-three trefoil
+  companion with `j=2,e=3` satisfies both exact fibre orders on one
+  marked edge and all necessary star equations. This does not realize
+  the simultaneous cable cap or Keller source; further exclusions must
+  use that global gluing or a different source condition
+  ([proof](../research/autonomous-20260923/r6-69-shared-edge-low/proof.md),
+  [Astra review](../research/autonomous-20260923/r6-69-shared-edge-low/review-astra/review.md)).

@@ -23,6 +23,15 @@ also an exact-symplectic higher-dimensional control.
 
 ## Current proof queue
 
+**R6(b) `(6,9), I=1` partial closure (23 September).** The reviewed
+same-source trefoil cable calculation excludes `gcd(e,14-j)=1` and the
+entire literal levels `j=1,7,13,17` at every normal index
+(`C_20260923_R6_69_I1_SHARED_EDGE_PARTIAL_EXCLUSION`). A marked
+degree-three companion cover survives at `j=2,e=3`; the simultaneous
+cable cap and original source remain unconstructed. Other levels are
+open, so the `(4,14)` complete-profile argument does not transfer
+unchanged.
+
 **Root-prime extraction budget (23 September).** On the original-plane
 Keller source, an actual missing prime centered at a nonzero toric boundary point
 has index `e>=v(t)+v(B-d)` and needs at most `e-1` point blowups to extract.

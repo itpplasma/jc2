@@ -22204,6 +22204,39 @@ nodes:
   - research/autonomous-20260923/row8c-fullj-admission-low/review-astra/independent_oracle.py
   - research/autonomous-20260923/row8c-fullj-admission-low/review-astra/oracle-results.json
 
+- id: C_20260923_R6_69_I1_SHARED_EDGE_PARTIAL_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r6-69-shared-edge-low/review-astra/review.md
+  lane: R6
+  depends_on:
+  - C_20260922_SI_BRIDGE_B_PERIPHERAL_REDUCTION
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Test actual same-source cable/companion edge orders in the complete
+    irreducible R6(b) degree-(6,9), intrinsic-I=1 profile.
+  result: >-
+    Projective infinity delta gives e<=20-j. The distinguished cable
+    has hC=(18-j,3), h0=(6,1), exact fibre order
+    N=e/gcd(e,14-j), and each counted edge obeys N|L_i and q_i|Nj.
+    The full companion equations exclude gcd(e,14-j)=1 and all of
+    j=1,7,13,17 at every index. An ordinary companion has the stronger
+    necessary order n/gcd(n,18-j)=N. At j=2,e=3 a marked degree-three
+    trefoil companion cover satisfies the necessary common-edge data.
+  boundary: >-
+    The control realizes the companion, not the simultaneous cable cap,
+    S3 filling, original algebraic source or Keller map. Remaining j,
+    I>=2, depth>=2 and JC2 remain open. The review corrects one
+    nonblocking meridian orientation in the control.
+  files:
+  - research/autonomous-20260923/r6-69-shared-edge-low/proof.md
+  - research/autonomous-20260923/r6-69-shared-edge-low/oracle.py
+  - research/autonomous-20260923/r6-69-shared-edge-low/oracle-results.json
+  - research/autonomous-20260923/r6-69-shared-edge-low/candidate.patch
+  - research/autonomous-20260923/r6-69-shared-edge-low/freeze.json
+  - research/autonomous-20260923/r6-69-shared-edge-low/review-astra/review.md
+  - research/autonomous-20260923/r6-69-shared-edge-low/review-astra/oracle.py
+  - research/autonomous-20260923/r6-69-shared-edge-low/review-astra/oracle-results.json
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
