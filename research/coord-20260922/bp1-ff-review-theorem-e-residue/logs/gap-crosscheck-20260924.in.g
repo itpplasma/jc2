@@ -1,0 +1,41 @@
+Check := function(name, mu, F, rels, imgs, M, L)
+  local one, ok, K, H, Mp, d, delta;
+  one := One(SymmetricGroup(mu));
+  ok := ForAll(rels, r -> MappedWord(r, GeneratorsOfGroup(F), imgs) = one);
+  K := Group(imgs); H := Group(Concatenation(imgs, [L])); Mp := L^-1 * M * L;
+  d := mu - Length(MovedPoints(M)); delta := Length(MovedPoints(K)) - Length(MovedPoints(M));
+  Print(name, " relators=", ok, " |K|=", Size(K), " D=", d-delta,
+    " node_disjoint=", Intersection(Set(MovedPoints(M)), Set(MovedPoints(Mp))) = [],
+    " node_commutes=", M*Mp=Mp*M, " transitive=", IsTransitive(H,[1..mu],OnPoints), "\n");
+end;;
+F_N1 := FreeGroup(2);;
+rels_N1 := [GeneratorsOfGroup(F_N1)[1] * GeneratorsOfGroup(F_N1)[2] * GeneratorsOfGroup(F_N1)[1] * GeneratorsOfGroup(F_N1)[2] * GeneratorsOfGroup(F_N1)[1]^-1 * GeneratorsOfGroup(F_N1)[2]^-1 * GeneratorsOfGroup(F_N1)[1]^-1 * GeneratorsOfGroup(F_N1)[1]^-1,GeneratorsOfGroup(F_N1)[1] * GeneratorsOfGroup(F_N1)[2] * GeneratorsOfGroup(F_N1)[1] * GeneratorsOfGroup(F_N1)[2]^-1 * GeneratorsOfGroup(F_N1)[1]^-1 * GeneratorsOfGroup(F_N1)[2]^-1];;
+imgs_N1 := [PermList([1,2,4,3]),PermList([1,3,2,4])];;
+M_N1 := PermList([1,2,4,3]);;
+L_N1 := PermList([3,4,1,2]);;
+Check("N1",4,F_N1,rels_N1,imgs_N1,M_N1,L_N1);
+F_F1 := FreeGroup(3);;
+rels_F1 := [GeneratorsOfGroup(F_F1)[1] * GeneratorsOfGroup(F_F1)[2] * GeneratorsOfGroup(F_F1)[3] * GeneratorsOfGroup(F_F1)[1] * GeneratorsOfGroup(F_F1)[2] * GeneratorsOfGroup(F_F1)[1]^-1 * GeneratorsOfGroup(F_F1)[3]^-1 * GeneratorsOfGroup(F_F1)[2]^-1 * GeneratorsOfGroup(F_F1)[1]^-1 * GeneratorsOfGroup(F_F1)[1]^-1,GeneratorsOfGroup(F_F1)[1] * GeneratorsOfGroup(F_F1)[2] * GeneratorsOfGroup(F_F1)[3] * GeneratorsOfGroup(F_F1)[1] * GeneratorsOfGroup(F_F1)[3] * GeneratorsOfGroup(F_F1)[1]^-1 * GeneratorsOfGroup(F_F1)[3]^-1 * GeneratorsOfGroup(F_F1)[2]^-1 * GeneratorsOfGroup(F_F1)[1]^-1 * GeneratorsOfGroup(F_F1)[2]^-1,GeneratorsOfGroup(F_F1)[1] * GeneratorsOfGroup(F_F1)[2] * GeneratorsOfGroup(F_F1)[3] * GeneratorsOfGroup(F_F1)[1] * GeneratorsOfGroup(F_F1)[3]^-1 * GeneratorsOfGroup(F_F1)[2]^-1 * GeneratorsOfGroup(F_F1)[1]^-1 * GeneratorsOfGroup(F_F1)[3]^-1];;
+imgs_F1 := [PermList([1,5,3,4,2]),PermList([1,2,3,5,4]),PermList([1,2,5,4,3])];;
+M_F1 := PermList([1,5,3,4,2]);;
+L_F1 := PermList([2,1,3,5,4]);;
+Check("F_1",5,F_F1,rels_F1,imgs_F1,M_F1,L_F1);
+F_F2 := FreeGroup(3);;
+rels_F2 := [GeneratorsOfGroup(F_F2)[1] * GeneratorsOfGroup(F_F2)[2] * GeneratorsOfGroup(F_F2)[3] * GeneratorsOfGroup(F_F2)[1] * GeneratorsOfGroup(F_F2)[2] * GeneratorsOfGroup(F_F2)[1]^-1 * GeneratorsOfGroup(F_F2)[3]^-1 * GeneratorsOfGroup(F_F2)[2]^-1 * GeneratorsOfGroup(F_F2)[1]^-1 * GeneratorsOfGroup(F_F2)[1]^-1,GeneratorsOfGroup(F_F2)[1] * GeneratorsOfGroup(F_F2)[2] * GeneratorsOfGroup(F_F2)[3] * GeneratorsOfGroup(F_F2)[1] * GeneratorsOfGroup(F_F2)[3] * GeneratorsOfGroup(F_F2)[1]^-1 * GeneratorsOfGroup(F_F2)[3]^-1 * GeneratorsOfGroup(F_F2)[2]^-1 * GeneratorsOfGroup(F_F2)[1]^-1 * GeneratorsOfGroup(F_F2)[2]^-1,GeneratorsOfGroup(F_F2)[1] * GeneratorsOfGroup(F_F2)[2] * GeneratorsOfGroup(F_F2)[3] * GeneratorsOfGroup(F_F2)[1] * GeneratorsOfGroup(F_F2)[3]^-1 * GeneratorsOfGroup(F_F2)[2]^-1 * GeneratorsOfGroup(F_F2)[1]^-1 * GeneratorsOfGroup(F_F2)[3]^-1];;
+imgs_F2 := [PermList([1,5,3,4,2,9,7,8,6]),PermList([1,2,3,5,4,6,7,9,8]),PermList([1,2,5,4,3,6,9,8,7])];;
+M_F2 := PermList([1,5,3,4,2,9,7,8,6]);;
+L_F2 := PermList([6,7,3,9,8,1,2,5,4]);;
+Check("F_2",9,F_F2,rels_F2,imgs_F2,M_F2,L_F2);
+F_F3 := FreeGroup(3);;
+rels_F3 := [GeneratorsOfGroup(F_F3)[1] * GeneratorsOfGroup(F_F3)[2] * GeneratorsOfGroup(F_F3)[3] * GeneratorsOfGroup(F_F3)[1] * GeneratorsOfGroup(F_F3)[2] * GeneratorsOfGroup(F_F3)[1]^-1 * GeneratorsOfGroup(F_F3)[3]^-1 * GeneratorsOfGroup(F_F3)[2]^-1 * GeneratorsOfGroup(F_F3)[1]^-1 * GeneratorsOfGroup(F_F3)[1]^-1,GeneratorsOfGroup(F_F3)[1] * GeneratorsOfGroup(F_F3)[2] * GeneratorsOfGroup(F_F3)[3] * GeneratorsOfGroup(F_F3)[1] * GeneratorsOfGroup(F_F3)[3] * GeneratorsOfGroup(F_F3)[1]^-1 * GeneratorsOfGroup(F_F3)[3]^-1 * GeneratorsOfGroup(F_F3)[2]^-1 * GeneratorsOfGroup(F_F3)[1]^-1 * GeneratorsOfGroup(F_F3)[2]^-1,GeneratorsOfGroup(F_F3)[1] * GeneratorsOfGroup(F_F3)[2] * GeneratorsOfGroup(F_F3)[3] * GeneratorsOfGroup(F_F3)[1] * GeneratorsOfGroup(F_F3)[3]^-1 * GeneratorsOfGroup(F_F3)[2]^-1 * GeneratorsOfGroup(F_F3)[1]^-1 * GeneratorsOfGroup(F_F3)[3]^-1];;
+imgs_F3 := [PermList([1,5,3,4,2,9,7,8,6,13,11,12,10]),PermList([1,2,3,5,4,6,7,9,8,10,11,13,12]),PermList([1,2,5,4,3,6,9,8,7,10,13,12,11])];;
+M_F3 := PermList([1,5,3,4,2,9,7,8,6,13,11,12,10]);;
+L_F3 := PermList([10,7,3,13,8,11,2,5,12,1,6,9,4]);;
+Check("F_3",13,F_F3,rels_F3,imgs_F3,M_F3,L_F3);
+F_F4 := FreeGroup(3);;
+rels_F4 := [GeneratorsOfGroup(F_F4)[1] * GeneratorsOfGroup(F_F4)[2] * GeneratorsOfGroup(F_F4)[3] * GeneratorsOfGroup(F_F4)[1] * GeneratorsOfGroup(F_F4)[2] * GeneratorsOfGroup(F_F4)[1]^-1 * GeneratorsOfGroup(F_F4)[3]^-1 * GeneratorsOfGroup(F_F4)[2]^-1 * GeneratorsOfGroup(F_F4)[1]^-1 * GeneratorsOfGroup(F_F4)[1]^-1,GeneratorsOfGroup(F_F4)[1] * GeneratorsOfGroup(F_F4)[2] * GeneratorsOfGroup(F_F4)[3] * GeneratorsOfGroup(F_F4)[1] * GeneratorsOfGroup(F_F4)[3] * GeneratorsOfGroup(F_F4)[1]^-1 * GeneratorsOfGroup(F_F4)[3]^-1 * GeneratorsOfGroup(F_F4)[2]^-1 * GeneratorsOfGroup(F_F4)[1]^-1 * GeneratorsOfGroup(F_F4)[2]^-1,GeneratorsOfGroup(F_F4)[1] * GeneratorsOfGroup(F_F4)[2] * GeneratorsOfGroup(F_F4)[3] * GeneratorsOfGroup(F_F4)[1] * GeneratorsOfGroup(F_F4)[3]^-1 * GeneratorsOfGroup(F_F4)[2]^-1 * GeneratorsOfGroup(F_F4)[1]^-1 * GeneratorsOfGroup(F_F4)[3]^-1];;
+imgs_F4 := [PermList([1,5,3,4,2,9,7,8,6,13,11,12,10,17,15,16,14]),PermList([1,2,3,5,4,6,7,9,8,10,11,13,12,14,15,17,16]),PermList([1,2,5,4,3,6,9,8,7,10,13,12,11,14,17,16,15])];;
+M_F4 := PermList([1,5,3,4,2,9,7,8,6,13,11,12,10,17,15,16,14]);;
+L_F4 := PermList([14,7,3,17,8,11,2,5,12,15,6,9,16,1,10,13,4]);;
+Check("F_4",17,F_F4,rels_F4,imgs_F4,M_F4,L_F4);
+QUIT;
