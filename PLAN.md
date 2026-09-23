@@ -1,7 +1,7 @@
 # JC2 live plan
 
 24 September 2026. Unrestricted JC2 remains **OPEN**. This is the sole live
-queue. Start from the compact [frontier index](docs/frontier-index.md). DC2 and HC4 are [parked as routes to JC2](docs/lifts-cannot-escape-jc2-20260922.md): their lifts are blind to mu, so their hard core is JC2. The [coordinator strategy](docs/strategy-review-20260922-coordinator.md) explains
+queue. Start from the compact [frontier index](docs/frontier-index.md). DC2 and HC4 are [parked as routes to JC2](docs/lifts-cannot-escape-jc2-20260922.md): their lifts are blind to mu, so their hard core is JC2. The [coordinator strategy](docs/strategy-review-20260924-coordinator.md) explains
 selection; exact proofs and scoped reviews govern evidence. All lanes are
 available. One universal argument may bypass unfinished historical routes.
 
@@ -23,6 +23,16 @@ inside dated entries below are historical records, not current rules.
 Parallel authors get distinct theorem-sized gaps and compact source-pinned
 packets; their detailed logs stay on disk. Do not duplicate agents on one
 derivation or repeatedly load the full graph, PLAN, and history.
+
+**Active distinct assignments.** A Luna worker tests joint actual-prime
+placement on the reviewed row-8c split face; another tests full-complement
+relations in the unbounded trigonal FF class; another constructs a complete
+two-prime R6 marked filling. A fresh Luna reviewer checks the incoming
+odd-cycle cusp-link author proof. The Fable and Opus one-shot strategy runs
+are still pending; incorporate their exact proposals after they finish.
+The current [strategy](docs/strategy-review-20260924-coordinator.md) gives
+the failure filters and decisive checkpoints. None of these tasks is a
+prerequisite for all other routes.
 
 ## Work backward from the target
 

@@ -1,0 +1,76 @@
+# Coordinator strategy: coupled polynomial and marked-cover exclusions
+
+24 September 2026. Strategy is not proof evidence. The exact theorem and
+its scoped review govern status. Unrestricted JC2 and row 8c remain OPEN.
+This note supersedes the route choice in
+`docs/strategy-review-20260922-coordinator.md`; older plans and the full
+`docs/route-ledger.md` remain searchable history.
+
+## Endgame and route choice
+
+The useful obligation is **exhaustive coverage of hypothetical original-plane
+Keller sources, followed by an applicable contradiction in every surviving
+class**. Different classes may be excluded by polynomiality, marked filling,
+full-complement monodromy, or local links. A universal theorem can bypass the
+case split. The two OPEN parents of the current Kaliman graph node are a
+research decomposition, not a Boolean certificate for every possible proof.
+
+Keep topology and polynomial realizability coupled. The current FF(C)
+reduction concerns complete irreducible active support under its specified
+ordinary-node and unibranch contract; it does not cover every reducible or
+multibranch source. A source class may be excluded before it enters NQ,
+TD/T, W16, or the exact `(K)` carrier. Do not require one universal chart
+as a predecessor for every other attack.
+
+## Priority queue
+
+| Priority | Exact next producer | Decisive checkpoint |
+|---|---|---|
+| P1 | Label actual primes across both output root identities, boundary positions, and meridian cycles on one row-8c source | Exhibit one joint allocation impossible although separate scalar budgets pass, or a complete compatible counterconfiguration |
+| P1 | Full-complement marked relations for a surviving unbounded irreducible family | Prove a source-compatible FF defect bound or find a genuine full-complement action with positive defect; neighbourhood-group actions do not decide this |
+| P1 | Simultaneous R6 signed fillings with at least two actual primes | An integral presentation for one smallest I=2 family retaining every companion, peripheral map, and cap slope; calculate a parameter-uniform obstruction or a compatible survivor |
+| P2 | New R7 local-link type beyond the reviewed seven-sheet class | A chain matrix uniform in exponent with exact modular-rank obstruction, or an exact cyclic-link survivor and stop condition |
+| P2 | Complete R4 f=2, mu=11, r=4 three-polar carrier | Contradiction using all horizontal curves, special fibres and the actual mate, or a complete compatible source model |
+| Hedge | Literal polynomial membership/trace regularity or legal RNS descent | One original-plane theorem with a strict consumer; no formal or toric recentering presented as polynomial descent |
+
+The first priority is a joint **same-source** test, not another low-degree
+chart cell. The second is a restricted covering theorem on the source classes
+that need it, not an unsupported assertion of unrestricted FF(C). Marked
+filling and polynomial support are separate methods that may close different
+classes. Keep a counterexample-realization test for a complete surviving
+cover, including the constant Jacobian and a noninvertibility certificate.
+
+## Short failure filter
+
+Before assigning a new proof search, compare it with the exact control in
+`docs/route-ledger.md` and the target object's claim in
+`docs/results-registry.md`.
+
+| Recorded failure | Missing information a repair must add |
+|---|---|
+| Euler/Riemann–Hurwitz and scalar boundary counts are saturated | Complete marked peripheral maps, link or filling invariants, or polynomial source data |
+| Finite GI tests, finite Jacobian jets, local volume data and inverse-series heuristics survive controls | All-order/global polynomiality or a proven source-dependent degree cutoff |
+| Roots give actual primes but several primes remain possible | Joint two-coordinate identities, distinct-prime placement, or a propagation theorem with a nontermination proof |
+| Local node-rule/neighbourhood actions can have positive FF defect | Full affine-complement thimble relations in one compatible frame |
+| The I=1 one-prime R6 squeeze admits an I=2 control | Simultaneous multi-prime signed filling on the same source |
+| Further blowups of the resolved R4 pencil cannot create the desired root | Original-polynomial contraction, incidence, or the complete three-polar identity |
+| W16 charts do not imply target-ring integrality; formal descent is illegal | Literal polynomial membership, trace regularity, or a source-polynomial descent with decreasing invariant |
+
+A failed implication is retired at its exact hypotheses. A bounded timeout
+is no mathematical verdict, and a compatible abstract cover is not a Keller
+source. Check `literature/` before a bounded computation: the literal
+degree-(4,6) nodal ansatz is already excluded over `C` by the imported
+low-degree Keller theorem and an explicit collision; its finite-field
+Groebner record is calibration only.
+
+## Reviewed 24 September change and next pivot
+
+`C_20260924_ROW8C_K_CUSP_ACTUAL_SOURCE_EXCLUSION` excludes the cuspidal
+subclass of the literal original-plane `(K)` carrier by combining its
+order-two volume at a finite cusp point with the reviewed all-orders cusp
+lemma. It does not produce `(K)` from arbitrary row-8c data or exclude the
+nodal subclass. The next row-8c producer should therefore match actual
+primes, boundary positions, and polynomial charts globally, while allowing
+direct pre-admission exclusions. The reviewed seven-sheet LAT theorem is
+all-exponent for its local type but covers only the three named census
+orbits at that census's recorded scope.

@@ -7,7 +7,7 @@ metadata:
   ruling: PLAN.md
   work_allocation: AGENTS.md
   coordination_rule: PLAN assigns distinct useful tasks across all lanes and new mechanisms. Preserve protected theorem work, active-file ownership and independent review; allocation is not evidence.
-  current_strategy: docs/strategy-review-20260922-coordinator.md
+  current_strategy: docs/strategy-review-20260924-coordinator.md
   rule: presence_on_main_is_not_evidence_promotion
   bp22_strategy_note: docs/strategy-review-20260921-bp22.md
   bp22_source_packet: research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md

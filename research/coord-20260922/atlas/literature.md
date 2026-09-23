@@ -60,7 +60,7 @@ naive grep miss — recorded so no one re-searches and reports a false gap)
 | Lê–Weber 1994 | `literature.md:65,446`; `-statements.yaml:579` LEWEBER94-HYP | primary (standing hypothesis + Main Thm pp.378-9) | HIGH — "no critical point" hypothesis; also frames the still-open "case 1 a iv" per dicritical dossier |
 | Neumann–Norbury 1998 | `literature.md:279,306`; `-statements.yaml:955` | imported (critical-review response) | HIGH — irreducible rational-fibre theorem, directly named in frontier-index area |
 | Friedland 1999 | `state-of-art-and-novelty.md:20-`, `literature-statements.yaml:379` | primary (Cor. 5.2) | HIGH — genus-1 exclusion, Némethi–Sigray cross-check in PLAN.md line 140 |
-| Ramanujam | `docs/frontier-index.md:39` (torsion note 19), `literature.md`/`-statements.yaml` (Orevkov 1990 uses Ramanujam's theorem, `literature.md:321`) | statement-level, used via Orevkov's application | HIGH — terminal-step theorem (simply-connected complement ⇒ C^2) underlies test T3 |
+| Ramanujam | `docs/history/frontier-index-20260924-snapshot.md:39` (torsion note 19), `literature.md`/`-statements.yaml` (Orevkov 1990 uses Ramanujam's theorem, `literature.md:321`) | statement-level, used via Orevkov's application | HIGH — terminal-step theorem (simply-connected complement ⇒ C^2) underlies test T3 |
 
 ## Infrastructure / index files (all present, not separately flagged)
 
