@@ -7,7 +7,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL (23 Sep c): research/final-assembly-20260921/10-coverage-refresh-20260923c.md = RED row 8c (gate; (1,9) j=2 two patterns),
   bb1 r8c-B-cusp-monodromy: (1,9) j=2 leaf 7->2 patterns; Lemma B,O AUTHOR-PROOF R/bb2-r8c-B-cusp-monodromy/
-  independent row8c test: same-M index-three missing-cycle transport from a cusp to infinity; first check the normal-tube framing correction, no exclusion yet.
+  independent row8c test: same-M index-three cusp-to-infinity weighted-fibre transport is Luna IPWS; the marked cuspidal (N)/(1,9) o=3 attachment is excluded (C_20260923_ROW8C_E3_CUSP_INFINITY_TRANSPORT); nodal/general row 8c remains OPEN.
   bb1 r8c-A-plumbing-check: EXACT-COMP k>0 subgrid PASS, k<=0 out-of-scope R/bb2-r8c-A-plumbing-check/
   bb1 r8c-A-morrow-ramanujam: REFUTED (mechanism); row 8c OPEN, model not Keller R/bb2-r8c-A-morrow-ramanujam/
   bb1 r5ii-equivariant-germ: F1 germ exists AUTHOR-PROOF; g=13 non-qh edge open R/bb2-r5ii-equivariant-germ/
@@ -64,6 +64,11 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
     R7 attached-collapse corridor (C_20260923_R7_ATTACHED_COLLAPSE_CORRIDOR_EXCLUSION, Luna IPWS):
     exactly two active components excluded when separated moving clusters meet an attached B2 collapse
     along one B1 normal tube. An infinite equal-(4,7), equal-kappa family fits; arbitrary R7 stays OPEN.
+    Learned from Claude w11r3 LC and w10r3 source-link marking: the isolated global (2,3) cusp
+    carries a reviewed local centre and the (N)/(1,9) leaf has the positive weighted fibre.
+    Independent same-M tube transport (C_20260923_ROW8C_E3_CUSP_INFINITY_TRANSPORT, Luna IPWS)
+    fixes its e=3 cycle at infinity and excludes this cuspidal o=3 attachment; nodal attachments
+    and arbitrary full-link fibre slopes stay OPEN.
     Collapsed active target fibre (C_20260923_COLLAPSED_ACTIVE_TARGET_FIBRE, Luna IPWS): no full-normalizer
     singleton fibre for mu>1; a one-point fibre of the complete active support is impossible even if
     it has several normalization preimages/components and arbitrary inactive decorations.

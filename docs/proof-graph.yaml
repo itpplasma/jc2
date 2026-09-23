@@ -18257,6 +18257,44 @@ nodes:
   - research/autonomous-20260923/r5-positive-loss-max/proof.md
   - research/autonomous-20260923/r5-positive-loss-max/freeze.json
   - research/autonomous-20260923/r5-positive-loss-max/review-luna/review.md
+- id: C_20260923_ROW8C_E3_CUSP_INFINITY_TRANSPORT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-missing-cycle-transport-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - A_20260922_SINGULAR_PARTIAL_SOURCE_ADMISSION
+  - A_20260923_CHART_TAIL_DICTIONARY
+  statement: >-
+    In the actual finite normalizer of a plane Keller pair, let an A1-normalized
+    nonproper component have global normalization degrees (2,3) with a cusp
+    isolated from other components. For one residue-one missing prime of normal
+    index three over it, the positive weighted fibre at infinity fixes that
+    same three-letter meridian cycle, without assuming the normalizer smooth.
+  result: >-
+    The explicit one-frame tube (t,z) -> (t^2,t^3+z) transports the selected
+    prime's cycle through all cross-component punctures; their local covers
+    are cyclic over this component and act trivially on the selected cycle.
+    The weighted fibre has class lambda*m^3 at both ends, so the framing
+    correction cancels. The reviewed LC-normal/lens cusp calculation gives
+    a=1 and trivial centre on the cycle. The w10r3 source-link review fixes
+    the positive weighted marking for the separated (N)/(1,9) leaf, whose
+    required fibre orbit length o=3 is therefore impossible at this cusp.
+  boundary: >-
+    The degree-(2,3) global form, isolated cusp, residue-one index-three
+    selected prime and positive weighted target-fibre marking are essential.
+    An arbitrary full-link JSJ fibre need not have this marking. The nodal
+    attachment, general row 8c, R5-R7 and unrestricted JC2 remain open.
+    The finite B3 enumeration checks local combinatorics only; the proof is
+    geometric and uses the independently reviewed LC-normal/lens identities
+    at their corrected scope, not LC's conditional global census.
+  files:
+  - research/autonomous-20260923/row8c-missing-cycle-transport-low/proof.md
+  - research/autonomous-20260923/row8c-missing-cycle-transport-low/check.py
+  - research/autonomous-20260923/row8c-missing-cycle-transport-low/freeze.json
+  - research/autonomous-20260923/row8c-missing-cycle-transport-low/candidate.patch
+  - research/autonomous-20260923/row8c-missing-cycle-transport-low/review-luna/review.md
+  - research/coord-20260922/w11r3-row8c-cusp-orbit-lemma/review-opus/review.md
+  - research/coord-20260922/w10r3-row8c-source-linking-transfer/review-opus/review.md
 - id: C_20260923_R7_RK_PRODUCT_SECTOR_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/w9r3-rk-product-fibre-cap-census/review-opus/review.md

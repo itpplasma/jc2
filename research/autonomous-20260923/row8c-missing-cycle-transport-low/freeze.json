@@ -1,0 +1,21 @@
+{
+  "base": "616c3f5845b28492067a7131d5a6bee8bb490463",
+  "patch_sha256": "bb506d47eab72b2aa71803994d58aea2ab637959ef036a0b3157286ce6c79eaf",
+  "files": {
+    "research/autonomous-20260923/row8c-missing-cycle-transport-low/proof.md": "ba92f15ea93692f3bab81747bc67320f7944a055b85c22fbf7d299a31af83eb0",
+    "research/autonomous-20260923/row8c-missing-cycle-transport-low/check.py": "90784a0b4bd81754d15141272ae3cb1bcccba6c0ee3032904f1d43204d0f6a42"
+  },
+  "dependencies": {
+    "research/coord-20260922/w11r3-row8c-cusp-orbit-lemma/proof.md": "bc810cd93b03e76c9995b285935ceb79d7d80f7a74d7ff7bd5e16169c0128d81",
+    "research/coord-20260922/w11r3-row8c-cusp-orbit-lemma/review-opus/review.md": "2ca2f6b713db17dd6534146bcfb022347bee4e21b95d6c4ab78b4b6a2e1b27c8",
+    "research/autonomous-20260922/singular-chart/01-singular-source-retained-chart.md": "28d11da5b7dcc9b1018842f6030abaf22325eba98639556f1804aa1bee3af324",
+    "research/autonomous-20260922/singular-chart/review-luna/review.md": "47f7cad698f8624ea6aaac36a771c5a85c89bab709a188e052a8819d88516a27",
+    "research/a1-20260923/chart-tail-dictionary-low/proof.md": "70f4a993b00cf8be9913e5c909a13e90a70f0dfdeba3dd19c8f6cc991f80d73b",
+    "research/a1-20260923/chart-tail-dictionary-low/review-astra/review.md": "08da44e2280220ebfb0b07f62a7304d2a79de3b1e3e0f1fb0e5a42eac0656da3",
+    "research/frontier-global-20260920/C/285-luna-review-heavy-r1-tube-frame-repair.md": "8b660150b97f41c134d3faba158238cc0a92088de52894d516062d6362848bc5",
+    "research/coord-20260922/w9r3-jsj-missing-slope-chart/proof.md": "291428e624a1052c756b49be728e400ac340fb1ec4206397229aa87036129522"
+  },
+  "check": "python3 research/autonomous-20260923/row8c-missing-cycle-transport-low/check.py",
+  "result": "24 transitive B3 actions, all centres identity; extra-meridian mutation nontrivial",
+  "status": "AUTHOR-PROOF; independent review pending"
+}

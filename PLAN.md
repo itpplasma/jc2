@@ -51,6 +51,11 @@ docs/frontier-index.md.
 - Updated 23 September: C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION excludes the
   actual one-prime R5(ii) solid-torus sector (t<=1), all D>=2 and degrees, by an all-degree
   trace reduction and two Stein contradictions. The t=2 and multiple-prime cells remain.
+- Updated 23 September: C_20260923_ROW8C_E3_CUSP_INFINITY_TRANSPORT proves that the same
+  index-three missing-prime cycle at an isolated global (2,3) cusp is fixed by its weighted
+  infinity fibre. The reviewed w10r3 marking therefore excludes the cuspidal attachment of
+  the separated (N)/(1,9) o=3 leaf. Nodal attachments, arbitrary full-link fibre markings,
+  and row 8c as a whole remain open.
 - Running: the self-steering workflow v10 (w10r*); its integrator pushes each round.
 
 **Parallel coordinators (23 September).** Two agents work this repository in parallel: Claude (this
