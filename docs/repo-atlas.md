@@ -49,6 +49,8 @@ A. Covering / pi_1 of complements / nonproper sets  (main line)
 │  ├─ 47 consolidated coverage, 5-item residual                                 AP  indexed
 │  ├─ 48 deepest-level separation directions; stops open (residual item 4)      AP  [MISSING]
 │  ├─ workers-20260921/ (29 sub-tasks ACQ/ADM/CHART/CI-03/04/CUBIC/CW/R1): feeders of 38-48, incl. refutations  L
+│  │    R1-*: CLEAN-CHAIN = coord Gen_P. Thm T (19 no-fold types closed), STRAIGHT-ARM refuted,
+│  │    Thm C chambers, (3,8) A2+A8 closed, one-A_2h sector mu=2h+2 -> coord-20260922/relation-r1-programme/
 │  └─ sage/, braid/, TEMPLATE-REPAIR-HANDOFF-20260921.md (GAP presentations, handoff)   L
 ├─ r/unblock-round-20260920/boundary-torsion/ C1 H1 rank, LF all-degree, NC cubic, QP, CB,
 │   C3P (IPWS), torus-link all-k, peripheral saturation; own handover target NOT proved  H [MISSING]
