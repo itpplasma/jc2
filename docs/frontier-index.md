@@ -6,6 +6,15 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL (23 Sep g, after bb6 + cr1 + row-8c chart round): research/final-assembly-20260921/14-coverage-refresh-20260923g.md = RED row 8c (one ramified component or shared-end realisations; separated ends fall to SP/SP_k: (N)/(1,9) j=2 mu>54 (U0)/(Kc)/(Kp); shared-end (2,3)/(2,3) closed outside III*, (2,3)/(2,7) closed (Luna); III* and (1,3) partners open; AM-stuck: chart universality, and in-chart deg_u P>=4 with deg>=32 outside pN<=180&qN<=176 (deg_u<=3 and pN<=47 excluded); nodal o=3; j>=3), R6 (depth>=2; (a') I=2 (4,6) mu=9 excluded off E, open on E degenerate strata, I>=3; (b) special (4,10) j!=3, generic (4,10), other types, I=2; (c) class, 21 of 29 (4,14) s=7 bad values), R7 (III* (V)/(L) mu>=9 and nodal III*, other shared-end types, k>=3 shared end, g>=2 equal kappa, E=0 chains, mu=6 r_0>=3, sole-active (H3)), R4 f=2 (mu=11 forced 8+2 split, AP). R5(ii) CLOSED; special (4,10) j=3/a2=17 CLOSED at all indices. Supersedes 13.
+  bb7 c3-faber-prime-degree: prime deg_u AP (C_cop); d=8 g=4 & composite open R/bb7-c3-faber-prime-degree/
+  bb7 iii-v-nodal-commutation: Thm V excl III*(V) all mu, ISWS; (L) mu>=9 open R/bb7-iii-v-nodal-commutation/
+  bb7 iii-rho-search-mu9-12: GAP excl mu=9,10 (V)/(L), ECS 1-oracle; mu>=11 open R/bb7-iii-rho-search-mu9-12/
+  bb7 r4f2-mu11-shared: smooth D'/disjoint/SP closed; singular (L) open, AP unrev R/bb7-r4f2-mu11-shared/
+  bb7 shared-end-b-strata: (2,3)/(1,3) & (2,5)/(2,5) B holds, ECS only, R7(i) OPEN R/bb7-shared-end-b-strata/
+  bb7 r6b-4-10-census: delta_inf/e table j odd, ECS, no excl; realiz. j>3 open R/bb7-r6b-4-10-census/
+  bb7 r6c-galois-orbits: Thm F6 Galois profinite inv, quartic orbit ISWS; Q3/Q4 open R/bb7-r6c-galois-orbits/
+  bb7 sole-active-class: Lemma MG excl bb6 survivors, ISWS; R7(v) OPEN r(W)>=3 R/bb7-sole-active-class/
+  bb7 valuative-o-followup: (O) OK, node-loc forcing FALSE, retires (N)-leaf R/bb7-valuative-o-followup/
   DIG: research/coord-20260922/dig/crosswalk.md (existing tools per open cell; read before any task)
   bb6 shared-end-cubic-pairs: (2,3)/(2,3) shared-end excl outside III*; Opus+Luna IPWS (C_20260923_R7_SHARED_END_CUBIC_PAIR_EXCLUSION) R/bb6-shared-end-cubic-pairs/
   bb6 r8c-cubic-fibre-qk: Thm C3 gives a class-wide cubic-coordinate polynomial inverse and excl row-8c deg_u=3 in the exact global chart; Opus+Luna IPWS (C_20260923_CUBIC_SOURCE_COORDINATE_INVERSE) R/bb6-r8c-cubic-fibre-qk/

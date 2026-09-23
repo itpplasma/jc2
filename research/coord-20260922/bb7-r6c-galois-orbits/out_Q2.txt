@@ -1,0 +1,4 @@
+Q2 braids 11 expsums [1, 2, 2, 2, 2, 2, 2, 2, 2, 3, 7] total 27
+Q2 G: Finitely presented group < x0 |  >  abelian inv: (0,)
+Q2 [G:<g1>] = 1
+nrels 44  [G:<x0>] = 1  abelian inv (0,)
