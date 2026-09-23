@@ -6,6 +6,11 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL (23 Sep, after bb5 + R6/row-8c connector round): research/final-assembly-20260921/13-coverage-refresh-20260923f.md (see post-base correction) = RED row 8c (one ramified component or shared-end realisations only; separated ends fall to SP/SP_k: (N)/(1,9) j=2 mu>54 (U0)/(Kc)/(Kp); AM-stuck deg_u P>=3, smallest m=u p_N=38 z=(1,6,1), plus marked-chart universality; nodal o=3; j>=3), R6 (depth>=2; (a') I>=2, smallest I=2 (4,6) mu=9; (b) special (4,10) levels beyond j=3/a2=17, generic (4,10), other types; (c) as a class, (4,14) s=7 29 bad values), R7 (shared ends outside (2,3)/(2,5), equal kappa (V)/(L) strata, mu=6 datum r_0>=3, E=0 chains, sole-active (H3)), R4 f=2. R5(ii) CLOSED at the non-special coprime marked-end contract; (4,6) I=1 R6(b) profile CLOSED; special (4,10) j=3/a2=17 CLOSED at all indices.
+  cr1 hodge-ih-purity: no-go, AUTHOR-PROOF unrev, excludes no RED cell R/cr1-hodge-ih-purity/
+  cr1 valuative-tree-jacobian: (V)/(T) done; excl needs global N-vs-node fix R/cr1-valuative-tree-jacobian/
+  cr1 pushforward-connection-fuchs: no-go AUTHOR-PROOF, only known facts R/cr1-pushforward-connection-fuchs/
+  cr1 frobenius-point-counts: no-go AUTHOR-PROOF, no content beyond homology R/cr1-frobenius-point-counts/
+  cr1 symplectic-sh-covering: no-go AUTHOR-PROOF; Prop D lifting OPEN R/cr1-symplectic-sh-covering/
   bb5 ends-check-sp-s4: S3 shared [0:1:0]; S4 sep; leaves a-c not well-posed yet R/bb5-ends-check-sp-s4/
   bb5 shared-end-product: Thm SE excludes (2,3)/(2,5) shared-end pair; unreviewed R/bb5-shared-end-product/
   bb5 r8c-am-stuck: Lemma QK+Thm(B) exclude row-8c (N) deg_u P=2; P>=3 OPEN R/bb5-r8c-am-stuck/
