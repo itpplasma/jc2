@@ -2252,6 +2252,31 @@ nodes:
   - research/autonomous-20260923/f-fractional-resonance-family/check.log
   - research/autonomous-20260923/f-fractional-resonance-family/review-astra/review.md
 
+- id: F_20260923_HOSTILE_DEFORMATION_CRITICAL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/f-hostile-deformation-low/review-astra/review.md
+  lane: RETAINED-POLE
+  depends_on:
+  - F_20260922_B2_SURFACE_SCOPE_TRANSFER
+  statement: >-
+    On z²-1=4x²w, every F=x p(z)+h(z)+w²q(z) has an actual critical point
+    with x nonzero when p is nonzero squarefree of degree at most four,
+    p(1)p(-1) is nonzero, q is nonzero of degree at most two, and deg h>=5.
+  result: >-
+    The degree-five horizontal polar cover has at least 20 zeros of F_z
+    counting multiplicity. All omitted finite places are poles except at
+    most one shared double root, where at most one zero escapes; common
+    simple roots give an actual critical point directly. Thus a chart
+    critical point exists, excluding any regular nonzero-constant mate.
+  boundary: >-
+    The q=0 hostile output is critical-free. Other coupled compensations,
+    arbitrary surface outputs, pair normalization, and unrestricted JC2
+    remain open.
+  files:
+  - research/autonomous-20260923/f-hostile-deformation-low/proof.md
+  - research/autonomous-20260923/f-hostile-deformation-low/frozen.patch
+  - research/autonomous-20260923/f-hostile-deformation-low/review-astra/review.md
+
 - id: F_20260922_DANIELEWSKI_ALL_POSITIVE_EXPONENTS
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260922/danielewski-general/review-luna/review.md
