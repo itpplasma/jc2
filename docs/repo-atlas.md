@@ -181,6 +181,7 @@ G. Surfaces and the F hedge
 │   all-words-max}, odd-surface-polar-low, cas-mixed-surface-pairs-low (PLAN F section)  PASS  M
 ├─ r/autonomous-20260923/f-three-weight-polar/ mixed (-2n,1,2) family: full polar critical point   IPWS  M
 ├─ r/autonomous-20260923/f-additive-potential/ all additive phi(w)+f(x)+h(2v-1) excluded   IPWS  M
+├─ r/autonomous-20260923/f-mixed-rectangle/ bimonic A(x,w)+h(z): all h if m<=2n+2   IPWS  M
 ├─ R/f-mixed-search/ 72 bounded candidates, not a nonexistence proof                   ECS  M [MISSING]
 ├─ r/a1-20260922/{trace-power-control,retained-pole-first-integrals}/ F exclusion classes   M
 ├─ r/frontier-parallel-20260920/E-SPECIAL/ geometric symmetry certificate frozen, unintegrated  L

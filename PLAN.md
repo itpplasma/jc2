@@ -435,6 +435,14 @@ actual critical point on the full polar curve, and the remaining elementary
 cases meet reviewed endpoint or weight-one obstructions. It subsumes the
 earlier [three-weight polar theorem](research/autonomous-20260923/f-three-weight-polar/review-astra/review.md).
 No normalization of arbitrary pair members into the additive form is known.
+The [mixed-rectangle theorem](research/autonomous-20260923/f-mixed-rectangle/review-astra/review.md)
+also excludes every `F=A(x,w)+h(2v-1)` when `A` has nonzero constant
+extreme `x^m,w^n` coefficients, `m,n>=2`, and `m<=2n+2`; all interior
+mixed terms and all `h` are allowed. For `m>2n+2`, it excludes
+`deg h<=2n` and `deg h>=m-1`, leaving the middle band open. An exact
+critical-free example without the two constant extremes blocks dropping
+that two-sided polar guard wholesale; its retained restrictions are
+constant, so it is not a bracket-one candidate.
 The [two-shear seed classification](research/autonomous-20260922/submersion-automorphism-seed-low/review-astra/review.md)
 now also passes for arbitrary shear degrees: every surviving submersion in
 that family has retained degree one. The [all-word theorem](research/autonomous-20260922/submersion-all-words-max/review-astra/review.md)

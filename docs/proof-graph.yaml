@@ -2172,6 +2172,34 @@ nodes:
   - research/autonomous-20260923/f-additive-potential/check_ambient.py
   - research/autonomous-20260923/f-additive-potential/review-astra/review.md
 
+- id: F_20260923_MIXED_RECTANGLE_POLAR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/f-mixed-rectangle/review-astra/review.md
+  lane: RETAINED-POLE
+  depends_on:
+  - F_20260922_B2_SURFACE_SCOPE_TRANSFER
+  - F_20260922_VARIABLE_LEADING_TIME_EXCLUSION
+  statement: >-
+    On x^2w=v(v-1), let F=A(x,w)+h(2v-1), where deg_x A=m>=2,
+    deg_w A=n>=2, and the extreme x^m,w^n coefficients are nonzero
+    constants. If m<=2n+2, no polynomial h admits a regular mate
+    with nonzero constant bracket.
+  result: >-
+    For deg h<=2n the reviewed VL-B guard applies literally. For
+    deg h>2n with deg h>=m-1, the two monic polar projections make
+    every omitted finite place a pole of F_z unless an endpoint is
+    already critical; h' dominates at infinity and forces an actual
+    chart critical point. An exact non-bimonic critical-free output
+    falsifies the corresponding unguarded polar claim.
+  boundary: >-
+    When m>2n+2 the band 2n<deg h<m-1 is open. Non-bimonic and
+    arbitrary mixed outputs are not excluded; no general pair
+    normalization, original-plane source adapter, or JC2 conclusion follows.
+  files:
+  - research/autonomous-20260923/f-mixed-rectangle/proof.md
+  - research/autonomous-20260923/f-mixed-rectangle/check_ambient.py
+  - research/autonomous-20260923/f-mixed-rectangle/review-astra/review.md
+
 - id: F_20260922_DANIELEWSKI_ALL_POSITIVE_EXPONENTS
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260922/danielewski-general/review-luna/review.md
