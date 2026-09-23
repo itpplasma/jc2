@@ -264,6 +264,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
                                              R/w8r2-r6b-edge-source-ledger/
       │    w8r2 r7-1015-joint-reflection-pi1: (10,15) member unbuilt, nodal cert unresolved  OPEN
                                              R/w8r2-r7-1015-joint-reflection-pi1/
+      │    w8r3 r5-cyclic-quotient-seifert-classification: k=1 IPWS; lens cap AUTHOR-PROOF; C COND  OPEN
+                                              R/w8r3-r5-cyclic-quotient-seifert-classification/
+      │    w8r3 r6a-cable-end-residue-one: joint-fibre repl REFUTED by exact witness W; F,J AUTHOR-PROOF  OPEN
+                                              R/w8r3-r6a-cable-end-residue-one/
+      │    w8r3 r7-e1-shared-infinity-search: 2 shared-inf pairs mu=5,6,7 both P*-kills, no survivor  OPEN
+                                              R/w8r3-r7-e1-shared-infinity-search/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
