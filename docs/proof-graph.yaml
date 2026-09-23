@@ -19392,6 +19392,33 @@ nodes:
   - research/autonomous-20260923/row8c-line-injectivity-floor-low/freeze.json
   - research/autonomous-20260923/row8c-line-injectivity-floor-low/sources/gwozdziewicz-1993-v1.pdf
   - research/autonomous-20260923/row8c-line-injectivity-floor-low/review-luna/review.md
+- id: C_20260923_ROW8C_NQ_H19_NODAL_LINE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-h19-first-survivor-low/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  statement: >-
+    Classify h_N=19 at the actual original-plane NQ/TD contract and
+    test whether its simultaneous N/E3 support and finite Jacobian
+    jets alone exclude that first survivor.
+  result: >-
+    Only twig triples (0,4,0),(1,2,1),(2,0,2) survive the
+    line-injectivity floor. All have (p3,q3)=(10,15), unique
+    N-initial monomials a*u^2,b*u^3, and line restriction equivalent
+    to (u^2,u^3+eta*u) with eta nonzero, an immersed nodal cubic.
+    An exact formal Keller pair in C[[f]][u] obeys every support
+    bound and has this nodal line; polynomial truncations satisfy
+    J=1 to every prescribed finite f-adic order. Thus a finite-jet
+    argument using only these supports cannot exclude h_N=19.
+  boundary: >-
+    The formal pair and truncations are neither global polynomial
+    Keller maps nor actual NQ twig realizations. Full polynomiality,
+    E1/M data, h_N=19 exclusion, NQ production and JC2 remain open.
+  files:
+  - research/autonomous-20260923/row8c-h19-first-survivor-low/proof.md
+  - research/autonomous-20260923/row8c-h19-first-survivor-low/check.py
+  - research/autonomous-20260923/row8c-h19-first-survivor-low/check.json
+  - research/autonomous-20260923/row8c-h19-first-survivor-low/freeze.json
+  - research/autonomous-20260923/row8c-h19-first-survivor-low/review-luna/review.md
 - id: C_20260923_ROW8C_E2_EXTRA_LEAF_CONTRACTION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna/review.md

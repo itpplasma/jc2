@@ -1,0 +1,16 @@
+{
+  "base_commit": "585d44de8793d13df3881cf9e296446de42c5ec3",
+  "patch_sha256": "7ba5490743b2ba7a9c01d85929b1588452427b3721bc6d7ab8feb16a2271439a",
+  "files": {
+    "research/autonomous-20260923/row8c-h19-first-survivor-low/proof.md": "e75ff8650c61d204cd678b90f7e3c1a5e1485a3956e03e4a5cd8183daa9f093b",
+    "research/autonomous-20260923/row8c-h19-first-survivor-low/check.py": "fcf371c5086553c4657fa76159e70cc38b34af50436e3a7a8d36dabfb08a2751",
+    "research/autonomous-20260923/row8c-h19-first-survivor-low/check.json": "fc0209e8d738eb3ba4725ff45133942b43df1cb1db1bb5583e4528d5d4170368",
+    "research/coord-20260922/bb3-r8c-keller-leading-forms/proof.md": "6c4090fad60d2cb85b88d5cfba6124fa2418cd8c5b9677294bafd7a1c08864df",
+    "research/coord-20260922/bb3-r8c-keller-leading-forms/review-opus/review.md": "850b71d2797ed18b46c9ed40d3552b6614289a08fa3b81d80485d08ccd30b30b",
+    "research/coord-20260922/bl1-r8c-b1-valuative-adjacency/proof.md": "6eacc80d91c561ad538b79f1e7cb69a8c6752be14658670bf2a4cb3d8b695a3f",
+    "research/coord-20260922/bl1-r8c-b1-valuative-adjacency/review-opus/review.md": "1e0f01079841a3da2bcab9f01473f30fe1c6e1b64c23079f395c2cb38c8c1105",
+    "research/autonomous-20260923/row8c-line-injectivity-floor-low/proof.md": "5aabe44b3a358dfaef990b08a7a1524f0e65e59b1a21cc802aa9d467b9266853"
+  },
+  "status": "AUTHOR-PROOF",
+  "check_exit": 0
+}

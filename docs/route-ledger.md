@@ -7379,6 +7379,13 @@ Gwozdziewicz plane theorem forces an automorphism, so a noninvertible
 NQ realization has h_N>=19. The entrance from arbitrary row-8c data
 and h_N>=19 remain open.
 
+At the first h_N=19 NQ survivor, three twig triples remain and every
+source-line restriction is an immersed nodal cubic. An exact formal
+Keller pair in C[[f]][u] respects the complete N/E3 support bounds,
+and its polynomial truncations satisfy every requested finite
+Jacobian jet. This retires a finite-jet-only support contradiction;
+full polynomiality and the actual E1/M geometry remain available.
+
 At the separate exact E1 chart, a Luna-reviewed joint leading-form
 argument identifies the standard (2,3)-corner A0=(d/2,G-d/2) when
 d is even and 2d-2<=G<=2d+1. The GGHV17 necessary table then removes

@@ -303,6 +303,14 @@ docs/frontier-index.md.
   automorphism. Thus noninvertibility forces h_N>=19, superseding
   the earlier h>=10 floor. Production of NQ from arbitrary row-8c
   cable data, and the h_N>=19 residual, remain OPEN.
+- Updated 23 September: C_20260923_ROW8C_NQ_H19_NODAL_LINE_CONTROL
+  is Luna IPWS at the first h_N=19 survivor. Only three twig triples
+  remain, all with p3=10 and a nodal cubic restriction of the full
+  source line. An exact formal Keller solution and polynomial
+  truncations show that simultaneous N/E3 support plus any finite
+  Jacobian jet cannot exclude this case. The next checkpoint needs
+  global polynomiality together with actual E1/M data; h_N=19 and
+  admission of arbitrary row-8c sources to NQ remain OPEN.
 - Updated 23 September: C_20260923_ROW8C_D22_STANDARD_CORNER_FILTER
   is fresh Luna IPWS on the exact E1 chart. For d=22, the joint
   leading-form theorem makes A0=(11,G-11); the GGHV17 table excludes
