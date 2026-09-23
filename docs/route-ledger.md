@@ -7341,5 +7341,20 @@ cells themselves stay open. Coordinator integration of reviewed or exact packets
 - **Counting alone** (Euler, Riemann-Hurwitz, line counts) cannot force the retained sheet
   ([r3-r6](research/coord-20260922/r3-r6-retained-section-loops/proof.md); the no-squeeze theorem).
 
+- **Source-side compactification data alone cannot give row 8c.** An explicit SNC compactification of
+  X=A^2 has a 12-curve Morrow/Ramanujam boundary tree, a smooth Y with Y-X=M=A^1, and a
+  non-contractible twig Mbar(-1)-E1(-1)-E2(-2)-E3(-4)-N
+  ([bb2-r8c-A-morrow-ramanujam](research/coord-20260922/bb2-r8c-A-morrow-ramanujam/proof.md), exact). The model pair has
+  P^3=Q^2, so any proof must use the Keller map itself (algebraic independence, {P,Q}=1).
+- **No local obstruction at |x|=1 in R5(ii) F1:** explicit Z_g-equivariant finite germs with
+  Jac=u^(e-1) and a singular (p,gp-1) discriminant branch exist for every F1 tuple
+  ([bb2-r5ii-equivariant-germ](research/coord-20260922/bb2-r5ii-equivariant-germ/proof.md)). F1 needs a global argument.
+- **No topological Theorem S at order-2 tangential contact:** C={y=0}, D=(t,t^2) gives
+  <a,b|(ab)^2=(ba)^2>, which has D8 quotients with non-commuting meridians. The local product criterion
+  (Prop L) is valid but empty at the tacnode and at the i=2 cusp point
+  ([bb2-r7-theoremS-nontransverse](research/coord-20260922/bb2-r7-theoremS-nontransverse/proof.md), reviewed).
+- **Plumbing-chain reformulation (A) alone does not exclude o>1:** every o is realised by some chain
+  ([bb2-r8c-A-plumbing-check](research/coord-20260922/bb2-r8c-A-plumbing-check/proof.md), exact on the k>0 grid).
+
 Rule from 23 September: an attack that fails must, where possible, return a no-go model or an
 equivalence proof for its route. Such proofs are recorded here and save later work.
