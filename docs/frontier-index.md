@@ -7,6 +7,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL (23 Sep b): research/final-assembly-20260921/09-coverage-refresh-20260923b.md = RED row 8c (gate),
   bb1 r8c-B-cusp-monodromy: (1,9) j=2 leaf 7->2 patterns; Lemma B,O AUTHOR-PROOF R/bb2-r8c-B-cusp-monodromy/
+  independent row8c test: same-M index-three missing-cycle transport from a cusp to infinity; first check the normal-tube framing correction, no exclusion yet.
   bb1 r8c-A-plumbing-check: EXACT-COMP k>0 subgrid PASS, k<=0 out-of-scope R/bb2-r8c-A-plumbing-check/
   bb1 r8c-A-morrow-ramanujam: REFUTED (mechanism); row 8c OPEN, model not Keller R/bb2-r8c-A-morrow-ramanujam/
   bb1 r5ii-equivariant-germ: F1 germ exists AUTHOR-PROOF; g=13 non-qh edge open R/bb2-r5ii-equivariant-germ/
