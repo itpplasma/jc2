@@ -107,3 +107,26 @@ the finite-h source construction, the signed transfer giving Q, and the
 actual embedded annulus/cocore sphere. Keep the normalization and the same
 source throughout. A finite passport, an outgoing Seifert manifold, or
 matrix arithmetic alone does not establish those adapters.
+
+## Concurrent all-cap derivation and smaller review dependency
+
+The final ancestry comparison found a concurrent packet already preserved
+in our parent: `research/connector-20260923/seifert-cap-amplification/`,
+commit `2645736038776a31557114ed4e50c7cba2ee5998` (read after our two
+manuscripts were published). Its `proof.md` and `source-adapter.md` give
+the same smooth h>=3 source exclusion at AUTHOR level. This is overlapping
+work, not another cell closure and not an independent review of this packet.
+
+Its topological consumer is more economical than our full matrix derivation.
+From the shared literal signed slope h=a_i*m_i-lambda_i, two regular fibres
+with linking ell have framings n_i=n_j=ell+1. Their capped annulus has square
+2 regardless of ell's sign. The exceptional h=3 case is treated in BOTH
+Hopf orientations. Thus a reviewer may bypass our global determinant/sign
+calculation when proving the all-cap exclusion, while still checking our
+full matrix as a separate structural result.
+
+The shared load-bearing obligation is the simultaneous ACTUAL source-to-cap
+adapter, not the arithmetic. The separate residue-degree theorem in
+`central_fibre_residue.md` is not supplied by that concurrent packet; it is
+what removes the higher-residue alternative in the combined reduction.
+No concurrent file was changed.
