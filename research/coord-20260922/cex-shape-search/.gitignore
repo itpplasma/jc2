@@ -1,2 +1,4 @@
 # large resumable search checkpoints (kept local)
 ck*/*.jsonl
+ck*/*.jsonl.gz
+__pycache__/
