@@ -7525,3 +7525,13 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   joint contradiction remain open
   ([proof](../research/autonomous-20260922/a1-approximate-root-descent-low/result.md),
   [Luna review](../research/autonomous-20260923/target-degree-nondividing-review-luna/review.md)).
+- **Extra free E2 leaves in the actual row-8c corridor can be removed.**
+  On a full boundary of the original affine plane, a leaf H at E2
+  alongside M(-1)-E1(-1)-E2 has H^2=-1 by unimodularity and signature.
+  With kappa_M=2, adjunction gives kappa_H=-1, so a resolved Keller
+  target morphism contracts H. Blowdown preserves the affine plane and
+  all other boundary valuations. The same argument removes finitely many
+  such leaves. The rest of the bb2 corridor and marked-pole hypotheses
+  remain prerequisites; this does not admit an abstract cable source
+  ([proof](../research/autonomous-20260923/row8c-actual-chart-admission-low/single-leaf-proof.md),
+  [Luna review](../research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna/review.md)).

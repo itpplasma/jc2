@@ -19245,6 +19245,39 @@ nodes:
   - research/autonomous-20260923/row8c-am-stuck-quadratic-low/proof.md
   - research/autonomous-20260923/row8c-am-stuck-quadratic-low/freeze.json
   - research/autonomous-20260923/row8c-am-stuck-quadratic-low/review-luna/review.md
+- id: C_20260923_ROW8C_E2_EXTRA_LEAF_CONTRACTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  applicability_depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Let the full SNC boundary of a blowup completion of the original
+    affine plane contain M(-1)-E1(-1)-E2 with M a leaf and E1 of
+    boundary valence two. Every additional irreducible leaf H adjacent
+    only to E2 is a (-1)-curve. If the actual Keller map extends to a
+    morphism and ord_M(dP wedge dQ)=2, H is also contracted by that map.
+  result: >-
+    The full boundary intersection form is unimodular of signature
+    (1,N-1). Deleting E2 leaves the singular M,E1 block, so determinant
+    expansion along H gives H^2=+/-1; the isotropic M+E1, orthogonal
+    to H, forces the negative sign. Adjunction yields kappa_E2=-2 and
+    kappa_H=-1, incompatible with dominant image of H in the affine
+    target or its infinity line. Blowing H down therefore preserves
+    X=A2, the other boundary valuations, S3, and the resolved target
+    map. The reviewer also checked finite iteration for k distinct such
+    leaves: initial E2^2=-2-k becomes -2 after their contractions.
+  boundary: >-
+    The bb2/NQ polynomial chart follows only when the rest of its
+    algebraic corridor, E3 weight/valence, and marked-pole hypotheses
+    already hold. No corridor, weights, or markings are produced from
+    abstract row-8c cable data; non-leaf branches are not removed.
+    This surface argument has no implication for the three-dimensional
+    normalization control. Proof SHA256
+    e9e8adf57ab2b43ff94ffa1f39280e80fddf3479d85e55c77ccf5f701441ba03.
+  files:
+  - research/autonomous-20260923/row8c-actual-chart-admission-low/single-leaf-proof.md
+  - research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna/review.md
 - id: C_20260923_ROW8C_E1_POLE_DEGREE_TRANSFER
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/connector-20260923/row8c-pole-degree-transfer/review-luna/review.md
