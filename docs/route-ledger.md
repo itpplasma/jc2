@@ -7675,15 +7675,16 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   short stub from arbitrary row-8c cable data remains open
   ([proof](../research/autonomous-20260923/row8c-actual-chart-admission-low/short-stub-coordinate.md),
   [Luna review](../research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna-short-stub/review.md)).
-- **The common marked row-8c chart has a conditional d=18 floor.**
+- **The earlier d=18 first-cell route is conditional.**
   Theorem TD(iv) fixes reduced source-u-degree ratio (2,3), and
   Theorem T gives total degrees (2G,3G) with 16<=G<=2d+1.
   The d=18,G=36 cell has u-degrees (18,27), total degrees
   (72,108), and standard corner (9,27). Calling it the first cell
   needs H5-std, whose case-75 discard is an unproved cited sketch;
   R-NM normalization passed review, but this degree floor remains
-  conditional. Neither this cell nor arbitrary chart admission is
-  resolved
+  conditional. The exact admitted d=18 cell is now excluded, and a
+  separate raw-table argument gives d>=22 in this chart without H5;
+  arbitrary chart admission remains open
   ([R-NM review](../research/final-assembly-20260921/adjudication-20260923/review-r-nm/review.md),
   [corner reconciliation](../research/autonomous-20260923/d18-corner-bridge-reconciliation-luna/review.md)).
 - **The sole-active A6 PIN datum is excluded at every reduced degree.**
@@ -7716,6 +7717,20 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   row-8c chart admission remain open
   ([proof](../research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/proof.md),
   [review](../research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/review-luna/review.md)).
+
+- **The exact common TD/T chart has first numerical cell d=22.**
+  Source normalization retains the original u-degree: for a raw
+  standard corner (a,b), original degrees satisfy G=aM+bN and
+  g=ap+bq. In the small chart range, g<=11 forces a zero weight and
+  hence g=a or b. The raw G25 and G40 rows remain in the table but
+  violate the chart budget at their possible g. Scoped source theorems
+  eliminate d=14/G28, d=16/G32 and d=18/G33; the separately reviewed
+  G3/G1' argument eliminates exact d=18/G36. All d<22 are gone.
+  At d=22 only G44 and corner (11,33) survive, giving u-degrees
+  (22,33) and ordinary degrees (88,132). This is a numerical
+  possibility, not a pair; chart admission and G44 remain open
+  ([proof](../research/autonomous-20260923/common-chart-first-d22-low/proof.md),
+  [Luna review](../research/autonomous-20260923/common-chart-first-d22-low/review-luna/review.md)).
 - **The generic (4,10), I=1, j=1 R6 sector is excluded.**
   The actual-source finite cusp has exponent 2e-1, and reviewed
   C410 bounds it by 17. Reviewed low-index cases cover e<=4;
@@ -7725,7 +7740,7 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   orbits and order-three outer cable fibre give tau(m0)=0.
   The node-free complement is independently excluded. This closes
   only this literal generic (4,10), I=1 source contract; special
-  levels other than the separately closed j=3,5,7 and I>=2 remain open
+  levels other than the separately closed j=3,5,7,13 and I>=2 remain open
   ([cap proof](../research/autonomous-20260923/r6-generic-410-cap-low/proof.md),
   [composition review](../research/autonomous-20260923/r6-generic-410-cap-low/composition/review-luna/review.md)).
 

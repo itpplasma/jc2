@@ -20191,8 +20191,10 @@ nodes:
     GGHV22/ABH94 statements, not a fresh audit of their full proofs.
     No arbitrary row-8c source is shown to possess this chart. The
     exact admitted (72,108) chart cell is now excluded by the separate
-    reviewed G3/G1' result; the numerical floor, higher cells and
-    unrestricted JC2 remain open at this node's conditional scope.
+    reviewed G3/G1' result. The later reviewed raw-table transport
+    theorem gives d>=22 in this exact chart without H5-std; this node's
+    older d=18 numerical implication remains conditional. Arbitrary
+    chart admission, higher cells and unrestricted JC2 remain open.
   files:
   - research/coord-20260922/bl1-r8c-b1-valuative-adjacency/proof.md
   - research/coord-20260922/bl1-r8c-b1-valuative-adjacency/review-opus/review.md
@@ -20264,6 +20266,49 @@ nodes:
   - research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf
   - research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1708.07936v1.pdf
   - research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf
+
+- id: C_20260923_ROW8C_COMMON_CHART_D22_FIRST_CELL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/common-chart-first-d22-low/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_COPRIME_DEGREE_FLOOR
+  - C_20260923_ROW8C_D18_CHART_CELL_EXCLUSION
+  statement: >-
+    Every noninvertible plane Keller pair already satisfying the exact
+    original-plane common TD(iv)/Theorem T chart has even u-degree
+    d=deg_u P>=22. At d=22 its sole numerical cell has u-degrees
+    (22,33), ordinary degrees (88,132), G=44, and normalized standard
+    predecessor corner (11,33).
+  result: >-
+    Nonminimal source normalization and original-frame u-degree
+    transport give G=aM+bN and g=ap+bq; with g<=11, a zero u-weight
+    forces g to equal one coordinate of a raw standard-pair corner.
+    The complete ratio-2:3 census through G0<=45 retains every row,
+    including G0=25 and 40. The chart bound G<=4g+1 rules those rows
+    out arithmetically in this finite range. It leaves only d=14/G28,
+    d=16/G32, d=18/G33 or G36, and d=22/G44. The first three lower
+    standard cases are excluded at their scoped primary-source routes;
+    the exact admitted d=18/G36 cell is excluded by the separately
+    reviewed original-frame G3/G1' theorem. At d=22, the bound forces
+    the inverse normalization affine and G=44.
+  boundary: >-
+    The theorem is conditional on admission to the exact common chart;
+    it does not produce that chart from an arbitrary row-8c source,
+    exclude the G44 survivor, or solve JC2. The raw printed tables and
+    G28/G32/G33 source exclusions are imported at standard-pair scope.
+    It does not use H5-std, the case-75 elimination, an arbitrary-pair
+    H108 claim, or the disputed G40 elimination. The older d18-first
+    implication remains conditional but is superseded in this chart.
+  files:
+  - research/autonomous-20260923/common-chart-first-d22-low/proof.md
+  - research/autonomous-20260923/common-chart-first-d22-low/candidate.patch
+  - research/autonomous-20260923/common-chart-first-d22-low/freeze.json
+  - research/autonomous-20260923/common-chart-first-d22-low/review-luna/review.md
+  - research/autonomous-20260923/gghv-per-pair-scope-repair-low/proof.md
+  - research/autonomous-20260923/gghv-per-pair-scope-repair-low/review-luna/review.md
+  - research/autonomous-20260923/gghv-u-degree-transport-low/proof.md
+  - research/autonomous-20260923/gghv-u-degree-transport-low/review-luna/review.md
 
 - id: C_20260923_ROW8C_D22_STANDARD_CORNER_FILTER
   status: INDEPENDENT-PASS-WITH-SCOPE

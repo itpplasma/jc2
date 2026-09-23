@@ -1,0 +1,262 @@
+{
+  "status": "PASS",
+  "cases": 21,
+  "records": [
+    {
+      "automorphism": "identity",
+      "corner": [
+        2,
+        3
+      ],
+      "weights": [
+        0,
+        1
+      ],
+      "actual": 3
+    },
+    {
+      "automorphism": "identity",
+      "corner": [
+        1,
+        2
+      ],
+      "weights": [
+        0,
+        1
+      ],
+      "actual": 2
+    },
+    {
+      "automorphism": "identity",
+      "corner": [
+        3,
+        2
+      ],
+      "weights": [
+        0,
+        1
+      ],
+      "actual": 2
+    },
+    {
+      "automorphism": "exchange",
+      "corner": [
+        2,
+        3
+      ],
+      "weights": [
+        1,
+        0
+      ],
+      "actual": 2
+    },
+    {
+      "automorphism": "exchange",
+      "corner": [
+        1,
+        2
+      ],
+      "weights": [
+        1,
+        0
+      ],
+      "actual": 1
+    },
+    {
+      "automorphism": "exchange",
+      "corner": [
+        3,
+        2
+      ],
+      "weights": [
+        1,
+        0
+      ],
+      "actual": 3
+    },
+    {
+      "automorphism": "translation",
+      "corner": [
+        2,
+        3
+      ],
+      "weights": [
+        1,
+        0
+      ],
+      "actual": 2
+    },
+    {
+      "automorphism": "translation",
+      "corner": [
+        1,
+        2
+      ],
+      "weights": [
+        1,
+        0
+      ],
+      "actual": 1
+    },
+    {
+      "automorphism": "translation",
+      "corner": [
+        3,
+        2
+      ],
+      "weights": [
+        1,
+        0
+      ],
+      "actual": 3
+    },
+    {
+      "automorphism": "zero_q_shear",
+      "corner": [
+        2,
+        3
+      ],
+      "weights": [
+        1,
+        0
+      ],
+      "actual": 2
+    },
+    {
+      "automorphism": "zero_q_shear",
+      "corner": [
+        1,
+        2
+      ],
+      "weights": [
+        1,
+        0
+      ],
+      "actual": 1
+    },
+    {
+      "automorphism": "zero_q_shear",
+      "corner": [
+        3,
+        2
+      ],
+      "weights": [
+        1,
+        0
+      ],
+      "actual": 3
+    },
+    {
+      "automorphism": "zero_p_shear",
+      "corner": [
+        2,
+        3
+      ],
+      "weights": [
+        0,
+        1
+      ],
+      "actual": 3
+    },
+    {
+      "automorphism": "zero_p_shear",
+      "corner": [
+        1,
+        2
+      ],
+      "weights": [
+        0,
+        1
+      ],
+      "actual": 2
+    },
+    {
+      "automorphism": "zero_p_shear",
+      "corner": [
+        3,
+        2
+      ],
+      "weights": [
+        0,
+        1
+      ],
+      "actual": 2
+    },
+    {
+      "automorphism": "two_positive",
+      "corner": [
+        2,
+        3
+      ],
+      "weights": [
+        2,
+        4
+      ],
+      "actual": 16
+    },
+    {
+      "automorphism": "two_positive",
+      "corner": [
+        1,
+        2
+      ],
+      "weights": [
+        2,
+        4
+      ],
+      "actual": 10
+    },
+    {
+      "automorphism": "two_positive",
+      "corner": [
+        3,
+        2
+      ],
+      "weights": [
+        2,
+        4
+      ],
+      "actual": 14
+    },
+    {
+      "automorphism": "positive_affine",
+      "corner": [
+        2,
+        3
+      ],
+      "weights": [
+        1,
+        1
+      ],
+      "actual": 5
+    },
+    {
+      "automorphism": "positive_affine",
+      "corner": [
+        1,
+        2
+      ],
+      "weights": [
+        1,
+        1
+      ],
+      "actual": 3
+    },
+    {
+      "automorphism": "positive_affine",
+      "corner": [
+        3,
+        2
+      ],
+      "weights": [
+        1,
+        1
+      ],
+      "actual": 5
+    }
+  ],
+  "nonautomorphism_mutant": {
+    "actual": 1,
+    "false_prediction": 2
+  }
+}

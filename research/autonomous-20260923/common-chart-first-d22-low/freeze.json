@@ -1,0 +1,32 @@
+{
+  "base_commit": "befbc3aac6b6c1ccfa55e8e5772ade5ef53c0ab3",
+  "patch_sha256": "037e609239176f8d32bd99329eded851a4cd973c8286b72c5ab66e4cb14e47c2",
+  "files": {
+    "research/autonomous-20260923/common-chart-first-d22-low/proof.md": "fcec9565af4e4de24c08b0fe952ae3ea9d8ce3d9b74bdd924349c6d57df40c37"
+  },
+  "dependencies": {
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/proof.md": "6664e8e7cbc25465824964b3de342171da351c2d883cd9f740ec513de6086c34",
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/review-luna/review.md": "715826bdd554ec9d5fac3016c8a87bc340238f39187447a4bc06114931d2a228",
+    "research/autonomous-20260923/gghv-u-degree-transport-low/proof.md": "37c60dd88838afdeaa3a282c595ad5d15fceea4f96b4748adcd52517360db5b6",
+    "research/autonomous-20260923/gghv-u-degree-transport-low/review-luna/review.md": "f8dd96106fe51f23ec2192a53bfa45f9bbb98db60ff0053c228f1e605b6ff8e3",
+    "research/coord-20260922/bb7-c3-faber-prime-degree/proof.md": "4c860ea1de5d19a4d9f1e8fe14a43714ee6f58559eb6bb6af499abadcfa00365",
+    "research/coord-20260922/bb7-c3-faber-prime-degree/review-luna/review.md": "8395c4fc961cd7d11062bfbad3c5d9d15427636fd2be0c82587fe1c631793df3",
+    "research/coord-20260922/bl1-r8c-b1-valuative-adjacency/proof.md": "6eacc80d91c561ad538b79f1e7cb69a8c6752be14658670bf2a4cb3d8b695a3f",
+    "research/coord-20260922/bl1-r8c-b1-valuative-adjacency/review-opus/review.md": "1e0f01079841a3da2bcab9f01473f30fe1c6e1b64c23079f395c2cb38c8c1105",
+    "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/proof.md": "536aef7757d13c678a8e5142a1681e7e5d5daa7233a6a1151116cf912c266c4d",
+    "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/review-luna/review.md": "bf0608eadc446fddb8c7e8349cad8bc2f63b123151e1821db5cdd2db96389df7",
+    "research/autonomous-20260923/d18-g3-weighted-jacobian-low/review-luna-repair/review.md": "8774fc0c9600aa8dde90865846b3afc03a9494938d3ed3a3c0dcb2219b67776e",
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf": "8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60",
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf": "ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd",
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1708.07936v1.pdf": "e04e3bfd88c62346c467ec7c32f5bb236cdcb2ee4796525408c0c8d68632fcdb"
+  },
+  "status": "AUTHOR-PROOF; new composition needs fresh independent Luna review",
+  "claim": "Exact common TD/T admitted chart has d>=22; d22 forces G44 and normalized corner(11,33).",
+  "not_used": [
+    "H5-std / case75 elimination",
+    "G36-or-G>=42 compound filter",
+    "G40 elimination",
+    "universal GGHV22 Theorem2.1 degree filter"
+  ],
+  "source_read_depth": "Raw primary tables and exact G28 section3, G32 Prop6.1, G33 Prop4.2/Theorem5.1 passages; existing fresh source-scope and G3/G1 reviews reused."
+}

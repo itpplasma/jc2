@@ -419,8 +419,17 @@ docs/frontier-index.md.
   C_20260923_ROW8C_D18_CHART_CELL_EXCLUSION now closes this exact
   admitted cell: a fresh Luna review validates the G1' original-frame
   polygon/edge bridge and its GGHV22 Proposition 4.1 to Corollary 5.7
-  contradiction. It does not supply the conditional numerical floor
-  or admit arbitrary row-8c sources to this chart; those remain OPEN.
+  contradiction. It does not repair H5-std or admit arbitrary row-8c
+  sources to this chart; those remain OPEN.
+- Updated 23 September: C_20260923_ROW8C_COMMON_CHART_D22_FIRST_CELL
+  gives a fresh Luna-reviewed d>=22 floor in the exact common TD/T
+  chart, bypassing H5-std. Original-frame u-degree transport of every
+  raw ratio-2:3 predecessor eliminates the G25/G40 rows from d<=22;
+  scoped standard-case theorems remove d=14/16 and d=18,G33, while
+  the reviewed G3/G1' theorem removes exact d=18,G36. The sole d=22
+  numerical survivor has u-degrees (22,33), ordinary degrees
+  (88,132), and standard corner (11,33). Its exclusion and admission
+  of arbitrary row-8c sources to this chart remain OPEN.
 - Updated 23 September: C_20260923_ODD_S_FIRST_COEFFICIENT_DIVISIBILITY
   remains Luna IPWS on a newly reviewed corrected proof for every original-plane Keller pair with
   deg_u(P,Q)=(8,4s), odd s>0, and nonconstant square leading
