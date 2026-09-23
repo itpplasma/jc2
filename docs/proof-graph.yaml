@@ -17786,6 +17786,66 @@ nodes:
   files:
   - docs/strategy-review-20260922-coordinator.md
 
+- id: C_20260923_R1_ONE_PRIME_CLOSED
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/final-assembly-20260921/review-08-composition-opus/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_SMOOTH_ONE_PRIME_STEIN_TRACE_EXCLUSION
+  - C_20260921_R1_CAP_CONTRACT_ADAPTER
+  statement: >-
+    FA/06 cell R1: no Keller map with mu>1 has irreducible coprime C, Y smooth, and Y minus X one smooth residue-one A1, at any intrinsic excess I.
+  result: >-
+    Composition review (fresh Opus): every consumer clause is supplied by the producer as its review scoped
+    it; conventions (completion V, corners k=eb+r+s-1, lambda=a m-h) agree; one isotopy and one flow fix
+    all corners. The Seifert fact is QUOTED-CHECKED (Geiges-Lange, arXiv:1608.06844v2, Lemma 4.1, Prop. 4.2)
+    and load-bearing.
+  boundary: >-
+    Scope: an actual Keller pair X=A2 -> Y -> A2 with C complete irreducible, coprime 2<=r<s, ordinary infinity; SP1-SP3 (Y smooth, M_j = A1 disjoint, residue degree one); C/201-202 and C/126 at reviewed scope; any I. Not R4 (residue degree >=2), R5 (singular Y or M_j), R6 (special infinity),
+    R7 (reducible C).
+  files:
+  - research/final-assembly-20260921/08-coverage-refresh-20260923.md
+  - research/coord-20260922/w7r2-r1-yside-fibration-cap/proof.md
+  - research/coord-20260922/w7r3-r2-r3-multiprime-cap-adapter/proof.md
+- id: C_20260923_R2_TWO_PRIME_CLOSED
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/final-assembly-20260921/review-08-composition-opus/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_SMOOTH_TWO_PRIME_STEIN_TRACE_EXCLUSION
+  statement: >-
+    FA/06 cell R2: the same exclusion when Y minus X is two disjoint smooth residue-one A1s.
+  result: >-
+    Composition review (fresh Opus): every consumer clause is supplied by the producer as its review scoped
+    it; conventions (completion V, corners k=eb+r+s-1, lambda=a m-h) agree; one isotopy and one flow fix
+    all corners. The Seifert fact is QUOTED-CHECKED (Geiges-Lange, arXiv:1608.06844v2, Lemma 4.1, Prop. 4.2)
+    and load-bearing.
+  boundary: >-
+    Scope: an actual Keller pair X=A2 -> Y -> A2 with C complete irreducible, coprime 2<=r<s, ordinary infinity; SP1-SP3 (Y smooth, M_j = A1 disjoint, residue degree one); C/201-202 and C/126 at reviewed scope; any I. Not R4 (residue degree >=2), R5 (singular Y or M_j), R6 (special infinity),
+    R7 (reducible C).
+  files:
+  - research/final-assembly-20260921/08-coverage-refresh-20260923.md
+  - research/coord-20260922/w7r3-r2-r3-multiprime-cap-adapter/proof.md
+- id: C_20260923_R3_MULTI_PRIME_CLOSED
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/final-assembly-20260921/review-08-composition-opus/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_SMOOTH_TWO_PRIME_STEIN_TRACE_EXCLUSION
+  statement: >-
+    FA/06 cell R3: the same exclusion when Y minus X is hM>=3 disjoint smooth residue-one A1s.
+  result: >-
+    Composition review (fresh Opus): every consumer clause is supplied by the producer as its review scoped
+    it; conventions (completion V, corners k=eb+r+s-1, lambda=a m-h) agree; one isotopy and one flow fix
+    all corners. The Seifert fact is QUOTED-CHECKED (Geiges-Lange, arXiv:1608.06844v2, Lemma 4.1, Prop. 4.2)
+    and load-bearing.
+  boundary: >-
+    Scope: an actual Keller pair X=A2 -> Y -> A2 with C complete irreducible, coprime 2<=r<s, ordinary infinity; SP1-SP3 (Y smooth, M_j = A1 disjoint, residue degree one); C/201-202 and C/126 at reviewed scope; any I. Not R4 (residue degree >=2), R5 (singular Y or M_j), R6 (special infinity),
+    R7 (reducible C).
+  files:
+  - research/final-assembly-20260921/08-coverage-refresh-20260923.md
+  - research/coord-20260922/w7r3-r3-multiprime-stein-trace/proof.md
+  - research/coord-20260922/w7r3-r2-r3-multiprime-cap-adapter/proof.md
 - id: C_20260923_G0_COMPLETE_DIVISOR_A1_NORMALIZED
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/g0-closure-review/review.md
