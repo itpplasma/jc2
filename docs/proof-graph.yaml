@@ -2145,6 +2145,33 @@ nodes:
   - research/autonomous-20260923/f-three-weight-polar/check_ambient.py
   - research/autonomous-20260923/f-three-weight-polar/review-astra/review.md
 
+- id: F_20260923_ADDITIVE_POTENTIAL_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/f-additive-potential/review-astra/review.md
+  lane: RETAINED-POLE
+  depends_on:
+  - F_20260922_B2_SURFACE_SCOPE_TRANSFER
+  - F_20260922_DANIELEWSKI_RETAINED_LINE_EXCLUSION
+  - F_20260922_VARIABLE_LEADING_TIME_EXCLUSION
+  - D0_BALANCED_THREE_LAYER_POISSON_EXCLUSION
+  statement: >-
+    On x^2w=v(v-1), no output F=phi(w)+f(x)+h(2v-1) with arbitrary
+    polynomial profiles has a regular nonzero-constant Poisson-bracket mate.
+  result: >-
+    For deg phi>=2, f'(0)=0 gives a retained critical point and deg f=1
+    meets reviewed P1. With deg f>=2 and f'(0)!=0, deg h<=2 deg phi meets
+    reviewed VL-B, while higher deg h makes F_z pole at every omitted
+    place of the complete polar curve, forcing an actual chart critical
+    point. Deg phi<=1 meets the reviewed retained-line restriction.
+  boundary: >-
+    Low-degree and weight-one branches need not have critical points. No
+    arbitrary output normalization, genuinely coupled mixed-term exclusion,
+    original-plane source adapter, or unrestricted JC2 conclusion follows.
+  files:
+  - research/autonomous-20260923/f-additive-potential/proof.md
+  - research/autonomous-20260923/f-additive-potential/check_ambient.py
+  - research/autonomous-20260923/f-additive-potential/review-astra/review.md
+
 - id: F_20260922_DANIELEWSKI_ALL_POSITIVE_EXPONENTS
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260922/danielewski-general/review-luna/review.md

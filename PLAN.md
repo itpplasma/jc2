@@ -427,22 +427,22 @@ The [submersion theorem](research/autonomous-20260922/surface-submersion-boundar
 excludes every v-free output F in C[x,w] of x-degree at most two from a
 bracket-one pair, with unrestricted w-degree. It uses the branch restriction
 and a complete rational critical-value count, removing affine separation
-within this class. Higher x-degree and genuine v-dependence remain open;
-the next structural test is the full algebraic polar curve, not a larger
-bounded mate search. The [three-weight polar theorem](research/autonomous-20260923/f-three-weight-polar/review-astra/review.md)
-now finds an actual critical point for every
-`F=w^n+alpha*x+beta*x^2+h(2v-1)`, `n>=2`, `alpha*beta!=0`, with arbitrary
-polynomial `h`. It reaches the one-negative/two-positive-weight residual
-left by D0's balanced theorem, including members outside the rational-time
-leading guard. This is one family, not a normalization of arbitrary pair
-members. The [two-shear seed classification](research/autonomous-20260922/submersion-automorphism-seed-low/review-astra/review.md)
+within this class. General higher-x-degree and genuinely coupled
+v-dependent outputs remain open. The [additive-potential theorem](research/autonomous-20260923/f-additive-potential/review-astra/review.md)
+excludes every `F=phi(w)+f(x)+h(2v-1)` with arbitrary polynomial profiles:
+low `h`-degree meets reviewed VL-B literally, high `h`-degree gives an
+actual critical point on the full polar curve, and the remaining elementary
+cases meet reviewed endpoint or weight-one obstructions. It subsumes the
+earlier [three-weight polar theorem](research/autonomous-20260923/f-three-weight-polar/review-astra/review.md).
+No normalization of arbitrary pair members into the additive form is known.
+The [two-shear seed classification](research/autonomous-20260922/submersion-automorphism-seed-low/review-astra/review.md)
 now also passes for arbitrary shear degrees: every surviving submersion in
 that family has retained degree one. The [all-word theorem](research/autonomous-20260922/submersion-all-words-max/review-astra/review.md)
 now excludes the entire polynomial-automorphism orbit of the fixed seed
 U+U^2 V^2, including arbitrary affine frames and both coefficient resonances.
 The bounded-coordinate proof uses Jung generation for actual automorphisms.
 Further word-length search in this orbit is retired; other seeds and genuine
-v-dependent outputs require a distinct argument.
+coupled v-dependent outputs require a distinct argument.
 
 The [fresh VL scope audit](research/autonomous-20260922/odd-surface-polar-low/freshreview-astra/review.md)
 confirms that F=p(w)+xA(w)+beta(2v-1), deg A>deg p>=2, is already
