@@ -13,6 +13,13 @@ This file is a coverage record. It changes no graph status and promotes only wha
 states. Key: IPWS = INDEPENDENT-PASS-WITH-SCOPE, AP = AUTHOR-PROOF, COND = CONDITIONAL, ECS =
 EXACT-COMPUTATION-SCOPED. `R/` = `research/coord-20260922/`, `AU/` = `research/autonomous-20260923/`,
 `CN/` = `research/connector-20260923/`, `FA/` = `research/final-assembly-20260921/`.
+Post-base correction (23 September, fresh Luna IPWS):
+`C_20260923_R6_GENERIC_46_I1_FULL_EXCLUSION` closes the complete irreducible
+generic-infinity (4,6), I=1 cell by a reviewed e<=9 bound, the bounded e=2,3,4
+end census, the reviewed e=5..9 exclusions, and the node-free theorem. The
+special-infinity alternative was already closed. The generic (4,6) e=5..9
+open entries below are superseded; R6(b) at other degrees, I>=2 and
+depth>=2 remain open.
 Inputs: FA/08, FA/11, `R/bb4-*` with `review-opus/`, the w11r* packets (absorbed in FA/10, nothing
 new), `FA/audit-20260923/audit.md`, and the parallel commits `1e5f3526..bc70f47e`. JC2 remains OPEN.
 

@@ -18135,8 +18135,10 @@ nodes:
     every possible base of which has torsion or first Betti number above
     one. Either contradicts H1=Z for a one-torus-boundary submanifold of S3.
   boundary: >-
-    Only this generic-infinity e=5 cell is closed. Generic e>=6, other
-    degree types, I>=2, reducible support and unrestricted JC2 remain open.
+    This packet alone closes only the generic-infinity e=5 cell. The
+    later reviewed e=6..9 and full-cell compositions are separate;
+    other degree types, I>=2, reducible support and unrestricted JC2
+    remain open.
   files:
   - research/autonomous-20260923/r6-generic-46-i1-low/proof.md
   - research/autonomous-20260923/r6-generic-46-i1-low/freeze.json
@@ -18169,6 +18171,39 @@ nodes:
   - research/autonomous-20260923/r6-generic-46-i1-low/extension/proof.md
   - research/autonomous-20260923/r6-generic-46-i1-low/extension/freeze.json
   - research/autonomous-20260923/r6-generic-46-i1-low/extension/review-luna/review.md
+
+- id: C_20260923_R6_GENERIC_46_I1_FULL_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r6-generic-46-i1-low/composition/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
+  - C_20260921_R1_NODE_FREE_EXCLUSION
+  - C_20260922_SI_MPRIME2_BOUNDED_END_COVER_EXCLUSION
+  - C_20260923_R6_GENERIC_46_I1_E5_EXCLUSION
+  - C_20260923_R6_GENERIC_46_I1_E6_E9_EXCLUSION
+  statement: >-
+    Exclude an actual plane Keller map whose complete irreducible
+    nonproper divisor has birational polynomial normalization degrees
+    (4,6), generic infinity and intrinsic finite excess I=1, including
+    both node-free and multibranch finite-point patterns.
+  result: >-
+    The reviewed node-free theorem excludes the all-unibranch branch.
+    Otherwise the actual I=1 source entrance yields mu=2e and a unique
+    (2,2e-1) cusp. The degree-six rational projective closure has total
+    delta ten, with finite delta at least e and infinity delta at least
+    one, so 2<=e<=9. Generic infinity has the actual a2=11 marked cap;
+    the reviewed bounded end-cover theorem excludes e=2,3,4, and
+    separate Luna-reviewed packets exclude e=5,6,7,8,9.
+  boundary: >-
+    This closes only the generic-infinity (4,6), I=1 actual-source cell.
+    The separately reviewed special-infinity theorem closes the other
+    infinity alternative in this degree frame. Other degree types,
+    I>=2, reducible support, deeper ends and unrestricted JC2 remain open.
+  files:
+  - research/autonomous-20260923/r6-generic-46-i1-low/composition/proof.md
+  - research/autonomous-20260923/r6-generic-46-i1-low/composition/freeze.json
+  - research/autonomous-20260923/r6-generic-46-i1-low/composition/review-luna/review.md
 
 - id: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE

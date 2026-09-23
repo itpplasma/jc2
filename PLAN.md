@@ -36,10 +36,10 @@ docs/frontier-index.md.
   - R7: the R_k product sector (Theorem K);
   - R6(a'): the all-depth end clauses.
 - Open:
-  - R6 depth>=2, I=1 nonprimitive generic infinity outside the reviewed (4,6)
-    e=5..9 cells, the full
-    protected-rigid I>=2 class R6(c), I>=2 special-infinity SP1/SP3 producers, and other
-    R6(b) degree types; the irreducible r=1 wall descends to existing r>=2 cells
+  - R6 depth>=2; R6(b) I=1 nonprimitive infinity at degree types other
+    than the reviewed (4,6) profile; the full protected-rigid I>=2 class R6(c), I>=2
+    special-infinity SP1/SP3 producers, and other R6(b) degree types;
+    the irreducible r=1 wall descends to existing r>=2 cells
     (C_20260923_IRREDUCIBLE_R1_WALL_DESCENT, Luna IPWS);
   - R7: several active components, mixed types or equal kappa, E=0 U1*, and sole-active
     supports outside the reviewed generating, one-fibre and Theorem K contracts.
@@ -59,8 +59,12 @@ docs/frontier-index.md.
 - Updated 23 September: C_20260923_R6_GENERIC_46_I1_E6_E9_EXCLUSION extends that
   actual-source obstruction to generic (4,6), I=1 at e=6,7,8,9; its odd-index
   argument holds at every odd e>=3. The e=6 and e=8 cases retain all companion
-  covers and fillings. The lower-index bounded-cover composition is being checked
-  separately; other R6 degree types, I>=2 and depth remain open.
+  covers and fillings. C_20260923_R6_GENERIC_46_I1_FULL_EXCLUSION composes the
+  reviewed index bound, node-free theorem, generic marked cap and bounded
+  e=2,3,4 census with these e=5..9 results. The whole generic (4,6), I=1
+  cell is now Luna IPWS; with the separate special-infinity theorem, both
+  infinity alternatives in this R6(b) source profile are closed. Other R6 degree
+  types, I>=2 and depth remain open.
 - Updated 23 September: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL retires the
   I=1 scalar one-prime squeeze at I=2. A consistent two-prime e=4,c=2,mu=9
   ledger and exact special (4,6) two-cusp/four-node target curve survive it.
