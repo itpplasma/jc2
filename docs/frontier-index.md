@@ -338,6 +338,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
                                               R/w11r2-edge-omitted-node-uniform/
       │    w11r2 edge35-presentation-revalidation: L4 now shows abelian signature too, contra r1 OPEN
                                               R/w11r2-edge35-presentation-revalidation/
+      │    w11r3 row8c-cusp-orbit-lemma: LC cusp-orbit lemma AP+ECS unrev; smooth-Y (1,9) mu=27 excl COND 8c OPEN
+                                              R/w11r3-row8c-cusp-orbit-lemma/
+      │    w11r3 cusp-orbit-oracle: GAP refutes LC formula n<=12 (S^3 ctrex); e=18,a=5 check not run OPEN
+                                              R/w11r3-cusp-orbit-oracle/
+      │    w11r3 row8c-puiseux-orbit-uniform: LC_PQ generalizes LC; mu=27 smooth-Y excl COND, lens surv; mu>=54 open
+                                              R/w11r3-row8c-puiseux-orbit-uniform/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
