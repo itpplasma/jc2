@@ -18054,7 +18054,7 @@ nodes:
   result: >-
     Source S^3 = V_0 u P_M with P_M the exterior of the nontrivial knot #K_j; Alexander gives a solid torus, Gordon-Luecke fixes its meridian, and the transfer relation forces [h]=0, contradicting h.m_M=+-1.
   boundary: >-
-    Gordon-Luecke 1989 has only a secondary statement receipt. Also moot by BGV Cor 11.4(1) (every M_j is a smooth A1). Y singular (case ii) is not covered.
+    Gordon-Luecke 1989 Theorem 2 QUOTED-CHECKED against the primary source (research/coord-20260922/literature-t3/gordon-luecke-1989-qc.md). Also moot by BGV Cor 11.4(1) (every M_j is a smooth A1). Y singular (case ii) is not covered.
   files:
   - research/coord-20260922/w8r2-r5-singular-stein-trace/proof.md
 - id: C_20260923_R7_RK_PRODUCT_SECTOR_EXCLUSION
