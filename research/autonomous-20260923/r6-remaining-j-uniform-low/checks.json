@@ -1,0 +1,133 @@
+{
+  "status": "PASS",
+  "semigroup_rows": [
+    {
+      "j": 11,
+      "delta": 28,
+      "finite_delta": 8,
+      "e_max": 6
+    },
+    {
+      "j": 15,
+      "delta": 30,
+      "finite_delta": 6,
+      "e_max": 6
+    },
+    {
+      "j": 17,
+      "delta": 31,
+      "finite_delta": 5,
+      "e_max": 5
+    },
+    {
+      "j": 19,
+      "delta": 32,
+      "finite_delta": 4,
+      "e_max": 4
+    }
+  ],
+  "source_cases": [
+    {
+      "j": 11,
+      "e": 5,
+      "B": 2,
+      "G": 1,
+      "N": 5,
+      "A": 2,
+      "shapes": [
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "assemblies": 0
+    },
+    {
+      "j": 11,
+      "e": 6,
+      "B": 2,
+      "G": 2,
+      "N": 3,
+      "A": 1,
+      "shapes": [
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "assemblies": 0
+    },
+    {
+      "j": 15,
+      "e": 5,
+      "B": -2,
+      "G": 1,
+      "N": 5,
+      "A": -2,
+      "shapes": [
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "assemblies": 0
+    },
+    {
+      "j": 15,
+      "e": 6,
+      "B": -2,
+      "G": 2,
+      "N": 3,
+      "A": -1,
+      "shapes": [
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "assemblies": 0
+    },
+    {
+      "j": 17,
+      "e": 5,
+      "B": -4,
+      "G": 1,
+      "N": 5,
+      "A": -4,
+      "shapes": [
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "assemblies": 0
+    }
+  ],
+  "torus_translations": 1008,
+  "scope": "Exact arithmetic only; topology and source premises are written proof inputs"
+}

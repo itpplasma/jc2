@@ -7837,3 +7837,16 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   [edge review](../research/autonomous-20260923/row8c-g44-original-frame-low/review-luna/review.md),
   [reduction proof](../research/autonomous-20260923/row8c-g44-polynomial-consumer-low/proof.md),
   [reduction review](../research/autonomous-20260923/row8c-g44-polynomial-consumer-low/review-luna/review.md)).
+
+- **The remaining four literal R6 (4,10), I=1 levels are closed.**
+  For j=11,15,17,19, the infinity delta and C410 leave five
+  high-index cases. All have signed even B=13-j with gcd(e,B)<=2.
+  The full actual-S3 cap equations and every retained companion sheet
+  exclude both gcd values, including negative B and regular cap
+  fillings. Reviewed low-index and node-free results finish each
+  source sector. Combined with the separately reviewed exclusions
+  for j=1,3,5,7,9,13, every literal odd index j=1..19 in the
+  birational polynomial (4,10), I=1 profile has been excluded.
+  Other degree types, I>=2, reducible support and JC2 remain open
+  ([proof](../research/autonomous-20260923/r6-remaining-j-uniform-low/proof.md),
+  [Luna review](../research/autonomous-20260923/r6-remaining-j-uniform-low/review-luna/review.md)).

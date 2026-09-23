@@ -18568,6 +18568,43 @@ nodes:
   - research/autonomous-20260923/r6-j9-cap-low/freeze.json
   - research/autonomous-20260923/r6-j9-cap-low/inputs.json
   - research/autonomous-20260923/r6-j9-cap-low/review-luna/review.md
+- id: C_20260923_R6_SPECIAL_410_REMAINING_J_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r6-remaining-j-uniform-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
+  - C_20260921_R1_NODE_FREE_EXCLUSION
+  statement: >-
+    Exclude every actual complete irreducible A1-normalized plane
+    Keller nonproper-divisor source with birational polynomial curve
+    normalization of degrees (4,10), intrinsic I=1, and literal first
+    odd infinity index j in {11,15,17,19}, at every normal index.
+  result: >-
+    The infinity branch has semigroup (6,10,30+j), delta at infinity
+    (45+j)/2, and finite delta (27-j)/2. This and reviewed C410 leave
+    only (j,e)=(11,5),(11,6),(15,5),(15,6),(17,5) above reviewed
+    e<=4. Their signed cap number B=13-j is nonzero even and
+    G=gcd(e,B) is one or two. Complete actual-S3 cable and companion
+    sheet equations exclude either G: an impossible even ordinary
+    cover, an absent integral Euler record, or too few companion
+    sheets. The proof treats negative B and regular |B/G|=1 filling.
+    The reviewed node-free theorem excludes the complementary source.
+  boundary: >-
+    These four literal levels only. Together with separately reviewed
+    j=1,3,5,7,9,13 exclusions they exhaust odd j=1..19 in the exact
+    (4,10), I=1 profile. Other degree types, I>=2, reducible support,
+    general R6 and unrestricted JC2 remain open. The checker
+    corroborates arithmetic and torus actions; the actual source
+    topology is the written proof and reviewed input.
+  files:
+  - research/autonomous-20260923/r6-remaining-j-uniform-low/proof.md
+  - research/autonomous-20260923/r6-remaining-j-uniform-low/check.py
+  - research/autonomous-20260923/r6-remaining-j-uniform-low/checks.json
+  - research/autonomous-20260923/r6-remaining-j-uniform-low/candidate.patch
+  - research/autonomous-20260923/r6-remaining-j-uniform-low/freeze.json
+  - research/autonomous-20260923/r6-remaining-j-uniform-low/inputs.json
+  - research/autonomous-20260923/r6-remaining-j-uniform-low/review-luna/review.md
 - id: C_20260923_R7_SOLE_ACTIVE_A6_ALL_DEGREE_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r7-a6-all-n-link-low/review-luna/review.md
