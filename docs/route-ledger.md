@@ -7371,6 +7371,14 @@ force p3=4, while the simultaneous N/E3 weights admit no N-initial
 monomial of P. Combined with K7, the residual integer range at this
 original-plane contract is h_N>=10. The NQ producer remains open.
 
+The broader reviewed source-line adapter supersedes this numerical floor:
+at the same NQ/TD original-plane contract, p_N<38 makes P|L0 affine
+or constant. In the constant case, the Keller identity makes Q|L0
+affine; either way the whole source line is injected. The primary
+Gwozdziewicz plane theorem forces an automorphism, so a noninvertible
+NQ realization has h_N>=19. The entrance from arbitrary row-8c data
+and h_N>=19 remain open.
+
 In the odd-s composite source-degree packet, the old inference
 "Puiseux-regular depressed coefficients imply a regular f-derivative"
 is false in a ramified coefficient field. The newly Luna-reviewed

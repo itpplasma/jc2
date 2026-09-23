@@ -287,6 +287,14 @@ docs/frontier-index.md.
   noncontraction of L0, and the two monomial valuations exclude
   h_N=8,9 without E2. With K7 and TD, the residual range is
   h_N>=10; admission of an arbitrary row-8c source to NQ remains OPEN.
+- Updated 23 September: C_20260923_ROW8C_NQ_LINE_INJECTIVITY_H19_FLOOR
+  is fresh Luna IPWS on the original-plane NQ/TD contract. For
+  p_N=2h_N<38, P|L0 has degree at most one; if constant, the
+  restricted Keller identity makes Q|L0 affine. The map is injective
+  on a full source line, so Gwozdziewicz's plane theorem makes it an
+  automorphism. Thus noninvertibility forces h_N>=19, superseding
+  the earlier h>=10 floor. Production of NQ from arbitrary row-8c
+  cable data, and the h_N>=19 residual, remain OPEN.
 - Updated 23 September: C_20260923_ROW8C_AM_STUCK_14_21_EXCLUSION excludes the first
   genuinely proper-power AM-stuck marked face with N poles (14,21). The E1/N data
   force P quadratic with a square coefficient having a simple root; the exact generic

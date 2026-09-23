@@ -19333,6 +19333,34 @@ nodes:
   - research/autonomous-20260923/row8c-h8-h9-low/check.json
   - research/autonomous-20260923/row8c-h8-h9-low/freeze.json
   - research/autonomous-20260923/row8c-h8-h9-low/review-luna/review.md
+- id: C_20260923_ROW8C_NQ_LINE_INJECTIVITY_H19_FLOOR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-line-injectivity-floor-low/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  statement: >-
+    For an actual original-plane Keller pair in the NQ/TD (N) leaf,
+    noninvertibility forces h_N>=19, without the E2 degree identity.
+  result: >-
+    The full coordinate line L0={f=0} has v_N(u)=-19. If its P
+    restriction has degree at least two, monomiality gives p_N>=38.
+    Otherwise P|L0 is affine or constant. In the constant case,
+    restricting J(P,Q)=kappa gives P_f(0,u)Q_u(0,u)=kappa,
+    forcing Q|L0 affine and nonconstant. Thus a Keller map with
+    p_N<38 is injective on the entire source line. Gwozdziewicz's
+    plane injectivity-on-one-line theorem makes it an automorphism.
+    TD gives p_N=2h_N, hence h_N>=19 in the noninvertible NQ leaf.
+  boundary: >-
+    The conclusion is conditional on the actual original-plane NQ/TD
+    contract, including the complete coordinate line and monomial
+    N valuation. Production of that contract from arbitrary row-8c
+    cable data is OPEN. No claim of unrestricted JC2 follows.
+    The three-dimensional control can be injective on a line yet
+    noninvertible, so the cited plane theorem is decisive.
+  files:
+  - research/autonomous-20260923/row8c-line-injectivity-floor-low/proof.md
+  - research/autonomous-20260923/row8c-line-injectivity-floor-low/freeze.json
+  - research/autonomous-20260923/row8c-line-injectivity-floor-low/sources/gwozdziewicz-1993-v1.pdf
+  - research/autonomous-20260923/row8c-line-injectivity-floor-low/review-luna/review.md
 - id: C_20260923_ROW8C_E2_EXTRA_LEAF_CONTRACTION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna/review.md
