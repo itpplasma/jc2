@@ -7915,3 +7915,14 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   local/formal stub-production route is retired
   ([proof](../research/autonomous-20260923/row8c-twoform-boundary-low/proof.md),
   [Luna review](../research/autonomous-20260923/row8c-twoform-boundary-low/review-luna/review.md)).
+
+- **Local multichart support does not justify a bounded row-8c CAS scan.**
+  On the first-free nonmonomial original-plane carrier, the reviewed
+  original support cone, E/M transitions and full-J Laurent equation
+  are exact. Fixed E/M poles, D0 faces and finite jets in those named
+  charts allow unbounded polynomial degree; the explicit family has a
+  critical point and no Keller mate. This retires only a bounded scan
+  inferred from those local data. A full-J bound or complete global
+  boundary support may still make Orevkov-style multichart elimination
+  effective ([proof](../research/autonomous-20260923/row8c-multichart-support-low/proof.md),
+  [Luna review](../research/autonomous-20260923/row8c-multichart-support-low/review-luna/review.md)).

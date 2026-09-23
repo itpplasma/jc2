@@ -20435,6 +20435,37 @@ nodes:
   - research/autonomous-20260923/row8c-nonmonomial-poleone-max/source-inputs.patch
   - research/autonomous-20260923/row8c-nonmonomial-poleone-max/freeze.json
   - research/autonomous-20260923/row8c-nonmonomial-poleone-max/review-luna/review.md
+- id: C_20260923_ROW8C_MULTICHART_SUPPORT_BOUND_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-multichart-support-low/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_NONMONOMIAL_LEADING_INTEGRAL_OBSTRUCTION
+  statement: >-
+    Give the exact original-polynomial support and E/M chart equations on
+    the first-free nonmonomial carrier, and test whether these local
+    conditions justify a bounded exact-CAS search for row-8c admission.
+  result: >-
+    With t=xy and B=x^(m+1)y^m, original monomial support is exactly
+    k+(m+1)n>=0 and k+mn>=0 for t^k B^n. The E and M transitions give
+    exact coefficient conditions, and the full Keller equation is the
+    finite Laurent convolution sum_(k+l=n)(k a_k b_l'-l a_k' b_l)
+    equal to -kappa/B at n=1 and zero otherwise. A family of original
+    polynomials has fixed E poles (2,3), M-regularity, fixed leading
+    D0 faces and arbitrarily high degree while preserving any fixed
+    jets in these named charts. Every member is non-Keller for every
+    mate because its first output has a critical point on x=0.
+    Thus those local data alone supply no degree bound for CAS.
+  boundary: >-
+    The unbounded family is a support-only control, not an actual Keller
+    survivor or row-8c realization. A bound from the full Keller equation
+    or complete global boundary data remains possible. This result does
+    not establish or exclude universal row-8c chart admission.
+  files:
+  - research/autonomous-20260923/row8c-multichart-support-low/proof.md
+  - research/autonomous-20260923/row8c-multichart-support-low/check.py
+  - research/autonomous-20260923/row8c-multichart-support-low/freeze.json
+  - research/autonomous-20260923/row8c-multichart-support-low/review-luna/review.md
 - id: C_20260923_ZERO_CORRECTION_CYCLIC_GERM
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r4-zero-correction-review-luna/review.md

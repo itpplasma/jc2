@@ -615,6 +615,16 @@ docs/frontier-index.md.
   the exact E pole, original-coordinate degree lower bounds follow.
   The multi-root control and later nonmonomial stages survive, so
   arbitrary row-8c chart admission remains OPEN.
+- Updated 23 September: C_20260923_ROW8C_MULTICHART_SUPPORT_BOUND_CONTROL
+  is fresh Luna IPWS on that same first-free original-plane carrier.
+  It gives the exact original-polynomial support cone, E/M chart
+  coefficient conditions, and the full all-layer Keller equation.
+  Fixed E/M poles, D0 leading faces and finite jets admit unbounded
+  original polynomial degrees, so they do not justify a bounded CAS
+  scan. The explicit unbounded family has a critical point and no
+  Keller mate. A finite scan needs a global support bound derived
+  from additional boundary data or the full Keller equation; neither
+  row-8c admission nor a counterexample follows.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;
