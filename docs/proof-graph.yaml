@@ -17889,6 +17889,30 @@ nodes:
   - docs/cubic-ramification-and-residue-cover-bound.md
   - docs/audits/cubic-ramification-luna-20260923.md
 
+- id: C_20260923_R4_RESIDUE_COLLAPSE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r4-residue-degree-max/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_INDEX_THREE_RESIDUE_COVER_BOUND
+  statement: >-
+    Test whether the reviewed index-three, residue-degree-two branch geometry
+    alone forces a collapsed polynomial target-coordinate fibre.
+  result: >-
+    An exact finite degree-twelve map with residue cover b to b squared has
+    the permitted critical (2,3) cusp, another (2,5) cusp, and one node.
+    No polynomial target coordinate has a fibre of its image curve supported
+    at one point. The proposed geometry-only collapsed-fibre adapter fails.
+  boundary: >-
+    This is not a Keller source or an R4 exclusion: its Jacobian is
+    nonconstant, its etale locus is A1 times Gm, and its component cost is
+    twelve rather than the actual-plane allowance mu minus one equals eleven.
+    An original-plane restriction beyond the residue data remains open.
+  files:
+  - research/autonomous-20260923/r4-residue-degree-max/proof.md
+  - research/autonomous-20260923/r4-residue-degree-max/check.py
+  - research/autonomous-20260923/r4-residue-degree-max/review-luna/review.md
+
 - id: C_20260922_COMPACT_MONODROMY_NO_SLACK
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/no-slack-genus-drop/review-sonnet/review.md

@@ -7288,3 +7288,14 @@ survivor has an oversized root; the known (8,12) control remains. The
 all-degree sample family is already affine-line-excluded, so it does not
 establish strict new-class coverage. No universal integrality or descent
 producer follows from this necessary filter.
+
+
+## Index-three residue geometry does not force a collapsed fibre — 23 September 2026
+
+The [independent Luna review](../research/autonomous-20260923/r4-residue-degree-max/review-luna/review.md)
+passes an exact finite-map control with the reviewed `e=3, f=2` critical
+branch pattern but no collapsed fibre under any polynomial target coordinate.
+Retire only the implication from that residue geometry alone to the
+collapsed-active-fibre consumer. The map is not Keller and fails the
+original-plane boundary budget by one; a source-specific restriction could
+still exclude its extra cusps or node and close the actual R6/R7 cell.
