@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "scope": "necessary diagrams and local algebra only",
+  "actual_degree_bound": 12,
+  "actual_range": [
+    {"e":2,"G":2,"N":1,"cable_shapes":3,"assemblies":[]},
+    {"e":3,"G":1,"N":3,"cable_shapes":1,"assemblies":[]},
+    {"e":4,"G":2,"N":2,"cable_shapes":3,"assemblies":[]},
+    {"e":5,"G":5,"N":1,"cable_shapes":3,"assemblies":[]},
+    {"e":6,"G":2,"N":3,"cable_shapes":3,"assemblies":[]},
+    {"e":7,"G":1,"N":7,"cable_shapes":1,"assemblies":[]},
+    {"e":8,"G":2,"N":4,"cable_shapes":3,"assemblies":[]},
+    {"e":9,"G":1,"N":9,"cable_shapes":1,"assemblies":[]},
+    {"e":10,"G":10,"N":1,"cable_shapes":11,"assemblies":[]},
+    {"e":11,"G":1,"N":11,"cable_shapes":1,"assemblies":[]},
+    {"e":12,"G":2,"N":6,"cable_shapes":3,"assemblies":[]}
+  ],
+  "calibration_range": [13,60],
+  "calibration_surviving_shapes": [
+    {"e":40,"G":10,"N":4,"cable_shapes":11,"assemblies":[{"k":3,"t":4,"v":1,"count":48}]}
+  ],
+  "calibration_not_source_realizations": true,
+  "counts": {"boundary_lattices":3658,"raw_companion_records":137,"cable_shapes":179},
+  "degree_bound_equality_cases": [[3,2,5],[6,4,10]],
+  "infinity_first_odd_coefficient": "-5*b/3",
+  "jet_delta": {"50":24,"64":24,"80":24},
+  "semigroup": {"generators":[6,10,33],"conductor":48,"gaps":24},
+  "finite_delta_budget": 12
+}
