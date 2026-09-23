@@ -1,0 +1,16 @@
+# family	pair	source	note
+c48	(96,144)	bn1 d=24 cell list, C48a-e (A0=(12,36))	chart envelope a<=24,b<=48+a; Cor 1.6 face vertex; rho=(-1,1)
+c45	(90,135)	bn1 d=24 cell list, C45 (A0=(12,33))	chart envelope, (2,1)-top x^24y^66, superset of the cell
+c42	(84,126)	bn1 d=24 cell list, C42 (A0=(12,30))	chart envelope, (2,1)-top x^24y^60, superset of the cell
+h_72_108_8_28	(72,108)	[ALG] row A0=(8,28) (3,2); GGHV22 frontier	homogeneous, top (x^8y^28)^2, full triangle
+h_72_108_9_27	(72,108)	[ALG] row A0=(9,27) (2,3); GGHV22 frontier	homogeneous, top (x^9y^27)^2
+h_84_126_7_35	(84,126)	[ALG] row A0=(7,35) (2,3)	homogeneous
+h_84_126_12_30	(84,126)	[ALG] row A0=(12,30) (3,2)	homogeneous (C42 corner)
+h_88_132_11_33	(88,132)	[ALG] row A0=(11,33) (2,3)	homogeneous (G44 corner; chart version = campaign A)
+h_90_135_9_36	(90,135)	[ALG] rows A0=(9,36)	homogeneous
+h_90_135_12_33	(90,135)	[ALG] row A0=(12,33) (2,3)	homogeneous (C45 corner)
+h_96_144_8_40	(96,144)	[ALG] row A0=(8,40) (3,2)	homogeneous
+h_96_144_12_36	(96,144)	[ALG] rows A0=(12,36), five chains	homogeneous (C48 corner)
+h_98_147_7_42	(98,147)	[ALG] rows A0=(7,42)	homogeneous
+h_100_150_10_40	(100,150)	[ALG] rows A0=(10,40)	homogeneous
+h_80_120_8_32	(80,120)	[ALG] row A0=(8,32) (3,2)	homogeneous; max<125, already excluded by GGHV22 (scale control)
