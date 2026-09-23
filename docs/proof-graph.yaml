@@ -19271,6 +19271,40 @@ nodes:
   - research/autonomous-20260923/r7-order4-pencil-ob-low/candidate.patch
   - research/autonomous-20260923/r7-order4-pencil-ob-low/freeze.json
   - research/autonomous-20260923/r7-order4-pencil-ob-low/review-luna/review.md
+- id: C_20260923_R7_NODAL_DELTA_NODE_TANGENCY_A4_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r7-delta-components-low/review-luna/review.md
+  lane: R7
+  depends_on:
+  - C_20260923_R7_NODAL_III_ORDER4_EXCLUSION
+  statement: >-
+    Test the unstratified extension of sampled pi_1=Z² across the
+    residual nodal III* Delta loci, at the simultaneous node-tangency
+    point b=-8/9, e=4i/27 of the literal two-cubic affine support.
+  result: >-
+    Both cubics are irreducible nodal curves. The partner meets one
+    branch of the first cubic's node with multiplicity two and the
+    other with multiplicity one. A certified exact affine van Kampen
+    presentation has a nonabelian A4 quotient, witnessed by literal
+    generators a=(12)(34), b=(123), and corroborated by a sheared
+    projection and independent permutation oracle. Thus its complement
+    group is not Z²; generic Delta sample groups cannot be continued
+    over this special point without a separate stratum argument.
+  boundary: >-
+    This is one unmarked affine two-component complement only. It is
+    no Keller source, gives no actual OB-marked action or R7 exclusion,
+    and does not refute Z² on generic open Delta strata. Three residual
+    Delta components, their special points, and general R7 remain open.
+  files:
+  - research/autonomous-20260923/r7-delta-components-low/proof.md
+  - research/autonomous-20260923/r7-delta-components-low/zvk_gen.sage
+  - research/autonomous-20260923/r7-delta-components-low/node-tangent-correct.log
+  - research/autonomous-20260923/r7-delta-components-low/node-tangent-shear.log
+  - research/autonomous-20260923/r7-delta-components-low/check.py
+  - research/autonomous-20260923/r7-delta-components-low/check.json
+  - research/autonomous-20260923/r7-delta-components-low/candidate.patch
+  - research/autonomous-20260923/r7-delta-components-low/freeze.json
+  - research/autonomous-20260923/r7-delta-components-low/review-luna/review.md
 - id: C_20260923_R7_VERTICAL_NODE_THREE_ACTIVE_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r7-three-active-ob-low/review-luna/review.md

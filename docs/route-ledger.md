@@ -7864,6 +7864,16 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   ([proof](../research/autonomous-20260923/r7-order4-pencil-ob-low/proof.md),
   [Luna review](../research/autonomous-20260923/r7-order4-pencil-ob-low/review-luna/review.md)).
 
+- **Delta-wide abelianity fails at a nodal node-tangency point.**
+  For the literal pair with b=-8/9 and e=4i/27, one partner branch
+  is tangent to a self-node branch of the first cubic. A certified
+  affine complement presentation has a nonabelian A4 quotient, so
+  generic sampled pi1=Z² cannot be promoted over the whole Delta
+  component by unstratified continuation. This control has no marked
+  Keller-source action; separate generic and special strata remain
+  live ([proof](../research/autonomous-20260923/r7-delta-components-low/proof.md),
+  [Luna review](../research/autonomous-20260923/r7-delta-components-low/review-luna/review.md)).
+
 - **Nodal residual curve data alone do not close NQ by Euler counting.**
   The exact normalized-curve formula is chi(T)=n-sum e_b over
   finite-target missing places. An everywhere-etale map from C* x A1

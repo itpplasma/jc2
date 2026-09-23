@@ -261,6 +261,14 @@ docs/frontier-index.md.
   sum is then mu, contradicting the reviewed source Euler bound
   mu-1. The three remaining nodal Delta components are still only
   sampled Z² controls; general R7 and row 8c remain OPEN.
+- Updated 23 September: C_20260923_R7_NODAL_DELTA_NODE_TANGENCY_A4_CONTROL
+  is fresh Luna IPWS at the exact residual nodal point b=-8/9,
+  e=4i/27. Its two-cubic affine complement surjects onto nonabelian
+  A4, so the sampled Z² calculations cannot be extended unchanged
+  across the whole Delta component. The partner is tangent to one
+  branch of the first cubic's node. This is an unmarked complement
+  control, not an actual Keller-source exclusion; generic Delta
+  strata and marked OB/Euler analysis remain OPEN.
 - Updated 23 September: C_20260923_R7_NODAL_III_STAR_U5_U7_EXCLUSION
   is Luna IPWS at the complete two-ramified-component nodal III*
   support on U5 or U7, with extra unramified missing curves allowed.
