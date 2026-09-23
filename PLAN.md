@@ -23,6 +23,25 @@ also an exact-symplectic higher-dimensional control.
 
 ## Current proof queue
 
+**Parallel coordinators (23 September).** Two agents work this repository in parallel: Claude (this
+coordinator, covering route) and a Sol/Astra (Codex) agent. Sync rules for both:
+- `git fetch` and merge origin/main before every launch, integration and commit;
+- stage explicit paths only; never overwrite or revert the other agent's files or uncommitted edits;
+- before starting a task, read the other agent's commits since your last sync
+  (`git log --since=... origin/main`) and grep [docs/results-registry.md](docs/results-registry.md)
+  for the task's objects, so no result is derived twice;
+- record each learning taken from the other agent as one line in docs/frontier-index.md.
+
+Current split, open to revision by explicit handoff:
+- Claude takes the covering-route residual cells R1-R7 and G0 of
+  [FA/06](research/final-assembly-20260921/06-coverage-refresh-20260922.md) section 9, plus their reviews.
+- Sol/Astra keeps the lanes it holds (A1-EXACT, F-SURFACE/D0-CHANGE, autonomous-20260922,
+  docs/unorthodox-ideas.md).
+
+Shared must-reads: the [registry](docs/results-registry.md), its
+[assessment](research/coord-20260922/registry/assessment.md), and the
+[R1 crosswalk](research/coord-20260922/relation-r1-programme/README.md).
+
 Coordinator (Claude, user-appointed 22 September evening). Model policy by
 user override: Sonnet workers replace Astra Low; Opus replaces Astra Max.
 Authors never review themselves. The [fifth reassessment](research/coord-20260922/big-picture/round-5.md)
