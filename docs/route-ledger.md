@@ -7838,6 +7838,16 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   [reduction proof](../research/autonomous-20260923/row8c-g44-polynomial-consumer-low/proof.md),
   [reduction review](../research/autonomous-20260923/row8c-g44-polynomial-consumer-low/review-luna/review.md)).
 
+- **The G44 face equation alone is insufficient.**
+  The repaired successor theorem yields exact x-degrees (6,9) and
+  a (3,-1) face equation for the admitted polynomial bracket-x pair.
+  An exact quadratic-field pair satisfies that equation, the whole
+  bracket -x and both total degrees, while missing the prescribed
+  ordinary top binomials. Thus any G44 exclusion must use those full
+  top forms or another genuinely new constraint. The chart cell remains
+  open ([proof](../research/autonomous-20260923/row8c-g44-bracketx-consumer-low/proof.md),
+  [Luna review](../research/autonomous-20260923/row8c-g44-bracketx-consumer-low/review-luna/review.md)).
+
 - **The remaining four literal R6 (4,10), I=1 levels are closed.**
   For j=11,15,17,19, the infinity delta and C410 leave five
   high-index cases. All have signed even B=13-j with gcd(e,B)<=2.

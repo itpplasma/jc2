@@ -1,0 +1,26 @@
+{
+  "base_commit": "304052a51d8063b6c28fc9f23179b5c07962497d",
+  "patch_sha256": "d1686ef3feaaeacd25bd0af3a533a81d93df463d41dbcf84c57091809e5554f5",
+  "status": "AUTHOR-PROOF; fresh independent review required",
+  "claims": [
+    "necessary G44 column-and-face reduction after one optional constant translation",
+    "exact quadratic-field control retires face-equation-only exclusion"
+  ],
+  "files": {
+    "proof.md": "df517d93b2b0c60aab84878f086e87a78fcf733367ece9cb9ce1d0586ad64611",
+    "check.py": "123c2427e5a95b38937f44422106cc59aa43ee3d387d3b3496661c2d3ec4c75e",
+    "control.json": "e28712f3bebdbd4568360777572d6bd5a2341f673f4fd9dbe0a58449513bc1e1",
+    "face-saturated-dp.sing": "9ebbe303c0e8bcaa4003986eea13e541970e2ae27f3d65a68884d0d749a8309b",
+    "face-saturated-dp.log": "adb627679727bd7d26fe308cc6b222a6f0f84818c157856046c16d7263bffb67",
+    "runs.json": "2d4bd81ef1776376e446423ff0a47c646cab9418288a72545777c356b5458e72"
+  },
+  "sources": {
+    "research/autonomous-20260923/row8c-g44-original-frame-low/proof.md": "023699db74877ef11a2464bc1bfa3de591567f0e5e586ee02982aee37fdfb3a5",
+    "research/autonomous-20260923/row8c-g44-original-frame-low/review-luna/review.md": "0754758c0c2030124be629473413dd41c46279c4c014d37b2ac95c36d3895ed1",
+    "research/autonomous-20260923/row8c-g44-polynomial-consumer-low/proof.md": "0233b4666d06241cae4d8bb55ec81e361bb4afd2c87a1e573f58cc981a7958cb",
+    "research/autonomous-20260923/row8c-g44-polynomial-consumer-low/review-luna/review.md": "e72bf1a608e8dd62b4aa99a19f2e02ba0c263be6bcb9c71fa83d87f55eecc3d5",
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf": "8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60",
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf": "ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd"
+  },
+  "no_authority_edits": true
+}

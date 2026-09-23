@@ -519,6 +519,15 @@ docs/frontier-index.md.
   necessary presentation, not a new Keller pair or G44 exclusion;
   the published four-corner consumer does not yet apply. G44 and
   arbitrary row-8c chart admission remain OPEN.
+- Updated 23 September: C_20260923_ROW8C_G44_BRACKETX_COLUMN_FACE_CONTROL
+  is fresh Luna IPWS at that exact admitted chart. A repaired successor
+  argument, allowing one necessary constant translation, gives
+  x-degrees (6,9), monomial highest columns and the (3,-1) face
+  equation 2z a b'-3z a'b-a b=-kappa for deg(a,b)=(5,8).
+  A quadratic-field polynomial pair satisfies the full bracket-x
+  identity and face equation with degrees (22,33), so a face-only
+  exclusion is false. Its ordinary top forms do not match the required
+  G44 binomials; their exact compatibility is the next OPEN consumer.
 - Updated 23 September: C_20260923_ODD_S_FIRST_COEFFICIENT_DIVISIBILITY
   remains Luna IPWS on a newly reviewed corrected proof for every original-plane Keller pair with
   deg_u(P,Q)=(8,4s), odd s>0, and nonconstant square leading

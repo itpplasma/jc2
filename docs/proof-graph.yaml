@@ -20863,6 +20863,43 @@ nodes:
   - research/autonomous-20260923/row8c-g44-polynomial-consumer-low/candidate.patch
   - research/autonomous-20260923/row8c-g44-polynomial-consumer-low/freeze.json
   - research/autonomous-20260923/row8c-g44-polynomial-consumer-low/review-luna/review.md
+- id: C_20260923_ROW8C_G44_BRACKETX_COLUMN_FACE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-g44-bracketx-consumer-low/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_G44_POLYNOMIAL_REDUCTION
+  statement: >-
+    Determine a necessary column and first nonaligned face for the
+    exact admitted G44 polynomial bracket-x pair, retaining the
+    additional aligned (-3,0) successor omitted by a shortcut; test
+    whether the face equation alone excludes the cell.
+  result: >-
+    A lawful linear shear and at most one constant translation give
+    polynomials of total degrees (22,33), x-degrees (6,9), bracket
+    -kappa*x and prescribed full ordinary top binomials. Their
+    (3,-1) faces have p=xy*a(xy³), q=x*b(xy³), with degrees of a,b
+    equal to (5,8), nonzero constants, and
+    2z*a*b'-3z*a'*b-a*b=-kappa. An explicit pair over a quadratic
+    number field satisfies this equation and the whole bracket-x
+    identity with degrees (22,33), while its ordinary top forms are
+    single monomials rather than the required G44 binomials.
+  boundary: >-
+    The column-and-face reduction requires the exact admitted G44
+    chart. The quadratic-field control retires face-equation-only
+    exclusion, not the full-top-form G44 consumer. Arbitrary chart
+    admission, the G44 cell and JC2 remain open.
+  files:
+  - research/autonomous-20260923/row8c-g44-bracketx-consumer-low/proof.md
+  - research/autonomous-20260923/row8c-g44-bracketx-consumer-low/check.py
+  - research/autonomous-20260923/row8c-g44-bracketx-consumer-low/control.json
+  - research/autonomous-20260923/row8c-g44-bracketx-consumer-low/face-saturated-dp.sing
+  - research/autonomous-20260923/row8c-g44-bracketx-consumer-low/face-saturated-dp.log
+  - research/autonomous-20260923/row8c-g44-bracketx-consumer-low/runs.json
+  - research/autonomous-20260923/row8c-g44-bracketx-consumer-low/candidate.patch
+  - research/autonomous-20260923/row8c-g44-bracketx-consumer-low/freeze.json
+  - research/autonomous-20260923/row8c-g44-bracketx-consumer-low/review-luna/review.md
+  - research/autonomous-20260923/row8c-g44-bracketx-consumer-low/review-luna/independent_oracle.py
 - id: C_20260923_ROW8C_D22_STANDARD_CORNER_FILTER
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/row8c-d22-corner-low/review-luna/review.md
