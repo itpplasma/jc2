@@ -1,0 +1,4 @@
+# h_12_3_5.txt mu=12 r=3 type=[5] s=5 c=1 MG/HS=True umax=0 DONE classes=256 orbits=6 nodes=6114631 missing_moves=0 secs=1
+PRE-LAT SEED orbit=95 size=22 P=11.1 cinf=2 budget-admissible cusp pairs (U.o.nmin)=['8.7.7+8.7.7'] minper=11 |G|=239500800 rep=0,1,2,3,4,5,6,8,10,7,11,9|0,1,2,5,3,7,4,6,8,9,10,11|1,3,0,4,2,5,6,7,8,9,10,11
+PRE-LAT SEED orbit=214 size=52 P=7.5 cinf=2 budget-admissible cusp pairs (U.o.nmin)=['8.15.15+8.15.15', '8.15.15+8.7.7', '8.7.7+8.7.7'] minper=35 |G|=239500800 rep=0,1,2,3,4,5,6,8,10,7,11,9|0,1,2,5,7,4,3,6,8,9,10,11|1,3,0,4,2,5,6,7,8,9,10,11
+# orbits=6 pass(type+CUSP+B+COL+GEN+INF)=2 F1pass=2 PRE-LAT-SEEDS=2
