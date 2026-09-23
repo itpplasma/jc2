@@ -1,0 +1,3 @@
+PASS cap patterns h=3..8, cone orders=2..6: 3251; exact rational oracle
+PASS peripheral cycle tests e,f=1..6: 882; unit-coefficient mutation checked
+PASS: 9282 exact assertions; bounded checks, not a topology review
