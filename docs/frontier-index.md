@@ -5,16 +5,15 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 (`sed -n 1,20p`) before reading more. Routing: `docs/repo-atlas.md` (every programme, by theme), `PLAN.md` (queue),
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
-  TRUE RESIDUAL: research/final-assembly-20260921/06-coverage-refresh-20260922.md section 9 = cells R1-R7 + G0
-  G0 CLOSED (IPWS, 23 Sep): nonproper set = pi(Z), complete divisor, A1-normalized components, from
+  TRUE RESIDUAL (23 Sep): research/final-assembly-20260921/08-coverage-refresh-20260923.md = RED R4, R5, R6, R7
+    G0 CLOSED (IPWS, R/g0-closure-review/). R1-R3 (smooth, residue-one, coprime irreducible, every hM>=1)
+    excluded at SP scope: hM=1 IPWS; hM>=2 = CAP_hM (IPWS) + two-prime / T_hM consumers (IPWS), clause match
+    in 08 s.3, coordinator record pending. Left: admission Y smooth, M_j smooth (R5), f_j=1 (R4; Theorem R AP);
+    R6(a') SP1/SP3 at special infinity + (b),(c); R7 smallest (10,15) joint reflection. Name your 08 cell.
   NOTE TO ALL AGENTS: generic graph duals (r,r+1) are ALREADY excluded at reviewed level (C/84-85,
     ORDINARY_COPRIME_EXCLUSION). w6r1 clean-star and research/connector-20260923/ray-separation.md
-    (all-r ray separation, AP) are alternative proofs, not residual progress. Target FA/06 cells R1-R7.
-    genus-drop Theorem A; no Jelonek/Chau needed. Stronger coprime-type package still on Chau 2004 T1
-    R/g0-closure-review/
-    (reviewed consumers, no producers). Coord rounds w3-w6 mostly re-derived CLOSED cells (curve B,
-    graph duals C/84-85, L5, B_4, N1): every new task must name its FA/06 cell. Assessment:
-    research/coord-20260922/registry/assessment.md
+    (all-r ray separation, AP) are alternative proofs, not residual progress. Assessment of rounds w3-w6
+    (mostly re-derived CLOSED cells): research/coord-20260922/registry/assessment.md
 Status key: IPWS = INDEPENDENT-PASS-WITH-SCOPE, AP = AUTHOR-PROOF,
 ECS = EXACT-COMPUTATION-SCOPED, QC = QUOTED-CHECKED. R = research/coord-20260922.
 
