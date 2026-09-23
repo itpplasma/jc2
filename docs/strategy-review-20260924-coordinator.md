@@ -40,6 +40,14 @@ filling and polynomial support are separate methods that may close different
 classes. Keep a counterexample-realization test for a complete surviving
 cover, including the constant Jacobian and a noninvertibility certificate.
 
+Subtract reviewed coverage before assigning the covering task:
+`C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION` already excludes every
+coprime `(3,s)` curve with exactly two unibranch `A_even` cusps and otherwise
+nodes as complete active Keller support, at all degrees. A new full-group
+identity there is useful only if it supplies a genuinely new consumer;
+its source-class exclusion is not a new closure. Move the main covering
+attack to a support class outside that theorem's hypotheses.
+
 ## Short failure filter
 
 Before assigning a new proof search, compare it with the exact control in
@@ -63,6 +71,12 @@ degree-(4,6) nodal ansatz is already excluded over `C` by the imported
 low-degree Keller theorem and an explicit collision; its finite-field
 Groebner record is calibration only.
 
+The proposed weighted-completion shortcut now has a reviewed finite-fold
+counterexample: target infinity can pull back to two generic primes even
+when its meridian order is one. Weighted intersection numbers alone do not
+fix a single cap framing. Reopen that route only with a Keller-specific
+one-prime/unramifiedness producer and actual source-labelled slopes.
+
 ## Reviewed 24 September change and next pivot
 
 `C_20260924_ROW8C_K_CUSP_ACTUAL_SOURCE_EXCLUSION` excludes the cuspidal
@@ -75,12 +89,13 @@ direct pre-admission exclusions. The reviewed seven-sheet LAT theorem is
 all-exponent for its local type but covers only the three named census
 orbits at that census's recorded scope.
 
-The reviewed odd full-product cusp theorem now removes a wider local
-class when its exact monodromy hypotheses hold. A reviewed central-fibre
-extension supplies the necessary saturation `N/gcd(N,n)=2e-N` even when
-fibre monodromy is nontrivial; saturated actions survive. Its next
-consumer is a source-placement statement, not another finite exponent scan. The
-row-8c split face already forces two distinct actual index-three primes
+The reviewed odd-orbit theorem now tests every transitive odd local
+`T(2,n)` action by three central-block cycle counts. Positive defect
+excludes the exact complete isolated-cusp orbit; zero-defect actions
+survive. Its full-product predecessor supplies the sharper necessary
+saturation `N/gcd(N,n)=2e-N`. The next consumer is a source-placement
+statement or a new obstruction for zero-defect actions, not another
+finite exponent scan. The row-8c split face already forces two distinct actual index-three primes
 with vector `(2,3)` each, but the Q54 cap witness has no source-preserving
 adapter that places both in one complete marked frame. A depth-two cap
 remains compatible with the stated local constraints. Pursue that adapter

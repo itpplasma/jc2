@@ -6,7 +6,28 @@ Historical entries below preserve the status language of their checkpoint;
 when they conflict with a later review, the current proof graph and `PLAN.md`
 win.
 
-## Seven-sheet LAT established; smooth cusp formal obstruction, 24 September 2026
+## Weighted infinity one-prime shortcut retired at finite-map scope, 24 September 2026
+
+The [reviewed finite-fold control](../research/coord-20260922/bp1-weighted-completion-pilot/review-luna-max/review.md)
+has two generic primes over the irreducible divisor at infinity of
+`P(1,1,3)` despite meridian order one. It refutes the proposed implication
+"finite polynomial map plus weighted target gives one irreducible pullback
+infinity prime." The correct projection formula concerns the square of
+the full pullback sum. A Keller-specific one-prime theorem, generic
+unramifiedness, and source-labelled cap slopes would all be new inputs;
+the control does not refute such a stronger route.
+
+## Odd cusp-link obstructions and smooth cusp formal obstruction, 24 September 2026
+
+The [reviewed arbitrary odd-orbit parity theorem](../research/connector-20260924/odd-cycle-cusp-obstruction/review-odd-orbit-luna-max/review.md)
+computes the mod-two link homology of any transitive odd local
+`T(2,n)` action after all actual meridian fillings from the three cycle
+counts on its central blocks. Positive rank is even and excludes the
+complete isolated-cusp orbit on an actual plane Keller normalizer.
+Zero rank is a necessary survival condition; even orbits, extra local
+branches and arbitrary R7 source admission remain open. This subsumes
+the single-cycle/full-product hypotheses of the earlier packets
+as a parity test, while retaining their sharper exact saturation forms.
 
 The [reviewed odd full-product cusp theorem](../research/connector-20260924/odd-cycle-cusp-obstruction/review-luna-max/review.md)
 extends the local-link obstruction to odd local sheet number `N` and all
@@ -19,8 +40,7 @@ R7 admission. The [reviewed central-fibre extension](../research/connector-20260
 removes the trivial-fibre assumption for this full-product single-cycle
 class: an actual source requires `N/gcd(N,n)=2e-N`. Its explicit nine-sheet
 central-three action survives, so this condition is a sharp test, not a
-blanket cusp exclusion. The broader odd-orbit parity packet is still
-author proof pending a separate review.
+blanket cusp exclusion.
 
 The [reviewed seven-sheet theorem](../research/coord-20260922/bp1-r7v-lat-engine-mu10/review-luna-max/review.md)
 computes a finite noncyclic branched-link `H_1` for every admissible

@@ -24,15 +24,16 @@ Parallel authors get distinct theorem-sized gaps and compact source-pinned
 packets; their detailed logs stay on disk. Do not duplicate agents on one
 derivation or repeatedly load the full graph, PLAN, and history.
 
-**Active distinct assignments.** A Luna worker tests joint actual-prime
-placement on the reviewed row-8c split face; another tests full-complement
-relations in the unbounded trigonal FF class; another constructs a complete
-two-prime R6 marked filling. A fresh Luna reviewer checks the incoming
-odd-cycle cusp-link author proof. The Fable and Opus one-shot strategy runs
-are still pending; incorporate their exact proposals after they finish.
-The current [strategy](docs/strategy-review-20260924-coordinator.md) gives
-the failure filters and decisive checkpoints. None of these tasks is a
-prerequisite for all other routes.
+**Immediate checkpoints.** On row 8c, produce a source-preserving map from
+the two actual index-three split-face primes to one complete Q54 marked
+frame, or show exactly why the node-isolation and cap-placement premises
+fail. On the covering side, test a genuinely unclosed support class:
+`C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION` already covers the
+coprime two-`A_even` trigonal class at every degree. For R6 `I>=2`, use
+one complete multi-prime signed filling with actual peripheral data.
+The [strategy](docs/strategy-review-20260924-coordinator.md) records
+failure filters and falsifiers. Distinct author and review jobs may run
+concurrently; no one checkpoint is mandatory for every route.
 
 ## Work backward from the target
 
@@ -85,8 +86,12 @@ within that exact local class; it does not admit arbitrary R7 sources to
 the class. A fresh Luna Max review also passes
 `C_20260924_R7_ODD_FULL_PRODUCT_CENTRAL_SATURATION`: without assuming
 `c^n=1`, the central-fibre order `d=N/gcd(N,n)` must equal `2e-N` on an
-actual source. The saturated exceptions survive this test. A broader
-odd-orbit cycle-count theorem is AUTHOR-PROOF pending its own review.
+actual source. The saturated exceptions survive this test. The broader
+`C_20260924_R7_ODD_ORBIT_CUSP_PARITY` now has an independent review: it
+applies to every transitive odd local `T(2,n)` orbit with a complete
+isolated cusp divisor, regardless of meridian or product cycle type.
+Positive mod-two defect is excluded; zero-defect odd orbits and source
+admission remain OPEN.
 
 **R7 degree-eleven trigonal closure (23 September).** A fresh review
 excludes every complete irreducible active support with

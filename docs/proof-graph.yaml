@@ -22683,12 +22683,67 @@ nodes:
     nine-sheet central-three action satisfies it and has trivial H1
     in tested exponents. The theorem does not admit arbitrary R7
     passports to the full-product, single-cycle isolated-cusp class.
-    The broader odd-orbit parity author proof awaits separate review.
+    The broader odd-orbit parity theorem is reviewed separately.
   files:
   - research/connector-20260924/odd-cycle-cusp-obstruction/central-extension.md
   - research/connector-20260924/odd-cycle-cusp-obstruction/central_check.py
   - research/connector-20260924/odd-cycle-cusp-obstruction/central-verification.json
   - research/connector-20260924/odd-cycle-cusp-obstruction/review-central-luna-max/review.md
+
+- id: C_20260924_R7_ODD_ORBIT_CUSP_PARITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260924/odd-cycle-cusp-obstruction/review-odd-orbit-luna-max/review.md
+  lane: R7
+  depends_on:
+  - C_20260923_COMPONENTWISE_MULTIPLE_MISSING_LAT
+  statement: >-
+    For any transitive odd-N permutation action of the T(2,n) knot
+    group, n odd, quotient by the central regular-fibre action h=c^n.
+    If a0,c0,x0 act on the h-blocks, the actual meridian-filled cover
+    M has dim_F2 H1(M)=z(x0)+1-z(a0)-z(c0)=2g+r-1.
+  result: >-
+    All peripheral fillings have odd multiplicity except the r
+    order-two fibres from fixed x0 blocks, yielding the cycle-count
+    formula with r positive odd. A positive value is at least two and
+    contradicts reviewed componentwise MLAT for an actual plane Keller
+    normalizer whose complete local ramified divisor is this one cusp
+    and whose connected local sheet orbit is the stated action.
+  boundary: >-
+    Zero defect is a necessary survival condition, not a source
+    realization. Even local orbits, additional active local branches,
+    arbitrary R7 passport admission and global Keller compatibility
+    remain OPEN. No JC2 conclusion follows.
+  files:
+  - research/connector-20260924/odd-cycle-cusp-obstruction/odd-orbit-parity.md
+  - research/connector-20260924/odd-cycle-cusp-obstruction/odd_orbit_check.py
+  - research/connector-20260924/odd-cycle-cusp-obstruction/odd-orbit-verification.json
+  - research/connector-20260924/odd-cycle-cusp-obstruction/review-odd-orbit-luna-max/review.md
+
+- id: C_20260924_WEIGHTED_INFINITY_ONE_PRIME_FINITE_MAP_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-weighted-completion-pilot/review-luna-max/review.md
+  lane: COVERING-CONTROL
+  depends_on: []
+  statement: >-
+    Finiteness of a polynomial map and irreducibility of the weighted
+    target infinity divisor do not imply one prime over its generic
+    valuation, nor does meridian order one imply one prime.
+  result: >-
+    For F=(x,y^2+x^2y), degree mu=2 and target weights (1,1,3),
+    normalization over generic weighted infinity has two distinct
+    unramified residue-one primes D1,D2. The infinity meridian acts
+    trivially, k=1, but pullback L_infty=D1+D2. Only the total
+    intersection (D1+D2)^2=2/3 follows from projection formula.
+  boundary: >-
+    This is a non-Keller finite fold. It refutes the finite-map
+    one-prime bridge in the weighted-completion proposal, not a
+    stronger theorem using actual Keller or original-plane source
+    constraints. Individual cap framings remain uncomputed.
+  files:
+  - research/coord-20260922/bp1-weighted-completion-pilot/proof.md
+  - research/coord-20260922/bp1-weighted-completion-pilot/check.py
+  - research/coord-20260922/bp1-weighted-completion-pilot/check.log
+  - research/coord-20260922/bp1-weighted-completion-pilot/review-luna-max/review.md
 
 - id: C_20260924_ROW8C_FORMAL_CUSP_ORDER_TWO_OBSTRUCTION
   status: INDEPENDENT-PASS-WITH-SCOPE

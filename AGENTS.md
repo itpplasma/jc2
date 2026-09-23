@@ -6,7 +6,7 @@ Resolve the unrestricted target in `docs/target.md`: prove all four polynomial i
 
 Read only this hierarchy at startup:
 
-1. `docs/frontier-index.md`, the compact live entrypoint (with `docs/repo-atlas.md` for past programmes; check it before starting new work, and grep docs/results-registry.md for the task's objects and mechanisms), then `PLAN.md`, the sole live queue and route selection;
+1. `docs/frontier-index.md`, the compact live entrypoint (with `docs/repo-atlas.md` for past programmes; check it before starting new work, and grep docs/results-registry.md for the task's objects and mechanisms), then the first screen of `PLAN.md` and only the assigned task's section; the full plan is not a startup read;
 2. `python3 scripts/proof_context.py --frontier --tree`, or `--node NODE_ID --tree N` for the assigned dependency slice;
 3. the exact proof, scoped review, and closest hostile control for the task.
 
