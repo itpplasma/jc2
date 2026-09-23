@@ -18,7 +18,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   bb1 r6b-budget-coupling: COND, Lemma W AUTHOR-PROOF; chirality/transitivity gaps R/bb2-r6b-budget-coupling/
   bb1 r5ii-census-c1-review: INDEP-PASS (3,5) mu=10 split; L5/L7 rho unrerun R/bb2-r5ii-census-c1-review/
   bb1 w11r2-bezout-review: progress checkpoint, see file for scoped review R/bb2-w11r2-bezout-review/
-    R5(ii) (hM=1 COND on row 8c; hM>=2), R6(a') I>=2, R6 depth>=2, R6(b), R6(c), R7 (multi-active, non-(N), E=0 e>=3, E=1 mu=6)
+    R5(ii) (hM=1 t=2 COND on row 8c; hM>=2), R6(a') I>=2, R6 depth>=2, R6(b), R6(c), R7 (multi-active, non-(N), E=0 e>=3, E=1 mu=6)
   R1-R3 CLOSED (IPWS composition review 23 Sep, R/../final-assembly-20260921/review-08-composition-opus/):
     smooth Y, smooth residue-one missing primes, any number hM, any I.
   R4 coprime-irreducible part CLOSED (IPWS): residue degree is always one (connector Theorem R,
@@ -43,7 +43,8 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   R6 special-infinity (4,6), I=1 CLOSED (Luna IPWS): new cusp bound e<=4 plus reviewed bounded
     end-cover census excludes multibranch; reviewed node-free theorem excludes the complement
     (C_20260923_R6_SPECIAL_46_I1_EXCLUSION). I>=2 and other degree types stay OPEN.
-    CLOSED (Theorem G); R5(ii) hM=1: t=2 excluded COND, t<=1,D>=2 has 177 survivors (first at the EDGE mu=2e=6);
+    CLOSED (Theorem G); R5(ii) hM=1: t<=1 CLOSED (C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION, Luna IPWS),
+    all D>=2 and degrees; t=2 remains COND on row 8c. hM>=2 stays OPEN.
     shared blocker = row 8c (central fibre o=1, e_j|k_j) for R6 depth>=2 and multi-active R7.
     A1 cyclic-chart surplus (IPWS): B>=#Sing(Y), so zero loss forces smooth Y; BGV Cor 11.4(1)
     makes each actual missing M_j itself A1. Local cuspidal-M controls do not supply a global R5 case.
@@ -68,7 +69,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
     it has several normalization preimages/components and arbitrary inactive decorations.
     Independent Sol/Astra R4-R7 work: the R4 geometry-only collapse route is refuted at its stated
     scope above; the R6 (4,6), I=1 cell and the R7 attached-collapse corridor are excluded above.
-    R5 singular positive-loss and the remaining R6/R7 cells still need their own producers.
+    R5 multiple-prime singular positive-loss and the remaining R6/R7 cells still need their own producers.
     G0 CLOSED (IPWS, R/g0-closure-review/). R1-R3 (smooth, residue-one, coprime irreducible, every hM>=1)
     excluded at SP scope: hM=1 IPWS; hM>=2 = CAP_hM (IPWS) + two-prime / T_hM consumers (IPWS), clause match
     in 08 s.3, coordinator record pending. Left: positive-loss singular Y (R5), f_j=1 (R4; Theorem R AP);

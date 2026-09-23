@@ -18227,6 +18227,36 @@ nodes:
     Gordon-Luecke 1989 Theorem 2 QUOTED-CHECKED against the primary source (research/coord-20260922/literature-t3/gordon-luecke-1989-qc.md). Also moot by BGV Cor 11.4(1) (every M_j is a smooth A1). Y singular (case ii) is not covered.
   files:
   - research/coord-20260922/w8r2-r5-singular-stein-trace/proof.md
+
+- id: C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r5-positive-loss-max/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_R4_COPRIME_RESIDUE_ONE
+  - A_20260923_CYCLIC_CHART_LOCAL_SURPLUS
+  statement: >-
+    No actual plane Keller source has an irreducible non-special coprime
+    nonproper curve, exactly one residue-one missing prime, a singular finite
+    normalizer with its unique quotient chart, and a solid-torus V_0
+    (equivalently at most one genuine exceptional fibre, t<=1).
+  result: >-
+    The actual marked source torus and Stein trace reduce every degree to
+    x=-k, e=g+k, k in {1,2}. For k=1, the capped unknot gives an essential
+    sphere violating Stein adjunction. For k=2, the whole outer boundary is
+    RP3; the same-boundary Stein deformation contains the actual trace and
+    exceptional resolution chain, forcing b2>=2, while the unique tight
+    RP3 filling has b2=1. This excludes every D>=2 survivor in the stated
+    one-prime R5(ii) cell without a finite degree bound or row 8c.
+  boundary: >-
+    The marked non-special coprime end, exactly one missing prime, unique
+    quotient point and solid-torus V_0 are essential. The t=2 case,
+    multiple-prime R5, special infinity, reducible nonproper support and
+    unrestricted JC2 remain open or retain their prior conditional status.
+  files:
+  - research/autonomous-20260923/r5-positive-loss-max/proof.md
+  - research/autonomous-20260923/r5-positive-loss-max/freeze.json
+  - research/autonomous-20260923/r5-positive-loss-max/review-luna/review.md
 - id: C_20260923_R7_RK_PRODUCT_SECTOR_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/w9r3-rk-product-fibre-cap-census/review-opus/review.md

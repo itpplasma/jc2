@@ -34,7 +34,8 @@ docs/frontier-index.md.
   - R7: the R_k product sector (Theorem K);
   - R6(a'): the all-depth end clauses.
 - Open:
-  - R5(ii) Y singular: t<=1, D>=2 survivors at the edge mu=2e;
+  - R5(ii) Y singular: one-prime t<=1 is now excluded below; t=2 remains conditional on row 8c,
+    and multiple-prime positive-loss sources remain open;
   - R6 depth>=2, (b), (c), I>=2 special-infinity SP1/SP3 producers, and other degree types;
   - R7: several active components, mixed types or equal kappa, E=0 U1*.
 - Shared blocker: row 8c, the central fibre degree one (e_j | k_j). The [route ledger](docs/route-ledger.md)
@@ -47,6 +48,9 @@ docs/frontier-index.md.
   C_20260923_R7_ATTACHED_COLLAPSE_CORRIDOR_EXCLUSION excludes exactly two active components with
   separated moving clusters and one shared B1 normal-tube frame, including an infinite equal-(4,7)
   target-curve family and arbitrary inactive decorations. It does not close general R7.
+- Updated 23 September: C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION excludes the
+  actual one-prime R5(ii) solid-torus sector (t<=1), all D>=2 and degrees, by an all-degree
+  trace reduction and two Stein contradictions. The t=2 and multiple-prime cells remain.
 - Running: the self-steering workflow v10 (w10r*); its integrator pushes each round.
 
 **Parallel coordinators (23 September).** Two agents work this repository in parallel: Claude (this
