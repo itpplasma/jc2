@@ -1,0 +1,1253 @@
+diff --git a/research/autonomous-20260923/r7-iii-star-l-support-budget-low/oracle.json b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/oracle.json
+new file mode 100644
+index 00000000..8eab2496
+--- /dev/null
++++ b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/oracle.json
+@@ -0,0 +1,755 @@
++[
++  {
++    "name": "counteraction_degree9",
++    "degree": 9,
++    "bad_relators": [],
++    "transitive": true,
++    "both_active": true,
++    "support_sizes": [
++      6,
++      2
++    ],
++    "support_sum": 8,
++    "node_disjoint": true,
++    "K2": true,
++    "cusp_excess_lower_bound": 3,
++    "budget_left_lower_bound": 11,
++    "budget_right": 8,
++    "local": [
++      {
++        "entry": 1,
++        "exponent": 2,
++        "pair": [
++          [
++            1,
++            2,
++            3,
++            4,
++            5,
++            6,
++            7,
++            9,
++            8
++          ],
++          [
++            1,
++            3,
++            5,
++            6,
++            7,
++            4,
++            2,
++            8,
++            9
++          ]
++        ],
++        "overlap": []
++      },
++      {
++        "entry": 2,
++        "exponent": 1,
++        "pair": [
++          [
++            1,
++            2,
++            3,
++            4,
++            5,
++            6,
++            7,
++            9,
++            8
++          ],
++          [
++            1,
++            2,
++            3,
++            4,
++            5,
++            6,
++            7,
++            9,
++            8
++          ]
++        ],
++        "overlap": [
++          8,
++          9
++        ]
++      },
++      {
++        "entry": 3,
++        "exponent": 2,
++        "pair": [
++          [
++            5,
++            8,
++            3,
++            4,
++            9,
++            1,
++            7,
++            2,
++            6
++          ],
++          [
++            1,
++            2,
++            3,
++            7,
++            5,
++            6,
++            4,
++            8,
++            9
++          ]
++        ],
++        "overlap": []
++      },
++      {
++        "entry": 4,
++        "exponent": 2,
++        "pair": [
++          [
++            1,
++            2,
++            4,
++            3,
++            5,
++            6,
++            7,
++            8,
++            9
++          ],
++          [
++            9,
++            2,
++            3,
++            4,
++            5,
++            6,
++            7,
++            8,
++            1
++          ]
++        ],
++        "overlap": []
++      },
++      {
++        "entry": 5,
++        "exponent": 3,
++        "pair": [
++          [
++            3,
++            2,
++            8,
++            9,
++            5,
++            6,
++            1,
++            7,
++            4
++          ],
++          [
++            1,
++            4,
++            5,
++            2,
++            7,
++            3,
++            6,
++            8,
++            9
++          ]
++        ],
++        "overlap": [
++          3,
++          4,
++          7
++        ],
++        "cusp_orbits": [
++          {
++            "orbit": [
++              1,
++              3,
++              5,
++              6,
++              7,
++              8
++            ],
++            "nontrivial_cycle_lengths": [
++              4
++            ],
++            "excess_lower_bound": 2
++          },
++          {
++            "orbit": [
++              2,
++              4,
++              9
++            ],
++            "nontrivial_cycle_lengths": [
++              2
++            ],
++            "excess_lower_bound": 1
++          }
++        ]
++      },
++      {
++        "entry": 6,
++        "exponent": 1,
++        "pair": [
++          [
++            1,
++            4,
++            5,
++            2,
++            7,
++            3,
++            6,
++            8,
++            9
++          ],
++          [
++            1,
++            4,
++            5,
++            2,
++            7,
++            3,
++            6,
++            8,
++            9
++          ]
++        ],
++        "overlap": [
++          2,
++          3,
++          4,
++          5,
++          6,
++          7
++        ]
++      },
++      {
++        "entry": 7,
++        "exponent": 1,
++        "pair": [
++          [
++            1,
++            2,
++            3,
++            7,
++            5,
++            6,
++            4,
++            8,
++            9
++          ],
++          [
++            1,
++            2,
++            3,
++            7,
++            5,
++            6,
++            4,
++            8,
++            9
++          ]
++        ],
++        "overlap": [
++          4,
++          7
++        ]
++      }
++    ]
++  },
++  {
++    "name": "positive_K1_degree6",
++    "degree": 6,
++    "bad_relators": [],
++    "transitive": true,
++    "both_active": true,
++    "support_sizes": [
++      4,
++      2
++    ],
++    "support_sum": 6,
++    "node_disjoint": true,
++    "K2": true,
++    "cusp_excess_lower_bound": 2,
++    "budget_left_lower_bound": 8,
++    "budget_right": 5,
++    "local": [
++      {
++        "entry": 1,
++        "exponent": 2,
++        "pair": [
++          [
++            6,
++            2,
++            3,
++            4,
++            5,
++            1
++          ],
++          [
++            1,
++            3,
++            2,
++            5,
++            4,
++            6
++          ]
++        ],
++        "overlap": []
++      },
++      {
++        "entry": 2,
++        "exponent": 1,
++        "pair": [
++          [
++            6,
++            2,
++            3,
++            4,
++            5,
++            1
++          ],
++          [
++            6,
++            2,
++            3,
++            4,
++            5,
++            1
++          ]
++        ],
++        "overlap": [
++          1,
++          6
++        ]
++      },
++      {
++        "entry": 3,
++        "exponent": 2,
++        "pair": [
++          [
++            2,
++            1,
++            3,
++            4,
++            6,
++            5
++          ],
++          [
++            1,
++            2,
++            4,
++            3,
++            5,
++            6
++          ]
++        ],
++        "overlap": []
++      },
++      {
++        "entry": 4,
++        "exponent": 2,
++        "pair": [
++          [
++            1,
++            2,
++            4,
++            3,
++            5,
++            6
++          ],
++          [
++            6,
++            2,
++            3,
++            4,
++            5,
++            1
++          ]
++        ],
++        "overlap": []
++      },
++      {
++        "entry": 5,
++        "exponent": 3,
++        "pair": [
++          [
++            3,
++            2,
++            1,
++            6,
++            5,
++            4
++          ],
++          [
++            1,
++            4,
++            5,
++            2,
++            3,
++            6
++          ]
++        ],
++        "overlap": [
++          3,
++          4
++        ],
++        "cusp_orbits": [
++          {
++            "orbit": [
++              1,
++              3,
++              5
++            ],
++            "nontrivial_cycle_lengths": [
++              2
++            ],
++            "excess_lower_bound": 1
++          },
++          {
++            "orbit": [
++              2,
++              4,
++              6
++            ],
++            "nontrivial_cycle_lengths": [
++              2
++            ],
++            "excess_lower_bound": 1
++          }
++        ]
++      },
++      {
++        "entry": 6,
++        "exponent": 1,
++        "pair": [
++          [
++            1,
++            4,
++            5,
++            2,
++            3,
++            6
++          ],
++          [
++            1,
++            4,
++            5,
++            2,
++            3,
++            6
++          ]
++        ],
++        "overlap": [
++          2,
++          3,
++          4,
++          5
++        ]
++      },
++      {
++        "entry": 7,
++        "exponent": 1,
++        "pair": [
++          [
++            1,
++            2,
++            4,
++            3,
++            5,
++            6
++          ],
++          [
++            1,
++            2,
++            4,
++            3,
++            5,
++            6
++          ]
++        ],
++        "overlap": [
++          3,
++          4
++        ]
++      }
++    ]
++  },
++  {
++    "name": "mutated_first_generator",
++    "degree": 9,
++    "bad_relators": [
++      3,
++      4,
++      5
++    ],
++    "transitive": true,
++    "both_active": true,
++    "support_sizes": [
++      6,
++      2
++    ],
++    "support_sum": 8,
++    "node_disjoint": true,
++    "K2": true,
++    "cusp_excess_lower_bound": 3,
++    "budget_left_lower_bound": 11,
++    "budget_right": 8,
++    "local": [
++      {
++        "entry": 1,
++        "exponent": 2,
++        "pair": [
++          [
++            1,
++            2,
++            9,
++            4,
++            5,
++            6,
++            7,
++            8,
++            3
++          ],
++          [
++            1,
++            4,
++            3,
++            5,
++            7,
++            8,
++            2,
++            6,
++            9
++          ]
++        ],
++        "overlap": []
++      },
++      {
++        "entry": 2,
++        "exponent": 1,
++        "pair": [
++          [
++            1,
++            2,
++            9,
++            4,
++            5,
++            6,
++            7,
++            8,
++            3
++          ],
++          [
++            1,
++            2,
++            4,
++            3,
++            5,
++            6,
++            7,
++            8,
++            9
++          ]
++        ],
++        "overlap": [
++          3
++        ]
++      },
++      {
++        "entry": 3,
++        "exponent": 2,
++        "pair": [
++          [
++            5,
++            4,
++            6,
++            2,
++            3,
++            1,
++            7,
++            8,
++            9
++          ],
++          [
++            1,
++            2,
++            3,
++            4,
++            5,
++            6,
++            8,
++            7,
++            9
++          ]
++        ],
++        "overlap": []
++      },
++      {
++        "entry": 4,
++        "exponent": 2,
++        "pair": [
++          [
++            1,
++            2,
++            8,
++            4,
++            5,
++            6,
++            7,
++            3,
++            9
++          ],
++          [
++            9,
++            2,
++            3,
++            4,
++            5,
++            6,
++            7,
++            8,
++            1
++          ]
++        ],
++        "overlap": []
++      },
++      {
++        "entry": 5,
++        "exponent": 3,
++        "pair": [
++          [
++            4,
++            2,
++            7,
++            3,
++            5,
++            6,
++            1,
++            9,
++            8
++          ],
++          [
++            1,
++            8,
++            3,
++            5,
++            7,
++            4,
++            6,
++            2,
++            9
++          ]
++        ],
++        "overlap": [
++          4,
++          7,
++          8
++        ],
++        "cusp_orbits": [
++          {
++            "orbit": [
++              1,
++              3,
++              4,
++              5,
++              6,
++              7
++            ],
++            "nontrivial_cycle_lengths": [
++              4
++            ],
++            "excess_lower_bound": 2
++          },
++          {
++            "orbit": [
++              2,
++              8,
++              9
++            ],
++            "nontrivial_cycle_lengths": [
++              2
++            ],
++            "excess_lower_bound": 1
++          }
++        ]
++      },
++      {
++        "entry": 6,
++        "exponent": 1,
++        "pair": [
++          [
++            1,
++            8,
++            3,
++            5,
++            7,
++            4,
++            6,
++            2,
++            9
++          ],
++          [
++            1,
++            8,
++            3,
++            5,
++            7,
++            4,
++            6,
++            2,
++            9
++          ]
++        ],
++        "overlap": [
++          2,
++          4,
++          5,
++          6,
++          7,
++          8
++        ]
++      },
++      {
++        "entry": 7,
++        "exponent": 1,
++        "pair": [
++          [
++            1,
++            2,
++            3,
++            4,
++            5,
++            6,
++            8,
++            7,
++            9
++          ],
++          [
++            1,
++            2,
++            3,
++            4,
++            5,
++            6,
++            8,
++            7,
++            9
++          ]
++        ],
++        "overlap": [
++          7,
++          8
++        ]
++      }
++    ]
++  }
++]
+diff --git a/research/autonomous-20260923/r7-iii-star-l-support-budget-low/oracle.log b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/oracle.log
+new file mode 100644
+index 00000000..e0e57e47
+--- /dev/null
++++ b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/oracle.log
+@@ -0,0 +1,3 @@
++{'name': 'counteraction_degree9', 'degree': 9, 'bad_relators': [], 'transitive': True, 'both_active': True, 'support_sizes': [6, 2], 'support_sum': 8, 'node_disjoint': True, 'K2': True, 'cusp_excess_lower_bound': 3, 'budget_left_lower_bound': 11, 'budget_right': 8}
++{'name': 'positive_K1_degree6', 'degree': 6, 'bad_relators': [], 'transitive': True, 'both_active': True, 'support_sizes': [4, 2], 'support_sum': 6, 'node_disjoint': True, 'K2': True, 'cusp_excess_lower_bound': 2, 'budget_left_lower_bound': 8, 'budget_right': 5}
++{'name': 'mutated_first_generator', 'degree': 9, 'bad_relators': [3, 4, 5], 'transitive': True, 'both_active': True, 'support_sizes': [6, 2], 'support_sum': 8, 'node_disjoint': True, 'K2': True, 'cusp_excess_lower_bound': 3, 'budget_left_lower_bound': 11, 'budget_right': 8}
+diff --git a/research/autonomous-20260923/r7-iii-star-l-support-budget-low/proof.md b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/proof.md
+new file mode 100644
+index 00000000..45900d93
+--- /dev/null
++++ b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/proof.md
+@@ -0,0 +1,73 @@
++# (L): node disjointness does not imply the support-only budget obstruction
++
++Status: AUTHOR-PROOF of an exact counteraction, awaiting independent review. Initial base `471bded6192a30024ac9cfe607c4f0661b59c6d2`. Only this directory was written.
++
++## Precise retired implication
++
++For C:y²=x³ and D:y²=x³−3a²x/4−a³/4, a nonzero, it is false that every transitive, both-active permutation action of the complement group satisfying disjoint local meridian supports at both mutual nodes and D's self-node must obey
++
++    |supp(m_C)| + |supp(m_D)| >= mu.
++
++The counteraction has mu=9 and support sum 8. It even passes the local cusp uniform-cycle-length condition K2. This retires only the support-only consequence of the global group plus node disjointness, not a condition incorporating actual-source cusp excess, and not JC2. It is distinct from the already retired normal-closure commutation implication.
++
++The original carrier is exactly the reviewed literal `bb6-r7-equal-kappa-strata/L_c1.g`, with its 21 unsimplified relators, six strand generators, and all seven based local pairs. This represents the a=2 member; all nonzero a belong to its scaling orbit. No unbased local quotient or changed stem is used.
++
++## Exact counteraction
++
++On {1,...,9}, assign the original six generators x0,...,x5, in order, to
++
++    x0 = (3 4)
++    x1 = (1 9)
++    x2 = (2 3)(4 5 7 6)
++    x3 = (1 2)(5 8 6 9)
++    x4 = (2 3)(4 5 7 6)
++    x5 = (2 5).
++
++Products act on the right, matching GAP. Every one of the 21 literal relators evaluates to the identity. The images generate a transitive group (of order 1296, corroborated by GAP). For transitivity without enumerating that group: x3 connects 1 to 2; x2 connects 2 to 3 and x0 connects 3 to 4; the x2 cycle reaches 5,7,6 from 4, and the x3 cycle through 5 reaches 8,9. Thus the orbit of 1 is the full set.
++
++The C strand labels are [3,4,5] in GAP's one-based indexing and D labels are [1,2,6]. The C meridian x2 has support size 6 and the D meridian x0 has support size 2; both are nontrivial.
++
++The literal node entries of LOC are 1,3,4. Direct evaluation gives these pairs, with every stem preserved:
++
++    entry 1: (8 9)                / (2 3 5 7)(4 6)
++    entry 3: (1 5 9 6)(2 8)      / (4 7)
++    entry 4: (3 4)                / (1 9).
++
++In each line the supports are disjoint. Entries 1 and 3 are mutual nodes; entry 4 is D's self-node. Hence all requested node conditions hold, while 6+2=8<9. The complete exact evaluations of every local pair are in oracle.json.
++
++## Why this is not an actual Keller action
++
++The generic nontrivial cycle lengths are 4 and 2 over C, and 2 over D. An actual source realizing this action would therefore have missing-prime index contribution at least 4+2+2=8; the distinct lengths 4 and 2 cannot be two residue cycles of a single prime. Additional unramified missing primes only add contributions.
++
++At C's cusp (LOC entry 5), the local permutation group has two nontrivial orbits:
++
++- {1,3,5,6,7,8}, size 6, with its nontrivial meridian cycle of length 4;
++- {2,4,9}, size 3, with its nontrivial meridian cycle of length 2.
++
++Both satisfy K2. The reviewed local source dictionary forces cusp excess at least (6−4)+(3−2)=3. The actual-source budget (B), in the same marking as the reviewed bb6 filter, would require
++
++    mu−1 >= sum of missing-prime indices + total excess >= 8+3=11,
++
++but mu−1=8. Thus actual source geometry excludes this finite group action. This statement uses the reviewed budget and local degree/index interpretation; the counteraction itself requires no source claim. In particular it would be invalid to infer the support-only inequality by silently discarding the excess term and then reversing an inequality.
++
++First invalid bridge in the proposed route: “all based node supports disjoint implies support sum at least mu.” No earlier group, transitivity, local-node, or K2 premise fails in this example. A possible all-degree obstruction involving support plus cusp excess remains open and is not tested away by this control.
++
++## Independent verification and controls
++
++`verify.py` uses only Python's standard library. It parses the original six-generator relators and LOC words, evaluates them as tuples of integers, and independently computes supports, orbit closure, cusp cycle lengths and excess. It does not import GAP, the simplified group, or the search classification. It verifies the 21 relators, all node conditions, transitivity, both-active status and the support violation. `replay.g` checks the explicit tuple again directly against the same literal words in GAP. Both pass under `timeout 120`.
++
++Positive K1 control on six points:
++
++    [(3 4),(1 6),(2 3)(4 5),(1 2)(5 6),(2 3)(4 5),(2 5)].
++
++It passes every literal relator and node condition and has support sum 4+2=6. Its group has order 48 and centre of order two; the quotient by its centre is S4. This is a valid K1 control, not a Keller action. Its cusp excess lower bound is 2, so it too fails the source budget. A deliberately mutated degree-nine tuple replaces x0 by (3 8); the independent oracle rejects literal relators 3,4,5. Thus the oracle distinguishes presentation validity even where support counts and node tests alone survive.
++
++## Search scope and provenance
++
++The requested first degree-eleven falsifier search completed: 38 transitive classes, 10 both active, zero passing all three node conditions. This is GAP-only finite evidence and not a certified all-degree cutoff. A subsequent degree-at-most-twelve structure extraction found the explicit degree-nine action above. Its proof is the directly verified tuple, independent of census completeness. The full extraction has 721 nontrivial transitive classes, 516 both active, 33 node-disjoint survivors. Some have support sum below their degree; equality is not universal.
++
++A exploratory subgroup-index calculation in B3 exceeded GAP's 4,096,000-coset ceiling; it supplies no mathematical conclusion. Its diagnostic is retained in subgroup.log. The generic process reported normal termination after GAP's internal error, so this is explicitly a failed computation despite a shell zero status. No argument above depends on it or on transport.g's simplified presentation.
++
++Dependencies read: FA15 and current frontier/PLAN; bb6 exact presentation, proof and Opus review; bb7 rho-search and V proof (including its (L) commutation no-go); reviewed Lemma G/source-local contract as inherited from the prior dossier. The dimension-three normalization control lacks this plane complement and source budget. This counteraction is a finite permutation representation of a plane complement, not a characteristic-zero polynomial Keller counterexample.
++
++Freeze: freeze.json records initial base, current HEAD, exact input/code hashes and frozen.patch SHA256. The patch excludes itself and freeze.json. No authority files, commits, pushes or protected hosts were touched.
+diff --git a/research/autonomous-20260923/r7-iii-star-l-support-budget-low/replay.g b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/replay.g
+new file mode 100644
+index 00000000..20f2b18a
+--- /dev/null
++++ b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/replay.g
+@@ -0,0 +1,18 @@
++Read("research/coord-20260922/bb6-r7-equal-kappa-strata/L_c1.g");;
++Check:=function(im)
++ local l,g,h,H;
++ if not ForAll(RelatorsOfFpGroup(G),w->MappedWord(w,GeneratorsOfGroup(F),im)=()) then Error("relator");fi;
++ H:=Group(im);
++ Print("Order ",Size(H)," transitive ",IsTransitive(H,MovedPoints(H))," support ",List([im[3],im[1]],x->Length(MovedPoints(x))),"\n");
++ for l in LOC do
++  g:=MappedWord(l[2],GeneratorsOfGroup(F),im);h:=MappedWord(l[3],GeneratorsOfGroup(F),im);
++  if l[1]=2 then
++   if Intersection(MovedPoints(g),MovedPoints(h))<>[] then Error("node");fi;
++   Print("Node pair ",g," / ",h,"\n");
++  fi;
++ od;
++ return H;
++end;
++H9:=Check([(3,4),(1,9),(2,3)(4,5,7,6),(1,2)(5,8,6,9),(2,3)(4,5,7,6),(2,5)]);;
++H6:=Check([(3,4),(1,6),(2,3)(4,5),(1,2)(5,6),(2,3)(4,5),(2,5)]);;
++Print("Positive-control centre order ",Size(Centre(H6)),"; quotient is S4: ",IsomorphismGroups(H6/Centre(H6),SymmetricGroup(4))<>fail,"\n");QUIT;
+diff --git a/research/autonomous-20260923/r7-iii-star-l-support-budget-low/replay.log b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/replay.log
+new file mode 100644
+index 00000000..eb61a3a6
+--- /dev/null
++++ b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/replay.log
+@@ -0,0 +1,9 @@
++Order 1296 transitive true support [ 6, 2 ]
++Node pair (8,9) / (2,3,5,7)(4,6)
++Node pair (1,5,9,6)(2,8) / (4,7)
++Node pair (3,4) / (1,9)
++Order 48 transitive true support [ 4, 2 ]
++Node pair (1,6) / (2,3)(4,5)
++Node pair (1,2)(5,6) / (3,4)
++Node pair (3,4) / (1,6)
++Positive-control centre order 2; quotient is S4: true
+diff --git a/research/autonomous-20260923/r7-iii-star-l-support-budget-low/run-status.json b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/run-status.json
+new file mode 100644
+index 00000000..566f20ab
+--- /dev/null
++++ b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/run-status.json
+@@ -0,0 +1,11 @@
++{
++  "search11": 0,
++  "structure12": 0,
++  "transport": 0,
++  "oracle": 0,
++  "replay": 0,
++  "subgroup": {
++    "shell_exit": 0,
++    "semantic_status": "FAILED: coset ceiling exceeded; no index verdict"
++  }
++}
+diff --git a/research/autonomous-20260923/r7-iii-star-l-support-budget-low/search11.g b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/search11.g
+new file mode 100644
+index 00000000..5df63df3
+--- /dev/null
++++ b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/search11.g
+@@ -0,0 +1,25 @@
++Read("research/coord-20260922/bb6-r7-equal-kappa-strata/L_c1.g");
++gens:=GeneratorsOfGroup(G);; iso:=IsomorphismSimplifiedFpGroup(G);; Hs:=Range(iso);;
++Print("SIMPLIFIED ",Hs," RELS ",RelatorsOfFpGroup(Hs),"\n");
++L:=LowIndexSubgroupsFpGroup(Hs,11);; counts:=[0,0,0];;
++for U in L do
++ mu:=Index(Hs,U); if mu<>11 then continue;fi;
++ counts[1]:=counts[1]+1;
++ hom:=FactorCosetAction(Hs,U);; im:=List(gens,x->Image(hom,Image(iso,x)));;
++ a:=im[strandC[1]];; b:=im[strandD[1]];;
++ if a=() or b=() then continue;fi;
++ counts[2]:=counts[2]+1;
++ ok:=true;;
++ for l in LOC do
++  if l[1]=2 then
++   g:=MappedWord(l[2],GeneratorsOfGroup(F),im);; h:=MappedWord(l[3],GeneratorsOfGroup(F),im);;
++   if Intersection(MovedPoints(g),MovedPoints(h))<>[] then ok:=false;fi;
++  fi;
++ od;
++ if ok then
++  counts[3]:=counts[3]+1;
++  H:=Group(im);; NC:=NormalClosure(H,Group(a));; ND:=NormalClosure(H,Group(b));;
++  Print("SURVIVOR SUPPORT ",Length(MovedPoints(a))+Length(MovedPoints(b))," ",im," ORDER ",Size(H)," COMMUTE ",ForAll(GeneratorsOfGroup(NC),g->ForAll(GeneratorsOfGroup(ND),h->g*h=h*g)),"\n");
++ fi;
++od;
++Print("COUNTS ",counts,"\n");QUIT;
+diff --git a/research/autonomous-20260923/r7-iii-star-l-support-budget-low/search11.log b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/search11.log
+new file mode 100644
+index 00000000..94c5b371
+--- /dev/null
++++ b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/search11.log
+@@ -0,0 +1,17 @@
++SIMPLIFIED Group( [ x0, x2, x3 ] ) RELS 
++[ x3^-1*x0*x3*x0^-1, x3*x2^-1*x3^-1*x2^-1*x3*x2, 
++  x2^-1*x0*x2*x0*x2^-1*x0^-1*x2*x0^-1, 
++  x3^-1*x2*x0*x2^-1*x3^2*x2^-1*x0^-1*x2*x3^-1 ]
++Syntax warning: Unbound global variable in research/autonomous-20260923/r7-iii\
++-star-l-support-budget-low/search11.g:8
++ hom:=FactorCosetAction(Hs,U);; im:=List(gens,x->Image(hom,Image(iso,x)));;
++                                                       ^^^
++Syntax warning: Unbound global variable in research/autonomous-20260923/r7-iii\
++-star-l-support-budget-low/search11.g:22
++  Print("SURVIVOR SUPPORT ",Length(MovedPoints(a))+Length(MovedPoints(b))," ",\
++im," ORDER ",Size(H)," COMMUTE ",ForAll(GeneratorsOfGroup(NC),g->ForAll(Genera\
++torsOfGroup(ND),h->g*h=h*g)),"\n");
++                                                                              \
++                                                                              \
++            ^^
++COUNTS [ 38, 10, 0 ]
+diff --git a/research/autonomous-20260923/r7-iii-star-l-support-budget-low/structure12.g b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/structure12.g
+new file mode 100644
+index 00000000..22bafac2
+--- /dev/null
++++ b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/structure12.g
+@@ -0,0 +1,25 @@
++Read("research/coord-20260922/bb6-r7-equal-kappa-strata/L_c1.g");
++gens:=GeneratorsOfGroup(G);; iso:=IsomorphismSimplifiedFpGroup(G);; Hs:=Range(iso);;
++Print("SIMPLIFIED ",Hs," RELS ",RelatorsOfFpGroup(Hs),"\n");
++L:=LowIndexSubgroupsFpGroup(Hs,12);; counts:=[0,0,0];;
++for U in L do
++ mu:=Index(Hs,U); if mu<2 then continue;fi;
++ counts[1]:=counts[1]+1;
++ hom:=FactorCosetAction(Hs,U);; im:=List(gens,x->Image(hom,Image(iso,x)));;
++ a:=im[strandC[1]];; b:=im[strandD[1]];;
++ if a=() or b=() then continue;fi;
++ counts[2]:=counts[2]+1;
++ ok:=true;;
++ for l in LOC do
++  if l[1]=2 then
++   g:=MappedWord(l[2],GeneratorsOfGroup(F),im);; h:=MappedWord(l[3],GeneratorsOfGroup(F),im);;
++   if Intersection(MovedPoints(g),MovedPoints(h))<>[] then ok:=false;fi;
++  fi;
++ od;
++ if ok then
++  counts[3]:=counts[3]+1;
++  H:=Group(im);; NC:=NormalClosure(H,Group(a));; ND:=NormalClosure(H,Group(b));;
++  Print("SURVIVOR MU ",mu," SUPPORT ",Length(MovedPoints(a))+Length(MovedPoints(b))," ",im," ORDER ",Size(H)," COMMUTE ",ForAll(GeneratorsOfGroup(NC),g->ForAll(GeneratorsOfGroup(ND),h->g*h=h*g)),"\n");
++ fi;
++od;
++Print("COUNTS ",counts,"\n");QUIT;
+diff --git a/research/autonomous-20260923/r7-iii-star-l-support-budget-low/structure12.log b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/structure12.log
+new file mode 100644
+index 00000000..20f12461
+--- /dev/null
++++ b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/structure12.log
+@@ -0,0 +1,113 @@
++SIMPLIFIED Group( [ x0, x2, x3 ] ) RELS 
++[ x3^-1*x0*x3*x0^-1, x3*x2^-1*x3^-1*x2^-1*x3*x2, 
++  x2^-1*x0*x2*x0*x2^-1*x0^-1*x2*x0^-1, 
++  x3^-1*x2*x0*x2^-1*x3^2*x2^-1*x0^-1*x2*x3^-1 ]
++Syntax warning: Unbound global variable in research/autonomous-20260923/r7-iii\
++-star-l-support-budget-low/structure12.g:8
++ hom:=FactorCosetAction(Hs,U);; im:=List(gens,x->Image(hom,Image(iso,x)));;
++                                                       ^^^
++Syntax warning: Unbound global variable in research/autonomous-20260923/r7-iii\
++-star-l-support-budget-low/structure12.g:22
++  Print("SURVIVOR MU ",mu," SUPPORT ",Length(MovedPoints(a))+Length(MovedPoint\
++s(b))," ",im," ORDER ",Size(H)," COMMUTE ",ForAll(GeneratorsOfGroup(NC),g->For\
++All(GeneratorsOfGroup(ND),h->g*h=h*g)),"\n");
++                                                                              \
++                                                                              \
++                      ^^
++SURVIVOR MU 6 SUPPORT 6 [ (3,4), (1,6), (2,3)(4,5), (1,2)(5,6), (2,3)(4,5), 
++  (2,5) ] ORDER 48 COMMUTE false
++SURVIVOR MU 9 SUPPORT 8 [ (3,4), (1,9), (2,3)(4,5,7,6), (1,2)(5,8,6,9), 
++  (2,3)(4,5,7,6), (2,5) ] ORDER 1296 COMMUTE false
++SURVIVOR MU 12 SUPPORT 10 [ (3,4), (1,9), ( 2, 3)( 4, 5, 7,12,10, 6), 
++  ( 1, 2)( 5, 8,12,11, 6, 9), ( 2, 3)( 4, 5, 7,12,10, 6), (2,5) ] ORDER 
++82944 COMMUTE false
++SURVIVOR MU 12 SUPPORT 12 [ ( 3, 4)( 7,10), ( 1, 9)( 8,12), 
++  ( 2, 3)( 4, 5, 7, 6)(10,11), ( 1, 2)( 5, 8, 6, 9)(11,12), 
++  ( 2, 3)( 4, 5, 7, 6)(10,11), ( 2, 5)( 6,11) ] ORDER 1536 COMMUTE false
++SURVIVOR MU 12 SUPPORT 12 [ ( 3, 4)( 7,10), ( 1, 9)( 8,11), 
++  ( 2, 3)( 4, 5, 7,12,10, 6), ( 1, 2)( 5, 8,12,11, 6, 9), 
++  ( 2, 3)( 4, 5, 7,12,10, 6), ( 2, 5)( 6,12) ] ORDER 10368 COMMUTE false
++SURVIVOR MU 9 SUPPORT 9 [ (3,4,5), (1,8,9), (2,3)(4,6)(5,7), (1,2)(6,8)(7,9), 
++  (2,3)(4,6)(5,7), (2,6,7) ] ORDER 162 COMMUTE false
++SURVIVOR MU 12 SUPPORT 11 [ (3,4,5), ( 1, 9,12), ( 2, 3)( 4, 6)( 5, 7,10, 8), 
++  ( 1, 2)( 6, 9)( 7,11, 8,12), ( 2, 3)( 4, 6)( 5, 7,10, 8), (2,6,7) ] ORDER 
++41472 COMMUTE false
++SURVIVOR MU 9 SUPPORT 9 [ (3,4,5), (1,9,8), (2,3)(4,6,5,7), (1,2)(6,8,7,9), 
++  (2,3)(4,6,5,7), (2,6,7) ] ORDER 648 COMMUTE false
++SURVIVOR MU 12 SUPPORT 11 [ (3,4,5), ( 1,10, 9), ( 2, 3)( 4, 6, 5, 8,11, 7), 
++  ( 1, 2)( 6, 9, 8,12, 7,10), ( 2, 3)( 4, 6, 5, 8,11, 7), (2,6,8) ] ORDER 
++10368 COMMUTE false
++SURVIVOR MU 12 SUPPORT 11 [ (3,4,5), ( 1,11,12), (2,3)(4,6,9,8,5,7), 
++  ( 1, 2)( 6,10, 8,12, 7,11), (2,3)(4,6,9,8,5,7), (2,6,7) ] ORDER 
++10368 COMMUTE false
++SURVIVOR MU 12 SUPPORT 12 [ (3,4,6,5), ( 1,10,12,11), (2,3)(4,7)(5,8)(6,9), 
++  ( 1, 2)( 7,10)( 8,11)( 9,12), (2,3)(4,7)(5,8)(6,9), (2,7,9,8) ] ORDER 
++384 COMMUTE false
++SURVIVOR MU 12 SUPPORT 12 [ (3,4,6,5), ( 1,10,11,12), (2,3)(4,7)(5,8,6,9), 
++  ( 1, 2)( 7,10)( 8,11, 9,12), (2,3)(4,7)(5,8,6,9), (2,7,9,8) ] ORDER 
++82944 COMMUTE false
++SURVIVOR MU 12 SUPPORT 12 [ (3,4,6,5), ( 1,11,10,12), (2,3)(4,7,6,9,5,8), 
++  ( 1, 2)( 7,10, 9,12, 8,11), (2,3)(4,7,6,9,5,8), (2,7,9,8) ] ORDER 
++82944 COMMUTE false
++SURVIVOR MU 12 SUPPORT 12 [ (3,4,6,5), ( 1,11,12,10), (2,3)(4,7,5,9,6,8), 
++  ( 1, 2)( 7,10, 9,12, 8,11), (2,3)(4,7,5,9,6,8), (2,7,8,9) ] ORDER 
++82944 COMMUTE false
++SURVIVOR MU 12 SUPPORT 12 [ (3,4,6,5), ( 1,11,12,10), (2,3)(4,7,5,8)(6,9), 
++  ( 1, 2)( 7,10, 8,11)( 9,12), (2,3)(4,7,5,8)(6,9), (2,7,9,8) ] ORDER 
++1536 COMMUTE false
++SURVIVOR MU 12 SUPPORT 10 [ (5,7), ( 1,12), ( 2, 4, 3, 5)( 7, 8,10, 9), 
++  ( 1, 2, 6, 3)( 8,11, 9,12), ( 2, 4, 3, 5)( 7, 8,10, 9), (2,8) ] ORDER 
++1536 COMMUTE false
++SURVIVOR MU 12 SUPPORT 11 [ (5,7,8), ( 1,12,11), ( 2, 4, 3, 5)( 7, 9, 8,10), 
++  ( 1, 2, 6, 3)( 9,11,10,12), ( 2, 4, 3, 5)( 7, 9, 8,10), ( 2, 9,10) ] ORDER 
++10368 COMMUTE false
++SURVIVOR MU 12 SUPPORT 10 [ (5,7), (1,8), ( 2, 4, 9,11,10, 7, 3, 5), 
++  ( 1, 2, 6, 9,12,10, 8, 3), ( 2, 4, 9,11,10, 7, 3, 5), (2,3) ] ORDER 
++82944 COMMUTE false
++SURVIVOR MU 9 SUPPORT 8 [ (5,7), (1,8), (2,4,9,7,3,5), (1,2,6,9,8,3), 
++  (2,4,9,7,3,5), (2,3) ] ORDER 1296 COMMUTE false
++SURVIVOR MU 12 SUPPORT 10 [ ( 5,10), ( 1,12), ( 2, 4, 9,10,11, 7, 3, 5), 
++  ( 1, 2, 6, 9,12,11, 8, 3), ( 2, 4, 9,10,11, 7, 3, 5), ( 2,11) ] ORDER 
++1536 COMMUTE false
++SURVIVOR MU 12 SUPPORT 11 [ ( 5, 7,10), ( 1, 8,12), ( 2, 4, 9,10,11, 7, 3, 5),
++  ( 1, 2, 6, 9,12,11, 8, 3), ( 2, 4, 9,10,11, 7, 3, 5), ( 2, 3,11) ] ORDER 
++41472 COMMUTE false
++SURVIVOR MU 12 SUPPORT 11 [ ( 5,10, 7), ( 1,12, 8), ( 2, 4, 9,10,11, 7, 3, 5),
++  ( 1, 2, 6, 9,12,11, 8, 3), ( 2, 4, 9,10,11, 7, 3, 5), ( 2,11, 3) ] ORDER 
++41472 COMMUTE false
++SURVIVOR MU 6 SUPPORT 6 [ (4,5), (1,6), (2,4,3,5), (1,2,6,3), (2,4,3,5), 
++  (2,3) ] ORDER 48 COMMUTE false
++SURVIVOR MU 12 SUPPORT 12 [ ( 4, 5)( 7,10), ( 1, 6)( 8,12), 
++  ( 2, 4, 9,10,11, 7, 3, 5), ( 1, 2, 6, 9,12,11, 8, 3), 
++  ( 2, 4, 9,10,11, 7, 3, 5), ( 2, 9)( 3,11) ] ORDER 1536 COMMUTE false
++SURVIVOR MU 12 SUPPORT 12 
++[ (4,7)(5,8), ( 1,11)( 6,12), ( 2, 4, 3, 5)( 7, 9, 8,10), 
++  ( 1, 2, 6, 3)( 9,11,10,12), ( 2, 4, 3, 5)( 7, 9, 8,10), ( 2,10)( 3, 9) 
++ ] ORDER 192 COMMUTE false
++SURVIVOR MU 12 SUPPORT 12 [ ( 4, 7)( 5,10), ( 1,12)( 6, 8), 
++  ( 2, 4, 9,10,11, 7, 3, 5), ( 1, 2, 6, 9,12,11, 8, 3), 
++  ( 2, 4, 9,10,11, 7, 3, 5), ( 2,11)( 3, 9) ] ORDER 192 COMMUTE false
++SURVIVOR MU 12 SUPPORT 12 
++[ (4,5,8,7), ( 1,11,12, 6), ( 2, 4, 3, 5)( 7, 9, 8,10), 
++  ( 1, 2, 6, 3)( 9,11,10,12), ( 2, 4, 3, 5)( 7, 9, 8,10), ( 2,10, 9, 3) 
++ ] ORDER 1536 COMMUTE false
++SURVIVOR MU 9 SUPPORT 9 [ (4,5,7), (1,8,6), (2,4,9,7,3,5), (1,2,6,9,8,3), 
++  (2,4,9,7,3,5), (2,3,9) ] ORDER 162 COMMUTE false
++SURVIVOR MU 12 SUPPORT 12 [ ( 4, 5,10, 7), ( 1,12, 8, 6), 
++  ( 2, 4, 9,10,11, 7, 3, 5), ( 1, 2, 6, 9,12,11, 8, 3), 
++  ( 2, 4, 9,10,11, 7, 3, 5), ( 2,11, 3, 9) ] ORDER 82944 COMMUTE false
++SURVIVOR MU 12 SUPPORT 12 
++[ (4,5,7,9), ( 1, 8,12, 6), ( 2, 4,10, 9,11, 7, 3, 5), 
++  ( 1, 2, 6,10,12,11, 8, 3), ( 2, 4,10, 9,11, 7, 3, 5), ( 2, 3,11,10) ] ORDER 
++384 COMMUTE false
++SURVIVOR MU 9 SUPPORT 9 [ (4,7,5), (1,6,8), (2,4,9,7,3,5), (1,2,6,9,8,3), 
++  (2,4,9,7,3,5), (2,9,3) ] ORDER 162 COMMUTE false
++SURVIVOR MU 12 SUPPORT 12 
++[ (4,9,7,5), ( 1, 6,12, 8), ( 2, 4,10, 9,11, 7, 3, 5), 
++  ( 1, 2, 6,10,12,11, 8, 3), ( 2, 4,10, 9,11, 7, 3, 5), ( 2,10,11, 3) ] ORDER 
++384 COMMUTE false
++SURVIVOR MU 12 SUPPORT 12 
++[ (4,7,5,8), ( 1,11, 6,12), ( 2, 4, 3, 5)( 7, 9, 8,10), 
++  ( 1, 2, 6, 3)( 9,11,10,12), ( 2, 4, 3, 5)( 7, 9, 8,10), ( 2,10, 3, 9) 
++ ] ORDER 384 COMMUTE false
++COUNTS [ 721, 516, 33 ]
+diff --git a/research/autonomous-20260923/r7-iii-star-l-support-budget-low/subgroup.g b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/subgroup.g
+new file mode 100644
+index 00000000..5fff3e07
+--- /dev/null
++++ b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/subgroup.g
+@@ -0,0 +1,3 @@
++F:=FreeGroup("a","b");;a:=F.1;;b:=F.2;;G:=F/[a*b*a*b^-1*a^-1*b^-1];;a:=G.1;;b:=G.2;;
++U:=Subgroup(G,[b,a*b^-1*a*b*a^-1]);;
++Print("INDEX ",Index(G,U),"\n");QUIT;
+diff --git a/research/autonomous-20260923/r7-iii-star-l-support-budget-low/subgroup.log b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/subgroup.log
+new file mode 100644
+index 00000000..f3860e7c
+--- /dev/null
++++ b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/subgroup.log
+@@ -0,0 +1,17 @@
++Error, the coset enumeration has defined more than 4096000 cosets
++ at /private/var/tmp/sage-10.9-current/local/share/gap/lib/grpfp.gi:1230 called from
++TCENUM.CosetTableFromGensAndRels( fgens, grels, fsgens 
++ ) at /private/var/tmp/sage-10.9-current/local/share/gap/lib/grpfp.gi:1068 called from
++CosetTableFromGensAndRels( fgens, grels, fsgens 
++ ) at /private/var/tmp/sage-10.9-current/local/share/gap/lib/grpfp.gi:1346 called from
++TryCosetTableInWholeGroup( H 
++ ) at /private/var/tmp/sage-10.9-current/local/share/gap/lib/grpfp.gi:1359 called from
++CosetTableInWholeGroup( H 
++ ) at /private/var/tmp/sage-10.9-current/local/share/gap/lib/grpfp.gi:1733 called from
++IndexInWholeGroup( H 
++ ) at /private/var/tmp/sage-10.9-current/local/share/gap/lib/grpfp.gi:1709 called from
++...  at research/autonomous-20260923/r7-iii-star-l-support-budget-low/subgroup.g:3
++type 'return;' if you want to continue with a new limit of 8192000 cosets,
++type 'quit;' if you want to quit the coset enumeration,
++type 'maxlimit := 0; return;' in order to continue without a limit
++[1m[34m[0m[31m#I  Options stack has been reset
+diff --git a/research/autonomous-20260923/r7-iii-star-l-support-budget-low/transport.g b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/transport.g
+new file mode 100644
+index 00000000..a89c00ae
+--- /dev/null
++++ b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/transport.g
+@@ -0,0 +1,9 @@
++Read("research/coord-20260922/bb6-r7-equal-kappa-strata/L_c1.g");;
++iso:=IsomorphismSimplifiedFpGroup(G);; Hs:=Range(iso);;
++Print("GENERATORS ",GeneratorsOfGroup(Hs),"\n");
++Print("IMAGES ",List(GeneratorsOfGroup(G),x->Image(iso,x)),"\n");
++for l in LOC do
++ if l[1]=2 then
++  Print("NODE ",List([l[2],l[3]],w->Image(iso,MappedWord(w,GeneratorsOfGroup(F),GeneratorsOfGroup(G)))),"\n");
++ fi;
++od;QUIT;
+diff --git a/research/autonomous-20260923/r7-iii-star-l-support-budget-low/transport.log b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/transport.log
+new file mode 100644
+index 00000000..6e8fb9b4
+--- /dev/null
++++ b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/transport.log
+@@ -0,0 +1,18 @@
++GENERATORS [ x0, x2, x3 ]
++IMAGES [ x0, x3*x2^-1*x0*x2*x3^-1, x2, x3, x2, x2^-1*x0*x2 ]
++NODE 
++[ 
++  x0*x3*x2^-1*x0*x2*x3^-1*x2*x3*x0*x2*x0*x2^-1*x0^-1*x3^-1*x2^-1*x3*x2^-1*x0^-1\
++*x2*x3^-1*x0^-1, 
++  x0*x3*x2^-1*x0*x2*x3^-1*x2*x3*x0*x2*x0^-1*x3*x0*x2^-1*x0^-1*x3^-1*x2^-1*x3*x\
++2^-1*x0^-1*x2*x3^-1*x0^-1 ]
++NODE 
++[ 
++  x0*x3*x2^-1*x0*x2*x3^-1*(x2*x3)^2*x2^-1*x0^-1*x2*x3^-1*x0*x3*x2^-1*x0*x2*x3^-\
++1*x2*x3*x2^-1*x0^-1*x2*x3^-1*x0^-1*x3*x2^-1*x0*x2*(x3^-1*x2^-1)^2*x3*x2^-1*x0^\
++-1*x2*x3^-1*x0^-1, 
++  x0*x3*x2^-1*x0*x2*x3^-1*(x2*x3)^2*x2^-1*x0^-1*x2*x3^-1*x0*x3*x2^-1*x0*x2*x3^\
++-1*x2^-1*x3*x2^-1*x0^-1*x2*x3^-1*x0^-1*x3*x2^-1*x0*x2*x3^-1*x0*x3*x2^-1*x0*x2*\
++x3^-1*x2*x3*x2^-1*x0^-1*x2*x3^-1*x0^-1*x3*x2^-1*x0*x2*(x3^-1*x2^-1)^2*x3*x2^-1\
++*x0^-1*x2*x3^-1*x0^-1 ]
++NODE [ x0, x3*x2^-1*x0*x2*x3^-1 ]
+diff --git a/research/autonomous-20260923/r7-iii-star-l-support-budget-low/verify.py b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/verify.py
+new file mode 100644
+index 00000000..a35e8878
+--- /dev/null
++++ b/research/autonomous-20260923/r7-iii-star-l-support-budget-low/verify.py
+@@ -0,0 +1,67 @@
++"""Independent exact permutation oracle, reading literal six-strand words."""
++from pathlib import Path
++import re,json
++root=Path(__file__).resolve().parent
++source=Path('research/coord-20260922/bb6-r7-equal-kappa-strata/L_c1.g').read_text()
++rels=source.split('G:=F/[',1)[1].split('];;',1)[0].split(',')
++loc=[(int(e),g,h,int(c),int(d)) for e,g,h,c,d in re.findall(r'\[(\d),([^,\[\]]+),([^,\[\]]+),(\d),(\d)\]',source.split('LOC:=',1)[1])]
++assert len(rels)==21 and len(loc)==7
++
++def cycle(n,*cs):
++ p=list(range(n))
++ for c in cs:
++  for x,y in zip(c,c[1:]+c[:1]):p[x-1]=y-1
++ return tuple(p)
++def mul(p,q):return tuple(q[x] for x in p)
++def inv(p):return tuple(p.index(x) for x in range(len(p)))
++def evaluate(word,images):
++ n=len(images[0]);p=tuple(range(n))
++ for f in word.split('*'):
++  m=re.fullmatch(r'x(\d)\^(-?\d+)',f);assert m,f
++  i,k=map(int,m.groups());q=images[i]
++  if k<0:q=inv(q)
++  for _ in range(abs(k)):p=mul(p,q)
++ return p
++def supp(p):return {i for i,j in enumerate(p) if i!=j}
++def orbits(ps,n):
++ remaining=set(range(n));out=[]
++ while remaining:
++  seed=min(remaining);o={seed};todo=[seed]
++  while todo:
++   x=todo.pop()
++   for p in ps:
++    y=p[x]
++    if y not in o:o.add(y);todo.append(y)
++  remaining-=o;out.append(sorted(o))
++ return out
++
++def verify(name,im):
++ n=len(im[0]);bad=[i+1 for i,w in enumerate(rels) if evaluate(w,im)!=tuple(range(n))]
++ local=[];ex=0;k2=True
++ for index,(e,g,h,c,d) in enumerate(loc,1):
++  p,q=evaluate(g,im),evaluate(h,im)
++  entry={'entry':index,'exponent':e,'pair':[list(x+1 for x in p),list(x+1 for x in q)],'overlap':sorted(x+1 for x in supp(p)&supp(q))}
++  if e==3:
++   details=[]
++   for o in orbits([p,q],n):
++    if len(o)==1:continue
++    lens=[len(t) for t in orbits([p],n) if set(t)<=set(o) and len(t)>1]
++    if len(set(lens))!=1:k2=False
++    else:
++     delta=len(o)-lens[0];ex+=delta;details.append({'orbit':[x+1 for x in o],'nontrivial_cycle_lengths':lens,'excess_lower_bound':delta})
++   entry['cusp_orbits']=details
++  local.append(entry)
++ support=[len(supp(im[2])),len(supp(im[0]))]
++ result={'name':name,'degree':n,'bad_relators':bad,'transitive':len(orbits(im,n))==1,'both_active':all(support),'support_sizes':support,'support_sum':sum(support),'node_disjoint':all(not l['overlap'] for l in local if l['exponent']==2),'K2':k2,'cusp_excess_lower_bound':ex,'budget_left_lower_bound':sum(support)+ex,'budget_right':n-1,'local':local}
++ return result
++im9=[cycle(9,[3,4]),cycle(9,[1,9]),cycle(9,[2,3],[4,5,7,6]),cycle(9,[1,2],[5,8,6,9]),cycle(9,[2,3],[4,5,7,6]),cycle(9,[2,5])]
++im6=[cycle(6,[3,4]),cycle(6,[1,6]),cycle(6,[2,3],[4,5]),cycle(6,[1,2],[5,6]),cycle(6,[2,3],[4,5]),cycle(6,[2,5])]
++results=[verify('counteraction_degree9',im9),verify('positive_K1_degree6',im6)]
++for r in results:
++ assert not r['bad_relators'] and r['transitive'] and r['both_active'] and r['node_disjoint'] and r['K2']
++assert results[0]['support_sum']==8 and results[0]['degree']==9
++assert results[0]['budget_left_lower_bound']>8
++mut=im9.copy();mut[0]=cycle(9,[3,8]);negative=verify('mutated_first_generator',mut)
++assert negative['bad_relators'];results.append(negative)
++root.joinpath('oracle.json').write_text(json.dumps(results,indent=2)+'\n')
++for r in results:print({k:v for k,v in r.items() if k!='local'})

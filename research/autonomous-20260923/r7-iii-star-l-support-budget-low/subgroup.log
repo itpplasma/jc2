@@ -1,0 +1,17 @@
+Error, the coset enumeration has defined more than 4096000 cosets
+ at /private/var/tmp/sage-10.9-current/local/share/gap/lib/grpfp.gi:1230 called from
+TCENUM.CosetTableFromGensAndRels( fgens, grels, fsgens 
+ ) at /private/var/tmp/sage-10.9-current/local/share/gap/lib/grpfp.gi:1068 called from
+CosetTableFromGensAndRels( fgens, grels, fsgens 
+ ) at /private/var/tmp/sage-10.9-current/local/share/gap/lib/grpfp.gi:1346 called from
+TryCosetTableInWholeGroup( H 
+ ) at /private/var/tmp/sage-10.9-current/local/share/gap/lib/grpfp.gi:1359 called from
+CosetTableInWholeGroup( H 
+ ) at /private/var/tmp/sage-10.9-current/local/share/gap/lib/grpfp.gi:1733 called from
+IndexInWholeGroup( H 
+ ) at /private/var/tmp/sage-10.9-current/local/share/gap/lib/grpfp.gi:1709 called from
+...  at research/autonomous-20260923/r7-iii-star-l-support-budget-low/subgroup.g:3
+type 'return;' if you want to continue with a new limit of 8192000 cosets,
+type 'quit;' if you want to quit the coset enumeration,
+type 'maxlimit := 0; return;' in order to continue without a limit
+[1m[34m[0m[31m#I  Options stack has been reset

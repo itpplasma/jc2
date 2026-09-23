@@ -18823,6 +18823,38 @@ nodes:
   - research/autonomous-20260923/r7-iii-star-v-monodromy-low/check_transport.py
   - research/autonomous-20260923/r7-iii-star-v-monodromy-low/freeze.json
   - research/autonomous-20260923/r7-iii-star-v-monodromy-low/review-luna/review.md
+
+- id: C_20260923_R7_L_SUPPORT_ONLY_BUDGET_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r7-iii-star-l-support-budget-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on: []
+  statement: >-
+    Test whether every transitive both-active finite action of the actual
+    III* (L) complement presentation with disjoint supports at both based
+    mutual nodes must have the sum of its two component-meridian support
+    sizes at least its degree.
+  result: >-
+    False already at degree nine. An explicit six-generator permutation
+    tuple satisfies all 21 literal relators and the two correctly based
+    mutual-node pairs, and also the D self-node pair, with transitive
+    both-active image and support sizes six and two. The sum eight is
+    less than nine. A separate Python evaluator replays the presentation,
+    node stems, K2 and a deliberate relator-breaking mutation.
+  boundary: >-
+    This is a finite group-action counterexample only. Its cusp orbits
+    force excess at least three, so support plus excess is at least
+    eleven, exceeding the actual Keller budget mu-1=8. It produces no
+    plane Keller counterexample and does not exclude the (L) sector.
+    An all-degree argument retaining cusp excess or other original-source
+    data remains open. Finite censuses supply no all-degree cutoff.
+  files:
+  - research/coord-20260922/bb6-r7-equal-kappa-strata/L_c1.g
+  - research/autonomous-20260923/r7-iii-star-l-support-budget-low/proof.md
+  - research/autonomous-20260923/r7-iii-star-l-support-budget-low/verify.py
+  - research/autonomous-20260923/r7-iii-star-l-support-budget-low/oracle.json
+  - research/autonomous-20260923/r7-iii-star-l-support-budget-low/freeze.json
+  - research/autonomous-20260923/r7-iii-star-l-support-budget-low/review-luna/review.md
 - id: C_20260923_R5_CUSPIDAL_M_STEIN_TRACE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/w8r2-r5-singular-stein-trace/review-opus/review.md

@@ -157,6 +157,14 @@ docs/frontier-index.md.
   mutual-node support conditions force the two active component images
   onto disjoint invariant sheet sets, contradicting transitivity. The
   mechanism does not cover (L), nodal III*, or additional active curves.
+- Updated 23 September: C_20260923_R7_L_SUPPORT_ONLY_BUDGET_CONTROL
+  retires a stronger group-only shortcut for (L). A Luna-reviewed exact
+  degree-nine transitive, both-active action satisfies every literal
+  relator, both correctly based mutual-node disjointness conditions and
+  the D self-node condition, yet its two meridian supports sum to 8<9.
+  Its cusp excess is at least 3, so the actual Keller source budget
+  rejects this action. An all-degree (L) exclusion must retain that
+  excess or another source-specific input; (L) itself remains open.
 - Updated 23 September: C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION excludes the
   actual one-prime R5(ii) solid-torus sector (t<=1), all D>=2 and degrees, by an all-degree
   trace reduction and two Stein contradictions. C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION

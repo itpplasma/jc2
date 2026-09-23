@@ -7496,3 +7496,12 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   but have noncommuting component normal closures. Any (L) exclusion needs another
   actual-source input, such as a budget; the (V) three-node argument does not apply
   ([scope and control](../research/coord-20260922/bb7-iii-v-nodal-commutation/proof.md)).
+- **(L) based-node disjointness forces support(C)+support(D)>=mu: false.**
+  A degree-nine transitive two-active action of the literal (L) presentation
+  satisfies all mutual-node and D self-node support conditions and K2,
+  yet its component supports sum to eight. The cusp orbits force excess
+  at least three, so the actual Keller budget excludes this action.
+  This retires only the group-only support inequality; an obstruction
+  using source excess remains live
+  ([proof](../research/autonomous-20260923/r7-iii-star-l-support-budget-low/proof.md),
+  [Luna review](../research/autonomous-20260923/r7-iii-star-l-support-budget-low/review-luna/review.md)).

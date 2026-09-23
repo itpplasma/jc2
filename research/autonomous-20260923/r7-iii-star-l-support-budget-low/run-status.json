@@ -1,0 +1,11 @@
+{
+  "search11": 0,
+  "structure12": 0,
+  "transport": 0,
+  "oracle": 0,
+  "replay": 0,
+  "subgroup": {
+    "shell_exit": 0,
+    "semantic_status": "FAILED: coset ceiling exceeded; no index verdict"
+  }
+}
