@@ -1,0 +1,13 @@
+{
+  "base_commit": "09c9d1867d959ce422b64fe24a1f92f0884e4b06",
+  "patch_sha256": "0c5019112d351805508f45df50861d91f4756a02855e39219e81a3f30280a77d",
+  "file_sha256": {
+    "research/autonomous-20260923/row8c-two-level-transport-low/proof.md": "9a7c4f5bf5ca8ba282d405a11614533f5fcbf55b9e45af1fbb2a8fa9516867b0",
+    "research/autonomous-20260923/row8c-two-level-transport-low/verify.py": "d00b36924d3117012752fc262fa33d3f23781180b52a4dc7c20af4fa0eacb3b2",
+    "research/autonomous-20260923/row8c-two-level-transport-low/witness.json": "af7c18c45739168f2840b8dbb5b6c047208c1edeab62775d4e44ca30398f41cf",
+    "research/autonomous-20260923/row8c-two-level-transport-low/verify.log": "49cd7afbfbe29d9edd1f48549e821526a8fd2b2a4118ac2f920870509cdf3846"
+  },
+  "status": "AUTHOR-PROOF plus exact control; independent review required",
+  "verification": "timeout 120 python3 research/autonomous-20260923/row8c-two-level-transport-low/verify.py; exit 0",
+  "scope": "Genuine Q-side cable-space cover with exact marked fillings and transport, not a full P1/P2 cover or Keller polynomial map."
+}

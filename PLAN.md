@@ -23,21 +23,21 @@ also an exact-symplectic higher-dimensional control.
 
 ## Current proof queue
 
-**Coordinator state (23 September, 10:50).** JC2 is OPEN. The residual map is
-[FA/08](research/final-assembly-20260921/08-coverage-refresh-20260923.md) plus the top block of
+**Coordinator state (23 September).** JC2 is OPEN. The residual map is
+[FA/12](research/final-assembly-20260921/12-coverage-refresh-20260923e.md), with its post-base correction, plus the top block of
 docs/frontier-index.md.
 - Reviewed closures since 22 September:
   - G0: the non-properness set is a complete divisor with A1-normalized components;
   - R1-R3: smooth Y, residue one, any hM, any I;
   - R4: the coprime irreducible part;
   - R5: cuspidal M (Theorem G);
+  - R5(ii): every non-special coprime irreducible marked-end sector, including all-singular
+    H>=3 (C_20260923_R5_ALL_SINGULAR_MULTIPRIME_LSPACE_EXCLUSION, Luna IPWS);
   - R7: the R_k product sector (Theorem K);
   - R6(a'): the all-depth end clauses.
 - Open:
-  - R5(ii) Y singular: the non-special coprime one-prime and all mixed singular/smooth
-    sectors are excluded, as is the exactly-two-prime all-singular sector; all-singular
-    sources with at least three missing primes remain open;
-  - R6 depth>=2, I=1 nonprimitive generic infinity (including (4,6) e=5..9), the full
+  - R6 depth>=2, I=1 nonprimitive generic infinity outside the reviewed (4,6)
+    e=5..9 cells, the full
     protected-rigid I>=2 class R6(c), I>=2 special-infinity SP1/SP3 producers, and other
     R6(b) degree types; the irreducible r=1 wall descends to existing r>=2 cells
     (C_20260923_IRREDUCIBLE_R1_WALL_DESCENT, Luna IPWS);
@@ -46,9 +46,31 @@ docs/frontier-index.md.
 - Shared blocker: row 8c, the central fibre degree one (e_j | k_j). The [route ledger](docs/route-ledger.md)
   retires the collar-form per-side Euler identity and the central-deck shortcut at their stated scopes.
   A new attempt must use additional ball-level source information or source-specific monodromy.
+- Updated 23 September: C_20260923_ROW8C_TWO_LEVEL_Q_TRANSPORT_CONTROL gives a Luna-reviewed
+  degree-54 Q-side cover of the j=2 (1,2,3) cable pattern whose marked meridian
+  transports to the pinned (23,15) slope. Q-side transport mismatch alone cannot
+  exclude this pattern; its complementary P1/P2 cover, Kc, and Keller admission remain open.
 - Updated 23 September: the special-infinity (4,6), I=1 cell is excluded at Luna-reviewed scope
   by C_20260923_R6_SPECIAL_46_I1_EXCLUSION. This removes that cell from R6(b)'s residual list;
   I>=2, other types, depth>=2 and row 8c remain open.
+- Updated 23 September: C_20260923_R6_GENERIC_46_I1_E5_EXCLUSION excludes the first
+  generic-infinity (4,6), I=1 multibranch source at e=5, mu=10, by the actual
+  S3 cable/trefoil-cover embedding obstruction. The e=6..9 extension follows below.
+- Updated 23 September: C_20260923_R6_GENERIC_46_I1_E6_E9_EXCLUSION extends that
+  actual-source obstruction to generic (4,6), I=1 at e=6,7,8,9; its odd-index
+  argument holds at every odd e>=3. The e=6 and e=8 cases retain all companion
+  covers and fillings. The lower-index bounded-cover composition is being checked
+  separately; other R6 degree types, I>=2 and depth remain open.
+- Updated 23 September: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL retires the
+  I=1 scalar one-prime squeeze at I=2. A consistent two-prime e=4,c=2,mu=9
+  ledger and exact special (4,6) two-cusp/four-node target curve survive it.
+  No complete cover or protected-rigid source is constructed; SP1/SP3 stay open.
+- Updated 23 September: C_20260923_R4_TORUS_CUSP_RESIDUE_SIGNATURE and its reviewed
+  actual-source consumer extend the torus-cusp link restriction to every local residue
+  degree k. Theorem G permits at most one bad cusp value on each actual missing prime;
+  F4 forces f=1 for an index-four component with only smooth/ordinary-cusp branches,
+  and odd-prime passports restrict the whole residue map. These are necessary
+  signatures, not an exclusion of the remaining R4 f=2 source.
 - Updated 23 September: the Luna-reviewed R7 attached-collapse corridor theorem
   C_20260923_R7_ATTACHED_COLLAPSE_CORRIDOR_EXCLUSION excludes exactly two active components with
   separated moving clusters and one shared B1 normal-tube frame, including an infinite equal-(4,7)
@@ -63,6 +85,11 @@ docs/frontier-index.md.
   map shows why a tube longitude may carry an unacquired crossing factor despite a retained
   sheet. This is a non-Keller control; the actual-source producer of those local groups remains
   open for general R7.
+- Updated 23 September: C_20260923_R7_FIXED_CORE_SETWISE_LOCAL_CONTROL also retires
+  setwise preservation inferred from local tube data and the saturated scalar ledger.
+  A coherent five-sheet neighborhood cover moves the common fixed core by a genuine
+  cross-branch longitude; it cannot extend over the full plane complement. The actual
+  Keller-source global relation needed to preserve the original core remains open.
 - Updated 23 September: C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION excludes the
   actual one-prime R5(ii) solid-torus sector (t<=1), all D>=2 and degrees, by an all-degree
   trace reduction and two Stein contradictions. C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION
@@ -84,8 +111,15 @@ docs/frontier-index.md.
   singular missing primes for every allowed Seifert pattern at the same actual marked end.
   The simultaneous two-cable trace has a positive-square class, while the whole resolved
   normalizer core admits a same-boundary Stein deformation whose boundary is a lens space;
-  the Ozsvath--Szabo L-space filling theorem forbids that positive direction. All-singular
-  H>=3 remains the next R5 test.
+  the Ozsvath--Szabo L-space filling theorem forbids that positive direction. The H>=3
+  extension is recorded below.
+- Updated 23 September: C_20260923_R5_ALL_SINGULAR_MULTIPRIME_LSPACE_EXCLUSION extends
+  the same whole-boundary obstruction to every all-singular H>=3 source at the marked
+  non-special coprime end. The all-H cable form has an explicit positive-square class,
+  while every normal filling is regular and leaves at most two genuine cone points, so
+  the whole Stein boundary is a lens space. With the prior one-prime, mixed and H=2
+  theorems, this closes R5(ii) at this exact source contract. It does not close R6/R7
+  or unrestricted JC2.
 - Updated 23 September: C_20260923_ROW8C_E3_CUSP_INFINITY_TRANSPORT proves that the same
   index-three missing-prime cycle at an isolated global (2,3) cusp is fixed by its weighted
   infinity fibre. The reviewed w10r3 marking therefore excludes the cuspidal attachment of
@@ -107,8 +141,20 @@ docs/frontier-index.md.
   joint argument for the first z=(0,3,1) pattern in the exact original marked bb2 plane
   chart, for arbitrary lawful beta and every polynomial mate degree. The Jacobian forces
   a square quadratic coefficient; finite-root and same-M infinity regularity then make
-  its mate equation impossible. Whether every actual residual row-8c source supplies
-  this chart is a separate OPEN adapter, so general row 8c remains open.
+  its mate equation impossible. Claude's reviewed AM1 independently excludes that same
+  primitive-form NQ subcase; this is not a new residual closure. Whether every actual
+  residual row-8c source supplies this chart is a separate OPEN adapter.
+- Updated 23 September: C_20260923_ROW8C_AM_STUCK_14_21_EXCLUSION excludes the first
+  genuinely proper-power AM-stuck marked face with N poles (14,21). The E1/N data
+  force P quadratic with a square coefficient having a simple root; the exact generic
+  fibre mate equation rules out every polynomial Q. Other AM-stuck faces, chart
+  production for arbitrary row-8c sources, and general row 8c remain open.
+- Updated 23 September: C_20260923_QUADRATIC_SOURCE_COORDINATE_INVERSE proves a
+  class-wide positive inverse theorem: if either output is quadratic in a specified
+  global source coordinate, any polynomial constant-Jacobian mate yields an explicit
+  polynomial inverse and all four identities. It applies to a row-8c chart only when
+  that chart is actually produced on the original plane; no general quadratic producer
+  or unrestricted JC2 conclusion follows.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;

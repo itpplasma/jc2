@@ -7390,6 +7390,16 @@ cells themselves stay open. Coordinator integration of reviewed or exact packets
   use the joint P,Q conditions
   ([proof](../research/autonomous-20260923/row8c-quadratic-critical-low/proof.md),
   [Luna review](../research/autonomous-20260923/row8c-quadratic-critical-low/review-luna/review.md)).
+- **Q-only transport mismatch at the row-8c j=2 (1,2,3) checkpoint:** false.
+  A connected 54-sheet cover of the marked P2 cable space has inner R9/R9/M36,
+  the corrected multi-piece d=2 lattice, and exact V-meridian transport to
+  the pinned d=3 slope (23,15). The older single-piece d=2 lattice fails an
+  exact phase condition, but the corrected cover admits unknotted and knotted
+  topological S3 completions. Exclusion of Kp now needs the complementary
+  P1/P2 covering pieces in the same source; Kc needs a separate collapsed-piece
+  argument. This control is not a Keller source
+  ([proof](../research/autonomous-20260923/row8c-two-level-transport-low/proof.md),
+  [Luna review](../research/autonomous-20260923/row8c-two-level-transport-low/review-luna/review.md)).
 - **R7 tube membership plus a retained sheet forces connector acquisition:** false.
   In the finite degree-five map `(s,t) -> (s,t(t^2-1)^2+st)`, a node has
   disjoint local factors `(12)` and `(34)` with sheet five retained.
@@ -7399,6 +7409,25 @@ cells themselves stay open. Coordinator integration of reviewed or exact packets
   prescribed frame. This control is not a Keller source
   ([proof](../research/autonomous-20260923/r7-connector-producer-low/proof.md),
   [Luna review](../research/autonomous-20260923/r7-connector-producer-low/review-luna/review.md)).
+- **The I=1 scalar one-prime squeeze extends to I=2:** false. At I=2 the exact
+  source ledger permits `e=4,c=2,J=2,L=0,mu=9`, two missing residue-one
+  primes, and nonnegative cusp/node counts. A special degree-(4,6) target
+  curve realizes two cusps and four nodes, while separate finite germs
+  realize the local source labels. These data do not glue a global cover,
+  so the actual SP1/SP3 producer remains open; it needs same-frame global
+  monodromy or ball-level source information
+  ([proof](../research/autonomous-20260923/r6-i2-sp-producer-low/proof.md),
+  [Luna review](../research/autonomous-20260923/r6-i2-sp-producer-low/review-luna/review.md)).
+- **Local R7 tube data plus scalar Euler force setwise preservation of the common
+  fixed core:** false. For a genuine neighborhood of `y=0` and `y=x^2-1`,
+  coherent based frames and disjoint local folds admit a connected five-sheet
+  analytic normal cover with componentwise core `{5}` and cross-branch
+  longitude `(35)` moving it. The formal saturated ledger is compatible,
+  but the nonabelian neighborhood action does not extend over the abelian
+  full plane complement. This retires only the local shortcut, not the
+  actual Keller-source global-invariance producer
+  ([proof](../research/autonomous-20260923/r7-fixed-core-setwise-low/proof.md),
+  [Luna review](../research/autonomous-20260923/r7-fixed-core-setwise-low/review-luna/review.md)).
 
 Rule from 23 September: an attack that fails must, where possible, return a no-go model or an
 equivalence proof for its route. Such proofs are recorded here and save later work.

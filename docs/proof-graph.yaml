@@ -16333,6 +16333,33 @@ nodes:
   - research/autonomous-20260923/r7-connector-producer-low/freeze.json
   - research/autonomous-20260923/r7-connector-producer-low/review-luna/review.md
 
+- id: C_20260923_R7_FIXED_CORE_SETWISE_LOCAL_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r7-fixed-core-setwise-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_MULTI_ACTIVE_FIXED_CORE
+  statement: >-
+    Test whether coherent normal-tube frames, disjoint local branch
+    factors and the saturated scalar fixed-core Euler ledger force
+    unacquired R7 cross-branch longitudes to preserve the original
+    componentwise common fixed-sheet core setwise.
+  result: >-
+    They do not. For a genuine neighborhood of the polynomial curves
+    y=0 and y=x^2-1, a connected five-sheet finite analytic normal
+    cover has local folds (12) and (34), common core {5}, and a based
+    cross-branch longitude (35) moving that core. The two nodes,
+    coherent frame transitions and formal scalar ledger are exact.
+  boundary: >-
+    The action does not extend over the abelian full-plane complement
+    and is no Keller normalizer. It retires only the local-data-plus-ledger
+    inference. Actual-source global core invariance, R7 and JC2 remain open.
+  files:
+  - research/autonomous-20260923/r7-fixed-core-setwise-low/proof.md
+  - research/autonomous-20260923/r7-fixed-core-setwise-low/check.py
+  - research/autonomous-20260923/r7-fixed-core-setwise-low/freeze.json
+  - research/autonomous-20260923/r7-fixed-core-setwise-low/review-luna/review.md
+
 - id: C_20260921_DEEPEST_WEIGHTED_FOREST_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/303-luna-review-deepest-weighted-forest.md
@@ -18010,6 +18037,57 @@ nodes:
   - research/autonomous-20260923/r4-residue-degree-max/check.py
   - research/autonomous-20260923/r4-residue-degree-max/review-luna/review.md
 
+- id: C_20260923_R4_TORUS_CUSP_RESIDUE_SIGNATURE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260923/torus-cusp-residue/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on: []
+  statement: >-
+    For a smooth finite surface germ with one smooth ramification curve
+    of index e and local residue degree k over a one-Puiseux-pair branch
+    (p,q), determine necessary peripheral and local-degree signatures.
+  result: >-
+    The regular fibre has orbit length c=k*beta, beta divides e, and
+    the marked source S3 fibration has at most one inherited cone alpha
+    dividing p or q. Local linking transfer and exterior orbifold Euler
+    give alpha*e=beta*((p+q)*k-1) and
+    N=p*q*e*k^2/((p+q)*k-1), with the stated surplus formula.
+  boundary: >-
+    These are necessary signatures only. Smoothness of the source germ
+    and its sole ramification curve, and one Puiseux pair, are essential;
+    no global Keller source or unrestricted JC2 is excluded.
+  files:
+  - research/connector-20260923/torus-cusp-residue/proof.md
+  - research/connector-20260923/torus-cusp-residue/check.py
+  - research/connector-20260923/torus-cusp-residue/review-luna/review.md
+
+- id: C_20260923_R4_TORUS_CUSP_SOURCE_PASSPORTS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260923/torus-cusp-residue/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_R4_TORUS_CUSP_RESIDUE_SIGNATURE
+  - C_20260922_SINGULAR_RESIDUE_ADMISSION
+  - C_20260921_SOURCE_MERIDIONAL_INDEX_IDENTITY
+  statement: >-
+    Apply the arbitrary-k torus-cusp signature to an actual missing
+    prime of a plane Keller normalizer using the reviewed ADM/BGV
+    quotient uniformizer and whole polynomial residue map.
+  result: >-
+    Theorem G permits at most one bad torus-cusp normalization value
+    per actual missing prime. Under the smooth/ordinary-cusp branch
+    profile, index four forces f=1 and smoothness along the prime.
+    Odd-prime ordinary-cusp passports force a pure-power residue map
+    and explicit necessary degree and source-cost formulas.
+  boundary: >-
+    The ADM/BGV actual-source contract and stated branch profiles are
+    required. These necessary restrictions do not close general R4 f=2,
+    other image branches, R6/R7 or unrestricted JC2.
+  files:
+  - research/connector-20260923/torus-cusp-residue/source-applications.md
+  - research/connector-20260923/torus-cusp-residue/check.py
+  - research/connector-20260923/torus-cusp-residue/review-luna/review.md
+
 - id: C_20260923_R6_SPECIAL_46_I1_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r6-special-infinity-max/review-luna/review.md
@@ -18037,6 +18115,86 @@ nodes:
   - research/autonomous-20260923/r6-special-infinity-max/check.py
   - research/autonomous-20260923/r6-special-infinity-max/pin.json
   - research/autonomous-20260923/r6-special-infinity-max/review-luna/review.md
+
+- id: C_20260923_R6_GENERIC_46_I1_E5_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r6-generic-46-i1-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
+  - C_20260922_SI_BRIDGE_B_PERIPHERAL_REDUCTION
+  statement: >-
+    Exclude an actual complete irreducible degree-(4,6) plane Keller
+    nonproper divisor at generic infinity, intrinsic finite excess I=1,
+    a finite multibranch point and missing normal index e=5 (mu=10).
+  result: >-
+    The literal generic corner has marked end C_(2,11)(T(2,3)) and cap
+    slope 8*m_M-5*lambda. In the actual completed source S3, one cable
+    alternative contains a one-boundary D2(2,8) piece with 2-torsion;
+    the other contains a connected-boundary degree-ten trefoil cover,
+    every possible base of which has torsion or first Betti number above
+    one. Either contradicts H1=Z for a one-torus-boundary submanifold of S3.
+  boundary: >-
+    Only this generic-infinity e=5 cell is closed. Generic e>=6, other
+    degree types, I>=2, reducible support and unrestricted JC2 remain open.
+  files:
+  - research/autonomous-20260923/r6-generic-46-i1-low/proof.md
+  - research/autonomous-20260923/r6-generic-46-i1-low/freeze.json
+  - research/autonomous-20260923/r6-generic-46-i1-low/review-luna/review.md
+
+- id: C_20260923_R6_GENERIC_46_I1_E6_E9_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r6-generic-46-i1-low/extension/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_R6_GENERIC_46_I1_E5_EXCLUSION
+  - C_20260922_SI_BRIDGE_B_PERIPHERAL_REDUCTION
+  statement: >-
+    Exclude actual plane Keller sources with a complete irreducible
+    generic-infinity degree-(4,6) nonproper divisor, intrinsic finite
+    excess I=1, a finite multibranch point, and missing normal index
+    e in {6,7,8,9}.
+  result: >-
+    The actual C_(2,11)(T(2,3)) end has cap data governed by
+    gcd(e,8). Every even-degree connected-boundary trefoil cover
+    embedded in S3 violates its one-boundary homology constraint.
+    Odd e gives cable torsion or this cover; e=6 exhausts a two-companion
+    degree budget; e=8 uses the exact peripheral relation to rule out
+    retained leaves. The odd-index argument holds for all odd e>=3.
+  boundary: >-
+    This packet does not prove the e<=9 upper bound or lower-index
+    bounded-cover composition. Other degree types, I>=2, reducible
+    support, depth>=2 and unrestricted JC2 remain open.
+  files:
+  - research/autonomous-20260923/r6-generic-46-i1-low/extension/proof.md
+  - research/autonomous-20260923/r6-generic-46-i1-low/extension/freeze.json
+  - research/autonomous-20260923/r6-generic-46-i1-low/extension/review-luna/review.md
+
+- id: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r6-i2-sp-producer-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
+  statement: >-
+    Test whether the reviewed I=1 scalar source-counting squeeze, with
+    separately realizable local germs and chart-tail congruences, forces
+    one missing prime at intrinsic excess I=2.
+  result: >-
+    It does not. The exact I=2 ledger admits e=4,c=2,J=2,L=0,mu=9
+    with two missing residue-one primes and nonnegative cusp/node source
+    counts. Separate finite cusp and node germs realize the local labels.
+    An exact special degree-(4,6) curve has two ordinary cusps and four
+    transverse nodes, calibrating the target geometry.
+  boundary: >-
+    No compatible global cover, protected-rigid membership or Keller
+    source is constructed. Only the scalar/local one-prime inference is
+    retired; the actual I=2 SP1/SP3 producer, R6 and JC2 remain open.
+  files:
+  - research/autonomous-20260923/r6-i2-sp-producer-low/proof.md
+  - research/autonomous-20260923/r6-i2-sp-producer-low/freeze.json
+  - research/autonomous-20260923/r6-i2-sp-producer-low/check.py
+  - research/autonomous-20260923/r6-i2-sp-producer-low/review-luna/review.md
 
 - id: C_20260922_COMPACT_MONODROMY_NO_SLACK
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -18454,6 +18612,36 @@ nodes:
   - research/autonomous-20260923/r5-two-singular-trace-low/proof.md
   - research/autonomous-20260923/r5-two-singular-trace-low/freeze.json
   - research/autonomous-20260923/r5-two-singular-trace-low/review-luna/review.md
+- id: C_20260923_R5_ALL_SINGULAR_MULTIPRIME_LSPACE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r5-all-singular-hge3-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_R4_COPRIME_RESIDUE_ONE
+  - C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION
+  - C_20260923_R5_MULTIPRIME_SMOOTH_CAP_EXCLUSION
+  - C_20260923_R5_TWO_SINGULAR_LSPACE_EXCLUSION
+  statement: >-
+    No actual plane Keller source with an irreducible non-special coprime
+    marked T(r,s) end and H>=3 missing A1 primes, all singular at their
+    unique cyclic quotient points, exists at any H, degree or quotient
+    orders.
+  result: >-
+    Finitely many disjoint quotient caps assemble on the original B4/S3.
+    The full signed H-cable form has an explicit positive-square integral
+    class, surviving in the whole resolved normalizer core. All normal
+    meridian fillings are regular and leave at most two genuine cone points;
+    nonzero Euler number makes the outer boundary a lens space. A
+    same-boundary Bogomolov--de Oliveira Stein deformation preserves that
+    positive class, contradicting Ozsvath--Szabo L-space filling b2+=0.
+  boundary: >-
+    Combined with reviewed one-prime, mixed and H=2 theorems, this closes
+    R5(ii) only at the irreducible non-special coprime marked-end contract.
+    Special or reducible ends and unrestricted JC2 remain open.
+  files:
+  - research/autonomous-20260923/r5-all-singular-hge3-low/proof.md
+  - research/autonomous-20260923/r5-all-singular-hge3-low/freeze.json
+  - research/autonomous-20260923/r5-all-singular-hge3-low/review-luna/review.md
 - id: C_20260923_IRREDUCIBLE_R1_WALL_DESCENT
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-prompts-20260921/COVERAGE-ASSEMBLY/branch-normal-41532917-astra/review-luna/r1-wall-review.md
@@ -18629,6 +18817,85 @@ nodes:
   - research/autonomous-20260923/row8c-joint-mate-low/proof.md
   - research/autonomous-20260923/row8c-joint-mate-low/freeze.json
   - research/autonomous-20260923/row8c-joint-mate-low/review-luna/review.md
+- id: C_20260923_ROW8C_AM_STUCK_14_21_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-am-stuck-quadratic-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_ROW8C_E1_FACE_CORNER_DEFECT_CONTROL
+  statement: >-
+    In the exact original marked bb2/NQ plane chart, with arbitrary lawful
+    beta, the reviewed twig valuations, E1 pole pair (2,3), and both
+    Keller coordinates regular at the same missing prime, the proper-power
+    N-leading face in_N P=alpha*f^6*u^2 (N pole 14) is impossible for
+    any polynomial mate Q. In particular the (14,21) AM-stuck cell is excluded.
+  result: >-
+    The E1/N bounds and corrected square face force P=A(f)u^2+B(f)u+C(f),
+    deg A=8 and ord_0 A=6. Leading-u Jacobian descent makes A=a^2 with
+    a=d*f^3*(f-r), r nonzero. For any simple root r of a, the quadratic
+    generic-fibre mate equation has no polynomial solution: a formal
+    regular branch or the finite-pole balance contradicts its constant
+    top coefficient. This treats every polynomial mate degree.
+  boundary: >-
+    The exact marked original-plane chart and N/E1 inputs are required.
+    Other AM-stuck faces, automatic chart production for every abstract
+    row-8c twig, general row 8c and unrestricted JC2 remain open.
+  files:
+  - research/autonomous-20260923/row8c-am-stuck-quadratic-low/proof.md
+  - research/autonomous-20260923/row8c-am-stuck-quadratic-low/freeze.json
+  - research/autonomous-20260923/row8c-am-stuck-quadratic-low/review-luna/review.md
+- id: C_20260923_ROW8C_TWO_LEVEL_Q_TRANSPORT_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-two-level-transport-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on: []
+  statement: >-
+    The j=2 row-8c (1,2,3) marked Q-side cable-cover data, including
+    the reviewed V meridian, inner R9/R9/M36 filling menu and pinned d=3
+    lattice, do not force a transport mismatch with slope (23,15).
+  result: >-
+    An explicit transitive 54-sheet cover of the P2 cable space has
+    outer lattices <(9,0),(3,1)>, <(18,0),(14,1)> and <(9,0),(1,3)>.
+    The marked V filling and a regular d=2 filling leave a solid torus
+    whose primitive d=3 meridian maps exactly to (23,15). Both unknotted
+    and knotted topological S3 completions exist. A phase obstruction
+    excludes only the older single-piece d=2 lattice <(18,0),(0,1)>.
+  boundary: >-
+    The witness is a Q-side cable-space cover and topological completion,
+    not a complementary P1/P2 covering decomposition or an algebraic
+    Keller source. Actual Kp admission, Kc, larger j, general row 8c
+    and unrestricted JC2 remain open.
+  files:
+  - research/autonomous-20260923/row8c-two-level-transport-low/proof.md
+  - research/autonomous-20260923/row8c-two-level-transport-low/verify.py
+  - research/autonomous-20260923/row8c-two-level-transport-low/witness.json
+  - research/autonomous-20260923/row8c-two-level-transport-low/freeze.json
+  - research/autonomous-20260923/row8c-two-level-transport-low/review-luna/review.md
+- id: C_20260923_QUADRATIC_SOURCE_COORDINATE_INVERSE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/quadratic-keller-classification-low/review-luna/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: >-
+    For a plane Keller pair in global polynomial source coordinates
+    (f,u), prove the inverse identities when one output has exact
+    degree two in u, with no bound on the mate's degree or condition
+    at infinity.
+  result: >-
+    If P=A(f)u^2+B(f)u+C(f), A nonzero, then A=a^2 is constant and
+    v=a*u+B/(2a), P=v^2+c*f+d, Q=E(P)+s*v with nonzero constants
+    a,c,s and a*c*s=J(P,Q). The displayed polynomial inverse
+    U=(x-((y-E(x))/s)^2-d)/c and
+    V=(((y-E(x))/s)-B(U)/(2a))/a satisfies both source and target
+    compositions, all four identities.
+  boundary: >-
+    The exact quadratic degree in one specified global source
+    coordinate is essential. No theorem makes arbitrary Keller pairs
+    or all residual row-8c sources satisfy it; unrestricted JC2 remains open.
+  files:
+  - research/autonomous-20260923/quadratic-keller-classification-low/proof.md
+  - research/autonomous-20260923/quadratic-keller-classification-low/freeze.json
+  - research/autonomous-20260923/quadratic-keller-classification-low/review-luna/review.md
 - id: C_20260923_R7_RK_PRODUCT_SECTOR_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/w9r3-rk-product-fibre-cap-census/review-opus/review.md

@@ -1,6 +1,14 @@
 # Coverage refresh e (23 September 2026): RED cells after bb4, the audit and the R5 Stein/L-space round
 
 Base: `main@2ff9328c` (= origin/main at writing). Predecessor: `11-coverage-refresh-20260923d.md`.
+Post-base correction (23 September, `04222ede`, fresh Luna IPWS): the all-singular
+`H>=3` R5(ii) source is excluded at the irreducible non-special coprime marked-end
+contract by `C_20260923_R5_ALL_SINGULAR_MULTIPRIME_LSPACE_EXCLUSION`. The original
+source `S3` filling has at most two genuine cone points; every normal filling is
+regular, so the *whole* resolved Stein boundary is a lens space. The three-cone
+claim and R5 open-cell/next-task entries below describe the earlier base snapshot
+and are superseded. Together with the one-prime, mixed and `H=2` results, no R5(ii)
+cell remains at that exact contract. Special and reducible ends stay in R6/R7.
 This file is a coverage record. It changes no graph status and promotes only what a scoped review
 states. Key: IPWS = INDEPENDENT-PASS-WITH-SCOPE, AP = AUTHOR-PROOF, COND = CONDITIONAL, ECS =
 EXACT-COMPUTATION-SCOPED. `R/` = `research/coord-20260922/`, `AU/` = `research/autonomous-20260923/`,
