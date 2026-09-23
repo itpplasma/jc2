@@ -6,6 +6,10 @@ Historical entries below preserve the status language of their checkpoint;
 when they conflict with a later review, the current proof graph and `PLAN.md`
 win.
 
+## Resolved-pencil root entrance retired for R4, 24 September 2026
+
+The [reviewed original-source theorem](../research/autonomous-20260923/r4-special-boundary-root-max/proof.md) shows that, with no `u`-constant missing prime, a mate base point on any model where `u` is resolved must lie on the source-volume polar support. This covers special fibres and crossings in the complete R4 two-prime carrier, so further blowups of its ruled model cannot by themselves produce a holomorphic-volume RM root. On an unresolved model, volume order `k>=2` is impossible; `k=1` is saturated by the first `E(3,2)` exceptional with exact `(4,6)` poles and roots. A rational constant-Jacobian control survives locally but fails original-plane polynomiality. A global contraction or incidence theorem forcing an incompatible root is still open; R4 is not excluded. [Independent review](../research/autonomous-20260923/r4-special-boundary-root-max/review-astra/review.md).
+
 ## First-free finite primitive-test shortcut retired, 23 September 2026
 
 The [reviewed GI3-GI7 packet](../research/autonomous-20260923/row8c-third-leading-integral-max/proof.md) gives an exact third inverse-coefficient condition on the original-plane first-free carrier and E/M-preserving polynomial layers satisfying GI1-GI7 for the corrected leading face. These finite primitive tests alone cannot exclude that carrier. The construction does not supply a Keller mate; an all-layer obstruction, a global source bound, or a source-admission theorem can still work.

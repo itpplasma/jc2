@@ -1,0 +1,21 @@
+{
+  "cusp_normal_index_from_implicit_equation": 3,
+  "cusp_residue_degree": 2,
+  "exceptional_generic_endpoint_counts": [
+    4,
+    6
+  ],
+  "generic_finite_fibre_distinct_points": 8,
+  "infinity_identity_control_form_order": -3,
+  "original_rational_jacobian": "3/4",
+  "parent_form_order": 1,
+  "pole_removal_mutation_jacobian": "-3*x**13*y**3",
+  "retained_axis_mate_pole_order": 2,
+  "root_multiplicities": [
+    4,
+    6
+  ],
+  "scope": "exact local controls; no complete R4 or polynomial Keller source",
+  "status": "PASS",
+  "vertical_control_normal_index": 3
+}

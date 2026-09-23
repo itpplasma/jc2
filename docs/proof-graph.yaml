@@ -22204,6 +22204,65 @@ nodes:
   - research/autonomous-20260923/row8c-fullj-admission-low/review-astra/independent_oracle.py
   - research/autonomous-20260923/row8c-fullj-admission-low/review-astra/oracle-results.json
 
+- id: C_20260924_R4_RESOLVED_PENCIL_POLAR_SUPPORT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r4-special-boundary-root-max/review-astra/review.md
+  lane: R4
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260923_R4_FIVE_HORIZONTAL_SOURCE_ADAPTER
+  statement: >-
+    On the original polynomial Keller plane with no u-constant actual
+    missing prime, resolve u to a morphism on a smooth source boundary
+    completion and locate every indeterminacy point of the mate v.
+  result: >-
+    Every such v-base point lies in the polar support of the source
+    volume form. A holomorphic-volume base point would produce a
+    v-dicritical exceptional: over finite u it gives a forbidden
+    vertical missing prime on the same normalizer, while over infinite
+    u its differential has an unavoidable pole. This also holds at
+    special fibres and boundary crossings. The complete R4 E(3,2),
+    E'(2,1) carrier satisfies the no-vertical-prime premise.
+  boundary: >-
+    Polar-support base points, unresolved-u contractions and global
+    incidence contradictions remain possible. No R4 exclusion follows.
+  files:
+  - research/autonomous-20260923/r4-special-boundary-root-max/proof.md
+  - research/autonomous-20260923/r4-special-boundary-root-max/freeze.json
+  - research/autonomous-20260923/r4-special-boundary-root-max/review-astra/review.md
+
+- id: C_20260924_R4_ORDER_ONE_ROOT_SATURATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r4-special-boundary-root-max/review-astra/review.md
+  lane: R4
+  depends_on:
+  - C_20260923_ACTUAL_ROOT_MULTIPLICITY
+  - C_20260923_R4_FIVE_HORIZONTAL_SOURCE_ADAPTER
+  statement: >-
+    Bound a positive leading RM root at a smooth lone boundary point
+    of an arbitrary original-source model carrying the complete R4
+    E(3,2), E'(2,1) prime menu, without assuming u is resolved.
+  result: >-
+    Source-volume order k>=2 is impossible. At k=1, the sole root
+    prime is the first E(3,2) exceptional; both output pencils are
+    indeterminate and have exact pole and root orders (4,6). Their
+    exceptional restrictions are fourth and sixth powers of one affine
+    parameter. An exact rational constant-Jacobian local control
+    realizes this saturated root but has a mate pole on the retained
+    source line.
+  boundary: >-
+    No incompatible root is produced from the original polynomial
+    source. The rational control is not a global Keller polynomial
+    pair, and R4 and JC2 remain open.
+  files:
+  - research/autonomous-20260923/r4-special-boundary-root-max/proof.md
+  - research/autonomous-20260923/r4-special-boundary-root-max/check.py
+  - research/autonomous-20260923/r4-special-boundary-root-max/check-results.json
+  - research/autonomous-20260923/r4-special-boundary-root-max/freeze.json
+  - research/autonomous-20260923/r4-special-boundary-root-max/review-astra/review.md
+  - research/autonomous-20260923/r4-special-boundary-root-max/review-astra/oracle.py
+  - research/autonomous-20260923/r4-special-boundary-root-max/review-astra/check-results.json
+
 - id: C_20260923_ACTUAL_ROOT_MULTIPLICITY
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md

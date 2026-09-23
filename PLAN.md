@@ -106,6 +106,21 @@ prime the first exceptional, with `e=3,f=1`
 (`C_20260923_ROW8C_SPLIT_FIRST_FREE_PRIMES`). Arbitrary row-8c admission,
 the projection bound, and Q54 marked placement remain open.
 
+**R4 resolved-pencil root gate (24 September).** Fresh Astra review proves
+that, when no actual missing prime is constant under `u`, every base point
+of the mate `v` on an original-source model where `u` is resolved lies in
+the polar support of the source volume form
+(`C_20260924_R4_RESOLVED_PENCIL_POLAR_SUPPORT`). This covers special fibres
+and boundary crossings in the complete R4 `E(3,2),E'(2,1)` carrier. On an
+unresolved model, the reviewed root-multiplicity theorem rules out an RM
+root at source-volume order `k>=2`; at `k=1` it forces the first `E(3,2)`
+exceptional with exact pole/root vector `(4,6)` and pure-power restrictions
+(`C_20260924_R4_ORDER_ONE_ROOT_SATURATION`). A rational constant-Jacobian
+control realizes that local survivor but is not polynomial on the retained
+source plane. Resolved-pencil blowups alone cannot produce the desired
+holomorphic-volume RM entrance; an original-polynomial contraction with
+an incompatible root remains unproved. R4 is still open.
+
 **Fresh reviewed cross-lane update (23 September).** The exact R6(a′) id7
 quadratic orbit `81c^2-296c+272=0` has full affine complement group `Z` by
 two projection computations and a free-word certificate. Its two ordinary
