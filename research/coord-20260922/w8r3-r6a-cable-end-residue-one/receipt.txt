@@ -1,0 +1,26 @@
+# receipt, base bb12a918
+## check_nine_sheet_fibres.py
+sigma=m0 cycle type [1, 1, 1, 1, 5] cycles-as-map (1, 5, 2, 0, 4, 6, 3, 7, 8)
+transitive: True
+rho(h0) (T(3,4) fibre) trivial: True
+rho(h') (cable fibre) trivial: True
+rho(h_C) on dN(K) equals rho(h'): True
+(e,f) per peripheral orbit of K: [(1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (2, 1)]
+index [Z^2:<h0,h'>] = 25 = j = m'rs-a = 25
+Lemma J' test <h0> cap <h'> trivial: True
+## witness_f2.py
+pattern reps with rho(m)=1^2 3^2, rho(h_P)=2^4: 18
+cable side: ell0 trivial: True  m0 type [2, 6]  (e,f): [(1, 2), (3, 2)]
+companion actions glued to this cable side: 12
+trans,h'central,h0central,|G|,|Z|,|Z cap P_K\1|,Jprime,type(h0): (True, False, True, 20160, 1, 0, True, (1, 1, 1, 1, 1, 1, 1, 1)) count 2
+trans,h'central,h0central,|G|,|Z|,|Z cap P_K\1|,Jprime,type(h0): (True, True, True, 24, 2, 1, True, (1, 1, 1, 1, 1, 1, 1, 1)) count 1
+trans,h'central,h0central,|G|,|Z|,|Z cap P_K\1|,Jprime,type(h0): (True, True, True, 96, 2, 1, True, (1, 1, 1, 1, 1, 1, 1, 1)) count 9
+witness X,Y,q,t: (1,2)(3,4)(5,8)(6,7) (1,6,8) (1,8,5,7)(2,4,6,3) (2,8,4)(3,6,7)
+## gap_crosscheck.g
+abelian invariants of amalgam (knot group => [0]): [ 0 ]
+relations hold (hom exists): true
+|image| = 20160, transitive: true, |centre| = 1
+rho(h0) = ()  rho(h') = (1,5)(2,6)(3,4)(7,8)  h' central: false
+t cycles: [ [ 1 ], [ 2, 8, 4 ], [ 3, 6, 7 ], [ 5 ] ]
+ell1 = (1,5)(2,6)(3,4)(7,8)  [t,ell1] = ()
+<t,ell1> orbits: [ [ 1, 5 ], [ 2, 8, 6, 4, 7, 3 ] ]
