@@ -1,0 +1,428 @@
+diff --git a/research/autonomous-20260923/r6-j7-cap-low/proof.md b/research/autonomous-20260923/r6-j7-cap-low/proof.md
+new file mode 100644
+index 00000000..365e6cd6
+--- /dev/null
++++ b/research/autonomous-20260923/r6-j7-cap-low/proof.md
+@@ -0,0 +1,168 @@
++# Full special (4,10), I=1, j=7 source-sector exclusion
++
++23 September 2026. **AUTHOR-PROOF; fresh independent review required.**
++Owner: independent Astra Low R6 cap worker. No authoritative edits.
++
++## Theorem and original source
++
++There is no actual plane polynomial Keller map over C whose complete
++nonempty reduced nonproper divisor D is irreducible, has birational
++polynomial normalization A1 -> D of exact coordinate degrees (4,10),
++intrinsic finite excess I=1, and first odd literal infinity exponent
++j=7. Its literal marked end is C_(2,13)(T(2,5)). No normal-index
++bound is assumed. The new cap calculation excludes e=5,6; the final
++composition uses the reviewed cusp ceiling and earlier low-index and
++node-free exclusions.
++
++Keep R=C[P,Q] inside S=C[x,y], its actual finite normalizer Y, the
++original open plane X=Spec S, full missing support, retained labels,
++one connector frame, and the full actual-source C/126 and C/287
++interfaces. Lowercase p(t),q(t) parametrize D, not the Keller map;
++birational means C(p,q)=C(t), not C[p,q]=C[t]. Intrinsic I is the
++sum of mult(beta)-1 over all finite analytic branches.
++
++## Reviewed inputs
++
++1. `research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/01-source-extension.md`
++   sections 0--3 and its `review-luna-full-8037da93/review.md`:
++   the degree-free I=1 actual-source entrance at a finite multibranch
++   point gives e>=2, mu=2e, smooth Y, one residue-one missing M=A1
++   of index e, and a finite isolated cusp (2,2e-1). Only the reviewed
++   01 scope is used, not its rejected later composition.
++2. `research/coord-20260922/w7r3-r6a-cap-si-scope-audit/proof.md` with
++   `review-opus/review.md`, and the actual (4,10) application in
++   `research/coord-20260922/bb3-r6b-lemma-w-all-types/review-opus/review.md`
++   section 3: CAP-SI identifies the literal cable a=20-j. The latter
++   review also excludes e<=4 at every odd a from 1 to 19, with its
++   repair R1 included. Author-level Lemma W is not an input.
++3. `research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/proof.md`
++   and `review-luna-20260922/review.md`: signed marked-cap reduction.
++4. `research/connector-20260923/r6-c25-a17-e5/proof.md`, sections 1--3,
++   and `review-luna/review.md`; its `extension.md`, sections 1--2,
++   and `review-luna/extension-review.md`: full source star, S3 integral
++   homology, companion Euler equation, and ordinary one-boundary
++   companion obstruction. The same companion T(2,5) is retained;
++   the changed a=13 outer slope is derived below.
++5. `research/coord-20260922/bl2-r6b-410-cusp-ceiling/proof.md`, with
++   `research/coord-20260922/bl3-review-c410-cusp-ceiling/review.md`:
++   C410 gives n<=11 for a finite cusp (2,n) on a birational polynomial
++   (4,10) curve whose first odd literal infinity exponent j is >=5.
++6. `research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/node-free-exclusion.md`
++   with `review-node-free-694ae756/review.md`: a complete nonempty
++   irreducible A1-normalized actual nonproper divisor cannot be
++   unibranch at every finite point, with no degree or end restriction.
++
++All these inputs already have their cited scoped independent reviews;
++the manifest pins their bytes. This author packet does not self-review.
++
++## Changed cap equations and the A=1 checkpoint
++
++For a=13, the exact signed constants are
++
++    c_inf=2(2-1)(5-1)+(13-1)=20, B=2*13-20=6.
++
++Put G=gcd(e,6), N=e/G, A=6/G. The distinguished cable C_* has
++fibre degree N and lifted fibre A*m_M-N*lambda. With k retained
++boundaries its degree is N(G+k), 0<=k<=G. After the retained fillings,
++its base genus b, outer boundary count t>=1, and inherited order-two
++cone count v satisfy
++
++    4b+2(t-1)+v=G-k.                                  (1)
++
++The missing filling adds a genuine cone of order A only if A>1.
++If A=1 it is a regular filling, not a further order-two cone.
++Embedding the filled piece in the actual S3 forces b=0 and v<=1;
++only when A is even and >1 may one infer v=0 in advance.
++
++Retain all lifted companion tori. The source incidence graph is a
++tree, and all other cable components become solid-torus leaves under
++retained filling. Consequently each raw companion has exactly one
++edge to C_*; fill its attached retained leaves to obtain Q_i inside
++the same S3. Let L_i be its edge degree, n_i its fibre degree,
++q_i=L_i/n_i, and r_i its number of retained leaves. The reviewed
++star and regular-fill calculations give
++
++    D_i=n_i(q_i+r_i), sum L_i=N(G+k), sum D_i=2e,
++    7r_i=3q_i+E_i, E_i in {10,5,2,-3}.                 (2)
++
++For completeness, Q_i has genus-zero base and at most one cone of
++each order 2 and 5, since it is a one-boundary submanifold of S3.
++Its orbifold Euler characteristic is
++1-a2/2-4a5/5=-3(q_i+r_i)/10+r_i, giving (2).
++Retained leaves have degree n_i and fill regularly because their
++meridian m0 is trivial and h0=10m0+ell0. None is discarded.
++
++An ordinary one-boundary degree-D companion cover inside S3 requires
++gcd(D,10)=1. Indeed without retained leaves its negative base Euler
++characteristic can only be -3/10 among the homology-allowed values
++1,1/2,1/5,-3/10. Its base degree is therefore one and its fibre is a
++full D-cycle. The torus-knot relations x^2=y^5=h0 require square and
++fifth roots of that cycle; thus 2 and 5 must be invertible modulo D.
++In particular even D is impossible.
++
++## e=5 and e=6 exclusions
++
++At e=5, (G,N,A)=(1,5,6). The genuine even-order cap forces v=0,
++so (1) gives k=1,t=1. All 2e sheets lie in C_*; the sole companion
++has no retained leaves and is an ordinary degree-ten cover. This
++contradicts the preceding obstruction.
++
++At e=6, (G,N,A)=(6,1,1). On the target splice torus the positive
++meridian and preferred longitude give
++
++    hC=13m0+2ell0, d=7m0+ell0, h0=10m0+ell0=7d-3hC.
++
++The determinant of (d,hC) is one. Since N=1, hC acts trivially on
++each distinguished outer torus orbit. Its degree ell=L orbit is a
++single cycle of d. Hence h0=d^7 has cycle length n=L/gcd(L,7), and
++
++    q=L/n=gcd(L,7) in {1,7}.                         (3)
++
++For q=7, the right side 3q+E of (2) is 31,26,23 or18; none is
++divisible by seven. Thus q=7 is impossible. For q=1 it is 13,8,5
++or0; only the last gives a nonnegative integer r, namely r=0.
++All companions therefore have D_i=L_i. Summing (2) yields
++12=6+k, so k=6=G. Now (1), by nonnegativity alone, forces
++b=0,t=1,v=0. The sole companion is an ordinary degree-twelve
++one-boundary cover, impossible.
++
++This step does not pretend that the A=1 cap produces a cone. Even
++allowing v=1 at the checkpoint leaves no record after the degree
++totals are imposed. This is the cheapest decisive test of the regular
++cap case; no simultaneous-filling or uniqueness theorem is needed.
++
++## Full actual-source composition
++
++Write u=q^(-1/10) and p=u^(-4) sum_i a_i u^i at the unique normalized
++end. The first odd nonzero index is j in both C410 and CAP-SI.
++Thus j=7 gives a1=a3=a5=0,a7!=0, so C410's j>=5 assumption holds,
++and CAP-SI gives a=20-j=13. Root-of-unity choices preserve these
++vanishing conditions. Exact degrees and C(p,q)=C(t) are precisely
++C410's polynomial-curve hypotheses.
++
++If D has no finite multibranch point, input 6 excludes it. Otherwise
++input 1 gives the cusp (2,2e-1), and input 5 implies
++
++    2e-1<=11, hence 2<=e<=6.
++
++The cusp exponent is unrelated to the cable fibre variable N=e/G.
++It is the exponent of the same finite branch of the same D in both
++imported statements. Input 2 excludes e=2,3,4, and the new cap
++argument excludes e=5,6. This exhausts all cases and proves the theorem.
++
++## Evidence boundary
++
++The new information beyond the closest arithmetic controls is the
++literal outer slope (3) together with all companion sheet totals in
++the same S3. The consumer is precisely special j=7 R6(b). The exact
++script checks the slope by finite torus translation and reconstructs
++the companion equation from rational orbifold Euler characteristic;
++the written finite exhaustion is the proof, not a numerical search.
++The known local q=3,r=2 record is retained as a positive Euler control.
++
++No abstract-cover sufficiency, j>=9, I>=2, reducible support, other
++degree frame or unrestricted JC2 claim is made. The source S3 and
++plane-curve cusp bound are dimension-two inputs absent from the
++five-dimensional boundary of docs/control-normalization.md's control.
++Fresh review must especially check the A=1 distinction, literal slope,
++all-source sheet count and finite-multibranch/all-unibranch composition.
+diff --git a/research/autonomous-20260923/r6-j7-cap-low/check.py b/research/autonomous-20260923/r6-j7-cap-low/check.py
+new file mode 100644
+index 00000000..602c5c61
+--- /dev/null
++++ b/research/autonomous-20260923/r6-j7-cap-low/check.py
+@@ -0,0 +1,47 @@
++#!/usr/bin/env python3
++"""Exact corroboration of the j7 cap argument, not its proof."""
++from fractions import Fraction as F
++from itertools import product
++from math import gcd
++import json
++
++
++def euler_records(q):
++    out = []
++    for r, a2, a5 in product(range(10), range(2), range(2)):
++        raw = -F(3 * (q + r), 10)
++        filled = 1 - F(a2, 2) - F(4 * a5, 5)
++        if raw + r == filled:
++            out.append((r, a2, a5))
++    return out
++
++
++assert euler_records(1) == [(0, 1, 1)]
++assert euler_records(7) == []
++assert euler_records(3) == [(2, 1, 0)]  # positive nearby control
++# Literal torus monodromy: hC is identity, d is an L-cycle, h0=d^7.
++orders = []
++for L in range(1, 13):
++    d = tuple((i + 1) % L for i in range(L))
++    h0 = tuple((i + 7) % L for i in range(L))
++    j, n = 0, 0
++    while True:
++        j = h0[j]
++        n += 1
++        if j == 0:
++            break
++    assert L // n == gcd(L, 7)
++    orders.append((L, n, L // n))
++assert 7 * 2 - 13 == 1
++assert (7 * 7 - 3 * 13, 7 - 3 * 2) == (10, 1)
++# Regular A=1 cap permits v=1 initially; retaining it cannot save e6.
++regular_cap_records = [(k, t, v) for k, t, v in
++                       product(range(7), range(1, 6), range(2))
++                       if 2 * (t - 1) + v == 6 - k]
++assert any(v == 1 for _, _, v in regular_cap_records)
++after_totals = [record for record in regular_cap_records if record[0] == 6]
++assert after_totals == [(6, 1, 0)]
++print(json.dumps(dict(status='PASS', torus_orders=orders,
++    q1=euler_records(1), q7=euler_records(7),
++    positive_q3=euler_records(3), regular_cap_records=regular_cap_records,
++    after_degree_totals=after_totals), indent=2))
+diff --git a/research/autonomous-20260923/r6-j7-cap-low/checks.json b/research/autonomous-20260923/r6-j7-cap-low/checks.json
+new file mode 100644
+index 00000000..2fec1e70
+--- /dev/null
++++ b/research/autonomous-20260923/r6-j7-cap-low/checks.json
+@@ -0,0 +1,124 @@
++{
++  "status": "PASS",
++  "torus_orders": [
++    [
++      1,
++      1,
++      1
++    ],
++    [
++      2,
++      2,
++      1
++    ],
++    [
++      3,
++      3,
++      1
++    ],
++    [
++      4,
++      4,
++      1
++    ],
++    [
++      5,
++      5,
++      1
++    ],
++    [
++      6,
++      6,
++      1
++    ],
++    [
++      7,
++      1,
++      7
++    ],
++    [
++      8,
++      8,
++      1
++    ],
++    [
++      9,
++      9,
++      1
++    ],
++    [
++      10,
++      10,
++      1
++    ],
++    [
++      11,
++      11,
++      1
++    ],
++    [
++      12,
++      12,
++      1
++    ]
++  ],
++  "q1": [
++    [
++      0,
++      1,
++      1
++    ]
++  ],
++  "q7": [],
++  "positive_q3": [
++    [
++      2,
++      1,
++      0
++    ]
++  ],
++  "regular_cap_records": [
++    [
++      0,
++      4,
++      0
++    ],
++    [
++      1,
++      3,
++      1
++    ],
++    [
++      2,
++      3,
++      0
++    ],
++    [
++      3,
++      2,
++      1
++    ],
++    [
++      4,
++      2,
++      0
++    ],
++    [
++      5,
++      1,
++      1
++    ],
++    [
++      6,
++      1,
++      0
++    ]
++  ],
++  "after_degree_totals": [
++    [
++      6,
++      1,
++      0
++    ]
++  ]
++}
+diff --git a/research/autonomous-20260923/r6-j7-cap-low/inputs.json b/research/autonomous-20260923/r6-j7-cap-low/inputs.json
+new file mode 100644
+index 00000000..322828c4
+--- /dev/null
++++ b/research/autonomous-20260923/r6-j7-cap-low/inputs.json
+@@ -0,0 +1,65 @@
++{
++  "base_commit": "f64d2345a44326655ef3c262a30a1fcd062b2c77",
++  "inputs": {
++    "research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/01-source-extension.md": {
++      "sha256": "50f7eaac9a864824dd018b9a301e64c2cf08122ec590de9ba8529f92d1e04d0e",
++      "git_blob_at_base": "529ff685c31791fc422416e1b77c0643c2bcca6f"
++    },
++    "research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/review-luna-full-8037da93/review.md": {
++      "sha256": "4a75a08f183606c093c358a87f1317ac4f3b9a496fca775f40dc1862a80f62cf",
++      "git_blob_at_base": "2ece5022abf3eec6fd01d6fb119874c88eedbbbe"
++    },
++    "research/coord-20260922/bl2-r6b-410-cusp-ceiling/proof.md": {
++      "sha256": "730745bc339eba4c51f7a879a63a6d53ac132f13c5098f95ef3cc81456029e96",
++      "git_blob_at_base": "9aaf2ee581a701aea551d3f04fd0741c9bf8992d"
++    },
++    "research/coord-20260922/bl3-review-c410-cusp-ceiling/review.md": {
++      "sha256": "a9926b64e06f42e6656474dc601238104c622525b294f84f3db1291a5a467a25",
++      "git_blob_at_base": "11759525954e28d7495b5d48c1f9c63fe2c45f10"
++    },
++    "research/coord-20260922/bb3-r6b-lemma-w-all-types/review-opus/review.md": {
++      "sha256": "b5ec6d5f948a9ec06af8bf3c8cbb8b351ccc6a949dd4618ae76bcb5d2f602565",
++      "git_blob_at_base": "b23c3a3ea270e2576ab924259f543f30e6db7d94"
++    },
++    "research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/node-free-exclusion.md": {
++      "sha256": "44121edffac84f0a5ce18981e91e928cff39db8ca89bc83ebcd1585ae17e0085",
++      "git_blob_at_base": "477c1dc34ecbdbf5dc4078cb9a020c13ca451f91"
++    },
++    "research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/review-node-free-694ae756/review.md": {
++      "sha256": "370ee80e307a49ee7b89cd51c39d9ec9aba27ea674740b1768a3b835317e5796",
++      "git_blob_at_base": "1c6f86d6fadc538dec0509553fb8f177c5ac544f"
++    },
++    "research/coord-20260922/w7r3-r6a-cap-si-scope-audit/proof.md": {
++      "sha256": "20cbeb70aa677dd3cb9dc02f997c90b2ffd3001dea770e1e30a16ad19fa602ad",
++      "git_blob_at_base": "d7e40aea8803c682f459c021b44cc3d233eb94ec"
++    },
++    "research/coord-20260922/w7r3-r6a-cap-si-scope-audit/review-opus/review.md": {
++      "sha256": "ee2e16bf1d34170fdc77fa40db70aab8332e613871c57ee273d9f8a163091e68",
++      "git_blob_at_base": "ed7500bfbf44eae5cbb5952d204157267f16fcf0"
++    },
++    "research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/proof.md": {
++      "sha256": "41a1668098eb7b2bde38d7d0f14bcdf80aa0b0726c830da3f53f3de9a78a3aab",
++      "git_blob_at_base": "cee5d0feaa6557c3fa571b03a71c5b37fe7aa121"
++    },
++    "research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/review-luna-20260922/review.md": {
++      "sha256": "ea40ba017e1c305795edde231d1a00acf855791b4c04cc9ca464402be49ebbbf",
++      "git_blob_at_base": "802b27b5a509b06a25f43f9bb763d191ce0503c2"
++    },
++    "research/connector-20260923/r6-c25-a17-e5/proof.md": {
++      "sha256": "f1f80297377142b9e5209e6eae42f9fe5dbd1828cdc18d13cf56e8bc67063aa6",
++      "git_blob_at_base": "3934e0d5dc4d4f6048468c2e21574c389c4529e4"
++    },
++    "research/connector-20260923/r6-c25-a17-e5/extension.md": {
++      "sha256": "a9d31b2a73ab74b55376af42c43957dd7d9bd83c54ed4318ec337214f995306c",
++      "git_blob_at_base": "6e935885ac234ffc691e980673fae39878585071"
++    },
++    "research/connector-20260923/r6-c25-a17-e5/review-luna/review.md": {
++      "sha256": "1a3459516f62a14eabef551dd2c4fa3bc55e9e00c4cf7931deebd3a8b4e16d05",
++      "git_blob_at_base": "000b9ceb8d897597ecc80a14b8650886f485c78d"
++    },
++    "research/connector-20260923/r6-c25-a17-e5/review-luna/extension-review.md": {
++      "sha256": "0ba1334c479935494d2b133d71c8ef71ec53c6766bcb0b0b5f1dd6568cae37a0",
++      "git_blob_at_base": "3c612a52499c4a0baa1bade5c305280f91757b5f"
++    }
++  }
++}

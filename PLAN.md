@@ -113,8 +113,15 @@ docs/frontier-index.md.
   e<=4, and the fresh Luna-reviewed marked-cap argument removes
   e=5..9, including the degree-15 companion at e=9 by a symbolic
   fibre-shift obstruction. The node-free complement is separately
-  reviewed. Special j=3 and j=5 are also closed; other levels and
+  reviewed. Special j=3, j=5 and j=7 are also closed; other levels and
   I>=2 remain open.
+- Updated 23 September: C_20260923_R6_SPECIAL_410_J7_FULL_EXCLUSION
+  is fresh Luna IPWS for the entire actual complete irreducible
+  (4,10), I=1, literal j=7/a2=13 sector. The source cap excludes
+  e=5,6, treating the e=6 A=1 filling as regular and retaining all
+  companion sheets. Reviewed C410 gives e<=6 for the multibranch
+  source; reviewed e<=4 and node-free results exhaust the rest.
+  Other j levels, I>=2, reducible support and general R6 remain open.
 - Updated 23 September: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL retires the
   I=1 scalar one-prime squeeze at I=2. A consistent two-prime e=4,c=2,mu=9
   ledger and exact special (4,6) two-cusp/four-node target curve survive it.

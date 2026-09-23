@@ -7714,6 +7714,18 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   orbits and order-three outer cable fibre give tau(m0)=0.
   The node-free complement is independently excluded. This closes
   only this literal generic (4,10), I=1 source contract; special
-  levels other than the separately closed j=3,5 and I>=2 remain open
+  levels other than the separately closed j=3,5,7 and I>=2 remain open
   ([cap proof](../research/autonomous-20260923/r6-generic-410-cap-low/proof.md),
   [composition review](../research/autonomous-20260923/r6-generic-410-cap-low/composition/review-luna/review.md)).
+
+- **The literal R6 (4,10), I=1, j=7 source sector is closed.**
+  The fresh Luna-reviewed actual-S3 cap calculation excludes e=5
+  by an impossible ordinary degree-ten T(2,5) companion. At e=6 the
+  cap filling is regular; its literal outer slope gives h0=d^7,
+  forcing every companion to have no retained leaves. The full
+  sheet total then forces one impossible ordinary degree-twelve
+  companion. C410 bounds e<=6, and reviewed e<=4 plus node-free
+  exclusions exhaust the actual source. Other j levels, I>=2 and
+  reducible supports remain open
+  ([proof](../research/autonomous-20260923/r6-j7-cap-low/proof.md),
+  [review](../research/autonomous-20260923/r6-j7-cap-low/review-luna/review.md)).

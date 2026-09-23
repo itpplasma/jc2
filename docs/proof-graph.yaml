@@ -18460,6 +18460,42 @@ nodes:
   - research/autonomous-20260923/r6-j5-cap-companion-low/composition/candidate.patch
   - research/autonomous-20260923/r6-j5-cap-companion-low/composition/freeze.json
   - research/autonomous-20260923/r6-j5-cap-companion-low/composition/review-luna/review.md
+- id: C_20260923_R6_SPECIAL_410_J7_FULL_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r6-j7-cap-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
+  - C_20260921_R1_NODE_FREE_EXCLUSION
+  statement: >-
+    Exclude the entire actual complete irreducible A1-normalized plane
+    Keller nonproper-divisor sector with birational normalization of
+    degrees (4,10), intrinsic I=1 and literal first odd infinity
+    exponent j=7 (marked a2=13), at every normal index e.
+  result: >-
+    For a finite multibranch point, the reviewed source entrance gives
+    a cusp (2,2e-1). Reviewed C410 at j>=5 bounds e<=6, and the
+    reviewed all-level theorem excludes e=2,3,4. The actual S3 cap
+    equations exclude e=5 by an impossible ordinary degree-ten
+    companion. At e=6 the A=1 filling is regular; the literal outer
+    slope gives h0=d^7, forcing no retained companion leaves. The
+    full source sheet count then forces one impossible ordinary
+    degree-twelve companion. The reviewed node-free theorem excludes
+    the complementary everywhere-unibranch source.
+  boundary: >-
+    The proof uses the actual complete plane Keller source, its
+    birational curve normalization, literal marked end and S3
+    boundary. Other j levels, I>=2, reducible support, general R6
+    and unrestricted JC2 remain open. The exact checker corroborates
+    the cap arithmetic; the written source argument is decisive.
+  files:
+  - research/autonomous-20260923/r6-j7-cap-low/proof.md
+  - research/autonomous-20260923/r6-j7-cap-low/check.py
+  - research/autonomous-20260923/r6-j7-cap-low/checks.json
+  - research/autonomous-20260923/r6-j7-cap-low/candidate.patch
+  - research/autonomous-20260923/r6-j7-cap-low/freeze.json
+  - research/autonomous-20260923/r6-j7-cap-low/inputs.json
+  - research/autonomous-20260923/r6-j7-cap-low/review-luna/review.md
 - id: C_20260923_R7_SOLE_ACTIVE_A6_ALL_DEGREE_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r7-a6-all-n-link-low/review-luna/review.md
