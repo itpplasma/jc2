@@ -22719,6 +22719,39 @@ nodes:
   - research/connector-20260924/odd-cycle-cusp-obstruction/odd-orbit-verification.json
   - research/connector-20260924/odd-cycle-cusp-obstruction/review-odd-orbit-luna-max/review.md
 
+- id: C_20260924_R7_TRIGONAL_FULL_COMPLEMENT_ALL_ACTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-ff-trigonal-unbounded/review-luna-max/review.md
+  lane: R7-FF
+  depends_on:
+  - C_20260921_REAL_TRIGONAL_NODE_TRANSPORT
+  - C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION
+  - C_20260923_FRAME_FREE_DEFECT_REDUCTION
+  statement: >-
+    For a finite birational coprime (3,s) curve with p=t^3+t^2,
+    q'=h p', exactly two isolated unibranch A_even critical images,
+    and otherwise ordinary nodes, its full affine complement G has
+    one marked frame K0=<D,B>, K1=<B,C> and G=<D,B,C>.
+  result: >-
+    The reviewed complex-to-real marked deformation and real thimble
+    transport give the identity at every degree. In every transitive
+    finite G-action the frame-free defect d-delta0-delta1 is at most
+    zero, without assuming the node rule. Composing with the reviewed
+    saturated source ledger excludes this curve as complete irreducible
+    active Keller support with arbitrary inactive decorations.
+  boundary: >-
+    The complete-divisor Keller exclusion at all degrees was already
+    reviewed as C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION; only the
+    all-action full-group statement and the inactive-decoration consumer
+    are new here. Extra endpoint branches, nonordinary points,
+    noncoprime infinity and multiple active components remain outside
+    this theorem; no unrestricted FF or JC2 conclusion follows.
+  files:
+  - research/coord-20260922/bp1-ff-trigonal-unbounded/proof.md
+  - research/coord-20260922/bp1-ff-trigonal-unbounded/check.py
+  - research/coord-20260922/bp1-ff-trigonal-unbounded/check-results.json
+  - research/coord-20260922/bp1-ff-trigonal-unbounded/review-luna-max/review.md
+
 - id: C_20260924_WEIGHTED_INFINITY_ONE_PRIME_FINITE_MAP_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/bp1-weighted-completion-pilot/review-luna-max/review.md

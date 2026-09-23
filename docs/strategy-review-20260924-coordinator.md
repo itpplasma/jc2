@@ -45,8 +45,10 @@ Subtract reviewed coverage before assigning the covering task:
 coprime `(3,s)` curve with exactly two unibranch `A_even` cusps and otherwise
 nodes as complete active Keller support, at all degrees. A new full-group
 identity there is useful only if it supplies a genuinely new consumer;
-its source-class exclusion is not a new closure. Move the main covering
-attack to a support class outside that theorem's hypotheses.
+its source-class exclusion is not a new closure. The reviewed full-group
+inequality now supplies an inactive-decoration consumer but no new
+complete-divisor closure. Move the main covering attack to a support
+class outside that theorem's hypotheses.
 
 ## Short failure filter
 

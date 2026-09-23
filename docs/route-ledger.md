@@ -19,6 +19,17 @@ the control does not refute such a stronger route.
 
 ## Odd cusp-link obstructions and smooth cusp formal obstruction, 24 September 2026
 
+The [reviewed trigonal full-complement result](../research/coord-20260922/bp1-ff-trigonal-unbounded/review-luna-max/review.md)
+extracts a common marked meridian frame from the already reviewed
+complex-to-real and real-thimble theorems for the coprime two-`A_even`
+cusps, otherwise-nodal class. Its all-action defect bound is new, and
+the frame-free source ledger extends the exclusion to arbitrary inactive
+decorations. The complete-divisor source exclusion was already reviewed
+at all degrees by `C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION`;
+the new result is not a fresh closure of that class. A raw q-image
+generator picture lacks an obvious shared letter; the full marked
+thimble transport supplies the needed common frame.
+
 The [reviewed arbitrary odd-orbit parity theorem](../research/connector-20260924/odd-cycle-cusp-obstruction/review-odd-orbit-luna-max/review.md)
 computes the mod-two link homology of any transitive odd local
 `T(2,n)` action after all actual meridian fillings from the three cycle

@@ -93,7 +93,19 @@ isolated cusp divisor, regardless of meridian or product cycle type.
 Positive mod-two defect is excluded; zero-defect odd orbits and source
 admission remain OPEN.
 
-**R7 degree-eleven trigonal closure (23 September).** A fresh review
+**All-degree trigonal full-complement rule (24 September).** A fresh Luna
+Max review passes `C_20260924_R7_TRIGONAL_FULL_COMPLEMENT_ALL_ACTION`:
+the coprime two-`A_even`-cusp, otherwise-nodal class has one common
+marked meridian frame in its full affine complement, forcing the
+frame-free defect to be nonpositive for every transitive action.
+The earlier `C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION` already
+excluded this class as a complete nonproper divisor at every degree.
+The new consumer allows arbitrary inactive decorations under the
+reviewed saturated active-source contract. Other R7 supports and JC2
+remain OPEN.
+
+**R7 degree-eleven trigonal checkpoint (23 September).** Its exceptional
+tacnode handling remains separately useful. A fresh review
 excludes every complete irreducible active support with
 `p=t^3+t^2`, `deg q<=11`, `q'=hp'`, and two genuinely unibranch
 critical image cusps of transverse order at least seven, including
