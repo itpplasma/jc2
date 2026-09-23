@@ -1,0 +1,7 @@
+{
+  "base_commit": "c2defdd1fc577e92ab70a1f9e5265fe0cca2394b",
+  "proof_sha256": "29798144343e57c4418672e5d853e975afb302d9e5901ea8fa77f460cf30cb54",
+  "patch_sha256": "e3716fbce3e2ddebe267d07715984023cf7e06e0fb32c54a7575367cfd106a1c",
+  "status": "AUTHOR-PROOF; fresh Luna review required",
+  "scope": "General cubic discriminant-square inference is false for a genuine polynomial Keller automorphism; marked row 8c remains open."
+}

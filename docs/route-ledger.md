@@ -7400,6 +7400,14 @@ cells themselves stay open. Coordinator integration of reviewed or exact packets
   argument. This control is not a Keller source
   ([proof](../research/autonomous-20260923/row8c-two-level-transport-low/proof.md),
   [Luna review](../research/autonomous-20260923/row8c-two-level-transport-low/review-luna/review.md)).
+- **A cubic output with a polynomial Keller mate has square u-discriminant:** false
+  without additional marked-source hypotheses. The polynomial automorphism
+  P=f+u^3+u, Q=u has Jacobian one and both inverse compositions, while
+  disc_u(P-t)=-4-27(f-t)^2 has simple zeros and is nonsquare. This retires
+  the unqualified discriminant step in FA/13 §5(2), not a future E1/N-specific
+  cubic theorem or the residual row-8c cell
+  ([proof](../research/autonomous-20260923/row8c-cubic-discriminant-control/proof.md),
+  [Luna review](../research/autonomous-20260923/row8c-cubic-discriminant-control/review-luna/review.md)).
 - **R7 tube membership plus a retained sheet forces connector acquisition:** false.
   In the finite degree-five map `(s,t) -> (s,t(t^2-1)^2+st)`, a node has
   disjoint local factors `(12)` and `(34)` with sheet five retained.

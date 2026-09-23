@@ -50,6 +50,11 @@ docs/frontier-index.md.
   degree-54 Q-side cover of the j=2 (1,2,3) cable pattern whose marked meridian
   transports to the pinned (23,15) slope. Q-side transport mismatch alone cannot
   exclude this pattern; its complementary P1/P2 cover, Kc, and Keller admission remain open.
+- Updated 23 September: C_20260923_ROW8C_CUBIC_DISCRIMINANT_CONTROL retires the
+  unqualified cubic Keller-mate discriminant-square shortcut in FA/13 §5(2):
+  a polynomial automorphism with cubic P has nonsquare discriminant.
+  Any cubic row-8c argument needs extra marked-source hypotheses; producing
+  a global chart alone also does not force deg_u P=2.
 - Updated 23 September: the special-infinity (4,6), I=1 cell is excluded at Luna-reviewed scope
   by C_20260923_R6_SPECIAL_46_I1_EXCLUSION. This removes that cell from R6(b)'s residual list;
   I>=2, other types, depth>=2 and row 8c remain open.

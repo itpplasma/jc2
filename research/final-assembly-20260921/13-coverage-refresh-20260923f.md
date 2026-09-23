@@ -142,13 +142,15 @@ fails at (V), (L). 10. Lemma F (IPWS): decisive only for r_0+r_1<=4. 11. bb4 Gam
    shared-end cubics, the leaf shape, with the w11r2 enumeration redone at L<9. Team: **Claude**
    (L<9 enumeration, exact ZvK on cubic pairs, Lemma G per stratum); **connector / Sol / Astra**
    (general (B) theorem, SP_k with shared ends). Reach: row 8c (a)-(c), R7(i).
-2. **Row 8c AM-stuck deg_u P>=3 and chart universality (duplicated).** Mechanism: cubic-fibre
-   analogue of Lemma QK: write C(f)[u] = C(f)[t] + v_1 C(f)[t] + v_2 C(f)[t] over t=P, take the
-   trace-free part of the mate equation along P-fibres, and force the discriminant of P in u to be
-   a square up to constants, as QK forces A=a^2; checkpoint m=u, p_N=38, z=(1,6,1). In parallel,
-   prove that every residual row-8c source supplies the marked bb2 original-plane chart (then the
-   quadratic-output theorem applies directly). Team: **Claude** (cubic QK); **connector / Sol /
-   Astra** (chart universality). Reach: row 8c (b), hence the R6 depth>=2 gate.
+2. **Row 8c AM-stuck deg_u P>=3 and chart universality (duplicated).** A cubic-fibre
+   analogue of Lemma QK would need an extra marked E1/N input: the general claim that a
+   cubic Keller output has square u-discriminant is false even for P=f+u^3+u,Q=u
+   (Luna-reviewed control). Checkpoint m=u, p_N=38, z=(1,6,1). In parallel,
+   prove that every residual row-8c source supplies the marked bb2 original-plane chart;
+   a separate degree producer is still needed before the quadratic-output theorem applies,
+   since the chart permits deg_u P>=3. Team: **Claude** (marked cubic analogue);
+   **connector / Sol / Astra** (chart and degree producer). Reach: row 8c (b), hence
+   the R6 depth>=2 gate.
 3. **R6(b) by the actual-S3 assembly as a class.** Mechanism: abstract the generic (4,6) odd-index
    argument and the connector a17 e5 assembly into one lemma on (2,2e-1) cable ends inside S3 with
    H1=Z and fixed orbifold Euler characteristic, then apply to special (4,10) e>=6, generic (4,10)
@@ -167,8 +169,9 @@ fails at (V), (L). 10. Lemma F (IPWS): decisive only for r_0+r_1<=4. 11. bb4 Gam
    **connector / Sol / Astra** (owners); **Claude** falsifier by exact ZvK on explicit sole-active
    supports with inactive companions.
 6. **R6(c) class and R6(a') I>=2 via same-frame monodromy.** Mechanism: for (4,14) s=7, run exact
-   number-field ZvK at the 29 bad values (or show each is an equisingular degeneration whose pi_1
-   surjects onto the generic Z), review bb2 s.1 coverage, then state the protected-rigid class
+   number-field ZvK at the 29 bad values (or justify a surjection from a known cyclic
+   group onto each special complement group; the opposite direction proves nothing),
+   review bb2 s.1 coverage, then state the protected-rigid class
    through Lemma LC plus abelian degeneration; for I=2 build the same-frame global monodromy of the
    e=4, c=2, mu=9 ledger survivor. Team: **connector / Astra Low** (CAS); **Claude** (review).
 

@@ -18967,6 +18967,31 @@ nodes:
   - research/autonomous-20260923/row8c-two-level-transport-low/witness.json
   - research/autonomous-20260923/row8c-two-level-transport-low/freeze.json
   - research/autonomous-20260923/row8c-two-level-transport-low/review-luna/review.md
+- id: C_20260923_ROW8C_CUBIC_DISCRIMINANT_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-cubic-discriminant-control/review-luna/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: >-
+    A cubic output of a plane polynomial Keller pair need not have
+    square u-discriminant, even up to a nonzero constant, in specified
+    global source coordinates.
+  result: >-
+    For P=f+u^3+u and Q=u, the Jacobian is one and the inverse is
+    (p,q) -> (p-q^3-q,q), satisfying all four inverse identities.
+    The generic cubic discriminant is -4-27(f-t)^2, with two simple
+    divisor zeros, so it is nonsquare in C(f,t); the specialization
+    at t=0 is nonsquare in C(f).
+  boundary: >-
+    This kills only the unqualified cubic discriminant-square step
+    proposed in FA/13. The automorphism has no marked row-8c E1/N
+    source data; a theorem using those extra hypotheses, the row-8c
+    residual and unrestricted JC2 remain open.
+  files:
+  - research/autonomous-20260923/row8c-cubic-discriminant-control/proof.md
+  - research/autonomous-20260923/row8c-cubic-discriminant-control/freeze.json
+  - research/autonomous-20260923/row8c-cubic-discriminant-control/review-luna/review.md
+
 - id: C_20260923_QUADRATIC_SOURCE_COORDINATE_INVERSE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/quadratic-keller-classification-low/review-luna/review.md
