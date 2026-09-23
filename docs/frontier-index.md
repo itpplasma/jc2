@@ -11,6 +11,9 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   R4 coprime-irreducible part CLOSED (IPWS): residue degree is always one (connector Theorem R,
     research/connector-20260923/y-normalizer-constraints/review-opus/). Open: R5 (singular Y or M_j),
     R6 (special infinity, incl. R4 there), R7 (reducible C, incl. R4 there).
+    Incoming source-preserving descent (research/connector-20260923/source-preserving-descent/) is AUTHOR-PROOF:
+    it fills index-one primes while retaining the marked original plane and excludes one active component
+    only with the stated branch-factor generation; its README leaves R5-R7 open pending review.
     G0 CLOSED (IPWS, R/g0-closure-review/). R1-R3 (smooth, residue-one, coprime irreducible, every hM>=1)
     excluded at SP scope: hM=1 IPWS; hM>=2 = CAP_hM (IPWS) + two-prime / T_hM consumers (IPWS), clause match
     in 08 s.3, coordinator record pending. Left: admission Y smooth, M_j smooth (R5), f_j=1 (R4; Theorem R AP);
@@ -260,6 +263,7 @@ F hedge: bracket-one pair on B = C[P,v,W]/(P^2 W - v(v+4/27)) gives a counterexa
    └─ bimonic mixed A(x,w)+h(2v-1), deg_x A<=2deg_w A+2 excluded  IPWS  F_20260923_MIXED_RECTANGLE_POLAR
    └─ middle degrees for each fixed bimonic A: finitely many leading h-coefficients remain unexcluded  IPWS  F_20260923_POLAR_RESONANCE_FINITE
    └─ A=x^(3k)+x^(3k-1)w+w²+x, k>=3: every h gives actual critical point, including resonance  IPWS  F_20260923_FRACTIONAL_RESONANCE_FAMILY
+   └─ x p(z)+h(z)+w²q(z), squarefree deg p<=4, deg q<=2, deg h>=5: chart critical point  IPWS  F_20260923_HOSTILE_DEFORMATION_CRITICAL
 ```
 
 ## Literature on the live frontier (full map: docs/repo-atlas.md section N)

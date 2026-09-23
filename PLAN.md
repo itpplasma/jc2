@@ -454,6 +454,14 @@ every `h`, `F=x^(3k)+x^(3k-1)w+w²+x+h(2v-1)` has an actual critical
 point. At the only possible leading resonance `deg h=2k`, a fixed
 half-integer polar pole survives every lower coefficient. This does
 not normalize arbitrary pair members or close the general middle band.
+The [hostile-deformation theorem](research/autonomous-20260923/f-hostile-deformation-low/review-astra/review.md)
+excludes `F=x p(z)+h(z)+w²q(z)` by an actual chart critical point whenever
+`p` is nonzero squarefree of degree at most four with `p(±1)≠0`, `q≠0`
+has degree at most two, and `deg h≥5`. It includes nonzero quadratic
+retained-line corrections of the exact critical-free hostile output and
+genuinely coupled `z`-dependent `q`; at most one polar zero can escape at
+a shared double root. Other compensations and arbitrary mixed outputs
+remain open.
 The [two-shear seed classification](research/autonomous-20260922/submersion-automorphism-seed-low/review-astra/review.md)
 now also passes for arbitrary shear degrees: every surviving submersion in
 that family has retained degree one. The [all-word theorem](research/autonomous-20260922/submersion-all-words-max/review-astra/review.md)
