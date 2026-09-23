@@ -1,0 +1,18 @@
+{
+  "base_commit": "dd72e915459052f021e4f7738f6942365895a3bc",
+  "patch_sha256": "02d9e5cb0e69ac9c567c3ac9a147e6bc730d6f2ada7cf0c39cf7f1b63450813b",
+  "files": {
+    "research/autonomous-20260923/r5-all-singular-hge3-low/proof.md": "20bfde9344f276cba11daaac02a3f43d2e0d6f7d03927534cceaba39ce0ac3ca",
+    "research/connector-20260923/y-normalizer-constraints/central_fibre_residue.md": "3e726c3dae81c2c82ed985dbd0ff54f4b2fd73ed1cfd062ce75d7a59ea9009b4",
+    "research/connector-20260923/y-normalizer-constraints/review-opus/review.md": "47880b5c19b241728b0dc5499801385294a4ae4f2c5ba13626f084d6fbfebe4b",
+    "research/autonomous-20260923/r5-hmge3-smooth-cap-low/proof.md": "82f9695395d7e5f52dbe0efc953c5d5a74cf64d13b7192986a493406cdfed924",
+    "research/autonomous-20260923/r5-hmge3-smooth-cap-low/review-luna/review.md": "77c42d987529f59a7409adffd8fd65facde80b2a98a5c8e97b314dc553e6c170",
+    "research/autonomous-20260923/r5-two-singular-trace-low/proof.md": "8ddefe706de2ab02de62770d109028569651023304c5586b30f70c0977acb384",
+    "research/autonomous-20260923/r5-two-singular-trace-low/review-luna/review.md": "c1bd518b305e398c734a5967f145b826e8e963dcfb7a95bd989702d708fdd7e7",
+    "research/coord-20260922/bb1-r5ii-multiprime-singular/proof.md": "64be9bf92c1a5df6b7df6e5056872405be4cbcf3518d1326c3c3a09a1a4b05a3",
+    "research/coord-20260922/bb1-r5ii-multiprime-singular/review-opus/review.md": "dad0517e84cb3dabfe2d344a3059304c9039708fd3f01672896fe8df115cad01",
+    "research/autonomous-20260923/r5-two-singular-trace-low/sources/os-genus.pdf": "99a937d26298863d26abca521ce2d127efc02e5d94d00828537a990d0441adfb",
+    "research/autonomous-20260923/r5-two-singular-trace-low/sources/bdo.pdf": "4e2984a2e0a9b849e2d19309b05134d07f61ea41cb9825311cb49004104ed4ac"
+  },
+  "status": "AUTHOR-PROOF; independent review required"
+}

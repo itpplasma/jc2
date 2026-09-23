@@ -34,9 +34,9 @@ docs/frontier-index.md.
   - R7: the R_k product sector (Theorem K);
   - R6(a'): the all-depth end clauses.
 - Open:
-  - R5(ii) Y singular: the non-special coprime one-prime and all mixed singular/smooth
-    sectors are excluded, as is the exactly-two-prime all-singular sector; all-singular
-    sources with at least three missing primes remain open;
+  - R5(ii) Y singular: the entire non-special coprime irreducible marked-end sector is
+    excluded for every number and mixture of missing primes; special and reducible ends
+    remain in their R6/R7 coverage cells;
   - R6 depth>=2, I=1 nonprimitive generic infinity (including (4,6) e=5..9), the full
     protected-rigid I>=2 class R6(c), I>=2 special-infinity SP1/SP3 producers, and other
     R6(b) degree types; the irreducible r=1 wall descends to existing r>=2 cells
@@ -84,8 +84,15 @@ docs/frontier-index.md.
   singular missing primes for every allowed Seifert pattern at the same actual marked end.
   The simultaneous two-cable trace has a positive-square class, while the whole resolved
   normalizer core admits a same-boundary Stein deformation whose boundary is a lens space;
-  the Ozsvath--Szabo L-space filling theorem forbids that positive direction. All-singular
-  H>=3 remains the next R5 test.
+  the Ozsvath--Szabo L-space filling theorem forbids that positive direction. The H>=3
+  extension is recorded below.
+- Updated 23 September: C_20260923_R5_ALL_SINGULAR_MULTIPRIME_LSPACE_EXCLUSION extends
+  the same whole-boundary obstruction to every all-singular H>=3 source at the marked
+  non-special coprime end. The all-H cable form has an explicit positive-square class,
+  while every normal filling is regular and leaves at most two genuine cone points, so
+  the whole Stein boundary is a lens space. With the prior one-prime, mixed and H=2
+  theorems, this closes R5(ii) at this exact source contract. It does not close R6/R7
+  or unrestricted JC2.
 - Updated 23 September: C_20260923_ROW8C_E3_CUSP_INFINITY_TRANSPORT proves that the same
   index-three missing-prime cycle at an isolated global (2,3) cusp is fixed by its weighted
   infinity fibre. The reviewed w10r3 marking therefore excludes the cuspidal attachment of

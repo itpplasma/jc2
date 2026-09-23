@@ -18433,6 +18433,36 @@ nodes:
   - research/autonomous-20260923/r5-two-singular-trace-low/proof.md
   - research/autonomous-20260923/r5-two-singular-trace-low/freeze.json
   - research/autonomous-20260923/r5-two-singular-trace-low/review-luna/review.md
+- id: C_20260923_R5_ALL_SINGULAR_MULTIPRIME_LSPACE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r5-all-singular-hge3-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_R4_COPRIME_RESIDUE_ONE
+  - C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION
+  - C_20260923_R5_MULTIPRIME_SMOOTH_CAP_EXCLUSION
+  - C_20260923_R5_TWO_SINGULAR_LSPACE_EXCLUSION
+  statement: >-
+    No actual plane Keller source with an irreducible non-special coprime
+    marked T(r,s) end and H>=3 missing A1 primes, all singular at their
+    unique cyclic quotient points, exists at any H, degree or quotient
+    orders.
+  result: >-
+    Finitely many disjoint quotient caps assemble on the original B4/S3.
+    The full signed H-cable form has an explicit positive-square integral
+    class, surviving in the whole resolved normalizer core. All normal
+    meridian fillings are regular and leave at most two genuine cone points;
+    nonzero Euler number makes the outer boundary a lens space. A
+    same-boundary Bogomolov--de Oliveira Stein deformation preserves that
+    positive class, contradicting Ozsvath--Szabo L-space filling b2+=0.
+  boundary: >-
+    Combined with reviewed one-prime, mixed and H=2 theorems, this closes
+    R5(ii) only at the irreducible non-special coprime marked-end contract.
+    Special or reducible ends and unrestricted JC2 remain open.
+  files:
+  - research/autonomous-20260923/r5-all-singular-hge3-low/proof.md
+  - research/autonomous-20260923/r5-all-singular-hge3-low/freeze.json
+  - research/autonomous-20260923/r5-all-singular-hge3-low/review-luna/review.md
 - id: C_20260923_IRREDUCIBLE_R1_WALL_DESCENT
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-prompts-20260921/COVERAGE-ASSEMBLY/branch-normal-41532917-astra/review-luna/r1-wall-review.md
