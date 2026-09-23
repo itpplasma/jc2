@@ -6,7 +6,7 @@ Resolve the unrestricted target in `docs/target.md`: prove all four polynomial i
 
 Read only this hierarchy at startup:
 
-1. `docs/frontier-index.md`, the one-page tree of live results and controls (with `docs/repo-atlas.md` for every past programme; check it before starting new work, and grep docs/results-registry.md for the task's objects and mechanisms), then `PLAN.md`, the sole live queue and route selection;
+1. `docs/frontier-index.md`, the compact live entrypoint (with `docs/repo-atlas.md` for past programmes; check it before starting new work, and grep docs/results-registry.md for the task's objects and mechanisms), then `PLAN.md`, the sole live queue and route selection;
 2. `python3 scripts/proof_context.py --frontier --tree`, or `--node NODE_ID --tree N` for the assigned dependency slice;
 3. the exact proof, scoped review, and closest hostile control for the task.
 
@@ -20,15 +20,45 @@ Work backward from the four inverse identities or the exact counterexample certi
 
 Work in theorem-sized chunks: a universal implication, serious counterexample search, or actual-source adapter. Before a long proof, subtract classes already excluded at their full reviewed hypotheses, including the smooth one-prime residue-one coprime R1 rank-zero exclusion inside its reviewed marked-cap contract, and try the cheapest decisive falsifier. An extension names the removed hypothesis; an audit reopens a result only for a concrete defect or changed dependency. Every proposal states its exact implication, original carrier, information beyond the closest control, consumer, first meaningful checkpoint, and owner. An unproved idea is not refuted. A proof that a route CANNOT work is a first-class deliverable: when an attack fails, return where possible a counter-model, a control realising every hypothesis, or an equivalence with JC2 itself, stating exactly which implication it retires, and record it in `docs/route-ledger.md`. Such no-go proofs save later work and count as progress.
 
-Use Luna Max for every task, including proof attempts, strategy, CAS, formalization, and independent review. If Luna Max fails at the assigned task, escalate that task to Sol XHigh; if Sol XHigh fails, escalate to Astra Max. Do not skip an escalation step merely because another model is available. Every new independent review uses a fresh agent and frozen inputs. An author must never review its own theorem. Preserve prior valid reviews; model routing does not alter evidence.
+Luna Max is the default execution and independent-review model. Keep a Luna
+worker on a live theorem while it has a concrete next step. Escalate a
+specific stalled proof, failed source adapter, or repeated review defect to
+Sol XHigh with the first gap and closest control; use Astra Max if that repair
+fails or when a strategic pivot across routes is needed. A requested
+independent strategy pass may go directly to the named model. Do not escalate
+merely because time passed, a bounded computation was negative, or another
+model is available. Each new independent review uses a fresh Luna agent and
+frozen inputs; the author never reviews its own theorem. Preserve prior valid
+reviews; model routing does not alter evidence.
 
-Scale parallelism across genuinely distinct proof blockers, counterexample searches, exact CAS experiments, and Lean dependencies. Maintain a dedicated Luna Max big-picture task and refresh it after substantive batches: reassess the unrestricted target, compare all lanes, retire failed mechanisms, and assign a useful decisive test to each live blocker. Use Luna Max CAS and numerical jobs to find educated hints, then replay promising claims exactly; finite searches are not proofs. Keep Lean implementation and fresh review running alongside research when they shorten real dependencies. Never spawn to fill capacity, enforce quotas, create status jobs, or split one derivation into busywork; leave completed agents idle until a concrete useful task exists.
+The controller owns steering, route pivots, reprioritization, the idea ledger,
+authoritative status, integration, and promotion. After a substantive batch,
+it compares all lanes against the unrestricted target and the failure ledger;
+when the admitted queue runs thin, it requests one independent big-picture
+pass, refills `docs/idea-triage.md` with falsifiable theorem-sized proposals,
+and assigns the best distinct tasks to Luna. Scale parallelism only across
+genuinely different blockers, counterexample searches, exact experiments,
+and Lean dependencies. Give each worker a compact source-pinned packet: one
+claim, its dependency slice, closest control, first gap, falsifier, and
+output path. Have workers return short evidence summaries with detailed logs
+on disk; do not make them reread the full graph, history, or each other's
+transcripts. Replay promising computations exactly; finite searches are not
+proofs. Keep formalization and fresh review alongside research only when
+they shorten a real dependency. Never spawn to fill capacity or create
+status jobs; leave completed agents idle until a concrete task exists.
 
 ## Evidence and control
 
 Keep `AUTHOR-PROOF`, `INDEPENDENT-PASS-WITH-SCOPE`, `CONDITIONAL`, `EXACT-COMPUTATION-SCOPED`, `QUOTED-CHECKED`, `REFUTED`, and `OPEN` distinct. Intake priority is not evidence. Repository presence, model agreement, and a passing checker do not promote a theorem. Review proof validity, actual-source applicability, dependency closure, computation, and novelty separately.
 
-Freeze one coherent proof or decisive refutation for review. A fresh independent Astra reviewer reconstructs the decisive theorem and reports its exact scope or first bad bridge. Reuse an unchanged scoped review; obtain a new review for a changed decisive map, new lemma, or new source application. Conditional work may continue visibly, but cannot support unconditional promotion. Only the coordinator changes authoritative status or integrates results.
+Freeze one coherent proof or decisive refutation for review. A fresh
+independent Luna reviewer reconstructs the decisive theorem and reports its
+exact scope or first bad bridge. Escalate a disputed or failed review by the
+specific defect rule above. Reuse an unchanged scoped review; obtain a new
+review for a changed decisive map, new lemma, or new source application.
+Conditional work may continue visibly, but cannot support unconditional
+promotion. Only the controller changes authoritative status or integrates
+results.
 
 A proof records a stable source revision and enough provenance to reproduce its decisive calculation. Freeze review inputs by exact base commit and worktree patch digest when uncommitted; a hashed patch is reproducible without a prior commit. Extra manifests or receipts are optional unless they add information. Controls delimit only the precise implication tested. Preserve a valid conditional suffix when an adapter fails.
 

@@ -1,15 +1,25 @@
 # JC2 live plan
 
 24 September 2026. Unrestricted JC2 remains **OPEN**. This is the sole live
-queue. Start from the one-page [frontier index](docs/frontier-index.md). DC2 and HC4 are [parked as routes to JC2](docs/lifts-cannot-escape-jc2-20260922.md): their lifts are blind to mu, so their hard core is JC2. The [coordinator strategy](docs/strategy-review-20260922-coordinator.md) explains
+queue. Start from the compact [frontier index](docs/frontier-index.md). DC2 and HC4 are [parked as routes to JC2](docs/lifts-cannot-escape-jc2-20260922.md): their lifts are blind to mu, so their hard core is JC2. The [coordinator strategy](docs/strategy-review-20260922-coordinator.md) explains
 selection; exact proofs and scoped reviews govern evidence. All lanes are
 available. One universal argument may bypass unfinished historical routes.
 
-**Current model routing (24 September).** Use Luna Max for all tasks. Escalate
-an assigned task to Sol XHigh if Luna Max fails, then to Astra Max if Sol XHigh
-fails. Independent review still requires a fresh agent and frozen inputs;
-historical reviews keep their recorded scope. The older allocation below is
-history.
+**Current agent rules (24 September).** Luna Max is the default for proof
+execution and fresh independent review. Keep a Luna author on a live theorem
+while it has a concrete next step. Escalate a specific stalled derivation,
+source adapter, or review defect to Sol XHigh with its first gap and hostile
+control; use Astra Max if that repair fails or for a route-level pivot. A
+user-requested strategy pass may use its named model directly. The controller
+owns steering, reprioritization, idea-ledger refill, PLAN/graph edits,
+integration and promotion. When admitted ideas run thin, obtain one
+independent big-picture pass, then refill `docs/idea-triage.md` with distinct
+falsifiable tasks for Luna. New reviews use a fresh Luna agent and frozen
+inputs; unchanged historical reviews keep their scope. Older allocations
+inside dated entries below are historical records, not current rules.
+Parallel authors get distinct theorem-sized gaps and compact source-pinned
+packets; their detailed logs stay on disk. Do not duplicate agents on one
+derivation or repeatedly load the full graph, PLAN, and history.
 
 ## Work backward from the target
 
