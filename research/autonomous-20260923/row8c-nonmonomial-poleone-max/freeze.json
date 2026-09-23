@@ -1,0 +1,25 @@
+{
+  "base_commit": "ab7c900d49af031a96a600557ce0d3b48d78a8e6",
+  "candidate_patch_sha256": "974525fe6ab9faebe200c07506dd014fd947b360e0e950fe0ee11108ed465597",
+  "files": {
+    "research/autonomous-20260923/row8c-nonmonomial-poleone-max/proof.md": "8ef56944104b3bcd7ea63129ab71ab360b5b903a76292dd51e502ee4f380997f",
+    "research/autonomous-20260923/row8c-nonmonomial-poleone-max/check.py": "2370f253301c179e98c72333f7feddcb42c527386c72768743dd870ed5b2c695"
+  },
+  "source_hashes": {
+    "research/autonomous-20260923/row8c-nonmonomial-poleone-low/proof.md": "184be1dcf8c0160cba3db9b651db4d64ab881e50ee6f9263ae171fe259d85523",
+    "research/autonomous-20260923/row8c-admission-max/proof.md": "c66f37f63c04976d25c0c60faba70d84ef578d2b1026f0108baefc785cda5513",
+    "research/autonomous-20260923/row8c-admission-max/review-luna/review.md": "cdadcab0429fc01cfe71e20ce3486d459329271b78e9fca3336a14cb784392d2",
+    "research/autonomous-20260923/row8c-stub-producer-low/proof.md": "c95c95e05b2590a45f86ed789867decc7fe9b041785d66225f657342551f7a6e",
+    "research/autonomous-20260923/row8c-stub-producer-low/review-luna/review.md": "e947a15e1cc8989c4fc7b2e9fefe25212565798661a47c0fb82d1ce3a3c562e6",
+    "research/autonomous-20260923/row8c-twoform-boundary-low/proof.md": "8d7d24aae5aa07c0b066bb03c8af2e4f725ab58386b48f987752b4869bb8f3b6",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5"
+  },
+  "status": "AUTHOR-PROOF; universal nonmonomial admission OPEN",
+  "check": "timeout 120 python3 research/autonomous-20260923/row8c-nonmonomial-poleone-max/check.py: PASS, forbidden differential residue=1/2",
+  "scopes": [
+    "GI: full-global-Jacobian algebraic primitive, all lower terms and all mate degrees",
+    "V: visible first-free leading-face exclusion and original-degree lower bounds",
+    "explicit surviving test control: not a global Keller pair"
+  ],
+  "source_inputs_patch_sha256": "40401884bbc09f6979ee51999cc2bb27dcd922a5e87f87abd77a45d1eadf63a5"
+}

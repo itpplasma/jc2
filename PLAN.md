@@ -572,6 +572,15 @@ docs/frontier-index.md.
   injectivity forces that coordinate entrance: all opposite-sign
   weights (-m,m+2) with odd m>=3 are impossible. The nonmonomial
   coordinate producer from arbitrary row-8c source data remains OPEN.
+- Updated 23 September: C_20260923_ROW8C_NONMONOMIAL_LEADING_INTEGRAL_OBSTRUCTION
+  is fresh Luna IPWS on the first-free toric predecessor of the original
+  plane. The full global Keller identity forces an algebraic primitive
+  of a(B)^(1/r)dB/B for the leading output polynomial a(B). Visible
+  single-root faces with fractional root multiplicity are excluded at
+  every degree and mate degree; conditional on that layer realizing
+  the exact E pole, original-coordinate degree lower bounds follow.
+  The multi-root control and later nonmonomial stages survive, so
+  arbitrary row-8c chart admission remains OPEN.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;
