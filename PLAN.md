@@ -686,6 +686,19 @@ docs/frontier-index.md.
   but the repaired a=B^6(B-1)^4 face is not visible and the general
   row-8c contract permits multiple primes. Count, placement, and
   chart admission remain OPEN.
+- Updated 23 September: two fresh Astra-reviewed cross-lane consumers of
+  that theorem give exact root budgets, not exclusions. On the R4
+  mu=11, f=2, r=4 source, the total number of nonzero leading-root
+  pairs across all toric slopes in one fixed original coordinate system
+  is at most two, the number of missing primes
+  (C_20260923_R4_TOTAL_TORIC_ROOT_BUDGET). In an R7 sole-active source,
+  the number of such roots in one chart is at most the number of
+  nontrivial generic meridian cycles; a single-cycle sector cannot
+  satisfy the reviewed GI visible fractional-root contract even with
+  unramified companions (C_20260923_R7_SOLE_ACTIVE_ROOT_CAPACITY).
+  Neither R4's three mate-polar sections nor R7's target curve data
+  produce the required original-source toric roots. Both source-coordinate
+  adapters and the unrestricted target remain OPEN.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;

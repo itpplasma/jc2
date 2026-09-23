@@ -20663,6 +20663,58 @@ nodes:
   - research/autonomous-20260923/astra-row8c-global-bridge/positive/freeze.json
   - research/autonomous-20260923/astra-row8c-global-bridge/positive/review-luna/review.md
   - research/autonomous-20260923/astra-row8c-global-bridge/positive/review-luna/independent_oracle.py
+- id: C_20260923_R4_TOTAL_TORIC_ROOT_BUDGET
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r4-root-prime-crosslane-low/review-astra/review.md
+  lane: R4
+  depends_on:
+  - C_20260923_ROW8C_ROOT_TO_ACTUAL_MISSING_PRIME
+  - C_20260923_R4_MU11_R4_TRIAD_REDUCTION
+  statement: >-
+    Bound the total number of nonzero polar leading-root pairs over all
+    toric slopes in one fixed original source coordinate system on the
+    actual R4 mu=11, f=2, r=4 carrier.
+  result: >-
+    Theorem R gives a missing prime for each root. Its valuation satisfies
+    v(x)=-m v(xy) and v(y)=(m+1)v(xy), so a prime determines its slope m;
+    its B-residue determines the root d. Thus root pairs inject into the
+    complete missing-prime set, which has exactly two elements in this R4
+    carrier. If both slots are used their indices are three and two.
+  boundary: >-
+    Fixed original coordinates are essential. The three mate-polar
+    sections of the rational generic u-fibre are not established as
+    toric leading roots. No third-root producer or R4 exclusion follows.
+  files:
+  - research/autonomous-20260923/r4-root-prime-crosslane-low/proof.md
+  - research/autonomous-20260923/r4-root-prime-crosslane-low/candidate.patch
+  - research/autonomous-20260923/r4-root-prime-crosslane-low/freeze.json
+  - research/autonomous-20260923/r4-root-prime-crosslane-low/review-astra/review.md
+- id: C_20260923_R7_SOLE_ACTIVE_ROOT_CAPACITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/astra-root-prime-r7-soleactive/review-astra/review.md
+  lane: R7
+  depends_on:
+  - C_20260923_ROW8C_ROOT_TO_ACTUAL_MISSING_PRIME
+  statement: >-
+    Bound the nonzero polar leading-root count of an actual sole-active
+    source by its generic active-meridian cycle count, retaining
+    unramified missing companions.
+  result: >-
+    Each root produces a distinct missing prime of index at least two
+    over the sole active target component. Each such prime contributes
+    its positive residue degree to the count c of nontrivial generic
+    meridian cycles. Thus roots <= ramified missing primes <= c.
+    For c=1 the reviewed GI visible fractional-root contract, which
+    yields a second distinct nonzero root, is impossible.
+  boundary: >-
+    One active target component need not mean c=1. No residual R7
+    source is proved to enter the GI visible contract or to have two
+    such original-source roots. No new R7 sector is excluded.
+  files:
+  - research/autonomous-20260923/astra-root-prime-r7-soleactive/proof.md
+  - research/autonomous-20260923/astra-root-prime-r7-soleactive/candidate.patch
+  - research/autonomous-20260923/astra-root-prime-r7-soleactive/freeze.json
+  - research/autonomous-20260923/astra-root-prime-r7-soleactive/review-astra/review.md
 - id: C_20260923_ZERO_CORRECTION_CYCLIC_GERM
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r4-zero-correction-review-luna/review.md

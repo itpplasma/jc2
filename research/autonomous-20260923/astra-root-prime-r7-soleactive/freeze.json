@@ -1,0 +1,12 @@
+{
+  "base": "d23f3842787691667a51614eedc15eee6fb96887",
+  "patch_sha256": "48b445a624d5b62670bcb1056f5611c0ab216d611afc7996cc613ab1726ab950",
+  "sources": {
+    "research/autonomous-20260923/astra-row8c-global-bridge/positive/proof.md": "5475210e4623e5d75538d038c66aa852841208350eafed203b144bd0dd36ee1e",
+    "research/autonomous-20260923/astra-row8c-global-bridge/positive/review-luna/review.md": "b82239615e7a86849f6ec7e4dde542298a606806bdc4e6991c7802089887c4c5",
+    "docs/uniform-small-support-monodromy.md": "bb1eaa33ef1c531d2bebec7a311767207c40fd8574bc3db82d967ccd96c3e5b0",
+    "research/coord-20260922/bb7-sole-active-class/proof.md": "a5747c8adffdf0e1f01236bd9ce6060a713cd5a3102b28d27d3d26d696d5ee69",
+    "research/connector-20260923/r7-mu9-infinity-obstruction/proof.md": "f2d8dd315d3705fb2b65a24acab041f918ffaad2dd9bd8b1f28aa8ccd17266bb",
+    "research/coord-20260922/bm2-r7v-sole-active-r3-mu7/proof.md": "f88c717a65f4101197b65d4ce6e2604a128a26dc6ee9fa608adb3ed1d6db2939"
+  }
+}
