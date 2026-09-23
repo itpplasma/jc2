@@ -7300,6 +7300,14 @@ collapsed-active-fibre consumer. The map is not Keller and fails the
 original-plane boundary budget by one; a source-specific restriction could
 still exclude its extra cusps or node and close the actual R6/R7 cell.
 
+The reviewed R4 smooth-cap adapter and cone-filter continuation compute the
+actual e=3,f=2 slope and its source-S3 Seifert restriction. An exact
+degree-six collar cover with cap order five and two distance-one source
+fillings survives. Retire only the shortcut from the selected lattice,
+cone count and S3 filling to an f=2 exclusion. A full target-piece cover,
+all complementary boundary lattices and actual filling markings are still
+needed; the degree-twelve polynomial control remains non-Keller.
+
 ## Row-8c and bypass routes retired by explicit no-go models: 23 September 2026
 
 Each item retires exactly the implication named, with its counter-model or its equivalence proof. The

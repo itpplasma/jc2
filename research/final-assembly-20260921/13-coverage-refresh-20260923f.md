@@ -21,6 +21,10 @@ only for this end level. Other special levels, generic infinity and R6 remain op
 The Luna-reviewed R4 f=2 smooth-prime cap adapter now supplies the actual
 peripheral lattice and preserves all other source pieces. It is a necessary
 interface only: the full covering/filling contradiction is still RED.
+The later Luna-reviewed cone-filter continuation forces the actual capped
+R4 piece to be planar with at most two coprime exceptional orders, but an
+exact six-sheet collar with S3 fillings survives. R4 f=2 remains RED;
+the full complementary piece cover and actual meridians are missing.
 Fresh Luna reviews now pass the exact-global-chart E1 degree transfer and
 its two-output extension. At that chart/twig contract, pN<=47 (including
 the pN=38 AM-stuck family) is excluded with arbitrary mate degree, and

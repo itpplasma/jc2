@@ -18122,6 +18122,37 @@ nodes:
   - research/autonomous-20260923/r4-f2-cap-adapter-low/freeze.json
   - research/autonomous-20260923/r4-f2-cap-adapter-low/review-luna/review.md
 
+- id: C_20260923_R4_F2_CAP_CONE_FILTER_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r4-f2-full-gluing-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_R4_F2_SMOOTH_CAP_PERIPHERAL_ADAPTER
+  statement: >-
+    For an actual e=3,f=2 smooth missing-prime cap of the original plane
+    Keller source adjacent to a supplied orientable-base lifted Seifert
+    piece, test what its actual source-S3 embedding forces after capping,
+    retaining all other pieces and fillings.
+  result: >-
+    With B=t-c, g=gcd(3,2B+1), the cap has fibre distance
+    kappa=|2B+1|/g. The capped piece has planar base, at most two
+    exceptional fibres, and coprime orders when two; the cap contributes
+    one cone of order kappa when kappa>1. A connected degree-six T2xI
+    cover with c=8, B=7 has fibre degree two and cap order five; filling
+    its two source boundaries at distance one gives S3. This exact
+    topological record defeats an exclusion from the selected lattice,
+    the cone filter and S3 filling alone.
+  boundary: >-
+    The collar cover is not a global polynomial-target cover or Keller
+    source, and its second filling lacks an actual boundary marking.
+    The degree-twelve finite-map control fails the original-plane S3
+    premise. Full target-piece covers, complementary lattices and actual
+    simultaneous fillings remain open; R4 f=2 and JC2 are not excluded.
+  files:
+  - research/autonomous-20260923/r4-f2-full-gluing-low/proof.md
+  - research/autonomous-20260923/r4-f2-full-gluing-low/freeze.json
+  - research/autonomous-20260923/r4-f2-full-gluing-low/review-luna/review.md
+
 - id: C_20260923_R6_SPECIAL_46_I1_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r6-special-infinity-max/review-luna/review.md

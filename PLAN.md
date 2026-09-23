@@ -108,6 +108,13 @@ docs/frontier-index.md.
   It gives pi_*(m_M)=e m and pi_*(lambda)=-f ell-[f(c-1)+1]m while retaining
   every other boundary piece. At e=3,f=2 the fibre degree is 6/gcd(3,2B+1).
   Full-piece covering and simultaneous S3 filling remain open, so R4 f=2 is not excluded.
+- Updated 23 September: C_20260923_R4_F2_CAP_CONE_FILTER_CONTROL is Luna IPWS
+  for the actual capped adjacent Seifert piece: the cap adds cone order
+  kappa=|2B+1|/gcd(3,2B+1), so its source-S3 base is planar with at most two
+  coprime exceptional orders. A degree-six collar cover with kappa=5 and
+  two distance-one fillings still yields S3. Thus the selected lattice,
+  this cone filter and S3 filling alone do not exclude R4 f=2; the full
+  complementary covering and actual filling slopes remain the next bridge.
 - Updated 23 September: the Luna-reviewed R7 attached-collapse corridor theorem
   C_20260923_R7_ATTACHED_COLLAPSE_CORRIDOR_EXCLUSION excludes exactly two active components with
   separated moving clusters and one shared B1 normal-tube frame, including an infinite equal-(4,7)

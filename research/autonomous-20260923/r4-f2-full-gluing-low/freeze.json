@@ -1,0 +1,12 @@
+{
+  "base": "84550a44c4b7052c750156719160d9b5553439f2",
+  "patch_sha256": "364681cb26cd8e0d43839847baf1a5a722e62d6160c2f7a23ab1ac9eefc05132",
+  "files": {
+    "research/autonomous-20260923/r4-f2-full-gluing-low/proof.md": "64c89432003a3fd94867fb8219c25b68bae307905f53da9a5a8551f4da180d00",
+    "research/autonomous-20260923/r4-f2-cap-adapter-low/proof.md": "f6b3c59b29d34bd32b07d96acf16863a7c6b57cf1c2d8b8d698fd064dbf63c6f",
+    "research/autonomous-20260923/r4-f2-cap-adapter-low/review-luna/review.md": "f0c8bfcbcd83df2ef9445f493f4f065391a81b164c96d2bcfb3ce42102ee4625",
+    "research/frontier-parallel-20260921/T123/actual-gluing/01-actual-complement-rigidity.md": "0dcbd2c4838d3ec47a8fac70f15303ff795cc663fc7e63d0a7ea7854c31e094e",
+    "research/frontier-parallel-20260921/T123/actual-gluing/review-opus/review.md": "5a28dd30f45134bea2ca4d705865e8c789d218f7b0d4675b66534d16bc8b6020",
+    "research/coord-20260922/bb1-r8c-graph-manifold-covers/proof.md": "8a6e1464b841ea80723387488c18bf6c52111fe37d1544f8df640665e38f29d7"
+  }
+}
