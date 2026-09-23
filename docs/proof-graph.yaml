@@ -18322,6 +18322,35 @@ nodes:
   - research/autonomous-20260923/r5-hm1-t2-composition-low/proof.md
   - research/autonomous-20260923/r5-hm1-t2-composition-low/freeze.json
   - research/autonomous-20260923/r5-hm1-t2-composition-low/review-luna/review.md
+- id: C_20260923_R5_TWO_PRIME_ONE_SINGULAR_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r5-hm2-t0-stein-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_R4_COPRIME_RESIDUE_ONE
+  - A_20260923_CYCLIC_CHART_LOCAL_SURPLUS
+  - C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION
+  statement: >-
+    No actual plane Keller source with an irreducible non-special coprime
+    marked T(r,s) end and exactly two missing primes, one singular with its
+    unique cyclic quotient point and one smooth, exists at any degree or
+    Seifert cone pattern.
+  result: >-
+    Theorem R supplies residue degree one and identity of the actual outer
+    fibre on both missing tori. Quotient and smooth cap slopes give one
+    simultaneous marked source S3 decomposition and two actual normal
+    handles on B4. After minimal resolution, the entire inner trace lies
+    in the same Stein deformation. The smooth cap's capped surface violates
+    Stein adjunction for t=0,1,2; at zero square its nonzero pairing with
+    the singular cap proves essentiality.
+  boundary: >-
+    Both-singular two-prime sources, hM>=3, special or reducible ends, and
+    unrestricted JC2 remain open. The smooth-Y multiprime cap theorem is
+    not imported outside scope; only its boundary construction is rebuilt.
+  files:
+  - research/autonomous-20260923/r5-hm2-t0-stein-low/proof.md
+  - research/autonomous-20260923/r5-hm2-t0-stein-low/freeze.json
+  - research/autonomous-20260923/r5-hm2-t0-stein-low/review-luna/review.md
 - id: C_20260923_ROW8C_E3_CUSP_INFINITY_TRANSPORT
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/row8c-missing-cycle-transport-low/review-luna/review.md
