@@ -17989,6 +17989,34 @@ nodes:
   files:
   - docs/strategy-review-20260922-coordinator.md
 
+- id: C_20260923_R5_CUSPIDAL_M_STEIN_TRACE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/w8r2-r5-singular-stein-trace/review-opus/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_R1_ONE_PRIME_CLOSED
+  statement: >-
+    Theorem G: in the coprime irreducible residue-one one-prime cell with Y smooth, no Keller pair has a singular (cuspidal) missing curve M, for any cusp types and any E.
+  result: >-
+    Source S^3 = V_0 u P_M with P_M the exterior of the nontrivial knot #K_j; Alexander gives a solid torus, Gordon-Luecke fixes its meridian, and the transfer relation forces [h]=0, contradicting h.m_M=+-1.
+  boundary: >-
+    Gordon-Luecke 1989 has only a secondary statement receipt. Also moot by BGV Cor 11.4(1) (every M_j is a smooth A1). Y singular (case ii) is not covered.
+  files:
+  - research/coord-20260922/w8r2-r5-singular-stein-trace/proof.md
+- id: C_20260923_R7_RK_PRODUCT_SECTOR_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/w9r3-rk-product-fibre-cap-census/review-opus/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_R3_MULTI_PRIME_CLOSED
+  statement: >-
+    Theorem K: no Keller pair with Y smooth has D = B u C_2..C_k (k>=2), all of one coprime type (r,s), 2<=r<s, one place each and pairwise distinct kappa, with B the only ramified component and smooth residue-one B-missing primes.
+  result: >-
+    Lemma I: every inactive missing prime has fibre degree one and residue one; the inactive corners carry the CAP_hM/S1 cap interface, so the multi-prime Stein trace T_hM applies to the whole union.
+  boundary: >-
+    Rests on w9r2 Theorem O(c) as scoped in the review. Mixed types, equal kappa, several active components, singular Y and non-nodal contacts beyond the reviewed extension remain R7.
+  files:
+  - research/coord-20260922/w9r3-rk-product-fibre-cap-census/proof.md
 - id: C_20260923_R4_COPRIME_RESIDUE_ONE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/connector-20260923/y-normalizer-constraints/review-opus/review.md
