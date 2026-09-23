@@ -360,3 +360,16 @@ W16 universal literal-target-ring integrality / class-wide source application | 
 A1 all-order degree bound | none (exact control shows no bound) | R/a1-fixed-degree
 q=3 source-to-chart bridge (R27_Q3_SOURCE_TO_CHART_BRIDGE) and [4,2] allocation programme | per-stratum closures only | R30/31, R30/71-98
 F hedge: polynomial realization of the field-degree-3*delta bracket-one pair | exclusion classes in PLAN | PLAN.md section F
+
+## Parallel lanes (Sol/Astra)
+
+Full per-packet shard: `research/coord-20260922/registry/parallel-lanes.md` (61 `autonomous-20260922/` packets, `a1-20260922/`, `route-A-20260922/`, `idea-synthesis-20260922/`, `numerics-20260922/`, `docs/unorthodox-ideas.md` dispositions). These lanes use a different mechanism family (adjoint/logarithmic differentials, connections, Danielewski surfaces, W16/A1 charts, Hamiltonian transport) from the covering route's braid/curve-topology mechanisms below; read the shard before starting new A1/W16/Danielewski/connection/Hamiltonian work.
+
+IPWS | `connection-kaliman-restart` torsion-free connection restart (existential target-coordinate reselection) | shard row `connection-kaliman-restart`; = C_20260922_KALIMAN_CONNECTION_RESTART (already in this file's Kaliman-direction row)
+CONDITIONAL | `finite-connection-consumer-low`: no finite fin.-gen. B-submodule N of H=S/delta(S) with nabla(N) subset N is nonzero (Jac(u,v)=1) | shard row `finite-connection-consumer-low`; = C_20260922_FINITE_CONNECTION_SUBMODULE_CONSUMER (already cited above)
+IPWS | `danielewski-all-degree-time-obstruction`, `danielewski-general`, `rational-deformation`: all-degree rational-time obstruction, BGV Remark 25.5 punctured covers, Danielewski endpoint classification | shard rows of the same names
+QC | `closed-image-literature-low`: Y. Stein 1990 closed-image theorem is analytic/entire-function, not the base-adic producer; do not confuse with this file's distinct "Stein trace/marked cap" (R1) mechanism | shard row `closed-image-literature-low`
+QC | `literature-current-2026`: BGV arXiv:2609.05746 image-stabilization theorems (Thm 11.2/16.8) apply over C to a plane Keller map but do not prove invertibility | shard row `literature-current-2026`
+REPAIR (not clean AUTHOR) | `frontier-max`, `mu6-joint-quadratic` (Luna side), `mu6-ambient-adapter`: outstanding REPAIR verdicts, treat as not-yet-passing until a post-repair review is seen | shard rows of the same names
+Cross-link, no duplicate | `research/route-A-20260922/A1-face-time-source-dd6f65e5`, `A1-source-area-moments-c4ddf3fa` are the concrete 22-Sept instances behind this file's generic "research/route-A-20260922/A1-*" citation (A1 all-order degree bound row) | shard rows of the same names
+Name collision, no object overlap | Sol/Astra `mu6-*` packets (unibranch coprime mu=6 curves) vs this file's `W/RED-mu6-profile` (mu=6 immersed union profile ((2,1),(1,1))): same mu, different curve class | shard cross-links section
