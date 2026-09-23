@@ -1,0 +1,30 @@
+{
+  "status": "PASS: exact diagnostics, not independent mathematical review",
+  "coefficient_field": "Q; integer torus lattices",
+  "script_sha256": "c0e295d1769ae9c39763c0c0e65da50190f2d35534f6922f355821ca620e5245",
+  "generic_primes": [5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97,101],
+  "orbifold_checks": 362400,
+  "valid_integral_companion_records": 339,
+  "ten_residual_cases": [
+    {"j":9,"e":5,"B":4,"G":1,"N":5,"A":4,"survivors":0},
+    {"j":9,"e":6,"B":4,"G":2,"N":3,"A":2,"survivors":0},
+    {"j":11,"e":5,"B":2,"G":1,"N":5,"A":2,"survivors":0},
+    {"j":11,"e":6,"B":2,"G":2,"N":3,"A":1,"survivors":0},
+    {"j":15,"e":5,"B":-2,"G":1,"N":5,"A":-2,"survivors":0},
+    {"j":15,"e":6,"B":-2,"G":2,"N":3,"A":-1,"survivors":0},
+    {"j":17,"e":5,"B":-4,"G":1,"N":5,"A":-4,"survivors":0},
+    {"j":17,"e":6,"B":-4,"G":2,"N":3,"A":-2,"survivors":0},
+    {"j":19,"e":5,"B":-6,"G":1,"N":5,"A":-6,"survivors":0},
+    {"j":19,"e":6,"B":-6,"G":6,"N":1,"A":-1,"survivors":0}
+  ],
+  "j19_translation_check": "All L=1,...,12: the literal (19,-9) translation has order L",
+  "signed_splice_slopes": "All five changed levels give h0=(10,1) in the same (m0,ell0) basis",
+  "controls": {
+    "positive_p5_q3_r2": true,
+    "positive_p5_q4_r2": true,
+    "excluded_scope_p3_q3_r1_survives": true,
+    "nonintegral_p5_q4.5_r1.5_survives": true
+  },
+  "full_output_sha256": "670c557f873db1732018eae793b6931b1a3ee380b509fe1b7f978b790188c1ba",
+  "not_claimed": ["source or cap admission by computation", "independent review", "unrestricted JC2"]
+}
