@@ -13,7 +13,11 @@ Post-base correction (23 September, fresh Luna IPWS):
 `C_20260923_R6_SPECIAL_410_A17_E5_EXCLUSION` excludes the actual special
 (4,10), I=1, a2=17, e=5, mu=10 marked end by a complete source-S3
 cable/companion assembly. The AP/review-owed and RED e=5 entries below are
-superseded. Special (4,10) e>=6, generic infinity and other R6 cells remain open.
+superseded. A separate fresh Luna review now passes
+`C_20260923_R6_SPECIAL_410_A17_FULL_EXCLUSION`: every index in the special
+j=3/a2=17 finite-multibranch sector is excluded; the node-free complement
+was already separately reviewed. The e>=6 open entry below is superseded
+only for this end level. Other special levels, generic infinity and R6 remain open.
 
 ## 1. What moved since FA/12 (reviewed items first)
 

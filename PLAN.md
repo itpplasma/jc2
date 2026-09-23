@@ -78,8 +78,14 @@ docs/frontier-index.md.
 - Updated 23 September: C_20260923_R6_SPECIAL_410_A17_E5_EXCLUSION is Luna IPWS
   for the first special (4,10), I=1 marked end, a2=17, e=5, mu=10. The
   actual S3 cable/companion assembly has no compatible homology, orbifold
-  Euler and permutation-root records. Special (4,10) e>=6, generic infinity,
-  other degrees and the R6 class remain open.
+  Euler and permutation-root records. The all-index extension follows below.
+- Updated 23 September: C_20260923_R6_SPECIAL_410_A17_FULL_EXCLUSION is
+  Luna IPWS for the entire actual (4,10), I=1, special j=3/a2=17
+  finite-multibranch source sector, with no assumed index cutoff. The
+  original-source assembly excludes gcd(e,10)=1,2,5; the e=10 case is
+  separate, and the infinity delta budget proves e<=12. The node-free
+  complement is excluded by its separate reviewed theorem. Other special
+  levels, generic (4,10), I>=2 and general R6 remain open.
 - Updated 23 September: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL retires the
   I=1 scalar one-prime squeeze at I=2. A consistent two-prime e=4,c=2,mu=9
   ledger and exact special (4,6) two-cusp/four-node target curve survive it.

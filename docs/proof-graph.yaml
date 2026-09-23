@@ -18258,13 +18258,49 @@ nodes:
     The independent review covers the self-contained symbolic proof and
     actual source/cap admission. The author checker was committed later
     and was run by the coordinator, but was not independently reviewed.
-    Other (4,10) ends or indices, I>=2, other R6 cells and unrestricted
-    JC2 remain open.
+    This parent packet alone closes only e=5; the later reviewed
+    all-index j=3/a2=17 extension is separate. Other (4,10) ends,
+    I>=2, other R6 cells and unrestricted JC2 remain open.
   files:
   - research/connector-20260923/r6-c25-a17-e5/proof.md
   - research/connector-20260923/r6-c25-a17-e5/check_c25_e5.py
   - research/connector-20260923/r6-c25-a17-e5/checks.json
   - research/connector-20260923/r6-c25-a17-e5/review-luna/review.md
+
+- id: C_20260923_R6_SPECIAL_410_A17_FULL_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260923/r6-c25-a17-e5/review-luna/extension-review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_R1_CONTACT_UNRESTRICTED_SOURCE_EXTENSION
+  - C_20260922_SI_BRIDGE_B_PERIPHERAL_REDUCTION
+  - C_20260923_R6_SPECIAL_410_A17_E5_EXCLUSION
+  statement: >-
+    Exclude every actual plane Keller source with complete irreducible
+    degree-(4,10) nonproper divisor, intrinsic I=1, a finite multibranch
+    point and literal special infinity exponent j=3, equivalently the
+    marked C_(2,17)(T(2,5)) end, without a normal-index cutoff.
+  result: >-
+    The actual S3 cable/companion assembly, retaining all leaves, gives
+    a uniform companion degree bound and Hermite-lattice fibre rule.
+    These exclude all indices with gcd(e,10)=1,2,5 and handle e=10
+    separately. The actual infinity branch has characteristic exponents
+    (6,10,13), delta_infinity=24 and finite delta budget twelve.
+    The source cusp and distinct multibranch point force e<=12, so the
+    listed cases exhaust the sector. An e=40 abstract diagram survives
+    the necessary equations outside this geometric range, preserving
+    the exact scope of the argument.
+  boundary: >-
+    The theorem assumes a finite multibranch point and the reviewed
+    smooth one-prime residue-one actual-source cap. The node-free
+    complement has a separate reviewed exclusion. Other (4,10) end
+    levels, generic infinity, I>=2, reducible support, R7, row 8c and
+    unrestricted JC2 remain open.
+  files:
+  - research/connector-20260923/r6-c25-a17-e5/extension.md
+  - research/connector-20260923/r6-c25-a17-e5/check_extension.py
+  - research/connector-20260923/r6-c25-a17-e5/extension_checks.json
+  - research/connector-20260923/r6-c25-a17-e5/review-luna/extension-review.md
 
 - id: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
