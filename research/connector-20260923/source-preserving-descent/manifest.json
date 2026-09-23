@@ -1,0 +1,32 @@
+[
+  {
+    "path": "01-etale-saturation.md",
+    "bytes": 9665,
+    "sha256": "7ae8b0d594bcdac199036ddf0599947455bf57937e6f3f6f01a8fe0bd14179cc",
+    "git_blob": "63efbb076aae89ee6cbb1b7f80c3c1f734daf6e5"
+  },
+  {
+    "path": "02-active-core.md",
+    "bytes": 13793,
+    "sha256": "e9b661f2b42578c4602f376d1c5657614638913f49afe27c0561b7544c3d4752",
+    "git_blob": "546c62e251913464da88cd41f5b065b7a6e383f3"
+  },
+  {
+    "path": "README.md",
+    "bytes": 6393,
+    "sha256": "92c1b043b1b6e9ec30e021f15afd0aff8bd78ec30f0c6f57162d8386c331fd69",
+    "git_blob": "b77ab9bbdbea58930f29b3f41393c015d2c22a4f"
+  },
+  {
+    "path": "check.log",
+    "bytes": 594,
+    "sha256": "e5a37994f1dd86f11b781af7267e711842bdcc92e3b710ba6508dff820b17b97",
+    "git_blob": "48892e2c07abcbe7fbeac2cbee8941ee4c931ce9"
+  },
+  {
+    "path": "check_descent.py",
+    "bytes": 8597,
+    "sha256": "f8f6d56a62d996a9274fff1ed5afc607cf079c61b1327f6ca2382f87385f6c0c",
+    "git_blob": "243d0b67e87bd86479726afe53915229f068d5f5"
+  }
+]
