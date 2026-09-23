@@ -1,0 +1,11 @@
+geometric oracle: 24 Gauss-linking pairs agree with lk=-Pi/(mu_i mu_j)
+  hM>=3 with >=2 regular caps, sphere(2,0): 1546
+  hM>=3 two-exc nonintegral: 78
+  hM>=3 survivors: 0
+  hM=2 one-exc sphere excess>=0: 33
+  hM=2 two-exc nonintegral: 77
+  hM=2 two-reg sphere(2,0): 90
+  L0<5 or bad: 5
+control: Q=[[-2, -1, -1], [-1, -2, -1], [-1, -1, -2]], Keller-predicted diag=0, Jac(x,z)=2*(2*t*x - 1)*(t**2*x**2 - t*x - 1)
+FAILURES: none
+exit=0

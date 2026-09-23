@@ -235,6 +235,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
                                              R/w7r2-r6-46-joint-family-codim/
       │    w7r2 r7-mu6-reflection-rectified: Lemma R AUTHOR-PROOF via AMS; (6,9) pi_1=Z; m>=5 unif  OPEN
                                              R/w7r2-r7-mu6-reflection-rectified/
+      │    w7r3 r2-r3-multiprime-cap-adapter: CAP_hM producer hM>=1, feeds R2/R3 AUTHOR-PROOF ips
+                                             R/w7r3-r2-r3-multiprime-cap-adapter/
+      │    w7r3 r3-multiprime-stein-trace: hM>=3 consumer excl multi-prime CONDITIONAL cap-iface
+                                             R/w7r3-r3-multiprime-stein-trace/
+      │    w7r3 r6a-cap-si-scope-audit: SP2 dropped, nonprim-inf scope ext AUTHOR-PROOF ips
+                                             R/w7r3-r6a-cap-si-scope-audit/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
