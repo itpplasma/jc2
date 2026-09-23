@@ -251,6 +251,18 @@ docs/frontier-index.md.
   a noninvertible pair has g=gcd(d,n)>=4, d/g>=2 and
   16<=G=gcd(deg P,deg Q~)<=4g+1. The first residual d=8 has
   deg P in {32,34}; chart universality and composite u-degrees remain open.
+- Updated 23 September: C_20260923_ROW8C_D8_REFINED_DEGREE_FLOOR is
+  fresh Luna IPWS for that same exact chart. Primary-checked ABH94
+  excludes the G=17 branch; the reviewed fixed-output theorem closes
+  G=16, s=1, and primary-checked GGHV22 excludes s=3,5,7. Hence a
+  hypothetical noninvertible d=8 chart pair has G=16,
+  s=n/4 odd and at least 9, with total degrees (32,16s), first
+  (32,144). This is a numerical floor, not a source realization or
+  an exclusion of d=8; chart universality remains open.
+  C_20260923_APPROX_ROOT_AUTO_TRANSFER_CONTROL separately retires the
+  unqualified approximate-root replacement as a route to C_cop; the
+  remaining descent must transform both outputs polynomially and keep
+  their constant Jacobian.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;

@@ -7505,3 +7505,12 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   using source excess remains live
   ([proof](../research/autonomous-20260923/r7-iii-star-l-support-budget-low/proof.md),
   [Luna review](../research/autonomous-20260923/r7-iii-star-l-support-budget-low/review-luna/review.md)).
+- **Automatic approximate-root transfer into the coprime-degree inverse theorem: false.**
+  In the exact tame automorphism P=H^2+U, Q=H with
+  U=u^2+f and H=U^2+u, H is P's monic quadratic approximate
+  root, but (H,Q-H) has zero Jacobian and (H,P-H^2) has
+  noncoprime u-degrees (4,2). A descent must specify a polynomial
+  transformation of both outputs that preserves the constant Jacobian;
+  this control does not refute an extra-hypothesis chart argument
+  ([proof](../research/autonomous-20260923/approx-root-auto-transfer-control/proof.md),
+  [Luna review](../research/autonomous-20260923/approx-root-auto-transfer-control/review-luna/review.md)).

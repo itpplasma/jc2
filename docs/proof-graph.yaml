@@ -19475,6 +19475,70 @@ nodes:
   - research/coord-20260922/bb7-c3-faber-prime-degree/proof.md
   - research/coord-20260922/bb7-c3-faber-prime-degree/review-opus/review.md
   - research/coord-20260922/bb7-c3-faber-prime-degree/review-luna/review.md
+
+- id: C_20260923_ROW8C_D8_REFINED_DEGREE_FLOOR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/d8-g16-gghv-bound-low/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  proof_depends_on:
+  - C_20260923_ROW8C_COPRIME_DEGREE_FLOOR
+  - C_20260923_COPRIME_SOURCE_U_DEGREE_INVERSE
+  applicability_depends_on:
+  - C_20260923_ROW8C_E1_POLE_DEGREE_TRANSFER
+  statement: >-
+    Refine the first d=8 composite source-degree residual in the exact
+    marked bb2 original-plane chart with E1 pole p1=2, retaining every
+    reduced mate degree and both total-degree-gcd branches.
+  result: >-
+    Theorem T gives g=4, r=2, s=n/4 odd and G in {16,17}, with
+    degree pair (2G,sG). For G=17, ABH94 Theorem 3.6 excludes odd
+    s>=3 because neither total degree divides the other and gcd=17;
+    at s=1 the reviewed prime-source-degree inverse theorem applies
+    after a generic linear source change. For G=16, the reviewed
+    fixed-output degree-below-32 theorem excludes s=1, and primary-
+    checked GGHV22 Theorem 2.1 excludes s=3,5,7. Thus every hypothetical
+    noninvertible pair in this d=8 chart cell has G=16, odd s>=9,
+    n=4s>=36 and total degrees (32,16s), starting at (32,144).
+  boundary: >-
+    This is a necessary numerical floor in the exact chart, not a
+    construction or exclusion of the remaining d=8 cell. ABH94-T36
+    and GGHV22-125 are QUOTED-CHECKED primary imports; their whole
+    proofs were not re-audited. The same global polynomial coordinates
+    and legal target reduction are essential. Chart universality,
+    larger composite d and unrestricted JC2 remain open.
+  files:
+  - research/autonomous-20260923/d8-g17-prime-gcd-source-low/proof.md
+  - research/autonomous-20260923/d8-g17-prime-gcd-source-low/review-luna/review.md
+  - research/autonomous-20260923/composite-degree-46-descent-low/s1-proof.md
+  - research/autonomous-20260923/composite-degree-46-descent-low/review-luna-s1/review.md
+  - research/autonomous-20260923/d8-g16-gghv-bound-low/proof.md
+  - research/autonomous-20260923/d8-g16-gghv-bound-low/review-luna/review.md
+
+- id: C_20260923_APPROX_ROOT_AUTO_TRANSFER_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/approx-root-auto-transfer-control/review-luna/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: >-
+    Test whether an approximate root of a composite source-u-degree
+    output and its natural residual automatically give a Keller pair
+    with coprime u-degrees for the reviewed C_cop theorem.
+  result: >-
+    The exact polynomial automorphism U=u^2+f, H=U^2+u,
+    P=H^2+U, Q=H has J(P,Q)=1 and u-degrees (8,4). H is the monic
+    quadratic approximate root of P. The proposed pair (H,Q-H)
+    has zero Jacobian, while (H,P-H^2) is Keller but has u-degrees
+    (4,2), not coprime. The lawful target shear P-Q^2=U retains
+    invertibility but also does not automatically make the degrees
+    coprime.
+  boundary: >-
+    This refutes only the unqualified automatic replacement. It is a
+    tame automorphism, not a noninvertible or marked row-8c source;
+    a composite-degree descent using extra Keller/chart hypotheses and
+    an explicit lawful transformation of both outputs remains open.
+  files:
+  - research/autonomous-20260923/approx-root-auto-transfer-control/proof.md
+  - research/autonomous-20260923/approx-root-auto-transfer-control/review-luna/review.md
 - id: C_20260923_R7_RK_PRODUCT_SECTOR_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/w9r3-rk-product-fibre-cap-census/review-opus/review.md

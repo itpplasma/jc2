@@ -422,10 +422,11 @@ statements:
 
 - id: GGHV22-125
   paper: gghv-2022-degree
-  cite: "Guccione, Guccione, Horruitiner, Valqui, arXiv:2204.14178v1, abstract"
+  cite: "Guccione, Guccione, Horruitiner, Valqui, arXiv:2204.14178v1, Theorem 2.1, printed p. 2"
   read: primary-text
   status: QUOTED-CHECKED
   statement: "Every pair (deg P, deg Q) with max < 125 is discarded for a hypothetical counterexample, except (72,108) and (108,72)."
+  review: "Astra Low and fresh Luna independently read the primary v1 PDF Theorem 2.1 and checked the exact-chart d=8 adapter in research/autonomous-20260923/d8-g16-gghv-bound-low/. The whole published proof was not re-audited."
   our_notation: "max(r,s)(u+v) >= 125 unless (deg P,deg Q)=(72,108), which is exactly (u+v,r,s)=(36,2,3)."
   uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
 
@@ -786,7 +787,7 @@ statements:
   hypotheses: "k algebraically closed of characteristic zero; df ^ dg = theta dx ^ dy with theta nonzero; deg f = n, deg g = m; n does not divide m AND m does not divide n"
   statement: "gcd(n,m) cannot be 1, a prime, or 4."
   our_notation: "A PER-PAIR constraint, not a statement about the minimum. Our survivor has deg P = r g, deg Q = s g with gcd(r,s)=1 and r,s>1, so neither degree divides the other and the hypothesis holds: g is composite. With g >= 16 this excludes 17, 19, 23, 29, 31, ... on top of GGV's g != 2p."
-  review: "R16-C0 checkpoint 14 independently checked the arithmetic translation and recomputed the allowed g<60 in agreement, but did NOT read the exact text of Theorem 3.6; the statement rests on one parallel reader until a second reading confirms it."
+  review: "R16-C0 checkpoint 14 checked arithmetic only. On 23 September an independent Astra Low source reader and fresh Luna reviewer both read printed pp. 523-524, 530 of the publisher scan and passed the exact d=8 G=17 application in research/autonomous-20260923/d8-g17-prime-gcd-source-low/. The whole published proof was not re-audited."
   uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
 
 - id: ABH94-L35
