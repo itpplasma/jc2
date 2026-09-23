@@ -6,6 +6,15 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL (23 Sep d, plus new R5 reviews below): research/final-assembly-20260921/11-coverage-refresh-20260923d.md = RED row 8c (j=2 mu>54 multi-piece W_k; (N) leaf z!=0; nodal o=3), R5(ii) two singular primes or hM>=3, R6, R7, R4 f=2; the non-special coprime one-prime and mixed two-prime R5(ii) sectors are now CLOSED.
+  AUDIT 23 Sep (research/final-assembly-20260921/audit-20260923/audit.md): the assembly is SOUND apart from RED-list holes
+    (endpoint mu=1 => four identities via BCW82-T21 QC; no circularity). ADDED to the RED set:
+    (H1) I=1 nonprimitive at GENERIC infinity, e.g. (4,6) with e=5..9. The (4,6) I=1 closure covers special infinity ONLY;
+    (H2) R6(c) restored as the full class 'protected-rigid nonprimitive I>=2', not just instances;
+    (H3) R7 SOLE-ACTIVE cell (exactly one ramified component, not Y smooth/f=1): tau(X)=X gap, row 8c insufficient;
+    (H4) the r=1 wall (Astra descent, Opus review running).
+    Stale audit items: the tau=g and Seifert pull-back QCs exist (w10r1-literature-qc-owed); the S1/S3 review
+    is committed (7d6dc351); its conditional one-prime t=2 item is now closed by the Luna-reviewed composition above.
+    Owed: BGV QCs into docs/literature-statements.yaml (Sol/Astra proposal file).
   bb1 r8c-keller-leading-forms: (N)-leaf extremal sub-cell excl AUTHOR-PROOF R/bb3-r8c-keller-leading-forms/
   bb1 r8c-B-orbit-bound: j=2 patterns excl at mu=54 IPWS; mu>54 OPEN R/bb3-r8c-B-orbit-bound/
   bb1 r8c-B-review: IPWS for (B),(O),(J2); j=2 leaf 2 patterns open R/bb3-r8c-B-review/
