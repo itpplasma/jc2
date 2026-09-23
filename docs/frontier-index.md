@@ -256,6 +256,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
                                              R/w8r1-r6-special-infinity-nori-margin/
       │    w8r1 r7-u1-orbifold-uniform: Lemma H AUTHOR-PROOF/QUOTED; d=1 abelian known; d>=3 OPEN
                                              R/w8r1-r7-u1-orbifold-uniform/
+      │    w8r2 r5-singular-stein-trace: Thm G AUTHOR-PROOF case(i) hM=1 via Gordon-Luecke; case(ii) OPEN
+                                             R/w8r2-r5-singular-stein-trace/
+      │    w8r2 r6b-edge-source-ledger: dict AUTHOR-PROOF; ledger EXACT-COMP, no contra; (4,6) undecided
+                                             R/w8r2-r6b-edge-source-ledger/
+      │    w8r2 r7-1015-joint-reflection-pi1: (10,15) member unbuilt, nodal cert unresolved  OPEN
+                                             R/w8r2-r7-1015-joint-reflection-pi1/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
