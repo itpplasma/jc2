@@ -19653,6 +19653,40 @@ nodes:
   - research/coord-20260922/bl1-r8c-b1-valuative-adjacency/proof.md
   - research/coord-20260922/bl1-r8c-b1-valuative-adjacency/review-opus/review.md
   - research/autonomous-20260923/row8c-d18-combination-review-luna/review.md
+- id: C_20260923_ODD_S_FIRST_COEFFICIENT_DIVISIBILITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/composite-degree-46-descent-low/review-luna-odd-s/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: >-
+    Let P,Q in the original plane ring C[f,u] have constant nonzero
+    Jacobian, deg_u(P,Q)=(8,4s) for any positive odd s, and
+    leading_u(P)=alpha(f)^2 with nonconstant alpha. If p7 is the
+    coefficient of u^7 in P, then alpha divides p7.
+  result: >-
+    After adjoining a fourth root of alpha and depressing P, the
+    fixed-P Faber expansion controls Q. At a zero of alpha, the
+    original polynomial section u=0 kills the nonzero leading
+    Jacobian bracket. The zero bracket and odd s force the leading
+    faces g=h^2, psi=h^s. A root of h on the section has
+    multiplicity ell=1,2,3; polynomiality of P's u^(2ell)
+    coefficient bounds its pole scale by 3ord(alpha)/4, giving
+    ord(p7)>=ord(alpha) at every root. Thus the u^3 coefficient
+    p7/(2alpha) of the quartic approximate root is polynomial.
+  boundary: >-
+    This is a necessary coefficient condition, not an exclusion,
+    inverse, or producer of a coprime pair. It uses no total-degree
+    bound or marked chart; even s is outside scope. The next
+    approximate-root coefficient requires the open divisibility
+    alpha | 4p6-(p7/alpha)^2. The P-only control has a pole there
+    and supplies no Keller mate. Fresh Luna reviewed the author
+    odd-s extension, proof SHA256
+    a8fcebfdfdfdfcae14ab254d61a0ff40200e00256df9c71f3134ef28ec26e774.
+  files:
+  - research/autonomous-20260923/composite-degree-46-descent-low/odd-s-addendum.md
+  - research/autonomous-20260923/composite-degree-46-descent-low/s9-first-coefficient.md
+  - research/autonomous-20260923/composite-degree-46-descent-low/review-luna-s9/review.md
+  - research/autonomous-20260923/composite-degree-46-descent-low/review-luna-odd-s/review.md
 - id: C_20260923_APPROX_ROOT_AUTO_TRANSFER_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/approx-root-auto-transfer-control/review-luna/review.md
