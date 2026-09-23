@@ -1,0 +1,33 @@
+{
+  "base_commit": "7a64bc9b6f2e787069f13407053c52b011b05fa5",
+  "status": "AUTHOR-PROOF",
+  "patch": "candidate.patch",
+  "patch_sha256": "e050efa2f305521e6b19cd6da9f9a3d0b188a3d6c4908e85b3a64a43d348642a",
+  "proof": "proof.md",
+  "proof_sha256": "5d8405105114604b07c0651f683f5be0a87e57af1c786af5d245e3678b8d9e94",
+  "oracle": "q_le_3_oracle.py",
+  "oracle_sha256": "3f9e103a1696358dad50192adb8759d2425721cdcfd03f54fefe1ffd4b683099",
+  "oracle_log": "q_le_3_oracle.log",
+  "oracle_log_sha256": "5960c6b20662732941b6ea4f8c521ca412c0570790186c5fc29909e172648127",
+  "oracle_command": "timeout 120 python3 research/autonomous-20260923/campaign-r6-414-g3/q_le_3_oracle.py",
+  "dependencies": {
+    "research/coord-20260922/bm3-bm3-r6b-4-14-cusp-ceiling/proof.md": "3f3df41deb85ffab1c61591d6c05b0cccfbfba5e2dc1359a7fa8d283f8ac4b79",
+    "research/coord-20260922/bm3-bm3-r6b-4-14-cusp-ceiling/review-opus/review.md": "84e91280b4768860d8b2320df326264b0fed93aa29dcc34ef0c924a2c5b14b16",
+    "research/autonomous-20260923/r6-414-glemma-source-low/proof.md": "bab8e62146d0124fc99c3b343ac63d4c0a47d6b0f13ac09702112d02fe677f59",
+    "research/autonomous-20260923/r6-414-glemma-source-low/review-luna/review.md": "f13990df87ba79d4d750be70035596a7dc3ac4a076efa89868ecfc2be3c52483",
+    "research/autonomous-20260923/r6-414-glemma-source-low/freeze.json": "e67c252d006b23cf5d1019309be1aa14dcdbc004422cbe341f521c30bbba7a3b",
+    "research/autonomous-20260923/r6-414-glemma-source-low/candidate.patch": "e728bf40b8d88888c09c3ca7e59fceb278d7fb3bea0a9dcdd18952ff46f6ce41",
+    "research/autonomous-20260923/r6-prime-actual-source-bridge-max/proof.md": "b40017d9b72a1a774d5e8352bd39030cb86598a014cf839041051e8de6b8f7fc",
+    "research/autonomous-20260923/r6-prime-actual-source-bridge-max/review-luna/review.md": "6f98a8ee83cd0e9db416eba845d1830f714c9ab5878071a8acc2c783e593d31f",
+    "research/autonomous-20260923/r6-prime-actual-source-bridge-max/freeze.json": "7c84c1d9546094898da95088d3e39f696ce881202f7d1d926cfa7874a62a44a6",
+    "research/autonomous-20260923/r6-prime-actual-source-bridge-max/inputs.json": "6abf65d8be5ec30f46c5d75644d5c5135698db2c8cbcb063d113f9b525211d88",
+    "research/autonomous-20260923/r6-prime-actual-source-bridge-max/candidate.patch": "8f918149e2c5de7fd2ade0b1810654549fc346dbfa115bf220b052924e645162",
+    "research/autonomous-20260923/r6-prime-actual-source-bridge-max/source-inputs.patch": "922711ff24cce3b7c9a7d665e5076aaa0817f954e9e14bbe790ad4acd4554a14",
+    "research/autonomous-20260923/r6-prime-signed-consumer-low/proof.md": "16afd1d72baf816392bf66194acf11083d68ada4298980d513b8043dd7a4b71e",
+    "research/autonomous-20260923/r6-prime-signed-consumer-low/review-luna/review.md": "dd5a937cde2ab1cbb04c35ab1e547b8852bba6abbdc07a0c3e66c748ba94b7b3",
+    "research/autonomous-20260923/r6-prime-signed-consumer-low/freeze.json": "f7c743802f8340a7a55bdf6fa3f434e12261ec217a1ee46061794c7d99ec6f62",
+    "research/autonomous-20260923/r6-prime-signed-consumer-low/candidate.patch": "311784aa920262756c285e7379333779cb1958cc57974d5217d7a68bada5190e",
+    "research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/proof.md": "41a1668098eb7b2bde38d7d0f14bcdf80aa0b0726c830da3f53f3de9a78a3aab",
+    "research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/review-luna-20260922/review.md": "ea40ba017e1c305795edde231d1a00acf855791b4c04cc9ca464402be49ebbbf"
+  }
+}

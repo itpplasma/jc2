@@ -165,6 +165,12 @@ docs/frontier-index.md.
   endpoint j=17,e=2 is excluded by Bridge B's original-source S3
   star, strict companion degree bound and ordinary-cover parity.
   G>=3, other degree profiles, I>=2 and general R6 remain OPEN.
+- Updated 23 September: C_20260923_R6_414_E3_ACTUAL_SOURCE_EXCLUSION
+  is fresh Luna IPWS for the actual complete irreducible (4,14), I=1,
+  e=3 carrier. The only G>=3 cells at that index, j=5,11,17,
+  contradict the complete original-S3 companion sheet and Euler
+  equations; j=17 uses Bridge B's B=0 fibre filling. Seventeen
+  G>=3 cells remain, all with e>=4. Other R6 types and JC2 stay OPEN.
 - Updated 23 September: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL retires the
   I=1 scalar one-prime squeeze at I=2. A consistent two-prime e=4,c=2,mu=9
   ledger and exact special (4,6) two-cusp/four-node target curve survive it.

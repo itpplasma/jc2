@@ -18709,6 +18709,41 @@ nodes:
   - research/autonomous-20260923/r6-414-glemma-source-low/freeze.json
   - research/autonomous-20260923/r6-414-glemma-source-low/candidate.patch
   - research/autonomous-20260923/r6-414-glemma-source-low/review-luna/review.md
+- id: C_20260923_R6_414_E3_ACTUAL_SOURCE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/campaign-r6-414-g3/review-luna/review.md
+  lane: R6
+  depends_on:
+  - C_20260923_R6_414_SMALL_GCD_ACTUAL_SOURCE_EXCLUSION
+  - C_20260923_R6_PRIME_ACTUAL_SOURCE_BRIDGE_EXCLUSION
+  - C_20260923_R6_PRIME_SIGNED_CAP_FILTER
+  - C_20260922_SI_BRIDGE_B_PERIPHERAL_REDUCTION
+  statement: >-
+    Exclude the actual complete irreducible plane Keller source of
+    birational nonproper-divisor normalization degrees (4,14),
+    intrinsic finite excess I=1 and normal index e=3, for every
+    literal first odd infinity index j.
+  result: >-
+    The reviewed cusp ceilings and small-gcd theorem leave only
+    j=5,11,17. The same-source marked cap and original S3 star give
+    (k,t)=(3,1) or (1,2). In the one-companion case its ordinary
+    degree-six full cycle cannot be a square; in the two-companion
+    case each q_i<=3 and the exact orbifold Euler equation has no
+    positive restored-leaf solution, contradicting sheet totals.
+    Bridge B gives the same alternatives at the B=0 fibre cap j=17.
+  boundary: >-
+    This closes only e=3 in the actual (4,14), I=1 carrier. The
+    remaining 17 G>=3 cells have e>=4; I>=2, other degree profiles,
+    reducible support, general R6 and JC2 remain open.
+  files:
+  - research/autonomous-20260923/campaign-r6-414-g3/proof.md
+  - research/autonomous-20260923/campaign-r6-414-g3/freeze.json
+  - research/autonomous-20260923/campaign-r6-414-g3/candidate.patch
+  - research/autonomous-20260923/campaign-r6-414-g3/q_le_3_oracle.py
+  - research/autonomous-20260923/campaign-r6-414-g3/q_le_3_oracle.log
+  - research/autonomous-20260923/campaign-r6-414-g3/review-luna/review.md
+  - research/autonomous-20260923/campaign-r6-414-g3/review-luna/independent_oracle.py
+  - research/autonomous-20260923/campaign-r6-414-g3/review-luna/independent_oracle.log
 - id: C_20260923_R7_SOLE_ACTIVE_A6_ALL_DEGREE_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r7-a6-all-n-link-low/review-luna/review.md
