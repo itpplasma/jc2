@@ -1,5 +1,12 @@
 # External 2026 literature bearing on the frontier (coordinator read, 23 September 2026)
 
+CORRECTION: the repository ALREADY records both works. docs/literature.md line 344 has Alpöge with Claude Fable 5, Tao and
+Gao arXiv:2608.00222; the three-variable map is the repository control docs/control-normalization.md. docs/literature.md
+line 102 and docs/state-of-art-and-novelty.md line 94 have Santibañez-Leal v0.32 (Zenodo 21740213). The literature
+agent wrongly discarded the arXiv hits as this project's own output. Only two things below are NEW: (a) the Zenodo
+v0.34 update (10.5281/zenodo.22834215, 18 Sep 2026; the repo had v0.32), and (b) the observation that the G44 cell's
+reduced problem J(A,B) = -kappa x is the planar tangent-sweep object.
+
 ## Gao, arXiv:2608.00222 (31 July 2026): "Counterexamples to the Jacobian conjecture in dimensions greater than two"
 Local copy: literature/gao-2026-jc-counterexamples-dim-gt-2.pdf (6 pp). It carries an AI disclosure: Claude Fable 5 assisted.
 - JC(3) was refuted by Alpöge (19 July 2026). Gallagher gave an infinite family (20 July) and Speyer the "tangent sweep"
