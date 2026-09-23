@@ -30,6 +30,8 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
     Saturated multi-active weighted core (C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE, Luna IPWS):
     sum e_i+sum Delta=mu-1-u; matched generating cores with affordable repetitions are excluded.
     Common pure-power projections for all active components work despite arbitrary inactive decorations.
+    Multi-active fixed core (C_20260923_MULTI_ACTIVE_FIXED_CORE, Luna IPWS): componentwise tube factors
+    fix >=1+u sheets; global invariance/generation is OPEN, and orbit transport needs index >=1+u.
     G0 CLOSED (IPWS, R/g0-closure-review/). R1-R3 (smooth, residue-one, coprime irreducible, every hM>=1)
     excluded at SP scope: hM=1 IPWS; hM>=2 = CAP_hM (IPWS) + two-prime / T_hM consumers (IPWS), clause match
     in 08 s.3, coordinator record pending. Left: positive-loss singular Y (R5), f_j=1 (R4; Theorem R AP);

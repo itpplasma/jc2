@@ -183,6 +183,11 @@ Matched generating local groups are impossible when their repeated-component
 cost fits the unselected defects. A common pure-power projection for every
 active component supplies such groups, even with arbitrary inactive
 components; it is not established for the residual R7 curves.
+The [multi-active fixed-core review](research/connector-20260923/multi-active-fixed-core/review-luna/review.md)
+independently passes the common-fibre case and proves a separate conditional
+consumer: componentwise branch factors, based in their own normal tubes, fix
+at least `1+u` sheets. A global invariance or generation producer is still
+needed; the orbit-index bound measures that missing transport cost.
 
 The [Luna-reviewed index-three residue-cover bound](docs/audits/cubic-ramification-luna-20260923.md)
 proves that every actual `e=3` missing component has global residue degree

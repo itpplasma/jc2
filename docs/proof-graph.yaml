@@ -16181,6 +16181,32 @@ nodes:
   - research/connector-20260923/multi-active-saturation/proof.md
   - research/connector-20260923/multi-active-saturation/review-luna/review.md
 
+- id: C_20260923_MULTI_ACTIVE_FIXED_CORE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260923/multi-active-fixed-core/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_SOURCE_PRESERVING_ACTIVE_CORE
+  - C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET
+  statement: >-
+    For any nonempty active branch support of an actual plane Keller pair,
+    transport each branch factor through its own component normal tube.
+    The generated componentwise factor subgroup fixes at least 1+u sheets
+    on the same saturated source. Its common pure-power-fibre producer
+    excludes that multi-active configuration with inactive decorations.
+  result: >-
+    The componentwise support bound counts each generic meridian support
+    once and every local defect once. If additional based permutations
+    make the action transitive, their total orbit-merging index is at
+    least 1+u; the finite orbit graph is an exact conditional diagnostic.
+  boundary: >-
+    Separate componentwise basing does not preserve generation of whole
+    local groups. No global fixed-core invariance, source-faithful loop
+    list, arbitrary R7 exclusion, or unrestricted JC2 proof is supplied.
+  files:
+  - research/connector-20260923/multi-active-fixed-core/proof.md
+  - research/connector-20260923/multi-active-fixed-core/review-luna/review.md
+
 - id: C_20260921_DEEPEST_WEIGHTED_FOREST_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/303-luna-review-deepest-weighted-forest.md
