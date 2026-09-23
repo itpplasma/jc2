@@ -6,6 +6,17 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL (23 Sep b): research/final-assembly-20260921/09-coverage-refresh-20260923b.md = RED row 8c (gate),
+  bb1 r8c-B-cusp-monodromy: (1,9) j=2 leaf 7->2 patterns; Lemma B,O AUTHOR-PROOF R/bb2-r8c-B-cusp-monodromy/
+  bb1 r8c-A-plumbing-check: EXACT-COMP k>0 subgrid PASS, k<=0 out-of-scope R/bb2-r8c-A-plumbing-check/
+  bb1 r8c-A-morrow-ramanujam: REFUTED (mechanism); row 8c OPEN, model not Keller R/bb2-r8c-A-morrow-ramanujam/
+  bb1 r5ii-equivariant-germ: F1 germ exists AUTHOR-PROOF; g=13 non-qh edge open R/bb2-r5ii-equivariant-germ/
+  bb1 r5ii-hm2-survivors: REVIEW FAIL, Sigma filter invalid (mu dep r,s) R/bb2-r5ii-hm2-survivors/
+  bb1 r7-two-active-cex-search: no-progress, no cell closed; shear loci open R/bb2-r7-two-active-cex-search/
+  bb1 r7-theoremS-nontransverse: order-2 tangential REFUTED; T* INDEP-PASS R/bb2-r7-theoremS-nontransverse/
+  bb1 r6-sp-composition-review: INDEP-PASS, sp-producers composition done R/bb2-r6-sp-composition-review/
+  bb1 r6b-budget-coupling: COND, Lemma W AUTHOR-PROOF; chirality/transitivity gaps R/bb2-r6b-budget-coupling/
+  bb1 r5ii-census-c1-review: INDEP-PASS (3,5) mu=10 split; L5/L7 rho unrerun R/bb2-r5ii-census-c1-review/
+  bb1 w11r2-bezout-review: progress checkpoint, see file for scoped review R/bb2-w11r2-bezout-review/
     R5(ii) (hM=1 COND on row 8c; hM>=2), R6(a') I>=2, R6 depth>=2, R6(b), R6(c), R7 (multi-active, non-(N), E=0 e>=3, E=1 mu=6)
   R1-R3 CLOSED (IPWS composition review 23 Sep, R/../final-assembly-20260921/review-08-composition-opus/):
     smooth Y, smooth residue-one missing primes, any number hM, any I.
