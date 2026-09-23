@@ -7436,6 +7436,40 @@ cells themselves stay open. Coordinator integration of reviewed or exact packets
   actual Keller-source global-invariance producer
   ([proof](../research/autonomous-20260923/r7-fixed-core-setwise-low/proof.md),
   [Luna review](../research/autonomous-20260923/r7-fixed-core-setwise-low/review-luna/review.md)).
+- **Hodge/IH purity of the covering local system constrains a Keller cover beyond F5, (RT1), (B)
+  and Riemann-Hurwitz:** false (no-go, AUTHOR-PROOF, not reviewed). Every MHS and IH invariant of
+  (U,V_0), U=A^2\S, depends only on (S,rho) and is blind to the retained set R. The fold
+  (z^3+wz,w) has the same Hodge data as a would-be Keller datum (exact, two oracles). The only
+  content that is not a count, q=p_g=0 of the compactified cover, follows from Q-acyclicity of the
+  retained filling (RT1). The mechanism is dimension-free
+  ([proof](../research/coord-20260922/cr1-hodge-ih-purity/proof.md)).
+- **Fuchs, Chern, residue or splitting-type relations of the pushforward connection pi_*O_Y (or of
+  a Z-twisted lattice) exclude a Keller class:** false (no-go, AUTHOR-PROOF, not reviewed).
+  pi_*O_Y is the Deligne canonical extension, determined by the branch curve and rho. c_1 is
+  (RH_w) symbol for symbol. c_2 is chi(O)=1, which reduces to (B) through global-inequality
+  Thm 3.1. The pi_m and fold C x C^* controls pass exactly. The only X-sensitive object is the
+  D-module C[x,y], and that connection lane was retired on 22 September
+  ([proof](../research/coord-20260922/cr1-pushforward-connection-fuchs/proof.md)).
+- **Frobenius or Lefschetz point counts, congruences or eigenvalue identities on a Keller covering
+  give constraints beyond topology:** false (no-go, AUTHOR-PROOF, not reviewed). The counts over
+  all q are equivalent to the virtual class [H_c(Y\Z)]=[Q_l(-2)[-4]]. That class holds for any
+  rational-homology-plane source, never involves Z or rho, and holds for the 3D control. The
+  weight-1 residue is the Hodge/IH no-go above
+  ([proof](../research/coord-20260922/cr1-frobenius-point-counts/proof.md)).
+- **SH of covers + Viterbo transfer + SH(A^2)=0 + SH of plane-curve complements constrain
+  (S_F,rho) beyond topology or the existence of the cover:** false (no-go, AUTHOR-PROOF, not
+  reviewed). SC(U~)=SC(U;L_rho) holds for every finite etale cover. SH(X)=0 reduces the source
+  data to H^*(X). The 3D control satisfies every dimension-free hypothesis, and the RK G1
+  curve-complement control passes. Prop D (lifted-deformation acyclicity) stays CONDITIONAL/OPEN
+  and cannot be posed on any RED leaf
+  ([proof](../research/coord-20260922/cr1-symplectic-sh-covering/proof.md)).
+- **The node-wise log-discrepancy change of variables a(D)=o_D a(D') on the valuative tree at
+  infinity, with twig adjunction, forces o=1 or excludes the row-8c (N) leaf:** false (no-go,
+  AUTHOR-PROOF, not reviewed). The family of identities (V) restates JF=const. The graded
+  C x C^* pair u^2, u^3+lam f/u satisfies (V) with every N-datum. (V) is dimension-free. Not
+  retired: (V) together with a global A^2-source statement placing N over the target (2,3) node,
+  which would give the test 3 | p_N
+  ([proof](../research/coord-20260922/cr1-valuative-tree-jacobian/proof.md)).
 
 Rule from 23 September: an attack that fails must, where possible, return a no-go model or an
 equivalence proof for its route. Such proofs are recorded here and save later work.
