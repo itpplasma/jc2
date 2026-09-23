@@ -5,7 +5,8 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 (`sed -n 1,20p`) before reading more. Routing: `docs/repo-atlas.md` (every programme, by theme), `PLAN.md` (queue),
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
-  TRUE RESIDUAL (23 Sep): research/final-assembly-20260921/08-coverage-refresh-20260923.md = RED R4, R5, R6, R7
+  TRUE RESIDUAL (23 Sep b): research/final-assembly-20260921/09-coverage-refresh-20260923b.md = RED row 8c (gate),
+    R5(ii) (hM=1 COND on row 8c; hM>=2), R6(a') I>=2, R6 depth>=2, R6(b), R6(c), R7 (multi-active, non-(N), E=0 e>=3, E=1 mu=6)
   R1-R3 CLOSED (IPWS composition review 23 Sep, R/../final-assembly-20260921/review-08-composition-opus/):
     smooth Y, smooth residue-one missing primes, any number hM, any I.
   R4 coprime-irreducible part CLOSED (IPWS): residue degree is always one (connector Theorem R,
