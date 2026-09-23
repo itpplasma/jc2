@@ -24,7 +24,7 @@ also an exact-symplectic higher-dimensional control.
 ## Current proof queue
 
 **Coordinator state (23 September).** JC2 is OPEN. The residual map is
-[FA/22](research/final-assembly-20260921/22-coverage-refresh-20260923-loopC1.md), plus the top block of
+[FA/23](research/final-assembly-20260921/23-coverage-refresh-20260923-loopC2.md), plus the top block of
 docs/frontier-index.md.
 - Reviewed closures since 22 September:
   - G0: the non-properness set is a complete divisor with A1-normalized components;
@@ -220,6 +220,15 @@ docs/frontier-index.md.
   contradicting the reviewed every-coordinate two-polar source theorem.
   Together with the orbit bound, the residual mu=11 partner has r>=4
   with arbitrary x-degree, contact and singularities. Mu>=12 remains OPEN.
+- Updated 23 September: C_20260923_R4_MU11_R4_TRIAD_REDUCTION is fresh
+  Luna IPWS for the first surviving r=4 source. The actual directional
+  ramification R_y=12 leaves only rational three-polar or elliptic
+  one-polar fibres; the reviewed elliptic theorem removes the latter.
+  The original-plane three-polar adapter then supplies a unit-ideal
+  polynomial residue triad. An exact transitive line-cover passport
+  passes local braid/RH tests, so the all-noncoordinate triad or an
+  additional global complement relation remains the closing step.
+  This does not exclude r=4; r>=5 and mu>=12 remain OPEN.
 - Updated 23 September: the Luna-reviewed R7 attached-collapse corridor theorem
   C_20260923_R7_ATTACHED_COLLAPSE_CORRIDOR_EXCLUSION excludes exactly two active components with
   separated moving clusters and one shared B1 normal-tube frame, including an infinite equal-(4,7)

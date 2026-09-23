@@ -20746,6 +20746,39 @@ nodes:
   - research/autonomous-20260923/r4-mu11-r3-global-source-low/candidate.patch
   - research/autonomous-20260923/r4-mu11-r3-global-source-low/freeze.json
   - research/autonomous-20260923/r4-mu11-r3-global-source-low/review-luna/review.md
+- id: C_20260923_R4_MU11_R4_TRIAD_REDUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/campaign-r4-f2-highr/review-luna/review.md
+  lane: R4
+  depends_on:
+  - C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND
+  - C_20260922_ELLIPTIC_ONE_POLAR_EXCLUSION
+  - C_20260922_THREE_POLAR_RESIDUE_ADAPTER
+  statement: >-
+    Reduce the first surviving actual degree-eleven R4 f=2 source
+    with partner vertical degree r=4 to original-plane polynomial
+    residue triad data, retaining both missing primes and all finite
+    omissions.
+  result: >-
+    The two actual missing primes give R_y=8+4=12, so directional
+    Riemann-Hurwitz yields 2g+k=3. The reviewed elliptic one-polar
+    theorem removes (g,k)=(1,1), leaving a rational generic fibre
+    with k=3 mate-polar ends and eight separate finite omissions.
+    The reviewed same-source residue adapter gives polynomials A,B,
+    (A,B)=C[a,b], B*Jac(u,A)-A*Jac(u,B)=A*B*(B-A), and
+    C(u,B/(B-A))=C(a,b), with du nowhere zero. An exact transitive
+    eleven-sheet cover of a line has the required cusp braid and
+    genus-zero three-polar RH passport.
+  boundary: >-
+    The line cover is not a full complement representation or an
+    actual Keller source. The all-noncoordinate triad obstruction is
+    unproved, so r=4, r>=5, mu>=12 and JC2 remain open.
+  files:
+  - research/autonomous-20260923/campaign-r4-f2-highr/proof.md
+  - research/autonomous-20260923/campaign-r4-f2-highr/check.py
+  - research/autonomous-20260923/campaign-r4-f2-highr/candidate.patch
+  - research/autonomous-20260923/campaign-r4-f2-highr/freeze.json
+  - research/autonomous-20260923/campaign-r4-f2-highr/review-luna/review.md
 - id: C_20260923_ROW8C_E1_POLE_DEGREE_TRANSFER
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/connector-20260923/row8c-pole-degree-transfer/review-luna/review.md

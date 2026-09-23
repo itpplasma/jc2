@@ -1,0 +1,96 @@
+{
+  "owner": "campaign_r4_f2_highr",
+  "status": "AUTHOR-PROOF",
+  "review_status": "NOT REVIEWED",
+  "base_commit": "7a64bc9b6f2e787069f13407053c52b011b05fa5",
+  "origin_main_at_freeze": "7a64bc9b6f2e787069f13407053c52b011b05fa5",
+  "proof": "research/autonomous-20260923/campaign-r4-f2-highr/proof.md",
+  "proof_sha256": "fc0182c40f934bf03e576ed0b545891a61e7c98616877762b52e2272a1178564",
+  "candidate_patch": "research/autonomous-20260923/campaign-r4-f2-highr/candidate.patch",
+  "candidate_patch_sha256": "e73884f1865e63bee5ec5531b75a64d3a76510d861063eea5d0f7025cbdfa9f0",
+  "candidate_patch_scope": "Adds proof.md, check.py and check.log. freeze.json is a receipt and is not included in the candidate patch.",
+  "claim": "An actual R4 mu=11, r=4 carrier is forced to a rational generic source fibre with exactly three poles, and hence to a reviewed original-plane polynomial residue triad. Proving the all-noncoordinate nonsingular-triad obstruction would exclude this carrier.",
+  "non_claim": "No r=4 exclusion or source realization is established; r>=5, mu>=12 and unrestricted JC2 are outside scope.",
+  "reviewed_inputs": [
+    {
+      "id": "C_20260923_R4_MU11_R3_GLOBAL_SOURCE_EXCLUSION",
+      "scope": "R4 actual mu=11 carrier, complete support D union D', primes (3,2),(2,1); proves r>=4.",
+      "proof": "research/autonomous-20260923/r4-mu11-r3-global-source-low/proof.md",
+      "proof_sha256": "d92ced37224ef221a7adb0d70468b75e9aaff2da1c3254fec7454647c0f20729",
+      "review": "research/autonomous-20260923/r4-mu11-r3-global-source-low/review-luna/review.md",
+      "review_sha256": "781a11539ee67e05944b5cd1a7ce39ffc3f97db4cfb3b9dbb26f9234f968e3c6"
+    },
+    {
+      "id": "C_20260923_R4_MU11_VERTICAL_ORBIT_BOUND",
+      "scope": "Same actual carrier; r<=2 impossible by complete vertical meridian generation and marked eight-sheet cusp summand.",
+      "proof": "research/autonomous-20260923/r4-vertical-orbit-bound-low/proof.md",
+      "proof_sha256": "8615a653b6ca69c523a214d2c3e62304f77e5126482b80f64c6cc0592b6bf218",
+      "review": "research/autonomous-20260923/r4-vertical-orbit-bound-low/review-luna/review.md",
+      "review_sha256": "f95a907e081ba115467bb03535c0a7826073a7de1ce158659dbfff9eea14440a"
+    },
+    {
+      "id": "R4 actual mu=11 carrier R1/R2",
+      "scope": "Pins the complete support and both missing primes; actual D={x^2=y^3} after a target automorphism.",
+      "proof": "research/coord-20260922/bb6-r4-f2-smallest/proof.md",
+      "proof_sha256": "763f8ea4d35cdf5ec0125004837fa896b3e725fbcdbb00d74d32aa4d3b89c086",
+      "review": "research/coord-20260922/bl1-review-bb6-r4f2-r1r2/review.md",
+      "review_sha256": "8cd406d72830cd893e27e39a15a1831d2b84145135a01bc971c596a1e430d6bf"
+    },
+    {
+      "id": "C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND",
+      "scope": "Reviewed original-plane identity R_U=mu+2g_U+k_U-2 in every target-coordinate direction.",
+      "proof": "research/autonomous-20260922/universal-two-map-geometry-max/01-directional-ramification-bound.md",
+      "proof_sha256": "aaf2125c0c8267ffc55cb64e2244a8b95f6cb206803ef0bdef97e4118aba3dac",
+      "review": "research/autonomous-20260922/universal-two-map-geometry-max/review-astra/review.md",
+      "review_sha256": "3125995e4b2cc4965981daf18f093f9d926a767ab7751b61c6023d7c39953d70"
+    },
+    {
+      "id": "C_20260922_TWO_POLAR_SOURCE_SECTIONS",
+      "scope": "The reviewed exhaustive polar-section construction consumed by the one-polar theorem and three-polar residue adapter.",
+      "proof": "research/autonomous-20260922/two-polar-source-sections/proof.md",
+      "proof_sha256": "fe535bb6f1f41070a07826738f65cda8a76a47e4cf0c508297fb73c24a30d837",
+      "review": "research/autonomous-20260922/two-polar-source-sections/review-astra/review.md",
+      "review_sha256": "01c2c65055768bc8b3a7de6364c6a03c190f0e2e957bcd2e4eedb08315d92350"
+    },
+    {
+      "id": "C_20260922_ELLIPTIC_ONE_POLAR_EXCLUSION",
+      "scope": "Excludes (g,k)=(1,1) for any actual plane Keller pair and any polynomial target coordinate.",
+      "proof": "research/autonomous-20260922/elliptic-one-polar/proof.md",
+      "proof_sha256": "9e4ce65f44d436baf7d8299f1e28efdaf9628e3b79144e90b2d89a713e2bbfe7",
+      "review": "research/autonomous-20260922/elliptic-one-polar/review-astra/review.md",
+      "review_sha256": "5bb92a78ce57ab969db1ab493f1b99b9ca5a9123fd95a7d40ea04fad805e7da9"
+    },
+    {
+      "id": "C_20260922_THREE_POLAR_RESIDUE_ADAPTER",
+      "scope": "An actual rational three-polar plane Keller source supplies the stated polynomial unit ideal, logarithmic-residue identity and birational generator; coordinate cases are excluded.",
+      "proof": "research/autonomous-20260922/two-polar-source-sections/rational-residue-triad-max.md",
+      "proof_sha256": "d17f755d65be4d4fa225700989a7aaffc0dcd36b5dc1aeebd1177cb846ce04fc",
+      "review": "research/autonomous-20260922/two-polar-source-sections/review-triad-astra/review.md",
+      "review_sha256": "aebb6f23a8e150cfbd54a30150d765ef2f1c66c03dc03135dbb365cef0859c07"
+    },
+    {
+      "id": "C_20260923_R4_R3_LOCAL_ORBIT_CONTROL",
+      "scope": "Reviewed two cusp meridians and three partner transpositions; used as the base of the exact four-transposition branch-cycle control.",
+      "proof": "research/autonomous-20260923/r4-r3-local-orbit-low/proof.md",
+      "proof_sha256": "a1f616d2ca6ab8824af9fc0307fda2cdcbaff0876f39af77e0ffa7469d7218ba",
+      "review": "research/autonomous-20260923/r4-r3-local-orbit-low/review-luna/review.md",
+      "review_sha256": "e5051adc47b4128eb8b25d81e3419afceb240000aef4e796eea821f1159a0366"
+    },
+    {
+      "id": "C_20260922_THREE_POLAR_CANONICAL_CONTROLS",
+      "scope": "Closest hostile finite-family controls; they refute family-only Gorenstein/canonical-torsion routes, not an original-plane source adapter.",
+      "proof": "research/autonomous-20260922/rational-three-polar-model/obstruction.md",
+      "proof_sha256": "61e90303c1f443c33b490f050282ddc8e9e46401359824f7fd7a1ff0f2ac86c9",
+      "review": "research/autonomous-20260922/rational-three-polar-model/review-astra/review.md",
+      "review_sha256": "546b72eba79abcfab3067ea984ea485a03eb2d89a722d7bd4c37bb370d678eed"
+    }
+  ],
+  "exact_check": {
+    "script": "research/autonomous-20260923/campaign-r4-f2-highr/check.py",
+    "script_sha256": "a25914aaf687f9d80095a648d042e2bf6f6722d3c6eca4b26233d94123923975",
+    "log": "research/autonomous-20260923/campaign-r4-f2-highr/check.log",
+    "log_sha256": "3f1b51e04a0dba82f56a22418770e9d0dcdf84260d6c1c35339d05149e1a6334",
+    "final_exit_code": 0,
+    "oracle": "The manually displayed image chains and Riemann-Hurwitz equality in proof.md are independently inspectable; no source claim is inferred from this branch-cycle control."
+  }
+}
