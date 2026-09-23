@@ -6,6 +6,15 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL (23 Sep d, plus new R5 reviews below): research/final-assembly-20260921/11-coverage-refresh-20260923d.md = RED row 8c (j=2 mu>54 multi-piece W_k; (N) leaf z!=0; nodal o=3), R5(ii) two singular primes or hM>=3, R6, R7, R4 f=2; the non-special coprime one-prime and mixed two-prime R5(ii) sectors are now CLOSED.
+  bb4 r8c-am-reduction-twig: Lemma P,(b) IPWS; AM-stuck sub-cell (c) OPEN R/bb4-r8c-am-reduction-twig/
+  bb4 r8c-two-level-u: (S),(K) IPWS-free; pattern (1,2,3) still OPEN, no review R/bb4-r8c-two-level-u/
+  bb4 r5ii-hm2-sigma-premise: corner-2 obstr excl 1587 IPWS; hM=2 OPEN R/bb4-r5ii-hm2-sigma-premise/
+  bb4 r7-s3-s4-falsifier: no result recorded R/bb4-r7-s3-s4-falsifier/
+  bb4 r7-mu6-datum-types: mu=6 H=S_3 datum collapses to old S= unknown R/bb4-r7-mu6-datum-types/
+  bb4 r7-sequal-gen: (TL),(Gen),S= AUTHOR-PROOF IPWS; equal-kappa & mu=6 datum OPEN R/bb4-r7-sequal-gen/
+  bb4 r6b-4-10-gap: GAP LowIndex blocked by relator blowup at (4,10) e=5; no-progress R/bb4-r6b-4-10-gap/
+  bb4 r7-chain-3-9-3-henon: lemma AUTHOR-PROOF; 22-var Groebner elim incomplete R/bb4-r7-chain-3-9-3-henon/
+  bb4 cex-realize-survivors: Thm SP AUTHOR-PROOF IPWS; unreal, shared-inf OPEN R/bb4-cex-realize-survivors/
   AUDIT 23 Sep (research/final-assembly-20260921/audit-20260923/audit.md): the assembly is SOUND apart from RED-list holes
     (endpoint mu=1 => four identities via BCW82-T21 QC; no circularity). ADDED to the RED set:
     (H1) I=1 nonprimitive at GENERIC infinity, e.g. (4,6) with e=5..9. The (4,6) I=1 closure covers special infinity ONLY;
