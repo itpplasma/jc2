@@ -1,0 +1,97 @@
+// Fresh Singular oracle for Props U, N, S of bm1-r8c-b1-degree-two-line.
+// Written by the reviewer; shares no code with check.py / check_sage.sage.
+// Run: timeout 120 Singular -q oracle.sing
+LIB "primdec.lib"; LIB "elim.lib";
+proc ok(string s, int b) { if (b) {print("PASS "+s);} else {print("FAIL "+s);} }
+
+// ---------- A: generic f-jets, symbolic coefficients in the ground field ----------
+ring rA = (0,eta,p0,p1,p2,p3,p4,p5,p6,q0,q1,q2,q3,q4,q5,q6,r0,r1,r2,s0,s1,s2),(f,u),dp;
+poly Pf1 = p0+p1*u+p2*u^2+p3*u^3+p4*u^4+p5*u^5+p6*u^6;
+poly Qf1 = q0+q1*u+q2*u^2+q3*u^3+q4*u^4+q5*u^5+q6*u^6;
+poly P = u^2 + f*Pf1 + f^2*(r0+r1*u+r2*u^2) + f^3*u^7;
+poly Q = u^3+eta*u + f*Qf1 + f^2*(s0+s1*u+s2*u^3) + f^4*u^9;
+// plane equation of the image of t -> (t^2, t^3+eta t), my own form g=y^2-x(x+eta)^2
+poly g = Q^2 - P*(P+eta)^2;
+ok("A0 g(F)|_{f=0}=0", subst(g,f,0)==0);
+poly H = g/f; ok("A0' f divides g(F) exactly", H*f==g);
+poly J = diff(P,f)*diff(Q,u)-diff(P,u)*diff(Q,f);
+ok("A1 H(0,u) = -(u^2+eta) J(0,u)", subst(H,f,0) + (u^2+eta)*subst(J,f,0) == 0);
+
+// ---------- B: tangent of the second branch B+ via Cramer, u+^2=-eta ----------
+ring rB = (0,eta,kap,Pf,Qf),(up),dp;
+qring qB = std(ideal(up^2+eta));
+poly Qu = 3*up^2+eta; ok("B0 Q_u(0,u+) = -2 eta", reduce(Qu,std(0)) == -2*eta);
+// Keller at (0,u+): kap = Pf*Qu - 2up*Qf ; solve for Qf only through this relation
+// target vector gamma'(u-) = (2u-, 3u-^2+eta) = (-2up, -2eta)
+poly a = (-2*up*Qu - 2*up*(-2*eta));      // numerator of a: det[[-2up,2up],[-2eta,Qu]]
+ok("B1 kap*a-component = 8 u+ eta", reduce(a - 8*up*eta, std(0)) == 0);
+// b-numerator det[[Pf,-2up],[Qf,-2eta]] = -2eta Pf + 2 up Qf; use 2up Qf = Pf*Qu - kap
+poly bnum = -2*eta*Pf + (Pf*Qu - kap);
+ok("B2 kap*b-component = -kap - 4 eta Pf", reduce(bnum - (-kap-4*eta*Pf), std(0)) == 0);
+
+// ---------- U: collision locus of (u^2, u B(u^2)), B = b0 + b1 x ----------
+ring rU = (0,b0,b1),(u1,u2),dp;
+poly Bf1 = b0+b1*u1^2; poly Bf2 = b0+b1*u2^2;
+ideal I = u1^2-u2^2, u1*Bf1-u2*Bf2;
+def Ssat = sat(I, ideal(u1-u2)); ideal Is; if (typeof(Ssat)=="list") {Is = Ssat[1];} else {Is = Ssat;}
+ideal E = u1+u2, Bf1;
+ok("U5 collisions off diagonal = {u2=-u1, B(u1^2)=0} (b0,b1 generic)", size(reduce(Is,std(E)))==0 && size(reduce(E,std(Is)))==0);
+// immersion at u=0: derivative of uB(u^2) at 0 is b0
+poly gam2 = u1*Bf1; ok("U4 d/du (u B(u^2)) at 0 = B(0)", subst(diff(gam2,u1),u1,0)==b0);
+// normal form scaling: u -> s u, eta = b0/(b1 s^2); with s=1: u^3+ (b0/b1) u after y/b1
+ok("U6 uB(u^2)/b1 = u^3 + (b0/b1) u", gam2/b1 == u1^3 + (b0/b1)*u1);
+
+// ---------- C: control (b) = fold cusp o automorphism ----------
+ring rC = 0,(c,u,z,w),dp;
+poly Pc = u^2+c; poly Qc = u^3+3/2*c*u;
+poly W1 = z^3+w*z; poly W2 = w;
+map Bm = rC, c, u, u, -3*(c+u^2);   // B(c,u)=(z,w)=(u,-3(c+u^2))
+ok("C2 P = -W2(B)/3, Q = -W1(B)/2", -Bm(W2)/3==Pc && -Bm(W1)/2==Qc);
+ok("C3 J_(c,u)(P,Q) = 3c/2", diff(Pc,c)*diff(Qc,u)-diff(Pc,u)*diff(Qc,c)==3/2*c);
+// B is an automorphism: inverse (z,w) -> (c,u)=(-w/3-z^2, z)
+ok("C2' B has polynomial inverse", subst(subst(-3*(c+u^2),c,-w/3-z^2),u,z)==w);
+// W: Jacobian 3z^2+w (not constant)
+ok("fold W: J = 3z^2+w", diff(W1,z)*diff(W2,w)-diff(W1,w)*diff(W2,z)==3*z^2+w);
+
+// ---------- D: preimage of C under G in (c,u), eta=-1, c0=-2/3 ----------
+ring rD = 0,(c,u,t),dp;
+poly Pc = u^2+c; poly Qc = u^3+3/2*c*u;
+poly x1 = Pc+2/3;                 // shift so that line restriction is (u^2, u^3-u)
+poly gD = Qc^2 - x1*(x1-1)^2;     // eta=-1
+list fa = factorize(gD);
+print("D factors of g(G(c,u)):"); print(fa);
+// parametrised preimage: G(c,u) = gamma(t) with gamma(t)=(t^2-2/3, t^3-t)
+poly cc = t^2-2/3-u^2;
+poly rel = subst(Qc,c,cc) - (t^3-t);
+ok("D0 rel = -(1/2)(u-t)((u-t)(u+2t)+2)", rel == -1/2*(u-t)*((u-t)*(u+2*t)+2));
+// node n0 = gamma(1)=gamma(-1) = (1/3,0): points on hyperbola with u=0 -> t=+-1, c=1/3
+poly hyp = (u-t)*(u+2*t)+2;
+ok("D1 hyperbola at u=0 gives t^2=1", subst(hyp,u,0) == -2*t^2+2);
+ok("D1' c at (u=0,t=+-1) is 1/3", subst(subst(cc,u,0),t,1)==1/3 && subst(subst(cc,u,0),t,-1)==1/3);
+// ramification of t on hyperbola: hyp=0, d hyp/du=0 ; check c vanishes there
+ideal R = hyp, diff(hyp,u);
+ok("D2 ramification of t on C'_c lies on c=0", reduce(cc, std(R))==0);
+ring rD2 = 0,(u,t),dp; poly hyp2=(u-t)*(u+2*t)+2; ideal R2=hyp2,diff(hyp2,u);
+ok("D2' exactly two ramification points, t^2=8/9", vdim(std(R2))==2 && reduce(9*t^2-8,std(R2))==0);
+setring rD;
+// formal H on L0: g(G)/f with f=(3/4)(c+2/3)(c-2/3), evaluated at c=-2/3, should be -(u^2-1)
+poly Zc = 27*c*u^2+36*c^2-18*u^2-24*c+4;
+ok("D4 formal H(0,u) = -kappa(u^2+eta), kappa=1, eta=-1", subst(-1/27*Zc,c,-2/3) == -(u^2-1)*(-2/3-2/3));
+// f-values: f(c)=(3/4)c^2-1/3; node preimage c=1/3 lies over f=-1/4
+ok("D3 f(1/3) = -1/4, f(-2/3)=0", subst(3/4*c^2-1/3,c,1/3)==-1/4 && subst(3/4*c^2-1/3,c,-2/3)==0);
+
+// ---------- S: u-graded skeleton ----------
+ring rS = 0,(f,u,a0,a1,a2,a3,b0,b1,b2,b3,e0,e1,e2,e3),dp;
+poly a = a0+a1*f+a2*f^2+a3*f^3; poly b = b0+b1*f+b2*f^2+b3*f^3; poly e = e0+e1*f+e2*f^2+e3*f^3;
+poly PS = u^2+a; poly QS = u^3+b*u+e;
+poly JS = diff(PS,f)*diff(QS,u)-diff(PS,u)*diff(QS,f);
+ok("S J = (3a'-2b')u^2 - 2e'u + a'b", JS == (3*diff(a,f)-2*diff(b,f))*u^2-2*diff(e,f)*u+diff(a,f)*b);
+
+// ---------- 3D control and C x C* restriction ----------
+ring r3 = 0,(x,y,z),dp;
+poly h = 1+x*y;
+poly A3 = h^3*z+y^2*h*(4+3*x*y); poly B3 = y+3*x*h^2*z+3*x*y^2*(4+3*x*y); poly C3 = 2*x-3*x^2*y-x^3*z;
+matrix M[3][3] = diff(A3,x),diff(A3,y),diff(A3,z),diff(B3,x),diff(B3,y),diff(B3,z),diff(C3,x),diff(C3,y),diff(C3,z);
+ok("3D control J = -2", det(M) == -2);
+ok("3D control on x=y=0 is (z,0,0)", subst(subst(A3,x,0),y,0)==z && subst(subst(B3,x,0),y,0)==0 && subst(subst(C3,x,0),y,0)==0);
+quit;

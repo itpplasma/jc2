@@ -1,0 +1,27 @@
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+T(9,1) size 9 epis(up to Aut): 1
+  checked 1 t=1576
+  checked 2 t=1576
+  checked 3 t=1770
+  checked 4 t=2205
+  checked 5 t=2285
+  checked 6 t=2286
+  checked 7 t=2286
+  checked 8 t=2287
+  checked 9 t=2844
+  checked 10 t=3493
+  checked 11 t=5318
+  checked 12 t=5859
+  checked 13 t=7992
+  checked 14 t=7992
+  checked 15 t=9814
+  checked 16 t=9817
+  checked 17 t=9818
+  checked 18 t=9819
+  checked 19 t=9819
+  checked 20 t=18290
+  checked 21 t=24560
+  checked 22 t=30501
+  checked 23 t=47505
+  checked 24 t=47506
