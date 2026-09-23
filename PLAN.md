@@ -37,8 +37,9 @@ docs/frontier-index.md.
   - R5(ii) Y singular: t<=1, D>=2 survivors at the edge mu=2e;
   - R6 depth>=2, (b), (c), I>=2 special-infinity SP1/SP3 producers, and other degree types;
   - R7: several active components, mixed types or equal kappa, E=0 U1*.
-- Shared blocker: row 8c, the central fibre degree one (e_j | k_j). The live routes are a per-side source
-  Euler identity, and the central deck transformation preserving X.
+- Shared blocker: row 8c, the central fibre degree one (e_j | k_j). The [route ledger](docs/route-ledger.md)
+  retires the collar-form per-side Euler identity and the central-deck shortcut at their stated scopes.
+  A new attempt must use additional ball-level source information or source-specific monodromy.
 - Updated 23 September: the special-infinity (4,6), I=1 cell is excluded at Luna-reviewed scope
   by C_20260923_R6_SPECIAL_46_I1_EXCLUSION. This removes that cell from R6(b)'s residual list;
   I>=2, other types, depth>=2 and row 8c remain open.
