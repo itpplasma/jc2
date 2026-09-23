@@ -354,3 +354,9 @@ docs/proof-map/*.fdb_latexmk
 ## Root-anchored: an unanchored "literature/" also swallows research/literature/,
 ## which is committed source.
 /literature/
+
+## Scratch outputs (23 September cleanup)
+*.sobj
+.lake/
+/ctrl*.log
+/local_*.log
