@@ -245,6 +245,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
                                              R/w7r3-r3-multiprime-stein-trace/
       │    w7r3 r6a-cap-si-scope-audit: SP2 dropped, nonprim-inf scope ext AUTHOR-PROOF ips
                                              R/w7r3-r6a-cap-si-scope-audit/
+      │    w8r1 r5-singular-branch-reduction: Lemma R AUTHOR-PROOF, E>=2 residual; Lemma C CONDITIONAL  OPEN
+                                             R/w8r1-r5-singular-branch-reduction/
+      │    w8r1 r6-special-infinity-nori-margin: margin AUTHOR-PROOF; M>0-all-ends FALSE; d<=40 EXACT  OPEN
+                                             R/w8r1-r6-special-infinity-nori-margin/
+      │    w8r1 r7-u1-orbifold-uniform: Lemma H AUTHOR-PROOF/QUOTED; d=1 abelian known; d>=3 OPEN
+                                             R/w8r1-r7-u1-orbifold-uniform/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
