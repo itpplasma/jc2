@@ -1,0 +1,22 @@
+{
+  "base": "9a819df5cca5a43340eb42017bfde9927c0ebc24",
+  "patch_sha256": "c205c062a61e9b4e0aad86288bdc6751f09073c169f3f8a335eaf7c6dc0e6636",
+  "files": {
+    "research/autonomous-20260923/r7-retained-cusp-tangency-fibres-low/proof.md": "d1c0a733a1bd4923c14cfeb542512585a00c3eb3f88fb0535c4bdeab6ffd0fb6"
+  },
+  "inputs": {
+    "research/autonomous-20260923/r7-three-active-ob-low/proof.md": "d0a7040985fa47e02d747bad04f6f448f0fc0d1c1e1af0ce0e248dbbdde4e66c",
+    "research/autonomous-20260923/r7-three-active-ob-low/review-luna/review.md": "ccf2cb05fd095b76666506bef0f581b65784e24c77d433c6fdd4834b301110bb",
+    "research/coord-20260922/genus-drop-attack/proof.md": "6f59a9ac5f01bfb142130fbb7e36b3631a40b13a0b5e07672c8397b9a9cf7b79",
+    "research/coord-20260922/genus-drop-attack/review-theoremA-sonnet/review.md": "f9f74db9a04fa10a0b497263d9d0d2831889ad983094cd1ed23a7b0e59153e35",
+    "research/coord-20260922/bm1-r7-iii-star-e0-special-deck/proof.md": "8e8492522a4f6737b3bcc62664181e93f50a4fc54d73024b3cc37c3f09d081bb",
+    "research/coord-20260922/bm1-r7-iii-star-e0-special-deck/review-opus/review.md": "339244f394682d490494dbd2bb2ac4f02b05d166e87f53931bf107b9b728e8b2",
+    "research/coord-20260922/bl3-r7-iii-star-mixed-line-b23/proof.md": "aa943e779f5370ca82b6b55e138414f345234c504468b0f9c6c0e6d6a6774cc1",
+    "research/coord-20260922/bl3-r7-iii-star-mixed-line-b23/review-opus/review.md": "c9a11b2954558becc634defa607732e6935b57612bcfcd52b01dd3414bfb890c",
+    "research/coord-20260922/w4r1-mixed-type-union-product/proof.md": "090baf31e3b14c5a37b151341ff699d6a880497bce216fe0e1911505b20a9f29",
+    "research/autonomous-20260923/r7-retained-nodal-fibres-ob-low/proof.md": "00258d4ab371eb681dadd77bd377ab56578a13dfecc4302da1f4a29d874ec08a",
+    "research/autonomous-20260923/r7-retained-nodal-fibres-ob-low/review-luna/review.md": "0dec809791d77394a285c30b27a29322e36e2bcf191665a782728a079ac0aa62"
+  },
+  "status": "AUTHOR-PROOF; fresh independent review pending",
+  "computation": "None; topological argument, with reviewed exact geometry and group inputs."
+}

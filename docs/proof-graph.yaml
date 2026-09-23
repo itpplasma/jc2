@@ -19411,6 +19411,37 @@ nodes:
   - research/autonomous-20260923/r7-retained-nodal-fibres-ob-low/candidate.patch
   - research/autonomous-20260923/r7-retained-nodal-fibres-ob-low/freeze.json
   - research/autonomous-20260923/r7-retained-nodal-fibres-ob-low/review-luna/review.md
+- id: C_20260923_R7_RETAINED_ALL_VERTICAL_FIBRES_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r7-retained-cusp-tangency-fibres-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_R7_RETAINED_NODAL_FIBRES_EXCLUSION
+  statement: >-
+    Exclude at every degree the exact active support consisting of
+    C1:y²=x(x+1)², C2:(y-1)²=(x+2/3)³ and any finite set of active
+    vertical lines x=a, including a=0 and a=-2/3, with inactive
+    decorations only at the reviewed RNF/VLN purity scope.
+  result: >-
+    A common based-loop corridor identifies each retained line lasso
+    with its local meridian in the same transported F4 frame. At x=0
+    and x=-2/3 the local braids are respectively a half-twist and its
+    cube. Actual-source OB makes the line meridian commute with both
+    fibre meridians of the single smooth or cusp D-branch, restoring
+    the omitted braid relations while retaining every free line lasso.
+    The marked quotient is G_pair times F(A); pair centrality and OB
+    contradict activity of C1 at its self-node.
+  boundary: >-
+    This covers only the stated nodal-cubic/cusp-cubic pair plus
+    vertical lines. Other active curves, other cubic pairs, general R7
+    and JC2 remain open. No product assertion is made for the
+    unquotiented complement and no relation between distinct line
+    lassos is imposed.
+  files:
+  - research/autonomous-20260923/r7-retained-cusp-tangency-fibres-low/proof.md
+  - research/autonomous-20260923/r7-retained-cusp-tangency-fibres-low/candidate.patch
+  - research/autonomous-20260923/r7-retained-cusp-tangency-fibres-low/freeze.json
+  - research/autonomous-20260923/r7-retained-cusp-tangency-fibres-low/review-luna/review.md
 - id: C_20260923_R7_L_SUPPORT_ONLY_BUDGET_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r7-iii-star-l-support-budget-low/review-luna/review.md

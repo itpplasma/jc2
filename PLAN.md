@@ -780,8 +780,13 @@ away from x=0 and x=-2/3, with the reviewed inactive purity scope.
 Actual OB restores every omitted nodal pair relation in one based
 presentation, leaving a free group on the retained line lassos; the
 central C1 meridian then contradicts its activity at every degree.
-The two exceptional cusp/tangency fibres, other active curves and
-general R7 remain OPEN.
+That theorem leaves the two exceptional cusp/tangency fibres,
+other active curves and general R7 OPEN.
+The fresh Luna-reviewed C_20260923_R7_RETAINED_ALL_VERTICAL_FIBRES_EXCLUSION
+also covers the retained lines x=0 and x=-2/3 for this same cubic pair.
+Its common based-loop corridor and actual OB restore the half-twist and
+cusp-braid relations, so every finite active vertical set is excluded
+at every degree. Other active curves and general R7 remain OPEN.
 
 The [Luna-reviewed index-three residue-cover bound](docs/audits/cubic-ramification-luna-20260923.md)
 proves that every actual `e=3` missing component has global residue degree
