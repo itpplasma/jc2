@@ -11,6 +11,9 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   R4 coprime-irreducible part CLOSED (IPWS): residue degree is always one (connector Theorem R,
     research/connector-20260923/y-normalizer-constraints/review-opus/). Open: R5 (positive-loss singular Y),
     R6 (special infinity, incl. R4 there), R7 (reducible C, incl. R4 there).
+    Index-three residue-cover bound (Luna IPWS, C_20260923_INDEX_THREE_RESIDUE_COVER_BOUND):
+    every actual e=3 component has global f<=2; f=2 requires smooth Y along it and mu>=11.
+    This restricts R6/R7 but does not exclude their f=2 cell.
   v9 (23 Sep): R7 R_k sector CLOSED (Theorem K, IPWS, R/w9r3-rk-product-fibre-cap-census/); R5 cuspidal M
     CLOSED (Theorem G); R5(ii) hM=1: t=2 excluded COND, t<=1,D>=2 has 177 survivors (first at the EDGE mu=2e=6);
     shared blocker = row 8c (central fibre o=1, e_j|k_j) for R6 depth>=2 and multi-active R7.

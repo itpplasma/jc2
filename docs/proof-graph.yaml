@@ -17752,6 +17752,34 @@ nodes:
   - research/unblock-round-20260920/torsion/workers-20260921/ADM-singular-residue/review-luna-20260922/review.md
   - research/unblock-round-20260920/torsion/workers-20260921/ADM-singular-residue/review-luna-20260922/independent_oracle.py
 
+- id: C_20260923_INDEX_THREE_RESIDUE_COVER_BOUND
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: docs/audits/cubic-ramification-luna-20260923.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260922_SINGULAR_RESIDUE_ADMISSION
+  - C_20260921_SOURCE_MERIDIONAL_INDEX_IDENTITY
+  statement: >-
+    For every index-three missing component in the actual finite normalizer
+    of a plane Keller pair, bound the degree of its entire polynomial
+    residue map, including reducible and special-infinity source sectors.
+  result: >-
+    Its residue degree f is one or two. If f=2, the normalizer is smooth
+    along that component, its residue map is affine-equivalent to t^2,
+    and the critical point selects a branch of type (m,2m-1), m>=2,
+    with local length 4m and correction 4m-6. Its boundary contribution
+    is at least eight, and the actual-source budget and sole-branch
+    collision argument give mu>=11.
+  boundary: >-
+    This bounds the entire residue degree, unlike ADM's local f_z<=2.
+    The exact singular-normalizer length/correction row in the author
+    note remains conditional on its older QSE input and is not needed
+    for this result. ADM's quoted BGV chart adapter remains an inherited
+    scope condition. The f=2 configuration and unrestricted JC2 remain open.
+  files:
+  - docs/cubic-ramification-and-residue-cover-bound.md
+  - docs/audits/cubic-ramification-luna-20260923.md
+
 - id: C_20260922_COMPACT_MONODROMY_NO_SLACK
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/no-slack-genus-drop/review-sonnet/review.md

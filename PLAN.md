@@ -154,6 +154,13 @@ excludes that active curve even with arbitrary inactive components and a
 singular normalizer. Producing generation for the surviving nodal R7 curves,
 reducing multiple active components, and excluding singular-Y R5 remain open.
 
+The [Luna-reviewed index-three residue-cover bound](docs/audits/cubic-ramification-luna-20260923.md)
+proves that every actual `e=3` missing component has global residue degree
+`f<=2`. If `f=2`, its normalizer is smooth along that component and the
+source degree is at least eleven. This adds a componentwise restriction in
+special-infinity and reducible sectors beyond the coprime-irreducible
+Theorem R; it does not eliminate the surviving `f=2` configuration.
+
 ## Two-map: the first directional survivor is excluded
 
 The [new proof](research/autonomous-20260922/two-polar-source-sections/continuation-max.md)
