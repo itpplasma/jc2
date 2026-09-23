@@ -11,7 +11,8 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
     (H1) I=1 nonprimitive at GENERIC infinity, e.g. (4,6) with e=5..9. The (4,6) I=1 closure covers special infinity ONLY;
     (H2) R6(c) restored as the full class 'protected-rigid nonprimitive I>=2', not just instances;
     (H3) R7 SOLE-ACTIVE cell (exactly one ramified component, not Y smooth/f=1): tau(X)=X gap, row 8c insufficient;
-    (H4) the r=1 wall (Astra descent, Opus review running).
+    (H4) the r=1 wall: CLOSED as a separate residual (Opus IPWS, irreducible D; the descent terminates at r'>=2 in existing cells,
+      a line terminal is covered by C/242); an r=1 line component in reducible D stays in R7.
     Stale audit items: the tau=g and Seifert pull-back QCs exist (w10r1-literature-qc-owed); the S1/S3 review
     is committed (7d6dc351); its conditional one-prime t=2 item is now closed by the Luna-reviewed composition above.
     Owed: BGV QCs into docs/literature-statements.yaml (Sol/Astra proposal file).
