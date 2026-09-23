@@ -22237,6 +22237,38 @@ nodes:
   - research/autonomous-20260923/r6-69-shared-edge-low/review-astra/oracle.py
   - research/autonomous-20260923/r6-69-shared-edge-low/review-astra/oracle-results.json
 
+- id: C_20260923_R6_69_J2E3_GLOBAL_GLUING_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r6-69-j2e3-global-gluing-low/review-astra/review.md
+  lane: R6
+  depends_on:
+  - C_20260923_R6_69_I1_SHARED_EDGE_PARTIAL_EXCLUSION
+  - C_20260922_SI_BRIDGE_B_PERIPHERAL_REDUCTION
+  statement: >-
+    Exclude the exact complete irreducible actual Keller source in the
+    R6(b) degree-(6,9), intrinsic-I=1 cell j=2,e=3.
+  result: >-
+    The companion covers force precisely two marked degree-three trefoil
+    pieces. After singleton restoration, each actual companion has
+    primitive meridian U+V, while its common cable fibre is 8U+3V.
+    Both fillings have order five; the retained and signed cap give
+    inherited orders three and four. The filled source has Seifert
+    orders (3,4,5,5), hence nonzero H1 with F5 coefficients, contrary
+    to the original source sphere S3. An independent full-cover oracle
+    gives H1=Z/35 for all eight normalized attachments.
+  boundary: >-
+    No other j,e cell, general (6,9) profile, or JC2 is excluded here.
+    The marked companion covers and edge equations remain consistent.
+  files:
+  - research/autonomous-20260923/r6-69-j2e3-global-gluing-low/proof.md
+  - research/autonomous-20260923/r6-69-j2e3-global-gluing-low/oracle.py
+  - research/autonomous-20260923/r6-69-j2e3-global-gluing-low/oracle-results.json
+  - research/autonomous-20260923/r6-69-j2e3-global-gluing-low/candidate.patch
+  - research/autonomous-20260923/r6-69-j2e3-global-gluing-low/freeze.json
+  - research/autonomous-20260923/r6-69-j2e3-global-gluing-low/review-astra/review.md
+  - research/autonomous-20260923/r6-69-j2e3-global-gluing-low/review-astra/independent.py
+  - research/autonomous-20260923/r6-69-j2e3-global-gluing-low/review-astra/independent-results.json
+
 - id: C_20260923_R7_TRIGONAL_DEG11_TACNODE_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r7-trigonal-degree11-low/review-astra/review.md

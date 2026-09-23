@@ -7978,11 +7978,16 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   Its `(6,9), I=1` analogue still excludes `G=1` and the full
   `j=1,7,13,17` levels on the actual source. A degree-three trefoil
   companion with `j=2,e=3` satisfies both exact fibre orders on one
-  marked edge and all necessary star equations. This does not realize
-  the simultaneous cable cap or Keller source; further exclusions must
-  use that global gluing or a different source condition
+  marked edge and all necessary star equations. It does not realize
+  the simultaneous cable cap or Keller source. A new same-source gluing
+  calculation excludes that exact cell: each marked companion meridian
+  has distance five from the cable fibre, and the filled source has
+  nonzero mod-five homology, contradicting `S3`. Other degree-(6,9)
+  cells still need their own source gluing or a different condition
   ([proof](../research/autonomous-20260923/r6-69-shared-edge-low/proof.md),
-  [Astra review](../research/autonomous-20260923/r6-69-shared-edge-low/review-astra/review.md)).
+  [Astra review](../research/autonomous-20260923/r6-69-shared-edge-low/review-astra/review.md);
+  [gluing proof](../research/autonomous-20260923/r6-69-j2e3-global-gluing-low/proof.md),
+  [Astra review](../research/autonomous-20260923/r6-69-j2e3-global-gluing-low/review-astra/review.md)).
 
 - **A tacnode action with separated branch supports descends to its
   nearby nodal marked complement.** In the degree-eleven two-cusp

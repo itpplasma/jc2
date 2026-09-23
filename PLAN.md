@@ -47,10 +47,12 @@ arbitrary R7 admission remain open.
 same-source trefoil cable calculation excludes `gcd(e,14-j)=1` and the
 entire literal levels `j=1,7,13,17` at every normal index
 (`C_20260923_R6_69_I1_SHARED_EDGE_PARTIAL_EXCLUSION`). A marked
-degree-three companion cover survives at `j=2,e=3`; the simultaneous
-cable cap and original source remain unconstructed. Other levels are
-open, so the `(4,14)` complete-profile argument does not transfer
-unchanged.
+degree-three companion cover satisfies the edge equations at `j=2,e=3`,
+but fresh review excludes its required simultaneous source filling
+(`C_20260923_R6_69_J2E3_GLOBAL_GLUING_EXCLUSION`). Both companion
+meridians force order-five fillings; the complete source would have
+nonzero mod-five homology instead of `S3`. Other levels remain open,
+so the `(4,14)` complete-profile argument does not transfer unchanged.
 
 **Root-prime extraction budget (23 September).** On the original-plane
 Keller source, an actual missing prime centered at a nonzero toric boundary point

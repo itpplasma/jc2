@@ -1,0 +1,312 @@
+{
+  "arithmetic": "exact ZZ and QQ; all 8 normalized attachments",
+  "companion_H1": {
+    "free_rank": 1,
+    "torsion": []
+  },
+  "companion_U_V_h_images": [
+    1,
+    -1,
+    2
+  ],
+  "results": [
+    {
+      "cone_cycle": [
+        1,
+        2,
+        4
+      ],
+      "meridian_orbits": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3
+        ]
+      ],
+      "actual_H1": {
+        "free_rank": 0,
+        "torsion": [
+          35
+        ]
+      },
+      "changed_cap_exponent_9_H1": {
+        "free_rank": 0,
+        "torsion": [
+          45
+        ]
+      },
+      "exponent_11_nonclosed": true
+    },
+    {
+      "cone_cycle": [
+        1,
+        2,
+        5
+      ],
+      "meridian_orbits": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2,
+          5,
+          4
+        ],
+        [
+          3
+        ]
+      ],
+      "actual_H1": {
+        "free_rank": 0,
+        "torsion": [
+          35
+        ]
+      },
+      "changed_cap_exponent_9_H1": {
+        "free_rank": 0,
+        "torsion": [
+          45
+        ]
+      },
+      "exponent_11_nonclosed": true
+    },
+    {
+      "cone_cycle": [
+        1,
+        4,
+        2
+      ],
+      "meridian_orbits": [
+        [
+          0
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "actual_H1": {
+        "free_rank": 0,
+        "torsion": [
+          35
+        ]
+      },
+      "changed_cap_exponent_9_H1": {
+        "free_rank": 0,
+        "torsion": [
+          45
+        ]
+      },
+      "exponent_11_nonclosed": true
+    },
+    {
+      "cone_cycle": [
+        1,
+        4,
+        5
+      ],
+      "meridian_orbits": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "actual_H1": {
+        "free_rank": 0,
+        "torsion": [
+          35
+        ]
+      },
+      "changed_cap_exponent_9_H1": {
+        "free_rank": 0,
+        "torsion": [
+          45
+        ]
+      },
+      "exponent_11_nonclosed": true
+    },
+    {
+      "cone_cycle": [
+        1,
+        5,
+        2
+      ],
+      "meridian_orbits": [
+        [
+          0
+        ],
+        [
+          1,
+          5,
+          4
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "actual_H1": {
+        "free_rank": 0,
+        "torsion": [
+          35
+        ]
+      },
+      "changed_cap_exponent_9_H1": {
+        "free_rank": 0,
+        "torsion": [
+          45
+        ]
+      },
+      "exponent_11_nonclosed": true
+    },
+    {
+      "cone_cycle": [
+        1,
+        5,
+        4
+      ],
+      "meridian_orbits": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ]
+      ],
+      "actual_H1": {
+        "free_rank": 0,
+        "torsion": [
+          35
+        ]
+      },
+      "changed_cap_exponent_9_H1": {
+        "free_rank": 0,
+        "torsion": [
+          45
+        ]
+      },
+      "exponent_11_nonclosed": true
+    },
+    {
+      "cone_cycle": [
+        2,
+        4,
+        5
+      ],
+      "meridian_orbits": [
+        [
+          0
+        ],
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "actual_H1": {
+        "free_rank": 0,
+        "torsion": [
+          35
+        ]
+      },
+      "changed_cap_exponent_9_H1": {
+        "free_rank": 0,
+        "torsion": [
+          45
+        ]
+      },
+      "exponent_11_nonclosed": true
+    },
+    {
+      "cone_cycle": [
+        2,
+        5,
+        4
+      ],
+      "meridian_orbits": [
+        [
+          0
+        ],
+        [
+          1,
+          4,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ]
+      ],
+      "actual_H1": {
+        "free_rank": 0,
+        "torsion": [
+          35
+        ]
+      },
+      "changed_cap_exponent_9_H1": {
+        "free_rank": 0,
+        "torsion": [
+          45
+        ]
+      },
+      "exponent_11_nonclosed": true
+    }
+  ],
+  "mutated_identity_cone_orbits": [
+    1,
+    1,
+    2,
+    2
+  ],
+  "degree_one_meridian_filling_H1": {
+    "free_rank": 0,
+    "torsion": []
+  }
+}

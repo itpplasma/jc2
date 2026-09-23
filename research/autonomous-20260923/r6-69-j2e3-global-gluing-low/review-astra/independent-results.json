@@ -1,0 +1,13 @@
+{
+  "trefoil_actions_checked": 6,
+  "Seifert_presentations_mod5": 480,
+  "counterattachment": {
+    "slope": [
+      3,
+      1
+    ],
+    "distance": 1,
+    "nonzero_companion_image": 2
+  },
+  "result": "PASS"
+}

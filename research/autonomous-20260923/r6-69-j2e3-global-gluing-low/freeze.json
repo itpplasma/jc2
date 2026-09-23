@@ -1,0 +1,17 @@
+{
+  "base": "4da77022870789282966614411f775bd970e53a6",
+  "patch_sha256": "fd0926910c29f1b283fe6035e4c952029ea00baea594113dbb9742be703c7490",
+  "candidate": {
+    "research/autonomous-20260923/r6-69-j2e3-global-gluing-low/proof.md": "2f13da8dfedf09b3ded04f09fbcf1787038b40e680da9b46462a453164efb4c8",
+    "research/autonomous-20260923/r6-69-j2e3-global-gluing-low/oracle.py": "4677ef42c18bf38751f40a87d048cfeba3262b062560d741fb3250612a79e575",
+    "research/autonomous-20260923/r6-69-j2e3-global-gluing-low/oracle-results.json": "a5fb65e9269ac7c4731d2f3499bd9c4e4b422e6e0e26cd2860755d556d2fd5d6"
+  },
+  "dependencies": {
+    "research/autonomous-20260923/r6-69-shared-edge-low/proof.md": "582124fccf954d92cde66ad461a7e41d62bb844c5b0dfb399c3365ff189b9dec",
+    "research/autonomous-20260923/r6-69-shared-edge-low/review-astra/review.md": "e42a7f332365619d179ff8d18c221218c3db36c0c8e5def04e4766052aadd1d2",
+    "research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/proof.md": "41a1668098eb7b2bde38d7d0f14bcdf80aa0b0726c830da3f53f3de9a78a3aab",
+    "research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/review-luna-20260922/review.md": "ea40ba017e1c305795edde231d1a00acf855791b4c04cc9ca464402be49ebbbf"
+  },
+  "status": "AUTHOR-PROOF; fresh independent review required",
+  "claim": "The actual complete irreducible R6(b) (6,9), I=1, j=2,e=3 source cell cannot have its supplied S3 filling."
+}
