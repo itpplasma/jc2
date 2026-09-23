@@ -1,0 +1,29 @@
+{
+  "A2A6": {
+    "cross_commuting_normal_closures": true,
+    "generator_parts": [
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "deleted_cross_relators_rejected": true
+  },
+  "A1A6": {
+    "cross_commuting_normal_closures": true,
+    "generator_parts": [
+      [
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "deleted_cross_relators_rejected": true
+  }
+}

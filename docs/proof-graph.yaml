@@ -18620,6 +18620,73 @@ nodes:
     separated ends is unchecked.
   files:
   - research/coord-20260922/bb4-cex-realize-survivors/proof.md
+
+- id: C_20260923_R7_SHARED_END_SE_THEOREM
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bb5-shared-end-product/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_SP_SEPARATED_TWO_RAMIFIED_EXCLUSION
+  statement: >-
+    For an actual plane Keller map with exactly two ramified irreducible
+    target components sharing an infinity point, use constant infinity
+    contact under translation and commuting meridian normal closures in
+    the generic translated affine complement to exclude the source.
+  result: >-
+    Lemma G uses the reviewed actual-source local factorization to forbid
+    commuting active component actions at an affine mutual point. Theorem
+    SE transports the action through a translation when infinity contact
+    is constant and the translated normal closures commute. The reviewed
+    eight-stratum checkpoint excludes the (2,3)/(2,5) shared-end pair;
+    SP_k separately covers pairwise separated ends at its reviewed scope.
+  boundary: >-
+    Theorem SE requires its explicit infinity-contact (A) and generic
+    complement-group (B) hypotheses, plus an affine mutual point. It does
+    not prove (B) for arbitrary shared-end types or handle equal-leading
+    pairs where (A) can fail. Quoted equisingular triviality is inherited
+    from the reviewed SP contract. General R7 and JC2 remain open.
+  files:
+  - research/coord-20260922/bb5-shared-end-product/proof.md
+  - research/coord-20260922/bb5-shared-end-product/review-opus/review.md
+  - research/coord-20260922/bb5-shared-end-product/review-luna/review.md
+  - research/coord-20260922/bb5-shared-end-product/review-luna/freeze.json
+
+- id: C_20260923_R7_SHARED_END_23_27_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r7-shared-end-23-27-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_R7_SHARED_END_SE_THEOREM
+  statement: >-
+    Exclude an actual plane Keller map whose complete ramified target
+    support consists of exactly two polynomially parametrized components
+    of degree types (2,3) and (2,7) in common affine coordinates, sharing
+    their unique infinity point, with arbitrary affine contacts and Y.
+  result: >-
+    Infinity contact is seven for every translate and Bezout leaves
+    fourteen affine mutual intersections. Seven exhaustive degree-(2,7)
+    own-singularity strata, paired with the two (2,3) strata, form
+    connected equisingular generic-transverse families. Fourteen exact
+    certified global Zariski-van Kampen presentations have literal
+    cross-component commutators and complete meridian partitions; hence
+    the generic component normal closures commute. The reviewed SE
+    theorem excludes the actual source. A different-projection numerical
+    braid oracle corroborates the A2/A6 and A1/A6 cases with exact
+    group-word consequences, but does not replace the certified outputs.
+  boundary: >-
+    Requires exactly those two active component types and the unchanged
+    quoted equisingular-family transport. Other types, more active
+    components, equal-leading strata and general R7 remain open. The
+    independent braid oracle is numerical, not an interval certificate;
+    the fourteen certified presentations remain the computation evidence.
+  files:
+  - research/autonomous-20260923/r7-shared-end-23-27-low/proof.md
+  - research/autonomous-20260923/r7-shared-end-23-27-low/check.sage
+  - research/autonomous-20260923/r7-shared-end-23-27-low/freeze.json
+  - research/autonomous-20260923/r7-shared-end-23-27-low/review-luna/review.md
+  - research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/evidence.md
+  - research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/runs.json
+  - research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/verify_words.py
 - id: C_20260923_R5_CUSPIDAL_M_STEIN_TRACE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/w8r2-r5-singular-stein-trace/review-opus/review.md

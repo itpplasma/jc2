@@ -1,0 +1,6 @@
+parallel affine mutual x-resultant degree 0 squarefree True
+roots done 2
+dmin 2.0 cl 1.8937840393384013 x0 (-0.8937593876389744-3j)
+loop 0 pt (-1.875+0j) braidlen 1
+loop 1 pt (0.125+0j) braidlen 7
+parallel x0 (-0.8937593876389744-3j) strands 4 comp [0, 1, 1, 0] discpts 2 r 0.6 rels 5 maxlen 10
