@@ -1,0 +1,68 @@
+Exact Zariski-van Kampen replay log
+==================================
+SageMath version 10.9, Release Date: 2026-05-04
+Source checkout at replay: a23c262aa52f22af053ab7e9164c5b776d6bf65b
+strata_B.sage blob: 1c3f9c78a86a6b6bbd921dffc4d547869f67ad9b
+Each command was run with timeout 115; every exit code was 0.
+The script's final fields report squarefree resultant (sqf), full meridian
+letter partition, and literal cross-component commutator relators.
+
+I_A2A2
+command: timeout 115 sage research/coord-20260922/bb6-shared-end-cubic-pairs/strata_B.sage direct I A2 1/5 2/7 A2
+exit: 0
+I A2/A2 direct L 6 sqf True gens 4 letter-partition True C1 [2, 3] C2 [1, 4] literal-cross True
+
+I_A2A1
+command: timeout 115 sage research/coord-20260922/bb6-shared-end-cubic-pairs/strata_B.sage direct I A2 1/5 2/7 A1
+exit: 0
+I A2/A1 direct L 6 sqf True gens 3 letter-partition True C1 [2, 3] C2 [1] literal-cross True
+
+I_A1A2
+command: timeout 115 sage research/coord-20260922/bb6-shared-end-cubic-pairs/strata_B.sage direct I A1 1/5 2/7 A2
+exit: 0
+I A1/A2 direct L 6 sqf True gens 3 letter-partition True C1 [2] C2 [1, 3] literal-cross True
+
+I_A1A1
+command: timeout 115 sage research/coord-20260922/bb6-shared-end-cubic-pairs/strata_B.sage direct I A1 1/5 2/7 A1
+exit: 0
+I A1/A1 direct L 6 sqf True gens 2 letter-partition True C1 [2] C2 [1] literal-cross True
+
+II_A2A2 (documented alternative b,e0 sample)
+command: timeout 115 sage research/coord-20260922/bb6-shared-end-cubic-pairs/strata_B.sage direct II A2 3/4 -5/3 A2
+exit: 0
+II A2/A2 direct L 5 sqf True gens 4 letter-partition True C1 [1, 3] C2 [2, 4] literal-cross True
+
+II_A2A1 (documented alternative b,e0 sample)
+command: timeout 115 sage research/coord-20260922/bb6-shared-end-cubic-pairs/strata_B.sage direct II A2 3/4 -5/3 A1
+exit: 0
+II A2/A1 direct L 5 sqf True gens 3 letter-partition True C1 [1, 3] C2 [2] literal-cross True
+
+II_A1A2
+command: timeout 115 sage research/coord-20260922/bb6-shared-end-cubic-pairs/strata_B.sage direct II A1 1/5 2/7 A2
+exit: 0
+II A1/A2 direct L 5 sqf True gens 3 letter-partition True C1 [1] C2 [2, 3] literal-cross True
+
+II_A1A1
+command: timeout 115 sage research/coord-20260922/bb6-shared-end-cubic-pairs/strata_B.sage direct II A1 1/5 2/7 A1
+exit: 0
+II A1/A1 direct L 5 sqf True gens 2 letter-partition True C1 [1] C2 [2] literal-cross True
+
+III_A2A2
+command: timeout 115 sage research/coord-20260922/bb6-shared-end-cubic-pairs/strata_B.sage direct III A2 1/5 2/7 A2
+exit: 0
+III A2/A2 direct L 4 sqf True gens 4 letter-partition True C1 [1, 4] C2 [2, 3] literal-cross True
+
+III_A2A1
+command: timeout 115 sage research/coord-20260922/bb6-shared-end-cubic-pairs/strata_B.sage direct III A2 1/5 2/7 A1
+exit: 0
+III A2/A1 direct L 4 sqf True gens 3 letter-partition True C1 [1, 3] C2 [2] literal-cross True
+
+III_A1A2
+command: timeout 115 sage research/coord-20260922/bb6-shared-end-cubic-pairs/strata_B.sage direct III A1 1/5 2/7 A2
+exit: 0
+III A1/A2 direct L 4 sqf True gens 3 letter-partition True C1 [1] C2 [2, 3] literal-cross True
+
+III_A1A1
+command: timeout 115 sage research/coord-20260922/bb6-shared-end-cubic-pairs/strata_B.sage direct III A1 1/5 2/7 A1
+exit: 0
+III A1/A1 direct L 4 sqf True gens 2 letter-partition True C1 [1] C2 [2] literal-cross True

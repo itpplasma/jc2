@@ -18718,6 +18718,42 @@ nodes:
   - research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/evidence.md
   - research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/runs.json
   - research/autonomous-20260923/r7-shared-end-23-27-low/independent-braid-oracle/verify_words.py
+
+- id: C_20260923_R7_SHARED_END_CUBIC_PAIR_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bb6-shared-end-cubic-pairs/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_R7_SHARED_END_SE_THEOREM
+  statement: >-
+    Exclude an actual plane Keller map whose complete ramified target
+    support is exactly two (2,3) polynomial cubics sharing their unique
+    infinity point, outside the equal-leading III* locus, for arbitrary
+    affine contacts and finite normalizer Y.
+  result: >-
+    The two curves have affine intersection count L=6, 5 or 4 on the
+    three non-III* strata, so infinity contact is locally constant
+    under translation and an affine mutual point exists. Twelve exact
+    Sage Zariski-van Kampen sample presentations, one for each stratum
+    and own-singularity pair, have complete component-meridian letter
+    partitions and literal cross-commutator relators. Irreducible
+    equisingular strata transport this commuting-normal-closure property
+    to generic translates. The reviewed Theorem SE then excludes the
+    actual Keller source. An independent numerical braid calculation
+    corroborates, but is not the certified computation.
+  boundary: >-
+    III* has changing infinity contact under generic translation and
+    remains open, including its (V)/(L) controls. The result requires
+    exactly these two active components and does not produce a row-8c
+    leaf or cover other shared-end types, more active components, or
+    unrestricted JC2. Quoted equisingular transport is inherited from
+    the reviewed Theorem SE contract.
+  files:
+  - research/coord-20260922/bb6-shared-end-cubic-pairs/proof.md
+  - research/coord-20260922/bb6-shared-end-cubic-pairs/strata_B.sage
+  - research/coord-20260922/bb6-shared-end-cubic-pairs/review-opus/review.md
+  - research/coord-20260922/bb6-shared-end-cubic-pairs/review-luna/review.md
+  - research/coord-20260922/bb6-shared-end-cubic-pairs/review-luna/exact-replay.log
 - id: C_20260923_R5_CUSPIDAL_M_STEIN_TRACE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/w8r2-r5-singular-stein-trace/review-opus/review.md

@@ -7,7 +7,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL (23 Sep g, after bb6 + cr1 + row-8c chart round): research/final-assembly-20260921/14-coverage-refresh-20260923g.md = RED row 8c (one ramified component or shared-end realisations; separated ends fall to SP/SP_k: (N)/(1,9) j=2 mu>54 (U0)/(Kc)/(Kp); shared-end (2,3)/(2,3) closed outside III*, (2,3)/(2,7) closed (Luna); III* and (1,3) partners open; AM-stuck: chart universality, and in-chart deg_u P>=4 with deg>=32 outside pN<=180&qN<=176 (deg_u<=3 and pN<=47 excluded); nodal o=3; j>=3), R6 (depth>=2; (a') I=2 (4,6) mu=9 excluded off E, open on E degenerate strata, I>=3; (b) special (4,10) j!=3, generic (4,10), other types, I=2; (c) class, 21 of 29 (4,14) s=7 bad values), R7 (III* (V)/(L) mu>=9 and nodal III*, other shared-end types, k>=3 shared end, g>=2 equal kappa, E=0 chains, mu=6 r_0>=3, sole-active (H3)), R4 f=2 (mu=11 forced 8+2 split, AP). R5(ii) CLOSED; special (4,10) j=3/a2=17 CLOSED at all indices. Supersedes 13.
   DIG: research/coord-20260922/dig/crosswalk.md (existing tools per open cell; read before any task)
-  bb6 shared-end-cubic-pairs: (2,3)/(2,3) shared-end excl outside III*; IPWS R/bb6-shared-end-cubic-pairs/
+  bb6 shared-end-cubic-pairs: (2,3)/(2,3) shared-end excl outside III*; Opus+Luna IPWS (C_20260923_R7_SHARED_END_CUBIC_PAIR_EXCLUSION) R/bb6-shared-end-cubic-pairs/
   bb6 r8c-cubic-fibre-qk: Thm C3 gives a class-wide cubic-coordinate polynomial inverse and excl row-8c deg_u=3 in the exact global chart; Opus+Luna IPWS (C_20260923_CUBIC_SOURCE_COORDINATE_INVERSE) R/bb6-r8c-cubic-fibre-qk/
   bb6 r6b-a17e5-review: IPWS confirms special (4,10) e=5 a2=17 excl at cap contract R/bb6-r6b-a17e5-review/
   bb6 r7-equal-kappa-strata: Thm ST excl 5/7 strata; (V)/(L) mu>=9 open R/bb6-r7-equal-kappa-strata/
@@ -23,6 +23,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   bb5 ends-check-sp-s4: S3 shared [0:1:0]; S4 sep; leaves a-c not well-posed yet R/bb5-ends-check-sp-s4/
   bb5 shared-end-product: Thm SE excludes (2,3)/(2,5) shared-end pair; Opus and Luna IPWS R/bb5-shared-end-product/
   independent shared-end (2,3)/(2,7): Luna IPWS for every actual two-active source of those types, arbitrary affine contact and Y; fourteen certified presentation strata, with a separate numerical braid oracle corroborating two hardest strata (C_20260923_R7_SHARED_END_23_27_EXCLUSION). Other shared ends remain OPEN.
+  independent shared-end (2,3)/(2,3): Luna IPWS for every actual two-active source of those types outside III*, arbitrary affine contact and Y; twelve exact presentation strata, including the alternate II cusp samples, certify generic-translated commuting normal closures (C_20260923_R7_SHARED_END_CUBIC_PAIR_EXCLUSION). III* and other shared ends remain OPEN.
   bb5 r8c-am-stuck: Lemma QK+Thm(B) exclude row-8c (N) deg_u P=2; P>=3 OPEN R/bb5-r8c-am-stuck/
   bb5 r5ii-all-singular-donaldson: H>=2 all-singular excl, reviewed R/bb5-r5ii-all-singular-donaldson/
   bb5 r6b-small-presentations: 4-gen pres moves wall idx3->6; idx10 OPEN R/bb5-r6b-small-presentations/

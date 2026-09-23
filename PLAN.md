@@ -142,6 +142,13 @@ docs/frontier-index.md.
   meridian normal closures. Reviewed Theorem SE transports this to arbitrary
   affine contacts and finite normalizer Y. Other shared-end type pairs,
   additional active components and general R7 remain open.
+- Updated 23 September: C_20260923_R7_SHARED_END_CUBIC_PAIR_EXCLUSION is
+  fresh Luna IPWS for complete two-active shared-end (2,3)/(2,3)
+  ramified support outside III*. Twelve exact global presentations certify
+  commuting normal closures after generic translation, and Theorem SE
+  excludes the actual source for arbitrary affine contact and Y. III*
+  fails the constant-contact premise and remains open, as do other
+  shared-end types and additional active components.
 - Updated 23 September: C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION excludes the
   actual one-prime R5(ii) solid-torus sector (t<=1), all D>=2 and degrees, by an all-degree
   trace reduction and two Stein contradictions. C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION

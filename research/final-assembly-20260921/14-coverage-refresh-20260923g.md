@@ -17,6 +17,9 @@ The cubic one-coordinate inverse theorem and its chart-scoped row-8c
 u-degree-three consumer now also have a fresh independent Luna review.
 Its class-wide normal form gives all four polynomial inverse identities;
 no new chart-admission or composite-degree claim is made.
+The shared-end two-(2,3)-cubic exclusion outside III* also has a fresh
+Luna review with twelve exact stratum replays. Its prior Opus scope is
+unchanged; III* remains RED.
 
 ## 1. What moved since FA/13 (reviewed items first)
 
@@ -24,9 +27,9 @@ no new chart-admission or composite-degree claim is made.
 |---|---|---|---|
 | E1 pole-to-degree transfer | IPWS (Luna) | exact global bb2 chart C[f,u]: deg S<=a+4deg_u S at E1 pole a; every chart output of total degree <32 excluded (Heitmann/H16); at a=2: deg_u P<=7, pN<=47 (whole pN=38 AM-stuck family, every z), qN<=43, any mate degree | `CN/row8c-pole-degree-transfer/` |
 | Two-output degree box | IPWS (Luna) | same chart: pN<=180 together with qN<=176 excluded by the published 108 bound | same, `two-output-review.md` |
-| Theorem C3 (cubic one-coordinate) | IPWS (Opus) | P in C[f,u] with deg_u P=3 and a Keller mate is an automorphism (no chart, pole or mate-degree hypothesis); every marked-chart row-8c realisation with deg_u P=3 or deg_u Q=3 excluded | `R/bb6-r8c-cubic-fibre-qk/` |
+| Theorem C3 (cubic one-coordinate) | IPWS (Opus+Luna) | P in C[f,u] with deg_u P=3 and a Keller mate is an automorphism (no chart, pole or mate-degree hypothesis); every marked-chart row-8c realisation with deg_u P=3 or deg_u Q=3 excluded | `R/bb6-r8c-cubic-fibre-qk/` |
 | Cubic discriminant shortcut | retired (Luna control) | an automorphism with cubic P has nonsquare discriminant; FA/13 s.5(2) wording withdrawn | `CN/row8c-cubic-discriminant-control/` |
-| Shared-end (2,3)/(2,3) pairs | IPWS (Opus) | ramified part exactly two (2,3) cubics sharing q=[0:1:0] excluded for every mu, Y, contact, outside III* = {c^2=1, e2=0, 2al+3b=2c1} (i.e. distinct kappa L=6, equal kappa L=5,4); (B) holds for all such pairs | `R/bb6-shared-end-cubic-pairs/` |
+| Shared-end (2,3)/(2,3) pairs | IPWS (Opus+Luna) | ramified part exactly two (2,3) cubics sharing q=[0:1:0] excluded for every mu, Y, contact, outside III* = {c^2=1, e2=0, 2al+3b=2c1} (i.e. distinct kappa L=6, equal kappa L=5,4); twelve exact stratum replays establish (B) for all such pairs | `R/bb6-shared-end-cubic-pairs/` |
 | Theorem ST, Prop. VL8 | IPWS (Opus); VL8 ECS | C={y^2=x^3}, D equal-kappa (2,3) partner: strata S5n,S5c,S4n,S4c,S3n excluded at every mu; (V), (L) excluded at mu<=8 only | `R/bb6-r7-equal-kappa-strata/` |
 | R6(a') I=2 (4,6) instance | IPWS (Opus) | every birational special (4,6) curve with two finite mult-2 branches is C_(s,m,k); pi_1=Z off the 13-polynomial set E and on the calibration curve; the mu=9 (e=4,c=2,J=2,L=0) ledger survivor excluded there | `R/bb6-r6a-i2-46-instance/` |
 | Special (4,10) j=3/a2=17, all e | IPWS (Luna); e=5 also IPWS (Opus, bb6) | uniform cover bound r/q<=2/3, delta_inf=24 and e<=12; G=1,2,5 symbolically, e=10 separately; literal j=3 marked end at the smooth one-prime cap contract | `CN/r6-c25-a17-e5/`, `R/bb6-r6b-a17e5-review/` |
@@ -60,7 +63,7 @@ open" is superseded inside the chart (p_2=4, 6 <=7 at pN=38).
   other degree types ((4,14), (6,9), ...), I=2.
 * **R6(c).** (4,14) s=7, p=t^4+4t family excluded off the 29 irrational bad values [Opus IPWS];
   8 of the 29 are Z at ECS level only (unreviewed); a=28/3 single-oracle. No class argument.
-* **R7.** New closures [Opus IPWS; (2,7) Luna IPWS]: ramified part exactly two shared-end (2,3)
+* **R7.** New closures [Opus/Luna IPWS]: ramified part exactly two shared-end (2,3)
   cubics outside III*, or a shared-end (2,3)/(2,7) pair; equal-kappa strata S5n..S3n against
   a cuspidal C at every mu; (V), (L) at mu<=8 (ECS).
   Earlier closures (CP, S3, S4, SP, SP_k, Lemma F at r_0=r_1=2, Theorem K, one-fibre and
@@ -70,7 +73,7 @@ open" is superseded inside the chart (p_2=4, 6 <=7 at pN=38).
 * **Row 8c** (o=1, e_j | k_j). OPEN. Inside the exact bb2 chart: deg_u P<=3 at every pole order,
   total degree <32, pN<=47, qN<=43, and the box pN<=180 & qN<=176 are excluded [Luna/Opus IPWS].
   Chart universality (every residual source supplies the chart) is OPEN and inherited by all of
-  these. Shared-end two-(2,3)-cubic realisations outside III* are excluded [Opus IPWS]; whether a
+  these. Shared-end two-(2,3)-cubic realisations outside III* are excluded [Opus/Luna IPWS]; whether a
   leaf is realised by such a pair is not established.
 * **R4 f=2** (inside R6/R7): e=3, f=2, smooth Y, mu>=11; cap interface IPWS, no exclusion. At
   mu=11 the budget (AP, unreviewed) forces a two-component split 8+2.
@@ -179,7 +182,7 @@ cycle-type filter (bb6 ECS): passes on all three smallest supports; it ignores k
 Lower reach: (Kp), (Kc); (3,9,3) elimination; mu=6 r_0>=3; admissible sole-active filter.
 ## 6. Records owed, and non-claims
 
-Graph nodes owed (IPWS): bb6 C3/R8c, shared-end (2,3)/(2,3) outside III*, ST and VL8, R6(a') I=2
+Graph nodes owed (IPWS): ST and VL8, R6(a') I=2
 (4,6) instance (with Lemma LC, which has no node), and FA/13's bb5 list. Route ledger: Faber
 lemma at composite u-degree; SE silent at III*; w11r2 L<9 enumeration non-decisive. Reviews
 owed: bb6 r6c bad values (ECS, single oracle), bb6 r4-f2 budget pin, C3 s.5 prime-degree
