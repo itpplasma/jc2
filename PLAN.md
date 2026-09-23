@@ -139,6 +139,12 @@ docs/frontier-index.md.
   force P quadratic with a square coefficient having a simple root; the exact generic
   fibre mate equation rules out every polynomial Q. Other AM-stuck faces, chart
   production for arbitrary row-8c sources, and general row 8c remain open.
+- Updated 23 September: C_20260923_QUADRATIC_SOURCE_COORDINATE_INVERSE proves a
+  class-wide positive inverse theorem: if either output is quadratic in a specified
+  global source coordinate, any polynomial constant-Jacobian mate yields an explicit
+  polynomial inverse and all four identities. It applies to a row-8c chart only when
+  that chart is actually produced on the original plane; no general quadratic producer
+  or unrestricted JC2 conclusion follows.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;

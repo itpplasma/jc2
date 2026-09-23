@@ -18816,6 +18816,31 @@ nodes:
   - research/autonomous-20260923/row8c-am-stuck-quadratic-low/proof.md
   - research/autonomous-20260923/row8c-am-stuck-quadratic-low/freeze.json
   - research/autonomous-20260923/row8c-am-stuck-quadratic-low/review-luna/review.md
+- id: C_20260923_QUADRATIC_SOURCE_COORDINATE_INVERSE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/quadratic-keller-classification-low/review-luna/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: >-
+    For a plane Keller pair in global polynomial source coordinates
+    (f,u), prove the inverse identities when one output has exact
+    degree two in u, with no bound on the mate's degree or condition
+    at infinity.
+  result: >-
+    If P=A(f)u^2+B(f)u+C(f), A nonzero, then A=a^2 is constant and
+    v=a*u+B/(2a), P=v^2+c*f+d, Q=E(P)+s*v with nonzero constants
+    a,c,s and a*c*s=J(P,Q). The displayed polynomial inverse
+    U=(x-((y-E(x))/s)^2-d)/c and
+    V=(((y-E(x))/s)-B(U)/(2a))/a satisfies both source and target
+    compositions, all four identities.
+  boundary: >-
+    The exact quadratic degree in one specified global source
+    coordinate is essential. No theorem makes arbitrary Keller pairs
+    or all residual row-8c sources satisfy it; unrestricted JC2 remains open.
+  files:
+  - research/autonomous-20260923/quadratic-keller-classification-low/proof.md
+  - research/autonomous-20260923/quadratic-keller-classification-low/freeze.json
+  - research/autonomous-20260923/quadratic-keller-classification-low/review-luna/review.md
 - id: C_20260923_R7_RK_PRODUCT_SECTOR_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/w9r3-rk-product-fibre-cap-census/review-opus/review.md
