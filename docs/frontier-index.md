@@ -7,6 +7,9 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL: research/final-assembly-20260921/06-coverage-refresh-20260922.md section 9 = cells R1-R7 + G0
   G0 CLOSED (IPWS, 23 Sep): nonproper set = pi(Z), complete divisor, A1-normalized components, from
+  NOTE TO ALL AGENTS: generic graph duals (r,r+1) are ALREADY excluded at reviewed level (C/84-85,
+    ORDINARY_COPRIME_EXCLUSION). w6r1 clean-star and research/connector-20260923/ray-separation.md
+    (all-r ray separation, AP) are alternative proofs, not residual progress. Target FA/06 cells R1-R7.
     genus-drop Theorem A; no Jelonek/Chau needed. Stronger coprime-type package still on Chau 2004 T1
     R/g0-closure-review/
     (reviewed consumers, no producers). Coord rounds w3-w6 mostly re-derived CLOSED cells (curve B,

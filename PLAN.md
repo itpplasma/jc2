@@ -38,6 +38,10 @@ Current split, open to revision by explicit handoff:
 - Sol/Astra keeps the lanes it holds (A1-EXACT, F-SURFACE/D0-CHANGE, autonomous-20260922,
   docs/unorthodox-ideas.md).
 
+Learned 23 September: the connector session's ray-separation lemma (research/connector-20260923/) closes the
+w6r1 acnode gap for every r, but that cell was already closed (C/84-85). Before choosing a target, check its
+status in the registry. Open cells: R1-R7 (G0 closed 23 September, research/coord-20260922/g0-closure-review/).
+
 Shared must-reads: the [registry](docs/results-registry.md), its
 [assessment](research/coord-20260922/registry/assessment.md), and the
 [R1 crosswalk](research/coord-20260922/relation-r1-programme/README.md).
