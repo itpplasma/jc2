@@ -7675,15 +7675,17 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   short stub from arbitrary row-8c cable data remains open
   ([proof](../research/autonomous-20260923/row8c-actual-chart-admission-low/short-stub-coordinate.md),
   [Luna review](../research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna-short-stub/review.md)).
-- **The common marked row-8c chart first permits d=18.**
+- **The common marked row-8c chart has a conditional d=18 floor.**
   Theorem TD(iv) fixes reduced source-u-degree ratio (2,3), and
   Theorem T gives total degrees (2G,3G) with 16<=G<=2d+1.
-  On that same original-plane chart, the reviewed GGHV22/ABH94
-  filters leave G=36 or composite G>=42. Thus d<18 is excluded
-  there; the first numerical survivor has u-degrees (18,27) and
-  total degrees (72,108), the GGHV exceptional pair. Neither that
-  pair nor arbitrary chart admission is resolved
-  ([Luna review](../research/autonomous-20260923/row8c-d18-combination-review-luna/review.md)).
+  The d=18,G=36 cell has u-degrees (18,27), total degrees
+  (72,108), and standard corner (9,27). Calling it the first cell
+  needs H5-std, whose case-75 discard is an unproved cited sketch;
+  R-NM normalization passed review, but this degree floor remains
+  conditional. Neither this cell nor arbitrary chart admission is
+  resolved
+  ([R-NM review](../research/final-assembly-20260921/adjudication-20260923/review-r-nm/review.md),
+  [corner reconciliation](../research/autonomous-20260923/d18-corner-bridge-reconciliation-luna/review.md)).
 - **The sole-active A6 PIN datum is excluded at every reduced degree.**
   In the four-sheet A4 cusp orbit over T(2,n), n=6q+3, an integral
   covering-chain calculation gives link H1=Z/(4q+2) for every q>=0.
@@ -7694,3 +7696,12 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   residual R7 supports remains open
   ([proof](../research/autonomous-20260923/r7-a6-all-n-link-low/proof.md),
   [Luna review](../research/autonomous-20260923/r7-a6-all-n-link-low/review-luna/review.md)).
+- **A Keller pair in the exact d=18 chart satisfies G3.**
+  The chart's weight-(1,-1) face is f^36 H(fu). Either nonzero
+  beta4 or nonzero [f^2]b17 makes H nonmonomial and produces an
+  exposed slope-one Newton edge of P, which GGV Corollary 1.6
+  forbids for every plane Keller pair. This proves both G3
+  coefficient equalities at the admitted (72,108) cell. G1' full
+  upper-corner transfer is still needed before excluding that cell
+  ([proof](../research/autonomous-20260923/d18-g3-weighted-jacobian-low/proof.md),
+  [fresh Luna review](../research/autonomous-20260923/d18-g3-weighted-jacobian-low/review-luna-repair/review.md)).

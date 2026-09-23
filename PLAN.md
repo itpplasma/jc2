@@ -370,13 +370,11 @@ docs/frontier-index.md.
   16<=G=gcd(deg P,deg Q~)<=4g+1. The first residual d=8 has
   deg P in {32,34}; chart universality and composite u-degrees remain open.
 - Updated 23 September: C_20260923_ROW8C_D8_REFINED_DEGREE_FLOOR is
-  fresh Luna IPWS for that same exact chart. Primary-checked ABH94
-  excludes the G=17 branch; the reviewed fixed-output theorem closes
-  G=16, s=1, and primary-checked GGHV22 excludes s=3,5,7. Hence a
-  hypothetical noninvertible d=8 chart pair has G=16,
-  s=n/4 odd and at least 9, with total degrees (32,16s), first
-  (32,144). This is a numerical floor, not a source realization or
-  an exclusion of d=8; chart universality remains open.
+  now excludes d=8 in that exact chart after the G16 source repair.
+  Primary-checked ABH94 excludes the G=17 branch; at G=16 the
+  Heitmann bound makes the pair minimal, and reviewed Theorem G16
+  forbids every reduced ratio (2,s), s odd. The prior (32,144)
+  numerical survivor is retired. Chart universality remains open.
   C_20260923_APPROX_ROOT_AUTO_TRANSFER_CONTROL separately retires the
   unqualified approximate-root replacement as a route to C_cop; the
   remaining descent must use additional source information and keep
@@ -386,14 +384,16 @@ docs/frontier-index.md.
   residual (8,4s), odd s>=9. Target-only descent to C_cop is therefore
   retired at this exact nondividing cell; source-coordinate changes,
   literal-output integrality, or a direct joint Keller contradiction remain.
-- Updated 23 September: C_20260923_ROW8C_D18_FIRST_CHART_CELL is fresh
-  Luna IPWS for the common exact bb2 chart of Theorem TD(iv) and T.
-  TD fixes reduced u-degrees in ratio (2,3), so the reviewed degree
-  filters leave G=36 or composite G>=42. The first numerically possible
-  noninvertible chart cell is u-degrees (18,27), ordinary degrees
-  (72,108), the GGHV22 exceptional pair. This is not a realization,
-  does not admit arbitrary row-8c sources to the chart, and leaves
-  the actual (72,108) joint Keller obstruction open.
+- Updated 23 September: the exact TD/T chart dictionary in
+  C_20260923_ROW8C_D18_FIRST_CHART_CELL is Luna-reviewed, but its
+  numerical first-cell floor is CONDITIONAL on the unproved
+  (H5-std) case-75 literature step; R-NM normalization passed review.
+  The d=18, G=36 cell has u-degrees (18,27) and ordinary degrees
+  (72,108). C_20260923_ROW8C_D18_G3_SLOPE_ONE_BRIDGE now gives a
+  positive Luna-reviewed Keller consequence there: beta4=0 and
+  [f^2]b17=0, using GGV's universal no-slope-one theorem. The
+  separate G1' full upper-corner bridge, this cell's exclusion, and
+  admission of arbitrary row-8c sources to the chart remain OPEN.
 - Updated 23 September: C_20260923_ODD_S_FIRST_COEFFICIENT_DIVISIBILITY
   remains Luna IPWS on a newly reviewed corrected proof for every original-plane Keller pair with
   deg_u(P,Q)=(8,4s), odd s>0, and nonconstant square leading

@@ -20010,18 +20010,15 @@ nodes:
     degree pair (2G,sG). For G=17, ABH94 Theorem 3.6 excludes odd
     s>=3 because neither total degree divides the other and gcd=17;
     at s=1 the reviewed prime-source-degree inverse theorem applies
-    after a generic linear source change. For G=16, the reviewed
-    fixed-output degree-below-32 theorem excludes s=1, and primary-
-    checked GGHV22 Theorem 2.1 excludes s=3,5,7. Thus every hypothetical
-    noninvertible pair in this d=8 chart cell has G=16, odd s>=9,
-    n=4s>=36 and total degrees (32,16s), starting at (32,144).
+    after a generic linear source change. For G=16, the Heitmann
+    bound makes the pair minimal and reviewed Theorem G16 forces its
+    smaller reduced degree to be at least three. The ratio (2,s) is
+    impossible for every odd s. The exact d=8 chart cell is empty.
   boundary: >-
-    This is a necessary numerical floor in the exact chart, not a
-    construction or exclusion of the remaining d=8 cell. ABH94-T36
-    and GGHV22-125 are QUOTED-CHECKED primary imports; their whole
-    proofs were not re-audited. The same global polynomial coordinates
-    and legal target reduction are essential. Chart universality,
-    larger composite d and unrestricted JC2 remain open.
+    This excludes d=8 only in the exact chart. ABH94 and Theorem
+    G16's published [ALG] table are external trust points. The same
+    global polynomial coordinates and legal target reduction are
+    essential. Chart universality, larger composite d and JC2 remain open.
   files:
   - research/autonomous-20260923/d8-g17-prime-gcd-source-low/proof.md
   - research/autonomous-20260923/d8-g17-prime-gcd-source-low/review-luna/review.md
@@ -20029,6 +20026,8 @@ nodes:
   - research/autonomous-20260923/composite-degree-46-descent-low/review-luna-s1/review.md
   - research/autonomous-20260923/d8-g16-gghv-bound-low/proof.md
   - research/autonomous-20260923/d8-g16-gghv-bound-low/review-luna/review.md
+  - research/coord-20260922/bl3-r8c-b2-g16-minimal-by-heitmann/proof.md
+  - research/coord-20260922/bl3-r8c-b2-g16-minimal-by-heitmann/review-opus/review.md
 
 - id: C_20260923_ROW8C_D18_FIRST_CHART_CELL
   status: CONDITIONAL
@@ -20066,6 +20065,36 @@ nodes:
   - research/coord-20260922/bl1-r8c-b1-valuative-adjacency/proof.md
   - research/coord-20260922/bl1-r8c-b1-valuative-adjacency/review-opus/review.md
   - research/autonomous-20260923/row8c-d18-combination-review-luna/review.md
+- id: C_20260923_ROW8C_D18_G3_SLOPE_ONE_BRIDGE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/d18-g3-weighted-jacobian-low/review-luna-repair/review.md
+  lane: UNBLOCK-SOURCE
+  statement: >-
+    On the actual original-plane common TD/T chart at u-degrees
+    (18,27) and ordinary degrees (72,108), the constant Keller
+    Jacobian forces beta4=[f^4]beta=0 and [f^2]b17=0, the two
+    local G3 successor-window equalities.
+  result: >-
+    Ordinary-degree filtration gives the weight-(1,-1) face of P as
+    f^36 H(fu), where H=(T+beta4)^17(b(T+beta4)+a), b nonzero and
+    a=[f^2]b17. If either equality fails, H is nonmonomial and the
+    actual polynomial P has an exposed Newton edge of slope one.
+    GGV Corollary 1.6 forbids such an edge for every plane Keller
+    pair, without minimality. A separate weighted-Jacobian calculation
+    also gives [f^3]c26=[f^2]c26=0 under the chart's Q E1 bound q1=3.
+  boundary: >-
+    This is a positive implication for pairs already in the exact D18
+    chart. G1' full upper-corner transfer, exclusion of (72,108),
+    production of this chart from arbitrary row 8c, and JC2 remain open.
+  files:
+  - research/coord-20260922/bl2-r8c-72-108-leading-form/proof.md
+  - research/autonomous-20260923/d18-corner-bridge-reconciliation-luna/review.md
+  - research/autonomous-20260923/d18-g3-weighted-jacobian-low/proof.md
+  - research/autonomous-20260923/d18-g3-weighted-jacobian-low/candidate.patch
+  - research/autonomous-20260923/d18-g3-weighted-jacobian-low/freeze.json
+  - research/autonomous-20260923/d18-g3-weighted-jacobian-low/review-luna/review.md
+  - research/autonomous-20260923/d18-g3-weighted-jacobian-low/review-luna-repair/review.md
+
 - id: C_20260923_ROW8C_D22_STANDARD_CORNER_FILTER
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/row8c-d22-corner-low/review-luna/review.md
