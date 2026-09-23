@@ -1,8 +1,10 @@
 # Bounded nodal Keller-system computation
 
-**Status:** `EXACT-COMPUTATION-SCOPED` over `F_65521` for the literal
-normalized degree-(4,6) ansatz below. The corresponding characteristic-zero
-complex-solvability question remains **OPEN**.
+**Status:** the literal characteristic-zero degree-(4,6) ansatz below is
+impossible by an imported low-degree Keller theorem and an explicit collision.
+The saved Groebner computation is `EXACT-COMPUTATION-SCOPED` over `F_65521`;
+it is a calibration, not the characteristic-zero proof. Arbitrary row-8c
+admission and higher-degree nodal forms remain **OPEN**.
 
 ## Exact system and scope
 
@@ -20,6 +22,25 @@ displayed coordinates with `eta=kappa=1`; it does not show that an arbitrary
 row-8c source admits this normal form. The `.ms` files contain the complete
 equation lists in their variable order. There is no saturation, localization,
 or denominator clearing beyond those displayed equations.
+
+## Characteristic-zero bounded exclusion
+
+The primary-text-checked [GGHV 2022, Theorem 2.1](https://arxiv.org/abs/2204.14178)
+states that a noninvertible plane Keller pair has maximum component degree
+at least 125, except possibly degree pair `(72,108)` or its reversal.
+The local copy `research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf`
+has this statement on printed page 2. In particular, a complex Keller pair
+of degrees at most `(4,6)` would be a polynomial automorphism. But the
+displayed ansatz has
+
+```text
+(P,Q)(f=0,u=i)=(-1,0)=(P,Q)(f=0,u=-i),
+```
+
+at two distinct complex source points. It cannot be injective, hence cannot
+be a Keller pair. This argument settles only the literal bounded ansatz;
+it does not supply a rational Nullstellensatz certificate for the encoded
+coefficient ideal, nor a degree bound for arbitrary row-8c sources.
 
 ## Replayed finite-field result
 
@@ -63,9 +84,10 @@ characteristic-zero input, the fresh `-g 2` log records `Initial prime =
 `field characteristic: 0` header, this mode is not a characteristic-zero
 Groebner-basis certificate.
 
-Thus this packet does not establish that the complex degree-(4,6) ansatz is
-empty, does not exclude larger degree bounds, and does not admit arbitrary
-row-8c sources to this ansatz. It gives no JC2 proof or counterexample. The
+Thus the **solver output** does not establish characteristic-zero emptiness;
+the preceding literature-plus-collision argument does. This packet does not
+exclude larger degree bounds or admit arbitrary row-8c sources to this
+ansatz. It gives no JC2 proof or counterexample. The
 reviewed nodal conductor identities and scalar aggregate no-go remain in
 `research/autonomous-20260923/campaign-row8c-nodal/proof.md` and
 `review-astra/review.md`; this computation does not supersede them.
