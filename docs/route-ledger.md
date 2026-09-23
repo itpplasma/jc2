@@ -6,6 +6,22 @@ Historical entries below preserve the status language of their checkpoint;
 when they conflict with a later review, the current proof graph and `PLAN.md`
 win.
 
+## Seven-sheet LAT established; smooth cusp formal obstruction, 24 September 2026
+
+The [reviewed seven-sheet theorem](../research/coord-20260922/bp1-r7v-lat-engine-mu10/review-luna-max/review.md)
+computes a finite noncyclic branched-link `H_1` for every admissible
+`T(2,n)` exponent `n=7 mod 14` in the two-5-cycle, seven-sheet local
+profile. Actual plane Keller normalizers cannot contain that link by
+componentwise LAT/MLAT. Three recorded `mu=10,11` PRE-LAT census orbits
+are thereby excluded at the census's exact-computation scope; the
+general sole-active family remains open.
+
+The [reviewed formal cusp lemma](../research/coord-20260922/bp1-r8c-adm-boundary-mmp-cuspidal/review-luna-max/review.md)
+rules out a pure order-two Jacobian on a smooth source chart whose
+regular output restriction is the cusp `(w²,w³)`. Its source-admission
+predicate is not established for general row 8c, so this is a
+conditional tool rather than a row-8c exclusion.
+
 ## Resolved-pencil root entrance retired for R4, 24 September 2026
 
 The [reviewed original-source theorem](../research/autonomous-20260923/r4-special-boundary-root-max/proof.md) shows that, with no `u`-constant missing prime, a mate base point on any model where `u` is resolved must lie on the source-volume polar support. This covers special fibres and crossings in the complete R4 two-prime carrier, so further blowups of its ruled model cannot by themselves produce a holomorphic-volume RM root. On an unresolved model, volume order `k>=2` is impossible; `k=1` is saturated by the first `E(3,2)` exceptional with exact `(4,6)` poles and roots. A rational constant-Jacobian control survives locally but fails original-plane polynomiality. A global contraction or incidence theorem forcing an incompatible root is still open; R4 is not excluded. [Independent review](../research/autonomous-20260923/r4-special-boundary-root-max/review-astra/review.md).

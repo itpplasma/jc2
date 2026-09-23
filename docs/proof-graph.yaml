@@ -22603,6 +22603,58 @@ nodes:
   - research/autonomous-20260924/r7-cubic-pair-omega-transport-low/review-astra/review.md
   - research/autonomous-20260924/r7-cubic-pair-omega-transport-low/review-astra/addendum-v2.md
 
+- id: C_20260924_R7_SEVEN_SHEET_ALL_EXPONENT_LAT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-r7v-lat-engine-mu10/review-luna-max/review.md
+  lane: R7
+  depends_on:
+  - C_20260923_COMPONENTWISE_MULTIPLE_MISSING_LAT
+  statement: >-
+    For two local 5-cycle meridians whose support union has seven sheets
+    and satisfies the T(2,n) cusp relation, every admissible exponent
+    n=7 mod 14 gives a finite noncyclic seven-sheet branched-link H1.
+  result: >-
+    Exhaustive reduction gives twenty relative seven-letter pairs.
+    Their lifted relator matrices obey D_(7+14m)=D_7+mE; exact mod-2
+    and mod-3 rank checks prove rational rank eight and mod-2 H1
+    dimension two for all m>=0. Reviewed componentwise LAT/MLAT
+    excludes this local cusp link on an actual plane Keller normalizer.
+    Conditional on the recorded HPC item-2 census, the PRE-LAT orbits
+    7978 and 8073 at mu=10 and 1805 at mu=11 are excluded.
+  boundary: >-
+    The orbit application inherits the census's exact-computation scope;
+    this review does not re-prove census completeness or close all mu=10/11
+    sole-active sources, other R7 profiles, or JC2.
+  files:
+  - research/coord-20260922/bp1-r7v-lat-engine-mu10/proof.md
+  - research/coord-20260922/bp1-r7v-lat-engine-mu10/all_n.py
+  - research/coord-20260922/bp1-r7v-lat-engine-mu10/route_gap_census.g
+  - research/coord-20260922/bp1-r7v-lat-engine-mu10/review-luna-max/review.md
+
+- id: C_20260924_ROW8C_FORMAL_CUSP_ORDER_TWO_OBSTRUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-r8c-adm-boundary-mmp-cuspidal/review-luna-max/review.md
+  lane: ROW8C-ADMISSION
+  depends_on: []
+  statement: >-
+    If regular formal outputs U,V on a smooth source chart satisfy
+    U(0,w)=w^2, V(0,w)=w^3 and their Jacobian is divisible by t^2,
+    then (J/t^2)(0,0)=0.
+  result: >-
+    The t^0 and t^1 Jacobian equations force the first transverse
+    coefficients to vanish to orders that make the t^2 coefficient
+    zero at the cusp. Thus a pure order-two Jacobian is impossible
+    at this smooth cusp point. The coefficient proof is all-orders;
+    an independent rational-jet oracle checks 360 finite cases.
+  boundary: >-
+    No reviewed adapter supplies these smooth cusp-chart hypotheses
+    for arbitrary row-8c sources. Nodal formal controls survive;
+    short-stub admission, row-8c and JC2 remain OPEN.
+  files:
+  - research/coord-20260922/bp1-r8c-adm-boundary-mmp-cuspidal/proof.md
+  - research/coord-20260922/bp1-r8c-adm-boundary-mmp-cuspidal/review-luna-max/review.md
+  - research/coord-20260922/bp1-r8c-adm-boundary-mmp-cuspidal/review-luna-max/oracle.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

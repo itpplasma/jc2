@@ -29,6 +29,18 @@ also an exact-symplectic higher-dimensional control.
 
 ## Current proof queue
 
+**Seven-sheet LAT and smooth cusp checkpoint (24 September).**
+`C_20260924_R7_SEVEN_SHEET_ALL_EXPONENT_LAT` is fresh Luna Max IPWS:
+every seven-sheet `T(2,n)` cusp link formed by two 5-cycle meridians has
+finite noncyclic `H_1` for all admissible `n=7 mod 14`, so it cannot occur
+on an actual plane Keller normalizer. It excludes the three named
+`mu=10,11` PRE-LAT orbits conditional on the recorded HPC item-2 census;
+it does not close all sole-active sources at those degrees. Separately,
+`C_20260924_ROW8C_FORMAL_CUSP_ORDER_TWO_OBSTRUCTION` is fresh Luna Max
+IPWS for a smooth formal cusp chart with regular outputs and pure
+order-two source Jacobian. No reviewed arbitrary row-8c source admission
+supplies those hypotheses. R7, row 8c and JC2 remain OPEN.
+
 **R7 degree-eleven trigonal closure (23 September).** A fresh review
 excludes every complete irreducible active support with
 `p=t^3+t^2`, `deg q<=11`, `q'=hp'`, and two genuinely unibranch
