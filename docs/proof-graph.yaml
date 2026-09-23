@@ -22335,6 +22335,39 @@ nodes:
   - research/autonomous-20260923/r6-69-j2e3-global-gluing-low/review-astra/independent.py
   - research/autonomous-20260923/r6-69-j2e3-global-gluing-low/review-astra/independent-results.json
 
+- id: C_20260924_R6_69_J2E2_MARKED_FILLING_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r6-69-j2e2-marked-filling-low/review-astra/review.md
+  lane: R6
+  depends_on:
+  - C_20260923_R6_69_I1_SHARED_EDGE_PARTIAL_EXCLUSION
+  - C_20260922_SI_BRIDGE_B_PERIPHERAL_REDUCTION
+  statement: >-
+    Exclude the exact complete irreducible actual Keller source in the
+    R6(b) degree-(6,9), intrinsic-I=1 cell j=2,e=2.
+  result: >-
+    The unique necessary star has one degree-one trefoil exterior and
+    one degree-three companion restored to a solid torus. Its marked
+    meridian U+V is distance five from the cable fibre 8U+3V. The
+    original signed cap contributes order six, giving a remaining
+    Seifert piece with disk base and orders (6,5). Its fibre dies in
+    mod-two homology while a boundary section generates; gluing to
+    the degree-one trefoil exterior leaves H1(source;F2)=F2 for every
+    admissible twist, contrary to S3. Independent cellular covers
+    give integral H1=Z/38 for both normalized attachments.
+  boundary: >-
+    No other j,e cell, full (6,9) profile, or JC2 is excluded.
+    The marked component covers themselves remain consistent.
+  files:
+  - research/autonomous-20260923/r6-69-j2e2-marked-filling-low/proof.md
+  - research/autonomous-20260923/r6-69-j2e2-marked-filling-low/oracle.py
+  - research/autonomous-20260923/r6-69-j2e2-marked-filling-low/oracle-results.json
+  - research/autonomous-20260923/r6-69-j2e2-marked-filling-low/candidate.patch
+  - research/autonomous-20260923/r6-69-j2e2-marked-filling-low/freeze.json
+  - research/autonomous-20260923/r6-69-j2e2-marked-filling-low/review-astra/review.md
+  - research/autonomous-20260923/r6-69-j2e2-marked-filling-low/review-astra/independent.py
+  - research/autonomous-20260923/r6-69-j2e2-marked-filling-low/review-astra/independent-results.json
+
 - id: C_20260923_R7_TRIGONAL_DEG11_TACNODE_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r7-trigonal-degree11-low/review-astra/review.md

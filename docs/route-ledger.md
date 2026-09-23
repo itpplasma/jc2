@@ -7996,12 +7996,16 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   the simultaneous cable cap or Keller source. A new same-source gluing
   calculation excludes that exact cell: each marked companion meridian
   has distance five from the cable fibre, and the filled source has
-  nonzero mod-five homology, contradicting `S3`. Other degree-(6,9)
+  nonzero mod-five homology, contradicting `S3`. The adjacent `j=2,e=2`
+  cell is now also excluded by its actual cap and one restored companion:
+  every allowed gluing leaves nonzero mod-two homology. Other degree-(6,9)
   cells still need their own source gluing or a different condition
   ([proof](../research/autonomous-20260923/r6-69-shared-edge-low/proof.md),
   [Astra review](../research/autonomous-20260923/r6-69-shared-edge-low/review-astra/review.md);
   [gluing proof](../research/autonomous-20260923/r6-69-j2e3-global-gluing-low/proof.md),
-  [Astra review](../research/autonomous-20260923/r6-69-j2e3-global-gluing-low/review-astra/review.md)).
+  [Astra review](../research/autonomous-20260923/r6-69-j2e3-global-gluing-low/review-astra/review.md);
+  [e=2 proof](../research/autonomous-20260923/r6-69-j2e2-marked-filling-low/proof.md),
+  [Astra review](../research/autonomous-20260923/r6-69-j2e2-marked-filling-low/review-astra/review.md)).
 
 - **A tacnode action with separated branch supports descends to its
   nearby nodal marked complement.** In the degree-eleven two-cusp

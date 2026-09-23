@@ -1,0 +1,73 @@
+{
+  "arithmetic": "exact integral covering CW complex and Smith normal form",
+  "attachments": [
+    {
+      "cone_cycle": [
+        1,
+        2,
+        3
+      ],
+      "meridian_orbits": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "actual_H1": {
+        "free_rank": 0,
+        "torsion": [
+          38
+        ]
+      },
+      "counterfeit_cap_H1": {
+        "free_rank": 0,
+        "torsion": [
+          45
+        ]
+      },
+      "nonclosed_cap_rejected": true
+    },
+    {
+      "cone_cycle": [
+        1,
+        3,
+        2
+      ],
+      "meridian_orbits": [
+        [
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      "actual_H1": {
+        "free_rank": 0,
+        "torsion": [
+          38
+        ]
+      },
+      "counterfeit_cap_H1": {
+        "free_rank": 0,
+        "torsion": [
+          45
+        ]
+      },
+      "nonclosed_cap_rejected": true
+    }
+  ],
+  "positive_meridian_filling_H1": {
+    "free_rank": 0,
+    "torsion": []
+  }
+}

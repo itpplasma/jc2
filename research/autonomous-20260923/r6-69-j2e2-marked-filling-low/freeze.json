@@ -1,0 +1,19 @@
+{
+  "base": "0ca981ca5228eb4310b478a2107fa0f99d3c490f",
+  "patch_sha256": "d8c2a1bde018b88572b61c5ec002e1977d42f781b050df9bb6092b33cca71eb4",
+  "candidate": {
+    "research/autonomous-20260923/r6-69-j2e2-marked-filling-low/proof.md": "587fef9ef6432b55f87cbb7bab79dea2600fa14a9eec25d280a65663f3851b0a",
+    "research/autonomous-20260923/r6-69-j2e2-marked-filling-low/oracle.py": "4b9fb8e89e1590629a05b48c5910a8e86ca276f89aa59d032555596de299de9b",
+    "research/autonomous-20260923/r6-69-j2e2-marked-filling-low/oracle-results.json": "831ba5975db7af48a5c8da8795142033727e5d33ee7252ef5e9da52d1fb58d89"
+  },
+  "dependencies": {
+    "research/autonomous-20260923/r6-69-shared-edge-low/proof.md": "582124fccf954d92cde66ad461a7e41d62bb844c5b0dfb399c3365ff189b9dec",
+    "research/autonomous-20260923/r6-69-shared-edge-low/review-astra/review.md": "e42a7f332365619d179ff8d18c221218c3db36c0c8e5def04e4766052aadd1d2",
+    "research/autonomous-20260923/r6-69-j2e3-global-gluing-low/proof.md": "2f13da8dfedf09b3ded04f09fbcf1787038b40e680da9b46462a453164efb4c8",
+    "research/autonomous-20260923/r6-69-j2e3-global-gluing-low/review-astra/review.md": "4f56d685ce0654fc0f97cce2757842dc7d5c6a3d66f4f011c4d4425c5cb0b9b1",
+    "research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/proof.md": "41a1668098eb7b2bde38d7d0f14bcdf80aa0b0726c830da3f53f3de9a78a3aab",
+    "research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/review-luna-20260922/review.md": "ea40ba017e1c305795edde231d1a00acf855791b4c04cc9ca464402be49ebbbf"
+  },
+  "status": "AUTHOR-PROOF; fresh independent review required",
+  "claim": "Actual complete irreducible R6(b) (6,9), I=1,j=2,e=2 supplied filling has H1(F2)=F2 and cannot be S3."
+}

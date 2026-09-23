@@ -62,7 +62,10 @@ degree-three companion cover satisfies the edge equations at `j=2,e=3`,
 but fresh review excludes its required simultaneous source filling
 (`C_20260923_R6_69_J2E3_GLOBAL_GLUING_EXCLUSION`). Both companion
 meridians force order-five fillings; the complete source would have
-nonzero mod-five homology instead of `S3`. Other levels remain open,
+nonzero mod-five homology instead of `S3`. Fresh review also excludes
+`j=2,e=2` (`C_20260924_R6_69_J2E2_MARKED_FILLING_EXCLUSION`): its actual
+signed cap and one restored degree-three companion leave nonzero
+mod-two source homology for every admissible twist. Other levels remain open,
 so the `(4,14)` complete-profile argument does not transfer unchanged.
 
 **Root-prime extraction budget (23 September).** On the original-plane

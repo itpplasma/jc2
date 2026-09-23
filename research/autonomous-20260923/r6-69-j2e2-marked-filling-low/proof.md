@@ -1,0 +1,149 @@
+# The actual (6,9), I=1, j=2,e=2 filling has nonzero mod-two homology
+
+24 September 2026. AUTHOR-PROOF; fresh independent review required.
+
+## Frozen claim and carrier
+
+An actual complete irreducible plane Keller nonproper divisor admitted by
+`C_20260923_R6_69_I1_SHARED_EDGE_PARTIAL_EXCLUSION` cannot have j=2,e=2.
+The original carrier is R=C[P,Q] inside S=C[x,y], its finite normalizer Y
+and original open source X. The reviewed shared-edge actual-source entrance,
+its review, and Bridge B with its marked-cap review supply the same source
+S3, all restored retained tubes, and the positive target peripheral frames.
+These unchanged premises are used at their reviewed scope. This is a new
+simultaneous-filling obstruction, not an obstruction to component covers.
+No other cell, I>=2 case, or unrestricted JC2 conclusion is claimed.
+
+MODE: FALSIFY the simultaneous source filling. Information beyond the
+closest marked companion control: its actual meridian and the ordinary
+companion's actual peripheral homology, in the common cable frame.
+Consumer: R6(b)'s next surviving (6,9) cell. First checkpoint: the unique
+star below. Owner: this worker. Plane-specific input: the complete filled
+boundary is the original S3; there is no dimension-free implication against
+the three-dimensional normalization control.
+
+## 1. The necessary star is unique
+
+The reviewed shared-edge equations give a=16, c_inf=36, B=12, G=2,
+N=1, A=6, mu=4. Since 3 divides A, v=0. Each q divides 2.
+If q=1, the companion Euler equation gives r=0. Its ordinary condition is
+n divides 16 and gcd(n,6)=1, hence n=1. If q=2, that Euler equation gives
+r=1 and one order-two inherited cone; D=3n<=4 forces n=1.
+Write a0 for the number of ordinary companions and b0 for the number of
+nonordinary companions. Total and edge degrees give
+
+    a0+3b0=4,    a0+2b0=2+k,
+    b0=2-k,     a0=3k-2,       0<=k<=2.
+
+Thus k=1 or 2. At k=2 there are four ordinary companions, contradicting
+3(t-1)=4-k. At k=1 there is one of each companion, t=2, and that equation
+holds. The exact tuples (D,L,n,q,r) therefore are (1,1,1,1,0) and
+(3,2,1,2,1). The ordinary companion is literally the degree-one trefoil
+exterior E0, with no restored leaves, not a freely selected solid torus.
+
+## 2. Actual meridians and the signed cap
+
+On the target common torus let (m0,ell0) be positive meridian and preferred
+longitude. The cable fibre is 16m0+3ell0. The degree-three companion is
+exactly the reviewed marked trefoil cover in the j=2,e=3 packet: its action
+has x=(01), y=(012), m0=x y^-1, h0=x^2, ell0=h0 m0^-6.
+Restoring its singleton meridian produces a solid torus Q. On its remaining
+double boundary let U lift 2m0 and V lift ell0. The reviewed nonabelian
+Schreier calculation gives pi1(Q)=<b>, U=b, V=b^-1. Consequently its actual
+primitive meridian is U+V (up to reversal), with target image 2m0+ell0.
+This unchanged companion calculation and its independent review are direct
+inputs; it does not depend on e of the missing prime elsewhere.
+
+The cable fibre on that same boundary is 8U+3V, so filling by Q extends
+the cable Seifert fibration with order |8-3|=5. No longitude twist is free
+once both sides are maps to this same target torus.
+
+The distinguished cable degree is N(G+k)=3. After its one retained tube
+is restored, its base is a sphere with three boundary circles, no inherited
+cones (v=0), and one boundary is the missing torus. Bridge B gives on the
+actual source basis
+
+    pi(m_M)=2m1, pi(lambda)=-ell1-36m1,
+    h*=6m_M-lambda.
+
+Independently pushing the last equation gives 48m1+ell1, the positive
+cable fibre (ma=48). Its distance from the actual cap meridian lambda is
+six. Thus the actual signed cap adds an order-six cone. After also filling
+by Q, the remaining piece W has disk base, cones (6,5), and one boundary,
+which is glued by its degree-one cover to the ordinary trefoil exterior.
+All retained restorations, the signed cap, and both companions are now in
+this one original source, so its full boundary is W union E0.
+
+## 3. Mod-two obstruction for every permitted gluing twist
+
+For an oriented Seifert manifold with disk base and two cones (6,5), use
+regular fibre h, cone sections q6,q5, and remaining boundary section d.
+Its first homology has relations
+
+    6q6+beta6 h=0,  5q5+beta5 h=0,
+    d+q6+q5+b h=0,
+
+where gcd(6,beta6)=gcd(5,beta5)=1; b is arbitrary. Over F2 the first
+relation kills h, the second kills q5, and the last identifies d=q6.
+Thus H1(W;F2)=F2, with boundary fibre zero and every complementary boundary
+section a nonzero generator. Reversing orientation or changing a section
+by multiples of h does not alter these conclusions.
+
+In the actual degree-one boundary lattice choose
+
+    h=16m0+3ell0, d0=5m0+ell0;
+    det((16,3),(5,1))=1.
+
+Consequently d0 is a complementary section up to sign and fibre twist,
+so its image generates H1(W;F2). In the ordinary trefoil exterior,
+H1(E0;F2)=F2 generated by m0, while ell0=0. Hence h maps to zero and
+d0 maps to m0, a generator. The Mayer--Vietoris map from H1(T0;F2) to
+H1(W;F2) direct-sum H1(E0;F2) has rank one: h maps to (0,0), and d0
+maps to the pair of nonzero generators. Since W,E0,T0 are connected,
+the following H0 map is injective. Therefore
+
+    H1(W union E0;F2)=F2.
+
+This contradicts H1(S3;F2)=0. It is independent of Euler twisting and cone
+residues, but uses the actual marked slope and actual cap. It cannot be
+inferred from companion existence alone.
+
+## 4. Independent cellular oracle and counterfeit cap
+
+`oracle.py` builds the full covering CW complex directly from the target
+cable-plus-trefoil presentation, lifts every relator and every actual
+filling word, contracts a graph spanning tree, and takes integral Smith
+normal form. This does not encode the Seifert-order or Mayer--Vietoris
+argument above. Its target presentation and peripheral normalization are
+the unchanged reviewed ones in the j=2,e=3 packet:
+
+    <c,d,h,x,y | c^3 h, [c,h], [d,h],
+      x^2 h^-1 d^2, y^3 h^-1 d^2, x y^-1 d^3 h^-1>,
+    m1=(cd)^-1, lambda=m1^12 h^-1.
+
+Indeed ell1=h m1^-48, so lambda=-ell1-36m1 is exactly that word.
+On four sheets take x=(01), y=(012), h=1, and d=x y^-1 (right actions).
+Sheet 3 is the ordinary trefoil component. The distinguished cable orbit
+consists of sheet 3 and the two nonfixed sheets of d. Since v=0, c must
+be a three-cycle on those sheets; there are exactly two choices. The
+remaining sheet is its retained cable leaf and is fixed by c. Both
+attachments are connected and have m1 profile (2,1,1). Fill the singleton
+orbits by m1 and the double orbit by the displayed lambda. Both give
+H1=Z/38, independently confirming the mod-two obstruction.
+
+Replacing the missing cap by m1^10 h^-1 is a legitimate primitive slope
+on its index-two peripheral lattice, but is not the supplied source cap.
+Both resulting fillings give Z/45 and zero mod-two homology: this detects
+the necessity of keeping the exact cap. Exponent eleven does not even
+close on the double orbit and is rejected. The degree-one target cover
+filled by its positive meridian gives trivial H1, a positive calibration.
+A changed companion slope 3U+V would have cable distance one, but maps
+to b^2 in Q and is not a meridian; that counterfeit is also rejected by
+the reviewed companion calculation.
+
+FIRST GAP: no unsupported bridge identified by the author; independent
+review is required. SURVIVING SUFFIX: the two marked component covers and
+two global covering attachments exist, but their prescribed simultaneous
+filling is not S3. NON-CLAIMS: no Keller counterexample, no exclusion of
+other cells, no promotion of upstream geometry, and no resolution of JC2.
+The freeze pins exact base and patch digest plus all used dependency bytes.
