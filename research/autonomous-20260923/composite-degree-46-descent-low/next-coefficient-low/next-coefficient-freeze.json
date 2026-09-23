@@ -1,0 +1,6 @@
+{
+  "base": "53cf1978c801f8b4d43b9276d4b0f0bab1cd9a12",
+  "proof_sha256": "10a248bdc9fc9ac4c80231c0f7e31a95efae8ad1f5893de5e9c05179f9e70e58",
+  "patch_sha256": "4c6642ff576ef3455f67dbc98003247368c6e9df051a6474c1d12329c9915aef",
+  "status": "AUTHOR-PROOF; depends on separately frozen corrected first-coefficient proof"
+}

@@ -7330,6 +7330,17 @@ Target-morphism descent for a reducible branch and production of the stub
 from arbitrary row-8c cable data remain open. The coordinate/E1 degree
 bound already tolerates those branches, so this is not chart admission.
 
+In the odd-s composite source-degree packet, the old inference
+"Puiseux-regular depressed coefficients imply a regular f-derivative"
+is false in a ramified coefficient field. The newly Luna-reviewed
+direct-section case split repairs alpha|p7 without that inference.
+The separately reviewed next-coefficient bound proves only
+rad(alpha)|4p6-(p7/alpha)^2; its P-only triple-face family attains
+one root factor and leaves the additional repeated-root orders open.
+Retire the unqualified regular-derivative shortcut and any attempt to
+deduce full repeated-root divisibility from face multiplicity and
+root-divisor nonsingularity alone.
+
 - **3-manifold covering alone cannot force central fibre degree one.** Counter-model: a degree-48 cover
   of the (2,3)|(2,3) link exterior with total space S^3 and a compatible JSJ lift, with fibre degree
   o=2 on every missing piece ([research/coord-20260922/bb1-r8c-graph-manifold-covers/](research/coord-20260922/bb1-r8c-graph-manifold-covers/proof.md),

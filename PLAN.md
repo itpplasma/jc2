@@ -321,14 +321,18 @@ docs/frontier-index.md.
   does not admit arbitrary row-8c sources to the chart, and leaves
   the actual (72,108) joint Keller obstruction open.
 - Updated 23 September: C_20260923_ODD_S_FIRST_COEFFICIENT_DIVISIBILITY
-  is fresh Luna IPWS for every original-plane Keller pair with
+  remains Luna IPWS on a newly reviewed corrected proof for every original-plane Keller pair with
   deg_u(P,Q)=(8,4s), odd s>0, and nonconstant square leading
   coefficient alpha^2 of P: alpha divides the u^7 coefficient p7.
-  This is class-wide beyond the chart and makes the quartic root's
-  u^3 coefficient polynomial. The next coefficient, literal-output
-  integrality, and any inverse or exclusion remain open. The common
-  TD/T marked chart now excludes d=8 independently; this lemma is
-  a positive necessary condition for its broader source-degree class.
+  The original s=9 and odd-s proofs differentiated Puiseux-regular
+  coefficients as if their derivatives were regular; the new direct
+  section case split repairs that bridge without changing the conclusion.
+  C_20260923_ODD_S_RADICAL_NEXT_COEFFICIENT_DIVISIBILITY is separately
+  Luna IPWS: rad(alpha) divides 4p6-(p7/alpha)^2. Thus the quartic
+  root's u^2 coefficient is polynomial when alpha is squarefree.
+  Repeated-root full divisibility, literal-output integrality, and
+  any inverse or exclusion remain open. This lemma is a positive
+  necessary condition for its broader source-degree class.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;

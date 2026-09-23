@@ -19749,7 +19749,7 @@ nodes:
   - research/autonomous-20260923/row8c-d18-combination-review-luna/review.md
 - id: C_20260923_ODD_S_FIRST_COEFFICIENT_DIVISIBILITY
   status: INDEPENDENT-PASS-WITH-SCOPE
-  review: research/autonomous-20260923/composite-degree-46-descent-low/review-luna-odd-s/review.md
+  review: research/autonomous-20260923/composite-degree-46-descent-low/next-coefficient-low/review-luna/review.md
   lane: UNBLOCK-GLOBAL
   depends_on: []
   statement: >-
@@ -19759,28 +19759,65 @@ nodes:
     coefficient of u^7 in P, then alpha divides p7.
   result: >-
     After adjoining a fourth root of alpha and depressing P, the
-    fixed-P Faber expansion controls Q. At a zero of alpha, the
-    original polynomial section u=0 kills the nonzero leading
-    Jacobian bracket. The zero bracket and odd s force the leading
-    faces g=h^2, psi=h^s. A root of h on the section has
-    multiplicity ell=1,2,3; polynomiality of P's u^(2ell)
-    coefficient bounds its pole scale by 3ord(alpha)/4, giving
-    ord(p7)>=ord(alpha) at every root. Thus the u^3 coefficient
-    p7/(2alpha) of the quartic approximate root is polynomial.
+    fixed-P Faber expansion controls Q. At each zero of alpha, if all
+    depressed coefficients are Puiseux-regular, polynomiality of the
+    original section P(f,0) makes the shift b regular and directly
+    gives ord(p7)>=7ord(alpha)/4. Otherwise the positive-pole
+    leading bracket vanishes by the P,Q sections; odd s forces
+    g=h^2, psi=h^s. A section root of h has multiplicity ell=1,2,3;
+    polynomiality of P's u^(2ell) coefficient bounds the pole scale
+    by 3ord(alpha)/4, again giving ord(p7)>=ord(alpha).
+    Thus p7/(2alpha) is polynomial.
   boundary: >-
     This is a necessary coefficient condition, not an exclusion,
     inverse, or producer of a coprime pair. It uses no total-degree
-    bound or marked chart; even s is outside scope. The next
-    approximate-root coefficient requires the open divisibility
-    alpha | 4p6-(p7/alpha)^2. The P-only control has a pole there
-    and supplies no Keller mate. Fresh Luna reviewed the author
-    odd-s extension, proof SHA256
-    a8fcebfdfdfdfcae14ab254d61a0ff40200e00256df9c71f3134ef28ec26e774.
+    bound or marked chart; even s is outside scope. The earlier s=9
+    and odd-s proofs and reviews used the invalid inference that
+    Puiseux-regular coefficients have regular f-derivatives. The
+    newly frozen and freshly Luna-reviewed direct-section case split
+    is the operative proof. Radical divisibility for the next
+    coefficient is separately reviewed below; full divisibility at
+    repeated roots and inversion remain open.
   files:
+  - research/autonomous-20260923/composite-degree-46-descent-low/next-coefficient-low/corrected-first-coefficient.md
+  - research/autonomous-20260923/composite-degree-46-descent-low/next-coefficient-low/corrected-first-coefficient-freeze.json
+  - research/autonomous-20260923/composite-degree-46-descent-low/next-coefficient-low/review-luna/review.md
   - research/autonomous-20260923/composite-degree-46-descent-low/odd-s-addendum.md
   - research/autonomous-20260923/composite-degree-46-descent-low/s9-first-coefficient.md
   - research/autonomous-20260923/composite-degree-46-descent-low/review-luna-s9/review.md
   - research/autonomous-20260923/composite-degree-46-descent-low/review-luna-odd-s/review.md
+- id: C_20260923_ODD_S_RADICAL_NEXT_COEFFICIENT_DIVISIBILITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/composite-degree-46-descent-low/next-coefficient-low/review-luna-next/review.md
+  lane: UNBLOCK-GLOBAL
+  proof_depends_on:
+  - C_20260923_ODD_S_FIRST_COEFFICIENT_DIVISIBILITY
+  statement: >-
+    In the same original-plane Keller class with deg_u(P,Q)=(8,4s),
+    odd s>0 and leading_u(P)=alpha(f)^2, put t=p7/alpha in C[f].
+    Then rad(alpha) divides 4p6-t^2. In particular, when alpha is
+    squarefree, the u^2 coefficient of the quartic approximate root
+    of P is polynomial, with no total-degree or chart assumption.
+  result: >-
+    The corrected local case split makes the quartic approximate root
+    regular where depressed coefficients have no pole. On a positive
+    pole face g=h^2, the u^2 coefficient has valuation at least
+    2eta-2mu. For section multiplicity ell<=2 this is nonnegative;
+    for ell=3 the bound is -e, and the equality term vanishes since
+    h'' is zero at a triple root. Rational valuation integrality then
+    gives ord(t2)>=1-e and one factor of every root of alpha in
+    the polynomial numerator 4p6-t^2.
+  boundary: >-
+    Full alpha-divisibility at repeated roots is unproved. An exact
+    P-only family attains ord(t2)=1-e and has no critical point on
+    the root divisor, but supplies no Keller mate. This result does
+    not make the full approximate root polynomial, produce a target
+    coordinate, exclude the class, or prove JC2. The separate fresh
+    review of the corrected first-coefficient dependency has passed.
+  files:
+  - research/autonomous-20260923/composite-degree-46-descent-low/next-coefficient-low/next-coefficient.md
+  - research/autonomous-20260923/composite-degree-46-descent-low/next-coefficient-low/next-coefficient-freeze.json
+  - research/autonomous-20260923/composite-degree-46-descent-low/next-coefficient-low/review-luna-next/review.md
 - id: C_20260923_APPROX_ROOT_AUTO_TRANSFER_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/approx-root-auto-transfer-control/review-luna/review.md

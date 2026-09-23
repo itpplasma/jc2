@@ -1,0 +1,6 @@
+{
+  "base": "53cf1978c801f8b4d43b9276d4b0f0bab1cd9a12",
+  "proof_sha256": "f8985e87090178d8818e40c8c0cd38c7468d7d913502bba217e5dccbf8bad4ce",
+  "patch_sha256": "5b7013fbe14711197adcb1ccdc260a62df4fe5c2dc195bac7af3e49e8fd3206e",
+  "status": "AUTHOR-PROOF corrected dependency; fresh review required"
+}
