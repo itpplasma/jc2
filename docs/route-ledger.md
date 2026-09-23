@@ -7684,3 +7684,13 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   total degrees (72,108), the GGHV exceptional pair. Neither that
   pair nor arbitrary chart admission is resolved
   ([Luna review](../research/autonomous-20260923/row8c-d18-combination-review-luna/review.md)).
+- **The sole-active A6 PIN datum is excluded at every reduced degree.**
+  In the four-sheet A4 cusp orbit over T(2,n), n=6q+3, an integral
+  covering-chain calculation gives link H1=Z/(4q+2) for every q>=0.
+  The actual source has two such cusp points on one missing curve;
+  the reviewed LAT lattice theorem would embed both even local
+  discriminant groups in Q/Z, a contradiction. This removes the
+  prior n<=39 link-computation limit. Producing PIN from other
+  residual R7 supports remains open
+  ([proof](../research/autonomous-20260923/r7-a6-all-n-link-low/proof.md),
+  [Luna review](../research/autonomous-20260923/r7-a6-all-n-link-low/review-luna/review.md)).

@@ -216,6 +216,13 @@ docs/frontier-index.md.
   strata. The reviewed Theorem A self-node support rule then excludes
   the source at every degree. Nodal Delta, other partners and k>=3
   ramified supports remain OPEN.
+- Updated 23 September: C_20260923_R7_SOLE_ACTIVE_A6_ALL_DEGREE_EXCLUSION
+  is fresh Luna IPWS for the entire actual sole-active A6 PIN datum,
+  including reduced d>=25. Each of its two T(2,n), n=3 mod 6 cusp
+  links has H1=Z/(2n/3) by a uniform integral covering-chain proof;
+  their two even-order discriminant groups contradict the reviewed
+  source-lattice embedding in Q/Z. This closes PIN's A6 datum, not
+  arbitrary sole-active R7 supports or general R7.
 - Updated 23 September: C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION excludes the
   actual one-prime R5(ii) solid-torus sector (t<=1), all D>=2 and degrees, by an all-degree
   trace reduction and two Stein contradictions. C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION

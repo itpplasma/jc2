@@ -18460,6 +18460,35 @@ nodes:
   - research/autonomous-20260923/r6-j5-cap-companion-low/composition/candidate.patch
   - research/autonomous-20260923/r6-j5-cap-companion-low/composition/freeze.json
   - research/autonomous-20260923/r6-j5-cap-companion-low/composition/review-luna/review.md
+- id: C_20260923_R7_SOLE_ACTIVE_A6_ALL_DEGREE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r7-a6-all-n-link-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  statement: >-
+    Exclude the actual sole-active A6 PIN datum at every admissible
+    reduced degree, including d>=25: the original plane Keller source
+    has one missing curve and two distinct four-sheet cusp-orbit germs
+    of type T(2,n) with n congruent to 3 modulo 6.
+  result: >-
+    For n=6q+3, a uniform integral covering-chain calculation gives
+    H1 of each branched-cover link equal to Z/(4q+2). Both local
+    discriminant groups therefore have 2-torsion. The reviewed LAT
+    theorem embeds their direct sum in Q/Z for the actual C2 source,
+    which is impossible. The all-n calculation replaces the bounded
+    d=10,20 link checks; no rational-fibre dichotomy is used.
+  boundary: >-
+    The theorem uses the reviewed PIN entrance, its precise A6
+    monodromy and LAT source lattice. It does not produce PIN from an
+    arbitrary residual R7 support or exclude general R7 or JC2.
+  files:
+  - research/coord-20260922/bl3-r7v-a6-d10-dual-tree/proof.md
+  - research/coord-20260922/bl3-r7v-a6-d10-dual-tree/review-opus/review.md
+  - research/autonomous-20260923/r7-a6-all-n-link-low/proof.md
+  - research/autonomous-20260923/r7-a6-all-n-link-low/check.py
+  - research/autonomous-20260923/r7-a6-all-n-link-low/check.log
+  - research/autonomous-20260923/r7-a6-all-n-link-low/candidate.patch
+  - research/autonomous-20260923/r7-a6-all-n-link-low/freeze.txt
+  - research/autonomous-20260923/r7-a6-all-n-link-low/review-luna/review.md
 - id: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r6-i2-sp-producer-low/review-luna/review.md
