@@ -154,6 +154,8 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │                                                        claimed-excl  R/w3r1-l1-stable-letter-adapter/
       │    w3r1 l1-cusp-node-profile-scan: P2,P3 pi_1=Z exact, excluded; nonab stage unreached
       │                                                       claimed-excl  R/w3r1-l1-cusp-node-profile-scan/
+      │    w3r1 l1-lit-oka-domrina: Oka-Sakamoto allows reducible C1,C2, inclusion-induced => multi-class
+      │      URT unconditional (QC); Domrina 2000 thm: no mu=4 Keller map (QC p.1)  R/w3r1-l1-lit-oka-domrina/
       │    w3r2 pb-defect-formula: MV formula matches oracle d=2,3; d=5,u=1 Delta_PB=0 not excl  progress
       │                                                              R/w3r2-pb-defect-formula/
       │    w3r2 t123-35-edge-curve: 13 idx<=8 actions fail label-free filters, no survivor  claimed-excl

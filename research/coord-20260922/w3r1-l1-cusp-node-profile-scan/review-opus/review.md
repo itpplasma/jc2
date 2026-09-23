@@ -1,7 +1,7 @@
 # Fresh review: L1 cusp+node profile scan (P2, P3)
 
 - Verdict: INDEPENDENT-PASS-WITH-SCOPE (exact computation with an independent oracle, plus a short exclusion bridge).
-- Reviewed: `research/coord-20260922/l1-cusp-node-profile-scan/` at base `fbceba9a` (files untracked; sha256 prefixes README cd092631, verify_curves f39b4799, fg_P2_raw c59a92bb, fg_P3 78623e5e, fg_B4 47e92003).
+- Reviewed: `research/coord-20260922/w3r1-l1-cusp-node-profile-scan/` at base `fbceba9a` (files untracked; sha256 prefixes README cd092631, verify_curves f39b4799, fg_P2_raw c59a92bb, fg_P3 78623e5e, fg_B4 47e92003).
 - Scope that passes: for (a,b)=(2,1),(3,-2), the curves P2=(t^3+at^2,t^4+bt^3) (A2 cusp + 2 A1, deg 4) and P3=(t^4+at^3,t^5+bt^4) (E6 cusp + 3 A1, deg 5) satisfy pi_1(C^2 minus Gamma) = Z.
 - Consequence that passes: neither curve can be the *entire* (irreducible) nonproperness/branch set S_F of a noninvertible Keller map.
 - Not covered: Gamma as one component of a reducible S_F; other (a,b) (standard equisingular constancy is not certified here); other realizations of the profile; P4 and beyond.
