@@ -20007,6 +20007,8 @@ nodes:
     Coordinator adjudication 23 Sep (research/final-assembly-20260921/adjudication-20260923/adjudication.md): GGHV22 Thm 2.1 is proved only for standard (m,n)-pairs, so the Luna
     pass rested on an unsupported all-counterexamples reading (bl2 FAIL at (c) stands). Downgraded to CONDITIONAL on
     (H5-std) (Thm 2.1 for every standard pair) and on a fresh review of lemma R-NM (adjudication s.1).
+    R-NM passed a fresh Opus review (adjudication-20260923/review-r-nm/). (H5-std) is OPEN in the literature: GGHV22 Thm 2.1
+    inherits case 75 from [3] s.5 (arXiv:1406.0886), which says 'We do not provide proofs for this first part'. D18 stays CONDITIONAL.
   review: research/autonomous-20260923/row8c-d18-combination-review-luna/review.md
   lane: UNBLOCK-SOURCE
   proof_depends_on:
