@@ -20772,6 +20772,36 @@ nodes:
   - research/autonomous-20260923/r4-root-prime-crosslane-low/candidate.patch
   - research/autonomous-20260923/r4-root-prime-crosslane-low/freeze.json
   - research/autonomous-20260923/r4-root-prime-crosslane-low/review-astra/review.md
+- id: C_20260923_R4_FIVE_HORIZONTAL_SOURCE_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/review-luna/review.md
+  lane: R4
+  depends_on:
+  - C_20260923_R4_MU11_R4_TRIAD_REDUCTION
+  - C_20260922_THREE_POLAR_RESIDUE_ADAPTER
+  statement: >-
+    Transport both finite missing primes and all three mate-polar
+    sections of the actual degree-eleven R4 r=4 source into the same
+    birational polynomial-triad ruled model, preserving residue degrees,
+    vertical omissions and mate differential markings.
+  result: >-
+    The open image in A1_u times P1_t has exactly five horizontal
+    boundary curves: t=0,1,infinity and two distinct degree-four curves
+    from E(3,2) and E'(2,1). Other divisorial omissions are complete
+    vertical fibres. With s such fibres and n irreducible factors of
+    AB(B-A), n=4+s. The mate has three positive pole orders summing to
+    eleven, and its differential has the prescribed quartic zero
+    divisors of multiplicities two and one.
+  boundary: >-
+    This adapter gives neither s=0 nor a global five-curve incidence
+    obstruction. It does not exclude r=4, r>=5, mu>=12 or JC2. Two
+    direct dependencies postdate the author base but are independently
+    content-hash pinned in the fresh review.
+  files:
+  - research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/proof.md
+  - research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/candidate.patch
+  - research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/freeze.json
+  - research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/review-luna/review.md
 - id: C_20260923_R7_SOLE_ACTIVE_ROOT_CAPACITY
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/astra-root-prime-r7-soleactive/review-astra/review.md

@@ -229,6 +229,16 @@ docs/frontier-index.md.
   passes local braid/RH tests, so the all-noncoordinate triad or an
   additional global complement relation remains the closing step.
   This does not exclude r=4; r>=5 and mu>=12 remain OPEN.
+- Updated 23 September: C_20260923_R4_FIVE_HORIZONTAL_SOURCE_ADAPTER is
+  fresh independent review of the same actual r=4 source. In the
+  birational (u,t) ruled model its open-image complement has exactly
+  three degree-one polar sections and two distinct degree-four
+  horizontal missing curves. Any remaining divisorial omissions are
+  whole vertical fibres; if there are s, the number of irreducible
+  factors of AB(B-A) is 4+s. The actual mate's three pole orders sum
+  to eleven and its differential has the prescribed two quartic zero
+  divisors. A global boundary-incidence or all-noncoordinate triad
+  obstruction is still needed; no R4 source is excluded by this adapter.
 - Updated 23 September: the Luna-reviewed R7 attached-collapse corridor theorem
   C_20260923_R7_ATTACHED_COLLAPSE_CORRIDOR_EXCLUSION excludes exactly two active components with
   separated moving clusters and one shared B1 normal-tube frame, including an infinite equal-(4,7)

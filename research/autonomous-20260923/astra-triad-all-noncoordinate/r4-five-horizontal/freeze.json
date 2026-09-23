@@ -1,0 +1,20 @@
+{
+  "base": "45b3fd8d73c77e7577536949998fcc677f58bed7",
+  "patch_sha256": "c18be3c9135178dcdee4e1052b92cd538a6c38df6f8f04f3cc58971b0ada9e88",
+  "files": {
+    "research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/proof.md": "460919031de5eb526dda907eab7ccbe39d45076e4eccb2e5b75db6d94f122a06"
+  },
+  "dependencies": {
+    "research/autonomous-20260923/campaign-r4-f2-highr/proof.md": "fc0182c40f934bf03e576ed0b545891a61e7c98616877762b52e2272a1178564",
+    "research/autonomous-20260923/campaign-r4-f2-highr/review-luna/review.md": "7d4ca13a27137185de627f5411ef10c72e0d8f2f0d41994e0b95f0251bae3c88",
+    "research/coord-20260922/bb6-r4-f2-smallest/proof.md": "763f8ea4d35cdf5ec0125004837fa896b3e725fbcdbb00d74d32aa4d3b89c086",
+    "research/coord-20260922/bl1-review-bb6-r4f2-r1r2/review.md": "8cd406d72830cd893e27e39a15a1831d2b84145135a01bc971c596a1e430d6bf",
+    "research/autonomous-20260922/two-polar-source-sections/rational-residue-triad-max.md": "d17f755d65be4d4fa225700989a7aaffc0dcd36b5dc1aeebd1177cb846ce04fc",
+    "research/autonomous-20260922/two-polar-source-sections/review-triad-astra/review.md": "aebb6f23a8e150cfbd54a30150d765ef2f1c66c03dc03135dbb365cef0859c07",
+    "research/autonomous-20260922/darboux-triad/contraction-countercontrol-max.md": "5eded084e5c5d53d658d935ac17d8927eff06f43499d6577afe41cf7f9da5dfe",
+    "research/autonomous-20260922/darboux-triad/review-contraction-astra/review.md": "876fc7f5124dc75b4c5972e987d4fe33712097691fd0630849536939d486bc19",
+    "research/autonomous-20260922/triad-global-missing-divisor-low/handoff.md": "e5edfe839d9589b11177fd3bb98ffa4588f8fedb8a974f0ef251efd05d29fc74"
+  },
+  "status": "AUTHOR-PROOF; independent review required",
+  "computation": "None needed; geometric same-field source adapter. The unreviewed rank-balance handoff is reconstructed in full, not imported as evidence."
+}
