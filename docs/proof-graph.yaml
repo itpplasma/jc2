@@ -18379,6 +18379,33 @@ nodes:
   - research/autonomous-20260923/r5-hmge3-smooth-cap-low/proof.md
   - research/autonomous-20260923/r5-hmge3-smooth-cap-low/freeze.json
   - research/autonomous-20260923/r5-hmge3-smooth-cap-low/review-luna/review.md
+- id: C_20260923_R5_TWO_SINGULAR_LSPACE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r5-two-singular-trace-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_R4_COPRIME_RESIDUE_ONE
+  - C_20260923_R5_TWO_PRIME_ONE_SINGULAR_EXCLUSION
+  statement: >-
+    No actual plane Keller source with an irreducible non-special coprime
+    marked T(r,s) end and exactly two missing A1 primes, both singular at
+    their unique cyclic quotient points, exists at any degree, quotient
+    orders or allowed Seifert cone pattern.
+  result: >-
+    The actual simultaneous two-cable trace has an integral compact class
+    of positive square. Filling its normal meridians produces the whole
+    normalizer boundary, a lens space. Minimal resolution and a
+    differentiably trivial Bogomolov--de Oliveira deformation preserve the
+    whole core and boundary as a Stein filling. Ozsvath--Szabo Theorem 1.4
+    forbids a positive intersection direction in an L-space filling.
+  boundary: >-
+    This excludes only H=2 with both primes singular at the stated
+    marked-source contract. All-singular H>=3, special or reducible ends,
+    and unrestricted JC2 remain open.
+  files:
+  - research/autonomous-20260923/r5-two-singular-trace-low/proof.md
+  - research/autonomous-20260923/r5-two-singular-trace-low/freeze.json
+  - research/autonomous-20260923/r5-two-singular-trace-low/review-luna/review.md
 - id: C_20260923_IRREDUCIBLE_R1_WALL_DESCENT
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-prompts-20260921/COVERAGE-ASSEMBLY/branch-normal-41532917-astra/review-luna/r1-wall-review.md

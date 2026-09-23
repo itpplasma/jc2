@@ -35,7 +35,8 @@ docs/frontier-index.md.
   - R6(a'): the all-depth end clauses.
 - Open:
   - R5(ii) Y singular: the non-special coprime one-prime and all mixed singular/smooth
-    sectors are excluded; all-singular sources with at least two missing primes remain open;
+    sectors are excluded, as is the exactly-two-prime all-singular sector; all-singular
+    sources with at least three missing primes remain open;
   - R6 depth>=2, I=1 nonprimitive generic infinity (including (4,6) e=5..9), the full
     protected-rigid I>=2 class R6(c), I>=2 special-infinity SP1/SP3 producers, and other
     R6(b) degree types; the irreducible r=1 wall descends to existing r>=2 cells
@@ -72,7 +73,13 @@ docs/frontier-index.md.
   arbitrary quotient orders. The simultaneous actual-source trace and signed all-H Euler
   equation put one smooth cap in a Stein surface; its adjunction inequality fails. Combined
   with the two-prime theorem, every mixed singular/smooth non-special coprime R5(ii) source
-  is excluded. All-singular H>=2, special and reducible ends remain open.
+  is excluded. All-singular H>=2 is treated separately below; special and reducible ends remain open.
+- Updated 23 September: C_20260923_R5_TWO_SINGULAR_LSPACE_EXCLUSION excludes exactly two
+  singular missing primes for every allowed Seifert pattern at the same actual marked end.
+  The simultaneous two-cable trace has a positive-square class, while the whole resolved
+  normalizer core admits a same-boundary Stein deformation whose boundary is a lens space;
+  the Ozsvath--Szabo L-space filling theorem forbids that positive direction. All-singular
+  H>=3 remains the next R5 test.
 - Updated 23 September: C_20260923_ROW8C_E3_CUSP_INFINITY_TRANSPORT proves that the same
   index-three missing-prime cycle at an isolated global (2,3) cusp is fixed by its weighted
   infinity fibre. The reviewed w10r3 marking therefore excludes the cuspidal attachment of
