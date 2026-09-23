@@ -282,6 +282,11 @@ docs/frontier-index.md.
   u^2 term forced on the retained line L0. Hence h_N=7 is excluded.
   The general-h lemma remains CONDITIONAL, and production of NQ from
   arbitrary row-8c source data remains OPEN.
+- Updated 23 September: C_20260923_ROW8C_NQ_H8_H9_SUPPORT_EXCLUSION
+  is fresh Luna IPWS at the same NQ/TD contract. Twig arithmetic,
+  noncontraction of L0, and the two monomial valuations exclude
+  h_N=8,9 without E2. With K7 and TD, the residual range is
+  h_N>=10; admission of an arbitrary row-8c source to NQ remains OPEN.
 - Updated 23 September: C_20260923_ROW8C_AM_STUCK_14_21_EXCLUSION excludes the first
   genuinely proper-power AM-stuck marked face with N poles (14,21). The E1/N data
   force P quadratic with a square coefficient having a simple root; the exact generic

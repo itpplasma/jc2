@@ -1,0 +1,18 @@
+{
+  "status": "AUTHOR-PROOF; independent review pending",
+  "base_commit": "3fcdf682a9dc44354add31e8e93e6eebc149a32c",
+  "patch_sha256": "50c8a2a15606611f2d1f0c34608633949d75249f2d56c2e439cefbdf31aafa4e",
+  "sha256": {
+    "research/autonomous-20260923/row8c-h8-h9-low/proof.md": "a305289f250fc3280d3e570496cf72d6c7e34713def3634cd9e8accbfe523fed",
+    "research/autonomous-20260923/row8c-h8-h9-low/check.py": "adeeb43a3654d2a3d565119b53168f97b9a0990ee1f64701cc5b58a5de058d6c",
+    "research/autonomous-20260923/row8c-h8-h9-low/check.json": "02867dd53418141efd65a62be8f78eb456d42c15a80e312f19dab6e4587864a8",
+    "research/coord-20260922/bb3-r8c-keller-leading-forms/proof.md": "6c4090fad60d2cb85b88d5cfba6124fa2418cd8c5b9677294bafd7a1c08864df",
+    "research/coord-20260922/bb3-r8c-keller-leading-forms/review-opus/review.md": "850b71d2797ed18b46c9ed40d3552b6614289a08fa3b81d80485d08ccd30b30b",
+    "research/coord-20260922/bl1-r8c-b1-valuative-adjacency/proof.md": "6eacc80d91c561ad538b79f1e7cb69a8c6752be14658670bf2a4cb3d8b695a3f",
+    "research/coord-20260922/bl1-r8c-b1-valuative-adjacency/review-opus/review.md": "1e0f01079841a3da2bcab9f01473f30fe1c6e1b64c23079f395c2cb38c8c1105",
+    "research/coord-20260922/bl2-r8c-b1-target-keyroot-descent/proof.md": "ae62e9971bcca65ae60f515d4235374c965dae7d2309ed36e4940f5e31824a8e",
+    "research/coord-20260922/bl2-r8c-b1-target-keyroot-descent/review-opus/review.md": "f7b9baeaea90ecc5ab5b8d0e23fc864d5981723de10f46b3acbb54579e08416e"
+  },
+  "check_command": "python3 research/autonomous-20260923/row8c-h8-h9-low/check.py",
+  "check_exit_code": 0
+}

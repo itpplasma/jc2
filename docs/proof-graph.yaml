@@ -19309,6 +19309,30 @@ nodes:
   - research/coord-20260922/bl2-r8c-b1-target-keyroot-descent/proof.md
   - research/coord-20260922/bl2-r8c-b1-target-keyroot-descent/review-opus/review.md
   - research/coord-20260922/bl2-r8c-b1-target-keyroot-descent/review-luna/review.md
+- id: C_20260923_ROW8C_NQ_H8_H9_SUPPORT_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-h8-h9-low/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  statement: >-
+    At the actual original-plane NQ/TD (N) leaf, h_N=8 and h_N=9
+    are impossible without assuming the E2 degree identity.
+  result: >-
+    Twig arithmetic leaves m2=0 or 1. If m2=0, the E3 pole budget
+    makes both outputs constant on L0, contrary to NQ Q1. If m2=1,
+    p3=4 and an N-initial monomial f^i u^j of P must satisfy
+    j<=16-2h_N. This has no nonnegative solution at h_N=9;
+    at h_N=8 it forces j=0 and i=-4. Together with K7 and TD,
+    the remaining integer range at this contract is h_N>=10.
+  boundary: >-
+    This uses the actual original-plane monomial valuations N and E3
+    and the NQ noncontraction condition. It does not produce the NQ
+    contract from arbitrary row-8c source data or exclude h_N>=10.
+  files:
+  - research/autonomous-20260923/row8c-h8-h9-low/proof.md
+  - research/autonomous-20260923/row8c-h8-h9-low/check.py
+  - research/autonomous-20260923/row8c-h8-h9-low/check.json
+  - research/autonomous-20260923/row8c-h8-h9-low/freeze.json
+  - research/autonomous-20260923/row8c-h8-h9-low/review-luna/review.md
 - id: C_20260923_ROW8C_E2_EXTRA_LEAF_CONTRACTION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna/review.md

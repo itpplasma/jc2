@@ -7365,6 +7365,12 @@ specific successful key-root mechanism. It does not promote the
 conditional general-h Lemma L0 or produce NQ from arbitrary row-8c
 data.
 
+The independent NQ/TD monomial-support continuation excludes h_N=8,9
+without E2. For h_N=8,9 the twig alternatives either contract L0 or
+force p3=4, while the simultaneous N/E3 weights admit no N-initial
+monomial of P. Combined with K7, the residual integer range at this
+original-plane contract is h_N>=10. The NQ producer remains open.
+
 In the odd-s composite source-degree packet, the old inference
 "Puiseux-regular depressed coefficients imply a regular f-derivative"
 is false in a ramified coefficient field. The newly Luna-reviewed
