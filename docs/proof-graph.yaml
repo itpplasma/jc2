@@ -21171,6 +21171,41 @@ nodes:
   - research/connector-20260923/g44-e1-return-obstruction/power-pole-checks.json
   - research/autonomous-20260923/claude-g44-e1-return-luna-review/review-original.md
   - research/autonomous-20260923/claude-g44-e1-return-luna-review/review-power-pole.md
+- id: C_20260923_ROW8C_ORIGINAL_LOWER_EDGE_DENOMINATOR_FILTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/common-chart-lower-power-pole-low/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_D18_FIRST_CHART_CELL
+  - C_20260923_ROW8C_G44_E1_POLE_RETURN_EXCLUSION
+  statement: >-
+    Constrain every genuine original lower edge of an exact TD/T
+    original-plane Keller source with the aligned starts (6g,2g) and
+    (9g,3g), without assuming the G44 binomial or reciprocal chart.
+  result: >-
+    Let eta=(-a,b) be primitive with b>3a, and assume the actual
+    original source has E1 pole of P equal to two, reduced u-degrees
+    (2g,3g), ordinary degree ratio 2:3, and those aligned starts.
+    The polynomial Keller auxiliary gives integer
+    t=(b-a)/(b-3a) and propagation denominator q=g/gcd(g,t).
+    An integral Laurent shear centers the actual E1 without changing
+    the entire eta certificate. Its terminal pole is two; every
+    crossed edge on the positive eta-to-(1,-3) interval is a
+    (2q)-th power. The last such edge forces 2q to divide two,
+    hence g divides t. Primitivity leaves b-3a in {1,2}.
+    In particular eta=(-1,4) is impossible for every g>=4.
+  boundary: >-
+    This is an all-degree actual-source exclusion only when the
+    specified original genuine edge and aligned starts are supplied.
+    The exact TD/T degree dictionary alone does not produce that
+    edge or force ordinary degrees (8g,12g). It does not admit
+    arbitrary row-8c sources or settle JC2.
+  files:
+  - research/autonomous-20260923/common-chart-lower-power-pole-low/proof.md
+  - research/autonomous-20260923/common-chart-lower-power-pole-low/check.py
+  - research/autonomous-20260923/common-chart-lower-power-pole-low/candidate.patch
+  - research/autonomous-20260923/common-chart-lower-power-pole-low/freeze.json
+  - research/autonomous-20260923/common-chart-lower-power-pole-low/review-luna/review.md
 - id: C_20260923_ROW8C_D22_STANDARD_CORNER_FILTER
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/row8c-d22-corner-low/review-luna/review.md

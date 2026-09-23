@@ -570,6 +570,16 @@ docs/frontier-index.md.
   crossed edge would make the actual E1 pole divisible by 22,
   contradicting its value two. Exact finite-support diagnostics
   check the envelope arithmetic but are not the proof.
+- Updated 23 September: C_20260923_ROW8C_ORIGINAL_LOWER_EDGE_DENOMINATOR_FILTER
+  is fresh Luna IPWS on an all-degree original-edge subclass of the
+  exact TD/T source. For a genuine original eta=(-a,b), b>3a,
+  with aligned starts (6g,2g)/(9g,3g), the actual Keller auxiliary
+  and E1 pole force t=(b-a)/(b-3a) to be integral and g|t.
+  In particular no such source has eta=(-1,4) for g>=4. This uses
+  neither a binomial upper face nor reciprocal polynomiality. The
+  needed original edge and aligned starts are NOT produced by the
+  general TD/T degree dictionary; that producer and arbitrary
+  row-8c admission remain OPEN.
 - Updated 23 September: C_20260923_ODD_S_FIRST_COEFFICIENT_DIVISIBILITY
   remains Luna IPWS on a newly reviewed corrected proof for every original-plane Keller pair with
   deg_u(P,Q)=(8,4s), odd s>0, and nonconstant square leading
