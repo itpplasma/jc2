@@ -6,6 +6,15 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL (23 Sep loop 3, after bl3): research/final-assembly-20260921/18-coverage-refresh-20260923-loop3.md = RED row 8c ((N)/(1,9) j=2 mu>54 (U0)/(Kc)/(Kp); shared III* cubics only on nodal Delta, 2 isolated Z^2 pts, and b=-2/3 at 27e0^2 in {-1,-2} (Thm M Opus IPWS closes the rest of b=-2/3); (B_k) k>=3; (b1) NQ contract: h_N>=19 (line floor Luna IPWS; K7/K8/K9 Opus IPWS), smallest h_N=19 (38,57) nodal-cubic L0 image (3 triples; support+finite jets cannot decide, Luna IPWS control), NQ production OPEN; (b2) chart: G=16 out at every d (Thm G16 Opus IPWS, [ALG] table trust point), reviewed floor d=10 G=18 (36,54); under MOH83-DEG100 (COND) first d=18 (68,102)/(70,105)/(72,108); under (H5) (72,108)=(9,27) row (Thm D IPWS, Cor D COND on (G1'); G3 now Luna IPWS); d22 filter independent of (H5)/(G1'); nodal o=3; j>=3), R6 ((a') id-12 c=0 residue pi_1=B_3 (LC fails), U12 ECS 2 routes, other residues/ids 7,8/6 strata, I>=3; depth>=2; (b) j=5,7 CLOSED by fresh Luna-reviewed compositions, generic j=1 CLOSED by fresh Luna-reviewed composition, I=2; (c) Q3/Q4, 8 values), R7 (nodal III* residue above, singular partners, (B_k), equal kappa, E=0 chains, mu=6 r_0>=3; sole-active A_6 PIN closed at all d (fresh Luna IPWS)), R4 f=2 (mu=11 r<=2 closed (VOB Luna IPWS), r>=3 open; mu>=12). R5(ii) CLOSED. Supersedes 17.
+  bm1-r7v-a6-link-h1-all-n: Lemma SF H_1=Z/(2n/3), n=3(6), 167chk; PIN closed IPWS R/bm1-r7v-a6-link-h1-all-n/
+  bm1-r8c-b1-degree-two-line: Props U/N/S AP+ECS; h_N=19 nonexist OPEN R/bm1-r8c-b1-degree-two-line/
+  bm1-r7-iii-star-e0-special-deck: Thm M* excl 27e0^2={-1,-2}, b=-2/3 IPWS R/bm1-r7-iii-star-e0-special-deck/
+  bm1-r7-iii-star-delta-zvk: 3 Delta comps pi_1=Z^2 (2pt/ea); ord-4 pt unid OPEN R/bm1-r7-iii-star-delta-zvk/
+  bm1-r6a-c0-trefoil-deck: id-12 c=0/s=0 non-birational, not R6(a') mbrs IPWS R/bm1-r6a-c0-trefoil-deck/
+  bm1-r6a-residue-curves-pi1: U12 6 resid+s=0: pi_1=Z x4, other x2; id7,8 OPEN R/bm1-r6a-residue-curves-pi1/
+  bm1-r6b-generic-410-companion: (4,10) j=1 gen excl e=2..9, review IPWS R/bm1-r6b-generic-410-companion/
+  bm1-r8c-b2-alg8-replication: [ALG] G=16 F1 2-eng ECS match; chain OPEN R/bm1-r8c-b2-alg8-replication/
+  bm1-review-u12-constancy: id-12 U12 pi_1=Z off 9 curves; c=0/s=0 not mbrs IPWS R/bm1-review-u12-constancy/
   ADJUDICATION 23 Sep (research/final-assembly-20260921/adjudication-20260923/): D18 is CONDITIONAL on (H5-std) and an R-NM review;
     D8 is repaired via G16. R-NM passed review; (H5-std) is OPEN: GGHV22 Thm 2.1's case 75 rests on an unproved section of arXiv:1406.0886. The reviewed in-chart floor is d=10, (36,54). The special (4,10) j=5 cell is EMPTY (composition PASS).
     The d=22 filter carries no minimal-pair condition, so the note at map 18 lines 175-177 is withdrawn.
