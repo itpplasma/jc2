@@ -1,0 +1,19 @@
+{
+  "base": "4da77022870789282966614411f775bd970e53a6",
+  "patch_sha256": "2bb7ff18bea2a20b91d99b37166d28b2e8bc55d483a48e3e8b5e2c3210d593a6",
+  "files": {
+    "research/autonomous-20260923/r7-deg11-endpoint-collision-low/proof.md": "88a7203f9a2ce3191e1ad6ba986ae78397c41147b3195cfd9a2fe3da8b204daa",
+    "research/autonomous-20260923/r7-deg11-endpoint-collision-low/check.py": "8ca961e3ed9d4c30d45c5ba6eb20d6fbbd7cb4f45f285d29c10145d0d5902fc9",
+    "research/autonomous-20260923/r7-deg11-endpoint-collision-low/results.json": "48eab26987602c4f087ac4591cb89b22698ac269d046701cb9d226d92fe1d329",
+    "research/autonomous-20260923/r7-deg11-endpoint-collision-low/check.log": "c17599e3a7a69b60a8f397132b0df3e36e86cbed98997c998e3fc3757f764b12"
+  },
+  "dependencies": {
+    "research/autonomous-20260923/r7-trigonal-degree11-low/proof.md": "ce44910d05a9feaef4902ee9496560891e207db3d56e6f14d986fae7ac3f1048",
+    "research/autonomous-20260923/r7-trigonal-degree11-low/review-astra/review.md": "452828f8319c3111d13788d6bda33fe004ef0c69906283f8b44c7803b8373e4c",
+    "research/connector-20260923/multi-active-fixed-core/collapsed-active-fibre.md": "5685ff52ef539696a73a82f8091c32fd7df09715e6be5bfbae3e0909237a8989",
+    "research/connector-20260923/multi-active-fixed-core/review-luna/collapsed-active-fibre.md": "01aa4946c5aaf260c266eb4b3239c7e1434573edad52bf4c8c8e798171096627",
+    "research/connector-20260923/multi-active-fixed-core/proof.md": "8ba3f7a3886b516b8e0c0d2cccd83a49e3a56f2a301ce30fc42fb086dc9c8e43",
+    "research/connector-20260923/multi-active-fixed-core/review-luna/review.md": "67a852638944fcf45a865466c1aaff0e5134d67de3fc864288aeabbbbfd0dfb8",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5"
+  }
+}

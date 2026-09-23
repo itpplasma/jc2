@@ -33,6 +33,16 @@ the nearby nodal complement; the actual-source branch separation
 supplies its commuting meridians. Admission of arbitrary live R7
 sources to this polynomial class and higher `q` degrees remain open.
 
+**R7 degree-eleven collapsed endpoints (23 September).** Fresh review
+also excludes the two remaining `q=R+aQ` parameters `a=57,97` as complete
+irreducible active support (`C_20260923_R7_DEG11_COLLAPSED_ENDPOINT_EXCLUSION`).
+Each entire three-point `p`-fibre maps to one target point. Its one local
+complement group generates the full affine complement in the same frame,
+so the reviewed original-source collapsed-fibre theorem applies, including
+inactive decorations. Together with the tacnode result this closes the
+literal degree-at-most-eleven two-high-cusp class; higher degrees and
+arbitrary R7 admission remain open.
+
 **R6(b) `(6,9), I=1` partial closure (23 September).** The reviewed
 same-source trefoil cable calculation excludes `gcd(e,14-j)=1` and the
 entire literal levels `j=1,7,13,17` at every normal index

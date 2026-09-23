@@ -22276,6 +22276,37 @@ nodes:
   - research/autonomous-20260923/r7-trigonal-degree11-low/review-astra/oracle.py
   - research/autonomous-20260923/r7-trigonal-degree11-low/review-astra/oracle-results.json
 
+- id: C_20260923_R7_DEG11_COLLAPSED_ENDPOINT_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r7-deg11-endpoint-collision-low/review-astra/review.md
+  lane: R7
+  depends_on:
+  - C_20260923_COLLAPSED_ACTIVE_TARGET_FIBRE
+  statement: >-
+    Exclude the two endpoint-collision curves p=t^3+t^2,
+    q=R+aQ with a=57 or 97, as complete irreducible active
+    support of an original plane Keller map.
+  result: >-
+    At each parameter the entire cubic p-fibre maps to one target point.
+    Three meridians in one local ball generate the full affine complement
+    group in a single fibre frame. The reviewed original-source
+    collapsed-active-fibre theorem therefore excludes the support,
+    including arbitrary inactive decorations. Combined with the
+    degree-eleven tacnode result, the literal degree-at-most-eleven
+    two-high-cusp polynomial class is closed.
+  boundary: >-
+    No admission of arbitrary R7 sources to this polynomial class,
+    higher-degree exclusion, or unrestricted JC2 follows.
+  files:
+  - research/autonomous-20260923/r7-deg11-endpoint-collision-low/proof.md
+  - research/autonomous-20260923/r7-deg11-endpoint-collision-low/check.py
+  - research/autonomous-20260923/r7-deg11-endpoint-collision-low/results.json
+  - research/autonomous-20260923/r7-deg11-endpoint-collision-low/candidate.patch
+  - research/autonomous-20260923/r7-deg11-endpoint-collision-low/freeze.json
+  - research/autonomous-20260923/r7-deg11-endpoint-collision-low/review-astra/review.md
+  - research/autonomous-20260923/r7-deg11-endpoint-collision-low/review-astra/oracle.py
+  - research/autonomous-20260923/r7-deg11-endpoint-collision-low/review-astra/results.json
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
