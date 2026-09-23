@@ -27,6 +27,9 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
     general R5-R7 remain open because generation and multi-active reduction are missing.
     One-fibre active-core transfer (C_20260923_ONE_FIBRE_ACTIVE_CORE, Luna IPWS) excludes a sole active
     curve with p(t)=a+c(t-t0)^r in one target coordinate, even with arbitrary inactive decorations.
+    Saturated multi-active weighted core (C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE, Luna IPWS):
+    sum e_i+sum Delta=mu-1-u; matched generating cores with affordable repetitions are excluded.
+    Common pure-power projections for all active components work despite arbitrary inactive decorations.
     G0 CLOSED (IPWS, R/g0-closure-review/). R1-R3 (smooth, residue-one, coprime irreducible, every hM>=1)
     excluded at SP scope: hM=1 IPWS; hM>=2 = CAP_hM (IPWS) + two-prime / T_hM consumers (IPWS), clause match
     in 08 s.3, coordinator record pending. Left: positive-loss singular Y (R5), f_j=1 (R4; Theorem R AP);
