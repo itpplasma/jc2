@@ -22039,6 +22039,42 @@ nodes:
   - research/autonomous-20260923/astra-r6-414-ege5-uniform/candidate.patch
   - research/autonomous-20260923/astra-r6-414-ege5-uniform/review-astra/review.md
 
+- id: C_20260923_R7_TRIGONAL_TWO_A6_DEG10_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/astra-r7-trigonal-marked/review-astra/review.md
+  lane: R7
+  depends_on:
+  - C_20260923_FRAME_FREE_DEFECT_REDUCTION
+  statement: >-
+    Exclude as complete active support every birational polynomial
+    curve p=t^3+t^2, deg q<=10, q'=h p', with transverse cusp
+    order at least seven at both critical parameters, allowing the
+    reviewed inactive decorations and singular finite normalizer.
+  result: >-
+    Exact local-jet classification gives q=lambda Q+P(p), lambda!=0,
+    where Q=486t^10+360t^9-1701t^8-2556t^7-980t^6.
+    This representative has two A6 cusps and three ordinary nodes.
+    A fresh certified full-affine-complement braid replay marks its
+    cusp groups as <a,c> and <b,c>, sharing a meridian and generating
+    G. Inclusion-exclusion yields D<=0 at every finite index, while
+    the reviewed actual complete-active-support budget gives D=1+u.
+  boundary: >-
+    The live mu=10 R7 permutation profile is not shown to have a
+    polynomial carrier in this degree-ten class. Higher-degree q,
+    arbitrary trigonal curves, general R7 and JC2 remain open.
+    Topology is exact-computation-scoped through Sage/sirocco.
+  files:
+  - research/autonomous-20260923/astra-r7-trigonal-marked/proof.md
+  - research/autonomous-20260923/astra-r7-trigonal-marked/candidate.patch
+  - research/autonomous-20260923/astra-r7-trigonal-marked/freeze.json
+  - research/autonomous-20260923/astra-r7-trigonal-marked/check.py
+  - research/autonomous-20260923/astra-r7-trigonal-marked/check.log
+  - research/autonomous-20260923/astra-r7-trigonal-marked/a6a6.g
+  - research/autonomous-20260923/astra-r7-trigonal-marked/topology.log
+  - research/autonomous-20260923/astra-r7-trigonal-marked/review-astra/review.md
+  - research/autonomous-20260923/astra-r7-trigonal-marked/review-astra/recomputed.g
+  - research/autonomous-20260923/astra-r7-trigonal-marked/review-astra/topology.log
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

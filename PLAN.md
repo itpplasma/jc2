@@ -41,6 +41,16 @@ meridian generation mechanism on the `mu=10` trigonal profile using its
 complete affine complement relations; a neighborhood-group action is not a
 falsifier.
 
+**Reviewed trigonal extension (23 September).** Every birational curve with
+`p=t^3+t^2`, `deg q<=10`, `q'=hp'`, and transverse cusp order at least seven
+at both critical parameters is polynomial-target-equivalent to one explicit
+two-A6/three-node curve. Its full affine complement has shared-meridian
+cusp groups generating the whole group, proving `FF(C)` at every index and
+excluding it as complete active Keller support under the reviewed source
+interface (`C_20260923_R7_TRIGONAL_TWO_A6_DEG10_EXCLUSION`). The live
+`mu=10` permutation profile has no proved admission to this degree-ten
+curve class; higher-degree trigonal supports remain open.
+
 **Coordinator state (23 September).** JC2 is OPEN. The residual map is
 [FA/23](research/final-assembly-20260921/23-coverage-refresh-20260923-loopC2.md), plus the top block of
 docs/frontier-index.md.
