@@ -18,6 +18,9 @@ superseded. A separate fresh Luna review now passes
 j=3/a2=17 finite-multibranch sector is excluded; the node-free complement
 was already separately reviewed. The e>=6 open entry below is superseded
 only for this end level. Other special levels, generic infinity and R6 remain open.
+The Luna-reviewed R4 f=2 smooth-prime cap adapter now supplies the actual
+peripheral lattice and preserves all other source pieces. It is a necessary
+interface only: the full covering/filling contradiction is still RED.
 
 ## 1. What moved since FA/12 (reviewed items first)
 

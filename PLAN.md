@@ -96,6 +96,11 @@ docs/frontier-index.md.
   F4 forces f=1 for an index-four component with only smooth/ordinary-cusp branches,
   and odd-prime passports restrict the whole residue map. These are necessary
   signatures, not an exclusion of the remaining R4 f=2 source.
+- Updated 23 September: C_20260923_R4_F2_SMOOTH_CAP_PERIPHERAL_ADAPTER is Luna IPWS
+  for the actual smooth missing-prime cap at arbitrary global residue degree f.
+  It gives pi_*(m_M)=e m and pi_*(lambda)=-f ell-[f(c-1)+1]m while retaining
+  every other boundary piece. At e=3,f=2 the fibre degree is 6/gcd(3,2B+1).
+  Full-piece covering and simultaneous S3 filling remain open, so R4 f=2 is not excluded.
 - Updated 23 September: the Luna-reviewed R7 attached-collapse corridor theorem
   C_20260923_R7_ATTACHED_COLLAPSE_CORRIDOR_EXCLUSION excludes exactly two active components with
   separated moving clusters and one shared B1 normal-tube frame, including an infinite equal-(4,7)

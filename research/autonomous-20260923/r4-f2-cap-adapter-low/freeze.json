@@ -1,0 +1,28 @@
+{
+  "base": "c575a723da6686c02a6961dcc6f6066e5fdde9e0",
+  "status": "AUTHOR-PROOF; no authority promotion",
+  "patch_sha256": "aa5be1add4f507636ae83517bcaac01ef3933f2dc00adfd02a8e55f7f7ceec37",
+  "files": {
+    "research/autonomous-20260923/r4-f2-cap-adapter-low/proof.md": "f6b3c59b29d34bd32b07d96acf16863a7c6b57cf1c2d8b8d698fd064dbf63c6f",
+    "research/autonomous-20260923/r4-f2-cap-adapter-low/check.py": "c946f2b57316628441d82d9678b5415b35cf463a809e26cb208ea181568fc276",
+    "research/autonomous-20260923/r4-f2-cap-adapter-low/check.log": "17f1ccfcaa6dda47b7399976aead57e469faeec82ffd2a2b319e0460ca949414"
+  },
+  "dependencies": {
+    "docs/cubic-ramification-and-residue-cover-bound.md": "a35f88a044655dc693d8e5127b4dcdc28bef2e54f95b7fc598ac81756fc28a7f",
+    "docs/audits/cubic-ramification-luna-20260923.md": "fab03e23aafc0840d3d5a5d1900107b432b8980cc2264dc28f03751ed4b82818",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+    "research/frontier-parallel-20260921/T123/higher-singularities/01-local-branch-budget.md": "2a871f323347a6389a026b7ae11ee23964342f169a0ed5a40394cc0d89a15a87",
+    "research/frontier-global-20260920/C/126-luna-review-t123-branch-separation.md": "6bfe38cca99e767a51f7e40a375e3cc380ac8a3215eed668cca2c63748389065",
+    "research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/03-marked-collar-repair.md": "90bee388ce6c7a95a3ffcd58817a8684f3647855c33e4059068765d9bc1b48aa",
+    "research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/proof.md": "41a1668098eb7b2bde38d7d0f14bcdf80aa0b0726c830da3f53f3de9a78a3aab",
+    "research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/review-luna-20260922/review.md": "ea40ba017e1c305795edde231d1a00acf855791b4c04cc9ca464402be49ebbbf",
+    "research/coord-20260922/w7r3-r2-r3-multiprime-cap-adapter/proof.md": "7903847d68615981ef644af30280b8113e536b706bde990708b2584a4d960707",
+    "research/coord-20260922/w7r3-r2-r3-multiprime-cap-adapter/review-opus/review.md": "1dfd0173a26c15e731a8b0751479410600c70aa1785a964ab0820b16177afdbc",
+    "research/coord-20260922/w7r3-r6a-cap-si-scope-audit/proof.md": "20cbeb70aa677dd3cb9dc02f997c90b2ffd3001dea770e1e30a16ad19fa602ad",
+    "research/autonomous-20260923/r4-residue-degree-max/proof.md": "f07378ab856e2b53894dc56d80c0bc6dffad9dee200d7db8dcde92b737ca7a4d",
+    "research/autonomous-20260923/r4-residue-degree-max/review-luna/review.md": "0817c498a96ce9be8648085afbc88c75d505c8e8bb227b0c263736216416af0b",
+    "research/connector-20260923/torus-cusp-residue/source-applications.md": "07fbb8d75eac2816b42af7f009e0863caba98fef6aca5b23020c8a7a24aa4f7a"
+  },
+  "check_exit_code": 0,
+  "check_scope": "Exact control Jacobian and finite lattice lift oracle only; not a topology test"
+}

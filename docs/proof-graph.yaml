@@ -18088,6 +18088,40 @@ nodes:
   - research/connector-20260923/torus-cusp-residue/check.py
   - research/connector-20260923/torus-cusp-residue/review-luna/review.md
 
+- id: C_20260923_R4_F2_SMOOTH_CAP_PERIPHERAL_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r4-f2-cap-adapter-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_INDEX_THREE_RESIDUE_COVER_BOUND
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260922_SI_BRIDGE_B_PERIPHERAL_REDUCTION
+  statement: >-
+    In the original plane Keller source and its full finite normalizer, compute
+    the selected smooth A1 missing-prime disk-cap peripheral map for normal
+    index e and arbitrary global residue degree f, without deleting any other
+    boundary components.
+  result: >-
+    With c=w_Q-n2+1 and B=t-c, pi_*(m_M)=e m and
+    pi_*(lambda)=-f ell-[f(c-1)+1]m. The torus image lattice has index ef.
+    The primitive lift of h=t m+ell is
+    ((fB+f-1)/g)m_M-(e/g)lambda, with g=gcd(e,fB+f-1) and fibre degree
+    ef/g. At e=3,f=2 this is <3m,-2ell-(2c-1)m> and degree
+    6/gcd(3,2B+1). C/126's full-boundary tree supplies finite separation
+    of distinct missing primes; smoothness alone does not.
+  boundary: >-
+    Necessary actual-source cap and peripheral interface only. Other missing
+    primes and their fillings remain present. The degree-twelve non-Keller
+    finite-map control satisfies the slope. No full-piece gluing or
+    simultaneous S3 filling obstruction is proved; R4 f=2 and JC2 remain open.
+    The exact checker covers arithmetic and the finite control, not topology.
+  files:
+  - research/autonomous-20260923/r4-f2-cap-adapter-low/proof.md
+  - research/autonomous-20260923/r4-f2-cap-adapter-low/check.py
+  - research/autonomous-20260923/r4-f2-cap-adapter-low/check.log
+  - research/autonomous-20260923/r4-f2-cap-adapter-low/freeze.json
+  - research/autonomous-20260923/r4-f2-cap-adapter-low/review-luna/review.md
+
 - id: C_20260923_R6_SPECIAL_46_I1_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r6-special-infinity-max/review-luna/review.md
