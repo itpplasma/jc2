@@ -46,9 +46,10 @@ Shared must-reads: the [registry](docs/results-registry.md), its
 [assessment](research/coord-20260922/registry/assessment.md), and the
 [R1 crosswalk](research/coord-20260922/relation-r1-programme/README.md).
 
-Coordinator (Claude, user-appointed 22 September evening). Model policy by
-user override: Sonnet workers replace Astra Low; Opus replaces Astra Max.
-Authors never review themselves. The [fifth reassessment](research/coord-20260922/big-picture/round-5.md)
+Coordinator (Claude, user-appointed 22 September evening). Current user model
+policy: Astra Low first authorship attempts, Astra Max for escalation and
+strategy, and fresh Luna agents for independent reviews. Earlier valid
+reviews retain their scope. Authors never review themselves. The [fifth reassessment](research/coord-20260922/big-picture/round-5.md)
 supersedes round 4.
 
 **Connection lane has no slack.** The [reviewed no-slack theorem](research/coord-20260922/no-slack-genus-drop/proof.md)
