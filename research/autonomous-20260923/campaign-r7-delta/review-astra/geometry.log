@@ -1,0 +1,11 @@
+infinity branch: -3*b**2*u**7/4 - b*u**7 + 2*e*u**6 + 5*u**7 + 2*u**5 + u**3
+exception -1 fibre -1 equals y^4
+C1 multiplicity 2 tangent cone h**2 + y**2
+C2 multiplicity 1 tangent cone -h/4
+exception -2 fibre 0 equals y^4
+C1 multiplicity 1 tangent cone -h
+C2 multiplicity 2 tangent cone -2*h**2 + y**2
+AB -4*b**3
+AT 4*(9*b + 8)**2
+BT 4*(3*b + 2)*(3*b + 8)**2
+PASS

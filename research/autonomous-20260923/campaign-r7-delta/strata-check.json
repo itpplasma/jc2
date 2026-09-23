@@ -1,0 +1,45 @@
+{
+  "resultants_z": {
+    "A_B": "-4*b**3",
+    "A_T": "4*(9*b + 8)**2",
+    "B_T": "4*(3*b + 2)*(3*b + 8)**2"
+  },
+  "e_zero": {
+    "A": "b**2*(b + 1)",
+    "B": "b**2*(b + 2)",
+    "T": "(3*b + 4)**3"
+  },
+  "A_normalization": {
+    "b": "-4*u**2 - 1",
+    "e": "u*(-4*u**2 - 1)",
+    "open_polynomial": "u*(4*u**2 + 1)*(12*u**2 + 1)*(36*u**2 + 1)"
+  },
+  "B_normalization": {
+    "b": "-2*r**2 - 2",
+    "e": "-r*(r**2 + 1)",
+    "open_polynomial": "r*(r**2 + 1)*(3*r**2 - 1)*(3*r**2 + 2)"
+  },
+  "A_intersections_on_C1_normalization": "(4*u**2 + 1)*(w**2 + 1)*(12*u**2 + 8*u*w - 1)/4",
+  "T_normalization": {
+    "b": "-36*t**2 - 4/3",
+    "e": "108*t**3",
+    "open_polynomial": "t*(27*t**2 - 1)*(54*t**2 + 1)*(81*t**2 + 1)"
+  },
+  "T_intersections_on_C1_normalization": "4*(9*t*w - 1)**2*(81*t**2 - 18*t*w - 1)/27",
+  "x_projection_resultants": {
+    "A": "-(4*u**2 + 1)**2*(x + 1)**2*(-144*u**4 + 64*u**2*x + 24*u**2 - 1)/16",
+    "T": "-16*(81*t**2*x - 1)**2*(-6561*t**4 + 324*t**2*x + 162*t**2 - 1)/729"
+  },
+  "infinity_contact": "-3*bi**2*ui**7/4 - bi*ui**7 + 2*ei*ui**6",
+  "anchors": {
+    "A": [
+      "-5",
+      "5"
+    ],
+    "T": [
+      "-16/3",
+      "4"
+    ]
+  },
+  "all_assertions": "PASS"
+}

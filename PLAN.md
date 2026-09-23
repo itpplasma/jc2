@@ -43,6 +43,17 @@ inactive decorations. Together with the tacnode result this closes the
 literal degree-at-most-eleven two-high-cusp class; higher degrees and
 arbitrary R7 admission remain open.
 
+**R7 nodal III* Delta closure (23 September).** Fresh Astra review and
+correction addendum exclude the complete active cubic pair
+`C1:y²=x(x+1)²`, `C2:(y-e)²=(x-b)(x+1+b/2)²` at every point of the
+three Delta loci `A∪B∪T`, at all nontrivial degrees and with arbitrary
+inactive decorations (`C_20260923_R7_NODAL_III_DELTA_EXCLUSION`).
+Simultaneous embedded resolution transports the full marked complement
+on each true open stratum; exact anchor presentations give `π1=Z²`.
+Original-source disjoint branch supports rule out the nodal components.
+Exceptional points use exact local generation and previously reviewed
+line/order-four exclusions. Other R7 support types and row 8c remain open.
+
 **R6(b) `(6,9), I=1` partial closure (23 September).** The reviewed
 same-source trefoil cable calculation excludes `gcd(e,14-j)=1` and the
 entire literal levels `j=1,7,13,17` at every normal index

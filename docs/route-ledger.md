@@ -8013,3 +8013,17 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   parameters, not arbitrary tacnode representations or higher-degree
   supports ([proof](../research/autonomous-20260923/r7-trigonal-degree11-low/proof.md),
   [Astra review](../research/autonomous-20260923/r7-trigonal-degree11-low/review-astra/review.md)).
+
+- **The nodal III* Delta complement can be transported by the full
+  projective pair.** On each of the three true parameter opens, a fixed
+  embedded resolution including infinity preserves the full affine
+  complement and labelled meridians. Exact anchor presentations reduce
+  to `Z²`; actual source disjointness of the two branches at a node
+  makes either nodal component inactive, contradicting the stipulated
+  complete active pair. Exceptional points require exact local
+  generation or the already reviewed order-four and `b=-2/3` results.
+  This closes that exact R7 family at all degrees; it does not assert
+  group constancy across node-tangencies or close other R7 supports
+  ([proof](../research/autonomous-20260923/campaign-r7-delta/proof.md),
+  [Astra review](../research/autonomous-20260923/campaign-r7-delta/review-astra/review.md),
+  [correction addendum](../research/autonomous-20260923/campaign-r7-delta/review-astra/addendum-v2.md)).

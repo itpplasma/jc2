@@ -22405,6 +22405,47 @@ nodes:
   - research/autonomous-20260923/r7-deg11-endpoint-collision-low/review-astra/oracle.py
   - research/autonomous-20260923/r7-deg11-endpoint-collision-low/review-astra/results.json
 
+- id: C_20260923_R7_NODAL_III_DELTA_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/campaign-r7-delta/review-astra/addendum-v2.md
+  lane: R7
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260923_R7_NODAL_III_ORDER4_EXCLUSION
+  statement: >-
+    Exclude complete ramified nonproper active support equal to the
+    exact nodal-cubic pair C1:y^2=x(x+1)^2 and
+    C2:(y-e)^2=(x-b)(x+1+b/2)^2 at any point of the three Delta
+    parameter loci A union B union T, for every nontrivial degree.
+  result: >-
+    Each true open stratum has a simultaneous embedded resolution
+    of the projective pair including infinity; marked full affine
+    complement groups therefore transport from exact A and T anchors.
+    Certified affine van Kampen relators and hand Tietze reductions
+    give Z^2 at both anchors. The nodal branch meridians are equal
+    in that abelian group but disjoint in the actual Keller action,
+    contradicting complete active support. The remaining parameter
+    points are excluded by exact local generation or already reviewed
+    order-four and b=-2/3-line results. Inactive decorations persist
+    under the reviewed original-source purity interface.
+  boundary: >-
+    This closes the literal Delta pair only, not arbitrary R7
+    supports or unrestricted JC2. The raw anchor groups retain
+    exact-computation-scoped Sage/Sirocco provenance.
+  files:
+  - research/autonomous-20260923/campaign-r7-delta/proof.md
+  - research/autonomous-20260923/campaign-r7-delta/candidate.patch
+  - research/autonomous-20260923/campaign-r7-delta/freeze.json
+  - research/autonomous-20260923/campaign-r7-delta/strata_oracle.py
+  - research/autonomous-20260923/campaign-r7-delta/strata-check.json
+  - research/autonomous-20260923/campaign-r7-delta/zvk_gen.sage
+  - research/autonomous-20260923/campaign-r7-delta/A-raw.log
+  - research/autonomous-20260923/campaign-r7-delta/T-raw.log
+  - research/autonomous-20260923/campaign-r7-delta/review-astra/review.md
+  - research/autonomous-20260923/campaign-r7-delta/review-astra/addendum-v2.md
+  - research/autonomous-20260923/campaign-r7-delta/review-astra/check_v2.py
+  - research/autonomous-20260923/campaign-r7-delta/review-astra/v2-input-check.json
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
