@@ -20,6 +20,10 @@ no new chart-admission or composite-degree claim is made.
 The shared-end two-(2,3)-cubic exclusion outside III* also has a fresh
 Luna review with twelve exact stratum replays. Its prior Opus scope is
 unchanged; III* remains RED.
+The three bb6 sole-active S1/S2/S3 benchmarks are excluded by a fresh
+Luna-reviewed application of the existing one-fibre active-core theorem.
+Their abstract permutation examples are intransitive. Genuine H3 still
+requires an active curve outside the collapsed-fibre contract.
 
 ## 1. What moved since FA/13 (reviewed items first)
 
@@ -41,8 +45,9 @@ Unreviewed, evidence only: `R/bb6-r6c-4-14-bad-values/` (ECS, single oracle: Gal
 of degrees 2,2,2,2,4,6,11; pi_1=Z at the 8 quadratic-orbit values, 21 timed out at 120 s,
 orbit uniformity unproved); `R/bb6-r4-f2-smallest/` (AP: at mu=11 the C3 budget forces a
 reducible divisor, 8 from the f=2 component plus 2 from a second one; no source built);
-`R/bb6-r7-sole-active-falsifier/` (ECS: abstract rho pass the naive cycle-type filter on the
-three smallest supports; no exclusion). Its "test"/"placeholder" index entries are stale.
+`R/bb6-r7-sole-active-falsifier/` (ECS: abstract rho passes a naive cycle-type
+filter, but its S1/S2/S3 supports are excluded by the reviewed one-fibre
+application and its displayed examples are intransitive).
 
 Combined chart reading (not a new claim): inside the exact bb2 chart, deg_u P<=2 (Luna
 quadratic-output theorem) and deg_u P=3 (C3) fall at every E1 pole order, and every output of
@@ -106,8 +111,8 @@ open" is superseded inside the chart (p_2=4, 6 <=7 at pN=38).
   closed); k>=3 with a shared end ((B_k)). Smallest: (V) at mu=9. (ii) Equal kappa beyond (2,3):
   g>=2, smallest (2,3) vs (4,6); both-noncoprime pairs. (iii) E=0 AM chains, smallest
   (k,m,e)=(3,9,3), degrees (18,27). (iv) mu=6, H=S_3 datum with r_0>=3, smallest Gamma_0 of
-  type (3,4) with an A_2 cusp against a (2,s) partner. (v) Sole-active supports (H3): smallest
-  the three bb6 supports (single active W, inactive companions sharing W's end).
+  type (3,4) with an A_2 cusp against a (2,s) partner. (v) Sole-active supports (H3) outside
+  the reviewed one-fibre contract; the three bb6 active-cusp/inactive-line benchmarks are closed.
 * **R4 f=2.** Smallest: mu=11, reducible split (f=2 component contributing 8, second ramified
   component contributing 2), no source constructed or excluded.
 
@@ -139,7 +144,9 @@ theorem ST (IPWS): reaches 5 of 7 strata. 13. Finite rho search VL8 (ECS): close
 at mu<=8 (52 and 10 noncommuting degree-<=6 quotients); budget plus Lemma F is not
 contradictory on (L) at general mu.
 **R7 sole-active (H3).** Local fixed-core and tube shortcuts retired (Luna controls). Naive
-cycle-type filter (bb6 ECS): passes on all three smallest supports; it ignores kappa, (B), T1.
+cycle-type filter (bb6 ECS): passes on three abstract supports but ignores transitivity,
+kappa, (B), T1. All three supports are already excluded under their stipulated inactive-line
+contract by the Luna-reviewed one-fibre theorem application.
 **R7 E=0 chains.** Unchanged (Theorem P e=1; Henon parity; mod-p slices; (3,9,3) timeout).
 **R4 f=2.** LC-k passports; cap adapter (IPWS): peripheral lattice only (degree-12 control passes).
 
@@ -187,6 +194,6 @@ Graph nodes owed (IPWS): ST and VL8, R6(a') I=2
 lemma at composite u-degree; SE silent at III*; w11r2 L<9 enumeration non-decisive. Reviews
 owed: bb6 r6c bad values (ECS, single oracle), bb6 r4-f2 budget pin, C3 s.5 prime-degree
 remark, bb4 two-level-u, bb2 s.1 (4,14) coverage. Corrections: see s.1 (sole-active
-placeholder line; bb6 "z1=2,4 OPEN" superseded inside the chart). Non-claims: no status
-changes; AP/ECS is evidence only; minima are record minima; the chart composition is a reading;
+S1/S2/S3 closed; bb6 "z1=2,4 OPEN" superseded inside the chart). Non-claims:
+AP/ECS is evidence only; minima are record minima; the chart composition is a reading;
 every in-chart exclusion inherits the open chart universality. JC2 remains OPEN.

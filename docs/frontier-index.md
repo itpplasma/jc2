@@ -11,7 +11,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   bb6 r8c-cubic-fibre-qk: Thm C3 gives a class-wide cubic-coordinate polynomial inverse and excl row-8c deg_u=3 in the exact global chart; Opus+Luna IPWS (C_20260923_CUBIC_SOURCE_COORDINATE_INVERSE) R/bb6-r8c-cubic-fibre-qk/
   bb6 r6b-a17e5-review: IPWS confirms special (4,10) e=5 a2=17 excl at cap contract R/bb6-r6b-a17e5-review/
   bb6 r7-equal-kappa-strata: Thm ST excl 5/7 strata; (V)/(L) mu>=9 open R/bb6-r7-equal-kappa-strata/
-  bb6 r7-sole-active-falsifier: no progress, placeholder test entry only R/bb6-r7-sole-active-falsifier/
+  bb6 r7-sole-active-falsifier: S1/S2/S3 benchmarks are already excluded by the one-fibre active-core theorem under their stated inactive-line contract (fresh Luna application C_20260923_R7_SOLE_ACTIVE_S123_EXCLUSION); the displayed abstract permutations are intransitive. General H3 remains OPEN R/bb6-r7-sole-active-falsifier/
   bb6 r6c-4-14-bad-values: 4/7 Galois orbits of 29 bad values pi_1=Z; 21 timed out R/bb6-r6c-4-14-bad-values/
   bb6 r6a-i2-46-instance: mu=9 (4,6) I=2 instance excl off bad set E; IPWS R/bb6-r6a-i2-46-instance/
   bb6 r4-f2-smallest: budget pins mu=11 f=2 split to 8+2; no source built (OPEN) R/bb6-r4-f2-smallest/
@@ -140,6 +140,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
     general R5-R7 remain open because generation and multi-active reduction are missing.
     One-fibre active-core transfer (C_20260923_ONE_FIBRE_ACTIVE_CORE, Luna IPWS) excludes a sole active
     curve with p(t)=a+c(t-t0)^r in one target coordinate, even with arbitrary inactive decorations.
+    Its fresh Luna-reviewed S1/S2/S3 application excludes the three bb6 active-cusp/inactive-line benchmarks; none is a residual H3 candidate (C_20260923_R7_SOLE_ACTIVE_S123_EXCLUSION).
     Saturated multi-active weighted core (C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE, Luna IPWS):
     sum e_i+sum Delta=mu-1-u; matched generating cores with affordable repetitions are excluded.
     Common pure-power projections for all active components work despite arbitrary inactive decorations.

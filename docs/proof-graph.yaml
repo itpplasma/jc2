@@ -16153,6 +16153,37 @@ nodes:
   - research/connector-20260923/one-fibre-active-core/proof.md
   - research/connector-20260923/one-fibre-active-core/review-luna/review.md
 
+- id: C_20260923_R7_SOLE_ACTIVE_S123_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r7-sole-active-s123-application/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_ONE_FIBRE_ACTIVE_CORE
+  statement: >-
+    Apply the reviewed one-fibre active-core theorem to the three bb6
+    sole-active S1/S2/S3 benchmark supports, assuming an actual plane
+    Keller map whose complete nonproper divisor has the displayed
+    active cusp and only the stipulated inactive vertical lines.
+  result: >-
+    The active curves y^2=x^3 and y^2=x^5 have finite birational
+    polynomial normalizations (t^2,t^3) and (t^2,t^5). Their first
+    target-coordinate fibre over zero is the singleton {0}, so the
+    reviewed one-fibre theorem excludes every noninvertible Keller
+    source with these complete active/inactive supports. The older
+    displayed degree-five and degree-three abstract permutation
+    examples fix a sheet and are not transitive.
+  boundary: >-
+    This is a literal application of the unchanged one-fibre theorem,
+    not a general sole-active result. Equations for the curves alone
+    do not establish a Keller source or inactivity of the lines.
+    Active lines, active curves without a collapsed normalization
+    fibre, other H3 supports and unrestricted JC2 remain open.
+  files:
+  - research/connector-20260923/one-fibre-active-core/proof.md
+  - research/connector-20260923/one-fibre-active-core/review-luna/review.md
+  - research/coord-20260922/bb6-r7-sole-active-falsifier/proof.md
+  - research/autonomous-20260923/r7-sole-active-s123-application/review-luna/review.md
+
 - id: C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/connector-20260923/multi-active-saturation/review-luna/review.md

@@ -385,6 +385,12 @@ is Luna-reviewed: a sole active branch with a polynomial normalization whose
 one target-coordinate fibre has a single point also generates the required
 local group. Hence that configuration is excluded with arbitrary inactive
 components. General active curves still need a generation producer.
+The fresh Luna-reviewed literal application
+`C_20260923_R7_SOLE_ACTIVE_S123_EXCLUSION` closes the three bb6
+sole-active benchmarks with active `y^2=x^3` or `y^2=x^5` and inactive
+vertical lines: their normalizations have `x=t^2` and a singleton fibre
+over zero. The old displayed permutation examples are intransitive.
+The H3 search must start outside this collapsed-fibre contract.
 The [saturated multi-active budget](research/connector-20260923/multi-active-saturation/review-luna/review.md)
 is also Luna-reviewed: on the same etale open, `sum e_i + sum Delta_y = mu-1-u`.
 Matched generating local groups are impossible when their repeated-component
