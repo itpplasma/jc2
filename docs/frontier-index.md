@@ -5,7 +5,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 (`sed -n 1,20p`) before reading more. Routing: `docs/repo-atlas.md` (every programme, by theme), `PLAN.md` (queue),
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
-  TRUE RESIDUAL (23 Sep c): research/final-assembly-20260921/10-coverage-refresh-20260923c.md = RED row 8c (gate; (1,9) j=2 two patterns),
+  TRUE RESIDUAL (23 Sep d): research/final-assembly-20260921/11-coverage-refresh-20260923d.md = RED row 8c (gate; j=2 mu>54 multi-piece W_k; (N) leaf z!=0; nodal o=3), R5(ii) hM=1 t=2 COND + hM>=2, R6, R7, R4 f=2;
   bb1 r8c-keller-leading-forms: (N)-leaf extremal sub-cell excl AUTHOR-PROOF R/bb3-r8c-keller-leading-forms/
   bb1 r8c-B-orbit-bound: j=2 patterns excl at mu=54 IPWS; mu>54 OPEN R/bb3-r8c-B-orbit-bound/
   bb1 r8c-B-review: IPWS for (B),(O),(J2); j=2 leaf 2 patterns open R/bb3-r8c-B-review/
