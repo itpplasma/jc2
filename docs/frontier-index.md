@@ -179,6 +179,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │                                             R/w4r2-gen-p-general-degree/
       │    w4r2 edge-multibranch-scan: placeholder only, no scan run                            OPEN
       │                                             R/w4r2-edge-multibranch-scan/
+      │    w4r3 gen-p-shelling: Lemma G,Sh AUTHOR-PROOF; Thm B reduced to cond.(E), unresolved    progress
+      │                                             R/w4r3-gen-p-shelling/
+      │    w4r3 nonnode-multibranch-scan: 2 bidg(3,4) curves abelian pi_1=Z; GAP step untested  no-progress
+      │                                             R/w4r3-nonnode-multibranch-scan/
+      │    w4r3 gen-p-exact-oracle: sirocco braid_monodromy oracle setup; base-pt corresp. unresolved  OPEN
+      │                                             R/w4r3-gen-p-exact-oracle/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
