@@ -57,6 +57,12 @@ docs/frontier-index.md.
   any finite rooted tree whose whole-component clusters generate in one frame and whose child
   corridors follow their actual parent normal tubes. A three-component cusp star satisfies the
   target geometry; no result makes this contract automatic for residual R7 supports.
+- Updated 23 September: C_20260923_R7_TUBE_LONGITUDE_CONTROL proves a based tube-completion
+  criterion: the connector is acquired if its generic meridian and every encircled puncture's
+  full local group are already acquired in the same frame. A finite degree-five polynomial
+  map shows why a tube longitude may carry an unacquired crossing factor despite a retained
+  sheet. This is a non-Keller control; the actual-source producer of those local groups remains
+  open for general R7.
 - Updated 23 September: C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION excludes the
   actual one-prime R5(ii) solid-torus sector (t<=1), all D>=2 and degrees, by an all-degree
   trace reduction and two Stein contradictions. C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION
@@ -97,6 +103,12 @@ docs/frontier-index.md.
   P-only critical-point checkpoint: an exact marked z=(0,3,1) polynomial P is a global
   submersion. Its M-regular mates all contract the same source line, so it is not a Keller
   example. A joint P,Q argument remains necessary for the open non-extremal pattern.
+- Updated 23 September: C_20260923_ROW8C_JOINT_MATE_QUADRATIC_EXCLUSION supplies that
+  joint argument for the first z=(0,3,1) pattern in the exact original marked bb2 plane
+  chart, for arbitrary lawful beta and every polynomial mate degree. The Jacobian forces
+  a square quadratic coefficient; finite-root and same-M infinity regularity then make
+  its mate equation impossible. Whether every actual residual row-8c source supplies
+  this chart is a separate OPEN adapter, so general row 8c remains open.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;

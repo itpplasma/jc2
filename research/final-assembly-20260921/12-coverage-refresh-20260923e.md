@@ -6,7 +6,7 @@ states. Key: IPWS = INDEPENDENT-PASS-WITH-SCOPE, AP = AUTHOR-PROOF, COND = CONDI
 EXACT-COMPUTATION-SCOPED. `R/` = `research/coord-20260922/`, `AU/` = `research/autonomous-20260923/`,
 `CN/` = `research/connector-20260923/`, `FA/` = `research/final-assembly-20260921/`.
 Inputs: FA/08, FA/11, `R/bb4-*` with `review-opus/`, the w11r* packets (absorbed in FA/10, nothing
-new), `FA/audit-20260923/audit.md`, and the parallel commits `1e5f3526..2ff9328c`. JC2 remains OPEN.
+new), `FA/audit-20260923/audit.md`, and the parallel commits `1e5f3526..bc70f47e`. JC2 remains OPEN.
 
 ## 1. What moved since FA/11 (reviewed items first)
 
@@ -23,6 +23,8 @@ new), `FA/audit-20260923/audit.md`, and the parallel commits `1e5f3526..2ff9328c
 | bb4 Theorem AM1 (a) Lemma P, (b), (c) | IPWS (Opus) | (N) leaf (3,7,4) in NQ scope: every nonconstant S in O(Y) has an N-pole; in_N P, in_N Q are scalar times proper powers; FA/11 checkpoint z=(0,3,1), p_N=19, deg P\|L0=1 EXCLUDED; the leaf reduces to the AM-stuck sub-cell. s.5 no-go is heuristic, unreviewed | `R/bb4-r8c-am-reduction-twig/` |
 | bb4 Theorem SP | IPWS (Opus) | actual Keller map whose ramified part is exactly two components with separated ends at L_inf: excluded, any i_p, tangencies, singular C_i, any Y. FA/11 RED item (d) (mu=27, Y singular at both cusp Z-points) "as recorded is closed". The Corollary on all 60 w11r2 configurations holds only if w11r2's separated-end reading of the (N)/(1,9) leaf is right (unchecked) | `R/bb4-cex-realize-survivors/` |
 | bb4 (TL), (Gen), S= | IPWS (Opus) | equal slope, DISTINCT kappa, one coprime (r0,s0), other of type g(r0,s0) A1-normalized, (N)-position; the Keller exclusion holds at T*'s scope (T*.1-3, Theorem P, S1/S3, (B1)) | `R/bb4-r7-sequal-gen/` |
+| Row 8c joint mate at z=(0,3,1) | IPWS (Luna), dd72e915 | any Keller pair supplying the marked bb2 plane chart, any lawful beta, all mate degrees: P's u^2 coefficient is a square and joint M-regularity kills its odd part. Universal applicability of the chart to residual row 8c OPEN | `AU/row8c-joint-mate-low/` |
+| R7 tube longitude | IPWS (Luna) control, bc70f47e | acquiring meridian and full local groups at every encircled puncture in one frame acquires the tube; tube membership plus retention alone fails (degree-5 node) | `C_20260923_R7_TUBE_LONGITUDE_CONTROL` |
 | bb4 hM=2 Sigma identity and corner-2 obstruction | IPWS of the COND implication only | superseded: the Luna H=2 results above close hM=2 without H2/row 8c | `R/bb4-r5ii-hm2-sigma-premise/` |
 
 Unreviewed (AP/ECS), evidence only: `R/bb4-r8c-two-level-u` ((S), (K)); `R/bb4-r7-s3-s4-falsifier`
@@ -68,7 +70,8 @@ unfinished); `R/bb4-r6b-4-10-gap` (no progress); `CN/torus-cusp-residue/` (LC-k,
   bb2 J=0 model), with deg A|L0>=2 or a_N>19 deg A|L0.
   (c) Marked nodal (N)/(1,9) o=3 attachment (peripheral action permits it).
   (d) j>=3, and row 8c beyond the (N)/(1,9) leaf.
-  Removed: FA/11 (d) mu=27 singular-Y (SP review); the (N)-leaf checkpoint z=(0,3,1), p_N=19.
+  Removed: FA/11 (d) mu=27 singular-Y (SP review); the (N)-leaf checkpoint z=(0,3,1), p_N=19 (AM1),
+  and z=(0,3,1) in the marked bb2 chart for every mate degree (joint mate, Luna).
 * **R5(ii).** All-singular, H>=3 missing primes, non-special coprime end. Smallest: H=3, three
   singular quotient caps (g_i, e_i) with 2<=g_i<=e_i-1; the outer boundary has three cone points and
   need not be a lens space, so the H=2 L-space argument does not apply as written.
@@ -114,8 +117,7 @@ no cusp cutoff at (4,10); Python end-class enumeration infeasible). New: 7. GAP 
 Wirtinger presentation of pi_1(S^3 \ C_{2,17}(T(2,5))) (bb4): 31 generators hit the index-3 wall;
 the 4-generator reduction has a 651,951-letter relator. 8. The SI bounded end-cover exclusion
 reaches mu<=8 only; the special (4,6) closure uses special infinity (audit H1).
-**R6(c).** Instance-by-instance pi_1 samples (ECS); no class argument; equisingularity along a3 open.
-**R7 multi-active and sole-active.** FA/09-11 items 1-7 stand (fixed core, common fibre, cubic shear,
+**R6(c).** Instance pi_1 samples (ECS) only; no class argument. **R7 multi-active and sole-active.** FA/09-11 items 1-7 stand (fixed core, common fibre, cubic shear,
 degree drop, corridor). New: 8. Meridian-order filter on S3/S4 (bb4, ECS): regular abelian rho forces
 ord = m_i, which excludes neither support at m_i in {2,3,4}; m_i not pinned. 9. Tree corridor (IPWS):
 needs whole-cluster generation in one frame, not automatic. 10. For sole-active supports, row 8c
@@ -138,8 +140,9 @@ slices (bb4): unit ideals on slices of expected dimension -1, hence no informati
    **Claude** (end check, S4); **connector / Sol / Astra** (shared-end product). Fresh Luna review.
 2. **Row 8c AM-stuck sub-cell by the Jacobian at E3 (duplicated).** Mechanism: in the stuck state use
    (Q1)-(Q2) on L0 (a | d, c | d') with the E3-form dependence (weights (1,-5), J weight shift +4)
-   to force a | c; first checkpoint (a,c)=(2,3), deg A|L0=2. Team: **Claude**; **connector / Sol /
-   Astra** duplicate via the Newton polygon of dP^dQ = du^df at E3 and N.
+   to force a | c; first checkpoint (a,c)=(2,3), deg A|L0=2; reuse the joint-mate leading-u Jacobian
+   descent (dd72e915). Team: **Claude**; **connector / Sol / Astra** duplicate via the Newton polygon
+   of dP^dQ = du^df at E3 and N, plus the universality of the marked bb2 chart.
 3. **R5(ii) all-singular H>=3.** Mechanism: extend the lens-space argument. Either show the resolved
    normalizer core's outer boundary is still an L-space (a small Seifert space; the L-space criterion
    used must be quote-checked), or replace it by the
@@ -173,6 +176,5 @@ the conditional implication "H2 + ed46542e s.3 => exclusion", now superseded. Gr
 nodes owed: AM1 (a)-(c), SP, (TL)/(Gen)/S= (all IPWS). Route ledger: AM elimination stops at the stuck
 state (bb2 J=0 model, (a,c)=(2,3)); Seifert-only two-level (U) insufficient; mod-p slices of negative
 expected dimension carry no information. Reviews owed: bb4 two-level-u, bb4 mu6 typing, CN LC-k and
-source-applications, the SP application to S4, the (N) repair. Non-claims: no graph status changes;
-AP/ECS items are evidence only; smallest instances are record minima; the S4 and mu=6 compositions are
-coordinator readings. Unrestricted JC2 remains OPEN.
+source-applications, the SP application to S4, the (N) repair. Non-claims: no status changes; AP/ECS
+is evidence only; minima are record minima; S4 and mu=6 compositions are readings. JC2 remains OPEN.
