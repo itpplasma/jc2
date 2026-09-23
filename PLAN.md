@@ -207,6 +207,13 @@ docs/frontier-index.md.
   polynomial inverse and all four identities. It applies to a row-8c chart only when
   that chart is actually produced on the original plane; no general quadratic producer
   or unrestricted JC2 conclusion follows.
+- Updated 23 September: C_20260923_CUBIC_SOURCE_COORDINATE_INVERSE is fresh
+  Luna IPWS for the parallel cubic class. If either output has degree three
+  in a specified global source coordinate, its leading coefficient is
+  constant, the pair has an explicit normal form, and all four inverse
+  identities hold, with no mate-degree bound. This excludes the row-8c
+  u-degree-three slice only inside an actual global marked plane chart.
+  Composite u-degrees, chart production and unrestricted JC2 remain open.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;

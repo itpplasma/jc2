@@ -13,6 +13,10 @@ Post-base correction: the fresh Luna-reviewed R4 f=2 cap cone filter
 (`C_20260923_R4_F2_CAP_CONE_FILTER_CONTROL`) adds a necessary actual-source
 S3 restriction, but an exact six-sheet collar cover survives it. R4 f=2
 remains RED pending the full complementary cover and actual filling slopes.
+The cubic one-coordinate inverse theorem and its chart-scoped row-8c
+u-degree-three consumer now also have a fresh independent Luna review.
+Its class-wide normal form gives all four polynomial inverse identities;
+no new chart-admission or composite-degree claim is made.
 
 ## 1. What moved since FA/13 (reviewed items first)
 

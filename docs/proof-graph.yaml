@@ -19241,6 +19241,39 @@ nodes:
   - research/autonomous-20260923/quadratic-keller-classification-low/proof.md
   - research/autonomous-20260923/quadratic-keller-classification-low/freeze.json
   - research/autonomous-20260923/quadratic-keller-classification-low/review-luna/review.md
+
+- id: C_20260923_CUBIC_SOURCE_COORDINATE_INVERSE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bb6-r8c-cubic-fibre-qk/review-luna/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: >-
+    For a plane Keller pair in global polynomial source coordinates
+    C[f,u], prove the four inverse identities when either output has
+    exact degree three in u, without a bound on the mate degree or
+    a condition at infinity.
+  result: >-
+    If P=A(f)u^3+B(f)u^2+C(f)u+D(f) has a polynomial constant-
+    Jacobian mate, A=a^3 is a nonzero constant. With
+    v=a*u+B/(3a^2), one has P=v^3+c1*v+lambda*f+c0 and
+    Q=E(P)+s*v for constants a,lambda,s nonzero with
+    a*lambda*s=J(P,Q). The displayed target inverse first solves
+    v=(Q-E(P))/s, then f=(P-v^3-c1*v-c0)/lambda, then
+    u=(v-B(f)/(3a^2))/a. Both compositions yield all four identities.
+    The same holds after interchanging the two outputs. Hence an
+    actual row-8c source with a global marked bb2 chart and either
+    output of u-degree three is excluded.
+  boundary: >-
+    The exact global two-variable polynomial source is essential.
+    The theorem does not produce the marked chart for every row-8c
+    source or address composite u-degrees. The prime-degree remark
+    in the author packet is not reviewed here. No unrestricted JC2
+    conclusion follows. Finite symbolic and finite-field oracles are
+    corroboration only; the reviewed algebraic proof is load-bearing.
+  files:
+  - research/coord-20260922/bb6-r8c-cubic-fibre-qk/proof.md
+  - research/coord-20260922/bb6-r8c-cubic-fibre-qk/review-opus/review.md
+  - research/coord-20260922/bb6-r8c-cubic-fibre-qk/review-luna/review.md
 - id: C_20260923_R7_RK_PRODUCT_SECTOR_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/w9r3-rk-product-fibre-cap-census/review-opus/review.md
