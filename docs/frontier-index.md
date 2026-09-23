@@ -191,6 +191,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │                                             R/w5r1-lit-libgober-twisted-divisibility/
       │    w5r1 class2-nonabelian-rt1-scan: deg(4,5) tacnode+4node cert., pi_1=Z, no survivor  no-progress
       │                                             R/w5r1-class2-nonabelian-rt1-scan/
+      │    w5r2 g-level-gen-p: Thm R(ii) AUTHOR-PROOF reduction; (iii) transitivity ungated    progress
+      │                                             R/w5r2-g-level-gen-p/
+      │    w5r2 multibranch-retained-count: COUNT n_x<=bd-(b-1)mu AUTHOR-PROOF, not new (C/288)  progress
+      │                                             R/w5r2-multibranch-retained-count/
+      │    w5r2 smooth-branch-nonabelian-scan: 2-tacnode ansatz forces uncontrolled 8-pt locus  no-progress
+      │                                             R/w5r2-smooth-branch-nonabelian-scan/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
