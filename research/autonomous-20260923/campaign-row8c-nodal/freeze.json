@@ -1,0 +1,17 @@
+{
+  "base_commit": "7fd12672774d596936d5a1bb151a10fa588ccc49",
+  "review_scope": "sign derivation; plane adjunction boundary-divisor identities (A); aggregate no-go (B); exact C* x A1 sign control. No all-degree exclusion or NQ boundary application claimed.",
+  "proof_file": "research/autonomous-20260923/campaign-row8c-nodal/proof.md",
+  "proof_sha256": "049a1d2ef94c0b0301409e75584d2bd9d7d8128465cbfa254cdbb254bd35cd8e",
+  "worktree_patch_file": "research/autonomous-20260923/campaign-row8c-nodal/candidate.patch",
+  "worktree_patch_sha256": "c2847e12a7dcc84c274f28e3be25a59a9e84af1e4c50aed8615cf29c02389e4b",
+  "dependencies": {
+    "research/coord-20260922/bn1-nodal-identity-system-keyroot/proof.md": "2db15656b77bb72e9d5553a83e4389a4a71f391a333263fd8938b786913ea0b6",
+    "research/coord-20260922/bn1-nodal-vh-global-geometry/proof.md": "3c171e679c273c18c1d78745ad2c68e39375cd6b5339fc3c9acf1c152ffa3e59",
+    "research/coord-20260922/bn2-nodal-keyroot-crossing-bound/proof.md": "a724ec60f918e8ab6d1b2bd614e493898ca6d35d5128e9a56af34230f8b73dac",
+    "research/coord-20260922/bn2-nodal-galois-euler-triple-cover/proof.md": "8142f5535a1dee126fc7655c1e72c634f2c0a0a5a6d48dbafa7b7227e5706b2c",
+    "research/coord-20260922/bn3-nodal-dicritical-crossing-weight/proof.md": "46e5a5c6d4f69183c71249b269319793d641c7d3438ff889cfc323bcdb5c4415",
+    "research/autonomous-20260923/row8c-nodal-second-component-low/proof.md": "6ed11167d43a2abdf726685c05c0e007bbc2b5cba4c3eba6b633e9db1cf4d348",
+    "research/autonomous-20260923/row8c-nodal-second-component-low/review-luna/review.md": "0c16cae9dcf904bad6a93a51e1ef602eeee59e1a1d10f74716541af3a3cdd808"
+  }
+}

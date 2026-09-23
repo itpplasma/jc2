@@ -22109,6 +22109,38 @@ nodes:
   - research/autonomous-20260923/astra-sle-uniform-chart-max/review-astra/oracle.py
   - research/autonomous-20260923/astra-sle-uniform-chart-max/review-astra/oracle.log
 
+- id: C_20260923_ROW8C_NODAL_CONDUCTOR_IDENTITIES
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/campaign-row8c-nodal/review-astra/review.md
+  lane: ROW8C
+  statement: >-
+    Derive the Keller differential and plane boundary-conductor
+    equations for the original-plane nodal pullback with
+    F|L0=(u^2,u^3+eta*u), eta nonzero, and g(F)=fH.
+  result: >-
+    With t=Q/(P+eta) on the normalization of H=0, the correct
+    differential is kappa(t^2+eta)df-fH_u dt=0. Reduced-plane
+    adjunction yields pointwise equations for conductor c_b,
+    infinity contact rho_b, source-line contact lambda_b and
+    omitted-place indices. At t^2+eta=0 the index cancels.
+    Summing the equations gives precisely the existing nodal-fibre
+    and Riemann-Hurwitz count, so their aggregate supplies no
+    new exclusion. An exact C* x A1 control falsifies the older
+    positive-sign equation.
+  boundary: >-
+    Actual original-plane NQ branchwise conductors and contacts are
+    not produced. The aggregate no-go does not retire the pointwise
+    equations or prove an all-degree NQ/row-8c exclusion. The
+    localized control has nonconstant Jacobian unit, not a Keller
+    counterexample.
+  files:
+  - research/autonomous-20260923/campaign-row8c-nodal/proof.md
+  - research/autonomous-20260923/campaign-row8c-nodal/candidate.patch
+  - research/autonomous-20260923/campaign-row8c-nodal/freeze.json
+  - research/autonomous-20260923/campaign-row8c-nodal/review-astra/review.md
+  - research/autonomous-20260923/campaign-row8c-nodal/review-astra/oracle.py
+  - research/autonomous-20260923/campaign-row8c-nodal/review-astra/oracle.log
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

@@ -60,6 +60,15 @@ data alone cannot force the strict SLE gate or a uniform admitted-chart
 exclusion. The full constant-Jacobian/global-certificate producer remains
 open; actual type-II corners separately have `q>1`.
 
+**NQ nodal differential (23 September).** The original-plane Keller identity
+gives the corrected sign and pointwise conductor/contact equations on the
+second component of the nodal pullback
+(`C_20260923_ROW8C_NODAL_CONDUCTOR_IDENTITIES`). Their aggregate equals the
+already known nodal-fibre/Riemann–Hurwitz count, and the omitted nodal
+indices cancel locally; that scalar route cannot exclude NQ. The live
+producer is the branchwise conductor and line-contact data on the actual
+NQ completion, which could still contradict the pointwise equations.
+
 **Coordinator state (23 September).** JC2 is OPEN. The residual map is
 [FA/23](research/final-assembly-20260921/23-coverage-refresh-20260923-loopC2.md), plus the top block of
 docs/frontier-index.md.

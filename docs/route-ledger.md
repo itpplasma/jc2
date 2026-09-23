@@ -7944,3 +7944,13 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   certificate could still force an appropriate gate; actual type-II
   `q=1` is independently impossible ([proof](../research/autonomous-20260923/astra-sle-uniform-chart-max/proof.md),
   [Astra review](../research/autonomous-20260923/astra-sle-uniform-chart-max/review-astra/review.md)).
+
+- **The nodal differential's aggregate gives no new NQ exclusion.**
+  The corrected Keller sign yields pointwise plane conductor/contact
+  equations on the second component of the nodal pullback. At the
+  two omitted nodal parameter values the ramification index cancels;
+  their sum reduces exactly to the existing nodal-fibre/Riemann–Hurwitz
+  count. This retires the positive-sign equation and scalar aggregate
+  attack, while leaving the pointwise equations and actual NQ
+  branchwise conductor/contact producer open ([proof](../research/autonomous-20260923/campaign-row8c-nodal/proof.md),
+  [Astra review](../research/autonomous-20260923/campaign-row8c-nodal/review-astra/review.md)).
