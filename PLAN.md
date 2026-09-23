@@ -177,6 +177,12 @@ is Luna-reviewed: a sole active branch with a polynomial normalization whose
 one target-coordinate fibre has a single point also generates the required
 local group. Hence that configuration is excluded with arbitrary inactive
 components. General active curves still need a generation producer.
+The [saturated multi-active budget](research/connector-20260923/multi-active-saturation/review-luna/review.md)
+is also Luna-reviewed: on the same etale open, `sum e_i + sum Delta_y = mu-1-u`.
+Matched generating local groups are impossible when their repeated-component
+cost fits the unselected defects. A common pure-power projection for every
+active component supplies such groups, even with arbitrary inactive
+components; it is not established for the residual R7 curves.
 
 The [Luna-reviewed index-three residue-cover bound](docs/audits/cubic-ramification-luna-20260923.md)
 proves that every actual `e=3` missing component has global residue degree

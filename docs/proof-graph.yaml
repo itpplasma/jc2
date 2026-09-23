@@ -16153,6 +16153,34 @@ nodes:
   - research/connector-20260923/one-fibre-active-core/proof.md
   - research/connector-20260923/one-fibre-active-core/review-luna/review.md
 
+- id: C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260923/multi-active-saturation/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_SOURCE_PRESERVING_ACTIVE_CORE
+  - C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET
+  statement: >-
+    For an actual plane Keller source with nonempty, possibly reducible active branch
+    support, the same-normalizer etale saturation gives a weighted Euler
+    budget. Any matched generating family of local groups whose repeated
+    component cost is paid by unselected defects contradicts transitivity.
+  result: >-
+    The exact budget is sum_i e_i + sum_y Delta_y = mu-1-u, with all
+    Delta_y nonnegative and u the number of filled index-one missing
+    primes. A common pure-power target projection for every active
+    component supplies a matched generating family, excluding that
+    configuration even with arbitrary inactive components and singular Y.
+  boundary: >-
+    The active support must be nonempty. Neither a common pure-power
+    projection nor affordable generating groups are produced for arbitrary
+    R5-R7 sources. The separately authored multi-active fixed-core packet
+    has overlapping pure-power scope but a distinct componentwise-factor
+    consumer.
+  files:
+  - research/connector-20260923/multi-active-saturation/proof.md
+  - research/connector-20260923/multi-active-saturation/review-luna/review.md
+
 - id: C_20260921_DEEPEST_WEIGHTED_FOREST_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/303-luna-review-deepest-weighted-forest.md
