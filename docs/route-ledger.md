@@ -7821,3 +7821,19 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   arbitrary three-active R7 supports remain open
   ([proof](../research/autonomous-20260923/r7-three-active-ob-low/proof.md),
   [Luna review](../research/autonomous-20260923/r7-three-active-ob-low/review-luna/review.md)).
+
+- **G44 now has two necessary original edges and a polynomial reduction.**
+  At the exact admitted d=22,G44 common chart, the standard chain
+  forces lower and upper power faces in the original polynomial frame.
+  A Laurent shear preserves the lower-edge auxiliary certificate; a
+  second edge of positive (1,-3) value would need an impossible
+  integer exponent strictly between zero and one. Reciprocal
+  substitution therefore gives polynomial outputs of degrees (22,33),
+  bracket -kappa*x and top forms y^6(y-alpha*x)^16 and
+  y^9(y-alpha*x)^24. This is a positive necessary presentation.
+  It neither excludes G44 nor supplies the arbitrary row-8c chart;
+  the existing four-corner theorem cannot yet be applied
+  ([edge proof](../research/autonomous-20260923/row8c-g44-original-frame-low/proof.md),
+  [edge review](../research/autonomous-20260923/row8c-g44-original-frame-low/review-luna/review.md),
+  [reduction proof](../research/autonomous-20260923/row8c-g44-polynomial-consumer-low/proof.md),
+  [reduction review](../research/autonomous-20260923/row8c-g44-polynomial-consumer-low/review-luna/review.md)).

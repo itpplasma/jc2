@@ -20456,6 +20456,64 @@ nodes:
   - research/autonomous-20260923/gghv-u-degree-transport-low/proof.md
   - research/autonomous-20260923/gghv-u-degree-transport-low/review-luna/review.md
 
+- id: C_20260923_ROW8C_G44_ORIGINAL_EDGES
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-g44-original-frame-low/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_COMMON_CHART_D22_FIRST_CELL
+  statement: >-
+    At the exact admitted original-plane d=22,G44 common chart with
+    standard predecessor (11,33), determine two necessary original
+    sloping edge powers for both outputs.
+  result: >-
+    GGHV17's complete chain gives next corner (19/4,8) and type-II.b
+    lower endpoint (3,1), forcing P's lower face
+    U^6 V^2(U V^4-alpha)^16 and Q's paired 24th power. The exact
+    polynomial auxiliary has start (9,3); actual E1 bounds and the
+    Keller bracket force unique slope-one maximizers. Starting GGV17
+    Corollary 7.4 at the lower edge then forces upper faces
+    [V(V² U-beta)]^22 and [V(V² U-beta)]^33, up to nonzero scalars.
+  boundary: >-
+    Necessary edges only at the exact admitted G44 chart. No full
+    polygon, G44 exclusion, arbitrary chart admission, or JC2 follows.
+    The theorem uses the imported primary standard-pair census at its
+    exact scope, without H5-std or pair minimality.
+  files:
+  - research/autonomous-20260923/row8c-g44-original-frame-low/proof.md
+  - research/autonomous-20260923/row8c-g44-original-frame-low/check.py
+  - research/autonomous-20260923/row8c-g44-original-frame-low/candidate.patch
+  - research/autonomous-20260923/row8c-g44-original-frame-low/freeze.json
+  - research/autonomous-20260923/row8c-g44-original-frame-low/review-luna/review.md
+- id: C_20260923_ROW8C_G44_POLYNOMIAL_REDUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-g44-polynomial-consumer-low/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_G44_ORIGINAL_EDGES
+  statement: >-
+    Reduce every pair in the exact admitted G44 chart to a polynomial
+    bracket-x presentation by the specified Laurent shear and
+    reciprocal substitution, conditional on the reviewed edge theorem.
+  result: >-
+    The upper-root shear preserves the lower eta=(-1,4) initial forms
+    and the polynomial GGV17 Theorem 2.6 certificate. Corollary 7.4
+    propagates power 22/33 to any intervening positive edge; a
+    hypothetical positive (1,-3) value would require an integral
+    exponent strictly between zero and one. Thus both sheared outputs
+    have zero (1,-3) value. The reciprocal substitution makes A,B
+    polynomial with degrees (22,33), bracket -kappa*x, and ordinary
+    top forms y^6(y-alpha*x)^16 and y^9(y-alpha*x)^24.
+  boundary: >-
+    The new polynomial pair has a bracket proportional to x, not a
+    nonzero constant; no G44 exclusion or new-plane Keller assertion
+    follows. GGHV22's four-corner theorem lacks verified input here.
+    Arbitrary row-8c chart admission and JC2 remain open.
+  files:
+  - research/autonomous-20260923/row8c-g44-polynomial-consumer-low/proof.md
+  - research/autonomous-20260923/row8c-g44-polynomial-consumer-low/candidate.patch
+  - research/autonomous-20260923/row8c-g44-polynomial-consumer-low/freeze.json
+  - research/autonomous-20260923/row8c-g44-polynomial-consumer-low/review-luna/review.md
 - id: C_20260923_ROW8C_D22_STANDARD_CORNER_FILTER
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/row8c-d22-corner-low/review-luna/review.md

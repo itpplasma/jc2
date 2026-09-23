@@ -1,0 +1,25 @@
+{
+  "base_commit": "3b450b37f4eb5cf7e227326eb9d2e531506301ee",
+  "patch_sha256": "159cd9ef9ae318e2a1d00d8b20827debc5953ad490d3bcb860cda40ea0212b19",
+  "files": {
+    "research/autonomous-20260923/row8c-g44-original-frame-low/proof.md": "023699db74877ef11a2464bc1bfa3de591567f0e5e586ee02982aee37fdfb3a5",
+    "research/autonomous-20260923/row8c-g44-original-frame-low/check.py": "c05a9c11ab106a6439ee4cee93af4f41a04653f68c943b8b0cdabfecc4b1474e"
+  },
+  "dependencies": {
+    "research/autonomous-20260923/common-chart-first-d22-low/proof.md": "fcec9565af4e4de24c08b0fe952ae3ea9d8ce3d9b74bdd924349c6d57df40c37",
+    "research/autonomous-20260923/common-chart-first-d22-low/review-luna/review.md": "90a14469a808525b1ef2d313c003095df25498c43f92c52a1d409c3f7cb8f19a",
+    "research/autonomous-20260923/row8c-d22-corner-low/proof.md": "d43e37bf7d3040db16ab1eecb33f3cd0efab956eb19b072e2d3126f818c5c38b",
+    "research/autonomous-20260923/row8c-d22-corner-low/review-luna/review.md": "29f348462481b2122af3308a12fb97cbf0188b16f1b5b83a1311d8e9a208d87f",
+    "research/autonomous-20260923/d18-g3-weighted-jacobian-low/proof.md": "3bae0b34d2ae9cf1b909147b0063f8e38f21164546d38a53813fb3bc11ea2acf",
+    "research/autonomous-20260923/d18-g3-weighted-jacobian-low/review-luna-repair/review.md": "8774fc0c9600aa8dde90865846b3afc03a9494938d3ed3a3c0dcb2219b67776e",
+    "research/autonomous-20260923/d18-g3-weighted-jacobian-low/review-luna/review.md": "817ecc35e620ea2b1f171dfbea51dad18b72d533ac10acd27550c9c82a8db723",
+    "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/proof.md": "536aef7757d13c678a8e5142a1681e7e5d5daa7233a6a1151116cf912c266c4d",
+    "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/review-luna/review.md": "bf0608eadc446fddb8c7e8349cad8bc2f63b123151e1821db5cdd2db96389df7",
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf": "8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60",
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf": "ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd",
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1708.07936v1.pdf": "e04e3bfd88c62346c467ec7c32f5bb236cdcb2ee4796525408c0c8d68632fcdb"
+  },
+  "status": "AUTHOR-PROOF; fresh Luna review required",
+  "read_depth": "GGHV17 Theorem2.20, Def2.2 and matching census; GGV17 Theorem2.6, regular corners, Cor7.4; imported scoped D18 reviews",
+  "verification": "python3 check.py: PASS; direct bivariate differentiation and mutated auxiliary control"
+}

@@ -455,6 +455,16 @@ docs/frontier-index.md.
   numerical survivor has u-degrees (22,33), ordinary degrees
   (88,132), and standard corner (11,33). Its exclusion and admission
   of arbitrary row-8c sources to this chart remain OPEN.
+- Updated 23 September: C_20260923_ROW8C_G44_ORIGINAL_EDGES and
+  C_20260923_ROW8C_G44_POLYNOMIAL_REDUCTION are fresh Luna IPWS at
+  that exact admitted d=22,G44 chart. The standard chain and GGV
+  propagation force lower and upper original-frame edge powers. An
+  upper-root Laurent shear followed by the reciprocal substitution
+  yields polynomial outputs A,B of degrees (22,33), bracket -kappa*x,
+  and top forms y^6(y-alpha*x)^16, y^9(y-alpha*x)^24. This is a
+  necessary presentation, not a new Keller pair or G44 exclusion;
+  the published four-corner consumer does not yet apply. G44 and
+  arbitrary row-8c chart admission remain OPEN.
 - Updated 23 September: C_20260923_ODD_S_FIRST_COEFFICIENT_DIVISIBILITY
   remains Luna IPWS on a newly reviewed corrected proof for every original-plane Keller pair with
   deg_u(P,Q)=(8,4s), odd s>0, and nonconstant square leading
