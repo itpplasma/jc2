@@ -17786,6 +17786,27 @@ nodes:
   files:
   - docs/strategy-review-20260922-coordinator.md
 
+- id: C_20260923_R4_COPRIME_RESIDUE_ONE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260923/y-normalizer-constraints/review-opus/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  - C_20260923_R2_TWO_PRIME_CLOSED
+  statement: >-
+    FA/06 cell R4, coprime irreducible part: for a Keller map with mu>1 whose complete nonproper set C is
+    irreducible with birational coprime parametrization 2<=r<s, every missing prime of the normal finite
+    normalizer Y has residue degree one. Y and M_i need not be smooth; independent of hM and I.
+  result: >-
+    Connector Theorem R. Step 1: the central Seifert element h acts trivially under rho (exterior
+    surjectivity plus the Euler identity with chi(C^2)=1). Step 2: h = l m^(rs) near the knot and M_i^nu=A^1
+    has one place at infinity, so the residue monodromy f_i-cycle is fixed and f_i=1.
+  boundary: >-
+    Special or nonprimitive infinity (cabled ends, whose knot group has no centre) and reducible C stay open
+    (R6, R7). R5 is unaffected. Uses C/31 (author, rebuilt in the review) and C/201-202 (reviewed).
+  files:
+  - research/connector-20260923/y-normalizer-constraints/central_fibre_residue.md
+  - research/connector-20260923/y-normalizer-constraints/review-opus/review.md
 - id: C_20260923_R1_ONE_PRIME_CLOSED
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/final-assembly-20260921/review-08-composition-opus/review.md

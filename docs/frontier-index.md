@@ -7,7 +7,10 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL (23 Sep): research/final-assembly-20260921/08-coverage-refresh-20260923.md = RED R4, R5, R6, R7
   R1-R3 CLOSED (IPWS composition review 23 Sep, R/../final-assembly-20260921/review-08-composition-opus/):
-    smooth Y, smooth residue-one missing primes, any number hM, any I. Open: R4 (review running), R5, R6, R7.
+    smooth Y, smooth residue-one missing primes, any number hM, any I.
+  R4 coprime-irreducible part CLOSED (IPWS): residue degree is always one (connector Theorem R,
+    research/connector-20260923/y-normalizer-constraints/review-opus/). Open: R5 (singular Y or M_j),
+    R6 (special infinity, incl. R4 there), R7 (reducible C, incl. R4 there).
     G0 CLOSED (IPWS, R/g0-closure-review/). R1-R3 (smooth, residue-one, coprime irreducible, every hM>=1)
     excluded at SP scope: hM=1 IPWS; hM>=2 = CAP_hM (IPWS) + two-prime / T_hM consumers (IPWS), clause match
     in 08 s.3, coordinator record pending. Left: admission Y smooth, M_j smooth (R5), f_j=1 (R4; Theorem R AP);
