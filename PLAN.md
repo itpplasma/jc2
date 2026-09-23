@@ -24,7 +24,7 @@ also an exact-symplectic higher-dimensional control.
 ## Current proof queue
 
 **Coordinator state (23 September).** JC2 is OPEN. The residual map is
-[FA/14](research/final-assembly-20260921/14-coverage-refresh-20260923g.md), with its post-base correction, plus the top block of
+[FA/15](research/final-assembly-20260921/15-coverage-refresh-20260923h.md), plus the top block of
 docs/frontier-index.md.
 - Reviewed closures since 22 September:
   - G0: the non-properness set is a complete divisor with A1-normalized components;
@@ -229,6 +229,20 @@ docs/frontier-index.md.
   identities hold, with no mate-degree bound. This excludes the row-8c
   u-degree-three slice only inside an actual global marked plane chart.
   Composite u-degrees, chart production and unrestricted JC2 remain open.
+- Updated 23 September: C_20260923_COPRIME_SOURCE_U_DEGREE_INVERSE is
+  Opus+Luna IPWS on the original plane. Reduce the mate Q by E(P) to
+  u-degree n. If gcd(deg_u P,n)=1, the Faber expansion, polynomial section
+  u=0 and infinity equation force P=h(au+b(f))+lambda f and
+  Q=E(P)+s(au+b(f)), with a,lambda,s nonzero constants. The displayed
+  inverse gives all four identities, with no mate-degree bound. In
+  particular either output of prime u-degree implies an automorphism;
+  this subsumes the quadratic and cubic class theorems. It does not
+  force an arbitrary pair into coprime u-degrees.
+- Updated 23 September: C_20260923_ROW8C_COPRIME_DEGREE_FLOOR is
+  Opus+Luna IPWS only in the exact bb2 chart with E1 pole p1=2:
+  a noninvertible pair has g=gcd(d,n)>=4, d/g>=2 and
+  16<=G=gcd(deg P,deg Q~)<=4g+1. The first residual d=8 has
+  deg P in {32,34}; chart universality and composite u-degrees remain open.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;

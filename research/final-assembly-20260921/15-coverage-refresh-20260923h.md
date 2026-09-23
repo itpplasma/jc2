@@ -14,8 +14,8 @@ post-base block; no new `CN/` packet). JC2 remains OPEN.
 
 | item | status | scope actually reviewed | file |
 |---|---|---|---|
-| Theorem C_cop | IPWS (Opus) | unconditional, general plane: P,Q in C[f,u], J=k in C*, d=deg_u P>=2, Q~=Q-E(P) of least u-degree n; gcd(d,n)=1 => P=h(au+b(f))+lam f, Q=E(P)+s(au+b(f)), an automorphism. Hence deg_u P or deg_u Q prime => automorphism | `R/bb7-c3-faber-prime-degree/` |
-| Theorem T | IPWS (Opus), chart-scoped | exact bb2 chart, E1 pole p1=2: a noninvertible pair has g=gcd(d,n)>=4, r=d/g>=2, 16<=G<=4g+1 (G=gcd(deg P,deg Q~)); residual d = 8,10,12,14,15,16,18,...; d=9 and every prime excluded; smallest d=8: g=4, r=2, n=4 mod 8, G in {16,17}, deg P in {32,34}, A=c alpha(f)^2. s.5 (composite d outside the chart does not reduce) is a planning remark, not reviewed | same |
+| Theorem C_cop | IPWS (Opus+Luna; C_20260923_COPRIME_SOURCE_U_DEGREE_INVERSE) | unconditional, general plane: P,Q in C[f,u], J=k in C*, d=deg_u P>=2, Q~=Q-E(P) of least u-degree n; gcd(d,n)=1 => P=h(au+b(f))+lam f, Q=E(P)+s(au+b(f)), an automorphism. Hence deg_u P or deg_u Q prime => automorphism | `R/bb7-c3-faber-prime-degree/` |
+| Theorem T | IPWS (Opus+Luna), chart-scoped; C_20260923_ROW8C_COPRIME_DEGREE_FLOOR | exact bb2 chart, E1 pole p1=2: a noninvertible pair has g=gcd(d,n)>=4, r=d/g>=2, 16<=G<=4g+1 (G=gcd(deg P,deg Q~)); residual d = 8,10,12,14,15,16,18,...; d=9 and every prime excluded; smallest d=8: g=4, r=2, n=4 mod 8, G in {16,17}, deg P in {32,34}, A=c alpha(f)^2. s.5 (composite d outside the chart does not reduce) is a planning remark, not reviewed | same |
 | Theorem V, Lemma NC | IPWS (Opus+Luna, independent x- and six-strand presentations) | R7 III* stratum (V): ramified part exactly C u D, C={y^2=x^3}, D=C+(0,d), excluded at every mu, excess, Y. No-go: "(*) at the mutual nodes => commuting normal closures" is false on (L) (bb6 mu=6 K1 survivors, image order 48) | `R/bb7-iii-v-nodal-commutation/`, `research/autonomous-20260923/r7-iii-star-v-monodromy-low/` |
 | Lemma T, Lemma F, Cor. SF | IPWS (Opus) | exactly two ramified A^1-normalised components with a shared end, C_2 smooth, leading ratios distinct: excluded at any affine contact and Y (Lemma F: pi_1 = pi_1(C^2-C_1) x Z at generic translates; Lemma I contact formula reconstructed). Reach: (2,3)/(1,3) at two components | `R/bb7-r4f2-mu11-shared/` |
 | R4 f=2, mu=11, smooth D' | CONDITIONAL (Opus) | closed given bb6 R1-R2 (budget pin, shape of D, D'), which are AP unreviewed; disjoint case vacuous (Lemma T), separated ends SP | same |
@@ -172,7 +172,7 @@ Lower reach, cheap: review bb6 R1-R2 (R4 f=2 mu=11 smooth D' to IPWS); (Kp), (Kc
 
 ## 6. Records owed, and non-claims
 
-Graph nodes owed (IPWS): C_cop and T (chart), Lemma T/F/SF, F6 with Q2,
+Graph nodes owed (IPWS): Lemma T/F/SF, F6 with Q2,
 sole-active MG/SA1-SA4, plus FA/14's list. Route ledger: "(*)-only nodal commutation" retired on
 (L); pencil mechanism retired for singular partners; (O) consumer subsumed by Thm OC (after review).
 Reviews owed: bb7 Thm OC, rho search mu=9,10 (second oracle), census, (2,5)/(2,5) strata, bb6 R1-R2,

@@ -19379,6 +19379,70 @@ nodes:
   - research/coord-20260922/bb6-r8c-cubic-fibre-qk/proof.md
   - research/coord-20260922/bb6-r8c-cubic-fibre-qk/review-opus/review.md
   - research/coord-20260922/bb6-r8c-cubic-fibre-qk/review-luna/review.md
+
+- id: C_20260923_COPRIME_SOURCE_U_DEGREE_INVERSE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bb7-c3-faber-prime-degree/review-luna/review.md
+  lane: UNBLOCK-GLOBAL
+  depends_on: []
+  statement: >-
+    For any plane Keller pair P,Q in specified global polynomial source
+    coordinates C[f,u], reduce Q by E(P) to least positive u-degree n.
+    If d=deg_u P>=2 and gcd(d,n)=1, prove all four polynomial inverse
+    identities, with no bound on the original mate degree.
+  result: >-
+    The reduced leading coefficient is a d-th power. A Faber expansion,
+    the original polynomial section u=0 and the equation at f=infinity
+    force P=h(v)+lambda*f, Q=E(P)+s*v, where v=a*u+b(f),
+    a,lambda,s are nonzero constants and b is polynomial. Thus
+    v=(Q-E(P))/s, f=(P-h(v))/lambda and u=(v-b(f))/a are polynomial
+    inverse coordinates and satisfy all four compositions. If either
+    output has prime u-degree, reduction makes gcd(d,n)=1 after
+    interchanging outputs if necessary. This subsumes the reviewed
+    quadratic and cubic source-coordinate theorems.
+  boundary: >-
+    The theorem uses the original two-variable polynomial ring and its
+    section u=0; the Laurent C[f,1/f,u] control fails exactly there.
+    It does not produce a global coordinate in which an arbitrary
+    Keller pair has coprime reduced u-degrees, nor a marked row-8c
+    chart. Composite degrees and unrestricted JC2 remain open.
+    Opus and Luna independently reviewed the same proof revision;
+    novelty relative to recalled prime-degree literature is unassessed.
+  files:
+  - research/coord-20260922/bb7-c3-faber-prime-degree/proof.md
+  - research/coord-20260922/bb7-c3-faber-prime-degree/review-opus/review.md
+  - research/coord-20260922/bb7-c3-faber-prime-degree/review-luna/review.md
+
+- id: C_20260923_ROW8C_COPRIME_DEGREE_FLOOR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bb7-c3-faber-prime-degree/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  proof_depends_on:
+  - C_20260923_COPRIME_SOURCE_U_DEGREE_INVERSE
+  applicability_depends_on:
+  - C_20260923_ROW8C_E1_POLE_DEGREE_TRANSFER
+  statement: >-
+    Bound the residual composite source u-degrees of a hypothetical
+    noninvertible plane Keller pair only in the exact bb2 marked
+    original-plane chart with E1 pole p1=2.
+  result: >-
+    With d=deg_u P and n the reduced mate degree, put
+    g=gcd(d,n), r=d/g, and G=gcd(deg P,deg Q~). Similarity gives
+    deg P=rG and r>=2. The quoted Heitmann gcd bound G>=16 and the
+    reviewed chart transfer deg P<=2+4d yield g>=4 and
+    16<=G<=4g+1. Hence d=8 is the first residual u-degree;
+    then g=4, n=4 mod 8, G in {16,17}, deg P in {32,34}, and
+    the u-leading coefficient of P is a square up to scalar.
+  boundary: >-
+    The numerical implication uses HEIT90-T223 (QUOTED-CHECKED)
+    and the exact same-coordinate bb2 E1 transfer; it is not
+    chart-free. Neither chart universality nor the composite d=8
+    case is proved. Section 5 of the author packet is planning prose,
+    not part of either independent pass.
+  files:
+  - research/coord-20260922/bb7-c3-faber-prime-degree/proof.md
+  - research/coord-20260922/bb7-c3-faber-prime-degree/review-opus/review.md
+  - research/coord-20260922/bb7-c3-faber-prime-degree/review-luna/review.md
 - id: C_20260923_R7_RK_PRODUCT_SECTOR_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/w9r3-rk-product-fibre-cap-census/review-opus/review.md
