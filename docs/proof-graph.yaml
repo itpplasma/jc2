@@ -20531,6 +20531,37 @@ nodes:
   - research/autonomous-20260923/row8c-second-leading-integral-low/freeze.json
   - research/autonomous-20260923/row8c-second-leading-integral-low/review-luna/review.md
   - research/autonomous-20260923/row8c-second-leading-integral-low/review-luna/independent_oracle.py
+- id: C_20260923_ROW8C_GI3_GI7_MARKED_REPAIR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-third-leading-integral-max/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_SECOND_LEADING_INTEGRAL_OBSTRUCTION
+  statement: >-
+    On the first-free original-plane carrier, determine the exact GI3
+    primitive condition and whether the corrected E/M-marked face is
+    excluded by the finite inverse-coefficient tests through GI7.
+  result: >-
+    With a=B^6(B-1)^4, b=B^3(B-1)^3h and c=B^2(B-1)^2j,
+    the third differential is exact precisely when
+    4j'(0)=[B^3]h^2. For h=-(B+3)/2 and j=1, explicit original
+    polynomial layers with coefficients K=29/729, L=15883/839808
+    and M=-69853933/2754990144 preserve the named E/M data and
+    make GI4-GI7 exact. The independent reviewer reconstructed the
+    inverse coefficients and residue calculation with a separate oracle.
+  boundary: >-
+    Passing GI1-GI7 is not a polynomial Keller mate or an all-layer
+    solution. This retires only exclusion by those finite tests on this
+    carrier; a global source bound and universal row-8c admission remain
+    open.
+  files:
+  - research/autonomous-20260923/row8c-third-leading-integral-max/proof.md
+  - research/autonomous-20260923/row8c-third-leading-integral-max/freeze.json
+  - research/autonomous-20260923/row8c-third-leading-integral-max/candidate.patch
+  - research/autonomous-20260923/row8c-third-leading-integral-max/gi4_7_oracle.py
+  - research/autonomous-20260923/row8c-third-leading-integral-max/oracle-results.txt
+  - research/autonomous-20260923/row8c-third-leading-integral-max/review-luna/review.md
+  - research/autonomous-20260923/row8c-third-leading-integral-max/review-luna/independent_oracle.py
 - id: C_20260923_ZERO_CORRECTION_CYCLIC_GERM
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r4-zero-correction-review-luna/review.md

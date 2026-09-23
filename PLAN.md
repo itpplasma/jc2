@@ -24,7 +24,7 @@ also an exact-symplectic higher-dimensional control.
 ## Current proof queue
 
 **Coordinator state (23 September).** JC2 is OPEN. The residual map is
-[FA/19](research/final-assembly-20260921/19-coverage-refresh-20260923-loopB1.md), plus the top block of
+[FA/22](research/final-assembly-20260921/22-coverage-refresh-20260923-loopC1.md), plus the top block of
 docs/frontier-index.md.
 - Reviewed closures since 22 September:
   - G0: the non-properness set is a complete divisor with A1-normalized components;
@@ -652,6 +652,13 @@ docs/frontier-index.md.
   later output layer and mate degree. The corrected h=-(B+3)/2
   passes while preserving E/M data, so GI2 is a new necessary
   all-tail filter, not a universal admission or exclusion.
+- Updated 23 September: C_20260923_ROW8C_GI3_GI7_MARKED_REPAIR
+  is fresh Luna IPWS on the same original-plane carrier. The third
+  primitive condition is exactly 4j'(0)=[B^3]h^2 when
+  c=B^2(B-1)^2j. For the corrected h=-(B+3)/2 and j=1,
+  original-polynomial E/M-preserving layers solve GI4-GI7 too.
+  This blocks exclusion by those finite tests alone; it gives no
+  polynomial mate, all-layer solution, or row-8c admission.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;

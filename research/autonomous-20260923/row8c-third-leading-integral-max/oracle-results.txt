@@ -1,0 +1,32 @@
+Frozen base: ef5437ca228b6cdd1581662823d130f71e40a428
+
+The project Python environment is selected from the repository root.
+Initial attempts from the research subdirectory failed with exit 1
+(`ModuleNotFoundError: No module named 'sympy'`); rerunning the scripts
+from the repository root used the project interpreter below.
+
+Command: timeout 120 python3 -u research/autonomous-20260923/row8c-third-leading-integral-max/independent_oracle.py
+Result: exit 0, 18.4 seconds
+formal inverse: v2 and v3 exact coefficient matching PASS
+generic w-residues: (-h0*h3/12 - h1*h2/12 + j1/6, -h0*h3/12 - h1*h2/12 + j1/6, -h0*h3/12 - h1*h2/12 + j1/6)
+corrected h, j=1 residues: (0, 0, 0); primitive PASS
+marked mutation j=1+lambda(B-1): (lambda/6, lambda/6, lambda/6)
+parameterized exact mutation H3=-2*mu, j=-B*mu/2 + mu/2 + 1: residues=(0, 0, 0); primitive PASS
+former h=-2B, j=1: omega3=0; GI2 failure independently confirmed
+
+Command: timeout 120 python3 -u research/autonomous-20260923/row8c-third-leading-integral-max/gi4_7_oracle.py
+Result: exit 0, 9.5 seconds after replacing the direct algebraic-root series with the exact B-local parameter.
+exact coefficient field: Q(K,L,M,sqrt(-3)); B=w^3+1
+GI4 residue at w=-1: (729*K - 29)/4374
+GI4 residue at w=0: 0
+GI5 residue at w=-1: (46656*K - 839808*L + 14027)/5038848
+GI5 residue at w=0: 0
+GI6 residue at w=-1: 0
+GI6 residue at w=0: 0
+GI7 residue at w=-1: -(4897760256*K**2 + 39191040*K - 612220032*L + 22039921152*M + 561100475)/528958107648
+triangular solution: K=29/729, L=15883/839808, M=-69853933/2754990144
+all three B=0 branches via exact B-local parameter: PASS
+all finite residues vanish after triangular specialization: PASS
+arbitrary t^0 layer adds polynomial differential w^4*g(w^3+1)/2 dw: PASS
+
+The first gi4_7_oracle.py attempt used SymPy residue expansion directly at the two non-rational roots of w^3+1 and was interrupted with exit 130 after 49 seconds while still inside that expansion. It yielded no evidence. The final script replaces that operation by the exact local parameter B and completed within the repository's two-minute limit.

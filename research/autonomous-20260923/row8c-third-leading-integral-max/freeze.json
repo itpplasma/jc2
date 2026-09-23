@@ -1,0 +1,16 @@
+{
+  "frozen_base": "ef5437ca228b6cdd1581662823d130f71e40a428",
+  "checkout_head_at_freeze": "074c19167d450cd768108b2b6c9b96eec5ab729c",
+  "patch": "candidate.patch",
+  "patch_sha256": "3bce48baac67f62c80f247c6f16cce44577f84f5eb958399e179aa775b846d5e",
+  "patch_inputs": [
+    "research/autonomous-20260923/row8c-third-leading-integral-max/proof.md",
+    "research/autonomous-20260923/row8c-third-leading-integral-max/independent_oracle.py",
+    "research/autonomous-20260923/row8c-third-leading-integral-max/gi4_7_oracle.py",
+    "research/autonomous-20260923/row8c-third-leading-integral-max/oracle-results.txt"
+  ],
+  "metadata_excluded_from_patch_digest": [
+    "candidate.patch",
+    "freeze.json"
+  ]
+}

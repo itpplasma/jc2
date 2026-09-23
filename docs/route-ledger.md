@@ -6,6 +6,10 @@ Historical entries below preserve the status language of their checkpoint;
 when they conflict with a later review, the current proof graph and `PLAN.md`
 win.
 
+## First-free finite primitive-test shortcut retired, 23 September 2026
+
+The [reviewed GI3-GI7 packet](../research/autonomous-20260923/row8c-third-leading-integral-max/proof.md) gives an exact third inverse-coefficient condition on the original-plane first-free carrier and E/M-preserving polynomial layers satisfying GI1-GI7 for the corrected leading face. These finite primitive tests alone cannot exclude that carrier. The construction does not supply a Keller mate; an all-layer obstruction, a global source bound, or a source-admission theorem can still work.
+
 ## DC2 and HC4 parked as routes to JC2, 22 September 2026
 
 The [assessment](lifts-cannot-escape-jc2-20260922.md) records the evidence
