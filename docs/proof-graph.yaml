@@ -22175,6 +22175,35 @@ nodes:
   - research/autonomous-20260923/campaign_row8c_alllayer/review-astra/oracle.py
   - research/autonomous-20260923/campaign_row8c_alllayer/review-astra/oracle-results.txt
 
+- id: C_20260923_ROW8C_ROOT_PRIME_EXTRACTION_BUDGET
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-fullj-admission-low/review-astra/review.md
+  lane: ROW8C
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    Bound coordinate contact and extraction depth of any actual missing
+    prime centered at a nonzero toric leading root on the original plane.
+  result: >-
+    For t=xy, B=x^(m+1)y^m and a prime over (t=0,B=d), d nonzero,
+    put a=v(t), b=v(B-d), e its finite-target index and L its minimal
+    point-extraction length. The full Keller two-form gives e>=a+b
+    and L<=e-1; v(x)=-ma and v(y)=(m+1)a. Index two forces the first
+    ordinary exceptional and every output Laurent-layer regularity
+    condition. A rational local unit-J family has arbitrary e and L.
+  boundary: >-
+    The already reviewed root-to-prime theorem is needed only when
+    producing a prime from a root, not for the given-prime budget.
+    The local control is not original-polynomial. No index upper bound,
+    prime placement, arbitrary chart admission or JC2 proof follows.
+  files:
+  - research/autonomous-20260923/row8c-fullj-admission-low/proof.md
+  - research/autonomous-20260923/row8c-fullj-admission-low/candidate.patch
+  - research/autonomous-20260923/row8c-fullj-admission-low/freeze.json
+  - research/autonomous-20260923/row8c-fullj-admission-low/review-astra/review.md
+  - research/autonomous-20260923/row8c-fullj-admission-low/review-astra/independent_oracle.py
+  - research/autonomous-20260923/row8c-fullj-admission-low/review-astra/oracle-results.json
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

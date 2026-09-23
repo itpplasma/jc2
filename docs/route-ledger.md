@@ -7964,3 +7964,12 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   finite-test or original-polynomial-termination shortcuts, not a
   full-J all-order/global support argument ([proof](../research/autonomous-20260923/campaign_row8c_alllayer/proof.md),
   [Astra review](../research/autonomous-20260923/campaign_row8c_alllayer/review-astra/review.md)).
+
+- **An actual index-two root prime is necessarily the first exceptional.**
+  On the original Keller plane, the full two-form gives `e>=a+b` for
+  `a=v(xy)`, `b=v(B-d)`, and `L<=e-1` for minimal point-extraction
+  length. Thus `e=2` supplies FIRST and all-layer regularity. A local
+  rational unit-J model has arbitrary `e=L+1`, so local volume/base-point
+  data alone cannot bound the index or force FIRST. Original polynomiality
+  must enter any such producer ([proof](../research/autonomous-20260923/row8c-fullj-admission-low/proof.md),
+  [Astra review](../research/autonomous-20260923/row8c-fullj-admission-low/review-astra/review.md)).

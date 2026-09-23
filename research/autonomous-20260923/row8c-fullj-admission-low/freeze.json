@@ -1,0 +1,19 @@
+{
+  "base": "b22105bf2a23d66b7d0218c7e7dd5e04c1c677d1",
+  "patch_sha256": "96a0a7c7c6f5bd1bfd3e0dfb4a818347654d1b17324c0d2b8e1b9383fb43b882",
+  "proof_sha256": "f43d5360f6542f3de4c3a261683454b21afd1107888797930294ac7575985873",
+  "sources": {
+    "docs/frontier-index.md": "f9bd16be691317e4663fa17caa7e38f7ad1c740a8dea1d478e776d4d7cdfa5b3",
+    "docs/repo-atlas.md": "5dccc8e081a74f1f59fa9f48bca6e7fe1a18259ed99ffa4ed67043d595b95065",
+    "docs/results-registry.md": "3bb84988fb4e5ad9afe7b5f1842711ea7e69f41bbd489269324d41dffdba9123",
+    "PLAN.md": "af75eafb814eb246ecba528fb8b1596e110923558e90cda71e30ec93200c47cc",
+    "research/autonomous-20260923/astra-row8c-global-bridge/positive/proof.md": "5475210e4623e5d75538d038c66aa852841208350eafed203b144bd0dd36ee1e",
+    "research/autonomous-20260923/astra-row8c-global-bridge/positive/review-luna/review.md": "b82239615e7a86849f6ec7e4dde542298a606806bdc4e6991c7802089887c4c5",
+    "research/autonomous-20260923/astra-row8c-global-bridge/placement-q54/certificate.md": "563590acded1aa8cf510b89f60384ced5fa1b478140565fef14f7c31bb85fec0",
+    "research/autonomous-20260923/campaign_row8c_alllayer/review-astra/review.md": "cbb99b4bd632022da3f658b7c47442a0a6dec6aa0f32a9ba79ec60139b92c7a6",
+    "research/autonomous-20260923/campaign-row8c-nodal/review-astra/review.md": "b8741b51b969b8d759f9e0eb2ff47778d2f61287bad644a474dbcd99f8365a4a",
+    "research/autonomous-20260923/big-picture-after-bl2-max/after-414-closure-sle-control/strategy.md": "cf31dd4538cc080312c4511299bb999f79d6510f08ab2d1a73c7c6eb5dfc2dba"
+  },
+  "status": "AUTHOR-PROOF",
+  "scope": "root-prime contact/extraction budgets and local full-volume no-go; no universal admission"
+}

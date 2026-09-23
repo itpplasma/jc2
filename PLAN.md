@@ -23,6 +23,16 @@ also an exact-symplectic higher-dimensional control.
 
 ## Current proof queue
 
+**Root-prime extraction budget (23 September).** On the original-plane
+Keller source, an actual missing prime centered at a nonzero toric boundary point
+has index `e>=v(t)+v(B-d)` and needs at most `e-1` point blowups to extract.
+Index two therefore forces the ordinary first exceptional and all its
+Laurent-layer regularity conditions
+(`C_20260923_ROW8C_ROOT_PRIME_EXTRACTION_BUDGET`). A sharp local unit-J
+rational control has arbitrary index and depth. The remaining row-8c
+producer must use original polynomiality to bound or place the actual
+prime; this result does not admit an arbitrary source to NQ or TD/T.
+
 **Fresh reviewed cross-lane update (23 September).** The exact R6(a′) id7
 quadratic orbit `81c^2-296c+272=0` has full affine complement group `Z` by
 two projection computations and a free-word certificate. Its two ordinary
@@ -79,7 +89,7 @@ all-order compatibility/global support theorem using the full Keller
 identity, not a termination claim from original polynomiality alone.
 
 **Coordinator state (23 September).** JC2 is OPEN. The residual map is
-[FA/23](research/final-assembly-20260921/23-coverage-refresh-20260923-loopC2.md), plus the top block of
+[FA/24](research/final-assembly-20260921/24-coverage-refresh-20260923-loopC3.md), plus the top block of
 docs/frontier-index.md.
 - Reviewed closures since 22 September:
   - G0: the non-properness set is a complete divisor with A1-normalized components;
