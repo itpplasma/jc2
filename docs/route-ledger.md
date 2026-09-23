@@ -7701,10 +7701,21 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   beta4 or nonzero [f^2]b17 makes H nonmonomial and produces an
   exposed slope-one Newton edge of P, which GGV Corollary 1.6
   forbids for every plane Keller pair. This proves both G3
-  coefficient equalities at the admitted (72,108) cell. G1' full
-  upper-corner transfer is still needed before excluding that cell
+  coefficient equalities at the admitted (72,108) cell. The separately
+  reviewed G1' transfer below now excludes that exact cell
   ([proof](../research/autonomous-20260923/d18-g3-weighted-jacobian-low/proof.md),
   [fresh Luna review](../research/autonomous-20260923/d18-g3-weighted-jacobian-low/review-luna-repair/review.md)).
+- **The exact d=18, (72,108) chart cell is excluded.**
+  From G3 and the standard-pair chain row (9,27)->(9,24)->(11/3,8),
+  a polynomial auxiliary element and GGV17 Corollary 7.4 give the
+  original-frame upper power edge. The type-II.b transition gives the
+  lower power edge. These determine the full five-vertex polygons,
+  so GGHV22 Proposition 4.1 and Corollary 5.7 contradict the Keller
+  pair. A fresh Luna review checked the frame, source hypotheses and
+  published transformation. The H5 numerical floor and arbitrary
+  row-8c chart admission remain open
+  ([proof](../research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/proof.md),
+  [review](../research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/review-luna/review.md)).
 - **The generic (4,10), I=1, j=1 R6 sector is excluded.**
   The actual-source finite cusp has exponent 2e-1, and reviewed
   C410 bounds it by 17. Reviewed low-index cases cover e<=4;

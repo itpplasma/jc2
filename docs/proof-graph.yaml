@@ -20132,7 +20132,7 @@ nodes:
     pass rested on an unsupported all-counterexamples reading (bl2 FAIL at (c) stands). Downgraded to CONDITIONAL on
     (H5-std) (Thm 2.1 for every standard pair) and on a fresh review of lemma R-NM (adjudication s.1).
     R-NM passed a fresh Opus review (adjudication-20260923/review-r-nm/). (H5-std) is OPEN in the literature: GGHV22 Thm 2.1
-    inherits case 75 from [3] s.5 (arXiv:1406.0886), which says 'We do not provide proofs for this first part'. D18 stays CONDITIONAL.
+    inherits case 75 from [3] s.5 (arXiv:1406.0886), which says 'We do not provide proofs for this first part'. The numerical D18 floor stays CONDITIONAL; the exact admitted cell is excluded separately.
   review: research/autonomous-20260923/row8c-d18-combination-review-luna/review.md
   lane: UNBLOCK-SOURCE
   proof_depends_on:
@@ -20154,9 +20154,10 @@ nodes:
     The Luna review reconstructs the same-coordinate chart match and
     reduced-mate orientation. It relies on scoped primary-checked
     GGHV22/ABH94 statements, not a fresh audit of their full proofs.
-    No arbitrary row-8c source is shown to possess this chart; the
-    GGHV exceptional pair (72,108) remains open, as do higher cells
-    and unrestricted JC2.
+    No arbitrary row-8c source is shown to possess this chart. The
+    exact admitted (72,108) chart cell is now excluded by the separate
+    reviewed G3/G1' result; the numerical floor, higher cells and
+    unrestricted JC2 remain open at this node's conditional scope.
   files:
   - research/coord-20260922/bl1-r8c-b1-valuative-adjacency/proof.md
   - research/coord-20260922/bl1-r8c-b1-valuative-adjacency/review-opus/review.md
@@ -20180,8 +20181,9 @@ nodes:
     also gives [f^3]c26=[f^2]c26=0 under the chart's Q E1 bound q1=3.
   boundary: >-
     This is a positive implication for pairs already in the exact D18
-    chart. G1' full upper-corner transfer, exclusion of (72,108),
-    production of this chart from arbitrary row 8c, and JC2 remain open.
+    chart. Its separately reviewed G1' consumer now excludes that
+    admitted cell; production of the chart from arbitrary row 8c
+    sources and JC2 remain open.
   files:
   - research/coord-20260922/bl2-r8c-72-108-leading-form/proof.md
   - research/autonomous-20260923/d18-corner-bridge-reconciliation-luna/review.md
@@ -20190,6 +20192,43 @@ nodes:
   - research/autonomous-20260923/d18-g3-weighted-jacobian-low/freeze.json
   - research/autonomous-20260923/d18-g3-weighted-jacobian-low/review-luna/review.md
   - research/autonomous-20260923/d18-g3-weighted-jacobian-low/review-luna-repair/review.md
+- id: C_20260923_ROW8C_D18_CHART_CELL_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_D18_G3_SLOPE_ONE_BRIDGE
+  statement: >-
+    Exclude every noninvertible plane Keller pair already in the exact
+    original-plane common TD/T chart with u-degrees (18,27), ordinary
+    degrees (72,108), the reviewed chart expansion and E1/E2 bounds.
+  result: >-
+    Reviewed G3 gives unique weight-(1,-1) faces. The GGHV17 standard
+    pair chain row A0=(9,27), A1=(9,24), A2=(11/3,8) pins the first two
+    corners in the original polynomial frame. GGV17 Theorem 2.6 and
+    Corollary 7.4, with a polynomial auxiliary element of degree three
+    and a positive-valuation interval supplied by a nonconstant source
+    line restriction, force the upper power edge. The type-II.b
+    transition forces the lower power edge. These give both complete
+    five-vertex polygons at the start of GGHV22 Proposition 4.1.
+    Its Laurent transformations produce a polynomial pair of the
+    exact shapes forbidden by GGHV22 Corollary 5.7.
+  boundary: >-
+    This excludes the exact admitted chart cell, not every pair with
+    ordinary degrees (72,108). It does not establish the H5-std
+    numerical floor, arbitrary row-8c chart admission, higher cells,
+    or unrestricted JC2. The printed GGHV17 chain census and GGHV22
+    polynomial-system theorem are external source inputs; the fresh
+    Luna review checks their exact frame and scope here.
+  files:
+  - research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/proof.md
+  - research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/candidate.patch
+  - research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/source-inputs.patch
+  - research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/freeze.json
+  - research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/review-luna/review.md
+  - research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf
+  - research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1708.07936v1.pdf
+  - research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf
 
 - id: C_20260923_ROW8C_D22_STANDARD_CORNER_FILTER
   status: INDEPENDENT-PASS-WITH-SCOPE
