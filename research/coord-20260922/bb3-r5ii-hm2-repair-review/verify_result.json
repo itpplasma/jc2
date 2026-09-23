@@ -1,0 +1,32 @@
+{
+ "base_classes": 1587,
+ "total_pairs": 11994,
+ "integral_pairs": 11994,
+ "surviving_pairs": 11668,
+ "surviving_classes": 1519,
+ "failing_classes": 68,
+ "smallest_survivor": {
+  "t": 0,
+  "cones": [],
+  "a1": 5,
+  "a2": 4,
+  "g": 4,
+  "L0": 9,
+  "e1": 7,
+  "e2": 2,
+  "rs": [
+   [
+    2,
+    7
+   ],
+   [
+    4,
+    5
+   ]
+  ],
+  "bound": 18,
+  "mu": 20,
+  "r": 4,
+  "s": 5
+ }
+}

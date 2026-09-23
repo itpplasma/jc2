@@ -1,0 +1,15 @@
+// (N) check for C=(t^3,t^4) [slope 4/3] and D_w=(t^4+w1, t^6+t+w2) [type (4,6), slope 3/2], w=(1/3,-2/7).
+ring r = 0,(t,s,x,y),dp;
+poly FC = y^3 - x^4;
+poly pd = t^4 + 1/3; poly qd = t^6 + t - 2/7;
+poly h = subst(subst(FC, x, pd), y, qd);
+"deg h:"; deg(h);
+"deg gcd(h,h'):"; deg(gcd(h, diff(h,t)));
+// C's cusp (0,0): D_w passes? common root of pd, qd
+"cusp hit (resultant, 0 means hit):"; resultant(pd, qd, t);
+// D double points: divided differences P(t,s)=Q(t,s)=0, t != s; eliminate s
+poly P = (subst(pd,t,s) - pd)/(s - t); poly Q = (subst(qd,t,s) - qd)/(s - t);
+poly Rn = resultant(P, Q, s);
+"node-param resultant with h (0 means a mutual point at a D double point):"; resultant(Rn, h, t);
+"D cusp params (p'=q'=0):"; gcd(diff(pd,t), diff(qd,t));
+quit;

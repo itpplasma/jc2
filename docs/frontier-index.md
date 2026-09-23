@@ -6,6 +6,16 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
   TRUE RESIDUAL (23 Sep c): research/final-assembly-20260921/10-coverage-refresh-20260923c.md = RED row 8c (gate; (1,9) j=2 two patterns),
+  bb1 r8c-keller-leading-forms: (N)-leaf extremal sub-cell excl AUTHOR-PROOF R/bb3-r8c-keller-leading-forms/
+  bb1 r8c-B-orbit-bound: j=2 patterns excl at mu=54 IPWS; mu>54 OPEN R/bb3-r8c-B-orbit-bound/
+  bb1 r8c-B-review: IPWS for (B),(O),(J2); j=2 leaf 2 patterns open R/bb3-r8c-B-review/
+  bb1 r6b-lemma-w-all-types: (4,10) e<=4 decided IPWS; e>=5 open, no cusp analog R/bb3-r6b-lemma-w-all-types/
+  bb1 r7-equal-slope-sector: Lemma E,G IPWS; (N) gap found; S= product thm OPEN R/bb3-r7-equal-slope-sector/
+  bb1 s1s3-excess-one-review: IPWS S1,S3,G3,L3; citation repair not load-bear R/bb3-s1s3-excess-one-review/
+  bb1 r7-cex-search-finish: no-progress; (a),(b) decided, (c) S3-only partial R/bb3-r7-cex-search-finish/
+  bb1 r5ii-f1f2-global: tuple excl AUTHOR-PROOF; SUPERSEDED by t<=1 closure R/bb3-r5ii-f1f2-global/
+  bb1 r5ii-l5-l7-rerun: L5,L7,L8 zero edge rho at mu=10 IPWS-EXACT R/bb3-r5ii-l5-l7-rerun/
+  bb1 r5ii-hm2-repair-review: hM=2 filter 1519-survivor count CONFIRMED R/bb3-r5ii-hm2-repair-review/
   bb1 r8c-B-cusp-monodromy: (1,9) j=2 leaf 7->2 patterns; Lemma B,O AUTHOR-PROOF R/bb2-r8c-B-cusp-monodromy/
   independent row8c test: same-M index-three cusp-to-infinity weighted-fibre transport is Luna IPWS; the marked cuspidal (N)/(1,9) o=3 attachment is excluded (C_20260923_ROW8C_E3_CUSP_INFINITY_TRANSPORT); nodal/general row 8c remains OPEN.
   independent row8c nodal test: Luna IPWS +4 framing, h=lambda*m^4 acts as the selected meridian 3-cycle; this permits the marked nodal o=3 action but supplies no Keller realization (C_20260923_ROW8C_NODAL_E3_PERIPHERAL_ACTION).

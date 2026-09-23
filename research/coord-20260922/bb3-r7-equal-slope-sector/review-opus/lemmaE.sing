@@ -1,0 +1,27 @@
+// Independent oracle (Singular, not sympy): deg_t and lc_t of h_w = F_C(p+w1, q+w2), w symbolic.
+// F_C = implicit equation of C = (pc(t), qc(t)) via resultant; D = (pd, qd).
+ring r = 0,(t,s,x,y,w1,w2),dp;
+proc chk(string name, poly pc, poly qc, poly pd, poly qd)
+{
+  poly FC = resultant(subst(pc,t,s) - x, subst(qc,t,s) - y, s);
+  poly h = subst(subst(FC, x, pd + w1), y, qd + w2);
+  int d = deg(h, intvec(1,0,0,0,0,0));
+  poly lc = jet(h, d, intvec(1,0,0,0,0,0)) - jet(h, d-1, intvec(1,0,0,0,0,0));
+  lc = subst(lc, t, 1);
+  poly h0 = subst(subst(h, w1, 0), w2, 0);
+  int d0 = deg(h0, intvec(1,0,0,0,0,0));
+  print(name + ": deg_t h_w = " + string(d) + ", lc = " + string(lc) + ", deg at w=0: " + string(d0));
+}
+chk("T1 cusp vs (4,6) k=2 ee=1", t^2, t^3, t^4, 2*t^6 + t);
+chk("T1 cusp vs (4,6) k=1 ee=1", t^2, t^3, t^4, t^6 + t);
+chk("T1 cusp vs (4,6) k=1 ee=5", t^2, t^3, t^4, t^6 + t^5);
+chk("T1 cusp vs (4,6) k=1 ee=3 (e*=3/4>1/2)", t^2, t^3, t^4, t^6 + t^3);
+chk("T1 cusp vs (4,6) k=1 ee=2 +t (e*=1/2 boundary)", t^2, t^3, t^4, t^6 + t^2 + t);
+chk("T2 swapped: C=(4,6) k=2, D=cusp", t^4, 2*t^6 + t, t^2, t^3);
+chk("T2 swapped: C=(4,6) k=1 ee=5, D=cusp", t^4, t^6 + t^5, t^2, t^3);
+chk("T3 C=(3,5), D=(6,10) ee=5 (e*=5/6>2/3)", t^3, t^5, t^6, t^10 + t^5);
+chk("T3 C=(3,5), D=(6,10) ee=4+t (e*=2/3 boundary)", t^3, t^5, t^6, t^10 + t^4 + t);
+chk("T3 C=(3,5), D=(6,10) ee=1 (e*=1/6<2/3)", t^3, t^5, t^6, t^10 + t);
+chk("T4 C=(3,5)+lower, D=(6,10) ee=5", t^3 + t, t^5 + t^2, t^6, t^10 + t^5);
+chk("T5 nodal C=(t^2-1,t^3-t) vs (4,6) k=1 ee=3", t^2 - 1, t^3 - t, t^4, t^6 + t^3);
+quit;
