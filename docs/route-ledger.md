@@ -7782,3 +7782,17 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   alone does not exclude general R7
   ([proof](../research/autonomous-20260923/lat-multiple-missing-low/proof.md),
   [Luna review](../research/autonomous-20260923/lat-multiple-missing-low/review-luna/review.md)).
+
+- **The literal R6 (4,10), I=1, j=9 source sector is closed.**
+  For the actual complete irreducible divisor, C410 bounds the
+  finite-multibranch index by e<=6. The fresh Luna-reviewed cap proof
+  excludes e=5 by an ordinary degree-ten companion. At e=6 only two
+  size-three outer orbits or one size-twelve orbit survive the complete
+  cap equations. The literal slope h0=9d-4hC makes the companion fibre
+  transitive on every orbit for every twist, so the first case misses
+  required source sheets and the second forces an impossible ordinary
+  degree-twelve T(2,5) cover. Reviewed e<=4 and node-free results
+  complete this one marked source sector. Levels j=11,15,17,19,
+  other types, I>=2, reducible support and JC2 remain open
+  ([proof](../research/autonomous-20260923/r6-j9-cap-low/proof.md),
+  [review](../research/autonomous-20260923/r6-j9-cap-low/review-luna/review.md)).

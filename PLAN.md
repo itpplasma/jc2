@@ -130,6 +130,15 @@ docs/frontier-index.md.
   h0=13d-6hC force one impossible even-degree ordinary companion.
   The reviewed node-free theorem covers the complement. Other j
   levels, I>=2, reducible support and general R6 remain open.
+- Updated 23 September: C_20260923_R6_SPECIAL_410_J9_FULL_EXCLUSION
+  is fresh Luna IPWS for the entire actual complete irreducible
+  (4,10), I=1, literal j=9/a2=11 sector. Reviewed C410 bounds
+  multibranch e<=6; reviewed e<=4 and the new actual-S3 cap argument
+  exclude e=5,6. At e=6 every allowed outer orbit has companion
+  fibre transitive for every twist, leaving a sheet contradiction or
+  an impossible ordinary degree-twelve companion. Node-free sources
+  are separately excluded. Levels j=11,15,17,19, other degree types,
+  I>=2, reducible support and general R6 remain open.
 - Updated 23 September: C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL retires the
   I=1 scalar one-prime squeeze at I=2. A consistent two-prime e=4,c=2,mu=9
   ledger and exact special (4,6) two-cusp/four-node target curve survive it.
