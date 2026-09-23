@@ -416,6 +416,17 @@ docs/frontier-index.md.
   triples have degrees 2,4,6. All h19 triples are CLOSED on the exact
   same-morphism NQ/TD original-plane carrier. The h_N>=20 range and
   arbitrary row-8c admission remain OPEN.
+- Updated 23 September: Claude's independent same-morphism E1 proof has
+  now passed fresh Luna review. The exact NQ/TD source first gives
+  h_N>=24 by the fixed-output degree floor, then enters the full
+  reviewed common TD/T chart and gives h_N>=77
+  (C_20260923_ROW8C_NQ_H24_ELEMENTARY_FLOOR;
+  C_20260923_ROW8C_NQ_COMMON_CHART_H77_FLOOR). At d=22,G=44, the
+  reviewed lower edge leaves only h_N=77, twig (10,1,0), when the
+  source translation is zero, or h_N=209, twig (10,34,0), otherwise
+  (C_20260923_ROW8C_NQ_G44_TWIG_REFINEMENT). Neither twig is excluded.
+  Producing this exact NQ carrier from arbitrary row-8c data remains
+  the major OPEN entrance.
 - Updated 23 September: C_20260923_ROW8C_NODAL_MISSING_PLACE_CONTROL
   retires an Euler/properness argument from the nodal residual curve's
   two line intersections and unramified normalization alone. The exact
