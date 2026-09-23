@@ -7379,6 +7379,13 @@ Gwozdziewicz plane theorem forces an automorphism, so a noninvertible
 NQ realization has h_N>=19. The entrance from arbitrary row-8c data
 and h_N>=19 remain open.
 
+At the separate exact E1 chart, a Luna-reviewed joint leading-form
+argument identifies the standard (2,3)-corner A0=(d/2,G-d/2) when
+d is even and 2d-2<=G<=2d+1. The GGHV17 necessary table then removes
+the d=22,G=42 and G=45 cells but retains G=44 with next corner
+(19/4,8). The d>=20,G=36 possibility and chart entrance remain open;
+this is a scoped corner filter, not a new first-degree floor.
+
 In the odd-s composite source-degree packet, the old inference
 "Puiseux-regular depressed coefficients imply a regular f-derivative"
 is false in a ramified coefficient field. The newly Luna-reviewed

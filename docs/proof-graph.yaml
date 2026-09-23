@@ -19907,6 +19907,34 @@ nodes:
   - research/coord-20260922/bl1-r8c-b1-valuative-adjacency/proof.md
   - research/coord-20260922/bl1-r8c-b1-valuative-adjacency/review-opus/review.md
   - research/autonomous-20260923/row8c-d18-combination-review-luna/review.md
+- id: C_20260923_ROW8C_D22_STANDARD_CORNER_FILTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-d22-corner-low/review-luna/review.md
+  lane: UNBLOCK-SOURCE
+  statement: >-
+    On the exact original-plane E1 chart with even u-degree d and
+    2d-2<=G<=2d+1, a noninvertible ratio-2:3 Keller pair has
+    ordinary leading forms f^(2G-d)u^d and
+    f^(3G-3d/2)u^(3d/2), and standard corner
+    A0=(d/2,G-d/2). At d=22, G=42 and G=45 are excluded by
+    the GGHV17 necessary standard-pair corner table; G=44 remains.
+  result: >-
+    The E1 Laurent expansion leaves top-u exponents d-1 or d;
+    vanishing top Jacobian makes the two homogeneous forms a square
+    and cube, so parity removes d-1. The same leading monomial
+    gives a legal (2,3)-pair in coordinates (u,f). GGV17
+    Proposition 5.20 standardizes it by polynomial translation
+    preserving A0. GGHV17 section 6 omits corners (11,31) and
+    (11,34) but lists (11,33) with next corner (19/4,8).
+  boundary: >-
+    The published GGHV17 enumeration is a quoted necessary table,
+    not independently reimplemented. This theorem does not exclude
+    G=36 at d>=20, the G=44 listed chain, or chart production from
+    arbitrary row-8c cable data. It is not a first-cell or JC2 proof.
+  files:
+  - research/autonomous-20260923/row8c-d22-corner-low/proof.md
+  - research/autonomous-20260923/row8c-d22-corner-low/freeze.json
+  - research/autonomous-20260923/row8c-d22-corner-low/review-luna/review.md
 - id: C_20260923_ODD_S_FIRST_COEFFICIENT_DIVISIBILITY
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/composite-degree-46-descent-low/next-coefficient-low/review-luna/review.md

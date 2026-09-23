@@ -295,6 +295,12 @@ docs/frontier-index.md.
   automorphism. Thus noninvertibility forces h_N>=19, superseding
   the earlier h>=10 floor. Production of NQ from arbitrary row-8c
   cable data, and the h_N>=19 residual, remain OPEN.
+- Updated 23 September: C_20260923_ROW8C_D22_STANDARD_CORNER_FILTER
+  is fresh Luna IPWS on the exact E1 chart. For d=22, the joint
+  leading-form theorem makes A0=(11,G-11); the GGHV17 table excludes
+  G=42,45 and retains G=44 with next corner (19/4,8). This does not
+  exclude G=36 at d>=20, settle the listed G=44 chain, or admit an
+  arbitrary row-8c source to the chart.
 - Updated 23 September: C_20260923_ROW8C_AM_STUCK_14_21_EXCLUSION excludes the first
   genuinely proper-power AM-stuck marked face with N poles (14,21). The E1/N data
   force P quadratic with a square coefficient having a simple root; the exact generic

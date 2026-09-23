@@ -11,6 +11,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   bl2-r8c-b1-target-keyroot-descent: K7 h_N=7 excluded on NQ/TD without E2 identity (C_20260923_ROW8C_NQ_H7_KEYROOT_EXCLUSION, Opus+Luna IPWS); L0 general h CONDITIONAL; NQ production OPEN R/bl2-r8c-b1-target-keyroot-descent/
   row8c-h8-h9-low: NQ/TD h_N=8,9 excluded (C_20260923_ROW8C_NQ_H8_H9_SUPPORT_EXCLUSION, Luna IPWS); residual h_N>=10, NQ production OPEN R/autonomous-20260923/row8c-h8-h9-low/
   row8c-line-injectivity-floor-low: NQ/TD noninvertible h_N>=19 by full-line injectivity (C_20260923_ROW8C_NQ_LINE_INJECTIVITY_H19_FLOOR, Luna IPWS); NQ production OPEN R/autonomous-20260923/row8c-line-injectivity-floor-low/
+  row8c-d22-corner-low: E1 chart d=22 corners G=42,45 excluded, G=44 listed with A1=(19/4,8) (C_20260923_ROW8C_D22_STANDARD_CORNER_FILTER, Luna IPWS); G=36 at d>=20 and chart production OPEN R/autonomous-20260923/row8c-d22-corner-low/
   bl2-r8c-b1-hN7-graded-oracle: h_N=7: 2 data, Jacobian vanishes, EXACT R/bl2-r8c-b1-hN7-graded-oracle/
   bl2-r7-nodal-iii-star-deck-lemma: Thm N3 excl off Delta all mu IPWS R/bl2-r7-nodal-iii-star-deck-lemma/
   bl2-r7v-rational-fibre-adapter: RF pins A_6 fibres AUTHOR-PROOF; not excl R/bl2-r7v-rational-fibre-adapter/
