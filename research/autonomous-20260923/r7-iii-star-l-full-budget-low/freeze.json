@@ -1,0 +1,24 @@
+{
+  "initial_base": "5808ce0a0fff3be9221cfc5b51e5dbba77f22382",
+  "head_at_freeze": "5808ce0a0fff3be9221cfc5b51e5dbba77f22382",
+  "patch_sha256": "164f5b17ccdb3a97d989c352b76dc63fa5b0cdfb73f952bda6b7260053900584",
+  "inputs": {
+    "research/coord-20260922/bb6-r7-equal-kappa-strata/L_c1.g": "3c1147d459cda51bb01bdf60922e3f83cc7177d0425e0b1fade39f7f79a43eda",
+    "research/coord-20260922/bb6-r7-equal-kappa-strata/filter.g": "dba99599fcfde6ce912d564c68edd4865fcd162bdc06ae633d34b1c011563507",
+    "research/coord-20260922/bb6-r7-equal-kappa-strata/proof.md": "1fae9ace13767df10c8391ca62285d0d95aa0abc0ced922873ed5de708348c9b",
+    "research/coord-20260922/bb6-r7-equal-kappa-strata/review-opus/review.md": "ee972bf7fd45d170574ae6b65f719c48379197e39ee33302267e2334fc97b5e6",
+    "research/autonomous-20260923/r7-iii-star-l-support-budget-low/review-luna/review.md": "88bbbcc013993ba87237402f93b234ea56f6254a29e7e6b7ddc1787518c21e7e"
+  },
+  "files": {
+    "research/autonomous-20260923/r7-iii-star-l-full-budget-low/actions.log": "dcacb64e379373bb3a0eace23e25a102c18c0fd967b6ebccb44b4aa72f0aa9ca",
+    "research/autonomous-20260923/r7-iii-star-l-full-budget-low/export.g": "7ecfb7d3ae8efc94a9d9993e3507edc75ddf0bf794fcaa09d72d76307d514798",
+    "research/autonomous-20260923/r7-iii-star-l-full-budget-low/filter.log": "fa1735edcd53bb035708a82940c9b140fa38553c7600afe7fdb24f13814a81da",
+    "research/autonomous-20260923/r7-iii-star-l-full-budget-low/filter.py": "c4c425332a3ec6391ae270da27139940f2d9019e76d6856b3cbeaa1ad0747d0c",
+    "research/autonomous-20260923/r7-iii-star-l-full-budget-low/gap-filter.g": "ad5307eae1241c57d78551a4c7038eb533b54dc6e010e6f1aee6c71fffb4bda9",
+    "research/autonomous-20260923/r7-iii-star-l-full-budget-low/gap-filter.log": "f6ae9cd400637e709a65647faf52e510b4bde15cdea5b8f4141309544d18a301",
+    "research/autonomous-20260923/r7-iii-star-l-full-budget-low/proof.md": "4e8c1f4778256e122bdfad5e412219b2c761e903f89e618ab07b21fd643f7990",
+    "research/autonomous-20260923/r7-iii-star-l-full-budget-low/results.json": "7247dee251cc1b95c134e249d93bd9a7e645ee561a608a8cc19b0df31f5be520",
+    "research/autonomous-20260923/r7-iii-star-l-full-budget-low/run-status.json": "92082052078fb814dd9995d0e33043c987ca4aa135b0f8d8b0e7882cfe2981fb",
+    "research/autonomous-20260923/r7-iii-star-l-full-budget-low/summary.json": "65a631ea7cdd44cd99a8217d878f09be1e92548977ea8eb537106f9bc17ae18c"
+  }
+}

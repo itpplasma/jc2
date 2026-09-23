@@ -147,8 +147,8 @@ docs/frontier-index.md.
   ramified support outside III*. Twelve exact global presentations certify
   commuting normal closures after generic translation, and Theorem SE
   excludes the actual source for arbitrary affine contact and Y. This
-  theorem does not cover III*; the separate (V) theorem below closes
-  its vertical cusp pair, while (L), nodal III* and other shared ends remain.
+  theorem does not cover III*; the separate (V) and (L) theorems below
+  close its two cuspidal pairs. Nodal III* and other shared ends remain.
 - Updated 23 September: C_20260923_R7_V_ALL_DEGREE_EXCLUSION closes the
   vertical cuspidal III* pair C:y^2=x^3, D:(y-d)^2=x^3, d nonzero,
   at every field degree and finite normalizer. Claude's Z/3-cover
@@ -164,7 +164,17 @@ docs/frontier-index.md.
   the D self-node condition, yet its two meridian supports sum to 8<9.
   Its cusp excess is at least 3, so the actual Keller source budget
   rejects this action. An all-degree (L) exclusion must retain that
-  excess or another source-specific input; (L) itself remains open.
+  excess or another source-specific input. The later Theorem L supplies
+  that input and closes (L) at its exact two-ramified-component scope.
+- Updated 23 September: C_20260923_R7_L_ALL_DEGREE_EXCLUSION is
+  Opus+fresh Luna IPWS. The based fixed-line tangency relation and
+  D self-node support disjointness make the cusp group fixed-point free;
+  the reviewed original-plane Euler budget then contradicts an empty
+  cusp fibre in every degree. Additional unramified nonproper curves
+  are allowed. Our independent degree<=12 literal-relator/budget census
+  is corroboration only. Nodal III*, other shared-end partners and
+  k>=3 active components remain open; R4 f=2 mu=11 (L)-orbit D' is closed
+  when its ramified part is exactly this pair.
 - Updated 23 September: C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION excludes the
   actual one-prime R5(ii) solid-torus sector (t<=1), all D>=2 and degrees, by an all-degree
   trace reduction and two Stein contradictions. C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION

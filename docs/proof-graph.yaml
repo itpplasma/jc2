@@ -18824,6 +18824,44 @@ nodes:
   - research/autonomous-20260923/r7-iii-star-v-monodromy-low/freeze.json
   - research/autonomous-20260923/r7-iii-star-v-monodromy-low/review-luna/review.md
 
+- id: C_20260923_R7_L_ALL_DEGREE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bl1-r7-L-deck-budget-lemma/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  proof_depends_on:
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  statement: >-
+    No plane Keller map of degree mu>=2 has complete ramified
+    nonproper support equal, up to affine equivalence, to the III*
+    (L) pair C:y^2=x^3 and D_a:y^2=(x-a)(x+a/2)^2, a nonzero;
+    extra unramified nonproper components are permitted.
+  result: >-
+    The based quotient/Schreier presentation has the transported
+    tangency relation a0^-1 b0 a0=a1^-1 b1 a1. Actual-source
+    disjointness at D's transverse self-node gives disjoint supports
+    for b0,b1. The relation then makes every common fixed point of
+    the cusp pair a0,a1 fixed by all four generators; transitivity
+    and mu>=2 force no cusp-fixed sheet. Thus the original source
+    fibre above the cusp is empty, with deficit mu. The reviewed
+    plane-source Euler budget and nonnegative point corrections give
+    mu-1>=mu, a contradiction in every degree. Opus's independent
+    upstairs presentation and a fresh Luna audit pass this chain.
+  boundary: >-
+    The based transport at x=2 and the D-node pair are essential;
+    replacing them by unbased commutation would invalidate the proof.
+    The finite degree<=12 support-plus-excess census and its independent
+    literal-relator oracle corroborate but do not establish the
+    all-degree implication. Nodal III*, (V), three or more active
+    components, other shared ends, and unrestricted JC2 remain open.
+    The original proof SHA256 is
+    3b7c09cbeeb65ff27a58dd0264e43948a974911f34f062ae4d72d558aaf0a378.
+  files:
+  - research/coord-20260922/bl1-r7-L-deck-budget-lemma/proof.md
+  - research/coord-20260922/bl1-r7-L-deck-budget-lemma/review-opus/review.md
+  - research/coord-20260922/bl1-r7-L-deck-budget-lemma/review-luna/review.md
+  - research/autonomous-20260923/r7-iii-star-l-full-budget-low/proof.md
+  - research/autonomous-20260923/r7-iii-star-l-full-budget-low/review-luna/review.md
+  - research/autonomous-20260923/r7-iii-star-l-full-budget-low/review-luna/oracle.py
 - id: C_20260923_R7_L_SUPPORT_ONLY_BUDGET_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r7-iii-star-l-support-budget-low/review-luna/review.md
@@ -18846,8 +18884,9 @@ nodes:
     force excess at least three, so support plus excess is at least
     eleven, exceeding the actual Keller budget mu-1=8. It produces no
     plane Keller counterexample and does not exclude the (L) sector.
-    An all-degree argument retaining cusp excess or other original-source
-    data remains open. Finite censuses supply no all-degree cutoff.
+    The later Theorem L closes the actual (L) Keller stratum by a
+    different fixed-sheet-plus-source-budget argument. The finite
+    support-only control remains a valid falsifier of that shortcut.
   files:
   - research/coord-20260922/bb6-r7-equal-kappa-strata/L_c1.g
   - research/autonomous-20260923/r7-iii-star-l-support-budget-low/proof.md

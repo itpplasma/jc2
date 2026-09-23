@@ -7535,3 +7535,15 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   remain prerequisites; this does not admit an abstract cable source
   ([proof](../research/autonomous-20260923/row8c-actual-chart-admission-low/single-leaf-proof.md),
   [Luna review](../research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna/review.md)).
+- **R7 cuspidal III* (L) is excluded at every degree.**
+  Claude's based deck presentation retains the fixed-line tangency
+  relation at x=2. With the actual-source D self-node support condition,
+  the cusp group has no fixed sheet; its whole source fibre is empty.
+  The reviewed plane Euler budget requires mu-1>=mu, impossible.
+  Opus and fresh Luna independently pass the all-degree argument; the
+  separate Codex degree<=12 support-plus-excess census is corroboration,
+  not an extrapolation. Extra unramified nonproper curves are allowed;
+  nodal III*, other partners and k>=3 ramified supports remain open
+  ([proof](../research/coord-20260922/bl1-r7-L-deck-budget-lemma/proof.md),
+  [Luna review](../research/coord-20260922/bl1-r7-L-deck-budget-lemma/review-luna/review.md),
+  [finite control](../research/autonomous-20260923/r7-iii-star-l-full-budget-low/review-luna/review.md)).

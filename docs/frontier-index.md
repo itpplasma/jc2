@@ -10,7 +10,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   bl1-r8c-b1-valuative-adjacency: Thm TD excl v_c-adj on twig; Morrow open R/bl1-r8c-b1-valuative-adjacency/
   bl1-r8c-composite-udegree-corner: S0 d=8 COND/GGV; deg A<=deg_u P open R/bl1-r8c-composite-udegree-corner/
   bl1-lit-ggv-abh-quote-check: ABH94/GGV17 quotes QC; (a,b)<->Pi transl open R/bl1-lit-ggv-abh-quote-check/
-  bl1-r7-L-deck-budget-lemma: Thm L excl (L) all mu, AP+IPWS; chi=1 defect R/bl1-r7-L-deck-budget-lemma/
+  bl1-r7-L-deck-budget-lemma: Thm L excl (L) all mu, Opus+Luna IPWS (C_20260923_R7_L_ALL_DEGREE_EXCLUSION); independent degree<=12 budget census corroborates R/bl1-r7-L-deck-budget-lemma/
   bl1-r7-L-rho-second-oracle: mu=9 2nd oracle REFUTED (wrong ZvK group) R/bl1-r7-L-rho-second-oracle/
   bl1-review-bb6-r4f2-r1r2: IPWS R1; R2 COND on ZC; smooth D' now IPWS R/bl1-review-bb6-r4f2-r1r2/
   bl1-r6a-E-strata-zvk: no-progress; 13-comp E census, no ZvK run R/bl1-r6a-E-strata-zvk/
@@ -18,7 +18,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   bb7 c3-faber-prime-degree: C_cop and prime deg_u Opus+Luna IPWS (C_20260923_COPRIME_SOURCE_U_DEGREE_INVERSE); chart T floor g>=4 IPWS (C_20260923_ROW8C_COPRIME_DEGREE_FLOOR); d=8 refined floor G=16, odd s>=9 (C_20260923_ROW8C_D8_REFINED_DEGREE_FLOOR); composite open R/bb7-c3-faber-prime-degree/
   bb7 target-only descent: nondividing source u-degrees d<N stay at least (d,N) and gcd-divisible under every polynomial target automorphism (C_20260923_NONDIVIDING_TARGET_DEGREE_INVARIANCE, Luna IPWS); first (8,4s), odd s>=9, cannot reach C_cop by target-only descent; source changes/integrality/joint J open research/autonomous-20260922/a1-approximate-root-descent-low/
   row8c E2 leaf repair: full actual A2 boundary M(-1)-E1(-1)-E2 forces each extra irreducible E2 leaf H to be (-1), target-contracted if kappa_M=2; finite leaves removable (C_20260923_ROW8C_E2_EXTRA_LEAF_CONTRACTION, Luna IPWS). Corridor/markings from abstract cable data and non-leaf branches OPEN research/autonomous-20260923/row8c-actual-chart-admission-low/
-  bb7 iii-v-nodal-commutation: Thm V excl III*(V) all mu, Opus+Luna IPWS via independent presentations (C_20260923_R7_V_ALL_DEGREE_EXCLUSION); (L) mu>=9 open, group-only support lower bound refuted at mu=9 (C_20260923_R7_L_SUPPORT_ONLY_BUDGET_CONTROL) R/bb7-iii-v-nodal-commutation/
+  bb7 iii-v-nodal-commutation: Thm V excl III*(V) all mu, Opus+Luna IPWS via independent presentations (C_20260923_R7_V_ALL_DEGREE_EXCLUSION); later Thm L closes (L) all mu; group-only support lower bound remains refuted at mu=9 (C_20260923_R7_L_SUPPORT_ONLY_BUDGET_CONTROL) R/bb7-iii-v-nodal-commutation/
   bb7 iii-rho-search-mu9-12: GAP excl mu=9,10 (V)/(L), ECS 1-oracle; mu>=11 open R/bb7-iii-rho-search-mu9-12/
   bb7 r4f2-mu11-shared: smooth D'/disjoint/SP closed; singular (L) open, AP unrev R/bb7-r4f2-mu11-shared/
   bb7 shared-end-b-strata: (2,3)/(1,3) & (2,5)/(2,5) B holds, ECS only, R7(i) OPEN R/bb7-shared-end-b-strata/
@@ -30,7 +30,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   bb6 shared-end-cubic-pairs: (2,3)/(2,3) shared-end excl outside III*; Opus+Luna IPWS (C_20260923_R7_SHARED_END_CUBIC_PAIR_EXCLUSION) R/bb6-shared-end-cubic-pairs/
   bb6 r8c-cubic-fibre-qk: Thm C3 gives a class-wide cubic-coordinate polynomial inverse and excl row-8c deg_u=3 in the exact global chart; Opus+Luna IPWS (C_20260923_CUBIC_SOURCE_COORDINATE_INVERSE) R/bb6-r8c-cubic-fibre-qk/
   bb6 r6b-a17e5-review: IPWS confirms special (4,10) e=5 a2=17 excl at cap contract R/bb6-r6b-a17e5-review/
-  bb6 r7-equal-kappa-strata: Thm ST excl 5/7 strata; its old (V) gap is closed by bb7 plus independent Luna review; (L) mu>=9 open R/bb6-r7-equal-kappa-strata/
+  bb6 r7-equal-kappa-strata: Thm ST excl 5/7 strata; old (V) and (L) cuspidal III* gaps now closed by separately reviewed Thms V/L; nodal and other strata remain R/bb6-r7-equal-kappa-strata/
   bb6 r7-sole-active-falsifier: S1/S2/S3 benchmarks are already excluded by the one-fibre active-core theorem under their stated inactive-line contract (fresh Luna application C_20260923_R7_SOLE_ACTIVE_S123_EXCLUSION); the displayed abstract permutations are intransitive. General H3 remains OPEN R/bb6-r7-sole-active-falsifier/
   bb6 r6c-4-14-bad-values: 4/7 Galois orbits of 29 bad values pi_1=Z; 21 timed out R/bb6-r6c-4-14-bad-values/
   bb6 r6a-i2-46-instance: mu=9 (4,6) I=2 instance excl off bad set E; IPWS R/bb6-r6a-i2-46-instance/

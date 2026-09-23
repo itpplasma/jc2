@@ -1,0 +1,50 @@
+{
+  "6": {
+    "node_pass": 2,
+    "K2_pass": 2,
+    "budget_pass": 0,
+    "support_excess_pairs": [
+      [
+        6,
+        2
+      ]
+    ],
+    "minimum_budget_violation": 3
+  },
+  "9": {
+    "node_pass": 6,
+    "K2_pass": 6,
+    "budget_pass": 0,
+    "support_excess_pairs": [
+      [
+        8,
+        3
+      ],
+      [
+        9,
+        3
+      ]
+    ],
+    "minimum_budget_violation": 3
+  },
+  "12": {
+    "node_pass": 25,
+    "K2_pass": 25,
+    "budget_pass": 0,
+    "support_excess_pairs": [
+      [
+        10,
+        4
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        12,
+        4
+      ]
+    ],
+    "minimum_budget_violation": 3
+  }
+}
