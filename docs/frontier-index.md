@@ -5,7 +5,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
 (`sed -n 1,20p`) before reading more. Routing: `docs/repo-atlas.md` (every programme, by theme), `PLAN.md` (queue),
 `docs/strategy-review-20260922-coordinator.md` (why), this file (what).
   REGISTRY: docs/results-registry.md (claim-level; grep before any task)
-  TRUE RESIDUAL (23 Sep e, after bb4 + R5 Stein/L-space + audit): research/final-assembly-20260921/12-coverage-refresh-20260923e.md = RED row 8c ((N)/(1,9) j=2 mu>54 (U0)/(Kc)/(Kp); (N) leaf AM-stuck sub-cell; nodal o=3; j>=3; SP excludes separated-end two-ramified realisations), R5(ii) all-singular H>=3 only, R6 (depth>=2, (b) incl. generic-infinity I=1 (H1), (c) as a class (H2), (a') I>=2), R7 (shared-end/>=3 ramified, equal kappa, E=0 chains, sole-active (H3)), R4 f=2.
+  TRUE RESIDUAL (23 Sep, after bb4 + reviewed all-H R5 closure + audit): research/final-assembly-20260921/12-coverage-refresh-20260923e.md (see post-base correction) = RED row 8c ((N)/(1,9) j=2 mu>54 (U0)/(Kc)/(Kp); (N) leaf AM-stuck sub-cell; nodal o=3; j>=3; SP excludes separated-end two-ramified realisations), R6 (depth>=2, (b) incl. generic-infinity I=1 (H1), (c) as a class (H2), (a') I>=2), R7 (shared-end/>=3 ramified, equal kappa, E=0 chains, sole-active (H3)), R4 f=2. R5(ii) is CLOSED at the irreducible non-special coprime marked-end contract; special/reducible ends remain in R6/R7.
   bb4 r8c-am-reduction-twig: Lemma P,(b) IPWS; AM-stuck sub-cell (c) OPEN R/bb4-r8c-am-reduction-twig/
   bb4 r8c-two-level-u: (S),(K) IPWS-free; pattern (1,2,3) still OPEN, no review R/bb4-r8c-two-level-u/
   bb4 r5ii-hm2-sigma-premise: corner-2 obstr excl 1587 IPWS; hM=2 OPEN R/bb4-r5ii-hm2-sigma-premise/
