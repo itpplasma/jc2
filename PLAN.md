@@ -337,6 +337,14 @@ noninvertible original Keller source
 The [singular-chart review](research/autonomous-20260922/singular-chart/review-luna/review.md)
 removes ambient smoothness and residue-one entrance assumptions; A2 is not
 a separate prerequisite. The chart is not a new plane Keller source.
+The [cyclic-chart local-surplus theorem](research/a1-20260923/cyclic-chart-local-surplus/review-astra/review.md)
+now gives `b_z=(mu_0(H)+g_z-1)/g_z` at every actual missing point, with
+`g_z` the local cyclic quotient index. Thus `B>=#Sing(Y)`, and zero total
+source loss forces the finite normalizer `Y` smooth. The existing smooth
+Stein consumers still require their own entry hypotheses; positive-loss
+singular sources remain open. BGV Corollary 11.4(1), as imported by the
+reviewed chart, also makes every missing component itself `A1`; a local
+cuspidal-boundary model is not a global missing-component admission.
 Read its exact same-source common-face dossier with
 
 ```sh

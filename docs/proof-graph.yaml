@@ -928,6 +928,34 @@ nodes:
   - research/autonomous-20260922/singular-chart/01-singular-source-retained-chart.md
   - research/autonomous-20260922/singular-chart/review-luna/review.md
 
+- id: A_20260923_CYCLIC_CHART_LOCAL_SURPLUS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/a1-20260923/cyclic-chart-local-surplus/review-astra/review.md
+  lane: UNBLOCK-SOURCE
+  depends_on:
+  - A_20260922_SINGULAR_PARTIAL_SOURCE_ADMISSION
+  - C_20260922_SINGULAR_RESIDUE_ADMISSION
+  - C_20260921_SOURCE_MERIDIONAL_INDEX_IDENTITY
+  statement: >-
+    At an actual missing point z with local cyclic quotient index g_z,
+    source surplus b_z, and Milnor number mu(H) of a generic inverse
+    target line on the smooth cover, mu(H)=g_z*b_z-g_z+1.
+  result: >-
+    The local quotient degree is g_z, so the inverse-line intersection
+    length is g_z times the original sheet-orbit size. The plane polar
+    formula then yields b_z=(mu(H)+g_z-1)/g_z. Every singular normalizer
+    point contributes at least one unit: B>=#Sing(Y), and zero total
+    source loss forces Y smooth. BGV Corollary 11.4(1) separately makes
+    the actual missing components themselves affine lines.
+  boundary: >-
+    Positive-loss singular sources, downstream smooth Stein composition,
+    literal chart integrality, and unrestricted JC2 remain open. A local
+    cuspidal-boundary model is not an actual global source admission.
+  files:
+  - research/a1-20260923/cyclic-chart-local-surplus/proof.md
+  - research/a1-20260923/cyclic-chart-local-surplus/frozen.patch
+  - research/a1-20260923/cyclic-chart-local-surplus/review-astra/review.md
+
 - id: A_20260922_AR46_QUARTIC_SEXTIC_INTEGRALITY
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/route-A-20260922/AR46-712cac15-astra/review-luna-20260922/review.md

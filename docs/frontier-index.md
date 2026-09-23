@@ -9,14 +9,16 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   R1-R3 CLOSED (IPWS composition review 23 Sep, R/../final-assembly-20260921/review-08-composition-opus/):
     smooth Y, smooth residue-one missing primes, any number hM, any I.
   R4 coprime-irreducible part CLOSED (IPWS): residue degree is always one (connector Theorem R,
-    research/connector-20260923/y-normalizer-constraints/review-opus/). Open: R5 (singular Y or M_j),
+    research/connector-20260923/y-normalizer-constraints/review-opus/). Open: R5 (positive-loss singular Y),
     R6 (special infinity, incl. R4 there), R7 (reducible C, incl. R4 there).
+    A1 cyclic-chart surplus (IPWS): B>=#Sing(Y), so zero loss forces smooth Y; BGV Cor 11.4(1)
+    makes each actual missing M_j itself A1. Local cuspidal-M controls do not supply a global R5 case.
     Incoming source-preserving descent (research/connector-20260923/source-preserving-descent/) is AUTHOR-PROOF:
     it fills index-one primes while retaining the marked original plane and excludes one active component
     only with the stated branch-factor generation; its README leaves R5-R7 open pending review.
     G0 CLOSED (IPWS, R/g0-closure-review/). R1-R3 (smooth, residue-one, coprime irreducible, every hM>=1)
     excluded at SP scope: hM=1 IPWS; hM>=2 = CAP_hM (IPWS) + two-prime / T_hM consumers (IPWS), clause match
-    in 08 s.3, coordinator record pending. Left: admission Y smooth, M_j smooth (R5), f_j=1 (R4; Theorem R AP);
+    in 08 s.3, coordinator record pending. Left: positive-loss singular Y (R5), f_j=1 (R4; Theorem R AP);
     R6(a') SP1/SP3 at special infinity + (b),(c); R7 smallest (10,15) joint reflection. Name your 08 cell.
   NOTE TO ALL AGENTS: generic graph duals (r,r+1) are ALREADY excluded at reviewed level (C/84-85,
     ORDINARY_COPRIME_EXCLUSION). w6r1 clean-star and research/connector-20260923/ray-separation.md
@@ -259,6 +261,7 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
 
 A1 lane: chart u integral over literal C[A,B]                      OPEN
    ├─ singular chart, W16 same-source common face                 IPWS  A_20260922_W16_SAME_SOURCE_COMMON_FACE
+   ├─ local quotient surplus: b_z=(mu(H)+g_z-1)/g_z, B>=#Sing(Y); zero loss smooth Y  IPWS  A_20260923_CYCLIC_CHART_LOCAL_SURPLUS
    ├─ oversized root m > eta r/(q+eta), unique only at eta=q      IPWS  research/route-A-20260922/A1-face-time-source-dd6f65e5/
    ├─ source-area moments AM, controls SC                         IPWS  A_20260922_SOURCE_AREA_MOMENTS
    └─ finite residue descent FD (vacuous for actual Keller, M=0)  IPWS   research/route-A-20260922/A1-source-area-moments-c4ddf3fa/descent.md
