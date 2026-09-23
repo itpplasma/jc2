@@ -1,0 +1,11 @@
+Read("group.g");
+Print("H1(E) = ", AbelianInvariants(G), "\n");
+ab := MaximalAbelianQuotient(G);;
+Print("h1 -> ", Image(ab,h1), "  m1 -> ", Image(ab,m1), " m2 -> ", Image(ab,m2), "\n");
+Print("h2 -> ", Image(ab,h2), "\n");
+S3 := G/[m1,m2];; Print("both meridians filled: size ", Size(S3), "\n");
+K := G/[m2];; Print("K_2 meridian filled: H1 ", AbelianInvariants(K), "\n");
+Q := G/[m2, sig1];; Print("K_2 meridian, K_1 cap: size ", Size(Q), " H1 ", AbelianInvariants(Q), "\n");
+Q2 := G/[m2, h1*m1^4];; Print("mirror cap h1 m1^4 (cone 10): H1 ", AbelianInvariants(Q2), "\n");
+Qb := G/[sig1, sig2];; Print("both caps: H1 ", AbelianInvariants(Qb), "\n");
+QUIT;

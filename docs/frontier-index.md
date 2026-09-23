@@ -15,6 +15,16 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
     every actual e=3 component has global f<=2; f=2 requires smooth Y along it and mu>=11.
     This restricts R6/R7 but does not exclude their f=2 cell.
   v9 (23 Sep): R7 R_k sector CLOSED (Theorem K, IPWS, R/w9r3-rk-product-fibre-cap-census/); R5 cuspidal M
+  bb1 r8c-linking-uniform: (1,9) deg-27 excluded; deg-27j j>=2 open, no rev R/bb1-r8c-linking-uniform/
+  bb1 r8c-graph-manifold-covers: S3+JSJ claim REFUTED, ctr-model; row 8c OPEN R/bb1-r8c-graph-manifold-covers/
+  bb1 r6-depth-descent-bypass: g-1 descent=reduction not exclus; AUTHOR-PROOF R/bb1-r6-depth-descent-bypass/
+  bb1 r7-product-bypass: Thm S product decomp under (N), IPWS; actual-source open R/bb1-r7-product-bypass/
+  bb1 r7-no-common-fibre-census: census claim FAILED review (bad id *) R/bb1-r7-no-common-fibre-census/
+  bb1 r7-u1star-uniform: Thm P closes AM 2-step (k,m)=(3,3); len>=3 OPEN, IPWS R/bb1-r7-u1star-uniform/
+  bb1 r5ii-nonedge-uniform: survivor families closed form; mechanism exhausted R/bb1-r5ii-nonedge-uniform/
+  bb1 r5ii-edge-mu30: w10r3 search infeasible at mu=30 (~1e19x); no verdict R/bb1-r5ii-edge-mu30/
+  bb1 r5ii-multiprime-singular: Lemma S IPWS; hM=2 1587 survivors OPEN R/bb1-r5ii-multiprime-singular/
+  bb1 r6-sp-producers: SP1/SP3/SP4 hold all I=1 incl (4,6); needs comp check R/bb1-r6-sp-producers/
     CLOSED (Theorem G); R5(ii) hM=1: t=2 excluded COND, t<=1,D>=2 has 177 survivors (first at the EDGE mu=2e=6);
     shared blocker = row 8c (central fibre o=1, e_j|k_j) for R6 depth>=2 and multi-active R7.
     A1 cyclic-chart surplus (IPWS): B>=#Sing(Y), so zero loss forces smooth Y; BGV Cor 11.4(1)
