@@ -13,7 +13,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   row8c-line-injectivity-floor-low: NQ/TD noninvertible h_N>=19 by full-line injectivity (C_20260923_ROW8C_NQ_LINE_INJECTIVITY_H19_FLOOR, Luna IPWS); NQ production OPEN R/autonomous-20260923/row8c-line-injectivity-floor-low/
   row8c-d22-corner-low: E1 chart d=22 corners G=42,45 excluded, G=44 listed with A1=(19/4,8) (C_20260923_ROW8C_D22_STANDARD_CORNER_FILTER, Luna IPWS); G=36 at d>=20 and chart production OPEN R/autonomous-20260923/row8c-d22-corner-low/
   bl2-r8c-b1-hN7-graded-oracle: h_N=7: 2 data, Jacobian vanishes, EXACT R/bl2-r8c-b1-hN7-graded-oracle/
-  bl2-r7-nodal-iii-star-deck-lemma: Thm N3 excl off Delta all mu IPWS R/bl2-r7-nodal-iii-star-deck-lemma/
+  bl2-r7-nodal-iii-star-deck-lemma: Thm N3 excludes nodal U5/U7 at all mu; exact topology replacement removes numerical braid premise (C_20260923_R7_NODAL_III_STAR_U5_U7_EXCLUSION, Luna IPWS) R/bl2-r7-nodal-iii-star-deck-lemma/ R/autonomous-20260923/n3-certified-topology-low/
   bl2-r7v-rational-fibre-adapter: RF pins A_6 fibres AUTHOR-PROOF; not excl R/bl2-r7v-rational-fibre-adapter/
   bl2-review-thm-zc: fresh review IPWS confirmed, no blocker R/bl2-review-thm-zc/
   bl2-r6a-E-stratum12-pi1: pi_1=Z 2pts x2proj IPWS; full ext open R/bl2-r6a-E-stratum12-pi1/
@@ -62,7 +62,7 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
   bb5 ends-check-sp-s4: S3 shared [0:1:0]; S4 sep; leaves a-c not well-posed yet R/bb5-ends-check-sp-s4/
   bb5 shared-end-product: Thm SE excludes (2,3)/(2,5) shared-end pair; Opus and Luna IPWS R/bb5-shared-end-product/
   independent shared-end (2,3)/(2,7): Luna IPWS for every actual two-active source of those types, arbitrary affine contact and Y; fourteen certified presentation strata, with a separate numerical braid oracle corroborating two hardest strata (C_20260923_R7_SHARED_END_23_27_EXCLUSION). Other shared ends remain OPEN.
-  independent shared-end (2,3)/(2,3): Luna IPWS for every actual two-active source of those types outside III*, arbitrary affine contact and Y; twelve exact presentation strata certify generic-translated commuting normal closures (C_20260923_R7_SHARED_END_CUBIC_PAIR_EXCLUSION). The separate all-degree (V) exclusion is Opus+Luna IPWS; (L), nodal III* and other shared ends remain OPEN.
+  independent shared-end (2,3)/(2,3): Luna IPWS for every actual two-active source of those types outside III*, arbitrary affine contact and Y; twelve exact presentation strata certify generic-translated commuting normal closures (C_20260923_R7_SHARED_END_CUBIC_PAIR_EXCLUSION). The separate (V) and (L) exclusions and nodal U5/U7 N3 exclusion are IPWS; nodal Delta, other shared ends and k>=3 ramified supports remain OPEN.
   bb5 r8c-am-stuck: Lemma QK+Thm(B) exclude row-8c (N) deg_u P=2; P>=3 OPEN R/bb5-r8c-am-stuck/
   bb5 r5ii-all-singular-donaldson: H>=2 all-singular excl, reviewed R/bb5-r5ii-all-singular-donaldson/
   bb5 r6b-small-presentations: 4-gen pres moves wall idx3->6; idx10 OPEN R/bb5-r6b-small-presentations/

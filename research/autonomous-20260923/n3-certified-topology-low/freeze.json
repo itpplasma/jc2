@@ -1,0 +1,10 @@
+{
+  "base_commit": "585d44de8793d13df3881cf9e296446de42c5ec3",
+  "patch_sha256": "3aa87464f02da8a1bf7f7c4614c028f2867d6ebce52ee5774952d8d52bdd7cac",
+  "proof_sha256": "82f59fff88ac07bc125de7e5db94b2e08fdfb4a088ca9437deef3ba348aa64db",
+  "upstream_proof_sha256": "99ae35a492496f124d29b73de9dcd816dea4db9aa344f7dac775a4ecc69f3597",
+  "status": "AUTHOR-PROOF; pending independent review",
+  "files": [
+    "research/autonomous-20260923/n3-certified-topology-low/proof.md"
+  ]
+}

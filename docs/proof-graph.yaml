@@ -18862,6 +18862,37 @@ nodes:
   - research/autonomous-20260923/r7-iii-star-l-full-budget-low/proof.md
   - research/autonomous-20260923/r7-iii-star-l-full-budget-low/review-luna/review.md
   - research/autonomous-20260923/r7-iii-star-l-full-budget-low/review-luna/oracle.py
+- id: C_20260923_R7_NODAL_III_STAR_U5_U7_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/n3-certified-topology-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  statement: >-
+    An actual plane Keller map cannot have complete ramified target
+    support exactly the two displayed nodal III* cubics on U5 or U7,
+    at any degree or excess, while extra unramified missing curves
+    are allowed.
+  result: >-
+    Exact real wiring in the deck quotient at (b,e)=(2,0) gives
+    pi1=Z^3 downstairs and Z^2 upstairs. Compact nodal isotopy,
+    fibre-generation surjection and component winding numbers give
+    pi1=Z^2 at nearby off-deck parameters without numerical braid
+    tracking. The connected-stratum argument transports this to
+    U5 and U7. At a self-node the two branch meridians are then
+    equal, while reviewed plane-source Theorem A makes their
+    moved-sheet supports disjoint. The component would be
+    unramified, contradicting the stated ramified support.
+  boundary: >-
+    Requires exactly those two ramified components on U5 or U7 and
+    the reviewed Theorem A/finite-normalizer source inputs. Nodal
+    Delta, other shared-end partners, additional ramified components
+    and unrestricted JC2 remain open. The analytic replacement
+    removes the earlier numerically guarded sample-braid premise.
+  files:
+  - research/coord-20260922/bl2-r7-nodal-iii-star-deck-lemma/proof.md
+  - research/coord-20260922/bl2-r7-nodal-iii-star-deck-lemma/review-luna/review.md
+  - research/autonomous-20260923/n3-certified-topology-low/proof.md
+  - research/autonomous-20260923/n3-certified-topology-low/freeze.json
+  - research/autonomous-20260923/n3-certified-topology-low/review-luna/review.md
 - id: C_20260923_R7_L_SUPPORT_ONLY_BUDGET_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r7-iii-star-l-support-budget-low/review-luna/review.md

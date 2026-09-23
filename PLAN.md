@@ -195,6 +195,14 @@ docs/frontier-index.md.
   is corroboration only. Nodal III*, other shared-end partners and
   k>=3 active components remain open; R4 f=2 mu=11 (L)-orbit D' is closed
   when its ramified part is exactly this pair.
+- Updated 23 September: C_20260923_R7_NODAL_III_STAR_U5_U7_EXCLUSION
+  is Luna IPWS at the complete two-ramified-component nodal III*
+  support on U5 or U7, with extra unramified missing curves allowed.
+  An exact real-wiring and compact-isotopy proof replaces N3's
+  numerically guarded sample braids and gives pi1=Z^2 across both
+  strata. The reviewed Theorem A self-node support rule then excludes
+  the source at every degree. Nodal Delta, other partners and k>=3
+  ramified supports remain OPEN.
 - Updated 23 September: C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION excludes the
   actual one-prime R5(ii) solid-torus sector (t<=1), all D>=2 and degrees, by an all-degree
   trace reduction and two Stein contradictions. C_20260923_R5_ONE_PRIME_SINGULAR_TWO_CONE_EXCLUSION

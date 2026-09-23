@@ -7386,6 +7386,14 @@ the d=22,G=42 and G=45 cells but retains G=44 with next corner
 (19/4,8). The d>=20,G=36 possibility and chart entrance remain open;
 this is a scoped corner filter, not a new first-degree floor.
 
+The nodal III* U5/U7 two-ramified-component exclusion now has an exact
+topology replacement for its formerly guarded sample braid words.
+Real wiring gives the deck quotient group Z^3 and its double-cover
+group Z^2; bounded nodal isotopy plus fibre surjection gives Z^2 on
+U7. The original stratum constancy and Theorem A self-node rule close
+both strata at every degree. Nodal Delta and extra ramified components
+remain open.
+
 In the odd-s composite source-degree packet, the old inference
 "Puiseux-regular depressed coefficients imply a regular f-derivative"
 is false in a ramified coefficient field. The newly Luna-reviewed
