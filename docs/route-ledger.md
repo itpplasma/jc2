@@ -7373,6 +7373,15 @@ cells themselves stay open. Coordinator integration of reviewed or exact packets
   of other nodal exclusions
   ([proof](../research/autonomous-20260923/row8c-nodal-same-cycle-low/proof.md),
   [Luna review](../research/autonomous-20260923/row8c-nodal-same-cycle-low/review-luna/review.md)).
+- **Raw E1 grading and defect-free horizontal counts in the row-8c (N) leaf:** false in the
+  reviewed lawful compactification `y'=f^5u+f^4`: `v_E1(u)=1`, while `f^3u` is not a residue
+  parameter. The corrected `lambda=y'/f^2` retains the square/cube Keller leading face, but
+  `z1=2deg G+epsilon_P` and `z1'=3deg G+epsilon_Q` have nonnegative corner defects.
+  The exact non-Keller control `P=[f(f^3u-l)]^2+u^3`, `Q=[f(f^3u-l)]^3` has `G=1` and
+  `epsilon_P=1`. This retires the face-only inference, not Claude's reviewed NQ theorem or a
+  Keller-specific reduction
+  ([proof](../research/autonomous-20260923/row8c-e1-face-low/proof.md),
+  [Luna review](../research/autonomous-20260923/row8c-e1-face-low/review-luna/review.md)).
 
 Rule from 23 September: an attack that fails must, where possible, return a no-go model or an
 equivalence proof for its route. Such proofs are recorded here and save later work.

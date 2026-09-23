@@ -76,6 +76,10 @@ docs/frontier-index.md.
   nodal framing in the same selected-prime scope: the weighted fibre is lambda*m^4 and acts
   as the meridian 3-cycle. The cusp-triviality route cannot exclude the nodal (N) attachment;
   its existence as a Keller source and general row 8c remain open.
+- Updated 23 September: C_20260923_ROW8C_E1_FACE_CORNER_DEFECT_CONTROL refutes the raw E1
+  parameter and defect-free horizontal-zero counts proposed for a non-extremal (N) reduction.
+  The corrected residue face and E2 degree valuation survive. The first open pattern
+  z=(0,3,1) now has a concrete global quadratic-in-u critical-point checkpoint.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;

@@ -18448,6 +18448,33 @@ nodes:
   - research/autonomous-20260923/row8c-nodal-same-cycle-low/freeze.json
   - research/autonomous-20260923/row8c-nodal-same-cycle-low/candidate.patch
   - research/autonomous-20260923/row8c-nodal-same-cycle-low/review-luna/review.md
+- id: C_20260923_ROW8C_E1_FACE_CORNER_DEFECT_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-e1-face-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  statement: >-
+    In the marked (N) source construction, the proposed universal E1 ray
+    v(f,u)=(-1,3), raw residue f^3u, and defect-free horizontal-zero
+    counts do not follow for arbitrary lawful beta. The beta=f^4 chart
+    gives v_E1(u)=1; the corrected residue is y'/f^2.
+  result: >-
+    An exact five-blow-up construction preserves the marked twig but changes
+    the E1 valuation. The E2 valuation remains -v_E2(R)=deg_u R. For a
+    hypothetical Keller pair with E1 pole orders 2 and 3, the corrected
+    leading coefficients retain square/cube form; horizontal intersections
+    are z1=2deg G+epsilon_P and z1'=3deg G+epsilon_Q with nonnegative
+    corner defects. A non-Keller geometric control has epsilon_P=1.
+  boundary: >-
+    This refutes only the raw E1 parameter and the face-only inference.
+    The reviewed NQ exclusion uses neither, and the first non-extremal
+    pattern z=(0,3,1), general row 8c and unrestricted JC2 stay open.
+  files:
+  - research/autonomous-20260923/row8c-e1-face-low/proof.md
+  - research/autonomous-20260923/row8c-e1-face-low/check.py
+  - research/autonomous-20260923/row8c-e1-face-low/freeze.json
+  - research/autonomous-20260923/row8c-e1-face-low/review-luna/review.md
 - id: C_20260923_R7_RK_PRODUCT_SECTOR_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/w9r3-rk-product-fibre-cap-census/review-opus/review.md
