@@ -223,6 +223,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
       │                                             R/w6r1-single-cusp-node-term/
       │    w6r1 rigid-38-cusp-a8-genp: A_8 tube-frame relation compute times out, GC survival open  OPEN
       │                                             R/w6r1-rigid-38-cusp-a8-genp/
+      │    w7r1 r7-e0-meridional-rank: Thm1' E=0->rho fact O(W); R7 excl. unless mr small; RED-mu6 OPEN
+                                             R/w7r1-r7-e0-meridional-rank/
+      │    w7r1 immersed-polycurve-nonabelian-search: 289 d2<=1 types enum; ckpt2 not reached  no-progress
+                                             R/w7r1-immersed-polycurve-nonabelian-search/
+      │    w7r1 r7-e1-reducible-w: Thm P excl. E=1 reducible W, non-shared pt-at-inf; shared-pt case OPEN
+                                             R/w7r1-r7-e1-reducible-w/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
