@@ -15,9 +15,10 @@ One line per result: status, graph ID, file. Read a file's first 20 lines
     makes each actual missing M_j itself A1. Local cuspidal-M controls do not supply a global R5 case.
     Incoming w8r2 Theorem G assumes smooth Y and cuspidal missing M; BGV Cor 11.4(1) makes that
     actual-source premise empty, so its scoped exclusion does not close a further R5 cell.
-    Incoming source-preserving descent (research/connector-20260923/source-preserving-descent/) is AUTHOR-PROOF:
+    Source-preserving descent (research/connector-20260923/source-preserving-descent/review-luna/review.md) is IPWS:
     it fills index-one primes while retaining the marked original plane and excludes one active component
-    only with the stated branch-factor generation; its README leaves R5-R7 open pending review.
+    when its common-tube branch factors generate. The reviewed C_* application allows inactive decorations;
+    general R5-R7 remain open because generation and multi-active reduction are missing.
     G0 CLOSED (IPWS, R/g0-closure-review/). R1-R3 (smooth, residue-one, coprime irreducible, every hM>=1)
     excluded at SP scope: hM=1 IPWS; hM>=2 = CAP_hM (IPWS) + two-prime / T_hM consumers (IPWS), clause match
     in 08 s.3, coordinator record pending. Left: positive-loss singular Y (R5), f_j=1 (R4; Theorem R AP);

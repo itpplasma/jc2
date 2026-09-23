@@ -144,6 +144,16 @@ closes their lane. New attacks begin at Low; Max handles failed decisive
 checkpoints and new strategy. Completed authors stay idle unless assigned a
 concrete continuation. Two polar ends count mate poles, not all punctures.
 
+The [Luna-reviewed source-preserving descent](research/connector-20260923/source-preserving-descent/review-luna/review.md)
+keeps the original plane marked while filling every index-one omission in its
+same finite normalizer. The maximal etale open has Euler characteristic
+`1+u` and Picard group `Z^u`. When the sole active target branch has
+source-faithful common-tube branch-factor generation, that positive Euler
+cost contradicts transitivity. The reviewed `C_*` cusp generator therefore
+excludes that active curve even with arbitrary inactive components and a
+singular normalizer. Producing generation for the surviving nodal R7 curves,
+reducing multiple active components, and excluding singular-Y R5 remain open.
+
 ## Two-map: the first directional survivor is excluded
 
 The [new proof](research/autonomous-20260922/two-polar-source-sections/continuation-max.md)

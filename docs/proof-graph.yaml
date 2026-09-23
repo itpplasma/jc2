@@ -16096,6 +16096,37 @@ nodes:
   - research/frontier-global-20260920/C/check_deepest_ordered_corridor.py
   - research/frontier-global-20260920/C/294-luna-review-deepest-ordered-corridor.md
 
+- id: C_20260923_SOURCE_PRESERVING_ACTIVE_CORE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/connector-20260923/source-preserving-descent/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  - C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE
+  - C_20260921_DEEPEST_ORDERED_CORRIDOR
+  statement: >-
+    For an actual plane Keller source, fill every index-one missing prime
+    in the same finite normalizer while marking the original plane. If the
+    active branch support is irreducible and its actual common-tube local
+    branch factors generate transitively, the resulting etale-open Euler
+    cost contradicts the monodromy fixed-sheet budget.
+  result: >-
+    The maximal etale open U has chi(U)=1+u and Pic(U)=Z^u, where u is the
+    number of index-one omissions. For one active target curve B, the
+    branch-supported local factors satisfy sum delta=d-1-u, yet common
+    basing leaves at least 1+u sheets fixed by all factors. Reviewed
+    generation for C_*=(t^4+4t,t^6+6t^3+6t^2) thus excludes C_* as sole
+    active component even with arbitrary inactive components and singular Y.
+  boundary: >-
+    No generation theorem is supplied for arbitrary active curves or for
+    multiple active components. The filled U is not a new affine plane;
+    general R5-R7 and unrestricted JC2 remain open.
+  files:
+  - research/connector-20260923/source-preserving-descent/01-etale-saturation.md
+  - research/connector-20260923/source-preserving-descent/02-active-core.md
+  - research/connector-20260923/source-preserving-descent/check_descent.py
+  - research/connector-20260923/source-preserving-descent/review-luna/review.md
+
 - id: C_20260921_DEEPEST_WEIGHTED_FOREST_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/303-luna-review-deepest-weighted-forest.md
