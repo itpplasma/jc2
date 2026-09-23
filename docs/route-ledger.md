@@ -7299,3 +7299,47 @@ Retire only the implication from that residue geometry alone to the
 collapsed-active-fibre consumer. The map is not Keller and fails the
 original-plane boundary budget by one; a source-specific restriction could
 still exclude its extra cusps or node and close the actual R6/R7 cell.
+
+## Row-8c and bypass routes retired by explicit no-go models: 23 September 2026
+
+Each item retires exactly the implication named, with its counter-model or its equivalence proof. The
+cells themselves stay open. Coordinator integration of reviewed or exact packets.
+
+- **3-manifold covering alone cannot force central fibre degree one.** Counter-model: a degree-48 cover
+  of the (2,3)|(2,3) link exterior with total space S^3 and a compatible JSJ lift, with fibre degree
+  o=2 on every missing piece ([research/coord-20260922/bb1-r8c-graph-manifold-covers/](research/coord-20260922/bb1-r8c-graph-manifold-covers/proof.md),
+  exact). Uniformly capped covers never close. Any proof of row 8c must use that every C_i lies in D,
+  the 4-dimensional identity, or algebraic input.
+- **Missing-cap slope formula forcing o=1:** refuted by an explicit local model
+  ([w9r3](research/coord-20260922/w9r3-jsj-missing-slope-chart/proof.md)).
+- **Literal adjacent-piece compression:** false, with an exact witness
+  ([w9r2](research/coord-20260922/w9r2-jsj-source-torus-compression/proof.md)).
+- **Central deck transformation preserving X (Lemma V):** equivalent to a restricted JC2 by model M,
+  U={x^2 z=y^p-1} ([w10r2](research/coord-20260922/w10r2-deck-quotient-a1-fibration/proof.md)). A trivial K_V does not force
+  reduced fibres. A faithful base action on a Y-side A^1-fibration is realised by a smooth affine
+  reflection model ([bb1-r8c-bezout-size-dup](research/coord-20260922/bb1-r8c-bezout-size-dup/proof.md)).
+- **Componentwise linking positivity:** holds only when summed over whole boundaries. The componentwise
+  form is false in the source A^2 ([w11r1](research/coord-20260922/w11r1-row8c-linking-positivity/proof.md)).
+- **Collar-form per-side Euler identity:** every term vanishes on product collars (chi_c([R,oo))=0), so
+  it reads 0=0 for every o ([w11r1](research/coord-20260922/w11r1-row8c-per-side-euler/proof.md)). Any Euler route must
+  work over the ball.
+- **Nori margin positivity at special infinity:** false for most two-pair ends; the smallest is (4,6)
+  with delta_2=3 and M=0 ([w8r1](research/coord-20260922/w8r1-r6-special-infinity-nori-margin/proof.md), exact scan d<=40).
+- **Joint-fibre replacement for residue one at cable ends:** refuted at end level by an exact witness
+  ([w8r3](research/coord-20260922/w8r3-r6a-cable-end-residue-one/proof.md)). The knot group of a cable end has no centre.
+- **Stein trace alone for R6(b) (B!=0):** insufficient. For every e, an explicit smooth affine
+  Y=A^2 ⊔ A^1 with div(dx^dy)=(e-1)M passes it ([bb1-r6b-edge-relation](research/coord-20260922/bb1-r6b-edge-relation/proof.md)).
+- **R6 recursive descent as an exclusion:** it is a reduction only; the recursion ends in the gcd
+  chain, not the cable depth ([bb1-r6-depth-descent-bypass](research/coord-20260922/bb1-r6-depth-descent-bypass/proof.md),
+  [Fable row-8c advice](research/coord-20260922/fable-row8c/advice.md) item 9).
+- **R7 product route in general:** false. Parallel parabolas give F_2, and a tacnode group is
+  non-abelian. The reviewed Theorem S covers only ordinary-node contacts
+  ([bb1-r7-product-bypass](research/coord-20260922/bb1-r7-product-bypass/review-opus/review.md)).
+- **STRAIGHT-ARM canonical basis:** refuted by exact dirty bases N37, N49, N411s2 and N413s8, and the
+  far-chamber weakening by N411s2
+  ([R1-straight-arm](../research/unblock-round-20260920/torsion/workers-20260921/R1-straight-arm/02-result.md)).
+- **Counting alone** (Euler, Riemann-Hurwitz, line counts) cannot force the retained sheet
+  ([r3-r6](research/coord-20260922/r3-r6-retained-section-loops/proof.md); the no-squeeze theorem).
+
+Rule from 23 September: an attack that fails must, where possible, return a no-go model or an
+equivalence proof for its route. Such proofs are recorded here and save later work.

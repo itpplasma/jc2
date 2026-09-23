@@ -131,6 +131,9 @@ for reviewed load-bearing results.
   be made fast is reported as not rerun.
 * Time budget: first-checkpoint tasks aim at 15 minutes for Sonnet and 25 for
   Opus; write the card first, then fill in only what the checkpoint needs.
+* No-go proofs are deliverables (user, 23 September). When an attack fails, return a counter-model or an
+  equivalence proof showing why the route cannot work, and record it in docs/route-ledger.md. Every brief asks
+  for this.
 * Fable (user, 23 September): Opus is usually stronger and always cheaper. Use Fable sparingly, only for
   one-off consultations that need broader background or different knowledge, such as an independent
   strategy check or a literature sweep. Never use it as a routine worker or reviewer.
