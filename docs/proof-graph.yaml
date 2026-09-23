@@ -18678,6 +18678,37 @@ nodes:
   - research/autonomous-20260923/r6-prime-actual-source-bridge-max/inputs.json
   - research/autonomous-20260923/r6-prime-actual-source-bridge-max/freeze.json
   - research/autonomous-20260923/r6-prime-actual-source-bridge-max/review-luna/review.md
+- id: C_20260923_R6_414_SMALL_GCD_ACTUAL_SOURCE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/r6-414-glemma-source-low/review-luna/review.md
+  lane: R6
+  depends_on:
+  - C_20260923_R6_PRIME_ACTUAL_SOURCE_BRIDGE_EXCLUSION
+  - C_20260923_R6_PRIME_SIGNED_CAP_FILTER
+  - C_20260922_SI_BRIDGE_B_PERIPHERAL_REDUCTION
+  statement: >-
+    Exclude every actual complete irreducible plane Keller source
+    whose nonproper divisor has birational normalization degrees
+    (4,14), intrinsic finite branch excess I=1, and
+    G=gcd(e,17-j)<=2 for its normal index e and literal first odd
+    infinity exponent j.
+  result: >-
+    The reviewed prime actual-source theorem supplies the literal
+    marked cap and original S3 star at every allowed odd j. Its
+    reviewed signed consumer excludes nonzero B=17-j when G<=2.
+    At B=0 the only claimed case is j=17,e=2. Bridge B's fibre-cap
+    free-product equation leaves (k,t)=(0,2) or (2,1); the first
+    contradicts D_i<2L_i for all companions, and the second requires
+    an impossible even-degree ordinary full-cycle companion.
+  boundary: >-
+    The new fibre-cap endpoint is j=17,e=2; nonzero signed levels
+    reuse reviewed theorems. G>=3, other degree profiles, I>=2,
+    reducible support, general R6 and JC2 remain open.
+  files:
+  - research/autonomous-20260923/r6-414-glemma-source-low/proof.md
+  - research/autonomous-20260923/r6-414-glemma-source-low/freeze.json
+  - research/autonomous-20260923/r6-414-glemma-source-low/candidate.patch
+  - research/autonomous-20260923/r6-414-glemma-source-low/review-luna/review.md
 - id: C_20260923_R7_SOLE_ACTIVE_A6_ALL_DEGREE_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/autonomous-20260923/r7-a6-all-n-link-low/review-luna/review.md
