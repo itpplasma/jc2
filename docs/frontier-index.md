@@ -321,6 +321,12 @@ JC2: every Keller pair (P,Q), Jac = const != 0, is invertible      OPEN
                                               R/w11r1-row8c-per-side-euler/
       │    w11r1 edge35-mu10-census-review: L8,L9 zero sols indep-confirmed mu=10; C1 open IPWS-scope
                                               R/w11r1-edge35-mu10-census-review/
+      │    w11r2 row8c-source-bezout-size: (N)/(1,9) mu=27 survives combined system AP+ECS; 8c OPEN
+                                              R/w11r2-row8c-source-bezout-size/
+      │    w11r2 edge-omitted-node-uniform: Lemma U AP; chi(V)<=0 (R2) still unproved; edge OPEN
+                                              R/w11r2-edge-omitted-node-uniform/
+      │    w11r2 edge35-presentation-revalidation: L4 now shows abelian signature too, contra r1 OPEN
+                                              R/w11r2-edge35-presentation-revalidation/
       └─ 5 compactification: every Hurwitz/Hodge/Noether/Euler relation reduces; mu=3,g=2 coarse datum consistent
                                                                    IPWS  R/global-inequality/
 
