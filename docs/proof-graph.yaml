@@ -18685,6 +18685,33 @@ nodes:
   - research/autonomous-20260923/row8c-joint-mate-low/proof.md
   - research/autonomous-20260923/row8c-joint-mate-low/freeze.json
   - research/autonomous-20260923/row8c-joint-mate-low/review-luna/review.md
+- id: C_20260923_ROW8C_AM_STUCK_14_21_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/autonomous-20260923/row8c-am-stuck-quadratic-low/review-luna/review.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260923_ROW8C_E1_FACE_CORNER_DEFECT_CONTROL
+  statement: >-
+    In the exact original marked bb2/NQ plane chart, with arbitrary lawful
+    beta, the reviewed twig valuations, E1 pole pair (2,3), and both
+    Keller coordinates regular at the same missing prime, the proper-power
+    N-leading face in_N P=alpha*f^6*u^2 (N pole 14) is impossible for
+    any polynomial mate Q. In particular the (14,21) AM-stuck cell is excluded.
+  result: >-
+    The E1/N bounds and corrected square face force P=A(f)u^2+B(f)u+C(f),
+    deg A=8 and ord_0 A=6. Leading-u Jacobian descent makes A=a^2 with
+    a=d*f^3*(f-r), r nonzero. For any simple root r of a, the quadratic
+    generic-fibre mate equation has no polynomial solution: a formal
+    regular branch or the finite-pole balance contradicts its constant
+    top coefficient. This treats every polynomial mate degree.
+  boundary: >-
+    The exact marked original-plane chart and N/E1 inputs are required.
+    Other AM-stuck faces, automatic chart production for every abstract
+    row-8c twig, general row 8c and unrestricted JC2 remain open.
+  files:
+  - research/autonomous-20260923/row8c-am-stuck-quadratic-low/proof.md
+  - research/autonomous-20260923/row8c-am-stuck-quadratic-low/freeze.json
+  - research/autonomous-20260923/row8c-am-stuck-quadratic-low/review-luna/review.md
 - id: C_20260923_R7_RK_PRODUCT_SECTOR_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/w9r3-rk-product-fibre-cap-census/review-opus/review.md

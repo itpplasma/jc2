@@ -116,8 +116,14 @@ docs/frontier-index.md.
   joint argument for the first z=(0,3,1) pattern in the exact original marked bb2 plane
   chart, for arbitrary lawful beta and every polynomial mate degree. The Jacobian forces
   a square quadratic coefficient; finite-root and same-M infinity regularity then make
-  its mate equation impossible. Whether every actual residual row-8c source supplies
-  this chart is a separate OPEN adapter, so general row 8c remains open.
+  its mate equation impossible. Claude's reviewed AM1 independently excludes that same
+  primitive-form NQ subcase; this is not a new residual closure. Whether every actual
+  residual row-8c source supplies this chart is a separate OPEN adapter.
+- Updated 23 September: C_20260923_ROW8C_AM_STUCK_14_21_EXCLUSION excludes the first
+  genuinely proper-power AM-stuck marked face with N poles (14,21). The E1/N data
+  force P quadratic with a square coefficient having a simple root; the exact generic
+  fibre mate equation rules out every polynomial Q. Other AM-stuck faces, chart
+  production for arbitrary row-8c sources, and general row 8c remain open.
 - The [23 September assembly audit](research/final-assembly-20260921/audit-20260923/audit.md)
   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;
