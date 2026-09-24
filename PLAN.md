@@ -20,10 +20,9 @@ The reviewed multiplicity-four K3 packet excludes local N=8,9,10 under a
 conditional complete-diagram entrance; N=11 is the active finite-germ test.
 This does not establish that entrance or a global Keller realization.
 
-A reviewed D0 valuation calculation now excludes every reduced
-triangular-affine-triangular word with a nontriangular affine middle factor.
-The next untested reduced shape is affine-triangular-affine; no full-stabilizer
-or decreasing-normalization theorem follows.
+Reviewed D0 valuations now exclude both reduced length-three Jung patterns
+E-A-E and A-E-A from the ordered mark. Longer reduced words remain untested;
+these calculations give no full-stabilizer or decreasing-normalization result.
 
 Luna leads own disjoint output directories in their cards. Finish an already
 running frozen packet before changing allocation. Optional subagents work on

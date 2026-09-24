@@ -580,14 +580,14 @@ nodes:
 - id: SOURCE_AUTOMORPHISM
   status: OPEN
   sharpness: L2
-  boundary: The reviewed upper-shear packet gives a full-J-preserving subgroup normal form and shows raw support width can grow while its displayed finite marked chart jet is retained. A separate D0 calculation excludes one reduced triangular-affine-triangular word class. Neither result classifies the full marked stabilizer, preserves unrelated global markings, or yields a terminating all-word reduction.
+  boundary: The reviewed upper-shear packet gives a full-J-preserving subgroup normal form and shows raw support width can grow while its displayed finite marked chart jet is retained. Exact D0 valuations now exclude both reduced length-three patterns E-A-E and A-E-A. These results do not classify longer reduced words or the full marked stabilizer, preserve unrelated global markings, or yield a terminating all-word reduction.
   statement: Find a legal all-word source normalization with a decreasing invariant and full mark preservation.
-  next_test: 'Analyze the next reduced affine interleaving alpha_2 o beta o alpha_1 at D0, or derive a necessary valuation condition for arbitrary reduced affine interleavings. For any survivor, test all marked charts and whole-pair constraints. The subgroup normal form and an unproved complexity minimum are not descent.'
+  next_test: 'Analyze a genuinely longer reduced Jung word at D0 or derive a general valuation condition for alternating affine/triangular factors. For any D0 survivor, test all marked charts and whole-pair constraints. The subgroup normal form and an unproved complexity minimum are not descent.'
   files:
   - research/connector-20260924/marked-shear-normal-form/proof.md
   - research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md
   - research/coord-20260924/marked-shear-normal-form/review-luna-max/check_review.py
-  evidence_refs: [SOURCE_MARKED_SHEAR_SUBGROUP, SOURCE_AUTO_AFFINE_FACTOR_D0]
+  evidence_refs: [SOURCE_MARKED_SHEAR_SUBGROUP, SOURCE_AUTO_AFFINE_FACTOR_D0, SOURCE_AUTO_AFF_TRI_AFF_D0]
   output: research/coord-20260924/queue/source-normalization
   primary_sources: [STAFFORD_PATTERN]
 - id: SOURCE_AUTO_AFFINE_FACTOR_D0
@@ -602,6 +602,18 @@ nodes:
   - research/coord-20260924/queue/source-normalization/one-affine-factor/result.md
   - research/coord-20260924/queue/source-normalization/one-affine-factor/freeze.json
   - research/coord-20260924/queue/source-normalization/one-affine-factor/review-luna/review.md
+- id: SOURCE_AUTO_AFF_TRI_AFF_D0
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test the reduced A-E-A Jung word alpha_2 o beta o alpha_1 against the ordered D0 valuation mark.
+  result: For invertible affine alpha_i with lower-left coefficients C_i≠0 and beta=(a*x+p(y),b*y+c) with deg(p)=d≥2, the exact values are v(Y)=-2d and v(X)=-2d if A_2≠0, otherwise v(X)=-2. Thus v(XY) is -4d or -2d-2, never the required 1, for every coefficient and translation choice.
+  boundary: This excludes only the reduced A-E-A length-three pattern from preserving D0. Together with SOURCE_AUTO_AFFINE_FACTOR_D0 it excludes both alternating length-three patterns, but says nothing about longer words, the full marked stabilizer, source normalization, or JC2.
+  next_test: Analyze a longer reduced alternating Jung word or prove a coefficient-complete valuation condition for all such words; test other marks only if D0 survives.
+  review: research/coord-20260924/queue/source-normalization/aff-tri-aff/review-luna/review.md
+  evidence_refs: [SOURCE_AUTO_AFFINE_FACTOR_D0]
+  files:
+  - research/coord-20260924/queue/source-normalization/aff-tri-aff/result.md
+  - research/coord-20260924/queue/source-normalization/aff-tri-aff/freeze.json
+  - research/coord-20260924/queue/source-normalization/aff-tri-aff/review-luna/review.md
 - id: SOURCE_MARKED_SHEAR_SUBGROUP
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Prove full-J-preserving upper shears can retain any prescribed finite jet in the displayed first-free boundary chart, inflate coordinate support width, and admit a canonical normal form within a high-shear subgroup.
