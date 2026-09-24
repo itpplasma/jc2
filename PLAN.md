@@ -26,8 +26,10 @@ derivation or repeatedly load the full graph, PLAN, and history.
 
 **Immediate checkpoints.** On row 8c, produce a source-preserving map from
 the two actual index-three split-face primes to one complete Q54 marked
-frame, or show exactly why the node-isolation and cap-placement premises
-fail. On the covering side, test a genuinely unclosed support class:
+frame, including the exact full-link fibre and cap placement. The reviewed
+same-prime nodal transport now handles other target components through the
+node, but does not supply that Q54 identification. On the covering side,
+test a genuinely unclosed support class:
 `C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION` already covers the
 coprime two-`A_even` trigonal class at every degree. For R6 `I>=2`, use
 one complete multi-prime signed filling with actual peripheral data.
@@ -107,11 +109,15 @@ admission remain OPEN.
 The reviewed consumer of the current item-2 census finds 26 PRE-LAT rows
 (the README's 25 was already a miscount). Its three named `[5]`
 seven-sheet rows have defect two and overlap the existing LAT closure;
-the `[3,2]` orbit 1806 has defect zero and remains OPEN at actual-source
-placement and any stronger link obstruction.
+the `[3,2]` orbit 1806 has defect zero. A fresh Luna Max review now excludes
+its actual-source placement under the frozen sole-active `r=3`, `mu=10`
+item-2 contract: either cusp's connected seven-sheet local orbit has both
+3- and 2-cycles, whereas one normalizer point has one missing branch and
+one nontrivial ramification index.
 A separate fresh review proves its complete seven-sheet link-cover
 `H_1(Z)=0` for every admissible exponent `n=7 mod 14`; cyclicity and
-torsion-linking tests therefore cannot exclude this local profile.
+torsion-linking tests therefore cannot exclude the abstract local profile.
+Other R7 source classes and JC2 remain OPEN.
 
 **All-degree trigonal full-complement rule (24 September).** A fresh Luna
 Max review passes `C_20260924_R7_TRIGONAL_FULL_COMPLEMENT_ALL_ACTION`:
@@ -670,6 +676,12 @@ docs/frontier-index.md.
   nodal framing in the same selected-prime scope: the weighted fibre is lambda*m^4 and acts
   as the meridian 3-cycle. The cusp-triviality route cannot exclude the nodal (N) attachment;
   its existence as a Keller source and general row 8c remain open.
+- Updated 24 September: C_20260924_ROW8C_NODAL_E3_TRANSPORT_WITH_CROSSINGS removes
+  the target-node isolation condition for an actual source. Theorem A and C/126
+  separate missing germs at every node/intersection puncture, so other branch
+  meridians act trivially on the same index-three cluster; its marked
+  component-knot fibre still acts as the meridian three-cycle. Identifying
+  that fibre with the full-link/Q54 JSJ fibre remains open, as do row 8c and JC2.
 - Updated 23 September: C_20260923_ROW8C_E1_FACE_CORNER_DEFECT_CONTROL refutes the raw E1
   parameter and defect-free horizontal-zero counts proposed for a non-extremal (N) reduction.
   The corrected residue face and E2 degree valuation survive. The first open pattern

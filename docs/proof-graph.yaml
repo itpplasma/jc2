@@ -22910,7 +22910,8 @@ nodes:
   result: >-
     The exact reconstructed permutations and an independent Schreier
     homology oracle agree. The first three exclusions overlap the prior
-    seven-sheet LAT theorem; 1806 remains a zero-defect survivor. The
+    seven-sheet LAT theorem; 1806 survives this defect test but is excluded
+    at exact source placement by the later prime-homogeneity theorem. The
     current files have 26 PRE-LAT rows; the older README count 25 was
     already a contemporaneous miscount, not an omitted orbit.
   boundary: >-
@@ -22943,8 +22944,9 @@ nodes:
   boundary: >-
     This is an abstract local-link survivor with zero torsion linking
     form, not an actual Keller source. Cyclicity and torsion-linking
-    tests cannot exclude this profile; source placement and stronger
-    marked/global obstructions remain OPEN.
+    tests cannot exclude this profile. Its exact item-2 actual-source
+    placement is excluded by the later prime-homogeneity theorem; other
+    R7 source classes remain OPEN.
   files:
   - research/coord-20260922/bp1-r7-1806-integral-link/proof.md
   - research/coord-20260922/bp1-r7-1806-integral-link/integral_link.py
@@ -22998,6 +23000,59 @@ nodes:
   - research/coord-20260922/bp1-r6-q4-marked-cover/result.md
   - research/coord-20260922/bp1-r6-q4-marked-cover/tacnode_common_frame.py
   - research/coord-20260922/bp1-r6-q4-marked-cover/review-luna-max/review.md
+
+- id: C_20260924_ROW8C_NODAL_E3_TRANSPORT_WITH_CROSSINGS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-row8c-nodal-transport-repair/review-luna-max/review.md
+  lane: ROW8C-SAME-PRIME-NODAL-TRANSPORT
+  depends_on:
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260923_ROW8C_NODAL_E3_PERIPHERAL_ACTION
+  statement: >-
+    For an actual Keller normalizer with a residue-one index-three missing
+    prime over a nodal degree-(2,3) component, other target components may
+    cross the node while the same selected three-sheet orbit still satisfies
+    rho(h_C)=rho(m)^4=rho(m) for the positive component-knot fibre.
+  result: >-
+    Theorem A and C/126 separate each node preimage and make every other
+    target branch meridian trivial on the selected missing-prime orbit.
+    One positive tube and connector system gives a trivial section longitude;
+    its framing differs by +4 from the weighted component-knot fibre.
+  boundary: >-
+    This does not identify h_C with a full-link or Q54 JSJ fibre, place the
+    second split-face prime, construct a Keller source, or close row 8c.
+  files:
+  - research/coord-20260922/bp1-row8c-nodal-transport-repair/proof.md
+  - research/coord-20260922/bp1-row8c-nodal-transport-repair/freeze.json
+  - research/coord-20260922/bp1-row8c-nodal-transport-repair/review-luna-max/review.md
+
+- id: C_20260924_R7_1806_SOURCE_PRIME_HOMOGENEITY_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-r7-1806-prime-homogeneity/review-luna-max/review.md
+  lane: R7-SOLE-ACTIVE-SOURCE-EXCLUSION
+  depends_on:
+  - C_20260924_R7_ODD_ORBIT_CENSUS_CONSUMER
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  statement: >-
+    Under the frozen item-2 sole-active r=3, mu=10, generic [3,2]
+    source contract, Hurwitz orbit 1806 cannot be the local cusp action
+    of an actual plane Keller normalizer.
+  result: >-
+    Reviewed cubic-pencil cusp geometry forces both source cusp pairs
+    to have one connected seven-sheet local orbit. Its meridians have
+    both 3- and 2-cycles. Finiteness and actual missing-curve separation
+    make each connected local orbit come from one normalizer point, whose
+    single missing branch allows only one nontrivial cycle length e.
+  boundary: >-
+    This is conditional on the exact frozen census and sole-active source
+    contract. It does not establish census completeness, admit other R7
+    supports, contradict the abstract integral-link calculation, or prove JC2.
+  files:
+  - research/coord-20260922/bp1-r7-1806-prime-homogeneity/result.md
+  - research/coord-20260922/bm2-r7v-sole-active-r3-mu7/proof.md
+  - research/coord-20260922/bm2-r7v-sole-active-r3-mu7/review-opus/review.md
+  - research/coord-20260922/bp1-r7-1806-prime-homogeneity/review-luna-max/review.md
 
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE

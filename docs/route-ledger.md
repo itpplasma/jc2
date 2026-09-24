@@ -8147,8 +8147,9 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   `H_1=0`. The cellular matrix is constant across exponents and an
   independent Schreier oracle agrees. Thus mod-two, odd-primary,
   cyclicity and torsion-linking arguments using only this local H1
-  cannot exclude the profile; the actual-source placement and marked
-  global cover remain unproved
+  cannot exclude the abstract profile. A later theorem excludes orbit 1806
+  at exact actual-source placement using prime homogeneity, outside this
+  local-H1 test
   ([proof](../research/coord-20260922/bp1-r7-1806-integral-link/proof.md),
   [review](../research/coord-20260922/bp1-r7-1806-integral-link/review-luna-max/review.md)).
 
@@ -8162,3 +8163,25 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   local branch tests cannot be promoted to a Q4 or R6 exclusion
   ([packet](../research/coord-20260922/bp1-r6-q4-marked-cover/result.md),
   [review](../research/coord-20260922/bp1-r6-q4-marked-cover/review-luna-max/review.md)).
+
+- **Actual-source branch separation removes nodal target isolation.**
+  On a residue-one index-three prime over a nodal `(2,3)` component,
+  reviewed Theorem A/C126 makes other target branch meridians trivial on
+  its one transported three-sheet orbit, even at multiple or tangential
+  crossings. The same component-knot framing remains `h_C=lambda*m^4`,
+  hence its action is the meridian three-cycle. This repairs the prior
+  node-isolation premise only for the component-knot mark. The exact
+  full-link/Q54 JSJ identification and second-prime placement remain open
+  ([proof](../research/coord-20260922/bp1-row8c-nodal-transport-repair/proof.md),
+  [review](../research/coord-20260922/bp1-row8c-nodal-transport-repair/review-luna-max/review.md)).
+
+- **Mixed ramification lengths cannot share one actual cusp orbit.**
+  In frozen item-2 sole-active `r=3, mu=10, [3,2]`, the reviewed cusp
+  budget forces both source cusp pairs into the seven-sheet orbit of
+  Hurwitz row 1806. Its meridian has 3- and 2-cycles in one connected
+  local orbit. That orbit is one normalizer point, but Theorem A gives
+  only one missing branch there, hence one nontrivial cycle length.
+  This excludes the row's actual-source placement without changing its
+  abstract integral-link `H1=0` calculation. Other R7 supports remain open
+  ([proof](../research/coord-20260922/bp1-r7-1806-prime-homogeneity/result.md),
+  [review](../research/coord-20260922/bp1-r7-1806-prime-homogeneity/review-luna-max/review.md)).

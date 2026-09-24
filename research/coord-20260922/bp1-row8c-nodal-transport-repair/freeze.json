@@ -1,0 +1,20 @@
+{
+  "base_commit": "ac36b41d138a18c1bd7b271cf16a739c26e01915",
+  "proof_sha256": "f540e1c9d860b3f881e3bf353ed67fc0e4a489c848a39c876de6db264e807596",
+  "candidate_patch_sha256": "fa544d795330e97492831148ba633e5827e6ac4089cb9beb3c0dd5f37a4b82fc",
+  "inputs": {
+    "research/coord-20260922/genus-drop-attack/proof.md": "6f59a9ac5f01bfb142130fbb7e36b3631a40b13a0b5e07672c8397b9a9cf7b79",
+    "research/coord-20260922/genus-drop-attack/review-theoremA-sonnet/review.md": "f9f74db9a04fa10a0b497263d9d0d2831889ad983094cd1ed23a7b0e59153e35",
+    "research/frontier-global-20260920/C/201-actual-keller-source-interface.md": "1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be",
+    "research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md": "ae6dd997fc7d5bbb31089c180ebe8ea44fa075c15ccb6de70f799d93dafb7236",
+    "research/frontier-parallel-20260921/T123/higher-singularities/01-local-branch-budget.md": "2a871f323347a6389a026b7ae11ee23964342f169a0ed5a40394cc0d89a15a87",
+    "research/frontier-global-20260920/C/126-luna-review-t123-branch-separation.md": "6bfe38cca99e767a51f7e40a375e3cc380ac8a3215eed668cca2c63748389065",
+    "research/autonomous-20260923/row8c-nodal-same-cycle-low/proof.md": "a5df153f95458f320069301015423f1253b708ff8649e023e44d5ff7100b07dc",
+    "research/autonomous-20260923/row8c-nodal-same-cycle-low/review-luna/review.md": "b07486325f5297de04b6561ef81b088fcd7f43eb792409855f16d2de93f055f3",
+    "research/coord-20260922/bp1-row8c-joint-prime/m-node-isolation.md": "5062c86c86b98d7fa38d069cd64897e330d8554584b1bebccfa8507d8b4d83f0",
+    "research/coord-20260922/bp1-row8c-joint-prime/review-node-control-luna/review.md": "4d9b0f460ef19b8771c1c146776a88c2272ae83fe6fdad4bef65cf20120d40a4",
+    "research/autonomous-20260923/row8c-fable-b-route-control-low/proof.md": "13d64886ef353df827816f4c1b1dd1528e5710670f0ef19b5f9b2555bc9e1dab",
+    "research/autonomous-20260923/row8c-fable-b-route-control-low/review-luna/review.md": "5c1e6be5b35c9c1a2ff6386a65073510585f2f61216bca91082bebac889c1163",
+    "research/r25-terminal-algebraization/12-chau-bezout-node-meeting-control.md": "e031257eaccac9821f0d7d2f2f790e1ade7d875770a4f432a6c3e76b819df7e9"
+  }
+}

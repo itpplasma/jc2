@@ -40,15 +40,15 @@ filling and polynomial support are separate methods that may close different
 classes. Keep a counterexample-realization test for a complete surviving
 cover, including the constant Jacobian and a noninvertibility certificate.
 
-The current item-2 census consumer has a concrete next local-link target:
-seven-sheet `[3,2]` orbit 1806 has zero mod-two defect, unlike the three
-already closed `[5]` rows. First establish actual-source placement if the
-link obstruction needs it. Its reviewed complete integral link has
-`H_1=0` at every admissible exponent, so odd-primary torsion, cyclicity,
-and torsion-linking tests on this local profile are exhausted. Seek a
-source-specific marked/global obstruction instead. The old 25-row
-README count was a contemporaneous miscount; the frozen files contain
-26 rows including 1806.
+The item-2 seven-sheet `[3,2]` orbit 1806 has zero mod-two defect and
+reviewed integral-link `H_1=0` at every admissible exponent, but is now
+excluded at actual-source placement under the frozen sole-active `r=3`,
+`mu=10` contract. One connected cusp orbit mixes 3- and 2-cycles; Theorem
+A/C126 permits only one missing prime and one nontrivial cycle length at
+one normalizer point. This source-specific mechanism, absent from the
+abstract link, is the reusable next test for mixed-index R7 profiles.
+The old 25-row README count was a contemporaneous miscount; the frozen
+files contain 26 rows including 1806.
 
 The exact degree-six Q3 orbit is now excluded as a complete actual-source
 `I=2` R6 carrier at all six embeddings: its ordinary triple point makes
@@ -104,12 +104,14 @@ when its meridian order is one. Weighted intersection numbers alone do not
 fix a single cap framing. Reopen that route only with a Keller-specific
 one-prime/unramifiedness producer and actual source-labelled slopes.
 
-The row-8c nodal transport needs actual-source node isolation and the
-weighted-fibre mark. A reviewed same-normalizer Kummer control realizes
-both index-three `(2,3)` primes, local `J=1`, and node incidence, so
-same-normalizer local data cannot supply isolation. The next bridge must
-use original-plane polynomiality or handle the marked multi-component
-node directly.
+The row-8c nodal same-prime transport is now reviewed without target-node
+isolation. Theorem A/C126 makes every other branch meridian trivial on the
+selected actual-prime orbit, and the component-knot fibre acts as the
+meridian three-cycle. The Kummer control still shows why local normalizer
+data alone cannot supply that source separation. The next bridge must
+identify this component-knot mark with the full-link/Q54 JSJ fibre and place
+both actual split-face primes in one source-preserving marked frame, or find
+a direct global polynomial obstruction before that admission.
 
 Fable's proposed affine-ruling classification does not presently apply
 to the possibly singular full normalizer: the cited literature requires
@@ -135,11 +137,13 @@ orbits at that census's recorded scope.
 
 The reviewed odd-orbit theorem now tests every transitive odd local
 `T(2,n)` action by three central-block cycle counts. Positive defect
-excludes the exact complete isolated-cusp orbit; zero-defect actions
-survive. Its full-product predecessor supplies the sharper necessary
+excludes the exact complete isolated-cusp orbit; some zero-defect actions
+survive that test, though orbit 1806 now fails the actual-source test.
+Its full-product predecessor supplies the sharper necessary
 saturation `N/gcd(N,n)=2e-N`. The next consumer is a source-placement
-statement or a new obstruction for zero-defect actions, not another
-finite exponent scan. The row-8c split face already forces two distinct actual index-three primes
+statement or a new obstruction for other zero-defect actions, not another
+finite exponent scan. The row-8c split face already forces two distinct
+actual index-three primes
 with vector `(2,3)` each, but the Q54 cap witness has no source-preserving
 adapter that places both in one complete marked frame. A depth-two cap
 remains compatible with the stated local constraints. Pursue that adapter
