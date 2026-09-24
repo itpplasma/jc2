@@ -1,0 +1,9 @@
+{
+  "base_commit": "7e771a3bb2d6b3e99b7909bad40830cfdc673d8c",
+  "candidate_sha256": "c2b73950d65887462af452169cf82f5cbbda75587f07316758081cc2a766cbc6",
+  "checker_sha256": "e79d751ae1309e74621ae978cb63efed55fb2629a8daff06d866abd31c63e599",
+  "log_sha256": "84c23c58cc6bfc86a06222a3e79e43256e295823d441c04195fdb154655c8bd8",
+  "patch_sha256": "af4dad8488fa7c54f10fa09ad684cfbe391a09bead89782b0a44f4c856e0dc4b",
+  "source_manifest_sha256": "560dc5d96cc005067824629904caa0c469758b05a9f830e4849eafd13b5a16ac",
+  "review_scope": "independently audit (i) split-budget lower bounds, (ii) exact right-action T(2,7) connector pattern and its orbit/cycle calculations, (iii) application of reviewed odd-orbit parity to the displayed abstract action, and (iv) exact limitations of the finite scan and actual-source non-claims"
+}

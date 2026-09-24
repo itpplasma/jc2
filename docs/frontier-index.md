@@ -51,6 +51,11 @@ points. No actual source-marked connector action is supplied. The full based
 Q54 frame and global active-support accounting remain open. Do not infer
 completion from local link data, normal generation, a two-component
 sub-complement, finite jets or scalar Euler counts.
+The reviewed minimal `mu=7` connector example meets the abstract cost and
+orbit equalities, but its transitive `T(2,7)` action has odd-cusp parity defect
+2 and is therefore rejected by the actual-source link condition. This tests
+one exact action, not every degree-seven action and not source admission; the
+all-action degree-seven lemma and larger profiles remain open.
 For a distinct-image third component, the reviewed joint-contact theorem
 forces at least `5n` affine intersections with one split cubic when the
 subleading coefficients differ. The fresh reviewed multichart calculation
@@ -88,9 +93,12 @@ that the literal common-`r=4`, pairwise-distinct-`s_i` source carrier has at
 most one component and a singleton `(4,5)` has multiplier one. A reviewed
 exact non-Keller component control has that degree ray, one `A4`, and the
 same `(1,5)` infinity type while its two smooth fold values are distinct.
-Thus component data alone do not produce the G14 equal-fold profile; the
-remaining adapter must use the actual source and full Jacobian. The original
-G14 scope remains reviewed.
+Thus component data alone do not produce the G14 equal-fold profile. The
+reviewed source-Jacobian adapter also shows that complete degree/order
+identities plus pointwise first-normal-jet data do not themselves compare fold
+values. The remaining bridge must use source-global marked critical-value
+information. This does not realize the formal jets in an actual Keller source
+or admit the G14 profile. The original G14 scope remains reviewed.
 The K=0 boundary of the non-even special `(4,6)` family is closed at its
 reviewed carrier; the K!=0 theorem and this boundary still do not cover all
 of R6.

@@ -53,6 +53,13 @@ forms; R19 remains OPEN with the corrected factor.
   survives; repairing the based fold relations and actual-source admission
   are separate open tasks. See the [author packet](research/coord-20260924/strategy-execution/G18-quartic-fold-value-erasure/result.md)
   and [review](research/coord-20260924/strategy-execution/G18-quartic-fold-value-erasure/review-luna/review.md).
+- The reviewed G14 source-Jacobian adapter retains every actual prime and
+  target-polar divisor and derives `a=4A+B_P`, `b=5A+B_Q`. Those degree/order
+  identities and the pointwise first-normal-jet equation do not compare the
+  critical values at two folds; a formal jet control keeps distinct values.
+  This retires only the order/first-jet-only adapter. Sharpness stays at L2
+  (exact missing critical-value bridge), with the equivalence wall approaching;
+  actual singleton source admission remains open.
 - G16's coincident nodal image packet is independently reviewed PASS WITH
   SCOPE: it gives four distinct local 3-sheet orbits in one node fibre and
   `mu>=12` under its full split-face gate. It gives no Q54 fibre identification
@@ -103,8 +110,12 @@ forms; R19 remains OPEN with the corrected factor.
   orbit condition `b(S)-1 >= u+K_S` for an affordable selected meridian set.
   If extra connector loops make its fixed-core subgroup transitive, they must
   move at least `1+u` points of the common fixed set, with connector index cost
-  at least `b(S)-1`. No actual source-marked connector action is supplied;
-  row 8c remains OPEN.
+  at least `b(S)-1`. A separate reviewed exact `mu=7` action saturates the
+  abstract orbit/cost equalities but has odd-cusp parity defect 2, so that
+  action cannot be an actual one-cusp Keller orbit. This moves the packet from
+  L3 to L4 by identifying one rigid failure profile; it does not construct the
+  source-marked connector action. The all-action degree-seven lemma and larger
+  profiles remain open; the equivalence wall is not reached.
 - The reviewed third-component calculation gives a joint affine-intersection
   identity when the two split cubics have unequal subleading coefficients.
   It forces at least `5n` affine intersections with one marked cubic. Equal
@@ -118,9 +129,9 @@ forms; R19 remains OPEN with the corrected factor.
 
 | Package | Exact checkpoint | Status |
 |---|---|---|
-| Row-8c based frame | For a nontransitive selected family, find a source-derived connector action whose orbit join and pointwise transported-cluster data meet the same consumer; otherwise change the consumer while retaining the full complement. | Fresh review gives `b(S)-1 >= u+K_S`; added loops moving the common fixed set pay a separate support/index cost. No actual marked connector action is supplied. |
+| Row-8c based frame | For a nontransitive selected family, find a source-derived connector action whose orbit join and pointwise transported-cluster data meet the same consumer; otherwise change the consumer while retaining the full complement. | The exact `mu=7` cost-saturating abstract action is rejected by odd-cusp parity (defect 2). Sharpness L3→L4; it tests one action only. The degree-seven classification and actual source-derived connectors remain open; equivalence wall not reached. |
 | Row-8c third-component geometry | Supply a source theorem relating the finite intersection divisor on the nonproper component `Γ3` to pullback or complete-normalizer divisors; alternatively exclude the equal-coefficient `m=9` endpoint. Do not retry affine pullback counts, the all-prime capacity ledger, or G17 without that correspondence. | Reviewed multichart gluing forces distinct split-cubic contact `m=7` or `9` under its exact source hypotheses. The `m=9` endpoint and source-to-`Γ3` divisor bridge remain open. |
-| G14 singleton admission | Derive the equal-fold/A4 profile from an actual singleton `(4,5)` source, or extend the consumer to other same-ray profiles while preserving the full source action. | A reviewed non-Keller component control has the same `(4,5)` degree ray, one `A4`, and `(1,5)` infinity type but distinct smooth fold values. Component-level S10/Chau data cannot supply the required profile; the missing input must use the actual source and full Jacobian. |
+| G14 singleton admission | Derive the equal-fold/A4 profile from an actual singleton `(4,5)` source, or extend the reviewed consumer to other same-ray profiles while preserving the full source action. | Reviewed degree/order identities and pointwise first-normal-jet equations do not encode the distinct-fold values. Sharpness L2→L2: the exact missing bridge is the source-global marked critical-value relation; equivalence wall approaching. |
 | UFC generic-projection sign | Exclude or realize the reviewed joint boundary profile: a one-vertex P-dicritical carrying the Q-pole over a common derivative basepoint at infinity, plus a distinct strong dicritical common to both outputs with restriction degrees at least two. | G10b's surface noncriticality on the polar divisor does not force degree one of its restriction. G10c's `d_E=d_E'=1` table is only a formal scalar specialization; the actual global profile remains open. |
 
 Each lead owns a theorem or a hard lemma with multiple substantive approaches.

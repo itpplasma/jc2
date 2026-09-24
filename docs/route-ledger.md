@@ -8477,3 +8477,26 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   projection condition; it does not admit arbitrary row 8c or exclude the
   m=9 endpoint ([packet](../research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md),
   [review](../research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md)).
+
+
+## 24 September 2026: reviewed G14 and minimal connector refinements
+
+- **G14 order and first-normal-jet data do not determine fold-value incidence.**
+  The complete-source degree identities retain every actual prime and
+  target-polar divisor, but their terms and the pointwise local Jacobian
+  equation do not compare two marked fold values. The exact formal first-jet
+  control preserves distinct values. This retires only the local/order-only
+  adapter; it is not a global source realization or a refutation of a stronger
+  source-global relation. Sharpness L2 to L2: the remaining statement is the
+  marked critical-value adapter; equivalence wall approaching
+  ([packet](../research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/result.md),
+  [review](../research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/review-luna/review.md)).
+- **Abstract orbit-cost equality does not certify an actual connector action.**
+  The explicit minimal `mu=7` transitive `T(2,7)` action meets the selected
+  subgroup and fixed-core equalities, yet its odd-cusp parity defect is 2 and
+  the reviewed one-cusp actual-source condition rejects it. This retires only
+  the inference from that abstract equality profile to source compatibility.
+  Sharpness L3 to L4: one rigid action is tested; all degree-seven actions and
+  source-derived connectors remain open, with no equivalence wall reached
+  ([packet](../research/coord-20260924/row8c-connector-orbit-join/result.md),
+  [review](../research/coord-20260924/row8c-connector-orbit-join/review-luna/review.md)).

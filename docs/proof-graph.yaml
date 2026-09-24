@@ -24727,6 +24727,67 @@ nodes:
   - research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/freeze.json
   - research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md
 
+- id: C_20260924_G14_SOURCE_JACOBIAN_ORDER_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/review-luna/review.md
+  lane: R7-COVERING
+  depends_on:
+  - C_20260924_UFC_TARGET_POLAR_DICTIONARY
+  - C_20260924_G14_45_SOURCE_ADMISSION_AUDIT
+  - C_20260924_G14_DISTINCT_FOLD_COMPONENT_CONTROL
+  statement: >-
+    In the actual common `(4,5)` Chau ray, test whether complete-source
+    degree/order identities and the pointwise first-normal-jet Jacobian
+    equation force equality of two marked simple projection-fold values.
+  result: >-
+    Retaining every actual prime and target-polar divisor gives
+    `a=4A+B_P`, `b=5A+B_Q`, and `5a-4b=5B_P-4B_Q`. The local Jacobian
+    equation is pointwise; an exact formal first-jet control preserves
+    distinct fold values while satisfying its displayed leading equation.
+  boundary: >-
+    This retires only the order/degree/pointwise-first-jet adapter. The
+    formal jets are not a global source realization and do not rule out a
+    stronger source-global relation. G14 source admission and JC2 remain
+    OPEN.
+  files:
+  - research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/result.md
+  - research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/review-luna/review.md
+  - research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/freeze.json
+  - research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/candidate.patch
+  - research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/attempt-divisor/result.md
+  - research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/attempt-divisor/review-luna/review.md
+
+- id: C_20260924_ROW8C_MINIMAL_CONNECTOR_ACTION_PARITY_FAILURE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/row8c-connector-orbit-join/review-luna/review.md
+  lane: ROW8C-SAME-SOURCE
+  depends_on:
+  - C_20260924_ROW8C_CONNECTOR_FRAME_CONSUMER_BOUNDARY
+  - C_20260923_ROW8C_SPLIT_FIRST_FREE_PRIMES
+  - C_20260924_R7_ODD_ORBIT_CUSP_PARITY
+  statement: >-
+    At the minimal `mu=7`, `u=0`, one-active-component, projection-degree-two
+    equality profile, test whether abstract connector cost/orbit equality is
+    enough for an actual one-cusp Keller local action.
+  result: >-
+    An explicit transitive `T(2,7)` action with both meridians of type
+    `(3)(3)(1)` saturates the selected-subgroup cost and moves the fixed
+    sheet, but its odd-cusp parity defect is 2. The reviewed actual-source
+    link condition therefore rejects this exact action.
+  boundary: >-
+    This is an abstract-action countercontrol, not an actual Keller source
+    or a classification of all degree-seven actions. The scan is bounded;
+    the all-action degree-seven lemma, source-derived connector frame,
+    larger profiles, row 8c and JC2 remain OPEN.
+  files:
+  - research/coord-20260924/row8c-connector-orbit-join/result.md
+  - research/coord-20260924/row8c-connector-orbit-join/review-luna/review.md
+  - research/coord-20260924/row8c-connector-orbit-join/freeze.json
+  - research/coord-20260924/row8c-connector-orbit-join/candidate.patch
+  - research/coord-20260924/row8c-connector-orbit-join/source-manifest.json
+  - research/coord-20260924/row8c-connector-orbit-join/check.py
+  - research/coord-20260924/row8c-connector-orbit-join/check.log
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
