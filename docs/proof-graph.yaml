@@ -518,9 +518,9 @@ nodes:
   sharpness: L2
   wall: unknown
   statement: Test a coefficient-sensitive global two-chart algebra mechanism for actually admitted W16 charts; seek literal-ring integrality or a lawful descent, not finite-jet agreement.
-  boundary: Reviewed all-degree q=1 results give the exact same-field source/chart intersection, show both source-only and chart-only conductors vanish, and reduce the selected n=3,beta=s exact-J case by legal shears to a coprime nondividing key form. The ordinary target-relative conductor also vanishes conditionally for an actual Keller chart. The reviewed terminal checkpoint excludes the lower-bound equality with deg_s(r)=d. A new reviewed strict-degree characterization gives the full coefficient identities, a common-power form for the leading coefficients, and a constrained next coefficient, but no strict-case exclusion. The positive lower-degree equality packet is under review after a discrepancy in its audit. No general terminal key-form exclusion or literal C[A,B]-integrality is proved; q>1 and universal source coverage stay open.
-  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_STRICT_COMMON_POWER_RESIDUAL]
-  next_test: 'For the strict-degree residual, combine the reviewed all-order coefficient identities and exact I-membership below the common-power leading term. For equality with deg_s(r)<d, settle the audited top-ODE/root-order derivation before using its one-root consequence. Keep actual normalizer admission separate; do not retry pair-only or ordinary target-conductor saturation, infer literal integrality, or transfer the q=1 calculation to q>1.'
+  boundary: Reviewed all-degree q=1 results give the exact same-field source/chart intersection, show both source-only and chart-only conductors vanish, and reduce the selected n=3,beta=s exact-J case by legal shears to a coprime nondividing key form. The ordinary target-relative conductor also vanishes conditionally for an actual Keller chart. The reviewed terminal checkpoint excludes the lower-bound equality with deg_s(r)=d. Reviewed strict-degree and positive lower-degree equality characterizations now give a common-power leading form and a one-root equality form, plus exact next-coefficient and I-membership restrictions; neither excludes its residual. No general terminal key-form exclusion or literal C[A,B]-integrality is proved; q>1 and universal source coverage stay open.
+  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_STRICT_COMMON_POWER_RESIDUAL, W16_LOWER_EQUALITY_ONE_ROOT]
+  next_test: 'Combine the lower Jacobian coefficient equations with exact I-membership after the reviewed strict-degree common-power form and the equality one-root form. Treat M=0 and the h,k>=3 coefficient branch separately. Keep actual normalizer admission separate; do not retry pair-only or ordinary target-conductor saturation, infer literal integrality, or transfer the q=1 calculation to q>1.'
   output: research/coord-20260924/queue/w16
   controls: The reviewed all-target-moment/arbitrary-jet control is still nonintegral; its full determinant is not constant. Any invariant also satisfied there is insufficient. Negative-definite graphs give analytic contraction, not the algebraic contraction needed for a key-form criterion.
   consumer: Universal integral u would feed the retained-reciprocal contradiction, but the full singular-source entrance and literal-ring scopes must be reconciled, not inferred from recorded dependencies.
@@ -885,6 +885,19 @@ nodes:
   - research/coord-20260924/queue/w16/strict-residual/candidate.patch
   - research/coord-20260924/queue/w16/strict-residual/freeze.json
   - research/coord-20260924/queue/w16/strict-residual/review-luna-low/review.md
+- id: W16_LOWER_EQUALITY_ONE_ROOT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Determine the leading coefficient and root structure in the positive lower-degree equality case of the selected q=1,n=3,beta=s W16 key-form chart.
+  result: For 0<M=deg_s(r)<d and w=dL+1, the exact top ODE has right-side degree M(L+1). Noncancellation gives deg_s(gamma)=ML+1; cancellation is impossible because it would require ML+M/d to be an integer. Root orders then force r=a(s-s0)^M and gamma=b(s-s0)^(ML+1), with b=C*a^L/(M-d). The next Jacobian coefficients force b_(q-1)(s0)=0 when h=2 or a_(p-1)(s0)=0 when k=2; exact I-membership supplies the three recorded degree bounds.
+  boundary: Conditional on the selected q=1,n=3,beta=s chart and exact coefficient/Jacobian and I-membership premises. A first Luna Low review used d(L+1) instead of M(L+1) for the right-side degree; a fresh independent Luna Max audit reconstructed the equation and confirms the author's degree step. The first review is retained for provenance. This yields necessary conditions only, not an exclusion or full pair.
+  next_test: Combine the one-root leading form and coefficient/membership restrictions with the remaining full Jacobian and lower I-membership equations.
+  review: research/coord-20260924/queue/w16/equality-dispute/review.md
+  evidence_refs: [W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT]
+  files:
+  - research/coord-20260924/queue/w16/equality-residual/result.md
+  - research/coord-20260924/queue/w16/equality-residual/freeze.json
+  - research/coord-20260924/queue/w16/equality-residual/review-luna-low/review.md
+  - research/coord-20260924/queue/w16/equality-dispute/review.md
 routes:
   W16:
     goal: INVERSE_THEOREM
