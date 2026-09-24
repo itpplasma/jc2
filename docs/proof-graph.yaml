@@ -518,9 +518,9 @@ nodes:
   sharpness: L2
   wall: unknown
   statement: Test a coefficient-sensitive global two-chart algebra mechanism for actually admitted W16 charts; seek literal-ring integrality or a lawful descent, not finite-jet agreement.
-  boundary: Reviewed all-degree q=1 results give the exact same-field source/chart intersection, show both source-only and chart-only conductors vanish, and reduce the selected n=3,beta=s exact-J case by legal shears to a coprime nondividing key form. The ordinary target-relative conductor also vanishes conditionally for an actual Keller chart. The reviewed terminal checkpoint excludes the lower-bound equality with deg_s(r)=d. Reviewed strict-degree and positive lower-degree equality characterizations now give a common-power leading form and a one-root equality form, plus exact next-coefficient and I-membership restrictions; neither excludes its residual. No general terminal key-form exclusion or literal C[A,B]-integrality is proved; q>1 and universal source coverage stay open.
-  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_STRICT_COMMON_POWER_RESIDUAL, W16_LOWER_EQUALITY_ONE_ROOT]
-  next_test: 'Combine the lower Jacobian coefficient equations with exact I-membership after the reviewed strict-degree common-power form and the equality one-root form. Treat M=0 and the h,k>=3 coefficient branch separately. Keep actual normalizer admission separate; do not retry pair-only or ordinary target-conductor saturation, infer literal integrality, or transfer the q=1 calculation to q>1.'
+  boundary: Reviewed all-degree q=1 results give the exact same-field source/chart intersection, show both source-only and chart-only conductors vanish, and reduce the selected n=3,beta=s exact-J case by legal shears to a coprime nondividing key form. The ordinary target-relative conductor also vanishes conditionally for an actual Keller chart. The reviewed terminal checkpoint excludes the lower-bound equality with deg_s(r)=d. Reviewed strict-degree and positive lower-degree equality characterizations give a common-power leading form and a one-root equality form, plus exact next-coefficient and I-membership restrictions. A reviewed equality fragment derives the first two lower Jacobian equations and first three exact I-membership rows; leading-term fragment controls satisfy these but fail the full W=Q^h-lambda*P^k relation, so no full source-pair branch is excluded. No general terminal key-form exclusion or literal C[A,B]-integrality is proved; q>1 and universal source coverage stay open.
+  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_STRICT_COMMON_POWER_RESIDUAL, W16_LOWER_EQUALITY_ONE_ROOT, W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT]
+  next_test: 'Exploit B(z)^h-lambda*A(z)^k=z^(p+q-1)G(z) beginning at the first nonzero coefficient G_0=gamma, together with the remaining exact H_j membership rows, to couple the fragment controls to the deep coefficient tails. Do not infer a pair from the leading-term control. Keep actual normalizer admission separate; do not retry pair-only or ordinary target-conductor saturation, infer literal integrality, or transfer q=1 to q>1.'
   output: research/coord-20260924/queue/w16
   controls: The reviewed all-target-moment/arbitrary-jet control is still nonintegral; its full determinant is not constant. Any invariant also satisfied there is insufficient. Negative-definite graphs give analytic contraction, not the algebraic contraction needed for a key-form criterion.
   consumer: Universal integral u would feed the retained-reciprocal contradiction, but the full singular-source entrance and literal-ring scopes must be reconciled, not inferred from recorded dependencies.
@@ -728,8 +728,8 @@ nodes:
   sharpness: L2
   wall: unknown
   statement: Constrain the uncontrolled residue-map degrees and all nonmarked local intersection terms in the now-reviewed complete finite-normalizer divisor correspondence.
-  boundary: For m=9, a reviewed source-tree argument excludes the exact paired M0/M1 profile on one B, and a reviewed source-boundary adapter forces mu>=24 if the split degree-three ledger is realized by two actual primes with the stated incidences. No realization or upper bound is known. For the exact m=7 carrier, reviewed identities give h1-h0=c(p-x*) of degree 2n, the complete pullback ledger δ_B d_i=3I_iB+T_iB, and the source CAP lower bound C(P)≥4+2nΣ_{B→Γ3,a_B>0}a_Bδ_B; m=7 still lacks control of the full T_iB residual.
-  next_test: For m=9, prove or refute actual realization of the split ledger or derive a source-valid upper bound mu<24. For m=7, derive a source relation between the P=x* zero divisor and both complete cubic pullbacks, or bound every T_iB while retaining all signs and exceptional terms. Do not infer all-root triplicity or identify the line divisor with a cubic divisor from target equations alone.
+  boundary: For m=9, a reviewed source-tree argument excludes the exact paired M0/M1 profile on one B, and a reviewed source-boundary adapter forces mu>=24 if the split degree-three ledger is realized by two actual primes with the stated incidences. No realization or upper bound is known. For the exact m=7 carrier, reviewed identities give h1-h0=c(p-x*) of degree 2n, the complete pullback ledger δ_B d_i=3I_iB+T_iB, and the source CAP lower bound C(P)≥4+2nΣ_{B→Γ3,a_B>0}a_Bδ_B. A further reviewed actual-prime scheme identity determines the intersection of each cubic pullback with P=x* via R(Q_B), including multiplicities; the degree cap d_i≤6n−1 gives only a T_iB bound proportional to δ_B. The complete off-line residual remains uncontrolled.
+  next_test: For m=9, prove or refute actual realization of the split ledger or derive a source-valid upper bound mu<24. For m=7, bound the complete T_iB residual, including zeros away from P=x*, retained-source, missing, and exceptional terms; preserve every sign a_B. The reviewed line-scheme identity gives no full-divisor containment, and the degree cap grows with δ_B. Do not infer all-root triplicity from target data.
   consumer: The conditional mu>=24 cost would contradict a source-valid mu<24 bound if both actual primes are established. The m=7 case needs its own bound. A separate critical-value adapter would still be required for G14. Do not count the correspondence identity or conditional degree cost as root closure.
   controls: 'The two named order-three primes do not exhaust the divisors. Ramification can manufacture triplicity: t=z^3 pulls t=0 back with order three although t has a simple zero. Thus a norm formula or degree divisible by three does not prove pointwise triplicity downstairs. The target-only degree-four control is not a Keller source.'
   probe: Known exact pullback/norm identities are now reviewed inputs. Calibration t=z^3 exposes the missing residue-ramification factor in any downstairs triplicity inference.
@@ -764,13 +764,13 @@ nodes:
   output: research/coord-20260924/queue/normalizer-divisors
   subtasks: Luna lead owns the complete map; optional separate residue-map lemma, local conductor correction and hostile normalization controls. Fresh review before any source-bound use.
   reopen_or_stop: No further packet proving only the correspondence, norm identity or scalar degree balance. Continue only with new control of residue maps/local terms beyond the concurrent audit.
-  evidence_refs: [ROW8C_M9_CORRESPONDENCE_AUDIT, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M7_SOURCE_NORMALIZER_BUDGET]
+  evidence_refs: [ROW8C_M9_CORRESPONDENCE_AUDIT, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL]
 - id: ROW8C_M7_SOURCE_NORMALIZER_BUDGET
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Derive the m=7 same-source marked-cubic difference, complete finite-normalizer pullback ledger, and positive-xy capacity bound in the exact reviewed carrier.
   result: The actual source equations give g1-g0=c(X-x*) and deg((g1-g0)∘ν3)=2n. For every actual B→Γ3, the complete cubic pullback has degree δ_B d_i=3I_iB+T_iB with all other source, missing, and exceptional components in T_iB≥0. The same original source yields C(P)≥4+2nΣ_{B→Γ3,a_B>0}a_Bδ_B.
-  boundary: These identities are conditional on the exact split-chart m=7 carrier and same-output active-projection hypotheses. The target-curve and reviewed source-fibre controls show that fibre-only data do not assign P=x* line points to the cubic zero divisors. No bound on d_i or T_iB, actual-source obstruction, m=9 result, or JC2 conclusion follows.
-  next_test: On every actual B→Γ3, identify each P=x* line point with its completed source-fibre point and list all cubic components through it, then control cubic zeros with P≠x*. Retain all vertical missing and exceptional components and all signs a_B; do not infer a bound on T_iB from the fibre ledger alone.
+  boundary: These identities are conditional on the exact split-chart m=7 carrier and same-output active-projection hypotheses. A reviewed actual-prime scheme identity now determines the common intersection of P=x* with both cubic pullbacks through R(Q_B), with full local multiplicities; it does not identify either full cubic divisor with the line divisor. The degree cap d_i≤6n−1 yields T_iB≤δ_B(6n−1)−3I_iB, which grows with residue degree. No uniform bound on T_iB, actual-source obstruction, m=9 result, or JC2 conclusion follows.
+  next_test: Use G_B=div_0(P_B−x*)∧div_0(R(Q_B)) to account for the common line-intersection scheme, then bound the full T_iB residual, including cubic zeros away from P=x*, retained-source, other missing, and exceptional terms. Retain every sign a_B; the coarse degree cap is not uniform in δ_B and the line-scheme identity gives no full-divisor containment.
   evidence_refs: [ROW8C_M7_SOURCE_FIBRE_LEDGER]
   review: research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md
   files:
@@ -792,6 +792,19 @@ nodes:
   - research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/candidate.patch
   - research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/freeze.json
   - research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/review-luna-max/review.md
+- id: ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Determine the exact scheme-theoretic intersection of each actual m=7 B-line divisor with both complete cubic pullbacks in the finite-normalizer carrier.
+  result: On each actual normalized B→Γ3, with Δ_B=P_B−x* and R(Y)=g_i(x*,Y), polynomial division gives (h_i,Δ_B)=(R(Q_B),Δ_B), and (h_0,h_1)=(R(Q_B),Δ_B). Thus D_{*,B}∧D_{0,B}=D_{*,B}∧D_{1,B}=div_0(Δ_B)∧div_0(R(Q_B)) with local multiplicities, including a possible double root. The degree cap d_i≤6n−1 gives only T_iB≤δ_B(6n−1)−3I_iB.
+  boundary: Conditional on the exact actual m=7 split-chart carrier, common-frame cubic equations, actual finite B→Γ3, and Chau normalization. It controls only intersections on P=x*; zeros away from that line and the complete residual T_iB remain open. The degree cap scales with δ_B. No full-divisor containment, m=9 conclusion, arbitrary row-8c admission, or JC2 conclusion follows.
+  next_test: Bound all zeros of h_i away from P=x*, and all retained-source, other missing, and exceptional terms contributing to T_iB, with every sign and intersection multiplicity retained.
+  review: research/coord-20260924/queue/contact/m7-full-source-incidence/review-luna/review.md
+  evidence_refs: [ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_SOURCE_FIBRE_LEDGER]
+  files:
+  - research/coord-20260924/queue/contact/m7-full-source-incidence/result.md
+  - research/coord-20260924/queue/contact/m7-full-source-incidence/candidate.patch
+  - research/coord-20260924/queue/contact/m7-full-source-incidence/freeze.json
+  - research/coord-20260924/queue/contact/m7-full-source-incidence/review-luna/review.md
 - id: VALUATIVE_DYNAMICS
   status: OPEN
   sharpness: L2
@@ -910,6 +923,19 @@ nodes:
   - research/coord-20260924/queue/w16/equality-residual/freeze.json
   - research/coord-20260924/queue/w16/equality-residual/review-luna-low/review.md
   - research/coord-20260924/queue/w16/equality-dispute/review.md
+- id: W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Couple the first two lower Jacobian coefficient equations to the first three exact I-membership rows in the equality branch of the selected q=1,n=3,beta=s chart.
+  result: Both all-order coefficient identities and the exact H_D,H_(D-1),H_(D-2) membership conditions are derived. Leading-term triples in I satisfy both full Jacobian identities and all tested membership rows for M=0 and the positive one-root case, but violate W=Q^h-lambda*P^k. Thus the tested fragment alone excludes neither branch.
+  boundary: Conditional on the selected q=1,n=3,beta=s coefficient chart and reviewed equality assumptions. It gives a fragment control, not a full polynomial pair, source admission, exclusion, q>1 transfer, literal integrality, or JC2 result.
+  next_test: Couple the nonzero G_0=gamma at loss p+q-1 in B^h-lambda*A^k=z^(p+q-1)G to deeper A,B coefficients and all remaining H_j rows.
+  review: research/coord-20260924/queue/w16/lower-jacobian-membership/review-luna/review.md
+  evidence_refs: [W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_LOWER_EQUALITY_ONE_ROOT]
+  files:
+  - research/coord-20260924/queue/w16/lower-jacobian-membership/result.md
+  - research/coord-20260924/queue/w16/lower-jacobian-membership/candidate.patch
+  - research/coord-20260924/queue/w16/lower-jacobian-membership/freeze.json
+  - research/coord-20260924/queue/w16/lower-jacobian-membership/review-luna/review.md
 routes:
   W16:
     goal: INVERSE_THEOREM

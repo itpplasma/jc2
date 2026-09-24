@@ -43,10 +43,13 @@ admission nor transfers to q>1.
 
 A fresh reviewed terminal-key-form checkpoint gives
 d*(hk-h-k)+1 <= deg_t(Q^h-(beta^h/alpha^k)P^k) < dhk and excludes the
-lower-bound equality when deg_s(r)=d. The top ODE alone has coefficient-level
-solutions, so the next useful step is to combine lower coefficient equations
-with exact I-membership; the remaining equality and strict-degree cases stay
-open.
+lower-bound equality when deg_s(r)=d. In the remaining equality cases, a
+reviewed fragment packet derives the first two lower Jacobian equations and
+the first three exact I-membership rows. Leading-term triples satisfy that
+fragment in both M=0 and the positive one-root case, but fail the full
+W=Q^h-lambda*P^k identity. The next useful step is to couple its first
+nonzero coefficient to deeper terms and the remaining membership rows; no
+full source-pair branch is excluded.
 
 For m=9, reviewed source-tree work rules out the exact paired M0/M1 rows on a
 single normalizer prime. The complete equation-level split ledger on two
@@ -55,11 +58,13 @@ adapter proves that realizing both slots by actual primes with the stated
 incidences would force mu>=24; actual realization and any source-valid upper
 bound remain open, so m=9 is not excluded.
 
-The exact m=7 carrier now has a reviewed line-divisor identity, complete
-finite-normalizer pullback ledger, positive-xy capacity lower bound, and
-source-fibre divisor ledger. Fibre-only data do not assign the line points to
-cubic zeros or bound the residual terms in either pullback; the remaining gap
-is a full-source incidence theorem.
+The exact m=7 carrier now has a reviewed actual-prime scheme identity for the
+intersection of P=x* with both cubic pullbacks, including local multiplicities,
+alongside the complete finite-normalizer ledger, positive-xy capacity bound,
+and source-fibre divisor ledger. This does not identify the full line divisor
+with either cubic zero divisor. The degree cap grows with residue degree, and
+the remaining gap is a source bound on the full T_iB residual, including zeros
+away from P=x* and all exceptional terms.
 
 The UFC fixed-selector branchwise adapter now relates one marked P|D0
 contact to finite-Q ramification on one preselected affine component, while

@@ -1,0 +1,72 @@
+{
+  "package": "W16 equality lower equations and exact membership fragment",
+  "status": "AUTHOR-CHARACTERIZATION-PARTIAL",
+  "review_status": "UNREVIEWED",
+  "task_start_head": "6b873915d00f6c70edf8d09a14684ee74e97df5c",
+  "frozen_base_commit": "6b873915d00f6c70edf8d09a14684ee74e97df5c",
+  "verification_head_after_write": "1438fad0608a57f81dfb561c9d7a735971924fc7",
+  "base_note": "The shared HEAD advanced during this task. All consulted working-tree proof and review inputs are pinned by the exact hashes below. The output is additive; PLAN.md, docs/proof-graph.yaml, route ledgers, and queue state were not edited. No commit or push was made.",
+  "output": {
+    "path": "research/coord-20260924/queue/w16/lower-jacobian-membership/result.md",
+    "sha256": "dfcec39b42b61aa98ced7f0f18b6d7b570991726f9525898a58f540b3ac7adbf",
+    "uncommitted_single_file_patch_sha256": "719d6c8dd4c95584922c051a71b251141d10641aea6592a272ef46cb7d4cffa7",
+    "candidate_patch": "candidate.patch",
+    "candidate_patch_sha256": "719d6c8dd4c95584922c051a71b251141d10641aea6592a272ef46cb7d4cffa7"
+  },
+  "inputs": [
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/result.md",
+      "revision": "working-tree at freeze",
+      "sha256": "62b0da392f4bcbbdea0b0a74bc5f8413db60b1019824e7f3a9edf3b998a6fc05"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/review-luna/review.md",
+      "revision": "working-tree at freeze",
+      "sha256": "4df5b6a8651b3d32ec957a2ab3fff6c1570b412ea3a1f4dffc944465cdaa9479"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md",
+      "revision": "working-tree at freeze",
+      "sha256": "8c0bd9b2ac71daa677ce292d4cc4dab3d34b55d2ff7085b4d0bda58a7f442626"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/result.md",
+      "revision": "working-tree at freeze",
+      "sha256": "591477998e0838d248bfb89851633ce24e0c7d2de8c341e775cecb6be4040605"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/result.md",
+      "revision": "working-tree at freeze",
+      "sha256": "22bc4a8f53e8527ce1f03e51f457ff024066246e6080b2a30bfb592742f4fd8f"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/review-luna-low/review.md",
+      "revision": "working-tree at freeze",
+      "sha256": "84fbe8e776543a0b09d466e500670616aee5f168674dfad0cd211a95cd431246"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/equality-residual/result.md",
+      "revision": "working-tree at freeze",
+      "sha256": "d42ccf554c2363afaa1af789e5bdeded7324a4d43fdcea4f79f606481cb1fc1c"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/equality-residual/review-luna-low/review.md",
+      "revision": "working-tree at freeze",
+      "sha256": "940a57c2fcee88e7c3f8fbe1169b6372dad610da383ff1e14472c1db55e337f5"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/equality-dispute/review.md",
+      "revision": "working-tree at freeze",
+      "sha256": "2cb1388a907f64ab1f6d0a28d1f30c1cfc9c8665a7bad077dccfb9707ddcdc5a"
+    }
+  ],
+  "exact_result": "For equality w=dL+1, the n=1,2 lower coefficients of both J(P,W)=h*kappa*Q^(h-1) and J(Q,W)=lambda*k*kappa*P^(k-1) are explicit. Exact H_D,H_(D-1),H_(D-2) membership rows couple the first two descending coefficients of each of P,Q,W. A leading-term triple in I satisfies both full Jacobian identities and all membership rows for M=0 and for the reviewed 0<M<d one-root form, including h,k>=3. It is only a fragment control: Q0^h-lambda*P0^k=0 whereas W0!=0.",
+  "first_gap": "Couple the nonzero coefficient G_0=gamma at loss p+q-1 in B(z)^h-lambda*A(z)^k=z^(p+q-1)G(z) to the deep coefficient tails and the remaining exact H_j rows. The tested lower Jacobian and membership fragment does not close M=0 or 0<M<d,h,k>=3.",
+  "nonclaims": [
+    "No exact source pair, exclusion, or contradiction is obtained.",
+    "The fragment control fails W=Q^h-lambda*P^k and is not a source-compatible residual countermodel.",
+    "No actual normalizer-chart admission, literal integrality, q>1 transfer, or unrestricted JC2 conclusion is asserted.",
+    "No PLAN, proof-graph, route-ledger, or queue edit, commit, or push was made."
+  ],
+  "computation": "None; exact coefficient identities only."
+}
