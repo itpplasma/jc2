@@ -72,6 +72,16 @@ count passports and `s<=2`. This is a necessary reduction; the joint
 embedding of both degree-four missing curves and the actual mate remains
 open.
 
+A fresh reviewed extension of the same-coprime-type `R_k` reduction
+allows arbitrary finite contacts between two smooth mutual branches,
+away from intrinsic singularities and triple points, with distinct
+weighted leading constants. Marked transport to a transverse union and
+the actual-source branch-separation contract show that only one
+component can have nontrivial monodromy. The original complement need
+not be a product; the surviving one-active-component case is not
+excluded. This is outside the reviewed graph-dual all-contact classes
+when the components have other intrinsic singularities.
+
 ## Work backward from the target
 
 For the original Keller pair, prove `C[P,Q]=C[x,y]`: recover both source

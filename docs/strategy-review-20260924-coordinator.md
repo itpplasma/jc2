@@ -40,6 +40,19 @@ filling and polynomial support are separate methods that may close different
 classes. Keep a counterexample-realization test for a complete surviving
 cover, including the constant Jacobian and a noninvertibility certificate.
 
+The reviewed same-type coprime union contact theorem extends the `R_k`
+one-active-component reduction across smooth mutual tangencies. It does
+not make the original complement a product and does not exclude the
+surviving active component. For a new union attack, target contacts at
+intrinsic singularities, shared weighted ends, or a source constraint on
+the remaining active factor; first compare the closest marked-transport
+control. On R4, the six reviewed incidence passports make the next test
+the **same global mate** across both degree-four missing curves and all
+special fibres. A generic-fibre-only cover is a falsifier, not a closure.
+On row 8c, defer further abstract normal-closure/linking controls; the
+next action comparison must produce an actual based Q54 correction word
+and check every factor on its transported sheet cluster.
+
 The reviewed census-free multi-prime cusp budget now supersedes the
 mixed-index item-2 cases `[3,2]` and `[4,2]` at every degree on the
 sole-active trigonal source. It also excludes `[3,3]` at `mu=13` by

@@ -8284,3 +8284,13 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   not identify the Q54 fibre or realize a Keller source
   ([control](../research/coord-20260922/bp1-row8c-correction-word/result.md),
   [review](../research/coord-20260922/bp1-row8c-correction-word/review-luna-low/review.md)).
+
+- **Smooth mutual tangencies invalidate a complement-product shortcut.**
+  Two distinct weighted-end parabolas tangent at the origin have a
+  nonabelian `T(2,4)` link group, although each individual complement
+  group is cyclic. The reviewed same-type coprime contact theorem instead
+  transports the original-source action and concludes one active
+  component under C126 branch separation; it does not assert a product
+  presentation for the unperturbed complement
+  ([proof](../research/coord-20260924/coprime-union-contacts/proof.md),
+  [review](../research/coord-20260924/coprime-union-contacts/review-luna-low/review.md)).

@@ -1,0 +1,10 @@
+{
+  "base_commit": "0a1a239997ab16068ce03f3622cc853ceff9be40",
+  "patch_sha256": "9e42778877cda110bc0d7b1a10f6a97366159919479111837c988caddd68f494",
+  "files": {
+    "proof.md": "ad928330d846cdd1d989a3ef4855a2f524c131381d9258dc7cc195116fe08273",
+    "check_scope.py": "4fa73a3d0b96663ed03d153cbc069ed600898e9a21e2e665a2f42430b6c3bd67"
+  },
+  "status": "AUTHOR-PROOF",
+  "scope": "one active component reduction; no original group product or unconditional source exclusion"
+}

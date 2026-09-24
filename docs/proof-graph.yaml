@@ -23360,6 +23360,31 @@ nodes:
   - research/coord-20260924/r4-joint-triad-incidence/freeze.json
   - research/coord-20260924/r4-joint-triad-incidence/review-luna-low/review.md
 
+- id: C_20260924_COPRIME_UNION_SMOOTH_CONTACT_SOURCE_REDUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/coprime-union-contacts/review-luna-low/review.md
+  lane: COVERING-REDUCIBLE-SUPPORT
+  depends_on:
+  - C_20260921_BRANCH_PRODUCT_RETAINED_TRANSPORT
+  statement: >-
+    Remove mutual transversality from the same-coprime-type distinct-end
+    R_k actual-source reduction for smooth two-branch finite contacts.
+  result: >-
+    Marked small translation and C126 branch separation transport the
+    action to a transverse R_k product while preserving component normal
+    images. Transitivity then permits exactly one nontrivial component.
+  boundary: >-
+    Mutual contacts avoid intrinsic singularities and triple points;
+    weighted leading constants remain distinct. This is not a product
+    theorem for the original complement or an exclusion of the one-active
+    sector. Reducible-source coverage and JC2 remain OPEN.
+  files:
+  - research/coord-20260924/coprime-union-contacts/proof.md
+  - research/coord-20260924/coprime-union-contacts/check_scope.py
+  - research/coord-20260924/coprime-union-contacts/candidate.patch
+  - research/coord-20260924/coprime-union-contacts/freeze.json
+  - research/coord-20260924/coprime-union-contacts/review-luna-low/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
