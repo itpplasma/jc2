@@ -1,0 +1,83 @@
+{
+  "package": "G14 trace/Jacobian bridge: finite ledger no-go",
+  "status": "AUTHOR-PROOF / NARROWED; independent review pending",
+  "base_commit": "89ff1de7aa86db6d54fa4953728f41499f7f41cd",
+  "candidate": {
+    "path": "research/coord-20260924/G14-source-critical-value/trace-ledger-control/result.md",
+    "sha256": "9fc29ae87d74647598997b2d2bb244fbe7409ee0e3f1cf8b3ca1883d06626649"
+  },
+  "patch": {
+    "path": "research/coord-20260924/G14-source-critical-value/trace-ledger-control/candidate.patch",
+    "sha256": "5a55cae78e65741b84fb6bb7e1b545e8f3a1270e40338a2fda5b827791fddc84"
+  },
+  "review_scope": "Audit the finite trace-algebra controls, verify every slice/discriminant/G08 valuation calculation, and identify the exact boundary between this identity-only no-go and an actual-source comparison. Do not promote the formal control to a Keller source or infer the quartic profile from degrees.",
+  "frozen_starting_packet": {
+    "base_commit": "10ae014d99c57b35daf6bb5419780499d8106dfe",
+    "path": "research/coord-20260924/G14-source-critical-value/result.md",
+    "sha256": "4e30c5d7bbae6534202ae1d53feb01edfb1c181af3c397f5e42aaccbc9140aaf",
+    "freeze_sha256": "69802f17dda5c638924b45fa4223eccf9c7eca804c48f7dd614a1bd39867a202",
+    "review_sha256": "3efe063b5df772d54590b1a0f7f96f730176108f1a207b40ff887c6f7cb9b186"
+  },
+  "inputs": [
+    {
+      "path": "docs/finite-boundary-carrier.md",
+      "sha256": "6e2f9611466bd81070350c93b1881a73ad53ede1af10df59b461e5eabddeb9a1"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/result.md",
+      "sha256": "06aa33c03e73527f52a50f65ae453f7f2daa4c3ecb65ffbfa8855c1a61ac0256"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/review-luna/review.md",
+      "sha256": "33848a5b9f64f568f4532ecd196635ea28c0a25cbaef4bead0d4d7344f0f931a"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/result.md",
+      "sha256": "f3c9e423b6a42b417c7b1f7b74b953b5bc6fec7b258bc4c8e80a88c34203fcbf"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/review-luna/review.md",
+      "sha256": "236dfd0211af536c045db163ea3ea02f58c2fd5d2bc1e9675052691d539de653"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-45-source-admission/result.md",
+      "sha256": "ccfb64c2a0049bd14de012fa2c2258e3286c843850e608f6141872dc0bd5dfe5"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-45-source-admission/review-luna/review.md",
+      "sha256": "3c694b35bb54caf0a2b764264caac273d2d106584c354b69ffe910f866fecd86"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/result.md",
+      "sha256": "347c71ca6ea6cd2d67015950fb89284abddc89de167c5e1a6a2711a956187cab"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/review-luna/review.md",
+      "sha256": "dc74b2168be991dc74983e530cebd3275685d46cbb5f6c7e386a1dde5251d8a0"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-based-vankampen-lemma/result.md",
+      "sha256": "29b4df40b7ffa589ca22edd96be5fc8f6c387b0a0f9993bd85eef3d8e0987d1b"
+    },
+    {
+      "path": "research/coord-20260924/G14-source-critical-value/discriminant-approach/result.md",
+      "sha256": "c101226f51e0be3e538d293273bc4b2fe1918b2f20af85a12172d0455d92bc71"
+    },
+    {
+      "path": "research/coord-20260924/G14-source-critical-value/normalizer-divisor-approach/result.md",
+      "sha256": "ca8b0a585db1d033e4ffb6b0b2c25b845da4b3095e445fd8199dd4c1e0eafdf5"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-quartic-fold-value-erasure/review-luna/review.md",
+      "sha256": "3be90673feb26eb0beb518ac927c07216f4faf0bfbac907f0e222d80c1dca17a"
+    }
+  ],
+  "literature": {
+    "packet_local_pdfs": [],
+    "external_lookup": false
+  },
+  "notes": [
+    "The current checkout had unrelated pre-existing untracked research files; they were left untouched.",
+    "No source, plan, graph, queue, frozen candidate, commit, or push was changed."
+  ]
+}

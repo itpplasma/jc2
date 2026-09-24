@@ -1,0 +1,32 @@
+{
+  "base_commit": "c059980ccebd4c56385a883ba0ee5628e7b0a032",
+  "base_input_sha256": {
+    "docs/proof-graph.yaml": "3d0748508729ffc1e05845a04ba4b74f79949237fb0314cdc135eef09f3c118d"
+  },
+  "candidate": {
+    "candidate_patch_sha256": "df74be2fa914636ea96d9cbe78f654eb95685ec996f39b512e1af2d9a0c48968",
+    "freeze_sha256": "e82d0ebb46239cc5d3e2ecd9158ffd4cacb891fea65f49fc6eec7f51223ef39a",
+    "result_sha256": "e80158fd63a140ceaa4c0034f87e74dfa2abca8621a639579682d7d7b5e70eba",
+    "review_prompt_sha256": "d066711496642b4c37af81659835c0d53aa6fcd602bdc84ace3fdd46b4f00ddd"
+  },
+  "checks": {
+    "change_is_location_only": true,
+    "frozen_direct_inputs_match_at_pinned_base": true,
+    "homogeneous_limit": "[x:y:1]=[1+s^(k+1)t:s^2:s] -> [1:0:0] as s -> 0",
+    "patch_reconstructs_result_byte_for_byte": true,
+    "prior_audit_files_preserved": true,
+    "requested_result_patch_freeze_hashes_match": true,
+    "result_absent_at_base": true
+  },
+  "prior_audit": {
+    "freeze_sha256": "50ff520e8e9712d4bdbf20cc96ba372239982194fc8b56f5900fcee89d384a2b",
+    "review_sha256": "d3355e1465011eb74579ff96aec8ab192ff2d6fec8b8bae5a0805e35dcc9d98e"
+  },
+  "reviewed_pre_repair": {
+    "candidate_patch_sha256": "813354910f8173e4f3cef98c8669d0b7d043457d0c5196ffd8a8144e481e6396",
+    "freeze_sha256": "60224ea8633e1ff21d73c37095ce17cc468a8df165e9299436b4fc85f1b269f4",
+    "result_sha256": "fc855fc1c00ab06f3212092cd24dfa3ba1cf3f4f3a7b54ce0f2ed5d32a611be7"
+  },
+  "task": "Narrow location-repair confirmation for the UFC finite-ramification adapter",
+  "verdict": "PASS WITH SCOPE; prior mathematical audit remains applicable"
+}

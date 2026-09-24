@@ -1,0 +1,30 @@
+{
+  "base_commit": "1bf19dc05989d338dc28c557f72a7259b8966e86",
+  "candidate_freeze": "research/coord-20260924/row8c-connector-frame/full-j-active-word/lead/freeze.json",
+  "candidate_freeze_sha256": "c1cfd80e8011f580c603e37c49137d007af9518289338fe22c72ef21fd43cb65",
+  "candidate_patch": "research/coord-20260924/row8c-connector-frame/full-j-active-word/lead/candidate.patch",
+  "candidate_patch_sha256": "575432376d079be115fdb7d247ac65e522d19e1a1e8725dd849dcdca6df6345c",
+  "candidate_result": "research/coord-20260924/row8c-connector-frame/full-j-active-word/lead/result.md",
+  "candidate_result_sha256": "9ae9d651f3dc14095f90848ef4592e7574d7cab3720a830b76b69a1edceab9c4",
+  "inputs": {
+    "research/connector-20260923/multi-active-fixed-core/proof.md": "8ba3f7a3886b516b8e0c0d2cccd83a49e3a56f2a301ce30fc42fb086dc9c8e43",
+    "research/connector-20260923/multi-active-fixed-core/review-luna/review.md": "67a852638944fcf45a865466c1aaff0e5134d67de3fc864288aeabbbbfd0dfb8",
+    "research/coord-20260922/bp1-row8c-correction-word/result.md": "3ed472f8689f9fa7626e36aee95dd7c432c9044d87e56772d5ffc8e62ba22f78",
+    "research/coord-20260922/bp1-row8c-correction-word/review-luna-low/review.md": "ea520f698e33ed9518f2a666857f5aca2613ba851fba207ba679f9c681b906cd",
+    "research/coord-20260924/row8c-actual-adapter/proof.md": "b73bff236fad6c62a93b28368d78ee54ba7eb2a7c21c1582d0e7aed609e7a87e",
+    "research/coord-20260924/row8c-actual-adapter/review-luna-low/review.md": "0fc210037311da43f2505cc3accc870965087ab8567ccb7cb41fc56d0be538aa",
+    "research/coord-20260924/row8c-connector-frame/full-j-active-word/luna-module/result.md": "499edafb07bb2549326915302b351817c4583ad15956aa743b8ed1a12a90c114",
+    "research/coord-20260924/row8c-connector-frame/full-j-active-word/luna-word/result.md": "0a3fdf2b16e4802b79d196ed8f67d4c7ab245830cf42e7e1d35e6a51484206a3",
+    "research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/result.md": "8ef64d8bee9b2b9ec186486f3842e65e6c9eaf05d9c3422b9c8b9649e409f23f",
+    "research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/review-luna-low/review.md": "72b36df62dd86493e7a80029b7a2aaf26cd572916c9ded57367a45bd5ec546f0",
+    "research/coord-20260924/row8c-connector-frame/result.md": "f976de35b473b77d77813db63590fecd8747df9ac8a6006ab4bea9adc6d63a6a",
+    "research/coord-20260924/row8c-connector-frame/review-luna/review.md": "55fe09faac827f03055f76e3d0f059d1ac21a4e715a9617dc2216f720bc36520",
+    "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/result.md": "884c550906c41d8bf4e43714bb81ef985469257588cf395498756dbe548e500f",
+    "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/review-luna/review.md": "c075928f68240e2dd0b4f5a2437881b3fcea4f4db48885c0724e3c3075889fca",
+    "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/braid-audit.md": "2e45f7483726d33532dd56c8e1e44a29ab19efed4766bf43ceaf13e4ef6913f5",
+    "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/result.md": "f022bbda26ca9dd490e411b996eb7bfbbd7802bc6407543bce90f806d9e2d2b4",
+    "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/review-luna/review.md": "95e4ad2f0282251b270b105941c5e261de04ca7463f352db7c306f4842896da7"
+  },
+  "reviewed_scope": "ROW8C_CONNECTOR full-J active-word / relative-module consumer no-go only",
+  "verification": "all recorded result, patch, and dependency digests compared against lead/freeze.json"
+}

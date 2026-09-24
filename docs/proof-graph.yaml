@@ -91,8 +91,8 @@ nodes:
   sharpness: L2
   wall: unknown
   statement: Construct an actual source-marked full-complement connector action with a valid consumer, or replace that consumer.
-  boundary: The seven-sheet (3)(3)(1) one-cusp family is excluded at scope; arbitrary degrees, types and multiple-cusp fibres remain. Projection-base lassos act trivially in the literal split first-free carrier under its complete active-projection gate, so they cannot charge connector movement. The whole package is not a finite classification.
-  next_test: Freeze an actual based connector word c_j=alpha_j*tau_j^(-1) in the full-J presentation. Reduce it to projection-base lassos and active generic-fibre meridians; if any active meridian remains, test each factor on the inverse-transported protected core A_* or supply a consumer that charges its movement. Do not enlarge the seven-sheet census.
+  boundary: The seven-sheet (3)(3)(1) one-cusp family is excluded at scope; arbitrary degrees, types and multiple-cusp fibres remain. Projection-base lassos act trivially in the literal split first-free carrier under its complete active-projection gate, so they cannot charge connector movement. The reviewed G18 frame does not select a tau_j relative path class or give a complete marked-divisor P-braid trace, so it supplies no actual c_j to reduce. A generic module/path-groupoid consumer cannot fill that source-data gap.
+  next_test: First obtain a source-certified tau_j relative class or complete marked-divisor P-braid trace, thereby specifying c_j=alpha_j*tau_j^(-1). Then reduce the actual word to projection-base lassos and active generic-fibre meridians; if any active meridian remains, test each factor on the inverse-transported protected core A_* or supply a consumer that charges its movement. Do not enlarge the seven-sheet census.
   output: research/coord-20260924/queue/connector
   files:
   - research/coord-20260924/row8c-connector-frame/result.md
@@ -102,7 +102,12 @@ nodes:
   - research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/result.md
   - research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/freeze.json
   - research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/review-luna-low/review.md
-  evidence_refs: [ROW8C_PROJECTION_LASSO_NO_GO]
+  - research/coord-20260924/row8c-connector-frame/full-j-active-word/lead/result.md
+  - research/coord-20260924/row8c-connector-frame/full-j-active-word/lead/candidate.patch
+  - research/coord-20260924/row8c-connector-frame/full-j-active-word/lead/freeze.json
+  - research/coord-20260924/row8c-connector-frame/full-j-active-word/review-luna-max/review.md
+  - research/coord-20260924/row8c-connector-frame/full-j-active-word/review-luna-max/review-inputs.json
+  evidence_refs: [ROW8C_PROJECTION_LASSO_NO_GO, ROW8C_FULL_J_WORD_NO_GO]
   controls: Conjugating paths are not extra generators. Added loops move the common fixed core and must pay their cost. A groupoid reformulation without a new actual-source relation is just renaming the missing connector.
   consumer: Seek a replacement for the saturated affordable-core consumer; retain all components and the same original action.
   reopen_or_stop: No second packet until an explicit source relation or a new charged invariant distinguishes a previously surviving action.
@@ -117,13 +122,26 @@ nodes:
   - research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/result.md
   - research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/freeze.json
   - research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/review-luna-low/review.md
+- id: ROW8C_FULL_J_WORD_NO_GO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Determine whether the frozen G18 frame or a generic relative module/path-groupoid supplies the missing source-marked active connector word.
+  result: G18 specifies fibre access arcs and meridians but no selected tau_j relative path class or complete marked-divisor P-braid trace, so no actual c_j=alpha_j*tau_j^(-1) is instantiated. The module/path-groupoid consumer can analyze a specified word but cannot select the missing source relation.
+  boundary: This retires only the claim that the current G18 frame or a generic module/path-groupoid consumer supplies the active connector relation. It does not trivialize active meridians or exclude row 8c, Q54, or JC2.
+  next_test: Obtain a source-certified relative class or full marked-divisor braid trace for an actual connector; then test its active-meridian factors on the inverse-transported protected core or use a charged replacement consumer.
+  review: research/coord-20260924/row8c-connector-frame/full-j-active-word/review-luna-max/review.md
+  files:
+  - research/coord-20260924/row8c-connector-frame/full-j-active-word/lead/result.md
+  - research/coord-20260924/row8c-connector-frame/full-j-active-word/lead/candidate.patch
+  - research/coord-20260924/row8c-connector-frame/full-j-active-word/lead/freeze.json
+  - research/coord-20260924/row8c-connector-frame/full-j-active-word/review-luna-max/review.md
+  - research/coord-20260924/row8c-connector-frame/full-j-active-word/review-luna-max/review-inputs.json
 - id: ROW8C_CONTACT
   status: OPEN
   sharpness: L3
   wall: unknown
   statement: Exploit the actual m=7 or m=9 split-cubic restriction, with every active component retained.
-  boundary: 'The actual multichart source has m=7 or m=9. The m=9 pencil classification, named-prime order-three calculation, and per-prime source-boundary Riemann-Hurwitz budget are reviewed. For each actual normalizer prime B over Gamma3, the normalization is P1 and all complete local terms over roots of H and H+kappa come from one map q_B:P1->P1, with each selected ramification sum bounded by 2*delta_B-2. This leaves delta_B, the full profile, and incidence of M0,M1 with B uncontrolled; it does not exclude m=9. The earlier unequal-coefficient 5n bound is unavailable: at m=7 the generic contact bound is 2n, and at m=9 it is vacuous.'
-  next_test: For m=9, couple the q_B Riemann-Hurwitz budgets simultaneously with source-certified incidence of M0,M1 and every other retained/missing component at roots of both fibres; derive an impossible bound or congruence, or an exact compatible profile showing the budget alone stalls. Keep m=7 separate; do not reprove the pencil or infer all-branch triplicity from M0,M1 alone.
+  boundary: 'The actual multichart source has m=7 or m=9. The m=9 pencil classification, named-prime order-three calculation, per-prime source-boundary Riemann-Hurwitz budget, and pointwise full-J residue identity are reviewed. At a simple root incident to M_i the identity forces e=3 and zero contribution from every other local divisor, but it does not establish this incidence at every root or exclude m=9. The earlier unequal-coefficient 5n bound is unavailable: at m=7 the generic contact bound is 2n, and at m=9 it is vacuous.'
+  next_test: For m=9, combine each q_B Riemann-Hurwitz budget with the pointwise identity and source-certified incidence of every retained/missing component at every root of both fibres; derive an impossible bound or congruence, or an exact compatible profile showing these budgets stall. Keep m=7 separate; do not reprove the pencil or infer all-root triplicity from M0,M1 alone.
   output: research/coord-20260924/queue/contact
   files:
   - research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md
@@ -139,6 +157,10 @@ nodes:
   - research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md
   - research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md
   - research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-freeze.json
+  - research/coord-20260924/normalizer-residue-budget/result.md
+  - research/coord-20260924/normalizer-residue-budget/candidate.patch
+  - research/coord-20260924/normalizer-residue-budget/freeze.json
+  - research/coord-20260924/normalizer-residue-budget/review-luna-max/review.md
   - research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md
   - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md
   - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/freeze.json
@@ -152,6 +174,7 @@ nodes:
   - ROW8C_M9_SOURCE_DIVISOR_ORDER
   - ROW8C_M9_CORRESPONDENCE_AUDIT
   - ROW8C_M9_SOURCE_BOUNDARY_RH
+  - ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE
 - id: ROW8C_M9_SOURCE_BOUNDARY_RH
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Constrain the local terms over roots of H and H+kappa on each actual normalizer prime B dominating Gamma3 in the reviewed m=9 source.
@@ -163,13 +186,26 @@ nodes:
   - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md
   - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/freeze.json
   - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md
+- id: ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Derive the pointwise residue-ramification identity from the unchanged full Jacobian at normalized roots of H and H+kappa on an actual finite-normalizer prime over Gamma3.
+  result: For every selected prime/branch/root, e_b(m_i-k_i)=rho_b+1-beta_b, with the divisor coefficient a=r_B+1. At a simple root meeting a known M_i prime, it forces e_b=3 and beta_b=T_b=0, accounting for every local pullback component there.
+  boundary: This is an actual-source pointwise restriction under the complete SNC-boundary hypotheses. It does not provide the all-root incidence table or values at unmarked roots; the degree-three target curve control remains compatible. No global triplicity, m=9 or JC2 exclusion follows.
+  next_test: Determine (rho_b,beta_b,k_i) for every normalized root and every actual B, retaining all components; combine the resulting profile with the per-prime RH budget or exhibit an exact compatible profile that shows the combined local data still stall.
+  review: research/coord-20260924/normalizer-residue-budget/review-luna-max/review.md
+  evidence_refs: [ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH]
+  files:
+  - research/coord-20260924/normalizer-residue-budget/result.md
+  - research/coord-20260924/normalizer-residue-budget/candidate.patch
+  - research/coord-20260924/normalizer-residue-budget/freeze.json
+  - research/coord-20260924/normalizer-residue-budget/review-luna-max/review.md
 - id: G14_ADMISSION
   status: OPEN
   sharpness: L2
   wall: approaching
   statement: Derive an actual-source marked critical-value relation, or extend the full-action consumer beyond equal-fold profiles.
-  boundary: 'Gated reserve: do not repeat the exhausted degree/order/first-normal-jet attack. The reviewed complete-carrier slice and full-normalizer discriminant identity retain all primes and exact residue/conductor terms, but those terms remain uncontrolled and the identity does not force marked fold coincidence. The isolated-A4 and full based-meridian profile conditions remain additional obligations.'
-  evidence_refs: [G14_FULL_NORMALIZER_DISCRIMINANT]
+  boundary: 'Gated reserve: do not repeat the exhausted degree/order/first-normal-jet attack. The reviewed complete-carrier slice and full-normalizer discriminant identity retain all primes and exact residue/conductor terms, but those terms remain uncontrolled; a reviewed finite identity-system control confirms these displayed identities do not force marked fold coincidence. The isolated-A4 and full based-meridian profile conditions remain additional obligations.'
+  evidence_refs: [G14_FULL_NORMALIZER_DISCRIMINANT, G14_TRACE_LEDGER_IDENTITY_NO_GO]
   next_test: After a genuinely new global input passes review, compare Disc_t(p(t)-X) with the actual finite-normalizer different/conductor and its marked residue maps, retaining all polar/completion terms and point excesses. A repeated discriminant root encodes equal fold values; local first jets or branch-blind slice length do not.
   output: research/coord-20260924/queue/g14
   files:
@@ -179,6 +215,10 @@ nodes:
   - research/coord-20260924/G14-source-critical-value/result.md
   - research/coord-20260924/G14-source-critical-value/review-luna-low/review.md
   - research/coord-20260924/G14-source-critical-value/freeze.json
+  - research/coord-20260924/G14-source-critical-value/trace-ledger-control/result.md
+  - research/coord-20260924/G14-source-critical-value/trace-ledger-control/candidate.patch
+  - research/coord-20260924/G14-source-critical-value/trace-ledger-control/freeze.json
+  - research/coord-20260924/G14-source-critical-value/trace-ledger-control/review-luna-max/independent-audit.md
   start_requires: [G14_GLOBAL_INPUT]
   probe: The archived component control has discriminant -256*X*(X+9)*(3X-5)/3, with distinct smooth-fold values -9 and 5/3.
   controls: Do not use Bodin-Tibar to merge fold values while changing the number of atypical values. Its hypotheses do not give an automatic based-action transport.
@@ -197,13 +237,25 @@ nodes:
   - research/coord-20260924/G14-source-critical-value/discriminant-approach/review-freeze.json
   - research/coord-20260924/G14-source-critical-value/discriminant-approach/review-luna-max/review.md
   - research/coord-20260924/G14-source-critical-value/normalizer-divisor-approach/result.md
+- id: G14_TRACE_LEDGER_IDENTITY_NO_GO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether the complete displayed G14 slice, trace-discriminant, missing-prime Euler, and signed G08 identities force equality of the two marked fold values.
+  result: Two exact quartic trace-algebra assignments keep the displayed ranks, normalizer multiplicities, Euler row, and signed polar ledger fixed while changing fold support from one repeated value to two distinct values. Therefore those finite identities alone do not entail marked fold coincidence.
+  boundary: The assignments are formal ledger data, not one common plane model, polynomial mate, actual Keller source, or based action. The source-global G14 admission and scope assembly remain open.
+  next_test: Compare the actual source's relative differents and conductor terms with its marked residue maps and signed completion data, or exhibit an actual-source realization with distinct marked fold values. Do not repeat the identity-only or pointwise first-jet attack.
+  review: research/coord-20260924/G14-source-critical-value/trace-ledger-control/review-luna-max/independent-audit.md
+  files:
+  - research/coord-20260924/G14-source-critical-value/trace-ledger-control/result.md
+  - research/coord-20260924/G14-source-critical-value/trace-ledger-control/candidate.patch
+  - research/coord-20260924/G14-source-critical-value/trace-ledger-control/freeze.json
+  - research/coord-20260924/G14-source-critical-value/trace-ledger-control/review-luna-max/independent-audit.md
 - id: UFC_SIGN
   status: OPEN
   sharpness: L3
   wall: unknown
   statement: Exclude or realize positive gradient-ideal order on a target-polar divisor of an actual Keller source.
-  boundary: The reviewed G10b geometry leaves restriction degrees and cross-branch compatibility unbounded. The formal scalar/norm control supplies no global normalizer, and completion divisors are not universal normalizer-membership valuations. The reviewed generic-fiber Riemann-Hurwitz identity couples the complete Q-pole set to finite-valued ramification, but its rational full-J control has affine-hole ramification; it gives no actual-source sign restriction.
-  next_test: Use the complete generic-fiber budget to constrain finite-valued dicritical ramification from same-source Jacobian orders and positive-gap polar components, retaining all component genera and restriction degrees. Test a cross-branch differential-lattice constraint against both formal scalar/norm and rational full-J controls; do not treat component totals as independent entries.
+  boundary: The reviewed G10b geometry leaves restriction degrees and cross-branch compatibility unbounded. The formal scalar/norm control supplies no global normalizer, and completion divisors are not universal normalizer-membership valuations. A new reviewed local adapter gives e_D-1=k_D and the exact complete weighted sum in RH-P, but its unbounded-index rational control is not a polynomial Keller source and lacks the strong common dicritical. No actual-source sign restriction follows.
+  next_test: Combine the complete finite-valued Jacobian-order sum with the distinct strongly non-equisingular common dicritical and polynomial extension across the same source; derive a source-level bound/contradiction or an exact compatible residual. Retain all component genera, restriction degrees and branches. Do not infer a degree-only bound from the rational control or treat component totals as independent entries.
   output: research/coord-20260924/queue/ufc
   files:
   - research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/result.md
@@ -214,11 +266,18 @@ nodes:
   - research/coord-20260924/UFC-cross-component-gluing/freeze.json
   - research/coord-20260924/UFC-cross-component-gluing/candidate.patch
   - research/coord-20260924/UFC-cross-component-gluing/review-luna-low/review.md
+  - research/coord-20260924/queue/ufc/finite-ramification-adapter/result.md
+  - research/coord-20260924/queue/ufc/finite-ramification-adapter/candidate.patch
+  - research/coord-20260924/queue/ufc/finite-ramification-adapter/freeze.json
+  - research/coord-20260924/queue/ufc/finite-ramification-adapter/review-luna-max/review.md
+  - research/coord-20260924/queue/ufc/finite-ramification-adapter/review-luna-max/freeze.json
+  - research/coord-20260924/queue/ufc/finite-ramification-adapter/review-luna-max/location-repair-confirmation.md
+  - research/coord-20260924/queue/ufc/finite-ramification-adapter/review-luna-max/location-repair-freeze.json
   controls: A local determinant/Smith-invariant sum is only J=1 again. Surface noncriticality does not imply degree one on E. G10c supplies a compatible scalar specialization, not a global source. The concurrent identity-automorphism countercontrol forbids intersecting with every completion DVR as a normalizer-membership test.
   consumer: The sign is an intermediate target; UFC_CONSUMPTION still must turn it into a full global contradiction.
   primary_sources: [LW94, BGV11]
   reopen_or_stop: Stop if the proposed lattice relation reduces to the signed G08 identities. Continue only with a new global extension/saturation condition absent from the controls.
-  evidence_refs: [UFC_NORMALIZER_COMPLETION_VALUATION_NOGO, UFC_RH_GENERIC_FIBER_BUDGET]
+  evidence_refs: [UFC_NORMALIZER_COMPLETION_VALUATION_NOGO, UFC_RH_GENERIC_FIBER_BUDGET, UFC_FINITE_RAMIFICATION_ADAPTER]
 - id: UFC_RH_GENERIC_FIBER_BUDGET
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Derive the complete Q-pole Riemann-Hurwitz budget on a generic P-fiber of one actual Keller source and test whether the full-J identity alone supplies the boundary conclusion.
@@ -232,6 +291,22 @@ nodes:
   - research/coord-20260924/queue/ufc/fiber-rh-budget/review-luna/prompt.md
   - research/coord-20260924/queue/ufc/fiber-rh-budget/review-luna/run.log
   - research/coord-20260924/queue/ufc/fiber-rh-budget/review-luna-low/review.md
+- id: UFC_FINITE_RAMIFICATION_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Relate finite-valued generic-P boundary ramification on an actual Keller source to the order of the source volume form, and insert all such branches into the complete RH-P identity.
+  result: For each actual finite-valued dicritical D, every generic-fiber point contributes e_b-1=k_D, and the complete sum is sum_D d_P(D)k_D = sum_{E in H_P}(q_E+1)d_P(E)+2 sum_i(g_i-1), retaining every divisor and component. A rational full-J family keeps (d_P,d_Q)=(1,3), positive polar gap one and a noncritical polar restriction while k_D grows, so the displayed local/RH data alone yield no degree-only bound.
+  boundary: The adapter's identity is for an actual polynomial Keller source, but the unbounded-index family is rational, not polynomial on all A2, and lacks the separate strong common dicritical of the G10b survivor. No actual-source sign exclusion or realization follows.
+  next_test: Use polynomial extension across the same original source together with the strongly non-equisingular common dicritical and every finite-valued boundary component to bound or contradict the complete weighted sum, or construct an exact source-compatible residual.
+  review: research/coord-20260924/queue/ufc/finite-ramification-adapter/review-luna-max/review.md
+  evidence_refs: [UFC_RH_GENERIC_FIBER_BUDGET]
+  files:
+  - research/coord-20260924/queue/ufc/finite-ramification-adapter/result.md
+  - research/coord-20260924/queue/ufc/finite-ramification-adapter/candidate.patch
+  - research/coord-20260924/queue/ufc/finite-ramification-adapter/freeze.json
+  - research/coord-20260924/queue/ufc/finite-ramification-adapter/review-luna-max/review.md
+  - research/coord-20260924/queue/ufc/finite-ramification-adapter/review-luna-max/freeze.json
+  - research/coord-20260924/queue/ufc/finite-ramification-adapter/review-luna-max/location-repair-confirmation.md
+  - research/coord-20260924/queue/ufc/finite-ramification-adapter/review-luna-max/location-repair-freeze.json
 - id: W16_INTEGRALITY
   status: OPEN
   sharpness: L2
@@ -292,11 +367,27 @@ nodes:
 - id: SOURCE_AUTOMORPHISM
   status: OPEN
   sharpness: L2
+  boundary: The reviewed upper-shear packet gives a full-J-preserving subgroup normal form and shows raw support width can grow while its displayed finite marked chart jet is retained. It does not classify the full marked stabilizer, preserve unrelated global markings, or yield a terminating all-word reduction.
   statement: Find a legal all-word source normalization with a decreasing invariant and full mark preservation.
-  next_test: Seek a protected-data source-changing operation with a proved invariant; full-J and all marks must survive every step. High-shear subgroup normal form or existence of a complexity minimum is not descent.
-  files: [research/connector-20260924/marked-shear-normal-form/proof.md]
+  next_test: Classify additional full marked-stabilizer generators or prove a genuinely decreasing invariant under legal operations; retain the complete marks and recompute whole-pair supports. The subgroup normal form and an unproved complexity minimum are not descent.
+  files:
+  - research/connector-20260924/marked-shear-normal-form/proof.md
+  - research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md
+  - research/coord-20260924/marked-shear-normal-form/review-luna-max/check_review.py
+  evidence_refs: [SOURCE_MARKED_SHEAR_SUBGROUP]
   output: research/coord-20260924/queue/source-normalization
   primary_sources: [STAFFORD_PATTERN]
+- id: SOURCE_MARKED_SHEAR_SUBGROUP
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Prove full-J-preserving upper shears can retain any prescribed finite jet in the displayed first-free boundary chart, inflate coordinate support width, and admit a canonical normal form within a high-shear subgroup.
+  result: For phi_h(x,y)=(x+h(y),y), the whole Keller pair composes with determinant one. If h lies in y^N C[y] for large N, the displayed (t,B,E,M) chart data retain any fixed finite jet; along x->x+y^N the raw width grows by N*deg_x(P)+deg_y(a_deg_x(P)), while the stated capacity is eventually constant. Euclidean division of the subleading x-coefficient gives a unique representative modulo x->x+h(y), h in y^N0 C[y].
+  boundary: The theorem is conditional on an existing Keller pair and preserves only the stated finite chart data. It neither constructs a source nor transports unverified global NQ/TD/T, Q54 or minimality predicates; it gives no full-stabilizer normal form, width bound, terminating reduction, row8c exclusion or JC2 result.
+  next_test: Determine whether the full automorphism stabilizer of the required marked data yields another legal reduction/invariant, or exhibit a marked-jet-preserving family showing the proposed invariant cannot be intrinsic.
+  review: research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md
+  files:
+  - research/connector-20260924/marked-shear-normal-form/proof.md
+  - research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md
+  - research/coord-20260924/marked-shear-normal-form/review-luna-max/check_review.py
 - id: NEWTON_LINK
   status: OPEN
   sharpness: L2
@@ -352,7 +443,8 @@ nodes:
   sharpness: L2
   wall: unknown
   statement: Constrain the uncontrolled residue-map degrees and all nonmarked local intersection terms in the now-reviewed complete finite-normalizer divisor correspondence.
-  next_test: At each normalized point above a zero of H or H+kappa on Gamma3, retain the residue-map ramification, every total-transform coefficient and retained/missing branch. Derive a pointwise source restriction or a global bound on the uncontrolled terms. To descend triplicity, show the relevant residue ramification is prime to three or otherwise account for it; a total-degree congruence is insufficient. Finite restriction comes from the actual finite normalizer map, not from generic finiteness of curves alone.
+  boundary: A reviewed pointwise full-J identity now gives e_b(m_i-k_i)=rho_b+1-beta_b on every normalized root. At a simple root meeting one of the known M_i primes, it forces e_b=3 and removes every other local pullback contribution. It does not determine the all-root incidence table or the residue map degree, so triplicity and m=9 remain open.
+  next_test: For each actual B, assemble (rho_b,beta_b,k_i) at every normalized root of H and H+kappa, retaining every total-transform coefficient and component. Combine these pointwise identities with the complete q_B Riemann-Hurwitz budget to derive an impossible bound/congruence, or produce an exact compatible profile showing they still stall. Keep m=7 separate; finite restriction comes from the actual normalizer map, not generic finiteness of curves.
   consumer: A proved pointwise multiplicity bound could activate the existing m=9 conditional cube contradiction; the m=7 case needs its own bound. A separate critical-value adapter would still be required for G14. Do not count the correspondence identity as root closure.
   controls: 'The two named order-three primes do not exhaust the divisors. Ramification can manufacture triplicity: t=z^3 pulls t=0 back with order three although t has a simple zero. Thus a norm formula or degree divisible by three does not prove pointwise triplicity downstairs. The target-only degree-four control is not a Keller source.'
   probe: Known exact pullback/norm identities are now reviewed inputs. Calibration t=z^3 exposes the missing residue-ramification factor in any downstairs triplicity inference.
@@ -370,10 +462,14 @@ nodes:
   - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md
   - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/freeze.json
   - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md
+  - research/coord-20260924/normalizer-residue-budget/result.md
+  - research/coord-20260924/normalizer-residue-budget/candidate.patch
+  - research/coord-20260924/normalizer-residue-budget/freeze.json
+  - research/coord-20260924/normalizer-residue-budget/review-luna-max/review.md
   output: research/coord-20260924/queue/normalizer-divisors
   subtasks: Luna lead owns the complete map; optional separate residue-map lemma, local conductor correction and hostile normalization controls. Fresh review before any source-bound use.
   reopen_or_stop: No further packet proving only the correspondence, norm identity or scalar degree balance. Continue only with new control of residue maps/local terms beyond the concurrent audit.
-  evidence_refs: [ROW8C_M9_CORRESPONDENCE_AUDIT, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH]
+  evidence_refs: [ROW8C_M9_CORRESPONDENCE_AUDIT, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE]
 - id: VALUATIVE_DYNAMICS
   status: OPEN
   sharpness: L2
@@ -386,7 +482,8 @@ nodes:
 - id: G14_GLOBAL_INPUT
   status: OPEN
   statement: A reviewed source-global critical-value/normal-section relation beyond the failed pointwise order and first-jet adapters.
-  boundary: The reviewed complete-carrier/full-normalizer identity G14_FULL_NORMALIZER_DISCRIMINANT retains every prime but leaves residue, conductor/contact and polar terms unconstrained; it does not yet meet this gate or force the marked fold support.
+  boundary: The reviewed complete-carrier/full-normalizer identity G14_FULL_NORMALIZER_DISCRIMINANT retains every prime but leaves residue, conductor/contact and polar terms unconstrained; the finite identity-system no-go confirms that those displayed equations alone cannot force the marked fold support.
+  evidence_refs: [G14_TRACE_LEDGER_IDENTITY_NO_GO]
   requires:
     any:
     - all:
