@@ -43,9 +43,12 @@ cover, including the constant Jacobian and a noninvertibility certificate.
 The current item-2 census consumer has a concrete next local-link target:
 seven-sheet `[3,2]` orbit 1806 has zero mod-two defect, unlike the three
 already closed `[5]` rows. First establish actual-source placement if the
-link obstruction needs it; otherwise test an independent odd-primary or
-marked-link invariant. The old 25-row README count was a contemporaneous
-miscount; the frozen files contain 26 rows including 1806.
+link obstruction needs it. Its reviewed complete integral link has
+`H_1=0` at every admissible exponent, so odd-primary torsion, cyclicity,
+and torsion-linking tests on this local profile are exhausted. Seek a
+source-specific marked/global obstruction instead. The old 25-row
+README count was a contemporaneous miscount; the frozen files contain
+26 rows including 1806.
 
 The exact degree-six Q3 orbit is now excluded as a complete actual-source
 `I=2` R6 carrier at all six embeddings: its ordinary triple point makes

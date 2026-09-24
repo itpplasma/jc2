@@ -100,6 +100,9 @@ The reviewed consumer of the current item-2 census finds 26 PRE-LAT rows
 seven-sheet rows have defect two and overlap the existing LAT closure;
 the `[3,2]` orbit 1806 has defect zero and remains OPEN at actual-source
 placement and any stronger link obstruction.
+A separate fresh review proves its complete seven-sheet link-cover
+`H_1(Z)=0` for every admissible exponent `n=7 mod 14`; cyclicity and
+torsion-linking tests therefore cannot exclude this local profile.
 
 **All-degree trigonal full-complement rule (24 September).** A fresh Luna
 Max review passes `C_20260924_R7_TRIGONAL_FULL_COMPLEMENT_ALL_ACTION`:

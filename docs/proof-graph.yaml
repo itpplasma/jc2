@@ -22923,6 +22923,34 @@ nodes:
   - research/coord-20260922/bp1-odd-orbit-r7-consumer/witness.c
   - research/coord-20260922/bp1-odd-orbit-r7-consumer/review-luna-max/review.md
 
+- id: C_20260924_R7_1806_INTEGRAL_LINK_SURVIVOR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-r7-1806-integral-link/review-luna-max/review.md
+  lane: R7-LOCAL-LINK-CONTROL
+  depends_on:
+  - C_20260924_R7_ODD_ORBIT_CENSUS_CONSUMER
+  statement: >-
+    Every compatible transitive seven-sheet [3,2] pair with product a
+    7-cycle and relation residue k=3, including orbit 1806, has trivial
+    integral H1 in the complete meridian-filled T(2,n) link cover for
+    every n=7+14m, m>=0.
+  result: >-
+    The n=7 cellular matrix has primitive rank-eight image equal to
+    the connected edge-cycle lattice. Each additional seven-word block
+    cancels in every lifted relator, so the matrix is independent of m.
+    All 36 compatible pairs pass; an independent GAP Schreier oracle
+    agrees at n=7,21,35.
+  boundary: >-
+    This is an abstract local-link survivor with zero torsion linking
+    form, not an actual Keller source. Cyclicity and torsion-linking
+    tests cannot exclude this profile; source placement and stronger
+    marked/global obstructions remain OPEN.
+  files:
+  - research/coord-20260922/bp1-r7-1806-integral-link/proof.md
+  - research/coord-20260922/bp1-r7-1806-integral-link/integral_link.py
+  - research/coord-20260922/bp1-r7-1806-integral-link/gap_oracle.g
+  - research/coord-20260922/bp1-r7-1806-integral-link/review-luna-max/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

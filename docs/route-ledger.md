@@ -8140,3 +8140,14 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   ([failed packet review](../research/coord-20260922/bp1-r6-two-prime-filling/review-luna-max/review.md),
   [repair](../research/coord-20260922/bp1-r6-q3-source-filter/proof.md),
   [review](../research/coord-20260922/bp1-r6-q3-source-filter/review-luna-max/review.md)).
+
+- **Orbit 1806 survives all integral-H1 local-link tests.**
+  For every compatible seven-sheet `[3,2]` pair and every admissible
+  `T(2,n)` exponent, the complete meridian-filled link cover has
+  `H_1=0`. The cellular matrix is constant across exponents and an
+  independent Schreier oracle agrees. Thus mod-two, odd-primary,
+  cyclicity and torsion-linking arguments using only this local H1
+  cannot exclude the profile; the actual-source placement and marked
+  global cover remain unproved
+  ([proof](../research/coord-20260922/bp1-r7-1806-integral-link/proof.md),
+  [review](../research/coord-20260922/bp1-r7-1806-integral-link/review-luna-max/review.md)).
