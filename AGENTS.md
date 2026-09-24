@@ -27,23 +27,30 @@ Work backward from the four inverse identities or the exact counterexample certi
 Work in theorem-sized chunks: a universal implication, serious counterexample search, or actual-source adapter. Before a long proof, subtract classes already excluded at their full reviewed hypotheses, including the smooth one-prime residue-one coprime R1 rank-zero exclusion inside its reviewed marked-cap contract, and try the cheapest decisive falsifier. An extension names the removed hypothesis; an audit reopens a result only for a concrete defect or changed dependency. Every proposal states its exact implication, original carrier, information beyond the closest control, consumer, first meaningful checkpoint, and owner. An unproved idea is not refuted. A proof that a route CANNOT work is a first-class deliverable: when an attack fails, return where possible a counter-model, a control realising every hypothesis, or an equivalence with JC2 itself, stating exactly which implication it retires, and record it in `docs/route-ledger.md`. Such no-go proofs save later work and count as progress.
 
 The controller routes work, tracks the queue, and integrates reviewed results;
-it does not substitute its own verdict for a fresh proof review. Use Astra Low
-for first proof attempts and Astra Max when Low fails or for new strategy and
-planning. Use a fresh Luna agent for every new independent review, beginning
-at Luna Low and escalating within Luna when needed. A requested independent
-strategy pass may use its named model directly. Do not escalate merely because
-time passed, a bounded computation was negative, or another model is available.
-Freeze inputs and keep author and reviewer distinct. Preserve prior valid
-reviews; model routing does not alter evidence.
+it does not substitute its own verdict for a fresh proof review. Use Luna Max
+as the default main model for mathematical execution, proof attempts, exact
+experiments, and routine task planning. There is one escalation: use Astra Max
+only after Luna Max has failed twice on the same substantive task, including
+one targeted repair, or when evidence requires a real route pivot and a
+substantial strategy/plan/idea-ledger rewrite. Use Astra Max very sparingly; it
+is not a routine retry rung. Do not escalate merely because time passed, a
+bounded computation was negative, or another model is available. There is no
+Sol xhigh rung.
+
+Use a fresh Luna agent, separate from the author, for every independent
+mathematical review; use Luna Max for substantive proof reconstruction. A
+requested independent strategy round may use its explicitly named models
+directly. Freeze inputs and keep author and reviewer distinct. Preserve prior
+valid reviews; model routing does not alter evidence.
 
 The controller owns steering, route pivots, reprioritization, the idea ledger,
 authoritative status, integration, and promotion. After a substantive batch,
 it compares all lanes against the unrestricted target and the failure ledger;
 when the admitted queue runs thin, it requests one independent big-picture
 pass, refills `docs/idea-triage.md` with falsifiable theorem-sized proposals,
-and assigns the best distinct tasks to authors. Maintain a dedicated Astra Max
-big-picture task and refresh it after substantive batches. Scale parallelism
-only across
+and assigns the best distinct tasks to authors. Request Astra Max strategy
+work only at the escalation triggers above; do not maintain a standing task or
+refresh it after every batch. Scale parallelism only across
 genuinely different blockers, counterexample searches, exact experiments,
 and Lean dependencies. Give each worker a compact source-pinned packet: one
 claim, its dependency slice, closest control, first gap, falsifier, and

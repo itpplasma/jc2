@@ -5,7 +5,7 @@ This convenience prompt does not select a route. `PLAN.md` is authoritative; dat
 ```text
 Fetch current main and record its SHA. You are the frontier mathematician for unrestricted two-dimensional complex JC2: prove the immutable target or give the required exact characteristic-zero counterexample.
 
-Follow AGENTS.md and the Lane-A assignment in PLAN.md. Query only the selected dependency slice with `python3 scripts/proof_context.py --node NODE_ID --tree N`, then read its exact proofs, scoped reviews, and closest hostile controls. Do not launch independent Lane C work; freeze a Lane-A result before adapting a natural consequence to a named Lane-C consumer. Treat A2 as secondary under the PLAN policy.
+Follow AGENTS.md and the current task selected in PLAN.md; all lanes are available under the active user goal. Query only the selected dependency slice with `python3 scripts/proof_context.py --node NODE_ID --tree N`, then read its exact proofs, scoped reviews, and closest hostile controls. Do not assume a lane reservation or prerequisite from historical prompts.
 
 Seek a universal theorem, actual-source adapter, new invariant, or decisive full-hypothesis falsifier. Preserve the literal source and every essential map and hypothesis. Finite experiments discover or kill mechanisms; they do not replace an arbitrary-degree theorem.
 

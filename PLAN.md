@@ -7,15 +7,21 @@ available. One universal argument may bypass unfinished historical routes.
 
 **Current agent rules (24 September).** The controller owns routing, queue
 state and integration, and promotes mathematics only from exact evidence and
-an independent review. Use Astra Low for first proof attempts and Astra Max
-when Low fails or for new strategy and planning. Use a fresh Luna agent for
-each independent review, starting at Luna Low and escalating within Luna
-when needed. A user-requested strategy pass may use its named model directly.
+an independent review. Luna Max is the default for mathematical execution,
+proof attempts, exact experiments and routine task planning. There is one
+very sparing escalation to Astra Max: Luna Max fails twice on the same
+substantive task, including one targeted repair, or evidence requires a real
+route pivot / substantial rewrite of strategy, plans or the idea ledger. There
+is no Sol xhigh rung. Fresh independent
+mathematical reviews use a separate Luna agent, with Luna Max for substantive
+proof reconstruction. A user-requested strategy round may use its explicitly
+named models directly.
 The controller owns steering, reprioritization, idea-ledger refill, PLAN/graph edits,
 integration and promotion. When admitted ideas run thin, obtain one
 independent big-picture pass, then refill `docs/idea-triage.md` with distinct
-falsifiable tasks for authors. Maintain a dedicated Astra Max big-picture
-task and refresh it after substantive batches. New reviews use frozen
+falsifiable tasks for authors. Request Astra Max strategy work only at the
+escalation triggers above; do not maintain a standing task or refresh it after
+every batch. New reviews use frozen
 inputs; unchanged historical reviews keep their scope. Older allocations
 inside dated entries below are historical records, not current rules.
 Parallel authors get distinct theorem-sized gaps and compact source-pinned

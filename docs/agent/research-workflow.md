@@ -10,15 +10,15 @@ Resolve live `main`, inspect ownership, and read the selected PLAN item. Use `py
 
 Attack one theorem-sized implication for a sustained interval. First run a cheap exact falsifier when available; survival admits proof work but is not proof. Carry literal maps and source data through each step. Computation tests a named identity, obstruction, or mechanism and must point toward a universal theorem. Do not respond to failure by merely increasing a cutoff.
 
-Use numerical and computer-algebra exploration freely to discover structure and reject guesses; convert decisive patterns into exact certificates or proofs. Delegate routine computation and mechanical graph updates to cheap workers when useful, with the controller retaining mathematical promotion and strategic decisions.
+Use numerical and computer-algebra exploration freely to discover structure and reject guesses; convert decisive patterns into exact certificates or proofs. Delegate distinct routine computation to Luna Max workers when useful, with the controller retaining mathematical promotion and strategic decisions.
 
-Use only Astra, following AGENTS.md: Low for every first attempt, exact computation, implementation and review; Max after a concrete Low failure or for strategy and new mechanisms. Escalate with the compact packet, exact failed bridge, mechanisms tried, closest control, and success/falsification criterion—not a transcript. All lanes and new mechanisms are available under the active user goal. Parallelize distinct useful attacks; contract after decisive failures and concentrate on surviving implications. There is no fixed agent count or lane prerequisite.
+Use Luna Max by default for mathematical execution, proof attempts, exact experiments and routine task planning. The sole model escalation is very sparing: Astra Max follows two failed Luna Max attempts on the same substantive task, including one targeted repair, or an evidence-based route pivot that requires substantial strategy/plan/idea-ledger rewriting. There is no Sol xhigh rung. Escalation packets contain the exact failed bridge, mechanisms tried, closest control and success/falsification criterion, not a transcript. Use a fresh Luna agent for independent substantive review; the author never reviews their own result. All lanes and new mechanisms are available under the active user goal. Parallelize distinct useful attacks, then focus on surviving implications.
 
 Classify the result as `PROOF`, `COUNTEREXAMPLE`, `CONTROL`, `SURVIVING-MECHANISM`, or `DEAD-END`. State scope, consumer, mutations, residual class, and nonclaims. A failed adapter retains any valid conditional suffix.
 
 ## Review
 
-Freeze the coherent decisive theorem, dependencies, and executable certificate if any. A fresh independent Astra Low reviewer reconstructs substantive mathematics and source applicability; escalate a concrete failed review checkpoint to Astra Max. Wording repairs may remain in the review. A new mathematical bridge needs reconstruction; unchanged reviewed algebra does not.
+Freeze the coherent decisive theorem, dependencies, and executable certificate if any. A fresh independent Luna Max reviewer reconstructs substantive mathematics and source applicability. Wording repairs may remain in the review. A new mathematical bridge needs reconstruction; unchanged reviewed algebra does not.
 
 ## Integrate
 
