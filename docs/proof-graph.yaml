@@ -8,6 +8,10 @@ metadata:
   work_allocation: AGENTS.md
   coordination_rule: PLAN assigns distinct useful tasks across all lanes and new mechanisms. Preserve protected theorem work, active-file ownership and independent review; allocation is not evidence.
   current_strategy: docs/strategy-review-20260924-coordinator.md
+  sharpness_rubric: docs/agent/blocker-sharpness.md
+  sharpness_audit: docs/sharpness-audit-20260924.md
+  sharpness_audit_base: 3029406ae1bada5de9e5ae5e7e08d0d47141278b
+  sharpness_scope: unfinished evidence nodes only; terminal-at-scope reviewed/proved/refuted/closed/control nodes excluded
   rule: presence_on_main_is_not_evidence_promotion
   bp22_strategy_note: docs/strategy-review-20260921-bp22.md
   bp22_source_packet: research/big-picture-20260921/BP22-6e6ff82e/source-budget-slack.md
@@ -71,6 +75,7 @@ nodes:
 
 - id: N_20260921_HC_UNCOUPLED_AFFINE_INTERSECTION_CONTROL
   status: REPAIR-REQUIRED-WITH-SCOPED-SUCCESSOR
+  sharpness: L4
   review: research/numerics-20260921/hc-carrier/review-independent-20260921-hc-audit/review.md
   lane: UNBLOCK-SOURCE
   depends_on:
@@ -1682,6 +1687,7 @@ nodes:
 
 - id: C_20260922_ADJOINT_CONNECTION_FINITE_ORBIT_PRODUCER
   status: OPEN
+  sharpness: L5
   review: pending
   lane: UNBLOCK-GLOBAL
   depends_on:
@@ -1699,6 +1705,7 @@ nodes:
 
 - id: C_20260922_DIRECTIONAL_SOURCE_PRODUCER
   status: OPEN
+  sharpness: L1
   review: pending
   lane: UNBLOCK-GLOBAL
   depends_on:
@@ -2151,6 +2158,7 @@ nodes:
 
 - id: F_20260922_DANIELEWSKI_BRACKET_ONE_PRODUCER
   status: OPEN
+  sharpness: L3
   review: pending
   lane: RETAINED-POLE
   depends_on:
@@ -2559,6 +2567,7 @@ nodes:
 
 - id: A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE
   status: OPEN
+  sharpness: L2
   review: research/autonomous-20260922/singular-chart/review-luna/review.md
   lane: UNBLOCK-SOURCE
   depends_on:
@@ -2941,6 +2950,7 @@ nodes:
 
 - id: A_20260921_SINGLE_MISSING_TRACE_REGULARITY
   status: OPEN
+  sharpness: L3
   review: pending
   lane: UNBLOCK-SOURCE
   depends_on:
@@ -3030,6 +3040,7 @@ nodes:
 
 - id: C_20260921_MARKED_OREVKOV_COMPLEX_CONTINUATION
   status: OPEN
+  sharpness: L2
   review: research/frontier-prompts-20260921/UNION-CORE/review-marked-transport-79b4c117/review.md
   lane: UNBLOCK-TOPO
   depends_on:
@@ -3056,6 +3067,7 @@ nodes:
 
 - id: C_20260921_SIX_SHEET_MARKED_CONTINUATION
   status: OPEN
+  sharpness: L3
   review: research/frontier-prompts-20260921/INFINITY-CORE/review-braid-growth-39d5c5b2/review.md
   lane: UNBLOCK-TOPO
   depends_on:
@@ -3161,6 +3173,7 @@ nodes:
 
 - id: C_20260921_ACQUISITION_NO_STALLING_CONSUMER
   status: OPEN
+  sharpness: L1
   review: research/unblock-round-20260920/torsion/workers-20260921/ACQ-repair/review-luna-f8cf0a39/review.md
   lane: UNBLOCK-TOPO
   depends_on:
@@ -3374,6 +3387,7 @@ nodes:
 
 - id: A_20260921_R1_ORDER_THREE_CONTACT_CONTROL
   status: REVIEWED-REPAIR-REQUIRED
+  sharpness: L3
   review: research/frontier-prompts-20260921/R1-TUBE/I2-embedding-control-75bb5782-astra/review-i2-control-20260921-498053be/review.md
   lane: UNBLOCK-SOURCE
   depends_on:
@@ -3560,6 +3574,7 @@ nodes:
 
 - id: A_20260921_ONE_PRIME_CHART_EQUIVALENCE
   status: REVIEWED-REPAIR-REQUIRED
+  sharpness: L3
   review: research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/review-independent-20260921-75bb5782/review.md
   lane: UNBLOCK-SOURCE
   depends_on:
@@ -3789,6 +3804,7 @@ nodes:
 
 - id: C_20260921_R1_STRAIGHT_ARM_CHAMBER
   status: OPEN
+  sharpness: L1
   review: research/unblock-round-20260920/torsion/workers-20260921/R1-straight-arm/review-luna-w12-89ac5e07/review.md
   lane: UNBLOCK-TOPO
   depends_on:
@@ -3850,6 +3866,7 @@ nodes:
 
 - id: C_20260921_CYCLE_OVERLAP_CREDIT
   status: OPEN
+  sharpness: L3
   review: research/unblock-round-20260920/torsion/workers-20260921/RED-overlap-credit/review-luna-d38542b0/review.md
   lane: UNBLOCK-TOPO
   depends_on:
@@ -4165,6 +4182,7 @@ nodes:
 
 - id: C_20260921_SPECIAL_INFINITY_NONCYCLIC_COMPLEX_HUB
   status: OPEN
+  sharpness: L3
   review: research/frontier-prompts-20260921/INFINITY-CORE/review-endpoint-4a1f75f3/review.md
   lane: UNBLOCK-TOPO
   depends_on:
@@ -4408,6 +4426,7 @@ nodes:
 
 - id: C_20260921_FIRST_E6_GENERATING_CORE_EULER
   status: CONDITIONAL-REVIEWED-CANDIDATE
+  sharpness: L3
   review: research/frontier-global-20260920/C/161-luna-review-e6-generating-core-euler.md
   depends_on:
   - C_20260921_GENERATING_CORE_EULER
@@ -4437,6 +4456,7 @@ nodes:
 
 - id: C_20260921_NONORDINARY_MUTUAL_EULER
   status: CONDITIONAL-REVIEWED-CANDIDATE
+  sharpness: L3
   review: research/frontier-global-20260920/C/165-luna-review-nonordinary-mutual-euler.md
   depends_on:
   - C_20260921_GENERATING_CORE_EULER
@@ -4450,6 +4470,7 @@ nodes:
 
 - id: C_20260921_CYCLIC_BRAID_GENERATING_CORES
   status: CONDITIONAL-REVIEWED-CANDIDATE
+  sharpness: L3
   review: research/frontier-global-20260920/C/167-luna-review-cyclic-braid-cores.md
   depends_on:
   - C_20260921_GENERATING_CORE_EULER
@@ -4611,6 +4632,7 @@ nodes:
 
 - id: C_20260921_CHEBYSHEV_ENDPOINT_SUPPORT
   status: CONDITIONAL-REVIEWED-CANDIDATE
+  sharpness: L3
   review: research/frontier-global-20260920/C/196-luna-review-chebyshev-source.md
   depends_on:
   - C_20260920_LOCAL_RETENTION_EULER
@@ -4798,6 +4820,7 @@ nodes:
 
 - id: C_20260921_RIGIDITY_WEIGHT_SCOPE
   status: REVIEWED-REPAIR-REQUIRED
+  sharpness: L3
   review: research/frontier-global-20260920/C/227-luna-review-rigidity-weight-scope.md
   statement: Under literal maximal rigidity, jet weight D is at least s-1; equality forces h=A(p), with local weights multiplied by the ramification index of p.
   result: The core h,th contradiction passes. The review rejects automatic shear invariance for arbitrary raw jets and equal raw multiplicities over ramified fibres; template and nonabelian-to-rigidity claims are not discharged.
@@ -4828,6 +4851,7 @@ nodes:
 
 - id: C_20260921_SPLIT_HANDLE_UNIFORM_C4_COCYCLE
   status: AUTHOR-PROOF
+  sharpness: L4
   review: pending
   depends_on:
   - C_20260921_MISSING_BRANCH_SEPARATION
@@ -4840,6 +4864,7 @@ nodes:
 
 - id: C_20260921_MARKED_RECOVERY_TREE_SUPPORT
   status: AUTHOR-PROOF
+  sharpness: L1
   review: pending
   statement: Marked support propagation extends from spiders to arbitrary rooted recovery trees under literal based recovery memberships, with explicit protected-core controls.
   result: One protected root in a tree can be peeled completely; two protected centres leave the connecting core, and cycles leave their cyclic core. The theorem records exactly where support propagation succeeds and fails.
@@ -4849,6 +4874,7 @@ nodes:
 
 - id: C_20260921_DISCONNECTED_TEMPLATE_SPLIT
   status: AUTHOR-PROOF
+  sharpness: L4
   review: pending
   depends_on:
   - C_20260921_PARITY_SPECTRAL_TEMPLATE_REDUCTION
@@ -4862,6 +4888,7 @@ nodes:
 
 - id: C_20260921_DECORATED_NODE_TRANSPORT
   status: AUTHOR-PROOF
+  sharpness: L2
   review: pending
   statement: Under certified positive Hurwitz moves, actual retained labels transport together with their marked meridians and preserve the stated node-cover constraints.
   boundary: This is a scoped marked-node transport lemma, not a universal complex-wiring producer or complete source marking theorem. Independent review pending.
@@ -4890,6 +4917,7 @@ nodes:
 
 - id: C_20260921_FINITE_JET_UNIVERSAL_CYCLICITY
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   statement: For the full affine finite-jet fixed-p family, jet annihilator weight D<=s-2 gives a general-position line certificate and an author proof that the universal incidence complement has pi1=Z.
   result: The incoming two-spare-degree certificate supplies the slice; the new packet supplies a global monic fibre-surjection argument and irreducible-resultant meridian identification. Exact regression tests pass locally but are not independent review.
@@ -4985,6 +5013,7 @@ nodes:
 
 - id: C_20260921_R2_EXAMPLE_RIGIDITY_CONTROL
   status: AUTHOR-PROOF
+  sharpness: L4
   review: pending
   statement: The two degree-(3,7) twisted-filling examples in torsion/39 section 8 have fixed-p direction space span_C(1,p,p^2), so they are rigid R1 rather than genuine pair-separated R2 strata.
   result: Exact rank-four jet matrices and explicit kernels give the classification; the existing complement-group computations are not retracted.
@@ -5192,16 +5221,19 @@ nodes:
 
 - id: FRONTEND
   status: OPEN
+  sharpness: L0
   statement: Construct the arbitrary-input preparation/coverage needed by the legacy marked-corner route.
   boundary: Not required by a direct original-source degree-one proof, but still required by the legacy H9/H10 route.
 
 - id: ORIGINAL_DEGREE_ONE
   status: OPEN
+  sharpness: L5
   statement: For every original plane Keller pair prove [C(x,y):C(P,Q)]=1, or directly construct a polynomial inverse.
   missing: Current quadratic/cubic theorems do not supply an arbitrary-rank or legal degree-reduction theorem.
 
 - id: DEGREE_ONE_FOUR_IDENTITIES
   status: CONDITIONAL-REVIEWED-CANDIDATE
+  sharpness: L5
   review: research/general-pq-carry-20260911/r15/c0-terminal-duel/06-original-degree-one-four-inverses.md
   depends_on: [ORIGINAL_DEGREE_ONE]
   statement: Original generic degree one implies x,y in C[P,Q] and yields all four polynomial inverse identities.
@@ -5212,6 +5244,7 @@ nodes:
 
 - id: P1_R14_RESTRICTED_CLASSES
   status: CONDITIONAL-REVIEWED-CANDIDATE
+  sharpness: L1
   review: research/general-pq-carry-20260911/r14/c0-terminal-contract/review-p1-restricted-classes.md
   statement: P1 excludes rational mates for its guarded C[x,xy] class and classifies all Keller mates for P=x+H_d.
   boundary: The guards do not cover general mixed-weight P.
@@ -5220,6 +5253,7 @@ nodes:
 
 - id: P1_R15_PUNCTURE_IMAGE
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   statement: Individual-place residue image and finite-P boundary-pole contradiction at exact scope; higher moments form unbounded pole ladders.
   result: Ordinary residue is the unrestricted local cokernel; higher principal parts alone do not give independent local annihilators.
@@ -5229,6 +5263,7 @@ nodes:
 
 - id: P1_CHAT_RECOVERY
   status: AUTHOR-PROOF-CHAT-RECOVERY
+  sharpness: L2
   review: docs/r15-integration-20260916.md
   review_note: Controller-side provenance validation only (that record states it cannot independently review the mathematics). The recovered results are still not independently reviewed; the status stays chat recovery.
   statement: Recovered unpushed restricted source-module decomposition, non-finite-generation control and explicit same-value puncture selectors.
@@ -5238,6 +5273,7 @@ nodes:
 
 - id: P2_R15_BOUNDARY
   status: AUTHOR-PROOF
+  sharpness: L1
   review: pending
   statement: Simultaneous original-source divisor/puncture dictionary, exit balance, and forced-minimal counterfamily.
   result: Minimality/tree/frame/Camacho-Sad data alone cannot supply the desired universal lower self-intersection bound.
@@ -5257,6 +5293,7 @@ nodes:
 
 - id: U1_QUADRATIC_KELLER
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   statement: Every Keller pair with P=A(x)y^2+B(x)y+C(x) has A in C*, B^2-4AC=alpha*x+beta, explicit mate form and all four polynomial inverse identities.
   result: Complete degree_y(P)=2 classification with unrestricted mate degree.
@@ -5266,6 +5303,7 @@ nodes:
 
 - id: U2_CUBIC_KELLER
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   statement: Every Keller pair with degree_y(P)=3 is a polynomial automorphism; the nonmonic theorem forces the leading coefficient to be constant and the monic analysis closes the remaining case.
   result: Complete cubic classification with unrestricted mate degree and explicit inverse assembly.
@@ -5276,6 +5314,7 @@ nodes:
 
 - id: ARBITRARY_DEGREE_LAST_ROW
   status: OPEN
+  sharpness: L3
   depends_on: [U1_QUADRATIC_KELLER, U2_CUBIC_KELLER]
   statement: Generalize the original-field connection/trace-dual/last-row argument to arbitrary rank or prove a legal polynomial coordinate reduction to rank <=3.
   minimal_missing_lemma: Control several repeated branch clusters and clear all trace-dual denominators while retaining a finite highest-p termination row, or replace this by a legal strictly decreasing coordinate invariant.
@@ -5283,6 +5322,7 @@ nodes:
 
 - id: X2_SURFACE_DECODER
   status: CONDITIONAL-REVIEWED-CANDIDATE
+  sharpness: L5
   review: research/general-pq-carry-20260911/r14/c0-terminal-contract/review-late-constructors.md
   statement: For even n, a single pair {F,G}=1 in B_n gives an exact polynomial plane Keller map with the collision (1,0)!=(-1,-2).
   missing: An actual bracket-one pair.
@@ -5293,6 +5333,7 @@ nodes:
 
 - id: X1_POISSON_EXCLUSIONS
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   depends_on: [X2_SURFACE_DECODER]
   statement: Unbounded no-mate theorems exclude fixed q/r, one-sided weights, weighted-homogeneous, affine-r, monomial-r, separated-potential and related Poisson-shear families.
@@ -5347,6 +5388,7 @@ nodes:
 
 - id: U1_LND_PLINTH
   status: AUTHOR-PROOF
+  sharpness: L1
   review: pending
   depends_on: [X2_SURFACE_DECODER]
   statement: The exact LND classification/plinth ideal on B_n excludes every nonzero locally nilpotent direction in the Hamiltonian pencil of a bracket-one pair.
@@ -5356,6 +5398,7 @@ nodes:
 
 - id: U1_CUBIC_NATIVE_FIBRE
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   depends_on: [X2_SURFACE_DECODER, U2_CUBIC_KELLER]
   statement: A genuine constant-wr cubic family on B_n with distinct q=0 roots has no rational Poisson mate; the native pullback has no rational Jacobian mate in C(x,y).
@@ -5365,18 +5408,21 @@ nodes:
 
 - id: POISSON_BRACKET_ONE
   status: OPEN
+  sharpness: L3
   depends_on: [X2_SURFACE_DECODER, X1_POISSON_EXCLUSIONS, D0_TWO_LAYER_POISSON_EXCLUSION, HC2_MIXED_BINOMIAL, U1_LND_PLINTH, U1_CUBIC_NATIVE_FIBRE]
   statement: Find a surviving genuinely mixed F,G in B_n with {F,G}=1, or prove a universal no-pair theorem for the remaining class.
   missing: Surviving candidates must be genuinely two-sided beyond the excluded two-layer form, chart-degree >=3, outside all known critical/dual/shear families and with no LND pencil direction.
 
 - id: POISSON_COUNTEREXAMPLE
   status: OPEN
+  sharpness: L5
   depends_on: [POISSON_BRACKET_ONE]
   statement: Decode a bracket-one pair to native P,Q, verify J=1 and the explicit even-n collision.
   boundary: No candidate exists at integration time.
 
 - id: U4_NEGATIVE_END_EXACTNESS
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   depends_on: [X1_POISSON_EXCLUSIONS]
   statement: In B_2 the full fixed-F coefficient forces exactness of dw/zeta with zeta^a=F_{-a}; the two-root reciprocal obstruction excludes coprime negative depths and, by legal bottom subtraction, every negative depth one or prime.
@@ -5389,6 +5435,7 @@ nodes:
 
 - id: U4_FIXED_WEIGHT_JD_CONSUMER
   status: CONDITIONAL
+  sharpness: L3
   depends_on: [X1_POISSON_EXCLUSIONS, U4_POSITIVE_END_JD]
   statement: Universal positive-end JD on B_2 gives legal triangular target subtraction and strict decrease of maxwt(F)+maxwt(G), excluding all bracket-one pairs without changing the weight.
   boundary: The JD antecedent is not supplied; this excludes only the control-surface producer, not every plane Keller pair.
@@ -5398,6 +5445,7 @@ nodes:
 
 - id: U4_ALL_GENUS_ENDPOINT_CONTROL
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   statement: Regular bottom data at fixed depths (4,6) satisfy g R A'-R' A=g R on normalized root curves of genus floor((n-1)/2) for every n>=2.
   boundary: Their mutual bracket is zero, not one. This refutes only exact-endpoint-implies-genus-zero, not JD.
@@ -5408,6 +5456,7 @@ nodes:
 
 - id: U4_POSITIVE_END_JD
   status: OPEN
+  sharpness: L3
   statement: For every actual bracket-one pair in B_2, positive maximal weights b,d satisfy b|d or d|b.
   missing: Connect the complete positive common-power prefix to arbitrary composite-depth negative tails and solve all intervening bracket rows. Even the top (2,3) and first bottom (4,6) case is not closed.
   warning: Dividing actual weights by their gcd is not a legal polynomial normalization.
@@ -5417,6 +5466,7 @@ nodes:
 
 - id: U4_ARBITRARY_PLANE_TRANSFER
   status: OPEN
+  sharpness: L3
   statement: Produce a legal all-input plane divisibility/degree descent using the exact B_2 invariant or an appropriate replacement.
   result: Necessary algebraic exactness transfers through q=1/x, but the two-root regularity does not; a generic legal linear source direction makes the leading coefficient constant.
   falsifier: The identity plane map has a genuine divisorial chart with values (2,3), common-power initials and a regular canonical form; its chart bracket and lattice are not B_2.
@@ -5457,6 +5507,7 @@ nodes:
 
 - id: RNS_RECTANGULAR_RESIDUAL
   status: OPEN
+  sharpness: L3
   depends_on: [R16_U5_STRUCTURAL_REDUCTION]
   statement: For H=x^u*y^v with u,v>0 unequal, 1<r<s coprime, and beta,kappa nonzero, decide whether H^(r-1) J(H,rV-beta*s*H^(s-r)U)+J(U,V)=kappa has a polynomial solution with U,V in the closed integer rectangles minus only their northeast corners.
   result: Exclusion would close the positive degree-divisibility route; one solution would produce a genuine nondivisible-degree Keller counterexample. All mixed terms and literal rectangular support conditions are retained.
@@ -5467,6 +5518,7 @@ nodes:
 
 - id: R17_RNS_NATIVE_COEFFICIENT_ATTACK
   status: OPEN
+  sharpness: L1
   statement: Attack the complete RNS equation with native coefficient rows, axis recurrences, primitive resonance kernels and exact fixed-P mate certificates.
   boundary: No universal no-solution theorem or actual polynomial Keller counterexample is supplied at startup. The integrated U5/C0 reduction is consumed at its recorded scope.
   files:
@@ -5487,6 +5539,7 @@ nodes:
 
 - id: RNS_HAMILTONIAN_IMAGE_SIEVE
   status: CONDITIONAL-REVIEWED-CANDIDATE
+  sharpness: L3
   review: research/r30-general-polar-rules/frontier-rns-e-cokernel-sieve-20260920/01-e-cokernel-sieve-review.md
   depends_on: [RNS_RECTANGULAR_RESIDUAL]
   statement: For the proper-power RNS residual form with H=x^u y^v, the Keller identity implies 1-J(U,V) lies in the polynomial Hamiltonian image J(H,C[x,y]); hence all low and resonant monomial coefficients of 1-J(U,V) vanish, and the coupled W recurrence holds at the stated ordering.
@@ -5510,6 +5563,7 @@ nodes:
 
 - id: R17_RNS_SPARSE_COMPONENT_EXCLUSION
   status: AUTHOR-PROOF
+  sharpness: L1
   review: pending
   statement: For arbitrary RNS parameters, neither component can have at most two nonconstant lower monomials. The proof retains the torus-critical, signed-homogeneous and resonant-potential strata and gives an all-parameter exact certificate for P=x+H^r.
   boundary: Three or more independent lower monomials and arbitrary mixed rows remain open. Independent mathematical review is required; no theorem about unrestricted RNS is claimed.
@@ -5641,6 +5695,7 @@ nodes:
 
 - id: R17_RNS_SLOPE_ONE_ENDPOINT
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   depends_on: [R17_RNS_SHARED_SIGNED_FACE]
   statement: In the birational log chart t=1/y, z=xy with H_E=y^d*C(xy) the canonical density is dx^dy=t^(-1)dt^dz, the endpoint index is N=(r+s)d with Jedge=-kappa*t^N, and W=C^r*T_N satisfies W=-kappa*z/(r*d)+c. Hence ord_alpha(T_N) is -r*e or 1-r*e at every root of C - the corrected endpoint of a slope-one survivor necessarily has poles.
@@ -5667,6 +5722,7 @@ nodes:
 
 - id: R17_LAST_ROW_MC_FAMILY
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   depends_on: [ARBITRARY_DEGREE_LAST_ROW]
   statement: For L in C[z] nonconstant with L(0)!=0, F in C[h] nonconstant and arbitrary D in C[x], the polynomial P=y*F(y*L(xy))+D(x) has no polynomial Keller mate, for every multiplicity, zero root and vanishing intermediate coefficient.
@@ -5680,6 +5736,7 @@ nodes:
 
 - id: R17_ASTRA_RATIONAL_MATE_CLASSIFICATION
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   statement: For d>=2 and nonconstant f in C[x], P=x+f(x)y^d has a rational mate with J=kappa!=0 if and only if f=c(x-a)^(k*d+1); the explicit producer Q0=kappa*I(t)/(P-a)^k realizes every such case and every rational mate is Q0+h(P).
   result: A complete sector classification with an exact original-source polar obstruction; no rational correction removes all affine poles.
@@ -5692,6 +5749,7 @@ nodes:
 
 - id: R17_CONSTRUCTIVE_SEARCH
   status: AUTHOR-PROOF
+  sharpness: L1
   review: pending
   depends_on: [POISSON_BRACKET_ONE]
   statement: Exact pole-order obstruction excluding multiplicity-four (4,6) Poisson bottoms, and an all-degree obstruction for four coupled RNS resonance chains. No bracket-one pair and no RNS solution was produced.
@@ -5713,6 +5771,7 @@ nodes:
 
 - id: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   status: OPEN
+  sharpness: L1
   depends_on: [R17_RNS_ALL_ROW_RECURRENCE, R17_RNS_SHARED_SIGNED_FACE, R17_RNS_SLOPE_ONE_ENDPOINT, R17_CONDUCTOR_MONOGENIC]
   statement: Convert native row/endpoint data of an RNS survivor into a violation of the original polynomial support wedges of BOTH components simultaneously (equivalently - identify the corrected endpoint vector with original affine polar data, or prove the conductor H is a unit).
   result: The single missing implication on which the RNS solver, the log-chart closer and the conductor lane independently converged.
@@ -5724,6 +5783,7 @@ nodes:
 
 - id: R18_LITERATURE_DEGREE_CONSTRAINTS
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   depends_on: [RNS_RECTANGULAR_RESIDUAL]
   statement: In RNS, deg P=r(u+v), deg Q=s(u+v) and gcd(deg P,deg Q)=u+v; the published bounds then give u+v>=16, u+v!=2p, and max(r,s)(u+v)>=125 unless (deg P,deg Q)=(72,108).
@@ -5738,6 +5798,7 @@ nodes:
 
 - id: R18_CORNER_IDENTIFICATION
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   depends_on: [R18_LITERATURE_DEGREE_CONSTRAINTS]
   statement: The RNS pair (u,v) is Heitmann's upper-right corner (D,E) of the primitive polygon P with N(f)=pP, N(g)=qP, and (r,s)=(p,q); in particular u+v=gcd(deg P,deg Q).
@@ -5766,6 +5827,7 @@ nodes:
 
 - id: R17_C0_AUDIT_CHECKPOINTS
   status: OPEN
+  sharpness: L1
   statement: R16-C0 checkpoints 10-12 independently audited the R17 all-row, repeated-root, shared-face, rigidity, lower-critical-curve, conductor and CAS work and recorded no terminal proof or counterexample.
   boundary: Independent-pass labels hold at the audited scope only and promote nothing beyond it.
   files:
@@ -5774,6 +5836,7 @@ nodes:
 
 - id: R19_NONPROPER_PRIMARY
   status: OPEN
+  sharpness: L3
   statement: Make the non-proper value set A_f the primary object - JC2 for a Keller pair is equivalent to A_f being empty (Chau) - and use its imported structure - uniruled of bounded degree (Jelonek), components parameterized with coordinate degrees (m r, m s), one point at infinity, explicit defining polynomial R_0 with corrected (r,s)-weighted leading part (B^r u^s - A^s v^r)^M, derived from Chau 2004 Theorem 1 equation (2). The paper's printed Corollary 1 reverses this coefficient direction.
   result: A finite, global, non-weight-homogeneous invariant, which the RNS row algebra provably cannot produce.
   boundary: Imported statements are interfaces at their exact hypotheses; Chau's frame uses deg = deg_y and its invariance must be carried explicitly to the RNS monomial leading form. The corrected R_0 factor follows by substituting equation (2); do not use the printed Corollary 1 coefficient direction.
@@ -5783,6 +5846,7 @@ nodes:
 
 - id: R19_DEGREE_RATIO_OBSTRUCTION
   status: AUTHOR-PROOF
+  sharpness: L1
   review: pending
   depends_on: [R19_NONPROPER_PRIMARY]
   statement: For a counterexample with coprime r,s>1, no component of A_f is the graph of a polynomial, since its proper parameterization degrees (1,d) cannot equal (m r, m s); consequently a limit curve coming from a Puiseux branch of face multiplicity k requires r | k.
@@ -5795,6 +5859,7 @@ nodes:
 
 - id: R19_APPROXIMATE_ROOT_FRAME
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   depends_on: [R18_ANSATZ_ALGEBRA]
   statement: In the approximate-root frame D=delta_r(P), R=P-D^r, S=Q-beta D^s, the bound deg_y R < deg_y P - v holds BY DEFINITION (Abhyankar-Moh 1973 II Proposition 6.2), and the G-adic expansion (Lemma 5.7) gives Q = sum_{i<=s} E_i D^i uniquely with deg_y E_i < v, whence E_s is the constant beta and S = sum_{i<s} E_i D^i.
@@ -5806,6 +5871,7 @@ nodes:
 
 - id: R19_FIBRE_AT_INFINITY
   status: OPEN
+  sharpness: L3
   depends_on: [R19_NONPROPER_PRIMARY, R17_RNS_TWO_EDGE_MONOMIAL_SHORT_EDGE]
   statement: Chau 1999 Theorem A makes JC2 equivalent to Q|_{P=0} having a single pole, so a counterexample needs at least two branches at infinity of {P=0} along which Q tends to infinity. For the RNS survivor the ordinary leading form is the monomial H^r, so {P=0} meets the line at infinity only at [1:0] and [0:1] - exactly the two axis directions the two-edge theorem already controls.
   result: A candidate consumer for the two-edge monomial short-edge theorem, once branches rather than points are counted.
@@ -5816,6 +5882,7 @@ nodes:
 
 - id: R19_EULER_ARITHMETIC
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   depends_on: [R19_NONPROPER_PRIMARY]
   statement: From Chau 1999 Theorem C, r(chi_Q - N) = s(chi_P - N) with N the geometric degree, so coprimality gives chi_P = N + r t and chi_Q = N + s t for a single integer t, with t != 0 for a counterexample; Chau 1999 Theorem 4.6 forces at least four punctures on a generic Q-fibre, hence chi_Q <= -2 and t < 0.
@@ -5855,6 +5922,7 @@ nodes:
 
 - id: R17_RESIDUE_METHOD_BOUNDARY
   status: OPEN
+  sharpness: L3
   depends_on: [R17_SLOPE_ONE_SECTOR_CLOSED, R17_LIOUVILLE_RESIDUE_INVARIANT]
   statement: "For a branch x = tau^A X(tau), y = tau^(-B) one has Res(x dy) = -B [tau^(B-A)] X(tau). Hence A>B gives residue zero automatically and the method has no content; A=B is the proved slope-one case; A<B forces the later coefficient [tau^(B-A)]X to vanish, which the first signed face does not determine."
   result: "The exact boundary of the residue method, not a vague non-generalization. The next scalar target in the A<B direction is named."
@@ -5864,6 +5932,7 @@ nodes:
 
 - id: R19_CORNER_GCD_CONSTRAINT
   status: OPEN
+  sharpness: L3
   depends_on: [R18_CORNER_IDENTIFICATION]
   statement: GGV 2017 Corollary 7.9 proves gcd(a,b)>2 for the corner datum (a,b)=(1/m)en_{1,0}(P) of every standard pair, and Theorem 7.6 gives a cross-corner divisibility pattern for any Jacobian pair. Decide whether (a,b) is our (u,v); if so the survivor satisfies gcd(u,v)>=3 on top of u+v>=16 and u!=v.
   result: A per-pair constraint, unlike the B statements which bound only the global minimum.
@@ -5873,6 +5942,7 @@ nodes:
 
 - id: R19_FABER_CHANNEL_EQUIVALENCE
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   depends_on: [R19_APPROXIMATE_ROOT_FRAME]
   statement: "In the legal native shear x=X+Y, y=Y with g=u+v, D=rg, E=sg and Phi_m the positive part of P_hat^(m/D), the mate's scalar channel coefficients c_m satisfy deg_Y(Q_hat - beta Phi_g^s) <= E-g if and only if c_m = 0 for every m with E-g < m < E."
@@ -5884,6 +5954,7 @@ nodes:
 
 - id: R19_KALIMAN_DENOMINATOR_REMOVAL
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   depends_on: [R18_KALIMAN_IRREDUCIBLE_FIBRES]
   statement: "If every P-c is prime then {R in C(x,y) : delta R in A} = A + C(P) and delta(C(x,y)) intersect A = delta(A); M_P embeds into its generic-fibre localization, a rational pole must be vertical, and repeated scalar remainder subtraction along the factors P-c terminates by strict decrease of denominator degree."
@@ -5895,6 +5966,7 @@ nodes:
 
 - id: R19_FIBRE_TORSION
   status: AUTHOR-PROOF
+  sharpness: L5
   review: pending
   cross_model_review: research/general-pq-carry-20260911/r16/c0-terminal-referee/execution-20260917/review-20260919-sonnet-fibre-torsion.md
   statement: "With delta = J(P,-), A = C[x,y], M_P = A/delta(A) and f = P-c, there is an exact sequence 0 -> ker(delta)/f ker(delta) -> ker(delta_bar on A/(f)) -> M_P[f] -> 0 with connecting map [G] -> [delta G / f]; for a nonsingular primitive pencil with n_c components, M_P[P-c] = C^(n_c)/C."
@@ -5927,6 +5999,7 @@ nodes:
 
 - id: R20_DICRITICAL_RAMIFIED
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   depends_on: [R19_DEGREE_RATIO_OBSTRUCTION, R17_RNS_SHARED_SIGNED_FACE]
   statement: "At a nonzero root alpha of the shared-face factor C with multiplicity mu, the first mixed face G=C^r has a root of multiplicity k=r*mu. IF the branch there is totally ramified - one Puiseux series of index k, hypothesis (H-gen) - then P is held exactly to p along it, Q converges to a finite polynomial limit q_0(p) with ord(dQ/dsigma)=k*M_0>=0 unconditionally, and the resulting component of A_f is the graph {(p,q_0(p))} with parameterization degrees (1, deg q_0). CHAU04-T1 then forces m r = 1, impossible for r>=2, or CHAU07-LINECOMP forbids the affine line when q_0 is constant."
@@ -5959,6 +6032,7 @@ nodes:
 
 - id: R20_HGEN_GAP
   status: OPEN
+  sharpness: L4
   depends_on: [R22_SPLIT_CLUSTER_FINITE_LIMIT]
   statement: "For each finite split-branch limit q_i(p), decide whether simultaneous original-plane polynomiality forces a degree-one target orbit, or exclude all Chau-compatible orbit partitions of the k=r*mu local roots."
   result: "Branchwise finiteness is no longer the gap. If ell_i=[C(p,q_i):C(p)], then the target curve lies in A_f and CHAU04-T1 forces ell_i=m_i*r with 1<=m_i<=mu. For mu=1 the only survivor is a complete split into r index-one source branches whose r distinct target limits form one orbit of degree r."
@@ -5970,6 +6044,7 @@ nodes:
 
 - id: R20_KX_IRREDUCIBILITY_LEMMA
   status: AUTHOR-PROOF
+  sharpness: L2
   review: pending
   statement: "For a polynomial monic in y, irreducibility over K((x)) implies irreducibility over C[x,y]."
   result: "Proved by Gauss's lemma and integral closure, in general rather than by finite check - the useful direction for carrying irreducibility from infinity down to the affine plane."
@@ -5981,6 +6056,7 @@ nodes:
 
 - id: R20_COMPOSITE_D_RNS_TARGET
   status: OPEN
+  sharpness: L3
   depends_on: [R20_KX_IRREDUCIBILITY_LEMMA]
   statement: "Decide, for the RNS shape directly and never through Kaliman's reduction, whether a composite D = phi(h) with deg phi >= 2 can have monomial leading form x^u' y^v' with u',v' > 0 proportional to (u,v), and be completed to P = D^r + R with every fibre of P irreducible."
   result: "The transfer question survives in a sharper, smaller form. The known counterexample escapes through u=0, a pure-power leading form that genuine RNS blocks - a diagnosis, not a proof that no coprime r,s>1 witness exists."
@@ -6000,6 +6076,7 @@ nodes:
 
 - id: R20_LAMBDA_SCALAR_SEQUENCE
   status: OPEN
+  sharpness: L1
   depends_on: [R20_RESIDUE_RANK_DEAD]
   statement: "Study the scalar sequence Lambda_gamma(P^m) directly: its first nonzero index is a mate-independent, instance-varying, finite invariant of P and a branch at infinity. Determine what the RNS structure forces about it."
   result: "The only surviving content of the residue-pairing idea, and it passes the uniformity filter - it takes different values on different instances and does not depend on the mate at all."
@@ -6009,6 +6086,7 @@ nodes:
 
 - id: R20_CARRY_SAFE_CHANNEL
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   depends_on: [R19_DADIC_CARRY_FALSIFIER, R19_APPROXIMATE_ROOT_FRAME]
   statement: "The canonical digit of the D-adic expansion satisfies TrueDigit_k = digit(RawCoeff_k) + carry(RawCoeff_{k-1}). The unreduced sum has RawCoeff_{r+s-2} = r J(D,E_{s-1}) and nothing else, and no raw term reaches index r+s-1 at all, so channel r+s-1 can only receive carry(r J(D,E_{s-1})). Degree bounds on every competing family show it is uncontaminated whenever r=2 (any v) or v<=3 (any r), giving TrueDigit_{r+s-1} = r carry_D(J(D,E_{s-1}))."
@@ -6022,6 +6100,7 @@ nodes:
 
 - id: R20_COMPOSITE_FIBRE_LEMMA
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   statement: "If D = Phi(h) with deg Phi >= 2 then D - c is reducible for every c, the repeated-root case of Phi(T)-c included."
   result: "The core lemma survives even though the P-to-D transfer that would have used it is refuted. Also: J(D,E)=0 with deg_y E < deg_y D holds exactly when E lies in C[h] with h-degree below deg Phi, so a primitive D forces E constant and a composite D admits genuine nonconstant survivors."
@@ -6032,6 +6111,7 @@ nodes:
 
 - id: R20_RESIDUE_AB_RELATION
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   depends_on: [R17_RESIDUE_METHOD_BOUNDARY]
   statement: "At a simple root alpha of the edge polynomial C with the transversality hypothesis p_1(alpha) != 0, the branch is fully ramified with e = r, the coefficient [tau^k]X is determined by the edge together with the native rows p_1..p_{floor(k/r)+1} of P alone and never by Q, and for the smallest A<B step Lagrange inversion gives the closed form Res_gamma(x dy) = -B [p_1(alpha) C''(alpha) - p_1'(alpha) C'(alpha)] / (2 C'(alpha)^3)."
@@ -6045,6 +6125,7 @@ nodes:
 
 - id: R20_CANONICAL_DADIC_ALLRANK
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   depends_on: [R20_CARRY_SAFE_CHANNEL]
   statement: "The canonical D-adic digits are obtained by reducing every product before reading its channel; the highest canonical coefficient is identified at all ranks, with no spurious third carry."
@@ -6057,6 +6138,7 @@ nodes:
 
 - id: R20_FABER_SCALARITY
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   depends_on: [R19_FABER_CHANNEL_EQUIVALENCE]
   statement: "For a polynomial Keller mate every Faber coefficient is a complex scalar, and every canonical D-adic digit of index >= r then vanishes automatically for arbitrary scalar Faber combinations."
@@ -6119,6 +6201,7 @@ nodes:
 
 - id: R21_FABER_SUBSUMES_CARRY
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   depends_on: [R20_FABER_SCALARITY, R20_CARRY_SAFE_CHANNEL]
   statement: "Faber scalarity subsumes the carry-safe channel. Four lemmas, independently re-derived: deg_y J(F,Theta_m) <= d-2 for Faber polynomials of any monic F; arbitrary scalar Faber combinations inherit that bound with no Keller hypothesis; the bound forces every canonical D-adic digit of index >= r to vanish by uniqueness of the digit expansion; and a genuine Keller mate is forced into the scalar-Faber family."
@@ -6158,6 +6241,7 @@ nodes:
 
 - id: R16_C0_REFEREE_FRONTIER
   status: OPEN
+  sharpness: L0
   statement: R16-C0's consolidated referee packet records no terminal JC2 proof or counterexample and preserves exact labels for all reviewed R16 compositions.
   boundary: Independent-pass review labels do not promote the underlying author-proof claims beyond their stated scopes.
   files:
@@ -6166,34 +6250,40 @@ nodes:
 
 - id: COMPLETE_TERMINAL_COMPILER
   status: OPEN
+  sharpness: L3
   statement: "Legacy route only: compile every reached marked H6/U1 sector into the complete literal native coefficient system."
   boundary: Not required by a successful direct original-source last-row proof.
 
 - id: H9_FULL_SOURCE
   status: OPEN
+  sharpness: L1
   depends_on: [FRONTEND, COMPLETE_TERMINAL_COMPILER]
   statement: "Legacy route only: exclude every complete globally marked positive-contact full-source incidence stratum."
   warning: Contact-only, finite-row and projected-image arguments have explicit controls.
 
 - id: H10_ALL_STRATA
   status: OPEN
+  sharpness: L1
   depends_on: [H9_FULL_SOURCE, COMPLETE_TERMINAL_COMPILER]
   statement: "Legacy route only: prove full source nonmembership on every reached stratum."
   warning: Fraction-field span, reduced fibres and finite prefixes are insufficient.
 
 - id: LEGACY_H9_H10_TO_INVERSE
   status: CONDITIONAL
+  sharpness: L5
   depends_on: [H9_FULL_SOURCE, H10_ALL_STRATA]
   statement: If the complete legacy construction arrows and H9/H10 exclusions are supplied, no Keller nonautomorphism remains and the inverse consumer closes.
 
 - id: INVERSE_THEOREM
   status: OPEN
+  sharpness: L5
   depends_on: [ORIGINAL_DEGREE_ONE, DEGREE_ONE_FOUR_IDENTITIES]
   statement: Unrestricted JC2 with all four polynomial inverse identities.
   boundary: Primary current route is original degree one; legacy H9/H10 is an alternative path recorded separately.
 
 - id: LEAN_FULL_JC2
   status: BLOCKED
+  sharpness: L2
   depends_on: [INVERSE_THEOREM]
   statement: Kernel-checked unrestricted JC2 with no hidden preparation, H9/H10, globalization or finite-generation axiom.
 
@@ -6237,6 +6327,7 @@ nodes:
 
 - id: R23_FABER_HIGH_DEGREE_VANISHING_BAND
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r23.yaml
   review: pending
   depends_on: [R22_SCALAR_FABER_NATIVE_SUPPORT_ASSOCIATED]
@@ -6248,6 +6339,7 @@ nodes:
 
 - id: R23_TORIC_RESIDUE_CLUSTER_TRACE
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r23.yaml
   review: pending
   statement: In the primitive (1,2) toric chart x=t z, y=t^-2 z^-1, x dy=-2t^-2 dt-t^-1 dz/z. Polynomial Keller exactness gives zero individual branch residues, and the local cluster trace is sum Res(x dy)=Res_alpha p1/(z C^r) dz.
@@ -6258,6 +6350,7 @@ nodes:
 
 - id: R23_SIMPLE_CLUSTER_P1_DIVISIBILITY
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r23.yaml
   review: pending
   depends_on: [R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE, R23_TORIC_RESIDUE_CLUSTER_TRACE]
@@ -6269,6 +6362,7 @@ nodes:
 
 - id: R23_LOW_ROWS_COMMON_ROOT_PREFIX
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r23.yaml
   review: pending
   depends_on: [R23_SIMPLE_CLUSTER_P1_DIVISIBILITY]
@@ -6282,6 +6376,7 @@ nodes:
 
 - id: R23_PREPARAMETER_NONSPLITTING
   status: AUTHOR-PROOF
+  sharpness: L4
   imported_from: docs/history/proof-graph-r23.yaml
   review: pending
   depends_on: [R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE]
@@ -6294,6 +6389,7 @@ nodes:
 
 - id: R23_TARGET_ELIMINANT_POLYNOMIALITY
   status: CONDITIONAL-REVIEWED-CANDIDATE
+  sharpness: L4
   imported_from: docs/history/proof-graph-r23.yaml
   review: research/r23-frontier/01-terminal-synthesis-and-divisibility.md
   depends_on: [R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE]
@@ -6303,6 +6399,7 @@ nodes:
 
 - id: R23_GLOBAL_COMMON_ROOT_PREFIX
   status: OPEN
+  sharpness: L1
   imported_from: docs/history/proof-graph-r23.yaml
   review: pending
   depends_on:
@@ -6321,6 +6418,7 @@ nodes:
 
 - id: R23_TERMINAL_NEWTON_TRANSVERSE
   status: OPEN
+  sharpness: L3
   imported_from: docs/history/proof-graph-r23.yaml
   review: pending
   depends_on:
@@ -6334,6 +6432,7 @@ nodes:
 
 - id: R23_TARGET_MONODROMY_POLYNOMIAL_EXCLUSION
   status: OPEN
+  sharpness: L1
   imported_from: docs/history/proof-graph-r23.yaml
   review: pending
   depends_on:
@@ -6440,6 +6539,7 @@ nodes:
 
 - id: R24_NATIVE_DEGENERATE_CUSP_CONTROL
   status: AUTHOR-PROOF-CONTROL
+  sharpness: L3
   lane: R27-A
   owner: master
   review: pending
@@ -6531,6 +6631,7 @@ nodes:
 
 - id: R27_NATIVE_LEAKAGE_CHAIN_CLOSURE
   status: OPEN
+  sharpness: L3
   lane: R27-A
   owner: master
   review: pending
@@ -6633,6 +6734,7 @@ nodes:
 
 - id: R27_Q3_SOURCE_TO_CHART_BRIDGE
   status: OPEN
+  sharpness: L4
   lane: R27-A
   owner: coordinator
   review: research/r24-common-prefix/23-q3-source-bridge-luna-review.md
@@ -6971,6 +7073,7 @@ nodes:
 
 - id: R30_Q3_ACTUAL_RECTANGLE_FIXED_CELL_CONSUMER
   status: CONDITIONAL
+  sharpness: L3
   review: research/r30-general-polar-rules/103-q3-actual-rectangle-fixed-cell-consumer-inventory-luna-review.md
   lane: R27-A
   depends_on:
@@ -6995,6 +7098,7 @@ nodes:
 
 - id: R27_Q3_SMALLEST_POLAR_BUDGET
   status: CONDITIONAL
+  sharpness: L3
   lane: R27-A
   owner: master
   review: research/r24-common-prefix/19-q3-smallest-polar-budget-luna-review.md
@@ -7036,6 +7140,7 @@ nodes:
 
 - id: R27_Q3_CENTERED_FIVE_ONE_EXCLUSION
   status: AUTHOR-PROOF
+  sharpness: L3
   lane: R27-A
   owner: research-agent
   review: pending
@@ -7079,6 +7184,7 @@ nodes:
 
 - id: R27_Q3_SUBMERSION_COUPLED
   status: OPEN
+  sharpness: L3
   lane: R27-A
   owner: master
   review: pending
@@ -7187,6 +7293,7 @@ nodes:
 
 - id: R24_FIRST_LEAKAGE_DIVISIBILITY
   status: OPEN
+  sharpness: L3
   imported_from: docs/history/proof-graph-r24.yaml
   review: pending
   depends_on:
@@ -7199,6 +7306,7 @@ nodes:
 
 - id: R24_IMMERSED_NODE_EXCLUSION
   status: OPEN
+  sharpness: L3
   imported_from: docs/history/proof-graph-r24.yaml
   review: pending
   depends_on:
@@ -7209,6 +7317,7 @@ nodes:
 
 - id: R25_LOCAL_FINITE_FLAT_NODE_SATURATION
   status: AUTHOR-PROOF-CONTROL
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25-global.yaml
   review: pending
   statement: Completed local finite-flat algebras realize arbitrary collections of smooth target branches with prescribed positive ramification indices; fiber length is the sum of the indices and companion contacts equal the target branch-intersection multiplicities.
@@ -7218,6 +7327,7 @@ nodes:
 
 - id: R25_SELECTED_COMPONENT_COMPLEMENT_GROUP
   status: AUTHOR-PROOF-HOSTILE-RECHECKED
+  sharpness: L2
   imported_from: docs/history/proof-graph-r25-global.yaml
   review: pending
   statement: For D_i affinely equivalent to y^2=x(x-1)^2, affine Zariski-van Kampen gives pi_1(A^2-D_i)=Z generated by a component meridian.
@@ -7227,6 +7337,7 @@ nodes:
 
 - id: R25_FORCE_SECOND_BRANCH_COMPONENT
   status: AUTHOR-PROOF-HOSTILE-RECHECKED
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25-global.yaml
   review: pending
   depends_on:
@@ -7252,6 +7363,7 @@ nodes:
 
 - id: R25_ISOLATED_NODE_UNIT_JET_SATURATION
   status: AUTHOR-PROOF-CONTROL
+  sharpness: L2
   imported_from: docs/history/proof-graph-r25-global.yaml
   review: pending
   depends_on:
@@ -7263,6 +7375,7 @@ nodes:
 
 - id: R25_MONODROMY_NONABELIAN_NECESSITY
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25-global.yaml
   review: pending
   statement: For mu>1 the monodromy group of the finite-etale branch-complement cover is nonabelian. Generic component meridians normally generate; if their images commuted, the support bound sum_D w_D<=mu-1 would leave a common fixed sheet, contradicting transitivity.
@@ -7271,6 +7384,7 @@ nodes:
 
 - id: R25_ISOLATED_NODE_NORMAL_CLOSURE_TRANSFER
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25-global.yaml
   review: pending
   depends_on:
@@ -7293,6 +7407,7 @@ nodes:
 
 - id: R25_OTHER_COMPONENT_NORMAL_CLOSURE_TRANSITIVE
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25-global.yaml
   review: pending
   depends_on:
@@ -7307,6 +7422,7 @@ nodes:
 
 - id: R25_SAME_MAP_INFINITY_BRAID_RELATION
   status: OPEN
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25-global.yaml
   review: pending
   depends_on:
@@ -7322,6 +7438,7 @@ nodes:
 
 - id: R25_GLOBAL_BRANCH_MONODROMY_CONSUMER
   status: SCOPE-REPAIR
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25-global.yaml
   review: research/r25-terminal-algebraization/reviews/20260920-global-branch-monodromy-consumer-review.md
   depends_on:
@@ -7334,6 +7451,7 @@ nodes:
 
 - id: R25_SIX_SHEET_BUDGET_COLLAPSE
   status: AUTHOR-PROOF-CONDITIONAL
+  sharpness: L4
   imported_from: docs/history/proof-graph-r25-six-sheet.yaml
   review: pending
   statement: Under e=delta-1=3 and mu=6, the boundary identity mu=1+M+B plus the forced existence of a non-selected branch component gives M=5 and B=0. The affine boundary consists exactly of E0 with (e,f)=(3,1) and E1 with (e,f)=(2,1); there are no unramified removed components or positive correction points.
@@ -7343,6 +7461,7 @@ nodes:
 
 - id: R25_SIX_SHEET_KERNEL_S6
   status: AUTHOR-PROOF-CONDITIONAL
+  sharpness: L2
   imported_from: docs/history/proof-graph-r25-six-sheet.yaml
   review: pending
   depends_on:
@@ -7355,6 +7474,7 @@ nodes:
 
 - id: R25_SIX_SHEET_UNIQUE_COMPANION
   status: AUTHOR-PROOF-CONDITIONAL
+  sharpness: L4
   imported_from: docs/history/proof-graph-r25-six-sheet.yaml
   review: pending
   depends_on:
@@ -7365,6 +7485,7 @@ nodes:
 
 - id: R25_SIX_SHEET_INTERSECTION_PARITY
   status: AUTHOR-PROOF-CONDITIONAL
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25-six-sheet.yaml
   review: pending
   depends_on:
@@ -7376,6 +7497,7 @@ nodes:
 
 - id: R25_SIX_SHEET_RS_RAW_GENERATOR_SCOPE
   status: SCOPE-REPAIR
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25-six-sheet.yaml
   review: pending
   depends_on:
@@ -7387,6 +7509,7 @@ nodes:
 
 - id: R25_SIX_SHEET_LOCAL_ARTIN_FILTER
   status: AUTHOR-PROOF-CONDITIONAL
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25-six-sheet.yaml
   review: pending
   depends_on:
@@ -7400,6 +7523,7 @@ nodes:
 
 - id: R25_SIX_SHEET_CHAU_ONE_INFINITY_COLLAPSE
   status: AUTHOR-PROOF-CONDITIONAL
+  sharpness: L4
   imported_from: docs/history/proof-graph-r25-six-sheet.yaml
   review: pending
   depends_on:
@@ -7413,6 +7537,7 @@ nodes:
 
 - id: R25_SIX_SHEET_CHAU_ONE_INFINITY_PERMUTATION_FILTER
   status: AUTHOR-PROOF-CONDITIONAL
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25-six-sheet.yaml
   review: pending
   depends_on:
@@ -7426,6 +7551,7 @@ nodes:
 
 - id: R25_SIX_SHEET_LINE_INFINITY_INERTIA
   status: OPEN
+  sharpness: L4
   imported_from: docs/history/proof-graph-r25-six-sheet.yaml
   review: pending
   depends_on:
@@ -7435,6 +7561,7 @@ nodes:
 
 - id: R25_SIX_SHEET_INFINITY_CONNECTIVITY
   status: OPEN
+  sharpness: L4
   imported_from: docs/history/proof-graph-r25-six-sheet.yaml
   review: pending
   depends_on:
@@ -7446,6 +7573,7 @@ nodes:
 
 - id: R25_SOURCE_INFINITY_DISCREPANCY
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25-source-degree.yaml
   review: pending
   statement: On a common smooth resolution of the literal source P2 and the finite target normalization, every divisor Z dominating the generic target line at infinity has ordinary source-line coefficient a_Z and target ramification e_Z satisfying a_Z>=e_Z+1.
@@ -7456,6 +7584,7 @@ nodes:
 
 - id: R25_GENERIC_SOURCE_DEGREE_BUDGET
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25-source-degree.yaml
   review: pending
   import_note: dangling dependency R25_NODAL_COMPLEMENT_BRANCH_FORCING resolved to R25_FORCE_SECOND_BRANCH_COMPONENT during the R27 consolidation; the old id is defined in no graph.
@@ -7469,6 +7598,7 @@ nodes:
 
 - id: R25_E3_SECTOR_EXCLUSION
   status: AUTHOR-PROOF
+  sharpness: L4
   imported_from: docs/history/proof-graph-r25-source-degree.yaml
   review: pending
   depends_on:
@@ -7480,6 +7610,7 @@ nodes:
 
 - id: R25_U4V5_FINITE_BUDGET
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25-source-degree.yaml
   review: pending
   depends_on:
@@ -7492,6 +7623,7 @@ nodes:
 
 - id: R25_U4V5_TOP_INFINITY_PASSPORTS
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25-source-degree.yaml
   review: pending
   depends_on:
@@ -7505,6 +7637,7 @@ nodes:
 
 - id: R25_IMPORTED_DEGREE_RESET_G36
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25-source-degree.yaml
   review: pending
   depends_on:
@@ -7520,6 +7653,7 @@ nodes:
 
 - id: R25_PAIR_ONLY_SOURCE_TREE_INSUFFICIENT
   status: AUTHOR-PROOF
+  sharpness: L1
   imported_from: docs/history/proof-graph-r25-source-degree.yaml
   review: pending
   statement: The undecorated source discrepancy pairs (a,k) alone cannot exclude coexistence of the note-22 affine candidate (1,e1+2) and infinity candidate (18,19).
@@ -7530,6 +7664,7 @@ nodes:
 
 - id: R25_G36_DECORATED_SOURCE_PACKET
   status: OPEN
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25-source-degree.yaml
   review: pending
   depends_on:
@@ -7588,6 +7723,7 @@ nodes:
 
 - id: R25_TERMINAL_HPLUS_TRACE
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25.yaml
   review: pending
   depends_on: [R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT]
@@ -7598,6 +7734,7 @@ nodes:
 
 - id: R25_HPLUS_OFFDIAGONAL_CLASS
   status: AUTHOR-PROOF-NONZERO
+  sharpness: L1
   imported_from: docs/history/proof-graph-r25.yaml
   review: pending
   depends_on:
@@ -7612,6 +7749,7 @@ nodes:
 
 - id: R25_QUADRATIC_CUBIC_NODAL_CONDUCTOR
   status: AUTHOR-PROOF
+  sharpness: L2
   imported_from: docs/history/proof-graph-r25.yaml
   review: pending
   depends_on: [R25_HPLUS_OFFDIAGONAL_CLASS]
@@ -7621,6 +7759,7 @@ nodes:
 
 - id: R25_FULL_CONDUCTOR_FACTOR_TRANSPORT
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25.yaml
   review: pending
   depends_on: [R25_QUADRATIC_CUBIC_NODAL_CONDUCTOR]
@@ -7632,6 +7771,7 @@ nodes:
 
 - id: R25_EQUAL_T_OFFDIAGONAL_ARC
   status: AUTHOR-PROOF
+  sharpness: L4
   imported_from: docs/history/proof-graph-r25.yaml
   review: pending
   depends_on: [R25_QUADRATIC_CUBIC_NODAL_CONDUCTOR]
@@ -7643,6 +7783,7 @@ nodes:
 
 - id: R25_WEIGHTED_COLLISION_COEFFICIENT
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25.yaml
   review: pending
   depends_on:
@@ -7655,6 +7796,7 @@ nodes:
 
 - id: R25_SELECTED_COMPONENT_PULLBACK
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25.yaml
   review: pending
   depends_on:
@@ -7669,6 +7811,7 @@ nodes:
 
 - id: R25_ENDPOINT_SCALAR_RESIDUE_SATURATION
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25.yaml
   review: pending
   depends_on:
@@ -7680,6 +7823,7 @@ nodes:
 
 - id: R25_EXACT_K_IDENTIFICATION
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25.yaml
   review: pending
   depends_on:
@@ -7721,6 +7865,7 @@ nodes:
 
 - id: R25_EXTRA_COMPONENT_NODE_MEETING
   status: OPEN-SAME-MAP
+  sharpness: L2
   imported_from: docs/history/proof-graph-r25.yaml
   review: pending
   depends_on:
@@ -7731,6 +7876,7 @@ nodes:
 
 - id: R25_ISOLATED_NODE_HIGHER_INVARIANT
   status: OPEN
+  sharpness: L3
   imported_from: docs/history/proof-graph-r25.yaml
   review: pending
   depends_on:
@@ -7740,6 +7886,7 @@ nodes:
 
 - id: R25_GLOBAL_NODE_MEETING_OR_HIGHER_INVARIANT
   status: OPEN
+  sharpness: L2
   imported_from: docs/history/proof-graph-r25.yaml
   review: pending
   depends_on:
@@ -7749,6 +7896,7 @@ nodes:
 
 - id: R25_COLLISION_CONDUCTOR_CONSUMER
   status: OPEN
+  sharpness: L2
   imported_from: docs/history/proof-graph-r25.yaml
   review: pending
   depends_on: [R25_GLOBAL_NODE_MEETING_OR_HIGHER_INVARIANT]
@@ -7764,6 +7912,7 @@ nodes:
 
 - id: R26_F2_ENDPOINT_NATIVE_DEGREE_CLOSURE
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -7774,6 +7923,7 @@ nodes:
 
 - id: R26_F2_S211_CUBIC_SYMMETRY_CORE
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -7787,6 +7937,7 @@ nodes:
 
 - id: R26_COMMON_PREFIX_ENDPOINT_RESONANCE
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -7797,6 +7948,7 @@ nodes:
 
 - id: R26_RNS12_ENDPOINT_CROSSWALK
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -7809,6 +7961,7 @@ nodes:
 
 - id: R26_F2_SIMPLE_ROOT_FILTRATION
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -7822,6 +7975,7 @@ nodes:
 
 - id: R26_F2_S211_SIMPLE_ORBIT_RESONANCE_ELIMINATION
   status: OPEN
+  sharpness: L4
   imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -7840,6 +7994,7 @@ nodes:
 
 - id: R26_F2_S211_SYMMETRY_BREAKING_REMAINDER
   status: OPEN
+  sharpness: L1
   imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -7850,6 +8005,7 @@ nodes:
 
 - id: R26_F2_S22_GLOBAL_REMAINDER
   status: OPEN
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -7857,6 +8013,7 @@ nodes:
 
 - id: R26_F2_ENDPOINT_RATIO_IDENTITY
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-endpoint.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -7866,6 +8023,7 @@ nodes:
 
 - id: R26_F2_DOUBLE_ROOT_ENDPOINT_DEFLATION
   status: AUTHOR-PROOF
+  sharpness: L4
   imported_from: docs/history/proof-graph-r26-endpoint.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -7877,6 +8035,7 @@ nodes:
 
 - id: R26_F2_DEFLATED_COMMON_POWER_JET
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-endpoint.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -7888,6 +8047,7 @@ nodes:
 
 - id: R26_F2_ENDPOINT_QJET_ELIMINATION
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-endpoint.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -7900,6 +8060,7 @@ nodes:
 
 - id: R26_F2_GLOBAL_DEPENDENT_NORMAL_FORM
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-endpoint.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -7912,6 +8073,7 @@ nodes:
 
 - id: R26_F2_ENDPOINT_ROOT_PASSPORTS
   status: AUTHOR-PROOF
+  sharpness: L1
   imported_from: docs/history/proof-graph-r26-endpoint.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -7929,6 +8091,7 @@ nodes:
 
 - id: R26_F2_ENDPOINT_POLE_MATCHING
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-endpoint.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -7944,6 +8107,7 @@ nodes:
 
 - id: R26_F2_ENDPOINT_GLOBAL_HERMITE_CONGRUENCE
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-endpoint.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -7959,6 +8123,7 @@ nodes:
 
 - id: R26_F2_ENDPOINT_PASSPORT_POLE_MATCHING
   status: OPEN
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-endpoint.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -7973,6 +8138,7 @@ nodes:
 
 - id: R26_F2_S211_GLOBAL_REMAINDER
   status: OPEN
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-endpoint.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -7991,6 +8157,7 @@ nodes:
 
 - id: R26_F2_CONTACT_DEFLATED_ENDPOINT
   status: OPEN
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-endpoint.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8000,6 +8167,7 @@ nodes:
 
 - id: R26_F2_A1_Q13_NONCONTACT_P10_LIFT
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-q13.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8012,6 +8180,7 @@ nodes:
 
 - id: R26_F2_A1_Q13_NONCONTACT_CUSP
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-q13.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8024,6 +8193,7 @@ nodes:
 
 - id: R26_F2_A1_Q12_AFTER_Q13_LIFT
   status: AUTHOR-PROOF-CLOSED-COMPATIBLE
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-q13.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8038,6 +8208,7 @@ nodes:
 
 - id: R26_F2_DEGAPOS_Q16_SURVIVORS
   status: AUTHOR-PROOF-CLOSED-COMPATIBLE
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-q13.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8048,6 +8219,7 @@ nodes:
 
 - id: R26_F2_DEGAPOS_Q15_POLE
   status: AUTHOR-PROOF
+  sharpness: L4
   imported_from: docs/history/proof-graph-r26-q13.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8060,6 +8232,7 @@ nodes:
 
 - id: R26_F2_ENDPOINT_AFFINE_CONSTANT
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-q13.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8072,6 +8245,7 @@ nodes:
 
 - id: R26_F2_A1_ENDPOINT_REDUCED_ROW
   status: OPEN
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-q13.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8085,6 +8259,7 @@ nodes:
 
 - id: R26_F2_A1_ENDPOINT_MOD_R
   status: OPEN
+  sharpness: L4
   imported_from: docs/history/proof-graph-r26-q13.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8097,6 +8272,7 @@ nodes:
 
 - id: R26_F2_A1_Q12_NORMAL_FORM
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-q16-complete.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8146,6 +8322,7 @@ nodes:
 
 - id: R26_F2_Q16_SIMPLE_ROOT_CUBE
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26-q16-complete.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8157,6 +8334,7 @@ nodes:
 
 - id: R26_F2_Q16_FULLU_DOUBLE_CUSP
   status: AUTHOR-PROOF
+  sharpness: L4
   imported_from: docs/history/proof-graph-r26-q16-complete.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8197,6 +8375,7 @@ nodes:
 
 - id: R26_F2_Q15_DEGAPOS
   status: OPEN
+  sharpness: L1
   imported_from: docs/history/proof-graph-r26-q16-complete.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8211,6 +8390,7 @@ nodes:
 
 - id: R26_F2_ENDPOINT_UNIFORMITY
   status: OPEN-STRATEGIC
+  sharpness: L2
   imported_from: docs/history/proof-graph-r26-q16-complete.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8227,6 +8407,7 @@ nodes:
 
 - id: R26_72108_EXTERNAL_EXCLUSION
   status: EXTERNAL-EXACT-INDEPENDENTLY-AUDITED-CONDITIONAL
+  sharpness: L4
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8236,6 +8417,7 @@ nodes:
 
 - id: R26_MAX125_F2_FRONTIER
   status: CONDITIONAL-LITERATURE-FRONTIER
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8245,6 +8427,7 @@ nodes:
 
 - id: R26_F2_TORIC_RECURRENCE_CROSSWALK
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8254,6 +8437,7 @@ nodes:
 
 - id: R26_F2_CHAIN_DOUBLE_ROOT
   status: AUTHOR-PROOF-CONSUMING-LITERATURE
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8263,6 +8447,7 @@ nodes:
 
 - id: R26_F2_ROBUST_REDUCTION
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8275,6 +8460,7 @@ nodes:
 
 - id: R26_F2_ROBUST_CUSP
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8284,6 +8470,7 @@ nodes:
 
 - id: R26_F2_SECOND_Q18_HERMITE
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8294,6 +8481,7 @@ nodes:
 
 - id: R26_F2_GLOBAL_Q16_LIFT
   status: AUTHOR-PROOF
+  sharpness: L4
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8305,6 +8493,7 @@ nodes:
 
 - id: R26_F2_Q17_ARTIN_QUADRATIC
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8315,6 +8504,7 @@ nodes:
 
 - id: R26_F2_U_SIMPLE_Q16
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8325,6 +8515,7 @@ nodes:
 
 - id: R26_F2_U_SIMPLE_P10_PIVOT
   status: AUTHOR-PROOF
+  sharpness: L4
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8335,6 +8526,7 @@ nodes:
 
 - id: R26_F2_A1_Q16_NATIVE_CLOSURE
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8347,6 +8539,7 @@ nodes:
 
 - id: R26_F2_DEPTH10_SHEAR_GAUGE
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8357,6 +8550,7 @@ nodes:
 
 - id: R26_F2_A1_Q15_FIRST_RESIDUE
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8368,6 +8562,7 @@ nodes:
 
 - id: R26_F2_A1_Q15_HERMITE_COUPLING_REPAIR
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8377,6 +8572,7 @@ nodes:
 
 - id: R26_F2_A1_Q15_SECOND_HERMITE
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8396,6 +8592,7 @@ nodes:
 
 - id: R26_F2_A1_Q13_CONTACT_POLE
   status: AUTHOR-PROOF
+  sharpness: L4
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8407,6 +8604,7 @@ nodes:
 
 - id: R26_F2_A1_FULL_E_LIFT
   status: AUTHOR-PROOF
+  sharpness: L3
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8418,6 +8616,7 @@ nodes:
 
 - id: R26_F2_A1_Q13_ZERO_Z_RESIDUAL
   status: OPEN
+  sharpness: L4
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8432,6 +8631,7 @@ nodes:
 
 - id: R26_F2_Q16_DEGAPOS
   status: OPEN
+  sharpness: L1
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8440,6 +8640,7 @@ nodes:
 
 - id: R26_RS23_G42_PACKET
   status: FALLBACK
+  sharpness: L4
   imported_from: docs/history/proof-graph-r26.yaml
   execution: DEMOTED-BOUNDED-LANE
   review: pending
@@ -8447,6 +8648,7 @@ nodes:
 
 - id: R27_TRACE_RESIDUE_BRIDGE
   status: OPEN
+  sharpness: L3
   lane: R27-A
   owner: controller
   depends_on: [R17_RESIDUE_METHOD_BOUNDARY, R19_NONPROPER_PRIMARY, RNS_RECTANGULAR_RESIDUAL]
@@ -8466,6 +8668,7 @@ nodes:
 
 - id: R26_F2_CONSTRUCTION_ORACLE
   status: OPEN
+  sharpness: L3
   execution: DEMOTED-BOUNDED-LANE
   lane: R27-D
   owner: worker under a frozen packet; controller reviews
@@ -8475,6 +8678,7 @@ nodes:
 
 - id: R27_AF_MINIMAL_MODEL
   status: OPEN
+  sharpness: L2
   lane: R27-E
   owner: controller
   depends_on: [R19_NONPROPER_PRIMARY]
@@ -8484,6 +8688,7 @@ nodes:
 
 - id: R29_Q3_FOUR_TWO_EXCLUSION
   status: OPEN
+  sharpness: L3
   review: research/r29-local-repeated-root-polar/06-uniform-fourfold-luna-max-review.md
   lane: R27-A
   statement: In the complete normalized smallest q=3, ell=0, r=2 source cell, the treated high-contact [4,2] branch with a double zero of B at the fourfold root is incompatible with source submersion.
@@ -8968,6 +9173,7 @@ nodes:
 
 - id: R30_HERMITE_ABSORPTION_GAP
   status: OPEN
+  sharpness: L3
   lane: R27-A
   depends_on: [R30_SHARED_BAND_ZERO_BUDGET, R30_PRIMARY_INFINITY_FORMULA]
   statement: Prove or refute that the local jets required to absorb the complete opposite-infinity polar budget are incompatible with the shared finite-degree native bands, via explicit confluent-Vandermonde/Hermite compatibility relations or a forced lambda=0.
@@ -8977,6 +9183,7 @@ nodes:
 
 - id: R30_CONTACT_IDEAL_FINITE_DETERMINACY
   status: OPEN
+  sharpness: L3
   lane: R27-A
   depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY, R30_SHARED_BAND_ZERO_BUDGET, R30_HERMITE_ABSORPTION_GAP]
   statement: Formulate and test a support-dependent contact-capacity theorem for a legal native source A=v^m R(v), R(0)!=0, in which successive nonresonant Hensel equations form a triangular jet system and high contact either saturates the legal divisor to the unit ideal or forces a common polar component.
@@ -9388,6 +9595,7 @@ nodes:
 
 - id: R30_Q3_TWO_ONE_ONE_ONE_ONE_DELTA_FILTER
   status: CONDITIONAL
+  sharpness: L3
   review: research/r30-general-polar-rules/43-q3-two-one-one-one-one-fiber-delta-luna-review.md
   lane: R27-A
   depends_on: [R27_Q3_SMALLEST_POLAR_BUDGET, R30_POLAR_BRANCH_EULER_IDENTITY]
@@ -9402,6 +9610,7 @@ nodes:
 
 - id: R30_Q3_ALL_PARTITION_FIXED_CELL_SYNTHESIS
   status: CONDITIONAL
+  sharpness: L3
   review: research/r30-general-polar-rules/57-q3-all-partition-fixed-cell-synthesis-luna-review.md
   lane: R27-A
   depends_on: [R27_Q3_SMALLEST_POLAR_BUDGET, R27_Q3_SIXFOLD_OPPOSITE_FACE_EXCLUSION, R27_Q3_FULL_FIVE_ONE_EXCLUSION, R30_Q3_FOUR_TWO_COMPLETENESS_SYNTHESIS, R30_Q3_FOURFOLD_ALLOCATION_SYNTHESIS, R29_Q3_TRIPLE_PARTITION_SYNTHESIS, R30_Q3_TWO_TWO_TWO_COMPLETENESS_SYNTHESIS, R30_Q3_TWO_TWO_ONE_ONE_COMPLETENESS_SYNTHESIS, R30_Q3_TWO_ONE_ONE_ONE_ONE_DELTA_FILTER]
@@ -9504,6 +9713,7 @@ nodes:
 
 - id: R30_FIBER_LABELED_POLAR_DELTA_PROGRAMME
   status: OPEN
+  sharpness: L2
   review: pending
   lane: R27-A
   depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY, R30_FIBER_LABELED_VALUATION_LEMMA, R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET]
@@ -9734,6 +9944,7 @@ nodes:
 
 - id: R30_POSITIVE_BRANCH_TRACE_KELLER_GAP
   status: OPEN
+  sharpness: L3
   review: research/r30-general-polar-rules/138-positive-branch-trace-review/138-positive-branch-trace-review.md
   lane: R27-B
   depends_on: [R30_POSITIVE_TRACE_CUTOFF_CONTROL, R30_TIME_DEGREE_MISSING_SHEET_BUDGET]
@@ -9761,6 +9972,7 @@ nodes:
 
 - id: R30_A0_DILATION_TORSION_CANDIDATE
   status: CONDITIONAL-REVIEWED-CANDIDATE
+  sharpness: L3
   review: research/r30-general-polar-rules/frontier-a0-dilation-torsion-20260920/01-dilation-torsion-scoped.md
   lane: R27-B
   depends_on: [R30_POSITIVE_BRANCH_TRACE_KELLER_GAP]
@@ -9788,6 +10000,7 @@ nodes:
 
 - id: R30_Y2_RETAINED_MISSING_ENDPOINT_PREMISE
   status: CONDITIONAL-REVIEWED-CANDIDATE
+  sharpness: L2
   review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-y2-retained-missing-endpoint-review/154-y2-retained-missing-endpoint-review.md
   lane: R27-G
   depends_on: [R30_FINITE_CYCLE_STABILIZER_FILTER, R30_RETAINED_SHEET_ORIGINAL_RESIDUE]
@@ -13171,6 +13384,7 @@ nodes:
 
 - id: R30_E_GENERIC_KELLER_COMPATIBILITY
   status: OPEN
+  sharpness: L1
   review: pending
   lane: R30-E
   depends_on: [R30_E_LOGARITHMIC_LIFT_OBSTRUCTION, R30_IRREDUCIBLE_FIBER_GENUS_FILTER]
@@ -13186,6 +13400,7 @@ nodes:
 
 - id: R30_E_ALL_FINITE_VALUE_EXTENSION
   status: OPEN
+  sharpness: L4
   review: pending
   lane: R30-E
   depends_on: [R30_E_GENERIC_KELLER_COMPATIBILITY, R30_E_LOGARITHMIC_LIFT_OBSTRUCTION]
@@ -13201,6 +13416,7 @@ nodes:
 
 - id: R30_E_TERMINAL_SOURCE_CHAIN
   status: OPEN
+  sharpness: L5
   review: pending
   lane: R30-E
   depends_on: [R30_IRREDUCIBLE_FIBER_GENUS_FILTER, R30_E_GENERIC_KELLER_COMPATIBILITY, R30_E_ALL_FINITE_VALUE_EXTENSION, R30_E_TERMINAL_CONSUMER]
@@ -13494,6 +13710,7 @@ nodes:
 
 - id: R30_C0_HORIZONTAL_LOG_KERNEL_GENERATION
   status: SCOPE-REPAIR
+  sharpness: L2
   review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/19-luna-review-horizontal-class.md
   lane: R30-C0
   depends_on: [R30_E_SOURCE_CAPACITY_TRACE_LATTICE]
@@ -13750,6 +13967,7 @@ nodes:
 
 - id: AUDIT_20260920_EULER_E1
   status: AUTHOR-PROOF
+  sharpness: L1
   review: pending
   lane: AUDIT
   statement: For a literal Keller plane and a complete finite stratification of its polynomial nonproper
@@ -13761,6 +13979,7 @@ nodes:
 
 - id: AUDIT_20260920_RH_WITH_AFFINE_RAMIFICATION
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   lane: AUDIT
   statement: For a smooth affine curve and nonconstant regular q, deg(q)=chi_c(C)+E_C+R_aff.
@@ -13770,6 +13989,7 @@ nodes:
 
 - id: AUDIT_20260920_FIRST_TRACE_BLIND_CONTROL
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   lane: AUDIT
   statement: For F_m,a=(x,xy^m+a*y), m>=3,a!=0, first coordinate traces are regular but Tr(y^(m-1))=-(m-1)*a/U
@@ -13781,6 +14001,7 @@ nodes:
 
 - id: AUDIT_20260920_TRACE_INTEGRALITY_NORMAL_C
   status: AUTHOR-PROOF
+  sharpness: L2
   review: pending
   lane: AUDIT
   statement: For normal C-algebra R and a finite separable extension L/Frac(R) of degree mu, z is integral
@@ -13791,6 +14012,7 @@ nodes:
 
 - id: AUDIT_20260920_D0_FIELD_TOWER_CORRECTION
   status: AUTHOR-PROOF
+  sharpness: L2
   review: pending
   lane: AUDIT
   statement: If E subset K subset L and L/K is Galois, Gal(L/K) fixes E pointwise. Thus D0/22 section
@@ -13802,6 +14024,7 @@ nodes:
 
 - id: AUDIT_20260920_PRINCIPAL_PARTS_NOTATION
   status: AUTHOR-PROOF
+  sharpness: L2
   review: pending
   lane: AUDIT
   statement: The relevant map is H0(O(K+J))->H0(O(K+J)/O(K)), not the automatically surjective quotient-of-global-sections
@@ -13826,6 +14049,7 @@ nodes:
 
 - id: AUDIT_20260920_E_NONZERO_RESIDUE_PRODUCER
   status: OPEN
+  sharpness: L1
   review: pending
   lane: AUDIT
   statement: Force a genuinely new whole-plane constraint on the nonzero-residue quotient giving the required
@@ -13836,6 +14060,7 @@ nodes:
 
 - id: AUDIT_20260920_COUPLED_COEFFICIENT_TEST
   status: OPEN
+  sharpness: L2
   review: pending
   lane: AUDIT
   statement: Determine whether corrected fibre RH and justified higher trace principal parts produce a
@@ -13847,6 +14072,7 @@ nodes:
 
 - id: AUDIT_20260920_MONODROMY_UNCOVERED_SOURCE
   status: OPEN
+  sharpness: L1
   review: pending
   lane: AUDIT
   statement: Treat actual source-labelled monodromy for nonproper loci not excluded by Chau 1999, with
@@ -13907,6 +14133,7 @@ nodes:
   - research/unblock-round-20260920/check_trefoil_covers_replication.py
 - id: UNBLOCK_20260920_MONODROMY_NECESSARY_CONDITIONS
   status: SCOPE-REPAIR
+  sharpness: L2
   review: research/unblock-round-20260920/03-luna-review-monodromy-aggregate.md
   lane: UNBLOCK-TOPO
   statement: For a Keller map with complete nonproper set S_F and monodromy rho of
@@ -14076,6 +14303,7 @@ nodes:
 
 - id: UNBLOCK_20260920_FILLED_END_SPHERE_CONSUMER
   status: AUTHOR-PROOF-CONDITIONAL
+  sharpness: L3
   review: research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
   lane: UNBLOCK-TOPO
   depends_on:
@@ -14202,6 +14430,7 @@ nodes:
 
 - id: UNBLOCK_20260921_DUAL_OF_GRAPH_FAMILY_BRAID_GROUP
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
@@ -14236,6 +14465,7 @@ nodes:
 
 - id: UNBLOCK_20260921_BRAID_COVERS_LIN_AND_B3_THEOREM
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
@@ -14275,6 +14505,7 @@ nodes:
 
 - id: UNBLOCK_20260921_RAMANUJAM_EQUIVALENCE
   status: AUTHOR-PROOF
+  sharpness: L2
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
@@ -14299,6 +14530,7 @@ nodes:
 
 - id: UNBLOCK_20260921_SLICE_GROUP_IS_BK
   status: AUTHOR-PROOF
+  sharpness: L1
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
@@ -14322,6 +14554,7 @@ nodes:
 
 - id: UNBLOCK_20260921_PERIPHERAL_SUBGROUP_IS_CENTRALIZER
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
@@ -14344,6 +14577,7 @@ nodes:
 
 - id: UNBLOCK_20260921_T3_GENUS_CONDITION
   status: AUTHOR-PROOF-CORRECTED
+  sharpness: L3
   review: research/frontier-global-20260920/C/58-luna-review-seifert-source.md
   lane: UNBLOCK-TOPO
   depends_on:
@@ -14444,6 +14678,7 @@ nodes:
 
 - id: E_20260920_SINGLE_MULTIPLIER_DEFECT_AUTHOR
   status: AUTHOR-PROOF
+  sharpness: L3
   review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/15-single-multiplier-cohomology-and-commutator-defect-luna-review.md
   lane: E
   depends_on: [E_20260920_ALL_FIBRE_DIFFERENTIAL_INTERPOLATION_DI]
@@ -14638,6 +14873,7 @@ nodes:
   - research/unblock-round-20260920/02-luna-review-affine-boundary-discrepancy.md
 - id: UNBLOCK_20260920_PERIOD_OBSTRUCTION_XDY
   status: SCOPE-REPAIR
+  sharpness: L3
   review: research/unblock-round-20260920/04-luna-review-period-obstruction-xdy.md
   lane: UNBLOCK-ROUND
   statement: >-
@@ -14936,6 +15172,7 @@ nodes:
 
 - id: B0_20260920_CUSP_FINITE_CONTACT_BUDGET
   status: SCOPE-REPAIR
+  sharpness: L3
   review: research/frontier-parallel-20260920/B0/34-luna-review-finite-contact-capacity.md
   cross_model_review: research/frontier-parallel-20260920/B0/35-sol-cross-review-finite-contact-repair.md
   lane: B0
@@ -15107,6 +15344,7 @@ nodes:
 
 - id: B0_20260920_CROSS_FACTOR_ADJUNCTION_SIGN
   status: OPEN
+  sharpness: L3
   review: research/frontier-parallel-20260920/B0/48-luna-review-adjunction-sign-frontier.md
   lane: B0
   depends_on:
@@ -15161,6 +15399,7 @@ nodes:
 
 - id: B0_20260920_CUSP_AGGREGATE_DEFICIT
   status: OPEN
+  sharpness: L3
   review: research/frontier-parallel-20260920/B0/47-independent-review-floor-genus-toric.md
   lane: B0
   depends_on:
@@ -15232,6 +15471,7 @@ nodes:
 
 - id: B0_20260920_PERIOD_MULTIPLACE_CLASSIFICATION
   status: OPEN
+  sharpness: L3
   review: research/frontier-parallel-20260920/B0/51-luna-review-period-multiplace-classification.md
   lane: B0
   depends_on: [B0_20260920_FIBRE_PERIOD_OBSTRUCTION_SCOPE]
@@ -15266,6 +15506,7 @@ nodes:
 
 - id: UNBLOCK_20260920_MONODROMY_TWO_COMPONENT_COMMON_SLOPE
   status: OPEN
+  sharpness: L3
   review: research/unblock-round-20260920/boundary-torsion/05-luna-review-two-component-common-slope.md
   lane: UNBLOCK-TOPO
   depends_on:
@@ -15357,6 +15598,7 @@ nodes:
 
 - id: C_20260920_UNIVERSAL_SOURCE_LABELLED_INCOMPATIBILITY
   status: OPEN
+  sharpness: L5
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
@@ -15476,6 +15718,7 @@ nodes:
 
 - id: C_20260921_HEAVY_R1_TUBE_FRAME_GENERATION
   status: OPEN
+  sharpness: L2
   review: pending
   depends_on:
   - C_20260921_HEAVY_R1_TUBE_FRAME_OBSTRUCTION
@@ -15522,6 +15765,7 @@ nodes:
 
 - id: C_20260921_HIGHER_NONORDINARY_COMPONENT_FRONTIER
   status: OPEN
+  sharpness: L2
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
@@ -15849,6 +16093,7 @@ nodes:
 
 - id: C_20260921_SPECIAL_INFINITY_NONPRIMITIVE_FRONTIER
   status: OPEN
+  sharpness: L3
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
@@ -16586,6 +16831,7 @@ nodes:
 
 - id: C_20260921_REDUCIBLE_NONGRAPH_CONTACT_TREE_FRONTIER
   status: OPEN
+  sharpness: L3
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
@@ -16642,6 +16888,7 @@ nodes:
   - research/frontier-global-20260920/C/288-luna-review-intersecting-union-source-core-budget.md
 - id: C_20260921_T123_DECK_BOUNDARY_OBSTRUCTIONS
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
@@ -16669,6 +16916,7 @@ nodes:
 
 - id: C_20260921_T123_GLUING_RESIDUAL
   status: OPEN
+  sharpness: L3
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
@@ -16713,6 +16961,7 @@ nodes:
 
 - id: C_20260921_RECONSTRUCTED_SOURCE_TRICHOTOMY
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
@@ -16751,6 +17000,7 @@ nodes:
 
 - id: C_20260921_MAXIMAL_CUSP_UNIVERSAL_SPACE
   status: REPAIR-REQUIRED-WITH-SCOPED-SUCCESSOR
+  sharpness: L3
   review: research/frontier-global-20260920/C/119-luna-review-universal-cusp-groups.md
   lane: UNBLOCK-TOPO
   depends_on:
@@ -16953,6 +17203,7 @@ nodes:
 
 - id: C_20260921_UNIVERSAL_CUSP_MEMBER_GEOMETRY
   status: AUTHOR-PROOF
+  sharpness: L1
   review: pending
   lane: UNBLOCK-TOPO
   statement: >-
@@ -16982,6 +17233,7 @@ nodes:
 
 - id: C_20260921_RETAINED_DECK_JOINT_BOUNDARY_EULER
   status: AUTHOR-PROOF
+  sharpness: L4
   review: pending
   lane: UNBLOCK-TOPO
   statement: >-
@@ -17000,6 +17252,7 @@ nodes:
 
 - id: C_20260921_INTRINSIC_SEIFERT_EMBEDDING_OBSTRUCTION
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
@@ -17204,6 +17457,7 @@ nodes:
 
 - id: C_20260920_QUARTIC_PERIPHERAL_TRANSPORT
   status: OPEN
+  sharpness: L2
   review: research/frontier-global-20260920/C/26-luna-review-quartic-peripheral-words.md
   lane: UNBLOCK-TOPO
   depends_on:
@@ -17609,6 +17863,7 @@ nodes:
 
 - id: C_20260921_SEIFERT_BOUNDARY_PIECE_REPAIR
   status: AUTHOR-PROOF
+  sharpness: L3
   review: research/frontier-global-20260920/C/69-luna-review-seifert-repair.md
   lane: UNBLOCK-TOPO
   depends_on:
@@ -17702,6 +17957,7 @@ nodes:
 
 - id: C_20260920_REGULAR_PERFECT_SOURCE_EULER_EXCLUSION
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
@@ -17763,6 +18019,7 @@ nodes:
 
 - id: C_20260921_BURAU_FINITE_IMAGE_CONSUMER
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
@@ -17791,6 +18048,7 @@ nodes:
 
 - id: C_20260920_HERMITIAN_ORBIT_EULER_EXCLUSION
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
@@ -17822,6 +18080,7 @@ nodes:
 
 - id: C_20260920_REDUCIBLE_REGULAR_PERFECT_EULER
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
@@ -17843,6 +18102,7 @@ nodes:
 
 - id: C_20260920_FULL_VECTOR_BURAU_EULER_EXCLUSION
   status: AUTHOR-PROOF
+  sharpness: L3
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
@@ -17925,6 +18185,7 @@ nodes:
   - research/unblock-round-20260920/torsion/13-luna-review-cover-rank-replay.md
 - id: UNBLOCK_20260920_RETAINED_FILLED_BOUNDARY_SPHERE
   status: CONDITIONAL
+  sharpness: L3
   review: research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
   lane: UNBLOCK-TOPO
   statement: >-
@@ -17941,6 +18202,7 @@ nodes:
   - research/unblock-round-20260920/torsion/03-coordinator-synthesis.md
 - id: FA_20260922_COVERAGE_REFRESH
   status: REVIEWED-REPAIR-REQUIRED
+  sharpness: L1
   review: research/final-assembly-20260921/review-coverage-refresh-luna-20260922/review.md
   lane: FINAL-ASSEMBLY
   depends_on:
@@ -19135,6 +19397,7 @@ nodes:
 
 - id: C_20260922_KALIMAN_GENUS_DROP_EXCLUSION
   status: OPEN
+  sharpness: L5
   review: pending
   lane: UNBLOCK-GLOBAL
   depends_on:
@@ -19158,6 +19421,7 @@ nodes:
 
 - id: C_20260922_PI1_COVERING_OBSTRUCTION
   status: OPEN
+  sharpness: L2
   review: pending
   lane: UNBLOCK-GLOBAL
   depends_on:
@@ -19257,6 +19521,7 @@ nodes:
 
 - id: C_20260922_SAME_SOURCE_DICTIONARY
   status: OPEN
+  sharpness: L1
   review: pending
   lane: UNBLOCK-GLOBAL
   depends_on:
@@ -21316,6 +21581,7 @@ nodes:
 
 - id: C_20260923_ROW8C_D18_FIRST_CHART_CELL
   status: CONDITIONAL
+  sharpness: L4
   adjudication: >-
     Coordinator adjudication 23 Sep (research/final-assembly-20260921/adjudication-20260923/adjudication.md): GGHV22 Thm 2.1 is proved only for standard (m,n)-pairs, so the Luna
     pass rested on an unsupported all-counterexamples reading (bl2 FAIL at (c) stands). Downgraded to CONDITIONAL on
