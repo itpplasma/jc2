@@ -518,9 +518,9 @@ nodes:
   sharpness: L2
   wall: unknown
   statement: Test a coefficient-sensitive global two-chart algebra mechanism for actually admitted W16 charts; seek literal-ring integrality or a lawful descent, not finite-jet agreement.
-  boundary: Reviewed all-degree q=1 results give the exact same-field source/chart intersection, show both source-only and chart-only conductors vanish, and reduce the selected n=3,beta=s exact-J case by legal shears to a coprime nondividing key form. The ordinary target-relative conductor also vanishes conditionally for an actual Keller chart. No general terminal key-form exclusion or literal C[A,B]-integrality is proved; the reviewed coefficient checkpoint excludes only the lower-bound equality with deg_s(r)=d. The remaining key-form cases, q>1 and universal source coverage stay open.
-  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT]
-  next_test: 'Use lower coefficient equations and exact I-membership to handle the residual after the reviewed degree-floor checkpoint: equality with deg_s(r)<d, and the strict-degree common-power case. Keep actual normalizer admission separate; do not retry pair-only or ordinary target-conductor saturation, infer literal integrality, or transfer the q=1 calculation to q>1.'
+  boundary: Reviewed all-degree q=1 results give the exact same-field source/chart intersection, show both source-only and chart-only conductors vanish, and reduce the selected n=3,beta=s exact-J case by legal shears to a coprime nondividing key form. The ordinary target-relative conductor also vanishes conditionally for an actual Keller chart. The reviewed terminal checkpoint excludes the lower-bound equality with deg_s(r)=d. A new reviewed strict-degree characterization gives the full coefficient identities, a common-power form for the leading coefficients, and a constrained next coefficient, but no strict-case exclusion. The positive lower-degree equality packet is under review after a discrepancy in its audit. No general terminal key-form exclusion or literal C[A,B]-integrality is proved; q>1 and universal source coverage stay open.
+  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_STRICT_COMMON_POWER_RESIDUAL]
+  next_test: 'For the strict-degree residual, combine the reviewed all-order coefficient identities and exact I-membership below the common-power leading term. For equality with deg_s(r)<d, settle the audited top-ODE/root-order derivation before using its one-root consequence. Keep actual normalizer admission separate; do not retry pair-only or ordinary target-conductor saturation, infer literal integrality, or transfer the q=1 calculation to q>1.'
   output: research/coord-20260924/queue/w16
   controls: The reviewed all-target-moment/arbitrary-jet control is still nonintegral; its full determinant is not constant. Any invariant also satisfied there is insufficient. Negative-definite graphs give analytic contraction, not the algebraic contraction needed for a key-form criterion.
   consumer: Universal integral u would feed the retained-reciprocal contradiction, but the full singular-source entrance and literal-ring scopes must be reconciled, not inferred from recorded dependencies.
@@ -859,6 +859,19 @@ nodes:
   - research/coord-20260924/queue/connector/tube-class/candidate.patch
   - research/coord-20260924/queue/connector/tube-class/freeze.json
   - research/coord-20260924/queue/connector/tube-class/review-luna-low/review.md
+- id: W16_STRICT_COMMON_POWER_RESIDUAL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Characterize the strict-degree residual in the selected q=1,n=3,beta=s W16 key-form chart using the full coefficient and intersection-membership equations.
+  result: Writing P=t^p A(s,1/t), Q=t^q B(s,1/t), and W=t^w G(s,1/t) gives exact identities B^h-lambda*A^k=z^D G and A_s*(wG-zG_z)-(pA-zA_z)*G_s=h*kappa*z^delta*B^(h-1), with D+delta=d(h+k)-1. The top relation forces A_0 and G_0 to be powers of a common polynomial; for delta>=2 the next coefficient has the stated rational ODE, further restricted by I-membership.
+  boundary: Conditional on the selected q=1,n=3,beta=s chart, exact Jacobian identity, leading forms and I-membership assumptions. This is a necessary-condition characterization only; it neither excludes nor constructs a full pair and gives no chart admission, q>1 transfer, literal integrality, or JC2 conclusion.
+  next_test: Derive a contradiction from the full coupled lower coefficient and I-membership system, or construct a full exact pair.
+  review: research/coord-20260924/queue/w16/strict-residual/review-luna-low/review.md
+  evidence_refs: [W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT]
+  files:
+  - research/coord-20260924/queue/w16/strict-residual/result.md
+  - research/coord-20260924/queue/w16/strict-residual/candidate.patch
+  - research/coord-20260924/queue/w16/strict-residual/freeze.json
+  - research/coord-20260924/queue/w16/strict-residual/review-luna-low/review.md
 routes:
   W16:
     goal: INVERSE_THEOREM
