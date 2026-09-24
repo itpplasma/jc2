@@ -11,6 +11,8 @@ IDs. Do not maintain another status table, strategy graph, registry or snapshot.
 Start with `python3 scripts/proof_context.py --summary`; for an assignment use
 `--node ID --deps 1 --list-files`, then read its exact proofs and reviews.
 A controller starts replenishment with `--replenish` and `--shortcuts`.
+Use `--map` for candidate AND/OR logic and `--impact ID` for typed target
+relevance. `--tree` remains an evidence/context view, not a proof map.
 
 The graph records an immutable archive commit. `--history --search WORDS`
 searches historical nodes; an absent ID loads automatically from that archive.
