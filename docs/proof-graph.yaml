@@ -91,8 +91,8 @@ nodes:
   sharpness: L2
   wall: unknown
   statement: Construct an actual source-marked full-complement connector action with a valid consumer, or replace that consumer.
-  boundary: The seven-sheet (3)(3)(1) one-cusp family is excluded at scope; arbitrary degrees, types and multiple-cusp fibres remain. Projection-base lassos act trivially in the literal split first-free carrier under its complete active-projection gate. A reviewed conditional source construction now supplies one endpoint-matched class tau_j and a disk factorization whose factors each fix the base singleton s, but it does not identify tau_j as G18's independently prescribed component tube; its connectors cannot join orbits or charge movement on all of A_*. G18 still supplies no complete marked-divisor P-braid trace, and a generic module/path-groupoid consumer cannot fill these gaps.
-  next_test: Specify the independently intended tube's relative class, source lift, and full marked-divisor braid, then compare it with the constructed tau_j or give a distinct source-selected class. Any orbit-joining consumer must charge support and index across all of A_*; the current construction fixes s and cannot supply that cost. Do not enlarge the seven-sheet census.
+  boundary: The seven-sheet (3)(3)(1) one-cusp family is excluded at scope; arbitrary degrees, types and multiple-cusp fibres remain. Projection-base lassos act trivially in the literal split first-free carrier under its complete active-projection gate. A reviewed conditional source construction supplies an endpoint-matched class tau_j and singleton-fixed disk factors, but an independent interface audit confirms that current G18 does not specify the intended tube's relative class sigma_j or its complete marked-divisor P-braid. Thus tau_j is not identified with an actual source-selected tube; it cannot join orbits or charge movement on all of A_*.
+  next_test: Produce the actual source-selected tube class sigma_j (or a distinct source-selected class), its source lift, and full marked-divisor braid, then compare it with tau_j. Any orbit-joining consumer must charge support and index across all of A_*; the current construction fixes s and cannot supply that cost. Do not enlarge the seven-sheet census.
   output: research/coord-20260924/queue/connector
   files:
   - research/coord-20260924/row8c-connector-frame/result.md
@@ -112,7 +112,11 @@ nodes:
   - research/coord-20260924/queue/connector/source-certified-producer/freeze.json
   - research/coord-20260924/queue/connector/source-certified-producer/review-luna-max/review.md
   - research/coord-20260924/queue/connector/source-certified-producer/review-luna-max/review-freeze.json
-  evidence_refs: [ROW8C_PROJECTION_LASSO_NO_GO, ROW8C_FULL_J_WORD_NO_GO]
+  - research/coord-20260924/queue/connector/tube-class/result.md
+  - research/coord-20260924/queue/connector/tube-class/candidate.patch
+  - research/coord-20260924/queue/connector/tube-class/freeze.json
+  - research/coord-20260924/queue/connector/tube-class/review-luna-low/review.md
+  evidence_refs: [ROW8C_PROJECTION_LASSO_NO_GO, ROW8C_FULL_J_WORD_NO_GO, ROW8C_G18_TUBE_CLASS_INTERFACE]
   controls: Conjugating paths are not extra generators. Added loops move the common fixed core and must pay their cost. A groupoid reformulation without a new actual-source relation is just renaming the missing connector.
   consumer: Seek a replacement for the saturated affordable-core consumer; retain all components and the same original action.
   reopen_or_stop: No further package for this fixed-singleton path class. Continue only with the independently prescribed tube/braid, a distinct source-selected action, or a consumer charging support and index over the full protected core.
@@ -842,6 +846,19 @@ nodes:
   - research/coord-20260924/queue/ufc/source-contact-ramification/candidate.patch
   - research/coord-20260924/queue/ufc/source-contact-ramification/freeze.json
   - research/coord-20260924/queue/ufc/source-contact-ramification/review-luna-low/review.md
+- id: ROW8C_G18_TUBE_CLASS_INTERFACE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Determine whether the current G18 source producer specifies the independently intended component-tube relative class and marked source action required by the orbit-joining consumer.
+  result: The current G18 interface and reviewed producer specify an endpoint-matched path class and singleton-fixed disk factors, but not an independent relative tube class sigma_j, a corresponding source lift, or the complete marked-divisor P-braid. The class comparison parameterizes the missing datum without identifying an actual tube.
+  boundary: This is an interface/missing-data finding, not an inequality for an actual tube, source countermodel, orbit join, row-8c exclusion, or JC2 result. The full-core support/index cost remains unpaid.
+  next_test: Freeze an actual source-selected tube and compute sigma_j in the retained full-complement frame, keeping all component, prime and sheet marks.
+  review: research/coord-20260924/queue/connector/tube-class/review-luna-low/review.md
+  evidence_refs: [ROW8C_CONNECTOR]
+  files:
+  - research/coord-20260924/queue/connector/tube-class/result.md
+  - research/coord-20260924/queue/connector/tube-class/candidate.patch
+  - research/coord-20260924/queue/connector/tube-class/freeze.json
+  - research/coord-20260924/queue/connector/tube-class/review-luna-low/review.md
 routes:
   W16:
     goal: INVERSE_THEOREM

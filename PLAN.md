@@ -65,6 +65,8 @@ weighted sum still recovers generic RH-P; the rational control at p=4α/3 has
 an empty vertical vector for n=2,3. The remaining gap is a source-specific
 bound on Γ_A and control of the other affine and vertical components.
 
-For the connector lane, a reviewed source construction gives an endpoint-
-matched path class and singleton-fixed disk factors. It is not yet G18's
-prescribed component tube and cannot supply the full-core orbit-joining cost.
+For the connector lane, the reviewed source construction gives an endpoint-
+matched path class and singleton-fixed disk factors. A separate interface
+review confirms G18 does not specify the intended tube class or full marked
+P-braid needed to identify that path as a source-selected tube. The full-core
+orbit-joining support/index cost remains unprovided.
