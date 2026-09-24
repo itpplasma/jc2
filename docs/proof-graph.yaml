@@ -354,10 +354,9 @@ nodes:
   status: CONDITIONAL
   statement: Intersect the complete relative-canonical divisor with every component of a finite P-fibre and record branchwise contact and affine-component Riemann–Hurwitz data.
   result: Under the stated smooth projective model and complete divisor identity, adjunction gives (VS) on each affine or vertical fibre component; fibre multiplicities give equations (2)–(4); the normalized branch contact splits as (5); and each affine component satisfies RH-p because dQ is nonzero on its affine part. Multiplicity-weighted summation cancels all vertical c_V terms and recovers generic RH-P (6).
-  boundary: The review confirms these identities but is CONDITIONAL on the precise model/branch conventions. Residual (7) is an exact rearrangement; the claimed uniform-bound equivalence needs a consistent component-selection rule and careful accounting of D0·C. No uniform bound on k_D0 or c_V, sign exclusion, or JC2 result follows.
+  boundary: The review confirms these identities but is CONDITIONAL on the precise model/branch conventions. Residual (7) is an exact rearrangement; the claimed uniform-bound equivalence needs a consistent component-selection rule and careful accounting of D0·C. An exact rational-control check at p=4α/3 for n=2,3 has no vertical components, so equations (2)–(4) are vacuous and do not test nonempty c_V vectors. No uniform bound on k_D0 or c_V, sign exclusion, or JC2 result follows.
   next_test: Derive an actual-source estimate on the divided residual for a consistently selected component across critical finite P-values, or exhibit a source-compatible residual. Do not treat the weighted RH identity as controlling vertical coefficients.
   review: research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/review.md
-  evidence_refs: [UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL]
   files:
   - research/coord-20260924/queue/ufc/vertical-specialization/result.md
   - research/coord-20260924/queue/ufc/vertical-specialization/candidate.patch
@@ -367,7 +366,20 @@ nodes:
   consumer: The sign is an intermediate target; UFC_CONSUMPTION still must turn it into a full global contradiction.
   primary_sources: [LW94, BGV11]
   reopen_or_stop: Stop if the proposed lattice relation reduces to the signed G08 identities. Continue only with a new global extension/saturation condition absent from the controls.
-  evidence_refs: [UFC_NORMALIZER_COMPLETION_VALUATION_NOGO, UFC_RH_GENERIC_FIBER_BUDGET, UFC_FINITE_RAMIFICATION_ADAPTER, UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL]
+  evidence_refs: [UFC_NORMALIZER_COMPLETION_VALUATION_NOGO, UFC_RH_GENERIC_FIBER_BUDGET, UFC_FINITE_RAMIFICATION_ADAPTER, UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL, UFC_SPECIAL_FIBRE_EMPTY_VECTOR_CONTROL]
+- id: UFC_SPECIAL_FIBRE_EMPTY_VECTOR_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test the complete vertical-specialization equations on the frozen rational full-J control at the finite value p=4α/3 for n=2,3.
+  result: On the stated minimal pencil resolution, each selected finite fibre has one affine component of multiplicity one and no vertical components. The exact (VS), branch-contact (5), and residual (7) values match for n=2,3; equations (2)–(4) are vacuous because the c_V vector is empty.
+  boundary: This is a rational full-J control with poles on affine loci, not a polynomial map on all A2 or an actual Keller source. It does not test any nonempty c_V vector, bound the actual-source residual, or imply JC2.
+  next_test: To test the vertical correction, derive an actual-source special fibre with nonempty vertical coefficient vector or prove a source-global bound retaining every such coefficient.
+  review: research/coord-20260924/queue/ufc/vertical-specialization/falsifier/review-luna/review.md
+  evidence_refs: [UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING, UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL]
+  files:
+  - research/coord-20260924/queue/ufc/vertical-specialization/falsifier/result.md
+  - research/coord-20260924/queue/ufc/vertical-specialization/falsifier/falsifier.py
+  - research/coord-20260924/queue/ufc/vertical-specialization/falsifier/freeze.json
+  - research/coord-20260924/queue/ufc/vertical-specialization/falsifier/review-luna/review.md
 - id: UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Derive total-surface and generic-fiber relative-canonical divisor identities for an actual Keller source, then test whether those data and a strong common dicritical with positive polar gap force a bound on finite-valued gradient orders.

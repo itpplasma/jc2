@@ -56,8 +56,10 @@ is a full-source incidence theorem.
 
 The UFC vertical-specialization packet is conditional: its componentwise
 canonical equations and branchwise RH identity pass, but the weighted sum
-recovers generic RH-P and loses the vertical correction. The sign lane still
-needs an original-source bound on its special-fibre residual.
+recovers generic RH-P and loses the vertical correction. An exact rational
+control at p=4α/3 has an empty vertical vector for n=2,3, so it does not test
+the nonempty case. The sign lane still needs an original-source bound on its
+special-fibre residual.
 
 For the connector lane, a reviewed source construction gives an endpoint-
 matched path class and singleton-fixed disk factors. It is not yet G18's
