@@ -1,0 +1,76 @@
+{
+  "package": "W16 terminal key-form coefficient checkpoint",
+  "status": "AUTHOR-PROOF",
+  "review_status": "UNREVIEWED",
+  "task_start_head": "ebd55100e6b40901b775978ea914ec3f994b92d2",
+  "frozen_base_commit": "ebd55100e6b40901b775978ea914ec3f994b92d2",
+  "base_note": "The package is uncommitted and pinned to the exact task-start HEAD. Shared PLAN.md and docs/proof-graph.yaml were dirty when read; their consulted worktree contents are hashed below and were not edited by this task. HEAD advanced after the result was written; this packet remains pinned to the task-start commit and content hashes.",
+  "verification_head_after_write": "3450a34d4f6a132eb9520a61b72d3ab3b33fd60b",
+  "output": {
+    "path": "research/coord-20260924/queue/w16/terminal-keyform/result.md",
+    "sha256": "62b0da392f4bcbbdea0b0a74bc5f8413db60b1019824e7f3a9edf3b998a6fc05",
+    "uncommitted_single_file_patch_sha256": "7694387b26b3a4547aa330c538528bfd4671cbe7254a6be70517d1731fb27abf"
+  },
+  "inputs": [
+    {
+      "path": "PLAN.md",
+      "revision": "working-tree at task start",
+      "sha256": "8898dcf513ef403bb3bd581ab438325e037448210fea2bcc43d7ddd79423bb10"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "revision": "working-tree at task start",
+      "sha256": "2091040151fdfb6ad0bc8f71d78b9059d7cd971dfa4180026110c71191298c61"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "revision": "working-tree at task start",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md",
+      "revision": "working-tree at task start",
+      "sha256": "8c0bd9b2ac71daa677ce292d4cc4dab3d34b55d2ff7085b4d0bda58a7f442626"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/result.md",
+      "revision": "working-tree at task start",
+      "sha256": "591477998e0838d248bfb89851633ce24e0c7d2de8c341e775cecb6be4040605"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md",
+      "revision": "working-tree at task start",
+      "sha256": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md",
+      "revision": "working-tree at task start",
+      "sha256": "bb80ad66cf62d8a486df0c81463d511808dd3257432bfe430a28759d733a9196"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/audit.md",
+      "revision": "working-tree at task start",
+      "sha256": "0c56d83ead763f6867f120f25c6076f5dc15274f3178667415deeb87c9982cc7"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-target-relative/result.md",
+      "revision": "working-tree at task start",
+      "sha256": "58433d6b23bd569994a0c074e790e610f3a1a6fcac48f3a99c8aad823f18fabf"
+    }
+  ],
+  "exact_result": "For W=Q^h-(beta^h/alpha^k)P^k, the all-degree relation J(P,W)=h*kappa*Q^(h-1) forces d*(hk-h-k)+1 <= deg_t(W) < dhk. At equality, its leading coefficient solves an explicit first-order ODE; the subcase deg_s(r)=d is impossible.",
+  "first_gap": "Use the next and lower coefficient equations of J(P,W)=h*kappa*Q^(h-1), together with exact I-membership, to exclude or construct the remaining cases. The top-coefficient ODE admits coefficient-level data in I's degree range and is not a full pair.",
+  "closest_controls": [
+    "A=c, B=u^2/2 has J_(c,u)=u but its source pullback is outside S and I.",
+    "The reviewed polynomial arbitrary-jet family lies in I but has nonconstant source Jacobian.",
+    "The rational retained-pole model has exact source Jacobian one but is not source-polynomial."
+  ],
+  "nonclaims": [
+    "No exact polynomial pair is constructed.",
+    "No actual normalizer-chart admission, q>1 transfer, or unrestricted JC2 conclusion is proved.",
+    "No literal C[P,Q]-integrality is claimed; it is impossible for an actual source candidate by normality of S.",
+    "No PLAN or proof-graph edit, commit, or push was made."
+  ],
+  "computation": "None; exact coefficient derivations only.",
+  "review_note": "Keep AUTHOR-PROOF pending fresh independent review."
+}

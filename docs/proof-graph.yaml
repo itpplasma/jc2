@@ -413,14 +413,26 @@ nodes:
   - research/coord-20260924/queue/w16/exact-jacobian-keyform/freeze.json
   - research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/result.md
   - research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/freeze.json
+- id: W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: In the selected q=1, n=3, beta(s)=s chart, derive a degree floor for the first coprime nondividing key form and test its leading coefficient equation against the exact source-chart intersection.
+  result: For W=Q^h-(beta^h/alpha^k)P^k, exact J(P,W)=h*kappa*Q^(h-1) forces d*(hk-h-k)+1 <= deg_t(W) < d*h*k. At the lower equality, the leading coefficient satisfies w*r'*gamma-d*r*gamma'=C*r^((h-1)(k-1)); this rules out deg_s(r)=d. The strict case forces a common-power relation between the leading source coefficient and gamma.
+  boundary: Conditional on the reduced q=1, n=3, beta=s chart and exact I-membership hypotheses. It does not supply actual normalizer-chart admission, exclude the remaining equality cases or common-power residual, construct a pair, transfer to q>1, or prove JC2.
+  next_test: Use the next and lower coefficient equations of J(P,W)=h*kappa*Q^(h-1) together with exact I-membership to exclude or construct the remaining cases; the top ODE alone admits coefficient-level data.
+  review: research/coord-20260924/queue/w16/terminal-keyform/review-luna/review.md
+  evidence_refs: [W16_EXACT_J_KEYFORM_REDUCTION]
+  files:
+  - research/coord-20260924/queue/w16/terminal-keyform/result.md
+  - research/coord-20260924/queue/w16/terminal-keyform/freeze.json
+  - research/coord-20260924/queue/w16/terminal-keyform/review-luna/review.md
 - id: W16_INTEGRALITY
   status: OPEN
   sharpness: L2
   wall: unknown
   statement: Test a coefficient-sensitive global two-chart algebra mechanism for actually admitted W16 charts; seek literal-ring integrality or a lawful descent, not finite-jet agreement.
-  boundary: Reviewed all-degree q=1 results give the exact same-field source/chart intersection, show both source-only and chart-only conductors vanish, and reduce the selected n=3,beta=s exact-J case by legal shears to a coprime nondividing key form. The ordinary target-relative conductor also vanishes conditionally for an actual Keller chart. None of this derives literal C[A,B]-integrality, excludes the terminal key form, or covers q>1; universal source coverage remains open.
-  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION]
-  next_test: Exclude or construct the terminal coprime nondividing key-form case using exact source coefficients and I-membership, with separate actual-normalizer admission for any chart claim. Do not retry pair-only or ordinary target-conductor saturation, infer literal integrality, or transfer the q=1 same-field calculation to q>1.
+  boundary: Reviewed all-degree q=1 results give the exact same-field source/chart intersection, show both source-only and chart-only conductors vanish, and reduce the selected n=3,beta=s exact-J case by legal shears to a coprime nondividing key form. The ordinary target-relative conductor also vanishes conditionally for an actual Keller chart. No general terminal key-form exclusion or literal C[A,B]-integrality is proved; the reviewed coefficient checkpoint excludes only the lower-bound equality with deg_s(r)=d. The remaining key-form cases, q>1 and universal source coverage stay open.
+  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT]
+  next_test: 'Use lower coefficient equations and exact I-membership to handle the residual after the reviewed degree-floor checkpoint: equality with deg_s(r)<d, and the strict-degree common-power case. Keep actual normalizer admission separate; do not retry pair-only or ordinary target-conductor saturation, infer literal integrality, or transfer the q=1 calculation to q>1.'
   output: research/coord-20260924/queue/w16
   controls: The reviewed all-target-moment/arbitrary-jet control is still nonintegral; its full determinant is not constant. Any invariant also satisfied there is insufficient. Negative-definite graphs give analytic contraction, not the algebraic contraction needed for a key-form criterion.
   consumer: Universal integral u would feed the retained-reciprocal contradiction, but the full singular-source entrance and literal-ring scopes must be reconciled, not inferred from recorded dependencies.

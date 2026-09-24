@@ -30,6 +30,13 @@ case for the selected n=3, beta(s)=s chart by legal target shears. W16 remains
 open at its coprime nondividing residual; this result neither supplies chart
 admission nor transfers to q>1.
 
+A fresh reviewed terminal-key-form checkpoint gives
+d*(hk-h-k)+1 <= deg_t(Q^h-(beta^h/alpha^k)P^k) < dhk and excludes the
+lower-bound equality when deg_s(r)=d. The top ODE alone has coefficient-level
+solutions, so the next useful step is to combine lower coefficient equations
+with exact I-membership; the remaining equality and strict-degree cases stay
+open.
+
 For m=9, a fresh reviewed source-tree argument rules out the exact paired
 M0/M1 incidence rows on a single normalizer prime. The lane remains open for
 separate-prime assignments and alternative complete incidence ledgers.
