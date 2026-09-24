@@ -243,15 +243,27 @@ nodes:
   statement: Exclude the reviewed degree-three m=9 equation profile's two selected simple-root incidences from lying on one actual normalizer prime B over Gamma3.
   result: In the original source completion, M0 and M1 are created over distinct smooth points of E. Boundary point blowups preserve a tree, so E is the only possible common neighbor; its generic target-coordinate orders are (-2,-3), excluding it from the finite normalizer. The exact full-contact rows require the same C_B to meet M0 and M1, so that paired single-B profile is impossible.
   boundary: This excludes only those two selected rows on one B under the reviewed split-chart and source-prime correspondence hypotheses. It permits different B primes and all alternative complete incidence ledgers; there is no m=9 or JC2 exclusion.
-  next_test: Classify the complete source-incidence table across all B primes, especially the case where the selected M0 and M1 rows lie on different B's, and retain every rho,T,beta,k term.
+  next_test: 'The reviewed two-slot equation ledger satisfies the complete curve-level constraints with M0 and M1 separate. Determine whether that profile can be realized by two distinct actual finite-normalizer primes; if so, its residue degrees force mu>=6. Retain every rho,T,beta,k term and the original source incidence.'
   review: research/coord-20260924/queue/contact/m9-source-incidence/review-luna-low/review.md
-  evidence_refs: [ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY]
+  evidence_refs: [ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_SPLIT_PRIME_LEDGER]
   files:
   - research/coord-20260924/queue/contact/m9-source-incidence/result.md
   - research/coord-20260924/queue/contact/m9-source-incidence/candidate.patch
   - research/coord-20260924/queue/contact/m9-source-incidence/freeze.json
   - research/coord-20260924/queue/contact/m9-source-incidence/review-luna-low/review.md
   - research/coord-20260924/queue/contact/m9-source-incidence/review-luna-low/freeze.json
+- id: ROW8C_M9_SPLIT_PRIME_LEDGER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether the full m=9 root/contact/Riemann-Hurwitz equations permit the two selected simple-root incidences on separate degree-three curve slots after the same-prime source-tree prohibition.
+  result: Two complete degree-three maps q_0(u)=a+u^3 and q_1(v)=b+v^3, with a and b selected simple roots of the respective root sets, satisfy every displayed pointwise identity, full contact sum, and separate per-slot Riemann-Hurwitz budget. If these slots are realized by distinct actual normalizer primes of residue degree three, the generic DVR degree formula forces mu>=6.
+  boundary: This is an equation-level curve ledger, not two actual finite-normalizer primes or a Keller source. It proves no across-prime source-incidence theorem, mu bound, m=9 exclusion, or JC2 result.
+  next_test: Determine whether an actual source can realize the two marked degree-three primes and every assigned root/component term, or prove a source-level obstruction (including a mu<6 bound).
+  review: research/coord-20260924/queue/contact/m9-split-prime/review-luna-max/review.md
+  evidence_refs: [ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M9_SOURCE_BOUNDARY_RH]
+  files:
+  - research/coord-20260924/queue/contact/m9-split-prime/result.md
+  - research/coord-20260924/queue/contact/m9-split-prime/freeze.json
+  - research/coord-20260924/queue/contact/m9-split-prime/review-luna-max/review.md
 - id: G14_ADMISSION
   status: OPEN
   sharpness: L2

@@ -38,8 +38,10 @@ with exact I-membership; the remaining equality and strict-degree cases stay
 open.
 
 For m=9, a fresh reviewed source-tree argument rules out the exact paired
-M0/M1 incidence rows on a single normalizer prime. The lane remains open for
-separate-prime assignments and alternative complete incidence ledgers.
+M0/M1 incidence rows on a single normalizer prime. A second fresh review now
+confirms a complete equation-level split ledger on two degree-three curve
+slots; if realized by two actual primes it requires mu>=6. Actual prime
+realization and all-source incidence remain open.
 
 The exact m=7 carrier now has a reviewed line-divisor identity, complete
 finite-normalizer pullback ledger, and positive-xy capacity lower bound. Its

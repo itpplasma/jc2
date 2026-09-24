@@ -1,0 +1,80 @@
+{
+  "base_commit": "3450a34d4f6a132eb9520a61b72d3ab3b33fd60b",
+  "candidate": "research/coord-20260924/queue/contact/m9-split-prime/result.md",
+  "candidate_sha256": "bc5da39bd4487b5191205afa058eb0c1b02129e5298ee37b7025a8afebe8ee30",
+  "worktree_content_digest": "bc5da39bd4487b5191205afa058eb0c1b02129e5298ee37b7025a8afebe8ee30",
+  "review_status": "pending",
+  "claim_scope": "Two degree-three curve maps with complete separate root fibers, pointwise full-J values, complete contact sums, per-prime RH budgets, and non-paired M0/M1 tree markings. No actual normalizer primes or Keller source are constructed.",
+  "inputs": [
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md",
+      "sha256": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1",
+      "use": "Frozen root data and complete one-prime curve-level equations."
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md",
+      "sha256": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1",
+      "use": "Independent audit of the one-prime curve profile and its scope."
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/candidate.patch",
+      "sha256": "b44aa72161cd2d7b3f4e745a274d9a189b711c92eee06cd66c0a2e57001b1beb",
+      "use": "Frozen candidate patch underlying the reviewed all-root result."
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/result.md",
+      "sha256": "c60f3eec09edbdf906c9e1948a9960e11456ba3587b09ae2c57ad632c7b27213",
+      "use": "Pointwise full-J identity and complete local contact constraints."
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/review-luna-max/review.md",
+      "sha256": "b668ca9402bc5040b29b9f8595dd954bc04809b7a7e7f14bc721eebec17ac63d",
+      "use": "Independent audit of the pointwise identity and marked-prime consequence."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+      "use": "Actual-prime rationality, per-prime RH, and full contact scope."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+      "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097",
+      "use": "Independent audit of the source-boundary RH result."
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-source-incidence/result.md",
+      "sha256": "a62f3278edfb682f7c6159f02293ab9f88ede70d7f88ee62b01cac5f4983d074",
+      "use": "Single-B source-tree no-go and exact paired marked rows."
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-source-incidence/candidate.patch",
+      "sha256": "96a8dfcb2269f13cc2b880e3344f3f2b0ffe97b5289fb63894a52055a4fe1252",
+      "use": "Frozen candidate patch underlying the paired-incidence result."
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-source-incidence/review-luna-low/review.md",
+      "sha256": "3beb9ee889646accba85b3a284bb13501e79817de7db1a854b8fc6dc6a03f807",
+      "use": "Independent audit that the tree result forbids only one prime carrying both marks."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md",
+      "sha256": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2",
+      "use": "Actual source chart and distinct M0/M1 centers on E."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md",
+      "sha256": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94",
+      "use": "Independent audit of the actual source-chart input."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md",
+      "sha256": "125db6cc2ec6e621db9bf10560aa71fdf3f0d719bf1d6554f444ecd30b9e4f66",
+      "use": "Exact target pencil and m=9 root pattern."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md",
+      "sha256": "62c8c6a198ae2c2e3c0a063fa1db82c8207956b8211f6db71ac70f7a4823b9e8",
+      "use": "Independent audit of the target root-pattern data."
+    }
+  ]
+}
