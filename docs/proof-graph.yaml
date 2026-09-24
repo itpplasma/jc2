@@ -24642,6 +24642,91 @@ nodes:
   - research/coord-20260924/row8c-connector-frame/candidate.patch
   - research/coord-20260924/row8c-connector-frame/source-manifest.json
 
+- id: C_20260924_UFC_G10D_SURFACE_VS_RESTRICTION_CRITICALITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/strategy-execution/G10d-actual-source-boundary/review-luna/review.md
+  lane: NORMALIZATION-SOURCE
+  depends_on:
+  - C_20260924_UFC_LEWEBER_BOUNDARY_PROFILE
+  statement: >-
+    Test whether G10b's absence of a critical point of the surface morphism
+    on the one-component polar divisor E forces the restricted map P|E to
+    have degree one.
+  result: >-
+    Le-Weber distinguishes surface criticality from ramification of P|E;
+    its degree-one condition applies only to strong common dicriticals.
+    A smooth surface projection with a degree-two graph restriction is an
+    exact differential countercontrol to the proposed implication.
+  boundary: >-
+    This refutes only the degree-one inference from the stated Le-Weber
+    hypothesis. It is not a polynomial-pencil model, actual Keller source,
+    G09 exclusion, or JC2 result. The formal d_E=1 scalar assignment remains
+    a possible specialization, not a forced degree.
+  files:
+  - research/coord-20260924/strategy-execution/G10d-actual-source-boundary/result.md
+  - research/coord-20260924/strategy-execution/G10d-actual-source-boundary/review-luna/review.md
+
+- id: C_20260924_UFC_G10C_FORMAL_SCALAR_LEDGER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/strategy-execution/G10c-leweber-residual/review-luna-v3/review.md
+  lane: NORMALIZATION-SOURCE
+  depends_on:
+  - C_20260924_UFC_G10D_SURFACE_VS_RESTRICTION_CRITICALITY
+  - C_20260924_UFC_TARGET_POLAR_DICTIONARY
+  statement: >-
+    Test the cited Le-Weber restrictions and G08 scalar identities on the
+    conditional G10b profile using the explicit specialization
+    d_P(E)=d_Q(E')=1 and counting the common strong divisor D once as an
+    actual missing prime.
+  result: >-
+    The formal assignment satisfies the displayed polar, signed
+    source-degree, missing-prime and Euler scalar identities with the
+    corrected D classification. Hence those identities alone do not
+    contradict this chosen degree-one specialization.
+  boundary: >-
+    G10b does not force d_P(E)=1 or d_Q(E')=1; the target-polar terms are
+    q_E d_P(E) and p_E' d_Q(E'). The table is not a global normalizer or
+    polynomial Keller-source realization. G09 and JC2 remain open.
+  files:
+  - research/coord-20260924/strategy-execution/G10c-leweber-residual/result-v3.md
+  - research/coord-20260924/strategy-execution/G10c-leweber-residual/freeze-v3.json
+  - research/coord-20260924/strategy-execution/G10c-leweber-residual/review-luna-v3/review.md
+  - research/coord-20260924/strategy-execution/G10c-leweber-residual/result-v2.md
+  - research/coord-20260924/strategy-execution/G10c-leweber-residual/review-luna-v2/review.md
+  - research/coord-20260924/strategy-execution/G10c-leweber-residual/freeze-v2.json
+  - research/coord-20260924/strategy-execution/G10c-leweber-residual/result.md
+  - research/coord-20260924/strategy-execution/G10c-leweber-residual/review-luna/review.md
+  - research/coord-20260924/strategy-execution/G10c-leweber-residual/freeze.json
+  - research/coord-20260924/strategy-execution/G10d-actual-source-boundary/result.md
+  - research/coord-20260924/strategy-execution/G10d-actual-source-boundary/review-luna/review.md
+
+- id: C_20260924_ROW8C_MULTICHART_COEFFICIENT_CONTACT_RESTRICTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md
+  lane: ROW8C-SAME-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_ROOT_TO_ACTUAL_MISSING_PRIME
+  - C_20260923_ROW8C_SPLIT_FIRST_FREE_PRIMES
+  statement: >-
+    On the literal split-first-free original-plane carrier, under the exact
+    pole/leading-coefficient and complete same-output active-projection
+    hypotheses, use the same polynomial pair and full Jacobian at the two
+    actual first-exceptional primes.
+  result: >-
+    Simultaneous regularity forces the three shared polynomial coefficient
+    identities in the common chart. If the two actual split image cubics are
+    distinct, their common-infinity contact is exactly m=7 or m=9.
+  boundary: >-
+    Arbitrary row-8c source admission and the projection hypotheses remain
+    unproved. The m=9 endpoint survives; there is no source-side divisor
+    correspondence to Gamma_3, no exact G17 inputs, and no row-8c or JC2
+    conclusion.
+  files:
+  - research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md
+  - research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/candidate.patch
+  - research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/freeze.json
+  - research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

@@ -8458,3 +8458,22 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   their permutations, transported labels and the charged orbit-join cost in
   one source ([packet](../coord-20260924/row8c-connector-frame/result.md),
   [review](../research/coord-20260924/row8c-connector-frame/review-luna/review.md)).
+
+## 24 September 2026: reviewed G10 and multichart source restrictions
+
+- **Surface noncriticality does not force a degree-one restriction.** Le-Weber
+  excludes degree one only on a strong common dicritical. G10b's one-component
+  survivor has no critical point of the surface map on E, which does not imply
+  that P|E is unramified. Keep d_E in the G08 polar sum. G10c's d_E=d_E'=1
+  table survives only as a formal scalar specialization, not a forced source
+  profile ([G10d correction](../research/coord-20260924/strategy-execution/G10d-actual-source-boundary/result.md),
+  [review](../research/coord-20260924/strategy-execution/G10d-actual-source-boundary/review-luna/review.md),
+  [G10c v3](../research/coord-20260924/strategy-execution/G10c-leweber-residual/result-v3.md),
+  [review](../research/coord-20260924/strategy-execution/G10c-leweber-residual/review-luna-v3/review.md)).
+- **The split row-8c charts have a stronger conditional contact restriction.**
+  The reviewed full-J multichart argument gets three common-coefficient
+  identities and forces distinct split cubic images to have contact 7 or 9.
+  This uses two actual first-exceptional primes and the complete same-output
+  projection condition; it does not admit arbitrary row 8c or exclude the
+  m=9 endpoint ([packet](../research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md),
+  [review](../research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md)).

@@ -1,0 +1,32 @@
+{
+  "task": "G10c v2 repair: count D as actual missing prime in the formal full-normalizer ledger",
+  "base_commit": "baabf6758a012b6841e4b931ce729b1131c8a92f",
+  "context_commit": "67437d63ddfd2cb5b5b9182b9365fee6d95db0a8",
+  "candidate_path": "research/coord-20260924/strategy-execution/G10c-leweber-residual/result-v2.md",
+  "candidate_sha256": "29b95a0aacc5a3787777d32cfba6a9df44cf455f5cef7c1097c673debfa57a8c",
+  "patch_path": "research/coord-20260924/strategy-execution/G10c-leweber-residual/candidate-v2.patch",
+  "worktree_patch_sha256": "91f682d76ba4a4064cc61eece71708feac200284fb6b65311a81b55ebfa89fd0",
+  "changed_inputs": {
+    "research/coord-20260924/strategy-execution/G10c-leweber-residual/result.md": "b14270dbdedb4c6693845a780e4b4b71486cb88e758393138963cb3caf46e087",
+    "research/coord-20260924/strategy-execution/G10c-leweber-residual/freeze.json": "4532094b899b32dffdccd5dbb5824dac448bd8e34075ab8950a05c63fd4d140b",
+    "research/coord-20260924/strategy-execution/G10c-leweber-residual/review-luna/review.md": "25e6c030cfd7f41d11655446487fd3c6c7dacafc1be6925dda43a78befcff108",
+    "review_verdict": "REPAIR; retained unchanged; this v2 awaits a new independent review."
+  },
+  "inputs": {
+    "docs/frontier-index.md": "2979c83877ed5d64992a6fcd01f5e6cf013737951958ad0e7d6e748d101400fa",
+    "PLAN.md": "a46760734d25b37aea3eea9ec3e061c26a71296d83a8df0ebbd00f2d2834d418",
+    "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/result.md": "06aa33c03e73527f52a50f65ae453f7f2daa4c3ecb65ffbfa8855c1a61ac0256",
+    "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/review-luna/review.md": "33848a5b9f64f568f4532ecd196635ea28c0a25cbaef4bead0d4d7344f0f931a",
+    "research/coord-20260924/strategy-execution/G09-generic-projection-sign/result.md": "e228fdaf71aa6d9521ee5919df742c3f6b7fed28249d0e6e3ff4eca68c46cd12",
+    "research/coord-20260924/strategy-execution/G10-actual-source-polar-sign/result.md": "896cf132276a0ed7337c9440adac7d990bb9179a3ffe249423c6858c6b954319",
+    "research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/result.md": "22be379e76a0c4d072625cd0c62411e20a535507aceb36812cb585a09db97e07",
+    "research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/review-luna/review.md": "a437201328efd12a67962f198e42b39e9ca39d88cc1adf671d248e1640102274",
+    "literature/le-weber-1994.pdf": "a12ff5c987b2a9a6993959a610ef64b9f7cb30345773d815e8bd9854f9b93d82"
+  },
+  "repair": {
+    "review_scope": "D is regular and nonconstant for both targets, hence its actual-source valuation is a missing-prime divisor; original ledger omitted it.",
+    "correction": "D is entered once with e=2,f=1,m=1,n_P=n_Q=2; one formal Z has e=f=m=n_P=n_Q=1. Then mu=4; Euler budget 1+2+1=4; each source-coordinate degree is (mu+u*d)+(2+1)=3+3=6."
+  },
+  "conditional_scope": "G10b remains conditional. Corrected scalar ledger and local D double-cover data are not a global normalizer or source realization; the Z branch and simultaneous gluing are not constructed.",
+  "status": "REPAIR addressed by author v2; new independent review requested; no authority edits or status promotion."
+}

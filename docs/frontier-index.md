@@ -53,12 +53,14 @@ completion from local link data, normal generation, a two-component
 sub-complement, finite jets or scalar Euler counts.
 For a distinct-image third component, the reviewed joint-contact theorem
 forces at least `5n` affine intersections with one split cubic when the
-subleading coefficients differ. A fresh reviewed route audit tested affine
-pullback/fibre counts, the all-prime boundary ledger, and G17's joint
-Newton/source-link theorem; none supplies a divisor correspondence to the
-finite intersection divisor on `Γ3`. The equal-coefficient `m=9` endpoint
-also remains untreated. A new source theorem is needed before an upper-bound
-consumer can be retried.
+subleading coefficients differ. The fresh reviewed multichart calculation
+uses both actual first-exceptional primes and the full Jacobian to force the
+split-cubic contact to `m=7` or `m=9` under its exact same-output projection
+hypothesis. The `m=9` endpoint survives. A separate reviewed route audit
+found that affine pullback/fibre counts, the all-prime boundary ledger, and
+G17's joint Newton/source-link theorem do not supply a divisor correspondence
+to the finite intersection divisor on `Γ3`; a new source theorem is needed
+before an upper-bound consumer can be retried.
 
 The alternative UFC route has reviewed G08 signed divisor identities and a
 reviewed G09 criterion: generic direction reduces the target-polar sign to
@@ -69,7 +71,11 @@ failure to a boundary divisor where both source coordinates have poles. G10b
 adds the Le–Weber profile: this polar dicritical must lie on a one-vertex
 noncritical bamboo over a common derivative basepoint, while a distinct
 strong dicritical is common to both outputs with degrees at least two. The
-derivative-curve Bézout budget does not eliminate that profile. The literal R4
+derivative-curve Bézout budget does not eliminate that profile. A reviewed
+Le–Weber scope correction confirms that no critical point of the surface map
+on `E` does not imply that `P|E` has degree one. In G08's polar identity the
+term is `q_E d_E`; the G10c degree-one ledger is only a formal specialization,
+not a consequence of G10b or a global realization. The literal R4
 `(mu,f,r)=(11,2,4)` carrier is closed at its exact reviewed scope, while
 broader R4 and other covering/source profiles remain open. G14's quartic
 consumer and G16's coincident nodal image result are

@@ -109,17 +109,19 @@ forms; R19 remains OPEN with the corrected factor.
   identity when the two split cubics have unequal subleading coefficients.
   It forces at least `5n` affine intersections with one marked cubic. Equal
   coefficients leave a contact order `5<=m<=9`, with a weak bound at `m=9`.
-  No global source-side upper bound has been found, so this is a constraint to
-  consume, not an exclusion.
+  A newer reviewed multichart calculation, under the exact split-face and
+  same-output projection hypotheses, forces the two actual split cubics to
+  have contact `m=7` or `m=9`. It does not exclude `m=9`, give the source-to-
+  `Γ3` divisor bridge, or supply G17's full source-link inputs.
 
 ## Active Luna theorem packages
 
 | Package | Exact checkpoint | Status |
 |---|---|---|
 | Row-8c based frame | For a nontransitive selected family, find a source-derived connector action whose orbit join and pointwise transported-cluster data meet the same consumer; otherwise change the consumer while retaining the full complement. | Fresh review gives `b(S)-1 >= u+K_S`; added loops moving the common fixed set pay a separate support/index cost. No actual marked connector action is supplied. |
-| Row-8c third-component geometry | Supply a source theorem relating the finite intersection divisor on the nonproper component `Γ3` to pullback or complete-normalizer divisors; alternatively exclude the equal-coefficient `m=9` endpoint. Do not retry affine pullback counts, the all-prime capacity ledger, or G17 without that correspondence. | Fresh review rules out those three proposed consumers at their stated inputs; the source-to-`Γ3` divisor bridge and `m=9` remain open |
+| Row-8c third-component geometry | Supply a source theorem relating the finite intersection divisor on the nonproper component `Γ3` to pullback or complete-normalizer divisors; alternatively exclude the equal-coefficient `m=9` endpoint. Do not retry affine pullback counts, the all-prime capacity ledger, or G17 without that correspondence. | Reviewed multichart gluing forces distinct split-cubic contact `m=7` or `9` under its exact source hypotheses. The `m=9` endpoint and source-to-`Γ3` divisor bridge remain open. |
 | G14 singleton admission | Derive the equal-fold/A4 profile from an actual singleton `(4,5)` source, or extend the consumer to other same-ray profiles while preserving the full source action. | A reviewed non-Keller component control has the same `(4,5)` degree ray, one `A4`, and `(1,5)` infinity type but distinct smooth fold values. Component-level S10/Chau data cannot supply the required profile; the missing input must use the actual source and full Jacobian. |
-| UFC generic-projection sign | Exclude or realize the reviewed joint boundary profile: a one-vertex noncritical P-dicritical carrying the Q-pole, over a common derivative basepoint at infinity, plus a distinct strong dicritical common to both outputs of degrees at least two. | G10b narrows the sign failure but does not exclude the profile; the derivative intersection budget and Le–Weber leave it open. |
+| UFC generic-projection sign | Exclude or realize the reviewed joint boundary profile: a one-vertex P-dicritical carrying the Q-pole over a common derivative basepoint at infinity, plus a distinct strong dicritical common to both outputs with restriction degrees at least two. | G10b's surface noncriticality on the polar divisor does not force degree one of its restriction. G10c's `d_E=d_E'=1` table is only a formal scalar specialization; the actual global profile remains open. |
 
 Each lead owns a theorem or a hard lemma with multiple substantive approaches.
 Leads may recursively delegate independent Luna subclaims within the shared
