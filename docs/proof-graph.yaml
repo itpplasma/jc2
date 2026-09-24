@@ -22897,6 +22897,32 @@ nodes:
   - research/coord-20260922/bp1-r6-q3-source-filter/check_resultant.sage
   - research/coord-20260922/bp1-r6-q3-source-filter/review-luna-max/review.md
 
+- id: C_20260924_R7_ODD_ORBIT_CENSUS_CONSUMER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-odd-orbit-r7-consumer/review-luna-max/review.md
+  lane: R7-LOCAL-LINK-CONSUMER
+  depends_on:
+  - C_20260924_R7_ODD_ORBIT_CUSP_PARITY
+  statement: >-
+    On three frozen item-2 Hurwitz census profiles, the named seven-sheet
+    local orbits 7978, 8073 and 1805 have mod-two defect two, while
+    orbit 1806 with (3,2) meridians has defect zero.
+  result: >-
+    The exact reconstructed permutations and an independent Schreier
+    homology oracle agree. The first three exclusions overlap the prior
+    seven-sheet LAT theorem; 1806 remains a zero-defect survivor. The
+    current files have 26 PRE-LAT rows; the older README count 25 was
+    already a contemporaneous miscount, not an omitted orbit.
+  boundary: >-
+    This consumer is conditional on the recorded census. It does not
+    prove actual Keller source placement, census completeness, an
+    odd-primary obstruction for 1806, or general R7 exclusion.
+  files:
+  - research/coord-20260922/bp1-odd-orbit-r7-consumer/result.md
+  - research/coord-20260922/bp1-odd-orbit-r7-consumer/consume.py
+  - research/coord-20260922/bp1-odd-orbit-r7-consumer/witness.c
+  - research/coord-20260922/bp1-odd-orbit-r7-consumer/review-luna-max/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

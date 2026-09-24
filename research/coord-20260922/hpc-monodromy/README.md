@@ -114,7 +114,8 @@ Cost notes:
   exceptions still running are the b=-2/3 controls p27, p28, p30 at mu 17-20. The open points 6 and
   20 are done through mu 24; the order-4 point 13 is done through mu 22 (mu 23-24 running). The
   V/L controls give 0 seeds so far.
-- Item 2: 25 PRE-LAT orbits at mu 8-14 (listed in `.flt`). mu=8 is the SA8 orbit. mu=9 admits only
+- Item 2: 26 PRE-LAT orbits at mu 8-14 (listed in `.flt`; the former 25 was a count error).
+  mu=8 is the SA8 orbit. mu=9 admits only
   (6b,6b), which SA8 excludes, so it is closed modulo the INF/COL inputs. mu 10-11 admit only
   7.7.7+7.7.7. mu=14 types 5+2 and 7 are running.
 - Item 4, all ids at 2 samples x 2 shears (index 9):

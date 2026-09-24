@@ -95,6 +95,11 @@ applies to every transitive odd local `T(2,n)` orbit with a complete
 isolated cusp divisor, regardless of meridian or product cycle type.
 Positive mod-two defect is excluded; zero-defect odd orbits and source
 admission remain OPEN.
+The reviewed consumer of the current item-2 census finds 26 PRE-LAT rows
+(the README's 25 was already a miscount). Its three named `[5]`
+seven-sheet rows have defect two and overlap the existing LAT closure;
+the `[3,2]` orbit 1806 has defect zero and remains OPEN at actual-source
+placement and any stronger link obstruction.
 
 **All-degree trigonal full-complement rule (24 September).** A fresh Luna
 Max review passes `C_20260924_R7_TRIGONAL_FULL_COMPLEMENT_ALL_ACTION`:
