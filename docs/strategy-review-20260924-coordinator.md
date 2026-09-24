@@ -93,6 +93,15 @@ The synthesis of Claude Fable and Opus, the first Astra opinion and round-two
 source audit is recorded in the linked strategy packets. Their useful ideas
 remain conditional candidates; no model consensus changes theorem status.
 
+The separate [Stafford/Navier stall comparison](../research/coord-20260924/repo-stall-lessons/proposal.md)
+supports four execution rules: replace a prescribed witness after a precise
+no-go only when the replacement is still built from the same original source;
+prove the exact consequence consumed instead of a broader machinery package;
+pair a new representation with its nearest adverse control; and verify the
+formal object and imported statement that the consumer actually uses. This is
+a read-only process comparison, not a theorem transfer or independent audit
+of those repositories.
+
 ## Allocation and falsification rules
 
 The active theorem packages and their owners are listed in [PLAN.md](../PLAN.md).
