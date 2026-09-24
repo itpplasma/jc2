@@ -10,28 +10,69 @@ metadata:
   history_rule: Absent live IDs and removed files resolve at the immutable archive commit; never silently use another revision.
   sharpness_rule: Formulation specificity only; not difficulty, distance, success probability, or proof of equivalence.
   keep_prefixes:
-    - AGENTS.md
-    - CLAUDE.md
-    - PLAN.md
-    - .gitignore
-    - .gitmodules
-    - flake.nix
-    - verification.json
-    - docs
-    - scripts
-    - tests
-    - literature
-    - formal
-    - external
-    - research/AGENTS.md
-    - research/a1-20260922
-    - research/a1-20260923
-    - research/autonomous-20260922
-    - research/autonomous-20260924
-    - research/connector-20260923
-    - research/connector-20260924
-    - research/coord-20260922
-    - research/coord-20260924
+  - AGENTS.md
+  - CLAUDE.md
+  - PLAN.md
+  - .gitignore
+  - .gitmodules
+  - flake.nix
+  - verification.json
+  - docs
+  - scripts
+  - tests
+  - literature
+  - formal
+  - external
+  - research/AGENTS.md
+  - research/a1-20260922
+  - research/a1-20260923
+  - research/autonomous-20260922
+  - research/autonomous-20260924
+  - research/connector-20260923
+  - research/connector-20260924
+  - research/coord-20260922
+  - research/coord-20260924
+  last_replenishment:
+    base: 6d683cd8b2b4faf1e1709d9f071f01b1ce06ff53
+    integration_base: 1bf19dc05989d338dc28c557f72a7259b8966e86
+    date: '2026-09-24'
+    evidence_scope: Targeted exact repo proofs/reviews, historical graph and route records already inspected, fresh primary literature, and exact symbolic probes. Not a re-review of every historical theorem.
+    execution: Frontier synthesis in this session. No Luna subagents could be spawned through available tools; no independent mathematical review is claimed.
+    decisions: Preserve three moving packages, gate isolated G14 repetition, add a joint local-multiplicity/residue-map control package and one W16 global-algebra pilot. The new joint package starts after the concurrently reviewed correspondence, not at its already-proved formula. No selection by L level.
+    concurrent_results_consumed:
+    - ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION
+    - ROW8C_M9_SOURCE_DIVISOR_ORDER
+    - ROW8C_M9_CORRESPONDENCE_AUDIT
+    - UFC_NORMALIZER_COMPLETION_VALUATION_NOGO
+    concurrency_note: The prepared refill was not pushed after main advanced. Preserve all four concurrent scoped results and their files; advance the two overlapping checkpoints beyond the now-reviewed pencil/correspondence rather than repeat them.
+    screened_mechanisms:
+    - [finite-normalizer Cartier restriction and norm, consumed then advanced, 'The concurrent correspondence audit supplies the identity; NORMALIZER_DIVISOR_BRIDGE now targets uncontrolled residue-map degrees and other local intersection terms.']
+    - [different/Fitting base-change to marked discriminant, gated reserve, 'G14_ADMISSION; needs G14_GLOBAL_INPUT']
+    - [m9 constant-difference elliptic pencil, consumed then advanced, 'The concurrent pencil classification and named-prime orders are reviewed. ROW8C_CONTACT now targets joint source-fibre constraints, not rediscovery of the pencil.']
+    - [m7 affine intersection and residue-degree budget, inside active, 'NORMALIZER_DIVISOR_BRIDGE; retain other components, bound must beat 2n not obsolete 5n']
+    - [two-chart intersection/conductor saturation, admitted, 'W16_INTEGRALITY; full polynomial intersection rather than jets']
+    - [primitive compactification key forms, restricted pilot, 'W16_INTEGRALITY/OPEN_SURFACE; contraction entrance is not automatic or assumed algebraic']
+    - [relative logarithmic differential lattice, admitted, 'UFC_SIGN; must add cross-branch data beyond determinant and scalar identities']
+    - [relative permutation module and charged connector action, admitted, 'ROW8C_CONNECTOR; actual source relation required before generalization']
+    - [same-action marked quotient, merged, 'ROW8C_CONNECTOR; do not duplicate a second worker']
+    - [source-changing descent with protected marks, reserve, 'SOURCE_AUTOMORPHISM; Stafford is a method analogy, not a transferred theorem']
+    - [dynamical eigenvaluation, reserve, 'VALUATIVE_DYNAMICS; test actual boundary preservation']
+    - [joint Newton/discriminant link constraints, gated reserve, 'NEWTON_LINK; require complete source marks first']
+    - [twisted Alexander invariant of full marked complement, parked, 'Need a source-compatible local system and nontrivial comparison to known local-H1 controls']
+    - [mixed-Hodge or perverse extension of retained local system, parked, 'No precise source obstruction or cheap falsifier yet; not an admitted theorem task']
+    - [tropical elimination with coefficient cancellation, parked, 'Newton support alone has controls; reopen with a coefficient-sensitive global certificate']
+    - [universal Groebner certificate on fixed ansatz, gated reserve, 'POISSON_PAIR only after finite candidate admission; no arbitrary-degree inference']
+    - [all-divisor trace/norm regularity, parked, 'Norm identity alone does not put coefficients into the literal target ring']
+    - [dual/SOS certificates for finite orbit budgets, parked, 'Existing scalar passports survive; only useful after new source equations']
+    - [positive-characteristic deformation then lift, parked, 'Characteristic-p counterexamples and inseparability forbid a naive transfer; need char0 certificate']
+    - [Bodin-Tibar deformation across fold collision, rejected as automatic bridge, 'Atypical-value count changes; theorem does not identify the required based action']
+    - [Artin approximation implies global polynomial source, rejected, 'Formal approximation does not remove retained affine poles or supply global polynomiality']
+    - [raw support-width bound from finite marks, rejected, 'Marked shears preserve finite data while inflating coordinate-dependent width']
+    - [more pointwise G14 Jacobian jets, rejected, 'Formal distinct-fold control survives; need a relation between different marked points']
+    - [B0 pointwise nonpositive adjunction sign, gated not routine, 'Existing review makes it a source-global exclusion, not a local inequality']
+    - [pure Euler/Bezout/dual-graph squeeze, rejected, 'Existing scalar controls and analytic/algebraic contraction distinction prevent this inference']
+    - [degree-eight continuation of connector census, rejected as default, 'No uniform bound or new consumer; complete one-cusp seven-sheet result does not justify unbounded census']
+    probes: tests/test_replenishment_probes.py reproduces pencil/discriminant/norm checks. They are symbolic calibrations, not full Keller-source realizations.
 nodes:
 - id: INVERSE_THEOREM
   status: OPEN
@@ -51,60 +92,70 @@ nodes:
   wall: unknown
   statement: Construct an actual source-marked full-complement connector action with a valid consumer, or replace that consumer.
   boundary: The seven-sheet (3)(3)(1) one-cusp family is excluded at scope; arbitrary degrees, types and multiple-cusp fibres remain. The whole package is not a finite classification.
-  next_test: Identify a source-derived invariant charging connector movement rather than another unaffordable transitive-subset census.
+  next_test: Construct a relative permutation-module or path-groupoid obstruction that charges the action of connector loops on the protected core. Start with an actual based source relation, then test the known six-sheet correction-word control; do not enlarge the seven-sheet census.
   output: research/coord-20260924/queue/connector
   files:
   - research/coord-20260924/row8c-connector-frame/result.md
   - research/coord-20260924/row8c-connector-frame/review-luna/review.md
   - research/coord-20260924/row8c-connector-orbit-join/degree7-classification/result.md
   - research/coord-20260924/row8c-connector-orbit-join/degree7-classification/review-luna-max/review.md
+  controls: Conjugating paths are not extra generators. Added loops move the common fixed core and must pay their cost. A groupoid reformulation without a new actual-source relation is just renaming the missing connector.
+  consumer: Seek a replacement for the saturated affordable-core consumer; retain all components and the same original action.
+  reopen_or_stop: No second packet until an explicit source relation or a new charged invariant distinguishes a previously surviving action.
 - id: ROW8C_CONTACT
   status: OPEN
   sharpness: L3
   wall: unknown
   statement: Exploit the actual m=7 or m=9 split-cubic restriction, with every active component retained.
-  boundary: The m=9 pencil has only the two marked singular finite fibers, so its restriction to the rational third component is nonconstant. Full-J orders are three at the two named actual primes. The complete normalizer divisor formula leaves the map degree and all other local terms uncontrolled; m=9, m=7 and row 8c remain open.
-  evidence_refs:
-  - ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION
-  - ROW8C_M9_SOURCE_DIVISOR_ORDER
-  - ROW8C_M9_CORRESPONDENCE_AUDIT
-  next_test: Derive source-global constraints on the degree of each boundary map and every weighted local term in the complete Gamma3 divisor sum, or give a different source-specific m=9 consumer.
+  boundary: 'The actual multichart source has m=7 or m=9. The m=9 pencil classification and named-prime order-three calculation are now reviewed; neither controls every branch. The earlier unequal-coefficient 5n bound is unavailable: at m=7 the generic contact bound is 2n, and at m=9 it is vacuous. The degree of H on Gamma3 and other weighted local terms remain uncontrolled.'
+  next_test: Starting from the reviewed paired nodal fibres H=0 and H=-kappa and nonconstant H on Gamma3, derive a genuinely joint source-fibre restriction beyond their local orders and degree sums. Test whether critical-fibre incidence or the globally framed normal data constrains the remaining branch contributions. Keep the m=7 case separate. Do not reprove the pencil or infer all-branch triplicity from M0,M1 alone.
   output: research/coord-20260924/queue/contact
   files:
   - research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md
   - research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md
   - research/coord-20260924/strategy-execution/row8c-third-component-geometry/result.md
   - research/coord-20260924/strategy-execution/row8c-intersection-budget/review-luna/review.md
+  - tests/test_replenishment_probes.py
   - research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md
-  - research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md
   - research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-freeze.json
+  - research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md
   - research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md
-  - research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md
   - research/coord-20260924/row8c-m9-endpoint/source-divisor/freeze.json
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md
   - research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md
-  - research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md
   - research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-freeze.json
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md
+  probe: The normalized pencil F=16Y^2-16X^3+24X^2-9X has critical values -1 and 0. The local symbolic replay is calibration of the concurrently reviewed result, not a new exclusion. All-branch triplicity, if proved, gives the existing conditional cube contradiction; divisibility of total degree alone does not.
+  controls: The target pencil itself is legitimate and cannot be excluded by target geometry alone. Other components can create escaping fibre behaviour; the two marked cubics are not the whole nonproper support.
+  consumer: New joint source-fibre information feeds the m=9 cube/ramification consumer only with complete branch hypotheses. It does not close m=7 or unrestricted row 8c.
+  review: pending
+  evidence_refs:
+  - ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION
+  - ROW8C_M9_SOURCE_DIVISOR_ORDER
+  - ROW8C_M9_CORRESPONDENCE_AUDIT
 - id: G14_ADMISSION
   status: OPEN
   sharpness: L2
   wall: approaching
   statement: Derive an actual-source marked critical-value relation, or extend the full-action consumer beyond equal-fold profiles.
-  boundary: Component data, divisor orders and pointwise first normal Jacobian jets do not force equal fold values.
-  next_test: Find a globally defined discriminant/normal-section relation; do not rerun local order or first-jet tests.
+  boundary: 'Gated reserve: do not repeat the exhausted degree/order/first-normal-jet attack. The isolated-A4 and full based-meridian profile conditions remain additional obligations.'
+  next_test: After a new global input passes review, compare Disc_t(p(t)-X) with the actual finite-normalizer different/conductor and its marked residue maps. A repeated discriminant root encodes equal fold values; local first jets do not.
   output: research/coord-20260924/queue/g14
   files:
   - research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/result.md
   - research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/review-luna/review.md
   - research/coord-20260924/strategy-execution/G14-quartic-profile-admission/review-luna-max/review.md
+  start_requires: [G14_GLOBAL_INPUT]
+  probe: The archived component control has discriminant -256*X*(X+9)*(3X-5)/3, with distinct smooth-fold values -9 and 5/3.
+  controls: Do not use Bodin-Tibar to merge fold values while changing the number of atypical values. Its hypotheses do not give an automatic based-action transport.
+  primary_sources: [STACKS02RS, BODINTIBAR]
 - id: UFC_SIGN
   status: OPEN
   sharpness: L3
   wall: unknown
   statement: Exclude or realize positive gradient-ideal order on a target-polar divisor of an actual Keller source.
-  boundary: G10b leaves restriction degrees and cross-branch compatibility unbounded. A reviewed formal control shows that normalizer membership, the valuation norm, and the cited scalar ledger alone force no added polar restriction; completion divisors are not universal normalizer-membership valuations. This control is not a global normalizer or Keller source.
-  evidence_refs:
-  - UFC_NORMALIZER_COMPLETION_VALUATION_NOGO
-  next_test: Derive a source-specific relation between completion divisors and actual missing primes, or a same-source restriction-degree/cross-branch theorem that fails on the rational full-J control.
+  boundary: The reviewed G10b geometry leaves restriction degrees and cross-branch compatibility unbounded. The concurrent formal scalar/norm control supplies no global normalizer, but shows that membership/norm/scalar equations alone add no restriction. Completion divisors cannot be added as universal normalizer-membership valuations.
+  next_test: Test the relative logarithmic differential lattice of both outputs on one resolved source for a genuine cross-branch extension/saturation constraint, retaining all restriction degrees q_E*d_E. Establish a source-specific comparison with actual missing primes. The relation must distinguish the new formal scalar/norm control as well as rational full-J data; neither determinant equality nor arbitrary completion-valuation membership is new information.
   output: research/coord-20260924/queue/ufc
   files:
   - research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/result.md
@@ -112,9 +163,180 @@ nodes:
   - research/coord-20260924/strategy-execution/G10d-actual-source-boundary/review-luna/review.md
   - research/coord-20260924/strategy-execution/G10c-leweber-residual/review-luna-v3/review.md
   - research/coord-20260924/UFC-cross-component-gluing/result.md
-  - research/coord-20260924/UFC-cross-component-gluing/review-luna-low/review.md
   - research/coord-20260924/UFC-cross-component-gluing/freeze.json
   - research/coord-20260924/UFC-cross-component-gluing/candidate.patch
+  - research/coord-20260924/UFC-cross-component-gluing/review-luna-low/review.md
+  controls: A local determinant/Smith-invariant sum is only J=1 again. Surface noncriticality does not imply degree one on E. G10c supplies a compatible scalar specialization, not a global source. The concurrent identity-automorphism countercontrol forbids intersecting with every completion DVR as a normalizer-membership test.
+  consumer: The sign is an intermediate target; UFC_CONSUMPTION still must turn it into a full global contradiction.
+  primary_sources: [LW94, BGV11]
+  reopen_or_stop: Stop if the proposed lattice relation reduces to the signed G08 identities. Continue only with a new global extension/saturation condition absent from the controls.
+  evidence_refs: [UFC_NORMALIZER_COMPLETION_VALUATION_NOGO]
+- id: W16_INTEGRALITY
+  status: OPEN
+  sharpness: L2
+  wall: unknown
+  statement: Test a coefficient-sensitive global two-chart algebra mechanism for actually admitted W16 charts; seek literal-ring integrality or a lawful descent, not finite-jet agreement.
+  boundary: Admitted as one exploratory global-algebra pilot, not because L2 means easier. Mondal 4.1 applies to a primitive analytic compactification only after its entrance is proved. Contracting everything except a missing prime is NOT automatic and may already force the desired contradiction; stop that variant if it only restates integrality.
+  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE]
+  next_test: Write the exact intersection of the source-open and Kummer-chart polynomial algebras in the same field. Test a conductor/key-form saturation obstruction on the retained-pole control before an all-degree argument. Reconstruct W16_SCOPE_ASSEMBLY in parallel inside this package.
+  output: research/coord-20260924/queue/w16
+  controls: The reviewed all-target-moment/arbitrary-jet control is still nonintegral; its full determinant is not constant. Any invariant also satisfied there is insufficient. Negative-definite graphs give analytic contraction, not the algebraic contraction needed for a key-form criterion.
+  consumer: Universal integral u would feed the retained-reciprocal contradiction, but the full singular-source entrance and literal-ring scopes must be reconciled, not inferred from recorded dependencies.
+  primary_sources: [BGV11, MONDAL41]
+  files:
+  - research/autonomous-20260922/singular-chart/review-luna/review.md
+  - research/a1-20260922/frontier-max/review-luna-20260922/review.md
+  review: pending
+  reopen_or_stop: Continue only with a new exact full-polynomial relation or a precise mechanism no-go; no longer finite jet/coprime/(4,6) census.
+- id: B0_GLOBAL_SIGN
+  status: OPEN
+  sharpness: L3
+  wall: approaching
+  statement: Prove the global cross-factor divisor sign at the complete literal RNS source, not independently on each factor.
+  evidence_refs: [B0_20260920_CROSS_FACTOR_ADJUNCTION_SIGN]
+  next_test: Identify a cross-factor invariant that distinguishes the full Keller pair from arbitrary-order local controls.
+  output: research/coord-20260924/queue/b0
+  start_requires: [B0_NEW_GLOBAL_INPUT]
+  boundary: The archived 52-luna-review-adjunction-sign-strata says Delta=e/gcd(e,I)-1 at clean points and positive finite ramification survives the known identities. This is a source-global exclusion target, not an easy L3 local sign lemma.
+  controls: Local full-J, one-factor and arbitrary finite-jet arguments have explicit controls. Reopen only with a genuinely new joint factor/global boundary relation.
+  files: [research/frontier-parallel-20260920/B0/52-luna-review-adjunction-sign-strata.md]
+- id: POISSON_PAIR
+  status: OPEN
+  kind: counterexample
+  sharpness: L3
+  wall: unknown
+  statement: Construct an exact genuinely mixed bracket-one pair in the native surface ring and check the polynomial decoder.
+  boundary: Excluding this fixed surface family is not a proof of unrestricted JC2.
+  evidence_refs: [POISSON_BRACKET_ONE, X2_SURFACE_DECODER]
+  next_test: 'Gate first: specify one exact mixed native ansatz outside the recorded two-layer/critical families and a decoder/membership checker. No blind degree enlargement.'
+  output: research/coord-20260924/queue/poisson
+  start_requires: [POISSON_CANDIDATE_ADMISSION]
+- id: UFC_JOINT_GLUING
+  status: OPEN
+  sharpness: L2
+  statement: Derive a new two-output, cross-component extension restriction on one complete normalizer.
+  next_test: Do not dispatch separately; joint divisor mapping and differential compatibility have distinct owners above.
+  files: [research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/result.md]
+  output: research/coord-20260924/queue/joint-gluing
+  lifecycle: merged
+  merged_into: [NORMALIZER_DIVISOR_BRIDGE, UFC_SIGN]
+- id: MARKED_QUOTIENT
+  status: OPEN
+  sharpness: L2
+  statement: Construct a quotient through which the actual complete source action factors on one surviving support class.
+  next_test: A new source-faithful quotient is a candidate method inside the connector package, not another parallel duplicate.
+  output: research/coord-20260924/queue/marked-quotient
+  lifecycle: merged
+  merged_into: [ROW8C_CONNECTOR]
+- id: SOURCE_AUTOMORPHISM
+  status: OPEN
+  sharpness: L2
+  statement: Find a legal all-word source normalization with a decreasing invariant and full mark preservation.
+  next_test: Seek a protected-data source-changing operation with a proved invariant; full-J and all marks must survive every step. High-shear subgroup normal form or existence of a complexity minimum is not descent.
+  files: [research/connector-20260924/marked-shear-normal-form/proof.md]
+  output: research/coord-20260924/queue/source-normalization
+  primary_sources: [STAFFORD_PATTERN]
+- id: NEWTON_LINK
+  status: OPEN
+  sharpness: L2
+  statement: Supply complete nonproper support and both source links in one frame before importing Newton/link restrictions.
+  next_test: Produce the missing source marking; do not infer it from Chau ratio alone.
+  output: research/coord-20260924/queue/newton-link
+  start_requires: [NEWTON_SOURCE_MARKS]
+  primary_sources: [ACM03]
+- id: OPEN_SURFACE
+  status: OPEN
+  sharpness: L1
+  statement: Test one named finite-etale/log-surface implication on a surviving actual carrier.
+  next_test: Test whether a proposed contraction is algebraic, not merely analytic, and retains the actual source. The pseudo-plane and same-dual-graph/different-algebraicity controls are mandatory.
+  output: research/coord-20260924/queue/open-surface
+  primary_sources: [MONDAL41]
+- id: KALIMAN_NODROP
+  status: OPEN
+  sharpness: L3
+  wall: proved
+  lifecycle: parked
+  statement: No finite fibre has compact genus drop in the admitted Kaliman direction.
+  evidence_refs: [C_20260922_KALIMAN_GENUS_DROP_EXCLUSION]
+  next_test: Reopen only with a named new source-global ingredient, not another counting or denominator reformulation.
+- id: W16_SCOPE_ASSEMBLY
+  status: OPEN
+  statement: Reconstruct universal source coverage and the retained-reciprocal/inverse composition at precisely the proposed W16 theorem scope.
+- id: RNS_SCOPE_ASSEMBLY
+  status: OPEN
+  statement: Reconstruct the universal reduction to the exact B0/RNS carrier and terminal descent, including all boundary cases.
+- id: UFC_CONSUMPTION
+  status: OPEN
+  statement: Prove the completed global contradiction from a sign theorem; do not assume sign alone proves JC2.
+- id: ROW8C_TOPO_SCOPE
+  status: OPEN
+  statement: Certify coverage and charged connector action in the full based consumer on the complete row-8c source.
+- id: ROW8C_GEOM_CONSUMPTION
+  status: OPEN
+  statement: Supply the finite-intersection upper bound/divisor bridge and cover both m=7 and m=9.
+  requires:
+    any:
+    - all:
+      - NORMALIZER_DIVISOR_BRIDGE
+      - unknown: source-specific-intersection-upper-bound
+    - unknown: paired-fibre-source-obstruction-for-both-remaining-cases
+- id: G14_SCOPE_ASSEMBLY
+  status: OPEN
+  statement: Verify all G14 profile hypotheses and actual full-action transport for the admitted source.
+- id: POISSON_DECODE_VERIFY
+  status: OPEN
+  statement: Verify native polynomial membership, exact constant Jacobian and noninvertibility of the constructed decoded pair.
+- id: NORMALIZER_DIVISOR_BRIDGE
+  status: OPEN
+  sharpness: L2
+  wall: unknown
+  statement: Constrain the uncontrolled residue-map degrees and all nonmarked local intersection terms in the now-reviewed complete finite-normalizer divisor correspondence.
+  next_test: At each normalized point above a zero of H or H+kappa on Gamma3, retain the residue-map ramification, every total-transform coefficient and retained/missing branch. Derive a pointwise source restriction or a global bound on the uncontrolled terms. To descend triplicity, show the relevant residue ramification is prime to three or otherwise account for it; a total-degree congruence is insufficient. Finite restriction comes from the actual finite normalizer map, not from generic finiteness of curves alone.
+  consumer: A proved pointwise multiplicity bound could activate the existing m=9 conditional cube contradiction; the m=7 case needs its own bound. A separate critical-value adapter would still be required for G14. Do not count the correspondence identity as root closure.
+  controls: 'The two named order-three primes do not exhaust the divisors. Ramification can manufacture triplicity: t=z^3 pulls t=0 back with order three although t has a simple zero. Thus a norm formula or degree divisible by three does not prove pointwise triplicity downstairs. The target-only degree-four control is not a Keller source.'
+  probe: Known exact pullback/norm identities are now reviewed inputs. Calibration t=z^3 exposes the missing residue-ramification factor in any downstairs triplicity inference.
+  primary_sources: [STACKS02RS]
+  files:
+  - research/coord-20260924/strategy-execution/row8c-intersection-budget/review-luna/review.md
+  - research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/review-luna/review.md
+  - tests/test_replenishment_probes.py
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/freeze.json
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-freeze.json
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md
+  output: research/coord-20260924/queue/normalizer-divisors
+  subtasks: Luna lead owns the complete map; optional separate residue-map lemma, local conductor correction and hostile normalization controls. Fresh review before any source-bound use.
+  reopen_or_stop: No further packet proving only the correspondence, norm identity or scalar degree balance. Continue only with new control of residue maps/local terms beyond the concurrent audit.
+  evidence_refs: [ROW8C_M9_CORRESPONDENCE_AUDIT, ROW8C_M9_SOURCE_DIVISOR_ORDER]
+- id: VALUATIVE_DYNAMICS
+  status: OPEN
+  sharpness: L2
+  wall: unknown
+  statement: Test whether an eigenvaluation/dynamically stable compactification gives a joint invariant for the actual polynomial Keller map and its missing boundary.
+  next_test: Derive the exact action on relevant divisorial valuations with no unproved extension of the marked source; identify which Favre-Jonsson hypotheses and retained labels survive iteration.
+  controls: Dynamical degree growth alone does not give degree one. Iteration, recurrence and local flow completeness cannot be assumed. Stop if the invariant is only a scalar degree sequence.
+  primary_sources: [FAVREJONSSON]
+  output: research/coord-20260924/queue/valuative-dynamics
+- id: G14_GLOBAL_INPUT
+  status: OPEN
+  statement: A reviewed source-global critical-value/normal-section relation beyond the failed pointwise order and first-jet adapters.
+  requires:
+    any:
+    - all:
+      - NORMALIZER_DIVISOR_BRIDGE
+      - unknown: critical-value-compatibility-beyond-residual-divisor-control
+    - unknown: other-reviewed-source-global-critical-value-relation
+- id: B0_NEW_GLOBAL_INPUT
+  status: OPEN
+  statement: A reviewed joint factor/boundary invariant absent from the localized and arbitrary-jet adjunction-sign controls.
+- id: NEWTON_SOURCE_MARKS
+  status: OPEN
+  statement: The complete nonproper support and both actual source zero-fibre links have been produced in one common frame.
+- id: POISSON_CANDIDATE_ADMISSION
+  status: OPEN
+  statement: One finite exact genuinely mixed native ansatz survives the recorded exclusions and has an explicit polynomial decoder/checker.
 - id: ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Classify the finite fibers of the split-face m=9 cubic pencil and its restriction to the distinct rational third component.
@@ -152,94 +374,6 @@ nodes:
   - research/coord-20260924/UFC-cross-component-gluing/result.md
   - research/coord-20260924/UFC-cross-component-gluing/freeze.json
   - research/coord-20260924/UFC-cross-component-gluing/candidate.patch
-- id: W16_INTEGRALITY
-  status: OPEN
-  sharpness: L2
-  wall: unknown
-  statement: Prove literal-target-ring integrality, legal descent or direct exclusion for all actually admitted W16 charts.
-  boundary: Composite-gcd mixed faces remain; finite jets and nonsquare-leading special cases do not supply universal coverage. Low sharpness is not evidence of ease.
-  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE]
-  next_test: Audit the exact singular-source entrance and choose a global mechanism absent from the retained-pole controls.
-  output: research/coord-20260924/queue/w16
-- id: B0_GLOBAL_SIGN
-  status: OPEN
-  sharpness: L3
-  wall: unknown
-  statement: Prove the global cross-factor divisor sign at the complete literal RNS source, not independently on each factor.
-  evidence_refs: [B0_20260920_CROSS_FACTOR_ADJUNCTION_SIGN]
-  next_test: Identify a cross-factor invariant that distinguishes the full Keller pair from arbitrary-order local controls.
-  output: research/coord-20260924/queue/b0
-- id: POISSON_PAIR
-  status: OPEN
-  kind: counterexample
-  sharpness: L3
-  wall: unknown
-  statement: Construct an exact genuinely mixed bracket-one pair in the native surface ring and check the polynomial decoder.
-  boundary: Excluding this fixed surface family is not a proof of unrestricted JC2.
-  evidence_refs: [POISSON_BRACKET_ONE, X2_SURFACE_DECODER]
-  next_test: Give a finite candidate ansatz not already covered and an exact native-polynomial membership/decoder test before search.
-  output: research/coord-20260924/queue/poisson
-- id: UFC_JOINT_GLUING
-  status: OPEN
-  sharpness: L2
-  statement: Derive a new two-output, cross-component extension restriction on one complete normalizer.
-  next_test: Exhibit information not already in G08 signed scalar identities.
-  files: [research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/result.md]
-  output: research/coord-20260924/queue/joint-gluing
-- id: MARKED_QUOTIENT
-  status: OPEN
-  sharpness: L2
-  statement: Construct a quotient through which the actual complete source action factors on one surviving support class.
-  next_test: Specify actual based connectors and the kernel killed by source branch separation.
-  output: research/coord-20260924/queue/marked-quotient
-- id: SOURCE_AUTOMORPHISM
-  status: OPEN
-  sharpness: L2
-  statement: Find a legal all-word source normalization with a decreasing invariant and full mark preservation.
-  next_test: Go beyond a high-shear subgroup normal form and test affine-factor interactions.
-  files: [research/connector-20260924/marked-shear-normal-form/proof.md]
-  output: research/coord-20260924/queue/source-normalization
-- id: NEWTON_LINK
-  status: OPEN
-  sharpness: L2
-  statement: Supply complete nonproper support and both source links in one frame before importing Newton/link restrictions.
-  next_test: Produce the missing source marking; do not infer it from Chau ratio alone.
-  output: research/coord-20260924/queue/newton-link
-- id: OPEN_SURFACE
-  status: OPEN
-  sharpness: L1
-  statement: Test one named finite-etale/log-surface implication on a surviving actual carrier.
-  next_test: Pass the pseudo-plane control before a general surface proof.
-  output: research/coord-20260924/queue/open-surface
-- id: KALIMAN_NODROP
-  status: OPEN
-  sharpness: L3
-  wall: proved
-  lifecycle: parked
-  statement: No finite fibre has compact genus drop in the admitted Kaliman direction.
-  evidence_refs: [C_20260922_KALIMAN_GENUS_DROP_EXCLUSION]
-  next_test: Reopen only with a named new source-global ingredient, not another counting or denominator reformulation.
-- id: W16_SCOPE_ASSEMBLY
-  status: OPEN
-  statement: Reconstruct universal source coverage and the retained-reciprocal/inverse composition at precisely the proposed W16 theorem scope.
-- id: RNS_SCOPE_ASSEMBLY
-  status: OPEN
-  statement: Reconstruct the universal reduction to the exact B0/RNS carrier and terminal descent, including all boundary cases.
-- id: UFC_CONSUMPTION
-  status: OPEN
-  statement: Prove the completed global contradiction from a sign theorem; do not assume sign alone proves JC2.
-- id: ROW8C_TOPO_SCOPE
-  status: OPEN
-  statement: Certify coverage and charged connector action in the full based consumer on the complete row-8c source.
-- id: ROW8C_GEOM_CONSUMPTION
-  status: OPEN
-  statement: Supply the finite-intersection upper bound/divisor bridge and cover both m=7 and m=9.
-- id: G14_SCOPE_ASSEMBLY
-  status: OPEN
-  statement: Verify all G14 profile hypotheses and actual full-action transport for the admitted source.
-- id: POISSON_DECODE_VERIFY
-  status: OPEN
-  statement: Verify native polynomial membership, exact constant Jacobian and noninvertibility of the constructed decoded pair.
 routes:
   W16:
     goal: INVERSE_THEOREM
@@ -286,3 +420,30 @@ routes:
     scope: exhaustive actual-source covering programme
     logical_status: incomplete-map
     requires: {all: [{unknown: exhaustive-source-partition}, {unknown: applicable-exclusion-for-every-survivor}]}
+sources:
+  STACKS02RS:
+    url: https://stacks.math.columbia.edu/tag/02RS
+    scope: 'Lemma 42.18.1: proper dominant generically finite pushforward of a principal divisor is the divisor of the norm. No upper bound on the resulting intersection degree.'
+  MONDAL41:
+    url: https://arxiv.org/html/1510.00998v2
+    scope: 'Theorem 4.1: for the specified primitive analytic compactification, algebraicity is equivalent to polynomial key forms (equivalently the last one). The selected-source contraction and mark preservation still need a proof.'
+  BGV11:
+    url: https://arxiv.org/pdf/2609.05746v1
+    scope: 'Section 11, Theorem 11.2 (printed p52): connected affine normal surface containing A2 with irreducible complement; A1-fibration and normalized cyclic-cover chart in characteristic zero. Repo entrance/coordinate repairs remain exact dependencies.'
+  LW94:
+    url: https://www.jstage.jst.go.jp/article/kodaimath1978/17/3/17_3_374/_article
+    scope: Primary bibliographic check; this round uses the scoped G10b/G10d repo reviews, not a new reconstruction of the full 1994 proof.
+  ACM03:
+    url: https://www.numdam.org/item/AIF_2003__53_2_399_0/
+    scope: 'Primary abstract checked: relates the Newton polygon of discriminant plus nonproper locus to both zero-fibre links at infinity; exact theorem adapter remains gated.'
+  FAVREJONSSON:
+    url: https://annals.math.princeton.edu/2011/173-1/p06
+    scope: 'Primary abstract checked: dynamical compactifications and integral linear recurrence for degree growth. No Keller-specific source-marking consequence claimed.'
+  BODINTIBAR:
+    url: https://arxiv.org/abs/math/0309316
+    scope: Theorem 1 requires isolated affine/infinity singularities, n not 3, constant degree, generic Euler characteristic and number of atypical values; not an automatic fold-merging adapter.
+  STAFFORD_PATTERN:
+    repo: itpplasma/global-stafford
+    path: README.md
+    blob: fe4c9a5c9833f893b0584c838a071e1239a27b95
+    scope: Read the source-changing/protected-chart pattern. No transfer of the Stafford theorem or external human review status is asserted.

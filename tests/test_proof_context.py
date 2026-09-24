@@ -3,6 +3,8 @@ import importlib.util
 import subprocess
 import tempfile
 import unittest
+import contextlib
+import io
 from pathlib import Path
 import yaml
 
@@ -94,5 +96,31 @@ class QueryTests(unittest.TestCase):
         self.assertFalse(self.st.route('R')['terminal_proof'])
     def test_scope_does_not_become_wall(self):
         self.assertEqual(self.st.ready()[1]['wall'],'unknown')
+
+    def test_shared_dag_depth_keeps_shortest_access(self):
+        self.st.nodes['A']['depends_on'] = ['B', 'MID']
+        self.st.nodes['MID'] = {'id':'MID', 'depends_on':['B']}
+        self.st.nodes['B']['depends_on'] = ['DONE']
+        self.assertIn('DONE', self.st.closure(['A'], 2))
+    def test_no_match_search_reports_zero(self):
+        stream = io.StringIO()
+        with contextlib.redirect_stdout(stream):
+            rc = pc.main(['--repo', str(self.root), '--search', 'zzzz_never_matches'])
+        self.assertEqual(rc, 0)
+        self.assertEqual(yaml.safe_load(stream.getvalue())['matched'], 0)
+    def test_pending_review_not_accepted(self):
+        self.st.nodes['DONE']['review'] = 'pending'
+        self.assertFalse(self.st.accepted('DONE'))
+    def test_legacy_queue_format_fails_clearly(self):
+        with self.assertRaises(ValueError): pc.parse_queue('# Old prose plan')
+    def test_bad_queue_schema_rejected(self):
+        with self.assertRaises(ValueError): pc.parse_queue('---\nactive: A\n---\n')
+    def test_reserve_readiness_is_explicit(self):
+        self.st.queue['active'] = ['A']
+        self.st.queue['reserve'] = ['B']
+        self.st.nodes['B']['start_requires'] = ['A']
+        rows = self.st.ready(include_reserve=True)
+        self.assertEqual(rows[1]['allocation'], 'reserve')
+        self.assertFalse(rows[1]['runnable'])
 
 if __name__ == '__main__': unittest.main()

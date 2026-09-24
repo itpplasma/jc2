@@ -6,7 +6,6 @@ Candidate routes are scheduling information, never proof certificates. Legacy
 """
 from __future__ import annotations
 import argparse
-import hashlib
 import itertools
 import json
 import re
@@ -19,9 +18,9 @@ import yaml
 REPO = Path(__file__).resolve().parent.parent
 GRAPH_PATH = REPO / 'docs/proof-graph.yaml'
 DEPENDENCY_FIELDS = ('depends_on', 'proof_depends_on', 'applicability_depends_on', 'evidence_refs')
-DISPLAY_FIELDS = ('id', 'status', 'sharpness', 'wall', 'statement', 'result',
+DISPLAY_FIELDS = ('id', 'status', 'sharpness', 'wall', 'lifecycle', 'merged_into', 'statement', 'result',
                   'missing', 'boundary', 'next_test', 'controls', 'requires',
-                  'start_requires', 'evidence_refs', 'review', 'files', 'output')
+                  'start_requires', 'evidence_refs', 'primary_sources', 'probe', 'review', 'files', 'output')
 
 
 def git(repo: Path, *args: str) -> str:
@@ -92,6 +91,20 @@ def dependencies(node):
     return list(dict.fromkeys(out))
 
 
+def parse_queue(text):
+    parts = text.split('---\n', 2)
+    if not text.startswith('---\n') or len(parts) != 3:
+        raise ValueError('PLAN has no complete YAML queue front matter; use Git diff for legacy plans')
+    q = yaml.safe_load(parts[1]) or {}
+    if not isinstance(q, dict):
+        raise ValueError('PLAN queue must be a mapping')
+    for k in ('active', 'reserve'):
+        vals = q.get(k, [])
+        if not isinstance(vals, list) or any(not isinstance(v, str) for v in vals):
+            raise ValueError('PLAN '+k+' must be a list of node IDs')
+    return q
+
+
 class State:
     def __init__(self, repo=REPO, graph=GRAPH_PATH):
         self.repo, self.graph = Path(repo), Path(graph)
@@ -105,7 +118,7 @@ class State:
         text = (self.repo / 'PLAN.md').read_text(encoding='utf-8')
         if not text.startswith('---\n'):
             raise ValueError('PLAN.md must have one YAML queue front matter')
-        self.queue = yaml.safe_load(text.split('---\n', 2)[1]) or {}
+        self.queue = parse_queue(text)
         self.warnings = []
 
     def history(self):
@@ -141,16 +154,16 @@ class State:
             return read_at(self.repo, path, ref), ref
 
     def closure(self, roots, depth=-1):
-        seen, todo = set(), [(r, 0) for r in roots]
+        best, todo = {}, [(r, 0) for r in sorted(roots)]
         while todo:
             key, d = todo.pop()
-            if key in seen:
+            if key in best and best[key] <= d:
                 continue
             n = self.get(key)
-            seen.add(key)
+            best[key] = d
             if depth < 0 or d < depth:
                 todo.extend((v, d+1) for v in dependencies(n))
-        return seen
+        return set(best)
 
     def compact(self, key):
         n = self.get(key)
@@ -163,7 +176,7 @@ class State:
     def accepted(self, key):
         n = self.get(key)
         # Acceptance must explicitly refer to THIS scheduling gate and its review.
-        return bool(n.get('gate_accepted') is True and n.get('review') and
+        return bool(n.get('gate_accepted') is True and n.get('review') not in (None, '', 'pending', 'none') and
                     n.get('status', '').startswith('INDEPENDENT-PASS'))
 
     def options(self, expr, trail=()):
@@ -216,12 +229,14 @@ class State:
                 'terminal_proof': False,
                 'warning': 'Sets describe declared candidate logic, not completeness of the mathematical route.'}
 
-    def ready(self):
+    def ready(self, include_reserve=False):
         rows = []
-        for key in self.queue.get('active', []):
+        keys = self.queue.get('active', []) + (self.queue.get('reserve', []) if include_reserve else [])
+        for key in keys:
             n = self.get(key)
             unmet = [v for v in n.get('start_requires', []) if not self.accepted(v)]
-            rows.append({'id': key, 'runnable': not unmet, 'unmet_start_gates': unmet,
+            rows.append({'id': key, 'allocation': 'active' if key in self.queue.get('active', []) else 'reserve',
+                         'runnable': not unmet, 'unmet_start_gates': unmet,
                          'sharpness': n.get('sharpness'), 'wall': n.get('wall', 'unknown'),
                          'next_test': n.get('next_test')})
         return rows
@@ -280,6 +295,9 @@ class State:
         if len(set(active + reserve)) != len(active + reserve):
             errors.append('Duplicate active/reserve queue entry')
         for key, n in list(self.live.items()):
+            for src in n.get('primary_sources', []):
+                if src not in self.data.get('sources', {}):
+                    errors.append(f'{key}: unknown primary-source ID {src}')
             if n.get('sharpness') and n['sharpness'] not in [f'L{i}' for i in range(6)]:
                 errors.append(f'{key}: invalid sharpness')
             try:
@@ -308,6 +326,7 @@ def main(argv=None):
     p.add_argument('--node', action='append', default=[])
     p.add_argument('--status')
     p.add_argument('--search')
+    p.add_argument('--source', help='resolve one primary-source record from the same graph')
     p.add_argument('--history', action='store_true')
     p.add_argument('--read')
     p.add_argument('--ref')
@@ -331,11 +350,16 @@ def main(argv=None):
         if a.limit < 1 or a.deps < 0 or (a.tree is not None and a.tree < 0):
             raise ValueError('Limits/depths must be nonnegative and limit positive')
         st = State(a.repo, a.graph or a.repo/'docs/proof-graph.yaml')
+        if a.source:
+            if a.source not in st.data.get('sources', {}):
+                raise ValueError('Unknown primary-source ID: '+a.source)
+            print(yaml.safe_dump(st.data['sources'][a.source], sort_keys=False, allow_unicode=True))
+            return 0
         if a.history_log:
             print(git(st.repo, 'log', '--all', '-n', str(a.limit), '--format=%h %cs %s', '-G', a.history_log, '--', 'docs', 'research', 'PLAN.md'))
             return 0
         if a.delta:
-            before = yaml.safe_load(read_at(st.repo, 'PLAN.md', a.delta).split('---\n', 2)[1])
+            before = parse_queue(read_at(st.repo, 'PLAN.md', a.delta))
             result = {k: {'added': sorted(set(st.queue.get(k, []))-set(before.get(k, []))), 'removed': sorted(set(before.get(k, []))-set(st.queue.get(k, [])))} for k in ('active','reserve')}
             result['warning'] = 'Queue membership changes are not mathematical progress; no SPI or time forecast.'
             print(yaml.safe_dump(result, sort_keys=False))
@@ -367,7 +391,7 @@ def main(argv=None):
         if a.search:
             words = a.search.casefold().split()
             roots += [k for k,n in st.nodes.items() if all(w in json.dumps(n, ensure_ascii=False).casefold() for w in words)]
-        if roots:
+        if roots or a.search or a.status or a.frontier or a.counterexample_frontier:
             depth = -1 if a.all_deps else (a.tree if a.tree is not None else a.deps)
             keys = sorted(st.closure(set(roots), depth))
             if a.tree is not None:
@@ -421,7 +445,7 @@ def main(argv=None):
         elif a.parallel:
             result = st.parallel()
         elif a.ready:
-            result = st.ready()
+            result = st.ready(include_reserve=True)
         elif a.walls:
             result = [st.compact(k) for k,n in st.nodes.items()
                       if n.get('wall') in ('approaching','proved','reached')]
@@ -434,7 +458,7 @@ def main(argv=None):
                       'reserve': st.queue.get('reserve', []), 'routes': routes,
                       'warning': 'Sharpness is not difficulty or progress. No L-based ranking. Route absence is not a dead-end proof.'}
             if a.replenish:
-                result['ready'] = st.ready()
+                result['ready'] = st.ready(include_reserve=True)
                 result['parallel'] = st.parallel()
         print(yaml.safe_dump(result, sort_keys=False, allow_unicode=True, width=100).rstrip())
         return 0
