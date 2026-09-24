@@ -1,0 +1,41 @@
+{
+  "task": "ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank",
+  "date": "2026-09-24",
+  "disposition": "SCOPED_NO_GO_FOR_RANK_CONDUCTOR_ROUTE",
+  "assigned_base_commit": "174a539913dec584bfda74d25249a4ac957855c8",
+  "assigned_base_is_ancestor": true,
+  "head_at_freeze": "3eaebade5be43183f3cd6829c6fdb1537fdcb7dd",
+  "head_advance_note": "The intervening commit records the m7 incidence continuation and audits; refreshed job and graph context showed no change to this m9 target.",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/result.md",
+    "sha256": "f5bd15e9db2c03416515c34f598f983bb56717352c109a2ffdbff1d36c676e00"
+  },
+  "inputs": {
+    "AGENTS.md": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531",
+    "research/AGENTS.md": "c28e0f72c451d3a419e796e94aae21461b33663e816d64cc56e1531ed291a321",
+    "docs/proof-graph.yaml": "2b1afd4c74dea74511d01ae997d9b8866bd5edad22851e76304971d5f8efaf2a",
+    "PLAN.md": "9a01dd2a14c52487352e34b5ea6d25cb7873013268178214a37b7e75cbf56ae8",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md": "75b4d3cc7a36d1c10d8195005ac8c796d3e5dad18afb187f4ef7b61b7c17c174",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md": "7690209206a73edf200253b36e617fa55ede6642113298e226571d3079957706",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/delta-map/result.md": "bccdaf7edeef3f53064c0fbb35b7986e65fa1fa7161edabbec63cc23d2cc9953",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/result.md": "716060d2300b1ec2e8556ee5c3a6facd7949fd8a8d67b6ec6df02a9e64bd093c",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/review-luna-low/review.md": "65fe7bb206bf90d31af15e5104c56a3be2ba3869c0d720d50841d60ebde89568",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/result.md": "cf1ea67b79a7bb01cd689f1c8db0412ffd0b12901a3658ba7441fa3b252a2cde",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/result.md": "7f5abb82833145cdd05c662726f5191bd4f57ac94bad90f926e31ae4525f8ee1",
+    "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1",
+    "research/coord-20260924/normalizer-residue-budget/review-luna-max/review.md": "b668ca9402bc5040b29b9f8595dd954bc04809b7a7e7f14bc721eebec17ac63d"
+  },
+  "lemma": "For the generic DVR R at Gamma_3 and its finite integral closure S, the Artin residue algebra S/pi S has dimension over C(Gamma_3) equal to sum_B epsilon_B*delta_B = mu. The reduced dimension and nilpotent length split this same number; no independent ceiling follows without an independently bounded source capacity.",
+  "scope": "Actual m9 finite normalizer, remaining no-crossing profiles, complete finite-root contact ledger and reviewed separation of distinct actual missing primes.",
+  "nonclaims": [
+    "No actual-source unbounded family",
+    "No numerical ceiling for mu",
+    "No use of the excluded two-missing-prime marked crossing or conditional mu>=24 profile",
+    "No m9 exclusion or JC2 conclusion"
+  ],
+  "independent_review": null,
+  "method": "Exact DVR and Artinian-algebra derivation; no computation or literature transfer used."
+}

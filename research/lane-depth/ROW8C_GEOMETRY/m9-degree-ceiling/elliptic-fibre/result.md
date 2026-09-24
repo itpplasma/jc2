@@ -94,10 +94,93 @@ of the complete $D$. Equation (3) is one ramification summand of (2),
 not a new capacity estimate. No source-valid \(\mu<24\) inequality or
 actual-source unbounded family follows.
 
+## Complete horizontal-component ledger
+
+The preceding \(\Gamma_3\) term sits inside an exact formula for every
+component of the complete nonproper set. Write its irreducible curve
+components as \(D_a\). Choose generic \(c\) outside the finitely many
+values of \(H\) on components where \(H\) is constant, critical values of
+each nonconstant restriction \(H|_{\widetilde D_a}\), and branch values
+of the finitely many residue maps. Also avoid the \(H\)-images of the
+finite codimension-two bad locus of the finite normalizer, including its
+singular points and intersections of distinct primes over the \(D_a\).
+For each remaining (horizontal) component put
+\[
+ d_a=\deg(H|_{\widetilde D_a}:\widetilde D_a\to\mathbb A^1).
+\]
+Then \(E_c\cap D_a\) consists of \(d_a\) distinct smooth transverse points.
+For every prime \(w\) of the actual finite normalizer over the generic
+point of \(D_a\), write \((\epsilon_w,\delta_w)\) for its transverse index
+and residue degree. This list includes every prime, whether its generic
+point lies in the retained source or in the missing boundary. The DVR
+degree formula and the generic unramified choice give, at each
+\(p\in E_c\cap D_a\),
+\[
+ \mu=\sum_{w\mid D_a}\epsilon_w\delta_w,
+ \qquad n_p=\sum_{w\mid D_a}\delta_w,
+ \qquad R_p=\sum_{w\mid D_a}(\epsilon_w-1)\delta_w=\mu-n_p.
+                                                               \tag{4}
+\]
+Here \(n_p\) counts the distinct points on the compactified source cover,
+and \(R_p\) is its curve ramification. Therefore the complete
+finite-boundary contributions are
+\[
+ s_c=\sum_{a\;\mathrm{horizontal}}d_a,\qquad
+ r_{\mathrm{finite}}=\sum_a d_a\sum_{w\mid D_a}\delta_w,\qquad
+ R_{\mathrm{finite}}=\sum_a d_a\sum_{w\mid D_a}
+                    (\epsilon_w-1)\delta_w.                 \tag{5}
+\]
+The \(\Gamma_3\) term is the summand with \(d_3=4\). It retains every
+residue degree and every transverse index, including unmarked and retained
+primes. The reviewed missing-prime separation does not delete or reassign
+any term.
+
+Let \(n_\infty\) be the number of distinct points in the full compactified
+source fiber over the unique point at infinity of \(\bar E_c\). It includes
+every branch supplied by the projective source completion, including
+exceptional branches over target infinity. The complete ramification there
+is exactly \(R_\infty=\mu-n_\infty\). For generic \(c\), exceptional
+curves contracted to fixed affine target points are avoided; components
+over target infinity remain in \(n_\infty\). Thus the all-component
+Riemann--Hurwitz and end formulas are
+\[
+ \boxed{2G_c-2n_c=\sum_a d_a\sum_{w\mid D_a}
+                    (\epsilon_w-1)\delta_w+\mu-n_\infty},
+ \qquad
+ \boxed{r_c=\sum_a d_a\sum_{w\mid D_a}\delta_w+n_\infty.}  \tag{6}
+\]
+They recover (2) exactly. They also yield nonnegative inequalities such as
+\[
+ 0\le d_3\sum_{w\mid v_3}(\epsilon_w-1)\delta_w
+       \le 2G_c-2n_c,
+\]
+with every other horizontal component and the infinity term still present.
+The formula does not bound \(G_c\), \(n_\infty\), any \(d_a\), or the
+complete weighted valuation sum. Retained primes contribute in (4) on the
+same footing as missing primes. The no-crossing theorem for distinct
+missing primes therefore gives no estimate for the retained terms.
+Exceptional source components supply no omitted negative correction:
+their fixed affine images are avoided generically, and all branches at
+infinity are counted in \(n_\infty\).
+
+The exact pencil input is the reviewed
+\(H=y^2-\lambda^2x(x-a)^2\), whose fibers are smooth genus-one curves for
+\(c\notin\{0,-\kappa\}\); the actual source normalization has
+\(H|_{\Gamma_3}=(7/16)z^2(8z^2+1)\), of degree four. The reviewed
+source-divisor order and boundary-RH results give the two named order-three
+coefficients and rationality of actual boundary normalizations, but do not
+enumerate or bound all \(D_a\), their \(d_a\), or the complete
+\((\epsilon_w,\delta_w)\)-lists. Separation rules out the marked finite
+crossings only for two distinct actual missing primes; target-only curve
+controls supply neither a prime list nor a Keller source. These are the
+scope limits in (4)--(6).
+
 **First gap:** a source-wide upper bound on the full genus/end expression
-in (2), or an equivalent bounded intersection invariant that includes
-all horizontal components and target infinity.
+in (6), or an equivalent bounded intersection invariant that includes
+all horizontal components and target infinity. The pinned evidence has no
+bound on the complete \(\sum_a d_a\sum_w\epsilon_w\delta_w\).
 
 **Scope:** actual smooth pencil restriction; componentwise RH; every
-\(\Gamma_3\)-prime and every end retained. No prime realization, degree
-ceiling, source counterexample, or JC2 conclusion is asserted.
+horizontal component, residue degree, \(\Gamma_3\)-prime, retained or
+missing prime, and target-infinity end retained. No prime realization,
+degree ceiling, source counterexample, or JC2 conclusion is asserted.

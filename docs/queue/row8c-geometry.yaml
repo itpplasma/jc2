@@ -59,9 +59,24 @@ packages:
       result: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/result.md
       review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/review-luna-low/review.md
       evidence_refs: [ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET]
-    relative-ample: Test an ample-divisor intersection bound on the same completed source for no-crossing profiles, including every exceptional correction; if only the excluded marked crossings yield a bound, record that precise no-go.
-    elliptic-fibre: Restrict the finite source map over a smooth member of the m9 cubic pencil for a remaining no-crossing or retained-prime profile, and compute complete degree and ramification inequalities.
-    trace-rank: Compare generic finite-normalizer rank with residues in remaining profiles, distinguishing retained, missing, and exceptional components; determine whether conductor jumps add a bound rather than restate mu.
+    relative-ample:
+      task: The complete ample pairing recovers the DVR identity and Hodge index leaves the full horizontal and contracted exceptional terms. Seek a source-valid bound for A.H from original-plane data or a different invariant; do not count the pairing alone as a capacity bound.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/relative-ample/continuation-174a.md
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/relative-ample/review-luna-low/review.md
+      evidence_refs: [ROW8C_M9_RELATIVE_AMPLE_CAPACITY_NOGO]
+    elliptic-fibre:
+      task: The complete smooth-pencil RH/end ledger recovers the prior identity but leaves total genus, horizontal degree, and infinity-fibre data uncontrolled. Seek an independent original-source bound or a new coupling to the prime-contact ledger.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/elliptic-fibre/result.md
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/elliptic-fibre/review-after-genericity/review.md
+      evidence_refs: [ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER]
+    trace-rank:
+      task: Rank and conductor identities split or restate mu without a ceiling. Continue only with an original-source relation whose other side is independently bounded and that controls retained plus exceptional contacts.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/result.md
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/review-luna-low/review.md
+      evidence_refs: [ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL]
     source-capacity: Combine every actual positive- and nonpositive-capacity term for remaining profiles; do not import the impossible two-prime marked-incidence cost as an active source hypothesis.
     end-degree: Derive a degree budget from actual source ends for no-crossing profiles over the cubic pencil, retaining horizontal components and unbounded residue degrees.
     ceiling-falsifier: Test whether a proposed source-valid ceiling for a remaining no-crossing profile has an equation-level family satisfying its hypotheses; identify any missing geometric restriction, without treating a target family as a Keller source.
@@ -74,16 +89,24 @@ packages:
       pullback multiplicities downstairs at every root.
     root-support: Classify all possible distributions of H and H+kappa roots among actual missing, retained and
       exceptional divisors, not just M0 and M1.
-    nonlinear-rh: Couple the full branch-labelled RH equations with the source Jacobian point identities; seek a
-      nonlinear restriction missed by their scalar sums.
+    nonlinear-rh:
+      task: The reviewed degree-two profile satisfies the displayed rootwise Jacobian/divisor and RH equations without marked crossings. Seek an actual-source incidence restriction beyond those equations, preserving all prime types and contacts.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/result.md
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-luna/review.md
+      evidence_refs: [ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL]
     nodal-monodromy: Compare the two nodal cubic fibre monodromies in one labelled source cover and test whether
       their simultaneous prime assignments are realizable.
     pencil-sections: Test whether the actual B restrictions define sections or multisections of the resolved elliptic
       pencil; prove the entrance before using height or intersection bounds.
     source-polynomiality: Derive a whole-A2 polynomial extension obstruction for a general surviving incidence profile,
       retaining both source outputs rather than target equations alone.
-    profile-exhaustion: Construct a logically exhaustive alternative list for m9 actual sources and map each proposed
-      obstruction to its precise branch.
+    profile-exhaustion:
+      task: The complete ledger leaves actual root-by-root incidence or a source-valid bound on the full weighted contact capacity as the residual. Advance only with an actual-source condition not already contained in the degree-two equation-level control.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion/result.md
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion/review-final-174a/review.md
+      evidence_refs: [ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL, ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET]
 - id: m7-offline-residual
   target: Bound the full off-line contribution to T_iB rather than only its line intersection.
   consumer: NORMALIZER_DIVISOR_BRIDGE
@@ -133,10 +156,18 @@ packages:
       B primes; retain vertical-only contacts.
     source-ideal: Compare scheme-theoretic pullback and restriction ideals on the full normalizer using exact local
       equations, not equality of their set-theoretic supports.
-    branch-correspondence: Produce a branch-labelled correspondence for every root of R(Q_B), including roots shared
-      by several source components.
-    intersection-excess: Compute excess-intersection corrections where the completed P fibre meets missing or exceptional
-      divisors and insert them in both cubic ledgers.
+    branch-correspondence:
+      task: The reviewed same-resolution relation is defined but the actual source incidence table is not evaluated. Compute the branch-labelled placements and local multiplicities for every actual B-line point, including shared roots and vertical-missing/exceptional corrections.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/branch-correspondence/continuation-20260924.md
+      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/review-20260924/review-20260924.md
+      evidence_refs: [ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION]
+    intersection-excess:
+      task: The exact aggregate excess identity is known but has source-dependent corrections. Evaluate them from a complete actual-source common resolution and propagate them through both cubic ledgers without dropping signed terms.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/intersection-excess/result-20260924.md
+      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/intersection-excess/review-luna-low/review.md
+      evidence_refs: [ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION]
     two-output-coupling: Use the unchanged full Jacobian to couple P-line incidence with Q-residue derivatives beyond
       the already reviewed one-variable fibre ledger.
     incidence-exhaustion: Prove that the proposed incidence certificate accounts for every component of both cubic
