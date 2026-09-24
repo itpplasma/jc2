@@ -34,6 +34,10 @@ one complete multi-prime signed filling with actual peripheral data.
 The exact Q3 degree-six orbit is now excluded at all six embeddings by
 the reviewed finite-triple-point source filter; use a different admissible
 `I>=2` carrier before attempting that filling.
+The reviewed degree-eleven Q4 orbit passes that finite-singularity and
+scalar-count screen (two cusps, eight nodes, one tacnode). It is the next
+test carrier, conditional on producing its actual primes and a valid
+nonprimitive multi-prime cap map.
 The [strategy](docs/strategy-review-20260924-coordinator.md) records
 failure filters and falsifiers. Distinct author and review jobs may run
 concurrently; no one checkpoint is mandatory for every route.

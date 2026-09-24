@@ -22951,6 +22951,32 @@ nodes:
   - research/coord-20260922/bp1-r7-1806-integral-link/gap_oracle.g
   - research/coord-20260922/bp1-r7-1806-integral-link/review-luna-max/review.md
 
+- id: C_20260924_R6_Q4_SOURCE_COUNT_SURVIVOR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-r6-q4-source-filter/review-luna-max/review.md
+  lane: R6-I2-SOURCE-FILTER
+  depends_on:
+  - C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL
+  statement: >-
+    Every embedding of the exact degree-eleven Q4 parameter orbit has
+    a finite curve with two ordinary cusps, eight nodes, one tacnode,
+    and no three-branch point. Its I=2 two-prime scalar source ledger
+    is nonnegative.
+  result: >-
+    Exact number-field discriminants and fibre resultants give the
+    complete finite branch census. The hypothetical primes (2,1)
+    and (2,1) yield e=4,c=2,J=2,L=0,mu=9; source counts are 3 at
+    cusps, 1 at nodes and the tacnode, and 5 at smooth points.
+  boundary: >-
+    This is source-count admissibility, not an actual Keller source.
+    No actual prime marking, complete cover, or nonprimitive multi-prime
+    cap adapter is constructed. Q4, R6(c), and JC2 remain OPEN.
+  files:
+  - research/coord-20260922/bp1-r6-q4-source-filter/proof.md
+  - research/coord-20260922/bp1-r6-q4-source-filter/branch_certificate.sage
+  - research/coord-20260922/bp1-r6-q4-source-filter/extract_orbit.sage
+  - research/coord-20260922/bp1-r6-q4-source-filter/review-luna-max/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

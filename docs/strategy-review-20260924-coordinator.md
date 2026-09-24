@@ -56,6 +56,11 @@ the reviewed source count negative. The former Q3 signed-filling packet
 spliced an inadmissible curve to the two-prime ledger; its cap arithmetic
 is conditional. Select the next carrier only after a finite-singularity
 source audit, then justify the multi-prime cap map before computing filling.
+The reviewed degree-eleven Q4 orbit now passes that source-count screen:
+two cusps, eight nodes, one tacnode and a consistent two-prime ledger.
+It is the concrete next R6 test. Do not promote scalar compatibility to
+an actual Keller source; establish prime markings, a complete cover,
+and the nonprimitive multi-prime cap adapter before any filling claim.
 
 Subtract reviewed coverage before assigning the covering task:
 `C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION` already excludes every

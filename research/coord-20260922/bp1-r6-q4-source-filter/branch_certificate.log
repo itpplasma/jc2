@@ -1,0 +1,16 @@
+Q4 irreducible degree: 11 True
+divided-difference resultant nonzero; normalization is A1: PASS
+f10 has one double x root and eight simple roots: PASS
+double root is disjoint from fold and cusp x-values: PASS
+special x-fibre factor degrees/multiplicities: [(1, 2), (2, 1)]
+mutated q -> q+t^3 removes the repeated special y-value: PASS
+special fibre has exactly one two-branch singular point: PASS
+its two branches are smooth and tangent: PASS
+second-derivative separation is nonzero: ordinary tacnode, A3: PASS
+two leftover special-fibre points are distinct and smooth: PASS
+the two critical branches are ordinary cusps: PASS
+complete finite branch census: two ordinary cusps, eight ordinary nodes,
+and one ordinary tacnode; no point has three analytic branches
+I=2 source ledger (2,1)+(2,1): e=4,c=2,J=2,L=0,mu=9
+cusps: b=1, Delta=2, n_y=3; nodes and tacnode: b=2, Delta=0, n_y=1
+smooth points: b=1, Delta=0, n_y=5; source counts are nonnegative
