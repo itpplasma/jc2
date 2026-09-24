@@ -6,6 +6,26 @@ stash another process's work. Use explicit paths, inspect the final staged
 patch, and refresh main before writes and push. A changed main requires a
 content reconciliation, never a stale tree overwrite.
 
+## Concurrent Git ownership
+
+Children and independent reviewers do not commit or push. A Luna lead may push
+small coherent checkpoints directly to `main` only inside its owned
+`research/lane-depth/LANE/PACKAGE/**` subtree, or an explicitly grandfathered
+legacy package. Proofs, narrowed residuals, useful failures and exact no-gos are
+all valid checkpoint commits. The lead integrates child/reviewer artifacts and
+owns the commit.
+
+The controller is the sole writer of shared authority: `PLAN.md`,
+`docs/lane-queue.yaml`, `docs/queue/*.yaml`, `docs/proof-graph.yaml`,
+`docs/agent/*`, AGENTS files, scripts/tests and shared coordination files.
+A lead never promotes theorem status or reallocates lanes in its own commit.
+
+Before every lead push, refresh `main`. If another lead/controller advanced
+it, verify the owned subtree, reconstruct/reconcile the commit on the new head,
+and retry a fast-forward push. Never solve a race with force, reset, stale-tree
+replacement or an unnecessary merge commit. Disjoint ownership is the normal
+concurrency mechanism.
+
 Before pruning, pin an ancestor containing the removed bytes. Keep the archive
 locator in the canonical graph. Test retrieval and preserve original review
 provenance; never replace a proof with a generated summary. Protect recent and

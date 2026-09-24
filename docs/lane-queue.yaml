@@ -5,8 +5,12 @@ contract:
   model: Luna
   inputs: Inherit lane parents, package inputs and consumer from the live proof graph; read their exact proof/review
     files. Baseline is a screening pin, not permission to ignore newer evidence. Freeze exact sources before dispatch.
-  ownership: One job owns output_prefix/LANE/PACKAGE/JOB. Only the controller edits allocation/lifecycle; the lead
-    synthesizes siblings. Do not edit another worker output or mathematical status.
+  ownership: One job owns output_prefix/LANE/PACKAGE/JOB. Children/reviewers return artifacts and never push; the
+    Luna lead synthesizes siblings and may fast-forward push coherent checkpoints only inside its owned PACKAGE
+    subtree. The controller alone edits allocation/lifecycle/shared proof state. Do not edit another worker output.
+  git_policy: Leads should push useful proved, narrowed, blocked and scoped no-go checkpoints promptly rather than
+    wait for lane completion. Refresh main before every push; if it advanced, reconcile on the new head and retry.
+    Never force, reset, create a stale-tree overwrite or use a merge commit merely to resolve a concurrent writer.
   success: Return a proof, scoped counterexample, genuinely narrowed residual, or precise blocked mechanism, with
     the exact source, full derivation/certificate, consumer and review boundary. No parent closure from job completion.
   failure: Record first invalid implication, information removed, repair, sharpness before/after, and a distinct

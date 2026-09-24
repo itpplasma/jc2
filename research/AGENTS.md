@@ -8,4 +8,9 @@ controls and checkers; refresh coverage before repeating work.
 All leads/children/reviewers are Luna. Keep useful child slots full up to the
 actual cap; ask the controller for same-lane work or soft spillover at handoff.
 Do not pivot lanes, activate gated claims, self-review or report fictitious runs.
-Own only the capsule's output; preserve provenance, notation and concurrent work.
+
+Children and independent reviewers return artifacts to their lead and never
+commit/push. The lead owns synthesis and may fast-forward push coherent
+checkpoints directly to `main`, but only under its assigned package subtree.
+The controller alone edits shared queue/proof-state files and promotions. Own
+only the capsule output; preserve provenance, notation and concurrent work.

@@ -30,10 +30,19 @@ send its residual to the lead/controller for same-lane renewal or spillover.
 Do not send every hard child to Astra. Leads synthesize; a different Luna lineage
 reviews decisive claims. Reviews occupy available slots, not phantom extras.
 
-The controller alone updates lane order, capsule dispositions/gates and reviewed
-graph implications. Leads write only their capsule output paths. Existing legacy
-packets are grandfathered until handoff. A job bank is not a process monitor:
-committed OPEN/READY means an assignment is available, never that it is running.
+At each coherent mathematical checkpoint, including a useful failure/no-go, the
+lead freezes/synthesizes its children and may commit and fast-forward push its
+owned package subtree directly to `main`. Do not wait for the whole lane.
+Children and independent reviewers never push; they return artifacts to the
+lead. A reviewer stays independent even when the lead later commits its review
+artifact.
+
+The controller alone updates lane order, capsule dispositions/gates, shared
+queue files and reviewed graph implications. It continuously consumes lead
+commits and publishes authoritative transitions. Leads never edit those shared
+files or promote parent status. Existing legacy packets are grandfathered until
+handoff. A job bank is not a process monitor: committed OPEN/READY means an
+assignment is available, never that it is running.
 
 Trigger automatic Astra discovery only when **every viable lane** has a current
 near-wall/exhaustion receipt, Luna's local renewal and soft spillover have failed

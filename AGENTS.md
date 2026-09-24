@@ -52,9 +52,24 @@ mathematics needs a fresh independent Luna review outside the authoring lineage.
 Use `docs/agent/review-and-evidence.md` and `mathematical-contract.md` as triggered.
 Check `literature/` before external lookup; use primary sources and exact scopes.
 
-## Writes
+## Git ownership and writes
+
+Children and independent reviewers never commit or push; they return artifacts
+to their lead. Each Luna lead may make small coherent commits and fast-forward
+push directly to `main`, including proved, narrowed, blocked and scoped no-go
+checkpoints, but only under its owned
+`research/lane-depth/LANE/PACKAGE/**` subtree (or a grandfathered owned legacy
+package). Refresh `main` immediately before commit/push. If it advanced,
+reconcile onto the new head and retry; never force or merge stale shared history.
+
+The controller alone edits shared authority: `PLAN.md`,
+`docs/lane-queue.yaml`, `docs/queue/*.yaml`, `docs/proof-graph.yaml`,
+`docs/agent/*`, AGENTS files, scripts/tests and other shared coordination
+files. Leads report dispositions upward; a lead commit never promotes a parent
+or changes lane allocation. The controller continuously consumes lead commits
+and publishes reviewed state transitions.
 
 Follow `docs/agent/repo-safety.md`. Preserve concurrent work and `CLAUDE.md`.
 Never reset, clean, force-push, switch shared branches, stash others' work or
-replace a stale subtree. Commit only owned paths, refresh main and reconcile.
-Do not touch `faepop*`/`faepcr*` unless named by the user; `faepmac1/2` are exempt.
+replace a stale subtree. Do not touch `faepop*`/`faepcr*` unless named by the
+user; `faepmac1/2` are exempt.
