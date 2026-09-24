@@ -1,0 +1,10 @@
+{
+  "review": "review.md",
+  "review_sha256": "f60cce2f77eee588b0bc18c745a56f05c12cb9dfdf82c1c35d911978c2e67176",
+  "base_commit": "3450a34d4f6a132eb9520a61b72d3ab3b33fd60b",
+  "source_result": "research/coord-20260924/queue/ufc/vertical-left-kernel/result.md",
+  "source_result_sha256": "9129b3b926162f4e42e4bc62818e3490251bff37dbb943b3d0b7f30485dadd82",
+  "reviewer": "independent gpt-6-luna subagent, high reasoning effort",
+  "verdict": "CONDITIONAL",
+  "scope": "Core linear algebra and identities pass; no-go is limited to rational linear projection of the stated equations absent a source adapter."
+}

@@ -319,8 +319,8 @@ nodes:
   sharpness: L3
   wall: unknown
   statement: Exclude or realize positive gradient-ideal order on a target-polar divisor of an actual Keller source.
-  boundary: 'The reviewed relative-canonical identity on the full resolved surface retains every horizontal term and vertical coefficient c_V; its generic-fiber Picard identity refines RH-P but its degrees recover RH-P. A conditional special-fibre accounting packet gives component equations, branchwise contact, and RH-p, but its weighted total cancels all vertical corrections and recovers RH-P. The residual (7) remains uncontrolled, and its uniform-bound wording requires a consistent component choice. A rational full-J family has a strong common divisor of degrees (4,3), polar gap one, and unbounded k_D0, while failing polynomial extension across A2. Thus these identities and this rational control supply no actual-source sign restriction.'
-  next_test: Bound the special-fibre residual in (7) for a consistently selected component and actual source, retaining every vertical coefficient, horizontal divisor, and branch incidence. Do not infer a k_D0 bound from RH-p or from the weighted sum, which erases vertical terms; do not infer a degree-only bound from the rational control.
+  boundary: 'The reviewed relative-canonical identity on the full resolved surface retains every horizontal term and vertical coefficient c_V; its generic-fiber Picard identity refines RH-P but its degrees recover RH-P. A conditional special-fibre accounting packet gives component equations, branchwise contact, and RH-p, but its weighted total cancels all vertical corrections and recovers RH-P. The reviewed left-kernel calculation shows that rational linear combinations eliminating c_V give exactly the projected identities (8), with no new source-uniform bound from (VS), (5), and RH-p alone. The residual (7) remains uncontrolled, and its uniform-bound wording requires a consistent component choice. A rational full-J family has a strong common divisor of degrees (4,3), polar gap one, and unbounded k_D0, while failing polynomial extension across A2. These results supply no actual-source sign restriction.'
+  next_test: Bound the special-fibre residual for a consistently selected component and actual source, or derive a source-valid branch-labelled relation from P|D0 contacts (including vertical-only and A∩V terms) to finite-Q ramification. Retain every vertical coefficient, horizontal divisor, and branch incidence; do not infer a k_D0 bound from RH-p, vertical elimination, or the weighted sum.
   output: research/coord-20260924/queue/ufc
   files:
   - research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/result.md
@@ -349,7 +349,7 @@ nodes:
   - research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/review.md
   - research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/freeze.json
   controls: A local determinant/Smith-invariant sum is only J=1 again. Surface noncriticality does not imply degree one on E. G10c supplies a compatible scalar specialization, not a global source. The concurrent identity-automorphism countercontrol forbids intersecting with every completion DVR as a normalizer-membership test.
-  evidence_refs: [UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL, UFC_FINITE_RAMIFICATION_ADAPTER, UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING]
+  evidence_refs: [UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL, UFC_FINITE_RAMIFICATION_ADAPTER, UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING, UFC_VERTICAL_LEFT_KERNEL_IDENTITY_NO_GO]
 - id: UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING
   status: CONDITIONAL
   statement: Intersect the complete relative-canonical divisor with every component of a finite P-fibre and record branchwise contact and affine-component Riemann–Hurwitz data.
@@ -380,6 +380,19 @@ nodes:
   - research/coord-20260924/queue/ufc/vertical-specialization/falsifier/falsifier.py
   - research/coord-20260924/queue/ufc/vertical-specialization/falsifier/freeze.json
   - research/coord-20260924/queue/ufc/vertical-specialization/falsifier/review-luna/review.md
+- id: UFC_VERTICAL_LEFT_KERNEL_IDENTITY_NO_GO
+  status: CONDITIONAL
+  statement: Determine every rational linear combination of the componentwise (VS) equations that cancels all vertical coefficients on a finite P-fibre, and test whether RH-p and branchwise contact (5) produce a new uniform D0 bound.
+  result: On each connected fibre-support block with affine components, the vertical-column annihilator has dimension equal to the number of affine components, with an explicit basis. Eliminating c_V yields exactly the projected identity (8); summing over affine coordinates recovers (6), and rewriting via RH-p adds no comparison between P|D0 contact and finite-Q ramification. The stated identities alone therefore give no new source-uniform bound by rational linear projection.
+  boundary: Conditional on the reviewed model and complete relative-canonical identity. The no-go covers rational linear elimination/projection of (VS) with (5) and scalar RH-p only; it is not a non-implication theorem for nonlinear or integer-lattice consequences or for additional source geometry. The illustrative intersection matrix is not a Keller source.
+  next_test: Supply a source-valid branch-labelled transfer from P|D0 contacts to finite-Q ramification, including vertical-only contacts and A∩V corrections, or independently bound the projected residual (9) for one actual source.
+  review: research/coord-20260924/queue/ufc/vertical-left-kernel/review-luna-high/review.md
+  evidence_refs: [UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING]
+  files:
+  - research/coord-20260924/queue/ufc/vertical-left-kernel/result.md
+  - research/coord-20260924/queue/ufc/vertical-left-kernel/freeze.json
+  - research/coord-20260924/queue/ufc/vertical-left-kernel/review-luna-high/review.md
+  - research/coord-20260924/queue/ufc/vertical-left-kernel/review-luna-high/freeze.json
 - id: UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Derive total-surface and generic-fiber relative-canonical divisor identities for an actual Keller source, then test whether those data and a strong common dicritical with positive polar gap force a bound on finite-valued gradient orders.
