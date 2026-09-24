@@ -1,0 +1,41 @@
+{
+  "packet": "ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy",
+  "claim_scope": "Based Picard-Lefschetz presentation for the complement of the two finite nodal fibres of the reviewed m=9 cubic pencil; audit of transfer to the actual complete source complement and retained-prime assignment.",
+  "disposition": "TARGET-LEVEL THEOREM; SOURCE ADAPTER OPEN",
+  "base_commit": "286aa91d74e69f8725c4f5f8ad7f40e85d690210",
+  "candidate": "result.md",
+  "candidate_sha256": "82219811e372ed3aa1ec27d3869f52f02fa24ff63f8f7e95c3a70196bc66fab2",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "979fd96d234c3344e92c852f7a9b8b649bc58f328901a2f9a1e61845a3c28fa1",
+  "candidate_patch_scope": "Adds result.md only. freeze.json is excluded to avoid a digest cycle.",
+  "review_status": "AUTHOR PACKET; fresh independent review pending",
+  "inputs": [
+    {"path": "docs/frontier-index.md", "sha256": "f7a3027b610f92de93b9d1f3dfd69a3b5379f762ddc0269df8bc3860ef75cf86", "source": "working-tree at intake"},
+    {"path": "PLAN.md", "sha256": "9a01dd2a14c52487352e34b5ea6d25cb7873013268178214a37b7e75cbf56ae8", "source": "working-tree at intake; front matter only used"},
+    {"path": "docs/proof-graph.yaml", "sha256": "cd100c67cde63dbb9eb15db24e03711c5bd7bbd7f99e964ca2c54922b53fccd7", "source": "working-tree at intake"},
+    {"path": "docs/agent/mathematical-contract.md", "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5", "source": "working-tree at intake"},
+    {"path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md", "sha256": "125db6cc2ec6e621db9bf10560aa71fdf3f0d719bf1d6554f444ecd30b9e4f66", "source": "working-tree artifact"},
+    {"path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md", "sha256": "62c8c6a198ae2c2e3c0a063fa1db82c8207956b8211f6db71ac70f7a4823b9e8", "source": "working-tree artifact"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md", "sha256": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915", "source": "working-tree artifact"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md", "sha256": "0ba193d924746817f2263ebfabf9400c6339010f272ef2657403e306af4e6ac7", "source": "working-tree artifact"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-etale-branching-20260924.md", "sha256": "91dacb80d0eee900eb1289e8e1c29ce7359cb013f6a7dc732aa60a76e65363a1", "source": "working-tree artifact"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-low/review.md", "sha256": "17b086edede150cd602aabdc0c2c6187e60023cf9d73f7cd3e383ee6b088c808", "source": "working-tree artifact"},
+    {"path": "research/coord-20260924/queue/contact/m9-source-incidence/result.md", "sha256": "a62f3278edfb682f7c6159f02293ab9f88ede70d7f88ee62b01cac5f4983d074", "source": "working-tree artifact"},
+    {"path": "research/coord-20260924/queue/contact/m9-source-incidence/review-luna-low/review.md", "sha256": "3beb9ee889646accba85b3a284bb13501e79817de7db1a854b8fc6dc6a03f807", "source": "working-tree artifact"},
+    {"path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md", "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702", "source": "working-tree artifact"},
+    {"path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md", "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097", "source": "working-tree artifact"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/paired-scope-audit-luna/report.md", "sha256": "5c27a69920bfb804520e775de4697a192383f5e5f4d13f5bd8ebc6d3466078f0", "source": "working-tree artifact"},
+    {"path": "research/coord-20260924/strategy-execution/G18-based-vankampen-lemma/result.md", "sha256": "29b4df40b7ffa589ca22edd96be5fc8f6c387b0a0f9993bd85eef3d8e0987d1b", "source": "working-tree artifact"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/result.md", "sha256": "39daebf147889f1d8d3ac5893af6e1662fcce168928540c3ed4e7b5d108febac", "source": "working-tree artifact"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/review-luna-low/review.md", "sha256": "cfc00fc048df4374e7e249a90feb11d8efe4c3073296cecb7d26eebb1055006d", "source": "working-tree artifact"},
+    {"path": "research/coord-20260922/bp1-row8c-joint-prime/m-node-isolation.md", "sha256": "5062c86c86b98d7fa38d069cd64897e330d8554584b1bebccfa8507d8b4d83f0", "source": "working-tree artifact"},
+    {"path": "research/coord-20260922/bp1-row8c-joint-prime/review-node-control-luna/review.md", "sha256": "4d9b0f460ef19b8771c1c146776a88c2272ae83fe6fdad4bef65cf20120d40a4", "source": "working-tree artifact"},
+    {"path": "research/coord-20260922/bp1-row8c-joint-prime/result.md", "sha256": "8eb913c69f0d76c00fb85fb11aaf606e75359e8deb2326a0cff4461e971e8ebd", "source": "working-tree artifact"},
+    {"path": "research/coord-20260922/bp1-row8c-joint-prime/adapter-audit.md", "sha256": "5f432f8aaed9f0512b4d6f9b904a0309c10771879450a365253dc75c44740269", "source": "working-tree artifact"}
+  ],
+  "non_claims": [
+    "No relation among the actual source-cover sheet permutations is proved.",
+    "No distinction or exclusion of B0=B1 versus B0!=B1 is proved.",
+    "No actual Keller source, m=9 exclusion, or unrestricted JC2 conclusion is claimed."
+  ]
+}

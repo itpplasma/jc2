@@ -1,0 +1,77 @@
+{
+  "base_commit": "286aa91d74e69f8725c4f5f8ad7f40e85d690210",
+  "candidate": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/result.md",
+  "candidate_sha256": "513c17804a49014db3c13403eda65105ec77e83c4cbcc9149926b7eccd432722",
+  "candidate_patch_sha256": "ddd594834d36219a376db773ee938e6e8c10e0bbba63f69aaf35cd282ad640f8",
+  "status": "AUTHOR-PROOF; no independent review; no authority promotion",
+  "review_scope": "Audit the prime-to-three divisibility descent for finite residue maps, the actual m=9 marked-prime degree information, the forced extra nontriply weighted contacts conditional on coprime degree, and the explicit degree-5 curve-level control; do not transfer the curve model to the Keller source.",
+  "inputs": [
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "cd100c67cde63dbb9eb15db24e03711c5bd7bbd7f99e964ca2c54922b53fccd7"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md",
+      "sha256": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md",
+      "sha256": "12592ab0f2eea378dda86015bbd1acf12527c9358f9a307f4ddebdff99b51d09"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md",
+      "sha256": "75b4d3cc7a36d1c10d8195005ac8c796d3e5dad18afb187f4ef7b61b7c17c174"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md",
+      "sha256": "7690209206a73edf200253b36e617fa55ede6642113298e226571d3079957706"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md",
+      "sha256": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md",
+      "sha256": "0ba193d924746817f2263ebfabf9400c6339010f272ef2657403e306af4e6ac7"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-etale-branching-20260924.md",
+      "sha256": "91dacb80d0eee900eb1289e8e1c29ce7359cb013f6a7dc732aa60a76e65363a1"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-low/review.md",
+      "sha256": "17b086edede150cd602aabdc0c2c6187e60023cf9d73f7cd3e383ee6b088c808"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/result.md",
+      "sha256": "716060d2300b1ec2e8556ee5c3a6facd7949fd8a8d67b6ec6df02a9e64bd093c"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/review-luna-low/review.md",
+      "sha256": "65fe7bb206bf90d31af15e5104c56a3be2ba3869c0d720d50841d60ebde89568"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+      "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion/result.md",
+      "sha256": "cca653a0b181ac425d0dc982d6c994bb8a59551654a3b6ec8197172c532e8e4d"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion/review-final-174a/review.md",
+      "sha256": "27e751e6e18230f4c4247a2447899c2ff3f77f2ae1d911007f9dd6df6bf40042"
+    }
+  ],
+  "closest_control": "The reviewed retained-prime adapter gives epsilon=1, local e=3 and delta>=3 but no residue-degree congruence; the degree-5 polynomial map gives both marked index-three fibers with delta=5 only at curve level.",
+  "limits": [
+    "No actual residue degree delta_B modulo three is determined.",
+    "The divisibility descent requires all pullback coefficients in a root fiber to be divisible by three; one known e=3 point is insufficient.",
+    "The degree-5 curve map has no actual finite normalizer, retained open plane source, same-source divisor table, or full Keller Jacobian.",
+    "No m=9, row-8c, or JC2 exclusion follows."
+  ]
+}

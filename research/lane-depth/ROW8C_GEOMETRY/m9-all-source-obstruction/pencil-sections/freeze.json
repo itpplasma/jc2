@@ -1,0 +1,22 @@
+{
+  "base_commit": "286aa91d74e69f8725c4f5f8ad7f40e85d690210",
+  "working_tree_inputs": {
+    "docs/proof-graph.yaml": "cd100c67cde63dbb9eb15db24e03711c5bd7bbd7f99e964ca2c54922b53fccd7",
+    "docs/queue/row8c-geometry.yaml": "c8a23230637017b0a0685d3393a77f2833715b0e578aa5a4dbcd9ca8f1a3a8a0",
+    "PLAN.md": "9a01dd2a14c52487352e34b5ea6d25cb7873013268178214a37b7e75cbf56ae8",
+    "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md": "125db6cc2ec6e621db9bf10560aa71fdf3f0d719bf1d6554f444ecd30b9e4f66",
+    "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md": "62c8c6a198ae2c2e3c0a063fa1db82c8207956b8211f6db71ac70f7a4823b9e8",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md": "75b4d3cc7a36d1c10d8195005ac8c796d3e5dad18afb187f4ef7b61b7c17c174",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md": "7690209206a73edf200253b36e617fa55ede6642113298e226571d3079957706",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion/result.md": "cca653a0b181ac425d0dc982d6c994bb8a59551654a3b6ec8197172c532e8e4d",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion/review-final-174a/review.md": "27e751e6e18230f4c4247a2447899c2ff3f77f2ae1d911007f9dd6df6bf40042",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md": "c506adddded53cd14b7a03beb9f4526537b362ec3b7ff1f6cb3f70186fa0412e",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/result.md": "513c17804a49014db3c13403eda65105ec77e83c4cbcc9149926b7eccd432722"
+  },
+  "result": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/result.md",
+  "result_sha256": "4a9b274894533a679e08755a7fe2496b4937ee4b0116fffab2f1267187e83dcc",
+  "result_status": "author evidence; independent review pending",
+  "patch_digest_sha256": "4a9b274894533a679e08755a7fe2496b4937ee4b0116fffab2f1267187e83dcc",
+  "patch_digest_definition": "SHA-256 of exact result.md bytes (standalone uncommitted evidence patch payload)",
+  "scope": "actual retained and missing primes B dominating Gamma3, unchanged m=9 finite normalizer; no graph/queue/PLAN edits"
+}

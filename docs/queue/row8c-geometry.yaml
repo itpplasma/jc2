@@ -108,20 +108,46 @@ packages:
   consumer: ROW8C_GEOM_CONSUMPTION
   falsifier: Another complete admissible incidence profile survives; one-profile exclusion is not universal.
   jobs:
-    residue-mod-three: Determine which actual residue degrees are coprime to three and whether this transfers marked
-      pullback multiplicities downstairs at every root.
-    root-support: Classify all possible distributions of H and H+kappa roots among actual missing, retained and
-      exceptional divisors, not just M0 and M1.
+    residue-mod-three:
+      task: The reviewed finite-curve descent is valid when the full root-fibre contact is divisible by three and the residue degree is prime to three, or the fibre has a unit ramification index. For actual m=9 roots, this forces a nontriply weighted contact under those conditions, but the marked degrees and complete fibre allocations are unknown.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/review-luna-max/review.md
+      evidence_refs: [ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
+      next_test: Determine each actual marked delta_B modulo three and the complete contact/index table over every root on that same retained prime; one known index-three branch is insufficient.
+    root-support:
+      task: All seven marked m=9 roots are reviewed as forced incidences with retained branches of ramification index three. Determine the partition of these marks among actual retained primes and the complete residue maps and residual fibre contacts; missing or exceptional primes do not replace the local branches.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/review-luna-independent/review.md
+      evidence_refs: [ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH]
+      next_test: Determine which of the seven distinct marked roots share each actual retained prime and compute that prime's full map, all remaining root-fibre indices, and retained/missing/exceptional contact contributions.
     nonlinear-rh:
       task: The reviewed degree-two profile satisfies the displayed rootwise Jacobian/divisor and RH equations without marked crossings. Seek an actual-source incidence restriction beyond those equations, preserving all prime types and contacts.
       state: narrowed
       result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/result.md
       review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-luna/review.md
       evidence_refs: [ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL]
-    nodal-monodromy: Compare the two nodal cubic fibre monodromies in one labelled source cover and test whether
-      their simultaneous prime assignments are realizable.
-    pencil-sections: Test whether the actual B restrictions define sections or multisections of the resolved elliptic
-      pencil; prove the entrance before using height or intersection bounds.
+    nodal-monodromy:
+      task: >-
+        The based Picard-Lefschetz presentation and braid action for the target complement of the two finite nodal fibres are reviewed. The source adapter remains open; establish the based inclusion and actual sheet action in the full complement of the original source.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/review-luna-independent/review.md
+      evidence_refs: [ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_SOURCE_BOUNDARY_RH]
+      next_test: Prove a based source-complement inclusion/factorization retaining the other deleted components, or delimit the exact additional source relations needed; no target-complement braid relation is yet a source-sheet relator.
+    pencil-sections:
+      task: >-
+        The actual restrictions are classified. Gamma3 is a 4-section, and every actual B normalization induces a map of degree 4 delta_B with its full pole divisor retained. Seek a source-valid bound on delta_B and the pole fibre before using heights or intersections.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/review-luna-independent/review.md
+      evidence_refs: [ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
+      next_test: Bound the actual delta_B and the complete pole support/ramification for retained and missing primes using original-source data; a section-only estimate is inapplicable.
     source-polynomiality:
       task: The reviewed two-curve lift realizes both marked output restrictions and J≡1 modulo (h0*h1)^N for every finite N. Fixed finite-jet and curve-only tests therefore do not exclude the retained-root pattern. Seek a source-global obstruction using the actual finite normalizer, all branches, and exact J=1 on the whole plane.
       state: narrowed
@@ -215,17 +241,16 @@ packages:
       review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/intersection-excess/review-luna-low/review.md
       evidence_refs: [ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION]
     two-output-coupling:
-      task: Use the reviewed codimension-one two-output Wronskian and complete signed capacity to seek a source-valid bound for its first nonzero transverse coefficient and the full T_iB residual.
+      task: The exact signed Wronskian order and finite-point resolution formula are reviewed. The tested different/base-change, Picard, Riemann-Hurwitz, and capacity identities leave conductor, bad-locus, infinity, and complete incidence terms uncontrolled; seek a genuinely source-derived componentwise bound.
       state: narrowed
       prior_result: research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md
       prior_review: research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/review-luna-low/review.md
-      evidence_refs: [ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY]
-      next_test: Bound the complete divisor of the first nonzero transverse coefficient with every singular, exceptional, finite-branch, and infinity correction; then test the complete signed T_iB ledger.
-    incidence-exhaustion: Prove that the proposed incidence certificate accounts for every component of both cubic
-      divisors, or isolate the unaccounted source class.
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/review-luna-independent/review.md
+      evidence_refs: [ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_SOURCE_FIBRE_LEDGER]
+      next_test: Add a source-derived bound for the componentwise different and complete finite, conductor, exceptional, and infinity terms; raw global capacity and RH do not bound the first coefficient or complete T_iB.
+    incidence-exhaustion: Prove that the proposed incidence certificate accounts for every component of both cubic divisors, or isolate the unaccounted source class.
 - id: joint-divisor-mechanisms
   target: Seek one new source-level residue or conductor restriction useful for both m7 and m9.
   consumer: NORMALIZER_DIVISOR_BRIDGE

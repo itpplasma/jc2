@@ -1391,6 +1391,69 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/result.md
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/review-luna-low/review.md
+- id: ROW8C_M9_RESIDUE_MOD3_DESCENT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Derive the finite-curve divisibility descent from complete root-fibre contacts when the residue degree is prime to three or a root fibre has a ramification index prime to three.
+  result: For actual m=9 root multiplicities, any actual prime B with 3 not dividing delta_B must carry a nontriply weighted contact over every marked root. The known marked contact of weight three does not determine the remaining contacts.
+  boundary: The actual retained marked degrees delta_B modulo three and their complete root-fibre allocations remain unknown. The degree-five cover is only a curve-level control; no m=9 or JC2 exclusion follows.
+  next_test: Compute the actual marked residue degrees and complete same-prime root-fibre contact/index tables, retaining every retained, missing, and exceptional term.
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/review-luna-max/review.md
+  evidence_refs: [ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/review-luna-max/review.md
+- id: ROW8C_M9_SEVEN_ROOT_RETAINED_INCIDENCE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Classify the actual-source incidence at all distinct roots of the two reviewed cubic-pencil restrictions, not only the two initially marked simple roots.
+  result: Each of the six simple roots lies on a retained branch with intersection multiplicity one and pointwise ramification index three. The double root lies on a retained unibranch cusp with intersection multiplicity two and ramification index three. Missing or exceptional divisors cannot replace these branches.
+  boundary: The partition of the seven marks among actual retained primes, each prime's complete residue map, and all remaining fibre contacts are open. The local result gives no m=9 or JC2 exclusion.
+  next_test: Determine the same-prime grouping of the seven marks and compute complete source contact and RH/DVR ledgers for each resulting actual retained prime.
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/review-luna-independent/review.md
+  evidence_refs: [ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/review-luna-independent/review.md
+- id: ROW8C_M9_BASED_NODAL_MONODROMY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Compute the based Picard-Lefschetz presentation and braid action for the complement of the two finite nodal fibres in the reviewed m=9 cubic pencil.
+  result: The target-complement fibre automorphisms satisfy the braid relation in the stated based presentation. This is a relation among fibre-group automorphisms, not a relation between the two base meridians.
+  boundary: No based inclusion into the full source complement or identification with actual labelled sheet permutations is established. Both B0=B1 and B0!=B1 remain possible under the reviewed RH ledger; no m=9 or JC2 exclusion follows.
+  next_test: Establish the based source-complement factorization with all other deleted components retained, then identify the meridians' actual action on the same labelled source cover.
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/review-luna-independent/review.md
+  evidence_refs: [ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_SOURCE_BOUNDARY_RH]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/review-luna-independent/review.md
+- id: ROW8C_M9_PENCIL_MULTISECTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Determine the map to the resolved m=9 elliptic-pencil base induced by every actual retained or missing prime B over Gamma3.
+  result: The normalized Gamma3 maps to the pencil base with degree four and has pole divisor 4[infinity]. Each actual B normalization maps onto Gamma3 with degree delta_B and induces a base map of degree 4 delta_B with pole divisor 4 qbar_B^*[infinity].
+  boundary: The number and ramification of points over infinity and every actual delta_B remain uncontrolled. The result blocks section-only substitutions but yields no source-wide degree bound or m=9/JC2 exclusion.
+  next_test: Derive a source-valid bound or congruence for delta_B and its full pole fibre, simultaneously for retained and missing primes and with all exceptional terms preserved.
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/review-luna-independent/review.md
+  evidence_refs: [ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/review-luna-independent/review.md
+- id: ROW8C_M7_FIRST_COEFFICIENT_BOUND_NOGO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether the full-normalizer different, dualizing base change, relative Picard, Riemann-Hurwitz, and whole-source capacity ledger bound the first nonzero transverse Wronskian coefficient on each actual m=7 prime B.
+  result: The exact signed generic Wronskian order and finite-point resolution formula hold, but the cited global identities leave componentwise different, singular/conductor, complete incidence, and infinity terms uncontrolled; they give no source-level upper bound for the coefficient or complete T_iB.
+  boundary: This retires only those upper-bound deductions from the displayed data. It constructs no actual-source countermodel and does not rule out a stronger theorem using additional original-plane information; no m=7, row-8c, or JC2 exclusion follows.
+  next_test: Derive a source-specific componentwise bound for the restricted different with every bad, conductor, exceptional, and infinity correction, and evaluate the complete cubic incidence.
+  review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/review-luna-independent/review.md
+  evidence_refs: [ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_SOURCE_FIBRE_LEDGER]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/review-luna-independent/review.md
 # Relevance only; these links NEVER enter Boolean closure or discharge a scope gate.
 research_links:
 - from: SOURCE_AUTOMORPHISM
