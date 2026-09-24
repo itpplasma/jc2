@@ -1,24 +1,22 @@
 # Formulation sharpness, not difficulty
 
-Report `sharpness_before`, `sharpness_after`, `information_removed`, `wall`
-and `next_test` when returning NARROWED. Levels are advisory, never evidence:
-L0 broad programme; L1 source sector; L2 exact missing mechanism; L3 explicit
-quantitative condition; L4 a genuinely finite or rigid residual with its scope;
-L5 a stated terminal formulation. Being terminal does not prove equivalence.
+Report sharpness_before, sharpness_after, information_removed, wall and next_test
+at every narrowing. L0: broad programme; L1: source sector; L2: exact missing
+mechanism; L3: explicit quantitative condition; L4: genuinely finite/rigid
+residual with proved scope; L5: stated terminal formulation. Levels are advisory.
 
-Count real information gain: remove a source class, retire an exact mechanism,
-prove a finite reduction, obtain a new identity, identify a previously hidden
-map, or restrict the surviving failure geometry. A finite subcase does not
-make its unbounded parent L4. Two contact orders do not bound all degrees.
-Splitting a statement or rewriting the same missing hypothesis is not progress.
+Real gain removes a source class, retires an exact mechanism, proves a finite
+reduction, supplies a new identity/map, or constrains surviving geometry.
+Renaming a hypothesis or splitting it into more jobs is not gain. A finite
+subcase does not make an unbounded parent L4; terminal wording proves no
+equivalence. Keep proof status, coverage, effort and formulation separate.
 
-Track separately: proof status, sharpness, expected effort (if estimated),
-source coverage, and equivalence evidence. Never rank simply by low L, add L
-scores into a completion percentage, or infer time-to-proof from commit rate.
-Historical 24 September bulk labels were heuristic, not independent node reviews.
+For wall: proved, cite both implication directions at the exact source scope;
+approaching is a strategic assessment, unknown means unassessed. A universal
+sufficient lemma alone is not a no-go. Historical bulk L labels are not reviews.
 
-For `wall: proved`, cite both implication directions at the exact source scope.
-Use `approaching` for a strategic suspicion and `unknown` when unassessed.
-A hard or universal sufficient lemma alone is not a no-go. At repeated failure,
-preserve the precise problem and seek a new source/representation/invariant,
-not an endless chain of L4.x tasks. Use the normal queue escalation rule.
+After two materially different failed mechanisms including repair, freeze the
+exact residual and try a new source/representation/invariant within the lane.
+No endless L4.x relabeling. Hard lane transition requires the evidence receipt
+in queue-lifecycle.md; high sharpness alone never triggers it or Astra. Productive
+narrowing keeps the lane primary; shortage of ready work permits soft spillover.

@@ -1,48 +1,36 @@
-# Replenish the queue
+# Astra replenishment: broad inside each lane
 
-The exact command **replenish the queue** authorizes one full round, including
-owned commit/push. No clarification or thin-queue threshold is required.
+An explicit **replenish the queue** authorizes one complete pass and owned
+commit/push. Automatic Astra passes require the portfolio-wide trigger in
+queue-lifecycle.md, not one empty lane, one L5 node or a busy review queue.
 
-1. Fetch/pin main. Read AGENTS, PLAN allocation and `proof_context.py --replenish`,
-   `--shortcuts`, `--walls`. Candidate route logic is not a proof certificate.
-   Inspect exact evidence/scope for shortlisted routes; never select by L alone.
-2. Search the whole historical graph with `--history --search`, then exact
-   proofs/reviews/no-gos using `--node`, `--read`, `--ref` and `--history-log`.
-   Look for newly supplied hypotheses, dormant mechanisms, failed consumers
-   and cross-route combinations. Search Stafford histories for mechanisms, not
-   presumed transferable conclusions. Do not restore archive snapshots to HEAD.
-3. Use as many useful parallel Luna subagents as the actual harness cap allows
-   for history, literature, independent inventions, CAS, hostile tests and
-   applicability audits. The frontier model owns synthesis. Report unavailable
-   delegation honestly; never invent workers or reviews.
-4. Search primary literature broadly/deeply, including adjacent and unusual
-   areas: valuation/compactification theory, discriminants, conductor/different,
-   deformation, foliations, open surfaces, braid/groupoid topology, tropical
-   methods, differential algebra and optimization/certificate methods.
-   Record theorem hypotheses and the missing same-source adapter, not just titles.
-5. Invent a broad raw pool (normally 20+ distinct mechanisms): change the object,
-   source, invariant, quotient or transport; couple both outputs/all divisors;
-   classify failure; seek one new bridge affecting multiple roots. Do not limit
-   replenishment to reprioritizing the incumbent queue. Novelty claims require
-   a literature audit; an original proposal is not an established theorem.
-6. Stress-test against exact existing controls and source gates. Local full-J
-   is not global polynomiality; finite jets do not give all-order descent;
-   a group quotient does not automatically carry the actual marked action.
-   Reject duplicates, already-excluded carriers, circular adapters and revived
-   no-gos without a new reopening condition. Negative fixed-family search is
-   not universal exclusion. Missing route scope is an explicit obligation.
-7. Choose a small orthogonal portfolio by actual terminal relevance, new
-   information, a cheap falsifier and credible mathematical mechanism. Maintain
-   promising running work; do not replace a package based solely on its L label.
-   Build explicit candidate AND/OR/unknown route expressions in the SAME graph.
-8. Store durable admission cards once as graph nodes: source/claim, consumer,
-   controls, evidence pointers, first gap/test, start gates, output and review
-   boundary. Store compact rejected-idea/reopening reasons in graph metadata
-   for this round; do not add another report, strategy file, snapshot or index.
-   PLAN contains only active/reserve IDs and concise allocation rationale.
-9. Run query tests and graph/queue validation; refresh main and reconcile
-   concurrent edits. Commit/push only owned updates. Report actual base/pushed
-   SHA, before/after queue, selected mechanisms and limitations. Strategy does
-   not promote mathematics. No better admitted idea is a valid outcome.
+1. Pin main; read AGENTS, PLAN, `--replenish`, `--shortcuts`, `--walls` and the
+   current lane/capsule health. Preserve ongoing Luna proofs and consume recent
+   scoped results before proposing tasks. Do not rank by L alone.
+2. Search live and pinned historical routes, exact proofs, reviews and no-gos;
+   inspect Stafford-style source changes as analogies, never transferred results.
+   Look for newly supplied hypotheses, bypasses and cross-lane dependencies.
+3. Search primary literature broadly, including adjacent methods. Record exact
+   hypotheses and the missing same-source adapter. Invent a broad mechanism pool
+   (normally 20+), then reject duplicates, invalid transfers and exhausted controls.
+   Actual useful Luna delegation is encouraged; never invent subagent runs.
+4. For **each registered lane**, supply at least 7 distinct lead packages with
+   at least 7 explicit source-specific child jobs each. Include different proof
+   mechanisms, auxiliary lemmas and hostile tests, not seven repeated role lists.
+   Each capsule must resolve a named parent gap and have a concrete deliverable.
+   Inherit common contracts/evidence by reference; state all serial start gates.
+   Count ready, blocked, conditional and retired separately. A gated future job
+   is not current parallel capacity; do not pretend 49 runnable jobs are proved.
+5. Keep one primary lane and an ordered reserve. Make within-lane continuations
+   deep enough for repeated narrowing, and record cheap falsifiers and reopening
+   conditions. Let idle slots spill gradually, never reset running work. Prefer
+   shared result references over duplicate cross-lane assignments.
+6. Store capsules once in docs/lane-queue.yaml; mathematical claims and typed
+   route implications stay in the proof graph; allocation stays only in PLAN.
+   Keep rules short. No generated plans, bank snapshots or extra status tables.
+7. Run queue/schema/dispatch and existing query tests. Recheck main, reconcile
+   concurrent changes, commit/push only owned files, and report the actual SHA,
+   lane/job counts, readiness limits and tests. A refill promotes no theorem.
 
-Git is the archive. Generated views go to stdout or ignored cache, never tracked.
+Luna continuously renews concrete tests inside admitted lanes between Astra
+passes. The bank may be long; each worker reads only its capsule and exact inputs.

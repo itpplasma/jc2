@@ -1,0 +1,124 @@
+version: lane-depth-7x7-v1
+evidence_ref: 608cbe36ec7d0fa6b5958ff065f3b2368058a3eb
+output_prefix: research/lane-depth
+contract:
+  model: Luna
+  inputs: Inherit lane parents, package inputs and consumer from the live proof graph; read their exact proof/review
+    files. Baseline is a screening pin, not permission to ignore newer evidence. Freeze exact sources before dispatch.
+  ownership: One job owns output_prefix/LANE/PACKAGE/JOB. Only the controller edits allocation/lifecycle; the lead
+    synthesizes siblings. Do not edit another worker output or mathematical status.
+  success: Return a proof, scoped counterexample, genuinely narrowed residual, or precise blocked mechanism, with
+    the exact source, full derivation/certificate, consumer and review boundary. No parent closure from job completion.
+  failure: Record first invalid implication, information removed, repair, sharpness before/after, and a distinct
+    next mechanism. Two materially different reviewed failures including repair qualify a package for exhaustion
+    assessment, not automatic Astra.
+  continuation: Keep the stable job ID while sharpening. After review, deepen the same residual using the new constraint;
+    fill idle slots from other same-lane jobs, then soft-spill. A next-test refinement is local Luna renewal, not
+    portfolio replenishment.
+  review: Proof production and independent audit must use different Luna contexts/lineages. An audit needs a frozen
+    artifact; until one exists, execute an independent derivation or falsifier, never claim a review of absent work.
+  parallelism: Jobs share frozen inputs, not unproved sibling conclusions. Each may independently derive its necessary
+    lemmas. Add explicit after/requires gates before consuming a sibling result. Do not duplicate another claimed
+    task merely to fill 49 slots.
+  limits: Respect observed harness/compute caps. Always attempt useful occupancy of seven leads with seven children
+    each; report underfill and blocked gates. Counts are work proposals, never running-agent evidence.
+  refresh: On every dispatch compare current scoped evidence with this job. Retire or narrow completed targets immediately;
+    adding a short covered_by scope-accepted gate is allowed. Never repeat a completed result to preserve queue
+    size.
+lanes:
+  ROW8C_GEOMETRY: docs/queue/row8c-geometry.yaml
+  W16: docs/queue/w16.yaml
+  SOURCE_AUTOMORPHISM: docs/queue/source-automorphism.yaml
+  UFC: docs/queue/ufc.yaml
+  ROW8C_TOPOLOGY: docs/queue/row8c-topology.yaml
+  COVERING_GLOBAL: docs/queue/covering-global.yaml
+  G14: docs/queue/g14.yaml
+  B0: docs/queue/b0.yaml
+  VALUATIVE_DYNAMICS: docs/queue/valuative-dynamics.yaml
+  NEWTON_LINK: docs/queue/newton-link.yaml
+  OPEN_SURFACE: docs/queue/open-surface.yaml
+  POISSON: docs/queue/poisson.yaml
+  KALIMAN: docs/queue/kaliman.yaml
+replenishment:
+  date: '2026-09-24'
+  trigger: explicit user request; one portfolio-wide pass
+  scope: All thirteen live/reserve/parked execution lanes; overlapping mathematical obligations remain in the proof
+    graph. This bank does not create new theorem dependencies.
+  history: Inspected archive c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7 parallel-lane registry, current graph and
+    scoped boundaries, Kaliman commit history and global-stafford protected-source-change description. This is targeted
+    source screening, not a new review of all historical proofs.
+  newer_inputs_consumed:
+  - W16_FIRST_LOSS_COMMON_POWER
+  - SOURCE_AUTO_SHORT_MARKED_RESIDUES
+  - UFC full-normalizer degree/aggregate bounds and target-shear control
+  - ROW8C_DISTINCT_IMAGE_SECTOR and the historical central-gate crosswalk
+  execution: One controller synthesis; no Luna delegation or independent mathematical review was available in this
+    interface. No agents were launched and no proof status was promoted.
+  readiness: 49 independently specifiable investigations per lane. Application gates and the parked Kaliman reopening
+    remain explicit; bank size is not runnable or running capacity.
+  sources:
+  - id: STACKS-DIFFERENT
+    url: https://stacks.math.columbia.edu/tag/0C17
+    read: Primary section statements on quasi-finite Gorenstein different and base change. Exact carrier hypotheses
+      still need job-level verification.
+  - id: STACKS-NORM
+    url: https://stacks.math.columbia.edu/tag/02RS
+    read: Principal-divisor norm pushforward lemma checked; no intersection upper bound follows from the identity
+      alone.
+  - id: STACKS-DISCRIMINANT
+    url: https://stacks.math.columbia.edu/tag/0BW8
+    read: Finite-flat different/discriminant relation located; new source applications require their finite-flat
+      hypotheses.
+  - id: BROWN-VK
+    url: https://groupoids.org.uk/pdffiles/brownvk.pdf
+    read: Theorem 3.4, printed page 392, screenshot and representative-basepoint/inclusion assumptions inspected.
+      This does not select actual source tubes.
+  - id: FAVRE-JONSSON
+    url: https://annals.math.princeton.edu/wp-content/uploads/annals-v173-n1-p06-p.pdf
+    read: Theorem A, printed page 211, screenshot inspected. Stable compactification is not a marked-source inverse
+      theorem.
+  - id: OREVKOV
+    url: https://arxiv.org/html/math/0110286v1
+    read: Definitions 1-2 and Theorem 1 inspected; local-component-preserving deformation and quotient scope retained.
+      Not the full complement action.
+  - id: MONDAL
+    url: https://arxiv.org/abs/1510.00998
+    read: Primary abstract checked; fresh HTML/PDF access failed. Reuse only the existing graph MONDAL41 scoped
+      adapter until the exact text is rechecked.
+  - id: NEWTON-LINK
+    url: https://www.numdam.org/item/AIF_2003__53_2_399_0/
+    read: Primary bibliographic record/abstract checked; no new full-theorem applicability audit claimed.
+  - id: STAFFORD-PATTERN
+    repository: itpplasma/global-stafford
+    path: README.md
+    blob: fe4c9a5c9833f893b0584c838a071e1239a27b95
+    read: Protected source-changing descent read as a method analogy only; no theorem transfer or human review claim.
+  screened_mechanisms:
+  - 'Admitted: actual-prime local rings and source-tree incidence, beyond the m9 equation ledger.'
+  - 'Admitted: residue-degree tradeoffs coupled to full source boundary costs, not unsupported absolute mu ceilings.'
+  - 'Admitted: m7 off-line saturation and resultant controls retaining every exceptional term.'
+  - 'Admitted: relative different/base-change and conductor obstructions on the complete normalizer.'
+  - 'Admitted: joint Picard and dual-module extension restrictions, with actual-source entrances.'
+  - 'Admitted: W16 first-loss coefficient defect with all exact membership rows.'
+  - 'Admitted: separate constant-leading, positive-root, strict-immediate and strict-delayed W16 residuals.'
+  - 'Admitted: coefficient-sensitive algebraic key forms; analytic contraction alone rejected.'
+  - 'Admitted: complete marked upper-shear stabilization and a well-founded whole-pair reduction.'
+  - 'Admitted: UFC pointwise and target-point-centred vertical corrections beyond the reviewed aggregate bound.'
+  - 'Admitted: shear-invariant capacity ratios instead of a false mu-only total-contact bound.'
+  - 'Admitted: actual tube isotopy and full marked braid, not endpoint or finite-sheet matching.'
+  - 'Admitted: full-core support/index costs in one source action.'
+  - 'Admitted: source-faithful groupoid inclusion and quotient tests; automatic relation generation rejected.'
+  - 'Admitted: covering source-class crosswalk and precise central-gate transfer, not invented R8 partitions.'
+  - 'Admitted: global critical-value relations through differents and source extension; scalar G14 repeats rejected.'
+  - 'Admitted: B0 cross-factor differential and divisor coupling; arbitrary-jet factorwise repeats rejected.'
+  - 'Admitted: source-marked dynamical valuation action and discrepancy recurrences; dynamical degree is not mu.'
+  - 'Admitted: complete two-output link production and coefficient-sensitive discriminant constraints.'
+  - 'Admitted: many-prime open-surface entrances and algebraic contraction checks.'
+  - 'Admitted: finite genuinely mixed native Poisson families with decoder-first exact certificates.'
+  - 'Parked: Kaliman new-global-input investigations; no terminal-equivalence or denominator-renaming retries.'
+  - 'Rejected: endless higher-degree census without a new structural consumer.'
+  - 'Rejected: formal approximation or rational full-J data promoted to a polynomial map on A2.'
+  - 'Rejected: generic seven-role copies counted as seven distinct mathematical tasks.'
+  - 'Rejected: automatic Astra escalation after a single package failure or reaching an L label.'
+  nonclaims: No novelty certification, no universal exhaustion of possible ideas, no proof of completeness of any
+    source partition, no guarantee that every research mechanism will yield a theorem.

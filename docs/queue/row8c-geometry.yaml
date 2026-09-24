@@ -1,0 +1,146 @@
+id: ROW8C_GEOMETRY
+parents:
+- NORMALIZER_DIVISOR_BRIDGE
+- ROW8C_CONTACT
+- ROW8C_GEOM_CONSUMPTION
+goal: ROW8C_DISTINCT_IMAGE_SECTOR
+scope: Distinct-image literal split-chart sources, both m=7 and m=9; not the historical central-fibre gate or unrestricted
+  JC2.
+baseline: m9 paired rows on one prime are excluded; a realized split degree-three profile costs mu>=24 but is not
+  forced. m7 line-scheme incidence is known; the complete off-line T_iB residual is open.
+boundary: Preserve all B primes, signed a_B, exceptional terms and residue degrees. Neither rejection of one split
+  ledger nor a degree divisible by three excludes the sector.
+packages:
+- id: m9-incidence
+  target: Constrain actual realizations of the split m9 ledger, beyond its curve equations.
+  consumer: NORMALIZER_DIVISOR_BRIDGE
+  falsifier: An actual permitted incidence or an unconstrained component survives the proposed source-tree restriction.
+  jobs:
+    local-rings: Derive completed local-ring compatibility at M0 intersect B0 and M1 intersect B1 for the split
+      degree-three profile; exhibit the first extra source equation.
+    residue-extensions: Classify which degree-three residue maps in the split ledger extend to the unchanged finite
+      normalizer, retaining every marked simple-root valuation.
+    source-tree: Couple both proposed B primes to one SNC source tree; seek a forbidden cycle or prove why extra
+      vertices evade it.
+    intersection-matrix: Determine the actual intersection-form constraints for the two B primes and marked M divisors,
+      without assigning arbitrary self-intersections to an abstract graph.
+    conductor-contact: Compute the local conductor correction at each marked split incidence and test whether the
+      two corrections can coexist globally.
+    blowdown-invariance: Track the split-prime incidences through every permitted contraction, identifying precisely
+      which incidence condition is invariant on the original source.
+    realization-certificate: Formulate an exact extension certificate distinguishing two curve slots from two actual
+      normalizer primes; test it on the reviewed split ledger.
+- id: m9-degree-ceiling
+  target: Seek a source-valid mu ceiling for the actual split-prime profile, or refute that proposed ceiling.
+  consumer: NORMALIZER_DIVISOR_BRIDGE
+  falsifier: A source-compatible term makes the proposed mu<24 estimate unbounded; polynomial degree is not mu.
+  jobs:
+    sheet-budget: Derive a full-sheet budget for the two degree-three primes using all retained and missing prime
+      multiplicities; isolate any possible upper bound for mu.
+    relative-ample: Test an ample-divisor intersection bound on the same completed source against the conditional
+      mu>=24 cost, including every exceptional correction.
+    elliptic-fibre: Restrict the finite source map over a smooth member of the m9 cubic pencil and compute the complete
+      degree and ramification inequalities.
+    trace-rank: Compare generic finite-normalizer rank with ranks on both marked fibres; determine whether conductor
+      jumps can bound rather than merely restate mu.
+    source-capacity: Combine the actual positive-capacity terms with the two-prime cost and all negative terms;
+      seek an inequality with a genuinely bounded right side.
+    end-degree: Derive a degree budget from the actual source ends over the cubic pencil, retaining horizontal components
+      and unbounded residue degrees.
+    ceiling-falsifier: Search for a complete equation-level family with unbounded mu satisfying the proposed ceiling
+      inputs; identify the additional geometric condition a valid ceiling needs.
+- id: m9-all-source-obstruction
+  target: Find an all-source alternative to excluding only the exhibited split ledger.
+  consumer: ROW8C_GEOM_CONSUMPTION
+  falsifier: Another complete admissible incidence profile survives; one-profile exclusion is not universal.
+  jobs:
+    residue-mod-three: Determine which actual residue degrees are coprime to three and whether this transfers marked
+      pullback multiplicities downstairs at every root.
+    root-support: Classify all possible distributions of H and H+kappa roots among actual missing, retained and
+      exceptional divisors, not just M0 and M1.
+    nonlinear-rh: Couple the full branch-labelled RH equations with the source Jacobian point identities; seek a
+      nonlinear restriction missed by their scalar sums.
+    nodal-monodromy: Compare the two nodal cubic fibre monodromies in one labelled source cover and test whether
+      their simultaneous prime assignments are realizable.
+    pencil-sections: Test whether the actual B restrictions define sections or multisections of the resolved elliptic
+      pencil; prove the entrance before using height or intersection bounds.
+    source-polynomiality: Derive a whole-A2 polynomial extension obstruction for a general surviving incidence profile,
+      retaining both source outputs rather than target equations alone.
+    profile-exhaustion: Construct a logically exhaustive alternative list for m9 actual sources and map each proposed
+      obstruction to its precise branch.
+- id: m7-offline-residual
+  target: Bound the full off-line contribution to T_iB rather than only its line intersection.
+  consumer: NORMALIZER_DIVISOR_BRIDGE
+  falsifier: The proposed bound still scales uncontrollably with delta_B or discards an off-line zero.
+  jobs:
+    resultant-support: Eliminate Q_B between the two cubic restrictions away from P=xstar; determine a resultant
+      condition on every off-line zero with multiplicity.
+    poles-versus-zeros: Express off-line cubic zeros using their complete pole divisor on normalized B and test
+      a source-sensitive improvement over the coarse delta_B degree bound.
+    common-zero-saturation: Saturate the two cubic pullback ideals by P-xstar to isolate their off-line intersection
+      and compare it with the reviewed line-scheme identity.
+    retained-contribution: Calculate the retained-A2 contribution to T_iB from the exact source fibre map; determine
+      whether its sign or multiplicity can be bounded independently.
+    exceptional-contribution: Resolve the exceptional-divisor contribution to T_iB and track its change under additional
+      blowups, preserving all signed a_B terms.
+    delta-cancellation: Seek a weighted combination of the complete T_iB identities and source CAP inequality in
+      which uncontrolled residue degrees cancel legitimately.
+    residual-control: Construct a rational or equation-level family satisfying the line scheme but enlarging off-line
+      T_iB; record exactly which proposed source bound it falsifies.
+- id: m7-global-incidence
+  target: Connect the line-intersection scheme with the complete source fibre and every cubic divisor.
+  consumer: ROW8C_GEOM_CONSUMPTION
+  falsifier: A line point or off-line cubic zero has no accounted source component or multiplicity.
+  jobs:
+    normalized-fibre: Construct the normalization maps from every component of P=xstar to the actual B-line schemes
+      and compute their local multiplicities.
+    vertical-incidence: Determine how vertical fibre components mediate between the two cubic pullbacks and the
+      B primes; retain vertical-only contacts.
+    source-ideal: Compare scheme-theoretic pullback and restriction ideals on the full normalizer using exact local
+      equations, not equality of their set-theoretic supports.
+    branch-correspondence: Produce a branch-labelled correspondence for every root of R(Q_B), including roots shared
+      by several source components.
+    intersection-excess: Compute excess-intersection corrections where the completed P fibre meets missing or exceptional
+      divisors and insert them in both cubic ledgers.
+    two-output-coupling: Use the unchanged full Jacobian to couple P-line incidence with Q-residue derivatives beyond
+      the already reviewed one-variable fibre ledger.
+    incidence-exhaustion: Prove that the proposed incidence certificate accounts for every component of both cubic
+      divisors, or isolate the unaccounted source class.
+- id: joint-divisor-mechanisms
+  target: Seek one new source-level residue or conductor restriction useful for both m7 and m9.
+  consumer: NORMALIZER_DIVISOR_BRIDGE
+  falsifier: The mechanism also holds on an existing non-Keller control or loses signed completion terms.
+  jobs:
+    finite-flat-basechange: Establish the exact flat or Gorenstein locus needed to compare differents after restricting
+      the finite normalizer to each marked curve.
+    different-norm: Apply the norm-of-different identity with every residue and conductor term, seeking a bound
+      not already contained in the principal-divisor correspondence.
+    relative-picard: Identify a marked divisor class on the actual normalizer whose restriction couples the two
+      cubics and is not detected by scalar degrees.
+    local-duality: Compute a dualizing-module obstruction to extending the two marked restrictions simultaneously
+      across omitted points of the source.
+    conductor-saturation: Test saturation of the complete marked conductor ideal, retaining its local excess lengths;
+      do not use the exhausted ordinary W16 conductor route.
+    logarithmic-residue: Derive a branch-labelled logarithmic residue relation involving both outputs and every
+      B prime; compare it against the existing scalar controls.
+    shared-application: Test each proposed joint invariant on both the m7 off-line residual and the m9 split-prime
+      profile, identifying a precise noncircular consumer.
+- id: geometry-scope
+  target: Build exact scope bridges for a future geometry theorem without assuming that theorem.
+  consumer: ROW8C_GEOM_CONSUMPTION
+  falsifier: An admitted source lies outside m7/m9 coverage or a consumer requires a stronger marking.
+  jobs:
+    m7-m9-cover: Audit and repair the same-source reduction to m7 or m9 under the literal split-chart hypotheses,
+      preserving every active component.
+    distinct-image: Determine the exact additional statement needed to pass from distinct-image geometry to the
+      full literal ROW8C_SECTOR, including coincident images.
+    central-fibre-transfer: Reconstruct the historical central-fibre o=1 or divisibility condition and formulate
+      a precise adapter from the proposed literal geometry exclusion.
+    all-ledger-consumer: Check that the m9 terminal argument excludes all actual source profiles rather than only
+      the two-slot control, and state its minimal missing premise.
+    intersection-consumer: Derive the weakest source-specific upper bound that would contradict the existing m7
+      or m9 lower budgets; avoid demanding an unnecessarily strong theorem.
+    other-sectors: Test whether any new geometry input genuinely applies to G14 or R4 after exact marking transport;
+      return an implication or a scope counterexample.
+    independent-assembly: Independently reconstruct the geometry AND/OR closure using exact scoped inputs and produce
+      the first missing map, without promoting conditional parents.

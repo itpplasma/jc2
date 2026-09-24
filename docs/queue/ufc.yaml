@@ -1,0 +1,144 @@
+id: UFC
+parents:
+- UFC_SIGN
+- UFC_CONSUMPTION
+goal: INVERSE_THEOREM
+scope: Whole-source gradient/divisor sign obstruction and its separate terminal consumer.
+baseline: Complete branch accounting and the full-normalizer bound k_D0=e0-1<=mu-1 are reviewed. The signed aggregate
+  Gamma_A is known; pointwise signs and target-point-centred vertical residuals remain open.
+boundary: 'No repeated scalar RH sum, rational linear vertical elimination, or mu-only total-contact bound: target
+  shears defeat the latter. Keep all horizontal, affine and vertical components.'
+packages:
+- id: pointwise-gamma
+  target: Control pointwise Gamma_A beyond its signed aggregate.
+  consumer: UFC_SIGN
+  falsifier: The pointwise terms retain opposite signs although their aggregate satisfies the reviewed bound.
+  jobs:
+    local-gamma: Expand Gamma_A at each selected D0 contact using normalized branch coordinates and isolate sign-indefinite
+      terms after the known aggregate cancellation.
+    affine-poles: Determine which finite-Q poles or affine extension failures can contribute negatively to the pointwise
+      Gamma_A expression.
+    contact-multiplicity: Relate pointwise P-contact multiplicities to the complete local different, preserving
+      the A intersect V correction term.
+    component-selection: Prove a source-valid component-selection rule for which pointwise information can be compared
+      across critical P values.
+    residual-ideal: Express the pointwise residual as a length or valuation of a named source ideal and test whether
+      effectiveness is actually justified.
+    gamma-control: Construct an exact rational full-J control with the same aggregate but mixed pointwise Gamma_A
+      signs, identifying the missing whole-source input.
+    pointwise-sum: Seek a weighted branch sum retaining label information that avoids reducing to the already known
+      generic RH identity.
+- id: vertical-target-points
+  target: Control vertical divisors whose target centre is a point.
+  consumer: UFC_SIGN
+  falsifier: An exceptional or vertical-only contact term was removed without a source-valid bound.
+  jobs:
+    point-centre: Classify the local map at a vertical divisor centred at a finite target point and derive its exact
+      Jacobian valuation equation.
+    vertical-only: Compute D0 contacts lying only on vertical components and determine how they enter the full sign
+      target.
+    exceptional-chain: Track the residual coefficients through a complete exceptional chain over a target point
+      without assuming negativity gives algebraic contraction.
+    intersection-lattice: Test integer-lattice consequences of the vertical intersection system beyond the exhausted
+      rational left-kernel elimination.
+    vertical-different: Compare the vertical different with the full-normalizer ramification index bound and isolate
+      terms not controlled by mu.
+    nonempty-control: Construct a source-compatible special-fibre model with a nonempty vertical vector; do not
+      reuse the empty-vector rational control.
+    vertical-coupling: Derive a relation coupling vertical target-point data to neighbouring affine branches that
+      survives the scalar RH cancellation.
+- id: shear-invariant-budget
+  target: Replace the defeated mu-only contact cap by a coordinate-correct source budget.
+  consumer: UFC_SIGN
+  falsifier: A legal target shear changes the proposed bound while preserving its purported invariant inputs.
+  jobs:
+    normalized-contact: Define total D0 contact after an explicitly legal output normalization and prove what is
+      minimized over target shears.
+    branch-degree-pair: Test a joint P/Q degree budget that transforms covariantly under target shears instead of
+      using mu alone.
+    contact-excess: Separate shear-created contact from intrinsic finite-normalizer ramification and seek a bound
+      on the intrinsic excess.
+    pole-gap: Couple the strong common dicritical polar gap with the complete contact budget, retaining every other
+      horizontal divisor.
+    intersection-covariance: Derive transformation formulas for Gamma_A and D0 dot A under a target shear and identify
+      invariant combinations.
+    minimal-output: Prove or refute existence of a minimal output representative compatible with the same source,
+      without assuming genericity.
+    corrected-budget: Formulate the weakest shear-invariant bound sufficient for the sign consumer and test it against
+      all archived rational controls.
+- id: nonlinear-branch-coupling
+  target: Seek information absent from scalar RH and linear vertical combinations.
+  consumer: UFC_SIGN
+  falsifier: The new identity is an algebraic consequence of the already controlled weighted RH sum.
+  jobs:
+    residue-products: Compare multiplicative residue constraints across several finite P values on the same source,
+      rather than summing degrees independently.
+    branch-crossratios: Test whether marked branch-value cross-ratios are constrained by whole-source polynomiality
+      and both output maps.
+    congruence-budget: Derive exact congruence restrictions on local intersection and ramification data that survive
+      elimination of vertical rational coefficients.
+    positivity-cone: Analyze the integral effective cone of actual fibre divisors, distinguishing it from the larger
+      rational solution space of the component equations.
+    two-fibre-comparison: Compare complete special-fibre ledgers at two different values using one compactification
+      and identify their shared source restrictions.
+    finite-source-units: Test global unit and divisor relations on original A2 against the branch-labelled residue
+      assignments used by rational controls.
+    nonlinear-certificate: Seek an exact nonlinear infeasibility certificate for an admitted source profile, proving
+      the parameter scope rather than extrapolating from a sample.
+- id: relative-picard
+  target: Exploit the full relative divisor class rather than only its degree.
+  consumer: UFC_SIGN
+  falsifier: The class becomes a degree-only identity or uses a line bundle not defined on the actual source model.
+  jobs:
+    relative-class: Identify the precise relative Picard class in the canonical identity and compute its restriction
+      on each affine fibre component.
+    specialization: Track that class through critical P values with all vertical corrections and determine which
+      specialization constraints are nontrivial.
+    compact-part: Separate compact Jacobian data from boundary divisor degrees and test whether the exact source
+      volume forces an additional restriction.
+    normal-function: Formulate a marked normal-function or Abel-Jacobi obstruction for the complete divisor relation
+      and audit its source entrance.
+    linebundle-triviality: Test whether A2 triviality forces a stronger relation after restriction to the retained
+      open source, without extending across missing primes by assumption.
+    monodromy-class: Compare the monodromy of the relative class with both output maps and the existing rational
+      full-J controls.
+    picard-countercontrol: Seek a complete divisor-class control satisfying the proposed restriction yet retaining
+      positive gradient order, keeping rational and polynomial scopes separate.
+- id: global-differentials
+  target: Use whole-source polynomial extension in the differential identities.
+  consumer: UFC_SIGN
+  falsifier: The argument holds unchanged on a rational map with affine poles, so it has not used global polynomiality.
+  jobs:
+    log-lattice: Construct the exact logarithmic differential lattice on the full resolved source and identify a
+      cross-branch extension condition beyond determinant one.
+    fitting-ideal: Compare Fitting ideals of relative differentials at retained and missing loci, including singular
+      normalizer and conductor corrections.
+    source-duality: Test local duality for the full canonical module against a positive-gradient branch and retain
+      all non-Gorenstein corrections.
+    derivation-stability: Determine whether the two commuting Keller derivations preserve a finite global lattice
+      that the rational controls cannot preserve.
+    residue-extension: Derive a same-source extension condition on all finite-valued residues, not independent local
+      choices at each boundary component.
+    volume-poles: Analyze the original polynomial volume form across every affine chart and isolate the first pole
+      required by a positive-gradient candidate.
+    global-differential-test: Produce a precise new differential invariant or a scoped no-go demonstrating that
+      the proposed lattice still forgets the needed source information.
+- id: ufc-consumer
+  target: Prove the missing global implication from a prospective sign theorem.
+  consumer: UFC_CONSUMPTION
+  falsifier: A positive sign conclusion still permits the complete G10 survivor or loses a source sector.
+  jobs:
+    sign-strength: Determine exactly which sign or bound the existing G10 consumer needs, distinguishing positive
+      exclusion from a weaker degree estimate.
+    strong-dicritical: Reconstruct admission of the strong common dicritical on every relevant source and identify
+      exceptions.
+    other-divisors: Verify that a D0 sign theorem controls or separately accounts for all other finite-valued and
+      polar divisors.
+    singular-source: Transport the proposed sign result through singular normalizer resolution while keeping actual
+      Jacobian and volume coefficients.
+    case-universality: Formulate a complete source-sector partition for the sign-to-contradiction argument and expose
+      any uncovered branch.
+    terminal-inverse: Derive the path from the complete source contradiction to mu=1 and all four polynomial inverse
+      identities at the original coordinates.
+    consumer-adversary: Independently construct the minimal counterprofile to a proposed UFC terminal implication
+      and distinguish formal ledgers from realizable sources.

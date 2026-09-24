@@ -1,0 +1,148 @@
+id: POISSON
+parents:
+- POISSON_CANDIDATE_ADMISSION
+- POISSON_PAIR
+- POISSON_DECODE_VERIFY
+goal: EXACT_COUNTEREXAMPLE
+scope: Exact characteristic-zero negative-witness search in an admitted native ring, with a polynomial decoder and
+  rigorous noninvertibility check.
+baseline: Known two-layer, critical and certain Danielewski/time-form families are excluded; no finite genuinely
+  mixed new ansatz has been admitted.
+boundary: A native bracket-one pair is not a plane polynomial pair until decoding is verified. Bounded failures
+  exclude only their ansatz; no dimension or characteristic transfer.
+packages:
+- id: native-candidate-admission
+  target: Specify genuinely new mixed native families outside the recorded exclusions.
+  consumer: POISSON_CANDIDATE_ADMISSION
+  falsifier: A proposed family is a renamed excluded two-layer or rational-time family.
+  jobs:
+    excluded-family-map: Reconstruct exact algebraic membership tests for the archived excluded native families
+      before proposing a new mixed ansatz.
+    three-way-mixing: Specify one native ansatz with three independent mixed terms not reducible to the recorded
+      two-layer form, including all coefficient constraints.
+    nonlinear-cross: Test a nonlinear cross-coupled native ansatz against the known critical-locus exclusions and
+      isolate a surviving finite family.
+    chart-asymmetric: Construct a chart-asymmetric ansatz whose asymmetry survives legal native automorphisms and
+      is not an omitted affine pole.
+    parameter-admission: Derive a finite parameter admission system for one new family, including the nondegeneracy
+      conditions distinguishing it from excluded cases.
+    decoder-precheck: Write an explicit symbolic polynomial decoder and membership test for each shortlisted native
+      family before bracket solving.
+    new-family-control: Exhibit exact allowed and excluded parameter controls for the admission test and state its
+      finite search scope.
+- id: native-bracket-structure
+  target: Derive exact bracket constraints rather than testing arbitrary coefficient boxes.
+  consumer: POISSON_CANDIDATE_ADMISSION
+  falsifier: The bracket condition is checked only to a finite jet or after unauthorized localization.
+  jobs:
+    poisson-generators: Reconstruct the native Poisson bracket on a fixed presentation and verify that it respects
+      the full defining ideal.
+    leading-bracket: Determine the leading mixed bracket conditions of a new candidate without assuming that leading
+      cancellation extends to lower orders.
+    syzygy-bracket: Compute exact syzygies among native bracket coefficients and identify structurally forced obstructions
+      for the admitted family.
+    normal-form-bracket: Reduce the full bracket equation in a certified normal form for the native coordinate ring.
+    parameter-strata: Split the exact coefficient solution set by nondegeneracy strata so that denominator divisions
+      do not lose candidate branches.
+    bracket-invariant: Seek an all-degree structural invariant for a genuinely new mixed class, retaining the decoder
+      hypotheses throughout.
+    bracket-falsifier: Produce exact native parameter examples demonstrating where a proposed bracket simplification
+      loses lower-order or relation-ideal terms.
+- id: polynomial-decoder
+  target: Analyze full plane-polynomial membership of new native candidates.
+  consumer: POISSON_CANDIDATE_ADMISSION
+  falsifier: The decoded expressions are rational or regular only on a punctured plane.
+  jobs:
+    all-chart-membership: Derive membership conditions across every decoder chart, not merely the native chart where
+      the bracket is simplest.
+    affine-denominators: Track each affine denominator in the decoded outputs and express exact cancellation as
+      polynomial divisibility conditions.
+    exceptional-decoder: Check decoder behaviour at exceptional and singular loci omitted by the generic rational
+      parametrization.
+    ring-injection: Establish the exact injection or quotient relation between the native presentation and the decoded
+      source ring.
+    jacobian-transfer: Derive the full constant-Jacobian transfer formula including the decoder determinant and
+      every possible vanishing factor.
+    source-domain: Verify that the decoded source is the entire affine plane rather than a different affine surface
+      or open subset.
+    decoder-controls: Test the decoder on a known polynomial case and a native bracket-one control with an uncancelled
+      affine pole.
+- id: exact-search-certificates
+  target: Prepare finite exact solvers and independent replay for admitted candidate families.
+  consumer: POISSON_CANDIDATE_ADMISSION
+  falsifier: Numerical convergence or a bounded unsuccessful search is presented as an exact universal result.
+  jobs:
+    coefficient-system: Derive one complete rational coefficient system for a shortlisted native family with explicit
+      parameter bounds and denominators cleared safely.
+    ideal-saturation: Saturate the search ideal by exactly the required nondegeneracy factors and preserve all excluded
+      strata for separate analysis.
+    groebner-certificate: Obtain a verifiable elimination or inconsistency certificate for the finite system rather
+      than relying on a solver status message.
+    rational-reconstruction: Convert a candidate numerical hint into exact rational or algebraic coefficients and
+      replay all defining equations symbolically.
+    independent-normal-form: Implement an independent reduction order or evaluation oracle for the native relation
+      and decoded Jacobian identities.
+    mutation-check: Deliberately perturb a coefficient or decoder term to verify that the exact checker rejects
+      broken candidates.
+    search-scope: Produce a machine-readable finite search contract distinguishing ansatz exclusion, candidate existence
+      and unrestricted mathematical claims.
+- id: noninvertibility-design
+  target: Specify rigorous negative certificates before accepting a constructed pair.
+  consumer: POISSON_CANDIDATE_ADMISSION
+  falsifier: A complicated or high-degree map is called noninvertible without an exact witness.
+  jobs:
+    collision-design: Derive exact collision equations for two distinct affine points in a decoded candidate family,
+      with distinctness certified algebraically.
+    field-degree-design: Formulate an exact field-degree computation for a finite candidate and distinguish it from
+      its total polynomial degree.
+    nonproperness-design: Specify an algebraic nonproperness certificate for a candidate, with the entire map still
+      polynomial and constant-Jacobian.
+    inverse-obstruction: Identify an exact obstruction to polynomial inversion that is independently checkable and
+      does not merely reflect a bad coordinate choice.
+    algebraic-points: Design certificate formats for collisions over algebraic extensions, including minimal polynomials
+      and nonzero separation witnesses.
+    certificate-compatibility: Couple the negative certificate equations to the full bracket and decoder equations
+      rather than solving them on unrelated parameter branches.
+    negative-controls: Replay the certificate design on known invertible polynomial maps and noninvertible maps
+      whose Jacobian is not constant.
+- id: witness-scope-audit
+  target: Ensure a proposed native witness would genuinely settle the immutable plane target.
+  consumer: POISSON_CANDIDATE_ADMISSION
+  falsifier: The witness changes dimension, characteristic, ring, or source domain.
+  jobs:
+    characteristic-zero: Verify the exact coefficient field and reject a positive-characteristic construction offered
+      as a characteristic-zero witness.
+    plane-dimension: Check that the decoder yields exactly two polynomial coordinates on A2 without an extra relation
+      or hidden variable.
+    full-jacobian: Specify independent verification of every coefficient of the decoded Jacobian minus its claimed
+      nonzero constant.
+    nonzero-constant: Prove the claimed Jacobian constant is nonzero on the entire selected parameter stratum.
+    source-integrity: Check every coordinate change and localization used in construction and reject any loss of
+      whole-plane polynomiality.
+    family-novelty-scope: Compare the exact proposed native family against archived no-go proofs without claiming
+      external novelty from a failed search.
+    poisson-gate: State an independently auditable admission theorem for one finite new family and its explicit
+      decoder before launching the gated application package.
+- id: witness-verification
+  target: Construct and independently verify an exact witness within an accepted new family.
+  consumer: POISSON_DECODE_VERIFY
+  falsifier: Any defining equation, polynomial-membership test, constant-Jacobian coefficient or noninvertibility
+    witness fails.
+  role: application
+  requires:
+  - POISSON_CANDIDATE_ADMISSION
+  jobs:
+    native-solve: Solve the full exact bracket-one system of the accepted finite native family with all nondegeneracy
+      conditions enforced.
+    decode-solve: Decode a resulting native pair and prove polynomial membership of both outputs on the entire affine
+      plane.
+    jacobian-replay: Independently expand and verify the full decoded constant-Jacobian identity over the exact
+      coefficient field.
+    negative-replay: Verify an exact collision, field-degree or nonproperness certificate proving noninvertibility
+      of the same decoded pair.
+    parameter-replay: Check that every certificate refers to the identical algebraic parameter branch and not incompatible
+      conjugate solutions.
+    independent-witness: Reconstruct the complete witness using an independent checker and reject any hidden localization
+      or dimension change.
+    target-negative: Assemble a self-contained characteristic-zero plane counterexample dossier with exact coefficients
+      and independently replayable identities.
