@@ -33,8 +33,10 @@ packages:
   consumer: UFC_SIGN
   falsifier: An exceptional or vertical-only contact term was removed without a source-valid bound.
   jobs:
-    point-centre: Classify the local map at a vertical divisor centred at a finite target point and derive its exact
-      Jacobian valuation equation.
+    point-centre:
+      task: Classify the local map at a vertical divisor centred at a finite target point and derive its exact Jacobian valuation equation.
+      state: done
+      covered_by: [UFC_VERTICAL_TARGET_POINT_COEFFICIENTS]
     vertical-only: Compute D0 contacts lying only on vertical components and determine how they enter the full sign
       target.
     exceptional-chain: Track the residual coefficients through a complete exceptional chain over a target point

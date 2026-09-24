@@ -417,11 +417,14 @@ nodes:
     new full-normalizer adapter caps k_D0 by mu-1 and gives a signed complete
     boundary aggregate on every affine component, but no pointwise Gamma_A
     sign. Its total-contact cap scales with d0, and target-point vertical
-    divisors with exceptional residuals remain open. The rational full-J
-    family has a strong common divisor of degrees (4,3), polar gap one, and
-    unbounded k_D0 while failing polynomial extension across A2. No
-    actual-source sign restriction follows.
-  next_test: Control relative-canonical coefficients and incidence/self-intersection data for vertical divisors centered at target points, including (p,infinity), and seek branchwise sign information. Retain every horizontal divisor, pole, vertical coefficient, and fibre incidence; the reviewed full-normalizer result is a complete signed aggregate, not a pointwise bound.
+    divisors with exceptional residuals remain open. The new reviewed
+    target-point coefficient theorem gives c_V=m+n-1+epsilon at finite
+    target points and c_V=m-n-1+epsilon over target infinity. The finite
+    formula signs only the complete residual; the infinity formula has no
+    fixed sign. The rational full-J family has a strong common divisor of
+    degrees (4,3), polar gap one, and unbounded k_D0 while failing polynomial
+    extension across A2. No actual-source sign restriction follows.
+  next_test: Use the exact point-centred formulas to control the infinity excess and complete neighbouring residual, or find a source-valid consumer for the finite-point complete-residual sign. Keep every horizontal divisor, pole, vertical coefficient, and fibre incidence; neither formula gives a marked branchwise sign by itself.
   output: research/coord-20260924/queue/ufc
   files:
   - research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/result.md
@@ -450,12 +453,22 @@ nodes:
   - research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/review.md
   - research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/freeze.json
   controls: A local determinant/Smith-invariant sum is only J=1 again. Surface noncriticality does not imply degree one on E. G10c supplies a compatible scalar specialization, not a global source. The concurrent identity-automorphism countercontrol forbids intersecting with every completion DVR as a normalizer-membership test.
-  evidence_refs: [UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL, UFC_FINITE_RAMIFICATION_ADAPTER, UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING, UFC_VERTICAL_LEFT_KERNEL_IDENTITY_NO_GO, UFC_BRANCHWISE_CONTACT_RAMIFICATION, UFC_FULL_NORMALIZER_RESIDUAL_BOUND]
+  evidence_refs: [UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL, UFC_FINITE_RAMIFICATION_ADAPTER, UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING, UFC_VERTICAL_LEFT_KERNEL_IDENTITY_NO_GO, UFC_BRANCHWISE_CONTACT_RAMIFICATION, UFC_FULL_NORMALIZER_RESIDUAL_BOUND, UFC_VERTICAL_TARGET_POINT_COEFFICIENTS]
 - id: UFC_FULL_NORMALIZER_RESIDUAL_BOUND
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Use the full finite normalizer and complete relative-canonical ledger to bound the ramification coefficient of an actual horizontal boundary prime and the signed residual on every affine component.
   result: For a finite-valued horizontal D0 with P|D0 nonconstant and Q finite, its valuation ring equals a height-one DVR of the full normalizer, so k_D0=e0-1<=mu-1. For each affine fibre component A, the complete boundary sum is Gamma_A^tot=2g_A-2-k_D0(D0 dot A), hence 2g_A-2-(mu-1)(D0 dot A)<=Gamma_A^tot<=2g_A-2. The complete contact ledger gives sum_A N_A+sum_V m_V M_V=d0 and bounds the D0 contribution on vertical equations by (mu-1)d0. Target shears show no mu-only cap on total d0 across the target-automorphism orbit.
-  boundary: Conditional on the actual-source open immersion into the full finite normalizer and the reviewed LC/BTR/RH-p model. The independent audit checked the coefficient caps and complete aggregates at a snapshot whose final difference is provenance metadata only; it did not re-review upstream inputs. It yields no pointwise Gamma_A sign, no fixed-N_A unboundedness claim, no control of codimension-two vertical divisors or their exceptional residuals, and no JC2 conclusion.
+  boundary: >-
+    Conditional on the actual-source open immersion into the full finite
+    normalizer and the reviewed LC/BTR/RH-p model. The independent audit
+    checked the coefficient caps and complete aggregates at a snapshot whose
+    final difference is provenance metadata only; it did not re-review
+    upstream inputs. A later coefficient audit corrected an ancillary source
+    statement: for finite nonconstant Q|V, c_V=m_V-1, not 0. The aggregate
+    bound remains valid because this coefficient is retained as uncontrolled
+    data. The node yields no pointwise Gamma_A sign, no fixed-N_A
+    unboundedness claim, no control of codimension-two vertical divisors or
+    their exceptional residuals, and no JC2 conclusion.
   next_test: Control vertical divisors centered at target points and their relative-canonical/intersection data, then derive source-valid branchwise sign or a new consumer for the complete aggregate.
   review: research/coord-20260924/queue/ufc/global-residual-bound/review-luna-max/review.md
   evidence_refs: [UFC_SIGN, UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING, UFC_BRANCHWISE_CONTACT_RAMIFICATION]
@@ -464,6 +477,18 @@ nodes:
   - research/coord-20260924/queue/ufc/global-residual-bound/candidate.patch
   - research/coord-20260924/queue/ufc/global-residual-bound/freeze.json
   - research/coord-20260924/queue/ufc/global-residual-bound/review-luna-max/review.md
+- id: UFC_VERTICAL_TARGET_POINT_COEFFICIENTS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Compute the relative-canonical coefficient and complete-fibre incidence equation for a vertical divisor centred at a target point.
+  result: For a vertical prime V over (p,q) with finite q, c_V=ord_V(dP wedge dQ)=m+n-1+epsilon_fin, where m=ord_V(P-p), n=ord_V(Q-q), and epsilon_fin>=0. Over (p,infinity), c_V=m-n-1+epsilon_infinity with epsilon_infinity>=0 and no fixed sign. Adjunction and the complete fibre equation give m_V(H_V+R_V-2p_a(V)+2)=(1+c_V)Theta_V. For finite nonconstant Q|V, c_V=m_V-1.
+  boundary: The finite-point formula signs only the complete residual H_V+R_V-2p_a(V)+2; it does not sign an individual marked branch term. At target infinity, the excess and complete residual are uncontrolled. This corrects an ancillary c_V=0 sentence in global-residual-bound/result.md; its aggregate remains valid only with c_V retained as uncontrolled. No source-uniform sign or JC2 conclusion follows.
+  review: research/coord-20260924/queue/ufc/vertical-divisor-incidence/review-independent.md
+  evidence_refs: [UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING]
+  files:
+  - research/coord-20260924/queue/ufc/vertical-divisor-incidence/result.md
+  - research/coord-20260924/queue/ufc/vertical-divisor-incidence/candidate.patch
+  - research/coord-20260924/queue/ufc/vertical-divisor-incidence/freeze.json
+  - research/coord-20260924/queue/ufc/vertical-divisor-incidence/review-independent.md
 - id: UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING
   status: CONDITIONAL
   statement: Intersect the complete relative-canonical divisor with every component of a finite P-fibre and record branchwise contact and affine-component Riemann–Hurwitz data.
@@ -615,9 +640,9 @@ nodes:
   sharpness: L2
   wall: unknown
   statement: Test a coefficient-sensitive global two-chart algebra mechanism for actually admitted W16 charts; seek literal-ring integrality or a lawful descent, not finite-jet agreement.
-  boundary: Reviewed all-degree q=1 results give the exact same-field source/chart intersection, show both source-only and chart-only conductors vanish, and reduce the selected n=3,beta=s exact-J case by legal shears to a coprime nondividing key form. The ordinary target-relative conductor also vanishes conditionally for an actual Keller chart. The reviewed terminal checkpoint excludes the lower-bound equality with deg_s(r)=d. Reviewed strict-degree and positive lower-degree equality characterizations give a common-power leading form and a one-root equality form, plus exact next-coefficient and I-membership restrictions. A reviewed equality fragment derives the first two lower Jacobian equations and first three exact I-membership rows; leading-term fragment controls satisfy these but fail the full W=Q^h-lambda*P^k relation, so no full source-pair branch is excluded. No general terminal key-form exclusion or literal C[A,B]-integrality is proved; q>1 and universal source coverage stay open.
-  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_STRICT_COMMON_POWER_RESIDUAL, W16_LOWER_EQUALITY_ONE_ROOT, W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT]
-  next_test: 'Exploit B(z)^h-lambda*A(z)^k=z^(p+q-1)G(z) beginning at the first nonzero coefficient G_0=gamma, together with the remaining exact H_j membership rows, to couple the fragment controls to the deep coefficient tails. Do not infer a pair from the leading-term control. Keep actual normalizer admission separate; do not retry pair-only or ordinary target-conductor saturation, infer literal integrality, or transfer q=1 to q>1.'
+  boundary: Reviewed all-degree q=1 results give the exact same-field source/chart intersection, show both source-only and chart-only conductors vanish, and reduce the selected n=3,beta=s exact-J case by legal shears to a coprime nondividing key form. The ordinary target-relative conductor also vanishes conditionally for an actual Keller chart. The reviewed terminal checkpoint excludes the lower-bound equality with deg_s(r)=d. Reviewed strict-degree and positive lower-degree equality characterizations give a common-power leading form and a one-root equality form, plus exact next-coefficient and I-membership restrictions. A reviewed equality fragment derives the first two lower Jacobian equations and first three exact I-membership rows; an author-proof exclusion of its selected positive-M equality slice is pending Luna Max reconstruction. The M=0 and strict-degree branches, actual chart entrance, q>1 and universal source coverage remain open.
+  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_STRICT_COMMON_POWER_RESIDUAL, W16_LOWER_EQUALITY_ONE_ROOT, W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT, W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO]
+  next_test: Resolve the M=0 or strict-degree coefficient systems, or prove an actual-source chart adapter covering a broader class. Do not repeat the excluded positive-M equality branch, infer literal integrality from finite membership rows, or transfer q=1 to q>1.
   output: research/coord-20260924/queue/w16
   controls: The reviewed all-target-moment/arbitrary-jet control is still nonintegral; its full determinant is not constant. Any invariant also satisfied there is insufficient. Negative-definite graphs give analytic contraction, not the algebraic contraction needed for a key-form criterion.
   consumer: Universal integral u would feed the retained-reciprocal contradiction, but the full singular-source entrance and literal-ring scopes must be reconciled, not inferred from recorded dependencies.
@@ -1084,7 +1109,7 @@ nodes:
   statement: Determine the exact coefficient prefix and first loss in the positive-M equality branch of the selected q=1,n=3,beta=s W16 chart.
   result: With N=p+q-1, B^h-lambda*A^k=z^N G forces a unique unit series R with A=a_0 R^h and B=b_0 R^k modulo z^N. The order-one relation is b_1/b_0=(k/h)(a_1/a_0), compatible with the current degree, membership, and degree-two vanishing conditions. At order N, the finite convolution equals gamma=b(s-s0)^(ML+1); no solvability or impossibility of the complete coefficient system is shown.
   boundary: Conditional on the selected coefficient chart, the positive-M one-root packet, all-order Jacobian identities, and exact I-membership premises. This is a formal coefficient reduction only; it proves neither compatibility of the first-loss defect with all equations nor chart admission, a full pair, literal integrality, or JC2.
-  next_test: Eliminate or realize the prescribed order-N defect subject simultaneously to every lower Jacobian identity and every exact H_j membership row.
+  next_test: A Luna Max reconstruction is pending for the positive-M equality exclusion W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO. Continue independent work on M=0 or strict degree; preserve the selected-chart scope and do not infer actual source admission.
   review: research/coord-20260924/queue/w16/deeper-one-root/review-luna-low/review.md
   evidence_refs: [W16_LOWER_EQUALITY_ONE_ROOT, W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT]
   files:
@@ -1092,6 +1117,19 @@ nodes:
   - research/coord-20260924/queue/w16/deeper-one-root/candidate.patch
   - research/coord-20260924/queue/w16/deeper-one-root/freeze.json
   - research/coord-20260924/queue/w16/deeper-one-root/review-luna-low/review.md
+- id: W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO
+  status: AUTHOR-PROOF
+  statement: Exclude the positive-M equality coefficient system in the selected q=1,n=3,beta=s W16 chart using the exact first-loss identities and full constant-Jacobian equation.
+  result: The prescribed first-loss coefficient forces D_z=N*kappa/(d-M)*(s-s0)*z^(N-1), while the exact Jacobian gives E=kappa*z^N. At s=s0, the exhaustive cases A0=B0=0, exactly one of A0,B0 zero, and neither zero all contradict the nonzero constant Jacobian. Thus no positive-M equality solution exists in this coefficient system.
+  boundary: Conditional on the selected coefficient chart, the reviewed positive-M one-root leading lemma, exact power identity, exact Jacobian identities, and chart hypotheses. A separate Luna Low audit reports PASS WITH SCOPE; the required Luna Max reconstruction is pending. It proves no chart admission, no M=0 or strict-degree result, no q>1 transfer, no literal C[A,B]-integrality, and no JC2 conclusion.
+  review: research/coord-20260924/queue/w16/first-loss-membership-coupling/review-luna-low/review.md
+  evidence_refs: [W16_FIRST_LOSS_COMMON_POWER, W16_LOWER_EQUALITY_ONE_ROOT]
+  files:
+  - research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md
+  - research/coord-20260924/queue/w16/first-loss-membership-coupling/candidate.patch
+  - research/coord-20260924/queue/w16/first-loss-membership-coupling/freeze.json
+  - research/coord-20260924/queue/w16/first-loss-membership-coupling/review-luna-low/review.md
+  - research/coord-20260924/queue/w16/first-loss-membership-coupling/review-luna-low/freeze.json
 # Relevance only; these links NEVER enter Boolean closure or discharge a scope gate.
 research_links:
 - from: SOURCE_AUTOMORPHISM
