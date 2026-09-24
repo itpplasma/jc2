@@ -26,7 +26,14 @@ packages:
       state: narrowed
       reviewed_result: research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md
       review: research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md
-    residue-extensions: Classify which degree-three residue maps in a remaining no-crossing profile extend to the unchanged finite normalizer, retaining every marked simple-root valuation and distinguishing retained from missing primes.
+    residue-extensions:
+      task: Classify which degree-three residue maps in a remaining no-crossing profile extend to the unchanged finite normalizer, retaining every marked simple-root valuation and distinguishing retained from missing primes.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/freeze-retained-classification-20260924.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md
+      evidence_refs: [ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
+      next_test: Determine whether B_0=B_1 and constrain the complete global residue maps, including infinity and every other prime term; do not transfer the missing-prime boundary bound to retained primes.
     source-tree:
       task: The reviewed tree control adds no restriction without actual placement data. Identify a source-derived adjacency/proximity fact beyond the existing missing-prime separation, or show what full source data a tree argument needs.
       state: narrowed
