@@ -159,9 +159,9 @@ nodes:
   sharpness: L3
   wall: unknown
   statement: Exploit the actual m=7 or m=9 split-cubic restriction, with every active component retained.
-  boundary: 'The actual multichart source has m=7 or m=9. For m=9 the pencil, named-prime order-three calculation, per-prime source-boundary Riemann-Hurwitz budget, pointwise full-J residue identity, and source-tree exclusion of the exact paired M0/M1 rows on one B are reviewed. The curve-level all-root ledger may still split those rows across different B primes or use another incidence table. The earlier unequal-coefficient 5n bound is unavailable: at m=7 the generic contact bound is 2n, and at m=9 it is vacuous.'
-  next_test: For m=9, classify complete source-incidence ledgers when the selected M0 and M1 rows lie on different B primes, retaining every root and boundary term. Keep m=7 as a separate source-incidence problem; do not reprove the pencil or infer all-root triplicity from M0,M1 alone.
-  evidence_refs: [ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO]
+  boundary: 'The actual multichart source has m=7 or m=9. For m=9 the pencil, named-prime order-three calculation, per-prime source-boundary Riemann-Hurwitz budget, pointwise full-J residue identity, source-tree exclusion of the exact paired M0/M1 rows on one B, and equation-level split ledger are reviewed. If that split ledger is realized by two actual degree-three primes with the stated incidences, the source-boundary cost forces mu>=24; no actual realization or upper bound is known. At m=7 the earlier unequal-coefficient 5n bound is unavailable: the generic contact bound is 2n and the full T_iB residual remains uncontrolled.'
+  next_test: For m=9, resolve whether the split ledger is realized by two distinct actual B primes or derive a source-valid mu<24 bound; retain every root and boundary term. Keep m=7 as a separate source-incidence problem; do not reprove the pencil or infer all-root triplicity from M0,M1 alone.
+  evidence_refs: [ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST]
   output: research/coord-20260924/queue/contact
   files:
   - research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md
@@ -256,14 +256,27 @@ nodes:
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test whether the full m=9 root/contact/Riemann-Hurwitz equations permit the two selected simple-root incidences on separate degree-three curve slots after the same-prime source-tree prohibition.
   result: Two complete degree-three maps q_0(u)=a+u^3 and q_1(v)=b+v^3, with a and b selected simple roots of the respective root sets, satisfy every displayed pointwise identity, full contact sum, and separate per-slot Riemann-Hurwitz budget. If these slots are realized by distinct actual normalizer primes of residue degree three, the generic DVR degree formula forces mu>=6.
-  boundary: This is an equation-level curve ledger, not two actual finite-normalizer primes or a Keller source. It proves no across-prime source-incidence theorem, mu bound, m=9 exclusion, or JC2 result.
-  next_test: Determine whether an actual source can realize the two marked degree-three primes and every assigned root/component term, or prove a source-level obstruction (including a mu<6 bound).
+  boundary: This is an equation-level curve ledger, not two actual finite-normalizer primes or a Keller source. A separate reviewed source-boundary adapter shows that, if the two degree-three slots are realized by distinct actual primes meeting the marked M_i with the stated incidences, then mu>=24. No upper bound or actual realization is known, so this is not an m=9 exclusion.
+  next_test: Prove or refute realization of the two marked degree-three primes with every assigned root/component term; alternatively derive an actual-source upper bound mu<24. Retain all blowup, contact, residue, and RH terms.
   review: research/coord-20260924/queue/contact/m9-split-prime/review-luna-max/review.md
   evidence_refs: [ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M9_SOURCE_BOUNDARY_RH]
   files:
   - research/coord-20260924/queue/contact/m9-split-prime/result.md
   - research/coord-20260924/queue/contact/m9-split-prime/freeze.json
   - research/coord-20260924/queue/contact/m9-split-prime/review-luna-max/review.md
+- id: ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Bound the generic divisor cost of the two marked degree-three slots when they are realized by actual finite-normalizer primes meeting M0 and M1.
+  result: In the original point-blowup completion, every later boundary component meeting either M_i has source-form order at least 3. The reviewed Jacobian identity gives epsilon_B=ord_C_B(dx wedge dy)+1>=4. If the two distinct degree-three slots are actual primes with the stated marked incidences, the generic DVR degree formula gives mu>=3*4+3*4=24.
+  boundary: Conditional on realizing both equation-level slots as distinct actual finite-normalizer primes meeting their marked M_i. The result gives no actual source realization and no upper bound for mu; it excludes no m=9 source by itself.
+  next_test: Supply an actual-source incidence theorem realizing or forbidding these two slots, or derive a source-valid upper bound mu<24; do not promote the conditional degree cost to exclusion.
+  review: research/coord-20260924/queue/contact/m9-split-primes-source-adapter/review-luna-low/review.md
+  evidence_refs: [ROW8C_M9_SPLIT_PRIME_LEDGER, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M9_CORRESPONDENCE_AUDIT]
+  files:
+  - research/coord-20260924/queue/contact/m9-split-primes-source-adapter/result.md
+  - research/coord-20260924/queue/contact/m9-split-primes-source-adapter/candidate.patch
+  - research/coord-20260924/queue/contact/m9-split-primes-source-adapter/freeze.json
+  - research/coord-20260924/queue/contact/m9-split-primes-source-adapter/review-luna-low/review.md
 - id: G14_ADMISSION
   status: OPEN
   sharpness: L2
@@ -686,9 +699,9 @@ nodes:
   sharpness: L2
   wall: unknown
   statement: Constrain the uncontrolled residue-map degrees and all nonmarked local intersection terms in the now-reviewed complete finite-normalizer divisor correspondence.
-  boundary: For m=9, a reviewed source-tree argument excludes the exact paired M0/M1 profile on one B, but split-prime and alternative ledgers remain. For the exact m=7 carrier, reviewed identities give h1-h0=c(p-x*) of degree 2n, the complete pullback ledger δ_B d_i=3I_iB+T_iB, and the source CAP lower bound C(P)≥4+2nΣ_{B→Γ3,a_B>0}a_Bδ_B. Neither route bounds every residue degree or excludes its carrier; m=7 still lacks control of the full T_iB residual.
-  next_test: For m=9, classify complete ledgers when the selected M0/M1 rows lie on different B primes. For m=7, derive a source relation between the P=x* zero divisor and both complete cubic pullbacks, or bound every T_iB while retaining all signs and exceptional terms. Do not infer all-root triplicity or identify the line divisor with a cubic divisor from target equations alone.
-  consumer: A proved pointwise multiplicity bound could activate the existing m=9 conditional cube contradiction; the m=7 case needs its own bound. A separate critical-value adapter would still be required for G14. Do not count the correspondence identity as root closure.
+  boundary: For m=9, a reviewed source-tree argument excludes the exact paired M0/M1 profile on one B, and a reviewed source-boundary adapter forces mu>=24 if the split degree-three ledger is realized by two actual primes with the stated incidences. No realization or upper bound is known. For the exact m=7 carrier, reviewed identities give h1-h0=c(p-x*) of degree 2n, the complete pullback ledger δ_B d_i=3I_iB+T_iB, and the source CAP lower bound C(P)≥4+2nΣ_{B→Γ3,a_B>0}a_Bδ_B; m=7 still lacks control of the full T_iB residual.
+  next_test: For m=9, prove or refute actual realization of the split ledger or derive a source-valid upper bound mu<24. For m=7, derive a source relation between the P=x* zero divisor and both complete cubic pullbacks, or bound every T_iB while retaining all signs and exceptional terms. Do not infer all-root triplicity or identify the line divisor with a cubic divisor from target equations alone.
+  consumer: The conditional mu>=24 cost would contradict a source-valid mu<24 bound if both actual primes are established. The m=7 case needs its own bound. A separate critical-value adapter would still be required for G14. Do not count the correspondence identity or conditional degree cost as root closure.
   controls: 'The two named order-three primes do not exhaust the divisors. Ramification can manufacture triplicity: t=z^3 pulls t=0 back with order three although t has a simple zero. Thus a norm formula or degree divisible by three does not prove pointwise triplicity downstairs. The target-only degree-four control is not a Keller source.'
   probe: Known exact pullback/norm identities are now reviewed inputs. Calibration t=z^3 exposes the missing residue-ramification factor in any downstairs triplicity inference.
   primary_sources: [STACKS02RS]

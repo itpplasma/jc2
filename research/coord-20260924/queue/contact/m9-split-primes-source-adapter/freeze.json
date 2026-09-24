@@ -1,0 +1,89 @@
+{
+  "base_commit": "8c323cc2c1ef730da32a274d1510796bc0b1d03d",
+  "candidate": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/result.md",
+  "candidate_sha256": "0e3913c543b49c803995f2d6fad7e5aac260b6000fc08d091a514d72d88c4aec",
+  "worktree_content_digest": "0e3913c543b49c803995f2d6fad7e5aac260b6000fc08d091a514d72d88c4aec",
+  "candidate_patch": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/candidate.patch",
+  "candidate_patch_sha256": "94b6145dc97f02a3ee1cee84b01a3d05573455540a0c0d265a3304dc6bbf507e",
+  "worktree_patch_sha256": "94b6145dc97f02a3ee1cee84b01a3d05573455540a0c0d265a3304dc6bbf507e",
+  "review_status": "author-proof-narrowed; independent review pending",
+  "claim_scope": "For the reviewed m=9 split ledger, if realized by two distinct actual normalizer primes over Gamma_3 of residue degree three, with one marked M_i incidence on each, the same-source blowup history forces each generic ramification index epsilon_B >= 4 and the generic-DVR degree formula forces mu >= 24. No actual realization, upper bound for mu, m=9 exclusion, or JC2 result.",
+  "inputs": [
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-prime/result.md",
+      "sha256": "bc5da39bd4487b5191205afa058eb0c1b02129e5298ee37b7025a8afebe8ee30",
+      "use": "Complete two-slot equation ledger, root fibers, full contacts, per-slot RH data, and conditional generic-DVR consequence."
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-prime/review-luna-max/review.md",
+      "sha256": "955681f170673406261fc392efcb82c27a0038c329706b160585f110e785334f",
+      "use": "Independent scoped audit of the split equation ledger and its exact realization gap."
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-prime/freeze.json",
+      "sha256": "a440bd0f1fdb1754ae3ff360b291335292f1b158005eb0e63c287912a27342ea",
+      "use": "Original ledger input hashes and base pin."
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-source-incidence/result.md",
+      "sha256": "a62f3278edfb682f7c6159f02293ab9f88ede70d7f88ee62b01cac5f4983d074",
+      "use": "Actual source boundary tree and same-prime M_0/M_1 exclusion."
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-source-incidence/review-luna-low/review.md",
+      "sha256": "3beb9ee889646accba85b3a284bb13501e79817de7db1a854b8fc6dc6a03f807",
+      "use": "Independent audit of the scoped single-prime source-tree exclusion."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+      "use": "Actual boundary-component correspondence, rationality, and generic residue maps."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+      "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097",
+      "use": "Independent audit of the source-boundary adapter."
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/result.md",
+      "sha256": "c60f3eec09edbdf906c9e1948a9960e11456ba3587b09ae2c57ad632c7b27213",
+      "use": "Full-J local identity and divisorial identity a_B = r_B + 1."
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/review-luna-max/review.md",
+      "sha256": "b668ca9402bc5040b29b9f8595dd954bc04809b7a7e7f14bc721eebec17ac63d",
+      "use": "Independent audit of the full-J source identity."
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md",
+      "sha256": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1",
+      "use": "Complete all-root curve-ledger constraints and exceptional RH terms."
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md",
+      "sha256": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1",
+      "use": "Independent audit of the all-root curve ledger."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md",
+      "sha256": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2",
+      "use": "Same-source chart, E and M_i construction, and coefficient gluing."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md",
+      "sha256": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94",
+      "use": "Independent audit of the same-source chart inputs."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md",
+      "sha256": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f",
+      "use": "Exact source chart order ord_Mi(dx wedge dy) = 2 and divisor-order context."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md",
+      "sha256": "12592ab0f2eea378dda86015bbd1acf12527c9358f9a307f4ddebdff99b51d09",
+      "use": "Independent audit of the source-divisor order and scope."
+    }
+  ],
+  "review_note": "The new adjacency-order induction is author work, not independently reviewed. Direct Luna review was unavailable because the shared agent-thread cap was full; no wrapper or substitute reviewer was used."
+}

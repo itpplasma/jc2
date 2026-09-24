@@ -45,11 +45,12 @@ solutions, so the next useful step is to combine lower coefficient equations
 with exact I-membership; the remaining equality and strict-degree cases stay
 open.
 
-For m=9, a fresh reviewed source-tree argument rules out the exact paired
-M0/M1 incidence rows on a single normalizer prime. A second fresh review now
-confirms a complete equation-level split ledger on two degree-three curve
-slots; if realized by two actual primes it requires mu>=6. Actual prime
-realization and all-source incidence remain open.
+For m=9, reviewed source-tree work rules out the exact paired M0/M1 rows on a
+single normalizer prime. The complete equation-level split ledger on two
+degree-three slots is still only a curve ledger. A reviewed source-boundary
+adapter proves that realizing both slots by actual primes with the stated
+incidences would force mu>=24; actual realization and any source-valid upper
+bound remain open, so m=9 is not excluded.
 
 The exact m=7 carrier now has a reviewed line-divisor identity, complete
 finite-normalizer pullback ledger, positive-xy capacity lower bound, and
