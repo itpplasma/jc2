@@ -1,6 +1,6 @@
 # Frozen m=7 residual source packet
 
-Base commit: `5f73e733e6a53ca500c68907b0d9c8fdad24037c` (working tree currently at this commit).
+Frozen derivation/input base: `5f73e733e6a53ca500c68907b0d9c8fdad24037c`. Publication commit for the initial checkpoint: `933d1759d1fc142884f8ed7fc5fd6c65f6ebec71`; the current working tree is based on the publication commit.
 Scope: exact m=7 split-chart source, full off-line contribution `T_iB` for actual `B -> Gamma_3`; not unrestricted JC2.
 
 ## Exact setup and reviewed identities

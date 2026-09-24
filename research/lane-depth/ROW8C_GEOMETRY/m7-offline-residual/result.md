@@ -41,7 +41,7 @@ with every retained-source, other missing-prime, and exceptional contact term ke
 ## Frozen evidence
 
 - Base commit: `5f73e733e6a53ca500c68907b0d9c8fdad24037c`.
-- Exact source packet: `source-packet.md`, SHA-256 `97dc71fa0cc29602facd501f2e59b7fb3ecb99b0b3f10f3b5feb345bceaddc9b`.
+- Exact source packet: `source-packet.md`, SHA-256 `cf4f6e0104ea4e7b03a7bf4ccb4777fa58c602f5f8cbd9834d7073b96f6ca30d`.
 - Full resultant derivation: `resultant-support/result.md`, SHA-256 `c3e5da076c446836b34e49f80a45c0fb8bff0b4a134e262b80e8a91aba27ee63`.
 - Closest earlier control remains untouched at `research/coord-20260924/queue/contact/m7-full-residual-bound/result.md` (SHA-256 `5241801143dbcb5e8eb4e9851b3a35f353a006c1a4e12a43f63866683d9c83c4`).
 
