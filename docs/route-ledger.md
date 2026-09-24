@@ -8128,3 +8128,15 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   the actual-source isolation question stays open
   ([control](../research/coord-20260922/bp1-row8c-joint-prime/m-node-isolation.md),
   [review](../research/coord-20260922/bp1-row8c-joint-prime/review-node-control-luna/review.md)).
+
+- **The R6 Q3 signed-filling carrier fails the actual-source count.**
+  The first two-prime packet attached an `e=4, mu=9, I=2` ledger to the
+  degree-six Q3 orbit. Fresh review found a finite triple point, where
+  `n_y=9-3*4<0`; its signed cap calculation is only a conditional
+  arithmetic template. An exact number-field repair, separately reviewed,
+  proves the ordinary triple point at all six embeddings and gives
+  `n_y=1-2c-L<0` for any actual complete irreducible source in this orbit.
+  This retires Q3 as that R6(c) carrier, not other `I>=2` families
+  ([failed packet review](../research/coord-20260922/bp1-r6-two-prime-filling/review-luna-max/review.md),
+  [repair](../research/coord-20260922/bp1-r6-q3-source-filter/proof.md),
+  [review](../research/coord-20260922/bp1-r6-q3-source-filter/review-luna-max/review.md)).

@@ -1,6 +1,6 @@
 # Source projection on the full finite normalization
 
-Author proof, 9 September 2026; independent review pending. Input repository: `/Users/ert/proj/jc2`, exact HEAD `43eb4a18b29635a8657b602c2afe26895dfcab2b`. This completes the descent construction in Section 4 of `research/stopped-global-ruling-20260909.md`; it does not establish degree one.
+Author proof, 9 September 2026; [fresh independent review](../research/coord-20260922/bp1-normalizer-ruling-pilot/review-luna-max/review.md) passed at the stated `P¹`-projection scope on 24 September. Input repository: `/Users/ert/proj/jc2`, exact HEAD `43eb4a18b29635a8657b602c2afe26895dfcab2b`. This completes the descent construction in Section 4 of `research/stopped-global-ruling-20260909.md`; it does not establish degree one.
 
 **PROVED HERE, at author-proof level:** a suitably chosen linear source projection extends to a morphism on the same full normalization, with exactly the original plane over the affine base chart. Neither boundary components nor singular points are removed. The only external descent inputs are the two standard scheme-theoretic facts cited below.
 

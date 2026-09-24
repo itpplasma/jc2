@@ -31,6 +31,9 @@ fail. On the covering side, test a genuinely unclosed support class:
 `C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION` already covers the
 coprime two-`A_even` trigonal class at every degree. For R6 `I>=2`, use
 one complete multi-prime signed filling with actual peripheral data.
+The exact Q3 degree-six orbit is now excluded at all six embeddings by
+the reviewed finite-triple-point source filter; use a different admissible
+`I>=2` carrier before attempting that filling.
 The [strategy](docs/strategy-review-20260924-coordinator.md) records
 failure filters and falsifiers. Distinct author and review jobs may run
 concurrently; no one checkpoint is mandatory for every route.

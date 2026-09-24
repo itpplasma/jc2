@@ -40,6 +40,13 @@ filling and polynomial support are separate methods that may close different
 classes. Keep a counterexample-realization test for a complete surviving
 cover, including the constant Jacobian and a noninvertibility certificate.
 
+The exact degree-six Q3 orbit is now excluded as a complete actual-source
+`I=2` R6 carrier at all six embeddings: its ordinary triple point makes
+the reviewed source count negative. The former Q3 signed-filling packet
+spliced an inadmissible curve to the two-prime ledger; its cap arithmetic
+is conditional. Select the next carrier only after a finite-singularity
+source audit, then justify the multi-prime cap map before computing filling.
+
 Subtract reviewed coverage before assigning the covering task:
 `C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION` already excludes every
 coprime `(3,s)` curve with exactly two unibranch `A_even` cusps and otherwise
@@ -85,6 +92,16 @@ both index-three `(2,3)` primes, local `J=1`, and node incidence, so
 same-normalizer local data cannot supply isolation. The next bridge must
 use original-plane polynomiality or handle the marked multi-component
 node directly.
+
+Fable's proposed affine-ruling classification does not presently apply
+to the possibly singular full normalizer: the cited literature requires
+additional smoothness, boundary, or quotient hypotheses. A separate
+source-pencil argument already in the repository now has a fresh scoped
+review. It gives a `P¹` projection of the full normalizer with every
+missing prime over infinity. For nonempty boundary the source coordinate
+has a pole, so this is not Fable's regular `A¹` Case V or an inverse
+theorem. Use its pole orders only where they add a new actual-source
+constraint to a named consumer.
 
 ## Reviewed 24 September change and next pivot
 

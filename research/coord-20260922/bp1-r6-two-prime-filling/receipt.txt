@@ -1,0 +1,33 @@
+SOURCE-PINNED SCOPE
+====================
+Carrier: research/coord-20260922/bb5-r6c-class-statement/proof.md,
+         review-opus/review.md (Q3/Q4 bad orbits remain open).
+Open-orbit check: research/coord-20260922/bb7-r6c-galois-orbits/proof.md,
+                  sections 1 and 4 (Q3 has degree 6; real roots 6.483599,
+                  11.709441; no exact number-field ZVK verdict).
+Scalar control: research/autonomous-20260923/r6-i2-sp-producer-low/proof.md,
+                reviewed ledger e=4,c=2,J=2,L=0,mu=9.
+Signed end maps: research/unblock-round-20260920/torsion/workers-20260921/
+                 SI-bridge-B/02-result.md, Lemma Lambda and sections 2--3.
+
+EXACT LOCAL CHECKS
+==================
+Phi6 = 53217*a^6 - 3063960*a^5 + 73045600*a^4 - 922272000*a^3
+       +6499200000*a^2 -24217600000*a +37248000000.
+gcd(Phi6, a*(23*a-120)*(3*a-28)) = 1.
+gcd(Phi6, every fold/cusp resultant factor) = 1.
+Real roots include alpha=6.48359861020500 and 11.7094413064989.
+nu_1=112-12*alpha, so beta_2=-1 at either real root.
+The coefficient gcd in the resultant of (p(T)-p(t))/(T-t) and
+(q(T)-q(t))/(T-t), over Q[a][t], is 1; no specialization has a second
+generic parametrization branch.
+For (m',r,s,beta_2)=(2,2,7,-1): a_2=13, g=12, c_inf=24,
+kappa=15, B=2; e_i=2 gives A_i=N_i=1.
+
+NO CLAIM
+========
+First unavailable datum: the finite-singularity-to-end adapter supplying the
+transitive degree-nine action with both actual prime orbits and compatible
+finite braid monodromy. No such adapter was constructed here. The integral
+matrix in proof.md is the complete conditional marked presentation; numerical
+filling requires that missing action and then the source S3 contract.

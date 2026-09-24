@@ -1,0 +1,28 @@
+Independent exact replay (Sage 10.9, inline source; no packet scripts)
+Date: 2026-09-24
+
+Input: p=t^4+4t and
+q=t^14+14t^11+70t^8+140t^5+70t^2
+  -(3*a/10)(t^10+10t^7+30t^4+20t)
+  +a(t^6+6t^3+6)+(70-6*a)t^2.
+Number field: primitive Q3/Phi6, with the real embedding alpha in (6.48,6.49).
+
+Q3/Phi6 primitive polynomial:
+53217*a^6 - 3063960*a^5 + 73045600*a^4 - 922272000*a^3
++6499200000*a^2 - 24217600000*a + 37248000000.
+Real roots: 6.4835986102049980548664, 11.709441306498893658637.
+gcd(p',q') at alpha: t^2-t+1.
+
+For F=Res_T(p(T)-x,q(T)-y), disc_y(F) over Q(alpha) has factor degrees and
+multiplicities (1,1), (1,6), (2,3), (7,2).  The multiplicity-six linear
+factor is x-x0 with x0=-2.57610801017836... .  Exact substitution gives
+F(x0,y)=(y-y_simple)(y-y_triple)^3, with
+y_simple=70.4690567659418... and y_triple=-23.4896855886545... .
+The exact field checks x0 != -3 and x0^2-3*x0+9 != 0.  Thus p is unramified
+over x0 and the triple y-root comes from three smooth parameter branches.
+
+Independent arithmetic checks:
+gcd(Phi6, a*(23*a-120)*(3*a-28))=1;
+nu1=112-12*alpha != 0;
+a2=13, g(K_inf)=12, c_inf=24, kappa=15, B=2;
+for e_i=2: gcd(e_i,B)=2, A_i=N_i=1.

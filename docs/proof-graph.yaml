@@ -22847,6 +22847,56 @@ nodes:
   - research/coord-20260922/bp1-row8c-joint-prime/m-node-isolation.md
   - research/coord-20260922/bp1-row8c-joint-prime/review-node-control-luna/review.md
 
+- id: C_20260924_FULL_NORMALIZATION_SOURCE_PROJECTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-normalizer-ruling-pilot/review-luna-max/review.md
+  lane: NORMALIZATION-SOURCE
+  depends_on: []
+  statement: >-
+    For an actual plane Keller pair, a generic linear source coordinate
+    extends to a morphism tau from the full finite normalizer to P1,
+    with the original source A2 exactly over the affine base chart.
+  result: >-
+    A source-pencil base point avoids the finite images of exceptional
+    curves on the source line at infinity. The resulting map on the
+    resolved source descends across every fiber of the proper birational
+    map to the full normalizer by finite graph descent. Every missing
+    prime has positive pole order for the chosen coordinate.
+  boundary: >-
+    This is P1-valued with all missing curves in the infinity fiber.
+    When the boundary is nonempty, the coordinate is not in the
+    normalizer ring. It is not a regular A1-fibration, Fable Case V,
+    finite-etale triviality, or an inverse theorem.
+  files:
+  - docs/full-normalization-ruling.md
+  - research/coord-20260922/bp1-normalizer-ruling-pilot/pilot.md
+  - research/coord-20260922/bp1-normalizer-ruling-pilot/review-luna-max/review.md
+
+- id: C_20260924_R6_Q3_ALL_EMBEDDINGS_SOURCE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-r6-q3-source-filter/review-luna-max/review.md
+  lane: R6-I2-SOURCE-FILTER
+  depends_on:
+  - C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL
+  statement: >-
+    None of the six embeddings in the exact degree-six Phi6 Q3 orbit
+    can be the complete irreducible nonproper divisor of an actual
+    original-plane Keller map under the reviewed source-count identity.
+  result: >-
+    One number-field certificate gives a finite ordinary triple point
+    and intrinsic excess I=2 at every embedding. The actual-source
+    identities imply n_y=1-2c-L<0 at that point, a contradiction.
+  boundary: >-
+    This removes the Q3 orbit as an actual-source R6(c) carrier, not
+    its abstract complement group or other I>=2 source families.
+    The failed Q3 signed-filling packet remains only a conditional
+    arithmetic template; multi-prime cap admission remains OPEN.
+  files:
+  - research/coord-20260922/bp1-r6-q3-source-filter/proof.md
+  - research/coord-20260922/bp1-r6-q3-source-filter/check.sage
+  - research/coord-20260922/bp1-r6-q3-source-filter/check_resultant.sage
+  - research/coord-20260922/bp1-r6-q3-source-filter/review-luna-max/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
