@@ -1,0 +1,20 @@
+{
+  "base_commit": "f7189dd71842ae24c41d488acf0598599ed95c19",
+  "source_read_base": "ef77dcf055aff0aba66da8d315bf4ddb1cf5f5a6",
+  "patch_sha256": "375155796a226ccf7519c50de19e9b9fad1c274063a1e50d0d2a9977ea5d4962",
+  "files": {
+    "research/coord-20260922/bp1-r6-q4-marked-quotient/proof.md": "25af9e9304dbb47861ae3cb06ebd3d0ab26b910c49b0d711449a81b20000c7a4",
+    "research/coord-20260922/bb5-r6c-class-statement/proof.md": "e4996939af13d734abe4b187e2913ad0358eb32fb99900986452f708e3f44dcb",
+    "research/coord-20260922/bb5-r6c-class-statement/review-opus/review.md": "daa6d656a7cbd9c2f7df7c529225ca4dda1d99bf9c6cbabeb1a9b48e1a8c9eff",
+    "research/coord-20260922/bp1-r6-q4-source-filter/proof.md": "c2cfa9f567adc4aa95da10eab73e3554a18d45a78e482f88013b4fe09375776d",
+    "research/coord-20260922/bp1-r6-q4-source-filter/review-luna-max/review.md": "17a728a6f42ce3519ecd6342965d32ec8300099b541929e6caca235513ece1c4",
+    "research/connector-20260923/multi-active-saturation/proof.md": "a69d636543c0633466ed9b95d8bd51c69d27df39edcfd27027b5bdd24766f313",
+    "research/connector-20260923/multi-active-saturation/review-luna/review.md": "164bac83509d7e11aefca123b0bb129ab2603732942ae4e69e8e794132cebe49",
+    "research/unblock-round-20260920/01-quasihomogeneous-nonproper-set-and-abelian-complement.md": "6d1e8c7d38938f82257b33b12c5657402b59b50873b06794664377a1cc88284d",
+    "research/unblock-round-20260920/02-luna-review-abelian-complement.md": "c50e48340f15a3fdc32c987ee15a1bea1a912cb85a68eebb555f6ef62b852323",
+    "research/coord-20260922/bp1-r6-q4-tacnode-braid/result.md": "b728b130bfd9a073274dc9ea2983dd246e8e2b1deaa8576b08400c8215bfd473",
+    "research/coord-20260922/bp1-r6-q4-tacnode-braid/review-luna-low/review.md": "4993e5137ac3906d7c88c6a60e6103820025dee39853269fabaed5d390b5e15a"
+  },
+  "status": "AUTHOR-PROOF; independent review required",
+  "scope": "Full marked quotient at each Q4 root; explicit complete-source abelian-image consumer adapter"
+}

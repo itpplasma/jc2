@@ -22972,7 +22972,9 @@ nodes:
   boundary: >-
     This is source-count admissibility, not an actual Keller source.
     No actual prime marking, complete cover, or nonprimitive multi-prime
-    cap adapter is constructed. Q4, R6(c), and JC2 remain OPEN.
+    cap adapter is constructed by this screen. A later marked nodal
+    quotient excludes Q4 at the complete irreducible source contract;
+    broader R6(c) and JC2 remain OPEN.
   files:
   - research/coord-20260922/bp1-r6-q4-source-filter/proof.md
   - research/coord-20260922/bp1-r6-q4-source-filter/branch_certificate.sage
@@ -22995,7 +22997,9 @@ nodes:
   boundary: >-
     The displayed subgroup is nontransitive. Actual connector-conjugated
     complement relators, a global transitive action, actual source primes,
-    and a marked filling are absent. This does not exclude Q4 or R6.
+    and a marked filling are absent from this local test. A later
+    marked nodal quotient excludes Q4 at its complete irreducible
+    source contract; broader R6 remains OPEN.
   files:
   - research/coord-20260922/bp1-r6-q4-marked-cover/result.md
   - research/coord-20260922/bp1-r6-q4-marked-cover/tacnode_common_frame.py
@@ -23163,7 +23167,8 @@ nodes:
   boundary: >-
     This does not satisfy the joint cusp, node and tacnode relations
     in the actual common frame, construct an actual Q4 cover, or
-    supply a Keller source. Q4, R6 and JC2 remain OPEN.
+    supply a Keller source. A later marked nodal quotient excludes
+    Q4 at the complete irreducible source contract; R6 and JC2 remain OPEN.
   files:
   - research/coord-20260922/bp1-r6-q4-tacnode-braid/result.md
   - research/coord-20260922/bp1-r6-q4-tacnode-braid/candidate.patch
@@ -23172,6 +23177,39 @@ nodes:
   - research/coord-20260922/bp1-r6-q4-tacnode-braid/check.log
   - research/coord-20260922/bp1-r6-q4-tacnode-braid/SHA256SUMS
   - research/coord-20260922/bp1-r6-q4-tacnode-braid/review-luna-low/review.md
+
+- id: C_20260924_R6_Q4_MARKED_NODAL_QUOTIENT_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-r6-q4-marked-quotient/review-luna-low/review.md
+  lane: R6-Q4-MARKED-COVER
+  depends_on:
+  - C_20260924_R6_Q4_SOURCE_COUNT_SURVIVOR
+  - C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE
+  - UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM
+  statement: >-
+    Exclude each of the eleven exact Q4 family members as the
+    complete irreducible nonproper divisor of a noninvertible
+    original-plane Keller map by a full marked nodal quotient.
+  result: >-
+    The tacnode-to-two-node deformation preserves every external
+    braid relation in one transported four-strand frame. The nearby
+    complement is cyclic by the reviewed bb5 family theorem, and
+    G_near is G_Q4 modulo the commutator of the two actual tacnode
+    branch meridians. Source branch separation kills that commutator,
+    so the monodromy image is abelian. The transfer and fixed-sheet
+    argument, extended explicitly to abelian image, forces degree one.
+  boundary: >-
+    The Q4 discriminant certificates and the complete irreducible
+    nonproper-divisor source contract are essential. This neither
+    admits arbitrary R6(c) sources to Q4 nor excludes other I>=2
+    families, inactive decorations, row 8c, or unrestricted JC2.
+  files:
+  - research/coord-20260922/bp1-r6-q4-marked-quotient/proof.md
+  - research/coord-20260922/bp1-r6-q4-marked-quotient/candidate.patch
+  - research/coord-20260922/bp1-r6-q4-marked-quotient/freeze.json
+  - research/coord-20260922/bp1-r6-q4-marked-quotient/review-luna-low/review.md
+  - research/coord-20260922/bb5-r6c-class-statement/proof.md
+  - research/coord-20260922/bb5-r6c-class-statement/review-opus/review.md
 
 - id: C_20260924_ROW8C_SPLIT_SOURCE_WEIGHTED_LOOP_MISMATCH
   status: INDEPENDENT-PASS-WITH-SCOPE

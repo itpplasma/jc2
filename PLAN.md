@@ -39,17 +39,15 @@ one complete multi-prime signed filling with actual peripheral data.
 The exact Q3 degree-six orbit is now excluded at all six embeddings by
 the reviewed finite-triple-point source filter; use a different admissible
 `I>=2` carrier before attempting that filling.
-The reviewed degree-eleven Q4 orbit passes that finite-singularity and
-scalar-count screen (two cusps, eight nodes, one tacnode). It is the next
-test carrier, conditional on producing its actual primes and a valid
-nonprimitive multi-prime cap map.
-Its local degree-nine permutation tests also pass: a reviewed witness
-satisfies the cusp, node and tacnode relations, but has no global transitive
-action. A new reviewed transitive witness passes any isolated
-connector-conjugated tacnode relation. The next Q4 checkpoint must
-couple at least one other actual braid relation or prime marking to
-that tacnode frame. A timed exact stage-1 run has not yet produced
-the complete connector-conjugated presentation.
+The reviewed degree-eleven Q4 orbit passes finite-singularity and
+scalar-count screens, but a new marked nodal quotient now excludes
+all eleven embeddings as the complete irreducible nonproper divisor
+of an original Keller source. Actual tacnode branch meridians commute,
+so the source monodromy factors through a nearby cyclic complement
+and has degree one. Select a different admissible `I>=2` carrier
+before attempting the multi-prime filling programme. The earlier
+local Q4 witnesses remain controls showing why isolated relations
+were insufficient.
 On sole-active trigonal R7, the reviewed multi-prime cusp budget
 excludes `[3,2]` and `[4,2]` at every degree without a census, and
 `[3,3]` at `mu=13`. Its saturated `[4,3]`, `mu=14`, `u=0` equality
@@ -140,7 +138,20 @@ A transitive degree-nine action with double-transposition meridians
 passes the isolated A3 tacnode relator, and Hurwitz transport gives
 the same result for any single connector conjugate. This refutes an
 exclusion from that one relation plus cycle type and transitivity;
-the joint Q4 complement relations and actual source remain OPEN.
+the later marked nodal quotient supplies the needed global exclusion.
+
+**Q4 marked nodal quotient exclusion (24 September).** Fresh Luna Low
+IPWS passes `C_20260924_R6_Q4_MARKED_NODAL_QUOTIENT_EXCLUSION` at
+each of the eleven reviewed Q4 parameter roots. In one transported
+four-strand frame, all external braid relations persist when the
+isolated tacnode splits into two nodes, giving
+`G_near=G_Q4/<<[r,s]>>`; reviewed bb5 gives `G_near=Z`.
+Actual-source branch separation supplies `[rho(r),rho(s)]=1`, so
+its monodromy image is cyclic. The reviewed transfer/fixed-sheet
+argument, explicitly extended to an abelian image, forces degree
+one. Thus no Q4 member is the complete irreducible nonproper divisor
+of a noninvertible plane Keller map. Other R6(c) families, reducible
+or decorated active supports, and JC2 remain OPEN.
 
 **Row-8c split-source full-link mismatch (24 September).** Fresh Luna
 Low IPWS passes `C_20260924_ROW8C_SPLIT_SOURCE_WEIGHTED_LOOP_MISMATCH`

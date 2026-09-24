@@ -8248,3 +8248,15 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   hold, and the Q54 fibre is still unlocated
   ([proof](../research/coord-20260922/bp1-row8c-fibre-adapter/proof.md),
   [review](../research/coord-20260922/bp1-row8c-fibre-adapter/review-luna-low/review.md)).
+
+- **All eleven Q4 embeddings are excluded at the complete irreducible
+  source contract.** The tacnode can be split into two nodes while
+  every external braid relation is transported unchanged in one marked
+  four-strand frame. The resulting group is the old group modulo the
+  two branch-meridian commutator and is cyclic by the reviewed bb5
+  family theorem. Actual source branch separation kills that
+  commutator; the reviewed transfer argument, with its newly audited
+  abelian-image adapter, forces degree one. This supersedes Q4 as a
+  live multi-prime filling carrier, without excluding other R6(c)
+  families ([proof](../research/coord-20260922/bp1-r6-q4-marked-quotient/proof.md),
+  [review](../research/coord-20260922/bp1-r6-q4-marked-quotient/review-luna-low/review.md)).
