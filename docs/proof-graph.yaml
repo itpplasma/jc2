@@ -449,6 +449,34 @@ nodes:
   - research/coord-20260924/queue/w16/terminal-keyform/result.md
   - research/coord-20260924/queue/w16/terminal-keyform/freeze.json
   - research/coord-20260924/queue/w16/terminal-keyform/review-luna/review.md
+- id: BORISOV_K3_RESIDUAL_N8_N10
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Under the conditional complete-diagram entrance and pinned multiplicity-four local hypotheses, exclude residual cover degrees N=8,9,10 after the separately reviewed N=7 exclusion.
+  result: The exact residual multiplicity gives K_E=4(N-7) and at least 9, excluding N=8,9. Exhaustive contact allocation gives K_E≥13 in the aligned case and K_E≥16 in the nonaligned case, excluding N=10 where K_E=12. N=11 remains compatible with these bounds.
+  boundary: The complete-diagram source entrance remains conditional. This is a local finite-germ exclusion only; it proves neither an N=11 obstruction nor global Keller realization, universal source admission, or JC2.
+  next_test: Resolve N=11 with the exact marked quotient, Jacobian divisor, branch-number menu, degree 44, single index-seven prime, residue degree one, complete unramified residual divisor, and mu(H)=53.
+  review: research/coord-20260924/queue-refresh-astra/borisov-k3-germ/review-luna-low-n8-n10/review.md
+  evidence_refs: [A_20260923_CYCLIC_CHART_LOCAL_SURPLUS]
+  files:
+  - research/coord-20260924/queue-refresh-astra/borisov-k3-germ/n8-n10-supplement.md
+  - research/coord-20260924/queue-refresh-astra/borisov-k3-germ/n8-n10-supplement.patch
+  - research/coord-20260924/queue-refresh-astra/borisov-k3-germ/n8-n10-supplement-freeze.json
+  - research/coord-20260924/queue-refresh-astra/borisov-k3-germ/cover-degree-table.py
+  - research/coord-20260924/queue-refresh-astra/borisov-k3-germ/cover-degree-table.txt
+  - research/coord-20260924/queue-refresh-astra/borisov-k3-germ/cover-degree-certificate.py
+  - research/coord-20260924/queue-refresh-astra/borisov-k3-germ/cover-degree-certificate.txt
+  - research/coord-20260924/queue-refresh-astra/borisov-k3-germ/review-luna-low-n8-n10/review.md
+- id: BORISOV_K3_N11_LOCAL_GERM
+  status: OPEN
+  sharpness: L2
+  wall: unknown
+  statement: Decide whether the exact marked multiplicity-four local finite-germ data with N=11 are compatible, or prove a new incompatibility.
+  boundary: The N=8,9,10 rows are excluded under the same conditional complete-diagram entrance; N=11 is not decided. No global Keller realization or JC2 result follows from any local construction.
+  next_test: For each allowed mu_beta in {16,18,20,22,24,28,30}, retain quotient 1/4(1,1), Jacobian divisor 6D, F*(beta)=7D+E with E reduced and unramified, D→beta degree 4, residue degree one, deg F=44, and mu(H)=53; give an exact local control or contradiction.
+  evidence_refs: [BORISOV_K3_RESIDUAL_N8_N10]
+  files:
+  - research/coord-20260924/queue-refresh-astra/borisov-k3-germ/n8-n10-supplement.md
+  - research/coord-20260924/queue-refresh-astra/borisov-k3-germ/n8-n10-supplement-freeze.json
 - id: W16_INTEGRALITY
   status: OPEN
   sharpness: L2

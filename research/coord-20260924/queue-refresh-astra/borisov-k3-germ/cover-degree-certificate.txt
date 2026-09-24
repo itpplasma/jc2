@@ -1,0 +1,22 @@
+mu_beta Q_off K_off+4 Q_aligned K_aligned
+16 57 16 61 13
+  off witness: ((1, 1, 49), (4, 1, 2))
+  aligned witness: ((1, 1, 52), (1, 8, 9))
+18 65 16 69 13
+  off witness: ((1, 1, 57), (4, 1, 2))
+  aligned witness: ((1, 1, 60), (1, 8, 9))
+20 73 16 77 13
+  off witness: ((1, 1, 65), (4, 1, 2))
+  aligned witness: ((1, 1, 68), (1, 8, 9))
+22 81 16 85 13
+  off witness: ((1, 1, 73), (4, 1, 2))
+  aligned witness: ((1, 1, 76), (1, 8, 9))
+24 89 16 93 13
+  off witness: ((1, 1, 81), (4, 1, 2))
+  aligned witness: ((1, 1, 84), (1, 8, 9))
+28 105 16 109 13
+  off witness: ((1, 1, 97), (4, 1, 2))
+  aligned witness: ((1, 1, 100), (1, 8, 9))
+30 113 16 117 13
+  off witness: ((1, 1, 105), (4, 1, 2))
+  aligned witness: ((1, 1, 108), (1, 8, 9))
