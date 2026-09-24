@@ -41,9 +41,10 @@ multi-active contradiction are open. Do not infer completion from local link
 data, normal generation, a two-component sub-complement, finite jets or scalar
 Euler counts.
 
-The alternative UFC route now has an independently reviewed signed
-full-fibre divisor dictionary (G08); its missing target-polar sign remains
-open. The literal R4 `(mu,f,r)=(11,2,4)` carrier is closed at its exact
+The alternative UFC route has reviewed G08 signed divisor identities and a
+reviewed G09 criterion: generic direction reduces the target-polar sign to
+fixed valuation bounds, proved for automorphisms but still open for actual
+Keller pairs. The literal R4 `(mu,f,r)=(11,2,4)` carrier is closed at its exact
 reviewed scope, while broader R4 and other covering/source profiles remain
 open. G14's quartic consumer and G16's coincident nodal image result are
 reviewed only at their stated conditional scopes; neither supplies general

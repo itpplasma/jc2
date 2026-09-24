@@ -62,6 +62,13 @@ forms; R19 remains OPEN with the corrected factor.
   SCOPE. It gives signed polar and source-coordinate degree identities, but no
   universal sign or JC2 contradiction. The identity automorphism with `t=x`
   has a target-polar term `u=-1`.
+- G09's generic-projection result is independently reviewed PASS WITH SCOPE.
+  On a fixed resolution it reduces a generic linear-direction sign to the
+  exact inequalities `max(-v_E(x),-v_E(y)) >= q_E` or `p_E`; genericity cannot
+  repair a failed inequality. The inequalities hold for polynomial
+  automorphisms, while an exact rational full-J control shows that local
+  Jacobian and product-pole data alone do not force them. The actual-Keller
+  source-global inequality remains OPEN.
 - Row 8c remains OPEN. Root-to-prime and local cusp results are useful, but
   multiple actual primes and active components remain possible. No local tube,
   link vector, normal-closure argument, finite jet, or scalar Euler count
@@ -74,7 +81,7 @@ forms; R19 remains OPEN with the corrected factor.
 | Row-8c based frame | One complete based generating/connector system for the full original complement, retaining both index-three primes, the third component when required, every other active component, and every index-one omission; verify each correction word on each transported cluster. | Running |
 | Row-8c third-component geometry | Derive a joint contact/coefficient restriction for the actual third active component under the common `(2,3)` ratio and leading invariant, or produce a full-premise compatible control. | Running |
 | G14 singleton admission | Map a surviving actual singleton `(4,5)` source to a reviewed profile/consumer, or identify the exact failed source-preserving implication. Preserve G14's conditional suffix. | G18 based-meridian bridge not established; actual-source admission remains open. |
-| UFC generic-projection sign | Prove or refute whether a source-linear direction can make `m_E>0` and `u_E>=0` on every target-polar component of one full resolution; keep all signed terms from G08. | Running |
+| UFC generic-projection sign | Prove or refute the fixed target-polar inequalities in G09 using original-plane polynomial Keller data, or identify a source-qualified obstruction to this sign route. | G09's genericity reduction and automorphism case reviewed; actual-Keller producer remains open. |
 
 Each lead owns a theorem or a hard lemma with multiple substantive approaches.
 Leads may recursively delegate independent Luna subclaims within the shared

@@ -1,0 +1,30 @@
+{
+  "task": "G09 generic source-projection target-polar sign criterion",
+  "base_commit": "061ec7d2c27abf19288bc585be142a29ab13d451",
+  "candidate_path": "research/coord-20260924/strategy-execution/G09-generic-projection-sign/result.md",
+  "candidate_sha256": "e228fdaf71aa6d9521ee5919df742c3f6b7fed28249d0e6e3ff4eca68c46cd12",
+  "checker_path": "research/coord-20260924/strategy-execution/G09-generic-projection-sign/check.py",
+  "checker_sha256": "0ca065b1f5c5137bc087fb36d7ce40cc8650f7458bf130e8e5c3ebddb44d1d94",
+  "patch_path": "research/coord-20260924/strategy-execution/G09-generic-projection-sign/candidate.patch",
+  "worktree_patch_sha256": "b219dd7963db09f9fc16aa2536047a9fd72dc42dee27984b01fd30deeb4898e8",
+  "symbolic_check": {
+    "command": "python3 research/coord-20260924/strategy-execution/G09-generic-projection-sign/check.py",
+    "result": "PASS; identity automorphism, degree-two shear, and rational local full-J control only",
+    "python": "3",
+    "sympy": "1.14.0"
+  },
+  "inputs": {
+    "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/result.md": "06aa33c03e73527f52a50f65ae453f7f2daa4c3ecb65ffbfa8855c1a61ac0256",
+    "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/review-luna/review.md": "33848a5b9f64f568f4532ecd196635ea28c0a25cbaef4bead0d4d7344f0f931a",
+    "research/coord-20260924/strategy-execution/G01-ufc-clean-completion/result.md": "8a578d3662dbe565e6b518dd9a050c758a1baa7850d40342d084d546302fc52d",
+    "research/coord-20260924/strategy-execution/G01-ufc-clean-completion/review-luna-low/review.md": "b14770c41b34182cb38ab5632723402be670bcfeac9d2542549c52ce20f06441",
+    "research/coord-20260924/strategy-execution/F01/result.md": "8f8fcb85f7105f0f34fb9f7b59a7cc7ac68722e52fb36aba50edeca476e33c49",
+    "research/coord-20260924/strategy-execution/F01/review-luna/review.md": "2af5ae037e19cfd7490417f9d6176af9ce3cf3081588114ac11182c4ebbaa58d",
+    "docs/full-normalization-ruling.md": "323082eafa97b020b9c9b925abfe1af85a613449091459873466e913d05f7a7c",
+    "research/coord-20260922/bp1-normalizer-ruling-pilot/review-luna-max/review.md": "091d8053fa3ed1c49a1871c4d68d6f784247246f64f1e9a435b91252d3b0393d",
+    "research/coord-20260924/row8c-global-polar/proof.md": "2ee548021d714f326f828a88a391e680373a3b9dcdb0478cc8604ed984ca02d2",
+    "research/coord-20260924/row8c-global-polar/review-luna-low.md": "e8bd0c5e6a0d58ab2074c84e595974d08c5e62bc261722a79218ee4360856223",
+    "docs/agent/mathematical-contract.md": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe"
+  },
+  "scope": "Author result only; no authoritative docs or proof statuses changed."
+}

@@ -24275,6 +24275,32 @@ nodes:
   - research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/review-luna/review.md
   - research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/review-freeze.json
 
+- id: C_20260924_UFC_GENERIC_PROJECTION_SIGN_REDUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/strategy-execution/G09-generic-projection-sign/audit/result.md
+  lane: NORMALIZATION-SOURCE
+  depends_on:
+  - C_20260924_UFC_TARGET_POLAR_DICTIONARY
+  statement: >-
+    On one fixed common resolution with finite target-polar divisor set,
+    characterize when a generic linear source coordinate t=ax+by has
+    nonnegative G08 source-coordinate degree u_E on every target-polar
+    component.
+  result: >-
+    Genericity avoids finitely many leading-term cancellations and gives
+    m_E=max(-v_E(x),-v_E(y)); the requested signs are therefore equivalent
+    to the corresponding fixed bounds by q_E or p_E. These bounds hold for
+    polynomial automorphisms by their polynomial inverse coordinates.
+  boundary: >-
+    The fixed bounds are not proved for arbitrary actual polynomial Keller
+    pairs. An exact rational full-J valuation control violates them in every
+    linear direction but has affine poles, so it is not an actual Keller
+    counterexample. G09 supplies no JC2 conclusion.
+  files:
+  - research/coord-20260924/strategy-execution/G09-generic-projection-sign/result.md
+  - research/coord-20260924/strategy-execution/G09-generic-projection-sign/audit/result.md
+  - research/coord-20260924/strategy-execution/G09-generic-projection-sign/check.py
+
 - id: C_20260924_G14_QUARTIC_MIXED_FOLD_CONSUMER
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260924/strategy-execution/G14-quartic-profile-admission/review-luna-max/review.md

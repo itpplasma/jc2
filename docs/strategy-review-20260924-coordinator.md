@@ -71,10 +71,12 @@ refute every invariant on a normalized orbit.
 
 - **Fable / full-fibre UFC.** Use the full normalization and its entire
   infinity fibre to couple the two outputs across all missing-prime and
-  target-polar components. The reviewed G08 dictionary now supplies exact
-  signed identities. It supplies no universal sign: the identity map with
-  source direction `t=x` has a target-polar `u=-1`. A useful continuation must
-  derive a joint source-dependent relation beyond those identities.
+  target-polar components. The reviewed G08 dictionary supplies exact signed
+  identities; G09 shows that a generic linear direction works exactly when
+  fixed valuation bounds hold, and proves those bounds for polynomial
+  automorphisms. An exact rational full-J control violates them, so the
+  actual-Keller source-global inequality is the missing producer. A useful
+  continuation must derive more than genericity or local Jacobian data.
 - **Opus / FF and open surfaces.** Prefer a source-compatible fixed-point
   inequality or a precise global marked-quotient reduction over unrestricted
   FF(C). Any open-surface theorem must distinguish `A^2` from the
