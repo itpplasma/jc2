@@ -122,8 +122,8 @@ nodes:
   sharpness: L3
   wall: unknown
   statement: Exploit the actual m=7 or m=9 split-cubic restriction, with every active component retained.
-  boundary: 'The actual multichart source has m=7 or m=9. The m=9 pencil classification and named-prime order-three calculation are now reviewed; neither controls every branch. The earlier unequal-coefficient 5n bound is unavailable: at m=7 the generic contact bound is 2n, and at m=9 it is vacuous. The degree of H on Gamma3 and other weighted local terms remain uncontrolled.'
-  next_test: Starting from the reviewed paired nodal fibres H=0 and H=-kappa and nonconstant H on Gamma3, derive a genuinely joint source-fibre restriction beyond their local orders and degree sums. Test whether critical-fibre incidence or the globally framed normal data constrains the remaining branch contributions. Keep the m=7 case separate. Do not reprove the pencil or infer all-branch triplicity from M0,M1 alone.
+  boundary: 'The actual multichart source has m=7 or m=9. The m=9 pencil classification, named-prime order-three calculation, and per-prime source-boundary Riemann-Hurwitz budget are reviewed. For each actual normalizer prime B over Gamma3, the normalization is P1 and all complete local terms over roots of H and H+kappa come from one map q_B:P1->P1, with each selected ramification sum bounded by 2*delta_B-2. This leaves delta_B, the full profile, and incidence of M0,M1 with B uncontrolled; it does not exclude m=9. The earlier unequal-coefficient 5n bound is unavailable: at m=7 the generic contact bound is 2n, and at m=9 it is vacuous.'
+  next_test: For m=9, couple the q_B Riemann-Hurwitz budgets simultaneously with source-certified incidence of M0,M1 and every other retained/missing component at roots of both fibres; derive an impossible bound or congruence, or an exact compatible profile showing the budget alone stalls. Keep m=7 separate; do not reprove the pencil or infer all-branch triplicity from M0,M1 alone.
   output: research/coord-20260924/queue/contact
   files:
   - research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md
@@ -140,6 +140,9 @@ nodes:
   - research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md
   - research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-freeze.json
   - research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md
+  - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md
+  - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/freeze.json
+  - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md
   probe: The normalized pencil F=16Y^2-16X^3+24X^2-9X has critical values -1 and 0. The local symbolic replay is calibration of the concurrently reviewed result, not a new exclusion. All-branch triplicity, if proved, gives the existing conditional cube contradiction; divisibility of total degree alone does not.
   controls: The target pencil itself is legitimate and cannot be excluded by target geometry alone. Other components can create escaping fibre behaviour; the two marked cubics are not the whole nonproper support.
   consumer: New joint source-fibre information feeds the m=9 cube/ramification consumer only with complete branch hypotheses. It does not close m=7 or unrestricted row 8c.
@@ -148,6 +151,18 @@ nodes:
   - ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION
   - ROW8C_M9_SOURCE_DIVISOR_ORDER
   - ROW8C_M9_CORRESPONDENCE_AUDIT
+  - ROW8C_M9_SOURCE_BOUNDARY_RH
+- id: ROW8C_M9_SOURCE_BOUNDARY_RH
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Constrain the local terms over roots of H and H+kappa on each actual normalizer prime B dominating Gamma3 in the reviewed m=9 source.
+  result: The actual source completion makes every such B rational; its finite map q_B:P1->P1 has degree delta_B. The complete local divisor/intersection terms satisfy S_{i,B,b}=ord_alpha(phi_i)*e_b(q_B), so every selected finite-root ramification sum is at most 2*delta_B-2.
+  boundary: The result does not determine delta_B, the full ramification profile, or incidence of M0,M1 with any B. The target-curve control is not a plane source or Keller pair; no m=9 or JC2 exclusion follows.
+  next_test: Couple the per-prime budgets to actual marked incidence for all roots and branches, retaining multiple-root multiplicities and every component.
+  review: research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md
+  files:
+  - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md
+  - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/freeze.json
+  - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md
 - id: G14_ADMISSION
   status: OPEN
   sharpness: L2
@@ -352,10 +367,13 @@ nodes:
   - research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md
   - research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-freeze.json
   - research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md
+  - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md
+  - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/freeze.json
+  - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md
   output: research/coord-20260924/queue/normalizer-divisors
   subtasks: Luna lead owns the complete map; optional separate residue-map lemma, local conductor correction and hostile normalization controls. Fresh review before any source-bound use.
   reopen_or_stop: No further packet proving only the correspondence, norm identity or scalar degree balance. Continue only with new control of residue maps/local terms beyond the concurrent audit.
-  evidence_refs: [ROW8C_M9_CORRESPONDENCE_AUDIT, ROW8C_M9_SOURCE_DIVISOR_ORDER]
+  evidence_refs: [ROW8C_M9_CORRESPONDENCE_AUDIT, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH]
 - id: VALUATIVE_DYNAMICS
   status: OPEN
   sharpness: L2
