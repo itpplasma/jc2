@@ -24217,6 +24217,37 @@ nodes:
   - research/coord-20260924/r6-next-i2-carrier/freeze.json
   - research/coord-20260924/r6-next-i2-carrier/review-luna-low/review.md
 
+- id: C_20260924_R6_SPECIAL_46_NONEVEN_K0_BOUNDARY_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/r6-noneven-k0/review-luna-low/review.md
+  lane: R6-COVERING
+  depends_on:
+  - C_20260924_R6_Q4_MARKED_NODAL_QUOTIENT_EXCLUSION
+  statement: >-
+    On the K=0 boundary of the explicit t^11-cancellation special
+    degree-(4,6) non-even projection family, exclude every retained
+    admissible h-member as the complete irreducible nonproper divisor
+    of a noninvertible original plane Keller map.
+  result: >-
+    Exact parameter and critical-collision audits give a connected
+    admissible h-locus. A rational anchor has full affine complement
+    group Z by certified braid monodromy and independent Artin
+    reconstruction; marked discriminant transport gives the same group
+    throughout the locus. The unchanged original-source abelian-image
+    consumer then forces degree one.
+  boundary: >-
+    This closes only the K=0 boundary under the stated special-family
+    and critical/contact hypotheses. It does not close all (4,6), R6,
+    or JC2, and does not supply an actual Keller map in the excluded
+    family.
+  files:
+  - research/coord-20260924/r6-noneven-k0/result.md
+  - research/coord-20260924/r6-noneven-k0/review-luna-low/review.md
+  - research/coord-20260924/r6-noneven-k0/freeze.json
+  - research/coord-20260924/r6-noneven-k0/candidate.patch
+  - research/coord-20260924/r6-noneven-k0/k0_check.sage
+  - research/coord-20260924/r6-noneven-k0/replay.sh
+
 - id: C_20260924_CHAU04_COMMON_FRAME_SOURCE_SCREEN
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260924/strategy-round2/review-luna-max/review.md

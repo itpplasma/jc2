@@ -69,6 +69,13 @@ forms; R19 remains OPEN with the corrected factor.
   automorphisms, while an exact rational full-J control shows that local
   Jacobian and product-pole data alone do not force them. The actual-Keller
   source-global inequality remains OPEN.
+- The K=0 boundary of the explicit non-even special `(4,6)` family is now
+  independently reviewed PASS WITH SCOPE. Its exact anchor and marked
+  discriminant transport give cyclic full-complement group on the stated
+  admissible parameter locus; the same original-source abelian-image
+  consumer excludes those curves as complete irreducible nonproper support.
+  This closes only that boundary inside the special family, not all `(4,6)`
+  or R6.
 - Row 8c remains OPEN. Root-to-prime and local cusp results are useful, but
   multiple actual primes and active components remain possible. No local tube,
   link vector, normal-closure argument, finite jet, or scalar Euler count

@@ -1,0 +1,899 @@
+diff --git a/research/coord-20260924/r6-noneven-k0/result.md b/research/coord-20260924/r6-noneven-k0/result.md
+new file mode 100644
+index 00000000..f750873f
+--- /dev/null
++++ b/research/coord-20260924/r6-noneven-k0/result.md
+@@ -0,0 +1,201 @@
++# K=0 boundary of the non-even special (4,6) family
++
++24 September 2026. AUTHOR-PROOF / EXACT-COMPUTATION-SCOPED; independent
++review requested. This is the theorem and proof packet for Luna review.
++
++## Claim and carrier
++
++Set
++
++    p_h=t^4-(4h/3)t^3-2t^2+4ht,
++    q_hv=t^6-2ht^5+(-3+2h^2/3)t^4
++          +(v+10h/3)t^3+(3-4h^2/3)t^2-3vt,
++    K=-4h^3-126h+27v.
++
++On the divisor K=0, put v=(4h^3+126h)/27 and C_h=image(p_h,q_hv).
++Retain the nondegenerate conditions from the reviewed two-parameter
++non-even-family theorem, except for K!=0:
++
++1. h is outside {0,+/-1,+/-3} and B A_- A_+ !=0;
++2. no finite multibranch point projects to one of the three critical values
++   of p_h;
++3. every finite multibranch point has exactly two smooth analytic branches.
++
++For every such h, pi_1(C^2 minus C_h)=Z, with its positive meridian as
++generator. Consequently C_h cannot be the complete irreducible nonproper
++divisor of a noninvertible original plane Keller map, by the reviewed
++original-plane abelian-image transfer consumer. This is conditional on
++actual source realization; the curve calculation neither asserts nor
++constructs such a source.
++
++The carrier is the one-dimensional K=0 boundary inside the explicit
++non-even special-cancellation family in
++`research/coord-20260924/r6-next-i2-carrier/proof.md`. The result is not a
++class theorem for all R6 curves or JC2.
++
++## Exact parameter strata and admissibility
++
++After substituting K=0,
++
++    B=(8h/3)(9-h^2),
++    A_-=(4/3)(h+3)^2(7h+3),
++    A_+=(4/3)(h-3)^2(7h-3).
++
++Thus B!=0 follows from h not in {0,+/-3}; A_-A_+!=0 additionally removes
++h=+/-3/7. The three critical values remain distinct under the retained
++h condition. The K=0 residual has t^9 coefficient zero and
++
++    [t^8](q^2-p^3)=-(4h^4-108h^2-81)/27,
++    [t^7](q^2-p^3)=(8h/81)(2h^4-72h^2-243).
++
++Consequently its degree is eight except when
++
++    h^2=(27+9*sqrt(10))/2 or h^2=(27-9*sqrt(10))/2.
++
++Each equation gives two h values, all four admissible. Exact gcd checks show
++the degree-drop polynomial in u=h^2 is coprime to
++`u`, `u-1`, `u-9`, `49u-9`, `4u-9`, `49u-729`, `13u+27`, and `43u-3`;
++these are exactly the squared h-loci excluded below. It is also coprime to
++the t^7 coefficient polynomial in u. Hence the residual has degree exactly
++seven at all four points and never drops below seven on the retained locus.
++These four points are handled by the same affine-complement proof as the
++degree-eight stratum; the degree change only concerns the projective end
++expression q^2-p^3.
++
++Here is the complete critical-collision audit. Write
++
++    L_-=8h+3x+3, L_+=-8h+3x+3, L_f=h^4-6h^2+3x,
++    H|K=0=(-256/27)h^2(h-3)^4(h+3)^4 C(h,x),
++
++where C has x-degree three and leading coefficient 59049. Exact resultants
++are
++
++    Res_x(C,L_-)=576(2h-3)(7h+3)h^2(7h+27)^2(h-3)^3,
++    Res_x(C,L_+)=-576(2h+3)(7h-3)h^2(7h-27)^2(h+3)^3,
++    Res_x(C,L_f)=9(h-3)^3(h+3)^3(13h^2+27)(43h^2-3)^2.
++
++The discriminant in x of the full reduced-root polynomial
++`N=L_- L_+ L_f H|K=0` is exactly
++
++    const * (2h-3)^2(2h+3)^2(7h-3)^2(7h+3)^2
++      (h-1)^6(h+1)^6(7h-27)^7(7h+27)^7 h^34
++      (h-3)^61(h+3)^61(13h^2+27)^2(43h^2-3)^4,
++
++with nonzero constant `-21267647932558653966460912964485513216/3`.
++Every zero is excluded by the retained conditions:
++
++| Parameter locus | Exact reason excluded |
++|---|---|
++| h=0,+/-1,+/-3 | retained distinct-critical-value / B condition |
++| h=+/-3/7 | A_-A_+=0 |
++| h=+/-3/2 or +/-27/7 | C meets a cusp critical-value line L_- or L_+ |
++| 13h^2+27=0 or 43h^2-3=0 | C meets the fold critical-value line L_f |
++
++Thus the admissible parameter set is exactly the complex h-line minus this
++finite set, and is path-connected. On it, the six roots of N are distinct.
++The exact discriminant identity
++
++    disc_y F_h = -(256/3^37) L_-^3 L_+^3 L_f (H|K=0)^2,
++    F_h=Res_t(p_h(t)-x,q_h(t)-y,t),
++
++has fixed x-degree 13: two cusp roots of multiplicity 3, one fold root of
++multiplicity 1, and three node roots of multiplicity 2. No contacts occur
++on the admissible K=0 locus, so condition 3 is automatic there. At each C
++root, the p-fibre is unramified and the discriminant order is exactly two,
++which gives one ordinary node. The roots avoid all three critical lines by
++the displayed resultants and condition 2. The two cusp determinants are
++nonzero by A_-A_+!=0; the h critical point is a smooth fold by B!=0. These
++account for every finite singularity for every admissible h.
++
++## Exact anchor and marked complement
++
++Use h=1/2, v=127/54. Then
++
++    p=t^4-(2/3)t^3-2t^2+2t,
++    q=t^6-t^5-(17/6)t^4+(217/54)t^3+(8/3)t^2-(127/18)t,
++    q^2-p^3=(t^2/2916)(11637t^6-37566t^5-14147t^4
++                  +132426t^3-74634t^2-133056t+145161).
++
++The residual degree is eight with leading coefficient 431/108.
++Exact derivatives give gcd(p',q')=(t-1)(t+1), A_-=637/6,
++A_+=25/6, B=35/3. The two common critical points are ordinary A2 cusps
++at x=-7/3 and x=1/3; h gives a smooth fold at x=23/48. The resultant has
++(deg_x,deg_y)=(6,4), and
++
++    disc_y(F)=const*(48x-23)*(3x-1)^3*(3x+7)^3
++                   *(944784x^3+4722948x^2+12493927x-683409)^2.
++
++Its reduced discriminant is squarefree of degree six. The cubic roots are
++three distinct values away from the critical lines; at each, an unramified
++fibre has one simple double point, hence an ordinary node. This lists all
++finite singularities: two cusps, three nodes, and one smooth fold.
++
++Certified Sirocco x-projection braids give the full affine van Kampen
++presentation `<m | >`, so the anchor complement group is Z, not merely a
++group with abelianization Z. The separate Artin/GAP reconstruction from
++the saved braids also gives one generator and no relators. The independent
++y-projection computation returns Z as corroboration. Logs are regenerated
++by `research/coord-20260924/r6-noneven-k0/replay.sh`.
++
++## Universal marked transport on K=0
++
++The reviewed Lemma LC (bb5 R6(c) class statement, section 1) says: for a
++connected complex parameter space, a polynomial F(s,x,y) monic of fixed
++degree in y, and a y-discriminant of fixed x-degree with a fixed number of
++distinct roots, the full affine Zariski--van Kampen presentation is locally
++constant. Its proof transports a fixed external lasso system and fibre
++meridians, not just abelianization. The independent Opus review passes this
++lemma with scope.
++
++Apply it to the connected admissible h-line above. Each F_h is monic of
++y-degree four; its discriminant degree is 13 and it has six distinct roots.
++The exact anchor h=1/2 lies in this locus. Therefore every admissible K=0
++member has the anchor's full affine complement group Z. This separates the
++exact finite braid computation at one rational anchor from the universal
++marked transport argument. Since C_h is irreducible and its positive
++meridians are conjugate, in the cyclic group every positive meridian equals
++the generator. This is the marked source-consumer input.
++
++## Infinity audit on every admissible stratum
++
++The map from P1 is represented in the z=1/t chart by
++
++    [X:Y:Z]=[z^6 p_h(1/z):z^6 q_h(1/z):z^6].
++
++It has no base point; the unique point at infinity has the single
++normalization preimage z=0. There Y(0)=1, ord_z(X/Y)=2, and
++ord_z(Z/Y)=6, so the infinity branch has multiplicity two. The nonzero
++resultant discriminant shows that the generic four points of a p-fibre have
++distinct q-values, hence the parametrization is birational for every
++admissible h. The projective curve therefore has degree six. Its arithmetic
++genus is 10. The two finite A2 cusps and three finite nodes contribute
++finite delta 5, so the unique infinity branch has delta 5. A unibranch
++multiplicity-two plane branch with delta 5 has Puiseux pair (2,11).
++
++This genus argument applies both to the degree-eight residual stratum and
++to all four degree-seven residual points. Thus no end-level or
++source-boundary exception is hidden at the residual degree-drop roots.
++
++## Actual-source consumer and closest controls
++
++If C_h were the complete irreducible nonproper divisor of an original plane
++Keller map, its source monodromy would be a transitive action of the cyclic
++complement group. The reviewed abelian-image transfer consumer in the Q4
++marked-quotient proof/review supplies a fixed sheet for a positive target
++meridian from an affine retained source component. That meridian generates
++Z; its action is therefore trivial, and transitivity forces source degree
++one, contradicting noninvertibility. This uses the original Keller source;
++no cover of C_h is asserted to come from a second Keller map, and no
++missing prime or cap is manufactured.
++
++The uniform cusp ceiling for birational (4,6) curves excludes a **finite**
++branch of type (2,N), odd N>=11; its actual-source composition is for I=1.
++Our (2,11) branch is at infinity and C_h has two finite ordinary cusps
++(I=2), so that theorem does not apply. The reviewed even-projection I=2
++family is also a different carrier: it is h=0, whose K=0 point is v=0 and
++is not this birational h=1/2 curve. Neither older control closes this
++non-even boundary.
++
++Exact sources, reviewed dependencies, hashes, logs, and the patch digest are
++pinned in `freeze.json`. The theorem's first remaining gate is independent
++review. No authoritative file or status was changed.
+diff --git a/research/coord-20260924/r6-noneven-k0/k0_check.sage b/research/coord-20260924/r6-noneven-k0/k0_check.sage
+new file mode 100644
+index 00000000..3d24313b
+--- /dev/null
++++ b/research/coord-20260924/r6-noneven-k0/k0_check.sage
+@@ -0,0 +1,76 @@
++# Exact assertions for the K=0 curve, parameter strata, anchor complement,
++# reduced discriminant, and projective infinity data.
++from sage.schemes.curves.zariski_vankampen import braid_monodromy, fundamental_group_from_braid_mon
++from pathlib import Path
++R.<h,v,x,y,t>=QQ[]
++vK=(4*h^3+126*h)/27
++p=t^4-4*h/3*t^3-2*t^2+4*h*t
++q=t^6-2*h*t^5+(-3+2*h^2/3)*t^4+(v+10*h/3)*t^3+(3-4*h^2/3)*t^2-3*v*t
++r=(q^2-p^3).subs({v:vK})
++assert r.degree(t)==8
++assert r.coefficient({t:9})==0
++assert r.coefficient({t:8})==-(4*h^4-108*h^2-81)/27
++assert r.coefficient({t:7})==8*h*(2*h^4-72*h^2-243)/81
++u=PolynomialRing(QQ,'u').gen()
++P=4*u^2-108*u-81
++Q=2*u^2-72*u-243
++assert P.gcd(Q)==1
++# None of the four degree-drop h values lies on an excluded parameter stratum.
++for E in [u,u-1,u-9,49*u-9,4*u-9,49*u-729,13*u+27,43*u-3]:
++    assert P.gcd(E)==1
++print('residual degrees: 8 generically; exactly 7 when 4h^4-108h^2-81=0')
++print('degree-drop u=h^2 roots:',[(27+9*sqrt(10))/2,(27-9*sqrt(10))/2])
++print('all four h values are admissible against h,B,A and critical-collision exclusions')
++h0=QQ(1)/2; v0=QQ(127)/54
++p0=p(h=h0); q0=q(h=h0,v=v0)
++r0=q0^2-p0^3
++expected_r0=t^2/2916*(11637*t^6-37566*t^5-14147*t^4+132426*t^3-74634*t^2-133056*t+145161)
++assert r0==expected_r0
++assert p0.derivative(t).gcd(q0.derivative(t))==(t-1)*(t+1)
++Aminus=(8*h^3+60*h^2+66*h+9*v+36)(h=h0,v=v0)
++Aplus=(8*h^3-60*h^2+66*h+9*v-36)(h=h0,v=v0)
++B=(-4*h^3-18*h+9*v)(h=h0,v=v0)
++assert (Aminus,Aplus,B)==(QQ(637)/6,QQ(25)/6,QQ(35)/3)
++F=(p0-x).resultant(q0-y,t)
++D=F.discriminant(y)
++cubic=944784*x^3+4722948*x^2+12493927*x-683409
++expected_D=QQ(-2251875390625)/84033783653001491872512*(48*x-23)*(3*x-1)^3*(3*x+7)^3*cubic^2
++assert F.degree(x)==6 and F.degree(y)==4 and F.total_degree()==6
++assert D==expected_D
++save(F,'research/coord-20260924/r6-noneven-k0/F-anchor.sobj')
++save(D,'research/coord-20260924/r6-noneven-k0/D-anchor.sobj')
++N=(48*x-23)*(3*x-1)*(3*x+7)*cubic
++assert N.degree(x)==6 and N.gcd(N.derivative(x))==1
++print('anchor resultant/discriminant: exact; 2 A2 cusps, 1 fold, 3 ordinary nodes')
++Axy.<x,y>=QQ[]
++bm=braid_monodromy(Axy(F))[0]
++save(bm,'research/coord-20260924/r6-noneven-k0/bm-x-anchor.sobj')
++G=fundamental_group_from_braid_mon(bm,projective=False).simplified()
++assert G.ngens()==1 and len(G.relations())==0
++print('certified x-projection affine presentation:',G)
++# Exact parameter-wide K=0 discriminant and all exceptional collision loci.
++H=load('research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/H.sobj')
++h1,v1,x1,y1,t1=H.parent().gens()
++H0=H.subs({v1:(4*h1^3+126*h1)/27})
++Lm=8*h1+3*x1+3; Lp=-8*h1+3*x1+3; Lf=h1^4-6*h1^2+3*x1
++C=5488*h1^8*x1+39984*h1^8-147168*h1^6*x1-1029024*h1^6-35964*h1^4*x1^2+808056*h1^4*x1+6779700*h1^4+481140*h1^2*x1^2+2221992*h1^2*x1+59049*x1^3-2038284*h1^2+177147*x1^2+177147*x1+59049
++scalar=-QQ(256)/27*h1^2*(h1-3)^4*(h1+3)^4
++assert H0==scalar*C
++assert C.degree(x1)==3 and C.coefficient({x1:3})==59049
++assert C.resultant(Lm,x1)==576*(2*h1-3)*(7*h1+3)*h1^2*(7*h1+27)^2*(h1-3)^3
++assert C.resultant(Lp,x1)==-576*(2*h1+3)*(7*h1-3)*h1^2*(7*h1-27)^2*(h1+3)^3
++assert C.resultant(Lf,x1)==9*(h1-3)^3*(h1+3)^3*(13*h1^2+27)*(43*h1^2-3)^2
++Nfull=Lm*Lp*Lf*H0
++assert Nfull.degree(x1)==6
++expected_disc=QQ(-21267647932558653966460912964485513216)/3*(2*h1-3)^2*(2*h1+3)^2*(7*h1-3)^2*(7*h1+3)^2*(h1-1)^6*(h1+1)^6*(7*h1-27)^7*(7*h1+27)^7*h1^34*(h1-3)^61*(h1+3)^61*(13*h1^2+27)^2*(43*h1^2-3)^4
++assert Nfull.discriminant(x1)==expected_disc
++print('K=0 reduced discriminant has six simple roots off the retained excluded h-set')
++# Projective parametrization at t=infinity: Y is a unit; local orders are 2 and 6.
++Qh.<hh>=PolynomialRing(QQ)
++S.<z>=PolynomialRing(Qh)
++X=z^2-QQ(4)/3*hh*z^3-2*z^4+4*hh*z^5
++Y=1-2*hh*z+(-3+2*hh^2/3)*z^2+(((4*hh^3+126*hh)/27)+10*hh/3)*z^3+(3-4*hh^2/3)*z^4-3*((4*hh^3+126*hh)/27)*z^5
++Z=z^6
++assert Y(0)==1 and X.valuation()==2 and Z.valuation()==6
++print('projective infinity audit: one preimage; multiplicity 2; finite delta 5, so pair (2,11)')
++print('PASS')
+diff --git a/research/coord-20260924/r6-noneven-k0/replay.sh b/research/coord-20260924/r6-noneven-k0/replay.sh
+new file mode 100755
+index 00000000..f76f5745
+--- /dev/null
++++ b/research/coord-20260924/r6-noneven-k0/replay.sh
+@@ -0,0 +1,14 @@
++#!/usr/bin/env bash
++set -euo pipefail
++scratch_dir=research/coord-20260924/r6-noneven-k0
++expected_h_sobj_sha256=edccbf153c673e42316fc1d48bb049b32209ae7bc5973616c3f9ce5352710f8e
++actual_h_sobj_sha256=$(sha256sum research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/H.sobj | cut -d' ' -f1)
++if [[ "$actual_h_sobj_sha256" != "$expected_h_sobj_sha256" ]]; then
++  echo "H.sobj SHA-256 mismatch: $actual_h_sobj_sha256" >&2
++  exit 1
++fi
++timeout 120 sage "$scratch_dir/k0_check.sage" > "$scratch_dir/k0_check.log" 2>&1
++timeout 120 sage research/coord-20260922/bb5-r6c-class-statement/zvk_own.sage \
++  "$scratch_dir/bm-x-anchor.sobj" > "$scratch_dir/artin-x.log" 2>&1
++timeout 120 sage "$scratch_dir/k0_yoracle.sage" > "$scratch_dir/k0_yoracle.log" 2>&1
++cat "$scratch_dir/k0_check.log" "$scratch_dir/artin-x.log" "$scratch_dir/k0_yoracle.log"
+diff --git a/research/coord-20260924/r6-noneven-k0/k0_yoracle.sage b/research/coord-20260924/r6-noneven-k0/k0_yoracle.sage
+new file mode 100644
+index 00000000..81515fed
+--- /dev/null
++++ b/research/coord-20260924/r6-noneven-k0/k0_yoracle.sage
+@@ -0,0 +1,9 @@
++from sage.schemes.curves.zariski_vankampen import braid_monodromy, fundamental_group_from_braid_mon
++A.<x,y>=QQ[]
++F=load('research/coord-20260924/r6-noneven-k0/F-anchor.sobj')
++Fa=A(F)
++bm=braid_monodromy(Fa(y,x))[0]
++save(bm,'research/coord-20260924/r6-noneven-k0/bm-y-anchor.sobj')
++print('y-projection braids:',[list(b.Tietze()) for b in bm])
++G=fundamental_group_from_braid_mon(bm,projective=False).simplified()
++print('y affine full group:',G,'abelian:',G.abelian_invariants())
+diff --git a/research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/family.sage b/research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/family.sage
+new file mode 100644
+index 00000000..f977bf44
+--- /dev/null
++++ b/research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/family.sage
+@@ -0,0 +1,36 @@
++from sage.schemes.curves.zariski_vankampen import braid_monodromy, fundamental_group_from_braid_mon
++from pathlib import Path
++out=Path('research/coord-20260924/r6-next-i2-carrier')
++R.<h,v,x,y,t>=QQ[]
++p=t^4-4*h*t^3/3-2*t^2+4*h*t
++q=t^6-2*h*t^5+(-3+2*h^2/3)*t^4+(v+10*h/3)*t^3+(3-4*h^2/3)*t^2-3*v*t
++assert p.derivative(t)==4*(t^2-1)*(t-h)
++assert q.derivative(t)==6*(t^2-1)*(t^3-5*h*t^2/3+(-1+4*h^2/9)*t+v/2)
++print('critical p values:',[p(t=a) for a in [-1,1,h]],flush=True)
++print('cusp determinants:',[(p.derivative(t,2)*q.derivative(t,3)-p.derivative(t,3)*q.derivative(t,2))(t=a).factor() for a in [-1,1]],flush=True)
++print('fold qprime:',q.derivative(t)(t=h).factor(),flush=True)
++print('infinity:',(q^2-p^3).degree(t),flush=True)
++F=(p-x).resultant(q-y,t)
++save(F,str(out/'F.sobj'))
++D=F.discriminant(y)
++fac=list(D.factor())
++H=[f for f,m in fac if m==2][0]
++save(H,str(out/'H.sobj'))
++N=(-8*h+3*x+3)*(8*h+3*x+3)*(h^4-6*h^2+3*x)*H
++save(N,str(out/'N.sobj'))
++print('disc factor degrees/multiplicities:',[(f.degree(x),m) for f,m in fac],flush=True)
++print('node leading coefficient:',H.coefficient({x:4}).factor(),flush=True)
++print('degree-nine infinity coefficient:',(q^2-p^3).coefficient({t:9}).factor(),flush=True)
++Ha=H(h=1/2,v=1)
++Na=N(h=1/2,v=1)
++print('anchor node polynomial:',Ha,flush=True)
++print('anchor reduced discriminant squarefree:',Na.gcd(Na.derivative(x))==1,flush=True)
++assert Na.gcd(Na.derivative(x))==1
++save(D,str(out/'D.sobj'))
++A.<x,y>=QQ[]
++Fa=A(F(h=1/2,v=1,t=0))
++bm=braid_monodromy(Fa)[0]
++save(bm,str(out/'bm-anchor.sobj'))
++print('anchor braids:',[list(b.Tietze()) for b in bm],flush=True)
++G=fundamental_group_from_braid_mon(bm,projective=False).simplified()
++print('anchor group:',G,'abelian',G.abelian_invariants(),flush=True)
+diff --git a/research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/H.sobj b/research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/H.sobj
+new file mode 100644
+index 0000000000000000000000000000000000000000..ce5eb206a9b740c74c50f51c96ab70cec9d4ac7f
+GIT binary patch
+literal 3376
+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
+
+literal 0
+HcmV?d00001
+
+diff --git a/research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/proof.md b/research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/proof.md
+new file mode 100644
+index 00000000..d5cf52fd
+--- /dev/null
++++ b/research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/proof.md
+@@ -0,0 +1,249 @@
++# Special quartic-sextic sources with a non-even projection
++
++24 September 2026. AUTHOR-PROOF / EXACT-COMPUTATION-SCOPED; fresh review pending.
++Reader: the R6 coordinator and independent proof reviewer.
++
++## The new carrier
++
++The prior scalar-control family fixed an even quartic projection. Here the
++third critical parameter of that projection moves independently of the
++two cusp parameters. For complex h,v define
++
++    p_h=t^4-(4h/3)t^3-2t^2+4ht,
++    q_hv=t^6-2ht^5+(-3+2h^2/3)t^4
++                    +(v+10h/3)t^3+(3-4h^2/3)t^2-3vt,
++    C_hv=image(p_h,q_hv).
++
++Write
++
++    K=-4h^3-126h+27v, B=-4h^3-18h+9v,
++    A_-=8h^3+60h^2+66h+9v+36,
++    A_+=8h^3-60h^2+66h+9v-36.
++
++The theorem excludes C_hv as the complete irreducible nonproper divisor
++of a noninvertible original plane Keller map whenever:
++
++1. h is outside {0,+/-1,+/-3}, and K B A_- A_+ is nonzero;
++2. no multibranch point projects to one of the three critical values of p_h;
++3. every finite multibranch point has exactly two smooth analytic branches,
++   with arbitrary finite contact order.
++
++The exclusion permits all actual missing-prime indices and residue degrees.
++No smoothness or one-prime assumption about the finite normalizer is made.
++The conditions describe a nonempty open two-parameter family and certain
++contact specializations, explicitly including (h,v)=(1/2,1). They exclude
++h=0, so the earlier literal family is not repeated. This is a new source
++obstruction, not a realization of the two-prime signed-cap contract.
++
++## Normal form and finite source screen
++
++The derivatives are
++
++    p_h'=4(t^2-1)(t-h),
++    q_hv'=6(t^2-1)(t^3-(5h/3)t^2+(-1+4h^2/9)t+v/2).
++
++Their gcd is t^2-1 under the stated conditions. The two common critical
++parameters +/-1 have p_h'' nonzero and derivative determinants
++
++    det((p'',q''),(p''',q'''))|_-1=-(32/3)A_-,
++    det((p'',q''),(p''',q'''))|_+1=-(32/3)A_+.
++
++They therefore give two ordinary cusps and total intrinsic excess I=2.
++The remaining critical parameter h is a smooth projection fold because
++q_hv'(h)=(h^2-1)B/3 is nonzero. The critical values are
++
++    x_-=-1-8h/3, x_+=-1+8h/3, x_f=-h^4/3+2h^2.
++
++They are pairwise distinct exactly when h is outside {0,+/-1,+/-3}.
++Condition 2 keeps the two cusps isolated from other image branches.
++
++The leading term of q_hv^2-p_h^3 is (2K/27)t^9. Thus K nonzero fixes
++the literal special degree-(4,6) end level, without assuming an actual
++source cap or identifying any boundary slope.
++
++This normal form is not an arbitrary selected deformation. Given monic
++degrees (4,6), two distinct common simple critical parameters, a distinct
++third simple critical parameter of p, and cancellation of the t^11 term
++in q^2-p^3, normalize the two common critical parameters to +/-1 by an
++affine parameter change. Scale and translate p to obtain p_h. The special
++cancellation forces the coefficient of t^5 in q to be -2h. A target shear
++q -> q+lambda p then fixes its t^4 coefficient to -3+2h^2/3. Divisibility
++of q' by t^2-1 gives precisely the remaining displayed coefficients,
++with one free v; subtract the constant of q. These are target polynomial
++automorphisms and a normalization reparametrization. They preserve the
++complete divisor/source question. K nonzero selects degree exactly nine
++for the residual after this normalization.
++
++For a generic family member there are exactly four ordinary nodes besides
++the two cusps, as established below. The reviewed formal two-prime ledger
++(a_1,f_1)=(a_2,f_2)=(2,1), e=4,c=2,J=2,L=0,mu=9 gives retained counts
++5 on a smooth point, 3 at either cusp and 1 at each node. Thus the cheap
++source-count falsifier does not remove this new family. These are
++necessary numerical counts; the full complement subsequently disproves
++their global source realization. No actual primes are manufactured from
++the numerical labels.
++
++## Exact discriminant and the open stratum
++
++Let F_hv(x,y)=Res_t(p_h(t)-x,q_hv(t)-y), monic of y-degree four.
++The exact generic identity is
++
++    disc_y F_hv=-(256/3^37) L_-^3 L_+^3 L_f H^2,
++    L_-=8h+3x+3, L_+=-8h+3x+3, L_f=h^4-6h^2+3x.
++
++H is a polynomial in QQ[h,v,x] of x-degree four, with
++
++    leading_x(H)=78732 K^2.
++
++For reproduction, H is the unique square-root factor with this leading
++coefficient in the displayed identity. Its exact full coefficient array
++is frozen in H.sobj and is regenerated by family.sage. This definition
++specifies H without a long coefficient listing. F,D,H,N are frozen exact
++Sage polynomial objects, not numerical samples. An independent trace
++pairing determinant in QQ(h,v,x)[t]/(p_h(t)-x) checks the entire generic
++discriminant identity, without another resultant calculation.
++
++Set N=L_- L_+ L_f H. Define the Zariski open set U by
++
++    h(h^2-1)(h^2-9) K B A_- A_+ disc_x(N) != 0.
++
++At the rational anchor (h,v)=(1/2,1),
++
++    H=104890707x^4+243647109x^3+156279942x^2
++                          -198594604x+38517804.
++
++Exact gcd computations show N is squarefree there; all other defining
++factors are nonzero. Hence U is nonempty. As the complement of a proper
++complex algebraic hypersurface in C^2, U is path connected.
++
++On U the discriminant has fixed degree fifteen and seven distinct roots:
++two cusps, one fold, four nodes. At each H-root the p_h-fibre is unramified,
++and discriminant order two means a single pair of graph branches has a
++simple zero of its difference. Thus the corresponding point is an ordinary
++node. The nonzero discriminant also proves that the four q-values in a
++generic p-fibre are distinct; the parametrization is birational and is
++the A1 normalization of its irreducible image. No extra finite branch or
++component is omitted.
++
++The reviewed monic discriminant local-constancy lemma (bb5, proof and
++independent review) applies to U: fixed fibre degree, fixed discriminant
++degree, and fixed root count give locally identical full affine
++van Kampen presentations after a common fibre transport. Consequently
++one certified cyclic anchor determines the group on all U.
++
++## Exact anchor complement
++
++family.sage computes certified Sirocco braid monodromy in the x-projection
++at (1/2,1). It gives seven braids on four strands; Sage's affine
++presentation simplifies to one generator and no relators. The exact
++braids are saved in bm-anchor.sobj and printed in family.log. A separate
++free-word Artin implementation with GAP simplification gives the same
++presentation (oracle-artin.log). An independent projection onto y,
++with six fibre points, also returns Z (oracle.log). Thus
++
++    pi_1(C^2 minus C_hv)=Z for every (h,v) in U.
++
++All coefficients at the anchor are rational. The braid routine uses
++certified continuation; its internal unsuccessful continuation attempts
++in the second projection are preserved in the log, and the full command
++completed with exit code zero. The independent trace determinant passes
++the generic identity and rejects an added-constant mutation. Behavioral
++controls give Z for a smooth parabola, the nonabelian trefoil presentation
++for y^2=x^3, and Z^2 for y^2=x^2. Cyclic abelianization alone is not used
++as evidence for a cyclic group.
++
++## Smooth contacts and the marked quotient
++
++Fix a parameter satisfying conditions 1--3, possibly outside U. Because
++K is nonzero, H retains degree four and the total discriminant retains
++degree fifteen in a neighborhood. All finite roots remain in small disks;
++none escapes to infinity. The two ordinary cusps and smooth fold persist
++by the displayed nonvanishing conditions. At a multibranch point the
++projection is unramified on both smooth branches by condition 2.
++
++Choose disjoint x-disks around the distinct singular abscissae and the
++three critical values, and one common based external lasso skeleton.
++If several double points share an abscissa, give their distinct target
++y-values disjoint vertical disks. Over each contact disk p_h remains
++unramified on all four parameter sheets. Their q-values are analytic
++graphs. A vertical disk isolates each contacting pair from its spectator
++graphs uniformly for nearby parameters. With four sheets there are at
++most two such pairs; their disks are disjoint. The local configuration
++lies in a product of the corresponding UConf_2 disks and contractible
++spectator disks. This rules out discarded pair-spectator winding.
++
++Because U is dense, choose a nearby parameter in U. An order-k zero of
++the difference of a contacting pair splits into k simple zeros in that
++same pair disk. Each gives a node with local braid sigma^2, while the
++original contact has braid sigma^(2k). Under one common outer connector,
++the original relation subgroup is contained in the commutator relation
++[r,s]=1; the nearby k node relations together are exactly that commutator.
++Indeed sigma^2 acts by conjugation with rs on the pair, so its fixed
++relations are [r,s]=1, and these imply the fixed relations of sigma^(2k).
++Internal stem changes lie in B2 and leave sigma^2 unchanged. Disjoint
++pair disks give this conclusion simultaneously even at shared abscissae.
++
++All exterior lassos retain exactly the same based braid under the common
++parameter transport. Each cusp disk still contains its one ordinary
++cusp and each fold disk its one fold, so their boundary braid is its
++entire local relation. Thus the full affine presentations give
++
++    G_near = G_original / <<[r_j,s_j] for the original contacts>>,
++    G_near = Z.
++
++This is the general contact-order version of the reviewed marked Q4
++quotient argument. It preserves the full external relation system and
++all connectors. It neither substitutes homology for based words nor
++claims that the original full group is cyclic at a tangency.
++
++## Actual-source consequence
++
++Assume C_hv is the complete irreducible nonproper divisor of an original
++plane Keller map. The reviewed same-normalizer branch-separation theorem
++gives disjoint moving supports to the two smooth analytic branches at
++each actual contact. Hence their meridians r_j,s_j commute in the source
++monodromy. That action factors through the displayed marked cyclic
++quotient with exactly the same transitive image.
++
++The reviewed original-plane abelian-image consumer now forces degree one:
++finite-cover transfer supplies an affine retained source component over
++the target divisor, hence a fixed sheet for its positive meridian. A
++transitive abelian action is free, so this meridian acts trivially;
++normal generation and transitivity make the entire degree one. This is
++a contradiction to noninvertibility. Neither the nearby target curve nor
++its abstract cover is asserted to be a second Keller source.
++
++The proof uses plane-curve monodromy and the original-plane transfer
++consumer. The three-dimensional normalization control has a surface
++nonproper set and does not meet these hypotheses. The scalar calibration
++also uses the reviewed chi(A2)=1 ledger. No dimension-free claim occurs.
++
++The removed restriction is the even quartic projection. The exact
++remaining boundary comprises higher cusp types, multiple projection
++critical points or their coincident values, multibranch points over a
++critical value, deeper special ends K=0, and other degree pairs. Triple
++points and cusp-plus-smooth incidences already fail the reviewed scalar
++test for actual two-prime I=2 sources, but that does not silently remove
++the other boundaries. No cap arithmetic or new source/peripheral
++adapter was attempted after the complement obstruction.
++
++## Provenance
++
++freeze.json pins the base, patch, proof, exact programs, saved data and
++the following dependencies at their read revisions:
++
++- r6-i2-carrier proof and Luna review: the old even-projection family,
++  used as the closest scope control, not as the new anchor computation.
++- bp1-r6-q4-marked-quotient proof and Luna review: common-frame quotient
++  construction and original-plane abelian-image consumer.
++- bb5-r6c-class-statement proof, Opus review and zvk_own.sage: monic
++  discriminant local constancy and the independent Artin implementation.
++- r6-i2-sp-producer-low proof and Luna review: actual source count and
++  the distinction between feasible scalar data and an actual cover.
++- multi-active-saturation proof and Luna review: arbitrary-contact
++  same-normalizer branch separation.
++
++Each computation is invoked with timeout 120. family.sage regenerates the
++generic exact data and anchor braid; oracle.sage supplies the independent
++trace determinant and second projection. All logs retain their complete
++compact results. Only this research packet is owned by the author.
+diff --git a/research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/freeze.json b/research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/freeze.json
+new file mode 100644
+index 00000000..1ae3da14
+--- /dev/null
++++ b/research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/freeze.json
+@@ -0,0 +1,30 @@
++{
++  "base": "0df867a136eb4ff95f2f330bd777eaf9b320e15d",
++  "candidate_patch_sha256": "3e4b33081f1da29b1e9cdba6c039d41462dbc0420196bc42f4f0643d5c623cbb",
++  "files": {
++    "research/coord-20260924/r6-next-i2-carrier/family.sage": "a2d6c800541cbd4bb30a02722c3afe23f6f7df2938fd43413141c804dc64653e",
++    "research/coord-20260924/r6-next-i2-carrier/family.log": "b7304ae2a0a91e3a473166b670e589a9387b8de6857b1cde6821563f71f9ff96",
++    "research/coord-20260924/r6-next-i2-carrier/F.sobj": "8c091c526f8fe7602651c508e0de9d967ddf4010d46eb0b2c0aa0c3b41862cc5",
++    "research/coord-20260924/r6-next-i2-carrier/D.sobj": "815b40a5c4b40b9145c5ab4e0415565297b16adbaa5ae67b336ac46ed4ca45ff",
++    "research/coord-20260924/r6-next-i2-carrier/bm-anchor.sobj": "c18b9930cb4f690f94edc425dc015c38321229ef9ad60ee2ae5bce539f36112e",
++    "research/coord-20260924/r6-next-i2-carrier/H.sobj": "edccbf153c673e42316fc1d48bb049b32209ae7bc5973616c3f9ce5352710f8e",
++    "research/coord-20260924/r6-next-i2-carrier/N.sobj": "7e363165b8ca8851d62b83ed780ea5611133d41d87344d5ea58f2adee865dd8e",
++    "research/coord-20260924/r6-next-i2-carrier/oracle-artin.log": "60cc2f02e7b5c1b657b17402235bcb21ea27b09099863d984967d43501cb7890",
++    "research/coord-20260924/r6-next-i2-carrier/oracle.sage": "38df0cfd7703d1a915c719b4dcc0879ff542bc585efa01aa55150371400022cb",
++    "research/coord-20260924/r6-next-i2-carrier/oracle.log": "a164aae47ce27da47f15f5d71c9845f65aff9779c5799447eea9b528087cab8e",
++    "research/coord-20260924/r6-next-i2-carrier/proof.md": "1228a530394ecf991c8f1fc9da78ba9271f6da1ce26b83e1fbe77f5322f783d5"
++  },
++  "dependencies": {
++    "research/coord-20260924/r6-i2-carrier/proof.md": "c5f7dbbd604433468ee1e1a0475754175ae1341b5e58f498482646e91149b793",
++    "research/coord-20260924/r6-i2-carrier/review-luna-low/review.md": "f82143c3008ab4ec137bc5dcb66015b258d9825c27a262caa290a09f3c381399",
++    "research/coord-20260922/bp1-r6-q4-marked-quotient/proof.md": "25af9e9304dbb47861ae3cb06ebd3d0ab26b910c49b0d711449a81b20000c7a4",
++    "research/coord-20260922/bp1-r6-q4-marked-quotient/review-luna-low/review.md": "6800f68f05d2467369148d93201dd000bf2163569768335a20c694cf470b1afc",
++    "research/coord-20260922/bb5-r6c-class-statement/proof.md": "e4996939af13d734abe4b187e2913ad0358eb32fb99900986452f708e3f44dcb",
++    "research/coord-20260922/bb5-r6c-class-statement/review-opus/review.md": "daa6d656a7cbd9c2f7df7c529225ca4dda1d99bf9c6cbabeb1a9b48e1a8c9eff",
++    "research/autonomous-20260923/r6-i2-sp-producer-low/proof.md": "ca90540eeb06e7a79f251338f9952810d76b6ee07ce74061942814002c136d67",
++    "research/autonomous-20260923/r6-i2-sp-producer-low/review-luna/review.md": "bb1ad6d15becc40f0cae446bb643c17c94bec46728e60222182f712b97381da3",
++    "research/connector-20260923/multi-active-saturation/proof.md": "a69d636543c0633466ed9b95d8bd51c69d27df39edcfd27027b5bdd24766f313",
++    "research/connector-20260923/multi-active-saturation/review-luna/review.md": "164bac83509d7e11aefca123b0bb129ab2603732942ae4e69e8e794132cebe49",
++    "research/coord-20260922/bb5-r6c-class-statement/zvk_own.sage": "97e2cca03c8b8d60faf3d85327b1d9ebb9ac26da29ddb433cf0f7bf1abef1e92"
++  }
++}
+diff --git a/research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/review-luna-low/review.md b/research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/review-luna-low/review.md
+new file mode 100644
+index 00000000..93eccf90
+--- /dev/null
++++ b/research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/review-luna-low/review.md
+@@ -0,0 +1,35 @@
++# Independent Luna Low review ‚Äî special non-even (4,6) I2 carrier
++
++Date: 2026-09-24.
++
++## Freeze and replay
++
++- Base commit: `0df867a136eb4ff95f2f330bd777eaf9b320e15d`.
++- Candidate patch SHA-256: `3e4b33081f1da29b1e9cdba6c039d41462dbc0420196bc42f4f0643d5c623cbb`.
++- Proof SHA-256: `1228a530394ecf991c8f1fc9da78ba9271f6da1ce26b83e1fbe77f5322f783d5`.
++- All source hashes in `freeze.json` match. The frozen `family.sage` was rerun locally (exit 0; under 120 seconds), reproducing the displayed derivative factors, discriminant factor degrees/multiplicities, leading coefficient, anchor polynomial, squarefreeness, anchor braids and cyclic presentation. The exact generic trace determinant and independent degree-six projection / control runs are also frozen in the packet; I inspected their code and logs.
++- Read and checked the cited Q4 marked quotient proof/review and the arbitrary-contact same-normalizer branch-separation source/review for the imported bridges.
++
++## Verdict
++
++**INDEPENDENT-PASS-WITH-SCOPE.** The stated two-parameter family members meeting conditions 1‚Äì3 are excluded as the complete irreducible nonproper divisor of a noninvertible original plane Keller map, conditional on the cited reviewed actual-source contracts. I found no invalid bridge in the discriminant/local-constancy argument, generic complement computation, smooth-contact quotient, or source consumer.
++
++This is a proper new slice with `h != 0`, and the rational anchor `(1/2,1)` is outside the prior even-projection family. The scope includes every actual missing-prime index and residue degree covered by the imported source consumer. It is not an exclusion of all degree-(4,6) curves or all R6(c).
++
++## Reconstructed argument and checks
++
++The derivatives and their gcd are as stated: common critical parameters are `+/-1`; the cusp determinant factors are `-(32/3) A_-/A_+`, and the remaining critical parameter `h` is a smooth fold when `(h^2-1)B != 0`. The three listed critical values are distinct exactly away from `h in {0,+/-1,+/-3}`. The coefficient of `t^9` in `q^2-p^3` is `2K/27`, so `K != 0` gives the claimed degree-nine residual. The divisibility and coefficient normalization in the displayed family are consistent with the described special cancellation slice.
++
++The exact resultant is monic of y-degree four. Its discriminant has the factors of degrees `(1,3),(1,3),(1,1),(4,2)` in the packet; the two cubic factors are the ordinary cusp fibres, the simple factor is the fold, and the degree-four square factor is the node locus. The trace-pairing determinant in the packet is structurally independent of the resultant discriminant calculation and confirms its generic identity; the mutation check is useful. At the anchor the reduced discriminant is squarefree. Thus the four remaining points are ordinary nodes on unramified p-sheets, and the parametrization is birational (the generic four y-values are distinct). The fixed degree and squarefree-root conditions define the stated open U. The cited monic discriminant local-constancy lemma then transports the full affine presentation on connected U, not just its abelianization.
++
++At the anchor the saved braid word list simplifies to one generator with no relators. The independent Artin/GAP reconstruction also returns this presentation. The second projection computation's log contains several expected Sirocco abort messages before the successful cyclic result; it is corroborative rather than needed for the first projection proof. The listed smooth-parabola, cusp and node controls distinguish `Z`, the trefoil group, and `Z^2` in this implementation.
++
++For a parameter outside U but satisfying 1‚Äì3, the four node-factor degree remains nonzero and the total discriminant degree is fixed. Thus no finite discriminant point escapes to infinity in a sufficiently small deformation. At each allowed multibranch point the two branches are smooth and p-unramified. Vertical disks isolate each contacting pair and its spectator sheets; with four sheets there are at most two disjoint pairs over one x-abscissa. Pair-pair and pair-spectator winding is excluded by this local product configuration, while a shared abscissa is retained as separate y-disks. An order-k contact splits into k simple nodes in the same pair disk. In a common connector, the node relations impose `[r,s]=1`, and this relation implies the fixed relations of `sigma^(2k)`. The external lassos and their based braids are held fixed throughout the deformation. Hence the nearby group is the original full presentation modulo the commutators for the original contacts, in the quotient direction claimed; it follows that the actual contact-specialized group need not itself be cyclic.
++
++The cited same-normalizer branch-separation theorem applies to the two smooth branches at actual contacts and forces the corresponding actual source meridians to commute. The original source representation therefore factors through the marked cyclic quotient with its transitive image unchanged. The cited transfer consumer supplies a fixed sheet for a positive target meridian; in a transitive abelian image that forces the meridian to act trivially, and normal generation plus transitivity gives degree one. The argument keeps the actual Keller source and does not ascribe a Keller cover to a nearby curve.
++
++## Scope caveat
++
++The phrase ‚Äúnormal form‚Äù can be read too broadly. The derivation given here establishes this four-parameter-coefficient display as a normal form **within the special cancellation slice** where the `t^11` term of `q^2-p^3` is canceled. The hypotheses listed immediately before that derivation say ‚Äúcancellation of the t^11 term,‚Äù so the proof itself makes that restriction. General monic degree-(4,6) parametrizations with two common critical parameters need not satisfy that cancellation. The theorem about the explicitly defined `C_hv` family remains valid; avoid implying that this family classifies every degree-(4,6), I=2 source. No repair is needed if ‚Äúnormal form‚Äù is consistently read with its stated special-cancellation hypothesis.
++
++No first defect found in the stated theorem. Remaining boundaries include the explicitly listed critical coincidences, critical-fibre multibranch points, higher cusp types, `K=0`, and curves outside this special cancellation slice. No class-wide R6(c) or unrestricted JC2 conclusion follows.
+diff --git a/research/coord-20260924/r6-noneven-k0/k0_check.log b/research/coord-20260924/r6-noneven-k0/k0_check.log
+new file mode 100644
+index 00000000..2cb4a59c
+--- /dev/null
++++ b/research/coord-20260924/r6-noneven-k0/k0_check.log
+@@ -0,0 +1,8 @@
++residual degrees: 8 generically; exactly 7 when 4h^4-108h^2-81=0
++degree-drop u=h^2 roots: [9/2*sqrt(10) + 27/2, -9/2*sqrt(10) + 27/2]
++all four h values are admissible against h,B,A and critical-collision exclusions
++anchor resultant/discriminant: exact; 2 A2 cusps, 1 fold, 3 ordinary nodes
++certified x-projection affine presentation: Finitely presented group < x0 |  >
++K=0 reduced discriminant has six simple roots off the retained excluded h-set
++projective infinity audit: one preimage; multiplicity 2; finite delta 5, so pair (2,11)
++PASS
+diff --git a/research/coord-20260924/r6-noneven-k0/artin-x.log b/research/coord-20260924/r6-noneven-k0/artin-x.log
+new file mode 100644
+index 00000000..2bc97983
+--- /dev/null
++++ b/research/coord-20260924/r6-noneven-k0/artin-x.log
+@@ -0,0 +1,3 @@
++research/coord-20260924/r6-noneven-k0/bm-x-anchor.sobj strands 4 relators 18
++simplified generators [ f1 ]  relators [  ]
++abelian invariants [ 0 ]
+diff --git a/research/coord-20260924/r6-noneven-k0/k0_yoracle.log b/research/coord-20260924/r6-noneven-k0/k0_yoracle.log
+new file mode 100644
+index 00000000..45a94c63
+--- /dev/null
++++ b/research/coord-20260924/r6-noneven-k0/k0_yoracle.log
+@@ -0,0 +1,2 @@
++y-projection braids: [[2, 3, 1, 2, 4, 3, -4, 5, 4, 2, 5, 1, 3, 2, 4, 5, -2, -5, -5, -4, -5, 3, 4, 5, -3, -1, -5, -2, -4, -5, 4, -3, -4, -2, -1, -3, -2], [2, 3, 1, 2, 4, 3, -4, 5, 4, 2, 5, 1, 3, -5, -4, -3, 5, 4, 5, 3, -1, 4, 5, -3, -4, -5, -2, -4, -5, 4, -3, -4, -2, -1, -3, -2], [2, 3, 1, 2, 4, 3, -4, 5, 4, 2, 5, 4, 3, -5, -4, 1, -3, 5, 3, -1, 5, 5, 4, 5, -3, -4, -5, -2, -4, -5, 4, -3, -4, -2, -1, -3, -2], [2, 3, 1, 2, 4, 3, -4, 5, 4, 2, 5, 4, 3, -5, -4, -5, -5, -2, 4, -3, -4, -2, -1, -3, -2], [2, 3, 1, 2, 4, 3, -4, 2, 2, -3, -4, 3, -2, -1, -3, -2], [2, 3, 1, 2, -3, 4, 3, -2, 1, -3, 2, -4, 3, 4, 3, -4, -3, 2, -1, 3, 2, -3, -4, 3, -2, -1, -3, -2], [2, 3, 1, 2, -3, 4, 3, -2, -3, 1, -2, 3, 4, -1, 2, -3, 1, -3, 2, -1, 3, -2, -1, -3, -2], [2, 3, 1, 2, -3, 1, -2, 3, -1, 3, -2, 1, -3]]
++y affine full group: Finitely presented group < x0 |  > abelian: (0,)
+diff --git a/research/coord-20260924/r6-noneven-k0/replay-summary.log b/research/coord-20260924/r6-noneven-k0/replay-summary.log
+new file mode 100644
+index 00000000..08a8fe51
+--- /dev/null
++++ b/research/coord-20260924/r6-noneven-k0/replay-summary.log
+@@ -0,0 +1,13 @@
++residual degrees: 8 generically; exactly 7 when 4h^4-108h^2-81=0
++degree-drop u=h^2 roots: [9/2*sqrt(10) + 27/2, -9/2*sqrt(10) + 27/2]
++all four h values are admissible against h,B,A and critical-collision exclusions
++anchor resultant/discriminant: exact; 2 A2 cusps, 1 fold, 3 ordinary nodes
++certified x-projection affine presentation: Finitely presented group < x0 |  >
++K=0 reduced discriminant has six simple roots off the retained excluded h-set
++projective infinity audit: one preimage; multiplicity 2; finite delta 5, so pair (2,11)
++PASS
++research/coord-20260924/r6-noneven-k0/bm-x-anchor.sobj strands 4 relators 18
++simplified generators [ f1 ]  relators [  ]
++abelian invariants [ 0 ]
++y-projection braids: [[2, 3, 1, 2, 4, 3, -4, 5, 4, 2, 5, 1, 3, 2, 4, 5, -2, -5, -5, -4, -5, 3, 4, 5, -3, -1, -5, -2, -4, -5, 4, -3, -4, -2, -1, -3, -2], [2, 3, 1, 2, 4, 3, -4, 5, 4, 2, 5, 1, 3, -5, -4, -3, 5, 4, 5, 3, -1, 4, 5, -3, -4, -5, -2, -4, -5, 4, -3, -4, -2, -1, -3, -2], [2, 3, 1, 2, 4, 3, -4, 5, 4, 2, 5, 4, 3, -5, -4, 1, -3, 5, 3, -1, 5, 5, 4, 5, -3, -4, -5, -2, -4, -5, 4, -3, -4, -2, -1, -3, -2], [2, 3, 1, 2, 4, 3, -4, 5, 4, 2, 5, 4, 3, -5, -4, -5, -5, -2, 4, -3, -4, -2, -1, -3, -2], [2, 3, 1, 2, 4, 3, -4, 2, 2, -3, -4, 3, -2, -1, -3, -2], [2, 3, 1, 2, -3, 4, 3, -2, 1, -3, 2, -4, 3, 4, 3, -4, -3, 2, -1, 3, 2, -3, -4, 3, -2, -1, -3, -2], [2, 3, 1, 2, -3, 4, 3, -2, -3, 1, -2, 3, 4, -1, 2, -3, 1, -3, 2, -1, 3, -2, -1, -3, -2], [2, 3, 1, 2, -3, 1, -2, 3, -1, 3, -2, 1, -3]]
++y affine full group: Finitely presented group < x0 |  > abelian: (0,)
+diff --git a/research/coord-20260924/r6-noneven-k0/F-anchor.sobj b/research/coord-20260924/r6-noneven-k0/F-anchor.sobj
+new file mode 100644
+index 0000000000000000000000000000000000000000..763eef382246ebce8d88a2cfe49696c3ed13aaea
+GIT binary patch
+literal 946
+zcmb=Jvv$hs;@d7FM@5%=Mt^0T@=0sG>W+lTNBZVkcq(Q#?qgV*8Og-KF){p7)UBxX
+zi`!oZ_(Z3L{L4+dUgnW@E5GLBySu-4KcBaH=i}v~>dA8XOO!rsauZ^250v2&GdZMm
+zqV?<jW>F4n;fdiaI#;_j1pVwET-(d8&$i%i{H73>d!8?6KE9-R+Er%bfmfVzJFMom
+zl!vr<%}v^tb}nPqv&U1c*k=Sk7x?_j=16AgGmFWO-+0G7x8YrDQChj`{YR5M>+>$W
+zK3|a6^4awBmSvgKWRLjSA8y@M>DJc2<HH}D!$<EHTBTHKwN<2E-=lN*rA?T`@|vJu
+zs}{}-_fuIaeD!+KqXitwd&~m4E1o>H(~~TIHm65ftY}Z(ysIW>pT?bHXOw@msq$e<
+z)U@Rlhu3(h9i08_=tkXkQAX>W)o-G`{^~t#mbE)_dzqcvo(U_zSg$&G$fce!{8*Zf
+zd6^FP`&rY|OnmpN{w|*MiP7KKkI7EN@6A%3kFCyG?(bf?)P*iumi^)v-+9mS`%mL?
+zD-OI$nQgGzRg81<t(1vxb{EcDsqsp0;+^Lc@5#y;Y;tX5FPq*WmpIY;k%q;T@5x5d
+zDMi~~#|kZ1x0dnVc;agD{N-~#EIje4rzASX{(;Mi`zyRR9s20`Zu6XynW7VOlcFzP
+zx^Z17@mli68&WI7ODFp`#i(yn-Nh^WUi6!N#r#Ljf_7{6rW}28Rn%|Y{d?Mz8eS_X
+z*QA8>{5&(Gx{tN1KYq)%suRENSak)2?!I&As?hv^npcwrv)qo(2v#cXI{#<YE%EKw
+zb6O*GHo9!oS=n|Ztv7OUkjEC!jgP{wuF~0lQS0Keh^cpG1seKkZsj|=D?XGv@J8+K
+zn_1;HIa6*d*`apw{PHeiuaDeaYdt@o$Zq4@<{h(qhvG$j)hNrXf1*dP*Ik`6{p@kK
+z{AoK}3!^uc_uTAk+%0ndN9g~o&V0>%lP#UQR@~t`YP&yc-gT3;n;(5T=T=<2RlNF!
+zZsGh#jV=4<o5}uOEMos7^z)pYT~;rau0FeMvgHl!kIF~=H$6y?G$?*@X~~aNqyI(P
+z1<lWHrFF!6|8d)>|MC9Q4>MKxHP*bed3<xXszj@<q5H0Y8Quq%^BtNRXO^)kMPO0*
+zp~W9mwU_Z7n<gLhWjU+t^M!ja=B)i(%A)Gj<so+D(pn*Z4TI9#C&PuFn(0mqd@@OA
+z$tERsk$$!Lc|W6Ot<A|XG5%u9<1G{PNAcnDOHEDxmq`2!{c67P&bv;XOtrtJe?lK|
+U9=-g?a$ew{yFbKB82+{b0N)Db8~^|S
+
+literal 0
+HcmV?d00001
+
+diff --git a/research/coord-20260924/r6-noneven-k0/D-anchor.sobj b/research/coord-20260924/r6-noneven-k0/D-anchor.sobj
+new file mode 100644
+index 0000000000000000000000000000000000000000..e67552909141ef33b45aa111c1810cd06aa33bbf
+GIT binary patch
+literal 1174
+zcmb=Jvv$($;@d7F$3(ZjbluCalr?IB&Pq*A&t%VOy4<shUb6<|>#(x4oY2l*8(Y2g
+z(#5ss3}!a6Pp_YS@z|8KWwno8pVw4>`#pED@$cn!dY(?(x%DO&S)V_$?@W;2k+P`n
+zuJ-@3EluvK(>--P60aCNe>`)+!{+1q`x$QiZ#^2L=6+FIe-U@kM;{?UKMT=~jnhA^
+z3tEt$V6jbZO~$Na4|a6%u32T#F0A$Lu&1cDMd-no;Xbh!m3TKREo=SQBKA^wYU9R_
+z;&Ut;HordT>3jK*N6O<!&gW)L!E0;0Di5s^I%jXAvwVrx51F`XiI|+H`~M3si*%fR
+z?Ru^5j-n+u{1*Lcd+c*%WsCVV6UWpb!yOOSv#nk`O=anaw1TM1TV|-S=CaH^eDuK`
+z!Kg^l0?iAztu6P6&as!t_Q`VmmK$0deer$btvkz$E7T46)~jd+K0Uqa;H^pf*~0nS
+zIUnc9w0+1cNOZm2b33=bi|f{fMN2#`Sjwk+Iu;!}p7Hl*iS&xQT0!;Ob0xlKwz};$
+z^u6}HI)(YIf>2b3@Wcylvop-ktqRh#yyYai_>#og?;N{2pH*Mv_{gbb<Tg{}ckVx?
+zXKGQ;E*|4ZJ$jK(e@aJBZ`Z{pC9CJDp^GNAma)3V)IQ~y`gO*_u8CZ|9vT<<x}0{F
+zT3i=XdMICW*(zYUR(8L|uGU2p`nT~`tnd5R_T4bXwt@dz{Kq4=OrAYHwd3=WbF8Ke
+zvIpAty_>K7_iFlvwuiS)&)Yk3k|ghZ?H4TKCce89XWpD5I!E2}`X?Pmv6?LnuO;l#
+zUNBs%y=%XEg|viS;@k&8*)LO-R3|!D*`C`qZ^}&{pTuIuXo<Wn>vH42pVtT%Z$4>t
+z@aeUuE@x(|IUkZezxD3AqbC|tns^RGHS{jLZY3N4o%iXRWQh%a1)*Q1-KHjAz1eaz
+zSj}5&_u(}vGP5c)gbKtBjy%}<&A;}p{n|J46L*}nIyh_7bA{?=#;HjY&Mr#1Cb0eW
+zm%UXSfA<^@N;`CpDKGKI9@m<Oum5Sb{t!AGzDBr2B<YbuY-HM$3TNYTUu&f`w_lr@
+z%st1^kvMbahp$X|$vZAPz5BJRKFIN1;*YjcrX`uPlovZynQq)1XXl|-Yy6Jy&aSSz
+z3k6!9a@Oo_cyI7S_rbpPztu$^Ft)X?5stZRvNnBo*_1EUmBBOmLU;KkZd~U(Yh~o=
+z#Pus#%^zN5l1u)vFEt_ld${Ohb{_v}rzMz7gSVS&Bt~6*aAs1~t*u7pvR>V{e3QQk
+z|0ra%PyDgdm1W;M`S6Z-gFmON4wimRdUH(f)2dUNsuxpiO84}1uXFtsdCF$??z0yP
+zeSYLJ?v|*_H>}?GPCj^sz~PLY!C_}?B0oOdp%anGYh!t?IyT!$z0!p}_0pHQkxVI!
+zf^CJ|owawbi?$@qu$jN~{VmZ715K%Cp5+&|t505a`qK_Cn?sj9LX1omBN+}Kh(2@W
+z`d`u3nTZ0Y&-P_AeN+%q(%iwj`Igb=b+OZV{ZCtL&w5m;wuF0v#HMKzx0f9V(0OaF
+wQt<A~o+(dj5AE#`T>m=k+nLhKo;I43bc`3qIJ7QYH{Y@O;mdFKZET@E0GIYeKmY&$
+
+literal 0
+HcmV?d00001
+
+diff --git a/research/coord-20260924/r6-noneven-k0/bm-x-anchor.sobj b/research/coord-20260924/r6-noneven-k0/bm-x-anchor.sobj
+new file mode 100644
+index 00000000..37ab6594
+--- /dev/null
++++ b/research/coord-20260924/r6-noneven-k0/bm-x-anchor.sobj
+@@ -0,0 +1,4 @@
++xúmçIOÉ`Üø‚“
++ä¢(ä˚é˙ºxüS/¶¡J¢V_>º{ô¯∑•$äfíYûy2Ûi<@#ùdiòoÔ:|,í¸…º´Ú}EÜ£óDkùÅ°î“∑0Í&¬L›ƒò˝¬ú`û–ùû*Úq¶√|\¶YZòØ…s:lÙ•TÑÅI∞∏ûc,
++ñ67§èe¡
++¡aõ+Z◊ﬁ‰ÁM´Ç5Ç€ÄÎÇÇ◊ÄõÇ-Çœ>ªÏ±œ^âm¡aóª[?éV’aè˛eÔ	ˆ	m€ek-˚PpD8˛ﬂnπ'ÇS¬Ÿ_w∫?ÑãfÔ±«vâK¡·:øô#r
+\ No newline at end of file

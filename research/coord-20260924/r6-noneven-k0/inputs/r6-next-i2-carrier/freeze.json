@@ -1,0 +1,30 @@
+{
+  "base": "0df867a136eb4ff95f2f330bd777eaf9b320e15d",
+  "candidate_patch_sha256": "3e4b33081f1da29b1e9cdba6c039d41462dbc0420196bc42f4f0643d5c623cbb",
+  "files": {
+    "research/coord-20260924/r6-next-i2-carrier/family.sage": "a2d6c800541cbd4bb30a02722c3afe23f6f7df2938fd43413141c804dc64653e",
+    "research/coord-20260924/r6-next-i2-carrier/family.log": "b7304ae2a0a91e3a473166b670e589a9387b8de6857b1cde6821563f71f9ff96",
+    "research/coord-20260924/r6-next-i2-carrier/F.sobj": "8c091c526f8fe7602651c508e0de9d967ddf4010d46eb0b2c0aa0c3b41862cc5",
+    "research/coord-20260924/r6-next-i2-carrier/D.sobj": "815b40a5c4b40b9145c5ab4e0415565297b16adbaa5ae67b336ac46ed4ca45ff",
+    "research/coord-20260924/r6-next-i2-carrier/bm-anchor.sobj": "c18b9930cb4f690f94edc425dc015c38321229ef9ad60ee2ae5bce539f36112e",
+    "research/coord-20260924/r6-next-i2-carrier/H.sobj": "edccbf153c673e42316fc1d48bb049b32209ae7bc5973616c3f9ce5352710f8e",
+    "research/coord-20260924/r6-next-i2-carrier/N.sobj": "7e363165b8ca8851d62b83ed780ea5611133d41d87344d5ea58f2adee865dd8e",
+    "research/coord-20260924/r6-next-i2-carrier/oracle-artin.log": "60cc2f02e7b5c1b657b17402235bcb21ea27b09099863d984967d43501cb7890",
+    "research/coord-20260924/r6-next-i2-carrier/oracle.sage": "38df0cfd7703d1a915c719b4dcc0879ff542bc585efa01aa55150371400022cb",
+    "research/coord-20260924/r6-next-i2-carrier/oracle.log": "a164aae47ce27da47f15f5d71c9845f65aff9779c5799447eea9b528087cab8e",
+    "research/coord-20260924/r6-next-i2-carrier/proof.md": "1228a530394ecf991c8f1fc9da78ba9271f6da1ce26b83e1fbe77f5322f783d5"
+  },
+  "dependencies": {
+    "research/coord-20260924/r6-i2-carrier/proof.md": "c5f7dbbd604433468ee1e1a0475754175ae1341b5e58f498482646e91149b793",
+    "research/coord-20260924/r6-i2-carrier/review-luna-low/review.md": "f82143c3008ab4ec137bc5dcb66015b258d9825c27a262caa290a09f3c381399",
+    "research/coord-20260922/bp1-r6-q4-marked-quotient/proof.md": "25af9e9304dbb47861ae3cb06ebd3d0ab26b910c49b0d711449a81b20000c7a4",
+    "research/coord-20260922/bp1-r6-q4-marked-quotient/review-luna-low/review.md": "6800f68f05d2467369148d93201dd000bf2163569768335a20c694cf470b1afc",
+    "research/coord-20260922/bb5-r6c-class-statement/proof.md": "e4996939af13d734abe4b187e2913ad0358eb32fb99900986452f708e3f44dcb",
+    "research/coord-20260922/bb5-r6c-class-statement/review-opus/review.md": "daa6d656a7cbd9c2f7df7c529225ca4dda1d99bf9c6cbabeb1a9b48e1a8c9eff",
+    "research/autonomous-20260923/r6-i2-sp-producer-low/proof.md": "ca90540eeb06e7a79f251338f9952810d76b6ee07ce74061942814002c136d67",
+    "research/autonomous-20260923/r6-i2-sp-producer-low/review-luna/review.md": "bb1ad6d15becc40f0cae446bb643c17c94bec46728e60222182f712b97381da3",
+    "research/connector-20260923/multi-active-saturation/proof.md": "a69d636543c0633466ed9b95d8bd51c69d27df39edcfd27027b5bdd24766f313",
+    "research/connector-20260923/multi-active-saturation/review-luna/review.md": "164bac83509d7e11aefca123b0bb129ab2603732942ae4e69e8e794132cebe49",
+    "research/coord-20260922/bb5-r6c-class-statement/zvk_own.sage": "97e2cca03c8b8d60faf3d85327b1d9ebb9ac26da29ddb433cf0f7bf1abef1e92"
+  }
+}

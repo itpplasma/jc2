@@ -1,0 +1,149 @@
+{
+  "claim": "K=0 boundary: full affine complement is Z for every retained admissible h; conditional actual-source exclusion.",
+  "base_commit": "22ab5f66124dcb48d133a94acf256a33e9284522",
+  "candidate_patch": {
+    "path": "research/coord-20260924/r6-noneven-k0/candidate.patch",
+    "sha256": "462c040f5952074048f778804db4ec68c5dcaa820fe8885d38da558f6885f54b",
+    "scope": "additive scratch packet plus exact K!=0 source input snapshot; no authoritative files"
+  },
+  "patch_files": [
+    "research/coord-20260924/r6-noneven-k0/result.md",
+    "research/coord-20260924/r6-noneven-k0/k0_check.sage",
+    "research/coord-20260924/r6-noneven-k0/replay.sh",
+    "research/coord-20260924/r6-noneven-k0/k0_yoracle.sage",
+    "research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/family.sage",
+    "research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/H.sobj",
+    "research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/proof.md",
+    "research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/freeze.json",
+    "research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/review-luna-low/review.md",
+    "research/coord-20260924/r6-noneven-k0/k0_check.log",
+    "research/coord-20260924/r6-noneven-k0/artin-x.log",
+    "research/coord-20260924/r6-noneven-k0/k0_yoracle.log",
+    "research/coord-20260924/r6-noneven-k0/replay-summary.log",
+    "research/coord-20260924/r6-noneven-k0/F-anchor.sobj",
+    "research/coord-20260924/r6-noneven-k0/D-anchor.sobj",
+    "research/coord-20260924/r6-noneven-k0/bm-x-anchor.sobj"
+  ],
+  "review_input_hashes": {
+    "research/coord-20260924/r6-noneven-k0/result.md": "f804d6b8ec0b8908e7d647ae4fcfe8a46fa8edf559de7deb1028a7515eae4647",
+    "research/coord-20260924/r6-noneven-k0/k0_check.sage": "8b6e28ee36b6338d74969cf4e2271c8c1effa4703ea684207fd4b9c940eac197",
+    "research/coord-20260924/r6-noneven-k0/replay.sh": "c139306a2bbe4d874cd93d4ec699f27b968d821654af02c5e441204682f7632f",
+    "research/coord-20260924/r6-noneven-k0/k0_yoracle.sage": "938f8b325add81003618bbcb6aaf7f81fecb1f3c0d48050f138ff035692a5289",
+    "research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/family.sage": "a2d6c800541cbd4bb30a02722c3afe23f6f7df2938fd43413141c804dc64653e",
+    "research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/H.sobj": "edccbf153c673e42316fc1d48bb049b32209ae7bc5973616c3f9ce5352710f8e",
+    "research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/proof.md": "1228a530394ecf991c8f1fc9da78ba9271f6da1ce26b83e1fbe77f5322f783d5",
+    "research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/freeze.json": "1d3825f393537f60e40fa30c2cc136f1a3feeefdac2e7f6f981ef499a99291ea",
+    "research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/review-luna-low/review.md": "3ae4ccf16603aa8008b2a678302b365c63a6ca66ed8c489358d9b09698bef6dc",
+    "research/coord-20260924/r6-noneven-k0/k0_check.log": "6c8c790fdc91f94682dc2253b4a5b057f92a9e809303af9532f7d43e8680cc33",
+    "research/coord-20260924/r6-noneven-k0/artin-x.log": "0477347b6f476cd11acf0f27d96a6864a9a5573a532a99bc97ccacb2abc9ee14",
+    "research/coord-20260924/r6-noneven-k0/k0_yoracle.log": "9d8944af7cd62a362f27a3e88eae63dbf82590b9e4b4eafae82886e93c6e2408",
+    "research/coord-20260924/r6-noneven-k0/replay-summary.log": "9d890ab53a5087689ca4cd635608dd5d71c1b7c8deffe4be1b88692f24b986c7",
+    "research/coord-20260924/r6-noneven-k0/F-anchor.sobj": "0e5d239fe78e1e050502998494c1335ca38885760ea2a74e8f48eb82268bd4ad",
+    "research/coord-20260924/r6-noneven-k0/D-anchor.sobj": "0d97380c166a9bee5c70360f9cf41d03913fdb747ceedea79a5d6ce913df6578",
+    "research/coord-20260924/r6-noneven-k0/bm-x-anchor.sobj": "98470ab17f0de8c0a93db5403f5e1670f055f7cda42bb496151750482a19e328",
+    "research/coord-20260924/r6-noneven-k0/candidate.patch": "462c040f5952074048f778804db4ec68c5dcaa820fe8885d38da558f6885f54b"
+  },
+  "source_snapshot": {
+    "family.sage": {
+      "source_path": "research/coord-20260924/r6-next-i2-carrier/family.sage",
+      "source_sha256": "a2d6c800541cbd4bb30a02722c3afe23f6f7df2938fd43413141c804dc64653e",
+      "snapshot_path": "research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/family.sage",
+      "snapshot_sha256": "a2d6c800541cbd4bb30a02722c3afe23f6f7df2938fd43413141c804dc64653e"
+    },
+    "H.sobj": {
+      "source_path": "research/coord-20260924/r6-next-i2-carrier/H.sobj",
+      "source_sha256": "edccbf153c673e42316fc1d48bb049b32209ae7bc5973616c3f9ce5352710f8e",
+      "snapshot_path": "research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/H.sobj",
+      "snapshot_sha256": "edccbf153c673e42316fc1d48bb049b32209ae7bc5973616c3f9ce5352710f8e"
+    },
+    "proof.md": {
+      "source_path": "research/coord-20260924/r6-next-i2-carrier/proof.md",
+      "source_sha256": "1228a530394ecf991c8f1fc9da78ba9271f6da1ce26b83e1fbe77f5322f783d5",
+      "snapshot_path": "research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/proof.md",
+      "snapshot_sha256": "1228a530394ecf991c8f1fc9da78ba9271f6da1ce26b83e1fbe77f5322f783d5"
+    },
+    "freeze.json": {
+      "source_path": "research/coord-20260924/r6-next-i2-carrier/freeze.json",
+      "source_sha256": "1d3825f393537f60e40fa30c2cc136f1a3feeefdac2e7f6f981ef499a99291ea",
+      "snapshot_path": "research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/freeze.json",
+      "snapshot_sha256": "1d3825f393537f60e40fa30c2cc136f1a3feeefdac2e7f6f981ef499a99291ea"
+    },
+    "review-luna-low/review.md": {
+      "source_path": "research/coord-20260924/r6-next-i2-carrier/review-luna-low/review.md",
+      "source_sha256": "3ae4ccf16603aa8008b2a678302b365c63a6ca66ed8c489358d9b09698bef6dc",
+      "snapshot_path": "research/coord-20260924/r6-noneven-k0/inputs/r6-next-i2-carrier/review-luna-low/review.md",
+      "snapshot_sha256": "3ae4ccf16603aa8008b2a678302b365c63a6ca66ed8c489358d9b09698bef6dc"
+    }
+  },
+  "reviewed_dependencies": {
+    "monic_discriminant_local_constancy": {
+      "reference": "Lemma LC, bb5 R6(c) class statement section 1; Opus review says Lemma LC INDEPENDENT-PASS",
+      "proof": "research/coord-20260922/bb5-r6c-class-statement/proof.md",
+      "proof_hashes": {
+        "sha256": "e4996939af13d734abe4b187e2913ad0358eb32fb99900986452f708e3f44dcb",
+        "git_blob_at_base": "a1a46873c61f596bd69904a2d60504932b7a79e5"
+      },
+      "review": "research/coord-20260922/bb5-r6c-class-statement/review-opus/review.md",
+      "review_hashes": {
+        "sha256": "daa6d656a7cbd9c2f7df7c529225ca4dda1d99bf9c6cbabeb1a9b48e1a8c9eff",
+        "git_blob_at_base": "af1fc957fa0f851d00badc6763560aeb99312feb"
+      }
+    },
+    "actual_source_abelian_image_consumer": {
+      "reference": "C_20260924_R6_Q4_MARKED_NODAL_QUOTIENT_EXCLUSION; section 5 transfer/fixed-sheet adapter; independent PASS-WITH-SCOPE",
+      "proof": "research/coord-20260922/bp1-r6-q4-marked-quotient/proof.md",
+      "proof_hashes": {
+        "sha256": "25af9e9304dbb47861ae3cb06ebd3d0ab26b910c49b0d711449a81b20000c7a4",
+        "git_blob_at_base": "dd0f450e401c94f62276414f1fbf43263dd0ec8b"
+      },
+      "review": "research/coord-20260922/bp1-r6-q4-marked-quotient/review-luna-low/review.md",
+      "review_hashes": {
+        "sha256": "6800f68f05d2467369148d93201dd000bf2163569768335a20c694cf470b1afc",
+        "git_blob_at_base": "3725eac464b9100668f953ac6ee293e16c73c516"
+      }
+    },
+    "closest_controls": [
+      {
+        "label": "two-parameter non-even K!=0 (4,6) family",
+        "proof": "research/coord-20260924/r6-next-i2-carrier/proof.md",
+        "proof_sha256": "1228a530394ecf991c8f1fc9da78ba9271f6da1ce26b83e1fbe77f5322f783d5",
+        "review": "research/coord-20260924/r6-next-i2-carrier/review-luna-low/review.md",
+        "review_sha256": "3ae4ccf16603aa8008b2a678302b365c63a6ca66ed8c489358d9b09698bef6dc"
+      },
+      {
+        "label": "reviewed even-projection I=2 (4,6) control",
+        "proof": "research/coord-20260924/r6-i2-carrier/proof.md",
+        "sha256": "c5f7dbbd604433468ee1e1a0475754175ae1341b5e58f498482646e91149b793",
+        "git_blob_at_base": "37ca72c754dff9a929e27c889935f3ff240ebdf1",
+        "review": "research/coord-20260924/r6-i2-carrier/review-luna-low/review.md",
+        "review_hashes": {
+          "sha256": "f82143c3008ab4ec137bc5dcb66015b258d9825c27a262caa290a09f3c381399",
+          "git_blob_at_base": "65da4f6f1d42ccd3114ed2cb36c5c11407d42611"
+        }
+      },
+      {
+        "label": "uniform finite-cusp ceiling for birational (4,6)",
+        "proof": "research/connector-20260923/r6-46-uniform-cusp-ceiling/proof.md",
+        "sha256": "7364d6ac4d4412027137d33e7ec7b17f767bc2a75bdadd98ca925f8dca85aa6d",
+        "git_blob_at_base": "8a4222343fe8a32a6d3ecbd2616783140e2baf72",
+        "review": "research/connector-20260923/r6-46-uniform-cusp-ceiling/review-luna/review.md",
+        "review_hashes": {
+          "sha256": "b46c73ba2a816274d5c2332e86cc594e891f017dac5293f9b2efb5c5168e9b7b",
+          "git_blob_at_base": "b3d3f979ff247b943c11ef3e272ce94b0004d888"
+        }
+      }
+    ]
+  },
+  "checker": {
+    "command": "research/coord-20260924/r6-noneven-k0/replay.sh",
+    "timeout_seconds_per_command": 120,
+    "checks": [
+      "degree-8 and degree-7 residual strata and exclusion gcds",
+      "exact rational anchor resultant/discriminant and certified x-projection pi1=Z",
+      "exact K=0 discriminant specialization/resultants/squarefree parameter locus",
+      "projective infinity orders and genus delta audit",
+      "independent Artin/GAP reconstruction and y-projection corroboration"
+    ]
+  },
+  "result_status": "AUTHOR-PROOF / EXACT-COMPUTATION-SCOPED; fresh independent review pending"
+}

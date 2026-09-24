@@ -52,6 +52,9 @@ source admission or the Q54 identification. G18's attempted extension to
 distinct fold values was not established on review: the projection
 transposition tree does not supply the needed equalities among based
 meridians in the full complement. The original G14 scope remains reviewed.
+The K=0 boundary of the non-even special `(4,6)` family is closed at its
+reviewed carrier; the K!=0 theorem and this boundary still do not cover all
+of R6.
 
 Use the [proof graph](proof-graph.yaml) and [results registry](results-registry.md)
 for exact statuses, scopes, and dependencies. Use the [repo atlas](repo-atlas.md)
