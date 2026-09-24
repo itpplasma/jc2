@@ -7,6 +7,8 @@ metadata:
     commit: c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7
     path: docs/proof-graph.yaml
   rule: Candidate route expressions support scheduling, not mathematical certification.
+  relation_model: candidate-goals-with-typed-relevance-v1
+  relation_rule: Routes targeting the same goal are candidate OR branches; requires owns AND/OR. Research links, evidence and start gates are not proof implications.
   history_rule: Absent live IDs and removed files resolve at the immutable archive commit; never silently use another revision.
   sharpness_rule: Formulation specificity only; not difficulty, distance, success probability, or proof of equivalence.
   keep_prefixes:
@@ -74,6 +76,78 @@ metadata:
     - [degree-eight continuation of connector census, rejected as default, 'No uniform bound or new consumer; complete one-cusp seven-sheet result does not justify unbounded census']
     probes: tests/test_replenishment_probes.py reproduces pencil/discriminant/norm checks. They are symbolic calibrations, not full Keller-source realizations.
 nodes:
+- id: JC2_RESOLUTION
+  status: OPEN
+  statement: Resolve docs/target.md by the unrestricted polynomial inverse theorem or an exact verified counterexample.
+  requires: {any: [INVERSE_THEOREM, EXACT_COUNTEREXAMPLE]}
+- id: ROW8C_DISTINCT_IMAGE_SECTOR
+  status: OPEN
+  statement: Exclude the distinct-image literal split-chart sector, covering both m=7 and m=9 at the declared source hypotheses.
+  boundary: This is the goal of ROW8C_GEOMETRY, not the full literal Row8c sector or the historical central-fibre gate. Rejecting the exhibited two-degree-three-prime ledger alone does not exclude every m=9 source.
+- id: COVERING_SOURCE_COVERAGE
+  status: OPEN
+  kind: scope-audit
+  statement: Reconcile an exhaustive cover of hypothetical Keller counterexamples with the current scoped exclusions and the historical G0/R1-R7 classification.
+  boundary: This is not a claim that no classification exists. The historical cover and each transfer need current applicability checks; overlaps such as R4 inside R6/R7 must be identified, not counted as independent classes. No separate R8 class is asserted from the R1-R7 labels.
+  next_test: Read the pinned covering records and their exact proofs/reviews; match every survivor to one current contract, preserve bypasses, and name every uncovered case.
+  primary_sources: [COVERING_CROSSWALK_HISTORY]
+- id: COVERING_CASE_ASSEMBLY
+  status: OPEN
+  kind: scope-audit
+  statement: Assemble exclusions for every class in the reconciled cover; listed residual families may overlap and are not independent success events.
+  requires:
+    all:
+    - unknown: reconcile-reviewed-G0-R1-R3-R5-prefix-and-all-other-scoped-closures
+    - COVERING_R4_RESIDUAL
+    - COVERING_R6_RESIDUAL
+    - COVERING_R7_RESIDUAL
+  boundary: Historical scoped closures stay available; the unknown prefix is an applicability/composition audit, not a demand to reprove those theorems. COVERING_SOURCE_COVERAGE guards completeness of this provisional crosswalk.
+  primary_sources: [COVERING_CROSSWALK_HISTORY]
+- id: COVERING_R4_RESIDUAL
+  status: OPEN
+  statement: Discharge the residual higher-residue source contracts, including the recorded e=3, f=2 sector, or match them to already proved R6/R7 exclusions.
+  boundary: The historical coprime irreducible closure is not a universal residue-degree-one theorem. No implication from the narrow Row8c geometry theorem to all R4 is established here.
+  next_test: Reconcile the retained f=2 source and its actual residue map with the applicable full-carrier exclusion; do not repeat closed degree-eleven subcases.
+  primary_sources: [COVERING_CROSSWALK_HISTORY]
+- id: COVERING_R6_RESIDUAL
+  status: OPEN
+  statement: Discharge the remaining special-infinity/deeper and protected-rigid source contracts after subtracting all reviewed R6 coverage.
+  requires:
+    all:
+    - any:
+      - all:
+        - COVERING_ROW8C_GATE
+        - unknown: R6-deep-same-source-admission-per-piece-descent-and-consumer
+      - unknown: independent-exclusion-of-remaining-R6-deep-sources
+    - unknown: all-other-R6-source-contracts-including-uncovered-SP1-SP3-and-higher-I
+  boundary: Row8c is a recorded gate for the depth route, not a theorem closing every R6 case. Special-infinity source hypotheses and application to the deeper source remain explicit.
+  primary_sources: [COVERING_CROSSWALK_HISTORY]
+- id: COVERING_R7_RESIDUAL
+  status: OPEN
+  statement: Discharge all remaining sole-active and multiple-active complete source supports after subtracting reviewed R7 coverage.
+  requires:
+    all:
+    - any:
+      - all:
+        - COVERING_ROW8C_GATE
+        - unknown: R7-sole-active-full-support-marking-generation-and-consumer
+      - unknown: independent-exclusion-of-remaining-R7-sole-active-sources
+    - unknown: all-other-R7-multiple-active-and-uncovered-support-contracts
+  boundary: The archive calls Row8c necessary but not sufficient for its sole-active route. It is not necessary for every conceivable proof; independent full-support exclusions can bypass it.
+  primary_sources: [COVERING_CROSSWALK_HISTORY]
+- id: COVERING_ROW8C_GATE
+  status: OPEN
+  kind: scope-audit
+  statement: Discharge the historical central-fibre obligation at the precise source and marking scopes consumed by R6 depth and sole-active R7.
+  requires:
+    any:
+    - all:
+      - ROW8C_SECTOR
+      - unknown: transfer-full-literal-row8c-exclusion-to-every-required-central-fibre-configuration
+    - unknown: direct-proof-or-bypass-of-the-historical-central-fibre-gate
+  boundary: The archived o=1 / e_j-divides-k_j obligation is not identified with the current distinct-image m=7/m=9 chart. This candidate crosswalk records the missing transfer instead of claiming automatic R4-R7 closure.
+  next_test: Reconstruct the exact central-fibre statement and each consuming clause from the frozen source records; prove the missing admission/transfer or retain the direct alternative.
+  primary_sources: [COVERING_CROSSWALK_HISTORY]
 - id: INVERSE_THEOREM
   status: OPEN
   statement: The immutable unrestricted target in docs/target.md; all four polynomial inverse identities.
@@ -165,7 +239,6 @@ nodes:
   statement: Exploit the actual m=7 or m=9 split-cubic restriction, with every active component retained.
   boundary: 'The actual multichart source has m=7 or m=9. For m=9 the pencil, named-prime order-three calculation, per-prime source-boundary Riemann-Hurwitz budget, pointwise full-J residue identity, source-tree exclusion of the exact paired M0/M1 rows on one B, and equation-level split ledger are reviewed. If that split ledger is realized by two actual degree-three primes with the stated incidences, the source-boundary cost forces mu>=24; no actual realization or upper bound is known. At m=7 the earlier unequal-coefficient 5n bound is unavailable: the generic contact bound is 2n and the full T_iB residual remains uncontrolled.'
   next_test: For m=9, resolve whether the split ledger is realized by two distinct actual B primes or derive a source-valid mu<24 bound; retain every root and boundary term. Keep m=7 as a separate source-incidence problem; do not reprove the pencil or infer all-root triplicity from M0,M1 alone.
-  evidence_refs: [ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST]
   output: research/coord-20260924/queue/contact
   files:
   - research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md
@@ -198,12 +271,7 @@ nodes:
   controls: The target pencil itself is legitimate and cannot be excluded by target geometry alone. Other components can create escaping fibre behaviour; the two marked cubics are not the whole nonproper support.
   consumer: New joint source-fibre information feeds the m=9 cube/ramification consumer only with complete branch hypotheses. It does not close m=7 or unrestricted row 8c.
   review: pending
-  evidence_refs:
-  - ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION
-  - ROW8C_M9_SOURCE_DIVISOR_ORDER
-  - ROW8C_M9_CORRESPONDENCE_AUDIT
-  - ROW8C_M9_SOURCE_BOUNDARY_RH
-  - ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE
+  evidence_refs: [ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST, ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_CORRESPONDENCE_AUDIT, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE]
 - id: ROW8C_M9_SOURCE_BOUNDARY_RH
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Constrain the local terms over roots of H and H+kappa on each actual normalizer prime B dominating Gamma3 in the reviewed m=9 source.
@@ -995,6 +1063,27 @@ nodes:
   - research/coord-20260924/queue/w16/deeper-one-root/candidate.patch
   - research/coord-20260924/queue/w16/deeper-one-root/freeze.json
   - research/coord-20260924/queue/w16/deeper-one-root/review-luna-low/review.md
+# Relevance only; these links NEVER enter Boolean closure or discharge a scope gate.
+research_links:
+- from: SOURCE_AUTOMORPHISM
+  to: ROW8C_SECTOR
+  reason: A lawful marked-source normalization may supply admission or descent; D0-only classification is not full mark preservation or termination.
+- from: G14_SECTOR
+  to: COVERING_CASE_ASSEMBLY
+  reason: The singleton (4,5) sector can contribute only after matching its exact scope to the residual cover; it does not by itself close R4 or JC2.
+- from: VALUATIVE_DYNAMICS
+  to: INVERSE_THEOREM
+  reason: Exploratory source-global invariant; no complete terminal route has been established.
+- from: OPEN_SURFACE
+  to: W16_SCOPE_ASSEMBLY
+  reason: A surface/chart or algebraic-contraction argument needs its actual-source entrance and an applicable inverse consumer.
+- from: NEWTON_LINK
+  to: COVERING_CASE_ASSEMBLY
+  reason: Complete source links may restrict residual supports only after their marked same-source construction.
+- from: BORISOV_K3_N11_LOCAL_GERM
+  to: COVERING_SOURCE_COVERAGE
+  reason: The local N=7..11 exclusions can be consumed after the conditional complete-diagram entrance is matched to an actual source class; no universal admission is asserted.
+
 routes:
   W16:
     goal: INVERSE_THEOREM
@@ -1017,10 +1106,18 @@ routes:
     logical_status: candidate
     requires: {all: [ROW8C_CONNECTOR, ROW8C_TOPO_SCOPE]}
   ROW8C_GEOMETRY:
-    goal: ROW8C_SECTOR
+    goal: ROW8C_DISTINCT_IMAGE_SECTOR
     scope: distinct-image row-8c sector only
     logical_status: candidate
     requires: {all: [ROW8C_CONTACT, ROW8C_GEOM_CONSUMPTION]}
+  ROW8C_GEOMETRY_COMPLETE:
+    goal: ROW8C_SECTOR
+    scope: full literal Row8c sector, NOT all historical central-fibre configurations
+    logical_status: candidate-needs-complement-coverage
+    requires:
+      all:
+      - ROW8C_DISTINCT_IMAGE_SECTOR
+      - unknown: exclude-complementary-literal-row8c-cases-and-certify-case-coverage
   G14:
     goal: G14_SECTOR
     scope: singleton (4,5) sector only
@@ -1040,8 +1137,15 @@ routes:
     goal: INVERSE_THEOREM
     scope: exhaustive actual-source covering programme
     logical_status: incomplete-map
-    requires: {all: [{unknown: exhaustive-source-partition}, {unknown: applicable-exclusion-for-every-survivor}]}
+    requires: {all: [COVERING_SOURCE_COVERAGE, COVERING_CASE_ASSEMBLY]}
 sources:
+  COVERING_CROSSWALK_HISTORY:
+    repo: itpplasma/jc2
+    ref: c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7
+    files:
+    - research/final-assembly-20260921/12-coverage-refresh-20260923e.md
+    - research/coord-20260922/w7r3-r6a-cap-si-scope-audit/review-opus/review.md
+    scope: 'Historical dependency evidence, NOT a new composition review. FA/12 section 2 records the Row8c gate for R6 depth and necessary-not-sufficient role in sole-active R7; its opening correction closes R5(ii) only at the non-special coprime marked-end contract. The R6 scope review retains SP1/SP3 and cable hypotheses. Reconcile later scoped closures before dispatch; do not revive its old cell inventory.'
   STACKS02RS:
     url: https://stacks.math.columbia.edu/tag/02RS
     scope: 'Lemma 42.18.1: proper dominant generically finite pushforward of a principal divisor is the divisor of the norm. No upper bound on the resulting intersection degree.'

@@ -18,7 +18,7 @@ import yaml
 REPO = Path(__file__).resolve().parent.parent
 GRAPH_PATH = REPO / 'docs/proof-graph.yaml'
 DEPENDENCY_FIELDS = ('depends_on', 'proof_depends_on', 'applicability_depends_on', 'evidence_refs')
-DISPLAY_FIELDS = ('id', 'status', 'sharpness', 'wall', 'lifecycle', 'merged_into', 'statement', 'result',
+DISPLAY_FIELDS = ('id', 'status', 'kind', 'sharpness', 'wall', 'lifecycle', 'merged_into', 'statement', 'result',
                   'missing', 'boundary', 'next_test', 'controls', 'requires',
                   'start_requires', 'evidence_refs', 'primary_sources', 'probe', 'review', 'files', 'output')
 
@@ -50,9 +50,21 @@ def read_at(repo: Path, path: str, ref: str | None = None) -> str:
     return p.read_text(encoding='utf-8')
 
 
+class LiveGraphLoader(yaml.SafeLoader):
+    """Reject silent loss of edges from duplicate keys in the live graph."""
+    def construct_mapping(self, node, deep=False):
+        self.flatten_mapping(node)
+        mapping = {}
+        for key_node, value_node in node.value:
+            key = self.construct_object(key_node, deep=deep)
+            if key in mapping:
+                raise ValueError(f'Duplicate live YAML key {key!r} at line {key_node.start_mark.line+1}')
+            mapping[key] = self.construct_object(value_node, deep=deep)
+        return mapping
+
+
 def load_graph(path: Path = GRAPH_PATH) -> dict[str, Any]:
-    d = yaml.load(path.read_text(encoding='utf-8'),
-                  Loader=getattr(yaml, 'CSafeLoader', yaml.SafeLoader))
+    d = yaml.load(path.read_text(encoding='utf-8'), Loader=LiveGraphLoader)
     if not isinstance(d, dict):
         raise ValueError('Proof graph must be a mapping')
     return d
@@ -194,7 +206,12 @@ class State:
             if n.get('status') == 'REFUTED' or n.get('lifecycle') == 'retired':
                 return []
             if 'requires' in n:
+                if self.goal_routes(expr):
+                    raise ValueError('Goal has both requires and registered routes: ' + expr)
                 return self.options(n['requires'], (*trail, expr))
+            routes = self.goal_routes(expr)
+            if routes:
+                return self.options({'any': [r['requires'] for _, r in routes]}, (*trail, expr))
             return [frozenset([expr])]
         if not isinstance(expr, dict) or len(expr) != 1:
             raise ValueError('Logic must be an ID or exactly one of all/any/unknown')
@@ -228,6 +245,119 @@ class State:
                 'exhaustive_for_declared_expression': True,
                 'terminal_proof': False,
                 'warning': 'Sets describe declared candidate logic, not completeness of the mathematical route.'}
+
+    def goal_routes(self, key):
+        """Read candidate OR branches from the route registry, without copying it."""
+        return [(name, r) for name, r in self.routes.items() if r['goal'] == key]
+
+    def proof_map(self, root='JC2_RESOLUTION'):
+        """Logical candidate view; unlike --tree, do not follow evidence edges."""
+        out = ['# Candidate AND/OR map, NOT a proof certificate.',
+               '# AND: all children. OR: alternatives. ?: missing statement/scope.',
+               '# [scoped] is evidence, not an accepted parent. Reused nodes: see ID.',
+               '# Work-start gates and research links are separate; use --impact ID.']
+        seen = set()
+        def emit(expr, prefix='', last=True, trail=()):
+            stem, continuation = ('└─ ', '   ') if last else ('├─ ', '│  ')
+            if isinstance(expr, str):
+                if expr in trail:
+                    raise ValueError('Logical cycle: ' + ' -> '.join((*trail, expr)))
+                n = self.get(expr)
+                accepted = self.accepted(expr)
+                status = n.get('status', 'UNKNOWN')
+                mark = '🟢' if accepted else ('🟡' if status == 'CONDITIONAL' else '🔴')
+                label = 'accepted gate' if accepted else status
+                if status.startswith('INDEPENDENT-PASS') and not accepted:
+                    mark, label = '🟢', 'scoped evidence; gate NOT accepted'
+                out.append(prefix + stem + mark + ' ' + expr + ' [' + label + ']'
+                           + (' — see above' if expr in seen else ''))
+                if expr in seen or accepted or status == 'REFUTED' or n.get('lifecycle') == 'retired':
+                    return
+                seen.add(expr)
+                child_prefix = prefix + continuation
+                if 'requires' in n:
+                    if self.goal_routes(expr):
+                        raise ValueError('Goal has both requires and registered routes: ' + expr)
+                    emit(n['requires'], child_prefix, True, (*trail, expr))
+                elif self.goal_routes(expr):
+                    out.append(child_prefix + '└─ OR: registered candidate routes')
+                    routes = self.goal_routes(expr)
+                    for i, (name, r) in enumerate(routes):
+                        final = i == len(routes)-1
+                        out.append(child_prefix + '   ' + ('└─ ' if final else '├─ ')
+                                   + name + ' [' + r['scope'] + '; '
+                                   + r.get('logical_status', 'unreviewed') + ']')
+                        emit(r['requires'], child_prefix + '   ' + ('   ' if final else '│  '),
+                             True, (*trail, expr))
+                return
+            if not isinstance(expr, dict) or len(expr) != 1:
+                raise ValueError('Invalid map expression')
+            op, children = next(iter(expr.items()))
+            if op == 'unknown':
+                out.append(prefix + stem + '? ' + str(children)); return
+            if op not in ('all', 'any') or not isinstance(children, list) or not children:
+                raise ValueError('Invalid map AND/OR')
+            out.append(prefix + stem + ('AND' if op == 'all' else 'OR'))
+            for i, child in enumerate(children):
+                emit(child, prefix + continuation, i == len(children)-1, trail)
+        emit(root)
+        return '\n'.join(out)
+
+    def relation_edges(self):
+        """Typed live links. Only requires/route links participate in options()."""
+        def refs(expr):
+            if isinstance(expr, str):
+                return [expr]
+            if not isinstance(expr, dict) or len(expr) != 1:
+                raise ValueError('Invalid relation expression')
+            op, children = next(iter(expr.items()))
+            if op == 'unknown':
+                return []
+            if op not in ('all', 'any') or not isinstance(children, list) or not children:
+                raise ValueError('Invalid relation AND/OR')
+            return [k for child in children for k in refs(child)]
+        edges = []
+        for key, n in self.live.items():
+            for dep in refs(n['requires']) if 'requires' in n else []:
+                edges.append({'from': dep, 'to': key, 'kind': 'candidate-obligation'})
+            for dep in dependencies(n):
+                edges.append({'from': dep, 'to': key, 'kind': 'evidence/context'})
+            for dep in n.get('start_requires', []):
+                edges.append({'from': dep, 'to': key, 'kind': 'work-start-gate'})
+            for target in n.get('merged_into', []):
+                edges.append({'from': key, 'to': target, 'kind': 'merged-method (NOT implication)'})
+        for name, r in self.routes.items():
+            for dep in refs(r['requires']):
+                edges.append({'from': dep, 'to': r['goal'], 'kind': 'candidate-route',
+                              'route': name, 'scope': r['scope']})
+        for link in self.data.get('research_links', []):
+            if not isinstance(link, dict) or not all(link.get(k) for k in ('from', 'to', 'reason')):
+                raise ValueError('Research links require from, to and reason')
+            if link['from'] not in self.live or link['to'] not in self.live:
+                raise ValueError('Research link has a non-live endpoint: ' + repr(link))
+            edges.append({**link, 'kind': 'research-only (NOT implication)'})
+        return edges
+
+    def impact(self, key):
+        """Show shortest relevance witnesses, not independently sufficient proofs."""
+        self.get(key)
+        edges = self.relation_edges()
+        targets = [k for k in ('INVERSE_THEOREM', 'EXACT_COUNTEREXAMPLE') if k in self.live]
+        seen, todo, paths = {key}, [(key, [])], {}
+        for here, path in todo:
+            if here in targets:
+                paths[here] = path
+                continue
+            for edge in edges:
+                if edge['from'] == here and edge['to'] not in seen:
+                    seen.add(edge['to'])
+                    todo.append((edge['to'], path + [edge]))
+        return {'node': key, 'direct_consumers': [e for e in edges if e['from'] == key],
+                'shortest_relevance_paths': paths,
+                'unmapped_to_terminal': not paths, 'proof_certificate': False,
+                'warning': 'Live registered links only. A path is relevance, NOT sufficiency: '
+                           'AND siblings, source scope and consumers remain. Evidence, work-start '
+                           'and research links never close proof obligations.'}
 
     def ready(self, include_reserve=False):
         rows = []
@@ -309,11 +439,17 @@ class State:
                 errors.append(f'{key}: {e}')
         for key in self.routes:
             try:
-                self.get(self.routes[key]['goal'])
+                goal = self.get(self.routes[key]['goal'])
+                if 'requires' in goal:
+                    raise ValueError('Goal has both requires and registered routes: ' + goal['id'])
                 refs(self.routes[key]['requires'])
                 self.route(key)
             except (ValueError, OSError, KeyError) as e:
                 errors.append(f'{key}: {e}')
+        try:
+            self.relation_edges()
+        except (ValueError, KeyError, TypeError) as e:
+            errors.append('relations: ' + str(e))
         return {'errors': errors, 'live_nodes': len(self.live),
                 'historical_nodes_loaded': len(self.nodes)-len(self.live),
                 'proof_certificate': False}
@@ -341,6 +477,9 @@ def main(argv=None):
                  'parallel', 'replenish', 'working-set', 'prune-candidates'):
         p.add_argument('--'+name, action='store_true')
     p.add_argument('--route')
+    p.add_argument('--map', nargs='?', const='JC2_RESOLUTION', metavar='ID',
+                   help='generated candidate AND/OR graph; defaults to both JC2 outcomes')
+    p.add_argument('--impact', metavar='ID', help='typed relevance paths to proof/counterexample')
     p.add_argument('--history-log', metavar='REGEX')
     p.add_argument('--delta', metavar='COMMIT')
     p.add_argument('--limit', type=int, default=12)
@@ -380,6 +519,12 @@ def main(argv=None):
             result = st.validate()
             print(yaml.safe_dump(result, sort_keys=False))
             return 2 if result['errors'] else 0
+        if a.map:
+            print(st.proof_map(a.map))
+            return 0
+        if a.impact:
+            print(yaml.safe_dump(st.impact(a.impact), sort_keys=False, allow_unicode=True))
+            return 0
         roots = list(a.node)
         if a.frontier:
             roots += st.queue.get('active', [])

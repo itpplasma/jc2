@@ -5,6 +5,12 @@ checkpoint: 2026-09-27
 ---
 # JC2 work allocation
 
+The covering programme remains a candidate JC2 route, alongside W16/UFC/B0.
+Use `python3 scripts/proof_context.py --map` to see its case assembly and
+explicit scope bridges, and `--impact ID` to trace a task to either outcome.
+Allocation is not proof logic; the historical Row8c gate is not identical
+to the distinct-image split-chart sector. No queue reassignment is made here.
+
 This front matter alone assigns work. Admission cards, next tests, evidence,
 controls, source links and candidate route logic live once in the proof graph.
 Run `python3 scripts/proof_context.py --replenish`; use `--node ID --deps 1`
