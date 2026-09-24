@@ -1,0 +1,48 @@
+# Proof-context dependency tree
+Recorded statuses are scoped evidence, not proof closure.
+- `C_20260923_MULTI_ACTIVE_FIXED_CORE` [INDEPENDENT-PASS-WITH-SCOPE] — For any nonempty active branch support of an actual plane Keller pair, transport each branch factor through its own component normal tube. The generated componentwise factor subgroup fixes at least 1+u sheets on the same saturated source. Its common pure-power-fibre producer excludes that multi-active configuration with inactive decorations.
+  - source: `research/connector-20260923/multi-active-fixed-core/proof.md`
+  - review: `research/connector-20260923/multi-active-fixed-core/review-luna/review.md`
+  - `C_20260923_SOURCE_PRESERVING_ACTIVE_CORE` [INDEPENDENT-PASS-WITH-SCOPE] — For an actual plane Keller source, fill every index-one missing prime in the same finite normalizer while marking the original plane. If the active branch support is irreducible and its actual common-tube local branch factors generate transitively, the resulting etale-open Euler cost contradicts the monodromy fixed-sheet budget.
+    - source: `research/connector-20260923/source-preserving-descent/01-etale-saturation.md`
+    - review: `research/connector-20260923/source-preserving-descent/review-luna/review.md`
+    - `C_20260922_KELLER_GENUS_DROP_BUDGET` [INDEPENDENT-PASS-WITH-SCOPE] — Exact missing-curve and genus-drop budget for a noninvertible Keller pair in a Kaliman direction, via the finite normalizer X and Z=X minus C^2.
+      - source: `research/coord-20260922/genus-drop-attack/proof.md`
+      - review: `research/coord-20260922/genus-drop-attack/review-sonnet/review.md`
+      - `C_20260922_KALIMAN_CONNECTION_RESTART` [INDEPENDENT-PASS-WITH-SCOPE] — A lawful polynomial target automorphism selects an actual normalized pair with every original affine first-coordinate fibre irreducible. Rebuilding the Hamiltonian cokernel makes it torsion-free; under hypothetical noninvertibility its positive adjoint orbit is nonzero of generic rank at most 2g.
+        - source: `research/autonomous-20260922/connection-kaliman-restart/proof.md`
+        - review: `research/autonomous-20260922/connection-kaliman-restart/review-astra/review.md`
+        - … 5 direct / 12 total dependency node(s) omitted at depth limit
+      - `C_20260922_COMPACT_MONODROMY_NO_SLACK` [INDEPENDENT-PASS-WITH-SCOPE] — For any plane polynomial u with irreducible generic fibre, the compact H^1 local system Lbar of its resolved pencil has no global invariants; the local dictionary identifies T_c=I on Lbar with no genus drop at c.
+        - source: `research/coord-20260922/no-slack-genus-drop/proof.md`
+        - review: `research/coord-20260922/no-slack-genus-drop/review-sonnet/review.md`
+        - … 2 direct / 13 total dependency node(s) omitted at depth limit
+    - `C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE` [INDEPENDENT-PASS-WITH-SCOPE] — An actual polynomial Keller source supplies its finite normalization and open immersion, no isolated omissions, the finite complement cover outside its complete nonproper divisor, and a full source-infinity SNC boundary with S3 plumbing boundary.
+      - source: `research/frontier-global-20260920/C/201-actual-keller-source-interface.md`
+      - review: `research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md`
+    - `C_20260921_DEEPEST_ORDERED_CORRIDOR` [INDEPENDENT-PASS-WITH-SCOPE] — An ordered tree of genuinely based smooth-tangency corridors adjoining one new generic-fibre puncture at a time makes the initial local group surject onto the affine complement. The deepest family p=t^4+4t, q=t^6+6t^3+6t^2 supplies a two-corridor realization.
+      - source: `research/frontier-global-20260920/C/293-deepest-ordered-corridor.md`
+      - review: `research/frontier-global-20260920/C/294-luna-review-deepest-ordered-corridor.md`
+      - `C_20260921_DEEPEST_LEVEL_EXACT_CONTROLS` [INDEPENDENT-PASS-WITH-SCOPE] — At deepest special-infinity level, q has the unique normalized form Pol_positive(Q(p^(1/r)))+c with dimension s; the actual projection degree is N=m'*r, the contact formula is only an upper bound, and neither p non-power nor rank-r directions imply birationality or generic triple separation.
+        - source: `research/frontier-global-20260920/C/deepest-level-normal-form-repair-20260921.md`
+        - review: `research/frontier-global-20260920/C/277-luna-review-deepest-level-normal-form-repair.md`
+      - `C_20260921_ONE_FIBRE_R2_SOURCE_EXCLUSION` [INDEPENDENT-PASS-WITH-SCOPE] — A complete irreducible A1-normalized nonproper divisor of a degree-mu>1 plane Keller map has no finite projection fibre supported at one affine target point; in particular it admits no nonconstant polynomial R2 twist q=A(p)+B(p)h.
+        - source: `research/frontier-global-20260920/C/one-fibre-r2-source-exclusion-20260921.md`
+        - review: `research/frontier-global-20260920/C/267-luna-review-one-fibre-r2-source-exclusion.md`
+        - … 3 direct / 12 total dependency node(s) omitted at depth limit
+  - `C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET` [INDEPENDENT-PASS-WITH-SCOPE] — For a complete reduced union of A1-normalized components with arbitrary finite singularities, the exact global defect ledger bounds any selected based local cores. In particular, component-simple points have actual source preimages, and suitably generating cores whose weighted defect cost is at most mu-1 force a common fixed sheet.
+    - source: `research/frontier-global-20260920/C/287-intersecting-union-source-core-budget.md`
+    - review: `research/frontier-global-20260920/C/288-luna-review-intersecting-union-source-core-budget.md`
+    - `C_20260921_REDUCIBLE_UNIBRANCH_SATURATION` [INDEPENDENT-PASS-WITH-SCOPE] — For an actual plane Keller source whose complete reduced nonproper divisor has finitely many A1-normalized components, every point where the total divisor is unibranch has an actual source preimage; its local action is nontransitive for mu>1.
+      - source: `research/frontier-global-20260920/C/262-reducible-unibranch-saturation.md`
+      - review: `research/frontier-global-20260920/C/263-luna-final-reducible-unibranch-saturation.md`
+      - ↩ see `C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE`
+      - `C_20260920_LOCAL_RETENTION_EULER` [INDEPENDENT-PASS-WITH-SCOPE] — In an affine etale source embedded in the finite normalization, a target fiber over D consists exactly of local-group fixed sheets for which all incident divisor branches are retained. There are no additional smooth exceptional values on D. Stratification then gives an exact source Euler formula from these local counts and the generic retained degrees.
+        - source: `research/frontier-global-20260920/C/31-local-retention-and-source-euler.md`
+        - review: `C/62 repair followed by fresh C/67 conditional-scope PASS`
+        - … 1 direct / 8 total dependency node(s) omitted at depth limit
+      - `C_20260921_MISSING_BRANCH_SEPARATION` [INDEPENDENT-PASS-WITH-SCOPE] — Under the actual finite-normalization and full-SNC rational-homology-sphere boundary hypotheses, each finite missing germ has one analytic missing branch; different target branch-normal subgroups have disjoint moved supports.
+        - source: `research/frontier-parallel-20260921/T123/higher-singularities/01-local-branch-budget.md`
+        - review: `research/frontier-global-20260920/C/126-luna-review-t123-branch-separation.md`
+    - ↩ see `C_20260921_MISSING_BRANCH_SEPARATION`
+    - ↩ see `C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE`

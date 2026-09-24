@@ -56,9 +56,11 @@ possible. The distinct-image split requires a third active component; the
 coincident nodal case has a reviewed four-orbit local theorem, but neither
 branch supplies a complete based Q54/full-complement frame. The next useful
 covering result must give actual connectors and correction words and check
-each transported cluster. G18 shows that taking every active generic
-`P`-fibre meridian as the affordable-core set is too costly; a smaller
-source-derived matched family or a different consumer is needed. The next
+each transported cluster. Reviewed G18 now rules out every selected subset
+of active generic `P`-fibre meridians that is itself transitive as an
+affordable core. This consumer can continue only through a nontransitive
+subset with actual source-derived connector words and pointwise cluster
+checks, or a different consumer. The next
 useful polynomial result must constrain all components simultaneously under
 Chau's common degree ray and leading data. The reviewed third-component
 calculation gives a joint contact equation, but a separate reviewed audit
@@ -84,10 +86,15 @@ refute every invariant on a normalized orbit.
   fixed valuation bounds hold, and proves those bounds for polynomial
   automorphisms. G10 identifies a possible sign failure with positive order
   of an output-gradient ideal; the original `t=xy` floor confines it to a
-  divisor where both source coordinates have poles. An exact rational full-J
-  control violates the bounds, so the remaining actual-Keller boundary
-  exclusion is the missing producer. A useful continuation must derive more
-  than genericity or local Jacobian data.
+  divisor where both source coordinates have poles. Reviewed G10b applies
+  Le–Weber and the derivative-curve budget: the polar dicritical must lie on
+  a one-vertex noncritical bamboo over a common gradient basepoint, and a
+  distinct strong dicritical must be common to both outputs with both degrees
+  at least two. The exact rational full-J control still shows that local
+  Jacobian/product-pole data alone do not force the desired signs, while the
+  new Le–Weber conditions leave this actual-source joint profile open. A
+  useful continuation must exclude that configuration using additional
+  source-global information.
 - **Opus / FF and open surfaces.** Prefer a source-compatible fixed-point
   inequality or a precise global marked-quotient reduction over unrestricted
   FF(C). Any open-surface theorem must distinguish `A^2` from the

@@ -1,0 +1,24 @@
+{
+  "packet": "G18-row8c-subset-continuation",
+  "base_commit": "baabf6758a012b6841e4b931ce729b1131c8a92f",
+  "origin_main_at_freeze": "baabf6758a012b6841e4b931ce729b1131c8a92f",
+  "candidate_patch": "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/candidate.patch",
+  "candidate_patch_sha256": "7f8c76c83abbcea9c9c8331723072fdb1f0bce8504787f111c81d96bbe521010",
+  "source_manifest_sha256": "f933c398b4dd2b78e8589421af6a830649f210d3312db25625900f890e233ada",
+  "review_inputs": {
+    "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/result.md": "f022bbda26ca9dd490e411b996eb7bfbbd7802bc6407543bce90f806d9e2d2b4",
+    "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/cost-audit.md": "1abbf649f75c01914fc3863b7b04340b823a65f392d0935272af356a848b9cf7",
+    "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/braid-audit.md": "2e45f7483726d33532dd56c8e1e44a29ab19efed4766bf43ceaf13e4ef6913f5",
+    "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/source-manifest.json": "f933c398b4dd2b78e8589421af6a830649f210d3312db25625900f890e233ada",
+    "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/proof-context-g18.txt": "9aa00666030caa081fc09f764ce65cb99af94bc754fa3b2cacb101c18076609c",
+    "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/proof-context-fixed-core.txt": "e59cd711c01a701acf5af6dd18d5f5e6a377e5ae625a61ae2c6d959914ecb684"
+  },
+  "child_audit_base": "e6fb098a5fe70c4ef5fcb75f86e20593569e0a4b",
+  "review_scope": "independently reconstruct the transitive-subset affordability no-go at the exact split-first-free carrier; check complete-complement preservation, pointwise actions, both marked-image cases, c_i=0, and the stated braid/connector gap",
+  "review": {
+    "path": "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/review-luna/review.md",
+    "sha256": "95e4ad2f0282251b270b105941c5e261de04ca7463f352db7c306f4842896da7",
+    "verdict": "PASS WITH SCOPE"
+  },
+  "status": "INDEPENDENT-PASS-WITH-SCOPE"
+}

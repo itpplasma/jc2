@@ -24506,6 +24506,85 @@ nodes:
   - research/coord-20260924/strategy-execution/row8c-intersection-budget/review-luna/review.md
   - research/coord-20260924/strategy-execution/row8c-intersection-budget/freeze.json
 
+- id: C_20260924_UFC_LEWEBER_BOUNDARY_PROFILE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/review-luna/review.md
+  lane: NORMALIZATION-SOURCE
+  depends_on:
+  - C_20260924_UFC_GRADIENT_VALUATION_REDUCTION
+  statement: >-
+    On an H_P target-polar divisor of an actual polynomial Keller pair,
+    analyze a failure q_E>M_E using the reviewed gradient-order identity,
+    original-plane t=xy floor, derivative-curve intersection and
+    Le-Weber's primary compactification theorem.
+  result: >-
+    A failure has both source coordinates polar and positive common
+    derivative order at a proper derivative basepoint at infinity. The
+    Q-polar P-dicritical lies on a one-vertex noncritical bamboo, while a
+    distinct strongly non-equisingular dicritical is common to P and Q
+    with both restriction degrees at least two.
+  boundary: >-
+    Bézout bounds a finite derivative-curve intersection budget but does
+    not exclude the residual joint profile. G09 and JC2 remain open.
+  files:
+  - research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/result.md
+  - research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/review-luna/review.md
+  - research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/freeze.json
+  - research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/candidate.patch
+
+- id: C_20260924_ROW8C_TRANSITIVE_SUBSET_AFFORDABILITY_NO_GO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/review-luna/review.md
+  lane: ROW8C-SAME-SOURCE
+  depends_on:
+  - C_20260924_ROW8C_FULL_P_FIBRE_AFFORDABILITY_NO_GO
+  statement: >-
+    On the literal split first-free row-8c carrier, test an arbitrary
+    selected subset of active generic P-fibre meridians as an affordable
+    core, retaining the complete complement and the actual source action.
+  result: >-
+    If the selected subset itself has transitive image, its exact cycle
+    cost satisfies sum_i (c_i-1)w_i >= u+Delta+K_S with K_S>=2,
+    contradicting the reviewed affordability condition. This includes
+    subsets omitting some active components.
+  boundary: >-
+    It does not rule out a nontransitive subset with actual source-derived
+    connector words, another frame or consumer, the split carrier, Q54,
+    row 8c, or JC2. Local braids do not supply the missing full-complement
+    based connector certificates.
+  files:
+  - research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/result.md
+  - research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/review-luna/review.md
+  - research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/freeze.json
+  - research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/candidate.patch
+  - research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/source-manifest.json
+  - research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/cost-audit.md
+  - research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/braid-audit.md
+
+- id: C_20260924_G14_45_SOURCE_ADMISSION_AUDIT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/strategy-execution/G14-45-source-admission/review-luna/review.md
+  lane: R7-COVERING
+  depends_on:
+  - C_20260924_CHAU04_COMMON_FRAME_SOURCE_SCREEN
+  - C_20260924_G14_QUARTIC_MIXED_FOLD_CONSUMER
+  statement: >-
+    Apply Chau's common-frame degree-ratio theorem to the literal S10
+    common-r=4, pairwise-distinct-s_i carrier and to a possible singleton
+    actual component of degree (4,5).
+  result: >-
+    The literal S10 carrier has at most one actual component. A singleton
+    (4,5) is compatible with Chau with multiplier one and fixes the global
+    primitive ratio at (4,5).
+  boundary: >-
+    Chau does not force the G14 equal-fold/A4 critical and singularity
+    profile. Same-ray components with pairs (4n,5n) lie outside S10's
+    literal common-r=4 transfer; source admission remains open.
+  files:
+  - research/coord-20260924/strategy-execution/G14-45-source-admission/result.md
+  - research/coord-20260924/strategy-execution/G14-45-source-admission/review-luna/review.md
+  - research/coord-20260924/strategy-execution/G14-45-source-admission/freeze.json
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

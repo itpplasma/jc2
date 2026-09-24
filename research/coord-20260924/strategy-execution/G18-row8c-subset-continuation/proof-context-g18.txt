@@ -1,0 +1,144 @@
+# Proof-context dependency tree
+Recorded statuses are scoped evidence, not proof closure.
+- `C_20260924_ROW8C_FULL_P_FIBRE_AFFORDABILITY_NO_GO` [INDEPENDENT-PASS-WITH-SCOPE] — On the literal split first-free actual-source carrier with complete same-coordinate active P-projection degree at least two, test the entire generic P-fibre meridian family as T0 in the reviewed affordable multi-active core criterion, retaining every full-complement generator.
+  - source: `research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/result.md`
+  - review: `research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/review-luna/review.md`
+  - `C_20260923_ROW8C_SPLIT_FIRST_FREE_PRIMES` [INDEPENDENT-PASS-WITH-SCOPE] — Apply root multiplicity to the exact original-plane first-free E face with P pole two, Q pole three, and leading P coefficient [s(s-1)]^2.
+    - source: `research/autonomous-20260923/row8c-index-placement-max/application.md`
+    - review: `research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md`
+    - `C_20260923_ACTUAL_ROOT_MULTIPLICITY` [INDEPENDENT-PASS-WITH-SCOPE] — Count a leading P-root at a smooth boundary point of the original Keller plane with nonnegative source-volume order on the same finite target normalizer, retaining all residue and projection degrees.
+      - source: `research/autonomous-20260923/row8c-index-placement-max/proof.md`
+      - review: `research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md`
+      - `C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE` [INDEPENDENT-PASS-WITH-SCOPE] — An actual polynomial Keller source supplies its finite normalization and open immersion, no isolated omissions, the finite complement cover outside its complete nonproper divisor, and a full source-infinity SNC boundary with S3 plumbing boundary.
+        - source: `research/frontier-global-20260920/C/201-actual-keller-source-interface.md`
+        - review: `research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md`
+    - `C_20260923_ROW8C_GI8_GI10_FINITE_REPAIR` [INDEPENDENT-PASS-WITH-SCOPE] — Continue the first-free original-plane GI primitive tests past GI7 and test whether original polynomiality forces termination of the inverse-Z Laurent series.
+      - source: `research/autonomous-20260923/campaign_row8c_alllayer/proof.md`
+      - review: `research/autonomous-20260923/campaign_row8c_alllayer/review-astra/review.md`
+      - `C_20260923_ROW8C_GI3_GI7_MARKED_REPAIR` [INDEPENDENT-PASS-WITH-SCOPE] — On the first-free original-plane carrier, determine the exact GI3 primitive condition and whether the corrected E/M-marked face is excluded by the finite inverse-coefficient tests through GI7.
+        - source: `research/autonomous-20260923/row8c-third-leading-integral-max/proof.md`
+        - review: `research/autonomous-20260923/row8c-third-leading-integral-max/review-luna/review.md`
+        - `C_20260923_ROW8C_SECOND_LEADING_INTEGRAL_OBSTRUCTION` [INDEPENDENT-PASS-WITH-SCOPE] — Extract the second and all subsequent inverse-series coefficient primitive conditions from the full global Keller identity on the first-free original-plane nonmonomial carrier.
+          - source: `research/autonomous-20260923/row8c-second-leading-integral-low/proof.md`
+          - review: `research/autonomous-20260923/row8c-second-leading-integral-low/review-luna/review.md`
+          - … 2 direct / 7 total dependency node(s) omitted at depth limit
+  - `C_20260924_ROW8C_SPLIT_DISTINCT_IMAGES_THIRD_ACTIVE` [INDEPENDENT-PASS-WITH-SCOPE] — On the literal original-plane split first-free face with complete same-coordinate active P-projection degrees at least two, distinct images of the two actual index-three primes force a third active image component.
+    - source: `research/coord-20260924/row8c-actual-adapter/proof.md`
+    - review: `research/coord-20260924/row8c-actual-adapter/review-luna-low/review.md`
+    - ↩ see `C_20260923_ROW8C_SPLIT_FIRST_FREE_PRIMES`
+    - `C_20260924_R7_SHARED_END_CUBIC_PAIR_FULL_EXCLUSION` [INDEPENDENT-PASS-WITH-SCOPE] — Exclude every complete active pair of two distinct literal shared-end (2,3)/(2,3) polynomial cubics, at every nontrivial original-plane Keller degree, with arbitrary inactive decorations.
+      - source: `research/autonomous-20260924/r7-cubic-pair-omega-transport-low/composition.md`
+      - review: `research/autonomous-20260924/r7-cubic-pair-omega-transport-low/review-astra/addendum-v2.md`
+      - `C_20260924_R7_NODAL_III_OMEGA_EXCLUSION` [INDEPENDENT-PASS-WITH-SCOPE] — Exclude the complete active support of the exact two-nodal-cubic pair C1:y^2=x(x+1)^2 and C2:(y-e)^2=(x-b)(x+1+b/2)^2 on Omega={e(3b+2)A B T nonzero}, at every nontrivial degree.
+        - source: `research/autonomous-20260924/r7-cubic-pair-omega-transport-low/proof.md`
+        - review: `research/autonomous-20260924/r7-cubic-pair-omega-transport-low/review-astra/addendum-v2.md`
+        - `C_20260923_R7_NODAL_III_DELTA_EXCLUSION` [INDEPENDENT-PASS-WITH-SCOPE] — Exclude complete ramified nonproper active support equal to the exact nodal-cubic pair C1:y^2=x(x+1)^2 and C2:(y-e)^2=(x-b)(x+1+b/2)^2 at any point of the three Delta parameter loci A union B union T, for every nontrivial degree.
+          - source: `research/autonomous-20260923/campaign-r7-delta/proof.md`
+          - review: `research/autonomous-20260923/campaign-r7-delta/review-astra/addendum-v2.md`
+          - … 2 direct / 17 total dependency node(s) omitted at depth limit
+        - `C_20260923_R7_NODAL_III_STAR_U5_U7_EXCLUSION` [INDEPENDENT-PASS-WITH-SCOPE] — An actual plane Keller map cannot have complete ramified target support exactly the two displayed nodal III* cubics on U5 or U7, at any degree or excess, while extra unramified missing curves are allowed.
+          - source: `research/coord-20260922/bl2-r7-nodal-iii-star-deck-lemma/proof.md`
+          - review: `research/autonomous-20260923/n3-certified-topology-low/review-luna/review.md`
+        - ↩ see `C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE`
+      - ↩ see `C_20260923_R7_NODAL_III_DELTA_EXCLUSION`
+      - ↩ see `C_20260923_R7_NODAL_III_STAR_U5_U7_EXCLUSION`
+      - `C_20260923_R7_SHARED_END_CUBIC_PAIR_EXCLUSION` [INDEPENDENT-PASS-WITH-SCOPE] — Exclude an actual plane Keller map whose complete ramified target support is exactly two (2,3) polynomial cubics sharing their unique infinity point, outside the equal-leading III* locus, for arbitrary affine contacts and finite normalizer Y.
+        - source: `research/coord-20260922/bb6-shared-end-cubic-pairs/proof.md`
+        - review: `research/coord-20260922/bb6-shared-end-cubic-pairs/review-luna/review.md`
+        - `C_20260923_R7_SHARED_END_SE_THEOREM` [INDEPENDENT-PASS-WITH-SCOPE] — For an actual plane Keller map with exactly two ramified irreducible target components sharing an infinity point, use constant infinity contact under translation and commuting meridian normal closures in the generic translated affine complement to exclude the source.
+          - source: `research/coord-20260922/bb5-shared-end-product/proof.md`
+          - review: `research/coord-20260922/bb5-shared-end-product/review-luna/review.md`
+          - … 1 direct / 16 total dependency node(s) omitted at depth limit
+  - `C_20260924_ROW8C_NODAL_E3_TRANSPORT_WITH_CROSSINGS` [INDEPENDENT-PASS-WITH-SCOPE] — For an actual Keller normalizer with a residue-one index-three missing prime over a nodal degree-(2,3) component, other target components may cross the node while the same selected three-sheet orbit still satisfies rho(h_C)=rho(m)^4=rho(m) for the positive component-knot fibre.
+    - source: `research/coord-20260922/bp1-row8c-nodal-transport-repair/proof.md`
+    - review: `research/coord-20260922/bp1-row8c-nodal-transport-repair/review-luna-max/review.md`
+    - `C_20260922_KELLER_GENUS_DROP_BUDGET` [INDEPENDENT-PASS-WITH-SCOPE] — Exact missing-curve and genus-drop budget for a noninvertible Keller pair in a Kaliman direction, via the finite normalizer X and Z=X minus C^2.
+      - source: `research/coord-20260922/genus-drop-attack/proof.md`
+      - review: `research/coord-20260922/genus-drop-attack/review-sonnet/review.md`
+      - `C_20260922_KALIMAN_CONNECTION_RESTART` [INDEPENDENT-PASS-WITH-SCOPE] — A lawful polynomial target automorphism selects an actual normalized pair with every original affine first-coordinate fibre irreducible. Rebuilding the Hamiltonian cokernel makes it torsion-free; under hypothetical noninvertibility its positive adjoint orbit is nonzero of generic rank at most 2g.
+        - source: `research/autonomous-20260922/connection-kaliman-restart/proof.md`
+        - review: `research/autonomous-20260922/connection-kaliman-restart/review-astra/review.md`
+        - `C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND` [INDEPENDENT-PASS-WITH-SCOPE] — For every polynomial target coordinate U of every noninvertible original plane Keller map, prove R_U=sum_i(e_i-1) f_i deg(U|C_i)>=mu, counting every ramification prime of the actual finite normalization.
+          - source: `research/autonomous-20260922/universal-two-map-geometry-max/01-directional-ramification-bound.md`
+          - review: `research/autonomous-20260922/universal-two-map-geometry-max/review-astra/review.md`
+        - `C_20260922_MARKED_ADJOINT_CONSTANT_DESCENT` [INDEPENDENT-PASS-WITH-SCOPE] — The full logarithmic coefficient space equals C(u) times its constant polynomial subspace of degree at most deg(u)-2, and its literal source lattice equals C[u] times that subspace, for the full source boundary and for the complete polynomial-mate pole marking of an actual Keller pair.
+          - source: `research/autonomous-20260922/adjoint-constancy-max/proof.md`
+          - review: `research/autonomous-20260922/adjoint-constancy-max/review-astra/review.md`
+          - … 3 direct / 6 total dependency node(s) omitted at depth limit
+        - `C_20260922_CONSTANT_ADJOINT_RESIDUES` [INDEPENDENT-PASS-WITH-SCOPE] — For every actual plane polynomial Keller pair and every polynomial in its fixed marked adjoint space U0, the residue at each complete mate-pole section is a complex constant, in every genus.
+          - source: `research/autonomous-20260922/constant-adjoint-residues-low/proof.md`
+          - review: `research/autonomous-20260922/constant-adjoint-residues-low/review-astra/review.md`
+          - … 3 direct / 7 total dependency node(s) omitted at depth limit
+        - `C_20260922_ADJOINT_CONNECTION_ORBIT_BOUNDS` [INDEPENDENT-PASS-WITH-SCOPE] — For actual Keller adjoints, every positive iterate of the corrected connection has zero residues at all generic source punctures. The positive generic orbit has rank at most 2g and the full generic orbit rank at most 2g+k-1.
+          - source: `research/autonomous-20260922/adjoint-connection-orbit-low/proof.md`
+          - review: `research/autonomous-20260922/adjoint-connection-orbit-low/review-astra/review.md`
+          - … 2 direct / 10 total dependency node(s) omitted at depth limit
+        - `C_20260922_FINITE_CONNECTION_SUBMODULE_CONSUMER` [INDEPENDENT-PASS-WITH-SCOPE] — For every actual normalized plane Keller pair, every finite C[u]-submodule of H=C[x,y]/Jac(u,C[x,y]) stable under the connection induced by Jac(-v,-) is zero.
+          - source: `research/autonomous-20260922/finite-connection-consumer-low/proof.md`
+          - review: `research/autonomous-20260922/finite-connection-consumer-low/review-astra/review.md`
+      - `C_20260922_COMPACT_MONODROMY_NO_SLACK` [INDEPENDENT-PASS-WITH-SCOPE] — For any plane polynomial u with irreducible generic fibre, the compact H^1 local system Lbar of its resolved pencil has no global invariants; the local dictionary identifies T_c=I on Lbar with no genus drop at c.
+        - source: `research/coord-20260922/no-slack-genus-drop/proof.md`
+        - review: `research/coord-20260922/no-slack-genus-drop/review-sonnet/review.md`
+        - ↩ see `C_20260922_KALIMAN_CONNECTION_RESTART`
+        - ↩ see `C_20260922_FINITE_CONNECTION_SUBMODULE_CONSUMER`
+    - `C_20260921_MISSING_BRANCH_SEPARATION` [INDEPENDENT-PASS-WITH-SCOPE] — Under the actual finite-normalization and full-SNC rational-homology-sphere boundary hypotheses, each finite missing germ has one analytic missing branch; different target branch-normal subgroups have disjoint moved supports.
+      - source: `research/frontier-parallel-20260921/T123/higher-singularities/01-local-branch-budget.md`
+      - review: `research/frontier-global-20260920/C/126-luna-review-t123-branch-separation.md`
+    - `C_20260923_ROW8C_NODAL_E3_PERIPHERAL_ACTION` [INDEPENDENT-PASS-WITH-SCOPE] — For an actual plane Keller finite normalizer with a globally degree-(2,3) component having an isolated ordinary node, a residue-one index-three missing prime over that component, and its marked positive knot-peripheral weighted fibre, the fibre acts as the meridian three-cycle on the same selected missing-prime sheet cluster.
+      - source: `research/autonomous-20260923/row8c-nodal-same-cycle-low/proof.md`
+      - review: `research/autonomous-20260923/row8c-nodal-same-cycle-low/review-luna/review.md`
+      - ↩ see `C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE`
+      - `C_20260923_ROW8C_E3_CUSP_INFINITY_TRANSPORT` [INDEPENDENT-PASS-WITH-SCOPE] — In the actual finite normalizer of a plane Keller pair, let an A1-normalized nonproper component have global normalization degrees (2,3) with a cusp isolated from other components. For one residue-one missing prime of normal index three over it, the positive weighted fibre at infinity fixes that same three-letter meridian cycle, without assuming the normalizer smooth.
+        - source: `research/autonomous-20260923/row8c-missing-cycle-transport-low/proof.md`
+        - review: `research/autonomous-20260923/row8c-missing-cycle-transport-low/review-luna/review.md`
+        - `A_20260922_SINGULAR_PARTIAL_SOURCE_ADMISSION` [INDEPENDENT-PASS-WITH-SCOPED-REPAIR] — For any actual missing prime M of a plane Keller source, with V=X union M connected affine normal and M_red=A1, construct the retained chart on the normalized characteristic-zero Kummer cover without assuming V smooth or restricting the residue degree.
+          - source: `research/autonomous-20260922/singular-chart/01-singular-source-retained-chart.md`
+          - review: `research/autonomous-20260922/singular-chart/review-luna/review.md`
+          - … 2 direct / 16 total dependency node(s) omitted at depth limit
+        - `A_20260923_CHART_TAIL_DICTIONARY` [INDEPENDENT-PASS-WITH-SCOPE] — For the same actual missing prime of a plane Keller finite normalizer, the local cyclic-chart stabilizer g equals the determinant alpha of its rooted finite type-4 source arm, and beta_tail*e is -1 modulo g.
+          - source: `research/a1-20260923/chart-tail-dictionary-low/proof.md`
+          - review: `research/a1-20260923/chart-tail-dictionary-low/review-astra/review.md`
+          - … 1 direct / 17 total dependency node(s) omitted at depth limit
+  - `C_20260923_SOURCE_PRESERVING_ACTIVE_CORE` [INDEPENDENT-PASS-WITH-SCOPE] — For an actual plane Keller source, fill every index-one missing prime in the same finite normalizer while marking the original plane. If the active branch support is irreducible and its actual common-tube local branch factors generate transitively, the resulting etale-open Euler cost contradicts the monodromy fixed-sheet budget.
+    - source: `research/connector-20260923/source-preserving-descent/01-etale-saturation.md`
+    - review: `research/connector-20260923/source-preserving-descent/review-luna/review.md`
+    - ↩ see `C_20260922_KELLER_GENUS_DROP_BUDGET`
+    - ↩ see `C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE`
+    - `C_20260921_DEEPEST_ORDERED_CORRIDOR` [INDEPENDENT-PASS-WITH-SCOPE] — An ordered tree of genuinely based smooth-tangency corridors adjoining one new generic-fibre puncture at a time makes the initial local group surject onto the affine complement. The deepest family p=t^4+4t, q=t^6+6t^3+6t^2 supplies a two-corridor realization.
+      - source: `research/frontier-global-20260920/C/293-deepest-ordered-corridor.md`
+      - review: `research/frontier-global-20260920/C/294-luna-review-deepest-ordered-corridor.md`
+      - `C_20260921_DEEPEST_LEVEL_EXACT_CONTROLS` [INDEPENDENT-PASS-WITH-SCOPE] — At deepest special-infinity level, q has the unique normalized form Pol_positive(Q(p^(1/r)))+c with dimension s; the actual projection degree is N=m'*r, the contact formula is only an upper bound, and neither p non-power nor rank-r directions imply birationality or generic triple separation.
+        - source: `research/frontier-global-20260920/C/deepest-level-normal-form-repair-20260921.md`
+        - review: `research/frontier-global-20260920/C/277-luna-review-deepest-level-normal-form-repair.md`
+      - `C_20260921_ONE_FIBRE_R2_SOURCE_EXCLUSION` [INDEPENDENT-PASS-WITH-SCOPE] — A complete irreducible A1-normalized nonproper divisor of a degree-mu>1 plane Keller map has no finite projection fibre supported at one affine target point; in particular it admits no nonconstant polynomial R2 twist q=A(p)+B(p)h.
+        - source: `research/frontier-global-20260920/C/one-fibre-r2-source-exclusion-20260921.md`
+        - review: `research/frontier-global-20260920/C/267-luna-review-one-fibre-r2-source-exclusion.md`
+        - `C_20260921_UNIBRANCH_LOCAL_SATURATION` [INDEPENDENT-PASS-WITH-SCOPE] — For an actual plane Keller source whose complete nonproper divisor is irreducible and normalized by A1, every unibranch value has a source preimage; its local complement action cannot be transitive when mu>1.
+          - source: `research/frontier-global-20260920/C/251-unibranch-local-saturation-euler.md`
+          - review: `research/frontier-global-20260920/C/252-luna-review-unibranch-local-saturation.md`
+          - … 3 direct / 11 total dependency node(s) omitted at depth limit
+        - ↩ see `C_20260921_MISSING_BRANCH_SEPARATION`
+        - ↩ see `C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE`
+  - `C_20260923_MULTI_ACTIVE_FIXED_CORE` [INDEPENDENT-PASS-WITH-SCOPE] — For any nonempty active branch support of an actual plane Keller pair, transport each branch factor through its own component normal tube. The generated componentwise factor subgroup fixes at least 1+u sheets on the same saturated source. Its common pure-power-fibre producer excludes that multi-active configuration with inactive decorations.
+    - source: `research/connector-20260923/multi-active-fixed-core/proof.md`
+    - review: `research/connector-20260923/multi-active-fixed-core/review-luna/review.md`
+    - ↩ see `C_20260923_SOURCE_PRESERVING_ACTIVE_CORE`
+    - `C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET` [INDEPENDENT-PASS-WITH-SCOPE] — For a complete reduced union of A1-normalized components with arbitrary finite singularities, the exact global defect ledger bounds any selected based local cores. In particular, component-simple points have actual source preimages, and suitably generating cores whose weighted defect cost is at most mu-1 force a common fixed sheet.
+      - source: `research/frontier-global-20260920/C/287-intersecting-union-source-core-budget.md`
+      - review: `research/frontier-global-20260920/C/288-luna-review-intersecting-union-source-core-budget.md`
+      - `C_20260921_REDUCIBLE_UNIBRANCH_SATURATION` [INDEPENDENT-PASS-WITH-SCOPE] — For an actual plane Keller source whose complete reduced nonproper divisor has finitely many A1-normalized components, every point where the total divisor is unibranch has an actual source preimage; its local action is nontransitive for mu>1.
+        - source: `research/frontier-global-20260920/C/262-reducible-unibranch-saturation.md`
+        - review: `research/frontier-global-20260920/C/263-luna-final-reducible-unibranch-saturation.md`
+        - ↩ see `C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE`
+        - `C_20260920_LOCAL_RETENTION_EULER` [INDEPENDENT-PASS-WITH-SCOPE] — In an affine etale source embedded in the finite normalization, a target fiber over D consists exactly of local-group fixed sheets for which all incident divisor branches are retained. There are no additional smooth exceptional values on D. Stratification then gives an exact source Euler formula from these local counts and the generic retained degrees.
+          - source: `research/frontier-global-20260920/C/31-local-retention-and-source-euler.md`
+          - review: `C/62 repair followed by fresh C/67 conditional-scope PASS`
+          - … 1 direct / 8 total dependency node(s) omitted at depth limit
+        - ↩ see `C_20260921_MISSING_BRANCH_SEPARATION`
+      - ↩ see `C_20260921_MISSING_BRANCH_SEPARATION`
+      - ↩ see `C_20260921_ACTUAL_KELLER_SOURCE_INTERFACE`
+  - `C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE` [INDEPENDENT-PASS-WITH-SCOPE] — For an actual plane Keller source with nonempty, possibly reducible active branch support, the same-normalizer etale saturation gives a weighted Euler budget. Any matched generating family of local groups whose repeated component cost is paid by unselected defects contradicts transitivity.
+    - source: `research/connector-20260923/multi-active-saturation/proof.md`
+    - review: `research/connector-20260923/multi-active-saturation/review-luna/review.md`
+    - ↩ see `C_20260923_SOURCE_PRESERVING_ACTIVE_CORE`
+    - ↩ see `C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET`

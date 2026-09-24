@@ -107,6 +107,48 @@ literal split carrier, establish a Q54/full-link identification, use G16's
 four-orbit assertion, or close general row 8c/JC2. Do not mistake identity
 action of vertical lassos for their absence from the full complement.
 
+## Transitive subsets of the generic P-fibre frame are also unaffordable, 24 September 2026
+
+The [reviewed G18 continuation](../research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/review-luna/review.md)
+extends the exact cycle-cost test to every selected subset `S` of active
+generic `P`-fibre meridians whose actual image is transitive. On the literal
+split first-free carrier, it proves
+`sum_i (c_i-1)w_i >= u + Delta + K_S`, with `K_S>=2`, while affordability
+requires the left side to be at most `Delta`. This includes subsets omitting
+entire active components; it does not require identifying transported cycles
+at different punctures.
+
+Retired implication: an affordable core formed by a subset that is itself
+transitive. A nontransitive subset plus actual source-derived connector words,
+with pointwise transported-cluster checks, remains open. The proof also does
+not exclude another frame or consumer, the split carrier, Q54, row 8c, or JC2.
+
+## G10b Le-Weber restriction on the UFC boundary sign gap, 24 September 2026
+
+The [reviewed G10b adapter](../research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/review-luna/review.md)
+combines the G10 gradient-order identity, the original-plane `t=xy` polar
+floor, the derivative-curve intersection budget, and Le-Weber's primary
+compactification theorem. A G09 failure on an `H_P` divisor has positive
+common derivative order at a proper derivative basepoint at infinity. Its
+Q-polar P-dicritical lies on a one-vertex noncritical bamboo, and a distinct
+strong dicritical is common to both outputs with degrees at least two.
+
+This narrows the actual-source profile but does not eliminate it: Bézout
+gives a finite intersection budget without forcing the common order to zero.
+G09 and JC2 remain open.
+
+## Chau leaves only a singleton in the literal G14 S10 degree carrier, 24 September 2026
+
+The [reviewed G14 source audit](../research/coord-20260924/strategy-execution/G14-45-source-admission/review-luna/review.md)
+applies Chau's common degree ray to S10's literal common-`r=4`,
+pairwise-distinct-`s_i` carrier. An actual source in that carrier has at most
+one component. A singleton `(4,5)` is compatible with Chau and has multiplier
+one, fixing the global primitive ratio at `(4,5)`.
+
+This does not force the equal-fold/A4 critical profile required by G14. Same-ray
+components `(4n,5n)` lie outside the literal S10 action-transfer contract;
+source admission and the wider support case remain open.
+
 ## Current row-8c intersection consumers lack a source divisor bridge, 24 September 2026
 
 The [reviewed route audit](../research/coord-20260924/strategy-execution/row8c-intersection-budget/result.md)

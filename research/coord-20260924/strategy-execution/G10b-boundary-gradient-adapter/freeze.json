@@ -1,0 +1,38 @@
+{
+  "task": "G10b boundary gradient basepoints and Le-Weber adapter",
+  "base_commit": "45e9c87031288f1df488004c6b0672006b9b62c4",
+  "context_commit": "e6fb098a5fe70c4ef5fcb75f86e20593569e0a4b",
+  "candidate_path": "research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/result.md",
+  "candidate_sha256": "22be379e76a0c4d072625cd0c62411e20a535507aceb36812cb585a09db97e07",
+  "patch_path": "research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/candidate.patch",
+  "worktree_patch_sha256": "b40043969a9a10ca8986e9341175660a71cd4728cb7ed4d0a264b59fd95710f6",
+  "context": {
+    "PLAN.md": "80dc5244519a3eb5a993d6013cb471d140d00753840bb25998992f9dfc35129c",
+    "docs/agent/mathematical-contract.md": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe"
+  },
+  "inputs": {
+    "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/result.md": "06aa33c03e73527f52a50f65ae453f7f2daa4c3ecb65ffbfa8855c1a61ac0256",
+    "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/review-luna/review.md": "33848a5b9f64f568f4532ecd196635ea28c0a25cbaef4bead0d4d7344f0f931a",
+    "research/coord-20260924/strategy-execution/G09-generic-projection-sign/result.md": "e228fdaf71aa6d9521ee5919df742c3f6b7fed28249d0e6e3ff4eca68c46cd12",
+    "research/coord-20260924/strategy-execution/G09-generic-projection-sign/audit/result.md": "1ffaef33e9e7208ad8b84e2654f41304bc73282baa2a7a25e8cf03f6c22a8f31",
+    "research/coord-20260924/strategy-execution/G09-generic-projection-sign/check.py": "0ca065b1f5c5137bc087fb36d7ce40cc8650f7458bf130e8e5c3ebddb44d1d94",
+    "research/coord-20260924/strategy-execution/G10-actual-source-polar-sign/result.md": "896cf132276a0ed7337c9440adac7d990bb9179a3ffe249423c6858c6b954319",
+    "research/coord-20260924/strategy-execution/G10-actual-source-polar-sign/review-luna/review.md": "5397e9e3a8745f5baaae93a8dce21154f17f544a3edd2b8af602d5fa04aeda20",
+    "research/coord-20260924/row8c-global-polar/proof.md": "2ee548021d714f326f828a88a391e680373a3b9dcdb0478cc8604ed984ca02d2",
+    "research/coord-20260924/row8c-global-polar/review-luna-low.md": "e8bd0c5e6a0d58ab2074c84e595974d08c5e62bc261722a79218ee4360856223",
+    "docs/literature.md": "d50a6f8ce4d91f5ff8b3c36c679259af301f01ca111c5820e693fecfd5e28ad4",
+    "docs/literature-statements.yaml": "ce8c3b4e6651e3f828ab602882f1838614c4d9da14615438e8e6b91871a9bb7a"
+  },
+  "scope": "INDEPENDENT-PASS-WITH-SCOPE: boundary necessary conditions and scoped Le-Weber adapter; does not exclude the residual actual-source profile or prove G09/JC2.",
+  "review": {
+    "path": "research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/review-luna/review.md",
+    "sha256": "a437201328efd12a67962f198e42b39e9ca39d88cc1adf671d248e1640102274",
+    "verdict": "PASS WITH SCOPE"
+  },
+  "external_sources": {
+    "literature/le-weber-1994.pdf": {
+      "sha256": "a12ff5c987b2a9a6993959a610ef64b9f7cb30345773d815e8bd9854f9b93d82",
+      "reason": "Canonical PDF is available locally but ignored by the repository rule /literature/ and is not tracked in the base commit."
+    }
+  }
+}

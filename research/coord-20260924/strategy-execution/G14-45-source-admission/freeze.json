@@ -1,0 +1,31 @@
+{
+  "base_commit": "baabf6758a012b6841e4b931ce729b1131c8a92f",
+  "worktree_note": "Inputs were hashed in the shared checkout at this base. Unrelated untracked work was preserved. This packet is a reviewed partial lemma; source-profile admission remains open.",
+  "candidate": {
+    "path": "research/coord-20260924/strategy-execution/G14-45-source-admission/result.md",
+    "sha256": "ccfb64c2a0049bd14de012fa2c2258e3286c843850e608f6141872dc0bd5dfe5",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  "review": {
+    "path": "research/coord-20260924/strategy-execution/G14-45-source-admission/review-luna/review.md",
+    "sha256": "3c694b35bb54caf0a2b764264caac273d2d106584c354b69ffe910f866fecd86",
+    "verdict": "PASS WITH SCOPE"
+  },
+  "inputs": {
+    "PLAN.md": "80dc5244519a3eb5a993d6013cb471d140d00753840bb25998992f9dfc35129c",
+    "docs/frontier-index.md": "dee34da5ebf3870592122a69dfe062c9f7a11a561dc812beec29cef6cfc3c85e",
+    "docs/results-registry.md": "c283fb9d282fc5360088aa7e9e742d49fa6fbb31a20a2e992a1926dcee5c2c3e",
+    "docs/route-ledger.md": "1e15ce27536a172e863a7ea911b7169c97cf8321ce738fcbf5cdccefadb4a183",
+    "docs/agent/mathematical-contract.md": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+    "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/result.md": "e9baa03879edc3a745c6584d11d40de7ecd32b98531404917eb7934b11d7f58c",
+    "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/review-luna-max/review.md": "fe535170a5419c51b6eddb3d27237c74d68e7c16be491aace4d093a8d0961d16",
+    "research/coord-20260924/strategy-execution/T05/result.md": "727da6835ed4a1a58d45563e42cf4c0be92c05b70c0fac07a8b6a9a67a8dc715",
+    "research/coord-20260924/strategy-execution/T05/review-luna-low/review.md": "c0b417bc8c4156686b9741888ae2e380045a433765dcf152c39d763aa6154975",
+    "research/coord-20260924/mixed-common-r/proof.md": "37012be8aac1e9a784cc537e80b6a4306224def139c3f4884866d355876e1b56",
+    "research/coord-20260924/mixed-common-r/review-luna-low.md": "7f3f41ea43d2576176457d0961179e484af7a72ff1b6b0058dd3d01f905d99fc",
+    "research/coord-20260924/strategy-execution/G18-quartic-fold-value-erasure/result.md": "60ceb402121b402c27711a2c2a728ee8eaf3b5a02b273a542a6b9981198a965b",
+    "research/coord-20260924/strategy-execution/G18-quartic-fold-value-erasure/review-luna/review.md": "3be90673feb26eb0beb518ac927c07216f4faf0bfbac907f0e222d80c1dca17a",
+    "research/coord-20260924/strategy-round2/chau-frame-gate.md": "5693b4758d6458d171de6fd32419ed643415fd2606a568154a05debcc43fb1d7",
+    "research/coord-20260924/strategy-round2/review-luna-max/review.md": "217dfb4a3002c73534bc97e324384ca97c9ad69a425bb4eaf74acf27386a225f"
+  }
+}

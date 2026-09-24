@@ -76,6 +76,12 @@ forms; R19 remains OPEN with the corrected factor.
   smaller pole order. Affine gradient ideals are units, but this does not
   exclude positive order at infinity; the remaining boundary case and G09
   inequalities remain OPEN.
+- G10b is independently reviewed PASS WITH SCOPE. A G09 failure has a
+  positive common gradient order over a derivative-curve basepoint at
+  infinity. Le–Weber forces the polar dicritical onto a one-vertex,
+  noncritical bamboo and requires a separate strongly non-equisingular
+  dicritical common to both outputs, with both degrees at least two. This
+  necessary profile remains open; it does not exclude G09.
 - The K=0 boundary of the explicit non-even special `(4,6)` family is now
   independently reviewed PASS WITH SCOPE. Its exact anchor and marked
   discriminant transport give cyclic full-complement group on the stated
@@ -104,10 +110,10 @@ forms; R19 remains OPEN with the corrected factor.
 
 | Package | Exact checkpoint | Status |
 |---|---|---|
-| Row-8c based frame | Find a cheaper matched family or a different source-derived core consumer; retain the complete complement and verify each connector correction on transported clusters. The full generic `P`-fibre family as `T0` is ruled out by G18's reviewed cycle-cost inequality. | Full-fibre cost no-go reviewed; smaller-frame/source-derived correction remains open |
+| Row-8c based frame | Find a nontransitive subset of generic `P`-fibre meridians plus source-derived connector words and pointwise transported-cluster checks, or use a different frame/consumer; retain the full complement. | Fresh review rules out every subset that is itself transitive as an affordable core. Nontransitive subsets with actual connector words remain open. |
 | Row-8c third-component geometry | Supply a source theorem relating the finite intersection divisor on the nonproper component `Γ3` to pullback or complete-normalizer divisors; alternatively exclude the equal-coefficient `m=9` endpoint. Do not retry affine pullback counts, the all-prime capacity ledger, or G17 without that correspondence. | Fresh review rules out those three proposed consumers at their stated inputs; the source-to-`Γ3` divisor bridge and `m=9` remain open |
-| G14 singleton admission | Map a surviving actual singleton `(4,5)` source to a reviewed profile/consumer, or identify the exact failed source-preserving implication. Preserve G14's conditional suffix. | G18 based-meridian bridge not established; actual-source admission remains open. |
-| UFC generic-projection sign | Exclude or realize positive gradient-ideal order at a target-polar divisor with both source coordinates polar; this is the exact remaining failure case for G09. | G09 and G10 reviewed; the actual-Keller boundary producer remains open. |
+| G14 singleton admission | Prove that an actual singleton `(4,5)` source has the G14 equal-fold/A4 profile, or extend the consumer to other same-ray profiles while preserving the full source action. | Chau fixes multiplier one and removes multicomponent support only inside S10's literal distinct-`s_i` carrier; it does not force the critical/singularity profile. |
+| UFC generic-projection sign | Exclude or realize the reviewed joint boundary profile: a one-vertex noncritical P-dicritical carrying the Q-pole, over a common derivative basepoint at infinity, plus a distinct strong dicritical common to both outputs of degrees at least two. | G10b narrows the sign failure but does not exclude the profile; the derivative intersection budget and Le–Weber leave it open. |
 
 Each lead owns a theorem or a hard lemma with multiple substantive approaches.
 Leads may recursively delegate independent Luna subclaims within the shared

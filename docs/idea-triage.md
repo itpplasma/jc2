@@ -21,10 +21,10 @@ Before sustained work, a package names:
 
 | Package | First checkpoint | Main control |
 |---|---|---|
-| Row-8c based frame | Find a cheaper matched family or a different source-derived core consumer; retain the full complement and verify each connector correction on transported clusters. | G18 rules out the entire generic `P`-fibre meridian family as `T0` for the affordable-core criterion; smaller source-derived frames remain open. |
+| Row-8c based frame | Use a nontransitive selected subset plus source-derived connector words and pointwise transported-cluster checks, or switch to a different frame/consumer while retaining the full complement. | Reviewed G18 continuation: no subset of generic active `P`-fibre meridians that is itself transitive is affordable for this consumer. |
 | Row-8c third-component geometry | Find a same-source divisor correspondence from the original pullbacks or complete normalizer to the finite intersection divisor on `Γ3`, or exclude the equal-coefficient `m=9` endpoint. | Fresh reviewed audit: affine pullback/fibre counts, current all-prime capacity weights, and G17 do not supply this correspondence. Do not rerun those consumers without a new source input. |
-| G14 singleton admission | A source-preserving map from an actual singleton `(4,5)` source to a reviewed marked consumer, or a precise failure of the weakest such map. | The G14 curve family and its deformation do not themselves realize a Keller pair. |
-| UFC projection sign | Prove or refute a source direction with `m_E>0` and `u_E>=0` on all target-polar divisors in the complete model. | Reviewed G08 identity automorphism at `t=x` has `u=-1`; generic `t=x+y` repairs only that example. |
+| G14 singleton admission | Derive the equal-fold/A4 profile from an actual singleton `(4,5)` source, or extend the reviewed consumer to other profiles with the same full source action. | Reviewed Chau/S10 audit fixes multiplier one and removes multiple components only in the literal S10 carrier; it does not supply the singularity profile. |
+| UFC projection sign | Exclude or realize the G10b joint boundary profile using the full Jacobian and source compactification. | G10b gives a one-vertex noncritical P-dicritical at a common derivative basepoint plus a separate strong dicritical common to both outputs; Le–Weber/Bézout do not eliminate it. |
 
 The common-frame Chau screen is already independently reviewed. Do not assign
 again the literal common-r/distinct-s, distinct-leading-end, T04/G13, or R4

@@ -39,11 +39,14 @@ and local cusp results, but multiple primes/components remain possible. The
 reviewed G18 full-fibre budget no-go shows that using every generic `P`-fibre
 meridian as the affordable-core set is too costly, even though those
 meridians and the retained vertical lassos generate the actual complement.
-A smaller matched family with source-derived corrections, the full based
-Q54 frame, global active-support accounting and a source-preserving
-multi-active contradiction remain open. Do not infer completion from local
-link data, normal generation, a two-component sub-complement, finite jets or
-scalar Euler counts.
+Its reviewed subset continuation proves that no selected subset of these
+meridians that is itself transitive can be affordable for that consumer.
+The remaining frame route needs a nontransitive subset together with actual
+source-derived connector words and pointwise transported-cluster checks, or
+a different consumer. The full based Q54 frame and global active-support
+accounting remain open. Do not infer completion from local link data, normal
+generation, a two-component sub-complement, finite jets or scalar Euler
+counts.
 For a distinct-image third component, the reviewed joint-contact theorem
 forces at least `5n` affine intersections with one split cubic when the
 subleading coefficients differ. A fresh reviewed route audit tested affine
@@ -58,8 +61,11 @@ reviewed G09 criterion: generic direction reduces the target-polar sign to
 fixed valuation bounds, proved for automorphisms but still open for actual
 Keller pairs. Reviewed G10 identifies the sign gap with positive order of an
 output-gradient ideal and, using the original `t=xy` floor, narrows any
-failure to a boundary divisor where both source coordinates have poles. That
-remaining infinity obstruction is open. The literal R4
+failure to a boundary divisor where both source coordinates have poles. G10b
+adds the Le–Weber profile: this polar dicritical must lie on a one-vertex
+noncritical bamboo over a common derivative basepoint, while a distinct
+strong dicritical is common to both outputs with degrees at least two. The
+derivative-curve Bézout budget does not eliminate that profile. The literal R4
 `(mu,f,r)=(11,2,4)` carrier is closed at its exact reviewed scope, while
 broader R4 and other covering/source profiles remain open. G14's quartic
 consumer and G16's coincident nodal image result are
@@ -67,7 +73,11 @@ reviewed only at their stated conditional scopes; neither supplies general
 source admission or the Q54 identification. G18's attempted extension to
 distinct fold values was not established on review: the projection
 transposition tree does not supply the needed equalities among based
-meridians in the full complement. The original G14 scope remains reviewed.
+meridians in the full complement. A separate reviewed Chau/S10 audit shows
+that the literal common-`r=4`, pairwise-distinct-`s_i` source carrier has at
+most one component and a singleton `(4,5)` has multiplier one, but no
+critical/singularity profile follows. The original G14 scope remains
+reviewed.
 The K=0 boundary of the non-even special `(4,6)` family is closed at its
 reviewed carrier; the K!=0 theorem and this boundary still do not cover all
 of R6.
