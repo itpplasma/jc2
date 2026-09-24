@@ -23862,6 +23862,40 @@ nodes:
   - research/coord-20260924/r4-node-only-mate/freeze.json
   - research/coord-20260924/r4-node-only-mate/review-luna-low/review.md
 
+- id: C_20260924_R6_SPECIAL_46_NONEVEN_FAMILY_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/r6-next-i2-carrier/review-luna-low/review.md
+  lane: R6-COVERING
+  depends_on:
+  - C_20260924_R6_SPECIAL_46_I2_FAMILY_EXCLUSION
+  - C_20260924_R6_Q4_MARKED_NODAL_QUOTIENT_EXCLUSION
+  statement: >-
+    Exclude the explicit two-parameter special degree-(4,6) family
+    with moving nonzero third projection-critical parameter h,
+    two ordinary cusps, distinct projection-critical values, residual
+    degree nine, and only smooth two-branch contacts away from those
+    critical fibres, as complete irreducible nonproper support.
+  result: >-
+    A rational non-even anchor has cyclic full affine complement by
+    certified braid monodromy and independent Artin reconstruction.
+    Exact discriminant local constancy covers the connected generic
+    parameter stratum; a common-frame nodal quotient handles its
+    allowed contact specializations. Original-source branch separation
+    factors the same action through the cyclic quotient, and the
+    reviewed abelian-image consumer forces degree one.
+  boundary: >-
+    This normal form is limited to the t^11-cancellation special
+    infinity slice and its stated critical/contact hypotheses.
+    It does not exclude all (4,6), protected-rigid R6(c), or JC2,
+    and supplies no actual two-prime signed cap carrier.
+  files:
+  - research/coord-20260924/r6-next-i2-carrier/proof.md
+  - research/coord-20260924/r6-next-i2-carrier/family.sage
+  - research/coord-20260924/r6-next-i2-carrier/oracle.sage
+  - research/coord-20260924/r6-next-i2-carrier/candidate.patch
+  - research/coord-20260924/r6-next-i2-carrier/freeze.json
+  - research/coord-20260924/r6-next-i2-carrier/review-luna-low/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

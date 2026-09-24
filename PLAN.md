@@ -81,6 +81,17 @@ source count. This removes the former `v=1` two-prime scalar survivor
 at every actual prime decomposition. It does not produce another
 admissible `I>=2` carrier or close R6(c); select a different family
 before attempting simultaneous signed filling.
+A separate fresh reviewed two-parameter special `(4,6)` exclusion
+now moves the third projection-critical point away from the even
+family. Its exact nondegenerate `t^11`-cancellation normal form has
+two ordinary cusps and residual degree nine. A rational non-even
+anchor has cyclic full complement; connected discriminant transport
+and a common-frame contact quotient carry the same original action
+across all allowed smooth two-branch contacts away from the critical
+fibres. The abelian-image consumer excludes it as the complete
+irreducible nonproper divisor, at every actual prime decomposition.
+The theorem does not cover other special cancellation levels or all
+R6(c), and still supplies no admissible two-prime cap carrier.
 On sole-active R7 with normalization projection degree three, a
 reviewed uniform nodal deformation and marked quotient now exclude
 the entire actual-source sector at arbitrary q-degree and covering

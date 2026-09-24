@@ -171,6 +171,11 @@ source arguments. Its `v=1` example no longer serves as a candidate
 for multi-prime filling. A future filling task must first locate a
 different source-count-admissible complete divisor and certify its
 noncyclic full complement and actual prime markings.
+The reviewed non-even two-parameter extension also removes its stated
+special `t^11`-cancellation slice, including allowed smooth contact
+specializations. Do not treat that normal form as all degree-(4,6)
+curves; deeper special levels, critical-fibre contacts and other
+degree profiles remain for a genuine source carrier search.
 
 Subtract reviewed coverage before assigning the covering task:
 `C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION` already excludes every
