@@ -16,6 +16,11 @@ upper-shear result. The full stabilizer and a decreasing all-word invariant
 remain open. G14 and B0 stay gated by genuinely new global input, not more
 pointwise jets/signs. No separate status table is maintained.
 
+A reviewed D0 valuation calculation now excludes every reduced
+triangular-affine-triangular word with a nontriangular affine middle factor.
+The next untested reduced shape is affine-triangular-affine; no full-stabilizer
+or decreasing-normalization theorem follows.
+
 Luna leads own disjoint output directories in their cards. Finish an already
 running frozen packet before changing allocation. Optional subagents work on
 independent lemmas/probes; fresh review is required before theorem promotion.

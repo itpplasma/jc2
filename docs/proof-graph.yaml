@@ -527,16 +527,28 @@ nodes:
 - id: SOURCE_AUTOMORPHISM
   status: OPEN
   sharpness: L2
-  boundary: The reviewed upper-shear packet gives a full-J-preserving subgroup normal form and shows raw support width can grow while its displayed finite marked chart jet is retained. It does not classify the full marked stabilizer, preserve unrelated global markings, or yield a terminating all-word reduction.
+  boundary: The reviewed upper-shear packet gives a full-J-preserving subgroup normal form and shows raw support width can grow while its displayed finite marked chart jet is retained. A separate D0 calculation excludes one reduced triangular-affine-triangular word class. Neither result classifies the full marked stabilizer, preserves unrelated global markings, or yields a terminating all-word reduction.
   statement: Find a legal all-word source normalization with a decreasing invariant and full mark preservation.
-  next_test: Classify additional full marked-stabilizer generators or prove a genuinely decreasing invariant under legal operations; retain the complete marks and recompute whole-pair supports. The subgroup normal form and an unproved complexity minimum are not descent.
+  next_test: 'Analyze the next reduced affine interleaving alpha_2 o beta o alpha_1 at D0, or derive a necessary valuation condition for arbitrary reduced affine interleavings. For any survivor, test all marked charts and whole-pair constraints. The subgroup normal form and an unproved complexity minimum are not descent.'
   files:
   - research/connector-20260924/marked-shear-normal-form/proof.md
   - research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md
   - research/coord-20260924/marked-shear-normal-form/review-luna-max/check_review.py
-  evidence_refs: [SOURCE_MARKED_SHEAR_SUBGROUP]
+  evidence_refs: [SOURCE_MARKED_SHEAR_SUBGROUP, SOURCE_AUTO_AFFINE_FACTOR_D0]
   output: research/coord-20260924/queue/source-normalization
   primary_sources: [STAFFORD_PATTERN]
+- id: SOURCE_AUTO_AFFINE_FACTOR_D0
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test the shortest reduced Jung word with one affine factor outside the triangular subgroup against the ordered D0 valuation mark.
+  result: For beta_2 o alpha o beta_1 with each beta_i=(a_i*x+p_i(y),b_i*y+c_i), deg(p_i)>=2, and alpha affine with nonzero lower-left coefficient, the literal D0 valuation gives v(X)=-2*deg(p_2), v(Y)=-2, and v(XY)=-2*deg(p_2)-2<0 for every allowed coefficient choice.
+  boundary: This excludes only the stated one-affine-factor reduced word from preserving D0. It does not classify longer Jung words, the full marked stabilizer, actual Keller-source normalizations, or JC2.
+  next_test: Analyze reduced words with two nontriangular affine factors or longer alternating factors; survivors must still preserve every required mark.
+  review: research/coord-20260924/queue/source-normalization/one-affine-factor/review-luna/review.md
+  evidence_refs: [SOURCE_MARKED_SHEAR_SUBGROUP]
+  files:
+  - research/coord-20260924/queue/source-normalization/one-affine-factor/result.md
+  - research/coord-20260924/queue/source-normalization/one-affine-factor/freeze.json
+  - research/coord-20260924/queue/source-normalization/one-affine-factor/review-luna/review.md
 - id: SOURCE_MARKED_SHEAR_SUBGROUP
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Prove full-J-preserving upper shears can retain any prescribed finite jet in the displayed first-free boundary chart, inflate coordinate support width, and admit a canonical normal form within a high-shear subgroup.
