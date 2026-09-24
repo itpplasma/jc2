@@ -1454,6 +1454,22 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/candidate.patch
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/review-luna-independent/review.md
+- id: ROW8C_M7_COMPONENTWISE_SOURCE_CAPACITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Derive source-valid componentwise Wronskian and cubic-residual capacities for every actual prime over Gamma3 in the m=7 carrier.
+  result: For every actual prime Z, r_Z=rho_Z-a_Z is nonnegative and at most floor(mu/delta_Z-a_Z). For every missing B, 0<=T_iB<=min(d_i delta_B,(6n-1)delta_B-3I_iB) and rho_B T_iB<=d_i mu. Summing retained and missing primes gives the exact all-prime residual balance; CAP remains restricted to missing B with a_B>0.
+  boundary: The estimates depend on the unknown mu, signed a_Z, and delta_Z. They do not bound the full different or assign every cubic zero to a source component. The tested polar and dualizing routes leave conductor/bad-locus, incidence, and infinity terms open; no m=7, row-8c, or JC2 exclusion follows.
+  next_test: Improve the mu-dependent capacity by a same-source componentwise different/incidence estimate and allocate every on-line and off-line cubic zero among M_i, retained primes, other missing primes, and exceptionals.
+  review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/review-luna-independent/review.md
+  evidence_refs: [ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_SOURCE_FIBRE_LEDGER]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/dualizing/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/polar/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/adversarial/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/review-luna-independent/review.md
 - id: ROW8C_M7_ACTUAL_INCIDENCE_KUMMER_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Audit the exact m=7 branch-incidence identities and test whether they determine the actual B-line table and complete cubic residual.

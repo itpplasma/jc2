@@ -243,15 +243,17 @@ packages:
       review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/intersection-excess/review-luna-low/review.md
       evidence_refs: [ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION]
     two-output-coupling:
-      task: The exact signed Wronskian order and finite-point resolution formula are reviewed. The tested different/base-change, Picard, Riemann-Hurwitz, and capacity identities leave conductor, bad-locus, infinity, and complete incidence terms uncontrolled; seek a genuinely source-derived componentwise bound.
+      task: The exact signed Wronskian order and finite-point resolution formula are reviewed. Source-valid componentwise capacities are now recorded, but they depend on mu and leave the complete different/incidence and cubic-zero allocation uncontrolled.
       state: narrowed
       prior_result: research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md
       prior_review: research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/review-luna-independent/review.md
-      evidence_refs: [ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_SOURCE_FIBRE_LEDGER]
-      next_test: Add a source-derived bound for the componentwise different and complete finite, conductor, exceptional, and infinity terms; raw global capacity and RH do not bound the first coefficient or complete T_iB.
+      previous_result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/result.md
+      previous_review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/review-luna-independent/review.md
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/review-luna-independent/review.md
+      evidence_refs: [ROW8C_M7_COMPONENTWISE_SOURCE_CAPACITY, ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_SOURCE_FIBRE_LEDGER]
+      next_test: Derive a source-specific componentwise estimate for the full different/incidence divisor that improves on the mu-dependent capacity, including every bad, conductor, exceptional, and infinity term, then allocate all off-line cubic zeros. Do not identify the Wronskian divisor with T_iB without a proved map.
     incidence-exhaustion:
       task: Prove that the actual-source incidence certificate accounts for every component of both cubic divisors, or isolate the unaccounted source class.
       state: narrowed
