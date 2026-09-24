@@ -8496,7 +8496,11 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   subgroup and fixed-core equalities, yet its odd-cusp parity defect is 2 and
   the reviewed one-cusp actual-source condition rejects it. This retires only
   the inference from that abstract equality profile to source compatibility.
-  Sharpness L3 to L4: one rigid action is tested; all degree-seven actions and
-  source-derived connectors remain open, with no equivalence wall reached
+  Sharpness L3 to L4: the follow-up classification now excludes every odd
+  exponent in the transitive seven-sheet `(3)(3)(1)` class under OP's complete
+  one-cusp source contract. Other degrees/types and source-derived connectors
+  remain open, with no equivalence wall reached
   ([packet](../research/coord-20260924/row8c-connector-orbit-join/result.md),
-  [review](../research/coord-20260924/row8c-connector-orbit-join/review-luna/review.md)).
+  [review](../research/coord-20260924/row8c-connector-orbit-join/review-luna/review.md),
+  [classification](../research/coord-20260924/row8c-connector-orbit-join/degree7-classification/result.md),
+  [classification review](../research/coord-20260924/row8c-connector-orbit-join/degree7-classification/review-luna-max/review.md)).

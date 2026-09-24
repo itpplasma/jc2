@@ -24700,6 +24700,33 @@ nodes:
   - research/coord-20260924/strategy-execution/G10d-actual-source-boundary/result.md
   - research/coord-20260924/strategy-execution/G10d-actual-source-boundary/review-luna/review.md
 
+- id: C_20260924_ROW8C_DEGREE7_ODD_CUSP_ACTION_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/row8c-connector-orbit-join/degree7-classification/review-luna-max/review.md
+  lane: ROW8C-SAME-SOURCE
+  depends_on:
+  - C_20260924_R7_ODD_ORBIT_CUSP_PARITY
+  - C_20260924_ROW8C_MINIMAL_CONNECTOR_ACTION_PARITY_FAILURE
+  statement: >-
+    Classify every transitive seven-sheet action of
+    G_n=<a,b | (ab)^k a=b(ab)^k>, k=(n-1)/2, for odd n>=3, when a has cycle
+    type (3)(3)(1), and test its odd-cusp parity defect.
+  result: >-
+    For every such action, h=(ab)^n=x^2=1, c=ab is a 7-cycle, and
+    z(x)+1-z(a)-z(c)>=1. Thus the odd-cusp parity defect is strictly positive
+    for every odd exponent in this abstract degree/type class.
+  boundary: >-
+    OP turns this into an actual-source exclusion only when the action is the
+    connected orbit over a full local ramified divisor consisting of this one
+    cusp in an actual plane Keller normalizer, with the prescribed
+    meridian-power fillings. No source admission is supplied. Other sheet
+    degrees, cycle types, multiple-cusp fibres, row 8c and JC2 remain open.
+  files:
+  - research/coord-20260924/row8c-connector-orbit-join/degree7-classification/result.md
+  - research/coord-20260924/row8c-connector-orbit-join/degree7-classification/review-luna-max/review.md
+  - research/coord-20260924/row8c-connector-orbit-join/degree7-classification/freeze.json
+  - research/coord-20260924/row8c-connector-orbit-join/degree7-classification/candidate.patch
+
 - id: C_20260924_ROW8C_MULTICHART_COEFFICIENT_CONTACT_RESTRICTION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md

@@ -114,8 +114,13 @@ forms; R19 remains OPEN with the corrected factor.
   abstract orbit/cost equalities but has odd-cusp parity defect 2, so that
   action cannot be an actual one-cusp Keller orbit. This moves the packet from
   L3 to L4 by identifying one rigid failure profile; it does not construct the
-  source-marked connector action. The all-action degree-seven lemma and larger
-  profiles remain open; the equivalence wall is not reached.
+  source-marked connector action. A subsequently reviewed classification proves
+  positive odd-cusp defect for every odd exponent in the transitive seven-sheet
+  `(3)(3)(1)` class, eliminating that whole abstract degree/type family under
+  OP's complete one-cusp source contract. Other degrees, cycle types,
+  multiple-cusp fibres, and source-derived connector admission remain open.
+  See the [classification](research/coord-20260924/row8c-connector-orbit-join/degree7-classification/result.md)
+  and [review](research/coord-20260924/row8c-connector-orbit-join/degree7-classification/review-luna-max/review.md).
 - The reviewed third-component calculation gives a joint affine-intersection
   identity when the two split cubics have unequal subleading coefficients.
   It forces at least `5n` affine intersections with one marked cubic. Equal
@@ -129,7 +134,7 @@ forms; R19 remains OPEN with the corrected factor.
 
 | Package | Exact checkpoint | Status |
 |---|---|---|
-| Row-8c based frame | For a nontransitive selected family, find a source-derived connector action whose orbit join and pointwise transported-cluster data meet the same consumer; otherwise change the consumer while retaining the full complement. | The exact `mu=7` cost-saturating abstract action is rejected by odd-cusp parity (defect 2). Sharpness L3→L4; it tests one action only. The degree-seven classification and actual source-derived connectors remain open; equivalence wall not reached. |
+| Row-8c based frame | For a nontransitive selected family, find a source-derived connector action whose orbit join and pointwise transported-cluster data meet the same consumer; otherwise change the consumer while retaining the full complement. | Every odd-exponent transitive seven-sheet action with meridian type `(3)(3)(1)` is excluded under OP's complete one-cusp source contract. Source-derived connectors, other degrees/types, and multiple-cusp fibres remain open; row-8c admission is unchanged. |
 | Row-8c third-component geometry | Supply a source theorem relating the finite intersection divisor on the nonproper component `Γ3` to pullback or complete-normalizer divisors; alternatively exclude the equal-coefficient `m=9` endpoint. Do not retry affine pullback counts, the all-prime capacity ledger, or G17 without that correspondence. | Reviewed multichart gluing forces distinct split-cubic contact `m=7` or `9` under its exact source hypotheses. The `m=9` endpoint and source-to-`Γ3` divisor bridge remain open. |
 | G14 singleton admission | Derive the equal-fold/A4 profile from an actual singleton `(4,5)` source, or extend the reviewed consumer to other same-ray profiles while preserving the full source action. | Reviewed degree/order identities and pointwise first-normal-jet equations do not encode the distinct-fold values. Sharpness L2→L2: the exact missing bridge is the source-global marked critical-value relation; equivalence wall approaching. |
 | UFC generic-projection sign | Exclude or realize the reviewed joint boundary profile: a one-vertex P-dicritical carrying the Q-pole over a common derivative basepoint at infinity, plus a distinct strong dicritical common to both outputs with restriction degrees at least two. | G10b's surface noncriticality on the polar divisor does not force degree one of its restriction. G10c's `d_E=d_E'=1` table is only a formal scalar specialization; the actual global profile remains open. |

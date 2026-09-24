@@ -53,9 +53,14 @@ completion from local link data, normal generation, a two-component
 sub-complement, finite jets or scalar Euler counts.
 The reviewed minimal `mu=7` connector example meets the abstract cost and
 orbit equalities, but its transitive `T(2,7)` action has odd-cusp parity defect
-2 and is therefore rejected by the actual-source link condition. This tests
-one exact action, not every degree-seven action and not source admission; the
-all-action degree-seven lemma and larger profiles remain open.
+2 and is therefore rejected by the actual-source link condition. A separate
+reviewed theorem proves positive defect for every odd-exponent transitive
+seven-sheet action with meridian type `(3)(3)(1)`. Under OP's complete
+one-cusp actual-source contract this removes that degree/type family, not just
+the scanned action. It still does not provide source-derived connectors;
+other degrees/types, multiple-cusp fibres and row-8c admission remain open.
+See the [all-odd-exponent classification](../research/coord-20260924/row8c-connector-orbit-join/degree7-classification/result.md)
+and [review](../research/coord-20260924/row8c-connector-orbit-join/degree7-classification/review-luna-max/review.md).
 For a distinct-image third component, the reviewed joint-contact theorem
 forces at least `5n` affine intersections with one split cubic when the
 subleading coefficients differ. The fresh reviewed multichart calculation
