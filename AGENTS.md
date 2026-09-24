@@ -78,6 +78,62 @@ proofs. Keep formalization and fresh review alongside research only when they
 shorten a real dependency. Never spawn status jobs or artificial work; leave
 completed agents idle until a concrete task exists.
 
+## Package lifecycle and queue control
+
+A Luna lead walks **inside one assigned package**; the controller walks
+**between packages**. A lead must not silently choose a new research direction
+after its package finishes. Every frozen package returns exactly one
+disposition:
+
+1. **PROVED** — the stated checkpoint is established at its exact scope.
+2. **REFUTED / NO-GO** — the exact proposed implication or consumer is
+   retired; preserve every valid conditional suffix and record the reopening
+   condition.
+3. **NARROWED** — the package is still live, but the first unsupported bridge
+   has become strictly more precise. Rewrite the same package around that
+   residual instead of spawning a near-duplicate.
+4. **BLOCKED** — no theorem/no-go was obtained. Return the materially
+   different approaches tried, the targeted repair if one was attempted, the
+   closest controls, and the exact information still missing.
+
+After independent review, the controller performs the queue transition.
+PROVED results are consumed by every affected live package and close a
+package when its checkpoint is discharged. REFUTED results retire only their
+exact inference. NARROWED results replace the old checkpoint in place.
+BLOCKED results get one targeted repair and, after two materially different
+failed attempts including that repair, become eligible for frontier-model
+escalation.
+
+Keep **3--5 genuinely runnable root packages** when the mathematics supports
+them. Promote a reserve package only when its printed prerequisite exists.
+A queue refill is due when any of the following holds:
+
+- fewer than 3 root packages are genuinely runnable;
+- fewer than 2 reserve packages have satisfied prerequisites;
+- at least 2 live packages have reached the frontier-escalation condition;
+- a full substantive batch (at least one reviewed outcome from every live
+  package) leaves the root blocker set mathematically unchanged; or
+- the user or root controller explicitly says **"replenish the queue"**.
+
+The explicit command overrides the thresholds and requires no clarification.
+It invokes the canonical protocol in
+`docs/agent/queue-replenishment.md`. A frontier strategy model receiving that
+command must execute the protocol immediately, update the queue artifacts, and
+commit/push its owned replenishment changes.
+
+During a replenishment round the frontier model may use **as many parallel
+Luna subagents as are genuinely useful, up to the shared concurrency cap**,
+and may refill freed slots as subtasks finish. Appropriate parallel tasks
+include repo-history archaeology, primary-literature searches, adjacent-field
+surveys, independent idea generation, CAS probes, exact counterexample
+checks, hostile-control construction, and feasibility/adversarial reviews.
+The frontier model owns synthesis, deduplication, ranking, and the final queue;
+subagents return evidence and proposals and never promote status or edit the
+authoritative queue independently. Do not spawn agents merely to fill slots.
+
+Routine Luna theorem leads do not run a broad refill on their own; they report
+the trigger condition upward.
+
 ## Evidence and control
 
 Keep `AUTHOR-PROOF`, `INDEPENDENT-PASS-WITH-SCOPE`, `CONDITIONAL`, `EXACT-COMPUTATION-SCOPED`, `QUOTED-CHECKED`, `REFUTED`, and `OPEN` distinct. Intake priority is not evidence. Repository presence, model agreement, and a passing checker do not promote a theorem. Review proof validity, actual-source applicability, dependency closure, computation, and novelty separately.

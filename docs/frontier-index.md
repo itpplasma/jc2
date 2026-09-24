@@ -14,6 +14,9 @@ start page, not a proof certificate.
    itself.
 4. Search `literature/` for the primary PDF before downloading another copy.
    The Chau 2004 paper is `literature/chau-2004.pdf`.
+5. Queue control is in `../AGENTS.md`; the one-command frontier refill protocol
+   is [queue replenishment](agent/queue-replenishment.md). The command
+   **`replenish the queue`** is complete and requires no clarification.
 
 ## Source screen before union work
 

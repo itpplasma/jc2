@@ -49,6 +49,22 @@ work needs a new source producer or uniform same-mate consumer. Do not start an
 Astra synthesis, second Astra audit and plots are retained in
 `research/coord-20260924/strategy-round/` and `strategy-round2/`.
 
+## Queue lifecycle and explicit replenishment command
+
+Package state transitions and objective refill thresholds are authoritative in
+`AGENTS.md`. The canonical frontier-model procedure is
+`docs/agent/queue-replenishment.md`.
+
+If a root/frontier strategy model is told **"replenish the queue"**, that is a
+complete instruction, not shorthand requiring a follow-up question. It must
+reconstruct the live residual from the canonical files, search broadly and
+deeply, use parallel Luna subagents for fast independent checks when useful,
+invent and stress-test new mechanisms, reprioritize the current portfolio,
+turn the best surviving ideas into source-qualified theorem packages, update
+this backlog (and `PLAN.md` only when live allocation really changes), then
+commit and push. The explicit command overrides the normal "queue runs thin"
+threshold.
+
 ## Selection and stopping rules
 
 1. Subtract the full reviewed scope of prior results, including the common-
