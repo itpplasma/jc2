@@ -77,4 +77,10 @@ For the connector lane, the reviewed source construction gives an endpoint-
 matched path class and singleton-fixed disk factors. A separate interface
 review confirms G18 does not specify the intended tube class or full marked
 P-braid needed to identify that path as a source-selected tube. The full-core
-orbit-joining support/index cost remains unprovided.
+orbit-joining support/index cost remains unprovided. A new reviewed
+finite-kernel/winding argument sharpens this boundary: endpoint matching and
+lift endpoints on every source sheet still do not determine the full
+complement path class. Its altered paths are not asserted to lie in the
+independently prescribed geometric tube class. The next test remains to
+freeze that actual tube, its endpoint-relative isotopy or full marked braid,
+and its source lifts in the same frame.

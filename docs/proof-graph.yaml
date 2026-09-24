@@ -887,8 +887,16 @@ nodes:
 - id: ROW8C_G18_TUBE_CLASS_INTERFACE
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Determine whether the current G18 source producer specifies the independently intended component-tube relative class and marked source action required by the orbit-joining consumer.
-  result: The current G18 interface and reviewed producer specify an endpoint-matched path class and singleton-fixed disk factors, but not an independent relative tube class sigma_j, a corresponding source lift, or the complete marked-divisor P-braid. The class comparison parameterizes the missing datum without identifying an actual tube.
-  boundary: This is an interface/missing-data finding, not an inequality for an actual tube, source countermodel, orbit join, row-8c exclusion, or JC2 result. The full-core support/index cost remains unpaid.
+  result: >-
+    The current G18 interface and reviewed producer specify an endpoint-matched
+    path class and singleton-fixed disk factors, but not an independent
+    relative tube class sigma_j, its full marked-divisor P-braid, or its actual
+    source-selected lift. A further reviewed kernel/winding theorem shows that
+    lift endpoints on every finite source sheet still do not determine the
+    full-complement relative class. Powers gamma_j^(k N_j) lie in ker(rho) and
+    have nonzero component winding. The comparison parameterizes the missing
+    datum without identifying an actual tube.
+  boundary: This is an interface/evidence-boundary finding, not an assertion that the kernel-modified paths are admissible geometric tubes, an inequality for an actual tube, a source countermodel, an orbit join, a row-8c exclusion, or a JC2 result. The full-core support/index cost remains unpaid.
   next_test: Freeze an actual source-selected tube and compute sigma_j in the retained full-complement frame, keeping all component, prime and sheet marks.
   review: research/coord-20260924/queue/connector/tube-class/review-luna-low/review.md
   evidence_refs: [ROW8C_CONNECTOR]
@@ -897,6 +905,10 @@ nodes:
   - research/coord-20260924/queue/connector/tube-class/candidate.patch
   - research/coord-20260924/queue/connector/tube-class/freeze.json
   - research/coord-20260924/queue/connector/tube-class/review-luna-low/review.md
+  - research/coord-20260924/queue/row8c/actual-tube-class-producer/result.md
+  - research/coord-20260924/queue/row8c/actual-tube-class-producer/candidate.patch
+  - research/coord-20260924/queue/row8c/actual-tube-class-producer/freeze.json
+  - research/coord-20260924/queue/row8c/actual-tube-class-producer/review-luna/review.md
 - id: W16_STRICT_COMMON_POWER_RESIDUAL
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Characterize the strict-degree residual in the selected q=1,n=3,beta=s W16 key-form chart using the full coefficient and intersection-membership equations.
