@@ -336,8 +336,24 @@ nodes:
   sharpness: L3
   wall: unknown
   statement: Exclude or realize positive gradient-ideal order on a target-polar divisor of an actual Keller source.
-  boundary: 'The reviewed relative-canonical identity on the full resolved surface retains every horizontal term and vertical coefficient c_V; its generic-fiber Picard identity refines RH-P but its degrees recover RH-P. The conditional special-fibre accounting packet gives component equations, branchwise contact, and RH-p, but its weighted sum cancels all vertical corrections and recovers RH-P. The reviewed left-kernel calculation shows rational linear elimination of c_V adds no source-uniform bound from (VS), (5), and RH-p alone. A newly reviewed fixed-selector adapter gives the exact branchwise contact-to-ramification identity, retaining every horizontal term, pole, vertical coefficient, other fibre component, and A∩V correction. Its residual Γ_A and the other affine/vertical components remain uncontrolled. A rational full-J family has a strong common divisor of degrees (4,3), polar gap one, and unbounded k_D0, while failing polynomial extension across A2. These results supply no actual-source sign restriction.'
-  next_test: Bound the complete residual Γ_A for one actual source, and control the corresponding branch data on the other affine and vertical components. Retain every vertical coefficient, horizontal divisor, and branch incidence; do not infer a k_D0 bound from RH-p, vertical elimination, or the weighted sum.
+  boundary: >-
+    The reviewed relative-canonical identity on the full resolved surface
+    retains every horizontal term and vertical coefficient c_V; its
+    generic-fiber Picard identity refines RH-P but its degrees recover RH-P.
+    The conditional special-fibre accounting packet gives component equations,
+    branchwise contact, and RH-p, but its weighted sum cancels all vertical
+    corrections and recovers RH-P. The reviewed left-kernel calculation shows
+    rational linear elimination of c_V adds no source-uniform bound from
+    (VS), (5), and RH-p alone. The fixed-selector adapter gives the exact
+    branchwise contact-to-ramification identity with every term retained. A
+    new full-normalizer adapter caps k_D0 by mu-1 and gives a signed complete
+    boundary aggregate on every affine component, but no pointwise Gamma_A
+    sign. Its total-contact cap scales with d0, and target-point vertical
+    divisors with exceptional residuals remain open. The rational full-J
+    family has a strong common divisor of degrees (4,3), polar gap one, and
+    unbounded k_D0 while failing polynomial extension across A2. No
+    actual-source sign restriction follows.
+  next_test: Control relative-canonical coefficients and incidence/self-intersection data for vertical divisors centered at target points, including (p,infinity), and seek branchwise sign information. Retain every horizontal divisor, pole, vertical coefficient, and fibre incidence; the reviewed full-normalizer result is a complete signed aggregate, not a pointwise bound.
   output: research/coord-20260924/queue/ufc
   files:
   - research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/result.md
@@ -366,7 +382,20 @@ nodes:
   - research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/review.md
   - research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/freeze.json
   controls: A local determinant/Smith-invariant sum is only J=1 again. Surface noncriticality does not imply degree one on E. G10c supplies a compatible scalar specialization, not a global source. The concurrent identity-automorphism countercontrol forbids intersecting with every completion DVR as a normalizer-membership test.
-  evidence_refs: [UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL, UFC_FINITE_RAMIFICATION_ADAPTER, UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING, UFC_VERTICAL_LEFT_KERNEL_IDENTITY_NO_GO, UFC_BRANCHWISE_CONTACT_RAMIFICATION]
+  evidence_refs: [UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL, UFC_FINITE_RAMIFICATION_ADAPTER, UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING, UFC_VERTICAL_LEFT_KERNEL_IDENTITY_NO_GO, UFC_BRANCHWISE_CONTACT_RAMIFICATION, UFC_FULL_NORMALIZER_RESIDUAL_BOUND]
+- id: UFC_FULL_NORMALIZER_RESIDUAL_BOUND
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Use the full finite normalizer and complete relative-canonical ledger to bound the ramification coefficient of an actual horizontal boundary prime and the signed residual on every affine component.
+  result: For a finite-valued horizontal D0 with P|D0 nonconstant and Q finite, its valuation ring equals a height-one DVR of the full normalizer, so k_D0=e0-1<=mu-1. For each affine fibre component A, the complete boundary sum is Gamma_A^tot=2g_A-2-k_D0(D0 dot A), hence 2g_A-2-(mu-1)(D0 dot A)<=Gamma_A^tot<=2g_A-2. The complete contact ledger gives sum_A N_A+sum_V m_V M_V=d0 and bounds the D0 contribution on vertical equations by (mu-1)d0. Target shears show no mu-only cap on total d0 across the target-automorphism orbit.
+  boundary: Conditional on the actual-source open immersion into the full finite normalizer and the reviewed LC/BTR/RH-p model. The independent audit checked the coefficient caps and complete aggregates at a snapshot whose final difference is provenance metadata only; it did not re-review upstream inputs. It yields no pointwise Gamma_A sign, no fixed-N_A unboundedness claim, no control of codimension-two vertical divisors or their exceptional residuals, and no JC2 conclusion.
+  next_test: Control vertical divisors centered at target points and their relative-canonical/intersection data, then derive source-valid branchwise sign or a new consumer for the complete aggregate.
+  review: research/coord-20260924/queue/ufc/global-residual-bound/review-luna-max/review.md
+  evidence_refs: [UFC_SIGN, UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING, UFC_BRANCHWISE_CONTACT_RAMIFICATION]
+  files:
+  - research/coord-20260924/queue/ufc/global-residual-bound/result.md
+  - research/coord-20260924/queue/ufc/global-residual-bound/candidate.patch
+  - research/coord-20260924/queue/ufc/global-residual-bound/freeze.json
+  - research/coord-20260924/queue/ufc/global-residual-bound/review-luna-max/review.md
 - id: UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING
   status: CONDITIONAL
   statement: Intersect the complete relative-canonical divisor with every component of a finite P-fibre and record branchwise contact and affine-component Riemann–Hurwitz data.

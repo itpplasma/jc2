@@ -80,8 +80,14 @@ The UFC fixed-selector branchwise adapter now relates one marked P|D0
 contact to finite-Q ramification on one preselected affine component, while
 retaining every horizontal, pole, vertical, and fibre-intersection term. The
 weighted sum still recovers generic RH-P; the rational control at p=4α/3 has
-an empty vertical vector for n=2,3. The remaining gap is a source-specific
-bound on Γ_A and control of the other affine and vertical components.
+an empty vertical vector for n=2,3. A reviewed full-normalizer adapter now
+gives k_D0=e0-1<=mu-1 and, for every affine component A, the signed complete
+aggregate Gamma_A^tot=2g_A-2-k_D0(D0 dot A), with
+2g_A-2-(mu-1)(D0 dot A)<=Gamma_A^tot<=2g_A-2. It also retains the
+all-component contact equation and bounds the D0 term on vertical equations
+by (mu-1)d0. A target shear shows that mu alone cannot cap total d0 across
+the target-automorphism orbit. Pointwise Gamma_A signs and vertical divisors
+centered at target points, including their exceptional residuals, remain open.
 
 For the connector lane, the reviewed source construction gives an endpoint-
 matched path class and singleton-fixed disk factors. A separate interface

@@ -1,0 +1,44 @@
+{
+  "packet": "UFC_SIGN global residual bound",
+  "date": "2026-09-24",
+  "base_commit": "9cb0cf676775211a0059017a3c33ab6022ecb489",
+  "owned_output": "research/coord-20260924/queue/ufc/global-residual-bound/",
+  "candidate_patch": {
+    "path": "research/coord-20260924/queue/ufc/global-residual-bound/candidate.patch",
+    "sha256": "1e8b7018b86222a9a9774261348dcee7c7d1bc3804ff67f0c58293678b54f366",
+    "contents": ["result.md", "review-luna-max/review.md"],
+    "freeze_excluded_to_avoid_self_reference": true
+  },
+  "result": {
+    "path": "research/coord-20260924/queue/ufc/global-residual-bound/result.md",
+    "lines": 297,
+    "sha256": "cc786eb84af376a11ab2c6b56f50f3fd375d6730e03f4ab92ba95f0318f0eb76"
+  },
+  "review": {
+    "path": "research/coord-20260924/queue/ufc/global-residual-bound/review-luna-max/review.md",
+    "sha256": "0c97813a24f020c9d7debfa97e4a92545021e25dd2da1aa027d9a68b5548da33",
+    "audited_snapshot_sha256": "fde1c59e2e0e455f57a9cca51a2f37f09971d7ed399e4198b577711e4b07f0b0",
+    "audited_snapshot_lines": 293,
+    "frozen_result_difference": "Only the provenance paragraph was corrected to state the review scope confirmed by the reviewer; no mathematical hypothesis, formula, dependency, or conclusion changed. Review is conditional and is not a review of the complete UFC_SIGN package or JC2."
+  },
+  "input_dependencies": [
+    {"path": "docs/proof-graph.yaml", "sha256": "1f5c574f010e1ba80da422a8f59ad8d34e6606719ca64bdb0d35fc728c64c356"},
+    {"path": "docs/target.md", "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"},
+    {"path": "docs/proof.md", "sha256": "fcf5feab4357cb00b28821aafbe53afd58478c5a0772f464b361b65b2bcc9534"},
+    {"path": "docs/full-normalization-ruling.md", "sha256": "323082eafa97b020b9c9b925abfe1af85a613449091459873466e913d05f7a7c"},
+    {"path": "research/coord-20260922/bp1-normalizer-ruling-pilot/review-luna-max/review.md", "sha256": "091d8053fa3ed1c49a1871c4d68d6f784247246f64f1e9a435b91252d3b0393d"},
+    {"path": "research/coord-20260924/queue/ufc/source-contact-ramification/result.md", "sha256": "23f4af889cd6c5c2278fcbb9054b719bff9d747755f4b0e38341e80f4924b35d"},
+    {"path": "research/coord-20260924/queue/ufc/source-contact-ramification/review-luna-low/review.md", "sha256": "c1466b6ae75f875c0178cb0bafdf55fd6def5624e93673afcd8574d19521d74e"},
+    {"path": "research/coord-20260924/queue/ufc/source-contact-ramification/freeze.json", "sha256": "36ceb2aaad5b0d0f6a84e1638a1f8a7f01b118092ac24f5cd4058e722c8ce93c"},
+    {"path": "research/coord-20260924/queue/ufc/vertical-specialization/result.md", "sha256": "8ee76d94cd2cf7afbad7011c44bd522c7b65f7a552226f7d1c77823a709d5a19"},
+    {"path": "research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/review.md", "sha256": "f79d06a32d0f5d0d6347006d033fafd7efaf5797c529b9f1889381b7ef6a1afd"},
+    {"path": "research/coord-20260924/queue/ufc/vertical-specialization/freeze.json", "sha256": "b40111e02138f9a7734b7a96e35ff692637be3cd8322e27411bd6b80ef4276a9"},
+    {"path": "research/coord-20260924/queue/ufc/vertical-left-kernel/result.md", "sha256": "9129b3b926162f4e42e4bc62818e3490251bff37dbb943b3d0b7f30485dadd82"},
+    {"path": "research/coord-20260924/queue/ufc/vertical-left-kernel/review-luna-high/review.md", "sha256": "f60cce2f77eee588b0bc18c745a56f05c12cb9dfdf82c1c35d911978c2e67176"},
+    {"path": "research/coord-20260924/queue/ufc/vertical-left-kernel/freeze.json", "sha256": "042680a2c13812dbc221f5353af7acbdcbf979d0ef6003c614888252d9b06744"},
+    {"path": "research/coord-20260924/queue/ufc/strong-dicritical-budget/result.md", "sha256": "2f07863c728d3a4bd0cb81750441caf45ad348435fa7d96456d4fce69766e4b0"},
+    {"path": "research/coord-20260924/queue/ufc/strong-dicritical-budget/review-luna-max/review.md", "sha256": "164f7a299546004a0d1c56c0471f8d584d44cb55ad970ff1c76f22fd58a9d9a3"},
+    {"path": "research/coord-20260924/queue/ufc/strong-dicritical-budget/freeze.json", "sha256": "84dd86e97bb40ab013d5d31ce17c0cf8863124aeddfe6b97be13546a6038a708"}
+  ],
+  "disposition": "Scoped source-level checkpoint only; UFC_SIGN remains OPEN. No commit or push."
+}
