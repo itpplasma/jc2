@@ -22825,6 +22825,28 @@ nodes:
   - research/coord-20260922/bp1-r8c-k-cusp-adapter/proof.md
   - research/coord-20260922/bp1-r8c-k-cusp-adapter/review-luna-max/review.md
 
+- id: C_20260924_ROW8C_SAME_NORMALIZER_NODE_MEETING_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-row8c-joint-prime/review-node-control-luna/review.md
+  lane: ROW8C-ADMISSION-CONTROL
+  depends_on: []
+  statement: >-
+    Same-normalizer local ramification, projection-degree, and Jacobian
+    data for two index-three residue-one primes do not force the node of
+    one image component to be isolated from the other component.
+  result: >-
+    Two distinct nodal (2,3) cubics meet at both branches of a node.
+    The connected Kummer normalization z^3=f_M*f_N has distinct primes
+    M,N with (e,f)=(3,1), and its etale open has local J=1 charts.
+  boundary: >-
+    The model does not realize a literal split E source chart, its a=1
+    boundary valuation, a global polynomial A2 Keller source, or the
+    Q54 weighted-fibre marking. Actual-source node isolation and row 8c
+    remain OPEN.
+  files:
+  - research/coord-20260922/bp1-row8c-joint-prime/m-node-isolation.md
+  - research/coord-20260922/bp1-row8c-joint-prime/review-node-control-luna/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

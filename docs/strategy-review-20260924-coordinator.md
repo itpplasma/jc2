@@ -79,6 +79,13 @@ when its meridian order is one. Weighted intersection numbers alone do not
 fix a single cap framing. Reopen that route only with a Keller-specific
 one-prime/unramifiedness producer and actual source-labelled slopes.
 
+The row-8c nodal transport needs actual-source node isolation and the
+weighted-fibre mark. A reviewed same-normalizer Kummer control realizes
+both index-three `(2,3)` primes, local `J=1`, and node incidence, so
+same-normalizer local data cannot supply isolation. The next bridge must
+use original-plane polynomiality or handle the marked multi-component
+node directly.
+
 ## Reviewed 24 September change and next pivot
 
 `C_20260924_ROW8C_K_CUSP_ACTUAL_SOURCE_EXCLUSION` excludes the cuspidal

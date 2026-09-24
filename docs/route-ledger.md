@@ -8118,3 +8118,13 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   [composition](../research/autonomous-20260924/r7-cubic-pair-omega-transport-low/composition.md),
   [Astra review](../research/autonomous-20260924/r7-cubic-pair-omega-transport-low/review-astra/review.md),
   [addendum](../research/autonomous-20260924/r7-cubic-pair-omega-transport-low/review-astra/addendum-v2.md)).
+
+- **Same-normalizer local data do not isolate the row-8c M node.**
+  A connected normalization of `z^3=f_M f_N` over two nodal `(2,3)`
+  cubics has distinct index-three residue-one primes above components
+  meeting at both node branches, and local `J=1` charts on its etale open.
+  Fresh Luna review passes this precise control. A literal split E source
+  chart, global polynomial `A^2` source, and Q54 fibre marking are absent;
+  the actual-source isolation question stays open
+  ([control](../research/coord-20260922/bp1-row8c-joint-prime/m-node-isolation.md),
+  [review](../research/coord-20260922/bp1-row8c-joint-prime/review-node-control-luna/review.md)).
