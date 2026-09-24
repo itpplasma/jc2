@@ -37,7 +37,15 @@ normal closure of other-component meridians need not fix the selected
 cluster, even when those meridians do and both loops preserve it. The next
 adapter must give the actual based correction word and prove pointwise
 triviality on each transported cluster; linking and normal generation alone
-do not suffice. On the covering side, test a genuinely unclosed support class:
+do not suffice. The reviewed split-face application now excludes the
+possibility that two DISTINCT index-three images are the complete active
+support: they are literal shared-end `(2,3)` cubic pairs, already excluded
+under the original-source contract. A surviving distinct-image source needs
+a third active component outside the exhausted D0 boundary centre;
+coincident images remain possible. Before another Q54 fibre comparison,
+account for active primes at every other original boundary centre. The D0
+`(4,6)` count is not a global exhaustion. On the covering side, test a
+genuinely unclosed support class:
 `C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION` already covers the
 coprime two-`A_even` trigonal class at every degree. For R6 `I>=2`, use
 one complete multi-prime signed filling with actual peripheral data.

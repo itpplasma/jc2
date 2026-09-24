@@ -1,0 +1,13 @@
+{
+  "base": "356f339fa3d8b03c48f4e94ffa21b0cd3f82a15c",
+  "patch_sha256": "606c345b44142381b071b49d2598fda33bdd2045d79060212a9e389d4d7e393a",
+  "files": {
+    "research/coord-20260924/row8c-actual-adapter/proof.md": "b73bff236fad6c62a93b28368d78ee54ba7eb2a7c21c1582d0e7aed609e7a87e",
+    "research/autonomous-20260923/row8c-index-placement-max/application.md": "97b0d5a1cd44ed1f49b8e9a5e5b3269c9516c217fa0a4458851af82f388e67fe",
+    "research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md": "c205c13595965f79f01a1900b01d6bf2b8996348b98ad07d503527137a94d13d",
+    "research/autonomous-20260924/r7-cubic-pair-omega-transport-low/composition.md": "d199b52a9937c58ebe2ab6bad73cb74b8f7c8f4722f70b1805de25cf28cea31a",
+    "research/autonomous-20260924/r7-cubic-pair-omega-transport-low/review-astra/review.md": "b4a3470d32547a601a640efa4fa8007f16e038c87c85361e9049d0cb8131d97b",
+    "research/autonomous-20260924/r7-cubic-pair-omega-transport-low/review-astra/addendum-v2.md": "699d8beaec169089405a5e299e5555d273a69cd28498852d39541ae3d11f71ab",
+    "research/coord-20260922/bb6-shared-end-cubic-pairs/proof.md": "853f6311aa09376506a35ab137321a7bbc18ad2ba55bab3f647968713f852704"
+  }
+}

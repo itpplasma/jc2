@@ -58,6 +58,13 @@ or higher projection degree.
 On row 8c, defer further abstract normal-closure/linking controls; the
 next action comparison must produce an actual based Q54 correction word
 and check every factor on its transported sheet cluster.
+The reviewed split-face application now rules out a complete active
+support consisting of the two DISTINCT index-three cubic images. A
+surviving distinct-image source has another active component outside
+the exhausted D0 centre; coincident images survive. Before another
+two-prime Q54 comparison, test global active-support accounting across
+the other original boundary centres. The D0 root identity alone is not
+a global exhaustion theorem.
 
 The reviewed R4 rational mate control now falsifies a generic-fibre-only
 contradiction even with both irreducible quartic critical divisors and
