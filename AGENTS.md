@@ -28,14 +28,29 @@ Work in theorem-sized chunks: a universal implication, serious counterexample se
 
 The controller routes work, tracks the queue, and integrates reviewed results;
 it does not substitute its own verdict for a fresh proof review. Use Luna Max
-as the default main model for mathematical execution, proof attempts, exact
-experiments, and routine task planning. There is one escalation: use Astra Max
-only after Luna Max has failed twice on the same substantive task, including
-one targeted repair, or when evidence requires a real route pivot and a
-substantial strategy/plan/idea-ledger rewrite. Use Astra Max very sparingly; it
-is not a routine retry rung. Do not escalate merely because time passed, a
-bounded computation was negative, or another model is available. There is no
-Sol xhigh rung.
+as the default model for mathematical execution, proof attempts, exact
+experiments, and routine task planning. Assign each top-level Luna worker one
+theorem-sized package, or a hard lemma-sized package when that lemma needs
+several materially different ideas or tests. Each package names one exact
+claim, source and dependency slice, closest control, first gap, falsifier,
+checkpoint, and output path; avoid trivial fragments. The worker owns that
+package's synthesis and may delegate genuinely independent lemma proofs,
+literature checks, CAS probes, or adversarial tests to Luna subagents. Luna
+subagents may delegate further when that creates real independent work; each
+handoff names its claim, inputs, output, and parent. Keep every level within
+the shared concurrency cap, do not spawn to fill slots, and do not turn one
+derivation into busywork. Descendants return evidence to their parent; they do
+not promote results or edit authoritative status.
+
+There is one model escalation: Astra Max is available only at the root or
+first-level task-lead layer, never to nested subagents. A nested worker reports
+the exact blocker upward; its parent may ask the root to escalate. The root may
+dispatch Astra Max after Luna Max has failed twice on the same substantive
+task, including one targeted repair, or when evidence requires a real route
+pivot and substantial strategy/plan/idea-ledger rewriting. Use Astra Max very
+sparingly; it is not a routine retry rung. Do not escalate merely because time
+passed, a bounded computation was negative, or another model is available.
+There is no Sol xhigh rung.
 
 Use a fresh Luna agent, separate from the author, for every independent
 mathematical review; use Luna Max for substantive proof reconstruction. A
@@ -45,21 +60,23 @@ valid reviews; model routing does not alter evidence.
 
 The controller owns steering, route pivots, reprioritization, the idea ledger,
 authoritative status, integration, and promotion. After a substantive batch,
-it compares all lanes against the unrestricted target and the failure ledger;
-when the admitted queue runs thin, it requests one independent big-picture
-pass, refills `docs/idea-triage.md` with falsifiable theorem-sized proposals,
-and assigns the best distinct tasks to authors. Request Astra Max strategy
-work only at the escalation triggers above; do not maintain a standing task or
-refresh it after every batch. Scale parallelism only across
-genuinely different blockers, counterexample searches, exact experiments,
-and Lean dependencies. Give each worker a compact source-pinned packet: one
-claim, its dependency slice, closest control, first gap, falsifier, and
-output path. Have workers return short evidence summaries with detailed logs
-on disk; do not make them reread the full graph, history, or each other's
-transcripts. Replay promising computations exactly; finite searches are not
-proofs. Keep formalization and fresh review alongside research only when
-they shorten a real dependency. Never spawn to fill capacity or create
-status jobs; leave completed agents idle until a concrete task exists.
+it compares all lanes against the unrestricted target and failure ledger;
+when the admitted queue runs thin, it refills `docs/idea-triage.md` with
+falsifiable theorem-sized packages and assigns distinct packages to Luna
+leads. It may commission an independent big-picture pass when a real pivot or
+substantial rewrite is due, subject to the Astra rule above. Do not maintain a
+standing strategy job or refresh it after every batch. Scale parallel work
+across genuinely different blockers, counterexample searches, exact
+experiments, literature/source checks, and Lean dependencies. A parent worker
+should delegate only subclaims that can proceed independently and return
+reviewable evidence; the parent remains responsible for the complete package
+and its handoff. Give descendants only the compact source-pinned context they
+need; do not make them reread the full graph, history, or each other's
+transcripts. Have workers return short evidence summaries with detailed logs
+on disk. Replay promising computations exactly; finite searches are not
+proofs. Keep formalization and fresh review alongside research only when they
+shorten a real dependency. Never spawn status jobs or artificial work; leave
+completed agents idle until a concrete task exists.
 
 ## Evidence and control
 
