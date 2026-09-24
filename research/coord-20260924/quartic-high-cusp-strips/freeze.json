@@ -1,0 +1,65 @@
+{
+  "status": "AUTHOR-PROOF; independent review required",
+  "base": "0df867a136eb4ff95f2f330bd777eaf9b320e15d",
+  "files": {
+    "proof.md": "2f0e29e452deccc92393d64604d05b616bfad8820c1120a59a8bec41a3927b0b",
+    "check.py": "a1e8dd79833d610891cbc9eb948b8934c8317db94ba0e24141121f1ae917b689",
+    "check.json": "000288afc405bac2986c1bd9d525f9198ad880e62214fa5f48982c944faed822",
+    "candidate.patch": "881cee0a9a8f7935daf21d4e97a1cd85ef6ff6af6af3d4b524663fe2bee24f5b"
+  },
+  "reviewed_dependencies": [
+    {
+      "path": "research/coord-20260924/quartic-other-low-degree/seed-extension.md",
+      "sha256": "936487157ee599bc76464a2da30f1c9e0d11aeb81550d07146b301a7754ee361",
+      "revision": "0df867a136eb4ff95f2f330bd777eaf9b320e15d"
+    },
+    {
+      "path": "research/coord-20260924/quartic-other-low-degree/seed-review-luna-low/review.md",
+      "sha256": "54bc99b7211d5dee5744e50b92b58e4ad03a954ec334e715adc17c0febf87182",
+      "revision": "0df867a136eb4ff95f2f330bd777eaf9b320e15d"
+    },
+    {
+      "path": "research/coord-20260924/quartic-low-degree-a4/proof.md",
+      "sha256": "1ccc30f27199e8d62af65b091d8f302c69b7a657149f9dbae8ca0cdb8fcf8f50",
+      "revision": "0df867a136eb4ff95f2f330bd777eaf9b320e15d"
+    },
+    {
+      "path": "research/coord-20260924/quartic-low-degree-a4/review-luna-low/review.md",
+      "sha256": "782755381e7acaa7c694201e9bb709040c186f13398cfea65e531db19d3dc1ba",
+      "revision": "0df867a136eb4ff95f2f330bd777eaf9b320e15d"
+    },
+    {
+      "path": "research/coord-20260924/quartic-unbounded-marked-transport/proof.md",
+      "sha256": "4ed545d5e4d8f211d1215f11dda039e78a69575196511f69feb28e8cfb07a707",
+      "revision": "0df867a136eb4ff95f2f330bd777eaf9b320e15d"
+    },
+    {
+      "path": "research/coord-20260924/quartic-unbounded-marked-transport/review-luna-low/review.md",
+      "sha256": "1c38ca4c4c12cbf4a64f032cad044076e6985b9f28be44d634553d53762e9686",
+      "revision": "0df867a136eb4ff95f2f330bd777eaf9b320e15d"
+    },
+    {
+      "path": "research/coord-20260924/quartic-arbitrary-cusp-profile/proof.md",
+      "sha256": "af8ed03720348af4e548d2b843382986cdf0196a4b9f142ffcdb0b495629f77e",
+      "revision": "0df867a136eb4ff95f2f330bd777eaf9b320e15d"
+    },
+    {
+      "path": "research/coord-20260924/quartic-arbitrary-cusp-profile/review-luna-low/review.md",
+      "sha256": "78263577329dabfb3e95f60f8d4ef17a3865600f3931586e95245510690ca65c",
+      "revision": "0df867a136eb4ff95f2f330bd777eaf9b320e15d"
+    },
+    {
+      "path": "research/coord-20260924/quartic-all-contact-source/proof.md",
+      "sha256": "ec3c318fbe6d8f4f6a233cbe3a9b3bc06b46e13878fda3567aa2f9a284011b6d",
+      "revision": "0df867a136eb4ff95f2f330bd777eaf9b320e15d"
+    },
+    {
+      "path": "research/coord-20260924/quartic-all-contact-source/review-luna-low/review.md",
+      "sha256": "afa7b63082903bf3f94e78503faf16c50c7ade706ed6ba875876de46fd394a98",
+      "revision": "0df867a136eb4ff95f2f330bd777eaf9b320e15d"
+    }
+  ],
+  "scope": "Every integer a>=3 and every odd s>=2a+3, sole-active simple-critical quartic A_(2a)+2A2 source carrier with isolated distinct cusps and only smooth two-branch other contacts, under pinned original source contracts. New source coverage is s=2a+5,+7,+9,+11.",
+  "new_mechanism": "Uniform real nodal anchor for every k>=1 by finite-exception rational pencil and noninvariance under y->2-y; all compactified collision boundaries accounted for.",
+  "computation_scope": "QQ checks a=3,4; k=1,2,3,4; epsilon=1/100 only. Universal theorem proved without finite scan."
+}

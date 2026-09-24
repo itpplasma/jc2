@@ -112,12 +112,12 @@ The reviewed `2A4+A2` low-degree packet now closes its six odd degrees
 `7` through `17`; the high-degree theorem covers `s>=19`. Do not
 rescan this profile. A next quartic attack must remove a different
 profile/degree gap or a genuine source hypothesis.
-The reviewed all-order high-cusp seed closes `A_(2a)+2A2` at the
-minimal odd degree `s=2a+3` for every `a>=3`. Its coefficient-rank and
-nodality proofs are uniform. Four intermediate strips remain before
-the high-degree theorem. Target one uniform anchor or an exact
-obstruction across those strips; a perturbation of the seed alone
-does not control collisions born near infinity.
+The reviewed polynomial-pencil theorem now closes `A_(2a)+2A2` at
+every odd `s>=2a+3` for every `a>=3`, including the former four
+intermediate strips. Exact compactified collision curves, rather than
+a near-seed inference, control nodes born near infinity. Move quartic
+work to different cusp profiles, nonsimple critical points, or
+multiple-active supports; do not repeat this carrier.
 
 The reviewed census-free multi-prime cusp budget now supersedes the
 mixed-index item-2 cases `[3,2]` and `[4,2]` at every degree on the

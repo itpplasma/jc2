@@ -23771,6 +23771,39 @@ nodes:
   - research/coord-20260924/r6-i2-carrier/freeze.json
   - research/coord-20260924/r6-i2-carrier/review-luna-low/review.md
 
+- id: C_20260924_R7_QUARTIC_HIGH_CUSP_ALL_ODD_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/quartic-high-cusp-strips/review-luna-low/review.md
+  lane: R7-COVERING
+  depends_on:
+  - C_20260924_R7_QUARTIC_HIGH_CUSP_MINIMAL_DEGREE_EXCLUSION
+  - C_20260924_R7_QUARTIC_ARBITRARY_EVEN_CUSP_TRIPLE_EXCLUSION
+  statement: >-
+    For every a>=3 and every odd s>=2a+3, exclude sole-active
+    simple-critical quartic A_(2a)+2A2 original sources with only
+    smooth two-branch other finite contacts.
+  result: >-
+    For each intermediate degree, a two-term polynomial pencil has
+    only finitely many bad parameters: exact collision-curve critical
+    values, cusp degenerations and triple-image values. A real
+    generic member has precisely the prescribed cusps and nodes.
+    The connected exact-cusp coefficient locus transports one
+    full-complement four-meridian frame and the original source
+    action through the reviewed contact quotient, contradicting its
+    positive saturated defect.
+  boundary: >-
+    Allows inactive decorations and repeated p-critical values.
+    Requires the displayed sole-active source admission and simple
+    critical points. Other cusp profiles, multiple-active supports,
+    general quartic admission, row 8c and JC2 remain OPEN.
+  files:
+  - research/coord-20260924/quartic-high-cusp-strips/proof.md
+  - research/coord-20260924/quartic-high-cusp-strips/check.py
+  - research/coord-20260924/quartic-high-cusp-strips/check.json
+  - research/coord-20260924/quartic-high-cusp-strips/candidate.patch
+  - research/coord-20260924/quartic-high-cusp-strips/freeze.json
+  - research/coord-20260924/quartic-high-cusp-strips/review-luna-low/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

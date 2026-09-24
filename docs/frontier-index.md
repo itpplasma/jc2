@@ -35,7 +35,7 @@ For the `A4+2A2` profile, a separate reviewed low-degree theorem supplies exact 
 
 For the distinct `2A4+A2` profile, six reviewed exact anchors and the source quotient exclude `s=7,9,11,13,15,17`. Composed with the reviewed `s>=19` theorem, this excludes every odd `s>=7` at the same sole-active simple-critical smooth-contact contract. Other profiles and arbitrary source admission remain open.
 
-A separate reviewed all-order seed excludes the `A_(2a)+2A2` quartic source carrier at `s=2a+3` for every `a>=3`, under the same sole-active simple-critical smooth-contact contract. Four intermediate odd-degree strips through `2a+11` remain open; the reviewed high-degree theorem begins at `2a+13`.
+A reviewed polynomial-pencil extension now covers every odd `s>=2a+3` for the `A_(2a)+2A2` quartic source carrier, every `a>=3`, under the same sole-active simple-critical smooth-contact contract. Its collision-curve argument supplies nodal anchors in the four former intermediate strips; the previous minimal and high-degree theorems cover the ends. Other profiles and arbitrary source admission remain open.
 
 A reviewed marked-transport extension removes mutual transversality from the same-type coprime `R_k` source reduction when contacts have two smooth branches, no triple point, and distinct weighted ends. Only one component may be active in the actual source action. This is a reduction, not a union exclusion or a product theorem for the original complement.
 

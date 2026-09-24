@@ -195,17 +195,18 @@ at `s=19`, so every odd `s>=7` is covered for this profile. General
 quartic admission, other profiles, nonsimple critical points and
 multiple-active supports remain open.
 
-A further all-order seed theorem is independently reviewed for the
-`A_(2a)+2A2` sole-active simple-critical source carrier at the minimal
-odd degree `s=2a+3`, every `a>=3`. The explicit real seed is nodal for
-all `a`, and its exact-cusp coefficient locus has uniform rank, so the
-same marked original-source quotient excludes that entire unbounded
-minimal-degree family. The intervening odd degrees `s=2a+5` through
-`s=2a+11` remain open before the reviewed threshold `s=2a+13`.
-The next checkpoint is a uniform nodal anchor for those strips, with
-complex collisions and triple images checked exactly. Do not infer
-nodality from a small perturbation of the minimal-degree seed: new
-collisions can emerge near infinity.
+A further all-order theorem is now independently reviewed for the
+`A_(2a)+2A2` sole-active simple-critical source carrier at EVERY odd
+degree `s>=2a+3`, every `a>=3`. The explicit minimal-degree real seed
+extends through a two-term polynomial pencil: on both exact collision
+curves only finitely many parameter values cause tangencies, cusp
+degenerations or triple images, including near infinity. Each degree
+therefore has a real nodal anchor; connected marked transport and the
+same original-source smooth-contact quotient exclude the admitted
+source. The four former intermediate strips are closed at this scope.
+General quartic admission, other cusp profiles, nonsimple critical
+points and multiple-active supports remain open. Do not rescan this
+one-high-cusp profile without removing a stated source hypothesis.
 
 ## Work backward from the target
 
