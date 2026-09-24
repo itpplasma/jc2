@@ -1,0 +1,25 @@
+{
+  "base_commit": "a99d5e72bc0ca305f18965869800ec6827d91f5d",
+  "candidate": "row8c-m9-endpoint/subclaim-pencil/result.md",
+  "candidate_sha256": "125db6cc2ec6e621db9bf10560aa71fdf3f0d719bf1d6554f444ecd30b9e4f66",
+  "status": "FROZEN FOR INDEPENDENT REVIEW; no authority promotion",
+  "review_scope": "Check the coordinate reduction and cubic-fiber classification in the m=9 note; verify rational-third-component nonconstancy and submersion deductions; assess whether the claimed no-go is supported by its exact control, distinguishing a valid necessary condition from a full-premise refutation.",
+  "inputs": [
+    {
+      "path": "strategy-execution/ROW8C-MULTICHART-GLUING/result.md",
+      "sha256": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2"
+    },
+    {
+      "path": "strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md",
+      "sha256": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94"
+    },
+    {
+      "path": "strategy-execution/row8c-intersection-budget/result.md",
+      "sha256": "32a57d8e69e2dbb60f8a9f7f18ed26911e65fee8f2c7a1cc0a51bfe18e7205d0"
+    },
+    {
+      "path": "strategy-execution/row8c-intersection-budget/review-luna/review.md",
+      "sha256": "a8893a7c58969df4852a6c88ad44853c1ad416a5ebdb5fbced13da2e952ef116"
+    }
+  ]
+}

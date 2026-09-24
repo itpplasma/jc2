@@ -1,0 +1,60 @@
+{
+  "base_commit": "a99d5e72bc0ca305f18965869800ec6827d91f5d",
+  "candidate": "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md",
+  "candidate_sha256": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f",
+  "candidate_patch_sha256": "0d0bb86596275290d461d8ca2a6bf4e85b9c781433c54c99d3b4a0901814efd2",
+  "status": "INDEPENDENT-PASS-WITH-SCOPE; no authority promotion",
+  "result_class": "NARROWED; AUTHOR-PROOF",
+  "review_scope": "Audit the exact chart Jacobian order and the deduction ord_Mr g_r(P,Q)=3 under the actual-prime and birational-immersive restriction hypotheses; check the m=9 H-pencil specialization; verify the conditional cube-factorization contradiction; assess whether the note correctly limits the result and does not infer triplicity for all Gamma_3 intersections.",
+  "inputs": [
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md",
+      "sha256": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md",
+      "sha256": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md",
+      "sha256": "125db6cc2ec6e621db9bf10560aa71fdf3f0d719bf1d6554f444ecd30b9e4f66"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md",
+      "sha256": "62c8c6a198ae2c2e3c0a063fa1db82c8207956b8211f6db71ac70f7a4823b9e8"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/row8c-third-component-geometry/result.md",
+      "sha256": "73759b9fce18d08fe8323535364bd4360ba3afc312473b03803626825785e364"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/row8c-third-component-geometry/review-luna-low/review.md",
+      "sha256": "0cd88995106692784482d23efaad7dba5d1efd8684bbda6bc20a1b64b9fe6af7"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/row8c-intersection-budget/result.md",
+      "sha256": "32a57d8e69e2dbb60f8a9f7f18ed26911e65fee8f2c7a1cc0a51bfe18e7205d0"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/row8c-intersection-budget/review-luna/review.md",
+      "sha256": "a8893a7c58969df4852a6c88ad44853c1ad416a5ebdb5fbced13da2e952ef116"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-formal/displayed-scope.md",
+      "sha256": "fd81b69b4188948069f7f4b4a2bb404aa664b8612c6edc4699acf47db72ad887"
+    }
+  ],
+  "closest_control": "The reviewed two-cubic target control and the endpoint-local displayed-scope Laurent control; neither is a full-J original-plane Keller source. The source-intersection audit is the closest hostile control and retains the same missing divisor correspondence.",
+  "limits": [
+    "The order-three valuation is proved only for the two named actual first-exceptional primes.",
+    "No exhaustive list or order statement for every source branch over either critical cubic is derived.",
+    "No triplicity of the Gamma_3 intersection divisors follows, so the cube obstruction is conditional only.",
+    "No full-premise m=9 model, actual Keller source, m=9 exclusion, or unrestricted JC2 result is claimed."
+  ],
+  "review": {
+    "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md",
+    "sha256": "12592ab0f2eea378dda86015bbd1acf12527c9358f9a307f4ddebdff99b51d09",
+    "verdict": "PASS WITH SCOPE",
+    "first_bad_bridge": "None in the conditional argument; the exhaustive source-normalizer correspondence from all branches over the two critical fibers to Gamma_3 intersection divisors remains missing."
+  }
+}

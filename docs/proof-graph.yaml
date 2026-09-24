@@ -63,14 +63,27 @@ nodes:
   sharpness: L3
   wall: unknown
   statement: Exploit the actual m=7 or m=9 split-cubic restriction, with every active component retained.
-  boundary: Two values for contact do not make the entire source family finite. Excluding m=9 alone does not close the m=7 case or row 8c.
-  next_test: Determine the exact m=9 coefficient locus and a source-specific test; otherwise derive the missing source-to-Gamma3 divisor formula.
+  boundary: The m=9 pencil has only the two marked singular finite fibers, so its restriction to the rational third component is nonconstant. Full-J orders are three at the two named actual primes. The complete normalizer divisor formula leaves the map degree and all other local terms uncontrolled; m=9, m=7 and row 8c remain open.
+  evidence_refs:
+  - ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION
+  - ROW8C_M9_SOURCE_DIVISOR_ORDER
+  - ROW8C_M9_CORRESPONDENCE_AUDIT
+  next_test: Derive source-global constraints on the degree of each boundary map and every weighted local term in the complete Gamma3 divisor sum, or give a different source-specific m=9 consumer.
   output: research/coord-20260924/queue/contact
   files:
   - research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md
   - research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md
   - research/coord-20260924/strategy-execution/row8c-third-component-geometry/result.md
   - research/coord-20260924/strategy-execution/row8c-intersection-budget/review-luna/review.md
+  - research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md
+  - research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md
+  - research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-freeze.json
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/freeze.json
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-freeze.json
 - id: G14_ADMISSION
   status: OPEN
   sharpness: L2
@@ -88,14 +101,57 @@ nodes:
   sharpness: L3
   wall: unknown
   statement: Exclude or realize positive gradient-ideal order on a target-polar divisor of an actual Keller source.
-  boundary: G10b restricts the geometry but leaves restriction degrees and cross-branch compatibility unbounded. Surface noncriticality does not force restriction degree one.
-  next_test: Derive a same-source restriction-degree or cross-branch compatibility theorem that fails on the rational full-J control.
+  boundary: G10b leaves restriction degrees and cross-branch compatibility unbounded. A reviewed formal control shows that normalizer membership, the valuation norm, and the cited scalar ledger alone force no added polar restriction; completion divisors are not universal normalizer-membership valuations. This control is not a global normalizer or Keller source.
+  evidence_refs:
+  - UFC_NORMALIZER_COMPLETION_VALUATION_NOGO
+  next_test: Derive a source-specific relation between completion divisors and actual missing primes, or a same-source restriction-degree/cross-branch theorem that fails on the rational full-J control.
   output: research/coord-20260924/queue/ufc
   files:
   - research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/result.md
   - research/coord-20260924/strategy-execution/G10d-actual-source-boundary/result.md
   - research/coord-20260924/strategy-execution/G10d-actual-source-boundary/review-luna/review.md
   - research/coord-20260924/strategy-execution/G10c-leweber-residual/review-luna-v3/review.md
+  - research/coord-20260924/UFC-cross-component-gluing/result.md
+  - research/coord-20260924/UFC-cross-component-gluing/review-luna-low/review.md
+  - research/coord-20260924/UFC-cross-component-gluing/freeze.json
+  - research/coord-20260924/UFC-cross-component-gluing/candidate.patch
+- id: ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Classify the finite fibers of the split-face m=9 cubic pencil and its restriction to the distinct rational third component.
+  result: The two marked values 0 and -kappa are its only finite critical values; their fibers are irreducible nodal cubics, and every other finite fiber is a smooth irreducible genus-one cubic. Therefore H restricted to Gamma3 is nonconstant.
+  boundary: This does not identify the Gamma3 zero divisors with source-normalizer divisors or their multiplicities; m=9 and row 8c remain open.
+  review: research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md
+  files:
+  - research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md
+  - research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-freeze.json
+- id: ROW8C_M9_SOURCE_DIVISOR_ORDER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Determine the full-J orders of the two marked cubic equations at the named actual first-exceptional primes in the m=9 chart.
+  result: The exact chart Jacobian gives ord_M0 H(P,Q)=3 and ord_M1(H(P,Q)+kappa)=3. If every point multiplicity in both complete Gamma3 zero divisors were divisible by three, the two polynomial cube identities would contradict kappa nonzero and nonconstancy of H on Gamma3.
+  boundary: The order calculation covers only M0 and M1. No exhaustive correspondence proves the triplicity premise or excludes m=9.
+  review: research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md
+  files:
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/freeze.json
+- id: ROW8C_M9_CORRESPONDENCE_AUDIT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Write the complete finite-normalizer pullback divisor identity over Gamma3 and audit whether the two named order-three primes control it.
+  result: For each boundary prime B mapping dominantly to Gamma3, delta_B times the degree of H on Gamma3 equals the full weighted sum of local intersections with every source and missing divisor over each marked fiber. The M0 and M1 terms are multiples of three, but delta_B and the other terms are uncontrolled.
+  boundary: This exact accounting identity does not establish all-branch triplicity, an m=9 exclusion, or a Keller-source countermodel. The target-curve control is not an actual Keller source.
+  review: research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md
+  files:
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-freeze.json
+- id: UFC_NORMALIZER_COMPLETION_VALUATION_NOGO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether normalizer membership, the valuation norm and the cited G08/G10 scalar ledger force an additional polar-degree restriction.
+  result: A formal degree-two assignment satisfies the displayed scalar constraints, and the identity-automorphism control shows that completion divisors cannot be inserted as universal normalizer-membership valuations.
+  boundary: The assignment is not a global normalizer or Keller-pair realization. This retires only the scalar-plus-membership inference; a source-specific relation to actual missing primes remains open.
+  review: research/coord-20260924/UFC-cross-component-gluing/review-luna-low/review.md
+  files:
+  - research/coord-20260924/UFC-cross-component-gluing/result.md
+  - research/coord-20260924/UFC-cross-component-gluing/freeze.json
+  - research/coord-20260924/UFC-cross-component-gluing/candidate.patch
 - id: W16_INTEGRALITY
   status: OPEN
   sharpness: L2
