@@ -1,0 +1,15 @@
+{
+  "base_commit": "35d8834cee42a01a10e16f4c198dce18e12fa219",
+  "proof_sha256": "af8ed03720348af4e548d2b843382986cdf0196a4b9f142ffcdb0b495629f77e",
+  "patch_sha256": "d933dc1afd67aecad1ba0db2dfe30af6cc7daa1ae8bbc5ea48e2052dc2184cf2",
+  "dependencies": {
+    "research/coord-20260924/quartic-unbounded-marked-transport/proof.md": "4ed545d5e4d8f211d1215f11dda039e78a69575196511f69feb28e8cfb07a707",
+    "research/coord-20260924/quartic-unbounded-marked-transport/review-luna-low/review.md": "1c38ca4c4c12cbf4a64f032cad044076e6985b9f28be44d634553d53762e9686",
+    "research/coord-20260924/quartic-all-contact-source/proof.md": "ec3c318fbe6d8f4f6a233cbe3a9b3bc06b46e13878fda3567aa2f9a284011b6d",
+    "research/coord-20260924/quartic-all-contact-source/review-luna-low/review.md": "afa7b63082903bf3f94e78503faf16c50c7ade706ed6ba875876de46fd394a98",
+    "research/connector-20260923/multi-active-saturation/proof.md": "a69d636543c0633466ed9b95d8bd51c69d27df39edcfd27027b5bdd24766f313",
+    "research/connector-20260923/multi-active-saturation/review-luna/review.md": "164bac83509d7e11aefca123b0bb129ab2603732942ae4e69e8e794132cebe49"
+  },
+  "status": "AUTHOR-PROOF",
+  "new_claim": "Arbitrary positive three-cusp profile A_(2ai), odd s>=2sum(ai)+9: exact jet bundle, connected nodal locus, common marked frame, original-source smooth-contact exclusion."
+}

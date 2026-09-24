@@ -25,6 +25,8 @@ The odd-degree extension is now independently reviewed: for every odd `s>=17`, t
 
 A further reviewed original-source assembly now allows arbitrary smooth two-branch contacts in that sole-active quartic `A4+2A2` class, including repeated projection critical values and inactive complete-divisor decorations. It retains the same original finite normalizer and excludes the admitted class for every odd `s>=17`. Multiple-active supports, other cusp profiles and general row 8c remain open.
 
+The high-degree quartic source theorem has now been reviewed for any three isolated `A_(2a_i)` cusps with simple projection critical points and odd `s>=2∑a_i+9`, including arbitrary smooth two-branch other contacts. Exact cusp jets form a constant-rank bundle; real anchors and marked transport give the full-complement frame. General quartic admission, lower degrees and multiple-active supports remain open.
+
 A reviewed marked-transport extension removes mutual transversality from the same-type coprime `R_k` source reduction when contacts have two smooth branches, no triple point, and distinct weighted ends. Only one component may be active in the actual source action. This is a reduction, not a union exclusion or a product theorem for the original complement.
 
 Composed with the reviewed sole-active trigonal theorem, that reduction now excludes complete same-type coprime `(3,s)` unions with distinct weighted ends, two isolated `A_even` cusps per component and arbitrary smooth mutual contacts away from intrinsic singularities/triples. The original saturated source and all index-one omissions are retained. Mixed/coincident types and broader reducible supports remain open.

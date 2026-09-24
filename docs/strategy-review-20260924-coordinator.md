@@ -87,6 +87,11 @@ that composition has now passed fresh review, including repeated
 critical projection values. Move quartic work to other cusp profiles,
 lower degrees, or multiple-active supports. Do not rescan this closed
 simple-critical odd-degree `A4+2A2` source class.
+The high-degree arbitrary triple `A_(2a_i)` extension has now passed
+review at odd `s>=2∑a_i+9`, including smooth contacts. Focus next
+quartic work on lowering that degree bound for specific nonordinary
+profiles, on nonsimple projection critical points, or on multiple
+active components. A universal source admission is still unproved.
 
 The reviewed census-free multi-prime cusp budget now supersedes the
 mixed-index item-2 cases `[3,2]` and `[4,2]` at every degree on the

@@ -145,6 +145,17 @@ the entire admitted source subclass, including repeated projection
 critical values and inactive decorations. Other cusp profiles and
 arbitrary quartic source admission remain open.
 
+The high-degree quartic theorem now extends beyond `A4+2A2`: for
+any three positive cusp exponents `a1,a2,a3` and odd
+`s>=2(a1+a2+a3)+9`, a fresh review passes the constant-rank exact
+cusp-jet bundle, real nodal anchors, one marked four-meridian frame,
+and the original-source smooth-contact quotient. This excludes the
+sole-active simple-critical quartic carrier with three distinct
+isolated `A_(2a_i)` cusps and only smooth two-branch other contacts,
+allowing inactive decorations. Lower degrees, nonsimple critical
+points, other singularity types and arbitrary source admission remain
+open. The older all-ordinary cusp cases overlap reviewed exclusions.
+
 ## Work backward from the target
 
 For the original Keller pair, prove `C[P,Q]=C[x,y]`: recover both source

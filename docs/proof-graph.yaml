@@ -23569,6 +23569,33 @@ nodes:
   - research/coord-20260924/quartic-all-contact-source/sources.sha256
   - research/coord-20260924/quartic-all-contact-source/review-luna-low/review.md
 
+- id: C_20260924_R7_QUARTIC_ARBITRARY_EVEN_CUSP_TRIPLE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/quartic-arbitrary-cusp-profile/review-luna-low/review.md
+  lane: R7-COVERING
+  depends_on:
+  - C_20260924_R7_QUARTIC_ALL_ODD_NODAL_MARKED_FRAME
+  - C_20260924_R7_QUARTIC_ALL_ODD_SMOOTH_CONTACT_SOURCE_EXCLUSION
+  statement: >-
+    Extend the high-degree sole-active quartic exclusion to any three
+    isolated A_(2a_i) cusps at simple projection critical points, with
+    odd s>=2sum(a_i)+9 and only smooth two-branch other contacts.
+  result: >-
+    Exact cusp jets form a constant-rank vector bundle. Real Hermite
+    anchors and connected marked transport give one full-complement
+    four-meridian path frame. The original source action factors
+    through a nodal quotient and its positive saturated defect
+    contradicts the all-action frame inequality.
+  boundary: >-
+    Requires the displayed sole-active source admission. Lower degrees,
+    nonsimple p-critical points, multiple-active supports, row 8c
+    and unrestricted JC2 remain OPEN.
+  files:
+  - research/coord-20260924/quartic-arbitrary-cusp-profile/proof.md
+  - research/coord-20260924/quartic-arbitrary-cusp-profile/candidate.patch
+  - research/coord-20260924/quartic-arbitrary-cusp-profile/freeze.json
+  - research/coord-20260924/quartic-arbitrary-cusp-profile/review-luna-low/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
