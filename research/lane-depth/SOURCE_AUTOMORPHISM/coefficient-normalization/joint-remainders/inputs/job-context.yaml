@@ -1,0 +1,105 @@
+job:
+  task: Solve the compatibility condition for simultaneously normalizing both subleading
+    coefficients modulo the allowed shear subgroup.
+  id: SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders
+  lane: SOURCE_AUTOMORPHISM
+  package: coefficient-normalization
+  state: open
+  output: research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders
+lane_scope: Legal marked-source normalization as a supporting mechanism, not an independent
+  unrestricted inverse theorem.
+baseline: Long Jung words and the short D0 families are already classified. Named
+  D0/E/M residue preservation leaves exactly upper shears x->x+h(y), h(0)=0.
+package:
+  id: coefficient-normalization
+  target: Extend the reviewed subgroup normalization to a useful whole-pair selection
+    rule.
+  consumer: SOURCE_AUTOMORPHISM
+  falsifier: The selected shear lowers one coefficient but increases or invalidates
+    the other output or required marks.
+  boundary: Do not repeat the D0 or named-residue classification. Finite-jet preservation
+    and raw support width do not establish global marks or terminating normalization.
+contract:
+  model: Luna
+  inputs: Inherit lane parents, package inputs and consumer from the live proof graph;
+    read their exact proof/review files. Baseline is a screening pin, not permission
+    to ignore newer evidence. Freeze exact sources before dispatch.
+  ownership: One job owns output_prefix/LANE/PACKAGE/JOB. Children/reviewers return
+    artifacts and never push; the Luna lead synthesizes siblings and may fast-forward
+    push coherent checkpoints only inside its owned PACKAGE subtree. The controller
+    alone edits allocation/lifecycle/shared proof state. Do not edit another worker
+    output.
+  git_policy: Leads should push useful proved, narrowed, blocked and scoped no-go
+    checkpoints promptly rather than wait for lane completion. Refresh main before
+    every push; if it advanced, reconcile on the new head and retry. Never force,
+    reset, create a stale-tree overwrite or use a merge commit merely to resolve a
+    concurrent writer.
+  success: Return a proof, scoped counterexample, genuinely narrowed residual, or
+    precise blocked mechanism, with the exact source, full derivation/certificate,
+    consumer and review boundary. No parent closure from job completion.
+  failure: Record first invalid implication, information removed, repair, sharpness
+    before/after, and a distinct next mechanism. Two materially different reviewed
+    failures including repair qualify a package for exhaustion assessment, not automatic
+    Astra.
+  continuation: Keep the stable job ID while sharpening. After review, deepen the
+    same residual using the new constraint; fill idle slots from other same-lane jobs,
+    then soft-spill. A next-test refinement is local Luna renewal, not portfolio replenishment.
+  review: Proof production and independent audit must use different Luna contexts/lineages.
+    An audit needs a frozen artifact; until one exists, execute an independent derivation
+    or falsifier, never claim a review of absent work.
+  parallelism: Jobs share frozen inputs, not unproved sibling conclusions. Each may
+    independently derive its necessary lemmas. Add explicit after/requires gates before
+    consuming a sibling result. Do not duplicate another claimed task merely to fill
+    49 slots.
+  limits: Respect observed harness/compute caps. Always attempt useful occupancy of
+    seven leads with seven children each; report underfill and blocked gates. Counts
+    are work proposals, never running-agent evidence.
+  refresh: On every dispatch compare current scoped evidence with this job. Retire
+    or narrow completed targets immediately; adding a short covered_by scope-accepted
+    gate is allowed. Never repeat a completed result to preserve queue size.
+readiness:
+  id: SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders
+  lane: SOURCE_AUTOMORPHISM
+  package: coefficient-normalization
+  runnable: true
+  blocked_by: []
+  state: open
+  output: research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders
+refill_evidence_pin: 608cbe36ec7d0fa6b5958ff065f3b2368058a3eb
+current_graph_context:
+- id: SOURCE_AUTOMORPHISM
+  status: OPEN
+  sharpness: L2
+  statement: Find a legal all-word source normalization with a decreasing invariant
+    and full mark preservation.
+  boundary: The reviewed upper-shear packet gives a full-J-preserving subgroup normal
+    form and shows raw support width can grow while its displayed finite marked chart
+    jet is retained. Reviewed exact D0 valuations exclude every reduced alternating
+    Jung word of syllable length at least three with affine factors outside S and
+    nonlinear triangular factors. The coefficient-complete short-word classification,
+    followed by a reviewed D0/E/M residue audit, leaves exactly the upper shears x->x+h(y),
+    h(0)=0, among its four named-residue survivor families. Additional global marks,
+    the full marked stabilizer, and a terminating all-word reduction remain open.
+  next_test: Identify any additional coordinate-bound global marks required by the
+    proposed normalization and test the surviving upper-shear family against them;
+    then prove a legal selection rule with a strictly decreasing whole-pair invariant.
+    Named D0/E/M residues alone do not select a unique representative.
+  evidence_refs:
+  - SOURCE_MARKED_SHEAR_SUBGROUP
+  - SOURCE_AUTO_AFFINE_FACTOR_D0
+  - SOURCE_AUTO_AFF_TRI_AFF_D0
+  - SOURCE_AUTO_LONGER_WORDS_D0
+  - SOURCE_AUTO_SHORT_WORDS_D0
+  - SOURCE_AUTO_SHORT_MARKED_RESIDUES
+  primary_sources:
+  - STAFFORD_PATTERN
+  files:
+  - research/connector-20260924/marked-shear-normal-form/proof.md
+  - research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md
+  - research/coord-20260924/marked-shear-normal-form/review-luna-max/check_review.py
+  output: research/coord-20260924/queue/source-normalization
+  source_ref: working-tree
+instruction: Reconcile newer scoped evidence first; subtract completed work, freeze
+  exact inputs at dispatch, then execute only this capsule. No parent promotion without
+  independent scope-matched review.
+

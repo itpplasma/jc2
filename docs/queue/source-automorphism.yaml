@@ -36,8 +36,14 @@ packages:
       every newly specified mark.
     subleading-q: Independently normalize the subleading x coefficient of Q and compare its permitted shear with
       the P choice.
-    joint-remainders: Solve the compatibility condition for simultaneously normalizing both subleading coefficients
-      modulo the allowed shear subgroup.
+    joint-remainders:
+      task: Solve the compatibility condition for simultaneously normalizing both subleading coefficients modulo the allowed shear subgroup.
+      state: done
+      result: research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/result.md
+      freeze: research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/freeze.json
+      review: research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/review-luna-max/review.md
+      evidence_refs: [SOURCE_AUTO_JOINT_REMAINDER_NORMALIZATION]
+      next_test: Apply the joint normalization only after pinning the actual finite-jet cutoff; then test full-chart/global marks and a separate decreasing whole-pair invariant.
     higher-coefficients: Determine how the joint normalization affects the next lower x coefficients and whether
       a recursive normalization is lawful.
     constant-term: Treat the h(0)=0 constraint exactly when Euclidean division proposes a nonzero constant translation.

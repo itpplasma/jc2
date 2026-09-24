@@ -1,0 +1,23 @@
+files:
+- working-tree:research/connector-20260924/marked-shear-normal-form/proof.md
+- working-tree:research/coord-20260924/marked-shear-normal-form/review-luna-max/check_review.py
+- working-tree:research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md
+- working-tree:research/coord-20260924/queue/source-normalization/aff-tri-aff/freeze.json
+- working-tree:research/coord-20260924/queue/source-normalization/aff-tri-aff/result.md
+- working-tree:research/coord-20260924/queue/source-normalization/aff-tri-aff/review-luna/review.md
+- working-tree:research/coord-20260924/queue/source-normalization/full-marked-short-survivors/candidate.patch
+- working-tree:research/coord-20260924/queue/source-normalization/full-marked-short-survivors/freeze.json
+- working-tree:research/coord-20260924/queue/source-normalization/full-marked-short-survivors/result.md
+- working-tree:research/coord-20260924/queue/source-normalization/full-marked-short-survivors/review-luna-low/review.md
+- working-tree:research/coord-20260924/queue/source-normalization/longer-words/candidate.patch
+- working-tree:research/coord-20260924/queue/source-normalization/longer-words/freeze.json
+- working-tree:research/coord-20260924/queue/source-normalization/longer-words/result.md
+- working-tree:research/coord-20260924/queue/source-normalization/longer-words/review-luna-low-rerun/review.md
+- working-tree:research/coord-20260924/queue/source-normalization/one-affine-factor/freeze.json
+- working-tree:research/coord-20260924/queue/source-normalization/one-affine-factor/result.md
+- working-tree:research/coord-20260924/queue/source-normalization/one-affine-factor/review-luna/review.md
+- working-tree:research/coord-20260924/queue/source-normalization/short-words/candidate.patch
+- working-tree:research/coord-20260924/queue/source-normalization/short-words/freeze.json
+- working-tree:research/coord-20260924/queue/source-normalization/short-words/result.md
+- working-tree:research/coord-20260924/queue/source-normalization/short-words/review-luna/review.md
+proof_certificate: false

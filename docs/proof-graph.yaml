@@ -829,16 +829,21 @@ nodes:
     affine factors outside S and nonlinear triangular factors. The
     coefficient-complete short-word classification, followed by a reviewed
     D0/E/M residue audit, leaves exactly the upper shears x->x+h(y), h(0)=0,
-    among its four named-residue survivor families. Additional global marks,
-    the full marked stabilizer, and a terminating all-word reduction remain
-    open.
+    among its four named-residue survivor families. An independently reviewed
+    full-J lemma now makes one high-tail shear normalize both subleading
+    x-coefficients, with the (1,1) degree pair handled at cutoff N>=2.
+    Additional global marks, the full marked stabilizer, and a terminating
+    all-word reduction remain open.
   statement: Find a legal all-word source normalization with a decreasing invariant and full mark preservation.
   next_test: Identify any additional coordinate-bound global marks required by the proposed normalization and test the surviving upper-shear family against them; then prove a legal selection rule with a strictly decreasing whole-pair invariant. Named D0/E/M residues alone do not select a unique representative.
   files:
   - research/connector-20260924/marked-shear-normal-form/proof.md
   - research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md
   - research/coord-20260924/marked-shear-normal-form/review-luna-max/check_review.py
-  evidence_refs: [SOURCE_MARKED_SHEAR_SUBGROUP, SOURCE_AUTO_AFFINE_FACTOR_D0, SOURCE_AUTO_AFF_TRI_AFF_D0, SOURCE_AUTO_LONGER_WORDS_D0, SOURCE_AUTO_SHORT_WORDS_D0, SOURCE_AUTO_SHORT_MARKED_RESIDUES]
+  - research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/result.md
+  - research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/freeze.json
+  - research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/review-luna-max/review.md
+  evidence_refs: [SOURCE_MARKED_SHEAR_SUBGROUP, SOURCE_AUTO_JOINT_REMAINDER_NORMALIZATION, SOURCE_AUTO_AFFINE_FACTOR_D0, SOURCE_AUTO_AFF_TRI_AFF_D0, SOURCE_AUTO_LONGER_WORDS_D0, SOURCE_AUTO_SHORT_WORDS_D0, SOURCE_AUTO_SHORT_MARKED_RESIDUES]
   output: research/coord-20260924/queue/source-normalization
   primary_sources: [STAFFORD_PATTERN]
 - id: SOURCE_AUTO_AFFINE_FACTOR_D0
@@ -914,6 +919,28 @@ nodes:
   - research/connector-20260924/marked-shear-normal-form/proof.md
   - research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md
   - research/coord-20260924/marked-shear-normal-form/review-luna-max/check_review.py
+- id: SOURCE_AUTO_JOINT_REMAINDER_NORMALIZATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Prove that the full constant-Jacobian coefficient equations allow one legal high-tail shear to normalize both outputs' subleading x-coefficient quotients.
+  result: For positive x-degrees d,e with d+e>=3, the top two Jacobian coefficient identities force the polynomial parts of the normalized subleading-coefficient difference to be constant (zero when a_d is nonconstant); hence both high tails agree. For (d,e)=(1,1), the quotient difference is affine, so every cutoff N>=2 works and N=1 fails. Zero-x-degree cases reduce to a single quotient. The common shear preserves any prescribed finite marked-chart jet once its cutoff is high enough.
+  boundary: This is a lawful source-coordinate shear result for an existing full-J polynomial pair, modulo the specified high-tail subgroup. It does not preserve every unlisted full-chart or global mark, classify the full marked stabilizer, produce a decreasing all-word normalization, or imply a source bound or JC2 conclusion.
+  next_test: Determine whether the full formal chart or another exact global mark is required by the consuming normalization theorem, and identify a legal whole-pair selection or termination invariant beyond simultaneous subleading-coefficient normalization.
+  consumer: SOURCE_AUTOMORPHISM
+  evidence_refs: [SOURCE_MARKED_SHEAR_SUBGROUP]
+  review: research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/review-luna-max/review.md
+  files:
+  - research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/result.md
+  - research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/candidate.patch
+  - research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/freeze.json
+  - research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/inputs/SHA256SUMS
+  - research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/inputs/job-context.yaml
+  - research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/inputs/node-context.txt
+  - research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/review-luna-max/prompt.md
+  - research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/review-luna-max/review.md
+  - research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/review-luna-max/events.jsonl
+  - research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/review-luna-max/stream.log
+  - research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/review-luna-max/run.log
+  - research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/review-luna-max/run.log.stderr
 - id: NEWTON_LINK
   status: OPEN
   sharpness: L2
