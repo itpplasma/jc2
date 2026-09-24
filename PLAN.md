@@ -156,6 +156,15 @@ allowing inactive decorations. Lower degrees, nonsimple critical
 points, other singularity types and arbitrary source admission remain
 open. The older all-ordinary cusp cases overlap reviewed exclusions.
 
+The low-degree `A4+2A2` gap is now closed at the same source contract.
+Fresh Luna review passes exact nodal anchors for
+`s=7,9,11,13,15` and the variable-`p,q` marked quotient for smooth
+two-branch contacts in precisely those five degrees. Together with
+the reviewed `s>=17` result, this excludes the sole-active
+simple-critical `A4+2A2` carrier for every odd `s>=7`, including
+inactive decorations. The review states the five-degree scope
+explicitly; no arbitrary quartic source admission follows.
+
 ## Work backward from the target
 
 For the original Keller pair, prove `C[P,Q]=C[x,y]`: recover both source

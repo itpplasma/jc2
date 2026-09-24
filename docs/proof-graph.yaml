@@ -23596,6 +23596,36 @@ nodes:
   - research/coord-20260924/quartic-arbitrary-cusp-profile/freeze.json
   - research/coord-20260924/quartic-arbitrary-cusp-profile/review-luna-low/review.md
 
+- id: C_20260924_R7_QUARTIC_LOW_DEGREE_A4_A2_A2_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/quartic-low-degree-a4/review-luna-low/review.md
+  lane: R7-COVERING
+  depends_on:
+  - C_20260924_R7_QUARTIC_ALL_ODD_NODAL_MARKED_FRAME
+  - C_20260924_R7_QUARTIC_ALL_ODD_SMOOTH_CONTACT_SOURCE_EXCLUSION
+  statement: >-
+    Remove the high-degree threshold for sole-active simple-critical
+    quartic A4+2A2 sources at s=7,9,11,13,15, allowing smooth
+    two-branch other finite contacts.
+  result: >-
+    Exact nodal anchors have 5,8,11,14,17 nodes. Their irreducible
+    exact-cusp coefficient loci transport one marked four-meridian
+    frame. Varying both p and q nodalizes original contacts in one
+    marked quotient; original branch separation and saturation give
+    the same defect contradiction.
+  boundary: >-
+    Source-contact conclusion applies precisely at the five displayed
+    degrees under the imported sole-active source contract. Together
+    with the high-degree result it covers odd s>=7 for A4+2A2, not
+    other cusp profiles, arbitrary admission, row 8c or JC2.
+  files:
+  - research/coord-20260924/quartic-low-degree-a4/proof.md
+  - research/coord-20260924/quartic-low-degree-a4/check.py
+  - research/coord-20260924/quartic-low-degree-a4/check.json
+  - research/coord-20260924/quartic-low-degree-a4/candidate.patch
+  - research/coord-20260924/quartic-low-degree-a4/freeze.json
+  - research/coord-20260924/quartic-low-degree-a4/review-luna-low/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

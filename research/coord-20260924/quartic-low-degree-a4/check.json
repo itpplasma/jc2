@@ -1,0 +1,87 @@
+[
+  {
+    "s": 7,
+    "q": "4*t**7/7 - 4*t**5/5",
+    "complement_factor": "-(u - 2)*(u + 2)*(5*u**4 + 16*u**2 - 4)/70",
+    "opposite_factor": "4*y/7 - 4/5",
+    "nodes": 5,
+    "checks": {
+      "complement_squarefree": true,
+      "no_complement_diagonal": true,
+      "no_complement_u0": true,
+      "opposite_simple": true,
+      "opposite_away_cusps": true,
+      "no_triple": true,
+      "cusp_A2": true,
+      "cusp_A4": true
+    }
+  },
+  {
+    "s": 9,
+    "q": "4*t**9/9 - 4*t**5/5",
+    "complement_factor": "(u - 2)*(u + 2)*(5*u**6 - 60*u**4 - 84*u**2 + 16)/180",
+    "opposite_factor": "4*y**2/9 - 4/5",
+    "nodes": 8,
+    "checks": {
+      "complement_squarefree": true,
+      "no_complement_diagonal": true,
+      "no_complement_u0": true,
+      "opposite_simple": true,
+      "opposite_away_cusps": true,
+      "no_triple": true,
+      "cusp_A2": true,
+      "cusp_A4": true
+    }
+  },
+  {
+    "s": 11,
+    "q": "4*t**11/11 - 4*t**9/9 + 4*t**7/7 - 4*t**5/5",
+    "complement_factor": "(u - 2)*(u + 2)*(315*u**8 + 1120*u**6 - 17940*u**4 - 13056*u**2 + 2144)/27720",
+    "opposite_factor": "4*y**3/11 - 4*y**2/9 + 4*y/7 - 4/5",
+    "nodes": 11,
+    "checks": {
+      "complement_squarefree": true,
+      "no_complement_diagonal": true,
+      "no_complement_u0": true,
+      "opposite_simple": true,
+      "opposite_away_cusps": true,
+      "no_triple": true,
+      "cusp_A2": true,
+      "cusp_A4": true
+    }
+  },
+  {
+    "s": 13,
+    "q": "4*t**13/13 - 4*t**11/11 + 4*t**7/7 - 4*t**5/5",
+    "complement_factor": "-(u - 2)*(u + 2)*(385*u**10 - 6790*u**8 + 7000*u**6 + 86920*u**4 + 37904*u**2 - 5696)/80080",
+    "opposite_factor": "4*y**4/13 - 4*y**3/11 + 4*y/7 - 4/5",
+    "nodes": 14,
+    "checks": {
+      "complement_squarefree": true,
+      "no_complement_diagonal": true,
+      "no_complement_u0": true,
+      "opposite_simple": true,
+      "opposite_away_cusps": true,
+      "no_triple": true,
+      "cusp_A2": true,
+      "cusp_A4": true
+    }
+  },
+  {
+    "s": 15,
+    "q": "4*t**15/15 - 4*t**13/13 + 4*t**7/7 - 4*t**5/5",
+    "complement_factor": "-(u - 2)*(u + 2)*(91*u**12 + 336*u**10 - 12180*u**8 + 24640*u**6 + 72000*u**4 + 20736*u**2 - 2944)/43680",
+    "opposite_factor": "4*y**5/15 - 4*y**4/13 + 4*y/7 - 4/5",
+    "nodes": 17,
+    "checks": {
+      "complement_squarefree": true,
+      "no_complement_diagonal": true,
+      "no_complement_u0": true,
+      "opposite_simple": true,
+      "opposite_away_cusps": true,
+      "no_triple": true,
+      "cusp_A2": true,
+      "cusp_A4": true
+    }
+  }
+]

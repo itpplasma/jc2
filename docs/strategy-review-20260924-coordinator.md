@@ -87,6 +87,14 @@ that composition has now passed fresh review, including repeated
 critical projection values. Move quartic work to other cusp profiles,
 lower degrees, or multiple-active supports. Do not rescan this closed
 simple-critical odd-degree `A4+2A2` source class.
+
+The reviewed low-degree `A4+2A2` theorem supplies exact nodal anchors
+and a variable-`p,q` source quotient at `s=7,9,11,13,15`.
+Together with the high-degree result, this closes the admitted
+simple-critical sole-active `A4+2A2` carrier for every odd `s>=7`.
+Use a different cusp profile or remove a genuinely missing source
+hypothesis before assigning more quartic work.
+
 The high-degree arbitrary triple `A_(2a_i)` extension has now passed
 review at odd `s>=2∑a_i+9`, including smooth contacts. Focus next
 quartic work on lowering that degree bound for specific nonordinary
