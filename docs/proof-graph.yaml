@@ -394,7 +394,7 @@ nodes:
   statement: Determine the finite-target ramification support of the retained m=9 primes through the marked simple roots and test whether Riemann-Hurwitz separates the same-prime and distinct-prime cases.
   result: On every normalization branch of a retained B whose center lies in the original plane X, q_B is unramified, including branchwise over singular target-curve points. Finite-target branching is supported only over points centered outside X; removing their image gives a finite etale cover of degree delta_B. The two marked index-three points cost four ramification units on one B or two on each of two B_i. Since delta_B>=3, Riemann-Hurwitz permits both cases.
   boundary: This is a retained-prime theorem and an exact no-go for the RH-only consumer. It gives no distinction between B_0=B_1 and B_0!=B_1, no global mu bound, and no m=9, row-8c, or JC2 exclusion.
-  next_test: Use simultaneous original-source polynomiality or a complete residue-map constraint, including all finite-boundary and infinity terms, to distinguish or exclude the surviving retained-prime profiles.
+  next_test: A reviewed two-curve construction satisfies any prescribed finite-order Jacobian congruence while matching both marked restrictions, so fixed finite jets and curve-level conormal data alone do not distinguish the retained profiles. Use the actual full normalizer, all source branches, and exact J=1 on the whole plane.
   review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-low/review.md
   evidence_refs: [ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M9_SOURCE_BOUNDARY_RH]
   files:
@@ -402,6 +402,24 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/candidate-etale-branching.patch
   - research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/freeze-etale-branching-20260924.json
   - research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-low/review.md
+- id: ROW8C_M9_FINITE_ORDER_POLYNOMIAL_LIFT_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether the two marked retained-root restrictions, shared target-curve equation, and any fixed finite-order transverse Jacobian condition force a polynomial extension obstruction.
+  result: For two smooth disjoint model curves C_i=(x^3y^2=c_i), one ambient polynomial pair can realize both marked normalized output restrictions and the shared target equation while satisfying J(P_N,Q_N)=1 modulo (h_0h_1)^N for every finite N. The unit-ideal correction gives a compatible formal pair in the completion, not an exact polynomial pair with J=1 globally.
+  boundary: This is a finite-jet control on model curves with the required coordinate orders, not the actual M_i, retained B_i, complete finite normalizer, other primes, or a Keller source. It refutes only fixed finite-jet/curve-restriction obstructions; no m=9, row-8c, or JC2 exclusion follows.
+  next_test: Any stronger obstruction must use the actual finite normalizer and all source branches, or an exact whole-plane Jacobian identity; a polynomial pair satisfying the exact extension conditions here would itself be a JC2 counterexample-level object.
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/review-luna-low/review.md
+  evidence_refs: [ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_RETAINED_BRANCH_SUPPORT]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/source-pins.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/verify.py
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/verification.txt
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/children/plane-curve/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/children/two-output-ring/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/review-luna-low/review.md
 - id: ROW8C_M9_SPLIT_PRIME_LEDGER
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test whether the full m=9 root/contact/Riemann-Hurwitz equations permit the two selected simple-root incidences on separate degree-three curve slots, while keeping the actual-prime and retained/missing distinction explicit.

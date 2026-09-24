@@ -122,8 +122,14 @@ packages:
       their simultaneous prime assignments are realizable.
     pencil-sections: Test whether the actual B restrictions define sections or multisections of the resolved elliptic
       pencil; prove the entrance before using height or intersection bounds.
-    source-polynomiality: Derive a whole-A2 polynomial extension obstruction for a general surviving incidence profile,
-      retaining both source outputs rather than target equations alone.
+    source-polynomiality:
+      task: The reviewed two-curve lift realizes both marked output restrictions and J≡1 modulo (h0*h1)^N for every finite N. Fixed finite-jet and curve-only tests therefore do not exclude the retained-root pattern. Seek a source-global obstruction using the actual finite normalizer, all branches, and exact J=1 on the whole plane.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/review-luna-low/review.md
+      evidence_refs: [ROW8C_M9_FINITE_ORDER_POLYNOMIAL_LIFT_CONTROL]
+      next_test: Require the actual M_i/B_i incidence and every retained, missing, and exceptional normalizer branch. Do not retry finite-order Jacobian matching, curve-only polynomiality, or local conormal conditions without new source-wide information.
     profile-exhaustion:
       task: The complete ledger leaves actual root-by-root incidence or a source-valid bound on the full weighted contact capacity as the residual. Advance only with an actual-source condition not already contained in the degree-two equation-level control.
       state: narrowed

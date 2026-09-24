@@ -1,0 +1,31 @@
+{
+  "task": "ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality",
+  "base_commit": "7cbec3cf9e09ff3fbeab7935191d982dea2bfb44",
+  "origin_main_at_dispatch": "7cbec3cf9e09ff3fbeab7935191d982dea2bfb44",
+  "disposition": "NARROWED / OPEN",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/result.md",
+    "sha256": "39daebf147889f1d8d3ac5893af6e1662fcce168928540c3ed4e7b5d108febac"
+  },
+  "candidate_patch": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/candidate.patch",
+    "sha256": "ff86762e82fb7f5b7c3d9af21470bb3a3c2acd1e2af1a407928e96509ef06b4e"
+  },
+  "supporting_replay": {
+    "script": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/verify.py",
+    "script_sha256": "0fe12b393e5031218e71ea2b23361f3556569360279c538f7f0c0b9ebdb57a4e",
+    "output": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/verification.txt",
+    "output_sha256": "53d65e426f88f3fd6dda6337fc2b602564db584187a4402d29edcf9e8d3c9dd8",
+    "command": "python3 research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/verify.py",
+    "result": "PASS; exact symbolic restriction, coefficient, unit-ideal, and one-curve determinant identities",
+    "limitation": "Replay checks displayed identities only; the induction is proved in result.md."
+  },
+  "source_pins": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/source-pins.json",
+    "sha256": "292dc92975c0385bd8617df225876272fae64d430efe6c31ca2bbd4fbea81a16",
+    "count": 17
+  },
+  "scope": "A two-curve model realizes the retained m=9 marked root pattern, both normalized target coordinates, the shared curve equation, and arbitrary finite-order Jacobian congruence. No actual finite-normalizer realization or m=9/JC2 exclusion.",
+  "review_state": "awaiting independent Luna review outside authoring lineage",
+  "base_input_policy": "Input digests refer to committed blobs at base_commit; controller worktree authority edits are excluded."
+}
