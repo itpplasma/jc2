@@ -316,8 +316,14 @@ packages:
       next_test: Compare the full-fiber trace sections with each normalized-branch dualizing module, retaining conductor and infinity corrections.
     conductor-saturation: Test saturation of the complete marked conductor ideal, retaining its local excess lengths;
       do not use the exhausted ordinary W16 conductor route.
-    logarithmic-residue: Derive a branch-labelled logarithmic residue relation involving both outputs and every
-      B prime; compare it against the existing scalar controls.
+    logarithmic-residue:
+      task: Derive a branch-labelled logarithmic residue relation involving both outputs and every B prime; compare it against the existing scalar controls.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/logarithmic-residue/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/logarithmic-residue/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/logarithmic-residue/review-luna-low/review.md
+      evidence_refs: [ROW8C_LOGARITHMIC_RESIDUE_IDENTITY]
+      next_test: A non-pullback weight must be derived from one original source with all branch values and local principal parts, including infinity; reject any weighted sum that reduces to the existing degree ledger.
     shared-application: Test each proposed joint invariant on both the m7 off-line residual and the m9 split-prime
       profile, identifying a precise noncircular consumer.
 - id: geometry-scope

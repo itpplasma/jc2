@@ -1005,7 +1005,7 @@ nodes:
   output: research/coord-20260924/queue/normalizer-divisors
   subtasks: Luna lead owns the complete map; optional separate residue-map lemma, local conductor correction and hostile normalization controls. Fresh review before any source-bound use.
   reopen_or_stop: No further packet proving only the correspondence, norm identity or scalar degree balance. Continue only with new control of residue maps/local terms beyond the concurrent audit.
-  evidence_refs: [ROW8C_M9_CORRESPONDENCE_AUDIT, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL, ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION, ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST, ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY, ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET, ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO, ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION, ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL, ROW8C_M9_RELATIVE_AMPLE_CAPACITY_NOGO, ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER, ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL, ROW8C_M9_RETAINED_BRANCH_SUPPORT, ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_NATURAL_RELATIVE_PICARD_NO_GO, ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE]
+  evidence_refs: [ROW8C_M9_CORRESPONDENCE_AUDIT, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL, ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION, ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST, ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY, ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET, ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO, ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION, ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL, ROW8C_M9_RELATIVE_AMPLE_CAPACITY_NOGO, ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER, ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL, ROW8C_M9_RETAINED_BRANCH_SUPPORT, ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_NATURAL_RELATIVE_PICARD_NO_GO, ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE, ROW8C_LOGARITHMIC_RESIDUE_IDENTITY]
 - id: ROW8C_M7_SOURCE_NORMALIZER_BUDGET
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Derive the m=7 same-source marked-cubic difference, complete finite-normalizer pullback ledger, and positive-xy capacity bound in the exact reviewed carrier.
@@ -1089,6 +1089,21 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/candidate.patch
   - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/review-luna-low/review.md
+- id: ROW8C_LOGARITHMIC_RESIDUE_IDENTITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether branch-labelled logarithmic residues for both output divisors add a source restriction beyond the complete m=7 and m=9 prime ledgers.
+  result: For every actual prime B over Gamma_3, the residue of dlog(h_1/h_0) is the signed order difference of the complete branch divisors, including the full infinity fiber. Finite and infinity residues cancel separately to the existing per-prime degree identity; multiplying by epsilon_B and summing over all actual primes remains zero.
+  boundary: The identity preserves every root, branch, prime, and infinity term but gives no new source bound. Target-pullback weights reduce to target residue data already represented by degree ledgers. A source-dependent non-pullback weight needs the full same-source local principal parts at every point, including infinity. All 21 listed inputs match the frozen base; the auxiliary aggregate pin-set digest is not reproducible by the reviewer and is not used as proof evidence.
+  next_test: For a non-pullback weight, derive its branch values and complete local principal parts from one original Keller source, including infinity, and show the resulting residue relation is not already the degree/principal-divisor ledger; then test the relation on both m=7 and m=9 carriers.
+  consumer: NORMALIZER_DIVISOR_BRIDGE
+  evidence_refs: [ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY]
+  review: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/logarithmic-residue/review-luna-low/review.md
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/logarithmic-residue/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/logarithmic-residue/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/logarithmic-residue/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/logarithmic-residue/source-pins.json
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/logarithmic-residue/review-luna-low/review.md
 - id: ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Establish finite flatness of the actual finite normalizer and compare the full-fiber dualizing/codifferent data after base change to a marked curve.
