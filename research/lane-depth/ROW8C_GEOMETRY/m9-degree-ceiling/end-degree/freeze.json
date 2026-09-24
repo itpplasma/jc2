@@ -1,0 +1,46 @@
+{
+  "package": "ROW8C_GEOMETRY/m9-degree-ceiling/end-degree",
+  "base_commit": "c7d7950fdd6eccfa2a38188d3ba29fce98efb0cb",
+  "candidate": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/result.md",
+  "candidate_sha256": "3a4c9c866c67fc5eb8da237986f68ac5d890ed5eda9b74e90c865c2530183a3e",
+  "candidate_patch_sha256": "fab244ee554637fe8bdb3c45359d7f2b58831ed9400acfa8f4488113ef357aaa",
+  "inputs": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-pins.json",
+      "sha256": "695bd7e5b5ab99b059ecbae98970b93a9b8ef382716abd7c24ab4766219b86fe"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/result.md",
+      "sha256": "5b5c52630de62ecfe21ad8ae730d73c608532bcec4f6d451d5b557d951b1e672"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/result.md",
+      "sha256": "7f5abb82833145cdd05c662726f5191bd4f57ac94bad90f926e31ae4525f8ee1"
+    },
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md",
+      "sha256": "125db6cc2ec6e621db9bf10560aa71fdf3f0d719bf1d6554f444ecd30b9e4f66"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md",
+      "sha256": "62c8c6a198ae2c2e3c0a063fa1db82c8207956b8211f6db71ac70f7a4823b9e8"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G07-open-surface-pair/result.md",
+      "sha256": "f8efc0ac675f9684f49f044104e8982f49077f2ce085079240389cbbac0b27ca"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G07-open-surface-pair/review-luna-low/review.md",
+      "sha256": "d428650c2b93b8c63679ec9921ff48c634a719d05ecc3bdbf125562d62957fc5"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G07-open-surface-pair/input-freeze.json",
+      "sha256": "5280c947a017b77c161d5e1d28b6aa963f9601ba45ff79763b28259d8edd62c3"
+    }
+  ],
+  "disposition": "NARROWED source-level identity; not an upper bound or source counterexample."
+}

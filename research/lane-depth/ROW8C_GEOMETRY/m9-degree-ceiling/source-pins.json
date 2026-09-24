@@ -75,6 +75,6 @@
       "sha256": "4440acc1ae319adecaae0a766edaba264d9bca7066185bfede5264e2e1fc7a34"
     }
   ],
-  "result_sha256": "7bcf2afdf9dacdf2a63aed63410dd0bd76398b099554224175e785cdf3522888",
-  "scope": "Source-boundary RH, source-Jacobian incidence, complete all-root curve ledger, split-prime source cost, and closest curve/prime-admission controls."
+  "result_sha256": "5b5c52630de62ecfe21ad8ae730d73c608532bcec4f6d451d5b557d951b1e672",
+  "scope": "Source-boundary RH, source-Jacobian incidence, complete all-root curve ledger, split-prime source cost, projective end-degree identity, and closest curve/prime-admission controls."
 }

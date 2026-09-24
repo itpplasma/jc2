@@ -71,6 +71,23 @@ raises each actual marked prime's cost to \(\epsilon_B\delta_B\ge12\),
 but adds no upper estimate. The target-only rational-map control likewise
 cannot be promoted to a source.
 
+The distinct projective end-degree check gives a source-level identity on a
+generic smooth elliptic member \(E_c=(H=c)\) of the target pencil. If
+\(s_c=|D\cap E_c|\) for the complete nonproper set, and the normalized
+components of its finite étale source cover have total genus \(G_c\),
+component count \(n_c\), and all removed ends \(r_c\), then
+\(\mu(1+s_c)=2G_c+r_c-2n_c\). All four generic points
+\(E_c\cap\Gamma_3\) contribute
+\(4\sum_{w\mid v_3}(\epsilon_w-1)\delta_w\) to the compactified curve
+ramification. If both distinct marked degree-three primes are actual, this
+conditional contribution is at least
+\(4\cdot2\cdot3\cdot(4-1)=72\); it is still only a lower cost. The other
+components of \(D\), all source genera, and all boundary and infinity ends
+remain uncontrolled. The projective projection formula gives
+\(A^2=\mu\) and \(A\cdot\phi^*\bar\Gamma_3=3\mu\), which restates the
+same degree sum without a bounded right side. Full derivation and scope are
+in `end-degree/result.md`.
+
 ## First gap and required extra invariant
 
 No actual-source upper inequality for
