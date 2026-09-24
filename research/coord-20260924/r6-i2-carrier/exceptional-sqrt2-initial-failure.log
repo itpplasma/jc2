@@ -1,0 +1,34 @@
+Traceback (most recent call last):
+  File "/usr/bin/sage", line 5, in <module>
+    from sage.cli.__main__ import main
+  File "/usr/lib/python3.14/site-packages/sage/cli/__main__.py", line 9, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/usr/lib/python3.14/site-packages/sage/cli/__init__.py", line 56, in main
+    return RunFileCmd(options).run()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/sage/cli/run_file_cmd.py", line 50, in run
+    eval(compile(open(input_file, 'rb').read(), input_file, 'exec'), sage_globals())
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/sage_zn71ivc2/exceptionalary0x1v5.sage.py", line 14, in <module>
+    F=A(F)
+  File "sage/structure/parent.pyx", line 899, in sage.structure.parent.Parent.__call__
+    return mor._call_(x)
+  File "sage/structure/coerce_maps.pyx", line 92, in sage.structure.coerce_maps.DefaultConvertMap_unique._call_
+    raise
+  File "sage/structure/coerce_maps.pyx", line 87, in sage.structure.coerce_maps.DefaultConvertMap_unique._call_
+    return C._element_constructor(x)
+  File "/usr/lib/python3.14/site-packages/sage/rings/polynomial/multi_polynomial_ring.py", line 455, in _element_constructor_
+    x._mpoly_dict_recursive(self.variable_names(),
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+                            self.base_ring()))
+                            ^^^^^^^^^^^^^^^^^
+  File "sage/rings/polynomial/multi_polynomial.pyx", line 471, in sage.rings.polynomial.multi_polynomial.MPolynomial._mpoly_dict_recursive
+    cpdef dict _mpoly_dict_recursive(self, tuple vars=None, base_ring=None):
+  File "sage/rings/polynomial/multi_polynomial.pyx", line 519, in sage.rings.polynomial.multi_polynomial.MPolynomial._mpoly_dict_recursive
+    x = base_ring(self) if base_ring is not None else self
+  File "sage/structure/parent.pyx", line 899, in sage.structure.parent.Parent.__call__
+    return mor._call_(x)
+  File "sage/rings/polynomial/polynomial_element.pyx", line 12887, in sage.rings.polynomial.polynomial_element.ConstantPolynomialSection._call_
+    raise TypeError(f"{x} is not a constant polynomial")
+TypeError: x^6 + 6*x^5 + (-2)*x^3*y^2 + 27*x^4 + (-4)*x^3*y + (-6)*x^2*y^2 + y^4 + 54*x^3 + (-12)*x^2*y + 6*x*y^2 + (-4)*y^3 + 81*x^2 + (-36)*x*y is not a constant polynomial

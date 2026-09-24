@@ -23739,6 +23739,38 @@ nodes:
   - research/coord-20260924/r4-joint-global-mate/review-luna-low/review.md
   - research/coord-20260924/r4-joint-global-mate/review-v2-luna-low/review.md
 
+- id: C_20260924_R6_SPECIAL_46_I2_FAMILY_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/r6-i2-carrier/review-luna-low/review.md
+  lane: R6-COVERING
+  depends_on:
+  - C_20260923_R6_I2_SCALAR_ONE_PRIME_CONTROL
+  - C_20260924_R6_Q4_MARKED_NODAL_QUOTIENT_EXCLUSION
+  statement: >-
+    Exclude as complete irreducible nonproper support every nonzero
+    member of p=t^4-2t^2,
+    q_v=t^6-3t^4+3t^2+v(t^3-3t), at all actual missing-prime
+    decompositions.
+  result: >-
+    Exact trace discriminants and certified full affine braid
+    presentations give cyclic complement group off six exceptional
+    nonzero parameters and at v=plus/minus 4 and plus/minus sqrt(2).
+    The remaining v=plus/minus 4i have an ordinary triple point
+    contradicting the original-source count. The reviewed
+    abelian-image transfer consumer excludes every cyclic case.
+  boundary: >-
+    Removes the literal v=1 scalar I=2 survivor and its entire
+    nonzero parameter family, not all special (4,6) curves or R6(c).
+    No protected-rigid admission, common two-prime cap or JC2 result.
+  files:
+  - research/coord-20260924/r6-i2-carrier/proof.md
+  - research/coord-20260924/r6-i2-carrier/check.sage
+  - research/coord-20260924/r6-i2-carrier/trace.sage
+  - research/coord-20260924/r6-i2-carrier/exceptional.sage
+  - research/coord-20260924/r6-i2-carrier/candidate.patch
+  - research/coord-20260924/r6-i2-carrier/freeze.json
+  - research/coord-20260924/r6-i2-carrier/review-luna-low/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

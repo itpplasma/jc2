@@ -61,6 +61,15 @@ and has degree one. Select a different admissible `I>=2` carrier
 before attempting the multi-prime filling programme. The earlier
 local Q4 witnesses remain controls showing why isolated relations
 were insufficient.
+A fresh reviewed uniform special `(4,6)` theorem also excludes the
+literal scalar-control family `p=t^4-2t^2`,
+`q_v=t^6-3t^4+3t^2+v(t^3-3t)` for every `v!=0` as the complete
+irreducible nonproper divisor. Exact full affine complements are cyclic
+except at two ordinary-triple parameters excluded by the original
+source count. This removes the former `v=1` two-prime scalar survivor
+at every actual prime decomposition. It does not produce another
+admissible `I>=2` carrier or close R6(c); select a different family
+before attempting simultaneous signed filling.
 On sole-active R7 with normalization projection degree three, a
 reviewed uniform nodal deformation and marked quotient now exclude
 the entire actual-source sector at arbitrary q-degree and covering

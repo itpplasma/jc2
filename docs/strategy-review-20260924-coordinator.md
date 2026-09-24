@@ -156,6 +156,12 @@ abelian-image transfer consumer forces degree one. The transitive
 isolated-tacnode control explains why a single local relator was
 insufficient. Select another admissible `I>=2` carrier or prove a
 uniform marked quotient; do not keep Q4 in the live filling queue.
+The old special `(4,6)` scalar witness family is now uniformly excluded
+at every nonzero parameter by reviewed cyclic-complement or triple-point
+source arguments. Its `v=1` example no longer serves as a candidate
+for multi-prime filling. A future filling task must first locate a
+different source-count-admissible complete divisor and certify its
+noncyclic full complement and actual prime markings.
 
 Subtract reviewed coverage before assigning the covering task:
 `C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION` already excludes every

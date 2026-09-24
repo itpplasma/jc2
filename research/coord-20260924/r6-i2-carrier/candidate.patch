@@ -1,0 +1,473 @@
+diff --git a/research/coord-20260924/r6-i2-carrier/bm-4.sobj b/research/coord-20260924/r6-i2-carrier/bm-4.sobj
+new file mode 100644
+index 00000000..2ce3345c
+--- /dev/null
++++ b/research/coord-20260924/r6-i2-carrier/bm-4.sobj
+@@ -0,0 +1,4 @@
++xú]NÀNÉPΩ≈G+hµä¢ı˝∆ÖDË∏q?´nLÉï0ƒZ=\‹ªô¯€Êr°1.f2Á13Á€yÜ
++ß:Õ≥(/?æ>uÙR¶≈´˚h˙ìa&”Y™µãŒÿQJÈ8và±dáÀ?X¨∫Õ©≤òÁ:*ÊUñg•˚ûæeì†7Ó(•¨	\Ç«è∞.ÿ ÙcS∞E∞«∂˙MŸﬁ´ﬂ'ÿÏ¸ñà±+ÿ#Ïs–í#ÏCˆ+
++é«‹Ÿ´OŸf°÷OßÑ≥V˜x»uo£¯ã ÕŒπ‡Çp˘«˙Æ+¡5·ÊØÀÑ4™≈É
++∑ÇêpóEø¢Qjr
+\ No newline at end of file
+diff --git a/research/coord-20260924/r6-i2-carrier/bm-sqrt2.sobj b/research/coord-20260924/r6-i2-carrier/bm-sqrt2.sobj
+new file mode 100644
+index 00000000..ede33b22
+--- /dev/null
++++ b/research/coord-20260924/r6-i2-carrier/bm-sqrt2.sobj
+@@ -0,0 +1,2 @@
++xúmNÀRÉ@‹‡#ë(ä¢(æﬂxêÚ^ºœ)+Öëb(5⁄,ﬁΩL˘€÷BàU∆√ˆvwMOœóıéuögQ^æ~ËË©Lãg˚ﬁ‡ÉqF„◊Tkù°•î“w∞c°!	ø±$X&tß´ bíÎ®òTYûïˆ[˙íçZÅﬁ∞£îä±"∞	}ntÇU¡¡ôÍ÷óÓ≥S£·ç2¨W∑ﬂ∞)ÿ"x≠ë`[∞Cyf≈ÿÏˆ8`ü˝=ÛWÿπŒVˇögOÊHpL8ôœòÜˆƒπ‘©‡åp˛ L.óÑ´f∆ÂÄ›
++◊ÇêpìE?∏–oJ
+\ No newline at end of file
+diff --git a/research/coord-20260924/r6-i2-carrier/bm.sobj b/research/coord-20260924/r6-i2-carrier/bm.sobj
+new file mode 100644
+index 00000000..6382ccb4
+--- /dev/null
++++ b/research/coord-20260924/r6-i2-carrier/bm.sobj
+@@ -0,0 +1 @@
++xú}M…RÉ@ú‡íä¢(ä˚7J»xÒ˛NπX)å/•F‚›À+€Ü‰†∆ÀõÓû^>≠®vøLÛ, ã∑è˜2z,“¡ì}ßÔΩVz˝ó¥,m4∫ñR™ºÖe@åÃ~aN0Oh÷U≈`òó—`8 Ú¨∞_”Á¨7&huJ©õ‡∞·	K∑Ê,VªÏ∞[]ç”®U≠ﬂt∞*X#¯c!¡∫`ÉDä±)ÿ"Ñ≤œ≤˛8a[∞CÿÂf{Rm=vÍQßrˇôﬁÏ˛Kª”≤áÇ#¬ÒÙ¨~dNßÑ≥ﬂ”Ôkœπ†M∏0èCˆF∏\Æ≥Ë/,Äf
+\ No newline at end of file
+diff --git a/research/coord-20260924/r6-i2-carrier/check.log b/research/coord-20260924/r6-i2-carrier/check.log
+new file mode 100644
+index 00000000..e9dcd419
+--- /dev/null
++++ b/research/coord-20260924/r6-i2-carrier/check.log
+@@ -0,0 +1,8 @@
++F= -v^4*x^3 + 6*v^4*x^2 + 6*v^2*x^4 + x^6 - 4*v^2*x^3*y - 9*v^4*x + 20*v^2*x^3 + 6*x^5 - 12*v^2*x^2*y + 6*v^2*x*y^2 - 2*x^3*y^2 + 24*v^2*x^2 + 15*x^4 - 24*v^2*x*y + 4*x^3*y - 2*v^2*y^2 - 6*x^2*y^2 + y^4 + 18*v^2*x + 18*x^3 + 12*x^2*y - 6*x*y^2 - 4*y^3 + 9*x^2 + 12*x*y + 4*y^2
++D= (-256) * x * (x - 3)^2 * v^4 * (x + 1)^6 * (v^4 + 12*v^2*x + 4*x^3 - 4*v^2 + 12*x^2 + 12*x + 4)^2
++reduced discriminant= v^4*x^3 - 2*v^4*x^2 + 12*v^2*x^4 + 4*x^6 - 3*v^4*x - 28*v^2*x^3 + 4*x^5 - 28*v^2*x^2 - 24*x^4 + 12*v^2*x - 56*x^3 - 44*x^2 - 12*x
++bad parameter resultant= (-62208) * (v - 4)^2 * (v + 4)^2 * v^8 * (v^2 - 2)^4 * (v^2 + 16)^6
++leading= 2^2
++braids= [[1, 2, 3, 2, 1, 2, 2, 1, 3, 2, 2, 1, 2, 3, 2, -3, -2, -3, -1, -1, -3, -2, -2, -1, -2, -3, -2, -1], [1, 2, 3, 2, 1, 2, 2, 3, 1, 1, 3, 2, 1, -2, -3, -1, -1, -3, -2, -2, -1, -2, -3, -2, -1], [1, 2, 3, 2, 1, 2, 2, 3, 1, 1, 3, 2, 2, -3, -1, -1, -3, -2, -2, -1, -2, -3, -2, -1], [1, 2, 3, 2, 1, 2, 2, 3, 1, 1, 3, 3, 1, -2, -2, -1, -2, -3, -2, -1], [1, 2, 3, 2, 1, 2, 2, -1, -3, -2, -3, -1], [1, 3, -1, 3]]
++group= Finitely presented group < x0 |  >
++abelian= (0,)
+diff --git a/research/coord-20260924/r6-i2-carrier/check.sage b/research/coord-20260924/r6-i2-carrier/check.sage
+new file mode 100644
+index 00000000..133b5dde
+--- /dev/null
++++ b/research/coord-20260924/r6-i2-carrier/check.sage
+@@ -0,0 +1,24 @@
++from sage.schemes.curves.zariski_vankampen import braid_monodromy, fundamental_group_from_braid_mon
++from pathlib import Path
++out=Path('research/coord-20260924/r6-i2-carrier')
++R.<v,x,y,t> = QQ[]
++p=t^4-2*t^2
++q=t^6-3*t^4+3*t^2+v*(t^3-3*t)
++F=(p-x).resultant(q-y,t)
++D=F.discriminant(y)
++print('F=',F,flush=True)
++print('D=',D.factor(),flush=True)
++S.<v,x>=QQ[]
++fac=[(S(f),m) for f,m in D.factor()]
++N=prod(f for f,m in fac if f.degree(x)>0)
++print('reduced discriminant=',N,flush=True)
++print('bad parameter resultant=',N.discriminant(x).factor(),flush=True)
++print('leading=',N.coefficient({x:N.degree(x)}).factor(),flush=True)
++A.<x,y>=QQ[]
++Fa=A(F(v=1,t=0))
++bm=braid_monodromy(Fa)[0]
++save(bm,str(out/'bm.sobj'))
++print('braids=',[list(b.Tietze()) for b in bm],flush=True)
++G=fundamental_group_from_braid_mon(bm,projective=False).simplified()
++print('group=',G,flush=True)
++print('abelian=',G.abelian_invariants(),flush=True)
+diff --git a/research/coord-20260924/r6-i2-carrier/exceptional-4-initial-failure.log b/research/coord-20260924/r6-i2-carrier/exceptional-4-initial-failure.log
+new file mode 100644
+index 00000000..f2441ebc
+--- /dev/null
++++ b/research/coord-20260924/r6-i2-carrier/exceptional-4-initial-failure.log
+@@ -0,0 +1,29 @@
++Traceback (most recent call last):
++  File "/usr/bin/sage", line 5, in <module>
++    from sage.cli.__main__ import main
++  File "/usr/lib/python3.14/site-packages/sage/cli/__main__.py", line 9, in <module>
++    sys.exit(main())
++             ~~~~^^
++  File "/usr/lib/python3.14/site-packages/sage/cli/__init__.py", line 56, in main
++    return RunFileCmd(options).run()
++           ~~~~~~~~~~~~~~~~~~~~~~~^^
++  File "/usr/lib/python3.14/site-packages/sage/cli/run_file_cmd.py", line 50, in run
++    eval(compile(open(input_file, 'rb').read(), input_file, 'exec'), sage_globals())
++    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
++  File "/tmp/sage_3rhobe5n/exceptional7q0o1jid.sage.py", line 8, in <module>
++    v=QQbar(sys.argv[_sage_const_1 ]) if sys.argv[_sage_const_1 ]!='sqrt2' else QQbar(_sage_const_2 ).sqrt()
++      ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
++  File "sage/structure/parent.pyx", line 899, in sage.structure.parent.Parent.__call__
++    return mor._call_(x)
++  File "sage/structure/coerce_maps.pyx", line 92, in sage.structure.coerce_maps.DefaultConvertMap_unique._call_
++    raise
++  File "sage/structure/coerce_maps.pyx", line 87, in sage.structure.coerce_maps.DefaultConvertMap_unique._call_
++    return C._element_constructor(x)
++  File "/usr/lib/python3.14/site-packages/sage/rings/qqbar.py", line 1647, in _element_constructor_
++    return AlgebraicNumber(x)
++  File "/usr/lib/python3.14/site-packages/sage/rings/qqbar.py", line 4910, in __init__
++    AlgebraicNumber_base.__init__(self, QQbar, x)
++    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
++  File "/usr/lib/python3.14/site-packages/sage/rings/qqbar.py", line 3737, in __init__
++    raise TypeError("Illegal initializer for algebraic number")
++TypeError: Illegal initializer for algebraic number
+diff --git a/research/coord-20260924/r6-i2-carrier/exceptional-4.log b/research/coord-20260924/r6-i2-carrier/exceptional-4.log
+new file mode 100644
+index 00000000..e70c4970
+--- /dev/null
++++ b/research/coord-20260924/r6-i2-carrier/exceptional-4.log
+@@ -0,0 +1 @@
++parameter squared 16 group Finitely presented group < x0 |  > abelian (0,)
+diff --git a/research/coord-20260924/r6-i2-carrier/exceptional-sqrt2-initial-failure.log b/research/coord-20260924/r6-i2-carrier/exceptional-sqrt2-initial-failure.log
+new file mode 100644
+index 00000000..d64c57ed
+--- /dev/null
++++ b/research/coord-20260924/r6-i2-carrier/exceptional-sqrt2-initial-failure.log
+@@ -0,0 +1,34 @@
++Traceback (most recent call last):
++  File "/usr/bin/sage", line 5, in <module>
++    from sage.cli.__main__ import main
++  File "/usr/lib/python3.14/site-packages/sage/cli/__main__.py", line 9, in <module>
++    sys.exit(main())
++             ~~~~^^
++  File "/usr/lib/python3.14/site-packages/sage/cli/__init__.py", line 56, in main
++    return RunFileCmd(options).run()
++           ~~~~~~~~~~~~~~~~~~~~~~~^^
++  File "/usr/lib/python3.14/site-packages/sage/cli/run_file_cmd.py", line 50, in run
++    eval(compile(open(input_file, 'rb').read(), input_file, 'exec'), sage_globals())
++    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
++  File "/tmp/sage_zn71ivc2/exceptionalary0x1v5.sage.py", line 14, in <module>
++    F=A(F)
++  File "sage/structure/parent.pyx", line 899, in sage.structure.parent.Parent.__call__
++    return mor._call_(x)
++  File "sage/structure/coerce_maps.pyx", line 92, in sage.structure.coerce_maps.DefaultConvertMap_unique._call_
++    raise
++  File "sage/structure/coerce_maps.pyx", line 87, in sage.structure.coerce_maps.DefaultConvertMap_unique._call_
++    return C._element_constructor(x)
++  File "/usr/lib/python3.14/site-packages/sage/rings/polynomial/multi_polynomial_ring.py", line 455, in _element_constructor_
++    x._mpoly_dict_recursive(self.variable_names(),
++    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
++                            self.base_ring()))
++                            ^^^^^^^^^^^^^^^^^
++  File "sage/rings/polynomial/multi_polynomial.pyx", line 471, in sage.rings.polynomial.multi_polynomial.MPolynomial._mpoly_dict_recursive
++    cpdef dict _mpoly_dict_recursive(self, tuple vars=None, base_ring=None):
++  File "sage/rings/polynomial/multi_polynomial.pyx", line 519, in sage.rings.polynomial.multi_polynomial.MPolynomial._mpoly_dict_recursive
++    x = base_ring(self) if base_ring is not None else self
++  File "sage/structure/parent.pyx", line 899, in sage.structure.parent.Parent.__call__
++    return mor._call_(x)
++  File "sage/rings/polynomial/polynomial_element.pyx", line 12887, in sage.rings.polynomial.polynomial_element.ConstantPolynomialSection._call_
++    raise TypeError(f"{x} is not a constant polynomial")
++TypeError: x^6 + 6*x^5 + (-2)*x^3*y^2 + 27*x^4 + (-4)*x^3*y + (-6)*x^2*y^2 + y^4 + 54*x^3 + (-12)*x^2*y + 6*x*y^2 + (-4)*y^3 + 81*x^2 + (-36)*x*y is not a constant polynomial
+diff --git a/research/coord-20260924/r6-i2-carrier/exceptional-sqrt2.log b/research/coord-20260924/r6-i2-carrier/exceptional-sqrt2.log
+new file mode 100644
+index 00000000..dbc7f38d
+--- /dev/null
++++ b/research/coord-20260924/r6-i2-carrier/exceptional-sqrt2.log
+@@ -0,0 +1 @@
++parameter squared 2 group Finitely presented group < x0 |  > abelian (0,)
+diff --git a/research/coord-20260924/r6-i2-carrier/exceptional.sage b/research/coord-20260924/r6-i2-carrier/exceptional.sage
+new file mode 100644
+index 00000000..28f688e9
+--- /dev/null
++++ b/research/coord-20260924/r6-i2-carrier/exceptional.sage
+@@ -0,0 +1,13 @@
++from sage.schemes.curves.zariski_vankampen import braid_monodromy, fundamental_group_from_braid_mon
++import sys
++v2=QQ(sys.argv[1])^2 if sys.argv[1]!='sqrt2' else QQ(2)
++R.<v,x,y,t>=QQ[]
++p=t^4-2*t^2
++q=t^6-3*t^4+3*t^2+v*(t^3-3*t)
++F=(p-x).resultant(q-y,t)
++A.<x,y>=QQ[]
++F=A(sum(c*v2^(m.degree(v)//2)*x^m.degree(R.gen(1))*y^m.degree(R.gen(2)) for c,m in F))
++bm=braid_monodromy(F)[0]
++G=fundamental_group_from_braid_mon(bm,projective=False).simplified()
++print('parameter squared',v2,'group',G,'abelian',G.abelian_invariants(),flush=True)
++save(bm,'research/coord-20260924/r6-i2-carrier/bm-'+sys.argv[1]+'.sobj')
+diff --git a/research/coord-20260924/r6-i2-carrier/oracle-artin-4.log b/research/coord-20260924/r6-i2-carrier/oracle-artin-4.log
+new file mode 100644
+index 00000000..790ec5f8
+--- /dev/null
++++ b/research/coord-20260924/r6-i2-carrier/oracle-artin-4.log
+@@ -0,0 +1,3 @@
++research/coord-20260924/r6-i2-carrier/bm-4.sobj strands 4 relators 15
++simplified generators [ f1 ]  relators [  ]
++abelian invariants [ 0 ]
+diff --git a/research/coord-20260924/r6-i2-carrier/oracle-artin-sqrt2.log b/research/coord-20260924/r6-i2-carrier/oracle-artin-sqrt2.log
+new file mode 100644
+index 00000000..ac1fcff8
+--- /dev/null
++++ b/research/coord-20260924/r6-i2-carrier/oracle-artin-sqrt2.log
+@@ -0,0 +1,3 @@
++research/coord-20260924/r6-i2-carrier/bm-sqrt2.sobj strands 4 relators 15
++simplified generators [ f1 ]  relators [  ]
++abelian invariants [ 0 ]
+diff --git a/research/coord-20260924/r6-i2-carrier/oracle-artin.log b/research/coord-20260924/r6-i2-carrier/oracle-artin.log
+new file mode 100644
+index 00000000..cd297006
+--- /dev/null
++++ b/research/coord-20260924/r6-i2-carrier/oracle-artin.log
+@@ -0,0 +1,3 @@
++research/coord-20260924/r6-i2-carrier/bm.sobj strands 4 relators 18
++simplified generators [ f1 ]  relators [  ]
++abelian invariants [ 0 ]
+diff --git a/research/coord-20260924/r6-i2-carrier/oracle-initial-failure.log b/research/coord-20260924/r6-i2-carrier/oracle-initial-failure.log
+new file mode 100644
+index 00000000..14662a3c
+--- /dev/null
++++ b/research/coord-20260924/r6-i2-carrier/oracle-initial-failure.log
+@@ -0,0 +1,18 @@
++second projection group= Finitely presented group < x0 |  >
++abelian= (0,)
++Traceback (most recent call last):
++  File "/usr/bin/sage", line 5, in <module>
++    from sage.cli.__main__ import main
++  File "/usr/lib/python3.14/site-packages/sage/cli/__main__.py", line 9, in <module>
++    sys.exit(main())
++             ~~~~^^
++  File "/usr/lib/python3.14/site-packages/sage/cli/__init__.py", line 56, in main
++    return RunFileCmd(options).run()
++           ~~~~~~~~~~~~~~~~~~~~~~~^^
++  File "/usr/lib/python3.14/site-packages/sage/cli/run_file_cmd.py", line 50, in run
++    eval(compile(open(input_file, 'rb').read(), input_file, 'exec'), sage_globals())
++    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
++  File "/tmp/sage_mhn45jbx/oracley8n1nqdj.sage.py", line 17, in <module>
++    H=fundamental_group_from_braid_mon(braid_monodromy(f)[_sage_const_0 ],projective=False).simplified()
++      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
++AttributeError: 'NoneType' object has no attribute 'simplified'
+diff --git a/research/coord-20260924/r6-i2-carrier/oracle.log b/research/coord-20260924/r6-i2-carrier/oracle.log
+new file mode 100644
+index 00000000..ddf0dbdc
+--- /dev/null
++++ b/research/coord-20260924/r6-i2-carrier/oracle.log
+@@ -0,0 +1,5 @@
++second projection group= Finitely presented group < x0 |  >
++abelian= (0,)
++smooth parabola Finitely presented group < x0 |  > abelian= (0,)
++cusp Finitely presented group < x0, x1 | x1*x0*x1*x0^-1*x1^-1*x0^-1 > abelian= (0,)
++node Finitely presented group < x0, x1 | x1*x0*x1^-1*x0^-1 > abelian= (0, 0)
+diff --git a/research/coord-20260924/r6-i2-carrier/oracle.sage b/research/coord-20260924/r6-i2-carrier/oracle.sage
+new file mode 100644
+index 00000000..ed1f79a1
+--- /dev/null
++++ b/research/coord-20260924/r6-i2-carrier/oracle.sage
+@@ -0,0 +1,13 @@
++from sage.schemes.curves.zariski_vankampen import braid_monodromy, fundamental_group_from_braid_mon
++R.<x,y,t>=QQ[]
++p=t^4-2*t^2
++q=t^6-3*t^4+3*t^2+t^3-3*t
++F=(p-x).resultant(q-y,t)
++A.<x,y>=QQ[]
++F=A(F)
++G=fundamental_group_from_braid_mon(braid_monodromy(F(y,x))[0],projective=False).simplified()
++print('second projection group=',G,flush=True)
++print('abelian=',G.abelian_invariants(),flush=True)
++for name,f in [('smooth parabola',y^2-x),('cusp',y^2-x^3),('node',y^2-x^2)]:
++    H=fundamental_group_from_braid_mon(braid_monodromy(f)[0],projective=False).simplified()
++    print(name,H,'abelian=',H.abelian_invariants(),flush=True)
+diff --git a/research/coord-20260924/r6-i2-carrier/proof.md b/research/coord-20260924/r6-i2-carrier/proof.md
+new file mode 100644
+index 00000000..37ca72c7
+--- /dev/null
++++ b/research/coord-20260924/r6-i2-carrier/proof.md
+@@ -0,0 +1,177 @@
++# A special (4,6) two-cusp family has no complete Keller source
++
++24 September 2026. AUTHOR-PROOF / EXACT-COMPUTATION-SCOPED, pending review.
++Reader: the R6 coordinator and an independent proof reviewer.
++
++## Claim and carrier
++
++The reviewed scalar counting control admits two missing index-two,
++residue-one primes with total missing degree e=4, c=2, I=2, L=0 and
++cover degree mu=9. Its explicit special (4,6) curve does not admit the
++required global source. More generally, for every nonzero complex v, put
++
++    p(t)=t^4-2t^2,
++    q_v(t)=t^6-3t^4+3t^2+v(t^3-3t),
++    C_v=image(p,q_v).
++
++No C_v is the complete irreducible nonproper divisor of a noninvertible
++plane Keller map, at any actual missing-prime indices or residue degrees.
++The theorem concerns this literal one-parameter family. It neither asserts
++protected-rigid membership nor covers all special (4,6) curves or R6(c).
++Its useful consumer is the simultaneous two-prime filling programme: this
++entire family must be removed before supplying a candidate carrier.
++
++For v outside {0,+/-4,+/-sqrt(2),+/-4i}, the full affine complement group
++is Z. It is also Z at v=+/-4 and +/-sqrt(2). At v=+/-4i a three-branch
++point contradicts the reviewed I=2 original-source count. Thus the source
++exclusion does not require a claim about the complement at these last
++two parameters.
++
++## Normalization and finite singularities
++
++Let F_v(x,y)=Res_t(p(t)-x,q_v(t)-y). The exact identity checked in
++check.sage and independently through the trace pairing in trace.sage is
++
++    disc_y(F_v)=-256 v^4 x (x-3)^2 (x+1)^6 H_v(x)^2,
++    H_v(x)=4(x+1)^3+12v^2 x-4v^2+v^4.
++
++F_v is monic of y-degree four. For v nonzero its discriminant is a
++nonzero polynomial, so the four q-values over a generic p-fibre are
++distinct. Hence the parametrization is birational and is the A1
++normalization of its irreducible image. Also
++
++    p'=4t(t^2-1), q_v'=3(t^2-1)(2t(t^2-1)+v),
++
++so their gcd is t^2-1. At t=+/-1, p''=8; both image branches have
++multiplicity two and total intrinsic excess I=2. They map to distinct
++points (-1,1-2v), (-1,1+2v). The second/third derivative determinants are
++-96(v-4) and -96(v+4), respectively. Except at +/-4 both are ordinary
++cusps; at +/-4 one remains multiplicity two but has higher contact.
++There are no other singular individual branches. Since the leading
++term of q_v^2-p^3 is 2v t^9, every nonzero parameter is special infinity
++in the literal (4,6) degree convention.
++
++Away from the listed exceptional set, the cubic H has distinct roots
++separated from 0,-1,3. The finite discriminant has a simple fold at 0,
++two ordinary cusps over -1, and four ordinary nodes (one over 3 and one
++over each H-root). At a root away from 0,-1, the p-fibre is separable;
++discriminant order two gives exactly one pair of graph branches meeting
++transversely. This accounts for every finite singularity. The known
++e=4,c=2,mu=9 ledger therefore passes its old scalar checks on this open
++family; the full-complement obstruction below adds genuinely new data.
++
++## Constant complement on the open parameter set
++
++The reduced x-discriminant on the open set is
++
++    N_v=x(x-3)(x+1)H_v(x).
++
++Its x-leading coefficient is 4, and direct exact elimination gives
++
++    disc_x(N_v)=-62208 (v-4)^2(v+4)^2 v^8
++                        (v^2-2)^4(v^2+16)^6.
++
++Consequently N has six distinct finite roots for every v in the
++connected complex set U=C minus {0,+/-4,+/-sqrt(2),+/-4i}. The reviewed
++Lemma LC of bb5-r6c-class-statement applies: fixed monic fibre degree,
++fixed discriminant degree and root count identify the affine
++Zariski--van Kampen presentations along every local parameter path.
++It allows the two distinct cusps to have the same x-coordinate. No
++projective relation or additional infinity relation is imposed.
++
++At v=1, certified Sirocco braid monodromy in the x-projection yields six
++braids on four strands. Sage's affine presentation simplifies to one
++generator and no relators, hence Z. The saved braids are in bm.sobj and
++printed in check.log. A separate free-word Artin implementation followed
++by GAP Tietze simplification gives the same one-generator presentation
++(oracle-artin.log). The independent coordinate projection onto y, with
++six fibre points, also gives Z (oracle.log). Thus LC proves Z on all U,
++not merely on the real parameter interval containing 1.
++
++The finite computation is over QQ, without a degree cutoff or approximate
++parameter specialization. Sirocco's certified continuation supplies the
++braids; no arbitrary floating-point braid is used as a proof oracle.
++The independent symbolic oracle computes the determinant of
++Tr(q^(i+j)) in QQ(v,x)[t]/(p(t)-x), rather than another resultant.
++It recovers the displayed discriminant and rejects a mutated identity.
++The group routine returns Z on y^2=x, the two-generator trefoil
++presentation on y^2=x^3, and Z^2 on y^2=x^2. These controls distinguish
++cyclicity from merely having cyclic abelianization.
++
++## Exceptional nonzero parameters
++
++Replacing t by -t identifies C_v=C_-v. The implicit equation contains
++only even powers of v, so the v=4 and v=sqrt(2) equations both lie over
++QQ. Direct certified x-projection computations give Z in each case;
++independent Artin/GAP reconstruction of their saved braids also gives
++one generator and no relators. These are the exceptional-*.log and
++oracle-artin-*.log certificates. They do not use a specialization
++continuity assertion across the exceptional set.
++
++At v=4i, the three distinct normalization parameters sqrt(3), -sqrt(3),
++i all map to (3,9). Their p-derivatives are nonzero. Their dq/dp slopes
++are 3+sqrt(3)i, 3-sqrt(3)i, and 0, respectively. The fourth parameter
++-i maps to (3,-23). Thus there is an ordinary triple point. The case
++v=-4i is the same image under t -> -t. On the complete original Keller
++source the reviewed identities are
++
++    mu=1+3e-2c-L, n_y=mu-b_y e-Delta_y,
++    c>=1, L>=0.
++
++At this three-smooth-branch point b_y=3 and Delta_y=0, giving
++n_y=1-2c-L<0. This excludes the two remaining parameters for every
++actual prime decomposition, by the same argument as the reviewed Q3
++filter. No numerical passport is substituted for actual prime data.
++
++The parameter v=0 is deliberately excluded from the theorem: the
++parametrization factors through z=t^2-1, with p=z^2-1, q=z^3+1. Its
++image is a translated ordinary cusp, with intrinsic excess one and
++nonabelian trefoil complement. Treating its resultant as a reduced
++degree-four defining equation would be invalid.
++
++## Original-source consumer and remaining boundary
++
++For a hypothetical original Keller source X=A2 with complete nonproper
++divisor C_v, its connected finite etale complement cover has degree mu.
++When the target complement group is Z, its transitive monodromy image
++is abelian. The reviewed transfer/fixed-sheet argument supplies a fixed
++sheet for a positive target meridian from an affine retained source
++component. A transitive abelian action is free, so that meridian is
++trivial. Meridians normally generate the complement, hence mu=1. This
++is exactly the reviewed abelian-image consumer of the Q4 packet and
++requires the complete original divisor, not an anonymous cover.
++
++The decisive input is two-dimensional: plane-curve braid monodromy,
++the original-plane transfer consumer, and at the triple point the
++chi(A2)=1 source ledger. The three-dimensional normalization control
++has a surface nonproper locus and satisfies none of these carriers.
++
++This uniform exclusion removes the explicit previously reviewed scalar
++control at v=1 and all nonzero deformations displayed above. No actual
++two-prime carrier or common cap marking is produced. The unchecked
++(4,14) simultaneous-cap packet cannot supply one: its Q4 carrier has
++already been excluded and its collar contract is conditional. A new
++carrier needs a different family and a complete source action before
++signed filling. A fold relation alone was not used to delete a generator
++from each cusp-adapted frame; that would require missing connector data.
++
++## Dependencies and reproduction
++
++All exact source revisions and hashes are recorded in freeze.json.
++Relevant reviewed inputs:
++
++- research/autonomous-20260923/r6-i2-sp-producer-low/proof.md and
++  review-luna/review.md: scalar ledger, source identity and v=1 control.
++- research/coord-20260922/bb5-r6c-class-statement/proof.md and
++  review-opus/review.md: Lemma LC and its precise monic hypotheses.
++- research/coord-20260922/bp1-r6-q4-marked-quotient/proof.md and
++  review-luna-low/review.md: complete original-source abelian-image consumer.
++- research/coord-20260922/bp1-r6-q3-source-filter/proof.md and
++  review-luna-max/review.md: independently reviewed triple-point filter.
++
++Run each local Sage file with timeout 120 from the repository root.
++exceptional.sage takes 4 or sqrt2. The independent Artin oracle is
++research/coord-20260922/bb5-r6c-class-statement/zvk_own.sage, with each
++saved bm*.sobj as its argument. All successful runs finished below the
++cap. Failed initial control/API calls are preserved with their tracebacks
++in *initial-failure.log; the repaired complete runs returned zero.
+diff --git a/research/coord-20260924/r6-i2-carrier/trace.log b/research/coord-20260924/r6-i2-carrier/trace.log
+new file mode 100644
+index 00000000..2093ea71
+--- /dev/null
++++ b/research/coord-20260924/r6-i2-carrier/trace.log
+@@ -0,0 +1,2 @@
++trace-pairing discriminant matches; mutated identity rejected
++cusp determinants= [(-1, (-96) * (v + 4)), (1, (-96) * (v - 4))]
+diff --git a/research/coord-20260924/r6-i2-carrier/trace.sage b/research/coord-20260924/r6-i2-carrier/trace.sage
+new file mode 100644
+index 00000000..b3b3db85
+--- /dev/null
++++ b/research/coord-20260924/r6-i2-carrier/trace.sage
+@@ -0,0 +1,15 @@
++# Independent discriminant oracle: trace pairing in the normalization fibre algebra.
++K.<v,x>=PolynomialRing(QQ)
++L=K.fraction_field()
++R.<t>=PolynomialRing(L)
++p=t^4-2*t^2-x
++q=t^6-3*t^4+3*t^2+v*(t^3-3*t)
++def tr(f):
++    return sum((f*t^i % p)[i] for i in range(4))
++D=matrix(L,4,4,lambda i,j: tr(q^(i+j))).det()
++H=v^4+12*v^2*x+4*x^3-4*v^2+12*x^2+12*x+4
++expected=-256*x*(x-3)^2*v^4*(x+1)^6*H^2
++assert D==expected
++assert D!=expected+1
++print('trace-pairing discriminant matches; mutated identity rejected')
++print('cusp determinants=',[(a,(diff(p,t,2)*diff(q,t,3)-diff(p,t,3)*diff(q,t,2))(t=a).factor()) for a in [-1,1]])
