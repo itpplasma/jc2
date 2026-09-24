@@ -6,11 +6,11 @@ parents:
 goal: ROW8C_DISTINCT_IMAGE_SECTOR
 scope: Distinct-image literal split-chart sources, both m=7 and m=9; not the historical central-fibre gate or unrestricted
   JC2.
-baseline: The exact m9 paired rows on one prime are excluded. A reviewed actual-source separation result also forbids
-  the split ledger's finite M_i crossings when the B_j are distinct actual missing primes. Its conditional cost
-  mu>=24 is not an active antecedent for those missing primes; retained-prime and exceptional contacts, abstract
-  slots, and other no-crossing profiles remain open. For m7, the line-scheme identity is known and a reviewed
-  equation-level family realizes 4k off-line zeros at cover degree k; the complete same-source T_iB residual remains open.
+baseline: The exact m9 paired rows are excluded on one missing boundary prime only; the two marked roots lie on
+  retained B_i, and whether B_0=B_1 remains open. The reviewed actual-source separation also forbids finite M_i
+  crossings when B_j are distinct actual missing primes, so the conditional mu>=24 cost has no such source antecedent.
+  Retained-prime, exceptional, abstract-slot, and other no-crossing profiles remain open. For m7, the full-normalizer
+  line-scheme/conductor identity and two-output Wronskian are reviewed, but the complete same-source T_iB residual remains open.
 boundary: Preserve every actual B prime, its retained/missing status, signed a_B, exceptional terms, and residue degree.
   Do not re-use the excluded finite marked crossings as an actual missing-prime profile. Neither one ledger exclusion
   nor a degree divisible by three excludes the sector.
@@ -21,25 +21,35 @@ packages:
   falsifier: A source-valid no-crossing, retained-prime, or exceptional profile survives the proposed actual-incidence restrictions.
   boundary: The reviewed separation applies only to distinct actual missing primes and their finite affine crossings; keep retained primes, exceptional components, and unassigned curve slots explicit.
   jobs:
+    paired-scope-audit:
+      task: Keep the source-tree no-go restricted to B contained in Y minus X; verify its transfer to the marked retained B_i.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/paired-scope-audit-luna/report.md
+      scope_audit: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/paired-scope-audit-luna/report.md
+      evidence_refs: [ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_RETAINED_BRANCH_SUPPORT]
+      next_test: Determine whether B_0=B_1 and constrain the complete retained residue maps; do not treat a retained prime as a source-boundary tree vertex.
     local-rings:
       task: After the reviewed missing-prime separation result, classify the remaining local-ring profiles involving retained primes or exceptional components; give a source-valid criterion or countermodel and do not repeat the excluded M_i crossings.
       state: narrowed
       reviewed_result: research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md
       review: research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md
     residue-extensions:
-      task: Classify which degree-three residue maps in a remaining no-crossing profile extend to the unchanged finite normalizer, retaining every marked simple-root valuation and distinguishing retained from missing primes.
+      task: Constrain the global retained degree-three maps after proving their finite-target ramification is supported over the source boundary; determine whether the two marked roots can lie on one retained prime.
       state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/freeze-retained-classification-20260924.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md
-      evidence_refs: [ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
-      next_test: Determine whether B_0=B_1 and constrain the complete global residue maps, including infinity and every other prime term; do not transfer the missing-prime boundary bound to retained primes.
+      prior_result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md
+      prior_review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-etale-branching-20260924.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/freeze-etale-branching-20260924.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-low/review.md
+      evidence_refs: [ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_RETAINED_BRANCH_SUPPORT]
+      next_test: Use simultaneous original-source polynomiality to constrain the full residue maps and infinity terms, and determine B_0=B_1; RH alone admits both cases.
     source-tree:
-      task: The reviewed tree control adds no restriction without actual placement data. Identify a source-derived adjacency/proximity fact beyond the existing missing-prime separation, or show what full source data a tree argument needs.
+      task: The reviewed tree no-go applies only to missing boundary primes; it cannot place retained B_i in the boundary tree. Seek an actual-source interior-curve relation or use the exact retained residue-map task instead.
       state: narrowed
       result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/source-tree/after-separation-20260924.md
       review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/review-luna-low/review.md
       evidence_refs: [ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO]
+      scope_audit: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/paired-scope-audit-luna/report.md
     intersection-matrix:
       task: The reviewed form/signature control needs actual adjacency and proximity data. Find a source-derived numerical intersection constraint for a surviving profile, or state the missing data that prevent one.
       state: narrowed
@@ -163,8 +173,13 @@ packages:
   consumer: ROW8C_GEOM_CONSUMPTION
   falsifier: A line point or off-line cubic zero has no accounted source component or multiplicity.
   jobs:
-    normalized-fibre: Construct the normalization maps from every component of P=xstar to the actual B-line schemes
-      and compute their local multiplicities.
+    normalized-fibre:
+      task: Do not rebuild the already reviewed normalization maps, finite-valued boundary lifts, incidence relation, or local multiplicities. Evaluate the actual branch-labelled incidence table, including every vertical and exceptional correction.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/freeze-20260924.json
+      evidence_refs: [ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION]
+      next_test: For every B-line point, list all source-fibre branches, vertical components and exceptionals with actual incidence and local length; a formal scheme packaging alone is covered by the reviewed branch relation.
     vertical-incidence:
       task: The pointwise vertical-only contact trichotomy and degree-2d_V divisor on each nonexceptional vertical prime are reviewed. The actual same-resolution B/V/E incidence table and complete residual sum remain open; compute them with every coefficient and signed term retained.
       state: narrowed
@@ -173,8 +188,14 @@ packages:
       review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/review-luna/review.md
       hostile_control: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/hostile-control/result-20260924.md
       evidence_refs: [ROW8C_M7_VERTICAL_ONLY_CONTACT_TRICHOTOMY]
-    source-ideal: Compare scheme-theoretic pullback and restriction ideals on the full normalizer using exact local
-      equations, not equality of their set-theoretic supports.
+    source-ideal:
+      task: The full-normalizer ideal equality, branch min-order formula, and exact singular normalization/conductor correction are independently reviewed. Use them only to evaluate source-specific branch incidence and the complete T_iB residual.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/review-luna-low/review.md
+      evidence_refs: [ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL]
+      next_test: Evaluate the branch incidence, both cubic orders and singular normalization defects for every actual B; do not infer full-divisor containment from the common ideal.
     branch-correspondence:
       task: The reviewed same-resolution relation is defined but the actual source incidence table is not evaluated. Compute the branch-labelled placements and local multiplicities for every actual B-line point, including shared roots and vertical-missing/exceptional corrections.
       state: narrowed
@@ -188,11 +209,15 @@ packages:
       review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/intersection-excess/review-luna-low/review.md
       evidence_refs: [ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION]
     two-output-coupling:
-      task: The exact split-chart two-prime coefficient gluing is proved and independently reviewed. Do not redo its Laurent expansion; pursue a wider actual-source adapter or the missing source-divisor correspondence that lets the shared coefficients constrain Gamma_3.
-      state: done
-      result: research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md
-      review: research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md
-      evidence_refs: [ROW8C_SPLIT_CHART_TWO_PRIME_GLUING]
+      task: Use the reviewed codimension-one two-output Wronskian and complete signed capacity to seek a source-valid bound for its first nonzero transverse coefficient and the full T_iB residual.
+      state: narrowed
+      prior_result: research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md
+      prior_review: research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/review-luna-low/review.md
+      evidence_refs: [ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY]
+      next_test: Bound the complete divisor of the first nonzero transverse coefficient with every singular, exceptional, finite-branch, and infinity correction; then test the complete signed T_iB ledger.
     incidence-exhaustion: Prove that the proposed incidence certificate accounts for every component of both cubic
       divisors, or isolate the unaccounted source class.
 - id: joint-divisor-mechanisms
@@ -200,12 +225,24 @@ packages:
   consumer: NORMALIZER_DIVISOR_BRIDGE
   falsifier: The mechanism also holds on an existing non-Keller control or loses signed completion terms.
   jobs:
-    finite-flat-basechange: Establish the exact flat or Gorenstein locus needed to compare differents after restricting
-      the finite normalizer to each marked curve.
+    finite-flat-basechange:
+      task: Global finite flatness and whole-fibre dualizing base change are reviewed; the component comparison holds only on the good Gorenstein/Cartier locus, with bad-point, conductor, and infinity corrections still open.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/review-luna-low/review.md
+      evidence_refs: [ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE]
+      next_test: Identify a source-valid contribution from the bad locus, conductor, or infinity divisor that changes the complete marked contact ledger; do not infer a global bound from flatness alone.
     different-norm: Apply the norm-of-different identity with every residue and conductor term, seeking a bound
       not already contained in the principal-divisor correspondence.
-    relative-picard: Identify a marked divisor class on the actual normalizer whose restriction couples the two
-      cubics and is not detected by scalar degrees.
+    relative-picard:
+      task: The natural relative Picard and Weil classes in the reviewed m7/m9 carrier reduce to the degree and principal-divisor ledgers; do not repeat this class calculation.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/review-luna-low/review.md
+      evidence_refs: [ROW8C_NATURAL_RELATIVE_PICARD_NO_GO]
+      next_test: Reopen only if a source-derived complete residual class/intersection vector or sign relation adds data beyond the existing degree ledger.
     local-duality: Compute a dualizing-module obstruction to extending the two marked restrictions simultaneously
       across omitted points of the source.
     conductor-saturation: Test saturation of the complete marked conductor ideal, retaining its local excess lengths;

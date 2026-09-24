@@ -1,0 +1,50 @@
+{
+  "job": "ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange",
+  "base_commit": "7cbec3cf9e09ff3fbeab7935191d982dea2bfb44",
+  "source_ref": "working-tree-at-freeze; tracked inputs match base, listed artifacts content-pinned",
+  "inputs_sha256": {
+    "AGENTS.md": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531",
+    "PLAN.md": "9a01dd2a14c52487352e34b5ea6d25cb7873013268178214a37b7e75cbf56ae8",
+    "docs/frontier-index.md": "f7a3027b610f92de93b9d1f3dfd69a3b5379f762ddc0269df8bc3860ef75cf86",
+    "docs/lane-queue.yaml": "854c705ec447cbb5e4c8094bb80ba5c9ceccb631612e5f8a0edcadd032815690",
+    "docs/queue/row8c-geometry.yaml": "d59c16b8b6a979abbd46d456a7acaf6f88b61eb517fab654aef11ce4405e0d33",
+    "docs/proof-graph.yaml": "b970f20b0a1b95534e8a0e32fc0f339d29c9cd350146c381209642c25106d709",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/review-and-evidence.md": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/freeze.json": "d3b5e4ef388e09eb8c9051452e9c45708917b8ee88bf0fcddd4cfcf09c6c23bc",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/result.md": "716060d2300b1ec2e8556ee5c3a6facd7949fd8a8d67b6ec6df02a9e64bd093c",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/review-luna-low/review.md": "65fe7bb206bf90d31af15e5104c56a3be2ba3869c0d720d50841d60ebde89568",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/freeze.json": "c80f77aeec013a0bbb2247a97091650d77bd25df757bc8ba8d180862bc468d28",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/result.md": "f5bd15e9db2c03416515c34f598f983bb56717352c109a2ffdbff1d36c676e00",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/review-luna-low/review.md": "268bd91c0f02d0540e3cb1913cb3c97af18f3501e247750b31796adccd10321c",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/freeze.json": "74a28139ce78e463274dce1715e397143742ee66dfef0f86e2f49b0d179150b8"
+  },
+  "external_primary_sources": [
+    {
+      "url": "https://stacks.math.columbia.edu/tag/00R4",
+      "claim": "miracle-flatness hypotheses"
+    },
+    {
+      "url": "https://stacks.math.columbia.edu/tag/0BT3",
+      "claim": "finite dualizing module Hom and flat base change"
+    },
+    {
+      "url": "https://stacks.math.columbia.edu/tag/0BVV",
+      "claim": "Kahler different is Fitt_0(Omega)"
+    },
+    {
+      "url": "https://stacks.math.columbia.edu/tag/0BVX",
+      "claim": "Kahler different commutes with arbitrary base change"
+    },
+    {
+      "url": "https://stacks.math.columbia.edu/tag/0BWB",
+      "claim": "different equals Kahler different for flat lci/syntomic maps"
+    }
+  ],
+  "candidate_sha256": "4cffc20a759f97a71b98feadcb565e7e248121a9e35efb3ae7b50ace2da7ab56",
+  "candidate_path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/result.md",
+  "candidate_patch_path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/candidate.patch",
+  "candidate_patch_sha256": "2825a6422e3c7e6aa3854d84e58f1449622220962f82229df3f621eecd218fd3"
+}

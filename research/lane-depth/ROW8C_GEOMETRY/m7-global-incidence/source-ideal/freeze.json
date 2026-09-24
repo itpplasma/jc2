@@ -1,0 +1,35 @@
+{
+  "task": "ROW8C_GEOMETRY/m7-global-incidence/source-ideal",
+  "base_commit": "7cbec3cf9e09ff3fbeab7935191d982dea2bfb44",
+  "scope": "Reviewed actual m=7 split-chart carrier and full finite normalizer; target and normalizer ideal identities, restrictions to actual B and its normalization, branch multiplicities and normalization-length correction. No source-incidence census or T_iB bound.",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/result.md",
+    "sha256": "3cfe647a632c3b96c4262b54c82df355b5edcbbbf33f0bb20c4bf569e9286bdf"
+  },
+  "candidate_patch": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/candidate.patch",
+  "candidate_patch_sha256": "f22036e8543bca9f5eadb6cb049f797c9ab5b9cf2ed52090d1a437ef1eff32b4",
+  "authority_sha256": {
+    "docs/proof-graph.yaml": "b970f20b0a1b95534e8a0e32fc0f339d29c9cd350146c381209642c25106d709",
+    "docs/queue/row8c-geometry.yaml": "d59c16b8b6a979abbd46d456a7acaf6f88b61eb517fab654aef11ce4405e0d33"
+  },
+  "input_sha256": {
+    "docs/proof-graph.yaml": "b970f20b0a1b95534e8a0e32fc0f339d29c9cd350146c381209642c25106d709",
+    "docs/queue/row8c-geometry.yaml": "d59c16b8b6a979abbd46d456a7acaf6f88b61eb517fab654aef11ce4405e0d33",
+    "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2",
+    "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/result.md": "ac239d75d62931a13a5415f6f39247cb1420dfe18d57e1dfb1acdd9a71b4625a",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/review-luna-max/review.md": "4e1008030b6d8d9809c52655eb7f641fef62b57c87a8993487e6be29102a6e6d",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/result.md": "51f81866729c58f72f66f98ecd2091b82e1c1a7f479324f72ba77383822a836e",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/review-luna/review.md": "bd6225ede0689836ecf0f55963829772e67ccb5b5b652e643b0551e29ecbd0ab",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/result.md": "c3e5da076c446836b34e49f80a45c0fb8bff0b4a134e262b80e8a91aba27ee63",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/review-luna-low/review.md": "5d648242ed8a42b962a16d17c450d4aa92dc6752b687106a263dfa4a0ee08032",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/branch-correspondence/continuation-20260924.md": "0ce1eb1b0c3be542e109b037a18dabe6e184faefeef4a7413e58a38e80231031",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/review-20260924/review-20260924.md": "0e1302f438a14abadde1cde98e311ac8b818c888d4364799a6be0795d6ada94d",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/result.md": "d6a542c305920bab7b08f1483675f58c57e74eed1a4547e47d5c2969ac2ff250",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/review-luna/review.md": "120a0db6e311f8ac4f2727517ebb2d0303764bf603fc45f0033814ea6b364d7f"
+  },
+  "status": "AUTHOR-PROOF; fresh independent Luna review pending",
+  "review_scope": "Audit target ideal equalities, extension to the full normalizer and arbitrary restrictions, local branch length min(s,m_omega e), exact normalization length sequence (7)-(8), and non-inference to T_iB."
+}
