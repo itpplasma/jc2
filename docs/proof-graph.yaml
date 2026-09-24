@@ -23410,6 +23410,55 @@ nodes:
   - research/coord-20260924/r4-global-mate/freeze.json
   - research/coord-20260924/r4-global-mate/review-luna-low/review.md
 
+- id: C_20260924_R4_QUADRATIC_CUSP_GRAPH_MATE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/r4-a1-mate-constraint/review-luna-low/review.md
+  lane: R4-F2-SOURCE
+  depends_on:
+  - C_20260924_R4_GENERIC_MATE_RATIONAL_CONTROL
+  statement: >-
+    Test the constant quadratic cusp-graph R=(t^2+at+b)^2-u in the
+    degree-eleven (1,1,9) rational-mate pole partition, with residual
+    residue-one A1 normalization.
+  result: >-
+    Hermite uniqueness fixes the mate. Exceptional parameters make its
+    residual critical quartic reducible or shorter; otherwise the
+    residual image's u projection has two distinct poles and cannot
+    be polynomial on an A1 normalization.
+  boundary: >-
+    No source adapter forces this cusp graph or pole partition; none
+    of the six actual R4 passports is excluded. JC2 remains OPEN.
+  files:
+  - research/coord-20260924/r4-a1-mate-constraint/proof.md
+  - research/coord-20260924/r4-a1-mate-constraint/check.py
+  - research/coord-20260924/r4-a1-mate-constraint/candidate.patch
+  - research/coord-20260924/r4-a1-mate-constraint/freeze.json
+  - research/coord-20260924/r4-a1-mate-constraint/review-luna-low/review.md
+
+- id: C_20260924_R7_QUARTIC_HERMITE_NODAL_PRODUCER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/r7-quartic-hermite-deformation/review-luna-low/review.md
+  lane: R7-COVERING
+  depends_on:
+  - C_20260924_R7_SOLE_ACTIVE_TRIGONAL_UNIFORM_EXCLUSION
+  statement: >-
+    Construct a cusp-preserving nodal deformation for degree-four
+    normalization projection with three isolated A_even cusps.
+  result: >-
+    Degree-three Hermite interpolation in the polynomial perturbation
+    space gives a generic nodal member for odd deg q>=2sum(a_i)+9,
+    preserving all three cusp germs. The marked contact quotient is
+    available; a quartic full-complement frame remains conditional.
+  boundary: >-
+    No surviving actual-source passport is certified to meet the
+    degree bound, and no quartic FF inequality is proved. R7 and JC2
+    remain OPEN.
+  files:
+  - research/coord-20260924/r7-quartic-hermite-deformation/proof.md
+  - research/coord-20260924/r7-quartic-hermite-deformation/candidate.patch
+  - research/coord-20260924/r7-quartic-hermite-deformation/freeze.json
+  - research/coord-20260924/r7-quartic-hermite-deformation/review-luna-low/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

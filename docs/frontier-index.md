@@ -17,6 +17,8 @@ The reviewed R4 degree-eleven three-polar carrier has exactly six possible speci
 
 An exact reviewed rational degree-eleven mate realizes the generic R4 pole, critical and cusp-value equations. Its residual image has three punctures in its normalization, violating the required polynomial `A1` missing curve. It is a control against generic-fibre-only closure, not an R4 source.
 
+The constant quadratic cusp-graph subclass with pole partition `(1,1,9)` is now excluded by a reviewed all-parameter two-pole obstruction for its residual image. Admission of an actual R4 source to that subclass is open. For projection-degree-four R7 curves, a reviewed high-degree Hermite deformation resolves finite contacts while preserving three cusp germs; source admission and a quartic full-complement frame remain open.
+
 A reviewed marked-transport extension removes mutual transversality from the same-type coprime `R_k` source reduction when contacts have two smooth branches, no triple point, and distinct weighted ends. Only one component may be active in the actual source action. This is a reduction, not a union exclusion or a product theorem for the original complement.
 
 Use [repo atlas](repo-atlas.md) to find past programmes, [route ledger](route-ledger.md) for exact failed implications and reopening conditions, [literature map](literature.md) and the canonical PDFs in `literature/` for prior work. The [archived frontier snapshot](history/frontier-index-20260924-snapshot.md) preserves the former long tree and dated entries; it is history, not the live queue. Search it by term when a current claim points there. Do not load it wholesale at startup.

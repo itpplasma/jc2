@@ -80,6 +80,14 @@ alone cannot exclude the carrier. The next R4 producer must enforce
 polynomial normalization of both missing curves and extension of the
 same mate across the six special-fibre passports.
 
+A fresh reviewed all-parameter calculation rules out the constant
+quadratic cusp-graph subclass `R=(t²+at+b)²-u` with pole partition
+`(1,1,9)`: the unique mate either has a reducible/short residual
+critical factor or gives the residue-one residual image two poles in
+its `u` projection, contradicting its required `A1` normalization.
+No reviewed adapter forces an actual R4 source into this subclass;
+all six passports remain open.
+
 A fresh reviewed extension of the same-coprime-type `R_k` reduction
 allows arbitrary finite contacts between two smooth mutual branches,
 away from intrinsic singularities and triple points, with distinct
@@ -89,6 +97,14 @@ component can have nontrivial monodromy. The original complement need
 not be a product; the surviving one-active-component case is not
 excluded. This is outside the reviewed graph-dual all-contact classes
 when the components have other intrinsic singularities.
+
+In sole-active projection degree four, a reviewed Hermite theorem
+preserves three isolated `A_(2a_i)` cusp germs and deforms all other
+finite two-branch contacts to nodes when `deg q` is odd and at least
+`2 sum(a_i)+9`. The marked contact quotient is conditional on an
+actual source entering this class. A quartic full-complement common
+frame or equivalent FF inequality is still missing, and no surviving
+source passport is certified to meet this degree bound.
 
 ## Work backward from the target
 

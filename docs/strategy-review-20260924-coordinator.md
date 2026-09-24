@@ -59,6 +59,13 @@ that global missing-curve condition before spending effort on another
 degree-eleven coefficient search. The Q54 audit likewise confirms that
 the fibre word has no actual based target-group image yet; seek its
 marked geometric embedding before further correction algebra.
+The R4 constant quadratic cusp-graph family with `(1,1,9)` poles is
+excluded at its exact hypotheses, so a next R4 attack should either
+derive that admission from the actual five-horizontal source or move
+to another pole partition/quartic cusp equation. The high-degree
+quartic R7 Hermite producer repairs nodal deformation only; prioritize
+its missing full-complement common-frame theorem only if an actual
+surviving source class meets the degree and cusp hypotheses.
 
 The reviewed census-free multi-prime cusp budget now supersedes the
 mixed-index item-2 cases `[3,2]` and `[4,2]` at every degree on the
