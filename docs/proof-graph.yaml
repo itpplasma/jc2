@@ -324,12 +324,25 @@ nodes:
   - research/coord-20260924/queue/contact/m9-source-incidence/freeze.json
   - research/coord-20260924/queue/contact/m9-source-incidence/review-luna-low/review.md
   - research/coord-20260924/queue/contact/m9-source-incidence/review-luna-low/freeze.json
+- id: ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Determine whether distinct actual missing primes in the reviewed finite-normalizer source can meet over the affine target, including the marked M_i crossings in the split m=9 ledger.
+  result: Two independent arguments prove separation in the stated actual-source carrier. The literal first-exceptional chart is an open neighborhood of the entire M_i in the same finite normalizer, with no other missing component there. The complete point-blowup boundary argument also separates distinct dicriticals over the affine target and transfers through connected fibers to the normalizer. Therefore the split-ledger rows requiring an actual finite crossing of distinct missing primes are impossible.
+  boundary: Applies to distinct actual missing primes under the frozen chart or complete-boundary hypotheses. It does not apply to retained primes or arbitrary exceptional components, and it does not realize or exclude the abstract degree-three curve slots without their marked crossings. No bound for the remaining T_iB terms, signed boundary orders, total mu, all m=9 profiles, or JC2 follows.
+  next_test: Continue the source-incidence partition with actual missing, retained, and exceptional components separated. Test whether any no-crossing realization remains; do not repeat the excluded finite marked crossings or infer a source-wide degree bound.
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md
+  evidence_refs: [ROW8C_M9_SPLIT_PRIME_LEDGER, ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md
 - id: ROW8C_M9_SPLIT_PRIME_LEDGER
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test whether the full m=9 root/contact/Riemann-Hurwitz equations permit the two selected simple-root incidences on separate degree-three curve slots after the same-prime source-tree prohibition.
   result: Two complete degree-three maps q_0(u)=a+u^3 and q_1(v)=b+v^3, with a and b selected simple roots of the respective root sets, satisfy every displayed pointwise identity, full contact sum, and separate per-slot Riemann-Hurwitz budget. If these slots are realized by distinct actual normalizer primes of residue degree three, the generic DVR degree formula forces mu>=6.
-  boundary: This is an equation-level curve ledger, not two actual finite-normalizer primes or a Keller source. A separate reviewed source-boundary adapter shows that, if the two degree-three slots are realized by distinct actual primes meeting the marked M_i with the stated incidences, then mu>=24. No upper bound or actual realization is known, so this is not an m=9 exclusion.
-  next_test: Prove or refute realization of the two marked degree-three primes with every assigned root/component term; alternatively derive an actual-source upper bound mu<24. Retain all blowup, contact, residue, and RH terms.
+  boundary: This remains an equation-level curve ledger, not two actual finite-normalizer primes or a Keller source. The conditional source-boundary adapter gives mu>=24 only if the two degree-three slots are distinct actual primes meeting the marked M_i. The reviewed missing-prime separation theorem now rules out those finite crossings when both primes are actual missing primes. The abstract curve slots and other no-crossing or retained-prime profiles are not thereby eliminated.
+  next_test: Continue only with source profiles not covered by the excluded actual missing-prime crossings; distinguish retained primes and exceptional components, retain every assigned root/component term, and test whether any no-crossing completion is possible. Do not pursue an upper bound for mu from the already-impossible marked-incidence antecedent.
   review: research/coord-20260924/queue/contact/m9-split-prime/review-luna-max/review.md
   evidence_refs: [ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M9_SOURCE_BOUNDARY_RH]
   files:
@@ -340,8 +353,8 @@ nodes:
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Bound the generic divisor cost of the two marked degree-three slots when they are realized by actual finite-normalizer primes meeting M0 and M1.
   result: In the original point-blowup completion, every later boundary component meeting either M_i has source-form order at least 3. The reviewed Jacobian identity gives epsilon_B=ord_C_B(dx wedge dy)+1>=4. If the two distinct degree-three slots are actual primes with the stated marked incidences, the generic DVR degree formula gives mu>=3*4+3*4=24.
-  boundary: Conditional on realizing both equation-level slots as distinct actual finite-normalizer primes meeting their marked M_i. The result gives no actual source realization and no upper bound for mu; it excludes no m=9 source by itself.
-  next_test: Supply an actual-source incidence theorem realizing or forbidding these two slots, or derive a source-valid upper bound mu<24; do not promote the conditional degree cost to exclusion.
+  boundary: Conditional on realizing both equation-level slots as distinct actual finite-normalizer primes meeting their marked M_i. The new reviewed separation theorem makes those finite crossings impossible for distinct actual missing primes, so the mu>=24 cost is not an applicable source exclusion for that case. It gives no upper bound for mu or conclusion for retained-prime/no-crossing profiles.
+  next_test: Do not repeat the excluded missing-prime marked-incidence antecedent. Determine whether another source-valid realization without those crossings exists and analyze its complete divisor cost, including retained and exceptional terms.
   review: research/coord-20260924/queue/contact/m9-split-primes-source-adapter/review-luna-low/review.md
   evidence_refs: [ROW8C_M9_SPLIT_PRIME_LEDGER, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M9_CORRESPONDENCE_AUDIT]
   files:
@@ -873,8 +886,8 @@ nodes:
   sharpness: L2
   wall: unknown
   statement: Constrain the uncontrolled residue-map degrees and all nonmarked local intersection terms in the now-reviewed complete finite-normalizer divisor correspondence.
-  boundary: For m=9, a reviewed source-tree argument excludes the exact paired M0/M1 profile on one B, and a reviewed source-boundary adapter forces mu>=24 if the split degree-three ledger is realized by two actual primes with the stated incidences. No realization or upper bound is known. For the exact m=7 carrier, reviewed identities give h1-h0=c(p-x*) of degree 2n, the complete pullback ledger δ_B d_i=3I_iB+T_iB, and the source CAP lower bound C(P)≥4+2nΣ_{B→Γ3,a_B>0}a_Bδ_B. A further reviewed actual-prime scheme identity determines the intersection of each cubic pullback with P=x* via R(Q_B), including multiplicities; the degree cap d_i≤6n−1 gives only a T_iB bound proportional to δ_B. The complete off-line residual remains uncontrolled.
-  next_test: For m=9, prove or refute actual realization of the split ledger or derive a source-valid upper bound mu<24. For m=7, bound the complete T_iB residual, including zeros away from P=x*, retained-source, missing, and exceptional terms; preserve every sign a_B. The reviewed line-scheme identity gives no full-divisor containment, and the degree cap grows with δ_B. Do not infer all-root triplicity from target data.
+  boundary: For m=9, a reviewed source-tree argument excludes the exact paired M0/M1 profile on one B. A reviewed adapter gives mu≥24 only if the split degree-three ledger is realized by two distinct actual primes with the stated marked incidences; a new reviewed separation theorem forbids those finite crossings when both primes are actual missing primes. The abstract slots, retained-prime contacts, exceptional terms, and other no-crossing profiles remain unresolved, with no source-wide upper bound for mu. For the exact m=7 carrier, reviewed identities give h1-h0=c(p-x*) of degree 2n, the complete pullback ledger δ_B d_i=3I_iB+T_iB, and the source CAP lower bound C(P)≥4+2nΣ_{B→Γ3,a_B>0}a_Bδ_B. A further reviewed actual-prime scheme identity determines the intersection of each cubic pullback with P=x* via R(Q_B), including multiplicities; the degree cap d_i≤6n−1 gives only a T_iB bound proportional to δ_B. An exact reviewed equation-level family realizes 4k off-line zeros for each cubic at cover degree k, so the target equations alone give no uniform residual bound. The complete actual-source residual remains uncontrolled.
+  next_test: For m=9, test remaining no-crossing source profiles while distinguishing missing from retained and exceptional components; do not revisit the excluded finite marked crossings or use their conditional mu≥24 cost as an active antecedent. For m=7, control the complete T_iB residual from the same original source, including zeros away from P=x*, retained-source, missing, and exceptional terms; preserve every sign a_B. The degree cap scales with δ_B, and the equation-level family shows that common-frame target equations alone do not bound off-line zeros. Do not infer all-root triplicity from target data.
   consumer: The conditional mu>=24 cost would contradict a source-valid mu<24 bound if both actual primes are established. The m=7 case needs its own bound. A separate critical-value adapter would still be required for G14. Do not count the correspondence identity or conditional degree cost as root closure.
   controls: 'The two named order-three primes do not exhaust the divisors. Ramification can manufacture triplicity: t=z^3 pulls t=0 back with order three although t has a simple zero. Thus a norm formula or degree divisible by three does not prove pointwise triplicity downstairs. The target-only degree-four control is not a Keller source.'
   probe: Known exact pullback/norm identities are now reviewed inputs. Calibration t=z^3 exposes the missing residue-ramification factor in any downstairs triplicity inference.
@@ -909,7 +922,7 @@ nodes:
   output: research/coord-20260924/queue/normalizer-divisors
   subtasks: Luna lead owns the complete map; optional separate residue-map lemma, local conductor correction and hostile normalization controls. Fresh review before any source-bound use.
   reopen_or_stop: No further packet proving only the correspondence, norm identity or scalar degree balance. Continue only with new control of residue maps/local terms beyond the concurrent audit.
-  evidence_refs: [ROW8C_M9_CORRESPONDENCE_AUDIT, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL]
+  evidence_refs: [ROW8C_M9_CORRESPONDENCE_AUDIT, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL, ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION, ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST, ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY]
 - id: ROW8C_M7_SOURCE_NORMALIZER_BUDGET
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Derive the m=7 same-source marked-cubic difference, complete finite-normalizer pullback ledger, and positive-xy capacity bound in the exact reviewed carrier.
@@ -963,6 +976,20 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/result.md
   - research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/review-luna-low/review.md
   - research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/review-luna-low/review-freeze.json
+- id: ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether the reviewed m=7 common-frame cubic equations and Chau-normalized target data alone give a cover-independent bound for individual off-line cubic zeros.
+  result: For every k≥1, the fixed birational target normalization (p,q)=(z²,z³+z), composed with the finite degree-k cover z=t^k, satisfies the registered common-frame identities and has exactly 4k zeros off P=x* for each cubic restriction. Thus the equation-level bound δ_B d_i=4k is sharp and grows with the cover degree.
+  boundary: This is an equation-level target-curve family only. It constructs no Keller pair, finite normalizer, actual prime B, or source-ledger assignment, and does not refute a stronger same-source estimate controlling T_iB with every retained, missing, exceptional, and signed a_B term.
+  next_test: Any proposed uniform T_iB bound must use additional original-source information that rules out or controls this family; do not repeat target-equation, resultant-only, or fixed-cover arguments as a source-global bound.
+  review: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/review-luna-low/review.md
+  evidence_refs: [ROW8C_M7_RESULTANT_COMMON_ZERO, ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/source-packet.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/continuation-20260924.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/freeze-20260924.json
+  - research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/review-luna-low/review.md
 - id: VALUATIVE_DYNAMICS
   status: OPEN
   sharpness: L2

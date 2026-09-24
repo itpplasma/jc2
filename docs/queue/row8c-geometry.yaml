@@ -6,49 +6,45 @@ parents:
 goal: ROW8C_DISTINCT_IMAGE_SECTOR
 scope: Distinct-image literal split-chart sources, both m=7 and m=9; not the historical central-fibre gate or unrestricted
   JC2.
-baseline: m9 paired rows on one prime are excluded; a realized split degree-three profile costs mu>=24 but is not
-  forced. m7 line-scheme incidence is known; the complete off-line T_iB residual is open.
-boundary: Preserve all B primes, signed a_B, exceptional terms and residue degrees. Neither rejection of one split
-  ledger nor a degree divisible by three excludes the sector.
+baseline: The exact m9 paired rows on one prime are excluded. A reviewed actual-source separation result also forbids
+  the split ledger's finite M_i crossings when the B_j are distinct actual missing primes. Its conditional cost
+  mu>=24 is not an active antecedent for those missing primes; retained-prime and exceptional contacts, abstract
+  slots, and other no-crossing profiles remain open. For m7, the line-scheme identity is known and a reviewed
+  equation-level family realizes 4k off-line zeros at cover degree k; the complete same-source T_iB residual remains open.
+boundary: Preserve every actual B prime, its retained/missing status, signed a_B, exceptional terms, and residue degree.
+  Do not re-use the excluded finite marked crossings as an actual missing-prime profile. Neither one ledger exclusion
+  nor a degree divisible by three excludes the sector.
 packages:
 - id: m9-incidence
-  target: Constrain actual realizations of the split m9 ledger, beyond its curve equations.
+  target: Constrain actual realizations of the remaining m9 profiles after excluding the finite marked crossings of distinct actual missing primes.
   consumer: NORMALIZER_DIVISOR_BRIDGE
-  falsifier: An actual permitted incidence or an unconstrained component survives the proposed source-tree restriction.
+  falsifier: A source-valid no-crossing, retained-prime, or exceptional profile survives the proposed actual-incidence restrictions.
+  boundary: The reviewed separation applies only to distinct actual missing primes and their finite affine crossings; keep retained primes, exceptional components, and unassigned curve slots explicit.
   jobs:
-    local-rings: Derive completed local-ring compatibility at M0 intersect B0 and M1 intersect B1 for the split
-      degree-three profile; exhibit the first extra source equation.
-    residue-extensions: Classify which degree-three residue maps in the split ledger extend to the unchanged finite
-      normalizer, retaining every marked simple-root valuation.
-    source-tree: Couple both proposed B primes to one SNC source tree; seek a forbidden cycle or prove why extra
-      vertices evade it.
-    intersection-matrix: Determine the actual intersection-form constraints for the two B primes and marked M divisors,
-      without assigning arbitrary self-intersections to an abstract graph.
-    conductor-contact: Compute the local conductor correction at each marked split incidence and test whether the
-      two corrections can coexist globally.
-    blowdown-invariance: Track the split-prime incidences through every permitted contraction, identifying precisely
-      which incidence condition is invariant on the original source.
-    realization-certificate: Formulate an exact extension certificate distinguishing two curve slots from two actual
-      normalizer primes; test it on the reviewed split ledger.
+    local-rings:
+      task: After the reviewed missing-prime separation result, classify the remaining local-ring profiles involving retained primes or exceptional components; give a source-valid criterion or countermodel and do not repeat the excluded M_i crossings.
+      state: narrowed
+      reviewed_result: research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md
+    residue-extensions: Classify which degree-three residue maps in a remaining no-crossing profile extend to the unchanged finite normalizer, retaining every marked simple-root valuation and distinguishing retained from missing primes.
+    source-tree: Couple the remaining actual B primes to one SNC source tree without assuming the now-excluded finite M_i crossings; derive a restriction or exhibit compatible extra vertices.
+    intersection-matrix: Determine the actual intersection-form constraints for remaining B primes and marked M divisors, without arbitrary self-intersections or imposed crossings absent from the source.
+    conductor-contact: Compute conductor corrections for any remaining no-crossing or retained-prime contacts and test their joint compatibility with the complete source divisor.
+    blowdown-invariance: Track the surviving no-crossing and retained/exceptional incidences through every permitted contraction and identify which source condition is invariant.
+    realization-certificate: Give an exact extension certificate separating abstract curve slots from actual primes after applying the missing-prime separation theorem; decide whether any remaining slot profile can be realized.
 - id: m9-degree-ceiling
-  target: Seek a source-valid mu ceiling for the actual split-prime profile, or refute that proposed ceiling.
+  target: Seek a source-valid mu ceiling for remaining no-crossing m9 profiles, or refute that ceiling with a complete signed divisor ledger.
   consumer: NORMALIZER_DIVISOR_BRIDGE
-  falsifier: A source-compatible term makes the proposed mu<24 estimate unbounded; polynomial degree is not mu.
+  falsifier: A source-compatible term makes the proposed upper bound unbounded; polynomial degree is not mu, and the excluded marked-incidence antecedent cannot be reused.
+  boundary: The conditional mu>=24 cost requires two distinct actual missing primes meeting their marked M_i and is inapplicable after reviewed separation. Preserve no-crossing profiles, retained primes, exceptional corrections, and every signed a_B term.
   jobs:
-    sheet-budget: Derive a full-sheet budget for the two degree-three primes using all retained and missing prime
-      multiplicities; isolate any possible upper bound for mu.
-    relative-ample: Test an ample-divisor intersection bound on the same completed source against the conditional
-      mu>=24 cost, including every exceptional correction.
-    elliptic-fibre: Restrict the finite source map over a smooth member of the m9 cubic pencil and compute the complete
-      degree and ramification inequalities.
-    trace-rank: Compare generic finite-normalizer rank with ranks on both marked fibres; determine whether conductor
-      jumps can bound rather than merely restate mu.
-    source-capacity: Combine the actual positive-capacity terms with the two-prime cost and all negative terms;
-      seek an inequality with a genuinely bounded right side.
-    end-degree: Derive a degree budget from the actual source ends over the cubic pencil, retaining horizontal components
-      and unbounded residue degrees.
-    ceiling-falsifier: Search for a complete equation-level family with unbounded mu satisfying the proposed ceiling
-      inputs; identify the additional geometric condition a valid ceiling needs.
+    sheet-budget: Derive a full-sheet budget for remaining no-crossing profiles using every retained and missing prime multiplicity; prove emptiness if the proposed hypotheses force the excluded finite M_i contacts, and do not reuse the conditional mu>=24 antecedent.
+    relative-ample: Test an ample-divisor intersection bound on the same completed source for no-crossing profiles, including every exceptional correction; if only the excluded marked crossings yield a bound, record that precise no-go.
+    elliptic-fibre: Restrict the finite source map over a smooth member of the m9 cubic pencil for a remaining no-crossing or retained-prime profile, and compute complete degree and ramification inequalities.
+    trace-rank: Compare generic finite-normalizer rank with residues in remaining profiles, distinguishing retained, missing, and exceptional components; determine whether conductor jumps add a bound rather than restate mu.
+    source-capacity: Combine every actual positive- and nonpositive-capacity term for remaining profiles; do not import the impossible two-prime marked-incidence cost as an active source hypothesis.
+    end-degree: Derive a degree budget from actual source ends for no-crossing profiles over the cubic pencil, retaining horizontal components and unbounded residue degrees.
+    ceiling-falsifier: Test whether a proposed source-valid ceiling for a remaining no-crossing profile has an equation-level family satisfying its hypotheses; identify any missing geometric restriction, without treating a target family as a Keller source.
 - id: m9-all-source-obstruction
   target: Find an all-source alternative to excluding only the exhibited split ledger.
   consumer: ROW8C_GEOM_CONSUMPTION

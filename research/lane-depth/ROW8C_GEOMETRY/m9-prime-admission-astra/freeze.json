@@ -1,0 +1,81 @@
+{
+  "status": "AUTHOR-PROOF; fresh independent Luna review required",
+  "starting_commit": "f919c23a5ff251ec2f6b5044d0e6aa06644e3408",
+  "observed_head_at_freeze": "69ce424fd15f57d70d0a0bcc4891309ba116a653",
+  "scope": "Exact split m9 finite marked-incidence admission, with independent chart and complete-boundary separation proofs; no parent promotion",
+  "result_sha256": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877",
+  "candidate_patch_sha256": "39318271f9fe0a7dd0a425888a6522b2530f6fd951be191f4b3c30b5eb06c0f3",
+  "inputs": [
+    {
+      "path": "docs/proof.md",
+      "sha256": "fcf5feab4357cb00b28821aafbe53afd58478c5a0772f464b361b65b2bcc9534",
+      "identical_at_base": true
+    },
+    {
+      "path": "docs/plane-boundary-and-fibers.md",
+      "sha256": "4fc3e88112d05c9cdf11b7e5200691613541f8c5bbb6acf5697a91506565aa7d",
+      "identical_at_base": true
+    },
+    {
+      "path": "docs/normalization-boundary-budget.md",
+      "sha256": "c6d4358394230a4d23f9919827508f2a47bb49ba2f956743865994fd8a965b74",
+      "identical_at_base": true
+    },
+    {
+      "path": "research/coord-20260922/genus-drop-attack/proof.md",
+      "sha256": "6f59a9ac5f01bfb142130fbb7e36b3631a40b13a0b5e07672c8397b9a9cf7b79",
+      "identical_at_base": true
+    },
+    {
+      "path": "research/coord-20260922/genus-drop-attack/review-theoremA-sonnet/review.md",
+      "sha256": "f9f74db9a04fa10a0b497263d9d0d2831889ad983094cd1ed23a7b0e59153e35",
+      "identical_at_base": true
+    },
+    {
+      "path": "research/coord-20260922/bp1-normalizer-ruling-pilot/review-luna-max/review.md",
+      "sha256": "091d8053fa3ed1c49a1871c4d68d6f784247246f64f1e9a435b91252d3b0393d",
+      "identical_at_base": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md",
+      "sha256": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2",
+      "identical_at_base": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md",
+      "sha256": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94",
+      "identical_at_base": true
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-prime/result.md",
+      "sha256": "bc5da39bd4487b5191205afa058eb0c1b02129e5298ee37b7025a8afebe8ee30",
+      "identical_at_base": true
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-prime/review-luna-max/review.md",
+      "sha256": "955681f170673406261fc392efcb82c27a0038c329706b160585f110e785334f",
+      "identical_at_base": true
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/result.md",
+      "sha256": "0e3913c543b49c803995f2d6fad7e5aac260b6000fc08d091a514d72d88c4aec",
+      "identical_at_base": true
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/review-luna-low/review.md",
+      "sha256": "227bdb083c7457458e5870731cd22b6883dfcbbf6ec90bfe1847103af00cfb8c",
+      "identical_at_base": true
+    }
+  ],
+  "historical_status": {
+    "normalization_boundary_budget": "Author proof, independent review pending; last content commit aefe00365db9bca5362ea36f7b8d8eb8d5db5ca8",
+    "genus_drop_theorem_A": "Independent-pass-with-scope; density/irreducibility correction is automatic for the full normalizer in L; corroboration only",
+    "ruling_review": "Does not certify boundary separation; corroborates source completion and proper birational factorization only"
+  },
+  "external_primary_sources_read": [
+    "https://stacks.math.columbia.edu/tag/082K",
+    "https://stacks.math.columbia.edu/tag/0AB1",
+    "https://stacks.math.columbia.edu/tag/03GX"
+  ],
+  "computation_role": "No finite computation is a premise of either proof; hashes are evidence identification, not mathematical tests."
+}
