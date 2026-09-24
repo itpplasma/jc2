@@ -19,7 +19,9 @@ An exact reviewed rational degree-eleven mate realizes the generic R4 pole, crit
 
 The constant quadratic cusp-graph subclass with pole partition `(1,1,9)` is now excluded by a reviewed all-parameter two-pole obstruction for its residual image. Admission of an actual R4 source to that subclass is open. For projection-degree-four R7 curves, a reviewed high-degree Hermite deformation resolves finite contacts while preserving three cusp germs; general source admission and a general quartic full-complement frame remain open.
 
-An exact reviewed `(4,17)` quartic anchor with cusp types `A4+2A2` has one based four-meridian full-complement frame and an all-action nonpositive defect. It and the exact `epsilon=1/100` marked deformation cannot be complete active Keller support under the saturated-source contract. The result does not cover arbitrary quartic curves or the proposed unbounded odd-degree family.
+An exact reviewed `(4,17)` quartic anchor with cusp types `A4+2A2` has one based four-meridian full-complement frame and an all-action nonpositive defect. It and the exact `epsilon=1/100` marked deformation cannot be complete active Keller support under the saturated-source contract. The following separate theorem extends this to the stated odd-degree nodal family.
+
+The odd-degree extension is now independently reviewed: for every odd `s>=17`, the whole nodal degree-`(4,s)` `A4+2A2` class with three simple critical points has the same marked path frame and cannot be complete active Keller support under the reviewed source contract. Other quartic cusp profiles, lower degrees and arbitrary source admission remain open.
 
 A reviewed marked-transport extension removes mutual transversality from the same-type coprime `R_k` source reduction when contacts have two smooth branches, no triple point, and distinct weighted ends. Only one component may be active in the actual source action. This is a reduction, not a union exclusion or a product theorem for the original complement.
 

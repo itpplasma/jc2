@@ -80,6 +80,11 @@ This closes those literal active-support curves, not arbitrary quartic
 admission. A next quartic task must prove marked transport over an
 unbounded equisingular class or find a source-compatible positive-defect
 counteraction outside this anchor; do not repeat the exact anchor scan.
+The marked transport has now been reviewed for every odd degree `s>=17`
+in the nodal `A4+2A2` quartic class. The next useful composition is the
+reviewed Hermite contact-to-node producer on the same original source;
+keep its source admission and saturation interfaces explicit. Once that
+is checked, move quartic work to other cusp profiles or lower degrees.
 
 The reviewed census-free multi-prime cusp budget now supersedes the
 mixed-index item-2 cases `[3,2]` and `[4,2]` at every degree on the

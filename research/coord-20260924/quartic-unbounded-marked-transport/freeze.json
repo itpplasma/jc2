@@ -1,0 +1,8 @@
+{
+  "base": "0b862621ee7170f9d0aeea7563ea7fd64f404f31",
+  "patch_sha256": "cbba0376f38aa491b47af53c1e8445f39b16b8c873bc7422ae39cd66a175661d",
+  "files": {
+    "proof.md": "4ed545d5e4d8f211d1215f11dda039e78a69575196511f69feb28e8cfb07a707"
+  },
+  "scope": "For each odd s>=17, full marked common frame and all-action FF for degree-(4,s) polynomial curves with three simple p-critical points carrying isolated A4+2A2, every other finite singularity a node; source consequence only under existing saturated-source contract."
+}

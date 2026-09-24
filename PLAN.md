@@ -123,8 +123,20 @@ the full-complement common frame: its `A4+2A2` cusp groups are
 frame. Every transitive action therefore has nonpositive FF defect,
 excluding this exact curve as complete active Keller support under
 the reviewed source contract. Marked transport also passes for the
-exact `epsilon=1/100` member. Arbitrary `(4,17)` curves and the
-unbounded odd-degree extension remain open.
+exact `epsilon=1/100` member. The separate theorem below covers the
+stated odd-degree nodal `A4+2A2` family; arbitrary quartic curves
+remain open.
+
+A fresh Luna review now passes the separate unbounded extension at its
+exact nodal carrier: for every odd `s>=17`, every degree-`(4,s)`
+finite birational curve with three simple projection critical points,
+isolated `A4+2A2` cusps and only ordinary nodes has one marked
+four-meridian path in the full complement. Its all-action FF defect is
+nonpositive, excluding such a curve as complete active Keller support
+under the saturated-source contract. The review supplies a short
+regular-diagonal argument needed for openness of the coefficient locus.
+The separate assembly with nonnodal two-branch contacts is under review;
+other cusp profiles and arbitrary quartic source admission remain open.
 
 ## Work backward from the target
 
