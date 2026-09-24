@@ -109,7 +109,14 @@ packages:
       evidence_refs: [ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL]
     source-capacity: Combine every actual positive- and nonpositive-capacity term for remaining profiles; do not import the impossible two-prime marked-incidence cost as an active source hypothesis.
     end-degree: Derive a degree budget from actual source ends for no-crossing profiles over the cubic pencil, retaining horizontal components and unbounded residue degrees.
-    ceiling-falsifier: Test whether a proposed source-valid ceiling for a remaining no-crossing profile has an equation-level family satisfying its hypotheses; identify any missing geometric restriction, without treating a target family as a Keller source.
+    ceiling-falsifier:
+      task: Test whether a proposed source-valid ceiling for a remaining no-crossing profile has an equation-level family satisfying its hypotheses; identify any missing geometric restriction, without treating a target family as a Keller source.
+      state: done
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/ceiling-falsifier/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/ceiling-falsifier/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/ceiling-falsifier/review-luna-low/review.md
+      evidence_refs: [ROW8C_M9_C24_EQUATION_LEDGER_CONTROL]
+      next_test: Derive a source-wide restriction linking an actual residue map, retained contacts, and its generic DVR coefficient in one finite normalizer.
 - id: m9-all-source-obstruction
   target: Find an all-source alternative to excluding only the exhibited split ledger.
   consumer: ROW8C_GEOM_CONSUMPTION

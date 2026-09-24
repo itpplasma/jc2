@@ -1535,6 +1535,19 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/repair-20260925/candidate.patch
   - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/repair-20260925/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/repair-20260925/review-luna-independent/review.md
+- id: ROW8C_M9_C24_EQUATION_LEDGER_CONTROL
+  status: REFUTED
+  statement: Do the complete m=9 local contact, source-Jacobian, Riemann-Hurwitz, and DVR equations plus absence of finite marked crossings force mu<24?
+  result: No. The equation-level degree-six map q(s)=s^6+2, with one formal DVR row epsilon=4, has mu=24, satisfies both complete marked-root contact rows and the union row, and places all ramification at one finite nonroot and infinity. Its contact terms are assigned to retained components.
+  boundary: This refutes only the equation-ledger implication. The assignment is not realized by one finite normalizer or an actual Keller source; it gives no actual-source mu bound or counterexample, no m=9 exclusion, and no JC2 conclusion.
+  next_test: Derive a source-wide relation between actual residue maps, retained contact allocations, and generic DVR coefficients in one finite normalizer, or prove that this ledger cannot be realized there.
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/ceiling-falsifier/review-luna-low/review.md
+  evidence_refs: [ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET, ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/ceiling-falsifier/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/ceiling-falsifier/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/ceiling-falsifier/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/ceiling-falsifier/review-luna-low/review.md
 # Relevance only; these links NEVER enter Boolean closure or discharge a scope gate.
 research_links:
 - from: SOURCE_AUTOMORPHISM
