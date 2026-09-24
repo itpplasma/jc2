@@ -1,0 +1,130 @@
+{
+  "graph_nodes": 1186,
+  "internal_edges": 1762,
+  "external_refs": 0,
+  "raw_status_counts": {
+    "INDEPENDENT-PASS-WITH-SCOPE": 676,
+    "OPEN": 88,
+    "AUTHOR-PROOF": 118,
+    "EXACT-COMPUTATION-SCOPED": 69,
+    "SCOPE-REPAIR": 6,
+    "INDEPENDENT-PASS-WITH-SCOPED-REPAIR": 10,
+    "REVIEWED-REPAIR-REQUIRED": 4,
+    "AUTHOR-PROOF-CONTROL": 3,
+    "INDEPENDENT-PASS": 136,
+    "CONDITIONAL": 8,
+    "QUOTED-CHECKED": 4,
+    "REFUTED": 10,
+    "CONDITIONAL-REVIEWED-CANDIDATE": 11,
+    "REPAIR-REQUIRED-WITH-SCOPED-SUCCESSOR": 2,
+    "EXACT-COMPUTATION-CALIBRATION": 2,
+    "AUTHOR-PROOF-CONDITIONAL": 8,
+    "AUTHOR-PROOF-CORRECTED": 1,
+    "BLOCKED": 1,
+    "AUTHOR-PROOF-CHAT-RECOVERY": 1,
+    "NEGATIVE-CONTROL": 1,
+    "LITERATURE-PROVED": 3,
+    "EXACT-ABSTRACT-CONTROL": 1,
+    "EXACT-TARGET-CONTROL": 1,
+    "PROVED": 2,
+    "OPEN-SAME-MAP": 1,
+    "AUTHOR-PROOF-HOSTILE-RECHECKED": 2,
+    "AUTHOR-PROOF-NONZERO": 1,
+    "REFUTED-AT-STRONGEST-R24-SECTOR": 1,
+    "REFUTED-TARGET-ONLY": 1,
+    "CLOSED-COMPATIBLE": 3,
+    "EXTERNAL-EXACT-INDEPENDENTLY-AUDITED-CONDITIONAL": 1,
+    "AUTHOR-PROOF-CLOSED-COMPATIBLE": 2,
+    "EXACT-CONTROL": 3,
+    "CLOSED-BY-Q13": 1,
+    "AUTHOR-PROOF-CONSUMING-LITERATURE": 1,
+    "OPEN-STRATEGIC": 1,
+    "CONDITIONAL-LITERATURE-FRONTIER": 1,
+    "FALLBACK": 1
+  },
+  "r4_ordered_compositions": 120,
+  "r4_composition_count_oracle": "C(10,3)=120",
+  "pins": [
+    {
+      "path": "docs/proof-graph.yaml",
+      "snapshot": "sources/docs__proof-graph.yaml",
+      "sha256": "7e70f3a211838809cd6c5ff775a43dc66358e1a89bc7fef6ea950f09da099458"
+    },
+    {
+      "path": "research/coord-20260924/strategy-round/source-index.md",
+      "snapshot": "sources/research__coord-20260924__strategy-round__source-index.md",
+      "sha256": "f567c73d23eb6fd210a13e667062ed765c35af27d138f48ccef8726af1c7b3eb"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T01/result.md",
+      "snapshot": "sources/research__coord-20260924__strategy-execution__T01__result.md",
+      "sha256": "6d43d4c5a6720c7cf584cc3edea7ccaf1655350d00921f7b174e3989f678b51b"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T03/result.md",
+      "snapshot": "sources/research__coord-20260924__strategy-execution__T03__result.md",
+      "sha256": "48c230a321571d9a2985a15ee964013586695c5f3df7509c98c6b2690ec74fd3"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T05/result.md",
+      "snapshot": "sources/research__coord-20260924__strategy-execution__T05__result.md",
+      "sha256": "727da6835ed4a1a58d45563e42cf4c0be92c05b70c0fac07a8b6a9a67a8dc715"
+    },
+    {
+      "path": "docs/full-normalization-ruling.md",
+      "snapshot": "sources/docs__full-normalization-ruling.md",
+      "sha256": "323082eafa97b020b9c9b925abfe1af85a613449091459873466e913d05f7a7c"
+    },
+    {
+      "path": "research/connector-20260924/marked-shear-normal-form/proof.md",
+      "snapshot": "sources/research__connector-20260924__marked-shear-normal-form__proof.md",
+      "sha256": "604d7458464c9153faccfdf975bd80f1d80b74c9e517991b41db908f552224ec"
+    },
+    {
+      "path": "research/coord-20260924/row8c-width-orbit/review-luna-low/review.md",
+      "snapshot": "sources/research__coord-20260924__row8c-width-orbit__review-luna-low__review.md",
+      "sha256": "e3566faa199dbb0ad565594a85b71bbf524548ecad7aff58792fd021c2757951"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T06/oracle.py",
+      "snapshot": "sources/research__coord-20260924__strategy-execution__T06__oracle.py",
+      "sha256": "93417529f5fbecda479e6092d6417ae63bcad39ff84c10230035ff8721b7992c"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T06/result.md",
+      "snapshot": "sources/research__coord-20260924__strategy-execution__T06__result.md",
+      "sha256": "703ace79353c78a66095138cd4cef1000f53a08b4085be1f776af8e3b732ef01"
+    },
+    {
+      "path": "research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md",
+      "snapshot": "sources/research__coord-20260924__marked-shear-normal-form__review-luna-max__review.md",
+      "sha256": "00e08ab6b93cdd909a36fa4bd0aceb7356c26408370666c1dc5a2aaccb7fb919"
+    },
+    {
+      "path": "research/coord-20260924/marked-shear-normal-form/review-luna-max/check_review.out",
+      "snapshot": "sources/research__coord-20260924__marked-shear-normal-form__review-luna-max__check_review.out",
+      "sha256": "a99758fbee565e61aa1748772edb171e8d40260ce47dee30caa3784ff5676399"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T02/result.md",
+      "snapshot": "sources/research__coord-20260924__strategy-execution__T02__result.md",
+      "sha256": "bf8493395a693627db5a00831d1f3ea87a3b1a14c4955b0757b53af430336c8a"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T02/review-luna-low/review.md",
+      "snapshot": "sources/research__coord-20260924__strategy-execution__T02__review-luna-low__review.md",
+      "sha256": "716b7a78638556b79ee4f2023b0787bf34ea93c087dc54308aa26e1d60175d28"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T04/review-luna-low/review.md",
+      "snapshot": "sources/research__coord-20260924__strategy-execution__T04__review-luna-low__review.md",
+      "sha256": "5f70ff52e5acb9864f036a2e340401dcab19ca11b876cf9372f3c72df279104e"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T05/review-luna-low/review.md",
+      "snapshot": "sources/research__coord-20260924__strategy-execution__T05__review-luna-low__review.md",
+      "sha256": "c0b417bc8c4156686b9741888ae2e380045a433765dcf152c39d763aa6154975"
+    }
+  ],
+  "no_random_or_simulated_data": true
+}

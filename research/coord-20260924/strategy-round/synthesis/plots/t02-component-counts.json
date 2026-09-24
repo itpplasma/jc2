@@ -1,0 +1,20 @@
+{
+  "elliptic_degree": 10,
+  "tail_degree": 1,
+  "E_ramification_units": 8,
+  "ordinary_Eprime_units": 3,
+  "elliptic_pole_units": 9,
+  "node_dualizing_zero_units": 2,
+  "generic_dv_pole_orders": [
+    11,
+    2
+  ],
+  "relative_dualizing_multidegree_tail": [
+    1,
+    -1
+  ],
+  "relative_dualizing_multidegree_cycle": [
+    0,
+    0
+  ]
+}

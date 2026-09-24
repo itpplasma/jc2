@@ -102,8 +102,10 @@ refute every invariant on a normalized orbit.
   not enough.
 - **Astra / polynomial-cover compatibility.** Give priority to full-source
   data, simultaneous primes/components and based full-complement gluing.
-  Astra's detailed plots were visually checked; they confirmed the exact
-  Chau degree screen but supplied no additional mathematical producer.
+  The detailed [proof-graph, R4 and exact-CAS plot packet](../research/coord-20260924/strategy-round/synthesis/plots/README.md)
+  and [source-applicability figures](../research/coord-20260924/strategy-round2/plots/inspection-notes.md)
+  were visually checked. The degree lattice confirms the exact Chau source
+  screen; the other plots add no mathematical producer or source coverage.
 - **Algebraic hedge.** Preserve literal polynomial membership across charts,
   a genuinely legal all-word source automorphism reduction, or an exact
   counterexample-quality construction. A formal coordinate change, terminal

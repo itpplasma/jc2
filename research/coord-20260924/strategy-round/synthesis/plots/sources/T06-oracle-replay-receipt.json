@@ -1,0 +1,13 @@
+{
+  "command": [
+    "timeout",
+    "120",
+    "python3",
+    "research/coord-20260924/strategy-execution/T06/oracle.py"
+  ],
+  "script_sha256": "93417529f5fbecda479e6092d6417ae63bcad39ff84c10230035ff8721b7992c",
+  "exit_code": 0,
+  "seconds": 4.245017626031768,
+  "stdout_sha256": "1121f4a02a55432c1ecf62e920eb68e41d4841a436a5b5ac5fd7675e119b1e09",
+  "claim": "Finite exact symbolic replay; no source existence or stabilizer completeness"
+}
