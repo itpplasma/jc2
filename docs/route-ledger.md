@@ -8274,3 +8274,13 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   ([proof](../research/coord-20260924/r7-nodal-quotient-gate/proof.md),
   [algebra review](../research/coord-20260924/r7-nodal-quotient-gate/review-luna-algebra/review.md),
   [source review](../research/coord-20260924/r7-nodal-quotient-gate/review-luna-topology/review.md)).
+
+- **Normal closure does not preserve a selected row-8c sheet cluster.**
+  A reviewed transitive six-sheet action has tube puncture factors fixing
+  one cluster, a peripheral relation and the relevant linking vectors,
+  yet a conjugate of an other-component meridian acts nontrivially on that
+  cluster. A proposed actual-source correction needs a based word whose
+  every transported factor fixes the cluster. This abstract control does
+  not identify the Q54 fibre or realize a Keller source
+  ([control](../research/coord-20260922/bp1-row8c-correction-word/result.md),
+  [review](../research/coord-20260922/bp1-row8c-correction-word/review-luna-low/review.md)).

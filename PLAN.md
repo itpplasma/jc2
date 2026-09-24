@@ -32,7 +32,12 @@ identification. A reviewed source-qualified split-face control now
 proves the common weighted loop is not conjugate to either component
 fibre when the two nodal images are distinct. Transfer of their
 restricted actions and identification of the actual Q54 fibre remain
-open. On the covering side, test a genuinely unclosed support class:
+open. A fresh reviewed six-sheet control shows that a correction in the
+normal closure of other-component meridians need not fix the selected
+cluster, even when those meridians do and both loops preserve it. The next
+adapter must give the actual based correction word and prove pointwise
+triviality on each transported cluster; linking and normal generation alone
+do not suffice. On the covering side, test a genuinely unclosed support class:
 `C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION` already covers the
 coprime two-`A_even` trigonal class at every degree. For R6 `I>=2`, use
 one complete multi-prime signed filling with actual peripheral data.
@@ -58,6 +63,14 @@ components; neither enters the new theorem.
 The [strategy](docs/strategy-review-20260924-coordinator.md) records
 failure filters and falsifiers. Distinct author and review jobs may run
 concurrently; no one checkpoint is mandatory for every route.
+
+For the exact R4 `mu=11,f=2,r=4` three-polar carrier, a fresh reviewed
+incidence reduction identifies whole-fibre omissions precisely with
+seminormal triple-point fibres. If `a,b,s` count double, three-component
+chain and triple-point special fibres, then `a+2b+2s=4`, leaving six
+count passports and `s<=2`. This is a necessary reduction; the joint
+embedding of both degree-four missing curves and the actual mate remains
+open.
 
 ## Work backward from the target
 
