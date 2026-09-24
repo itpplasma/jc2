@@ -34,6 +34,10 @@ before new work. Keep source maps, all primes and component markings intact.
 No-go results retire only the tested implication; preserve valid suffixes.
 Read `docs/agent/mathematical-contract.md` for transfer, computation, literature
 or formalization. Treat repository counterexamples as scoped claims to verify.
+Before external paper lookup, check `literature/` for the cited title or
+identifier and exact version; read a matching local PDF first and record its
+version and relevant pages. Put a needed new PDF there without duplicating an
+existing copy.
 
 ## Models and ownership
 

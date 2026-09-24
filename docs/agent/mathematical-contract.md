@@ -24,6 +24,10 @@ A cutoff requires a theorem before it excludes all degrees. Timeout, modular evi
 
 ## Literature or topology
 
+Before searching or downloading a cited paper, search `literature/` by author,
+title, identifier, and version. Read a matching local PDF first and record its
+version and relevant pages or sections. If it is absent and needed, save the
+primary-source PDF under `literature/` without creating a duplicate version.
 Read the primary theorem at the exact version, page, and hypothesis level; record read depth and the actual-source adapter. Strategy prose does not promote the literature registry. Separate characteristic-p results from results over `C`; correctness and novelty are independent.
 
 For a trace argument construct the actual oriented handlebody, framing, and Chern pairing. Do not infer a trace from its outgoing boundary, sum one-knot inequalities over a link without a theorem, or assume a resolution, arbitrary filling, or rational blowdown carries the needed Stein structure. Cabling claims require actual signed data and the relevant epsilon case.
