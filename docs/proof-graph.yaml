@@ -346,14 +346,28 @@ nodes:
   - research/coord-20260924/queue/ufc/finite-ramification-adapter/review-luna-max/freeze.json
   - research/coord-20260924/queue/ufc/finite-ramification-adapter/review-luna-max/location-repair-confirmation.md
   - research/coord-20260924/queue/ufc/finite-ramification-adapter/review-luna-max/location-repair-freeze.json
+- id: W16_EXACT_J_KEYFORM_REDUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Reduce the exact-J q=1 retained chart with n=3 and beta(s)=s to a coprime nondividing leading key form by legal target shears.
+  result: For S=C[s,t], T=C[u,c] with s=u^-1 and c=s^3*t+s, an actual source pair lies in I=S∩T=C[t,st,s^2*t,c]. Its exact constant source Jacobian forces leading coefficients a=alpha*r^h and b=beta*r^k with coprime h,k. Whenever either t-degree divides the other, an explicit target shear preserves I, C[P,Q], and the Jacobian while strictly lowering the sum of t-degrees. Iteration terminates with h,k≥2, gcd(h,k)=1, neither degree dividing the other, and leading forms alpha*(r*t^d)^h, beta*(r*t^d)^k with deg_s(r)≤3d.
+  boundary: Reviewed algebraic scope is q=1, n=3, beta(s)=s. Actual normalizer-chart admission remains separate; there is no terminal key-form exclusion, source example, q>1 transfer, literal-integrality conclusion, or unrestricted JC2 result.
+  next_test: Exclude or construct the terminal coprime nondividing key-form case using exact source coefficients and I-membership; any actual-chart claim also needs its independent normalizer admission.
+  review: research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/result.md
+  evidence_refs: [W16_Q1_TWO_CHART_INTERSECTION]
+  files:
+  - research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md
+  - research/coord-20260924/queue/w16/exact-jacobian-keyform/candidate.patch
+  - research/coord-20260924/queue/w16/exact-jacobian-keyform/freeze.json
+  - research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/result.md
+  - research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/freeze.json
 - id: W16_INTEGRALITY
   status: OPEN
   sharpness: L2
   wall: unknown
   statement: Test a coefficient-sensitive global two-chart algebra mechanism for actually admitted W16 charts; seek literal-ring integrality or a lawful descent, not finite-jet agreement.
-  boundary: A reviewed all-degree q=1 result now gives the exact same-field source/chart intersection and shows both source-only and chart-only conductors vanish. In the selected n=3,beta=s chart, the ordinary target-relative conductor also vanishes conditionally for an actual Keller chart. None of this derives literal C[A,B]-integrality or covers q>1; the universal source scope remains open.
-  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION]
-  next_test: Derive a genuine key-form, monic equation, strictly decreasing legal descent, or all-degree exclusion from the exact monomial Jacobian and A,B in the shared intersection. Do not retry pair-only or ordinary target-conductor saturation; do not transfer the q=1 same-field calculation to q>1.
+  boundary: Reviewed all-degree q=1 results give the exact same-field source/chart intersection, show both source-only and chart-only conductors vanish, and reduce the selected n=3,beta=s exact-J case by legal shears to a coprime nondividing key form. The ordinary target-relative conductor also vanishes conditionally for an actual Keller chart. None of this derives literal C[A,B]-integrality, excludes the terminal key form, or covers q>1; universal source coverage remains open.
+  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION]
+  next_test: Exclude or construct the terminal coprime nondividing key-form case using exact source coefficients and I-membership, with separate actual-normalizer admission for any chart claim. Do not retry pair-only or ordinary target-conductor saturation, infer literal integrality, or transfer the q=1 same-field calculation to q>1.
   output: research/coord-20260924/queue/w16
   controls: The reviewed all-target-moment/arbitrary-jet control is still nonintegral; its full determinant is not constant. Any invariant also satisfied there is insufficient. Negative-definite graphs give analytic contraction, not the algebraic contraction needed for a key-form criterion.
   consumer: Universal integral u would feed the retained-reciprocal contradiction, but the full singular-source entrance and literal-ring scopes must be reconciled, not inferred from recorded dependencies.
@@ -369,6 +383,10 @@ nodes:
   - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-target-relative/freeze.json
   - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md
   - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/freeze.json
+  - research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md
+  - research/coord-20260924/queue/w16/exact-jacobian-keyform/freeze.json
+  - research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/result.md
+  - research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/freeze.json
   review: pending
   reopen_or_stop: Continue only with a new exact full-polynomial relation or a precise mechanism no-go; no longer finite jet/coprime/(4,6) census.
 - id: W16_Q1_TWO_CHART_INTERSECTION

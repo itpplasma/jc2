@@ -1,0 +1,85 @@
+{
+  "package": "W16 exact-J key-form reduction",
+  "status": "AUTHOR-PROOF",
+  "review_status": "UNREVIEWED",
+  "task_start_head": "2ea28830635fb6ad9b5c69d73004a268e487e998",
+  "frozen_source_base": "f234d6a9b68c81b3aea432897b4703a3766816de",
+  "base_note": "The controller advanced HEAD during the task. The listed source inputs were clean at the frozen source base; the result depends on their exact content hashes below.",
+  "shared_worktree_note": "docs/proof-graph.yaml was modified concurrently after the frozen base. This packet records the f234d6a graph hash and did not touch the graph or PLAN.",
+  "output": {
+    "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md",
+    "sha256": "8c0bd9b2ac71daa677ce292d4cc4dab3d34b55d2ff7085b4d0bda58a7f442626",
+    "uncommitted_single_file_patch_sha256": "32aba8da04dfc8070ca66f018aff652e2e01808817ec38c904724773629a6e7f"
+  },
+  "inputs": [
+    {
+      "path": "docs/proof-graph.yaml",
+      "revision": "f234d6a9b68c81b3aea432897b4703a3766816de",
+      "sha256": "fb6c8321c9cd25bfb2aa2560004a1cbe47311c407db9ac48cb409a01e6f46e20"
+    },
+    {
+      "path": "docs/target.md",
+      "revision": "f234d6a9b68c81b3aea432897b4703a3766816de",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "revision": "f234d6a9b68c81b3aea432897b4703a3766816de",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md",
+      "revision": "f234d6a9b68c81b3aea432897b4703a3766816de",
+      "sha256": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/audit.md",
+      "revision": "f234d6a9b68c81b3aea432897b4703a3766816de",
+      "sha256": "0c56d83ead763f6867f120f25c6076f5dc15274f3178667415deeb87c9982cc7"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-target-relative/result.md",
+      "revision": "f234d6a9b68c81b3aea432897b4703a3766816de",
+      "sha256": "58433d6b23bd569994a0c074e790e610f3a1a6fcac48f3a99c8aad823f18fabf"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-target-relative/freeze.json",
+      "revision": "f234d6a9b68c81b3aea432897b4703a3766816de",
+      "sha256": "dc3e1539579e12f9a2e2f3f668467be88307e8a62d90495cae1d9c7094ebf200"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md",
+      "revision": "f234d6a9b68c81b3aea432897b4703a3766816de",
+      "sha256": "bb80ad66cf62d8a486df0c81463d511808dd3257432bfe430a28759d733a9196"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/freeze.json",
+      "revision": "f234d6a9b68c81b3aea432897b4703a3766816de",
+      "sha256": "26e0e2537de46a408483c85cfb49e01d15388263c02b2273a29c75a23ec5f369"
+    },
+    {
+      "path": "research/autonomous-20260922/singular-chart/01-singular-source-retained-chart.md",
+      "revision": "f234d6a9b68c81b3aea432897b4703a3766816de",
+      "sha256": "28d11da5b7dcc9b1018842f6030abaf22325eba98639556f1804aa1bee3af324"
+    },
+    {
+      "path": "research/autonomous-20260922/singular-chart/review-luna/review.md",
+      "revision": "f234d6a9b68c81b3aea432897b4703a3766816de",
+      "sha256": "47f7cad698f8624ea6aaac36a771c5a85c89bab709a188e052a8819d88516a27"
+    }
+  ],
+  "exact_result": "Repeated legal target shears reduce any hypothetical exact source candidate to a coprime nondividing t-degree pair with leading forms alpha*(r*t^d)^h and beta*(r*t^d)^k, h,k>=2 and deg_s(r)<=3d.",
+  "first_gap": "Exclude or construct the terminal nondividing key-form case using all exact source coefficients and I-membership.",
+  "controls": [
+    "A=c, B=u^2/2 has J_(c,u)=u but B pulls back outside S; it is chart-only.",
+    "The reviewed polynomial arbitrary-jet family lies in I but has nonconstant source Jacobian; it does not test the exact-J lemma."
+  ],
+  "nonclaims": [
+    "No terminal key-form exclusion.",
+    "No monic equation for u over C[A,B]; under source polynomiality such integrality is impossible by normality of S.",
+    "No actual chart or Keller counterexample is asserted to exist.",
+    "No q>1 transfer, degree-coverage promotion, graph or PLAN edit, commit, or push."
+  ],
+  "review_note": "No independent Luna review was obtained because the shared agent thread cap was full. Keep AUTHOR-PROOF and do not promote until a fresh Luna Max review is available.",
+  "computation": "None. The result is an all-degree coefficient argument; no tests or finite search were run."
+}

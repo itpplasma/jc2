@@ -1,0 +1,25 @@
+{
+  "package": "W16 exact-J key-form reduction: independent Luna Max review",
+  "base_commit": "f234d6a9b68c81b3aea432897b4703a3766816de",
+  "checkout_head_at_review_completion": "81d564b813eeea483bf0dd88f844d3b4380bdefe",
+  "reviewer_model": "gpt-6-luna, max reasoning",
+  "review_result": {
+    "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/result.md",
+    "sha256": "591477998e0838d248bfb89851633ce24e0c7d2de8c341e775cecb6be4040605"
+  },
+  "review_patch": {
+    "scope": "review-luna-max/result.md only; review freeze excluded",
+    "method": "sha256 of git diff --no-index --binary /dev/null research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/result.md",
+    "sha256": "f422e526600dfd82325c8a7e203f99241363a4706830a8d90967c17e1e1d7ae2"
+  },
+  "reviewed_candidate": {
+    "base_commit": "f234d6a9b68c81b3aea432897b4703a3766816de",
+    "freeze_path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/freeze.json",
+    "freeze_sha256": "c1e01e8af77ed7c68c0d53824ac96c96f4e5d2c70a71817e563aa1e6de9f7e87",
+    "result_path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md",
+    "result_sha256": "8c0bd9b2ac71daa677ce292d4cc4dab3d34b55d2ff7085b4d0bda58a7f442626",
+    "result_only_patch_sha256": "32aba8da04dfc8070ca66f018aff652e2e01808817ec38c904724773629a6e7f",
+    "source_inputs": "All 11 path/revision/SHA-256 entries were verified against git show at their recorded revisions."
+  },
+  "verdict": "PASS, with q=1 (n=3, beta=s) and exact source hypotheses as scoped in result.md"
+}

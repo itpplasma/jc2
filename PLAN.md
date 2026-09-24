@@ -24,3 +24,8 @@ Sharpness is not difficulty; scope/terminal-assembly guards remain OPEN.
 Concurrent commit `1bf19dc0` supplied the pencil, named-prime orders and
 complete divisor correspondence. Their next tests have advanced to the
 uncontrolled branch/residue terms; do not repeat those completed inputs.
+
+The reviewed q=1 exact-J key-form reduction now removes every divisible-degree
+case for the selected n=3, beta(s)=s chart by legal target shears. W16 remains
+open at its coprime nondividing residual; this result neither supplies chart
+admission nor transfers to q>1.
