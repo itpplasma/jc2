@@ -21,4 +21,6 @@ The constant quadratic cusp-graph subclass with pole partition `(1,1,9)` is now 
 
 A reviewed marked-transport extension removes mutual transversality from the same-type coprime `R_k` source reduction when contacts have two smooth branches, no triple point, and distinct weighted ends. Only one component may be active in the actual source action. This is a reduction, not a union exclusion or a product theorem for the original complement.
 
+Composed with the reviewed sole-active trigonal theorem, that reduction now excludes complete same-type coprime `(3,s)` unions with distinct weighted ends, two isolated `A_even` cusps per component and arbitrary smooth mutual contacts away from intrinsic singularities/triples. The original saturated source and all index-one omissions are retained. Mixed/coincident types and broader reducible supports remain open.
+
 Use [repo atlas](repo-atlas.md) to find past programmes, [route ledger](route-ledger.md) for exact failed implications and reopening conditions, [literature map](literature.md) and the canonical PDFs in `literature/` for prior work. The [archived frontier snapshot](history/frontier-index-20260924-snapshot.md) preserves the former long tree and dated entries; it is history, not the live queue. Search it by term when a current claim points there. Do not load it wholesale at startup.

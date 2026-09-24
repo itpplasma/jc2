@@ -49,9 +49,16 @@ the remaining active factor; first compare the closest marked-transport
 control. On R4, the six reviewed incidence passports make the next test
 the **same global mate** across both degree-four missing curves and all
 special fibres. A generic-fibre-only cover is a falsifier, not a closure.
+The reviewed composition with the sole-active trigonal theorem now
+excludes the complete same-type `(3,s)` smooth-contact union under its
+two-cusp/no-triple contract. Remaining union work needs mixed or
+coincident weighted ends, intrinsic mutual collisions, triple points,
+or higher projection degree.
+
 On row 8c, defer further abstract normal-closure/linking controls; the
 next action comparison must produce an actual based Q54 correction word
 and check every factor on its transported sheet cluster.
+
 The reviewed R4 rational mate control now falsifies a generic-fibre-only
 contradiction even with both irreducible quartic critical divisors and
 the cusp values. Its residual image fails `A1` normalization. Require
@@ -59,6 +66,7 @@ that global missing-curve condition before spending effort on another
 degree-eleven coefficient search. The Q54 audit likewise confirms that
 the fibre word has no actual based target-group image yet; seek its
 marked geometric embedding before further correction algebra.
+
 The R4 constant quadratic cusp-graph family with `(1,1,9)` poles is
 excluded at its exact hypotheses, so a next R4 attack should either
 derive that admission from the actual five-horizontal source or move

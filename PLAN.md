@@ -98,6 +98,15 @@ not be a product; the surviving one-active-component case is not
 excluded. This is outside the reviewed graph-dual all-contact classes
 when the components have other intrinsic singularities.
 
+Composing that reduction with the reviewed sole-active trigonal
+exclusion now rules out complete same-type coprime `(3,s)` unions with
+distinct weighted ends, exactly two isolated `A_even` cusps on each
+component, other intrinsic singularities smooth two-branch contacts,
+and arbitrary smooth two-branch mutual contacts away from intrinsic
+singularities and triple points. The proof keeps the original source,
+all index-one omissions and inactive components. Mixed/coincident
+types, triple points and higher projection degree remain open.
+
 In sole-active projection degree four, a reviewed Hermite theorem
 preserves three isolated `A_(2a_i)` cusp germs and deforms all other
 finite two-branch contacts to nodes when `deg q` is odd and at least

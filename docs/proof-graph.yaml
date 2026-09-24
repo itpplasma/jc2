@@ -23459,6 +23459,32 @@ nodes:
   - research/coord-20260924/r7-quartic-hermite-deformation/freeze.json
   - research/coord-20260924/r7-quartic-hermite-deformation/review-luna-low/review.md
 
+- id: C_20260924_TRIGONAL_SMOOTH_CONTACT_UNION_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/coprime-union-trigonal-exclusion/review-luna-low/review.md
+  lane: R7-REDUCIBLE-SUPPORT
+  depends_on:
+  - C_20260924_COPRIME_UNION_SMOOTH_CONTACT_SOURCE_REDUCTION
+  - C_20260924_R7_SOLE_ACTIVE_TRIGONAL_UNIFORM_EXCLUSION
+  statement: >-
+    Exclude complete same-type coprime (3,s) unions with distinct
+    weighted ends, two isolated A_even cusps per component and only
+    smooth two-branch finite self/mutual contacts away from cusps/triples.
+  result: >-
+    The contact reduction gives one active component in the original
+    transitive source action. The sole-active trigonal marked quotient
+    contradicts its positive saturated source defect while allowing
+    inactive components and counting all index-one omissions.
+  boundary: >-
+    Requires complete divisor, distinct ends, isolated cusps and no
+    triple or intrinsic-mutual collision. Mixed or coincident types,
+    higher projection degree and unrestricted JC2 remain OPEN.
+  files:
+  - research/coord-20260924/coprime-union-trigonal-exclusion/proof.md
+  - research/coord-20260924/coprime-union-trigonal-exclusion/candidate.patch
+  - research/coord-20260924/coprime-union-trigonal-exclusion/freeze.json
+  - research/coord-20260924/coprime-union-trigonal-exclusion/review-luna-low/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
