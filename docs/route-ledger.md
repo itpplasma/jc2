@@ -145,7 +145,12 @@ pairwise-distinct-`s_i` carrier. An actual source in that carrier has at most
 one component. A singleton `(4,5)` is compatible with Chau and has multiplier
 one, fixing the global primitive ratio at `(4,5)`.
 
-This does not force the equal-fold/A4 critical profile required by G14. Same-ray
+This does not force the equal-fold/A4 critical profile required by G14. The
+reviewed [distinct-fold component control](../research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/result.md)
+has degree pair `(4,5)`, one isolated `A4`, two smooth folds with distinct
+critical values, four ordinary nodes, and the same smooth `(1,5)` infinity
+type. It shows that these component-level data do not imply the G14 profile;
+the missing adapter must use the actual source and full Jacobian. Same-ray
 components `(4n,5n)` lie outside the literal S10 action-transfer contract;
 source admission and the wider support case remain open.
 

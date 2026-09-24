@@ -24585,6 +24585,34 @@ nodes:
   - research/coord-20260924/strategy-execution/G14-45-source-admission/review-luna/review.md
   - research/coord-20260924/strategy-execution/G14-45-source-admission/freeze.json
 
+- id: C_20260924_G14_DISTINCT_FOLD_COMPONENT_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/review-luna/review.md
+  lane: R7-COVERING
+  depends_on:
+  - C_20260924_G14_45_SOURCE_ADMISSION_AUDIT
+  - C_20260924_G14_QUARTIC_MIXED_FOLD_CONSUMER
+  statement: >-
+    Test whether the singleton `(4,5)` degree/infinity data and permitted
+    component singularities force the G14 equal-fold/A4 profile.
+  result: >-
+    The exact finite birational curve `(p(t),q(t))` with
+    `p=t^4-(16/3)t^3+6t^2` and `q=p+t^5` has degree pair `(4,5)`, one
+    isolated `A4`, two simple smooth projection folds with distinct critical
+    values, four ordinary nodes on regular branches, no triple image points,
+    and one smooth infinity place of type `(1,5)`. The independent exact
+    review verifies these component-level properties.
+  boundary: >-
+    This is a non-Keller component control only. It shows the listed
+    component-level data do not force the equal-fold profile, but does not
+    realize a Keller pair, admit an actual source, or imply a JC2 result.
+  files:
+  - research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/result.md
+  - research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/review-luna/review.md
+  - research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/profile-check.py
+  - research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/profile-check.log
+  - research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/freeze.json
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

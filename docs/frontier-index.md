@@ -78,9 +78,12 @@ distinct fold values was not established on review: the projection
 transposition tree does not supply the needed equalities among based
 meridians in the full complement. A separate reviewed Chau/S10 audit shows
 that the literal common-`r=4`, pairwise-distinct-`s_i` source carrier has at
-most one component and a singleton `(4,5)` has multiplier one, but no
-critical/singularity profile follows. The original G14 scope remains
-reviewed.
+most one component and a singleton `(4,5)` has multiplier one. A reviewed
+exact non-Keller component control has that degree ray, one `A4`, and the
+same `(1,5)` infinity type while its two smooth fold values are distinct.
+Thus component data alone do not produce the G14 equal-fold profile; the
+remaining adapter must use the actual source and full Jacobian. The original
+G14 scope remains reviewed.
 The K=0 boundary of the non-even special `(4,6)` family is closed at its
 reviewed carrier; the K!=0 theorem and this boundary still do not cover all
 of R6.
