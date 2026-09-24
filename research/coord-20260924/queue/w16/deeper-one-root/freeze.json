@@ -1,0 +1,57 @@
+{
+  "package": "W16 positive one-root equality: first power-cancellation reduction",
+  "status": "AUTHOR-LEMMA-CONDITIONAL",
+  "review_status": "UNREVIEWED",
+  "frozen_base_commit": "9cb0cf676775211a0059017a3c33ab6022ecb489",
+  "base_note": "This freezes the repository HEAD and the exact working-tree inputs listed below. The output is additive and owns only this directory. The W16 v2 and lower-membership packets remain author-level; their conclusions are used conditionally.",
+  "output": {
+    "result_path": "research/coord-20260924/queue/w16/deeper-one-root/result.md",
+    "result_sha256": "2a453a9565b9e207150efb49e0a3f4559c47134f90091d7956d3bfe91fedf035",
+    "candidate_patch_path": "research/coord-20260924/queue/w16/deeper-one-root/candidate.patch",
+    "candidate_patch_sha256": "8572a5e7457b1ae72e52f6aa2bebcf5eed5084b051ce2e47e8583db231349bc3",
+    "patch_scope": "New result.md only, represented as a diff from /dev/null."
+  },
+  "conditional_scope": {
+    "chart": "Selected q=1, n=3, beta(s)=s chart: S=C[s,t], T=C[u,c], u=s^(-1), c=s^3*t+s, and I=S intersect T=C[t,st,s^2*t,c].",
+    "source_pair_premises": [
+      "P,Q are in I.",
+      "J_(s,t)(P,Q)=kappa in C*.",
+      "p=d*h, q=d*k, gcd(h,k)=1, h,k>=2, with neither h nor k dividing the other.",
+      "in_t(P)=alpha*(r*t^d)^h and in_t(Q)=beta*(r*t^d)^k, with alpha,beta nonzero and deg_s(r)<=3d.",
+      "lambda=beta^h/alpha^k, L=hk-h-k, W=Q^h-lambda*P^k, and deg_t(W)=w=d*L+1.",
+      "0<M=deg_s(r)<d. The W16 equality-repair-v2 result conditionally supplies r=a*(s-s0)^M and gamma=[t^w]W=b*(s-s0)^(M*L+1), with b=(kappa*beta^(h-1)/alpha)*a^L/(M-d)."
+    ],
+    "all_order_jacobian_premises": [
+      "Write P=t^p*A(z), Q=t^q*B(z), W=t^w*G(z), z=t^(-1), with A=sum_i a_i(s)z^i, B=sum_i b_i(s)z^i, G=sum_i g_i(s)z^i, and a_0=alpha*r^h, b_0=beta*r^k, g_0=gamma.",
+      "For every n>=0: sum_(i+j=n)((w-j)*a_i'*g_j-(p-i)*a_i*g_j') = h*kappa*[z^n]B^(h-1).",
+      "For every n>=0: sum_(i+j=n)((w-j)*b_i'*g_j-(q-i)*b_i*g_j') = lambda*k*kappa*[z^n]A^(k-1)."
+    ],
+    "exact_membership_premises": [
+      "For F=sum_(i=0)^D f_i(s)t^i in I, every row H_j(u)=sum_(i=j)^D (-1)^(i-j)*binom(i,j)*u^(2*i+j)*f_i(1/u) is polynomial for j=0,...,D.",
+      "Equivalently, for descending coefficients F=t^D*sum_(m=0)^D f_m(s)z^m, every row H_(D-r)(u)=sum_(m=0)^r (-1)^(r-m)*binom(D-m,r-m)*u^(3D-r-2m)*f_m(1/u) is polynomial for r=0,...,D."
+    ],
+    "defining_power_identity": "B(z)^h-lambda*A(z)^k=z^(N)*G(z), N=p+q-1, since qh=pk=p+q-1+w.",
+    "nonclaims": [
+      "No contradiction or solvability of the full coefficient system is claimed.",
+      "No actual normalizer-chart admission, q>1 transfer, literal integrality, or unrestricted JC2 conclusion is claimed.",
+      "The referenced one-root and lower-membership packets remain author-level pending independent review."
+    ]
+  },
+  "inputs": [
+    {"path": "AGENTS.md", "revision": "working tree at freeze", "sha256": "7ffce1c9ffe04025b2f7f1dd338239b4c9f05b1680077370a1d6b9a6f2c7113f"},
+    {"path": "PLAN.md", "revision": "working tree at freeze", "sha256": "6a5e6cd43a278e565abd119ed37a4768976fbabf44b1f80db0448c2eeef4d4b1"},
+    {"path": "docs/proof-graph.yaml", "revision": "working tree at freeze", "sha256": "1f5c574f010e1ba80da422a8f59ad8d34e6606719ca64bdb0d35fc728c64c356"},
+    {"path": "docs/agent/mathematical-contract.md", "revision": "working tree at freeze", "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"},
+    {"path": "research/coord-20260924/queue/w16/equality-repair-v2/result.md", "revision": "working tree at freeze; conditional one-root characterization", "sha256": "1e8870d93f1e77ca6bca5623c41a9ebcf39e3522051fe84acc07b88de4784411"},
+    {"path": "research/coord-20260924/queue/w16/equality-repair-v2/freeze.json", "revision": "working tree at freeze", "sha256": "2a8d372164e19e0feb72cc4a888eccca6e75836ac0d9cba6b0aa80dfc54acc23"},
+    {"path": "research/coord-20260924/queue/w16/lower-jacobian-membership/result.md", "revision": "working tree at freeze; all-order Jacobian identities and exact membership rows", "sha256": "dfcec39b42b61aa98ced7f0f18b6d7b570991726f9525898a58f540b3ac7adbf"},
+    {"path": "research/coord-20260924/queue/w16/lower-jacobian-membership/freeze.json", "revision": "working tree at freeze", "sha256": "071cf098a50dce978e26b77f5d8f83900c68b56b56267666810e0e94c3e420d0"},
+    {"path": "research/coord-20260924/queue/w16/terminal-keyform/result.md", "revision": "working tree at freeze; conditional chart and terminal-keyform hypotheses", "sha256": "62b0da392f4bcbbdea0b0a74bc5f8413db60b1019824e7f3a9edf3b998a6fc05"},
+    {"path": "research/coord-20260924/queue/w16/terminal-keyform/freeze.json", "revision": "working tree at freeze", "sha256": "51bf22899ed32fe105dc05eda682750f24aeefb2927204dc6517f9cbd413fdb3"},
+    {"path": "research/coord-20260924/queue/w16/equality-residual/result.md", "revision": "working tree at freeze; equality coefficient setup", "sha256": "d42ccf554c2363afaa1af789e5bdeded7324a4d43fdcea4f79f606481cb1fc1c"},
+    {"path": "research/coord-20260924/queue/w16/equality-residual/freeze.json", "revision": "working tree at freeze", "sha256": "dd528d4667475462e74c90126cc182a87b3ef078a84c0530ac66767c14827e95"},
+    {"path": "research/coord-20260924/queue/w16/equality-dispute/review.md", "revision": "working tree at freeze; audit correcting the prior degree objection", "sha256": "2cb1388a907f64ab1f6d0a28d1f30c1cfc9c8665a7bad077dccfb9707ddcdc5a"}
+  ],
+  "computation": "No CAS run; the unit-root factorization modulo z^N is an exact formal power-series argument over C(s).",
+  "integration": "No PLAN.md or docs/proof-graph.yaml edit, review, commit, or push is included."
+}

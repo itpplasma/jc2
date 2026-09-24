@@ -957,7 +957,7 @@ nodes:
     corrected degree step, next-coefficient formulas, and first membership
     rows. The earlier review is retained for provenance. This yields necessary
     conditions only, not an exclusion or full pair.
-  next_test: Combine the one-root leading form and coefficient/membership restrictions with the remaining full Jacobian and lower I-membership equations.
+  next_test: The positive-M prefix and first loss are reduced in W16_FIRST_LOSS_COMMON_POWER. Test that order-N defect against every Jacobian identity and exact membership row.
   review: research/coord-20260924/queue/w16/equality-repair-v2/review-luna-low/review.md
   evidence_refs: [W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT]
   files:
@@ -974,7 +974,7 @@ nodes:
   statement: Couple the first two lower Jacobian coefficient equations to the first three exact I-membership rows in the equality branch of the selected q=1,n=3,beta=s chart.
   result: Both all-order coefficient identities and the exact H_D,H_(D-1),H_(D-2) membership conditions are derived. Leading-term triples in I satisfy both full Jacobian identities and all tested membership rows for M=0 and the positive one-root case, but violate W=Q^h-lambda*P^k. Thus the tested fragment alone excludes neither branch.
   boundary: Conditional on the selected q=1,n=3,beta=s coefficient chart and reviewed equality assumptions. It gives a fragment control, not a full polynomial pair, source admission, exclusion, q>1 transfer, literal integrality, or JC2 result.
-  next_test: Couple the nonzero G_0=gamma at loss p+q-1 in B^h-lambda*A^k=z^(p+q-1)G to deeper A,B coefficients and all remaining H_j rows.
+  next_test: See W16_FIRST_LOSS_COMMON_POWER for the forced common-power prefix and first-loss convolution; determine whether its order-N defect is compatible with every Jacobian identity and exact H_j row.
   review: research/coord-20260924/queue/w16/lower-jacobian-membership/review-luna/review.md
   evidence_refs: [W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_LOWER_EQUALITY_ONE_ROOT]
   files:
@@ -982,6 +982,19 @@ nodes:
   - research/coord-20260924/queue/w16/lower-jacobian-membership/candidate.patch
   - research/coord-20260924/queue/w16/lower-jacobian-membership/freeze.json
   - research/coord-20260924/queue/w16/lower-jacobian-membership/review-luna/review.md
+- id: W16_FIRST_LOSS_COMMON_POWER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Determine the exact coefficient prefix and first loss in the positive-M equality branch of the selected q=1,n=3,beta=s W16 chart.
+  result: With N=p+q-1, B^h-lambda*A^k=z^N G forces a unique unit series R with A=a_0 R^h and B=b_0 R^k modulo z^N. The order-one relation is b_1/b_0=(k/h)(a_1/a_0), compatible with the current degree, membership, and degree-two vanishing conditions. At order N, the finite convolution equals gamma=b(s-s0)^(ML+1); no solvability or impossibility of the complete coefficient system is shown.
+  boundary: Conditional on the selected coefficient chart, the positive-M one-root packet, all-order Jacobian identities, and exact I-membership premises. This is a formal coefficient reduction only; it proves neither compatibility of the first-loss defect with all equations nor chart admission, a full pair, literal integrality, or JC2.
+  next_test: Eliminate or realize the prescribed order-N defect subject simultaneously to every lower Jacobian identity and every exact H_j membership row.
+  review: research/coord-20260924/queue/w16/deeper-one-root/review-luna-low/review.md
+  evidence_refs: [W16_LOWER_EQUALITY_ONE_ROOT, W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT]
+  files:
+  - research/coord-20260924/queue/w16/deeper-one-root/result.md
+  - research/coord-20260924/queue/w16/deeper-one-root/candidate.patch
+  - research/coord-20260924/queue/w16/deeper-one-root/freeze.json
+  - research/coord-20260924/queue/w16/deeper-one-root/review-luna-low/review.md
 routes:
   W16:
     goal: INVERSE_THEOREM

@@ -55,7 +55,11 @@ of r and gamma=b(s-s0)^(ML+1); the evaluated next Jacobian equations add a
 vanishing only in the h=2 or k=2 branch, compatible with the first membership
 rows. The next useful step is to couple the first nonzero coefficient to
 deeper terms and every remaining membership row; no full source-pair branch
-is excluded.
+is excluded. A fresh reviewed reduction now shows that all coefficients below
+N=p+q-1 are powers of one unit series R, with the first loss coefficient at
+N equal to the prescribed gamma. Its first coefficient ratio is compatible
+with the current membership and degree-two conditions. The next test is to
+couple that order-N defect to every Jacobian identity and membership row.
 
 For m=9, reviewed source-tree work rules out the exact paired M0/M1 rows on a
 single normalizer prime. The complete equation-level split ledger on two
