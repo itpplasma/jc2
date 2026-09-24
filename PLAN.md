@@ -58,13 +58,12 @@ source-fibre divisor ledger. Fibre-only data do not assign the line points to
 cubic zeros or bound the residual terms in either pullback; the remaining gap
 is a full-source incidence theorem.
 
-The UFC vertical-specialization packet is conditional: its componentwise
-canonical equations and branchwise RH identity pass, but the weighted sum
-recovers generic RH-P and loses the vertical correction. The reviewed
-left-kernel result shows rational linear elimination of c_V adds no bound
-beyond the projected identities; the exact rational control at p=4α/3 has an
-empty vertical vector for n=2,3. The sign lane still needs source-labelled
-contact-to-ramification data or an original-source residual bound.
+The UFC fixed-selector branchwise adapter now relates one marked P|D0
+contact to finite-Q ramification on one preselected affine component, while
+retaining every horizontal, pole, vertical, and fibre-intersection term. The
+weighted sum still recovers generic RH-P; the rational control at p=4α/3 has
+an empty vertical vector for n=2,3. The remaining gap is a source-specific
+bound on Γ_A and control of the other affine and vertical components.
 
 For the connector lane, a reviewed source construction gives an endpoint-
 matched path class and singleton-fixed disk factors. It is not yet G18's

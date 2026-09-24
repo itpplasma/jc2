@@ -1,0 +1,48 @@
+{
+  "package": "UFC_SIGN-source-contact-ramification",
+  "base_commit": "8c323cc2c1ef730da32a274d1510796bc0b1d03d",
+  "source_ref": "working-tree",
+  "proof_context_query": "python3 scripts/proof_context.py --node UFC_SIGN --deps 2",
+  "scope": {
+    "source": "One actual polynomial Keller pair F=(P,Q) on A2_C with dP wedge dQ=dx wedge dy=1; a smooth projective model isomorphic over the same A2; refine over the boundary so the selected finite P-fibre and its boundary incidence are resolved.",
+    "claim": "For one fixed affine component A of one critical finite fibre P=p and every normalized branch b of the marked finite-valued horizontal divisor D0, derive an exact branch-labelled identity between its P-contact with A and the signed order of d(Q|A), retaining all horizontal divisors, all vertical coefficients, all other fibre components, and Q-poles.",
+    "control": "The identity is conditional only on the actual source and complete relative-canonical divisor formula; it must expose vertical-only branches and A-intersection corrections. It makes no uniform bound claim.",
+    "forbidden": [
+      "weighted RH as a source of a new bound",
+      "rational linear elimination",
+      "empty-vector control",
+      "left-kernel control",
+      "dropping any divisor, component, coefficient, branch, or pole mark"
+    ]
+  },
+  "inputs": {
+    "AGENTS.md": "7ffce1c9ffe04025b2f7f1dd338239b4c9f05b1680077370a1d6b9a6f2c7113f",
+    "docs/proof-graph.yaml": "3d4e4b2b2550302501c930b8e19828446e81c22de0ddeec9bb5decd223cf6a21",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260924/queue/ufc/vertical-specialization/result.md": "8ee76d94cd2cf7afbad7011c44bd522c7b65f7a552226f7d1c77823a709d5a19",
+    "research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/review.md": "f79d06a32d0f5d0d6347006d033fafd7efaf5797c529b9f1889381b7ef6a1afd",
+    "research/coord-20260924/queue/ufc/vertical-specialization/freeze.json": "b40111e02138f9a7734b7a96e35ff692637be3cd8322e27411bd6b80ef4276a9",
+    "research/coord-20260924/queue/ufc/vertical-left-kernel/result.md": "9129b3b926162f4e42e4bc62818e3490251bff37dbb943b3d0b7f30485dadd82",
+    "research/coord-20260924/queue/ufc/vertical-left-kernel/review-luna-high/review.md": "f60cce2f77eee588b0bc18c745a56f05c12cb9dfdf82c1c35d911978c2e67176",
+    "research/coord-20260924/queue/ufc/vertical-left-kernel/freeze.json": "042680a2c13812dbc221f5353af7acbdcbf979d0ef6003c614888252d9b06744",
+    "research/coord-20260924/queue/ufc/finite-ramification-adapter/result.md": "e80158fd63a140ceaa4c0034f87e74dfa2abca8621a639579682d7d7b5e70eba",
+    "research/coord-20260924/queue/ufc/finite-ramification-adapter/review-luna-max/review.md": "d3355e1465011eb74579ff96aec8ab192ff2d6fec8b8bae5a0805e35dcc9d98e",
+    "research/coord-20260924/queue/ufc/finite-ramification-adapter/freeze.json": "5011630c8faaabf556acd345fabc0a142ad0239a421f68fb8e90b280e84aeaf5",
+    "research/coord-20260924/queue/ufc/fiber-rh-budget/result.md": "60fd85ee0c407645b4a521a55855a1a61e897a64f8b2aa05a560160ac459ae4c",
+    "research/coord-20260924/queue/ufc/fiber-rh-budget/review-luna-low/review.md": "a5f823f82e66abbfce236a4e96665ed6abf19f7abcab1f3f1f8dd6a60b2236db",
+    "research/coord-20260924/queue/ufc/fiber-rh-budget/freeze.json": "59de06e21513770ec53ce9f0f0eb241ad04c42866c8eda8e2c1953bba75fdd65"
+  },
+  "result": "result.md",
+  "candidate_patch": "candidate.patch",
+  "review_status": "not independently reviewed in this package; parent will arrange review",
+  "authority_files_edited": false,
+  "commit_or_push": false,
+  "input_origin_notes": {
+    "base": "Exact shared HEAD at task start; source packages are uncommitted working-tree inputs and are therefore pinned by the listed SHA256 hashes.",
+    "model": "Any further resolution is supported over the boundary and is an isomorphism over the original A2; recompute the full horizontal and vertical divisor list on that model.",
+    "scope": "The result gives branchwise affine transfer plus the complete coupled vertical component and fibre equations. It makes no source-uniform bound claim; vertical-only contacts and A-intersections are retained."
+  },
+  "result_sha256": "23f4af889cd6c5c2278fcbb9054b719bff9d747755f4b0e38341e80f4924b35d",
+  "candidate_patch_sha256": "276aadc014542e3e2a37c1393c56eb949b7c6db73c83390345883f1fcf226de5",
+  "claim_status": "AUTHOR-PROOF WITH SCOPE; branchwise identity only, residual uncontrolled"
+}
