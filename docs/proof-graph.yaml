@@ -540,8 +540,8 @@ nodes:
   sharpness: L2
   wall: unknown
   statement: Constrain the uncontrolled residue-map degrees and all nonmarked local intersection terms in the now-reviewed complete finite-normalizer divisor correspondence.
-  boundary: A reviewed pointwise full-J identity gives e_b(m_i-k_i)=rho_b+1-beta_b on every normalized root; a simple root meeting one known M_i prime forces e_b=3 and removes every other local pullback contribution. The complete pointwise, divisor-contact, and per-prime RH equations also admit a reviewed degree-three curve profile. Actual all-root incidence and residue-map degrees remain uncontrolled; this does not exclude m=9. Keep m=7 separate.
-  next_test: For m=9, derive source-controlled component incidences at every normalized root of H and H+kappa for each actual B, retaining every boundary, pullback, and residual term. The aggregate ledger/RH route alone is exhausted by the compatible profile; seek a source-level restriction that rules it out. Treat m=7 separately, using actual normalizer maps rather than generic finiteness of curves.
+  boundary: For m=9, a reviewed source-tree argument excludes the exact paired M0/M1 profile on one B, but split-prime and alternative ledgers remain. For the exact m=7 carrier, reviewed identities give h1-h0=c(p-x*) of degree 2n, the complete pullback ledger δ_B d_i=3I_iB+T_iB, and the source CAP lower bound C(P)≥4+2nΣ_{B→Γ3,a_B>0}a_Bδ_B. Neither route bounds every residue degree or excludes its carrier; m=7 still lacks control of the full T_iB residual.
+  next_test: For m=9, classify complete ledgers when the selected M0/M1 rows lie on different B primes. For m=7, derive a source relation between the P=x* zero divisor and both complete cubic pullbacks, or bound every T_iB while retaining all signs and exceptional terms. Do not infer all-root triplicity or identify the line divisor with a cubic divisor from target equations alone.
   consumer: A proved pointwise multiplicity bound could activate the existing m=9 conditional cube contradiction; the m=7 case needs its own bound. A separate critical-value adapter would still be required for G14. Do not count the correspondence identity as root closure.
   controls: 'The two named order-three primes do not exhaust the divisors. Ramification can manufacture triplicity: t=z^3 pulls t=0 back with order three although t has a simple zero. Thus a norm formula or degree divisible by three does not prove pointwise triplicity downstairs. The target-only degree-four control is not a Keller source.'
   probe: Known exact pullback/norm identities are now reviewed inputs. Calibration t=z^3 exposes the missing residue-ramification factor in any downstairs triplicity inference.
@@ -568,10 +568,28 @@ nodes:
   - research/coord-20260924/normalizer-residue-budget/all-root-incidence/freeze.json
   - research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md
   - research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review-freeze.json
+  - research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md
+  - research/coord-20260924/queue/normalizer-divisors/m7-source-bound/candidate.patch
+  - research/coord-20260924/queue/normalizer-divisors/m7-source-bound/freeze.json
+  - research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md
+  - research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-freeze.json
   output: research/coord-20260924/queue/normalizer-divisors
   subtasks: Luna lead owns the complete map; optional separate residue-map lemma, local conductor correction and hostile normalization controls. Fresh review before any source-bound use.
   reopen_or_stop: No further packet proving only the correspondence, norm identity or scalar degree balance. Continue only with new control of residue maps/local terms beyond the concurrent audit.
-  evidence_refs: [ROW8C_M9_CORRESPONDENCE_AUDIT, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY]
+  evidence_refs: [ROW8C_M9_CORRESPONDENCE_AUDIT, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M7_SOURCE_NORMALIZER_BUDGET]
+- id: ROW8C_M7_SOURCE_NORMALIZER_BUDGET
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Derive the m=7 same-source marked-cubic difference, complete finite-normalizer pullback ledger, and positive-xy capacity bound in the exact reviewed carrier.
+  result: The actual source equations give g1-g0=c(X-x*) and deg((g1-g0)∘ν3)=2n. For every actual B→Γ3, the complete cubic pullback has degree δ_B d_i=3I_iB+T_iB with all other source, missing, and exceptional components in T_iB≥0. The same original source yields C(P)≥4+2nΣ_{B→Γ3,a_B>0}a_Bδ_B.
+  boundary: These identities are conditional on the exact split-chart m=7 carrier and same-output active-projection hypotheses. The target-curve control shows the P=x* line divisor need not meet either cubic zero divisor; no bound on d_i or T_iB, actual-source obstruction, m=9 result, or JC2 conclusion follows.
+  next_test: On every actual B→Γ3, relate the P=x* zero divisor to both complete cubic pullbacks or bound T_iB using original-source incidence, retaining all primes and signs a_B.
+  review: research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md
+  files:
+  - research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md
+  - research/coord-20260924/queue/normalizer-divisors/m7-source-bound/candidate.patch
+  - research/coord-20260924/queue/normalizer-divisors/m7-source-bound/freeze.json
+  - research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md
+  - research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-freeze.json
 - id: VALUATIVE_DYNAMICS
   status: OPEN
   sharpness: L2

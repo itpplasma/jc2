@@ -33,3 +33,8 @@ admission nor transfers to q>1.
 For m=9, a fresh reviewed source-tree argument rules out the exact paired
 M0/M1 incidence rows on a single normalizer prime. The lane remains open for
 separate-prime assignments and alternative complete incidence ledgers.
+
+The exact m=7 carrier now has a reviewed line-divisor identity, complete
+finite-normalizer pullback ledger, and positive-xy capacity lower bound. Its
+remaining gap is the original-source incidence controlling the residual
+terms in both cubic pullbacks.
