@@ -1,0 +1,28 @@
+{
+  "task": "ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion",
+  "base_commit": "174a539913dec584bfda74d25249a4ac957855c8",
+  "fetched_origin_main": "174a539913dec584bfda74d25249a4ac957855c8",
+  "disposition": "NARROWED",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion/result.md",
+    "sha256": "cca653a0b181ac425d0dc982d6c994bb8a59551654a3b6ec8197172c532e8e4d"
+  },
+  "source_pins": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion/source-pins.json",
+    "sha256": "4eebb6a234530b16e2cd9385f89b7ffd97736c031054b33df3d1c469f918b723",
+    "count": 36
+  },
+  "review": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion/review-final-174a/review.md",
+    "sha256": "27e751e6e18230f4c4247a2447899c2ff3f77f2ae1d911007f9dd6df6bf40042",
+    "verdict": "PASS WITH SCOPE",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE",
+    "reviewed_base": "174a539913dec584bfda74d25249a4ac957855c8"
+  },
+  "scope": "All actual finite-normalizer primes over Gamma3 and their complete finite-root divisor contacts; reviewed separation excludes only distinct actual missing-prime affine crossings, while retained, exceptional, and no-crossing profiles remain open.",
+  "nonclaims": [
+    "No actual realization of the degree-two curve profile.",
+    "No all-root triplicity or m=9 exclusion.",
+    "No upper bound on mu or JC2 conclusion."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "base_commit": "1ff40d382b9ffa295d94fac0f0531bd9b5b7d024",
+  "fetched_origin_main": "1ff40d382b9ffa295d94fac0f0531bd9b5b7d024",
+  "files": {
+    "docs/proof-graph.yaml": "5e87f81174ccda8a8f49550e166cdc0dd7b095a9de126b711a3678ecf5c672f5",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/result.md": "c2f1a4345d216e363c011b9b2730212a64a54149f57c0a8a52d389321e746f82",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/review-luna-low/review.md": "24908a63fc1ce50d6171123b95fcddabebed0d2b48514caa1d0123a2fcd827df",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/freeze.json": "bf6ff0f990e8b85d9c9b2ed7daa195677c1eaf68fa8d53ffee32e82e60df6545",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md": "12592ab0f2eea378dda86015bbd1acf12527c9358f9a307f4ddebdff99b51d09",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md": "75b4d3cc7a36d1c10d8195005ac8c796d3e5dad18afb187f4ef7b61b7c17c174",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md": "7690209206a73edf200253b36e617fa55ede6642113298e226571d3079957706",
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097",
+    "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1",
+    "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1",
+    "research/coord-20260924/normalizer-residue-budget/all-root-incidence/freeze.json": "e52892cb9b7d168798250638fc890a9ebc3d57bc194146fae1a86e9145f1224f",
+    "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review-freeze.json": "3b25c30ba96ab64029ad22f82daa1bd2107daa33a1cecc6a1b762db58e458c4c",
+    "research/coord-20260924/normalizer-residue-budget/freeze.json": "84c365f10288dc225fecfe2b5fccdc4f672b9bcbeb4b0e4a5da0d2732ec4bdcf",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/blowdown-invariance/result.md": "15f6414b4b36b56da404e66392f73b1a1789a83de97b59e02dc9f2c4f5c81c91"
+  },
+  "context_sha256": "e0c73842011966ea1b0790c9c5bd3b0c269aa8e125f677160a9ab0e58f5bfc25",
+  "result_sha256": "34abc47fad29cc8fac89f33111060e88b0906a5cf1613fc6564db57706246551",
+  "result_status": "author result; independent review not performed",
+  "scope_correction": "RH uses genus g_B for every actual prime; g_B=0 only for missing boundary primes under the reviewed source-completion theorem."
+}

@@ -1,0 +1,56 @@
+{
+  "task": "ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh",
+  "base_commit": "69ce424fd15f57d70d0a0bcc4891309ba116a653",
+  "fetched_origin_main": "69ce424fd15f57d70d0a0bcc4891309ba116a653",
+  "scope": "Couple the m=9 full-J pointwise root identities and complete divisor contacts to per-prime rational-map Riemann-Hurwitz; test a non-marked degree-two root profile. The newer local-rings split-profile no-go is an input, not reproved.",
+  "inputs": [
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+      "role": "Reviewed same-source rationality of each actual B normalization, complete local divisor restriction, and per-prime RH bound."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+      "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097",
+      "role": "Independent audit of source-boundary RH result."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md",
+      "sha256": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f",
+      "role": "Exact full-J order three on the two named actual primes and conditional all-branch cube obstruction."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md",
+      "sha256": "12592ab0f2eea378dda86015bbd1acf12527c9358f9a307f4ddebdff99b51d09",
+      "role": "Independent audit of source-divisor order and its scope."
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md",
+      "sha256": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1",
+      "role": "Full-J pointwise identity, complete contact ledger, per-prime and union RH equations, and prior degree-three curve profile."
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md",
+      "sha256": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1",
+      "role": "Independent audit of all-root incidence equations and curve-profile limitations."
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/result.md",
+      "sha256": "c2f1a4345d216e363c011b9b2730212a64a54149f57c0a8a52d389321e746f82",
+      "role": "Newer completed local-rings no-go for the exact marked split incidence profile."
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/review-luna-low/review.md",
+      "sha256": "24908a63fc1ce50d6171123b95fcddabebed0d2b48514caa1d0123a2fcd827df",
+      "role": "Independent PASS WITH SCOPE review of local-rings result."
+    }
+  ],
+  "candidate": "result.md",
+  "candidate_sha256": "8fd9085d726e5b144368933e65916969594779ea54eace9bdeea623a0ac37670",
+  "review_status": "not independently reviewed",
+  "limitations": [
+    "The degree-two map and local ledger are only a curve-level numerical control, not an actual Keller source or finite-normalizer prime.",
+    "No actual B incidence, rho, beta, k, epsilon_B, signed a_B, or DVR contribution is assigned.",
+    "All actual primes and every retained-source, missing, and exceptional divisor term remain required in any source-level argument."
+  ]
+}

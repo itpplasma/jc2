@@ -1,0 +1,241 @@
+job:
+  task: Construct a logically exhaustive alternative list for m9 actual sources and
+    map each proposed obstruction to its precise branch.
+  id: ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion
+  lane: ROW8C_GEOMETRY
+  package: m9-all-source-obstruction
+  state: open
+  output: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion
+lane_scope: Distinct-image literal split-chart sources, both m=7 and m=9; not the
+  historical central-fibre gate or unrestricted JC2.
+baseline: The exact m9 paired rows on one prime are excluded. A reviewed actual-source
+  separation result also forbids the split ledger's finite M_i crossings when the
+  B_j are distinct actual missing primes. Its conditional cost mu>=24 is not an active
+  antecedent for those missing primes; retained-prime and exceptional contacts, abstract
+  slots, and other no-crossing profiles remain open. For m7, the line-scheme identity
+  is known and a reviewed equation-level family realizes 4k off-line zeros at cover
+  degree k; the complete same-source T_iB residual remains open.
+package:
+  id: m9-all-source-obstruction
+  target: Find an all-source alternative to excluding only the exhibited split ledger.
+  consumer: ROW8C_GEOM_CONSUMPTION
+  falsifier: Another complete admissible incidence profile survives; one-profile exclusion
+    is not universal.
+  boundary: Preserve every actual B prime, its retained/missing status, signed a_B,
+    exceptional terms, and residue degree. Do not re-use the excluded finite marked
+    crossings as an actual missing-prime profile. Neither one ledger exclusion nor
+    a degree divisible by three excludes the sector.
+contract:
+  model: Luna
+  inputs: Inherit lane parents, package inputs and consumer from the live proof graph;
+    read their exact proof/review files. Baseline is a screening pin, not permission
+    to ignore newer evidence. Freeze exact sources before dispatch.
+  ownership: One job owns output_prefix/LANE/PACKAGE/JOB. Children/reviewers return
+    artifacts and never push; the Luna lead synthesizes siblings and may fast-forward
+    push coherent checkpoints only inside its owned PACKAGE subtree. The controller
+    alone edits allocation/lifecycle/shared proof state. Do not edit another worker
+    output.
+  git_policy: Leads should push useful proved, narrowed, blocked and scoped no-go
+    checkpoints promptly rather than wait for lane completion. Refresh main before
+    every push; if it advanced, reconcile on the new head and retry. Never force,
+    reset, create a stale-tree overwrite or use a merge commit merely to resolve a
+    concurrent writer.
+  success: Return a proof, scoped counterexample, genuinely narrowed residual, or
+    precise blocked mechanism, with the exact source, full derivation/certificate,
+    consumer and review boundary. No parent closure from job completion.
+  failure: Record first invalid implication, information removed, repair, sharpness
+    before/after, and a distinct next mechanism. Two materially different reviewed
+    failures including repair qualify a package for exhaustion assessment, not automatic
+    Astra.
+  continuation: Keep the stable job ID while sharpening. After review, deepen the
+    same residual using the new constraint; fill idle slots from other same-lane jobs,
+    then soft-spill. A next-test refinement is local Luna renewal, not portfolio replenishment.
+  review: Proof production and independent audit must use different Luna contexts/lineages.
+    An audit needs a frozen artifact; until one exists, execute an independent derivation
+    or falsifier, never claim a review of absent work.
+  parallelism: Jobs share frozen inputs, not unproved sibling conclusions. Each may
+    independently derive its necessary lemmas. Add explicit after/requires gates before
+    consuming a sibling result. Do not duplicate another claimed task merely to fill
+    49 slots.
+  limits: Respect observed harness/compute caps. Always attempt useful occupancy of
+    seven leads with seven children each; report underfill and blocked gates. Counts
+    are work proposals, never running-agent evidence.
+  refresh: On every dispatch compare current scoped evidence with this job. Retire
+    or narrow completed targets immediately; adding a short covered_by scope-accepted
+    gate is allowed. Never repeat a completed result to preserve queue size.
+readiness:
+  id: ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion
+  lane: ROW8C_GEOMETRY
+  package: m9-all-source-obstruction
+  runnable: true
+  blocked_by: []
+  state: open
+  output: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion
+refill_evidence_pin: 608cbe36ec7d0fa6b5958ff065f3b2368058a3eb
+current_graph_context:
+- id: NORMALIZER_DIVISOR_BRIDGE
+  status: OPEN
+  sharpness: L2
+  wall: unknown
+  statement: Constrain the uncontrolled residue-map degrees and all nonmarked local
+    intersection terms in the now-reviewed complete finite-normalizer divisor correspondence.
+  boundary: For m=9, a reviewed source-tree argument excludes the exact paired M0/M1
+    profile on one B. A reviewed adapter gives mu≥24 only if the split degree-three
+    ledger is realized by two distinct actual primes with the stated marked incidences;
+    a new reviewed separation theorem forbids those finite crossings when both primes
+    are actual missing primes. The abstract slots, retained-prime contacts, exceptional
+    terms, and other no-crossing profiles remain unresolved, with no source-wide upper
+    bound for mu. For the exact m=7 carrier, reviewed identities give h1-h0=c(p-x*)
+    of degree 2n, the complete pullback ledger δ_B d_i=3I_iB+T_iB, and the source
+    CAP lower bound C(P)≥4+2nΣ_{B→Γ3,a_B>0}a_Bδ_B. A further reviewed actual-prime
+    scheme identity determines the intersection of each cubic pullback with P=x* via
+    R(Q_B), including multiplicities; the degree cap d_i≤6n−1 gives only a T_iB bound
+    proportional to δ_B. An exact reviewed equation-level family realizes 4k off-line
+    zeros for each cubic at cover degree k, so the target equations alone give no
+    uniform residual bound. For m=9, the reviewed full-sheet identity gives 4δ_B=T^ret_{i,B}+T^exc_{i,B}
+    on each missing B after separation, but retained and exceptional contact capacity
+    is unbounded. For m=9, the reviewed full-sheet identity gives 4δ_B=T^ret_{i,B}+T^exc_{i,B}
+    on each missing B after separation, but retained and exceptional contact capacity
+    is unbounded. Reviewed tree, intersection-form, and same-field degree controls
+    add no restriction on the remaining no-crossing profiles from their stated data.
+    The complete actual-source residual remains uncontrolled.
+  next_test: For m=9, test remaining no-crossing source profiles while distinguishing
+    missing from retained and exceptional components; do not revisit the excluded
+    finite marked crossings or use their conditional mu≥24 cost as an active antecedent.
+    For m=7, control the complete T_iB residual from the same original source, including
+    zeros away from P=x*, retained-source, missing, and exceptional terms; preserve
+    every sign a_B. The degree cap scales with δ_B, and the equation-level family
+    shows that common-frame target equations alone do not bound off-line zeros. Do
+    not infer all-root triplicity from target data.
+  controls: 'The two named order-three primes do not exhaust the divisors. Ramification
+    can manufacture triplicity: t=z^3 pulls t=0 back with order three although t has
+    a simple zero. Thus a norm formula or degree divisible by three does not prove
+    pointwise triplicity downstairs. The target-only degree-four control is not a
+    Keller source.'
+  evidence_refs:
+  - ROW8C_M9_CORRESPONDENCE_AUDIT
+  - ROW8C_M9_SOURCE_DIVISOR_ORDER
+  - ROW8C_M9_SOURCE_BOUNDARY_RH
+  - ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE
+  - ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY
+  - ROW8C_M9_PAIRED_INCIDENCE_NO_GO
+  - ROW8C_M7_SOURCE_NORMALIZER_BUDGET
+  - ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL
+  - ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION
+  - ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST
+  - ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY
+  - ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET
+  - ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO
+  primary_sources:
+  - STACKS02RS
+  probe: Known exact pullback/norm identities are now reviewed inputs. Calibration
+    t=z^3 exposes the missing residue-ramification factor in any downstairs triplicity
+    inference.
+  files:
+  - research/coord-20260924/strategy-execution/row8c-intersection-budget/review-luna/review.md
+  - research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/review-luna/review.md
+  - tests/test_replenishment_probes.py
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/freeze.json
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-freeze.json
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md
+  - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md
+  - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/freeze.json
+  - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md
+  - research/coord-20260924/normalizer-residue-budget/result.md
+  - research/coord-20260924/normalizer-residue-budget/candidate.patch
+  - research/coord-20260924/normalizer-residue-budget/freeze.json
+  - research/coord-20260924/normalizer-residue-budget/review-luna-max/review.md
+  - research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md
+  - research/coord-20260924/normalizer-residue-budget/all-root-incidence/candidate.patch
+  - research/coord-20260924/normalizer-residue-budget/all-root-incidence/freeze.json
+  - research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md
+  - research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review-freeze.json
+  - research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md
+  - research/coord-20260924/queue/normalizer-divisors/m7-source-bound/candidate.patch
+  - research/coord-20260924/queue/normalizer-divisors/m7-source-bound/freeze.json
+  - research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md
+  - research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-freeze.json
+  output: research/coord-20260924/queue/normalizer-divisors
+  source_ref: working-tree
+- id: ROW8C_CONTACT
+  status: OPEN
+  sharpness: L3
+  wall: unknown
+  statement: Exploit the actual m=7 or m=9 split-cubic restriction, with every active
+    component retained.
+  boundary: 'The actual multichart source has m=7 or m=9. For m=9 the pencil, named-prime
+    order-three calculation, per-prime source-boundary Riemann-Hurwitz budget, pointwise
+    full-J residue identity, source-tree exclusion of the exact paired M0/M1 rows
+    on one B, and equation-level split ledger are reviewed. If that split ledger is
+    realized by two actual degree-three primes with the stated incidences, the source-boundary
+    cost forces mu>=24; no actual realization or upper bound is known. At m=7 the
+    earlier unequal-coefficient 5n bound is unavailable: the generic contact bound
+    is 2n and the full T_iB residual remains uncontrolled.'
+  next_test: For m=9, resolve whether the split ledger is realized by two distinct
+    actual B primes or derive a source-valid mu<24 bound; retain every root and boundary
+    term. Keep m=7 as a separate source-incidence problem; do not reprove the pencil
+    or infer all-root triplicity from M0,M1 alone.
+  controls: The target pencil itself is legitimate and cannot be excluded by target
+    geometry alone. Other components can create escaping fibre behaviour; the two
+    marked cubics are not the whole nonproper support.
+  evidence_refs:
+  - ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY
+  - ROW8C_M9_PAIRED_INCIDENCE_NO_GO
+  - ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST
+  - ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION
+  - ROW8C_M9_SOURCE_DIVISOR_ORDER
+  - ROW8C_M9_CORRESPONDENCE_AUDIT
+  - ROW8C_M9_SOURCE_BOUNDARY_RH
+  - ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE
+  probe: The normalized pencil F=16Y^2-16X^3+24X^2-9X has critical values -1 and 0.
+    The local symbolic replay is calibration of the concurrently reviewed result,
+    not a new exclusion. All-branch triplicity, if proved, gives the existing conditional
+    cube contradiction; divisibility of total degree alone does not.
+  review: pending
+  files:
+  - research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md
+  - research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md
+  - research/coord-20260924/strategy-execution/row8c-third-component-geometry/result.md
+  - research/coord-20260924/strategy-execution/row8c-intersection-budget/review-luna/review.md
+  - tests/test_replenishment_probes.py
+  - research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md
+  - research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-freeze.json
+  - research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/freeze.json
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-freeze.json
+  - research/coord-20260924/normalizer-residue-budget/result.md
+  - research/coord-20260924/normalizer-residue-budget/candidate.patch
+  - research/coord-20260924/normalizer-residue-budget/freeze.json
+  - research/coord-20260924/normalizer-residue-budget/review-luna-max/review.md
+  - research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md
+  - research/coord-20260924/normalizer-residue-budget/all-root-incidence/candidate.patch
+  - research/coord-20260924/normalizer-residue-budget/all-root-incidence/freeze.json
+  - research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md
+  - research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review-freeze.json
+  - research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md
+  - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md
+  - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/freeze.json
+  - research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md
+  output: research/coord-20260924/queue/contact
+  source_ref: working-tree
+- id: ROW8C_GEOM_CONSUMPTION
+  status: OPEN
+  statement: Supply the finite-intersection upper bound/divisor bridge and cover both
+    m=7 and m=9.
+  requires:
+    any:
+    - all:
+      - NORMALIZER_DIVISOR_BRIDGE
+      - unknown: source-specific-intersection-upper-bound
+    - unknown: paired-fibre-source-obstruction-for-both-remaining-cases
+  source_ref: working-tree
+instruction: Reconcile newer scoped evidence first; subtract completed work, freeze
+  exact inputs at dispatch, then execute only this capsule. No parent promotion without
+  independent scope-matched review.
+
