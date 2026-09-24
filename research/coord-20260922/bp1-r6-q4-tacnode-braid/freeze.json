@@ -1,0 +1,13 @@
+{
+  "base_commit": "ef77dcf055aff0aba66da8d315bf4ddb1cf5f5a6",
+  "patch_file": "candidate.patch",
+  "patch_sha256": "629214080a896e8ec210af8e11dbfc6920f03bcb26febda0ca33677817e308b7",
+  "files_sha256": {
+    "research/coord-20260922/bp1-r6-q4-tacnode-braid/result.md": "b728b130bfd9a073274dc9ea2983dd246e8e2b1deaa8576b08400c8215bfd473",
+    "research/coord-20260922/bp1-r6-q4-tacnode-braid/check.py": "8825cdfcf2db217840b448a69c4594bfb56ffde981ba9c651ed6367c58387feb",
+    "research/coord-20260922/bp1-r6-q4-tacnode-braid/check.log": "411d54b638269d731b0325a5706241110b96b51353e105c82d3ea9f4a8c8ae99",
+    "research/coord-20260922/bp1-r6-q4-tacnode-braid/SHA256SUMS": "5933be4b06542b901a977ec515de0852999e3bf935f95437684d6d14b45231ca"
+  },
+  "verification": "git apply --check and git apply in an empty temporary directory; all reconstructed file hashes match",
+  "scope": "Four unchanged author packet files only; independent review and freeze artifacts excluded."
+}

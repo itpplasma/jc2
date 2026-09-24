@@ -28,7 +28,11 @@ frame, including the exact full-link fibre and cap placement. The reviewed
 same-prime nodal transport handles other target components through the node.
 A reviewed same-normalizer linking control shows that component-fibre and
 full-link loop markings can differ even there; it does not supply the Q54
-identification. On the covering side, test a genuinely unclosed support class:
+identification. A reviewed source-qualified split-face control now
+proves the common weighted loop is not conjugate to either component
+fibre when the two nodal images are distinct. Transfer of their
+restricted actions and identification of the actual Q54 fibre remain
+open. On the covering side, test a genuinely unclosed support class:
 `C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION` already covers the
 coprime two-`A_even` trigonal class at every degree. For R6 `I>=2`, use
 one complete multi-prime signed filling with actual peripheral data.
@@ -41,16 +45,20 @@ test carrier, conditional on producing its actual primes and a valid
 nonprimitive multi-prime cap map.
 Its local degree-nine permutation tests also pass: a reviewed witness
 satisfies the cusp, node and tacnode relations, but has no global transitive
-action. The next Q4 checkpoint is an exact connector-conjugated complement
-presentation, beginning with the tacnode braid; a timed exact stage-1 run
-has not yet produced those braids.
+action. A new reviewed transitive witness passes any isolated
+connector-conjugated tacnode relation. The next Q4 checkpoint must
+couple at least one other actual braid relation or prime marking to
+that tacnode frame. A timed exact stage-1 run has not yet produced
+the complete connector-conjugated presentation.
 On sole-active trigonal R7, the reviewed multi-prime cusp budget
 excludes `[3,2]` and `[4,2]` at every degree without a census, and
 `[3,3]` at `mu=13`. Its saturated `[4,3]`, `mu=14`, `u=0` equality
 case is now excluded by the reviewed LC-k/ADM source chart and
-componentwise one-singular-point bound. The `[3,3]`, `mu=12` one-prime
-residue-two case survives; test its actual prime chart and marked cusp
-cover next. Higher generic profiles and projection degrees remain open.
+componentwise one-singular-point bound. The remaining `[3,3]`,
+`mu=12` one-prime residue-two case is also excluded: its two cusp
+fibres require support totals 8 and 8 or 10, while the reviewed
+budget requires 17. Higher generic profiles and projection degrees
+remain open.
 The [strategy](docs/strategy-review-20260924-coordinator.md) records
 failure filters and falsifiers. Distinct author and review jobs may run
 concurrently; no one checkpoint is mandatory for every route.
@@ -115,6 +123,33 @@ cusps lie on the same degree-one missing prime, forcing two distinct
 singular points on that prime, contrary to the reviewed bound of one.
 This closes the sole-active trigonal `[4,3]` equality case, not broader
 R7 or JC2.
+
+**Trigonal [3,3] residue-two exclusion (24 September).** Fresh Luna Low
+IPWS passes `C_20260924_R7_TRIGONAL_33_RESIDUE_TWO_EXCLUSION` on the
+remaining `mu=12`, one-prime `e=3,f=2` case under the reviewed
+LC-k/ADM contract. The degree-two residue map has one branched and
+one split cusp fibre. The first has full local orbit size 8; the
+second has total size 8 or 10, never the 9 required by the cusp
+budget. Together with the reviewed bound excluding `mu=13`, this
+closes the sole-active degree-three-projection `[3,3]` profile at
+this actual-source contract. Broader R7 and JC2 remain OPEN.
+
+**Q4 isolated tacnode control (24 September).** Fresh Luna Low IPWS
+passes `C_20260924_R6_Q4_ISOLATED_TACNODE_TRANSITIVE_CONTROL`.
+A transitive degree-nine action with double-transposition meridians
+passes the isolated A3 tacnode relator, and Hurwitz transport gives
+the same result for any single connector conjugate. This refutes an
+exclusion from that one relation plus cycle type and transitivity;
+the joint Q4 complement relations and actual source remain OPEN.
+
+**Row-8c split-source full-link mismatch (24 September).** Fresh Luna
+Low IPWS passes `C_20260924_ROW8C_SPLIT_SOURCE_WEIGHTED_LOOP_MISMATCH`
+on the literal split first-free face with distinct nodal image
+components. Their common weighted leading equation makes each
+component fibre link the other component at most five, while a
+generic common weighted loop links both six. The loops cannot be
+conjugate in the complete complement. This does not identify the
+Q54 fibre or decide equality of restricted monodromy actions.
 
 **Odd full-product cusp links (24 September).** A fresh Luna Max review
 passes `C_20260924_R7_ODD_FULL_PRODUCT_CUSP_LAT`: for an odd-sheet

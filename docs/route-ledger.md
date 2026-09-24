@@ -8219,3 +8219,32 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   that control, while leaving the actual Q54 fibre and row 8c open
   ([proof](../research/coord-20260922/bp1-row8c-full-link-fibre-control/proof.md),
   [review](../research/coord-20260922/bp1-row8c-full-link-fibre-control/review-luna-low/review.md)).
+
+- **The sole-active trigonal `[3,3]` residue-two survivor is excluded.**
+  At `mu=12` the reviewed cusp budget requires one index-three,
+  residue-two prime and total cusp support 17. The reviewed LC-k/ADM
+  source chart forces its branched cusp fibre to have support 8 and
+  its split fibre support 8 or 10. Thus neither can meet 17. Together
+  with the preceding `mu=13` bound this closes this generic profile
+  under the actual-source contract; higher profiles and broader R7
+  remain open ([proof](../research/coord-20260922/bp1-r7-33-residue2/proof.md),
+  [review](../research/coord-20260922/bp1-r7-33-residue2/review-luna-low/review.md)).
+
+- **One Q4 tacnode braid alone cannot exclude the marked degree-nine
+  action.** A reviewed transitive S9 tuple has the required involutory
+  meridians, internal conjugacy and separated local tacnode supports;
+  Hurwitz transport carries it through every single connector-conjugated
+  A3 relation. The next test must combine at least one other actual
+  relation in the same frame. The full complement and source remain open
+  ([control](../research/coord-20260922/bp1-r6-q4-tacnode-braid/result.md),
+  [review](../research/coord-20260922/bp1-r6-q4-tacnode-braid/review-luna-low/review.md)).
+
+- **The literal row-8c split face rules out a direct common weighted-loop
+  identification.** If its two produced nodal image components are
+  distinct in the same output coordinates, the common weighted leading
+  equation makes cross-linking of either component fibre at most five.
+  The generic common weighted loop links each six, so no connector
+  identifies these loops. A restricted monodromy equality could still
+  hold, and the Q54 fibre is still unlocated
+  ([proof](../research/coord-20260922/bp1-row8c-fibre-adapter/proof.md),
+  [review](../research/coord-20260922/bp1-row8c-fibre-adapter/review-luna-low/review.md)).

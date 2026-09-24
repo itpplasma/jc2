@@ -55,9 +55,12 @@ singularities of order two on the same index-three missing prime.
 This uses the reviewed componentwise one-singular-point bound. The
 abstract local pair `a=(0123)(789)`, `b=(3456)(789)` remains a useful
 control showing why homogeneity alone was insufficient. The next
-trigonal test is `[3,3],mu=12` with one residue-two prime; determine its
-actual chart signature and marked cusp-cover constraints. Broader
-profiles and higher projection degrees remain open.
+trigonal `[3,3],mu=12` residue-two case is now excluded as well:
+its branched cusp fibre has support eight, and its split fibre has
+support eight or ten, contradicting the required total seventeen.
+The next R7 test must leave these exhausted generic profiles; take
+a higher profile, higher projection degree, or multi-active source
+with a complete actual-source admission and a decisive falsifier.
 
 The exact degree-six Q3 orbit is now excluded as a complete actual-source
 `I=2` R6 carrier at all six embeddings: its ordinary triple point makes
@@ -71,8 +74,12 @@ It is the concrete next R6 test. Do not promote scalar compatibility to
 an actual Keller source; establish prime markings, a complete cover,
 and the nonprimitive multi-prime cap adapter before any filling claim.
 The reviewed Q4 local S9 witness passes cusp, node and tacnode tests, so
-the next covering calculation needs the actual connector-conjugated
-Zariski–van Kampen relators; local branch permutations alone cannot decide it.
+the next covering calculation needs actual connector-conjugated
+Zariski–van Kampen relators. A new reviewed control gives a transitive
+S9 action even after any one isolated tacnode connector relation is
+imposed. Couple that braid with at least one actual cusp or node
+relation in a common frame; a single tacnode calculation cannot
+exclude Q4.
 
 Subtract reviewed coverage before assigning the covering task:
 `C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION` already excludes every
@@ -125,6 +132,14 @@ The reviewed two-cubic linking control makes this marking obligation
 concrete: a component fibre has full-link vector `(6,5)`, while a
 weighted loop has `(6,6)` and a different Kummer action. A connector
 change cannot identify them. Neither loop is certified as the Q54 fibre.
+The reviewed literal split-face result strengthens this under a
+source-qualified hypothesis: if the two produced nodal image
+components are distinct, their common weighted leading equation
+forces cross-linking at most five for each component fibre, versus
+six for a generic common weighted loop. Thus direct loop conjugacy
+fails even on that actual-source carrier. Test restricted action
+transfer only with a based correction word and a proved stable
+source-sheet cluster.
 
 Fable's proposed affine-ruling classification does not presently apply
 to the possibly singular full normalizer: the cited literature requires

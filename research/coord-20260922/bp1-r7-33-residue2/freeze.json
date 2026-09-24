@@ -1,0 +1,12 @@
+{
+  "base_commit": "ef77dcf055aff0aba66da8d315bf4ddb1cf5f5a6",
+  "proof_sha256": "8a784179d545eda87bea450766f913a58e3a6d7f024b4aee38a096eb7c84e405",
+  "patch_sha256": "057ff94e4b327912f0f13cbc304f7609a4dc3bd7c6fadf1404fa990326962362",
+  "input_sha256": {
+    "research/coord-20260922/bp1-r7-multiprime-cusp-budget/proof.md": "149d3098064ee59029409c3fb9c41a726eeac9ba7d653a3c3fa5cd2997d12456",
+    "research/coord-20260922/bp1-r7-multiprime-cusp-budget/review-luna-max/review.md": "b3a3bf7979b5cb2f52c00f9d90426e22b19efc5eb9a2f150e404282bd0d66c50",
+    "research/connector-20260923/torus-cusp-residue/proof.md": "bbb35f1a05709166032c7f669350eb8dcb40eb2793aab38032e27448ad233290",
+    "research/connector-20260923/torus-cusp-residue/source-applications.md": "07fbb8d75eac2816b42af7f009e0863caba98fef6aca5b23020c8a7a24aa4f7a",
+    "research/connector-20260923/torus-cusp-residue/review-luna/review.md": "a3e0039df6cf3e0a4287ab156226e6207a4a95366e92dba45c8a38144583d662"
+  }
+}

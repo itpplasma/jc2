@@ -23116,6 +23116,92 @@ nodes:
   - research/coord-20260922/bp1-r7-43-adm-closure/freeze.json
   - research/coord-20260922/bp1-r7-43-adm-closure/review-luna-low/review.md
 
+- id: C_20260924_R7_TRIGONAL_33_RESIDUE_TWO_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-r7-33-residue2/review-luna-low/review.md
+  lane: R7-SOLE-ACTIVE-SOURCE-BUDGET
+  depends_on:
+  - C_20260924_R7_TRIGONAL_MULTIPRIME_CUSP_BUDGET
+  - C_20260923_R4_TORUS_CUSP_SOURCE_PASSPORTS
+  - C_20260922_SINGULAR_RESIDUE_ADMISSION
+  statement: >-
+    Exclude the remaining mu=12, sole-active trigonal [3,3]
+    one-prime residue-two actual-plane Keller source under the
+    reviewed LC-k/ADM source-chart contract.
+  result: >-
+    The degree-two residue map has one k=2 cusp fibre and one split
+    k=1,1 cusp fibre. LC-k forces full local support 8 at the former
+    and 8 or 10 at the latter. Their sum cannot equal the reviewed
+    saturated budget 17. The existing budget excludes mu=13; hence
+    the entire sole-active trigonal [3,3] profile is excluded at
+    this source contract.
+  boundary: >-
+    The actual-source ADM quotient chart and orbit-to-point interface
+    are essential. Higher generic profiles or projection degree,
+    multi-active R7 and unrestricted JC2 remain OPEN.
+  files:
+  - research/coord-20260922/bp1-r7-33-residue2/proof.md
+  - research/coord-20260922/bp1-r7-33-residue2/candidate.patch
+  - research/coord-20260922/bp1-r7-33-residue2/freeze.json
+  - research/coord-20260922/bp1-r7-33-residue2/review-luna-low/review.md
+
+- id: C_20260924_R6_Q4_ISOLATED_TACNODE_TRANSITIVE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-r6-q4-tacnode-braid/review-luna-low/review.md
+  lane: R6-Q4-MARKED-COVER
+  depends_on:
+  - C_20260924_R6_Q4_LOCAL_COVER_COMPATIBILITY_CONTROL
+  statement: >-
+    Test whether a single connector-conjugated A3 tacnode relation
+    excludes a transitive degree-nine action with double-transposition
+    meridians, internal meridian conjugacy and separated local supports.
+  result: >-
+    An explicit transitive S9 tuple passes the isolated relator with
+    those markings. Hurwitz transport gives a compatible tuple for
+    every connector conjugate. The isolated tacnode test cannot
+    exclude Q4 under these constraints.
+  boundary: >-
+    This does not satisfy the joint cusp, node and tacnode relations
+    in the actual common frame, construct an actual Q4 cover, or
+    supply a Keller source. Q4, R6 and JC2 remain OPEN.
+  files:
+  - research/coord-20260922/bp1-r6-q4-tacnode-braid/result.md
+  - research/coord-20260922/bp1-r6-q4-tacnode-braid/candidate.patch
+  - research/coord-20260922/bp1-r6-q4-tacnode-braid/freeze.json
+  - research/coord-20260922/bp1-r6-q4-tacnode-braid/check.py
+  - research/coord-20260922/bp1-r6-q4-tacnode-braid/check.log
+  - research/coord-20260922/bp1-r6-q4-tacnode-braid/SHA256SUMS
+  - research/coord-20260922/bp1-r6-q4-tacnode-braid/review-luna-low/review.md
+
+- id: C_20260924_ROW8C_SPLIT_SOURCE_WEIGHTED_LOOP_MISMATCH
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-row8c-fibre-adapter/review-luna-low/review.md
+  lane: ROW8C-SAME-SOURCE-TOPOLOGY
+  depends_on:
+  - C_20260923_ROW8C_SPLIT_FIRST_FREE_PRIMES
+  - C_20260924_ROW8C_NODAL_E3_TRANSPORT_WITH_CROSSINGS
+  - C_20260924_ROW8C_FULL_LINK_FIBRE_LINKING_CONTROL
+  statement: >-
+    Test direct conjugacy between either component-knot fibre and
+    the common weighted loop on the literal split first-free actual
+    source with distinct nodal image components.
+  result: >-
+    Both degree-(2,3) image components have the same weighted
+    degree-six initial equation. Consequently each component fibre
+    links the other component at most five, while a generic common
+    weighted loop links both components six. Their linking vectors
+    obstruct conjugacy in the complete complement.
+  boundary: >-
+    The split-face admission, distinct nodal images and same-coordinate
+    projection are hypotheses. This does not identify the Q54 fibre
+    or compare the restricted actions of nonconjugate loops. Row 8c
+    and JC2 remain OPEN.
+  files:
+  - research/coord-20260922/bp1-row8c-fibre-adapter/proof.md
+  - research/coord-20260922/bp1-row8c-fibre-adapter/candidate.patch
+  - research/coord-20260922/bp1-row8c-fibre-adapter/freeze.json
+  - research/coord-20260922/bp1-row8c-fibre-adapter/review-luna-low/review.md
+
 - id: C_20260924_ROW8C_FULL_LINK_FIBRE_LINKING_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/bp1-row8c-full-link-fibre-control/review-luna-low/review.md
