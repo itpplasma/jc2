@@ -1,0 +1,22 @@
+{
+  "task": "ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling",
+  "date": "2026-09-24",
+  "disposition": "NARROWED",
+  "review_status": "AUTHOR-LEVEL; no independent review claimed",
+  "base_commit": "570518ba1380042ca20d526f0702443abc0bb823",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/result.md",
+    "sha256": "2186f2bcf947b063a784de45258faa5988f8d8e5306dad85ccda5abc3fae9f4e"
+  },
+  "inputs": {
+    "docs/proof-graph.yaml": "5e87f81174ccda8a8f49550e166cdc0dd7b095a9de126b711a3678ecf5c672f5",
+    "docs/queue/row8c-geometry.yaml": "c884af58cf39c7d1e5769e95d4dc3647adc6e73808443df70c12a6d5599f1b1f",
+    "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/result.md": "51f81866729c58f72f66f98ecd2091b82e1c1a7f479324f72ba77383822a836e",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/review-luna/review.md": "bd6225ede0689836ecf0f55963829772e67ccb5b5b652e643b0551e29ecbd0ab",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/result.md": "c3e5da076c446836b34e49f80a45c0fb8bff0b4a134e262b80e8a91aba27ee63",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/source-packet.md": "cf4f6e0104ea4e7b03a7bf4ccb4777fa58c602f5f8cbd9834d7073b96f6ca30d"
+  },
+  "scope_note": "This artifact identifies the transverse-jet adapter gap for the m=7 actual B\u2192Gamma_3 subclaim. It does not claim impossibility, an actual-source counterexample, a residual bound, m=9 coverage, or JC2."
+}
