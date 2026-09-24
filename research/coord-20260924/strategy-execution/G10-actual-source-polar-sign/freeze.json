@@ -1,0 +1,17 @@
+{
+  "task": "G10 actual-source target-polar signs via gradient valuations",
+  "base_commit": "7b3e037070d46d1ef2f7575299fb413451e6dde9",
+  "candidate_path": "research/coord-20260924/strategy-execution/G10-actual-source-polar-sign/result.md",
+  "candidate_sha256": "896cf132276a0ed7337c9440adac7d990bb9179a3ffe249423c6858c6b954319",
+  "patch_path": "research/coord-20260924/strategy-execution/G10-actual-source-polar-sign/candidate.patch",
+  "worktree_patch_sha256": "b573ccd1161b004d8143dc44872c3370105d2af395d989d9572b03bd0af32576",
+  "inputs": {
+    "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/result.md": "06aa33c03e73527f52a50f65ae453f7f2daa4c3ecb65ffbfa8855c1a61ac0256",
+    "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/review-luna/review.md": "33848a5b9f64f568f4532ecd196635ea28c0a25cbaef4bead0d4d7344f0f931a",
+    "research/coord-20260924/strategy-execution/G09-generic-projection-sign/result.md": "e228fdaf71aa6d9521ee5919df742c3f6b7fed28249d0e6e3ff4eca68c46cd12",
+    "research/coord-20260924/strategy-execution/G09-generic-projection-sign/audit/result.md": "1ffaef33e9e7208ad8b84e2654f41304bc73282baa2a7a25e8cf03f6c22a8f31",
+    "research/coord-20260924/row8c-global-polar/proof.md": "2ee548021d714f326f828a88a391e680373a3b9dcdb0478cc8604ed984ca02d2",
+    "research/coord-20260924/row8c-global-polar/review-luna-low.md": "e8bd0c5e6a0d58ab2074c84e595974d08c5e62bc261722a79218ee4360856223"
+  },
+  "scope": "Author proof of a source-global reformulation; no proof of the G09 inequalities, actual counterexample, or JC2 conclusion. Independent review pending."
+}

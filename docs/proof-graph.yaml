@@ -24332,6 +24332,34 @@ nodes:
   - research/coord-20260924/strategy-execution/G09-generic-projection-sign/audit/result.md
   - research/coord-20260924/strategy-execution/G09-generic-projection-sign/check.py
 
+- id: C_20260924_UFC_GRADIENT_VALUATION_REDUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/strategy-execution/G10-actual-source-polar-sign/review-luna/review.md
+  lane: NORMALIZATION-SOURCE
+  depends_on:
+  - C_20260924_UFC_GENERIC_PROJECTION_SIGN_REDUCTION
+  - C_20260924_ROW8C_ORIGINAL_POLAR_FLOOR
+  statement: >-
+    For every target-polar divisor of an actual polynomial Keller pair,
+    relate the G09 sign gap to the divisorial order of the corresponding
+    output-gradient ideal on a common resolved original-source model.
+  result: >-
+    On H_P, q_E-M_E=v_E((P_x,P_y)); on H_Q,
+    p_E-M_E=v_E((Q_x,Q_y)). Thus a G09 sign failure is exactly positive
+    order of the corresponding gradient ideal. The reviewed t=xy floor
+    further implies that any such failure has both source coordinates
+    polar, with gap at most min(-v_E(x),-v_E(y)).
+  boundary: >-
+    Affine Jacobian smoothness makes each gradient ideal the unit ideal
+    in C[x,y] but does not exclude positive order at infinity. This does
+    not prove the G09 inequalities, a counterexample, or JC2; excluding
+    the remaining two-coordinate boundary valuations is open.
+  files:
+  - research/coord-20260924/strategy-execution/G10-actual-source-polar-sign/result.md
+  - research/coord-20260924/strategy-execution/G10-actual-source-polar-sign/review-luna/review.md
+  - research/coord-20260924/strategy-execution/G10-actual-source-polar-sign/freeze.json
+  - research/coord-20260924/strategy-execution/G10-actual-source-polar-sign/candidate.patch
+
 - id: C_20260924_G14_QUARTIC_MIXED_FOLD_CONSUMER
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260924/strategy-execution/G14-quartic-profile-admission/review-luna-max/review.md

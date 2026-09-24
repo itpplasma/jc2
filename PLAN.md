@@ -69,6 +69,13 @@ forms; R19 remains OPEN with the corrected factor.
   automorphisms, while an exact rational full-J control shows that local
   Jacobian and product-pole data alone do not force them. The actual-Keller
   source-global inequality remains OPEN.
+- G10 is independently reviewed PASS WITH SCOPE. On each target-polar
+  divisor, the G09 sign gap equals the order of the corresponding output-
+  gradient ideal. The reviewed `t=xy` floor confines a possible failure to
+  a divisor where both source coordinates have poles, with gap at most the
+  smaller pole order. Affine gradient ideals are units, but this does not
+  exclude positive order at infinity; the remaining boundary case and G09
+  inequalities remain OPEN.
 - The K=0 boundary of the explicit non-even special `(4,6)` family is now
   independently reviewed PASS WITH SCOPE. Its exact anchor and marked
   discriminant transport give cyclic full-complement group on the stated
@@ -88,7 +95,7 @@ forms; R19 remains OPEN with the corrected factor.
 | Row-8c based frame | One complete based generating/connector system for the full original complement, retaining both index-three primes, the third component when required, every other active component, and every index-one omission; verify each correction word on each transported cluster. | Running |
 | Row-8c third-component geometry | Derive a joint contact/coefficient restriction for the actual third active component under the common `(2,3)` ratio and leading invariant, or produce a full-premise compatible control. | Running |
 | G14 singleton admission | Map a surviving actual singleton `(4,5)` source to a reviewed profile/consumer, or identify the exact failed source-preserving implication. Preserve G14's conditional suffix. | G18 based-meridian bridge not established; actual-source admission remains open. |
-| UFC generic-projection sign | Prove or refute the fixed target-polar inequalities in G09 using original-plane polynomial Keller data, or identify a source-qualified obstruction to this sign route. | G09's genericity reduction and automorphism case reviewed; actual-Keller producer remains open. |
+| UFC generic-projection sign | Exclude or realize positive gradient-ideal order at a target-polar divisor with both source coordinates polar; this is the exact remaining failure case for G09. | G09 and G10 reviewed; the actual-Keller boundary producer remains open. |
 
 Each lead owns a theorem or a hard lemma with multiple substantive approaches.
 Leads may recursively delegate independent Luna subclaims within the shared

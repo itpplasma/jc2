@@ -74,9 +74,12 @@ refute every invariant on a normalized orbit.
   target-polar components. The reviewed G08 dictionary supplies exact signed
   identities; G09 shows that a generic linear direction works exactly when
   fixed valuation bounds hold, and proves those bounds for polynomial
-  automorphisms. An exact rational full-J control violates them, so the
-  actual-Keller source-global inequality is the missing producer. A useful
-  continuation must derive more than genericity or local Jacobian data.
+  automorphisms. G10 identifies a possible sign failure with positive order
+  of an output-gradient ideal; the original `t=xy` floor confines it to a
+  divisor where both source coordinates have poles. An exact rational full-J
+  control violates the bounds, so the remaining actual-Keller boundary
+  exclusion is the missing producer. A useful continuation must derive more
+  than genericity or local Jacobian data.
 - **Opus / FF and open surfaces.** Prefer a source-compatible fixed-point
   inequality or a precise global marked-quotient reduction over unrestricted
   FF(C). Any open-surface theorem must distinguish `A^2` from the
