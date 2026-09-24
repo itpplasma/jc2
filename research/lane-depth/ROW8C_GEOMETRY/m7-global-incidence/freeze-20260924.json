@@ -1,0 +1,39 @@
+{
+  "assignment_base_commit": "32d20dca31af0010b2d1a3752255f6bdd98e4f89",
+  "input_commit_at_freeze": "174a539913dec584bfda74d25249a4ac957855c8",
+  "package": "ROW8C_GEOMETRY/m7-global-incidence",
+  "consumer": "ROW8C_GEOM_CONSUMPTION",
+  "capsule": "m7-global-incidence/branch-correspondence + intersection-excess",
+  "disposition": "NARROWED",
+  "outputs": {
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/branch-correspondence/continuation-20260924.md": "0ce1eb1b0c3be542e109b037a18dabe6e184faefeef4a7413e58a38e80231031",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/intersection-excess/result-20260924.md": "b0322f178c10a946094c0c39175b10a9768e196839c59115f2609d0fe4d0fa4e",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/synthesis-20260924.md": "7a8743c71d9bdd5d5ec3f3004c6591a338b5adcf98708ab527a82fdd53aab3a3"
+  },
+  "inputs": {
+    "AGENTS.md": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531",
+    "docs/agent/queue-lifecycle.md": "c7bb06d646f92328c73fd7fa10795c890c981773ff2469fd01a9335ea0b597e4",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/queue/row8c-geometry.yaml": "d9bbe50c3da7b2180fe5570a825747fc88280aa222cd24e6f07c460c184f8b9e",
+    "docs/proof-graph.yaml": "2b1afd4c74dea74511d01ae997d9b8866bd5edad22851e76304971d5f8efaf2a",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/result.md": "5e084978554cf5c8f5224bf266df8248b68eaadec4ec52965aa7be8f66dfdf82",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/review-luna-low/review.md": "19124ddbd12720b89496d845d73bd1ae06d6acd6029935f309623c7a8f0e09d5",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/freeze.json": "7395fd1fcd5ecee2f9cd84183bb920d867cdffe6a79b6473ac9a36b5e2ceab21",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/result.md": "2186f2bcf947b063a784de45258faa5988f8d8e5306dad85ccda5abc3fae9f4e",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/continuation-20260924.md": "755e85a81f0b4bafc73d6184560c4838a89bdcf24960f4f5a794ee2ea3df18c9",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/review-luna-low/review.md": "e1b375a0f95f80eb8773efbc548be4ff6c5965e393508879ac546c153757b922",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/result.md": "ac239d75d62931a13a5415f6f39247cb1420dfe18d57e1dfb1acdd9a71b4625a",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/review-luna-max/review.md": "4e1008030b6d8d9809c52655eb7f641fef62b57c87a8993487e6be29102a6e6d",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/result.md": "51f81866729c58f72f66f98ecd2091b82e1c1a7f479324f72ba77383822a836e",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/review-luna/review.md": "bd6225ede0689836ecf0f55963829772e67ccb5b5b652e643b0551e29ecbd0ab",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/intersection-excess/result-20260924.md": "b0322f178c10a946094c0c39175b10a9768e196839c59115f2609d0fe4d0fa4e"
+  },
+  "review_status": "New branch-correspondence and intersection-excess continuations are author-level; inherited results retain their cited review scopes.",
+  "limitations": [
+    "No actual source-specific branch/incidence table or numerical vertical/exceptional correction is supplied.",
+    "The 4k family is equation-level and is not an actual Keller source or normalizer prime.",
+    "No source-uniform bound for individual off-line cubic zeros or complete T_iB follows."
+  ]
+}
