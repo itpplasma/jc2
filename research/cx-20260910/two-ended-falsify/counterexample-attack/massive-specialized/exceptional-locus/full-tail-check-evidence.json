@@ -1,7 +1,0 @@
-{
-  "status": "PASS",
-  "checks": 226,
-  "oracle": "formal binomial products in the finite parameter algebra, independent column determinant, power positive control, corruption, and modular-inconsistency negative control",
-  "locus_sha256": "a6d87a556b2233e644bc28840dee3f639e67482d443da9204389d650dfae1175",
-  "full_tail_source_sha256": "4c6a011ea1e4112903f0c17c01e8889755f72c165dec0eb157678d10f931fac1"
-}

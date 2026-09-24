@@ -1,6 +1,0 @@
-== k38c2s1 type (3,8) cusps 2 seed 1 p=1/3*xi^3 - 1/2*xi^2 - 2*xi q=-1/4*xi^8 + 2/7*xi^7 + 7/6*xi^6 - 3/5*xi^5 - 9/4*xi^4 + 2/3*xi^3 + 7/2*xi^2 + 2*xi + 1
-   deg F=8 squarefree=True length=9 expected delta+c=9 admissible=True
-   fundamental_group: 19s
-   simplified: 1 gens, 0 rels: []
-   exported G_k38c2s1_full.g (3 meridian generators, 7 relators); simplified gens 1
-exit 0

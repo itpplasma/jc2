@@ -1,7 +1,0 @@
-asymmetric control UNIT
-positive w UNIT
-negative w squared PROPER
-set x coefficient to zero PROPER
-remove odd coupling PROPER
-retained restrictions: [w**2 + w + 1, 1 - w]
-coefficient mutation critical point: {x: 0, z: 1, w: -1/2}

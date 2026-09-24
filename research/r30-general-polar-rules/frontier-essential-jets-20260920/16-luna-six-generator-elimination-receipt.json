@@ -1,9 +1,0 @@
-{
-  "schema": "jc2.y2.hk-six-generator-elimination.v1",
-  "status": "PASS_EXACT_SIX_GENERATOR_KERNEL",
-  "base": "8ebf503e91b2e943ae95efdcc45eb56feef6d344",
-  "checker": "research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_elimination.py",
-  "note": "research/r30-general-polar-rules/frontier-essential-jets-20260920/16-luna-six-generator-elimination.md",
-  "review": "research/r30-general-polar-rules/frontier-essential-jets-20260920/16-luna-six-generator-elimination-review.md",
-  "scope": "exact characteristic-zero six-generator kernel and boundary presentation; no global conductor or JC2 conclusion"
-}

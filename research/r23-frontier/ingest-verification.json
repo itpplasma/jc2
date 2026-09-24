@@ -1,8 +1,0 @@
-{
-  "status": "PASS",
-  "checks": 474,
-  "failures": [],
-  "scope": "Independent finite regression of the R23 ingestion review; written proofs carry the universal statements.",
-  "full_repository_gate": "NOT_RUN",
-  "formal_build": "NOT_RUN"
-}

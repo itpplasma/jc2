@@ -1,9 +1,0 @@
-{
-  "status": "PASS",
-  "scope": "exact tame, F_m, Gram, and 2x2 matrix-factorization controls; not a universal annihilation theorem",
-  "command": "PYTHONDONTWRITEBYTECODE=1 python3 research/frontier-parallel-20260920/A0/check_source_kernel_matrix_factorization.py",
-  "environment": "Python 3.14.6; SymPy 1.14.0",
-  "output": "PASS: A0-11 tame, F_m, Gram, and matrix-factorization controls",
-  "checker": "research/frontier-parallel-20260920/A0/check_source_kernel_matrix_factorization.py",
-  "checker_sha256": "2283e1c0d5017873527550268fbd54e5327c2cf024cf59c8b90e65254dee4a35"
-}

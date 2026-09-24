@@ -1,9 +1,0 @@
-{
-  "schema": "jc2.y2.hk-residual-conductors.v1",
-  "status": "PASS_EXACT_HK_RESIDUAL_CONDUCTORS",
-  "base": "cb68afa798922456d987b4fa5f1e7a42d109cb97",
-  "checker": "research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_residual_conductors.py",
-  "note": "research/r30-general-polar-rules/frontier-essential-jets-20260920/18-hk-residual-conductors.md",
-  "review": "research/r30-general-polar-rules/frontier-essential-jets-20260920/18-hk-residual-conductors-luna-review.md",
-  "scope": "residual curve conductor and incidence only; no global C[V] adapter or JC2 conclusion"
-}

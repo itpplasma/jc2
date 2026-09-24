@@ -1,9 +1,0 @@
-b,e0,eps,c1 = -8/9 4/27*I 1/5 -1/3
-f1 = -x^3 + 3/5*x^2*y + (-3/25)*x*y^2 + 1/125*y^3 + (-2)*x^2 + 4/5*x*y + 23/25*y^2 - x + 1/5*y
-f2 = -x^3 + 3/5*x^2*y + (-3/25)*x*y^2 + 1/125*y^3 + (-2)*x^2 + 4/5*x*y + 23/25*y^2 + (-35/27)*x + (-8/27*I + 7/27)*y - 8/27
-G = Finitely presented group < x0, x1 | x0*x1^-1*x0^-2*x1*x0, (x1^-1*x0*x1*x0^-1)^2, x0*x1^-3*x0^-1*x1^3 >
-meridians dict: {0: [x0*x1*x0^-1, x1], 1: [x0, x1^-2*x0*x1^2], 2: [x1^-2*x0^-2*x1^-1*x0^-1]}
-abelian invariants: (0, 0)
-ngens,nrels simplified: 2 3
-simplified: Finitely presented group < x0, x1 | x0*x1^-1*x0^-2*x1*x0, x1^-1*x0^-1*x1*x0*x1^-1*x0*x1*x0^-1, x0*x1^-3*x0^-1*x1^3 >
-relations: (x0*x1^-1*x0^-2*x1*x0, x1^-1*x0^-1*x1*x0*x1^-1*x0*x1*x0^-1, x0*x1^-3*x0^-1*x1^3)

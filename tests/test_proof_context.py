@@ -1,0 +1,98 @@
+"""Regression tests use real temporary Git history, not network or model calls."""
+import importlib.util
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+import yaml
+
+SPEC = importlib.util.spec_from_file_location('proof_context', Path(__file__).parents[1]/'scripts/proof_context.py')
+pc = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(pc)
+
+
+class QueryTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.root = Path(self.temp.name)
+        (self.root/'docs').mkdir()
+        def run(*args):
+            return subprocess.check_output(['git','-C',str(self.root),*args], text=True).strip()
+        self.run_git = run
+        run('init','-q')
+        run('config','user.email','test@example.invalid')
+        run('config','user.name','Test')
+        old = {'nodes':[{'id':'OLD','status':'OPEN','statement':'Archived test','files':['old.md']}]}
+        (self.root/'docs/proof-graph.yaml').write_text(yaml.safe_dump(old))
+        (self.root/'old.md').write_text('immutable evidence\n')
+        run('add','docs/proof-graph.yaml','old.md')
+        run('commit','-qm','archive')
+        self.base = run('rev-parse','HEAD')
+        self.data = {'metadata':{'archive':{'commit':self.base,'path':'docs/proof-graph.yaml'}},
+          'nodes':[{'id':'A','status':'OPEN','sharpness':'L2','output':'research/a'},
+                   {'id':'B','status':'OPEN','sharpness':'L4','output':'research/b'},
+                   {'id':'DONE','status':'INDEPENDENT-PASS-WITH-SCOPE','gate_accepted':True,'review':'r.md'},
+                   {'id':'SCOPED','status':'INDEPENDENT-PASS-WITH-SCOPE'},
+                   {'id':'GOAL','status':'OPEN'}],
+          'routes':{'R':{'goal':'GOAL','scope':'test','requires':{'all':['A',{'any':['B','DONE']}]}}}}
+        (self.root/'old.md').unlink()
+        (self.root/'PLAN.md').write_text('---\nactive: [A, B]\nreserve: []\n---\n')
+        self.save()
+
+    def tearDown(self):
+        self.temp.cleanup()
+
+    def save(self):
+        (self.root/'docs/proof-graph.yaml').write_text(yaml.safe_dump(self.data))
+        self.st = pc.State(self.root,self.root/'docs/proof-graph.yaml')
+
+    def test_history_node_auto_load(self):
+        self.assertEqual(self.st.get('OLD')['status'],'OPEN')
+        self.assertEqual(self.st.origins['OLD'],self.base)
+    def test_removed_evidence_resolves(self):
+        text, ref = self.st.read('old.md')
+        self.assertEqual((text,ref),('immutable evidence\n',self.base))
+    def test_and_or_minimal_sets(self):
+        self.assertEqual(self.st.route('R')['minimal_open_sets'],[['A']])
+    def test_or_does_not_require_all(self):
+        self.assertEqual(set(self.st.options({'any':['A','B']})),{frozenset(['A']),frozenset(['B'])})
+    def test_shared_obligation_deduplicated(self):
+        self.assertEqual(self.st.options({'all':['A','A']}),[frozenset(['A'])])
+    def test_status_alone_not_closure(self):
+        self.assertEqual(self.st.options('SCOPED'),[frozenset(['SCOPED'])])
+    def test_unknown_logic_not_success(self):
+        self.assertEqual(self.st.options({'unknown':'scope'}),[frozenset(['UNKNOWN:scope'])])
+    def test_dangling_not_success(self):
+        with self.assertRaises(ValueError): self.st.options('ABSENT')
+    def test_logical_cycle(self):
+        self.st.nodes['A']['requires'] = 'B'
+        self.st.nodes['B']['requires'] = 'A'
+        with self.assertRaises(ValueError): self.st.options('A')
+    def test_empty_and_rejected(self):
+        with self.assertRaises(ValueError): self.st.options({'all':[]})
+    def test_legacy_edges_not_inferred_logic(self):
+        self.st.nodes['A']['depends_on']=['B']
+        self.assertEqual(self.st.options('A'),[frozenset(['A'])])
+    def test_serial_start_gate(self):
+        self.st.nodes['B']['start_requires']=['A']
+        self.assertFalse(self.st.ready()[1]['runnable'])
+    def test_parallel_declared_independence(self):
+        self.assertTrue(self.st.parallel()['pairs'][0]['parallel_by_declared_contract'])
+    def test_output_overlap_not_parallel(self):
+        self.st.nodes['B']['output']='research/a/nested'
+        self.assertFalse(self.st.parallel()['pairs'][0]['parallel_by_declared_contract'])
+    def test_duplicate_id_rejected(self):
+        self.data['nodes'].append(dict(self.data['nodes'][0]))
+        with self.assertRaises(ValueError): self.save()
+    def test_path_escape_rejected(self):
+        with self.assertRaises(ValueError): pc.read_at(self.root,'../secret')
+    def test_nonimmutable_ref_rejected(self):
+        with self.assertRaises(ValueError): pc.read_at(self.root,'old.md','main')
+    def test_validation(self):
+        self.assertEqual(self.st.validate()['errors'],[])
+    def test_no_terminal_certificate(self):
+        self.assertFalse(self.st.route('R')['terminal_proof'])
+    def test_scope_does_not_become_wall(self):
+        self.assertEqual(self.st.ready()[1]['wall'],'unknown')
+
+if __name__ == '__main__': unittest.main()

@@ -1,9 +1,0 @@
-b,e0,eps,c1 = -8/3 0.7698003589195010? 0 -3
-f1 = -x^3 + (-2)*x^2 + y^2 - x
-f2 = -x^3 + (-2)*x^2 + y^2 + 5/3*x + (-1.539600717839002?)*y + 0.2962962962962963?
-G = Finitely presented group < x0, x1 | x1^-2*x0^-1*x1^3*x0*x1^-1, x1^-1*x0*x1*x0^-1*x1^-1*x0^-1*x1*x0, x0*x1*x0^-1*x1^-2*x0^-1*x1^-1*x0*x1*x0^-1*x1*x0 >
-meridians dict: {0: [x1^-1*x0*x1, x0], 1: [x0*x1^-1*x0^-1*x1*x0*x1*x0^-1, x1]}
-abelian invariants: (0, 0)
-ngens,nrels simplified: 2 3
-simplified: Finitely presented group < x0, x1 | x1^-2*x0^-1*x1^3*x0*x1^-1, x1^-1*x0*x1*x0^-1*x1^-1*x0^-1*x1*x0, x1*x0^-1*x1^-1*x0*x1^-1*x0^-1*x1^-1*x0*x1*x0^-1*x1*x0 >
-relations: (x1^-2*x0^-1*x1^3*x0*x1^-1, x1^-1*x0*x1*x0^-1*x1^-1*x0^-1*x1*x0, x1*x0^-1*x1^-1*x0*x1^-1*x0^-1*x1^-1*x0*x1*x0^-1*x1*x0)

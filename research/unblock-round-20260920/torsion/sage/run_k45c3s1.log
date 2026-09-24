@@ -1,6 +1,0 @@
-== k45c3s1 type (4,5) cusps 3 seed 1 p=1/2*xi^4 + 2/3*xi^3 - 4*xi^2 - 8*xi q=-2/5*xi^5 - 5/4*xi^4 + 5/3*xi^3 + 10*xi^2 + 12*xi + 1
-   deg F=5 squarefree=True length=9 expected delta+c=9 admissible=True
-   fundamental_group: 17s
-   simplified: 4 gens, 6 rels: ['x3^-1*x0*x3*x0*x3^-1*x0^-1', 'x2*x1*x2*x1^-1*x2^-1*x1^-1', 'x3^-1*x1*x3*x1*x3^-1*x1^-1', 'x1^-1*x0^-1*x3*x0*x1*x3*x0^-1*x3^-1']
-   exported G_k45c3s1_full.g (4 meridian generators, 6 relators); simplified gens 4
-exit 0

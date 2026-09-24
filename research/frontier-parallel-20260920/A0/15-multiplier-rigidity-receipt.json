@@ -1,7 +1,0 @@
-{
-  "status": "PASS-WITH-SCOPE",
-  "scope": "MR/ZM/DI under their explicit module-stability hypotheses; no preservation or A0 closure",
-  "review": "research/frontier-parallel-20260920/A0/15-luna-review-multiplier-rigidity.md",
-  "author_note": "research/frontier-parallel-20260920/A0/14-multiplier-rigidity-and-differential-idealizers.md",
-  "first_unsupported_bridge": "E(W) subset W or radial-contraction preservation is not established for H, Hsat, K0, H0, or Hsat_0"
-}

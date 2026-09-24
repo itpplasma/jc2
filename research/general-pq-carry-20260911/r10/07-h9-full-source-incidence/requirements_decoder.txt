@@ -1,2 +1,0 @@
-# Exact environment used for the delivered regression checker.
-sympy==1.14.0

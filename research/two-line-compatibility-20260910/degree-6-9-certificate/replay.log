@@ -1,6 +1,0 @@
-REPLAYED linear variables 22 equations 44
-REPLAYED pure_powers variables 19 equations 35
-REPLAYED perfect_powers variables 14 equations 23
-REPLAYED geometric_orbit variables 9 equations 14
-REPLAYED structured_row variables 7 equations 8
-{'status': 'exact_algebraic_replay_and_final_unit_identity_passed', 'counts': {'rational_constant_pivot': 51, 'radical_pure_power': 3, 'radical_squarefree_part': 10, 'invertible_row_replacement': 1}, 'remaining_variables': 7, 'remaining_equations': 8, 'geometric_and_orbit_coverage': [{'geometric': 'q44=0 at every Keller point uses included positive-weight theorem plus verified weighted obstruction.', 'orbit': 'Translations kill q53,q62 and preserve q44, leading ordinary forms and Jacobian; subtracting constants restores zero constants. This is orbit coverage, not nilpotence.'}], 'scope': 'Fixed P6/Q9 two-line prototype only; geometric/orbit coverage separate from exact algebraic replay.', 'elapsed': 9.018464088439941}

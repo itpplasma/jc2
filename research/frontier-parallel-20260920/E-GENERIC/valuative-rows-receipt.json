@@ -1,7 +1,0 @@
-{
-  "status": "PASS-WITH-SCOPE",
-  "scope": "First visible-transverse valuation rows and equal/subcritical exclusions only",
-  "review": "research/frontier-parallel-20260920/E-GENERIC/valuative-rows-luna-review.md",
-  "author_note": "research/frontier-parallel-20260920/E-GENERIC/valuative-rows-and-first-transverse-exclusion.md",
-  "first_unsupported_bridge": "The visible nonconstant-residue sector covers all missing primes, including constant-corrected and both-polar cases"
-}

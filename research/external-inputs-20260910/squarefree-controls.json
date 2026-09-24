@@ -1,7 +1,0 @@
-{
-  "status": "EXACT_CONTROLS_PASS",
-  "assertions": 60,
-  "sympy": "1.14.0",
-  "script_sha256": "923ed711a0a8657122f8a37f4c92a58f3787855f80193c10638ca5dc1f1e7f75",
-  "scope": "Finite identities only. No JC2 theorem or 2026 SSRN proof audit."
-}

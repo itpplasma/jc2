@@ -1,7 +1,0 @@
-{
-  "status": "PASS",
-  "checks": 30,
-  "oracle": "formal binomial coefficients, exact integer Bareiss determinants, independent Lagrange interpolation, and fixed-degree Sylvester determinant",
-  "scope": "12 high vectors across all sectors; unused interpolation point check",
-  "source_sha256": "3088f72a261ef8f0aa76f0c23b570f2b868721759160249962cae5046965f2de"
-}

@@ -1,7 +1,0 @@
-{
-  "base_commit": "85621fba938716c0acd362cb6d90c9ff0d58de0c",
-  "proof_sha256": "02ccbdba4b99a6c01a22db2177c39906a6d5d9a000e1d80861d440b80d663248",
-  "patch_sha256": "43ce1f20340a532239f94b125e61e0a0db85b44074d6ad070d8fc0d14f3efd66",
-  "status": "AUTHOR-PROOF; independent review pending",
-  "claim": "Every plane Keller pair with deg_u P=2 has constant quadratic coefficient and the explicit normal form and polynomial inverse displayed in proof.md."
-}

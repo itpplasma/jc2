@@ -1,5 +1,0 @@
-Command: timeout 120 python3 research/autonomous-20260923/row8c-index-placement-max/check.py
-Initial exit code: 1. A structural SymPy equality compared an expanded polynomial with its factored form; their exact difference was 0. The assertion was changed to exact cancellation of the difference.
-Final exit code: 0. Runtime reported by exec: 0.2239 seconds.
-PASS: 18 exact rational volume/intersection controls; constant-coordinate and residue-degree checks; nodal normal index 3; Q-pole mutation rejected; original-polynomial E roots 0 and 1; Q54 neighbouring fibre orders 3,18,27.
-No mathematical review or source-existence claim is inferred from this run.

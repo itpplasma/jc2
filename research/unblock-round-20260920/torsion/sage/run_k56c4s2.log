@@ -1,6 +1,0 @@
-== k56c4s2 type (5,6) cusps 4 seed 2 p=-1/5*xi^5 + 1/2*xi^4 + 7/3*xi^3 - 4*xi^2 - 12*xi q=1/3*xi^6 - 2/5*xi^5 - 9/2*xi^4 + 2/3*xi^3 + 20*xi^2 + 24*xi
-   deg F=6 squarefree=True length=14 expected delta+c=14 admissible=True
-   fundamental_group: 18s
-   simplified: 5 gens, 10 rels: ['x2^-1*x0*x2*x0^-1', 'x3^-1*x0*x3*x0^-1', 'x4^-1*x0*x4*x0^-1', 'x1*x4*x1*x4^-1*x1^-1*x4^-1']
-   exported G_k56c4s2_full.g (5 meridian generators, 10 relators); simplified gens 5
-exit 0

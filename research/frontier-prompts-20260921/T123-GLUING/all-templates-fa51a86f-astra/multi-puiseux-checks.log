@@ -1,3 +1,0 @@
-PASS: 84 exact multi-Puiseux/polar/resonance controls.
-Python 3.13.5; SymPy 1.14.0.
-Family identities are symbolic; finite regressions are not universal coverage.

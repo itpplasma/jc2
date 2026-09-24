@@ -1,9 +1,0 @@
-b,e0,eps,c1 = -16/3 4 0 -7
-f1 = -x^3 + (-2)*x^2 + y^2 - x
-f2 = -x^3 + (-2)*x^2 + y^2 + 15*x + (-8)*y + 32/27
-G = Finitely presented group < x0, x1 | x1*x0^-1*x1^-1*x0 >
-meridians dict: {0: [x0], 1: [x1]}
-abelian invariants: (0, 0)
-ngens,nrels simplified: 2 1
-simplified: Finitely presented group < x0, x1 | x1*x0^-1*x1^-1*x0 >
-relations: (x1*x0^-1*x1^-1*x0,)

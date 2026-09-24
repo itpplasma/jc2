@@ -1,7 +1,0 @@
-# Packet R3-4: decide the (2,3), d=6 Laurent system (slug: r3-h5-decide-23); start after the U3 review lands
-
-Claimed: chris lane, 14 September 21:15 (PLAN.md H5). One worker. Read first: packets/preamble.md; then NOTES/h5-laurent-d6-gpt-6-astra-pro-20260914.md and NOTES/u3-h5-residual-23-gpt-6-astra-pro-20260914.md (once on main; U3 proved the coupled two-ended resonances, a strict first pole cut, (u - lambda)^16 | f_11, five independent source-period constraints, exact source pole orders; the terminal decision OPEN in the nonunit-b strata), with their reviews in controller-uniform/reviews/, and controller-uniform/cascade/cascade-howto.md (extend the cascade tool to the Laurent system if useful).
-TERMINAL CLAIM: the (2,3), d=6 marked Laurent system is empty for c lambda kappa != 0, by a cascade/certificate on the residual system after U3's reductions (every stratum of b retained), each claimed vanishing re-verified from the definitions; or a solution (report at once, a Laurent-level candidate). Fixed system only; it is the calibration of H9/H10, so record which steps are the instances of the universal mechanism and which are special to d=6.
-CONTROLS AND FORBIDDEN INFERENCES: as in packets/u3-h5-solve-23.md.
-CHECK: NOTES/check_r3_h5_decide_23_<model>.py: rebuilds the residual system independently, verifies the certificate or the solution; under ten minutes (cluster for longer, results as evidence with job ids).
-Time box: 3 hours. Note NOTES/r3-h5-decide-23-<model>-20260914.md.

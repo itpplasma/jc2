@@ -1,5 +1,0 @@
-== k45c2s2 type (4,5) cusps 2 seed 2 p=1/2*xi^4 - 5/3*xi^3 - 9/2*xi^2 + 18*xi q=2/5*xi^5 - xi^4 - 7/3*xi^3 + 9/2*xi^2 - 18*xi
-   deg F=5 squarefree=True length=9 expected delta+c=8 admissible=False
-   SKIP (degenerate sample)
-0
-exit 1

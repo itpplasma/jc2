@@ -1,7 +1,0 @@
-coordinate positive: interior critical=False
-quadratic negative: interior critical=True
-k=3 constant h: interior critical=True
-k=3 middle d=5: interior critical=True
-k=3 tuned resonance: interior critical=True
-k=4 tuned resonance: interior critical=True
-PASS independent ambient-minor controls

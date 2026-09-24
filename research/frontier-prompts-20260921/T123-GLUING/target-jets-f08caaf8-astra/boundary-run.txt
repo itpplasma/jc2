@@ -1,1 +1,0 @@
-PASS: 18 named checks; 7868 six-case records; 23604 shifts; 1614 independent residue rows.

@@ -1,7 +1,0 @@
-{
-  "status": "PASS",
-  "kernel_vectors": 13,
-  "integer_certificate_terms": 8,
-  "ambient_basis_size": 11,
-  "identity": "18 xi^2 = 36 xi K -9 AB +6 CD +18 EF -6 GH +12 IJ +4 L^2 +56 M^2"
-}

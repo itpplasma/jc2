@@ -1,2 +1,0 @@
-SizeScreen([4000,24]);; Read("G_rigid_3_5_11_12_full.g");;
-for Q in [ ["S3", SymmetricGroup(3)], ["A4", AlternatingGroup(4)], ["S4", SymmetricGroup(4)], ["A5", AlternatingGroup(5)], ["S5", SymmetricGroup(5)], ["D10", DihedralGroup(10)], ["F20", TransitiveGroup(5,3)], ["PSL27", PSL(2,7)], ["A6", AlternatingGroup(6)], ["PSL28", PSL(2,8)], ["PSL211", PSL(2,11)] ] do Print(Q[1], ": ", Length(GQuotients(G, Q[2])), "  "); od; Print("\n");; QUIT;

@@ -1,9 +1,0 @@
-{
-  "candidate_patch_sha256": "ecda318fea5dd40328a4155c388408d90763b4bbdcdf1ae908f7f8f5e764a6f3",
-  "review_files": {
-    "oracle-results.txt": "597a6e766259f74f04b7a1ac3d2316fe5ab81d387d87839d989a4b9faffdbfd9",
-    "oracle.py": "5fc1707bda84a325bfdd621ea1422921b2a36e734278bdbcf66e76301f9dd6a9",
-    "review.md": "cbb99b4bd632022da3f658b7c47442a0a6dec6aa0f32a9ba79ec60139b92c7a6",
-    "check-replay.txt": "b7e8674fbd004133859afc36aa9de6e4445c175df08096e57530aa94a14a0d74"
-  }
-}

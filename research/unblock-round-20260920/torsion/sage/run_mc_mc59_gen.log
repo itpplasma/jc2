@@ -1,5 +1,0 @@
-== mc59_gen (r,s)=(5,9) d=4 p=1/5*xi^5 - 1/4*xi^4 - 7/3*xi^3 + 1/2*xi^2 + 6*xi b=xi^4 - 2*xi^3 + xi + 2 b'=(4) * (xi - 1/2) * (xi^2 - xi - 1/2)
-   deg F=9 squarefree=True Tjurina length=20 expected (r-1 cusps + 12 nodes)=20 ordinary=True
-   Sigma check: 4 critical values, 12 node u-values (of 12), 16 distinct of generic 16: off Sigma = True
-   fundamental_group: 10s
-   G: 1 gens, 0 rels, AbelianInvariants [ 0 ], abelian: True

@@ -1,8 +1,0 @@
-# Evidence policy: raw CAS transcripts are research evidence, not build output.
-# Override the repo-root *.out and *.log ignore rules for this packet.
-!tier-a/case-*/singular.out
-!tier-c/case-*/singular.out
-!tier-b/cases.tar.gz
-!tier-a/cases.tar.gz
-!tier-c/cases.tar.gz
-__pycache__/

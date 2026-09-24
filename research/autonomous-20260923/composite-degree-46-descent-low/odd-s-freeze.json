@@ -1,7 +1,0 @@
-{
-  "base": "808de983330604939de64f046a728bc165ff8099",
-  "proof_sha256": "a8fcebfdfdfdfcae14ab254d61a0ff40200e00256df9c71f3134ef28ec26e774",
-  "patch_sha256": "0c3b5f9d7c385631144d4e8efbce9ba5dfa7f9d392cf95179b8608253957298b",
-  "status": "AUTHOR-PROOF; fresh independent review requested",
-  "fetch": "attempt failed publickey authentication; no tracked edits observed"
-}

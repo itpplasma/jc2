@@ -1,4 +1,0 @@
-direct reversion GI8: residues at w=-1,0 are (0,0)
-direct reversion GI9: residues at w=-1,0 are (0,0)
-direct reversion GI10: residues at w=-1,0 are (0,0)
-direct reversion unrepaired GI8 residue at w=-1: 2087716639/793437161472

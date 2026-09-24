@@ -1,7 +1,0 @@
-{
-  "status": "PASS-WITH-SCOPE",
-  "scope": "Exact non-Keller formal/all-order control separating face recursion from polynomial eigenfunctions",
-  "review": "research/frontier-parallel-20260920/B0/19-luna-review-formal-control.md",
-  "author_note": "research/frontier-parallel-20260920/B0/18-all-order-formal-control-and-integration.md",
-  "first_unsupported_bridge": "Complete native RNS equations and literal support imply the finite spectral annihilator O=0"
-}

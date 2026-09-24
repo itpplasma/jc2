@@ -1,2 +1,0 @@
-PASS: direct polynomial determinant, pullback factorization, normalization, and differential sign for all z
-at z=3: left=right= 280/81 wrong-sign residual= 560/81

@@ -1,6 +1,0 @@
-== two_a deg F=6 factors=2 affine singular length=8
-   fundamental_group: 3s
-   G: 2 gens, 1 rels, AbelianInvariants [ 0, 0 ], abelian: True
-   relations: ['x1^-1*x0^-1*x1*x0']
-   exported G_two_a_full.g (4 meridian generators, 8 relators)
-exit 0

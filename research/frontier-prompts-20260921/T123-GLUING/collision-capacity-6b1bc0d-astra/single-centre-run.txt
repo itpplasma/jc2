@@ -1,1 +1,0 @@
-PASS: 464 named controls; 23 family regressions and the symbolic all-a resultant.

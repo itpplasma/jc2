@@ -1,6 +1,0 @@
-{
-  "status": "PASS",
-  "checks": 234,
-  "scope": "bounded independent binomial checks of coprime blocks and noncoprime obstruction; proof is in recurrence-lane.md",
-  "checker_sha256": "5ce5c7f2e79d21a8eda2983127b8e634b70be3fc55fa15691e1c8fc382c07e59"
-}

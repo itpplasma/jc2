@@ -1,1 +1,0 @@
-B := FreeGroup(3);; rels := [B.1*B.2*B.1*(B.2*B.1*B.2)^-1, B.2*B.3*B.2*(B.3*B.2*B.3)^-1, Comm(B.1,B.3)];; G := B/rels;; Print("B_4 subgroup classes of index <= 6: ", Length(LowIndexSubgroupsFpGroup(G, 6)), "\n"); QUIT;

@@ -1,6 +1,0 @@
-{
-  "status": "PASS",
-  "checks": 512,
-  "scope": "256 polynomial pairs over a two-point reducible parameter locus; independent SymPy fiber gcd at both points; includes zero second polynomial and nonunit constant",
-  "source_sha256": "c851f1d36b6fe53ba7ca4c85ed57f66ab05ef519a6296a2d8840a70e84a13869"
-}

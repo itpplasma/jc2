@@ -1,7 +1,0 @@
-{
-  "status": "PASS",
-  "checks": 2342,
-  "scope": "formal indeterminate coefficient and ordering checks for 1<=d<=12, 3<=beta<=17; general proof remains the written argument",
-  "source_sha256": "7bc13686a39ef1a88548b2520837081cc98dc9e9c72e4fe18daadbfdf178efdb",
-  "nonclaim": "bounded compiler replay is not independent mathematical review"
-}

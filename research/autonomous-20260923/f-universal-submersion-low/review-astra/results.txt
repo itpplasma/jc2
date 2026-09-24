@@ -1,6 +1,0 @@
-PASS frozen patch reconstructs all three files byte for byte
-PASS author replay matches results.txt
-PASS independent Lagrange ideal over QQ lex(l,w,x,z) is [1]
-PASS ambient QQ lex(z,x,w) critical ideal is [1], no localization
-PASS coefficient-zero mutation has critical point (0,1,-1/2)
-PASS stationary discriminant identity

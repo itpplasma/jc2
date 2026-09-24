@@ -1,8 +1,0 @@
-{
- "status": "PASS",
- "checks": 46,
- "failed": [],
- "sympy": "1.14.0",
- "scope": "Verifies the corrected task-1 top-channel result (restricted to r=2 or v<=3), the imported-kernel classification of task 2, the task-4 composite-implies-reducible-fibres lemma, and the transfer refutation. Proves nothing about the r>=3,v>=4 gap or about task 3, both left OPEN.",
- "terminal_verdict": "OPEN"
-}

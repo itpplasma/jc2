@@ -1,9 +1,0 @@
-{
-  "candidate_base": "7fd12672774d596936d5a1bb151a10fa588ccc49",
-  "candidate_patch_sha256": "c2847e12a7dcc84c274f28e3be25a59a9e84af1e4c50aed8615cf29c02389e4b",
-  "files": {
-    "review.md": "b8741b51b969b8d759f9e0eb2ff47778d2f61287bad644a474dbcd99f8365a4a",
-    "oracle.py": "2844689f16b371cefb36c9050ef1e244ed70786a3e69c8719c53d1f88ea7d498",
-    "oracle.log": "5f5bd8c27434c15628c646e8ea50a6c280e71520871f40002ee4d9148bb2e7ec"
-  }
-}

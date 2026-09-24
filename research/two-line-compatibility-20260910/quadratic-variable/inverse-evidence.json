@@ -1,1 +1,0 @@
-{"status": "PASS", "checks": 5, "scope": "explicit normal-form inverse with nontrivial constant scaling and target shear", "proof_sha256": "d018e8e60f2a1c990dd92a6c79a1be1f0dd0ac1b6fec0309e5081d9eb921dbae", "checker_sha256": "2b7960c6da59f266f2d068f73704e885aca702206ffbb2e582acdc9d1426189b"}

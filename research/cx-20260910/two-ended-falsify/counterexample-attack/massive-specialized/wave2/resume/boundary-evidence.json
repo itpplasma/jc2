@@ -1,9 +1,0 @@
-{
-  "status": "PASS",
-  "checks": 5,
-  "scope": "stale-success/nonzero-exit rejection; partial projection rejection; provenance mismatch no replay; algorithm-hash mismatch rejection; missing-projection metadata recovery",
-  "sources": {
-    "worker.py": "bf9221aa07ae944afb85967e6e0b2d7d1f403dcaad1210ce592c4ae8efc139d6",
-    "run_task.py": "7c2ffb98c19f32e6eac8035f1eaa44e47d1b7f0bcdc0e8ffa63b596a7fa4a6ee"
-  }
-}

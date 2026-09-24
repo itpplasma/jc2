@@ -1,5 +1,0 @@
-d=8 rows built 2.3s; split prime 4611686018427388081, certificate prime 4611686018427388039
-d=8 weight 50: full row rank True (rank 13686 rows 13686 cols 14867) mod 4611686018427388081 (511.5s)
-d=8 weight 51: full row rank True (rank 14910 rows 14910 cols 17040) mod 4611686018427388081 (658.9s)
-d=8 weight 52: full row rank True (rank 16256 rows 16256 cols 19459) mod 4611686018427388081 (862.8s)
-d=8 weight 53: full row rank True (rank 17662 rows 17662 cols 22154) mod 4611686018427388081 (1108.7s)

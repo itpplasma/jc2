@@ -1,7 +1,0 @@
-disc factors (degree, multiplicity): [(1, 1), (1, 1), (1, 2), (1, 2)]
-critical values: [0j, (-1.333333+0j), (-1+0j), (-0.333333+0j)]
-base strands (left->right) curves: [0, 1, 1, 0]
-crit 0j cluster size 2 consecutive True local (curve, word): [(0, [2, 1, -2]), (0, [4])]
-crit (-1.33333+0j) cluster size 2 consecutive True local (curve, word): [(1, [3]), (1, [4, 3, -1, 2, 1, -3, -4])]
-crit (-1+0j) cluster size 2 consecutive True local (curve, word): [(0, [4]), (0, [4, 3, 1, -3, -4])]
-crit (-0.33333+0j) cluster size 2 consecutive True local (curve, word): [(1, [2]), (1, [3])]

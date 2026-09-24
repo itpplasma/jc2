@@ -1,9 +1,0 @@
-{
-  "base": "4da77022870789282966614411f775bd970e53a6",
-  "proof_sha256": "101002256fa2783fe1bba2a296dbf30f87282f5381efca7f7db49eed70031758",
-  "patch_sha256": "9c27fb922dafe76bf1416c8ee24317ed1eb0f50215973bcb0d67b8f5f4926f94",
-  "freeze_sha256": "ebebe8a6040f03d203a4e01ec5c0250c01d0f8fe6de3520e5539c4fd14893a72",
-  "verified_files": 54,
-  "mismatches": [],
-  "old_proof_reconstruction_hash_verified": true
-}

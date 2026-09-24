@@ -1,5 +1,0 @@
-== mc6_11_gen (r,s)=(6,11) d=5 p=1/6*xi^6 - 1/5*xi^5 - 7/4*xi^4 + 1/3*xi^3 + 3*xi^2 b=xi^5 - xi^4 + 2*xi^2 - xi + 1 b'=(5) * (xi^4 - 4/5*xi^3 + 4/5*xi - 1/5)
-   deg F=11 squarefree=True Tjurina length=30 expected (r-1 cusps + 20 nodes)=30 ordinary=True
-   Sigma check: 5 critical values, 20 node u-values (of 20), 25 distinct of generic 25: off Sigma = True
-   fundamental_group: 15s
-   G: 1 gens, 0 rels, AbelianInvariants [ 0 ], abelian: True

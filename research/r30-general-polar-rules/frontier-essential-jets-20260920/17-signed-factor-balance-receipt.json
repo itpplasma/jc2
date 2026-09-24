@@ -1,9 +1,0 @@
-{
-  "schema": "jc2.y2.signed-factor-balance.v1",
-  "status": "PASS_SCOPED_SIGNED_FACTOR_BALANCE",
-  "base": "97564b3154c3301f624e4356e065a0b63b33bdd2",
-  "checker": "research/r30-general-polar-rules/frontier-essential-jets-20260920/check_signed_factor_balance.py",
-  "note": "research/r30-general-polar-rules/frontier-essential-jets-20260920/17-astra-signed-factor-balance.md",
-  "review": "research/r30-general-polar-rules/frontier-essential-jets-20260920/17-astra-signed-factor-balance-luna-review.md",
-  "scope": "repaired local order-four and etale squarefree controls only; original unspecific divisor-class equation rejected; signed factor/conductor/infinity exclusion remains open"
-}

@@ -1,9 +1,0 @@
-PASS exact Jacobian, boundary restriction, and integrality identity
-Collision resultant: s**2*(3*s + 2)**4*(36*s**2 + 30*s - 5)
-PASS symmetric calculation exhausts all off-diagonal collisions
-Node: (5/216, 125/432)
-Node tangent determinant: -225*sqrt(5)/32
-PASS exactly two cusps, of types (2,3) and (2,5), in distinct singleton fibres
-PASS no-collapse hypotheses: both cusp parameters lie outside the unique node fibre
-Universal no-collapse conclusion uses the derivative argument in proof.md section 3
-Exit code: 0

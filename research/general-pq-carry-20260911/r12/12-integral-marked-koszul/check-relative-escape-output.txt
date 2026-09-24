@@ -1,3 +1,0 @@
-PASS: 31 exact relative/escape assertions; universal H9/H10 not claimed
-
-Executed against the committed mathematical formulas on 2026-09-16 with SymPy exact arithmetic. The written all-ring/field arguments in notes 05-06 are the proofs; these finite checks are regressions only.

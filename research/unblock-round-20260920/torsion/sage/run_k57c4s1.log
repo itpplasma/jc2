@@ -1,6 +1,0 @@
-== k57c4s1 type (5,7) cusps 4 seed 1 p=1/5*xi^5 - 1/2*xi^4 - 7/3*xi^3 + 4*xi^2 + 12*xi q=-2/7*xi^7 + 7/6*xi^6 + 8/5*xi^5 - 37/4*xi^4 + 18*xi^2 + 1
-   deg F=7 squarefree=True length=16 expected delta+c=16 admissible=True
-   fundamental_group: 21s
-   simplified: 1 gens, 0 rels: []
-   exported G_k57c4s1_full.g (5 meridian generators, 12 relators); simplified gens 1
-exit 0

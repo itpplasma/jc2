@@ -1,5 +1,0 @@
-R12-07 compact exact checks: 31; failures: 0
-PASS
-
-Executed locally with SymPy exact arithmetic on 16 September 2026 after the checker source was frozen for this checkpoint.
-Scope: regression evidence for target-key covariance, resonant leading cancellation, the R11 Newton-formula countercontrol, Newton-area growth, and the high-centre common-root/centre-removal algebra. The general written proofs still require independent review. This is not a universal A-DESC or JC2 certificate.

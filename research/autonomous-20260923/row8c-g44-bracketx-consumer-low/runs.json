@@ -1,5 +1,0 @@
-{
-  "direct_lex_saturated": {"exit_code": 124, "limit_seconds": 120, "conclusion": "none"},
-  "degree_reverse_lex_fglm": {"exit_code": 0, "log": "face-saturated-dp.log", "conclusion": "discovery only"},
-  "independent_bracket_oracle": {"command": "timeout 120 python3 check.py", "exit_code": 0, "conclusion": "exact field control verified"}
-}

@@ -1,3 +1,0 @@
-#I  there are 2 generators and 1 relator of total length 4
-abinv [ 0, 0 ] ngens 2 rels [ f1^-1*f2^-1*f1*f2 ]
-LIprofile [ 1, 4, 8, 15, 21 ]

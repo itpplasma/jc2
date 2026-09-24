@@ -1,6 +1,0 @@
-== k34c2s2 type (3,4) cusps 2 seed 2 p=1/3*xi^3 - 1/2*xi^2 - 6*xi q=-1/4*xi^4 + 7/2*xi^2 + 6*xi
-   deg F=4 squarefree=True length=5 expected delta+c=5 admissible=True
-   fundamental_group: 10s
-   simplified: 3 gens, 3 rels: ['x2^-1*x0*x2*x0*x2^-1*x0^-1', 'x2*x1*x2*x1^-1*x2^-1*x1^-1', 'x2^-1*x1^-1*x2*x0*x2^-1*x1*x2*x0^-1']
-   exported G_k34c2s2_full.g (3 meridian generators, 3 relators); simplified gens 3
-exit 0

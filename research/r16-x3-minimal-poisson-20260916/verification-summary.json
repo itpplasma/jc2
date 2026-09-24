@@ -1,9 +1,0 @@
-{
-  "status": "PASS",
-  "assertions": 201,
-  "first_root_system_sha256": "ee6dd895ff27598e901b751114659513f33ed95799d67d8f98778db65e1fb275",
-  "sympy_version": "1.14.0",
-  "scope": "exact identity replay; all-degree proofs are in notes 01/02; independent review pending",
-  "counterexample_found": false,
-  "terminal_producer": "OPEN"
-}

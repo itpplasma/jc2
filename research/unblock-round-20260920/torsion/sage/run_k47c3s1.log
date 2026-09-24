@@ -1,6 +1,0 @@
-== k47c3s1 type (4,7) cusps 3 seed 1 p=1/2*xi^4 + 2/3*xi^3 - 4*xi^2 - 8*xi q=-2/7*xi^7 + 1/6*xi^6 + 11/5*xi^5 - 7/4*xi^4 - 5*xi^3 + 6*xi^2 + 12*xi + 1
-   deg F=7 squarefree=True length=12 expected delta+c=12 admissible=True
-   fundamental_group: 19s
-   simplified: 1 gens, 0 rels: []
-   exported G_k47c3s1_full.g (4 meridian generators, 9 relators); simplified gens 1
-exit 0

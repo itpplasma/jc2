@@ -1,9 +1,0 @@
-{
-  "checkpoint": "001 before initial exact compiler/cost calibration",
-  "prediction": "Full native round trips recover automorphisms; NC3c is rejected at x^0*t^6=1, equivalently native y^-6. No collision witness predicted.",
-  "previous_size": null,
-  "planned_sizes": ["rectangle P[0,16]x[0,56], Q[0,24]x[0,84]: 3094 coefficients", "triangle total-degree caps 72,108: 8696 coefficients"],
-  "policy": "Structural counts only for large raw sectors; no large Groebner job, random solve, or incomplete Jacobian prefix.",
-  "access": "Git ls-remote failed exit 128: DNS resolution. SHA-pinned GitHub connector retrieval; no full checkout/worktree/gate claimed.",
-  "source_shas": {"main": "4e547206fa4cb54efb3dbe521851959da1bd8575", "R12_10": "77955a81d1269d752611007f0d39abe10940103c", "R12_02": "8603311bf1466a78c8f33fb8138703d6f41a9ca2", "R13": "a6cede08440a6866ac2bd4dc5ed11027ed151336"}
-}

@@ -1,7 +1,0 @@
-{
-  "status": "PASS",
-  "cases": 117,
-  "zero_strata": 96,
-  "failures": [],
-  "method": "stdlib rectangle enumeration, Fraction slopes, dictionary convolution"
-}

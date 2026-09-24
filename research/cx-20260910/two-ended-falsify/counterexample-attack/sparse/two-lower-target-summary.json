@@ -1,7 +1,0 @@
-{
-  "cases": 15664,
-  "excluded": 15664,
-  "candidates": [],
-  "seconds": 192.846,
-  "scope": "all distinct lower exponent pairs in [0,6]x[0,12] except constant and x, coefficients +/-1; all complex Q in [0,48]x[0,60]"
-}

@@ -1,9 +1,0 @@
-{
-  "schema": "jc2.y2.hk-lambda3-repair.v1",
-  "status": "PASS_EXACT_HK_LAMBDA3_REPAIR",
-  "base": "1347c260441b9a4e5ea90244e166b19edac65153",
-  "checker": "research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_lambda3_repair.py",
-  "note": "research/r30-general-polar-rules/frontier-essential-jets-20260920/15-luna-lambda3-repair.md",
-  "review": "research/r30-general-polar-rules/frontier-essential-jets-20260920/15-luna-lambda3-review.md",
-  "scope": "exact formal s^4-lift replay; no intrinsic collision functional, global conductor, or JC2 conclusion"
-}

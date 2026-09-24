@@ -1,7 +1,0 @@
-cusp 0 first transverse odd coefficient 384
-cusp -2/3 first transverse odd coefficient -384
-independent jet classification: {(c0, 0, c3, c3, c6 - 49*c7/27, 2*c6 - 14*c7/5, c6, c7)}
-global collision polynomial: -u**3*(3*u + 2)*(3*u + 4)**3*(6*u**2 + 8*u + 3)
-slope-difference quotient: 12*u**2*(3*u + 4)**2*(15*u**2 + 20*u + 7)
-node abscissa polynomial: (27*x - 2)*(216*x**2 - 32*x + 3)
-PASS: independent jet classification, both A6 germs, three transverse nodes, mutation

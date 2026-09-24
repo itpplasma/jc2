@@ -1,9 +1,0 @@
-{
-  "status": "PASS",
-  "acyclic": true,
-  "edges": 21,
-  "nodes": 50,
-  "compositions": 6,
-  "scope": "Worker schema and reference checks only; no mathematical or repository-wide gate.",
-  "terminal_verdict": "OPEN"
-}

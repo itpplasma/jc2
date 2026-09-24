@@ -1,5 +1,0 @@
-== mc79_gen (r,s)=(7,9) d=2 p=1/7*xi^7 - 1/6*xi^6 - 17/5*xi^5 + 5/4*xi^4 + 64/3*xi^3 - 2*xi^2 - 48*xi b=xi^2 + xi - 1 b'=(2) * (xi + 1/2)
-   deg F=9 squarefree=True Tjurina length=30 expected (r-1 cusps + 18 nodes)=30 ordinary=True
-   Sigma check: 6 critical values, 18 node u-values (of 18), 24 distinct of generic 24: off Sigma = True
-   fundamental_group: 7s
-   G: 1 gens, 0 rels, AbelianInvariants [ 0 ], abelian: True

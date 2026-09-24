@@ -1,9 +1,0 @@
-R12-07 deck/defect exact checks: 31; failures: 0
-PASS
-
-Executed with exact integer/SymPy arithmetic on 16 September 2026 after the
-final exact-Rational checker fix.  Scope: regression evidence for notes 06-07
-(deck arithmetic, source extractor ODE, exact defect/key identity, sourced-row
-formula and source-free row degree).  The universal written derivations remain
-AUTHOR PROOF pending independent review.  This is not an H9/H10/JC2
-certificate.

@@ -1,6 +1,0 @@
-b,e0,eps = -1 0 0  strands 4  vertical {}
-strand->curve: [1, 0, 0, 1]
-fibre 0 alpha (1, 2, 3, 1, 2, 1, 2) curves [1, 0, 0, 1] u [(-4, -3, 1, 3, 4), (-4, -3, 2, 3, 4), (-4, -3, -2, -1, 3, 4, 3, -4, -3, 1, 2, 3, 4), (-4, -3, -2, -1, 3, 4, -3, 1, 2, 3, 4)]
-fibre 1 alpha (2, 2) curves [1, 1] u [(4,), (-4, -3, 1, 3, 4)]
-fibre 2 alpha (2,) curves [0, 0] u [(2,), (3,)]
-wrote bm_b-1_e0_eps0.g

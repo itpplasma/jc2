@@ -1,4 +1,0 @@
-PASS: 84 exact assertions and specified negative/mutation controls.
-Environment of the author replay: Python 3.13.5; SymPy 1.14.0.
-The branch proof is a condensed integration restatement of the same checked equations.
-Topology, universal coverage and independent review are NOT certified.

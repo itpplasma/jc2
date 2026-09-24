@@ -1,7 +1,0 @@
-{
-  "status": "PASS-WITH-SCOPE",
-  "scope": "Theorems 21-22 and invariant-line/one-ray controls; no source adapter for arbitrary RNS",
-  "review": "research/frontier-parallel-20260920/B0/18-luna-review-invariant-line-ray.md",
-  "author_note": "research/frontier-parallel-20260920/B0/17-invariant-line-and-nonlinear-ray-exclusion.md",
-  "first_unsupported_bridge": "Every relevant RNS potential has an invariant affine line or one-ray nonlinear form"
-}

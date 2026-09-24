@@ -1,7 +1,0 @@
-{
-  "status": "PASS",
-  "independent_exact_gcds": 354,
-  "oracle": "SymPy primitive polynomial gcd, independent of production pseudo-remainder implementation",
-  "sympy_version": "1.14.0",
-  "scope": "all 354 returned rational common-root exceptions; does not claim full replay of modular certificates"
-}

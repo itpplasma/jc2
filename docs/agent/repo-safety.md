@@ -1,57 +1,31 @@
-# Repository safety and integration protocol
+# Safe writes and recoverable pruning
 
-Read this file before substantive writes, commits/pushes, or work in the shared
-checkout.
+Preserve the shared checkout, unrelated edits, active file ownership and the
+CLAUDE.md symlink. Never reset, clean, force-push, switch shared branches or
+stash another process's work. Use explicit paths, inspect the final staged
+patch, and refresh main before writes and push. A changed main requires a
+content reconciliation, never a stale tree overwrite.
 
-## Shared checkout
+Before pruning, pin an ancestor containing the removed bytes. Keep the archive
+locator in the canonical graph. Test retrieval and preserve original review
+provenance; never replace a proof with a generated summary. Protect recent and
+in-flight packets. Resolve historical files through `proof_context.py --read`
+or `git show FULL_SHA:PATH`. Full Git history, not a shallow clone, is needed.
+The pruning query is advisory only: it never deletes files. Review code imports,
+relative references, untracked work and ownership before acting on candidates.
+An archived dependency may need its entire package restored for executable replay.
 
-Codex and Fable/Claude may share the checkout on `main`; separate-checkout
-contributions may arrive through Git. Preserve the `CLAUDE.md` symlink.
+No committed duplicate registries, status tables, generated views, plan backups,
+large transcripts or `docs/history`. Immutable old paths remain in Git. Keep
+current primary evidence and exact certificates; do not delete uncommitted bytes.
+Deletion reduces HEAD's working set, not the size of existing Git history.
 
-Never reset, clean, force-push, switch branches, or stash another process's
-work. Preserve unrelated edits and untracked files. Connector silence does not
-imply idleness.
+Exact computations default to at most 120 seconds and a named falsifier/check;
+use an independent behavioral oracle for mathematical certificates. Never invent
+a run or review. Never run/install/resume on faepop*/faepcr* unless the user names
+the host; faepmac1/faepmac2 are exempt. Formal work follows its own local trust
+policy and must retain exact source provenance and missing assumptions.
 
-Before substantial work, important writes, commits, and final synthesis:
-
-1. inspect/fetch `origin/main`;
-2. compare changed dependencies with the package's frozen base;
-3. reconcile incoming work without restarting unrelated mathematics.
-
-Stage explicit owned paths only; never `git add .` or `git add -A`. Inspect
-the staged diff immediately before committing because HEAD/shared index can
-change.
-
-During an explicit coordinator integration window, other writers should not
-push. If main advances, reapply the *content* of owned changes to the new head;
-do not overwrite concurrent work.
-
-## Commit granularity
-
-Publish theorem-sized chunks: proof/refutation, decisive checker/certificate
-when needed, fresh review, and controller-owned PLAN/graph updates after
-review. Avoid status-only/formatting churn and fragment commits.
-
-The route ledger changes only when a mechanism is established/retired or a
-recorded reopening condition is satisfied. The proof graph changes for
-mathematical evidence, not merely priorities or ideas.
-
-## Computation
-
-Use checks proportional to the claim. Default to fast incremental runs and
-keep each exact computation under two minutes unless the active package has an
-explicitly justified exception. Preserve nonzero failure exits and actionable
-logs. A behavioral oracle must test independent information rather than
-reimplementing the same assertion.
-
-## Protected hosts
-
-Never run, schedule, install, or resume work on any `faepop*` or `faepcr*`
-host unless the user explicitly names that host. `faepmac1` and `faepmac2`
-are exempt.
-
-## Push discipline
-
-Use fast-forward writes only. Never force. If main moved after preparing a
-commit, refresh and reconcile before moving the branch. Stage/commit only owned
-files and report the pushed SHA.
+Use fast-forward commits only. A connector may publish an owned Git tree when
+ordinary git is unavailable; pin the parent and recheck the branch before update.
+No subtree replacement may discard changes made after that pinned parent.

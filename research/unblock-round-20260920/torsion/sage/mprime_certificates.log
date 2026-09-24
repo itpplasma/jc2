@@ -1,8 +1,0 @@
-E46_generic: CERTIFIED pi_1(Y_Lambda)=Z. dim Lambda_p=4, dim Lambda_q=6; p0=xi^4 + 3*xi^3 + xi^2 + 3*xi, u0=-4, m=xi^5 + 3*xi^4 + xi^3 + 3, q0=xi^6 + 2*xi^5 + xi^3 + 3*xi^2 - 2*xi - 2
-E46_special_infinity_a5: CERTIFIED pi_1(Y_Lambda)=Z. dim Lambda_p=3, dim Lambda_q=5; p0=xi^4 - 2*xi^2 - xi, u0=-4/3, m=2*xi^4 + 2*xi^3 + 3*xi^2 + xi - 3, q0=xi^6 + 2*xi^4 + xi - 3
-E46_two_cusps: CERTIFIED pi_1(Y_Lambda)=Z. dim Lambda_p=2, dim Lambda_q=4; p0=xi^4 - 2*xi^3 + xi^2 - 3, u0=5/2, m=27/5*xi^5 - 3*xi^4 - 3*xi^3 - 3*xi^2 + 1, q0=xi^6 + 13/5*xi^5 - 3*xi^4 + xi^3 - 5*xi^2 - 2
-E46_three_cusps: CERTIFIED pi_1(Y_Lambda)=Z. dim Lambda_p=1, dim Lambda_q=3; p0=xi^4 - 2*xi^2 + 2, u0=-9, m=-9/5*xi^5 + 1/2*xi^4 + 3*xi^3 - xi^2 - 1, q0=xi^6 + 3/5*xi^5 - 1/2*xi^4 - xi^3 - 2*xi^2 - 2
-E69_generic: CERTIFIED pi_1(Y_Lambda)=Z. dim Lambda_p=6, dim Lambda_q=9; p0=xi^6 + 3*xi^5 - 3*xi^4 - 3*xi^2 + 3*xi + 1, u0=-1, m=-2*xi^8 - 2*xi^7 - 3*xi^6 + 2*xi^5 + 3*xi^4 - 3*xi^3 - 3*xi^2 - 1, q0=xi^9 + 2*xi^8 + xi^7 - 3*xi^6 + 2*xi^3 - 3
-E69_special_infinity: CERTIFIED pi_1(Y_Lambda)=Z. dim Lambda_p=5, dim Lambda_q=8; p0=xi^6 - xi^4 - xi^3 - 3*xi^2 - xi - 1, u0=-3/2, m=-3*xi^7 + 2*xi^6 - 2*xi^5 - 2*xi^4 - 3*xi^3 + 3*xi^2 - 3, q0=xi^9 + xi^7 + 2*xi^6 - 2*xi^5 + 3*xi^3 - 3*xi - 3
-E410_generic: CERTIFIED pi_1(Y_Lambda)=Z. dim Lambda_p=4, dim Lambda_q=10; p0=xi^4 + 3*xi^3 + 2*xi^2 - 2*xi + 1, u0=9, m=-xi^9 - 3*xi^8 - 2*xi^7 - 3*xi^4 + 2*xi^2 - 2, q0=xi^10 + xi^9 + 3*xi^8 - 2*xi^6 - 2*xi^5 - 3*xi^4 - xi^3 + xi^2 + 3*xi + 3
-E68_generic: CERTIFIED pi_1(Y_Lambda)=Z. dim Lambda_p=6, dim Lambda_q=8; p0=xi^6 - 3*xi^5 - xi^4 - 2*xi^2 - 2*xi - 3, u0=2/3, m=-3*xi^7 - 3*xi^6 - xi^4 + 3*xi^3 - xi^2 + xi + 3, q0=xi^8 - xi^7 + xi^6 - 3*xi^5 - 2*xi^4 + 2*xi^3 + xi^2 - 2*xi - 3

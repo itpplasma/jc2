@@ -1,7 +1,0 @@
-{
-  "base_commit": "bc70f47eb81bd924429686c7fdc4c50a576f1903",
-  "proof_sha256": "511656fcacc4837a0ce2d0f12128dfa0d350f6daba6fe7819797e3fd2ba6ccc7",
-  "patch_sha256": "2ae0d796d5a4198b956364297a825697050915f39dae0d5cc064d9bd8e5b6b64",
-  "status": "AUTHOR-PROOF; independent review pending",
-  "claim": "Marked N-poles (14,21), root f^3u proper-power cell excluded; original chart applicability explicit."
-}

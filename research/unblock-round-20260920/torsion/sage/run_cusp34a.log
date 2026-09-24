@@ -1,6 +1,0 @@
-== cusp34a (r,s)=(3,4) deg F=4 affine singular length=4 (delta_aff=3; nodes contribute 1, cusps 2)
-   fundamental_group: 3s
-   G: 1 gens, 0 rels, AbelianInvariants [ 0 ], abelian: True
-   relations: []
-   exported G_cusp34a.g
-exit 0

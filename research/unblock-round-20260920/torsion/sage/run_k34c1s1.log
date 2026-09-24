@@ -1,5 +1,0 @@
-== k34c1s1 type (3,4) cusps 1 seed 1 p=1/3*xi^3 + xi^2 + xi q=-1/2*xi^4 - 5/3*xi^3 - 2*xi^2 - xi + 1
-   deg F=4 squarefree=True length=6 expected delta+c=4 admissible=False
-   SKIP (degenerate sample)
-0
-exit 1

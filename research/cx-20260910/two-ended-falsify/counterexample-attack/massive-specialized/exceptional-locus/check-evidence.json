@@ -1,6 +1,0 @@
-{
-  "status": "PASS",
-  "checks": 499,
-  "oracle": "independent truncated binomial products and SymPy determinants; unused interpolation points; complex-root, degree-drop, rank-drop and corruption controls",
-  "slice_sha256": "596734e5ae5c13add64d3d08c5d3b68cbc163449db11280a937eda13497f2e9d"
-}

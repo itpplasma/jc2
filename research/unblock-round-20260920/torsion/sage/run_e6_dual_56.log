@@ -1,3 +1,0 @@
-P'' = (30) * xi^2 * (xi^2 + 2/3*xi - 6/5) | deg F 6 squarefree True | Tjurina 15 local [4, 5, 6]
-simplified: 5 gens 9 rels; 2s
-exported

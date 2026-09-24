@@ -1,6 +1,0 @@
-{
-  "status": "PASS",
-  "checks": 8,
-  "scope": "real side effects; verified skip; corruption no replay; nonzero exit despite success receipt; process-group timeout kills TERM-ignoring descendant; checkpoint retention; gzip hash; actual two-worker process pool; duplicate-ID rejection",
-  "source_sha256": "0a35f437169e2dbcfec893bcc0e77b49442a289ec79c6419f443c1fa6a9fb0e8"
-}

@@ -1,7 +1,0 @@
-{
-  "status": "PASS-WITH-SCOPE",
-  "scope": "CF/CL/CP/DEG under the visible-transverse E-GENERIC/11 hypotheses; no E or JC2 closure",
-  "review": "research/frontier-parallel-20260920/E-GENERIC/13-luna-review-conductor-pullback.md",
-  "author_note": "research/frontier-parallel-20260920/E-GENERIC/12-conductor-pullback-and-singularity-length.md",
-  "first_open_bridge": "Relate conductor defect data to the actual boundary correction b_E or derive a strict sheet-budget contradiction"
-}

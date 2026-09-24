@@ -1,9 +1,0 @@
-{
- "assertions": 15,
- "sympy": "1.14.0",
- "runs": 2,
- "identical_stdout": true,
- "check_sha256": "b4fae962313eb085c423f0ae221bdb30beaaaec581b4cd8664f5e3e2db8b7792",
- "stdout_sha256": "4ff8eee59f290d9f7b112328cdcd3aa7d863ad640d5c8eac82121bcc74017f25",
- "scope": "exact identities on the fixed three-variable control: Disc_t(g)=trace discriminant; field certificate; fiber counts over generic, collision, c=0, and a constructed double-root point; the a=0 slice factorization 4b^2(1-bc) and its three fiber counts. Not a universal statement, not independent review."
-}

@@ -1,9 +1,0 @@
-{
-  "field": "Q",
-  "basis_dimension": 18,
-  "kernel_vectors_checked": 42,
-  "identity_terms": 52,
-  "beta_xi0": 1,
-  "all_beta_K_zero": true,
-  "full_exterior_identity": true
-}

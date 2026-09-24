@@ -1,7 +1,0 @@
-A PASS: sum e_i + sum Delta_y = mu-1 is equivalent to chi(X)=1; nodal counts 2d_i-mu and d_i+d_j-mu reproduced
-B PASS: 196098 exact aligned-forest instances (2<=mu<=6, h<=3, mu=6 only h<=2, chain/star/leaves, unselected reserve 0..)
-M1 PASS (mutation detected): ledger = mu instead of mu-1 -> empty common sheet set exists
-M2 PASS (mutation detected): S5 four-cycle control replayed; 719 random cycle-holonomy instances with empty common set
-M3 PASS (mutation detected): intrinsic node collapsed to one component vertex gives a false shared-sheet claim (0 < 3)
-SCOPE: finite-set/symbolic controls only; geometric tube transport, C126 (L) and actual generation are not certified here
-EXIT=0

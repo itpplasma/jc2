@@ -1,7 +1,0 @@
-{
- "status": "PASS",
- "checks": 86,
- "failed": [],
- "seconds": 22.21,
- "scope": "Low canonical digits C_0..C_{r-1} of J(P,Q) in the monic D-adic frame: closed form, quarantine structure, resonant and nonresonant target-shear analysis, and a falsified-then-corrected reading of the literal RNS rectangle's effect on the low digits. Exact finite regression, not a universal CAS proof."
-}

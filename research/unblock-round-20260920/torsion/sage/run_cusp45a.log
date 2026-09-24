@@ -1,6 +1,0 @@
-== cusp45a deg F=5 factors=1 affine singular length=6
-   fundamental_group: 4s
-   G: 1 gens, 0 rels, AbelianInvariants [ 0 ], abelian: True
-   relations: []
-   exported G_cusp45a_full.g (4 meridian generators, 9 relators)
-exit 0

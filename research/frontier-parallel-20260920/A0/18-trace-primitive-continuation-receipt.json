@@ -1,7 +1,0 @@
-{
-  "status": "PASS-WITH-SCOPE",
-  "scope": "A0 radial continuation, integral-bracket annihilation, and complementary determinant defect under A0-13 codifferent hypotheses",
-  "review": "research/frontier-parallel-20260920/A0/18-luna-review-trace-primitive-continuation.md",
-  "author_note": "research/frontier-parallel-20260920/A0/17-trace-primitive-continuation-integration.md",
-  "first_unsupported_bridge": "The finite-frame curvature decomposes into centered integral brackets plus Hsat_0-boundaries, with the required source-module preservation"
-}

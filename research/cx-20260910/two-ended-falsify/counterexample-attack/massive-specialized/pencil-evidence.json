@@ -1,8 +1,0 @@
-{
-  "status": "PASS",
-  "checks": 457,
-  "oracle": "independent binomial products and column rank on original 8x8 tail matrix at three constant translations and six sy values",
-  "kernel_source_sha256": "156627e9229021a3553143bfc62151a69044ed8d480ae143834f333b3190f243",
-  "kernel_binary_sha256": "91ccddd347f200c2c39eb03fbafd5d4874b9643f0e0b2919f45a379d241c5954",
-  "first_repaired_error": "beta9 row8 makes nu_(4beta) depend on sy; corrected uniform pencil is 4x4, not 3x3"
-}

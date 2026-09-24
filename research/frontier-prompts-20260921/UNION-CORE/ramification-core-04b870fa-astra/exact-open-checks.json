@@ -1,9 +1,0 @@
-{
-  "status": "PASS_AUTHOR_EXACT_CHECKS",
-  "python": "3.13.5",
-  "sympy": "1.14.0",
-  "assertions": 238,
-  "checker_sha256": "79a3e813a7872d8a7873af9cd4835e801fd29f2a902e600c6730732bddf939f0",
-  "scope": "Exact samples of source charts, smoothness, volume, global primitive and weighted residue. No Keller map on the enlarged surface is constructed.",
-  "independent_review": "NOT_PERFORMED"
-}

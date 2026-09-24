@@ -1,9 +1,0 @@
-{
-  "schema": "jc2.y3-y4.source-faithful-vk-hurwitz-controls.v1",
-  "status": "PASS_EXACT_SOURCE_FAITHFUL_VK_HURWITZ_CONTROLS",
-  "checker": "research/r30-general-polar-rules/frontier-survivor-gluing-20260919/167-y3-y4-source-faithful-controls/check_source_faithful_controls.py",
-  "controls": ["F_A=(x+y,y)", "F_N=(x^2,y^2+x)"],
-  "source_infinity_tokens": ["B", "B", "G", "A"],
-  "scope": "literal source records for an automorphism and a finite non-Keller map; no arbitrary Keller source adapter",
-  "first_unsupported_bridge": "arbitrary Keller source -> source-faithful Gamma,H,H_fill and retained-word/global transport record"
-}

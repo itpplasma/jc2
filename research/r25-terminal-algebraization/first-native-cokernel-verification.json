@@ -1,8 +1,0 @@
-{
-  "status": "PASS",
-  "checks": 28,
-  "passed": 28,
-  "failed": [],
-  "scope": "raw delta=4 first-native boundary plus terminal-origin control",
-  "checker_sha256": "3b32637238223df9c95d69579de7982009e6d47bcd91808ff92c4ff9951c6537"
-}

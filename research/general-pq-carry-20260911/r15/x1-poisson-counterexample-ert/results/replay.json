@@ -1,6 +1,0 @@
-{
-  "certificates": 27,
-  "exact_assertions": 1107,
-  "columns_replayed": 1080,
-  "status": "PASS; bounded scopes only"
-}

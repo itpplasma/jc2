@@ -1,9 +1,0 @@
-{
-  "status": "PASS",
-  "assertions": 90,
-  "source_sha256": "775d7a0073a420b1222a655c6fc1008613b68f58ca777a16941cef65f158de7a",
-  "sympy_version": "1.14.0",
-  "command": "python research/check_controls.py",
-  "scope": "Exact original determinant and collisions, cubic relations and discriminant, integral generators, multiplication matrices, trace pairing, Laurent chart, unit identity, triangular inverse controls and coefficientwise Artin-Schreier controls. Not a universal JC2 proof.",
-  "review": "Single author/self-audit; no independent mathematical reviewer or formal kernel."
-}

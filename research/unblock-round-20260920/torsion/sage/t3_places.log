@@ -1,5 +1,0 @@
-perms_std4.g: mu=4 N=|Delta^2|=1 base sheets D=4 n3=2 n4=1 boundary tori(base)=3 genus of filled base=0 cone exceptional fibres=[ 3 ] missing tori=1 missing-filling exceptional orders=[ 6 ]  S3 possible only if genus=0 and #exceptional<=2: true
-perms_std4.g: missing components (Gamma-orbits of moved sheets): 1, places at infinity per component: [ 1 ]  (T3 requires all ones)
-perms_burau342.g: mu=342 N=|Delta^2|=3 base sheets D=114 n3=38 n4=29 boundary tori(base)=33 genus of filled base=8 cone exceptional fibres=[ 2 ] missing tori=17 missing-filling exceptional orders=[ 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 18, 6, 6 ]  S3 possible only if genus=0 and #exceptional<=2: false
-perms_burau342.g: missing components (Gamma-orbits of moved sheets): 2, places at infinity per component: [ 16, 1 ]  (T3 requires all ones)
-done

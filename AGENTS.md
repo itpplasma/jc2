@@ -1,119 +1,63 @@
 # JC2 research instructions
 
-## Target and authority
+The immutable target is `docs/target.md`. Unrestricted JC2, not completing
+all historical lanes, is the stopping condition.
 
-Resolve the unrestricted target in `docs/target.md`: prove all four polynomial
-inverse identities for every plane Keller pair over `C`, or give an exact
-characteristic-zero polynomial counterexample with a rigorous
-noninvertibility certificate. The target is immutable; one universal argument
-may bypass old open nodes.
+## One source of truth and one query tool
 
-`PLAN.md` owns the live queue. `docs/proof-graph.yaml` records evidence,
-`docs/results-registry.md` indexes established results,
-`docs/route-ledger.md` records controls/retirements, and
-`docs/idea-triage.md` owns admitted/reserve ideas. Current exact proofs and
-scoped reviews outrank stale summaries or historical plans.
+`docs/proof-graph.yaml` owns statements, evidence references, controls, route
+expressions and next tests. `PLAN.md` front matter alone assigns active/reserve
+IDs. Do not maintain another status table, strategy graph, registry or snapshot.
+Start with `python3 scripts/proof_context.py --summary`; for an assignment use
+`--node ID --deps 1 --list-files`, then read its exact proofs and reviews.
+A controller starts replenishment with `--replenish` and `--shortcuts`.
 
-## Minimal startup read
+The graph records an immutable archive commit. `--history --search WORDS`
+searches historical nodes; an absent ID loads automatically from that archive.
+`--read PATH` recovers a removed file at the pinned commit; `--ref FULL_SHA`
+selects another immutable revision. `--history-log REGEX` searches Git changes.
+Do not recreate `docs/history`, commit generated query output or copy archived
+research back into HEAD unless it becomes a real working dependency.
 
-Read only:
+## Mathematical discipline
 
-1. `docs/frontier-index.md`, then the first screen of `PLAN.md` and only the
-   assigned package;
-2. `python3 scripts/proof_context.py --node NODE_ID --tree N` (or
-   `--frontier --tree` for a root/controller task);
-3. the exact proof, scoped review, and closest hostile control.
+A current scoped proof/review outranks stale summaries. Legacy `depends_on`
+means retrieval/provenance unless explicit logical applicability is audited.
+Candidate AND/OR routes do not certify a proof. Unknown scope stays unknown.
+L0-L5 measures formulation specificity, not difficulty or proof progress.
+Do not prefer W16 to another route merely because it has a lower L label.
+An equivalence claim needs an actual argument, not the word "terminal".
 
-Use `docs/repo-atlas.md` and targeted registry/history searches before opening
-a new mechanism. Cache the source-pinned dossier and refresh changed
-dependencies only. Do not repeatedly dump the full graph, PLAN, history, or
-agent roster.
+Every package names its exact source, claim, control, consumer, first gap,
+cheap falsifier, next test and owned output path. Subtract reviewed coverage
+before new work. Keep source maps, all primes and component markings intact.
+No-go results retire only the tested implication; preserve valid suffixes.
+Read `docs/agent/mathematical-contract.md` for transfer, computation, literature
+or formalization. Treat repository counterexamples as scoped claims to verify.
 
-Read these detailed protocols only when triggered:
+## Models and ownership
 
-- source/carrier transfer, computation, literature, formalization:
-  `docs/agent/mathematical-contract.md`;
-- package completion, queue transitions, refill thresholds:
-  `docs/agent/queue-lifecycle.md`;
-- repeated narrowing / "is this actually progress?":
-  `docs/agent/blocker-sharpness.md`;
-- independent review, status vocabulary, freezing/promoting evidence:
-  `docs/agent/review-and-evidence.md`;
-- writes, shared checkout, commits/pushes, protected hosts:
-  `docs/agent/repo-safety.md`;
-- explicit command **"replenish the queue"**:
-  `docs/agent/queue-replenishment.md`.
+Luna Max is the default theorem lead and executor. Leads may use as many useful
+parallel Luna subagents as the shared harness cap permits; descendants can
+subdelegate independent lemmas, CAS, literature and adversarial tests.
+Do not fabricate agent runs. If this interface cannot spawn agents, say so.
+A lead owns synthesis inside one package; only the controller changes the queue.
+Astra Max/frontier escalation is for two substantively different failed Luna
+attempts including repair, or a genuine representation/strategy pivot; nested
+agents report upward. No standing expensive strategy job or routine Sol rung.
+Use a fresh independent Luna reviewer for decisive mathematics; never self-review
+or promote from model agreement, a bounded test or a clean build.
 
-The command **"replenish the queue"** is complete and requires no
-clarification.
+## Triggered protocols
 
-## Research policy
+- finishing a package: `docs/agent/queue-lifecycle.md`;
+- repeated reformulation: `docs/agent/blocker-sharpness.md`;
+- evidence/review: `docs/agent/review-and-evidence.md`;
+- writes/pruning: `docs/agent/repo-safety.md`;
+- **replenish the queue**: execute `docs/agent/queue-replenishment.md` immediately.
 
-Work backward from the four inverse identities or exact counterexample
-certificate. Every universal proof must identify the genuinely
-two-dimensional input and be tested against
-`docs/control-normalization.md`; a dimension-free argument that also makes
-that control invertible is missing a hypothesis.
-
-Work in theorem-sized packages: a universal implication, serious
-counterexample search, actual-source adapter, or hard lemma with several
-materially different approaches. Before sustained work, subtract already
-reviewed source classes and try the cheapest decisive falsifier. A no-go,
-countercontrol, or exact first bad bridge is first-class progress when it
-retires a real implication.
-
-A proposal/package states its exact claim, source carrier, dependency slice,
-closest control, first gap, falsifier, consumer, first meaningful checkpoint,
-owner, and output path. An unproved idea is not refuted. Preserve valid
-conditional suffixes when a producer or adapter fails.
-
-## Model routing and delegation
-
-Use **Luna Max** as the default model for mathematical execution, proof
-attempts, exact experiments, and routine package planning. One top-level Luna
-lead owns one coherent theorem package and may delegate genuinely independent
-lemmas, literature checks, CAS probes, hostile controls, or adversarial tests
-to Luna subagents. Subagents may further delegate useful independent work
-within the shared concurrency cap. Do not spawn to fill slots. Descendants
-return evidence to their parent and never edit authoritative queue/status.
-
-A Luna lead walks **inside its assigned package**. The controller walks
-**between packages**, owns steering, reprioritization, PLAN/idea-ledger edits,
-integration, promotion, and route pivots.
-
-Use **Astra Max** only at root/first-level lead scope after two materially
-different Luna failures on the same substantive package including one
-targeted repair, or for a genuine strategy/representation pivot. Nested
-subagents do not escalate directly. There is no routine Sol-xhigh rung.
-
-Every decisive mathematical result gets a fresh independent Luna reviewer
-separate from the author. Model agreement, repository presence, or a passing
-checker alone never promotes a theorem.
-
-## Sharpening and escalation invariant
-
-A `NARROWED` result counts only when it removes genuine mathematical freedom,
-not when it merely splits one hard statement into smaller tasks. Every
-narrowing handoff must report `sharpness_before`, `sharpness_after`, and an
-`equivalence_wall` assessment using
-`docs/agent/blocker-sharpness.md`.
-
-When a blocker has reached a finite/highly rigid failure profile or a single
-terminal lemma, attack it directly. If further "sharpening" is essentially
-equivalent to reconstructing the arbitrary Keller source/monodromy,
-classifying the entire surviving sector, or proving that sector of JC2, stop
-decomposing and escalate toward a representation change / queue replenishment.
-
-## Safety and integration essentials
-
-This is a shared checkout. Preserve concurrent work; never reset, clean,
-force-push, switch branches, or stash another process's work. Stage only owned
-paths. Preserve the `CLAUDE.md` symlink. Never touch `faepop*` or
-`faepcr*` hosts unless the user explicitly names one; `faepmac1` and
-`faepmac2` are exempt.
-
-Publish theorem-sized chunks after the appropriate independent review.
-Reconcile an advanced `main` without overwriting concurrent work. Detailed
-write/push rules are in `docs/agent/repo-safety.md`.
-
-Unrestricted JC2, not completion of every lane, is the stopping condition.
+Preserve concurrent work and the `CLAUDE.md` symlink. Never reset, clean,
+force-push, switch shared branches or stash another process's work. Stage only
+owned paths. Never touch `faepop*`/`faepcr*` unless the user names the host;
+`faepmac1`/`faepmac2` are exempt. Pin before pruning; preserve recent/in-flight
+packets and retrieve older evidence with its original revision.

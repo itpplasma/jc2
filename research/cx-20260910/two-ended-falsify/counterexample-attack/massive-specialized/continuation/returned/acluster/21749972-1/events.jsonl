@@ -1,5 +1,0 @@
-{"event":"checkpoint","visited":1024,"seconds":0.0517162}
-{"event":"checkpoint","visited":2048,"seconds":0.089359}
-{"event":"checkpoint","visited":3072,"seconds":0.126884}
-{"event":"checkpoint","visited":4096,"seconds":0.164436}
-{"event":"complete","reason":"FLAT_EXACT_SCORE_STOP","visited":4096,"proposals":4372,"accepted":4092,"swaps":129,"duplicates":280,"closed_box_skipped":0,"modular_exceptions":0,"seconds":0.164462,"energy_histogram":{"32":4096}}

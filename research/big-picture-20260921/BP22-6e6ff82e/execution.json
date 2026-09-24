@@ -1,8 +1,0 @@
-{
-  "status": "PASS-EXACT-SCALAR-REGRESSION-ONLY",
-  "total": 10106,
-  "independent_review": "NOT RUN",
-  "repository_gate": "NOT RUN",
-  "lean": "NOT RUN",
-  "scope": "Scalar identity/equality regression only; not source geometry or universal coverage."
-}

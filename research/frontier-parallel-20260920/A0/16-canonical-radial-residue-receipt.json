@@ -1,7 +1,0 @@
-{
-  "status": "PASS-WITH-SCOPE",
-  "scope": "Radial residue evaluator and centered integral-bracket annihilation under A0-13 and codifferent hypotheses",
-  "review": "research/frontier-parallel-20260920/A0/16-luna-review-canonical-radial-residues.md",
-  "author_note": "research/frontier-parallel-20260920/A0/15-canonical-radial-residues-and-integral-bracket-annihilation.md",
-  "first_unsupported_bridge": "The finite-frame curvature decomposes into centered integral brackets plus restricted boundaries"
-}

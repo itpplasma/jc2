@@ -1,4 +1,0 @@
-PASS: all 13 archived files match their frozen Git/SHA-256 digests.
-PASS: check_all_templates.py reproduces its archived certificate byte-for-byte.
-PASS: check_germs.py reproduces its archived certificate byte-for-byte.
-No source applicability, independent proof review, or JC2 closure is certified.

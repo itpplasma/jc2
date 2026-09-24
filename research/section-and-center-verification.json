@@ -1,9 +1,0 @@
-{
-  "status": "pass",
-  "assertions": 46,
-  "coefficient_field": "Q and exact prime fields; full PBW products",
-  "scope": "AS polynomial identities, original negative control, triangular positive control, four inverses, faithful restricted p-powers",
-  "script_sha256": "7eaac6105ec0b43be423c26ff41fee7a0e91b0556921c61d02d6de24c89d0791",
-  "universal_proof": "written paper, not finite checks",
-  "independent_review": false
-}

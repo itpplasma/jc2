@@ -1,7 +1,0 @@
-{
-  "status": "PASS-WITH-SCOPE",
-  "scope": "Theorem T and Theorem K after the finite-CM/miracle-flatness repair; no annihilation or JC2 closure",
-  "review": "research/frontier-parallel-20260920/A0/14-luna-review-algebraic-trace-image.md",
-  "author_note": "research/frontier-parallel-20260920/A0/13-algebraic-trace-image-and-kernel-cohomology.md",
-  "first_unsupported_bridge": "T=Tlog and H2_dR(K0) ~= C^r do not imply that the nonzero K0 classes have an Hsat_0-valued primitive or contradict the polynomial Keller source"
-}

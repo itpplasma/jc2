@@ -1,6 +1,0 @@
-{
-  "base": "5808ce0a0fff3be9221cfc5b51e5dbba77f22382",
-  "proof_sha256": "c896cd3f4414f6ce1e1dae8d91ca67ff63b261de3bf42424d09eabed4081dc98",
-  "patch_sha256": "94aab3179c0dfc52369a283ca68e85923d48345fa85a0906a77272f1d0ee1ce2",
-  "status": "AUTHOR-PROOF first-coefficient divisibility; residual OPEN"
-}

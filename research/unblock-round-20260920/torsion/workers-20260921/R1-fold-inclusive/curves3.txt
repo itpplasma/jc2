@@ -1,3 +1,0 @@
-# special-infinity members (coordinator addendum): W2 lam=3 (A_2 + 2 folds + 7 nodes), W2 s=7 (A_4 + 2 folds + 10 nodes)
-SIlam3|t^4+4*t|t^10+10*t^7+3*t^6+30*t^4+18*t^3-2*t^2+20*t|-4|3
-SIs7|t^4+4*t|3*t^14+42*t^11+210*t^8-140*t^6+420*t^5-840*t^3-420*t^2|-4|3

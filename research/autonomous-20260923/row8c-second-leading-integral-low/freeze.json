@@ -1,8 +1,0 @@
-{
-  "base_commit": "196400005f1c3a90423ea1fbe422fc7690f8f1d0",
-  "patch_sha256": "8d84f500db53dee77463799f46ae84305b19df2f45c2f0d0758f55709706d1f1",
-  "files": {
-    "proof.md": "c5c710ff56dfb97cb99b176c489c1a963163431beec419e5c073f6e9f2d81c4c",
-    "check.py": "fbaa2d74c793cdafb4dcded1a990ebf1e78f949ce9304d3d0509511627084a38"
-  }
-}
