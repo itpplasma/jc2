@@ -182,6 +182,18 @@ at `s=19`, so every odd `s>=7` is covered for this profile. General
 quartic admission, other profiles, nonsimple critical points and
 multiple-active supports remain open.
 
+A further all-order seed theorem is independently reviewed for the
+`A_(2a)+2A2` sole-active simple-critical source carrier at the minimal
+odd degree `s=2a+3`, every `a>=3`. The explicit real seed is nodal for
+all `a`, and its exact-cusp coefficient locus has uniform rank, so the
+same marked original-source quotient excludes that entire unbounded
+minimal-degree family. The intervening odd degrees `s=2a+5` through
+`s=2a+11` remain open before the reviewed threshold `s=2a+13`.
+The next checkpoint is a uniform nodal anchor for those strips, with
+complex collisions and triple images checked exactly. Do not infer
+nodality from a small perturbation of the minimal-degree seed: new
+collisions can emerge near infinity.
+
 ## Work backward from the target
 
 For the original Keller pair, prove `C[P,Q]=C[x,y]`: recover both source

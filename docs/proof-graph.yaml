@@ -23682,6 +23682,34 @@ nodes:
   - research/coord-20260924/quartic-other-low-degree/freeze.json
   - research/coord-20260924/quartic-other-low-degree/review-luna-low/review.md
 
+- id: C_20260924_R7_QUARTIC_HIGH_CUSP_MINIMAL_DEGREE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/quartic-other-low-degree/seed-review-luna-low/review.md
+  lane: R7-COVERING
+  depends_on:
+  - C_20260924_R7_QUARTIC_ALL_ODD_NODAL_MARKED_FRAME
+  - C_20260924_R7_QUARTIC_ALL_ODD_SMOOTH_CONTACT_SOURCE_EXCLUSION
+  statement: >-
+    For every integer a>=3, exclude the sole-active simple-critical
+    quartic A_(2a)+2A2 source carrier at its minimal odd q-degree
+    s=2a+3, with only smooth two-branch other finite contacts.
+  result: >-
+    The explicit all-a seed p=t^4-2t^2 and
+    q=4t^(2a+3)/(2a+3)-4t^(2a+1)/(2a+1) has only the prescribed
+    cusps and ordinary nodes. A uniform jet-rank argument makes the
+    exact-cusp coefficient locus irreducible, and marked transport
+    plus the original-source contact quotient give the defect
+    contradiction at every a.
+  boundary: >-
+    Allows inactive decorations. The four intermediate odd-degree
+    strips s=2a+5,2a+7,2a+9,2a+11 remain OPEN; the reviewed
+    high-degree theorem begins at s=2a+13. No arbitrary quartic
+    admission, row 8c or JC2 conclusion follows.
+  files:
+  - research/coord-20260924/quartic-other-low-degree/seed-extension.md
+  - research/coord-20260924/quartic-other-low-degree/seed-freeze.json
+  - research/coord-20260924/quartic-other-low-degree/seed-review-luna-low/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
