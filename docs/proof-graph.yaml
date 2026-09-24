@@ -1372,13 +1372,16 @@ nodes:
   statement: Compute the complete Riemann-Hurwitz and end-degree ledger over all horizontal components of the m=9 cubic pencil on the finite normalizer.
   result: Generic smooth-pencil slices give the complete residue-degree and slice-ramification count over retained and missing horizontal components; the target-infinity fiber contributes the complementary ramification. The resulting equations recover the prior end-degree identity.
   boundary: The total genus, horizontal degrees, and infinity-fibre data remain uncontrolled by these formulas. No source-wide ceiling, m=9 exclusion, or JC2 conclusion follows.
-  next_test: Supply an independent original-source bound on the complete horizontal/end expression or a new same-source relation coupling it to the prime-contact ledger.
+  next_test: Constrain the simultaneous residue maps of retained primes in the same original polynomial source, allowing coincident or distinct marked primes, and include all other horizontal components, exceptional corrections, and target-infinity ends in the complete generic-fiber ledger. A useful result must bound the full source expression; the ruled-out two-distinct-missing-prime crossing is not an admissible antecedent.
   review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/elliptic-fibre/review-after-genericity/review.md
-  evidence_refs: [ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET, ROW8C_M9_SOURCE_BOUNDARY_RH]
+  evidence_refs: [ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION]
   files:
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/elliptic-fibre/result.md
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/elliptic-fibre/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/elliptic-fibre/review-after-genericity/review.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/continuation-20260925.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/refresh-freeze-20260925.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/review-luna-low/review-20260925.md
 - id: ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test whether trace rank, residue-algebra length, or conductor corrections add a capacity ceiling beyond the full m=9 DVR/contact identity.

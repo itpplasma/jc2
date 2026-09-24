@@ -108,7 +108,14 @@ packages:
       review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/review-luna-low/review.md
       evidence_refs: [ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL]
     source-capacity: Combine every actual positive- and nonpositive-capacity term for remaining profiles; do not import the impossible two-prime marked-incidence cost as an active source hypothesis.
-    end-degree: Derive a degree budget from actual source ends for no-crossing profiles over the cubic pencil, retaining horizontal components and unbounded residue degrees.
+    end-degree:
+      task: Derive a degree budget from actual source ends for no-crossing profiles over the cubic pencil, retaining horizontal components and unbounded residue degrees.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/continuation-20260925.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/refresh-freeze-20260925.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/review-luna-low/review-20260925.md
+      evidence_refs: [ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER, ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION]
+      next_test: Bound the complete generic-fiber expression from the same actual source, simultaneously retaining every residue map, horizontal component, exceptional correction, and target-infinity end; do not reuse the ruled-out distinct-missing-prime marked crossing.
     ceiling-falsifier:
       task: Test whether a proposed source-valid ceiling for a remaining no-crossing profile has an equation-level family satisfying its hypotheses; identify any missing geometric restriction, without treating a target family as a Keller source.
       state: done
