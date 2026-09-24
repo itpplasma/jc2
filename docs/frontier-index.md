@@ -19,7 +19,7 @@ On the literal split first-free original source, a reviewed application now show
 
 A reviewed original-coordinate capacity identity now counts every missing prime with positive `v_Z(xy)`, including index-one omissions: `W(P)-deg P(x,0)-deg P(0,y)=sum v_Z(xy) f_Z n_P(W_Z)`. The split primes consume four units, but the finite GI10 representative has capacity eight. Other boundary sectors and nonpositive-`xy` primes survive; this identity does not close row 8c.
 
-The reviewed R4 degree-eleven three-polar incidence theorem first gave six special-fibre count passports `a+2b+2s=4`. A new reviewed same-source smoothness argument excludes every `s>0` triple-fibre passport: the entire proper normalizer is smooth, while such a fibre has embedding dimension three. The three node-only passports `(a,b,s,n)=(4,0,0,4),(2,1,0,4),(0,2,0,4)` remain. Compatibility with both missing curves and the polynomial mate is open.
+The reviewed R4 degree-eleven three-polar incidence theorem first gave six special-fibre count passports `a+2b+2s=4`. Reviewed same-source smoothness excludes every `s>0` triple-fibre passport. A further reviewed same-mate argument excludes the node-only two-chain passport `(0,2,0,4)` by incompatible marked polynomial fibre degrees. Only `(a,b,s,n)=(4,0,0,4),(2,1,0,4)` remain; their joint global mate problem is open.
 
 An exact reviewed rational degree-eleven mate realizes the generic R4 pole, critical and cusp-value equations. Its residual image has three punctures in its normalization, violating the required polynomial `A1` missing curve. It is a control against generic-fibre-only closure, not an R4 source.
 

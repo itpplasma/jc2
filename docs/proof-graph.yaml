@@ -23836,6 +23836,32 @@ nodes:
   - research/coord-20260924/row8c-global-active-support/freeze.json
   - research/coord-20260924/row8c-global-active-support/review-luna-low/review.md
 
+- id: C_20260924_R4_TWO_CHAIN_PASSPORT_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/r4-node-only-mate/review-luna-low/review.md
+  lane: R4-SAME-SOURCE
+  depends_on:
+  - C_20260924_R4_TRIPLE_FIBRE_PASSPORT_EXCLUSION
+  statement: >-
+    Exclude the node-only two-chain special-fibre passport
+    (a,b,s,n)=(0,2,0,4) on the exact original-plane R4
+    mu=11,f=2,r=4 three-polar source.
+  result: >-
+    One fibre node lies on E and three on E'. The same mate gives
+    local branch orders (2,6) at the E node and (1,1) at E' nodes.
+    Riemann-Hurwitz on the second chain forces polar orders 1,3,7.
+    Stabilizing the three marked nodal fibres on the same smooth Z
+    yields a polynomial coordinate on E whose fibres over the
+    degree-3 and degree-7 marks have incompatible positive degrees.
+  boundary: >-
+    The node-only passports (4,0,0,4) and (2,1,0,4) remain OPEN.
+    No complete R4, row 8c or JC2 conclusion follows.
+  files:
+  - research/coord-20260924/r4-node-only-mate/proof.md
+  - research/coord-20260924/r4-node-only-mate/candidate.patch
+  - research/coord-20260924/r4-node-only-mate/freeze.json
+  - research/coord-20260924/r4-node-only-mate/review-luna-low/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

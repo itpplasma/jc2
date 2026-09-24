@@ -100,9 +100,12 @@ reviewed same-source smoothness theorem excludes `s>0`: the finite-v
 normalizer is smooth along both complete missing primes, and its
 entire infinity divisor is the three smooth polar sections. A reduced
 Cartier fibre in that smooth surface cannot have the seminormal
-triple-point local ring of embedding dimension three. The survivors
-are `(a,b,s,n)=(4,0,0,4),(2,1,0,4),(0,2,0,4)`; joint embedding
-of both degree-four missing curves and the actual mate remains open.
+triple-point local ring of embedding dimension three. This initially
+left `(a,b,s,n)=(4,0,0,4),(2,1,0,4),(0,2,0,4)`.
+A further fresh reviewed same-mate theorem excludes `(0,2,0,4)`:
+the two chain fibres force pole orders `(1,3,7)`, and the marked
+stabilization gives incompatible polynomial fibre degrees on the same
+actual `E≅A1`. Only `(4,0,0,4)` and `(2,1,0,4)` remain open.
 
 An exact reviewed degree-eleven rational mate over `C(u)` satisfies the
 generic R4 pole, critical-divisor, residue-degree and cusp-value data,
@@ -110,7 +113,7 @@ but its residual critical image normalizes to a three-punctured
 projective line rather than the required `A1`. Generic-fibre equations
 alone cannot exclude the carrier. The next R4 producer must enforce
 polynomial normalization of both missing curves and extension of the
-same mate across the three node-only special-fibre passports.
+same mate across the two surviving node-only special-fibre passports.
 
 A fresh reviewed all-parameter calculation rules out the constant
 quadratic cusp-graph subclass `R=(t²+at+b)²-u` with pole partition
@@ -118,7 +121,7 @@ quadratic cusp-graph subclass `R=(t²+at+b)²-u` with pole partition
 critical factor or gives the residue-one residual image two poles in
 its `u` projection, contradicting its required `A1` normalization.
 No reviewed adapter forces an actual R4 source into this subclass;
-the three node-only passports remain open.
+the two surviving node-only passports remain open.
 
 A fresh reviewed extension of the same-coprime-type `R_k` reduction
 allows arbitrary finite contacts between two smooth mutual branches,

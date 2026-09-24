@@ -8317,3 +8317,13 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   ([first review](../research/coord-20260924/r4-joint-global-mate/review-luna-low/review.md),
   [repaired proof](../research/coord-20260924/r4-joint-global-mate/proof-v2.md),
   [new review](../research/coord-20260924/r4-joint-global-mate/review-v2-luna-low/review.md)).
+
+- **The R4 two-chain passport is excluded by marked mate degrees.**
+  On the same smooth proper normalizer, one node is on E and three on
+  E'. The second chain makes all three mate pole orders odd; the cusp
+  node forces `(1,3,7)`. Stabilizing the three marked fibres and
+  restricting to the actual polynomial line E gives incompatible
+  positive degrees over the marks 3 and 7. This closes only
+  `(a,b,s,n)=(0,2,0,4)`; the four-double and double-plus-chain
+  passports remain open ([proof](../research/coord-20260924/r4-node-only-mate/proof.md),
+  [review](../research/coord-20260924/r4-node-only-mate/review-luna-low/review.md)).
