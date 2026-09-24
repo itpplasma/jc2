@@ -1,0 +1,21 @@
+{
+  "task": "ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection",
+  "base_commit": "286aa91d74e69f8725c4f5f8ad7f40e85d690210",
+  "disposition": "NARROWED / OPEN",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/result.md",
+    "sha256": "c8d8a9ecda041dd8e00e57be2fe7032b0b32b5d0c4b22c4557db944893b44a9a"
+  },
+  "candidate_patch": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/candidate.patch",
+    "sha256": "f836e4d44f0fa05ea7e2d34e15a3d77cee9e1572cd6ab8d58b9167f7ead3d5c1"
+  },
+  "source_pins": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/source-pins.json",
+    "sha256": "462067998512f8fea667e66fa6cb2c0a915da0197540374084a987f302f0cb34",
+    "count": 6
+  },
+  "scope": "Actual U0/U1 chart pair, common source field, exact volume-form identity, and all seven forced retained branches; no cross-chart intersection computation or obstruction established.",
+  "review_state": "not independently reviewed",
+  "base_input_policy": "Input digests hash the live worktree files at freeze time; root-support source is an author-proof with independent review pending."
+}

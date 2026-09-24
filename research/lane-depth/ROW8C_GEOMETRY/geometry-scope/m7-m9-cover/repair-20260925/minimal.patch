@@ -1,0 +1,17 @@
+--- original/result.md
++++ repair-20260925/result-v2.md
+@@ -29,11 +29,11 @@
+ \delta_Bd_i=3I_{iB}+T_{iB},\qquad 0\le d_i\le6n-1,\qquad
+ 0\le T_{iB}\le(6n-1)\delta_B-3I_{iB}.
+ \]
+-Here (I_{iB}) is the full contact with the named coefficient-three (M_i); (T_{iB}) retains every retained-source, other missing-prime, and exceptional/resolution component with its actual coefficient and intersection multiplicity. The bound still grows with \(\delta_B\). The signed (a_B=v_B(xy)) strata are not collapsed: the CAP estimate controls only
++Here (I_{iB}) is the full contact with the named coefficient-three (M_i); (T_{iB}) retains every retained-source, other missing-prime, and exceptional/resolution component with its actual coefficient and intersection multiplicity. The bound still grows with \(\delta_B\). The signed (a_B=v_B(xy)) strata are not collapsed. The CAP estimate is indexed only by actual missing primes over (Γ₃):
+ \[
+-C(P)\ge4+2n\sum_{B:a_B>0}a_B\delta_B,
++C(P)\ge4+2n\sum_{B\mid\Gamma_3\,\mathrm{missing},\ a_B>0}a_B\delta_B.
+ \]
+-and has no reviewed upper bound for (C(P)); it gives no upper control for (a_B\le0).
++The baseline 4 comes from the two missing (M_i), each with (a_{M_i}=1), residue degree 1, and (n_P(Γ_i)=2). Each positive-(a_B) missing prime contributes its displayed nonnegative term. Retained primes, including the marked (B_i), are not CAP terms. There is no estimate here for nonpositive-(a_B) missing primes or for retained-prime residuals, and no reviewed upper bound for (C(P)).
+ 
+ The reviewed full-Jacobian/Wronskian identity keeps the exact generic normal order: if ρ_B is the normal ramification order and Λ_B the first nonzero transverse coefficient, then ρ_B\ge a_B and, at every finite resolved point,
+ \[

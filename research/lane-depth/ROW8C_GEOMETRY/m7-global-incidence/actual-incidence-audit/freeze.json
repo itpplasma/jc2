@@ -1,0 +1,61 @@
+{
+  "packet": "ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit",
+  "created_utc_date": "2026-09-25",
+  "assigned_base": {
+    "short": "6394badb",
+    "full": "6394badb430c8f11807453686d1e1b80dbb5bf05"
+  },
+  "checkout_head": "c4ad863afae3fafd483e8d34ec5c6bfae6e714dc",
+  "base_is_ancestor_of_checkout": true,
+  "claim_scope": "Reviewed actual m=7 branch correspondence, intersection-excess, source-ideal, normalized-fibre, vertical-trichotomy, cubic-ledger, and cited hostile controls. No actual-source incidence table or Keller counterexample is claimed.",
+  "disposition": "NARROWED / evaluated actual table and complete T_iB are not forced by the reviewed identities.",
+  "independent_audit": {
+    "verdict": "PASS WITH SCOPE for the formal finite-cover model; OPEN for evaluated actual-source incidence and complete actual T_iB.",
+    "review_file": "review-luna-independent/kummer-audit.md",
+    "review_sha256": "64c60ba82be05a1f84fd7dbe2f2de3e44d8e49a1b235ac7871553beec76b9a1a",
+    "reviewed_result_sha256": "65324ee5fd32e5014bc2481264f85788e6078d603b387bba94a7a21d744ecf1b",
+    "finding": "The exact branch relation/correction formula and formal degree-nine Kummer incidence/ledger control check. The reviewed identities still do not supply the common-resolution incidence vector for any actual Keller source; the model is explicitly non-Keller."
+  },
+  "packet_patch_scope": "candidate.patch adds result.md only; freeze.json and independent review files are companion records and are not included in candidate.patch.",
+  "packet_files": {
+    "result.md": "65324ee5fd32e5014bc2481264f85788e6078d603b387bba94a7a21d744ecf1b",
+    "candidate.patch": "d806d2a86433c396b8bb076f92239b28354b608f339635deda394cf9d93e4881",
+    "review-luna-independent/kummer-audit.md": "64c60ba82be05a1f84fd7dbe2f2de3e44d8e49a1b235ac7871553beec76b9a1a"
+  },
+  "proof_context": {
+    "command": "python3 scripts/proof_context.py --node ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION --tree 2",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE",
+    "dependencies": [
+      "ROW8C_M7_SOURCE_FIBRE_LEDGER",
+      "ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL",
+      "ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY"
+    ]
+  },
+  "input_sha256": {
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/branch-correspondence/continuation-20260924.md": "0ce1eb1b0c3be542e109b037a18dabe6e184faefeef4a7413e58a38e80231031",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/review-20260924/review-20260924.md": "0e1302f438a14abadde1cde98e311ac8b818c888d4364799a6be0795d6ada94d",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/intersection-excess/result-20260924.md": "b0322f178c10a946094c0c39175b10a9768e196839c59115f2609d0fe4d0fa4e",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/result.md": "3cfe647a632c3b96c4262b54c82df355b5edcbbbf33f0bb20c4bf569e9286bdf",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/review-luna-low/review.md": "d4bf6033f625f2b3e78fe3b7aa54ef2bf92b6e8575c939e2ee548c70b0155211",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/result.md": "a5c751c30fd3b8cd20ba4e34024059f2bcf0071b15515d6c4491b082aa779052",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/result.md": "d6a542c305920bab7b08f1483675f58c57e74eed1a4547e47d5c2969ac2ff250",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/review-luna/review.md": "120a0db6e311f8ac4f2727517ebb2d0303764bf603fc45f0033814ea6b364d7f",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/synthesis-20260924.md": "7a8743c71d9bdd5d5ec3f3004c6591a338b5adcf98708ab527a82fdd53aab3a3",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/result.md": "c6c97355e6134f4c81ea9741f269e92df8acc9af6d008184f15e1ba67dde0bef",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/result.md": "51f81866729c58f72f66f98ecd2091b82e1c1a7f479324f72ba77383822a836e",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/result.md": "ac239d75d62931a13a5415f6f39247cb1420dfe18d57e1dfb1acdd9a71b4625a",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/result.md": "c3e5da076c446836b34e49f80a45c0fb8bff0b4a134e262b80e8a91aba27ee63",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/retained-contribution/result.md": "65dd335308f4e2c48c63510b95d14a5795a219010fa663822f0af2745f0ea736",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/exceptional-contribution/result.md": "d9ce2da9bc6f7936353153bf89b484a5d67934689251aa1c7a1ddfebad2e1b69",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/delta-cancellation/result.md": "ed017e4edf340d83e31a447005581e7d58a4209e14d1e1d2d889396b59b538b7"
+  },
+  "nonclaims": [
+    "The finite-cover model is not a Keller source and is not an actual-source counterexample.",
+    "No actual same-source incidence vector is computed.",
+    "No actual T_iB is computed or uniformly bounded.",
+    "No PLAN, graph, queue, or other shared authority file is changed.",
+    "No commit or push is made."
+  ],
+  "packet_patch_digest": "d806d2a86433c396b8bb076f92239b28354b608f339635deda394cf9d93e4881",
+  "head_refresh_note": "The checkout advanced from the initially recorded head during controller integration; assigned base 6394badb remains an ancestor. The candidate patch contains only this packet result."
+}

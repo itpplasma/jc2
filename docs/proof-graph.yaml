@@ -1454,6 +1454,59 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/candidate.patch
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/review-luna-independent/review.md
+- id: ROW8C_M7_ACTUAL_INCIDENCE_KUMMER_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Audit the exact m=7 branch-incidence identities and test whether they determine the actual B-line table and complete cubic residual.
+  result: The branch relation and pointwise correction formula hold for every actual B. A degree-nine Kummer finite-cover control realizes the four-row formal table with T_iB=0 and no exceptional correction, but is not a Keller source; the reviewed identities therefore do not determine actual source incidence.
+  boundary: The control is not a plane Keller pair or counterexample. Actual same-point branch labels, contacts, vertical/exceptional terms, shared-root Q_B orders, and allocation of all off-line cubic zeros remain open. No m=7, row-8c, or JC2 exclusion follows.
+  next_test: Derive the common-resolution incidence vector from the same original Keller source, including every retained, missing, vertical, and exceptional component, then evaluate both complete T_iB ledgers.
+  review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/review-luna-independent/kummer-audit.md
+  evidence_refs: [ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION, ROW8C_M7_VERTICAL_ONLY_CONTACT_TRICHOTOMY, ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/review-luna-independent/kummer-audit.md
+- id: ROW8C_M9_CROSS_CHART_SOURCE_IDENTITIES
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Verify the actual U0/U1 chart pair, common source field, exact pulled-back Jacobian identities, and seven forced retained branches for the m=9 source-polynomiality packet.
+  result: The chart maps and pulled-back J=1 identities are exact, and all seven retained-branch restrictions follow. This packet derives no additional cross-chart coefficient or divisor contradiction.
+  boundary: The absence of a contradiction in these displayed identities is not a no-go theorem for stronger original-source arguments. The residual class remains open; no m=9 or JC2 exclusion follows.
+  next_test: Find an explicit simultaneous membership or divisor constraint on the same global P,Q across the actual charts and all remaining normalizer branches.
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/review-luna-independent/review.md
+  evidence_refs: [ROW8C_M9_SEVEN_ROOT_RETAINED_INCIDENCE, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/source-pins.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/review-luna-independent/review.md
+- id: ROW8C_M7_M9_LITERAL_COVERAGE_CAP_REPAIR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Audit the distinct-image literal split-chart carrier at m=7 and m=9, preserving all active components and the actual missing-versus-retained prime marking.
+  result: In the reviewed carrier the CAP contribution is indexed only by actual missing primes B over Gamma3 with a_B>0; retained primes, including marked B_i, are not CAP terms. The m=7 complete T_iB bound still grows with delta_B, and the m=9 retained-root ledger and RH remainders leave both endpoints compatible.
+  boundary: The packet does not supply arbitrary row-8c source coverage, an upper bound for C(P), T_iB, delta_B, or mu, or an exclusion of either endpoint. The mu>=24/tree cost remains conditional on missing primes with marked crossings and does not transfer to retained B_i. No JC2 conclusion follows.
+  next_test: For m=7 bound the complete same-source T_iB with all signed, exceptional, conductor, and infinity terms. For m=9 determine simultaneous residue and contact data for B_0 and B_1, allowing them to coincide or differ.
+  review: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/m7-m9-cover/repair-20260925/review-luna-independent/review.md
+  evidence_refs: [ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST, ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/m7-m9-cover/repair-20260925/result-v2.md
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/m7-m9-cover/repair-20260925/minimal.patch
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/m7-m9-cover/repair-20260925/first-gap-nonclaims.md
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/m7-m9-cover/repair-20260925/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/m7-m9-cover/repair-20260925/review-luna-independent/review.md
+- id: ROW8C_CENTRAL_FIBRE_TRANSFER_SCOPE_REPAIR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Repair the central-fibre budget transfer by distinguishing irreducible global support from sole-active reducible support.
+  result: The pinned budget proves o=1 in the irreducible case. In the reducible case it proves only o divides 1+u_C; the cited Theorem O conditions are sufficient to conclude o=1 when they hold. The cap computation stays conditional on one same actual missing prime and keeps retained B_i distinct from missing M_i.
+  boundary: Theorem O conditions are sufficient, not asserted necessary. No adapter derives them for an actual row-8c source; o=1 is not transferred to arbitrary reducible support, and no row-8c or JC2 conclusion follows.
+  next_test: Establish the sufficient Theorem O hypotheses from the same actual reducible source, or bypass the historical central-fibre gate.
+  review: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/repair-20260925/review-luna-independent/review.md
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/repair-20260925/result-v2.md
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/repair-20260925/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/repair-20260925/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/repair-20260925/review-luna-independent/review.md
 # Relevance only; these links NEVER enter Boolean closure or discharge a scope gate.
 research_links:
 - from: SOURCE_AUTOMORPHISM

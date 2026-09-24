@@ -149,13 +149,15 @@ packages:
       evidence_refs: [ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
       next_test: Bound the actual delta_B and the complete pole support/ramification for retained and missing primes using original-source data; a section-only estimate is inapplicable.
     source-polynomiality:
-      task: The reviewed two-curve lift realizes both marked output restrictions and J≡1 modulo (h0*h1)^N for every finite N. Fixed finite-jet and curve-only tests therefore do not exclude the retained-root pattern. Seek a source-global obstruction using the actual finite normalizer, all branches, and exact J=1 on the whole plane.
+      task: The actual U0/U1 chart pair has exact pulled-back J=1 and all seven forced retained branches. Test whether simultaneous membership of the same original polynomial pair in these charts yields a source-global obstruction; the current cross-chart packet derives none.
       state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/review-luna-low/review.md
-      evidence_refs: [ROW8C_M9_FINITE_ORDER_POLYNOMIAL_LIFT_CONTROL]
-      next_test: Require the actual M_i/B_i incidence and every retained, missing, and exceptional normalizer branch. Do not retry finite-order Jacobian matching, curve-only polynomiality, or local conormal conditions without new source-wide information.
+      prior_result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/result.md
+      prior_review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/review-luna-low/review.md
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/review-luna-independent/review.md
+      evidence_refs: [ROW8C_M9_CROSS_CHART_SOURCE_IDENTITIES, ROW8C_M9_FINITE_ORDER_POLYNOMIAL_LIFT_CONTROL]
+      next_test: Derive an explicit common divisor or coefficient obstruction using the same P,Q in both actual charts and all remaining branches. The chart identities alone are not a no-go theorem; do not infer that no stronger source-global obstruction exists.
     profile-exhaustion:
       task: The complete ledger leaves actual root-by-root incidence or a source-valid bound on the full weighted contact capacity as the residual. Advance only with an actual-source condition not already contained in the degree-two equation-level control.
       state: narrowed
@@ -250,7 +252,14 @@ packages:
       review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/review-luna-independent/review.md
       evidence_refs: [ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_SOURCE_FIBRE_LEDGER]
       next_test: Add a source-derived bound for the componentwise different and complete finite, conductor, exceptional, and infinity terms; raw global capacity and RH do not bound the first coefficient or complete T_iB.
-    incidence-exhaustion: Prove that the proposed incidence certificate accounts for every component of both cubic divisors, or isolate the unaccounted source class.
+    incidence-exhaustion:
+      task: Prove that the actual-source incidence certificate accounts for every component of both cubic divisors, or isolate the unaccounted source class.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/review-luna-independent/kummer-audit.md
+      evidence_refs: [ROW8C_M7_ACTUAL_INCIDENCE_KUMMER_CONTROL]
+      next_test: Supply the common-resolution incidence vector for every actual B and line point, including same-point retained labels and contacts, all vertical/exceptional terms, the lifted normalizer point, and shared-root Q_B orders; separately allocate every off-line cubic zero. The degree-nine Kummer packet is a formal non-Keller control, not an actual source.
 - id: joint-divisor-mechanisms
   target: Seek one new source-level residue or conductor restriction useful for both m7 and m9.
   consumer: NORMALIZER_DIVISOR_BRIDGE
@@ -287,12 +296,24 @@ packages:
   consumer: ROW8C_GEOM_CONSUMPTION
   falsifier: An admitted source lies outside m7/m9 coverage or a consumer requires a stronger marking.
   jobs:
-    m7-m9-cover: Audit and repair the same-source reduction to m7 or m9 under the literal split-chart hypotheses,
-      preserving every active component.
+    m7-m9-cover:
+      task: Audit the same-source distinct-image split-chart carrier at m=7 and m=9, preserving every active component and correcting the CAP source-index.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/m7-m9-cover/repair-20260925/result-v2.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/m7-m9-cover/repair-20260925/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/m7-m9-cover/repair-20260925/review-luna-independent/review.md
+      evidence_refs: [ROW8C_M7_M9_LITERAL_COVERAGE_CAP_REPAIR]
+      next_test: For m=7 derive a same-source bound controlling the complete T_iB with every signed, exceptional, conductor, and infinity term; for m=9 determine simultaneous residue/contact data for the retained marked primes. Neither endpoint is excluded by this carrier.
     distinct-image: Determine the exact additional statement needed to pass from distinct-image geometry to the
       full literal ROW8C_SECTOR, including coincident images.
-    central-fibre-transfer: Reconstruct the historical central-fibre o=1 or divisibility condition and formulate
-      a precise adapter from the proposed literal geometry exclusion.
+    central-fibre-transfer:
+      task: Reconstruct the historical central-fibre o=1 or divisibility condition and identify the exact same-source hypotheses needed for any adapter.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/repair-20260925/result-v2.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/repair-20260925/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/repair-20260925/review-luna-independent/review.md
+      evidence_refs: [ROW8C_CENTRAL_FIBRE_TRANSFER_SCOPE_REPAIR]
+      next_test: Derive Theorem O's sufficient hypotheses from the same actual reducible source, or bypass the historical gate. The irreducible o=1 conclusion does not transfer to arbitrary reducible support.
     all-ledger-consumer: Check that the m9 terminal argument excludes all actual source profiles rather than only
       the two-slot control, and state its minimal missing premise.
     intersection-consumer: Derive the weakest source-specific upper bound that would contradict the existing m7
