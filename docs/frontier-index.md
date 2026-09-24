@@ -44,6 +44,10 @@ Q54 frame, global active-support accounting and a source-preserving
 multi-active contradiction remain open. Do not infer completion from local
 link data, normal generation, a two-component sub-complement, finite jets or
 scalar Euler counts.
+For a distinct-image third component, the reviewed joint-contact theorem
+forces at least `5n` affine intersections with one split cubic when the
+subleading coefficients differ; the equal-coefficient stratum remains weak
+and there is no source-derived upper intersection bound yet.
 
 The alternative UFC route has reviewed G08 signed divisor identities and a
 reviewed G09 criterion: generic direction reduces the target-polar sign to

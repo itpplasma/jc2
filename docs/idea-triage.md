@@ -22,7 +22,7 @@ Before sustained work, a package names:
 | Package | First checkpoint | Main control |
 |---|---|---|
 | Row-8c based frame | Find a cheaper matched family or a different source-derived core consumer; retain the full complement and verify each connector correction on transported clusters. | G18 rules out the entire generic `P`-fibre meridian family as `T0` for the affordable-core criterion; smaller source-derived frames remain open. |
-| Row-8c third-component geometry | Joint intersection/contact/coefficient restriction for the additional active component on the same Chau degree ray and leading invariant. | Uncoupled curves or a third component without source/Jacobian data are not a Keller-source constraint. |
+| Row-8c third-component geometry | Use the reviewed joint-contact equation against complete source intersection data; resolve the equal-coefficient `5<=m<=9` branch. | The unequal-coefficient equation forces at least `5n` affine intersections but has no source-derived upper bound yet. |
 | G14 singleton admission | A source-preserving map from an actual singleton `(4,5)` source to a reviewed marked consumer, or a precise failure of the weakest such map. | The G14 curve family and its deformation do not themselves realize a Keller pair. |
 | UFC projection sign | Prove or refute a source direction with `m_E>0` and `u_E>=0` on all target-polar divisors in the complete model. | Reviewed G08 identity automorphism at `t=x` has `u=-1`; generic `t=x+y` repairs only that example. |
 

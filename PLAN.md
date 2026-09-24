@@ -93,13 +93,19 @@ forms; R19 remains OPEN with the corrected factor.
   generators are retained and then shown to act trivially. A smaller matched
   family with source-derived correction words or a different consumer remains
   open; this does not exclude the split carrier or row 8c.
+- The reviewed third-component calculation gives a joint affine-intersection
+  identity when the two split cubics have unequal subleading coefficients.
+  It forces at least `5n` affine intersections with one marked cubic. Equal
+  coefficients leave a contact order `5<=m<=9`, with a weak bound at `m=9`.
+  No global source-side upper bound has been found, so this is a constraint to
+  consume, not an exclusion.
 
 ## Active Luna theorem packages
 
 | Package | Exact checkpoint | Status |
 |---|---|---|
 | Row-8c based frame | Find a cheaper matched family or a different source-derived core consumer; retain the complete complement and verify each connector correction on transported clusters. The full generic `P`-fibre family as `T0` is ruled out by G18's reviewed cycle-cost inequality. | Full-fibre cost no-go reviewed; smaller-frame/source-derived correction remains open |
-| Row-8c third-component geometry | Derive a joint contact/coefficient restriction for the actual third active component under the common `(2,3)` ratio and leading invariant, or produce a full-premise compatible control. | Running |
+| Row-8c third-component geometry | Use the reviewed joint contact identity against complete source intersection data, and resolve the equal-coefficient `5<=m<=9` stratum or produce a compatible full-source control. | Necessary condition reviewed; source-side intersection consumer remains open |
 | G14 singleton admission | Map a surviving actual singleton `(4,5)` source to a reviewed profile/consumer, or identify the exact failed source-preserving implication. Preserve G14's conditional suffix. | G18 based-meridian bridge not established; actual-source admission remains open. |
 | UFC generic-projection sign | Exclude or realize positive gradient-ideal order at a target-polar divisor with both source coordinates polar; this is the exact remaining failure case for G09. | G09 and G10 reviewed; the actual-Keller boundary producer remains open. |
 

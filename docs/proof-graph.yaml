@@ -24450,6 +24450,35 @@ nodes:
   - research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/freeze.json
   - research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/candidate.patch
 
+- id: C_20260924_ROW8C_THIRD_COMPONENT_JOINT_CONTACT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/strategy-execution/row8c-third-component-geometry/review-luna-low/review.md
+  lane: ROW8C-SAME-SOURCE
+  depends_on:
+  - C_20260924_CHAU04_COMMON_FRAME_SOURCE_SCREEN
+  - C_20260923_ROW8C_SPLIT_FIRST_FREE_PRIMES
+  - C_20260924_ROW8C_SPLIT_DISTINCT_IMAGES_THIRD_ACTIVE
+  statement: >-
+    On the literal split first-free source carrier, compare an actual third
+    active component on the same (2,3) degree ray and weighted leading
+    invariant with both distinct split cubic images in the common (P,Q) frame.
+  result: >-
+    If the split cubics have unequal subleading coefficients c_0 != c_1,
+    then max_i deg(g_i(p,q))=max(5n,deg(q^2-lambda^2 p^3)), so at least one
+    of the two actual affine intersection divisors has degree at least 5n.
+    If c_0=c_1, distinctness gives a contact order 5<=m<=9 and only the
+    weaker bound max_i deg(g_i(p,q))>=n(9-m).
+  boundary: >-
+    These are necessary contact conditions, not a contradiction: no
+    source-side upper bound on the affine intersection divisors is supplied,
+    and the c_0=c_1,m=9 case is weak. The third component, row 8c, and JC2
+    remain open.
+  files:
+  - research/coord-20260924/strategy-execution/row8c-third-component-geometry/result.md
+  - research/coord-20260924/strategy-execution/row8c-third-component-geometry/review-luna-low/review.md
+  - research/coord-20260924/strategy-execution/row8c-third-component-geometry/freeze.json
+  - research/coord-20260924/strategy-execution/row8c-third-component-geometry/candidate.patch
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

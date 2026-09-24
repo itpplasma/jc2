@@ -60,8 +60,11 @@ each transported cluster. G18 shows that taking every active generic
 `P`-fibre meridian as the affordable-core set is too costly; a smaller
 source-derived matched family or a different consumer is needed. The next
 useful polynomial result must constrain all components simultaneously under
-Chau's common degree ray and leading data. A two-cubic complement or
-normal-generation argument is insufficient.
+Chau's common degree ray and leading data. The reviewed third-component
+calculation now gives a joint contact equation in the unequal-coefficient
+case, but no global source bound on those affine intersections; the equal-
+coefficient branch also survives. A two-cubic complement or normal-generation
+argument is insufficient.
 
 The reviewed row-8c capacity and polar results are conditional on whole-source
 support data. Raw width can grow under source shears that preserve the Jacobian
