@@ -16,7 +16,7 @@ boundary: Preserve every actual B prime, its retained/missing status, signed a_B
   nor a degree divisible by three excludes the sector.
 packages:
 - id: m9-incidence
-  target: Constrain actual realizations of the remaining m9 profiles after excluding the finite marked crossings of distinct actual missing primes.
+  target: Find a source-level restriction beyond the reviewed tree, intersection-form, and same-field degree controls that rules out a remaining m9 profile, or identify the exact additional data they require.
   consumer: NORMALIZER_DIVISOR_BRIDGE
   falsifier: A source-valid no-crossing, retained-prime, or exceptional profile survives the proposed actual-incidence restrictions.
   boundary: The reviewed separation applies only to distinct actual missing primes and their finite affine crossings; keep retained primes, exceptional components, and unassigned curve slots explicit.
@@ -27,11 +27,26 @@ packages:
       reviewed_result: research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md
       review: research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md
     residue-extensions: Classify which degree-three residue maps in a remaining no-crossing profile extend to the unchanged finite normalizer, retaining every marked simple-root valuation and distinguishing retained from missing primes.
-    source-tree: Couple the remaining actual B primes to one SNC source tree without assuming the now-excluded finite M_i crossings; derive a restriction or exhibit compatible extra vertices.
-    intersection-matrix: Determine the actual intersection-form constraints for remaining B primes and marked M divisors, without arbitrary self-intersections or imposed crossings absent from the source.
+    source-tree:
+      task: The reviewed tree control adds no restriction without actual placement data. Identify a source-derived adjacency/proximity fact beyond the existing missing-prime separation, or show what full source data a tree argument needs.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/source-tree/after-separation-20260924.md
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/review-luna-low/review.md
+      evidence_refs: [ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO]
+    intersection-matrix:
+      task: The reviewed form/signature control needs actual adjacency and proximity data. Find a source-derived numerical intersection constraint for a surviving profile, or state the missing data that prevent one.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/after-separation-20260924.md
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/review-luna-low/review.md
+      evidence_refs: [ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO]
     conductor-contact: Compute conductor corrections for any remaining no-crossing or retained-prime contacts and test their joint compatibility with the complete source divisor.
     blowdown-invariance: Track the surviving no-crossing and retained/exceptional incidences through every permitted contraction and identify which source condition is invariant.
-    realization-certificate: Give an exact extension certificate separating abstract curve slots from actual primes after applying the missing-prime separation theorem; decide whether any remaining slot profile can be realized.
+    realization-certificate:
+      task: The reviewed DVR degree formula does not realize curve slots as places or bound μ. Find a source-specific place-identification condition for a residual profile, or give the exact missing input.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/realization-certificate/after-separation-20260924.md
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/review-luna-low/review.md
+      evidence_refs: [ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO]
 - id: m9-degree-ceiling
   target: Seek a source-valid mu ceiling for remaining no-crossing m9 profiles, or refute that ceiling with a complete signed divisor ledger.
   consumer: NORMALIZER_DIVISOR_BRIDGE
