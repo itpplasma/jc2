@@ -56,9 +56,12 @@ possible. The distinct-image split requires a third active component; the
 coincident nodal case has a reviewed four-orbit local theorem, but neither
 branch supplies a complete based Q54/full-complement frame. The next useful
 covering result must give actual connectors and correction words and check
-each transported cluster. The next useful polynomial result must constrain
-all components simultaneously under Chau's common degree ray and leading
-data. A two-cubic complement or normal-generation argument is insufficient.
+each transported cluster. G18 shows that taking every active generic
+`P`-fibre meridian as the affordable-core set is too costly; a smaller
+source-derived matched family or a different consumer is needed. The next
+useful polynomial result must constrain all components simultaneously under
+Chau's common degree ray and leading data. A two-cubic complement or
+normal-generation argument is insufficient.
 
 The reviewed row-8c capacity and polar results are conditional on whole-source
 support data. Raw width can grow under source shears that preserve the Jacobian

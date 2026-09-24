@@ -1,0 +1,181 @@
+{
+  "packet": "G18-row8c-fiber-budget-no-go",
+  "created_utc_date": "2026-09-24",
+  "base_commit": "7b3e037070d46d1ef2f7575299fb413451e6dde9",
+  "origin_main_at_freeze": "7b3e037070d46d1ef2f7575299fb413451e6dde9",
+  "source_scope": "literal row-8c split first-free actual-source carrier only",
+  "sources": [
+    {
+      "path": "docs/frontier-index.md",
+      "sha256": "4478b84234a2758a35bedfd7be3ed8c632f6c9dd09c1a5df39c852debd2157bd",
+      "role": "live task entrypoint"
+    },
+    {
+      "path": "docs/repo-atlas.md",
+      "sha256": "0e8711e54af09700c32fbaada2d77495e1bf784a9f8b49ca72cb0921e096fa27",
+      "role": "project map"
+    },
+    {
+      "path": "docs/results-registry.md",
+      "sha256": "2c237e49b095a681dfdf27949859d35426a2abcc62c4fe568a8633868ececdff",
+      "role": "status and mechanism index"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "2023e6132f6a9aec6da2a3274477c82a3e8d9e53455296a2bf3201e039154b89",
+      "role": "current assignment and frontier"
+    },
+    {
+      "path": "docs/strategy-review-20260924-coordinator.md",
+      "sha256": "6edd1608c0ee7a36bf868a2b44391f931463d36cfdfcf3bb99537b90216bbbe7",
+      "role": "current strategy and row8c frame"
+    },
+    {
+      "path": "research/frontier-global-20260920/C/201-actual-keller-source-interface.md",
+      "sha256": "1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be",
+      "role": "actual finite-normalizer/source interface"
+    },
+    {
+      "path": "research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md",
+      "sha256": "ae6dd997fc7d5bbb31089c180ebe8ea44fa075c15ccb6de70f799d93dafb7236",
+      "role": "independent actual-source interface review"
+    },
+    {
+      "path": "research/frontier-global-20260920/C/126-luna-review-t123-branch-separation.md",
+      "sha256": "6bfe38cca99e767a51f7e40a375e3cc380ac8a3215eed668cca2c63748389065",
+      "role": "independent actual missing-prime A1 and branch review"
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-index-placement-max/proof.md",
+      "sha256": "6ff59b33f4e5d55d2f11903a922d7e0d495b11e8ec6a66d628937beed787ff88",
+      "role": "reviewed split-face root multiplicity theorem"
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-index-placement-max/application.md",
+      "sha256": "97b0d5a1cd44ed1f49b8e9a5e5b3269c9516c217fa0a4458851af82f388e67fe",
+      "role": "literal split-first-free application and active projection gate"
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md",
+      "sha256": "c205c13595965f79f01a1900b01d6bf2b8996348b98ad07d503527137a94d13d",
+      "role": "independent split-face application review"
+    },
+    {
+      "path": "research/coord-20260924/row8c-actual-adapter/proof.md",
+      "sha256": "b73bff236fad6c62a93b28368d78ee54ba7eb2a7c21c1582d0e7aed609e7a87e",
+      "role": "distinct-image third-active-component source application"
+    },
+    {
+      "path": "research/coord-20260924/row8c-actual-adapter/review-luna-low/review.md",
+      "sha256": "0fc210037311da43f2505cc3accc870965087ab8567ccb7cb41fc56d0be538aa",
+      "role": "independent third-component application review"
+    },
+    {
+      "path": "research/connector-20260923/multi-active-saturation/proof.md",
+      "sha256": "a69d636543c0633466ed9b95d8bd51c69d27df39edcfd27027b5bdd24766f313",
+      "role": "reviewed active-support budget and affordable-core criterion"
+    },
+    {
+      "path": "research/connector-20260923/multi-active-saturation/review-luna/review.md",
+      "sha256": "164bac83509d7e11aefca123b0bb129ab2603732942ae4e69e8e794132cebe49",
+      "role": "independent multi-active budget review"
+    },
+    {
+      "path": "research/connector-20260923/multi-active-fixed-core/proof.md",
+      "sha256": "8ba3f7a3886b516b8e0c0d2cccd83a49e3a56f2a301ce30fc42fb086dc9c8e43",
+      "role": "closest based-frame fixed-core criterion"
+    },
+    {
+      "path": "research/connector-20260923/multi-active-fixed-core/review-luna/review.md",
+      "sha256": "67a852638944fcf45a865466c1aaff0e5134d67de3fc864288aeabbbbfd0dfb8",
+      "role": "independent fixed-core scope and frame-boundary review"
+    },
+    {
+      "path": "research/coord-20260922/bp1-row8c-correction-word/result.md",
+      "sha256": "3ed472f8689f9fa7626e36aee95dd7c432c9044d87e56772d5ffc8e62ba22f78",
+      "role": "normal-generation versus pointwise correction control"
+    },
+    {
+      "path": "research/coord-20260922/bp1-row8c-correction-word/review-luna-low/review.md",
+      "sha256": "ea520f698e33ed9518f2a666857f5aca2613ba851fba207ba679f9c681b906cd",
+      "role": "independent correction-word control review"
+    },
+    {
+      "path": "research/coord-20260922/bp1-row8c-fibre-adapter/proof.md",
+      "sha256": "529a3db2b1b302c046426e1cb377a4f84ae9e60f433c924f1e581ad385f005e6",
+      "role": "distinct-image weighted-loop mismatch control"
+    },
+    {
+      "path": "research/coord-20260922/bp1-row8c-fibre-adapter/review-luna-low/review.md",
+      "sha256": "a8a9fa4c508efd4166c554ed338cf428a53e51e57a1dd9396e97c0be65f0a2e9",
+      "role": "independent weighted-loop control review"
+    },
+    {
+      "path": "research/coord-20260922/bp1-row8c-nodal-transport-repair/proof.md",
+      "sha256": "f540e1c9d860b3f881e3bf353ed67fc0e4a489c848a39c876de6db264e807596",
+      "role": "same-prime nodal local transport scope"
+    },
+    {
+      "path": "research/coord-20260922/bp1-row8c-nodal-transport-repair/review-luna-max/review.md",
+      "sha256": "5804e04ee2ce7f57d988dcec2858700aaaa60f867a278bb92d0f1f0185428d09",
+      "role": "independent nodal transport review"
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-two-level-transport-low/proof.md",
+      "sha256": "9a7c4f5bf5ca8ba282d405a11614533f5fcbf55b9e45af1fbb2a8fa9516867b0",
+      "role": "Q54 Q-side cover and pinned-slope witness"
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-two-level-transport-low/review-luna/review.md",
+      "sha256": "f0184002170bb0edc9319cf6dc1fd74304d9dda4dee326b10aeb02b2a4a690fc",
+      "role": "independent Q54 cover review"
+    },
+    {
+      "path": "research/coord-20260922/bp1-row8c-full-link-fibre-control/proof.md",
+      "sha256": "d5a9a0cdf1a32e02333fb95c85d9192bab5c1f2e6ba1b4a67e127ea87e032477",
+      "role": "hostile complete-link pointwise control"
+    },
+    {
+      "path": "research/coord-20260922/bp1-row8c-full-link-fibre-control/review-luna-low/review.md",
+      "sha256": "2f539e1200831090834ccbb790c69d092bda0145af433ee8faa47784a49e87d2",
+      "role": "independent full-link control review"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G16-coincident-images/result.md",
+      "sha256": "d2289e91e9262dca5a70a2ced4f29ac3a0a19c8f553ff2f1211a785e88b8b12d",
+      "role": "conditional coincident-image packet; noninput to G18"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G16-coincident-images/review-luna-max/review.md",
+      "sha256": "641e7454d206955de2c50e632e134a5daa1017bdf6097b1f7a2bfadbcdab27a7",
+      "role": "scoped G16 review; source-global suffix remains conditional"
+    }
+  ],
+  "local_context": [
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/proof-context-multiactive.txt",
+      "sha256": "57babadcca7a87de5898440f3412d6262cf26e9ccfebcb7edcf4a1cf58b7d51a",
+      "role": "packet dependency slice or independent topology subtask"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/proof-context-split.txt",
+      "sha256": "64988a9782b0bcd7da4d0613894acacb06406907541baa13b9e169d4594aad31",
+      "role": "packet dependency slice or independent topology subtask"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/proof-context-q54.txt",
+      "sha256": "b2c88682c5ae8892933fe8962668e4c05eb4de47ed6fcd1cd5d8eef333843817",
+      "role": "packet dependency slice or independent topology subtask"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/projection-audit.md",
+      "sha256": "6b39cc536c1155b744c75ebb1a974702a67101b29c1421d134a7ec60d663fbef",
+      "role": "packet dependency slice or independent topology subtask"
+    }
+  ],
+  "noninputs": [
+    "G16 four-local-orbit nodal claim is not used to prove either image case or the cycle budget; retain its conditional source-global suffix."
+  ],
+  "source_revision_commit": "7b3e037070d46d1ef2f7575299fb413451e6dde9",
+  "source_hash_basis": "SHA-256 of each source blob read from the exact base commit; packet-local context hashes are hashes of frozen packet files."
+}

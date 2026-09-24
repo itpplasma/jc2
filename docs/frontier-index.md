@@ -36,10 +36,14 @@ or one universal proof/counterexample route. The main source-side problem is
 coupling the same original polynomial pair, all missing primes and all active
 components to a full based complement action. Row 8c has actual root-to-prime
 and local cusp results, but multiple primes/components remain possible. The
-full based Q54 frame, global active-support accounting and a source-preserving
-multi-active contradiction are open. Do not infer completion from local link
-data, normal generation, a two-component sub-complement, finite jets or scalar
-Euler counts.
+reviewed G18 full-fibre budget no-go shows that using every generic `P`-fibre
+meridian as the affordable-core set is too costly, even though those
+meridians and the retained vertical lassos generate the actual complement.
+A smaller matched family with source-derived corrections, the full based
+Q54 frame, global active-support accounting and a source-preserving
+multi-active contradiction remain open. Do not infer completion from local
+link data, normal generation, a two-component sub-complement, finite jets or
+scalar Euler counts.
 
 The alternative UFC route has reviewed G08 signed divisor identities and a
 reviewed G09 criterion: generic direction reduces the target-polar sign to
