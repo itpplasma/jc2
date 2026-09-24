@@ -13,7 +13,9 @@ The goal is **not** to manufacture more tasks. It is to refresh the research
 portfolio from the full state of knowledge, search much more broadly than the
 incumbent tactic, invent representation-changing ideas, and retain only
 theorem-sized attacks that add information beyond the closest reviewed
-controls.
+controls. Use `docs/agent/blocker-sharpness.md` to detect L4/L5 roots and
+representation/equivalence walls; prefer mechanisms that genuinely reduce or
+merge those roots over further task decomposition.
 
 ## 1. Reconstruct the live residual first
 
