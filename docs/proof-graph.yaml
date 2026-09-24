@@ -23149,6 +23149,47 @@ nodes:
   - research/coord-20260922/bp1-r7-33-residue2/freeze.json
   - research/coord-20260922/bp1-r7-33-residue2/review-luna-low/review.md
 
+- id: C_20260924_R7_SOLE_ACTIVE_TRIGONAL_UNIFORM_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/r7-nodal-quotient-gate/review-luna-topology/review.md
+  lane: R7-SOLE-ACTIVE-UNIFORM
+  depends_on:
+  - C_20260924_R7_TRIGONAL_FULL_COMPLEMENT_ALL_ACTION
+  - C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE
+  - C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION
+  statement: >-
+    Exclude every actual plane Keller source with one active nonproper
+    component whose normalization has projection degree three,
+    allowing arbitrary inactive decorations, q-degree and cover index.
+  result: >-
+    A nonzero polynomial Wronskian and saturated cusp-jet auxiliary
+    member produce an arbitrarily nearby coprime trigonal curve with
+    the same two cusp types and only ordinary residual nodes.
+    All contact-to-node replacements occur in one marked complement
+    frame and add exactly the branch commutators. Actual-source
+    branch separation kills those commutators, so the nodal
+    all-action defect inequality applies to the original action
+    and contradicts its saturated Euler ledger.
+  boundary: >-
+    The reviewed cubic source admission, arbitrary-contact branch
+    factors and saturated source ledger are essential. Multiple
+    active components, normalization projection degree at least
+    four and unrestricted JC2 remain OPEN. Algebraic and topology
+    scopes received separate fresh reviews.
+  files:
+  - research/coord-20260924/r7-nodal-quotient-gate/proof.md
+  - research/coord-20260922/bp1-r7-trigonal-nodal-quotient-idea/report.md
+  - research/coord-20260924/r7-nodal-quotient-gate/candidate.patch
+  - research/coord-20260924/r7-nodal-quotient-gate/freeze.json
+  - research/coord-20260924/r7-nodal-quotient-gate/freeze.txt
+  - research/coord-20260924/r7-nodal-quotient-gate/sources.sha256
+  - research/coord-20260924/r7-nodal-quotient-gate/oracle.py
+  - research/coord-20260924/r7-nodal-quotient-gate/oracle.log
+  - research/coord-20260924/r7-nodal-quotient-gate/scan.py
+  - research/coord-20260924/r7-nodal-quotient-gate/scan.json
+  - research/coord-20260924/r7-nodal-quotient-gate/review-luna-algebra/review.md
+  - research/coord-20260924/r7-nodal-quotient-gate/review-luna-topology/review.md
+
 - id: C_20260924_R6_Q4_ISOLATED_TACNODE_TRANSITIVE_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260922/bp1-r6-q4-tacnode-braid/review-luna-low/review.md

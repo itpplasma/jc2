@@ -48,15 +48,13 @@ and has degree one. Select a different admissible `I>=2` carrier
 before attempting the multi-prime filling programme. The earlier
 local Q4 witnesses remain controls showing why isolated relations
 were insufficient.
-On sole-active trigonal R7, the reviewed multi-prime cusp budget
-excludes `[3,2]` and `[4,2]` at every degree without a census, and
-`[3,3]` at `mu=13`. Its saturated `[4,3]`, `mu=14`, `u=0` equality
-case is now excluded by the reviewed LC-k/ADM source chart and
-componentwise one-singular-point bound. The remaining `[3,3]`,
-`mu=12` one-prime residue-two case is also excluded: its two cusp
-fibres require support totals 8 and 8 or 10, while the reviewed
-budget requires 17. Higher generic profiles and projection degrees
-remain open.
+On sole-active R7 with normalization projection degree three, a
+reviewed uniform nodal deformation and marked quotient now exclude
+the entire actual-source sector at arbitrary q-degree and covering
+index, allowing inactive target decorations. The earlier
+multi-prime budget and LC-k profile exclusions remain useful local
+checks. Next test higher projection degree or several active
+components; neither enters the new theorem.
 The [strategy](docs/strategy-review-20260924-coordinator.md) records
 failure filters and falsifiers. Distinct author and review jobs may run
 concurrently; no one checkpoint is mandatory for every route.
@@ -131,6 +129,21 @@ second has total size 8 or 10, never the 9 required by the cusp
 budget. Together with the reviewed bound excluding `mu=13`, this
 closes the sole-active degree-three-projection `[3,3]` profile at
 this actual-source contract. Broader R7 and JC2 remain OPEN.
+
+**Uniform sole-active trigonal exclusion (24 September).** Two fresh
+Luna Low reviews pass
+`C_20260924_R7_SOLE_ACTIVE_TRIGONAL_UNIFORM_EXCLUSION` in separate
+algebraic and topology/source scopes. A polynomial Wronskian
+constructs, at every coprime q-degree, a nearby member preserving
+the two exact cusp types and replacing all remaining contacts by
+nodes. One marked three-strand frame gives a quotient of the original
+complement onto that nodal complement by the contact branch
+commutators. Actual-source branch separation kills those
+commutators; the reviewed all-action nodal inequality conflicts
+with the original normalizer's saturated Euler ledger. This
+excludes sole-active normalization projection degree three with
+arbitrary inactive decorations. Higher projection degree, multiple
+active components, row 8c and JC2 remain OPEN.
 
 **Q4 isolated tacnode control (24 September).** Fresh Luna Low IPWS
 passes `C_20260924_R6_Q4_ISOLATED_TACNODE_TRANSITIVE_CONTROL`.

@@ -8260,3 +8260,17 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   live multi-prime filling carrier, without excluding other R6(c)
   families ([proof](../research/coord-20260922/bp1-r6-q4-marked-quotient/proof.md),
   [review](../research/coord-20260922/bp1-r6-q4-marked-quotient/review-luna-low/review.md)).
+
+- **The sole-active normalization projection-degree-three sector is
+  excluded uniformly.** A reviewed polynomial Wronskian produces a
+  nodal deformation inside every exact two-cusp jet class. A second
+  independent review passes the one-frame contact quotient and
+  original-source application: actual branch factors kill all added
+  commutators, while the nodal all-action inequality contradicts the
+  original saturated Euler ledger. This subsumes the earlier
+  profile-by-profile `[3,2]`, `[4,2]`, `[4,3]` and `[3,3]`
+  tasks at this source carrier, with inactive decorations allowed.
+  Multiple active components and higher projection degree remain open
+  ([proof](../research/coord-20260924/r7-nodal-quotient-gate/proof.md),
+  [algebra review](../research/coord-20260924/r7-nodal-quotient-gate/review-luna-algebra/review.md),
+  [source review](../research/coord-20260924/r7-nodal-quotient-gate/review-luna-topology/review.md)).

@@ -29,7 +29,7 @@ as a predecessor for every other attack.
 | P1 | Label actual primes across both output root identities, boundary positions, and meridian cycles on one row-8c source | Exhibit one joint allocation impossible although separate scalar budgets pass, or a complete compatible counterconfiguration |
 | P1 | Full-complement marked relations for a surviving unbounded irreducible family | Prove a source-compatible FF defect bound or find a genuine full-complement action with positive defect; neighbourhood-group actions do not decide this |
 | P1 | Simultaneous R6 signed fillings with at least two actual primes | An integral presentation for one smallest I=2 family retaining every companion, peripheral map, and cap slope; calculate a parameter-uniform obstruction or a compatible survivor |
-| P2 | New R7 local-link type beyond the reviewed seven-sheet class | A chain matrix uniform in exponent with exact modular-rank obstruction, or an exact cyclic-link survivor and stop condition |
+| P2 | New R7 local-link type outside the closed sole-active degree-three-projection sector | A chain matrix uniform in exponent with exact modular-rank obstruction, or an exact cyclic-link survivor and stop condition |
 | P2 | Complete R4 f=2, mu=11, r=4 three-polar carrier | Contradiction using all horizontal curves, special fibres and the actual mate, or a complete compatible source model |
 | Hedge | Literal polynomial membership/trace regularity or legal RNS descent | One original-plane theorem with a strict consumer; no formal or toric recentering presented as polynomial descent |
 
@@ -49,18 +49,17 @@ example: its abstract integral-link `H_1=0` did not detect the actual
 source-prime obstruction. The old 25-row README count was a
 contemporaneous miscount; the frozen files contain 26 rows.
 
-The reviewed LC-k/ADM composition now excludes `[4,3]` at its forced
-`mu=14,u=0` equality case: both cusps would give distinct quotient
-singularities of order two on the same index-three missing prime.
-This uses the reviewed componentwise one-singular-point bound. The
-abstract local pair `a=(0123)(789)`, `b=(3456)(789)` remains a useful
-control showing why homogeneity alone was insufficient. The next
-trigonal `[3,3],mu=12` residue-two case is now excluded as well:
-its branched cusp fibre has support eight, and its split fibre has
-support eight or ten, contradicting the required total seventeen.
-The next R7 test must leave these exhausted generic profiles; take
-a higher profile, higher projection degree, or multi-active source
-with a complete actual-source admission and a decisive falsifier.
+The reviewed uniform nodal deformation and marked quotient now
+exclude the entire sole-active normalization projection-degree-three
+source sector, independent of generic meridian profile, q-degree or
+covering index. It uses a polynomial Wronskian to produce a nearby
+nodal curve with the same two cusp types, then preserves cusp
+subgroups in one complement frame while adding contact
+commutators. The original-source action kills those commutators and
+violates the reviewed nodal defect inequality. The prior `[4,3]`
+and `[3,3]` LC-k results remain separate checks of the source
+dictionary, not further open tasks. Allocate R7 work to higher
+projection degree or multi-active supports.
 
 The exact degree-six Q3 orbit is now excluded as a complete actual-source
 `I=2` R6 carrier at all six embeddings: its ordinary triple point makes

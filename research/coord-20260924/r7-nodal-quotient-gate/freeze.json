@@ -1,0 +1,14 @@
+{
+  "base_commit": "f1911d2ffbfff5848133ab08b5ece90c9b4b7866",
+  "dossier_base": "f7189dd71842ae24c41d488acf0598599ed95c19",
+  "patch_sha256": "cf969e20a834769d67fb9ad058dd262ba6758f6412d9495605249f11fc5782b6",
+  "files": {
+    "research/coord-20260924/r7-nodal-quotient-gate/oracle.log": "b697d14f64eee45b85975a9609760475c91b636ba9227412e367e820e23a3cf1",
+    "research/coord-20260924/r7-nodal-quotient-gate/oracle.py": "1ab53cd4aab1bff4a770cfaf4c61ce504b1c9a709fd5e5b6171b7d596cc2c8fc",
+    "research/coord-20260924/r7-nodal-quotient-gate/proof.md": "d1ada349b903a29f4111b323d74453bdce589ec247346c59b9472db91675bb78",
+    "research/coord-20260924/r7-nodal-quotient-gate/scan.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "research/coord-20260924/r7-nodal-quotient-gate/scan.py": "0e959a466d583a514125ec379a1341bf058667f5e280587eca0db0088eab7652",
+    "research/coord-20260924/r7-nodal-quotient-gate/sources.sha256": "3737c1f01a68927eb4e52bfe40074b4ac32040f36a1d1feed02c931e8cd70285"
+  },
+  "status": "AUTHOR-PROOF; frozen for independent algebra and topology/source reviews"
+}
