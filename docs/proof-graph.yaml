@@ -640,7 +640,7 @@ nodes:
   sharpness: L2
   wall: unknown
   statement: Test a coefficient-sensitive global two-chart algebra mechanism for actually admitted W16 charts; seek literal-ring integrality or a lawful descent, not finite-jet agreement.
-  boundary: Reviewed all-degree q=1 results give the exact same-field source/chart intersection, show both source-only and chart-only conductors vanish, and reduce the selected n=3,beta=s exact-J case by legal shears to a coprime nondividing key form. The ordinary target-relative conductor also vanishes conditionally for an actual Keller chart. The reviewed terminal checkpoint excludes the lower-bound equality with deg_s(r)=d. Reviewed strict-degree and positive lower-degree equality characterizations give a common-power leading form and a one-root equality form, plus exact next-coefficient and I-membership restrictions. A reviewed equality fragment derives the first two lower Jacobian equations and first three exact I-membership rows; an author-proof exclusion of its selected positive-M equality slice is pending Luna Max reconstruction. The M=0 and strict-degree branches, actual chart entrance, q>1 and universal source coverage remain open.
+  boundary: Reviewed all-degree q=1 results give the exact same-field source/chart intersection, show both source-only and chart-only conductors vanish, and reduce the selected n=3,beta=s exact-J case by legal shears to a coprime nondividing key form. The ordinary target-relative conductor also vanishes conditionally for an actual Keller chart. The reviewed terminal checkpoint excludes the lower-bound equality with deg_s(r)=d. Reviewed strict-degree and positive lower-degree equality characterizations give a common-power leading form and a one-root equality form, plus exact next-coefficient and I-membership restrictions. A reviewed equality fragment derives the first two lower Jacobian equations and first three exact I-membership rows. A fresh independent Luna Max reconstruction now excludes the selected positive-M first-loss equality slice within this coefficient chart. The M=0 and strict-degree branches, actual chart entrance, q>1 and universal source coverage remain open.
   evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_STRICT_COMMON_POWER_RESIDUAL, W16_LOWER_EQUALITY_ONE_ROOT, W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT, W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO]
   next_test: Resolve the M=0 or strict-degree coefficient systems, or prove an actual-source chart adapter covering a broader class. Do not repeat the excluded positive-M equality branch, infer literal integrality from finite membership rows, or transfer q=1 to q>1.
   output: research/coord-20260924/queue/w16
@@ -950,6 +950,19 @@ nodes:
   - research/coord-20260924/queue/contact/m7-full-source-incidence/candidate.patch
   - research/coord-20260924/queue/contact/m7-full-source-incidence/freeze.json
   - research/coord-20260924/queue/contact/m7-full-source-incidence/review-luna/review.md
+- id: ROW8C_M7_RESULTANT_COMMON_ZERO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Compute the resultant of the two common-frame m=7 cubic restrictions and determine its exact consequence on every actual normalized B over Gamma_3.
+  result: The common-frame identities give Res_Y(g_0,g_1)=c^2(X-x*)^2 with c!=0. Pulling back to any actual B gives c^2(P_B-x*)^2, so the two cubic restrictions have no common zero away from P_B=x*. On the line, the common-zero multiplicity is min(ord_b(P_B-x*),ord_b(R(Q_B))) as in the reviewed ideal identity; the resultant order alone does not determine it.
+  boundary: Conditional on the actual m=7 split-chart carrier, stated common-frame cubic equations with c!=0, Chau normalization, and each actual finite B→Gamma_3. This excludes simultaneous off-line zeros only; it does not bound individual off-line zeros or the complete T_iB residual, provide m=9 or unrestricted row-8c coverage, or prove JC2.
+  next_test: Obtain a source-global relation controlling individual off-line zeros and every retained-source, other-missing, and exceptional contribution to T_iB, preserving each signed a_B. Do not repeat resultant-only common-zero elimination.
+  review: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/review-luna-low/review.md
+  evidence_refs: [ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/source-packet.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/review-luna-low/review.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/review-luna-low/review-freeze.json
 - id: VALUATIVE_DYNAMICS
   status: OPEN
   sharpness: L2
@@ -1079,7 +1092,7 @@ nodes:
     corrected degree step, next-coefficient formulas, and first membership
     rows. The earlier review is retained for provenance. This yields necessary
     conditions only, not an exclusion or full pair.
-  next_test: The positive-M prefix and first loss are reduced in W16_FIRST_LOSS_COMMON_POWER. Test that order-N defect against every Jacobian identity and exact membership row.
+  next_test: The selected positive-M equality slice is excluded by W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO. Continue with M=0 or strict degree, and keep chart admission and q>1 transfer separate.
   review: research/coord-20260924/queue/w16/equality-repair-v2/review-luna-low/review.md
   evidence_refs: [W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT]
   files:
@@ -1096,7 +1109,7 @@ nodes:
   statement: Couple the first two lower Jacobian coefficient equations to the first three exact I-membership rows in the equality branch of the selected q=1,n=3,beta=s chart.
   result: Both all-order coefficient identities and the exact H_D,H_(D-1),H_(D-2) membership conditions are derived. Leading-term triples in I satisfy both full Jacobian identities and all tested membership rows for M=0 and the positive one-root case, but violate W=Q^h-lambda*P^k. Thus the tested fragment alone excludes neither branch.
   boundary: Conditional on the selected q=1,n=3,beta=s coefficient chart and reviewed equality assumptions. It gives a fragment control, not a full polynomial pair, source admission, exclusion, q>1 transfer, literal integrality, or JC2 result.
-  next_test: See W16_FIRST_LOSS_COMMON_POWER for the forced common-power prefix and first-loss convolution; determine whether its order-N defect is compatible with every Jacobian identity and exact H_j row.
+  next_test: The selected positive-M equality slice is excluded by W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO. The M=0 equality branch and all strict-degree branches remain open.
   review: research/coord-20260924/queue/w16/lower-jacobian-membership/review-luna/review.md
   evidence_refs: [W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_LOWER_EQUALITY_ONE_ROOT]
   files:
@@ -1109,7 +1122,7 @@ nodes:
   statement: Determine the exact coefficient prefix and first loss in the positive-M equality branch of the selected q=1,n=3,beta=s W16 chart.
   result: With N=p+q-1, B^h-lambda*A^k=z^N G forces a unique unit series R with A=a_0 R^h and B=b_0 R^k modulo z^N. The order-one relation is b_1/b_0=(k/h)(a_1/a_0), compatible with the current degree, membership, and degree-two vanishing conditions. At order N, the finite convolution equals gamma=b(s-s0)^(ML+1); no solvability or impossibility of the complete coefficient system is shown.
   boundary: Conditional on the selected coefficient chart, the positive-M one-root packet, all-order Jacobian identities, and exact I-membership premises. This is a formal coefficient reduction only; it proves neither compatibility of the first-loss defect with all equations nor chart admission, a full pair, literal integrality, or JC2.
-  next_test: A Luna Max reconstruction is pending for the positive-M equality exclusion W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO. Continue independent work on M=0 or strict degree; preserve the selected-chart scope and do not infer actual source admission.
+  next_test: The positive-M equality exclusion W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO is independently reviewed. Continue with M=0 or strict degree; preserve the selected-chart scope and do not infer actual source admission.
   review: research/coord-20260924/queue/w16/deeper-one-root/review-luna-low/review.md
   evidence_refs: [W16_LOWER_EQUALITY_ONE_ROOT, W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT]
   files:
@@ -1118,11 +1131,11 @@ nodes:
   - research/coord-20260924/queue/w16/deeper-one-root/freeze.json
   - research/coord-20260924/queue/w16/deeper-one-root/review-luna-low/review.md
 - id: W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Exclude the positive-M equality coefficient system in the selected q=1,n=3,beta=s W16 chart using the exact first-loss identities and full constant-Jacobian equation.
   result: The prescribed first-loss coefficient forces D_z=N*kappa/(d-M)*(s-s0)*z^(N-1), while the exact Jacobian gives E=kappa*z^N. At s=s0, the exhaustive cases A0=B0=0, exactly one of A0,B0 zero, and neither zero all contradict the nonzero constant Jacobian. Thus no positive-M equality solution exists in this coefficient system.
-  boundary: Conditional on the selected coefficient chart, the reviewed positive-M one-root leading lemma, exact power identity, exact Jacobian identities, and chart hypotheses. A separate Luna Low audit reports PASS WITH SCOPE; the required Luna Max reconstruction is pending. It proves no chart admission, no M=0 or strict-degree result, no q>1 transfer, no literal C[A,B]-integrality, and no JC2 conclusion.
-  review: research/coord-20260924/queue/w16/first-loss-membership-coupling/review-luna-low/review.md
+  boundary: Conditional on the selected q=1,n=3,beta=s coefficient chart, the reviewed positive-M one-root leading lemma, exact power identity, exact Jacobian identities, and chart hypotheses. An independent Luna Max reconstruction passes with scope. It proves no chart admission, no M=0 or strict-degree result, no q>1 transfer, no literal C[A,B]-integrality, and no JC2 conclusion.
+  review: research/coord-20260924/queue/w16/first-loss-membership-coupling/review-luna-max/review.md
   evidence_refs: [W16_FIRST_LOSS_COMMON_POWER, W16_LOWER_EQUALITY_ONE_ROOT]
   files:
   - research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md
@@ -1130,6 +1143,8 @@ nodes:
   - research/coord-20260924/queue/w16/first-loss-membership-coupling/freeze.json
   - research/coord-20260924/queue/w16/first-loss-membership-coupling/review-luna-low/review.md
   - research/coord-20260924/queue/w16/first-loss-membership-coupling/review-luna-low/freeze.json
+  - research/coord-20260924/queue/w16/first-loss-membership-coupling/review-luna-max/review.md
+  - research/coord-20260924/queue/w16/first-loss-membership-coupling/review-luna-max/freeze.json
 # Relevance only; these links NEVER enter Boolean closure or discharge a scope gate.
 research_links:
 - from: SOURCE_AUTOMORPHISM

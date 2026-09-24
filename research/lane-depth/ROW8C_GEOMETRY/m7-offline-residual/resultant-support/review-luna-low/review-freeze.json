@@ -1,0 +1,9 @@
+{
+  "base_commit": "933d1759d1fc142884f8ed7fc5fd6c65f6ebec71",
+  "claim_path": "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/result.md",
+  "claim_sha256": "c3e5da076c446836b34e49f80a45c0fb8bff0b4a134e262b80e8a91aba27ee63",
+  "review_path": "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/review-luna-low/review.md",
+  "review_sha256": "5d648242ed8a42b962a16d17c450d4aa92dc6752b687106a263dfa4a0ee08032",
+  "status": "INDEPENDENT-PASS-WITH-SCOPE",
+  "scope": "Actual m=7 split-chart carrier, stated common-frame cubic equations with c != 0, Chau normalization, and each actual finite B -> Gamma_3. The resultant excludes common off-line zeros and records the stated line common-divisor multiplicity; it does not bound individual off-line zeros or T_iB."
+}

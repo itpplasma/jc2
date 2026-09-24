@@ -15,20 +15,41 @@ packages:
   consumer: W16_INTEGRALITY
   falsifier: A full coefficient solution or an unconstrained tail survives the proposed obstruction.
   jobs:
-    order-n: Couple the prescribed order-N coefficient gamma to the inhomogeneous Jacobian coefficient at the same
-      loss; derive the first new constraint beyond the common-power prefix.
-    root-valuation: Compute exact orders at s=s0 of every term entering the order-N convolution; test whether membership
-      permits its required nonzero value.
-    h-two: Treat the h=2 branch using the reviewed next-coefficient vanishing and the complete defect identity,
-      not just the first membership rows.
-    k-two: Treat the k=2 branch with both Jacobian identities and the full coefficient symmetry; locate any asymmetry
-      introduced by chart membership.
-    hk-large: Derive a uniform recurrence for h,k>=3 in the one-root equality branch and test whether its first
-      obstruction has bounded algebraic form.
-    negative-powers: Translate the order-N defect into all forbidden u-powers of both source polynomials and identify
-      an uncancellable Laurent coefficient.
-    defect-countermodel: Solve the smallest exact full systems beyond the known leading-fragment controls, requiring
-      W=Q^h-lambda P^k and every membership row.
+    order-n:
+      task: Couple the prescribed order-N coefficient gamma to the inhomogeneous Jacobian coefficient at the same loss and derive the first new constraint beyond the common-power prefix.
+      state: done
+      covered_by: [W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO]
+      result: research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md
+    root-valuation:
+      task: Compute exact orders at s=s0 of every term entering the order-N convolution and test whether membership permits its required nonzero value.
+      state: done
+      covered_by: [W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO]
+      result: research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md
+    h-two:
+      task: Treat the h=2 branch using the reviewed next-coefficient vanishing and the complete defect identity, not just the first membership rows.
+      state: done
+      covered_by: [W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO]
+      result: research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md
+    k-two:
+      task: Treat the k=2 branch with both Jacobian identities and the full coefficient symmetry; locate any asymmetry introduced by chart membership.
+      state: done
+      covered_by: [W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO]
+      result: research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md
+    hk-large:
+      task: Derive a uniform recurrence for h,k>=3 in the one-root equality branch and test whether its first obstruction has bounded algebraic form.
+      state: done
+      covered_by: [W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO]
+      result: research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md
+    negative-powers:
+      task: Translate the order-N defect into all forbidden u-powers of both source polynomials and identify an uncancellable Laurent coefficient.
+      state: done
+      covered_by: [W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO]
+      result: research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md
+    defect-countermodel:
+      task: Solve the smallest exact full systems beyond the known leading-fragment controls, requiring W=Q^h-lambda P^k and every membership row.
+      state: done
+      covered_by: [W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO]
+      result: research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md
 - id: constant-leading-equality
   target: Resolve equality with M=0 independently of the positive-root branch.
   consumer: W16_INTEGRALITY

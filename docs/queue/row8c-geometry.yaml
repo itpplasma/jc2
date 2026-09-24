@@ -73,20 +73,36 @@ packages:
   consumer: NORMALIZER_DIVISOR_BRIDGE
   falsifier: The proposed bound still scales uncontrollably with delta_B or discards an off-line zero.
   jobs:
-    resultant-support: Eliminate Q_B between the two cubic restrictions away from P=xstar; determine a resultant
-      condition on every off-line zero with multiplicity.
-    poles-versus-zeros: Express off-line cubic zeros using their complete pole divisor on normalized B and test
-      a source-sensitive improvement over the coarse delta_B degree bound.
-    common-zero-saturation: Saturate the two cubic pullback ideals by P-xstar to isolate their off-line intersection
-      and compare it with the reviewed line-scheme identity.
-    retained-contribution: Calculate the retained-A2 contribution to T_iB from the exact source fibre map; determine
-      whether its sign or multiplicity can be bounded independently.
-    exceptional-contribution: Resolve the exceptional-divisor contribution to T_iB and track its change under additional
-      blowups, preserving all signed a_B terms.
-    delta-cancellation: Seek a weighted combination of the complete T_iB identities and source CAP inequality in
-      which uncontrolled residue degrees cancel legitimately.
-    residual-control: Construct a rational or equation-level family satisfying the line scheme but enlarging off-line
-      T_iB; record exactly which proposed source bound it falsifies.
+    resultant-support:
+      task: Eliminate Q_B between the two cubic restrictions away from P=xstar and determine a resultant condition on every off-line zero with multiplicity.
+      state: done
+      covered_by: [ROW8C_M7_RESULTANT_COMMON_ZERO]
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/result.md
+    poles-versus-zeros:
+      task: Express off-line cubic zeros using their complete pole divisor on normalized B and test a source-sensitive improvement over the coarse delta_B degree bound.
+      state: done
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/poles-versus-zeros/result.md
+    common-zero-saturation:
+      task: Saturate the two cubic pullback ideals by P-xstar to isolate their off-line intersection and compare it with the reviewed line-scheme identity.
+      state: done
+      covered_by: [ROW8C_M7_RESULTANT_COMMON_ZERO]
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/common-zero-saturation/result.md
+    retained-contribution:
+      task: Calculate the retained-A2 contribution to T_iB from the exact source fibre map and determine whether its sign or multiplicity can be bounded independently.
+      state: done
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/retained-contribution/result.md
+    exceptional-contribution:
+      task: Resolve the exceptional-divisor contribution to T_iB and track its change under additional blowups, preserving all signed a_B terms.
+      state: done
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/exceptional-contribution/result.md
+    delta-cancellation:
+      task: Seek a weighted combination of the complete T_iB identities and source CAP inequality in which uncontrolled residue degrees cancel legitimately.
+      state: done
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/delta-cancellation/result.md
+    residual-control:
+      task: Starting from the reviewed target-only control, construct a parameterized equation-level family with growing off-line cubic zero degree, or prove a bound within a stated class; do not identify it with an actual Keller source or T_iB ledger.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/result.md
 - id: m7-global-incidence
   target: Connect the line-intersection scheme with the complete source fibre and every cubic divisor.
   consumer: ROW8C_GEOM_CONSUMPTION
