@@ -1,0 +1,23 @@
+{
+  "base_commit": "1bf19dc05989d338dc28c557f72a7259b8966e86",
+  "result": "research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/result.md",
+  "result_sha256": "8ef64d8bee9b2b9ec186486f3842e65e6c9eaf05d9c3422b9c8b9649e409f23f",
+  "inputs": {
+    "research/coord-20260924/row8c-connector-frame/result.md": "f976de35b473b77d77813db63590fecd8747df9ac8a6006ab4bea9adc6d63a6a",
+    "research/coord-20260924/row8c-connector-frame/review-luna/review.md": "55fe09faac827f03055f76e3d0f059d1ac21a4e715a9617dc2216f720bc36520",
+    "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/result.md": "884c550906c41d8bf4e43714bb81ef985469257588cf395498756dbe548e500f",
+    "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/review-luna/review.md": "c075928f68240e2dd0b4f5a2437881b3fcea4f4db48885c0724e3c3075889fca",
+    "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/result.md": "f022bbda26ca9dd490e411b996eb7bfbbd7802bc6407543bce90f806d9e2d2b4",
+    "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/review-luna/review.md": "95e4ad2f0282251b270b105941c5e261de04ca7463f352db7c306f4842896da7",
+    "research/coord-20260924/row8c-actual-adapter/proof.md": "b73bff236fad6c62a93b28368d78ee54ba7eb2a7c21c1582d0e7aed609e7a87e",
+    "research/coord-20260924/row8c-actual-adapter/review-luna-low/review.md": "0fc210037311da43f2505cc3accc870965087ab8567ccb7cb41fc56d0be538aa",
+    "research/coord-20260922/bp1-row8c-correction-word/result.md": "3ed472f8689f9fa7626e36aee95dd7c432c9044d87e56772d5ffc8e62ba22f78",
+    "research/coord-20260922/bp1-row8c-correction-word/review-luna-low/review.md": "ea520f698e33ed9518f2a666857f5aca2613ba851fba207ba679f9c681b906cd"
+  },
+  "review_status": "AUTHOR-PROOF; independent review pending",
+  "notes": [
+    "This is a scoped no-go for projection-base-lasso connectors only.",
+    "The source result and all other untracked inputs are pinned by content digest.",
+    "No authoritative theorem status, queue, plan, proof graph, or other worktree file was changed."
+  ]
+}

@@ -91,17 +91,32 @@ nodes:
   sharpness: L2
   wall: unknown
   statement: Construct an actual source-marked full-complement connector action with a valid consumer, or replace that consumer.
-  boundary: The seven-sheet (3)(3)(1) one-cusp family is excluded at scope; arbitrary degrees, types and multiple-cusp fibres remain. The whole package is not a finite classification.
-  next_test: Construct a relative permutation-module or path-groupoid obstruction that charges the action of connector loops on the protected core. Start with an actual based source relation, then test the known six-sheet correction-word control; do not enlarge the seven-sheet census.
+  boundary: The seven-sheet (3)(3)(1) one-cusp family is excluded at scope; arbitrary degrees, types and multiple-cusp fibres remain. Projection-base lassos act trivially in the literal split first-free carrier under its complete active-projection gate, so they cannot charge connector movement. The whole package is not a finite classification.
+  next_test: Freeze an actual based connector word c_j=alpha_j*tau_j^(-1) in the full-J presentation. Reduce it to projection-base lassos and active generic-fibre meridians; if any active meridian remains, test each factor on the inverse-transported protected core A_* or supply a consumer that charges its movement. Do not enlarge the seven-sheet census.
   output: research/coord-20260924/queue/connector
   files:
   - research/coord-20260924/row8c-connector-frame/result.md
   - research/coord-20260924/row8c-connector-frame/review-luna/review.md
   - research/coord-20260924/row8c-connector-orbit-join/degree7-classification/result.md
   - research/coord-20260924/row8c-connector-orbit-join/degree7-classification/review-luna-max/review.md
+  - research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/result.md
+  - research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/freeze.json
+  - research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/review-luna-low/review.md
+  evidence_refs: [ROW8C_PROJECTION_LASSO_NO_GO]
   controls: Conjugating paths are not extra generators. Added loops move the common fixed core and must pay their cost. A groupoid reformulation without a new actual-source relation is just renaming the missing connector.
   consumer: Seek a replacement for the saturated affordable-core consumer; retain all components and the same original action.
   reopen_or_stop: No second packet until an explicit source relation or a new charged invariant distinguishes a previously surviving action.
+- id: ROW8C_PROJECTION_LASSO_NO_GO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Determine whether projection-base lasso connectors can change the source action or transported labels in the literal split first-free row-8c carrier.
+  result: 'Under the complete active-projection gate, every retained base-lasso generator has trivial source image: nonvertical branch/intersection lassos bound high-Y sections in the full complement, and vertical lassos are evaluated by index-one inactive generic primes. Rewhiskering by these loops preserves the based local subgroup and its matching transported label set.'
+  boundary: This retires only projection-base-lasso connectors in the stated carrier and frame. Words containing active generic-fibre meridians remain open; there is no row-8c or JC2 exclusion.
+  next_test: Reduce an actual source-marked connector word in the full-J presentation. If an active-fibre meridian remains, check its action on the inverse-transported protected core or prove a different consumer that charges that movement.
+  review: research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/review-luna-low/review.md
+  files:
+  - research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/result.md
+  - research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/freeze.json
+  - research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/review-luna-low/review.md
 - id: ROW8C_CONTACT
   status: OPEN
   sharpness: L3
@@ -172,8 +187,8 @@ nodes:
   sharpness: L3
   wall: unknown
   statement: Exclude or realize positive gradient-ideal order on a target-polar divisor of an actual Keller source.
-  boundary: The reviewed G10b geometry leaves restriction degrees and cross-branch compatibility unbounded. The concurrent formal scalar/norm control supplies no global normalizer, but shows that membership/norm/scalar equations alone add no restriction. Completion divisors cannot be added as universal normalizer-membership valuations.
-  next_test: Test the relative logarithmic differential lattice of both outputs on one resolved source for a genuine cross-branch extension/saturation constraint, retaining all restriction degrees q_E*d_E. Establish a source-specific comparison with actual missing primes. The relation must distinguish the new formal scalar/norm control as well as rational full-J data; neither determinant equality nor arbitrary completion-valuation membership is new information.
+  boundary: The reviewed G10b geometry leaves restriction degrees and cross-branch compatibility unbounded. The formal scalar/norm control supplies no global normalizer, and completion divisors are not universal normalizer-membership valuations. The reviewed generic-fiber Riemann-Hurwitz identity couples the complete Q-pole set to finite-valued ramification, but its rational full-J control has affine-hole ramification; it gives no actual-source sign restriction.
+  next_test: Use the complete generic-fiber budget to constrain finite-valued dicritical ramification from same-source Jacobian orders and positive-gap polar components, retaining all component genera and restriction degrees. Test a cross-branch differential-lattice constraint against both formal scalar/norm and rational full-J controls; do not treat component totals as independent entries.
   output: research/coord-20260924/queue/ufc
   files:
   - research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/result.md
@@ -188,7 +203,20 @@ nodes:
   consumer: The sign is an intermediate target; UFC_CONSUMPTION still must turn it into a full global contradiction.
   primary_sources: [LW94, BGV11]
   reopen_or_stop: Stop if the proposed lattice relation reduces to the signed G08 identities. Continue only with a new global extension/saturation condition absent from the controls.
-  evidence_refs: [UFC_NORMALIZER_COMPLETION_VALUATION_NOGO]
+  evidence_refs: [UFC_NORMALIZER_COMPLETION_VALUATION_NOGO, UFC_RH_GENERIC_FIBER_BUDGET]
+- id: UFC_RH_GENERIC_FIBER_BUDGET
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Derive the complete Q-pole Riemann-Hurwitz budget on a generic P-fiber of one actual Keller source and test whether the full-J identity alone supplies the boundary conclusion.
+  result: The exact budget (RH-P) ties total finite-valued ramification to the complete Q-pole orders, pole count, and component genera. A rational full-J control satisfies it while ramifying at an affine hole, so the identity alone does not force polynomial-source boundary behavior.
+  boundary: The rational control is not a Keller source. The identity neither bounds all finite-valued boundary ramification nor excludes or realizes positive gradient-ideal order.
+  review: research/coord-20260924/queue/ufc/fiber-rh-budget/review-luna-low/review.md
+  files:
+  - research/coord-20260924/queue/ufc/fiber-rh-budget/result.md
+  - research/coord-20260924/queue/ufc/fiber-rh-budget/candidate.patch
+  - research/coord-20260924/queue/ufc/fiber-rh-budget/freeze.json
+  - research/coord-20260924/queue/ufc/fiber-rh-budget/review-luna/prompt.md
+  - research/coord-20260924/queue/ufc/fiber-rh-budget/review-luna/run.log
+  - research/coord-20260924/queue/ufc/fiber-rh-budget/review-luna-low/review.md
 - id: W16_INTEGRALITY
   status: OPEN
   sharpness: L2
