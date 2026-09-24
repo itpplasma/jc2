@@ -40,7 +40,13 @@ packages:
       review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/review-luna-low/review.md
       evidence_refs: [ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO]
     conductor-contact: Compute conductor corrections for any remaining no-crossing or retained-prime contacts and test their joint compatibility with the complete source divisor.
-    blowdown-invariance: Track the surviving no-crossing and retained/exceptional incidences through every permitted contraction and identify which source condition is invariant.
+    blowdown-invariance:
+      task: The original-coordinate valuation pair classifies actual generic primes as retained or missing and survives blowdowns. The exact criterion is reviewed; continue only with actual place data or a source-valid bound on complete retained-plus-exceptional contact.
+      state: done
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/blowdown-invariance/result-center-invariant-20260924.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/blowdown-invariance/freeze-center-invariant-20260924.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/blowdown-invariance/review-luna/review.md
+      evidence_refs: [ROW8C_M9_SOURCE_CENTER_BLOWDOWN_INVARIANCE]
     realization-certificate:
       task: The reviewed DVR degree formula does not realize curve slots as places or bound μ. Find a source-specific place-identification condition for a residual profile, or give the exact missing input.
       state: narrowed
@@ -152,8 +158,14 @@ packages:
   jobs:
     normalized-fibre: Construct the normalization maps from every component of P=xstar to the actual B-line schemes
       and compute their local multiplicities.
-    vertical-incidence: Determine how vertical fibre components mediate between the two cubic pullbacks and the
-      B primes; retain vertical-only contacts.
+    vertical-incidence:
+      task: The pointwise vertical-only contact trichotomy and degree-2d_V divisor on each nonexceptional vertical prime are reviewed. The actual same-resolution B/V/E incidence table and complete residual sum remain open; compute them with every coefficient and signed term retained.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/review-luna/review.md
+      hostile_control: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/hostile-control/result-20260924.md
+      evidence_refs: [ROW8C_M7_VERTICAL_ONLY_CONTACT_TRICHOTOMY]
     source-ideal: Compare scheme-theoretic pullback and restriction ideals on the full normalizer using exact local
       equations, not equality of their set-theoretic supports.
     branch-correspondence:
@@ -168,8 +180,12 @@ packages:
       result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/intersection-excess/result-20260924.md
       review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/intersection-excess/review-luna-low/review.md
       evidence_refs: [ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION]
-    two-output-coupling: Use the unchanged full Jacobian to couple P-line incidence with Q-residue derivatives beyond
-      the already reviewed one-variable fibre ledger.
+    two-output-coupling:
+      task: The exact split-chart two-prime coefficient gluing is proved and independently reviewed. Do not redo its Laurent expansion; pursue a wider actual-source adapter or the missing source-divisor correspondence that lets the shared coefficients constrain Gamma_3.
+      state: done
+      result: research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md
+      review: research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md
+      evidence_refs: [ROW8C_SPLIT_CHART_TWO_PRIME_GLUING]
     incidence-exhaustion: Prove that the proposed incidence certificate accounts for every component of both cubic
       divisors, or isolate the unaccounted source class.
 - id: joint-divisor-mechanisms
