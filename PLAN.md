@@ -111,9 +111,20 @@ In sole-active projection degree four, a reviewed Hermite theorem
 preserves three isolated `A_(2a_i)` cusp germs and deforms all other
 finite two-branch contacts to nodes when `deg q` is odd and at least
 `2 sum(a_i)+9`. The marked contact quotient is conditional on an
-actual source entering this class. A quartic full-complement common
+actual source entering this class. A general quartic full-complement common
 frame or equivalent FF inequality is still missing, and no surviving
 source passport is certified to meet this degree bound.
+
+For the exact quartic `(4,17)` curve with
+`p=t⁴-2t²` and
+`q=4t¹⁷/17-4t¹⁵/15+4t⁷/7-4t⁵/5`, a fresh review passes
+the full-complement common frame: its `A4+2A2` cusp groups are
+`<g1,g2>`, `<g2,g3>`, `<g3,g4>` in one generating four-meridian
+frame. Every transitive action therefore has nonpositive FF defect,
+excluding this exact curve as complete active Keller support under
+the reviewed source contract. Marked transport also passes for the
+exact `epsilon=1/100` member. Arbitrary `(4,17)` curves and the
+unbounded odd-degree extension remain open.
 
 ## Work backward from the target
 

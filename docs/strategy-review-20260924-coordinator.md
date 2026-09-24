@@ -72,8 +72,14 @@ excluded at its exact hypotheses, so a next R4 attack should either
 derive that admission from the actual five-horizontal source or move
 to another pole partition/quartic cusp equation. The high-degree
 quartic R7 Hermite producer repairs nodal deformation only; prioritize
-its missing full-complement common-frame theorem only if an actual
+its missing general full-complement common-frame theorem only if an actual
 surviving source class meets the degree and cusp hypotheses.
+The exact `(4,17)` `A4+2A2` anchor and its `epsilon=1/100` member now
+have a reviewed full-complement common frame and all-action FF bound.
+This closes those literal active-support curves, not arbitrary quartic
+admission. A next quartic task must prove marked transport over an
+unbounded equisingular class or find a source-compatible positive-defect
+counteraction outside this anchor; do not repeat the exact anchor scan.
 
 The reviewed census-free multi-prime cusp budget now supersedes the
 mixed-index item-2 cases `[3,2]` and `[4,2]` at every degree on the

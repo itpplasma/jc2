@@ -23485,6 +23485,36 @@ nodes:
   - research/coord-20260924/coprime-union-trigonal-exclusion/freeze.json
   - research/coord-20260924/coprime-union-trigonal-exclusion/review-luna-low/review.md
 
+- id: C_20260924_R7_QUARTIC_417_FULL_COMPLEMENT_ANCHOR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/quartic-417-full-complement/review-luna-low/review.md
+  lane: R7-COVERING
+  depends_on:
+  - C_20260924_R7_QUARTIC_HERMITE_NODAL_PRODUCER
+  statement: >-
+    Obtain a single full-complement four-meridian frame for the exact
+    (4,17) A4+2A2 nodal quartic anchor and its epsilon=1/100 member.
+  result: >-
+    Exact collision arithmetic gives twenty nodes. A real corridor and
+    full-complement node relations identify the three cusp groups with
+    consecutive pairs in one generating frame. Every transitive action
+    obeys sum(delta_i)>=mu-w; marked equisingular transport carries
+    the frame to epsilon=1/100. The saturated source defect excludes
+    these literal complete-active-support curves.
+  boundary: >-
+    Arbitrary quartic members, unbounded odd degrees, source admission
+    and unrestricted JC2 remain OPEN. The optional extension.md is
+    unreviewed and outside this node.
+  files:
+  - research/coord-20260924/quartic-417-full-complement/proof.md
+  - research/coord-20260924/quartic-417-full-complement/check.py
+  - research/coord-20260924/quartic-417-full-complement/check.json
+  - research/coord-20260924/quartic-417-full-complement/check_distinct.py
+  - research/coord-20260924/quartic-417-full-complement/distinct-anchor.json
+  - research/coord-20260924/quartic-417-full-complement/candidate.patch
+  - research/coord-20260924/quartic-417-full-complement/freeze.json
+  - research/coord-20260924/quartic-417-full-complement/review-luna-low/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
