@@ -27,7 +27,7 @@ as a predecessor for every other attack.
 | Priority | Exact next producer | Decisive checkpoint |
 |---|---|---|
 | P1 | Classify the next R4 f=2, mu=11, r=5 source fork | Derive the unchanged complete-carrier genus/polar alternatives `(g,k)=(0,4),(1,2)` and test source geometry for both before another passport census |
-| P1 | Reduce same-end or mixed-type multi-active supports | Identify a source-preserving marked transport or direct exclusion outside the reviewed distinct-end same-type R_k reduction; test a smallest surviving complete contact diagram |
+| P1 | Reduce remaining multi-active supports beyond the reviewed distinct-degree trigonal product | Test equal-second-degree, unequal-projection-degree, or shared-end complete diagrams with one marked full-complement action and source-qualified deletion |
 | P1 | Higher projection-degree r>=5 source coverage beyond the reviewed mixed simple-critical frame | Admit a residual actual source to the high-degree carrier, or identify and exclude nonsimple/low-degree or contact-at-fold profiles |
 | Gate | Row-8c all-order support on one completed polynomial pair | Extend the reviewed polar floor to exclude remaining negative-v(xy) primes without an assumed width bound, or prove the needed entire-polynomial width/capacity bound; finite GI jets do not give it |
 | Gate | R6 multi-prime signed filling | First admit a surviving actual-source I>=2 carrier; the Q3, Q4, and two special (4,6) carriers are excluded at their reviewed scopes |
@@ -54,6 +54,14 @@ The reviewed trigonal composition now excludes complete same-type
 `(3,s)` unions under its two-cusp component contract at arbitrary
 finite mutual contacts. Remaining union work needs mixed or coincident
 weighted ends, other component profiles, or higher projection degree.
+A repaired and freshly reviewed cone-product theorem now also handles
+pairwise distinct coprime `(3,s_i)` component degrees. Its first
+local-section argument failed an adversarial review; the final proof
+uses a global zero section and a genuine divisor meridian. Under the
+pinned source contracts it excludes complete two-cusp component unions
+with arbitrary finite mutual contacts. Remaining union work should
+start with equal second degrees, unequal projection degrees or other
+component profiles, not rescan this mixed trigonal class.
 
 On row 8c, defer further abstract normal-closure/linking controls; the
 next action comparison must produce an actual based Q54 correction word

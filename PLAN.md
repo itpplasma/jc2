@@ -213,6 +213,18 @@ at arbitrary finite mutual contacts, including cusp-through-component
 and triple meetings, while retaining the original normalizer and every
 index-one omission. Other component profiles and same-end/mixed-type
 unions remain open.
+A repaired mixed-degree trigonal marked-product theorem has now passed
+fresh Luna review. For distinct coprime `(3,s_i)` components, generic
+transverse unions have one full affine complement product with labelled
+meridians; a global zero section and a genuine divisor-meridian lift
+repair the initial cone-group gap. At arbitrary finite mutual contacts,
+the pinned C126/retained-source transport leaves one active component;
+the reviewed sole-active trigonal consumer excludes complete unions
+whose individual components have the stated two intrinsic isolated
+`A_even` cusps and smooth selfcontacts. Equal second degrees, unequal
+first degrees and other component profiles remain open. The first
+Luna review passed an invalid local-section step, a second caught it,
+and the final fresh review passed the explicit repair.
 
 In sole-active projection degree four, a reviewed Hermite theorem
 preserves three isolated `A_(2a_i)` cusp germs and deforms all other

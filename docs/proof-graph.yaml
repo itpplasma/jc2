@@ -24119,6 +24119,44 @@ nodes:
   files:
   - research/coord-20260924/r4-carrier-closure/review-luna-low.md
 
+- id: C_20260924_MIXED_TRIGONAL_MARKED_PRODUCT_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/mixed-trigonal-union/review-repair-luna-low/review.md
+  lane: COVERING-REDUCIBLE-SUPPORT
+  depends_on:
+  - C_20260921_BRANCH_PRODUCT_RETAINED_TRANSPORT
+  - C_20260924_R7_SOLE_ACTIVE_TRIGONAL_UNIFORM_EXCLUSION
+  - C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE
+  statement: >-
+    Prove a marked full-complement product for generic unions of
+    coprime trigonal components with pairwise distinct second degrees,
+    then exclude the corresponding complete original-source unions
+    with arbitrary finite mutual contacts and two-cusp profiles.
+  result: >-
+    The repaired common degree-three cone proof uses a global zero
+    section, genuine divisor meridian and Schreier kernel; fixed-shape
+    marked infinity transport gives commuting component normal
+    closures and the product deletion map. Under the pinned original
+    C126/retained-source contracts, arbitrary contacts leave one active
+    component, excluded by the reviewed uniform sole-active trigonal
+    theorem. An exact (3,4)/(3,5) full-group certificate corroborates
+    the universal argument.
+  boundary: >-
+    Requires distinct coprime s_i>3, common projection degree three,
+    finite birational A1 components, and the exact source contracts
+    for the Keller consumer. Equal s_i, unequal first degrees,
+    noncoprime types, other profiles, row 8c and JC2 remain open.
+    The initial local-section proof failed adversarial review; only
+    the frozen repaired version has final independent pass.
+  files:
+  - research/coord-20260924/mixed-trigonal-union/proof.md
+  - research/coord-20260924/mixed-trigonal-union/cone-lemma.md
+  - research/coord-20260924/mixed-trigonal-union/check_global.sage
+  - research/coord-20260924/mixed-trigonal-union/global-certificate.txt
+  - research/coord-20260924/mixed-trigonal-union/freeze.json
+  - research/coord-20260924/mixed-trigonal-union/review-luna-low.md
+  - research/coord-20260924/mixed-trigonal-union/review-repair-luna-low/review.md
+
 - id: C_20260924_R4_TWO_CHAIN_PASSPORT_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260924/r4-node-only-mate/review-luna-low/review.md

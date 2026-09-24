@@ -1,0 +1,550 @@
+diff --git a/research/coord-20260924/mixed-trigonal-union/G-cones.sobj b/research/coord-20260924/mixed-trigonal-union/G-cones.sobj
+new file mode 100644
+index 0000000000000000000000000000000000000000..905eaf3b5a69aac80934f776eeba604833021e75
+GIT binary patch
+literal 641
+zcmb=J6C0cvF6<}}^XTNF1sYv$AG_4tgqgWlSImE)yDi)%nZvnCRcGbhPMK5Hb(ueJ
+z@4I=E;k^FuU8`5`TAiN$FGZ?w@5)mf`>c5Hc82T}W_z(BYRRpMU7;&pTSai)^^;h+
+z)6aQl!I}k<x}~=YEA2R#*G8@0I%Vy%J1a$Iy;Qo~_G(f4|H*D%S0~+=+cm{2VyoL~
+zx#N09ty#wk=S<})yOAJboomn*YxZHoZMMfZlAAf-Tzw(B<MoTx->mvBui5^V;mzjB
+z(Fb#4@~+)Zy&BZ5btNy?E-Grx%vs%k-xRdPzPs&UpXgA~P++hwMC*>fsGP<Jhl6FE
+zO&cVqHwUa<)^+FTuclR{!aQnWUXLwQEPNy$9n9)~Y_Zrv$-+y*?{lGyu#9?&rD)Hi
+zmIo?{E{~@?FnQQBbB36DL0CcG1n;ZK7Wz9JPAvb)!qwE>k`!*x=G}C<Ws+NDLF<Gc
+z+f(=#HyJife`a@#RhVVJ_P2u2f?k80tTi#>cNFei*`d0_cSrIr-p$9AZB`bB7xWj@
+z&yJVpXW{4Uw>WLbpXtN7jI*Ej=wloIBG1R24>TXnJlJM&KC;<Xe2>B&lNsk{-~Lgd
+zIzw^KvpH;>_XO@mu~&Yptmyvc_hH_LMsJ%<tYNJ3obyfWxc3R{lS-Xd+_~$7^D&<O
+z4a-0J1}N8<f0da&scYlY!fD-U=XWJcyRgAq;*3GjN%PaLy_StiXJ+quyEAj4W`fg%
+zhHFLhY`@+7vwzAb=M4@SnL1ofhbFxY^76Y;p`q5dHhlNi+^b(V?%j5ClP-her4H6v
+z7cTzzDSrBO#L92heV4h?&VHVef17>Nsb{~we=u5~lhFIY`@`%F^J4y+uKKY4ll|5G
+Gwle`1z(1z|
+
+literal 0
+HcmV?d00001
+
+diff --git a/research/coord-20260924/mixed-trigonal-union/bm-cones.sobj b/research/coord-20260924/mixed-trigonal-union/bm-cones.sobj
+new file mode 100644
+index 00000000..8061bece
+--- /dev/null
++++ b/research/coord-20260924/mixed-trigonal-union/bm-cones.sobj
+@@ -0,0 +1 @@
++xœ“ÙsAÆ7x]EWWÑÕU]`¸¼Ï$ï£½PËJa¤hJ~,¾ûÒÿ·Õ3»`‚øÀVÏ7_ÿº{†ù•ù'Z›íV©ÝýþóG\úÔmv>gô»¬ÊÊê×fg152ŽãÄóÈØ ŒM6¨`³ªØbƒ¶ö°M°0›Ð»µv\ê¬õZíV7û­ù¥µ’.mÌ8ŽSÆÁN‚Ëv]Å.ÁnB.YW°G°—àqªÔ°O°Ÿà'ë:òìsŽ}öØeu{ìó°¦9Úë\‡‡	ÙÊ»Z’í:ŽŽB#Ú_>Ý¬â˜à8¡À!©XÁ	ÁIB‘ÝTªá”à4!â9à"kqÈGhª8èáŒà,áÏFìšÎ´ño0ö–cmgêúçs„ÒÿÖWŽÍÒü)k_ÌÊÓ×ØO(JSzø—Ùûµ*‚*¡6¾–Î”7++)4;ÅIüºà"áÒd¾=3KHµ¼Ë‚+„«£yi/~_Õ¾m”g×|'ð¯	®nLækVÀ£ZÏXîMÁ-ÂíI\ÍùófG²î‹ãXƒ™Þ‹¾¯‡%Á]Â=ÍÓ=û(™ÄºÕk_´Þ«g˜Ê³5TIÏRçîs—÷	Æqµ7K´ïbã¡àáñFFÎTìûžžž­÷…Æ‘Þ¸ñ=¼ ÐÀg{Q·žŽj‡†k_‹*Iv2izªšãöûVu¨ÖKÁ+ÂëñµìX¶×1ÞÞÃÍ×ÿíà†½Þ	Þ>´J¿?ÆÑ
+\ No newline at end of file
+diff --git a/research/coord-20260924/mixed-trigonal-union/check-global.log b/research/coord-20260924/mixed-trigonal-union/check-global.log
+new file mode 100644
+index 00000000..44e379c8
+--- /dev/null
++++ b/research/coord-20260924/mixed-trigonal-union/check-global.log
+@@ -0,0 +1,6 @@
++global strand partitions ((1, 2, 6), (3, 5, 4))
++literal cross commutators [(1, 3), (1, 4), (2, 3), (2, 4), (2, 5), (3, 6), (4, 6), (5, 6)]
++missing commutator follows from relator 9 [4, -5, 1, 5, 2, -4, -3, -2, -1, 3]
++checked commuting-cancellation steps 8
++all nine mixed generators commute in the FULL affine group
++hence component meridian normal closures commute; no noncommuting global action exists
+diff --git a/research/coord-20260924/mixed-trigonal-union/check_global.sage b/research/coord-20260924/mixed-trigonal-union/check_global.sage
+new file mode 100644
+index 00000000..feaa670c
+--- /dev/null
++++ b/research/coord-20260924/mixed-trigonal-union/check_global.sage
+@@ -0,0 +1,42 @@
++from pathlib import Path
++out=Path('research/coord-20260924/mixed-trigonal-union')
++G=load(str(out/'G-cones.sobj')); iso=G.simplification_isomorphism(); H=iso.codomain()
++assert [iso(g).Tietze() for g in G.gens()]==[(i,) for i in range(1,7)]
++bm=load(str(out/'bm-cones.sobj'))
++orbits=PermutationGroup([b.permutation() for b in bm]).orbits()
++assert {frozenset(z) for z in orbits}=={frozenset([1,2,6]),frozenset([3,4,5])}
++rels=[list(r.Tietze()) for r in H.relations()]
++def inverse(w): return [-a for a in reversed(w)]
++def cyclic_versions(w):
++    return [z[i:]+z[:i] for z in (w,inverse(w)) for i in range(len(z))]
++cross={tuple(sorted([i,j])) for i in orbits[0] for j in orbits[1]}
++known=set()
++for i,j in cross:
++    if any([i,j,-i,-j] in cyclic_versions(r) for r in rels): known.add((i,j))
++print('global strand partitions',orbits)
++print('literal cross commutators',sorted(known))
++assert cross-known=={(1,5)}
++def reduce_commuting(word,allow):
++    w=list(word); moves=[]
++    while True:
++        found=False
++        for i,a in enumerate(w):
++            for j in range(i+1,len(w)):
++                if w[j]==-a and all(tuple(sorted([abs(a),abs(c)])) in allow for c in w[i+1:j]):
++                    moves.append((i,j,w[i:j+1])); w=w[:i]+w[i+1:j]+w[j+1:]
++                    found=True;break
++            if found:break
++        if not found:return w,moves
++# This word is a conjugate of the missing cross commutator [x4^-1,x0].
++target=[4,-5,1,5,-1,-4]
++cert=[]
++for n,r in enumerate(rels):
++    remainder,moves=reduce_commuting(r+inverse(target),known)
++    if not remainder: cert.append((n,r,moves))
++assert cert
++print('missing commutator follows from relator',cert[0][0],cert[0][1])
++print('checked commuting-cancellation steps',len(cert[0][2]))
++assert reduce_commuting([1,5,-1,-5],known)[0] # mutant: eight alone do not give ninth
++print('all nine mixed generators commute in the FULL affine group')
++print('hence component meridian normal closures commute; no noncommuting global action exists')
++(out/'global-certificate.txt').write_text(repr({'orbits':orbits,'known':sorted(known),'target':target,'certificate':cert[0]})+'\n')
+diff --git a/research/coord-20260924/mixed-trigonal-union/cone-lemma.md b/research/coord-20260924/mixed-trigonal-union/cone-lemma.md
+new file mode 100644
+index 00000000..04ebe7bf
+--- /dev/null
++++ b/research/coord-20260924/mixed-trigonal-union/cone-lemma.md
+@@ -0,0 +1,145 @@
++# Mixed-exponent trigonal cones
++
++24 September 2026. AUTHOR-PROOF; appendix to proof.md.
++
++## Statement and markings
++
++Let s_1,...,s_k>3 be pairwise distinct and coprime to 3. Consider cones
++K_i={y^3=c_i(x-a_i)^(s_i)}, c_i nonzero, with distinct a_i, generic
++transverse mutual intersections and no triple points. Set L_i=T(3,s_i),
++the individual affine cone complement group. Then the deletion map is
++
++    pi_1(C^2 minus union K_i) -> product_i L_i
++
++an isomorphism. Component meridians lie in their labelled factors.
++This is the mixed-exponent extension of the reviewed r2-r5 cone argument;
++its common covering exponent stays three throughout.
++
++## Connected generic cone stratum
++
++For i!=j, the downstairs graph equation
++c_i(x-a_i)^(s_i)=c_j(x-a_j)^(s_j) has degree max(s_i,s_j).
++For generic parameters it has that many simple roots, away from a_i,a_j.
++Each root lifts to three transverse intersections upstairs. The locus
++of these conditions, distinct a_i and no triple points is Zariski open
++in (C*)^k x Conf_k(C), hence connected when nonempty. It is nonempty:
++for each pair with fixed nonzero c_i,c_j, a multiple root away from the
++apices must satisfy
++
++    s_i/(x-a_i)=s_j/(x-a_j).
++
++This gives one possible x and a nonzero algebraic condition on a_i-a_j;
++generic centres avoid it. Triple conditions are likewise proper, since
++varying the third centre avoids any of finitely many pair intersections.
++
++At projective infinity each branch has primitive orders (s_i-3,s_i).
++Distinct s_i give distinct ratios and pairwise infinity contact
++min(s_j(s_i-3),s_i(s_j-3)); nonzero leading coefficients prevent change.
++The own branch types and all intersections with the infinity line also
++remain fixed. The same quoted labelled equisingular triviality used by
++R_k and Theorem SE makes the full marked complement constant on this
++generic cone stratum, including values with coincident x-coordinates
++of distinct ordinary nodes. No only-affine constancy assertion is used.
++
++## Largest exponent and the common cyclic cover
++
++Order s_1=S>s_2>...>s_k. It suffices to choose a generic point with
++a_1=0,c_1=1 and c_j=epsilon d_j for j>1, epsilon small. Choose the
++nonzero distinct a_j and d_j so the heights e_j=c_j(-a_j)^(s_j) are
++nonzero and pairwise distinct and all lower-cone intersections are good.
++The finite excluded parameter conditions allow such choices.
++
++Put Y=y^3, D={Y=0}, A={Y=x^S} and B_j={Y=c_j(x-a_j)^(s_j)}.
++Let U be the complement of these k+1 graphs. Its x-fibre group surjects
++onto pi_1(U) by monic affine van Kampen. The unramified cubic cover away
++from y=0 is classified by phi, the D-linking number modulo three. Filling
++y=0 gives
++
++    M=ker(Gbar -> Z/3), Gbar=pi_1(U)/<<g^3>>,
++
++where g is a D-meridian. As in the reviewed cyclic-cover proof, the
++normal closure of g^3 in ker(phi) equals that in pi_1(U), because every
++coset representative is a power of g. All other graph meridians have
++phi=0 and lift to the respective cone meridians.
++
++Choose delta>0 so |x|<=delta avoids every lower apex and the lower graphs
++are uniformly close to their distinct heights e_j relative to their gaps.
++Flatten them by B_j,t=(1-t)B_j+t e_j on this strip. They remain mutually
++disjoint and avoid D. Every equation x^S=B_j,t has S simple roots of
++size comparable to |epsilon|^(1/S): Rouche gives S roots, and at those
++roots the derivative Sx^(S-1) dominates B_j,t'=O(epsilon). There are no
++other roots, since s_j<S makes the equation's degree S. Its roots stay
++strictly inside the strip; on the boundary |x|^S dominates |B_j,t|.
++
++Thus the strip complement is identified with that of D,A and the constants
++Y=e_j. It contains a full regular x-fibre, so its group surjects onto
++pi_1(U). The constant-height model has all its x-critical values inside
++the strip and has the same group as
++
++    N={Y!=0,e_2,...,e_k; Y!=x^S}.
++
++Project N to B=C minus {0,e_2,...,e_k}. The fibre is C minus S
++roots of x^S=Y, with group F_S. The global section x=0 avoids every
++removed graph, since Y!=0. It splits the fundamental-group extension
++(the base is aspherical), giving F_S semidirect F_k. Let gamma,h_j be
++the section lifts of standard base generators about 0,e_j. Each h_j
++centralizes F_S: the bundle AND zero section extend over e_j in C*,
++so its based monodromy is the identity. Gamma gives the root rotation.
++
++The section loop gamma is NOT a D-meridian: along x=0, both Y and
++Y-x^S wind once. To keep the branch filling correctly marked, choose a
++genuine positive D-meridian g at a smooth point (x_*,0), x_*!=0, with
++a based access path in N. Choose its projected access path as the stem
++of the base generator about zero. Its projection is that generator,
++so g differs from gamma by a fibre element. Replace gamma by g while
++keeping all h_j. Because the base group is free, these chosen lifts
++again split its extension. Thus
++
++    pi_1(N)=F_S semidirect <g,h_2,...,h_k>, [h_j,F_S]=1.
++
++The action of g differs from the section rotation by an inner
++automorphism of F_S; only invariance of F_S is used below. The strip
++identification preserves D meridians, so the image of this g is precisely
++the D-meridian in U whose cube must be killed. The h_j are the labelled
++B_j meridians: at x=0 they circle e_j, where neither D nor A is present.
++No h_j-h_l commutation is asserted.
++
++## Splitting off the largest component
++
++In Gbar let A_0 be the image of F_S and let B_0 be generated by
++g^m h_j g^(-m), 0<=m<3 and j>1. The preceding surjection makes A_0
++normal in Gbar. For an explicit normality calculation, let
++
++    Q=<g,h_2,...,h_k | g^3=1>=C_3 * F_(k-1).
++
++The kernel of Q -> C_3 sending g to its order-three class and h_j to
++zero has Schreier generators g^m h_j g^(-m), m=0,1,2: the transversal
++is {1,g,g^2}, and the g transitions give only g^3=1. Hence this kernel
++is normal and its image B_0 in Gbar is normalized by g and every h_j.
++Every displayed generator centralizes A_0 since h_j centralizes A_0
++and A_0 is g-invariant. Thus B_0 is normalized by A_0 as well, and is
++normal in Gbar. The images of A_0 and Q generate Gbar, so A_0 B_0 is
++exactly M: the quotient is generated by g of order three, and the
++D-linking map ensures its order remains three. These are exactly the
++meridian normal closures of K_1 and the lower cones, respectively.
++
++Deletion therefore gives M/B_0=L_1 and M/A_0=M_rest. The lower cone
++subunion is in its generic stratum, so induction gives M_rest=product_(j>1)L_j.
++The natural map Phi:M -> L_1 x M_rest is onto and has central kernel
++Z=A_0 intersect B_0. Its map on H_1 is the identity on the k labelled
++component meridians, hence an isomorphism Z^k -> Z^k. The central-extension
++five-term sequence says Z is the cokernel of
++
++    H_2(M) -> H_2(product_i L_i).
++
++Each torus-knot group has H_2=0, so the target is freely generated by
++the pairwise products of meridian classes. A small torus about any mutual
++node of K_i,K_j maps to that generator under the deletion maps and to
++zero in every other factor: the unrelated components miss that local ball.
++Every pair has 3 max(s_i,s_j)>0 nodes. Thus the H_2 map is onto, Z=0,
++and Phi is the required labelled product. This proves the induction.
++
++The surjective strip construction retains the full global group via the
++central-kernel argument. A computation of the strip alone would not prove
++the theorem. Unequal projection exponents would also defeat the initial
++common cyclic cover; that mixed-type boundary is not addressed here.
+diff --git a/research/coord-20260924/mixed-trigonal-union/cones.log b/research/coord-20260924/mixed-trigonal-union/cones.log
+new file mode 100644
+index 00000000..6276bac0
+--- /dev/null
++++ b/research/coord-20260924/mixed-trigonal-union/cones.log
+@@ -0,0 +1,4 @@
++discriminant: (729) * x^8 * (x - 1)^10 * (x^15 - 18*x^14 + 138*x^13 - 606*x^12 + 1755*x^11 - 3639*x^10 + 5704*x^9 - 6804*x^8 + 5595*x^7 - 1780*x^6 - 1983*x^5 + 2352*x^4 - 505*x^3 - 945*x^2 + 735*x + 343)^2
++braid count: 17
++raw group: Finitely presented group < x0, x1, x2, x3, x4, x5 | x3^-1*x0*x3*x0^-1, x4^-1*x1*x4*x1^-1, x2*x5*x2^-1*x5^-1, x0*x2*x0^-1*x2^-1, x5^-1*x3*x5*x3^-1, x2*x1*x2^-1*x1^-1, x3^-1*x1*x3*x1^-1, x5*x4*x5^-1*x4^-1, x0*x1*x5*x0*x5^-1*x1^-1*x0^-1*x5^-1, x3*x4^-1*x0*x1*x4*x3^-1*x2^-1*x1^-1*x0^-1*x2, x4^-1*x1^-1*x3^-1*x2^-1*x1*x3*x2*x3*x4*x2^-1, x2*x3*x4*x3^-1*x2^-1*x4^-1*x3^-1*x2^-1*x3*x4, x2^-1*x1^-1*x0^-1*x5^-1*x1^-1*x0^-1*x1*x5*x0*x1*x2*x5*x1*x5^-1, x1^-1*x2*x0^-1*x1*x3*x4*x3*x4^-1*x3^-1*x2^-1*x1^-1*x0*x1*x5*x1^-1*x0^-1*x1*x2*x3*x4*x3^-1*x4^-1*x3^-1*x2^-1*x1^-1*x0*x1*x5^-1 >
++simplified: Finitely presented group < x0, x1, x2, x3, x4, x5 | x3^-1*x0*x3*x0^-1, x4^-1*x1*x4*x1^-1, x2*x5*x2^-1*x5^-1, x0*x2*x0^-1*x2^-1, x5^-1*x3*x5*x3^-1, x2*x1*x2^-1*x1^-1, x3^-1*x1*x3*x1^-1, x5*x4*x5^-1*x4^-1, x0*x1*x5*x0*x5^-1*x1^-1*x0^-1*x5^-1, x3*x4^-1*x0*x4*x1*x3^-1*x2^-1*x1^-1*x0^-1*x2, x1^-1*x4^-1*x3^-1*x2^-1*x1*x3*x2*x3*x4*x2^-1, x2*x3*x4*x3^-1*x2^-1*x4^-1*x3^-1*x2^-1*x3*x4, x1^-1*x2^-1*x5^-1*x1^-1*x0^-1*x5^-1*x1*x5*x0*x1*x2*x5*x1*x5^-1, x2*x1^-1*x0^-1*x1*x3*x4*x3*x4^-1*x3^-1*x2^-1*x1^-1*x0*x1*x5*x1^-1*x0^-1*x1*x2*x3*x4*x3^-1*x4^-1*x3^-1*x2^-1*x1^-1*x0*x1*x5^-1 >
+diff --git a/research/coord-20260924/mixed-trigonal-union/cones.sage b/research/coord-20260924/mixed-trigonal-union/cones.sage
+new file mode 100644
+index 00000000..5f644875
+--- /dev/null
++++ b/research/coord-20260924/mixed-trigonal-union/cones.sage
+@@ -0,0 +1,18 @@
++from sage.schemes.curves.zariski_vankampen import braid_monodromy,fundamental_group_from_braid_mon
++from pathlib import Path
++out=Path('research/coord-20260924/mixed-trigonal-union')
++R.<x,y>=QQ[]
++f=y^3-x^4
++g=(y-2)^3-(x-1)^5
++R=f.resultant(g,y)
++assert R.degree(x)==15 and R.gcd(R.derivative(x))==1
++assert f(x=1,y=2)!=0 and g(x=0,y=0)!=0
++F=f*g
++print('discriminant:',F.discriminant(y).factor(),flush=True)
++bm=braid_monodromy(F)[0]
++save(bm,str(out/'bm-cones.sobj'))
++print('braid count:',len(bm),flush=True)
++G=fundamental_group_from_braid_mon(bm,projective=False)
++save(G,str(out/'G-cones.sobj'))
++print('raw group:',G,flush=True)
++print('simplified:',G.simplified(),flush=True)
+diff --git a/research/coord-20260924/mixed-trigonal-union/cusp-collision-control.log b/research/coord-20260924/mixed-trigonal-union/cusp-collision-control.log
+new file mode 100644
+index 00000000..d43e3ffa
+--- /dev/null
++++ b/research/coord-20260924/mixed-trigonal-union/cusp-collision-control.log
+@@ -0,0 +1,4 @@
++discriminant: (729) * x^14 * (x - 1)^16 * (x^9 - 15*x^8 + 90*x^7 - 290*x^6 + 600*x^5 - 900*x^4 + 977*x^3 - 804*x^2 + 402*x - 125)^2
++braid count: 11
++raw group: Finitely presented group < x0, x1, x2, x3, x4, x5 | x1*x2*x1^-1*x2^-1, x4^-1*x2*x4*x2^-1, x4^-1*x0*x4*x0^-1, x1*x0*x1^-1*x0^-1, x3*x2*x3^-1*x2^-1, x5^-1*x1*x5*x1^-1, x5*x4*x5^-1*x4^-1, x3*x0^-1*x5^-1*x3^-1*x5*x0, x4^-1*x3^-1*x1^-1*x0^-1*x4^-1*x3*x4*x1*x0*x3, x4^-1*x3^-1*x0*x2*x3*x4*x1*x2^-1*x0^-1*x1^-1, x5^-1*x2^-1*x0^-1*x5^-1*x2^-1*x5*x0*x2*x5*x0, x0^-1*x5*x0*x2*x5*x0*x2^-1*x0^-1*x5^-1*x2^-1, x0*x4^-1*x3^-1*x0^-1*x2*x5*x1^-1*x4^-1*x1*x5^-1*x2^-1*x3*x4*x1 >
++simplified: Finitely presented group < x0, x1, x2, x3, x4, x5 | x1*x2*x1^-1*x2^-1, x4^-1*x2*x4*x2^-1, x4^-1*x0*x4*x0^-1, x1*x0*x1^-1*x0^-1, x3*x2*x3^-1*x2^-1, x5^-1*x1*x5*x1^-1, x5*x4*x5^-1*x4^-1, x3*x0^-1*x5^-1*x3^-1*x5*x0, x4^-1*x3^-1*x0^-1*x1^-1*x4^-1*x3*x4*x1*x0*x3, x4^-1*x3^-1*x0*x3*x2*x4*x1*x2^-1*x0^-1*x1^-1, x5^-1*x0*x2*x5*x0*x2*x0^-1*x5^-1*x2^-1*x0^-1, x2^-1*x0^-1*x5^-1*x2^-1*x0^-1*x2*x5*x0*x2*x5, x4^-1*x5^-1*x3^-1*x5*x2*x5*x1^-1*x4^-1*x1*x5^-1*x2^-1*x3*x4*x1 >
+diff --git a/research/coord-20260924/mixed-trigonal-union/global-certificate.txt b/research/coord-20260924/mixed-trigonal-union/global-certificate.txt
+new file mode 100644
+index 00000000..f34501a1
+--- /dev/null
++++ b/research/coord-20260924/mixed-trigonal-union/global-certificate.txt
+@@ -0,0 +1 @@
++{'orbits': ((1, 2, 6), (3, 5, 4)), 'known': [(1, 3), (1, 4), (2, 3), (2, 4), (2, 5), (3, 6), (4, 6), (5, 6)], 'target': [4, -5, 1, 5, -1, -4], 'certificate': (9, [4, -5, 1, 5, 2, -4, -3, -2, -1, 3], [(4, 7, [2, -4, -3, -2]), (5, 7, [-3, -1, 3]), (4, 6, [-4, -1, 4]), (4, 5, [-1, 1]), (3, 4, [5, -5]), (2, 3, [1, -1]), (1, 2, [-5, 5]), (0, 1, [4, -4])])}
+diff --git a/research/coord-20260924/mixed-trigonal-union/proof.md b/research/coord-20260924/mixed-trigonal-union/proof.md
+new file mode 100644
+index 00000000..efb22cf7
+--- /dev/null
++++ b/research/coord-20260924/mixed-trigonal-union/proof.md
+@@ -0,0 +1,251 @@
++# Mixed-type trigonal unions with distinct second degrees
++
++24 September 2026. AUTHOR-PROOF; fresh independent review required.
++Reader: the research coordinator and independent proof reviewer.
++
++## Exact theorem
++
++Let D_i be finite birational polynomial A1-normalized plane curves in one
++common coordinate frame, with normalization degrees (3,s_i), s_i>3,
++gcd(3,s_i)=1, and pairwise distinct s_i. There are finitely many components.
++
++1. If every mutual point is a transverse intersection of two smooth
++   component branches, away from intrinsic singularities, with no triple
++   points, then the deletion map is an isomorphism
++
++       pi_1(C^2 minus union D_i) -> product_i pi_1(C^2 minus D_i).
++
++   It preserves labelled component meridians. In particular the component
++   meridian normal closures commute in ONE full marked affine complement.
++   This applies to generic translates of every fixed tuple of such curves.
++2. At arbitrary finite mutual contacts, the full reviewed C126 actual-source
++   interface and a complete original Keller divisor yield exactly one
++   active original component, with the action factoring through its
++   original complement on the same sheets. The retained/peripheral data
++   stay in the same original finite normalizer.
++3. Under the reviewed sole-active trigonal source contract, such a complete
++   divisor cannot occur for a noninvertible plane Keller map. The last
++   step consumes the reviewed actual-source admission and exclusion theorem,
++   not a new classification of every degree-three parametrized curve.
++
++There is no bound on the distinct s_i, component number, finite mutual
++contacts, covering degree, prime indices or residue degrees. Equal second
++degrees, unequal first degrees and noncoprime degree pairs are not included.
++The only standard topological import beyond the frozen reviewed proofs is
++their same labelled equisingular triviality theorem for plane curves.
++
++## First global falsifier test
++
++The exact test uses the generic translated cones
++
++    f=y^3-x^4, g=(y-2)^3-(x-1)^5.
++
++Their y-resultant is squarefree of x-degree fifteen and avoids the two
++cusps; all fifteen mutual points are smooth transverse points. Certified
++Sirocco monodromy gives seventeen braids on six strands. The component
++strand orbits are {1,2,6} and {3,4,5}. An exact presentation simplification
++fixes every original fibre generator, so these remain the actual component
++labels in the simplified presentation.
++
++Eight of nine cross-generator commutators are literal relators. In
++one-based generator notation the additional relator is
++
++    x4 x5^-1 x1 x5 x2 x4^-1 x3^-1 x2^-1 x1^-1 x3.
++
++Using only those eight cross commutators, eight explicitly checked
++commuting cancellations identify it with
++
++    x4 (x5^-1 x1 x5 x1^-1) x4^-1.
++
++Thus the ninth cross commutator also vanishes. Every generator of one
++component commutes with every generator of the other in the FULL affine
++group. Their generated subgroups are normal (the other subgroup commutes
++with them), so their meridian normal closures commute. There can be no
++noncommuting global action of this generic example, of any degree.
++
++cones.sage, check_global.sage, their logs and global-certificate.txt give
++the exact polynomials, certified braids, relators, labels and cancellation
++certificate. The certificate check rejects the mutant that asks the eight
++commutators alone to imply the ninth. The initial translation (1,1) was
++rejected as nongeneric: each cusp lies on the other component. Its log is
++retained only as cusp-collision-control.log and is not evidence for the
++generic claim. No finite action search is used as a universal proof.
++
++## Infinity and constant affine intersection counts
++
++In projective coordinates u=x/y, z=1/y at the common infinity point,
++the branch of D_i has primitive leading orders
++
++    ord(u)=s_i-3, ord(z)=s_i,
++
++because the two normalization degrees are coprime. Its intrinsic infinity
++type is the single primitive pair (s_i-3,s_i), allowing a smooth branch
++when s_i-3=1. For i!=j the slopes differ, so leading-order substitution
++gives
++
++    I_infinity(D_i,D_j)
++      = min(s_j(s_i-3),s_i(s_j-3))
++      = s_i s_j - 3 max(s_i,s_j).
++
++Translations preserve the leading coefficients and these unequal orders.
++The same is true of the individual weighted dilations used below, including
++their cone limit. Each intersection with the line at infinity has order
++s_i. Thus every individual infinity branch type, every pairwise contact,
++and every contact with the infinity line is fixed. Plane-curve embedded
++classification and the labelled equisingular triviality already imported
++by Theorem SE give a simultaneous local pair identification at infinity.
++Equivalently, the ordered distinct slopes and primitive pairs give a
++constant simultaneous embedded resolution with labelled infinity strata.
++
++Bezout therefore gives affine pair intersection length 3 max(s_i,s_j),
++constant throughout these families. This is positive. There is no passage
++from finite-goodness alone to infinity constancy; the C186/C187 control
++fails the distinct-slope hypothesis precisely at this calculation.
++
++## Mixed cone product
++
++The complete argument is in cone-lemma.md. Its decisive distinction from
++the earlier unequal-first-degree obstruction is the COMMON cubic cover
++Y=y^3, which turns every cone y^3=c_i(x-a_i)^(s_i) into a graph.
++
++Order the second degrees so S=s_1 is largest. At a generic representative
++make every other coefficient small. On a strip about a_1, all S graph
++intersections with each lower-degree graph cluster near a_1 and stay
++simple. Flatten those lower graphs to distinct constant heights without
++altering the marked strip. The strip contains a whole regular x-fibre,
++so its group surjects onto the full downstairs complement group.
++
++The flattened model has group F_S semidirect F_k over the punctured Y-line.
++The global zero section splits its fibration. Its lifts about nonzero
++heights centralize F_S. Replace its lift about zero by a genuine
++D-meridian g (differing by a fibre element); freeness of the base retains
++the splitting. The zero-section lift itself links A and cannot be used
++for branch filling. Impose g^3=1 and pass to the D-linking kernel.
++The Schreier kernel of C_3 * F_(k-1) -> C_3 gives the lower meridians. The largest cone's normal closure commutes with the combined
++normal closure of all other cones. Filling the largest cone and induction
++give the other factors. The possible remaining kernel is central; the
++five-term homology sequence kills it because all pairwise node tori map
++onto the pairwise meridian generators of H_2(product_i T(3,s_i)).
++
++This proves the deletion-induced cone product for every generic cone
++configuration, including its exact meridian markings. It is not an
++inference from a local tube group or a finite census.
++
++## Fixed shapes to cones in one family
++
++Write the original normalization of D_i as (p_i(t),q_i(t)), with leading
++coefficients alpha_i,beta_i nonzero. Introduce one nonzero parameter epsilon
++and independent translations (a_i,b_i), using the polynomial family
++
++    eta_i,epsilon(t)=(epsilon^3 p_i(t/epsilon)+a_i,
++                     epsilon^(s_i) q_i(t/epsilon)+b_i).
++
++For epsilon!=0, each component individually is the image of its original
++curve under the affine dilation/translation
++(x,y)->(epsilon^3 x+a_i,epsilon^(s_i)y+b_i). This is not asserted to be
++one component-independent target automorphism. It is an explicit family
++of unions in ONE fixed target, whose mutual geometry is checked below.
++
++Every intrinsic singularity of each component preserves its analytic type
++for epsilon!=0. The leading coefficients, infinity types, and pairwise
++infinity contacts are fixed by the preceding calculation. The locus V
++in C* x C^(2k) where mutual intersections are all transverse smooth
++points, with no triples or intrinsic collisions, is Zariski open. It is
++nonempty (as also follows from generic translations). It is connected
++because the parameter space is irreducible. All finite singularity data
++and the complete labelled infinity germ are constant on V. The same
++reviewed equisingular triviality therefore identifies the full complements
++and their labelled meridians on V. In particular every good original
++translated tuple at epsilon=1 has the same marked group as a small-epsilon
++tuple chosen next.
++
++At epsilon=0 the components are cones
++
++    x=alpha_i t^3+a_i, y=beta_i t^(s_i)+b_i.
++
++Choose b_i=0 and generic distinct a_i, so these cones have only transverse
++mutual nodes, no triple points, and no cone passes through another apex.
++The cone lemma allows their fixed nonzero coefficients
++c_i=beta_i^3/alpha_i^(s_i). Take small disjoint weighted balls about the
++apices, using weights (3,s_i) separately in each ball. Only its own cone
++occurs in each ball. Off those balls the small-epsilon union is isotopic
++to the cone union: all smooth pieces and mutual nodes persist, and the
++constant infinity resolution controls the noncompact end. The surviving
++nodes account for all 3 max(s_i,s_j) intersections per pair; none can
++appear elsewhere. Thus sufficiently small nonzero epsilon lies in V.
++
++The inner complement in ball i has the original group G_i. Indeed the
++inverse individual dilation takes that fixed weighted ball to a weighted
++ball of radius tending to infinity in the original component coordinates.
++The leading coprime parametrization gives the same tame torus-knot end
++used in reviewed R_k/Claim R's single-component boundary-surjection step.
++All intrinsic singularities are inside for sufficiently small epsilon,
++and increasing that radius changes no complement group. The boundary
++group is L_i=T(3,s_i), with the reviewed meridian-preserving surjection
++L_i -> G_i. No second global source or simultaneous componentwise
++coordinate change is inferred from these individual identifications.
++
++Van Kampen now glues the inner pieces into the cone exterior. If N_i is
++the kernel of L_i -> G_i, the result is
++
++    G=(product_i L_i)/<<N_i in labelled factor i>>
++      = product_i G_i.
++
++The boundary inclusions are the coordinate inclusions: deleting all other
++cones identifies boundary i with the individual cone group, and kills it
++in every other factor. Thus this is exactly the full marked deletion map
++in claim 1, not only an abstract group isomorphism.
++
++## Arbitrary contacts and the original source
++
++For arbitrary original mutual contacts, use small independent component
++translations into the good locus. The finite construction of the reviewed
++coprime-union-singular-contacts theorem supplies one labelled boundary
++collar at every contact and separate pair maps for all analytic branches,
++including singular branches. Literal translation near each singular germ
++preserves its full knot group; the maps agree on each whole common collar.
++This part requires no equality of second degrees. Replace that theorem's
++distinct weighted-point infinity paragraph by the simultaneous constant
++infinity germ proved above. It supplies the compatible exterior map.
++
++C168--C170 then transport the actual nonabelian action and retained systems
++with identical image H. Original component meridians have unchanged images,
++so their normal closures A_i in H are unchanged. Claim 1 on the perturbed
++union gives pairwise [A_i,A_j]=1 in the original image. Every pair of
++components has a positive finite intersection count. At an original
++meeting, C126 supplies disjoint supports for the two local analytic-branch
++normal images, even at cusps or multiple points. The reviewed one-active
++group argument therefore shows that at most one A_i is nontrivial;
++transitivity on mu>1 sheets gives exactly one. Filling the others factors
++the ORIGINAL action through the surviving original component complement.
++
++The surviving B has normalization projection degree three. The reviewed
++r7-nodal-quotient-gate topology/source theorem explicitly admits every
++actual sole-active degree-three-projection curve: CB supplies two isolated
++A_even cusps and otherwise smooth two-branch contacts in that source
++setting, excluding the other projection-critical alternatives. Inactive
++complete-divisor components, including ones through those cusps, are
++allowed. Its algebraic and topology reviews together give the exclusion.
++The source remains the same Y with U=Et(pi), chi_c(U)=1+u, counting every
++index-one omission. Its positive defect 1+u contradicts the preserved
++trigonal all-action nonpositive defect. No Euler identity is evaluated on
++the translated union or on a new hypothetical source.
++
++## Scope and evidence
++
++This supplies the mixed-type generic-commutation hypothesis (B) beyond
++bb5 Theorem SE; the unequal-slope calculation supplies (A). For more than
++two components the proof uses the full marked product above rather than
++silently applying a two-component theorem. The final source consequence
++requires all the frozen C126/saturation/sole-active admission contracts.
++Without those, claim 1 remains a pure topological product theorem.
++
++The initial genuine global test supports the proof but is not used to
++universalize it. Equal slopes can lose infinity intersections under
++translation (C186/C187); unequal first degrees do not admit Y=y^3 as a
++common graph cover. Neither case is settled. The three-dimensional control
++has a surface branch locus and none of these plane-fibre/source interfaces.
++
++freeze.json pins cone-lemma.md, all programs/data, exact base and patch,
++and the reviewed cone, R_k, SE, contact transport and trigonal source inputs.
++No authoritative files or global goal status are changed by this packet.

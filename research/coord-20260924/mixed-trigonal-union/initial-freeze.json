@@ -1,0 +1,39 @@
+{
+  "base": "c76bcfdf61768dd3c3949064718015ee6571f37d",
+  "candidate_patch_sha256": "ece15eee631ed2a4ac93c1a4f1fe34dde7a6d42798805d40c5b4372228498cfe",
+  "files": {
+    "research/coord-20260924/mixed-trigonal-union/cones.sage": "806d59b99b452e3cc673ed5ead68bbec6140d4af9e3efc0f46c51257f16d2593",
+    "research/coord-20260924/mixed-trigonal-union/bm-cones.sobj": "8fff0d558413ac851f83a3862072b6ac1b0ed1cdcd1f051befc5edad68aab307",
+    "research/coord-20260924/mixed-trigonal-union/G-cones.sobj": "c79fbe2741b683ba3ee59c65e1d1a4d7d2196ee5c1f1deee51872b628753418a",
+    "research/coord-20260924/mixed-trigonal-union/cusp-collision-control.log": "e04e1de1640cef0332c39145cf5260b164d40cf6bfa306715349ae8c9f1d6294",
+    "research/coord-20260924/mixed-trigonal-union/cones.log": "d142fc7eb24c4a75b986808ae9bb68fcf65239d2dc45d806a060a72bc46d6420",
+    "research/coord-20260924/mixed-trigonal-union/check_global.sage": "434c2e403b23ad6028c76dba2c2c04506f429a05a788d8cc3843c1d41b76a10d",
+    "research/coord-20260924/mixed-trigonal-union/check-global.log": "4f62f677143596e6f10634e761330a82c68a154df79ef4b67c1801afafe5930e",
+    "research/coord-20260924/mixed-trigonal-union/global-certificate.txt": "1a211cf90e25c6b082925d5896840e0dbd26f9272861c5a4e6af4d790ff76fe6",
+    "research/coord-20260924/mixed-trigonal-union/cone-lemma.md": "7cb213301dfca9f05d818f9cf0eb57721bac973adb8ed744d663d2761b92c7a9",
+    "research/coord-20260924/mixed-trigonal-union/proof.md": "b1231f98820acb6eba71ae416768ffc28e59dd98cf99efb33638b3a1441f96d0"
+  },
+  "dependencies": {
+    "research/coord-20260922/r2-r5-cone-pair-product/proof.md": "949d0a117ee76db570d9c2382f696cebe29f8dcf7f520e0fc3800bcb8e9a272a",
+    "research/coord-20260922/r2-r5-cone-pair-product/review-opus/review.md": "d778a82be15ff4cdf02da894e3358089b5c34d2a25347b0c760d557daa4946ca",
+    "research/coord-20260922/r1-r4-weighted-product/proof.md": "d3fea6a3a78552900f099fa702ba07c38b69a60fa6877353c010f9f66a3e09b8",
+    "research/coord-20260922/r1-r4-weighted-product/review-opus/review.md": "ce18d0135eb8eb2357af3848efd3bdd8c2145082167e022a15ec6e35a21bdaf8",
+    "research/coord-20260922/r3-r6-union-reduction-k/proof.md": "cb8ed9d98d0b27b4594b96a2c566c7eec2fdd425906da85a70fba2d29959f4f9",
+    "research/coord-20260922/r3-r6-union-reduction-k/review-opus/review.md": "1910ae10fea4fe9f2b62d90db9a0be4e530b9ce80dde7d48999dfa94f3403dc1",
+    "research/coord-20260922/bb5-shared-end-product/proof.md": "a6b1b52332eb03735ba931e817f328b58ef015fb6bc9e5f917e7fdd61461c9c9",
+    "research/coord-20260922/bb5-shared-end-product/review-luna/review.md": "e8d3364212e998ba41c31b3acbe126bf47cf69a6e877cc278d00f78041edf3f8",
+    "research/coord-20260924/coprime-union-singular-contacts/proof.md": "ef5a388b67eb7dd8c0f91b04b1cb3d5c68852d9cf81246ffbb300d9c531e2166",
+    "research/coord-20260924/coprime-union-singular-contacts/review-luna-low/review.md": "a92944d0fdf681226531f91ef9f4ae025345aa1c3501ce04cbc3d4b58b4f0ae6",
+    "research/coord-20260924/r7-nodal-quotient-gate/proof.md": "d1ada349b903a29f4111b323d74453bdce589ec247346c59b9472db91675bb78",
+    "research/coord-20260924/r7-nodal-quotient-gate/review-luna-algebra/review.md": "c0653e1f2c780acca434fa8f47203f4a1535b14157f3e850343dcc5c967701ff",
+    "research/coord-20260924/r7-nodal-quotient-gate/review-luna-topology/review.md": "1da004f9a5a05a3b7b34fb284a607e0a8064d65d33222f5ed407e44574c6db0d",
+    "research/connector-20260923/multi-active-saturation/proof.md": "a69d636543c0633466ed9b95d8bd51c69d27df39edcfd27027b5bdd24766f313",
+    "research/connector-20260923/multi-active-saturation/review-luna/review.md": "164bac83509d7e11aefca123b0bb129ab2603732942ae4e69e8e794132cebe49",
+    "research/frontier-global-20260920/C/126-luna-review-t123-branch-separation.md": "6bfe38cca99e767a51f7e40a375e3cc380ac8a3215eed668cca2c63748389065",
+    "research/frontier-global-20260920/C/168-branch-product-action-retention.md": "36ec1b7ce5fa160c7f6a0a94a2ebeb5a9fd11cbbc4491e4cfc5ca885eec20a4f",
+    "research/frontier-global-20260920/C/169-luna-review-branch-product-local.md": "0dfcaff456748fb88667b0c7808bb983f82b553bbb0e3cc1f42630e5dcdf4585",
+    "research/frontier-global-20260920/C/170-luna-review-branch-product-global.md": "b5c63a51379828cd3623c87731dbe9cfa8029ba51bfb9422bb56bbb432887374",
+    "research/frontier-global-20260920/C/186-cyclic-infinity-contact-control.md": "a56edecedcab4c968ebe1ad3518b5c37e56de2df3a640083fde1f8938694542f",
+    "research/frontier-global-20260920/C/187-luna-review-cyclic-infinity-control.md": "53d9c466771a52bb51272fd92eeab7ece5f97c27390b75bbd071ec757109d4ec"
+  }
+}
