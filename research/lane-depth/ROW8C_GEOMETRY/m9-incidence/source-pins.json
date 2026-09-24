@@ -1,0 +1,62 @@
+{
+  "base_commit": "570518ba1380042ca20d526f0702443abc0bb823",
+  "working_tree_inputs": [
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md",
+      "sha256": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md",
+      "sha256": "12592ab0f2eea378dda86015bbd1acf12527c9358f9a307f4ddebdff99b51d09"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md",
+      "sha256": "75b4d3cc7a36d1c10d8195005ac8c796d3e5dad18afb187f4ef7b61b7c17c174"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md",
+      "sha256": "7690209206a73edf200253b36e617fa55ede6642113298e226571d3079957706"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+      "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md",
+      "sha256": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md",
+      "sha256": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-source-incidence/result.md",
+      "sha256": "a62f3278edfb682f7c6159f02293ab9f88ede70d7f88ee62b01cac5f4983d074"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-source-incidence/review-luna-low/review.md",
+      "sha256": "3beb9ee889646accba85b3a284bb13501e79817de7db1a854b8fc6dc6a03f807"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-prime/result.md",
+      "sha256": "bc5da39bd4487b5191205afa058eb0c1b02129e5298ee37b7025a8afebe8ee30"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-prime/review-luna-max/review.md",
+      "sha256": "955681f170673406261fc392efcb82c27a0038c329706b160585f110e785334f"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/result.md",
+      "sha256": "0e3913c543b49c803995f2d6fad7e5aac260b6000fc08d091a514d72d88c4aec"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/review-luna-low/review.md",
+      "sha256": "227bdb083c7457458e5870731cd22b6883dfcbbf6ec90bfe1847103af00cfb8c"
+    }
+  ],
+  "scope": "m9-incidence package dispatch dossier; hashes pin uncommitted reviewed evidence as present at dispatch"
+}

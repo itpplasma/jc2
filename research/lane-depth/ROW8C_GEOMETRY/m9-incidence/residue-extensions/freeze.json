@@ -1,0 +1,13 @@
+{
+  "package": "M9_RESIDUE_EXTENSIONS",
+  "subclaim": "Classify the two degree-three residue-map slots against the unchanged finite normalizer while retaining marked valuations and complete source-divisor terms.",
+  "base_commit": "570518ba1380042ca20d526f0702443abc0bb823",
+  "result": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result.md",
+  "result_sha256": "a1f89575f4ae09fd4fc228c4ff9eeabe0db2e7b164dc1fea1bcaabd945740fa6",
+  "source_pins": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/source-pins.json",
+  "source_pins_sha256": "d9b320c092269a48b626eaeb1844cea2fa2312dedecb04a0370feec26085812f",
+  "status": "BLOCKED AT ACTUAL-SOURCE INCIDENCE; both slots remain curve-level candidates",
+  "scope": "The exact source evidence snapshots are pinned in source-pins.json. No abstract slot is identified with an actual prime. The same-prime paired-incidence exclusion is used only as a control and is not re-proved.",
+  "first_gap": "Actual generic-DVR prime decomposition above Gamma_3 and complete per-prime, all-root component-incidence data, including signed a_B, residue degrees, retained-source and exceptional terms.",
+  "disposition": "Both slots remain curve-level candidates. The conditional reviewed adapter gives epsilon_B >= 4 and mu >= 24 if two distinct marked degree-three primes exist; there is no admission or upper bound. No m=9 exclusion or JC2 conclusion."
+}
