@@ -1,0 +1,78 @@
+{
+  "package": "W16 positive-M equality first-loss and full-Jacobian exclusion",
+  "status": "AUTHOR-PROOF",
+  "scope_status": "CONDITIONAL",
+  "review_status": "UNREVIEWED",
+  "task_start_base_commit": "608cbe36ec7d0fa6b5958ff065f3b2368058a3eb",
+  "base_note": "The output is additive and owns only this directory. Source inputs are pinned by content hashes because several upstream packets are uncommitted. No PLAN.md, docs/proof-graph.yaml, queue, commit, push, or promotion change is included.",
+  "output": {
+    "result_path": "research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md",
+    "result_sha256": "57e1c3edaf6a8babf6fe0077ba98321183378696f24c378b51a0daa24b272aa7",
+    "candidate_patch_path": "research/coord-20260924/queue/w16/first-loss-membership-coupling/candidate.patch",
+    "candidate_patch_sha256": "30c92e73fc4f0af82ecd99e1c77c819eee87c68f8cd1589dbb8125b955fb6e98",
+    "patch_scope": "Additive result.md only, represented as a diff from /dev/null."
+  },
+  "conditional_claim": {
+    "chart": "Selected q_chart=1, n=3, beta(s)=s carrier S=C[s,t], T=C[u,c], u=1/s, c=s^3*t+s, I=S intersect T.",
+    "branch": "Positive-M lower-bound equality only: p=dh, q=dk, gcd(h,k)=1, h,k>=2, 0<M=deg_s(r)<d, deg_t(Q^h-lambda*P^k)=d(hk-h-k)+1.",
+    "result": "The exact algebraic key-form coefficient system is incompatible, using the first-loss identity and J(P,Q)=kappa. All exact H_j membership rows are recorded but are not needed by the contradiction.",
+    "nonclaims": [
+      "No actual normalizer-chart admission is established.",
+      "No M=0 or strict-degree branch is excluded.",
+      "No transfer to q_chart>1 or literal C[P,Q]-integrality is asserted.",
+      "No unrestricted JC2 conclusion is asserted."
+    ]
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "8fbe9cac3fb4699ab3bbe15bdb517503c95c22c1ee0b0b3a8cb12e5998b00140"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "a2d335202b97e1010a2e91ee60b6c5ab97e284f1282a0c0659b533940cc29396"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/deeper-one-root/result.md",
+      "sha256": "2a453a9565b9e207150efb49e0a3f4559c47134f90091d7956d3bfe91fedf035"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/deeper-one-root/freeze.json",
+      "sha256": "3f1ecce8cfe39d731065fb3c57567d3067de375a7836e5095fd328b3d3c971f3"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/deeper-one-root/review-luna-low/review.md",
+      "sha256": "fecf4eaa62cff189ad0371d2fc0a8b57209976189657c53a484c3d357d34ae00"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/equality-repair-v2/result.md",
+      "sha256": "1e8870d93f1e77ca6bca5623c41a9ebcf39e3522051fe84acc07b88de4784411"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/equality-repair-v2/freeze.json",
+      "sha256": "2a8d372164e19e0feb72cc4a888eccca6e75836ac0d9cba6b0aa80dfc54acc23"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/equality-repair-v2/review-luna-low/review.md",
+      "sha256": "3bfdfef9bb9feba502ce5dc4e96a52fa4921beed587d2b52215d1e7b82deff5c"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/lower-jacobian-membership/result.md",
+      "sha256": "dfcec39b42b61aa98ced7f0f18b6d7b570991726f9525898a58f540b3ac7adbf"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/lower-jacobian-membership/freeze.json",
+      "sha256": "071cf098a50dce978e26b77f5d8f83900c68b56b56267666810e0e94c3e420d0"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/lower-jacobian-membership/review-luna/review.md",
+      "sha256": "14daadbcbaa96027ad15cb47956c1e0f979d44f4b566acb64f4c4de56103dc79"
+    }
+  ],
+  "computation": "No CAS or executable search. The coefficient reduction and special-fibre case split are symbolic; the h=2,k=3,d=1 example is an exact hand-checkable power-identity control, not a Keller pair.",
+  "integration": "No graph or PLAN edit, no promotion, no commit, and no push. An independent proof review is required before any status change."
+}
