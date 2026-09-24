@@ -23710,6 +23710,35 @@ nodes:
   - research/coord-20260924/quartic-other-low-degree/seed-freeze.json
   - research/coord-20260924/quartic-other-low-degree/seed-review-luna-low/review.md
 
+- id: C_20260924_R4_TRIPLE_FIBRE_PASSPORT_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/r4-joint-global-mate/review-v2-luna-low/review.md
+  lane: R4-SAME-SOURCE
+  depends_on:
+  - C_20260924_R4_SIX_SPECIAL_FIBRE_PASSPORTS
+  statement: >-
+    On the exact original-plane R4 mu=11,f=2,r=4 three-polar carrier,
+    exclude the three special-fibre count passports with a
+    seminormal triple-point fibre.
+  result: >-
+    The actual finite-v normalizer is smooth along both complete
+    missing primes by reviewed C3 and ADM contracts. The entire
+    infinity divisor of its finite proper extension is exactly the
+    three smooth polar sections: it is a Cartier inverse image,
+    finite over the base line, and has three generic components.
+    A seminormal triple fibre has embedding dimension three, while
+    a Cartier fibre on this smooth surface has embedding dimension
+    at most two. Hence s=0.
+  boundary: >-
+    The node-only passports (4,0,0,4),(2,1,0,4),(0,2,0,4)
+    remain OPEN. This does not exclude R4, row 8c or JC2.
+  files:
+  - research/coord-20260924/r4-joint-global-mate/proof-v2.md
+  - research/coord-20260924/r4-joint-global-mate/candidate-v2.patch
+  - research/coord-20260924/r4-joint-global-mate/freeze-v2.json
+  - research/coord-20260924/r4-joint-global-mate/review-luna-low/review.md
+  - research/coord-20260924/r4-joint-global-mate/review-v2-luna-low/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

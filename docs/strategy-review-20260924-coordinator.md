@@ -46,9 +46,10 @@ not make the original complement a product and does not exclude the
 surviving active component. For a new union attack, target contacts at
 intrinsic singularities, shared weighted ends, or a source constraint on
 the remaining active factor; first compare the closest marked-transport
-control. On R4, the six reviewed incidence passports make the next test
-the **same global mate** across both degree-four missing curves and all
-special fibres. A generic-fibre-only cover is a falsifier, not a closure.
+control. On R4, reviewed smoothness now removes all three seminormal
+triple-fibre passports. The next test concerns the **same global mate**
+across both degree-four missing curves and the three remaining node-only
+passports. A generic-fibre-only cover is a falsifier, not a closure.
 The reviewed composition with the sole-active trigonal theorem now
 excludes the complete same-type `(3,s)` smooth-contact union under its
 two-cusp/no-triple contract. Remaining union work needs mixed or

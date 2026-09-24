@@ -15,7 +15,7 @@ A reviewed six-sheet group-action control refutes the inference that a correctio
 
 On the literal split first-free original source, a reviewed application now shows that if the two index-three primes have distinct images, their nodal or cuspidal shared-end `(2,3)` cubics cannot exhaust active support. A surviving distinct-image source therefore has a third active component; coincident images also survive. The `(4,6)` root budget exhausts primes only over its specified boundary centre. The Q54 full-link fibre and global active-support accounting remain open.
 
-The reviewed R4 degree-eleven three-polar carrier has exactly six possible special-fibre count passports: `a+2b+2s=4`, where `s` counts omitted seminormal triple-point fibres. This reduces incidence bookkeeping but excludes none of the passports; compatibility with both missing curves and the polynomial mate remains open.
+The reviewed R4 degree-eleven three-polar incidence theorem first gave six special-fibre count passports `a+2b+2s=4`. A new reviewed same-source smoothness argument excludes every `s>0` triple-fibre passport: the entire proper normalizer is smooth, while such a fibre has embedding dimension three. The three node-only passports `(a,b,s,n)=(4,0,0,4),(2,1,0,4),(0,2,0,4)` remain. Compatibility with both missing curves and the polynomial mate is open.
 
 An exact reviewed rational degree-eleven mate realizes the generic R4 pole, critical and cusp-value equations. Its residual image has three punctures in its normalization, violating the required polynomial `A1` missing curve. It is a control against generic-fibre-only closure, not an R4 source.
 

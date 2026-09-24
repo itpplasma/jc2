@@ -8304,3 +8304,16 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   polynomial condition and extension across the special fibres
   ([control](../research/coord-20260924/r4-global-mate/proof.md),
   [review](../research/coord-20260924/r4-global-mate/review-luna-low/review.md)).
+
+- **R4 infinity-boundary exhaustivity is a real proof obligation.**
+  The first smoothness proof inferred global smoothness from the finite-v
+  normalizer and three selected polar sections; an independent review
+  correctly requested proof that those sections exhaust the entire
+  infinity divisor. The repaired proof uses the whole Cartier inverse
+  image under the same finite map: no isolated support, no vertical
+  curve, and exactly three generic horizontal components. Fresh review
+  passes this repair and excludes all `s>0` triple-fibre passports.
+  The remaining node-only passports still need the same global mate
+  ([first review](../research/coord-20260924/r4-joint-global-mate/review-luna-low/review.md),
+  [repaired proof](../research/coord-20260924/r4-joint-global-mate/proof-v2.md),
+  [new review](../research/coord-20260924/r4-joint-global-mate/review-v2-luna-low/review.md)).
