@@ -23541,6 +23541,34 @@ nodes:
   - research/coord-20260924/quartic-unbounded-marked-transport/freeze.json
   - research/coord-20260924/quartic-unbounded-marked-transport/review-luna-low/review.md
 
+- id: C_20260924_R7_QUARTIC_ALL_ODD_SMOOTH_CONTACT_SOURCE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/quartic-all-contact-source/review-luna-low/review.md
+  lane: R7-COVERING
+  depends_on:
+  - C_20260924_R7_QUARTIC_HERMITE_NODAL_PRODUCER
+  - C_20260924_R7_QUARTIC_ALL_ODD_NODAL_MARKED_FRAME
+  statement: >-
+    Exclude an original sole-active degree-(4,s), odd s>=17 Keller
+    source with three simple p-critical points giving isolated
+    A4+2A2 cusps and only smooth two-branch other finite contacts.
+  result: >-
+    A fixed-jet Hermite deformation, also when p-critical values
+    coincide, gives a nodal marked quotient. Original source branch
+    separation kills its added contact commutators. The same action
+    violates the nodal all-action FF inequality and satisfies the
+    strictly positive saturated source defect.
+  boundary: >-
+    Allows inactive decorations but requires the displayed sole-active
+    source admission and cusp profile. Other quartic profiles,
+    multiple-active support, row 8c and JC2 remain OPEN.
+  files:
+  - research/coord-20260924/quartic-all-contact-source/proof.md
+  - research/coord-20260924/quartic-all-contact-source/candidate.patch
+  - research/coord-20260924/quartic-all-contact-source/freeze.json
+  - research/coord-20260924/quartic-all-contact-source/sources.sha256
+  - research/coord-20260924/quartic-all-contact-source/review-luna-low/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

@@ -23,6 +23,8 @@ An exact reviewed `(4,17)` quartic anchor with cusp types `A4+2A2` has one based
 
 The odd-degree extension is now independently reviewed: for every odd `s>=17`, the whole nodal degree-`(4,s)` `A4+2A2` class with three simple critical points has the same marked path frame and cannot be complete active Keller support under the reviewed source contract. Other quartic cusp profiles, lower degrees and arbitrary source admission remain open.
 
+A further reviewed original-source assembly now allows arbitrary smooth two-branch contacts in that sole-active quartic `A4+2A2` class, including repeated projection critical values and inactive complete-divisor decorations. It retains the same original finite normalizer and excludes the admitted class for every odd `s>=17`. Multiple-active supports, other cusp profiles and general row 8c remain open.
+
 A reviewed marked-transport extension removes mutual transversality from the same-type coprime `R_k` source reduction when contacts have two smooth branches, no triple point, and distinct weighted ends. Only one component may be active in the actual source action. This is a reduction, not a union exclusion or a product theorem for the original complement.
 
 Composed with the reviewed sole-active trigonal theorem, that reduction now excludes complete same-type coprime `(3,s)` unions with distinct weighted ends, two isolated `A_even` cusps per component and arbitrary smooth mutual contacts away from intrinsic singularities/triples. The original saturated source and all index-one omissions are retained. Mixed/coincident types and broader reducible supports remain open.

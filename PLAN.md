@@ -135,8 +135,15 @@ four-meridian path in the full complement. Its all-action FF defect is
 nonpositive, excluding such a curve as complete active Keller support
 under the saturated-source contract. The review supplies a short
 regular-diagonal argument needed for openness of the coefficient locus.
-The separate assembly with nonnodal two-branch contacts is under review;
-other cusp profiles and arbitrary quartic source admission remain open.
+The separate assembly with nonnodal two-branch contacts has now passed
+fresh review. On the ORIGINAL sole-active quartic source with the same
+simple-critical `A4+2A2` profile and odd `s>=17`, any other finite
+two-smooth-branch contact deforms to nodes in one marked quotient.
+The source action factors through it, giving a nonpositive FF defect
+against the unchanged positive saturated Euler budget. This excludes
+the entire admitted source subclass, including repeated projection
+critical values and inactive decorations. Other cusp profiles and
+arbitrary quartic source admission remain open.
 
 ## Work backward from the target
 

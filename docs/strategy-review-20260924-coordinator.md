@@ -83,8 +83,10 @@ counteraction outside this anchor; do not repeat the exact anchor scan.
 The marked transport has now been reviewed for every odd degree `s>=17`
 in the nodal `A4+2A2` quartic class. The next useful composition is the
 reviewed Hermite contact-to-node producer on the same original source;
-keep its source admission and saturation interfaces explicit. Once that
-is checked, move quartic work to other cusp profiles or lower degrees.
+that composition has now passed fresh review, including repeated
+critical projection values. Move quartic work to other cusp profiles,
+lower degrees, or multiple-active supports. Do not rescan this closed
+simple-critical odd-degree `A4+2A2` source class.
 
 The reviewed census-free multi-prime cusp budget now supersedes the
 mixed-index item-2 cases `[3,2]` and `[4,2]` at every degree on the

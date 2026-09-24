@@ -1,0 +1,13 @@
+{
+  "base_commit": "a1ddb6b5f19458649f805e5f776c363799fd6e15",
+  "proof_sha256": "ec3c318fbe6d8f4f6a233cbe3a9b3bc06b46e13878fda3567aa2f9a284011b6d",
+  "patch_sha256": "99461a728c2bd444b6186b05a9a36cd465486908f511a170a6535c85df80af5c",
+  "dependencies": {
+    "research/coord-20260924/r7-quartic-hermite-deformation/proof.md": "3993d7a9c0fa7e3bc869d7f52ff1632c97aa1090dd02160a7064900fdeba2241",
+    "research/coord-20260924/r7-quartic-hermite-deformation/review-luna-low/review.md": "7843bcdc762fdc6067dc944484596df5bf4c177f1890f14bbd6eb64803a8ed82",
+    "research/coord-20260924/quartic-unbounded-marked-transport/proof.md": "4ed545d5e4d8f211d1215f11dda039e78a69575196511f69feb28e8cfb07a707",
+    "research/coord-20260924/quartic-unbounded-marked-transport/review-luna-low/review.md": "1c38ca4c4c12cbf4a64f032cad044076e6985b9f28be44d634553d53762e9686",
+    "research/connector-20260923/multi-active-saturation/proof.md": "a69d636543c0633466ed9b95d8bd51c69d27df39edcfd27027b5bdd24766f313",
+    "research/connector-20260923/multi-active-saturation/review-luna/review.md": "164bac83509d7e11aefca123b0bb129ab2603732942ae4e69e8e794132cebe49"
+  }
+}
