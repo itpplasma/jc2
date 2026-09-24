@@ -1,0 +1,35 @@
+{
+  "base_commit": "9cb0cf676775211a0059017a3c33ab6022ecb489",
+  "candidate": "result.md",
+  "candidate_sha256": "f75e9e3cd2379ab22519bd8092433aee2e50f93a42e74c82fc7ea1921dc84f82",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "e2bc84841615a82045ef3349555630739a6459744cb43bdacaffdf8a27cd8b75",
+  "worktree_patch_sha256": "e2bc84841615a82045ef3349555630739a6459744cb43bdacaffdf8a27cd8b75",
+  "patch_files": [
+    "result.md"
+  ],
+  "input_sha256": {
+    "AGENTS.md": "7ffce1c9ffe04025b2f7f1dd338239b4c9f05b1680077370a1d6b9a6f2c7113f",
+    "research/AGENTS.md": "1330ff78c699c7c44eb22091efef9fd9074392179f0f6062ab408fb8c8fc41cd",
+    "docs/frontier-index.md": "f7a3027b610f92de93b9d1f3dfd69a3b5379f762ddc0269df8bc3860ef75cf86",
+    "PLAN.md": "6a5e6cd43a278e565abd119ed37a4768976fbabf44b1f80db0448c2eeef4d4b1",
+    "docs/proof-graph.yaml": "1f5c574f010e1ba80da422a8f59ad8d34e6606719ca64bdb0d35fc728c64c356",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260924/queue/source-normalization/short-words/result.md": "9455f3cfd22595623308d884231443a1d6449b779e09208d24d8a13511ce7c35",
+    "research/coord-20260924/queue/source-normalization/short-words/review-luna/review.md": "99c974f8eb289c4ef23309f8f7878ff86e8da57e8bf9bd0bde79569199da8383",
+    "research/coord-20260924/queue/source-normalization/short-words/freeze.json": "b86064fd90cab07616b98397f4dffaba664aaf623f110bafbf3adeb53a808796",
+    "research/connector-20260924/marked-shear-normal-form/proof.md": "604d7458464c9153faccfdf975bd80f1d80b74c9e517991b41db908f552224ec",
+    "research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md": "00e08ab6b93cdd909a36fa4bd0aceb7356c26408370666c1dc5a2aaccb7fb919",
+    "research/coord-20260924/strategy-execution/G05-full-marked-stabilizer/result.md": "12f33f6e156b31c4f3719837c789bc421a12a778bd077742fad47f69c143ee34",
+    "research/coord-20260924/strategy-execution/G05-full-marked-stabilizer/review-luna-low/review.md": "cedc9d9c0ed7c7a0e727088293b6b7178728c7699ce5eae1eaba4d21e4b96662",
+    "research/coord-20260924/strategy-execution/G05b-two-factor-stabilizer/result.md": "87b47ac90aa973cd3ebc86cfb8d8e8df1eee8f5ea21e62e091484d6b3b73984b",
+    "research/coord-20260924/strategy-execution/G05c-lul-word/result.md": "fd47be22f6cbd96785195757877ea6f31bb464a4f7ee4d490d17d0ac07a0997c"
+  },
+  "scope": "Exact coefficient classification of the four SOURCE_AUTO_SHORT_WORDS_D0 survivor families against the fixed D0/E/M0/M1 residue parameters in the original source coordinates.",
+  "status": "AUTHOR-PROOF; no authoritative state edits",
+  "nonclaims": [
+    "No actual Keller source is constructed or excluded.",
+    "No terminating source normalization or decreasing invariant is proved.",
+    "Additional unlisted coordinate-bound global marks are not asserted preserved."
+  ]
+}

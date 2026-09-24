@@ -23,9 +23,11 @@ actual realization of that diagram by a Keller source remains open.
 Reviewed D0 valuations now exclude every reduced alternating Jung word of
 length at least three from the ordered mark. A coefficient-complete
 classification lists all length-one and length-two survivors in the literal
-D0 chart. The next source-automorphism test is to check those survivors against
-the retained residue, E/M, and other global marks. This remains a D0-only
-result; it gives no full-stabilizer or decreasing-normalization theorem.
+D0 chart. A fresh residue audit shows that the two swapped families fail the
+fixed E/M marks, while the other families survive exactly as upper shears
+x->x+h(y), h(0)=0, on the named D0/E/M residues. This leaves a nontrivial
+coordinate freedom; additional global marks and a decreasing normalization
+remain open.
 
 Luna leads own disjoint output directories in their cards. Finish an already
 running frozen packet before changing allocation. Optional subagents work on
