@@ -1,5 +1,5 @@
 ---
-active: [NORMALIZER_DIVISOR_BRIDGE, ROW8C_CONTACT, W16_INTEGRALITY, UFC_SIGN, ROW8C_CONNECTOR, SOURCE_AUTOMORPHISM, BORISOV_K3_N11_LOCAL_GERM]
+active: [NORMALIZER_DIVISOR_BRIDGE, ROW8C_CONTACT, W16_INTEGRALITY, UFC_SIGN, ROW8C_CONNECTOR, SOURCE_AUTOMORPHISM]
 reserve: [G14_ADMISSION, B0_GLOBAL_SIGN, VALUATIVE_DYNAMICS, POISSON_PAIR, NEWTON_LINK, OPEN_SURFACE]
 checkpoint: 2026-09-27
 ---
@@ -16,9 +16,9 @@ upper-shear result. The full stabilizer and a decreasing all-word invariant
 remain open. G14 and B0 stay gated by genuinely new global input, not more
 pointwise jets/signs. No separate status table is maintained.
 
-The reviewed multiplicity-four K3 packet excludes local N=8,9,10 under a
-conditional complete-diagram entrance; N=11 is the active finite-germ test.
-This does not establish that entrance or a global Keller realization.
+The reviewed multiplicity-four K3 packets exclude local N=7,...,11 under the
+conditional complete-diagram entrance. These are local finite-germ exclusions;
+actual realization of that diagram by a Keller source remains open.
 
 Reviewed D0 valuations now exclude both reduced length-three Jung patterns
 E-A-E and A-E-A from the ordered mark. Longer reduced words remain untested;
