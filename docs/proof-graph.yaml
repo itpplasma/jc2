@@ -603,14 +603,14 @@ nodes:
 - id: SOURCE_AUTOMORPHISM
   status: OPEN
   sharpness: L2
-  boundary: The reviewed upper-shear packet gives a full-J-preserving subgroup normal form and shows raw support width can grow while its displayed finite marked chart jet is retained. Reviewed exact D0 valuations exclude the two length-three patterns and every reduced alternating Jung word of syllable length at least three with affine factors outside S and nonlinear triangular factors. Words of length one or two, the full marked stabilizer, preservation of unrelated global markings, and a terminating all-word reduction remain open.
+  boundary: The reviewed upper-shear packet gives a full-J-preserving subgroup normal form and shows raw support width can grow while its displayed finite marked chart jet is retained. Reviewed exact D0 valuations exclude every reduced alternating Jung word of syllable length at least three with affine factors outside S and nonlinear triangular factors. A coefficient-complete classification now lists all length-one and length-two words satisfying the D0 mark. Preservation of the other global markings by those survivors, the full marked stabilizer, and a terminating all-word reduction remain open.
   statement: Find a legal all-word source normalization with a decreasing invariant and full mark preservation.
-  next_test: Classify the length-one and length-two D0 survivors and test any candidate against the other marked charts and whole-pair constraints. A D0-preserving word is not a full marked-stabilizer theorem, and the subgroup normal form is not a terminating descent.
+  next_test: Test the explicit length-one and length-two D0 survivor families against the retained residue, E/M, and other global marks, then determine whether any survivor supports a legal source normalization with a decreasing invariant. D0 preservation alone is not a full marked-stabilizer theorem, and the subgroup normal form is not a terminating descent.
   files:
   - research/connector-20260924/marked-shear-normal-form/proof.md
   - research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md
   - research/coord-20260924/marked-shear-normal-form/review-luna-max/check_review.py
-  evidence_refs: [SOURCE_MARKED_SHEAR_SUBGROUP, SOURCE_AUTO_AFFINE_FACTOR_D0, SOURCE_AUTO_AFF_TRI_AFF_D0, SOURCE_AUTO_LONGER_WORDS_D0]
+  evidence_refs: [SOURCE_MARKED_SHEAR_SUBGROUP, SOURCE_AUTO_AFFINE_FACTOR_D0, SOURCE_AUTO_AFF_TRI_AFF_D0, SOURCE_AUTO_LONGER_WORDS_D0, SOURCE_AUTO_SHORT_WORDS_D0]
   output: research/coord-20260924/queue/source-normalization
   primary_sources: [STAFFORD_PATTERN]
 - id: SOURCE_AUTO_AFFINE_FACTOR_D0
@@ -650,6 +650,18 @@ nodes:
   - research/coord-20260924/queue/source-normalization/longer-words/candidate.patch
   - research/coord-20260924/queue/source-normalization/longer-words/freeze.json
   - research/coord-20260924/queue/source-normalization/longer-words/review-luna-low-rerun/review.md
+- id: SOURCE_AUTO_SHORT_WORDS_D0
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Classify all reduced Jung words of syllable length at most two that satisfy the ordered D0 valuation mark v(XY)=1 in the literal generic chart.
+  result: The complete survivor list is affine C=0,w=0; affine C!=0,A=0,u=0; triangular beta with c=0; and reduced alpha o beta with outer A=0,u=-Bc. Every reduced beta o alpha word fails, with all coefficients and translations covered.
+  boundary: This is only a D0 valuation classification in the displayed chart. It does not establish the full marked stabilizer, preservation of other global markings, a terminating source normalization, or a JC2 conclusion.
+  next_test: Check the listed survivors against the retained residue, E/M, and other global marks; test whether any can occur in a legal source normalization with a decreasing invariant.
+  review: research/coord-20260924/queue/source-normalization/short-words/review-luna/review.md
+  files:
+  - research/coord-20260924/queue/source-normalization/short-words/result.md
+  - research/coord-20260924/queue/source-normalization/short-words/candidate.patch
+  - research/coord-20260924/queue/source-normalization/short-words/freeze.json
+  - research/coord-20260924/queue/source-normalization/short-words/review-luna/review.md
 - id: SOURCE_MARKED_SHEAR_SUBGROUP
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Prove full-J-preserving upper shears can retain any prescribed finite jet in the displayed first-free boundary chart, inflate coordinate support width, and admit a canonical normal form within a high-shear subgroup.

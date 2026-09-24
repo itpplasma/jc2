@@ -20,9 +20,12 @@ The reviewed multiplicity-four K3 packets exclude local N=7,...,11 under the
 conditional complete-diagram entrance. These are local finite-germ exclusions;
 actual realization of that diagram by a Keller source remains open.
 
-Reviewed D0 valuations now exclude both reduced length-three Jung patterns
-E-A-E and A-E-A from the ordered mark. Longer reduced words remain untested;
-these calculations give no full-stabilizer or decreasing-normalization result.
+Reviewed D0 valuations now exclude every reduced alternating Jung word of
+length at least three from the ordered mark. A coefficient-complete
+classification lists all length-one and length-two survivors in the literal
+D0 chart. The next source-automorphism test is to check those survivors against
+the retained residue, E/M, and other global marks. This remains a D0-only
+result; it gives no full-stabilizer or decreasing-normalization theorem.
 
 Luna leads own disjoint output directories in their cards. Finish an already
 running frozen packet before changing allocation. Optional subagents work on
