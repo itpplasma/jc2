@@ -926,15 +926,26 @@ nodes:
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Determine the leading coefficient and root structure in the positive lower-degree equality case of the selected q=1,n=3,beta=s W16 key-form chart.
   result: For 0<M=deg_s(r)<d and w=dL+1, the exact top ODE has right-side degree M(L+1). Noncancellation gives deg_s(gamma)=ML+1; cancellation is impossible because it would require ML+M/d to be an integer. Root orders then force r=a(s-s0)^M and gamma=b(s-s0)^(ML+1), with b=C*a^L/(M-d). The next Jacobian coefficients force b_(q-1)(s0)=0 when h=2 or a_(p-1)(s0)=0 when k=2; exact I-membership supplies the three recorded degree bounds.
-  boundary: Conditional on the selected q=1,n=3,beta=s chart and exact coefficient/Jacobian and I-membership premises. A first Luna Low review used d(L+1) instead of M(L+1) for the right-side degree; a fresh independent Luna Max audit reconstructed the equation and confirms the author's degree step. The first review is retained for provenance. This yields necessary conditions only, not an exclusion or full pair.
+  boundary: >-
+    Conditional on the selected q=1,n=3,beta=s chart and exact
+    coefficient/Jacobian and I-membership premises. A first Luna Low review
+    used d(L+1) instead of M(L+1) for the right-side degree; fresh independent
+    Luna Max and Luna Low audits reconstructed the equation and confirm the
+    corrected degree step, next-coefficient formulas, and first membership
+    rows. The earlier review is retained for provenance. This yields necessary
+    conditions only, not an exclusion or full pair.
   next_test: Combine the one-root leading form and coefficient/membership restrictions with the remaining full Jacobian and lower I-membership equations.
-  review: research/coord-20260924/queue/w16/equality-dispute/review.md
+  review: research/coord-20260924/queue/w16/equality-repair-v2/review-luna-low/review.md
   evidence_refs: [W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT]
   files:
   - research/coord-20260924/queue/w16/equality-residual/result.md
   - research/coord-20260924/queue/w16/equality-residual/freeze.json
   - research/coord-20260924/queue/w16/equality-residual/review-luna-low/review.md
   - research/coord-20260924/queue/w16/equality-dispute/review.md
+  - research/coord-20260924/queue/w16/equality-repair-v2/result.md
+  - research/coord-20260924/queue/w16/equality-repair-v2/candidate.patch
+  - research/coord-20260924/queue/w16/equality-repair-v2/freeze.json
+  - research/coord-20260924/queue/w16/equality-repair-v2/review-luna-low/review.md
 - id: W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Couple the first two lower Jacobian coefficient equations to the first three exact I-membership rows in the equality branch of the selected q=1,n=3,beta=s chart.

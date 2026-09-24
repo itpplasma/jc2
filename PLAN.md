@@ -47,9 +47,13 @@ lower-bound equality when deg_s(r)=d. In the remaining equality cases, a
 reviewed fragment packet derives the first two lower Jacobian equations and
 the first three exact I-membership rows. Leading-term triples satisfy that
 fragment in both M=0 and the positive one-root case, but fail the full
-W=Q^h-lambda*P^k identity. The next useful step is to couple its first
-nonzero coefficient to deeper terms and the remaining membership rows; no
-full source-pair branch is excluded.
+W=Q^h-lambda*P^k identity. A fresh audit of the positive-M equality packet
+confirms that, for 0<M=deg_s(r)<d and w=dL+1, the exact ODE forces one root
+of r and gamma=b(s-s0)^(ML+1); the evaluated next Jacobian equations add a
+vanishing only in the h=2 or k=2 branch, compatible with the first membership
+rows. The next useful step is to couple the first nonzero coefficient to
+deeper terms and every remaining membership row; no full source-pair branch
+is excluded.
 
 For m=9, reviewed source-tree work rules out the exact paired M0/M1 rows on a
 single normalizer prime. The complete equation-level split ledger on two

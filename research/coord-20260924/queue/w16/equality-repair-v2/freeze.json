@@ -1,0 +1,121 @@
+{
+  "package": "W16 lower-degree equality residual: degree audit v2",
+  "status": "AUTHOR-PROOF",
+  "review_status": "UNREVIEWED",
+  "task_start_head": "fe54e21dc6a116586c2bb6ea8b8cf4fd8297f2a0",
+  "frozen_base_commit": "733be57f024a94464cfcf21366844389c7731b77",
+  "base_note": "The task began at fe54e21d. While this additive packet was prepared, another process advanced main to 733be57f. The packet is a new path and applies on that current base. No PLAN.md or proof-graph.yaml edit was made by this task. Shared proof-graph worktree edits were left untouched.",
+  "output": {
+    "result_path": "research/coord-20260924/queue/w16/equality-repair-v2/result.md",
+    "result_sha256": "1e8870d93f1e77ca6bca5623c41a9ebcf39e3522051fe84acc07b88de4784411",
+    "candidate_patch_path": "research/coord-20260924/queue/w16/equality-repair-v2/candidate.patch",
+    "candidate_patch_sha256": "3d055888c3c86485dda779d489a03c51aa9f39a1985e053a95c90c20596c322c",
+    "patch_scope": "New result.md only, represented as a diff from /dev/null."
+  },
+  "task_start_worktree_hashes": {
+    "PLAN.md": "e22009def7a8ab7c34312c397757043bf629544f368b2d73fb7cf32ee7b51907",
+    "docs/proof-graph.yaml": "d333ef8dff03a2c2f56a763f519884b53bbc5f81433f375592d476f4a8b215c8"
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "revision": "working tree",
+      "sha256": "7ffce1c9ffe04025b2f7f1dd338239b4c9f05b1680077370a1d6b9a6f2c7113f"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "revision": "working tree",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "docs/agent/queue-lifecycle.md",
+      "revision": "working tree",
+      "sha256": "8532bcd31eb7908cfcb87ef3fcc57677a410c56c11b0657d444de516dc2dc911"
+    },
+    {
+      "path": "docs/agent/review-and-evidence.md",
+      "revision": "working tree",
+      "sha256": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3"
+    },
+    {
+      "path": "docs/agent/repo-safety.md",
+      "revision": "working tree",
+      "sha256": "72c2edd49416b76f4e9ac477b2a8d3c17596ff11ed6be208abea59fe9b4e4d3e"
+    },
+    {
+      "path": "docs/agent/blocker-sharpness.md",
+      "revision": "working tree",
+      "sha256": "916f012e753ee987ab3ecf20bfabe9a9a02592d14b18573875b958a63ee4ee48"
+    },
+    {
+      "path": "PLAN.md",
+      "revision": "working tree at task start",
+      "sha256": "e22009def7a8ab7c34312c397757043bf629544f368b2d73fb7cf32ee7b51907"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "revision": "working tree at task start",
+      "sha256": "d333ef8dff03a2c2f56a763f519884b53bbc5f81433f375592d476f4a8b215c8"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/equality-residual/result.md",
+      "revision": "working tree input",
+      "sha256": "d42ccf554c2363afaa1af789e5bdeded7324a4d43fdcea4f79f606481cb1fc1c"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/equality-residual/freeze.json",
+      "revision": "working tree input",
+      "sha256": "dd528d4667475462e74c90126cc182a87b3ef078a84c0530ac66767c14827e95"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/equality-residual/review-luna-low/review.md",
+      "revision": "working tree input",
+      "sha256": "940a57c2fcee88e7c3f8fbe1169b6372dad610da383ff1e14472c1db55e337f5"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/result.md",
+      "revision": "working tree input",
+      "sha256": "62b0da392f4bcbbdea0b0a74bc5f8413db60b1019824e7f3a9edf3b998a6fc05"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/review-luna/review.md",
+      "revision": "working tree input",
+      "sha256": "4df5b6a8651b3d32ec957a2ab3fff6c1570b412ea3a1f4dffc944465cdaa9479"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/freeze.json",
+      "revision": "working tree input",
+      "sha256": "51bf22899ed32fe105dc05eda682750f24aeefb2927204dc6517f9cbd413fdb3"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md",
+      "revision": "working tree input",
+      "sha256": "8c0bd9b2ac71daa677ce292d4cc4dab3d34b55d2ff7085b4d0bda58a7f442626"
+    }
+  ],
+  "exact_result": "The frozen ODE has RHS degree M(L+1), where M=deg_s(r). Its noncancelling top coefficient forces N=deg_s(gamma)=ML+1; cancellation would force the noninteger N=ML+M/d for 0<M<d. Local root orders are m_i L+1, so the degree equality forces exactly one distinct root of r and gives r=a(s-s0)^M, gamma=b(s-s0)^(ML+1), b=C*a^L/(M-d). The first lower Jacobian coefficient forces b_(q-1)(s0)=0 if h=2, or a_(p-1)(s0)=0 if k=2. The first exact I-membership equation gives the stated 3D-3 degree bounds. These conditions are compatible and do not resolve the remaining coefficient system.",
+  "first_gap": "Combine the remaining full Jacobian coefficient equations with all lower H_j membership equations in the one-root case. For h,k>=3, identify the first lower equation that remains effective; in the degree-two branches, determine whether the forced vanishing interacts with a later H_j constraint.",
+  "control": "For r=s^M and gamma=C/(M-d)*s^(ML+1), the top ODE holds exactly. The individual leading coefficient terms have source degrees below their t-degrees and belong to I. This is top-coefficient control only, not a full P,Q pair.",
+  "review_status_note": "The prior Luna Low review has hash 940a57c2... and was checked. Its degree comparison assigns the RHS degree d(L+1), but the exact frozen ODE has RHS C*r^(L+1) of degree M(L+1). The v2 proof remains AUTHOR-PROOF and needs a fresh independent review; no review run is claimed.",
+  "sharpness_handoff": {
+    "overall_before": "L2: W16 global exact missing mechanism",
+    "overall_after": "L2: the lower-coefficient and all-membership system remains open globally",
+    "package_local_gain": "The positive-M lower-floor equality slice is rigidified to the explicit one-root leading data (3) in result.md.",
+    "wall": "unknown",
+    "next_test": "Eliminate or realize the one-root coefficient system using the remaining Jacobian and H_j equations."
+  },
+  "nonclaims": [
+    "No full source pair or contradiction is obtained.",
+    "No actual normalizer admission, q>1 transfer, literal integrality, or unrestricted JC2 conclusion is asserted.",
+    "No PLAN.md or docs/proof-graph.yaml change, commit, or push was made by this task.",
+    "The shared proof-graph worktree changes were preserved untouched."
+  ],
+  "computation": "No search or computation; exact coefficient and degree calculations only.",
+  "concurrent_shared_state_note": {
+    "task_start_head": "fe54e21dc6a116586c2bb6ea8b8cf4fd8297f2a0",
+    "later_head": "733be57f024a94464cfcf21366844389c7731b77",
+    "later_commit_scope": "Recorded the reviewed W16 strict residual characterization and updated proof-graph.yaml.",
+    "later_proof_graph_worktree_sha256": "49c9be491f6d562bdbc1f084b2783583c34d03368f029c33321c84ce79004e3c",
+    "observation": "The proof graph showed shared worktree changes during the final check. This packet made no changes to it."
+  }
+}
