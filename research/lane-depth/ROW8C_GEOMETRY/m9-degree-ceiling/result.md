@@ -1,10 +1,13 @@
-# m=9 source degree ceiling: equation-level obstruction
+# m=9 source degree ceiling: scoped no-go for current estimates
 
-24 September 2026. **NARROWED; equation-level control, not a source refutation.**
-The reviewed source identities give the conditional lower cost
-\(\mu\ge24\) for two realized marked degree-three primes. They do not give
-an upper bound \(\mu<24\), because they contain no bounded source-wide
-capacity for the full generic-DVR sum.
+24 September 2026. **NARROWED; no source refutation.** The reviewed
+prime-admission result forbids the exact finite marked crossings of two
+distinct actual missing primes. The recorded \(\mu\ge24\) calculation is
+therefore only a conditional ledger cost, not an active antecedent for that
+actual-missing-prime profile. This package tests remaining no-crossing or
+other actual profiles. The listed equations and tested intersection
+identities supply no bounded right side; they do not establish a
+source-realized family with unbounded \(\mu\).
 
 ## Exact scope and inputs
 
@@ -33,10 +36,13 @@ The exact identities used here are:
   history gives \(r_B\ge3\), hence \(\epsilon_B\ge4\).
 
 These statements are independently reviewed with the scopes in the pinned
-files. They imply the accepted conditional result: if the two distinct
-degree-three curve slots are realized by actual primes with the specified
-marked incidences, their two DVR summands are at least \(3\cdot4\) each,
-so \(\mu\ge24\). This is a lower bound, not a ceiling.
+files. If the two distinct degree-three slots were realized by actual primes
+with the specified marked incidences, their two DVR summands would be at
+least \(3\cdot4\) each, so \(\mu\ge24\). The reviewed separation
+result rules out that finite-crossing antecedent when both primes are
+distinct and actually missing. It does not rule out retained-prime contacts,
+abstract curve slots, or other no-crossing actual profiles. Thus 24 is not
+an actual-source lower bound for the remaining profiles.
 
 ## Why the listed equations do not yield a ceiling
 
@@ -65,11 +71,13 @@ source-capacity audit is preserved at `source-capacity/result.md`.
 
 The closest hostile controls sharpen the boundary of this conclusion. The
 degree-three split ledger passes all displayed curve equations but does not
-realize primes. The source-tree control permits two private marked branches
-and only forbids putting both marks on one prime. The source-boundary adapter
-raises each actual marked prime's cost to \(\epsilon_B\delta_B\ge12\),
-but adds no upper estimate. The target-only rational-map control likewise
-cannot be promoted to a source.
+realize primes. The source-tree control permits private marked branches; the
+later actual-prime separation forbids the specified finite crossing for
+distinct actual missing primes. Neither result classifies retained or
+exceptional profiles. The source-boundary adapter gives the conditional
+coefficient cost \(\epsilon_B\delta_B\ge12\) for an actual missing prime
+with a named incidence, but no upper estimate. The target-only rational-map
+control likewise cannot be promoted to a source.
 
 The distinct projective end-degree check gives a source-level identity on a
 generic smooth elliptic member \(E_c=(H=c)\) of the target pencil. If
@@ -81,35 +89,53 @@ component count \(n_c\), and all removed ends \(r_c\), then
 \(4\sum_{w\mid v_3}(\epsilon_w-1)\delta_w\) to the compactified curve
 ramification. If both distinct marked degree-three primes are actual, this
 conditional contribution is at least
-\(4\cdot2\cdot3\cdot(4-1)=72\); it is still only a lower cost. The other
-components of \(D\), all source genera, and all boundary and infinity ends
-remain uncontrolled. The projective projection formula gives
+\(4\cdot2\cdot3\cdot(4-1)=72\) if both incidences occur on actual
+primes satisfying the coefficient bound. For two distinct actual missing
+primes, the required finite crossings are forbidden; retained-prime contacts
+remain a separate unresolved profile. In either case this ramification term
+is only a lower cost. The other components of \(D\), all source genera, and
+all boundary and infinity ends remain uncontrolled. The projective projection formula gives
 \(A^2=\mu\) and \(A\cdot\phi^*\bar\Gamma_3=3\mu\), which restates the
-same degree sum without a bounded right side. Full derivation and scope are
-in `end-degree/result.md`.
+same degree sum without a bounded right side. Componentwise Riemann–Hurwitz
+on that actual pencil restriction sums exactly to the same genus/end
+identity; it does not bound the other horizontal components or infinity
+fiber (`elliptic-fibre/result.md`). The ample-divisor test gives only
+\(\mu=A^2\le(A\cdot H)^2/H^2\) for an ample source divisor \(H\), and
+\(A\cdot H\) is uncontrolled by the pinned data (`relative-ample/result.md`).
+The complete finite-root sheet identity further shows that, for each
+actual missing \(B\mid\Gamma_3\), separation forces its four finite
+contacts per residue sheet to come from retained or exceptional divisors:
+\(4\delta_B=T^{\rm ret}_{i,B}+T^{\rm exc}_{i,B}\). For retained primes,
+the possible \(M_i\)-contact remains in the full sum. No independent bound
+on the complete weighted contact capacity is known; see
+`sheet-budget/result.md`.
 
 ## First gap and required extra invariant
 
 No actual-source upper inequality for
 \(\sum_{B\mid\Gamma_3}(r_B+1)\delta_B\) has been derived. A valid
-\(\mu<24\) ceiling needs an independent, source-wide capacity theorem for
-the complete generic-DVR decomposition: it must bound the weighted
-divisorial Jacobian orders across every prime over \(\Gamma_3\), including
-unmarked primes and all remaining divisor terms, by a fixed number below 24.
-One possible form would be a proved global intersection/pushforward bound
-for the full boundary Jacobian divisor against the complete pullback of a
-transverse target divisor. Such a bound must come from the same polynomial
-source and completion; it cannot be replaced by curve RH or target degree.
+\(\mu<24\) ceiling for the remaining profiles needs an independent,
+source-wide capacity theorem for the complete generic-DVR decomposition.
+Equivalently, one must bound the full weighted finite-root contact capacity
+in `sheet-budget/result.md`, including retained primes and every exceptional
+correction, or prove a uniform bound for \(A\cdot H\) against a specified
+ample class. Such a bound must come from the same polynomial source and
+completion; it cannot be replaced by curve RH or target degree.
 
-**MODE / RESULT:** FALSIFY / the listed equations alone leave the total
-degree sum unbounded at equation level; no actual-source ceiling or
-counterexample is established.
+**MODE / RESULT:** FALSIFY / the listed equations and tested intersection
+identities do not imply a bounded \(\mu\) at equation level. This is not an
+actual-source unbounded family or a source refutation.
 
-**FIRST GAP:** an actual-source, source-wide bound on the weighted
-divisorial Jacobian capacity for all primes over \(\Gamma_3\).
+**FIRST GAP:** an actual-source, source-wide bound on the complete weighted
+contact/Jacobian capacity for every prime over \(\Gamma_3\), including
+retained and missing primes and exceptional corrections. The exact
+finite-crossing antecedent for two distinct actual missing primes is
+excluded and cannot supply that bound.
 
-**SURVIVING CONDITIONAL:** two distinct actual marked degree-three primes
-force \(\mu\ge24\).
+**HISTORICAL CONDITIONAL ONLY:** imposing both specified finite marked
+incidences on two distinct actual missing primes costs \(\mu\ge24\), but
+reviewed separation excludes that antecedent. No \(\mu\ge24\) claim is
+made for remaining profiles.
 
 **NON-CLAIMS:** no source realization of the curve ledger, no actual-source
 unbounded family, no \(\mu<24\) estimate, no m=9 exclusion, and no JC2

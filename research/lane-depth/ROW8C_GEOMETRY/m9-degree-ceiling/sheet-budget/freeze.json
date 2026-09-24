@@ -1,0 +1,40 @@
+{
+  "package": "ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget",
+  "base_commit": "1ff40d382b9ffa295d94fac0f0531bd9b5b7d024",
+  "candidate": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/result.md",
+  "candidate_sha256": "716060d2300b1ec2e8556ee5c3a6facd7949fd8a8d67b6ec6df02a9e64bd093c",
+  "candidate_patch_sha256": "e42a93619eb415559bef3b27e8f1f00ddc7c663ff688c1fdf96ce5e7ff1a364e",
+  "queue_worktree_patch_sha256": "391c950f52d3b2f0a3a79eaa71ec7bacf70edec590797ec5f5cfbc5fb228a06d",
+  "inputs": [
+    {
+      "path": "docs/queue/row8c-geometry.yaml",
+      "sha256": "41fc0ccdf26f2f7328bb9d156c76f618cb6a89be8968df0f60f1d5f1a027eeef"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md",
+      "sha256": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/freeze.json",
+      "sha256": "76ca4d22940eb6e51fc806e5f130ad89ed661f1479805135b40eb71735693e33"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md",
+      "sha256": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-pins.json",
+      "sha256": "f05ee9444c35b3a0768d8b9614cde0f270107d573317690c70c8b657733c4ed2"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/result.md",
+      "sha256": "7f5abb82833145cdd05c662726f5191bd4f57ac94bad90f926e31ae4525f8ee1"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/result.md",
+      "sha256": "3a4c9c866c67fc5eb8da237986f68ac5d890ed5eda9b74e90c865c2530183a3e"
+    }
+  ],
+  "question": "Derive a complete-sheet identity across all actual primes over Gamma3, retain all source-divisor corrections, and identify the exact unbounded term after applying the reviewed missing-prime no-crossing result.",
+  "result_sha256": "716060d2300b1ec2e8556ee5c3a6facd7949fd8a8d67b6ec6df02a9e64bd093c"
+}

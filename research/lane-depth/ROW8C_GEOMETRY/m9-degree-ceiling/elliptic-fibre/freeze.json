@@ -1,0 +1,51 @@
+{
+  "package": "ROW8C_GEOMETRY/m9-degree-ceiling/elliptic-fibre",
+  "base_commit": "1ff40d382b9ffa295d94fac0f0531bd9b5b7d024",
+  "inputs": [
+    {
+      "path": "docs/queue/row8c-geometry.yaml",
+      "sha256": "41fc0ccdf26f2f7328bb9d156c76f618cb6a89be8968df0f60f1d5f1a027eeef"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md",
+      "sha256": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md",
+      "sha256": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-pins.json",
+      "sha256": "f05ee9444c35b3a0768d8b9614cde0f270107d573317690c70c8b657733c4ed2"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/result.md",
+      "sha256": "3a4c9c866c67fc5eb8da237986f68ac5d890ed5eda9b74e90c865c2530183a3e"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/freeze.json",
+      "sha256": "753355721257ad30c8df1499cd283c5485c355cf8ab695a16dac0589353b2ebe"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md",
+      "sha256": "125db6cc2ec6e621db9bf10560aa71fdf3f0d719bf1d6554f444ecd30b9e4f66"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md",
+      "sha256": "62c8c6a198ae2c2e3c0a063fa1db82c8207956b8211f6db71ac70f7a4823b9e8"
+    }
+  ],
+  "question": "For a smooth member of the m=9 cubic pencil, compute the complete degree and ramification constraints from its actual finite source cover, retaining all roots, primes, residual terms, and ends; seek an upper bound below 24 or identify the unbounded term.",
+  "candidate": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/elliptic-fibre/result.md",
+  "candidate_sha256": "26b554dca3b518b8bce01b40a0321610444c9bdb2f6f81feedcfc8a1944420b7",
+  "candidate_patch_sha256": "8cb373671406fe78b6497618191ce82c4c1d404c3ff3e4e15590a417df2fdbab",
+  "disposition": "NO NEW CEILING; componentwise Riemann-Hurwitz sums exactly to the existing end-degree identity, with conditional marked ramification only a lower bound.",
+  "input_patches": [
+    {
+      "path": "docs/queue/row8c-geometry.yaml",
+      "base_commit": "1ff40d382b9ffa295d94fac0f0531bd9b5b7d024",
+      "sha256": "391c950f52d3b2f0a3a79eaa71ec7bacf70edec590797ec5f5cfbc5fb228a06d"
+    }
+  ],
+  "result_sha256": "26b554dca3b518b8bce01b40a0321610444c9bdb2f6f81feedcfc8a1944420b7"
+}
