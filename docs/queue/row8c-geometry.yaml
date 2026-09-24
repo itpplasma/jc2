@@ -56,7 +56,14 @@ packages:
       result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/after-separation-20260924.md
       review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/review-luna-low/review.md
       evidence_refs: [ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO]
-    conductor-contact: Compute conductor corrections for any remaining no-crossing or retained-prime contacts and test their joint compatibility with the complete source divisor.
+    conductor-contact:
+      task: Compute conductor corrections for any remaining no-crossing or retained-prime contacts and test their joint compatibility with the complete source divisor.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/continuation-20260925.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/continuation-freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/review-luna-low/review.md
+      evidence_refs: [ROW8C_M9_MARKED_CONDUCTOR_ZERO]
+      next_test: Identify the actual retained primes carrying the marked roots, their complete residue maps and rootwise component incidences; the curve-level same-prime and split-prime controls both survive.
     blowdown-invariance:
       task: The original-coordinate valuation pair classifies actual generic primes as retained or missing and survives blowdowns. The exact criterion is reviewed; continue only with actual place data or a source-valid bound on complete retained-plus-exceptional contact.
       state: done

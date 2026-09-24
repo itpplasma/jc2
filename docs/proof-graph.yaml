@@ -1391,6 +1391,18 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/result.md
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/review-luna-low/review.md
+- id: ROW8C_M9_MARKED_CONDUCTOR_ZERO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Determine the conductor correction at the marked finite roots of the frozen m=9 third-component curve and test the complete divisor and ramification equations on the two retained-prime profiles.
+  result: The marked roots and infinity are outside the node conductor; every marked branch is smooth, so its polar correction is k=m-1. The full normalization/divisor identity has no extra conductor summand, and degree-three curve controls satisfy all displayed divisor and Riemann-Hurwitz equations both when the two roots share one retained prime and when they lie on separate retained primes.
+  boundary: The degree-three maps are curve-level controls, not actual normalizer primes. Actual rootwise component incidence, full residue maps, and remaining finite/infinite fibers are unknown; no m=9 or JC2 exclusion follows. The general singular-branch conductor formula is conditional and unused.
+  next_test: Determine the actual retained-prime assignment and complete marked residue maps from the original source, including every rootwise divisor component and all infinity terms.
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/review-luna-low/review.md
+  evidence_refs: [ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/continuation-20260925.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/continuation-freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/review-luna-low/review.md
 - id: ROW8C_M9_RESIDUE_MOD3_DESCENT
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Derive the finite-curve divisibility descent from complete root-fibre contacts when the residue degree is prime to three or a root fibre has a ramification index prime to three.

@@ -1,0 +1,78 @@
+{
+  "job": "ROW8C_GEOMETRY/m9-incidence/conductor-contact",
+  "base_commit": "c4ad863afae3fafd483e8d34ec5c6bfae6e714dc",
+  "candidate": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/continuation-20260925.md",
+  "candidate_sha256": "04476f6a19f42f80eae41f8f42fbab7f58c8f297b0fa93c54eebe14f2968d0f4",
+  "worktree_patch": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/continuation-20260925.patch",
+  "worktree_patch_sha256": "eb9439c83cbe4d70220bd195a47b2f8a2b6bd93a7517c2a9471742160628a903",
+  "prior_output_preserved": true,
+  "prior_output_sha256": "b022b40dbe1043b11d472607d7f92cc2af6bd90336edb04a4e104fafab521d2e",
+  "review_status": "pending independent review",
+  "inputs": [
+    {
+      "name": "prior_capsule",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/result.md",
+      "sha256": "b022b40dbe1043b11d472607d7f92cc2af6bd90336edb04a4e104fafab521d2e"
+    },
+    {
+      "name": "source_divisor_result",
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md",
+      "sha256": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f"
+    },
+    {
+      "name": "source_divisor_review",
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md",
+      "sha256": "12592ab0f2eea378dda86015bbd1acf12527c9358f9a307f4ddebdff99b51d09"
+    },
+    {
+      "name": "correspondence_audit",
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md",
+      "sha256": "75b4d3cc7a36d1c10d8195005ac8c796d3e5dad18afb187f4ef7b61b7c17c174"
+    },
+    {
+      "name": "correspondence_review",
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md",
+      "sha256": "7690209206a73edf200253b36e617fa55ede6642113298e226571d3079957706"
+    },
+    {
+      "name": "boundary_rh_result",
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702"
+    },
+    {
+      "name": "boundary_rh_review",
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+      "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097"
+    },
+    {
+      "name": "cross_chart_result",
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md",
+      "sha256": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2"
+    },
+    {
+      "name": "cross_chart_review",
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md",
+      "sha256": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94"
+    },
+    {
+      "name": "missing_prime_separation_result",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md",
+      "sha256": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877"
+    },
+    {
+      "name": "missing_prime_separation_review",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md",
+      "sha256": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d"
+    },
+    {
+      "name": "retained_branch_support_result",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-etale-branching-20260924.md",
+      "sha256": "91dacb80d0eee900eb1289e8e1c29ce7359cb013f6a7dc732aa60a76e65363a1"
+    },
+    {
+      "name": "retained_branch_support_review",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-low/review.md",
+      "sha256": "17b086edede150cd602aabdc0c2c6187e60023cf9d73f7cd3e383ee6b088c808"
+    }
+  ]
+}
