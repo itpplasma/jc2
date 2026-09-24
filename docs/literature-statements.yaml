@@ -261,8 +261,9 @@ statements:
   read: primary-text
   status: QUOTED-CHECKED
   statement: "R_0(u,v) = C(A^e u^e - B^d v^d)^M + sum_{id+je<Mde} c_ij u^i v^j, C!=0, M>=0, where Res_y(P-u,Q-v)=R_0(u,v)x^N+...+R_N(u,v) and A_f={R_0=0}."
-  our_notation: "The non-proper set has an explicit defining polynomial whose (r,s)-weighted leading part is (A^s u^s - B^r v^r)^M. A finite global normal form, with one integer M."
+  our_notation: "Substitution of Theorem 1 equation (2) gives the corrected (r,s)-weighted leading factor (B^r u^s - A^s v^r)^M, where (r,s)=(d,e)."
   uses: [R19_NONPROPER_PRIMARY]
+  caveats: "The printed Corollary 1 factor A^e u^e - B^d v^d is inconsistent with the leading terms in equation (2). It is retained above as a transcription only; use the corrected factor derived from Theorem 1, not the printed coefficient direction."
 
 - id: CHAU04-C2
   paper: chau-2004
@@ -270,8 +271,9 @@ statements:
   read: primary-text
   status: QUOTED-CHECKED
   statement: "If A_f is non-empty it is a curve with ONE point at infinity, and its branches at infinity have Newton-Puiseux series u = c v^{d/e} + lower, c^d = B^d/A^e."
-  our_notation: "All escaping directions of a Keller counterexample meet infinity at a single point, with branch slope r/s."
+  our_notation: "Equation (2) gives one point at infinity and branch slope d/e; if u=c v^(d/e), then c^e=A^e/B^d."
   uses: [R19_DEGREE_RATIO_OBSTRUCTION]
+  caveats: "The printed Corollary 2 coefficient statement c^d=B^d/A^e is inconsistent with equation (2), which gives c^e=A^e/B^d. Preserve the printed text as a quotation only; use the equation-(2) consequence."
 
 - id: CHAU04-LEAD
   paper: chau-2004
@@ -279,8 +281,9 @@ statements:
   read: primary-text
   status: QUOTED-CHECKED
   statement: "When deg P>1 and deg Q>1 the Jacobian condition forces P_+^e = (B^d/A^e) Q_+^d for the leading homogeneous components."
-  our_notation: "The classical common-power relation: P_top^s = const * Q_top^r. Our R17 shared signed face is the weighted analogue of this."
-  uses: [R17_RNS_SHARED_SIGNED_FACE]
+  our_notation: "The equation-(2)-consistent relation is P_+^e = (A^e/B^d) Q_+^d when deg P,deg Q>1."
+  uses: []
+  caveats: "The printed p. 204 coefficient B^d/A^e is reversed relative to equation (2). R17's shared signed-face theorem is an independent weighted common-power result; this entry is prior-art analogy, not a proof dependency."
 
 - id: LANG91-SIM
   paper: lang-1991-newton-polygons

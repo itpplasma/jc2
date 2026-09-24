@@ -1,0 +1,11 @@
+{
+  "meaning": "Source-pinned mathematical illustration and manually curated categorical evidence index; no CAS source search",
+  "input_sha256": {
+    "research/coord-20260924/strategy-round2/chau-frame-gate.md": "5693b4758d6458d171de6fd32419ed643415fd2606a568154a05debcc43fb1d7",
+    "research/coord-20260924/strategy-round2/result-applicability.csv": "0795149ed95096dce02317a11b19fd52f1813c4f216cac0bcbca6666ddb3b2b3",
+    "research/coord-20260924/strategy-round2/source-survivor-matrix.csv": "8779fc4e8b12e68802d453f22dc1dd305d026b097cd49773f971de9f44d2e700",
+    "research/coord-20260924/strategy-round2/plots/specification.md": "445bb183f6b975f60aa42153f133ba956aef12dd542de895c1bdccaff0b1b1ee",
+    "research/coord-20260924/strategy-round2/plots/build_plots.py": "9ce462cf6584a3ab5d64a9422ba0cc4d561b8682c55cbe889b52e36d5a553c50"
+  },
+  "finite_display_window": "r <= 12 and s < 20; illustration only, no theorem cutoff"
+}

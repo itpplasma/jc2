@@ -1,0 +1,23 @@
+{
+  "base_commit": "061ec7d2c27abf19288bc585be142a29ab13d451",
+  "candidate": "research/coord-20260924/strategy-round2/chau-frame-gate.md",
+  "candidate_sha256": "5693b4758d6458d171de6fd32419ed643415fd2606a568154a05debcc43fb1d7",
+  "patch_sha256": "2a25cc57a35718f189775592c428fac4665b042f058e440a0539b725a8c8cd76",
+  "patch_convention": "git diff --no-index --binary /dev/null RELATIVE_CANDIDATE from repository root; exit 1 expected",
+  "source_sha256": {
+    "literature/chau-2004.pdf": "68b968f0fd7e69946a10e1dfb5033e56a89e38f9e6eaba9861de0ef7fe9150af",
+    "docs/literature-statements.yaml": "c2f37059002cc9374f328c8a2dda4e1b94e504bc18fe9276089684ff7ed2782b",
+    "research/coord-20260924/mixed-trigonal-union/proof.md": "62e0341459880d99c3d241e8f527e0cda3a4a7f86b92fb925abef89c1f6ffaf8",
+    "research/coord-20260924/mixed-trigonal-union/review-repair-luna-low/review.md": "980df74e7a919dd136c70fabf29e885c3c48cbd9673a290b22671f818f821253",
+    "research/coord-20260924/mixed-common-r/proof.md": "37012be8aac1e9a784cc537e80b6a4306224def139c3f4884866d355876e1b56",
+    "research/coord-20260924/mixed-common-r/review-luna-low.md": "7f3f41ea43d2576176457d0961179e484af7a72ff1b6b0058dd3d01f905d99fc",
+    "research/coord-20260924/coprime-union-trigonal-all-contacts/proof.md": "ea32a71dbe97ac47d422750a92525df43ff50ccdb6f897e269dc2faaf0a1195a",
+    "research/coord-20260924/coprime-union-trigonal-all-contacts/review-luna-low/review.md": "69ff74179c00c4e360ec4b60cc1126127a140b98811d23facb66d2d6562d2e3d",
+    "research/coord-20260924/r4-r5-coverage/proof.md": "d7e14fd700f3387cf66d9796106a050fecde51fa06594f78e0b1c062d33a698f",
+    "research/coord-20260924/r4-r5-coverage/review-luna-low.md": "35aefc72084b94dfa827e06d5e22fc6b029595fc2744f65764c589d5ac406d51",
+    "research/coord-20260924/strategy-execution/G13-unequal-r-source-reduction/result.md": "ab1314d912e0a5aa1d7f286bd0eb03fa98a5b8cd7c1b8c8b62bd6deeb1e547c7",
+    "research/coord-20260924/strategy-execution/T04/result.md": "62f3090ad12367877af1b2fc7df7538f19081e86432d2d3083f32e371cfe4953",
+    "research/coord-20260924/strategy-execution/G04-noncoprime-source-reduction/review-luna-low/review.md": "48416e85a5f675e3b3444931c0ac3847c80c12941062c9da7155373c976e8a03"
+  },
+  "status": "AUTHOR-PROOF; fresh independent application review requested"
+}

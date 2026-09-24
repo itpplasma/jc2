@@ -1,0 +1,421 @@
+{
+  "status": "STRATEGY-INPUT-FREEZE; no theorem promotion",
+  "initial_base": "22ab5f66124dcb48d133a94acf256a33e9284522",
+  "base_commit": "0993a6938316401812e1a04fd3f74966e276080c",
+  "created_utc": "2026-09-24T06:01:18.042904+00:00",
+  "patch_sha256": "88f73d95fddd54357dc583aaff1a82bef556b1d6f772ef3b0d92992e806fc7a1",
+  "patch_scope": "Selected source worktree differences from frozen base; new research-local PDF copies are separately hashed and archived.",
+  "archive": "source-snapshot.tar.gz",
+  "archive_sha256": "2cab12925a9b36ade73be09e2485f459763d01a0c3616566d4aa05a50f402339",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "51f9963a2fa153d50aa631625cd840e75c759b5a1a4e25d87b8990fa87edc497",
+      "bytes": 10214,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "51e83c9d5d0de3858b4244ae1526b96eb6c46569b680d8aac6395a3ab971f98d",
+      "bytes": 137273,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+      "bytes": 4069,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "docs/control-normalization.md",
+      "sha256": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+      "bytes": 7697,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "docs/frontier-index.md",
+      "sha256": "e4fce935d314717cf9c60becd08b7fb67db00fb6663d954a6e333649ae74ffba",
+      "bytes": 12450,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "docs/idea-triage.md",
+      "sha256": "f7829ed232d8f59a24ec120c9929eb6b028d70695b95f18d27925c62ac0e94b4",
+      "bytes": 2980,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "docs/literature-statements.yaml",
+      "sha256": "c2f37059002cc9374f328c8a2dda4e1b94e504bc18fe9276089684ff7ed2782b",
+      "bytes": 82601,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "docs/literature.md",
+      "sha256": "6a12f50bce018eeac97912186a95f3ed7ddcfd355ec05175626c935f92b1426f",
+      "bytes": 75893,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "7e70f3a211838809cd6c5ff775a43dc66358e1a89bc7fef6ea950f09da099458",
+      "bytes": 1666610,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "docs/repo-atlas.md",
+      "sha256": "0e8711e54af09700c32fbaada2d77495e1bf784a9f8b49ca72cb0921e096fa27",
+      "bytes": 25600,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "docs/results-registry.md",
+      "sha256": "dc4f4c3203b7ccab6111b141d2c6799906648565a5d4eea5a425170870801022",
+      "bytes": 178708,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "docs/route-ledger.md",
+      "sha256": "da58f59b3b49e4cc7d22404c077b4ad17090d9fd47125699862d76fec5e59141",
+      "bytes": 497338,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "docs/strategy-review-20260924-coordinator.md",
+      "sha256": "6d0c797452f1338de11ccd95418ac2d56a66733fbc7d408085e78e015ebc7b34",
+      "bytes": 19436,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "bytes": 1360,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "literature/kaliman-1993.pdf",
+      "sha256": "1b04d6b922f801976cbbcd093a6b89a94390bc749a5476be12ba0ba57aa979af",
+      "bytes": 718916,
+      "tracked_at_freeze": false
+    },
+    {
+      "path": "literature/nori-1983.pdf",
+      "sha256": "1b848c19dcaaa016ff8070a7843cfd89db70cbbec3ce13cd9de080074739cc45",
+      "bytes": 4546575,
+      "tracked_at_freeze": false
+    },
+    {
+      "path": "literature/oka-sakamoto-1978-product-theorem.pdf",
+      "sha256": "81335cd5ef3fca5bebec41c5ec16ecb5ed945d8fbb601d4eed3530f12ba521f3",
+      "bytes": 218486,
+      "tracked_at_freeze": false
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-index-placement-max/application.md",
+      "sha256": "97b0d5a1cd44ed1f49b8e9a5e5b3269c9516c217fa0a4458851af82f388e67fe",
+      "bytes": 10215,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md",
+      "sha256": "c205c13595965f79f01a1900b01d6bf2b8996348b98ad07d503527137a94d13d",
+      "bytes": 9854,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260922/bp1-row8c-correction-word/result.md",
+      "sha256": "3ed472f8689f9fa7626e36aee95dd7c432c9044d87e56772d5ffc8e62ba22f78",
+      "bytes": 5732,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260922/bp1-row8c-correction-word/review-luna-low/review.md",
+      "sha256": "ea520f698e33ed9518f2a666857f5aca2613ba851fba207ba679f9c681b906cd",
+      "bytes": 4545,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260922/bp1-row8c-full-link-fibre-control/proof.md",
+      "sha256": "d5a9a0cdf1a32e02333fb95c85d9192bab5c1f2e6ba1b4a67e127ea87e032477",
+      "bytes": 4250,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260922/bp1-row8c-full-link-fibre-control/review-luna-low/review.md",
+      "sha256": "2f539e1200831090834ccbb790c69d092bda0145af433ee8faa47784a49e87d2",
+      "bytes": 1994,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260922/drop-sites-target/proof.md",
+      "sha256": "88f5a7d485bf36022eda9c7e02714a25e0a6f3cd846fd3d7d4ab47590d5967b0",
+      "bytes": 28704,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260922/drop-sites-target/review-sonnet/review.md",
+      "sha256": "83344a534d0a9b4580607ed93e0aa1d920213b2b936350af11fe0373a84fd0dd",
+      "bytes": 8501,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260922/existential-generation/proof.md",
+      "sha256": "07c2a10bea912464160c9b7132cb4fe079c92cc2a7428d9ccce58234bc3e6507",
+      "bytes": 14668,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260922/existential-generation/review-astra/review.md",
+      "sha256": "7476ff13635cc3593813d8cb809b760db72f60f9a42334aec4cb2467fe91b693",
+      "bytes": 7133,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260922/genus-drop-attack/proof.md",
+      "sha256": "6f59a9ac5f01bfb142130fbb7e36b3631a40b13a0b5e07672c8397b9a9cf7b79",
+      "bytes": 21029,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260922/genus-drop-attack/review-sonnet/review.md",
+      "sha256": "0e5b0522a02c0a7f73f5198c033d6d44df0074a30ec2bfc3b3490f080e7341ca",
+      "bytes": 5495,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260922/genus-drop-attack/review-theoremA-sonnet/review.md",
+      "sha256": "f9f74db9a04fa10a0b497263d9d0d2831889ad983094cd1ed23a7b0e59153e35",
+      "bytes": 11165,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260922/no-slack-genus-drop/proof.md",
+      "sha256": "d8ced9f70268d7c0f77a92b2e66949f9c8dfda71599e201191c78a93e757f8ba",
+      "bytes": 23936,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260922/no-slack-genus-drop/review-sonnet/review.md",
+      "sha256": "4339f76dc5df9ac2b83cc7228dc5cf55d5c3dea9ae1a6e267d655e899a8cb965",
+      "bytes": 9310,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/higher-projection-cusp-frame/proof.md",
+      "sha256": "64609102d8865b746fae33116b4fdd14eb2b739f1a2f7b5692c765878d8f6c6d",
+      "bytes": 11926,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/higher-projection-cusp-frame/review-luna-low.md",
+      "sha256": "143a2a22c6d483d38e57fd862ffeb844206d811f14a60756b70a136979b9f394",
+      "bytes": 7026,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/higher-r-folds/proof.md",
+      "sha256": "e075d5f233cd74d3d8e5f5ed7bd6fb1025f9a68fc71920e357a8411c12f9bb22",
+      "bytes": 9770,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/higher-r-folds/review-luna-low.md",
+      "sha256": "767de4b9d9c533d9f9227e66dcbd1845eea1276052f3d84cbb437bbbe5d38511",
+      "bytes": 6035,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/mixed-common-r/freeze.json",
+      "sha256": "c76ba5309c844df586484dac873119766c9d04b3edeace790c60c26ff417d593",
+      "bytes": 3974,
+      "tracked_at_freeze": false
+    },
+    {
+      "path": "research/coord-20260924/mixed-common-r/proof.md",
+      "sha256": "37012be8aac1e9a784cc537e80b6a4306224def139c3f4884866d355876e1b56",
+      "bytes": 15434,
+      "tracked_at_freeze": false
+    },
+    {
+      "path": "research/coord-20260924/mixed-common-r/review-luna-low.md",
+      "sha256": "7f3f41ea43d2576176457d0961179e484af7a72ff1b6b0058dd3d01f905d99fc",
+      "bytes": 6625,
+      "tracked_at_freeze": false
+    },
+    {
+      "path": "research/coord-20260924/mixed-trigonal-union/cone-lemma.md",
+      "sha256": "383fa09cd49f7eda9ed48b190c6e66b676f88decae5dcf7da260dac9b990bc50",
+      "bytes": 7370,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/mixed-trigonal-union/proof.md",
+      "sha256": "62e0341459880d99c3d241e8f527e0cda3a4a7f86b92fb925abef89c1f6ffaf8",
+      "bytes": 13468,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/mixed-trigonal-union/review-repair-luna-low/review.md",
+      "sha256": "980df74e7a919dd136c70fabf29e885c3c48cbd9673a290b22671f818f821253",
+      "bytes": 4997,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/r4-carrier-closure/review-luna-low.md",
+      "sha256": "cf1a84886486b7535c78f19a60a6ef8c27050c98ecab407b3bd92e261d583972",
+      "bytes": 3953,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/r4-r5-coverage/dependencies.md",
+      "sha256": "0c0af46bcac96608865c6d105512f4fc976a09a35228c89c4aad202fc6b3d28f",
+      "bytes": 2793,
+      "tracked_at_freeze": false
+    },
+    {
+      "path": "research/coord-20260924/r4-r5-coverage/freeze.json",
+      "sha256": "392735e1032c04787a55f13c771cead8316bfbd89b5c9851e1b51d21c74decd9",
+      "bytes": 4285,
+      "tracked_at_freeze": false
+    },
+    {
+      "path": "research/coord-20260924/r4-r5-coverage/proof.md",
+      "sha256": "d7e14fd700f3387cf66d9796106a050fecde51fa06594f78e0b1c062d33a698f",
+      "bytes": 12539,
+      "tracked_at_freeze": false
+    },
+    {
+      "path": "research/coord-20260924/r4-r5-coverage/review-luna-low.md",
+      "sha256": "35aefc72084b94dfa827e06d5e22fc6b029595fc2744f65764c589d5ac406d51",
+      "bytes": 7968,
+      "tracked_at_freeze": false
+    },
+    {
+      "path": "research/coord-20260924/r6-next-i2-carrier/proof.md",
+      "sha256": "1228a530394ecf991c8f1fc9da78ba9271f6da1ce26b83e1fbe77f5322f783d5",
+      "bytes": 12360,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/r6-next-i2-carrier/review-luna-low/review.md",
+      "sha256": "3ae4ccf16603aa8008b2a678302b365c63a6ca66ed8c489358d9b09698bef6dc",
+      "bytes": 6381,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/r6-noneven-k0/freeze.json",
+      "sha256": "8722bb0cd0dda401dfa2c8bbb95d50c06e470b35e07eab3b84495970b95ee3ec",
+      "bytes": 9655,
+      "tracked_at_freeze": false
+    },
+    {
+      "path": "research/coord-20260924/r6-noneven-k0/result.md",
+      "sha256": "f804d6b8ec0b8908e7d647ae4fcfe8a46fa8edf559de7deb1028a7515eae4647",
+      "bytes": 9130,
+      "tracked_at_freeze": false
+    },
+    {
+      "path": "research/coord-20260924/r6-noneven-k0/review-luna-low/review.md",
+      "sha256": "b6d6c3650e2936f908c98b25326605e9eed23e4e21d00ee9f01dbf83b77c9e93",
+      "bytes": 5999,
+      "tracked_at_freeze": false
+    },
+    {
+      "path": "research/coord-20260924/row8c-capacity-next/proof.md",
+      "sha256": "62ffe41cffdea378a9178f73b00fe49a462a969f1aaf0c7c0daa536d30c302b8",
+      "bytes": 12383,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/row8c-capacity-next/review-luna-low.md",
+      "sha256": "47175ea2771b08bbab4aa5058aed422db67c692f238f39db1a7a76c47491652b",
+      "bytes": 5337,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/row8c-global-active-support/proof.md",
+      "sha256": "bcb9030b1224b74fe15eba36dddd088c57130e551f1dfe08b4ff390ef1c3d152",
+      "bytes": 11907,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/row8c-global-active-support/review-luna-low/review.md",
+      "sha256": "4f71c5efa9e8efe53e2d8a8b914f57585e0486cd95b5005907eedf8b58e20134",
+      "bytes": 1621,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/row8c-global-polar/proof.md",
+      "sha256": "2ee548021d714f326f828a88a391e680373a3b9dcdb0478cc8604ed984ca02d2",
+      "bytes": 11113,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/row8c-global-polar/review-luna-low.md",
+      "sha256": "e8bd0c5e6a0d58ab2074c84e595974d08c5e62bc261722a79218ee4360856223",
+      "bytes": 6183,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/row8c-negative-sector/proof.md",
+      "sha256": "c85c5074c2d2ef2861abe117acb87727c0b64261557045269907e27085b3d95f",
+      "bytes": 8831,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/row8c-negative-sector/review-luna-low.md",
+      "sha256": "462162ecb87d2dbcda4202248d771594978399d94f2a5de06e8e8f1d386bc989",
+      "bytes": 4380,
+      "tracked_at_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/row8c-shear-width-control/freeze.json",
+      "sha256": "d1c2285f88824111c319edfed97f81b9b034a194dad4b53f290c6b8ff9797f7d",
+      "bytes": 1430,
+      "tracked_at_freeze": false
+    },
+    {
+      "path": "research/coord-20260924/row8c-shear-width-control/proof.md",
+      "sha256": "ce02e79f8cbcd2ad43083d25ac640d625bf162036217aa4e8dea75780b926812",
+      "bytes": 10331,
+      "tracked_at_freeze": false
+    },
+    {
+      "path": "research/coord-20260924/row8c-shear-width-control/review-luna-low.md",
+      "sha256": "962d2756c26f18b706e40e2f870f1e095175d50fc98dc47d9505c7295d4f87bb",
+      "bytes": 5670,
+      "tracked_at_freeze": false
+    },
+    {
+      "path": "research/coord-20260924/row8c-width-orbit/freeze.json",
+      "sha256": "0085cbe70e7310a3ccae8901db7e42b68a382fa1f52c3c6c61114424d1a129a6",
+      "bytes": 313,
+      "tracked_at_freeze": false
+    },
+    {
+      "path": "research/coord-20260924/row8c-width-orbit/orbit-result.md",
+      "sha256": "b0ac132e74db1fd46194defccc5a0b6f56672e8a40b578069af726c76e8d04b5",
+      "bytes": 5366,
+      "tracked_at_freeze": false
+    },
+    {
+      "path": "research/coord-20260924/strategy-round/literature/neumann-norbury-monodromy3.pdf",
+      "sha256": "2899e2545c11931eefa97cf102d0725dff318f7ef90890b16773860422571533",
+      "bytes": 293199,
+      "tracked_at_freeze": false
+    },
+    {
+      "path": "research/coord-20260924/strategy-round/literature/schutt-shioda-0907.0298v3.pdf",
+      "sha256": "eeac47d53b52e96a1d2457a131dcce474332dd6b226e4dcd944575e995aa44b1",
+      "bytes": 919673,
+      "tracked_at_freeze": false
+    }
+  ],
+  "packet_status": {
+    "mixed-common-r": "INDEPENDENT-PASS-WITH-SCOPE, consumer only under exact profile",
+    "r4-r5-coverage": "INDEPENDENT-PASS-WITH-SCOPE, neither fork excluded",
+    "r6-noneven-k0": "INDEPENDENT-PASS-WITH-SCOPE, explicit family only",
+    "row8c-shear-width-control": "INDEPENDENT-PASS-WITH-SCOPE, conditional source-orbit control",
+    "row8c-width-orbit": "AUTHOR-PROPOSAL/UNREVIEWED at this input freeze"
+  }
+}

@@ -1,0 +1,419 @@
+{
+  "status": "STRATEGY DRAFT; controller integration required; no authoritative edits or mathematical promotion",
+  "frozen_at_utc": "2026-09-24T07:13:41.063818+00:00",
+  "head": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "tracked_worktree_clean": true,
+  "independent_inputs_rehashed_unchanged": true,
+  "ranked_packets": 26,
+  "completed_packet": "G01",
+  "reported_running_packet_without_outcome": "G03",
+  "new_launch_order": [
+    "G08",
+    "G04",
+    "G05",
+    "G06",
+    "G02",
+    "G07",
+    "G17",
+    "G11",
+    "G12"
+  ],
+  "first_new_topology_task": "G03 is already running; preserve ownership",
+  "visual_result": "No new mathematical signal; one source-confirmed stratification choice for G11",
+  "excluded_from_artifact_manifest": [
+    "literature-extracts/ contains ignored local third-party PDF/text/image analysis only; do not stage",
+    "__pycache__/"
+  ],
+  "files": [
+    {
+      "path": "PLAN-draft.md",
+      "sha256": "f9546b0b0060f08534c9fbeb11877f5a364733d000fe4ae2a7c062bc90860c60",
+      "bytes": 11988
+    },
+    {
+      "path": "idea-triage-draft.md",
+      "sha256": "924862c9394f1b8e8082d6a07dc1253e1be257c57271fb9b8a59c23cc85f8a82",
+      "bytes": 36354
+    },
+    {
+      "path": "input-freeze.json",
+      "sha256": "70384c0b147f82f99b7303bf2b71429bca3cb4db320364c83a276b2fe617274f",
+      "bytes": 14435
+    },
+    {
+      "path": "input-snapshots/research__coord-20260922__genus-drop-attack__review-sonnet__review.md",
+      "sha256": "0e5b0522a02c0a7f73f5198c033d6d44df0074a30ec2bfc3b3490f080e7341ca",
+      "bytes": 5495
+    },
+    {
+      "path": "input-snapshots/research__coord-20260924__marked-shear-normal-form__review-luna-max__review.md",
+      "sha256": "00e08ab6b93cdd909a36fa4bd0aceb7356c26408370666c1dc5a2aaccb7fb919",
+      "bytes": 7243
+    },
+    {
+      "path": "input-snapshots/research__coord-20260924__strategy-execution__F01__result.md",
+      "sha256": "8f8fcb85f7105f0f34fb9f7b59a7cc7ac68722e52fb36aba50edeca476e33c49",
+      "bytes": 10243
+    },
+    {
+      "path": "input-snapshots/research__coord-20260924__strategy-execution__F01__review-luna__review.md",
+      "sha256": "2af5ae037e19cfd7490417f9d6176af9ce3cf3081588114ac11182c4ebbaa58d",
+      "bytes": 6540
+    },
+    {
+      "path": "input-snapshots/research__coord-20260924__strategy-execution__G01-ufc-clean-completion__result.md",
+      "sha256": "8a578d3662dbe565e6b518dd9a050c758a1baa7850d40342d084d546302fc52d",
+      "bytes": 9506
+    },
+    {
+      "path": "input-snapshots/research__coord-20260924__strategy-execution__G01-ufc-clean-completion__review-freeze.json",
+      "sha256": "224948311e1444dfc50e490b4d82df8fde18383c85f7eab175a90098bb4a4aa7",
+      "bytes": 1538
+    },
+    {
+      "path": "input-snapshots/research__coord-20260924__strategy-execution__G01-ufc-clean-completion__review-luna-low__review.md",
+      "sha256": "b14770c41b34182cb38ab5632723402be670bcfeac9d2542549c52ce20f06441",
+      "bytes": 6789
+    },
+    {
+      "path": "input-snapshots/research__coord-20260924__strategy-execution__T01__result.md",
+      "sha256": "6d43d4c5a6720c7cf584cc3edea7ccaf1655350d00921f7b174e3989f678b51b",
+      "bytes": 11653
+    },
+    {
+      "path": "input-snapshots/research__coord-20260924__strategy-execution__T01__review-freeze.json",
+      "sha256": "24a9a5490f88b7c14481d0c00d2a549d67867507a8c3a9acca97676765d0f63f",
+      "bytes": 1079
+    },
+    {
+      "path": "input-snapshots/research__coord-20260924__strategy-execution__T01__review-luna-low__review.md",
+      "sha256": "39e4ca6416aa2e30a72db3bd16eceb123a24a433045809d52dae1a263b1760b3",
+      "bytes": 6615
+    },
+    {
+      "path": "input-snapshots/research__coord-20260924__strategy-execution__T02__result.md",
+      "sha256": "bf8493395a693627db5a00831d1f3ea87a3b1a14c4955b0757b53af430336c8a",
+      "bytes": 12589
+    },
+    {
+      "path": "input-snapshots/research__coord-20260924__strategy-execution__T02__review-luna-low__review.md",
+      "sha256": "716b7a78638556b79ee4f2023b0787bf34ea93c087dc54308aa26e1d60175d28",
+      "bytes": 7353
+    },
+    {
+      "path": "input-snapshots/research__coord-20260924__strategy-execution__T03__result.md",
+      "sha256": "48c230a321571d9a2985a15ee964013586695c5f3df7509c98c6b2690ec74fd3",
+      "bytes": 10727
+    },
+    {
+      "path": "input-snapshots/research__coord-20260924__strategy-execution__T03__review-freeze.json",
+      "sha256": "931859954c3a361c9efff60f377c3eb25a8266cc6b9f8fe7bdc34ad2c6c9044b",
+      "bytes": 1755
+    },
+    {
+      "path": "input-snapshots/research__coord-20260924__strategy-execution__T03__review-luna-low__review.md",
+      "sha256": "cb40458ae52ee212255861df5d790b97178191a4f582fef8f8d5beab11a64e8a",
+      "bytes": 6477
+    },
+    {
+      "path": "input-snapshots/research__coord-20260924__strategy-execution__T04__result.md",
+      "sha256": "62f3090ad12367877af1b2fc7df7538f19081e86432d2d3083f32e371cfe4953",
+      "bytes": 10338
+    },
+    {
+      "path": "input-snapshots/research__coord-20260924__strategy-execution__T04__review-luna-low__review.md",
+      "sha256": "5f70ff52e5acb9864f036a2e340401dcab19ca11b876cf9372f3c72df279104e",
+      "bytes": 7833
+    },
+    {
+      "path": "input-snapshots/research__coord-20260924__strategy-execution__T05__review-luna-low__review.md",
+      "sha256": "c0b417bc8c4156686b9741888ae2e380045a433765dcf152c39d763aa6154975",
+      "bytes": 6580
+    },
+    {
+      "path": "input-snapshots/research__coord-20260924__strategy-execution__global-contact-pilot__result.md",
+      "sha256": "b3d35636be806391c05f7a76da34982e50c46e98ac114da9268771cc7fc5a0b9",
+      "bytes": 10668
+    },
+    {
+      "path": "input-snapshots/research__coord-20260924__strategy-execution__global-contact-pilot__review-luna-low__review.md",
+      "sha256": "7b0eab8081493c04bf9b30f436919b40f1ff5fb7487606c36e032fed766ec243",
+      "bytes": 8777
+    },
+    {
+      "path": "literature-gap-table.md",
+      "sha256": "c735444510bfc3dd25f3fb24a0dece8dc84e2346fe61e0be9fb4d88cdde0d805",
+      "bytes": 6890
+    },
+    {
+      "path": "plots/01-full-proof-dependencies-grayscale.png",
+      "sha256": "92b242a53d80fbf06009a4d7f79ac1fe3e150fe061a21424bc2243714d483c91",
+      "bytes": 265704
+    },
+    {
+      "path": "plots/01-full-proof-dependencies-preview.png",
+      "sha256": "f06e82bdd9e3888af77a5da12270161fae3f6812658b6715e3044c953318dbd7",
+      "bytes": 305936
+    },
+    {
+      "path": "plots/01-full-proof-dependencies.png",
+      "sha256": "f170af8f818802b7cf6f856fdcb907bb24be2081b3a31280939e57c3976f0c53",
+      "bytes": 579598
+    },
+    {
+      "path": "plots/01-full-proof-dependencies.svg",
+      "sha256": "891cdf6afce525ff0f91b4c28f29feabbc255d5138eff1dd4f3233381d7127b4",
+      "bytes": 352245
+    },
+    {
+      "path": "plots/02-blocker-evidence-controls-grayscale.png",
+      "sha256": "0a7e30d0612c4afee7172e20e8e10090f891264e485b235d04596612dc784b0e",
+      "bytes": 178179
+    },
+    {
+      "path": "plots/02-blocker-evidence-controls-preview.png",
+      "sha256": "d6119a2c13084f4738951ae99ccb312f2acc7935e1bcc4c5fd70bdec193db812",
+      "bytes": 189070
+    },
+    {
+      "path": "plots/02-blocker-evidence-controls.png",
+      "sha256": "c9d60d7789648fdb140f0d8be0e08995c8e5f84d48e0d66928ba821c18133565",
+      "bytes": 367645
+    },
+    {
+      "path": "plots/02-blocker-evidence-controls.svg",
+      "sha256": "524c9b8b300c77109354f5be6e1f47be3cc2f005c349ab97eb44cdbd8462053f",
+      "bytes": 109405
+    },
+    {
+      "path": "plots/03-r4-strata-and-poles-grayscale.png",
+      "sha256": "a0d2a7c58aeec9c250c5adcaa07facb9cba73fe2d33666e1c12d54531ccbac8e",
+      "bytes": 306967
+    },
+    {
+      "path": "plots/03-r4-strata-and-poles-preview.png",
+      "sha256": "9d7815f5a7370deb697b10cb6a7328deeaf44878cd0b84c62b40783132073c0b",
+      "bytes": 445416
+    },
+    {
+      "path": "plots/03-r4-strata-and-poles.png",
+      "sha256": "0cd5b12454308e59d31d907851a21a3d182b8caed609e7cb785d6c8654e94942",
+      "bytes": 681195
+    },
+    {
+      "path": "plots/03-r4-strata-and-poles.svg",
+      "sha256": "2b9b30e34dacd33bd38069e83401c425e0c47e29bb37c1df2b45319e4f701fbd",
+      "bytes": 154558
+    },
+    {
+      "path": "plots/04-frontier-dependency-detail-grayscale.png",
+      "sha256": "e846e85dffee9607d98c93ea177a63ec4b27be448c69bcdd41cc9feeca13f3fb",
+      "bytes": 349240
+    },
+    {
+      "path": "plots/04-frontier-dependency-detail-preview.png",
+      "sha256": "df7781710a34caf183de4f4750fb880986326bbd1d29a0b4526bf8fbe775de22",
+      "bytes": 378612
+    },
+    {
+      "path": "plots/04-frontier-dependency-detail.png",
+      "sha256": "6ddacb7d1862e441f5db7ee46d42e0b5c38c692a1c9eccbd74967a2a84e46189",
+      "bytes": 720729
+    },
+    {
+      "path": "plots/04-frontier-dependency-detail.svg",
+      "sha256": "3700bdb5fb6a948de5d150c0ba113ed452a433c76254edaddb104d158b4ed6d8",
+      "bytes": 32246
+    },
+    {
+      "path": "plots/05-exact-cas-calibrations-grayscale.png",
+      "sha256": "4dd1b3a0e3dc89e2a557319422fe107208ce84c4c56f946b184e3e92fabc5153",
+      "bytes": 149159
+    },
+    {
+      "path": "plots/05-exact-cas-calibrations-preview.png",
+      "sha256": "dfe981bb52dc7d583bd7efee623f21d2578d8461697ba23c6ee0552de84202aa",
+      "bytes": 208849
+    },
+    {
+      "path": "plots/05-exact-cas-calibrations.png",
+      "sha256": "5685c79c5a5e6158bec8b59dd3070def9c342590e42be7a3aa136b1a5a8cebff",
+      "bytes": 326316
+    },
+    {
+      "path": "plots/05-exact-cas-calibrations.svg",
+      "sha256": "6d066a864f144760501428fbc22c3892279d4b85a93e2f00fe0526b4e98070b6",
+      "bytes": 27164
+    },
+    {
+      "path": "plots/06-t02-hodge-and-ramification-grayscale.png",
+      "sha256": "54d59d1edf12a069a4e1d605d21a8f98b944224b917434601d9358f268d29c9c",
+      "bytes": 138915
+    },
+    {
+      "path": "plots/06-t02-hodge-and-ramification-preview.png",
+      "sha256": "b23492999f67d80f5139052145acb8e0d41e579d4946843d5ad99aa4870184a0",
+      "bytes": 122574
+    },
+    {
+      "path": "plots/06-t02-hodge-and-ramification.png",
+      "sha256": "423fe7022c860a87a71a154c392249acfd0c2faa5c6c0524c1f6d6d41f99f5b0",
+      "bytes": 284582
+    },
+    {
+      "path": "plots/06-t02-hodge-and-ramification.svg",
+      "sha256": "1802c359402fb4ca8e188b9cf1ccb27ab88b2aa5b7d46e821e049b53dda5634c",
+      "bytes": 23596
+    },
+    {
+      "path": "plots/README.md",
+      "sha256": "413b070113bb8fc3b556cb0d49625d686343480c16eb46bd4bee1d62191e5a96",
+      "bytes": 8966
+    },
+    {
+      "path": "plots/blocker-source-relations.csv",
+      "sha256": "618c3993cf6f7fc5cc14350f15f85f76ef012384d4858f71e81eac6a1080ba56",
+      "bytes": 3835
+    },
+    {
+      "path": "plots/build_plots.py",
+      "sha256": "3bb2210a1a7bb49081a6e1a378be52d3c21c43408714b0697d90e25551a5aa77",
+      "bytes": 17971
+    },
+    {
+      "path": "plots/data-inventory.md",
+      "sha256": "0ca8fded1bfff34d585f3fd798379b765901fd7fe71a2744c00bacbac53c4544",
+      "bytes": 2152
+    },
+    {
+      "path": "plots/dependencies.csv",
+      "sha256": "6e7828f7e6f3ff0b7be85d21e81ef4d6fc96dcf825661ddec7286baccfae07a7",
+      "bytes": 143532
+    },
+    {
+      "path": "plots/node-index.csv",
+      "sha256": "eaf75689a03fa29ad2535fb15984a04290096e2fbbcff63210d8c124378404c9",
+      "bytes": 109070
+    },
+    {
+      "path": "plots/plot-inputs.json",
+      "sha256": "627b5e1eaa89b2dcd59f05ad18bb4a75360f839b1ddf9a62e475f5deee84d35b",
+      "bytes": 5700
+    },
+    {
+      "path": "plots/r4-crossratio-strata.csv",
+      "sha256": "593502b78773716d8709bdb5b015e0642879ab6f8ef5da1d247553c87bc5f3c0",
+      "bytes": 191
+    },
+    {
+      "path": "plots/r4-pole-compositions.csv",
+      "sha256": "1bee6204a43c2bf40e5a72c512cdd10b81a21d83e7cd7b9300f43a985ba70ed0",
+      "bytes": 2467
+    },
+    {
+      "path": "plots/sources/T06-oracle-replay-receipt.json",
+      "sha256": "c9cffa1ceecb301d4e81b046d327c2a720c12bb8dd5c781d3515f6e69f6437c2",
+      "bytes": 442
+    },
+    {
+      "path": "plots/sources/T06-oracle-replay.err",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "plots/sources/T06-oracle-replay.out",
+      "sha256": "1121f4a02a55432c1ecf62e920eb68e41d4841a436a5b5ac5fd7675e119b1e09",
+      "bytes": 984
+    },
+    {
+      "path": "plots/sources/docs__full-normalization-ruling.md",
+      "sha256": "323082eafa97b020b9c9b925abfe1af85a613449091459873466e913d05f7a7c",
+      "bytes": 9122
+    },
+    {
+      "path": "plots/sources/docs__proof-graph.yaml",
+      "sha256": "7e70f3a211838809cd6c5ff775a43dc66358e1a89bc7fef6ea950f09da099458",
+      "bytes": 1666610
+    },
+    {
+      "path": "plots/sources/research__connector-20260924__marked-shear-normal-form__proof.md",
+      "sha256": "604d7458464c9153faccfdf975bd80f1d80b74c9e517991b41db908f552224ec",
+      "bytes": 7081
+    },
+    {
+      "path": "plots/sources/research__coord-20260924__marked-shear-normal-form__review-luna-max__check_review.out",
+      "sha256": "a99758fbee565e61aa1748772edb171e8d40260ce47dee30caa3784ff5676399",
+      "bytes": 265
+    },
+    {
+      "path": "plots/sources/research__coord-20260924__marked-shear-normal-form__review-luna-max__review.md",
+      "sha256": "00e08ab6b93cdd909a36fa4bd0aceb7356c26408370666c1dc5a2aaccb7fb919",
+      "bytes": 7243
+    },
+    {
+      "path": "plots/sources/research__coord-20260924__row8c-width-orbit__review-luna-low__review.md",
+      "sha256": "e3566faa199dbb0ad565594a85b71bbf524548ecad7aff58792fd021c2757951",
+      "bytes": 2071
+    },
+    {
+      "path": "plots/sources/research__coord-20260924__strategy-execution__T01__result.md",
+      "sha256": "6d43d4c5a6720c7cf584cc3edea7ccaf1655350d00921f7b174e3989f678b51b",
+      "bytes": 11653
+    },
+    {
+      "path": "plots/sources/research__coord-20260924__strategy-execution__T02__result.md",
+      "sha256": "bf8493395a693627db5a00831d1f3ea87a3b1a14c4955b0757b53af430336c8a",
+      "bytes": 12589
+    },
+    {
+      "path": "plots/sources/research__coord-20260924__strategy-execution__T02__review-luna-low__review.md",
+      "sha256": "716b7a78638556b79ee4f2023b0787bf34ea93c087dc54308aa26e1d60175d28",
+      "bytes": 7353
+    },
+    {
+      "path": "plots/sources/research__coord-20260924__strategy-execution__T03__result.md",
+      "sha256": "48c230a321571d9a2985a15ee964013586695c5f3df7509c98c6b2690ec74fd3",
+      "bytes": 10727
+    },
+    {
+      "path": "plots/sources/research__coord-20260924__strategy-execution__T04__review-luna-low__review.md",
+      "sha256": "5f70ff52e5acb9864f036a2e340401dcab19ca11b876cf9372f3c72df279104e",
+      "bytes": 7833
+    },
+    {
+      "path": "plots/sources/research__coord-20260924__strategy-execution__T05__result.md",
+      "sha256": "727da6835ed4a1a58d45563e42cf4c0be92c05b70c0fac07a8b6a9a67a8dc715",
+      "bytes": 6028
+    },
+    {
+      "path": "plots/sources/research__coord-20260924__strategy-execution__T05__review-luna-low__review.md",
+      "sha256": "c0b417bc8c4156686b9741888ae2e380045a433765dcf152c39d763aa6154975",
+      "bytes": 6580
+    },
+    {
+      "path": "plots/sources/research__coord-20260924__strategy-execution__T06__oracle.py",
+      "sha256": "93417529f5fbecda479e6092d6417ae63bcad39ff84c10230035ff8721b7992c",
+      "bytes": 5035
+    },
+    {
+      "path": "plots/sources/research__coord-20260924__strategy-execution__T06__result.md",
+      "sha256": "703ace79353c78a66095138cd4cef1000f53a08b4085be1f776af8e3b732ef01",
+      "bytes": 6316
+    },
+    {
+      "path": "plots/sources/research__coord-20260924__strategy-round__source-index.md",
+      "sha256": "f567c73d23eb6fd210a13e667062ed765c35af27d138f48ccef8726af1c7b3eb",
+      "bytes": 13145
+    },
+    {
+      "path": "plots/t02-component-counts.json",
+      "sha256": "e19e025bdbf9124823961ebd5546eb5ff9acb082446db72685d4b0dbbef5b383",
+      "bytes": 342
+    },
+    {
+      "path": "unified-strategy.md",
+      "sha256": "d1cba590cdb491c83dbadb00861c2fbfdb3b29937cd838b9579e30fe8bc20816",
+      "bytes": 17248
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "purpose": "Source-pinned dependency audit; not proof promotion or a Chau re-review.",
+  "base_commit": "061ec7d2c27abf19288bc585be142a29ab13d451",
+  "origin_main": "061ec7d2c27abf19288bc585be142a29ab13d451",
+  "hash_algorithm": "SHA-256 over exact file bytes",
+  "sources": [
+    {
+      "path": "docs/frontier-index.md",
+      "sha256": "e4fce935d314717cf9c60becd08b7fb67db00fb6663d954a6e333649ae74ffba"
+    },
+    {
+      "path": "docs/repo-atlas.md",
+      "sha256": "0e8711e54af09700c32fbaada2d77495e1bf784a9f8b49ca72cb0921e096fa27"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "cc6b690f6fef718d4c8a68e0d6d0ae5e0a24845e151ee682f4b7b7fb21a35183"
+    },
+    {
+      "path": "docs/strategy-review-20260924-coordinator.md",
+      "sha256": "6d0c797452f1338de11ccd95418ac2d56a66733fbc7d408085e78e015ebc7b34"
+    },
+    {
+      "path": "docs/literature-statements.yaml",
+      "sha256": "c2f37059002cc9374f328c8a2dda4e1b94e504bc18fe9276089684ff7ed2782b"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "7e70f3a211838809cd6c5ff775a43dc66358e1a89bc7fef6ea950f09da099458"
+    },
+    {
+      "path": "docs/results-registry.md",
+      "sha256": "dc4f4c3203b7ccab6111b141d2c6799906648565a5d4eea5a425170870801022"
+    },
+    {
+      "path": "docs/route-ledger.md",
+      "sha256": "da58f59b3b49e4cc7d22404c077b4ad17090d9fd47125699862d76fec5e59141"
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/review-luna-max/review.md",
+      "sha256": "217dfb4a3002c73534bc97e324384ca97c9ad69a425bb4eaf74acf27386a225f"
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/chau-frame-gate.md",
+      "sha256": "5693b4758d6458d171de6fd32419ed643415fd2606a568154a05debcc43fb1d7"
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/strategy-audit.md",
+      "sha256": "5d9ec2436371f02b3bdc9e579107d7888893448ed63210db45a96e234a6b93a5"
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/source-survivor-matrix.csv",
+      "sha256": "faa3b16a75c913568bf21c80c68763e4376d14752bf769fda3df65298440aa87"
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/result-applicability.csv",
+      "sha256": "3de692251cebc365efc9757ae6f3f055865358a77ad81b10c4749e111c39fd5f"
+    },
+    {
+      "path": "research/literature/01-nonproper-value-set.md",
+      "sha256": "963d651a81cbba423d058fa54f49dce430e5bf4ed04c3a2cf43c48f69aa7c411"
+    },
+    {
+      "path": "research/r17/repeated-face-global-closer/03-signed-face-adapter-and-prior-art.md",
+      "sha256": "2896d3202eabe076e3f3397035345b69f5c83e4a2b48cdf0f625353353874a16"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/38-forced-contact-degree-drop.md",
+      "sha256": "40c75341eca08789eb5c57b3ba5f19487315bef94cc3b8a783d14b8675260778"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/40-independent-review-forced-contact-degree-drop.md",
+      "sha256": "e216734b0c3f73e5710ba45026886cee8c1de5d18c22f69456d0ccffecb74bc8"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/43-independent-review-cross-factor-adjunction.md",
+      "sha256": "5b7c9a4a5bef60314471e7429992d73ee825e65a09d77259fd7fc95ef3835ae1"
+    },
+    {
+      "path": "research/unblock-round-20260920/torsion/workers-20260921/CI-04-infinity-structure/02-result.md",
+      "sha256": "8522a2c554ca1cb7e38a5d25aa046b5efc4db13c7ff9a9f37455a661ffb828d8"
+    },
+    {
+      "path": "research/unblock-round-20260920/torsion/workers-20260921/CI-04-infinity-structure/review-fresh-20260921/review.md",
+      "sha256": "32b7ea7b64cd2db4b3ed693ce5f02956e86c77c5d949ab840c4237b0ff2667f6"
+    },
+    {
+      "path": "research/unblock-round-20260920/torsion/workers-20260921/CW-two-writings/02-result.md",
+      "sha256": "9ea6837d47e15ba5e7fbbbb1de73bbed8b3e2800785759f64951913105870ed3"
+    },
+    {
+      "path": "research/unblock-round-20260920/torsion/workers-20260921/CW-two-writings/review-luna-20260921/followup-review.md",
+      "sha256": "e2dee2dd4c48f0183ed008782cad921f84476209b99b1f02135e4c7efeb06ecd"
+    },
+    {
+      "path": "research/unblock-round-20260920/torsion/workers-20260921/CUBIC-cascade/01-target-and-bridge.md",
+      "sha256": "92a68ee42c4ad5f72b2ed007a6d393e9621ae0d2484fea557752171b84f773e9"
+    },
+    {
+      "path": "research/unblock-round-20260920/torsion/workers-20260921/CUBIC-cascade/review-fable-cubic-cascade-20260921.md",
+      "sha256": "58e303167887a8340b7690967712139477e4f78594462c301559c6537e483425"
+    },
+    {
+      "path": "research/coord-20260922/degree-realizability/proof.md",
+      "sha256": "f9fe88a879a1b6f7e3507207e32426176fc9be06c9b8226cb35c03b469dab32a"
+    },
+    {
+      "path": "research/unblock-round-20260920/packets/P-S07-degree-arithmetic.md",
+      "sha256": "6dab2334235717fb38a08c35aab13c96cf1e2bb92a853fdcde5d20cce39130ed"
+    },
+    {
+      "path": "research/unblock-round-20260920/verifier-reports/V-S07-degree-arithmetic-replication.md",
+      "sha256": "e2ce7ffb27077356325168f53f4de62c3cdc89eb7138d845afe0a556edaed3b0"
+    },
+    {
+      "path": "research/unblock-round-20260920/packets/P-S10-x-resultant.md",
+      "sha256": "a4539b8ac7da16dac511f43cbb0f6b914427346b175e5f1c4fb1066fbd4b4674"
+    },
+    {
+      "path": "research/r20-dicritical/01-degrees-and-comparison.md",
+      "sha256": "3bff82bb961ab98b3a318a18c58a8d9c8b87606fe6da02e76d9eb84636c4c46c"
+    },
+    {
+      "path": "research/r20-dicritical/02-verdict.md",
+      "sha256": "404a13c26cfd8d3d82ba3331807a6f73d821331500dc74d533d39ace393b476a"
+    },
+    {
+      "path": "research/r21-reverse-af/01-first-layer.md",
+      "sha256": "05450d4a7a2b94a3b8331dfdcedab9c1f08c22e1829e0a8a272710a547964724"
+    },
+    {
+      "path": "research/r21-reverse-af/02-verdict.md",
+      "sha256": "8550bc261155bd42ea266cadd863611e411a6151db8896bd4488e75566d733b2"
+    },
+    {
+      "path": "docs/target-coordinate-minimum.md",
+      "sha256": "ed4f1e0af049f84f765e68798c118f61aa104af2d6e686426c2a56221b9284ac"
+    }
+  ]
+}

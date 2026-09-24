@@ -1,40 +1,69 @@
-# Idea admission and stopping rules
+# Idea triage and theorem-package backlog
 
-`PLAN.md` alone dispatches work. Triage selects mechanisms; it never changes a mathematical evidence status.
+`PLAN.md` alone dispatches work. This file holds admission rules and the next
+source-qualified packages; it is not a second live plan. Exact reviewed scopes
+and controls remain in `docs/proof-graph.yaml`, `docs/results-registry.md`, and
+`docs/route-ledger.md`.
 
 ## Admission card
 
-Before sustained work, record only:
+Before sustained work, a package names:
 
-```text
-ID / mechanism / owner / source revision
-Exact claim, actual carrier, maps, complete source class, and consumer
-Established and conditional inputs; first unsupported implication
-New information beyond the closest control; precise discriminator
-Cheapest decisive falsifier, or why none exists
-Next meaningful checkpoint; failure/reopening condition; output paths
-Expected source coverage and review boundary
-```
+- the exact implication, original carrier, complete source class, maps and
+  consumer;
+- established and conditional inputs, plus the first unsupported bridge;
+- information absent from the closest hostile control;
+- a cheap decisive falsifier, or why none is available;
+- the first meaningful checkpoint, exact output path, reviewer boundary and
+  reopening condition.
 
-A new mechanism may name a new explicit path to the immutable target; it need not fit an existing graph box. Reject vague topics, not innovation.
+## Current dispatched packages
 
-## Filters
+| Package | First checkpoint | Main control |
+|---|---|---|
+| Row-8c based frame | Full based connector/generator system, with actual correction words checked on every transported cluster and all source omissions retained. | Six-sheet normal-closure control; local or two-cubic groups do not generate the actual full complement. |
+| Row-8c third-component geometry | Joint intersection/contact/coefficient restriction for the additional active component on the same Chau degree ray and leading invariant. | Uncoupled curves or a third component without source/Jacobian data are not a Keller-source constraint. |
+| G14 singleton admission | A source-preserving map from an actual singleton `(4,5)` source to a reviewed marked consumer, or a precise failure of the weakest such map. | The G14 curve family and its deformation do not themselves realize a Keller pair. |
+| UFC projection sign | Prove or refute a source direction with `m_E>0` and `u_E>=0` on all target-polar divisors in the complete model. | Reviewed G08 identity automorphism at `t=x` has `u=-1`; generic `t=x+y` repairs only that example. |
 
-1. **Subtract scope.** Do not rediscover a class excluded at the full reviewed hypotheses. Name the hypothesis an extension removes.
-2. **Check premises.** Require one actual source, correct characteristic, literal maps, complete support, markings, normalizer, and boundary. Treat a missing adapter as the task, not an assumption.
-3. **Demand information gain.** Identify data absent from the closest negative control. An equivalent ledger or necessary identity is not an exclusion.
-4. **Check the consumer.** Prefer removal of an open binder or source class. Multiple consumers sharing one missing adapter are one gap.
-5. **Falsify, then protect depth.** Run a cheap decisive test when possible. If it survives, continue until a substantial lemma, explicit failed bridge, exact control, or reasoned exhaustion—not a timer or status request.
+The common-frame Chau screen is already independently reviewed. Do not assign
+again the literal common-r/distinct-s, distinct-leading-end, T04/G13, or R4
+`r=5` source carriers; they are incompatible with that screen under their
+stated contracts. G08, G14 and G16 are reviewed at scope. Their reviews do not
+supply arbitrary-source admission, a full row-8c frame or JC2.
 
-## Priority and lifecycle
+## Ready next, after the named input exists
 
-- `P0`: review, application, or coverage gate for a frozen result.
-- `P1`: structural discovery or repair with an honest gap and checkpoint.
-- `P2`: bounded falsification, extraction, local algebra, or adapter pilot whose answer changes a decision.
-- `P3`: unsupported, distant, duplicated, or reserved lead.
+| Candidate package | Needed input and exact checkpoint | Stop or continue rule |
+|---|---|---|
+| Full-fibre UFC gluing (Fable) | Use reviewed G08 on one complete actual normalizer; derive a two-output, cross-component extension restriction not already contained in the signed identities (7). Keep actual primes, completion divisors and target-polar components in one model. | Continue only with a new joint identity or a full-premise countercontrol. Do not assume `u>=0`; the identity map control forbids a universal sign without an added hypothesis. |
+| Source-compatible FF(C) or marked quotient (Opus) | Pick one unclosed actual support class and prove the source relations force the fixed-point inequality or a quotient through which the original marked action factors. Include based connectors and all components. | A transitive action on an abstract group, local tube membership or source-free counteraction is diagnostic only; it must preserve the actual source contract. |
+| Legal source-automorphism reduction | On one complete marked Keller carrier, prove an all-word normal form/invariant under arbitrary Jung factors and affine interactions, then show it decreases an explicit complexity used by a reviewed consumer. | No short word scan, minimum-existence argument, or high-shear subgroup normal form alone. Reopen only with a new invariant or surviving marked class. |
+| Joint Newton/source-link restriction | Supply the complete nonproper locus and both fixed source links in one frame; derive a restriction not already forced by Chau's common ratio and leading invariant. | If no surviving source supplies those marks, first prove that adapter or stop the literature pilot. |
+| Open-surface geometry pilot | State one finite-etale/log-surface implication on a named carrier and test it against the pseudo-plane controls before proving the general claim. | Stop if it also excludes the pseudo-plane examples by the same hypotheses. |
+| Exact counterexample search | Start from a candidate satisfying the full characteristic-zero constant-J equation and aim for a rigorous noninvertibility certificate. | Abstract covers and finite computations without an exact polynomial pair do not count as realization. |
 
-Compare source information, hypotheses removed, consumer reach, checkpoint cost, and independence. Do not assign unsupported numerical success scores. Use `NEEDS-FORMULATION`, `ADAPTER-NEEDED`, `PROBE`, `DEPTH`, `REVIEW-READY`, `MERGED`, `SUPERSEDED-AT-SCOPE`, `PARKED`, and `REFUTED-AT-SCOPE` as intake labels only. Refutation requires the precise implication and a valid full-premise counterexample. Preserve valid lemmas, provenance, and reopening conditions when parking or merging.
+R4 remains a benchmark: the exact `(11,2,4)` carrier is closed; broader R4
+work needs a new source producer or uniform same-mate consumer. Do not start an
+`r+1` or `mu+1` census as a default task. The old Fable and Opus outputs, first
+Astra synthesis, second Astra audit and plots are retained in
+`research/coord-20260924/strategy-round/` and `strategy-round2/`.
 
-Read the relevant section of `docs/agent/mathematical-contract.md` before any source transfer, topological argument, exact computation, literature import, or formalization. Those checks are hypotheses to preserve, not bans on a new repair.
+## Selection and stopping rules
 
-Continue when a source restriction or named sublemma advances. Repair an explicit attackable map. Park renamed gaps, algebraically duplicate rows, and unsupported cutoff increases. A theorem, refutation, adapter repair, changed source class, or real ownership handoff triggers retriage.
+1. Subtract the full reviewed scope of prior results, including the common-
+   frame source screen, before assigning a curve/complement theorem.
+2. Preserve exact actual-source labels: original polynomials, common
+   normalizer, every missing prime, target-polar divisor, based connector and
+   complete boundary. A missing adapter is the task; do not assume it.
+3. Demand new information beyond the nearest control. A necessary identity,
+   reformulation, finite agreement, or extra isolated family is not a universal
+   obstruction.
+4. Use exact CAS only on a named finite carrier and keep runs under 120
+   seconds. A second script copying the first script's characterization is not
+   an independent oracle. Do not launch cluster/scluster jobs without a
+   source-complete finite partition, cost estimate and checker.
+5. Preserve downstream conditional consumers when a producer fails. Retire
+   only the exact invalid inference. Refill the ledger only when an admitted
+   queue runs thin; the controller selects priorities and owns authoritative
+   edits.

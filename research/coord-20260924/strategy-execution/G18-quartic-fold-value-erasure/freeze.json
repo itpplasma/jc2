@@ -1,0 +1,26 @@
+{
+  "task": "G18 quartic fold-value erasure",
+  "status": "AUTHOR-PROOF; independent review required; actual-source admission remains open",
+  "base_commit": "061ec7d2c27abf19288bc585be142a29ab13d451",
+  "worktree_note": "Shared checkout contains unrelated edits and untracked packets. This packet changes only its new subdirectory; the exact candidate bytes are frozen below.",
+  "candidate_patch": {
+    "path": "research/coord-20260924/strategy-execution/G18-quartic-fold-value-erasure/candidate.patch",
+    "sha256": "d8e436d77f7ec09fddba941b712622fddd6529c7ba9753e019a893c7fad5b5c4",
+    "format": "unified diff adding result.md and source-manifest.json"
+  },
+  "candidate_files": [
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-quartic-fold-value-erasure/result.md",
+      "sha256": "60ceb402121b402c27711a2c2a728ee8eaf3b5a02b273a542a6b9981198a965b"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-quartic-fold-value-erasure/source-manifest.json",
+      "sha256": "cc2b0e3dd0fddba9087df92424fc0114d6192d366e9413909928cd798e3c8aa4"
+    }
+  ],
+  "source_manifest_sha256": "cc2b0e3dd0fddba9087df92424fc0114d6192d366e9413909928cd798e3c8aa4",
+  "verification": {
+    "kind": "proof reconstruction; no separate checker run",
+    "note": "The transposition-tree proof is stated in result.md. The cited G14 symbolic checker verifies only its fixed curve anchor and is not an oracle for this group argument."
+  }
+}

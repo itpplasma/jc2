@@ -5774,9 +5774,9 @@ nodes:
 
 - id: R19_NONPROPER_PRIMARY
   status: OPEN
-  statement: Make the non-proper value set A_f the primary object - JC2 for a Keller pair is equivalent to A_f being empty (Chau) - and use its imported structure - uniruled of bounded degree (Jelonek), components parameterized with coordinate degrees (m r, m s), one point at infinity, explicit defining polynomial R_0 with (r,s)-weighted leading part (A^s u^s - B^r v^r)^M (Chau 2004).
+  statement: Make the non-proper value set A_f the primary object - JC2 for a Keller pair is equivalent to A_f being empty (Chau) - and use its imported structure - uniruled of bounded degree (Jelonek), components parameterized with coordinate degrees (m r, m s), one point at infinity, explicit defining polynomial R_0 with corrected (r,s)-weighted leading part (B^r u^s - A^s v^r)^M, derived from Chau 2004 Theorem 1 equation (2). The paper's printed Corollary 1 reverses this coefficient direction.
   result: A finite, global, non-weight-homogeneous invariant, which the RNS row algebra provably cannot produce.
-  boundary: Imported statements are interfaces at their exact hypotheses; Chau's frame uses deg = deg_y and its invariance must be carried explicitly to the RNS monomial leading form.
+  boundary: Imported statements are interfaces at their exact hypotheses; Chau's frame uses deg = deg_y and its invariance must be carried explicitly to the RNS monomial leading form. The corrected R_0 factor follows by substituting equation (2); do not use the printed Corollary 1 coefficient direction.
   files:
   - research/literature/01-nonproper-value-set.md
   - docs/literature-statements.yaml
@@ -24216,6 +24216,119 @@ nodes:
   - research/coord-20260924/r6-next-i2-carrier/candidate.patch
   - research/coord-20260924/r6-next-i2-carrier/freeze.json
   - research/coord-20260924/r6-next-i2-carrier/review-luna-low/review.md
+
+- id: C_20260924_CHAU04_COMMON_FRAME_SOURCE_SCREEN
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/strategy-round2/review-luna-max/review.md
+  lane: SOURCE-ADMISSION
+  depends_on:
+  - C_20260923_G0_COMPLETE_DIVISOR_A1_NORMALIZED
+  statement: >-
+    In one common ordered output frame, apply Chau 2004 Theorem 1 to the
+    components of the complete nonproper set of an actual plane Keller
+    pair, after a generic linear source-coordinate choice aligns both
+    total degrees with their second-coordinate degrees.
+  result: >-
+    Every normalized component has degree pair n_i(d,e) for one global
+    coprime ratio (d,e), and all components share the weighted leading
+    invariant. This rules out the literal common-first/distinct-second,
+    same-type distinct-leading-end, T04/G13 (3,4)/(4,5), and R4 r=5
+    multicomponent source carriers listed in the reviewed application.
+  boundary: >-
+    Singleton (4,5) components and unions with common degree ratio and
+    common weighted leading invariant survive. The result does not
+    exclude arbitrary reducible supports or prove JC2. The topology of
+    source-impossible curve families remains valid at its own scope.
+    Chau's printed coefficient directions are separately corrected in
+    our notation from Theorem 1 equation (2).
+  files:
+  - literature/chau-2004.pdf
+  - docs/literature-statements.yaml
+  - research/coord-20260924/strategy-round2/chau-frame-gate.md
+  - research/coord-20260924/strategy-round2/review-luna-max/review.md
+  - research/coord-20260924/strategy-round2/S01-chau-source-applicability/handoff.md
+
+- id: C_20260924_UFC_TARGET_POLAR_DICTIONARY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/review-luna/review.md
+  lane: NORMALIZATION-SOURCE
+  depends_on:
+  - C_20260924_FULL_NORMALIZATION_SOURCE_PROJECTION
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  statement: >-
+    On the reviewed full-normalizer source projection and one common
+    boundary resolution, track source differential orders, every actual
+    missing prime, completion component, and target-polar divisor for
+    both outputs of an actual plane Keller pair.
+  result: >-
+    The signed blowup recurrences, full target-polar degrees and
+    source-coordinate pole-degree identities (including all target-polar
+    terms) hold. In particular the signed formula is valid without
+    inserting residue degree into the source Euler budget.
+  boundary: >-
+    The dictionary yields no JC2 contradiction or universal polar sign.
+    The identity map with source direction t=x has a target-polar term
+    u=-1. Any nonnegative-floor consumer needs an additional
+    source-dependent sign/admission theorem.
+  files:
+  - research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/result.md
+  - research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/review-luna/review.md
+  - research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/review-freeze.json
+
+- id: C_20260924_G14_QUARTIC_MIXED_FOLD_CONSUMER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/strategy-execution/G14-quartic-profile-admission/review-luna-max/review.md
+  lane: R7-COVERING
+  depends_on: []
+  statement: >-
+    Under the reviewed S10 one-active reduction, exclude a complete
+    common-r=4 original Keller source when its selected active component
+    has the normalized degree-(4,5) isolated-A4/equal-fold profile and
+    the stated branch-separation and saturated-source contracts.
+  result: >-
+    Its marked folds and A4 cusp generate the full affine complement;
+    the original action is already transitive on the cusp subgroup,
+    contradicting the positive saturated-source defect. The proof
+    transports the marked action across the stated nodal/contact locus.
+  boundary: >-
+    The conditional consumer is valid at its stated profile. An actual
+    source is not shown to have that profile; a singleton (4,5) is
+    compatible with Chau's global degree ratio. No unrestricted quartic
+    admission or JC2 result follows.
+  files:
+  - research/coord-20260924/strategy-execution/G14-quartic-profile-admission/result.md
+  - research/coord-20260924/strategy-execution/G14-quartic-profile-admission/review-luna-max/review.md
+  - research/coord-20260924/strategy-execution/G14-quartic-profile-admission/profile-check.py
+
+- id: C_20260924_ROW8C_COINCIDENT_NODAL_FOUR_ORBITS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/strategy-execution/G16-coincident-images/review-luna-max/review.md
+  lane: ROW8C-SAME-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_SPLIT_FIRST_FREE_PRIMES
+  - C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE
+  statement: >-
+    In the actual S14 split-face source contract, if the two distinct
+    index-three primes have the same reduced nodal image and the
+    same-coordinate projection gate holds, their four distinct source
+    points over the target node give four local 3-sheet orbits in one
+    common fibre.
+  result: >-
+    The local branch meridians act by the stated disjoint 3-cycles and
+    mu>=12. Chau forces global degree ratio 2:3; the reviewed low-degree
+    filter leaves only its stated high-degree residuals.
+  boundary: >-
+    The result does not force the coefficient coincidences, cover the
+    cusp stratum, realize a Keller source, identify the Q54 fibre, or
+    give a full-complement/cap obstruction. The K<=2 consequence is
+    already covered by existing degree literature. The review records
+    an additional source-index input checked at its frozen hash.
+  files:
+  - research/coord-20260924/strategy-execution/G16-coincident-images/result.md
+  - research/coord-20260924/strategy-execution/G16-coincident-images/review-luna-max/review.md
+  - research/coord-20260924/strategy-execution/G16-coincident-images/subaudit-degree/audit.md
+  - research/connector-20260923/multi-active-saturation/proof.md
+  - research/connector-20260923/multi-active-saturation/review-luna/review.md
 
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE

@@ -19,8 +19,13 @@ all read in the primary text and recorded in `docs/literature-statements.yaml`:
   polynomial map `xi -> (A xi^{m r} + lower, B xi^{m s} + lower)`, one integer
   `m >= 1` per component, with `(r,s)` the reduced degree pair of `(P,Q)`.
 - **CHAU04-C1/C2.** `A_f = {R_0 = 0}` where `Res_y(P-u, Q-v) = R_0 x^N + ...`,
-  and `R_0 = C(A^s u^s - B^r v^r)^M + sum_{ir+js < M r s} c_ij u^i v^j`; `A_f`
-  has exactly **one point at infinity**, with branch slope `r/s`.
+  and the equation-(2)-consistent weighted leading factor is
+  `R_0 = C(B^r u^s - A^s v^r)^M + sum_{ir+js < M r s} c_ij u^i v^j`;
+  `A_f` has exactly **one point at infinity**, with branch slope `r/s` and,
+  for `u=c v^{r/s}`, `c^s=A^s/B^r`. The printed pp. 204 Corollaries 1–2
+  reverse the coefficient direction/powers; retain them only as quotations,
+  not as mathematical inputs. The corrected forms follow by substituting
+  Chau's Theorem 1 equation (2).
 
 This is a **finite, global, non-weight-homogeneous** object with an explicit
 normal form and one integer `M` bounded through Jelonek's degree bound. It is

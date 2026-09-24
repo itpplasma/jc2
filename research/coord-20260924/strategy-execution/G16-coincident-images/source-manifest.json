@@ -1,0 +1,152 @@
+{
+  "task": "G16 coincident-image nodal split primes",
+  "base_commit": "061ec7d2c27abf19288bc585be142a29ab13d451",
+  "branch": "main",
+  "worktree_base_status": "Only pre-existing unrelated untracked work was present; this task writes only under its allocated G16 directory.",
+  "proof_context": {
+    "frontier_command": "python3 scripts/proof_context.py --frontier --tree",
+    "frontier_terminal": "C_20260922_KALIMAN_GENUS_DROP_EXCLUSION [OPEN]",
+    "nearest_reviewed_node_command": "python3 scripts/proof_context.py --node C_20260923_ROW8C_NODAL_E3_PERIPHERAL_ACTION --tree 2",
+    "nearest_reviewed_node": "C_20260923_ROW8C_NODAL_E3_PERIPHERAL_ACTION [INDEPENDENT-PASS-WITH-SCOPE], limited to an isolated node; this G16 task uses the newer reviewed non-isolated nodal transport repair."
+  },
+  "primary_read": [
+    {
+      "source": "literature/chau-2004.pdf",
+      "sha256": "68b968f0fd7e69946a10e1dfb5033e56a89e38f9e6eaba9861de0ef7fe9150af",
+      "location": "Theorem 1, printed pp. 203-204; proof pages 208-209",
+      "use": "Fixed-output common degree ratio and weighted leading scalar."
+    },
+    {
+      "source": "literature/jelonek-1993-nonproper.pdf",
+      "sha256": "30b497466c1c27923a918db1c7277e90485667647fb3f2d6505f3f2c26ef420e",
+      "location": "Theorem 15, printed p. 259; pdftotext exact text checked",
+      "use": "Degree bound for the whole nonproper-value hypersurface."
+    },
+    {
+      "source": "literature/moh-1983-configurations.pdf",
+      "sha256": "6c8847a8d8374f7d7725c7e2ede2895a2c30034af6a7f28c511a471c41aa6a51",
+      "location": "Appendix II, printed pp. 206-207; exact conclusion checked",
+      "use": "No plane Keller counterexample with max(deg P,deg Q) <= 100."
+    },
+    {
+      "source": "literature/gghv-2022-degree.pdf",
+      "sha256": "ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd",
+      "location": "Theorem 2.1, printed p. 2",
+      "use": "Every pair with maximum degree <125 is excluded except (72,108) and (108,72)."
+    }
+  ],
+  "inputs": [
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+      "role": "Source/carrier-transfer and monodromy-marking contract."
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-index-placement-max/application.md",
+      "sha256": "97b0d5a1cd44ed1f49b8e9a5e5b3269c9516c217fa0a4458851af82f388e67fe",
+      "role": "Reviewed S14 producer and Section 3 f=1/e=3 producer under same-frame nP>=2 gate."
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md",
+      "sha256": "c205c13595965f79f01a1900b01d6bf2b8996348b98ad07d503527137a94d13d",
+      "role": "Independent review of S14 scope and its actual-source qualifications."
+    },
+    {
+      "path": "research/coord-20260924/row8c-actual-adapter/proof.md",
+      "sha256": "b73bff236fad6c62a93b28368d78ee54ba7eb2a7c21c1582d0e7aed609e7a87e",
+      "role": "Common-frame exact image-equality criterion and nodal/cuspidal classification."
+    },
+    {
+      "path": "research/coord-20260924/row8c-actual-adapter/review-luna-low/review.md",
+      "sha256": "0fc210037311da43f2505cc3accc870965087ab8567ccb7cb41fc56d0be538aa",
+      "role": "Independent scoped review of the actual-adapter proof."
+    },
+    {
+      "path": "research/coord-20260922/bp1-row8c-nodal-transport-repair/proof.md",
+      "sha256": "f540e1c9d860b3f881e3bf353ed67fc0e4a489c848a39c876de6db264e807596",
+      "role": "Reviewed local orbit-size mechanism at a nodal target point with other components allowed."
+    },
+    {
+      "path": "research/coord-20260922/bp1-row8c-nodal-transport-repair/review-luna-max/review.md",
+      "sha256": "5804e04ee2ce7f57d988dcec2858700aaaa60f867a278bb92d0f1f0185428d09",
+      "role": "Independent pass with scope for nodal transport; explicitly excludes Q54/full-link promotion."
+    },
+    {
+      "path": "research/coord-20260922/genus-drop-attack/proof.md",
+      "sha256": "6f59a9ac5f01bfb142130fbb7e36b3631a40b13a0b5e07672c8397b9a9cf7b79",
+      "role": "Theorem A: actual missing curves pairwise disjoint, unibranch, A1-normalized."
+    },
+    {
+      "path": "research/coord-20260922/genus-drop-attack/review-theoremA-sonnet/review.md",
+      "sha256": "f9f74db9a04fa10a0b497263d9d0d2831889ad983094cd1ed23a7b0e59153e35",
+      "role": "Theorem A scope review."
+    },
+    {
+      "path": "research/frontier-global-20260920/C/126-luna-review-t123-branch-separation.md",
+      "sha256": "6bfe38cca99e767a51f7e40a375e3cc380ac8a3215eed668cca2c63748389065",
+      "role": "Local orbit partition and other-branch-meridian fixedness."
+    },
+    {
+      "path": "research/frontier-global-20260920/C/201-actual-keller-source-interface.md",
+      "sha256": "1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be",
+      "role": "Actual finite-normalizer source and complete-boundary interface."
+    },
+    {
+      "path": "research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md",
+      "sha256": "ae6dd997fc7d5bbb31089c180ebe8ea44fa075c15ccb6de70f799d93dafb7236",
+      "role": "Independent review of the actual-source interface."
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/S01-chau-source-applicability/audit.md",
+      "sha256": "9a4fd972c7c76c40e1d17e495735b0f3cf22934ba498f12092b1386124bc7f64",
+      "role": "Exact primary-source application of CHAU04-T1."
+    },
+    {
+      "path": "docs/literature-statements.yaml",
+      "sha256": "c2f37059002cc9374f328c8a2dda4e1b94e504bc18fe9276089684ff7ed2782b",
+      "role": "Quoted-checked registry records for CHAU04-T1, JEL93-T15, MOH83-DEG100 and GGHV22-125."
+    },
+    {
+      "path": "research/r25-terminal-algebraization/14-nodal-complement-branch-forcing.md",
+      "sha256": "b4efc9028f8bc6517c5028f37f4f412e5ce51e71c5ad59219ac407a2409190e6",
+      "role": "AUTHOR-PROOF that a sole nodal cubic branch component is impossible under the complete source support budget."
+    },
+    {
+      "path": "research/r25-terminal-algebraization/15-local-jet-saturation-and-global-monodromy.md",
+      "sha256": "7b84acb8799d7197c08c77d27c4ff449dc120ac59f23f51825769a8109fee635",
+      "role": "Hostile recheck of the R25 sole-component argument and support-budget inputs."
+    },
+    {
+      "path": "research/r25-terminal-algebraization/reviews/20260920-global-branch-monodromy-consumer-review.md",
+      "sha256": "6915b71a99f71fcbe8d1921bb085e731e6aa4cf616cfa831a2a690dc9174bbb6",
+      "role": "Independent scoped review accepts the sole-nodal-cubic producer; broader R25 consumer verdict is REPAIR."
+    },
+    {
+      "path": "research/r25-terminal-algebraization/reviews/20260920-global-branch-monodromy-consumer-review.md",
+      "sha256": "6915b71a99f71fcbe8d1921bb085e731e6aa4cf616cfa831a2a690dc9174bbb6",
+      "role": "Independent scoped review accepts the sole-nodal-cubic producer; broader R25 consumer verdict is REPAIR."
+    },
+    {
+      "path": "docs/route-ledger.md",
+      "sha256": "da58f59b3b49e4cc7d22404c077b4ad17090d9fd47125699862d76fec5e59141",
+      "role": "Recorded status of the R25 sole-nodal-cubic exclusion."
+    }
+  ],
+  "parallel_audits": [
+    {
+      "path": "research/coord-20260924/strategy-execution/G16-coincident-images/subaudit/four-orbit-audit.md",
+      "sha256": "64dabb13635ad111c0c3866f480bfb873d1f3755dae76f7547479424a82a5b43",
+      "role": "Luna adversarial audit confirms four disjoint orbits conditional on f=1 for both primes."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G16-coincident-images/subaudit-degree/audit.md",
+      "sha256": "55d3de5b334b402a76ac7665635fd8a702a7f2ec661a5e52bd5800291d3a6985",
+      "role": "Luna adversarial audit confirms CHAU/T15 arithmetic conditional on source inputs and R25 scope."
+    }
+  ],
+  "output": {
+    "path": "research/coord-20260924/strategy-execution/G16-coincident-images/result.md",
+    "sha256": "d2289e91e9262dca5a70a2ced4f29ac3a0a19c8f553ff2f1211a785e88b8b12d"
+  },
+  "evidence_boundary": "The local four-orbit conclusion is derived from reviewed source results; the G16 assembly remains AUTHOR-PROOF. The K<=2 T15/R25 consequence is a scoped validation already subsumed by Moh/GGHV degree exclusions."
+}

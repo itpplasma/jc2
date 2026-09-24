@@ -1,62 +1,56 @@
 # JC2 frontier index
 
-24 September 2026. **Unrestricted JC2 and row 8c remain OPEN.**
+24 September 2026. **Unrestricted JC2 and row 8c remain OPEN.** This file is a
+start page, not a proof certificate.
 
-1. Read [PLAN.md](../PLAN.md) for the live queue and [current strategy](strategy-review-20260924-coordinator.md) for route choice. The controller updates both.
-2. Query the proof graph through `python3 scripts/proof_context.py --frontier --tree`, or a named node slice. The graph stores evidence; its open parents are a research decomposition, not a universal Boolean proof certificate.
-3. Read the exact proof, independent scoped review and closest hostile control before pursuing a claim. Search [results registry](results-registry.md) for its object and mechanism.
+1. Read [PLAN.md](../PLAN.md) for the live queue and
+   [current strategy](strategy-review-20260924-coordinator.md) for why those
+   packages are selected.
+2. Use `python3 scripts/proof_context.py --frontier --tree` or a named node
+   slice to find the exact dependency context.
+3. Search [results registry](results-registry.md), then read the exact proof,
+   scoped independent review and closest hostile control. The proof graph
+   records evidence; it does not establish exhaustive source coverage by
+   itself.
+4. Search `literature/` for the primary PDF before downloading another copy.
+   The Chau 2004 paper is `literature/chau-2004.pdf`.
 
-The live endgame is exhaustive coverage of hypothetical original-plane Keller sources plus an applicable exclusion in every surviving class. A universal argument can bypass this case split. The main active attacks couple polynomial root/prime data to marked covers, prove full-complement relations, and use simultaneous signed fillings. The literal `(K)` cuspidal subclass and positive-defect odd cusp-link orbits have reviewed exclusions at their exact contracts; broader source admission remains open.
-A reviewed uniform nodal deformation and marked quotient now exclude the entire sole-active normalization projection-degree-three source sector, at arbitrary q-degree and covering index, with inactive decorations permitted. The older multi-prime cusp and LC-k exclusions remain useful scoped checks; the frozen orbit 1806 is a special case despite its abstract integral-link `H1=0`. Row-8c same-prime nodal transport permits other components through the target node. A reviewed linking control distinguishes component-fibre and full-link loops in one normalizer; its Q54/full-link fibre identification is still missing.
+## Source screen before union work
 
-A reviewed source-qualified split-face control also separates either nodal component fibre from the common weighted loop by cross-linking; it does not identify the Q54 fibre or compare restricted actions. A reviewed marked nodal quotient now excludes all eleven Q4 embeddings as the complete irreducible nonproper divisor of a noninvertible plane Keller map. Its earlier transitive isolated-tacnode control still delimits why the global quotient was needed. Broader R6(c) remains open.
+The reviewed common-frame application of Chau 2004 Theorem 1 forces every
+actual nonproper component into one proportional degree ray and one shared
+weighted leading invariant. It rules out the listed common-first-degree /
+distinct-second-degree unions, same-type distinct-weighted-end unions, the
+T04/G13 `(3,4)/(4,5)` pair, and both literal R4 `r=5` branches. Those
+curve-complement theorems remain valid, but their stated carriers cannot be
+multicomponent loci of one Keller pair. A singleton `(4,5)` and unions with
+common degree ratio and common leading invariant remain possible. Exact scope
+and proof freeze: [Chau source screen](../research/coord-20260924/strategy-round2/chau-frame-gate.md)
+and [review](../research/coord-20260924/strategy-round2/review-luna-max/review.md).
 
-A reviewed uniform special `(4,6)` exclusion removes every nonzero member of `p=t^4-2t^2`, `q_v=t^6-3t^4+3t^2+v(t^3-3t)` as the complete irreducible Keller nonproper divisor. Full affine complements are cyclic except at two triple-point parameters excluded by the source count. This removes the old `v=1` I=2 scalar survivor, but supplies no admissible two-prime carrier or general R6(c) closure.
+## Current obstruction
 
-A separate reviewed two-parameter special `(4,6)` theorem moves the third projection-critical point away from the even family. On its stated nondegenerate `t^11`-cancellation slice, generic full complements are cyclic and allowed smooth contacts factor the original action through that quotient. The family is excluded as complete irreducible nonproper support; other special ends and R6(c) remain open.
+The live endgame still requires either exhaustive coverage of hypothetical
+original-plane Keller sources and an applicable exclusion in every survivor,
+or one universal proof/counterexample route. The main source-side problem is
+coupling the same original polynomial pair, all missing primes and all active
+components to a full based complement action. Row 8c has actual root-to-prime
+and local cusp results, but multiple primes/components remain possible. The
+full based Q54 frame, global active-support accounting and a source-preserving
+multi-active contradiction are open. Do not infer completion from local link
+data, normal generation, a two-component sub-complement, finite jets or scalar
+Euler counts.
 
-A reviewed six-sheet group-action control refutes the inference that a correction normally generated by meridians fixing a chosen cluster must fix that cluster. An actual row-8c correction requires based connectors and pointwise checks on every transported cluster. The model does not realize an original-plane source or locate the Q54 fibre.
+The alternative UFC route now has an independently reviewed signed
+full-fibre divisor dictionary (G08); its missing target-polar sign remains
+open. The literal R4 `(mu,f,r)=(11,2,4)` carrier is closed at its exact
+reviewed scope, while broader R4 and other covering/source profiles remain
+open. G14's quartic consumer and G16's coincident nodal image result are
+reviewed only at their stated conditional scopes; neither supplies general
+source admission or the Q54 identification.
 
-On the literal split first-free original source, a reviewed application now shows that if the two index-three primes have distinct images, their nodal or cuspidal shared-end `(2,3)` cubics cannot exhaust active support. A surviving distinct-image source therefore has a third active component; coincident images also survive. The `(4,6)` root budget exhausts primes only over its specified boundary centre. The Q54 full-link fibre and global active-support accounting remain open.
-
-A reviewed original-coordinate capacity identity now counts every missing prime with positive `v_Z(xy)`, including index-one omissions: `W(P)-deg P(x,0)-deg P(0,y)=sum v_Z(xy) f_Z n_P(W_Z)`. The split primes consume four units, but the finite GI10 representative has capacity eight. Other boundary sectors and nonpositive-`xy` primes survive; this identity does not close row 8c.
-
-A reviewed finite-level identity now counts every missing prime with `v_Z(xy)=0`: such a prime has a constant nonzero residue `xy=c`, and the width drop `W(T)-W_c(T)` counts its contribution for `T=P,Q` on the same prime set. A signed two-output ledger also retains negative-`xy` missing primes and output-polar boundary terms. A compatible integer ledger shows these identities alone do not exhaust the split face; actual full-Keller control of the negative sector or polar totals remains open.
-
-A reviewed rational full-`J` control has a fixed index-three nodal `(2,3)` prime with arbitrarily negative `v_Z(xy)`. Its outputs have poles on the original plane and its omitted curves meet, so it refutes only a pointwise local bound. The actual polynomial negative sector remains open.
-
-A reviewed whole-polynomial polar identity now gives `R_P,R_Q>=mu` in the signed ledger. With the reviewed original-source Euler budget, `W(P)>=1+sum e_i+sum_{v_Z(xy)<0}(-v_Z(xy))f_Z n_P(W_Z)`. In the literal split source, complete active projection plus **entire** `W(P)<=11` and positive capacity `C(P)>4` exclude a negative-`xy` ramified prime. Those global support bounds are unproved for arbitrary completions; row 8c remains open. The earlier compatible integer ledger fails this added polar constraint.
-
-The exact original-plane R4 `mu=11,f=2,r=4` three-polar carrier is now closed at reviewed scope. Incidence gives six passports `a+2b+2s=4`; same-source smoothness excludes every `s>0` case, and reviewed same-mate arguments exclude the three node-only cases `(0,2,0,4)`, `(2,1,0,4)` and `(4,0,0,4)`. The last uses the two disjoint actual missing curves, all four contraction centres, and their intersection at infinity. Broader R4 residue-degree-two sources remain open.
-
-An exact reviewed rational degree-eleven mate realizes the generic R4 pole, critical and cusp-value equations. Its residual image has three punctures in its normalization, violating the required polynomial `A1` missing curve. It is a control against generic-fibre-only closure, not an R4 source.
-
-The constant quadratic cusp-graph subclass with pole partition `(1,1,9)` is now excluded by a reviewed all-parameter two-pole obstruction for its residual image. Admission of an actual R4 source to that subclass is open. For projection-degree-four R7 curves, a reviewed high-degree Hermite deformation resolves finite contacts while preserving three cusp germs; general source admission and a general quartic full-complement frame remain open.
-
-An exact reviewed `(4,17)` quartic anchor with cusp types `A4+2A2` has one based four-meridian full-complement frame and an all-action nonpositive defect. It and the exact `epsilon=1/100` marked deformation cannot be complete active Keller support under the saturated-source contract. The following separate theorem extends this to the stated odd-degree nodal family.
-
-The odd-degree extension is now independently reviewed: for every odd `s>=17`, the whole nodal degree-`(4,s)` `A4+2A2` class with three simple critical points has the same marked path frame and cannot be complete active Keller support under the reviewed source contract. Other quartic cusp profiles, lower degrees and arbitrary source admission remain open.
-
-A further reviewed original-source assembly now allows arbitrary smooth two-branch contacts in that sole-active quartic `A4+2A2` class, including repeated projection critical values and inactive complete-divisor decorations. It retains the same original finite normalizer and excludes the admitted class for every odd `s>=17`. Multiple-active supports, other cusp profiles and general row 8c remain open.
-
-The high-degree quartic source theorem has now been reviewed for any three isolated `A_(2a_i)` cusps with simple projection critical points and odd `s>=2∑a_i+9`, including arbitrary smooth two-branch other contacts. Exact cusp jets form a constant-rank bundle; real anchors and marked transport give the full-complement frame. General quartic admission, lower degrees and multiple-active supports remain open.
-
-For the `A4+2A2` profile, a separate reviewed low-degree theorem supplies exact anchors and the same original-source contact quotient for `s=7,9,11,13,15`. Thus every odd `s>=7` is excluded at that sole-active, simple-critical, smooth-contact carrier. Other cusp profiles at lower degree and arbitrary quartic admission remain open.
-
-For the distinct `2A4+A2` profile, six reviewed exact anchors and the source quotient exclude `s=7,9,11,13,15,17`. Composed with the reviewed `s>=19` theorem, this excludes every odd `s>=7` at the same sole-active simple-critical smooth-contact contract. Other profiles and arbitrary source admission remain open.
-
-A reviewed polynomial-pencil extension now covers every odd `s>=2a+3` for the `A_(2a)+2A2` quartic source carrier, every `a>=3`, under the same sole-active simple-critical smooth-contact contract. Its collision-curve argument supplies nodal anchors in the four former intermediate strips; the previous minimal and high-degree theorems cover the ends. Other profiles and arbitrary source admission remain open.
-
-A reviewed Chebyshev/Hermite theorem gives a common full affine complement path frame for every coprime projection degree `r>=5` in its simple-critical `r-1` isolated `A_even` cusp carrier when `s>=2 sum(a_i)+2r+1`. A marked contact quotient transfers the original action under the stated branch-separation and saturated-source contracts, excluding the admitted sole-active carrier. It does not admit arbitrary higher-degree sources or close multiple-active cases.
-
-A reviewed extension permits isolated smooth projection folds among those simple critical points. Fold edges identify adjacent based meridians and add zero support cost, so the same path inequality and conditional sole-active exclusion hold for mixed fold/cusp carriers. Folds meeting another branch, nonsimple critical points and arbitrary source admission remain open.
-
-A reviewed marked-transport extension removes mutual transversality from the same-type coprime `R_k` source reduction when contacts have two smooth branches, no triple point, and distinct weighted ends. Only one component may be active in the actual source action. This is a reduction, not a union exclusion or a product theorem for the original complement.
-
-A further reviewed labelled-collar extension allows arbitrary finite mutual contacts in that distinct-end same-type `R_k` reduction, including cusp-through-component and triple or higher meetings. The full nonabelian original action still factors through one active component. The remaining component is not excluded by this reduction; same-end and mixed-type unions remain outside scope.
-
-Composed with the reviewed sole-active trigonal theorem, the arbitrary-contact reduction now excludes complete same-type coprime `(3,s)` unions with distinct weighted ends, two intrinsically isolated `A_even` cusps per component, and any finite mutual contacts, including components through cusps and triple points. The original saturated source and all index-one omissions are retained. Mixed/coincident types and broader reducible supports remain open.
-
-A freshly repaired and independently reviewed marked product theorem also covers **mixed** coprime trigonal types `(3,s_i)` with pairwise distinct `s_i`. A global zero section and a genuine divisor meridian repair the cone-group splitting; labelled infinity transport and the original-source contact quotient reduce any complete union with the stated two-cusp component profiles to one active component, which the reviewed sole-active theorem excludes. Equal `s_i`, unequal projection degrees and other profiles remain open.
-
-Use [repo atlas](repo-atlas.md) to find past programmes, [route ledger](route-ledger.md) for exact failed implications and reopening conditions, [literature map](literature.md) and the canonical PDFs in `literature/` for prior work. The [archived frontier snapshot](history/frontier-index-20260924-snapshot.md) preserves the former long tree and dated entries; it is history, not the live queue. Search it by term when a current claim points there. Do not load it wholesale at startup.
+Use the [proof graph](proof-graph.yaml) and [results registry](results-registry.md)
+for exact statuses, scopes, and dependencies. Use the [repo atlas](repo-atlas.md)
+to locate older programmes and the [route ledger](route-ledger.md) for failed
+implications and reopening conditions. Historical frontier snapshots under
+`docs/history/` are archival, not the live queue.

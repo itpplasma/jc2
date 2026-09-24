@@ -1,0 +1,85 @@
+{
+  "audit": "Chau 2004 source-applicability",
+  "base_commit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "checkout_status_at_start": "main at base, synced with origin/main; unrelated untracked research artifacts were present and left untouched",
+  "primary_sources": [
+    {
+      "path": "literature/chau-2004.pdf",
+      "sha256": "68b968f0fd7e69946a10e1dfb5033e56a89e38f9e6eaba9861de0ef7fe9150af",
+      "citation": "Nguyen Van Chau, Note on the Jacobian condition and the non-proper value set, Ann. Polon. Math. 84 (2004), 203-210",
+      "pages": 8,
+      "read": "Theorem 1, journal pp. 203-204; proof section 5, pp. 208-209; p. 204 rendered at 135 dpi to inspect coefficient displays",
+      "local_extract": {
+        "path": "research/coord-20260924/strategy-round2/S01-chau-source-applicability/chau-2004.txt",
+        "sha256": "44e7c1200b5150d7212a472262d067378ac9caa0f806ef49b66666dbe455c167"
+      },
+      "page_image": {
+        "path": "research/coord-20260924/strategy-round2/S01-chau-source-applicability/chau-2004-p204.png",
+        "sha256": "f1cb3d5d4297354c6720cfac3ad03ed1ca5933bbc52c6d1b08474fe42c27e6cf"
+      }
+    },
+    {
+      "path": "literature/chau-arxiv-0710.pdf",
+      "sha256": "177e9589273c01b2ed507b0d38381b33fdbe919236f39fca680c413be33e3311",
+      "citation": "Nguyen Van Chau, Singularity and non-proper value of polynomial maps of C2, arXiv:0710.5212",
+      "pages": 8,
+      "read": "Introduction, p. 2, equations (1.4) and adjacent attribution to earlier Chau work",
+      "local_extract": {
+        "path": "research/coord-20260924/strategy-round2/S01-chau-source-applicability/chau-arxiv-0710.txt",
+        "sha256": "25feab90e687107ae1d540a0155f911d60fdd92f955785d36d6c0b9223ba91cb"
+      }
+    }
+  ],
+  "context_inputs": {
+    "docs/literature-statements.yaml": "c2f37059002cc9374f328c8a2dda4e1b94e504bc18fe9276089684ff7ed2782b",
+    "docs/proof-graph.yaml": "7e70f3a211838809cd6c5ff775a43dc66358e1a89bc7fef6ea950f09da099458",
+    "docs/agent/mathematical-contract.md": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+    "research/literature/01-nonproper-value-set.md": "963d651a81cbba423d058fa54f49dce430e5bf4ed04c3a2cf43c48f69aa7c411"
+  },
+  "candidate_and_review_inputs": {
+    "research/coord-20260924/mixed-trigonal-union/proof.md": "62e0341459880d99c3d241e8f527e0cda3a4a7f86b92fb925abef89c1f6ffaf8",
+    "research/coord-20260924/mixed-trigonal-union/cone-lemma.md": "383fa09cd49f7eda9ed48b190c6e66b676f88decae5dcf7da260dac9b990bc50",
+    "research/coord-20260924/mixed-trigonal-union/review-repair-luna-low/review.md": "980df74e7a919dd136c70fabf29e885c3c48cbd9673a290b22671f818f821253",
+    "research/coord-20260924/coprime-union-trigonal-all-contacts/proof.md": "ea32a71dbe97ac47d422750a92525df43ff50ccdb6f897e269dc2faaf0a1195a",
+    "research/coord-20260924/coprime-union-trigonal-all-contacts/review-luna-low/review.md": "69ff74179c00c4e360ec4b60cc1126127a140b98811d23facb66d2d6562d2e3d",
+    "research/coord-20260924/coprime-union-singular-contacts/proof.md": "ef5a388b67eb7dd8c0f91b04b1cb3d5c68852d9cf81246ffbb300d9c531e2166",
+    "research/coord-20260924/coprime-union-singular-contacts/review-luna-low/review.md": "a92944d0fdf681226531f91ef9f4ae025345aa1c3501ce04cbc3d4b58b4f0ae6",
+    "research/coord-20260924/coprime-union-contacts/proof.md": "ad928330d846cdd1d989a3ef4855a2f524c131381d9258dc7cc195116fe08273",
+    "research/coord-20260924/coprime-union-contacts/review-luna-low/review.md": "417578934be927597e12cde6919ef81af5d2af40f0d5ecbf2303e75aa9967180",
+    "research/coord-20260922/r3-r6-union-reduction-k/proof.md": "cb8ed9d98d0b27b4594b96a2c566c7eec2fdd425906da85a70fba2d29959f4f9",
+    "research/coord-20260922/r3-r6-union-reduction-k/review-opus/review.md": "1910ae10fea4fe9f2b62d90db9a0be4e530b9ce80dde7d48999dfa94f3403dc1",
+    "research/coord-20260924/r4-r5-coverage/proof.md": "d7e14fd700f3387cf66d9796106a050fecde51fa06594f78e0b1c062d33a698f",
+    "research/coord-20260924/r4-r5-coverage/review-luna-low.md": "35aefc72084b94dfa827e06d5e22fc6b029595fc2744f65764c589d5ac406d51"
+  },
+  "proof_context_queries": [
+    {
+      "command": "python3 scripts/proof_context.py --node C_20260924_MIXED_TRIGONAL_MARKED_PRODUCT_EXCLUSION --tree 2",
+      "status": "INDEPENDENT-PASS-WITH-SCOPE",
+      "relevant_ancestors": [
+        "C_20260921_BRANCH_PRODUCT_RETAINED_TRANSPORT",
+        "C_20260921_MISSING_BRANCH_SEPARATION",
+        "C_20260924_R7_SOLE_ACTIVE_TRIGONAL_UNIFORM_EXCLUSION",
+        "C_20260924_R7_TRIGONAL_FULL_COMPLEMENT_ALL_ACTION",
+        "C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION",
+        "C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE"
+      ]
+    },
+    {
+      "command": "python3 scripts/proof_context.py --node C_20260924_TRIGONAL_UNION_ALL_MUTUAL_CONTACT_EXCLUSION --tree 2",
+      "status": "INDEPENDENT-PASS-WITH-SCOPE",
+      "relevant_ancestors": [
+        "C_20260924_COPRIME_UNION_ARBITRARY_FINITE_CONTACT_REDUCTION",
+        "C_20260924_COPRIME_UNION_SMOOTH_CONTACT_SOURCE_REDUCTION",
+        "C_20260924_R7_SOLE_ACTIVE_TRIGONAL_UNIFORM_EXCLUSION"
+      ]
+    },
+    {
+      "command": "python3 scripts/proof_context.py --node C_20260924_COPRIME_UNION_ARBITRARY_FINITE_CONTACT_REDUCTION --tree 1",
+      "status": "INDEPENDENT-PASS-WITH-SCOPE"
+    }
+  ],
+  "output_hashes": {
+    "research/coord-20260924/strategy-round2/S01-chau-source-applicability/audit.md": "9a4fd972c7c76c40e1d17e495735b0f3cf22934ba498f12092b1386124bc7f64",
+    "research/coord-20260924/strategy-round2/S01-chau-source-applicability/handoff.md": "bab5c1b9d5a104ef3b650f98358e3446925f7408ce1432e4845562d03bc9af35"
+  }
+}

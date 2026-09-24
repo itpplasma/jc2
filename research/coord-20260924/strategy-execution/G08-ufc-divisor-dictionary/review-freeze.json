@@ -1,0 +1,61 @@
+{
+  "task": "G08 UFC differential and target-polar divisor dictionary",
+  "base_commit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "candidate_path": "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/result.md",
+  "candidate_sha256": "06aa33c03e73527f52a50f65ae453f7f2daa4c3ecb65ffbfa8855c1a61ac0256",
+  "patch_path": "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/candidate.patch",
+  "worktree_patch_sha256": "ba2ed8e3a8854c1bb02f91890f71bebbaafdbd99ffb8be22665f5a5638650038",
+  "inputs": {
+    "docs/full-normalization-ruling.md": {
+      "expected_sha256": "323082eafa97b020b9c9b925abfe1af85a613449091459873466e913d05f7a7c",
+      "actual_sha256": "323082eafa97b020b9c9b925abfe1af85a613449091459873466e913d05f7a7c",
+      "match": true
+    },
+    "research/coord-20260922/bp1-normalizer-ruling-pilot/review-luna-max/review.md": {
+      "expected_sha256": "091d8053fa3ed1c49a1871c4d68d6f784247246f64f1e9a435b91252d3b0393d",
+      "actual_sha256": "091d8053fa3ed1c49a1871c4d68d6f784247246f64f1e9a435b91252d3b0393d",
+      "match": true
+    },
+    "research/coord-20260924/strategy-execution/G01-ufc-clean-completion/result.md": {
+      "expected_sha256": "8a578d3662dbe565e6b518dd9a050c758a1baa7850d40342d084d546302fc52d",
+      "actual_sha256": "8a578d3662dbe565e6b518dd9a050c758a1baa7850d40342d084d546302fc52d",
+      "match": true
+    },
+    "research/coord-20260924/strategy-execution/G01-ufc-clean-completion/review-luna-low/review.md": {
+      "expected_sha256": "b14770c41b34182cb38ab5632723402be670bcfeac9d2542549c52ce20f06441",
+      "actual_sha256": "b14770c41b34182cb38ab5632723402be670bcfeac9d2542549c52ce20f06441",
+      "match": true
+    },
+    "research/coord-20260924/strategy-execution/F01/result.md": {
+      "expected_sha256": "8f8fcb85f7105f0f34fb9f7b59a7cc7ac68722e52fb36aba50edeca476e33c49",
+      "actual_sha256": "8f8fcb85f7105f0f34fb9f7b59a7cc7ac68722e52fb36aba50edeca476e33c49",
+      "match": true
+    },
+    "research/coord-20260924/strategy-execution/F01/review-luna/review.md": {
+      "expected_sha256": "2af5ae037e19cfd7490417f9d6176af9ce3cf3081588114ac11182c4ebbaa58d",
+      "actual_sha256": "2af5ae037e19cfd7490417f9d6176af9ce3cf3081588114ac11182c4ebbaa58d",
+      "match": true
+    },
+    "docs/plane-boundary-and-fibers.md": {
+      "expected_sha256": "4fc3e88112d05c9cdf11b7e5200691613541f8c5bbb6acf5697a91506565aa7d",
+      "actual_sha256": "4fc3e88112d05c9cdf11b7e5200691613541f8c5bbb6acf5697a91506565aa7d",
+      "match": true
+    },
+    "research/coord-20260924/row8c-global-polar/proof.md": {
+      "expected_sha256": "2ee548021d714f326f828a88a391e680373a3b9dcdb0478cc8604ed984ca02d2",
+      "actual_sha256": "2ee548021d714f326f828a88a391e680373a3b9dcdb0478cc8604ed984ca02d2",
+      "match": true
+    },
+    "research/coord-20260924/row8c-global-polar/review-luna-low.md": {
+      "expected_sha256": "e8bd0c5e6a0d58ab2074c84e595974d08c5e62bc261722a79218ee4360856223",
+      "actual_sha256": "e8bd0c5e6a0d58ab2074c84e595974d08c5e62bc261722a79218ee4360856223",
+      "match": true
+    },
+    "docs/agent/mathematical-contract.md": {
+      "expected_sha256": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+      "actual_sha256": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+      "match": true
+    }
+  },
+  "scope": "Author result; independent review required; no graph, plan, or evidence status changes."
+}

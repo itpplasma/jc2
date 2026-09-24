@@ -1,0 +1,496 @@
+diff --git a/research/coord-20260924/strategy-execution/G16-coincident-images/result.md b/research/coord-20260924/strategy-execution/G16-coincident-images/result.md
+new file mode 100644
+index 00000000..16e05ae7
+--- /dev/null
++++ b/research/coord-20260924/strategy-execution/G16-coincident-images/result.md
+@@ -0,0 +1,78 @@
++# G16: coincident nodal images of the two split index-three primes
++
++**Status:** AUTHOR-PROOF; independent review pending. This is a conditional source lemma and degree filter, not an actual Keller realization, a Q54 adapter, a JC2 proof, or a status promotion.
++
++**Authoring base:** 061ec7d2c27abf19288bc585be142a29ab13d451 (main, also origin/main at freeze). No authoritative document was edited. See freeze.json and source-manifest.json for hashes.
++
++## Claim and exact source contract
++
++Let F=(P,Q): A²→A² be an actual plane Keller pair, π:Y→A² its degree-μ finite normalizer, and D its complete reduced nonproper divisor. Assume the reviewed S14 split-face carrier in the original common output coordinates, including its extra same-coordinate projection gate: the two distinct actual missing primes M,N over the split roots have restriction degrees (nP,nQ)=(2,3), normal index e=3, and residue degree f=1. For N, the required gate is that every active image component has nP≥2 in this same output frame; the literal projection menu (2,3),(3,2) satisfies it. The result below does not transfer to the S14 split producer without this gate or to arbitrary pairs of index-three primes.
++
++Assume M,N have the same reduced image component W⊂D, and first take the nodal stratum. Then:
++
++1. The fiber over the node p∈W contains four distinct points qM+, qM−, qN+, qN− in π⁻¹(p).
++2. In one common local fiber of the etale cover over a punctured ball at p, these points index four disjoint monodromy orbits of size three. Thus
++   \[
++   \mu=12+|\Omega_{\rm rest}|\ge12.
++   \]
++3. If α,β are positive meridians of the two local branches of the nodal W, and cM+, cN+, cM−, cN− are the corresponding 3-cycles on those four orbit blocks, then on their union Ω₄,
++   \[
++   \rho(\alpha)|_{\Omega_4}=c_{M,+}c_{N,+},\qquad
++   \rho(\beta)|_{\Omega_4}=c_{M,-}c_{N,-}.
++   \]
++   The four cycle supports are pairwise disjoint; α fixes the two minus blocks and β fixes the two plus blocks. Every other local branch meridian at p acts identically on Ω₄ by the reviewed C/126 rule.
++
++Here Ωrest retains every other local orbit, all additional primes over W, retained labels, and all sheets from other target components. This is a local node-ball equation only: the two local branches belong to one irreducible global image W; they are not two global meridian coordinates. It supplies no identification of Q54 words, cap slopes, or separately transported global clusters.
++
++## Exact coincident-image criterion in the source packet
++
++The reviewed actual-adapter proof places the entire restrictions in one output frame as
++\[
++X_i(v)=v^2+B_i,\qquad
++Y_i(v)=L_i v^3+C_i v^2+D_i v+E_i,\qquad
++L_0=-\lambda,\quad L_1=\lambda,\quad\lambda\ne0.
++\]
++Set F_i=E_i−C_iB_i and δ_i=D_i/L_i. Equality of the two reduced monic image equations is equivalent to
++\[
++B_0=B_1,\quad C_0=C_1,\quad F_0=F_1,\quad \delta_0=\delta_1.
++\]
++Equivalently, B,C,E agree and D₁=−D₀. In that case the two normalization maps identify by v₁=−v₀. The common cubic is nodal exactly when δ≠0, with node preimages v=±√(−δ); δ=0 is the cusp stratum and is not covered by the four-orbit result. This coefficient test is exact in the common original output coordinates; it does not say the full Jacobian equation forces or forbids the equalities.
++
++## Proof of the four-orbit equation
++
++Because f=1, each finite map of smooth normalizations Mⁿᵘ→Wⁿᵘ and Nⁿᵘ→Wⁿᵘ has degree one and is an isomorphism. The node therefore has two distinct preimages on each normalization. Theorem A says actual missing primes are analytically unibranch at finite points and pairwise disjoint. Hence these four normalization points give four distinct points of Y over p.
++
++Use one small target ball at p, one local basepoint, and one connector to the common fiber. Reviewed C/126 indexes local-cover monodromy orbits by points of the finite fiber π⁻¹(p); distinct points yield disjoint orbits in this same fiber. At each of the four points the missing germ maps to one smooth local branch of the nodal W. The other target branches act pointwise trivially on that orbit. Filling those other branches leaves the complement of one smooth branch, whose cyclic action is transitive on the local orbit. The reviewed local count is
++\[
++|O_q|=e_q f_q+r_q.
++\]
++Here e_q=3, f_q=1; the meridian has one length-three cycle and r_q fixed retained labels. Transitivity forces r_q=0, so |O_q|=3. Applying this separately to the four distinct q's gives four disjoint 3-orbits and the displayed action. This argument does not compare global tube-transported sets across distinct connectors and does not infer disjointness from setwise preservation.
++
++A separate Luna subagent's hostile audit independently checked this four-orbit step and its f=1 gate; its note is retained under subaudit/. The G16 packet remains author-proof pending a frozen independent review.
++
++## Chau and exact degree consequences
++
++The common component W has normalization projection degrees (2,3) in the unchanged output pair P,Q. The checked hypotheses of CHAU04-T1 therefore force
++\[
++\deg P:\deg Q=2:3,\qquad (\deg P,\deg Q)=(2K,3K)
++\]
++for an integer K≥1, after one generic source-coordinate choice; the target pair remains fixed. Chau's common weighted leading scalar is also compatible: for leading coefficients 1, ±λ on W, the invariant β²/α³ is λ² on both branches. Thus Chau is a source filter on other components, not a contradiction for this coincident pair.
++
++As a scoped arithmetic check, Jelonek's primary Theorem 15 gives for the nonproper value curve S
++\[
++3\le\deg S\le\frac{\deg P\deg Q-\mu}{\min(\deg P,\deg Q)}
++=3K-\frac{\mu}{2K},
++\qquad\text{hence}\qquad \mu\le6K(K-1).
++\]
++The first inequality uses W⊂S and δ≠0, so W is a cubic. Together with μ≥12, the inequality rules out K=1. For K=2 it forces μ=12 and deg S=3, hence S=W. The branch locus Δ is contained in S, and e=3 makes W a branched component; hence Δ=W. The existing same-map sole-nodal-cubic argument (R25 note 14, hostile recheck note 15) excludes this: π₁(A²−W)≅ℤ would give a transitive cyclic μ-sheet action, hence a μ-cycle meridian, whereas the full-boundary support budget gives meridian support ≤μ−1. The sole-cubic sublemma is included in the independent scoped review research/r25-terminal-algebraization/reviews/20260920-global-branch-monodromy-consumer-review.md, which accepts it as a producer. That review's broader verdict is REPAIR because a later same-map consumer needs another relation; it does not review this G16 composition. Accordingly the note14 proof is AUTHOR-PROOF, note15 hostile-rechecks it, and the G16 composition remains AUTHOR-PROOF pending its own review.
++
++This K≤2 deduction is validation, not new source coverage: the literature already excludes it. MOH83-DEG100 states that a counterexample must have max(deg P,deg Q)>100; here that is 3K>100, so K≥34. Stronger, GGHV22 Theorem 2.1 excludes every degree pair with maximum <125 except (72,108) and its swap. Along this 2:3 ray, among K≤41 only K=36, (72,108), escapes that theorem. The four-orbit mechanism's new content is μ≥12 and the local permutation equation, not the low-degree exclusions.
++
++## Named consumer, first gap, and scope
++
++**Named consumer:** S14-coincident-nodal-degree-slices may discard this exact source profile for any independently bounded degree slice K≤2, and future complete marked-cover consumers must account for four distinct local 3-orbits (two per branch) whenever this nodal coincidence profile is admitted. The currently available Moh/GGHV results already cover the first use; GGHV leaves K=36 as its stated exceptional degree pair and all K≥42 outside its <125 scope.
++
++**First remaining gap:** no source-global relation presently rules out the four coefficient equalities defining coincidence with δ≠0, or contradicts the local action when K=36 or K≥42. The cusp stratum δ=0 is also open to this argument. The full complement π₁(A²−D), all extra target components, and transported global labels remain uncomputed; no Q54 identification follows.
++
++No claim is made that two source primes are interchangeable, that the single reduced component contributes two global meridian coordinates, or that the split carrier is realized by a polynomial Keller pair.
++
+diff --git a/research/coord-20260924/strategy-execution/G16-coincident-images/source-manifest.json b/research/coord-20260924/strategy-execution/G16-coincident-images/source-manifest.json
+new file mode 100644
+index 00000000..2f505817
+--- /dev/null
++++ b/research/coord-20260924/strategy-execution/G16-coincident-images/source-manifest.json
+@@ -0,0 +1,152 @@
++{
++  "task": "G16 coincident-image nodal split primes",
++  "base_commit": "061ec7d2c27abf19288bc585be142a29ab13d451",
++  "branch": "main",
++  "worktree_base_status": "Only pre-existing unrelated untracked work was present; this task writes only under its allocated G16 directory.",
++  "proof_context": {
++    "frontier_command": "python3 scripts/proof_context.py --frontier --tree",
++    "frontier_terminal": "C_20260922_KALIMAN_GENUS_DROP_EXCLUSION [OPEN]",
++    "nearest_reviewed_node_command": "python3 scripts/proof_context.py --node C_20260923_ROW8C_NODAL_E3_PERIPHERAL_ACTION --tree 2",
++    "nearest_reviewed_node": "C_20260923_ROW8C_NODAL_E3_PERIPHERAL_ACTION [INDEPENDENT-PASS-WITH-SCOPE], limited to an isolated node; this G16 task uses the newer reviewed non-isolated nodal transport repair."
++  },
++  "primary_read": [
++    {
++      "source": "literature/chau-2004.pdf",
++      "sha256": "68b968f0fd7e69946a10e1dfb5033e56a89e38f9e6eaba9861de0ef7fe9150af",
++      "location": "Theorem 1, printed pp. 203-204; proof pages 208-209",
++      "use": "Fixed-output common degree ratio and weighted leading scalar."
++    },
++    {
++      "source": "literature/jelonek-1993-nonproper.pdf",
++      "sha256": "30b497466c1c27923a918db1c7277e90485667647fb3f2d6505f3f2c26ef420e",
++      "location": "Theorem 15, printed p. 259; pdftotext exact text checked",
++      "use": "Degree bound for the whole nonproper-value hypersurface."
++    },
++    {
++      "source": "literature/moh-1983-configurations.pdf",
++      "sha256": "6c8847a8d8374f7d7725c7e2ede2895a2c30034af6a7f28c511a471c41aa6a51",
++      "location": "Appendix II, printed pp. 206-207; exact conclusion checked",
++      "use": "No plane Keller counterexample with max(deg P,deg Q) <= 100."
++    },
++    {
++      "source": "literature/gghv-2022-degree.pdf",
++      "sha256": "ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd",
++      "location": "Theorem 2.1, printed p. 2",
++      "use": "Every pair with maximum degree <125 is excluded except (72,108) and (108,72)."
++    }
++  ],
++  "inputs": [
++    {
++      "path": "docs/agent/mathematical-contract.md",
++      "sha256": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
++      "role": "Source/carrier-transfer and monodromy-marking contract."
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-index-placement-max/application.md",
++      "sha256": "97b0d5a1cd44ed1f49b8e9a5e5b3269c9516c217fa0a4458851af82f388e67fe",
++      "role": "Reviewed S14 producer and Section 3 f=1/e=3 producer under same-frame nP>=2 gate."
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md",
++      "sha256": "c205c13595965f79f01a1900b01d6bf2b8996348b98ad07d503527137a94d13d",
++      "role": "Independent review of S14 scope and its actual-source qualifications."
++    },
++    {
++      "path": "research/coord-20260924/row8c-actual-adapter/proof.md",
++      "sha256": "b73bff236fad6c62a93b28368d78ee54ba7eb2a7c21c1582d0e7aed609e7a87e",
++      "role": "Common-frame exact image-equality criterion and nodal/cuspidal classification."
++    },
++    {
++      "path": "research/coord-20260924/row8c-actual-adapter/review-luna-low/review.md",
++      "sha256": "0fc210037311da43f2505cc3accc870965087ab8567ccb7cb41fc56d0be538aa",
++      "role": "Independent scoped review of the actual-adapter proof."
++    },
++    {
++      "path": "research/coord-20260922/bp1-row8c-nodal-transport-repair/proof.md",
++      "sha256": "f540e1c9d860b3f881e3bf353ed67fc0e4a489c848a39c876de6db264e807596",
++      "role": "Reviewed local orbit-size mechanism at a nodal target point with other components allowed."
++    },
++    {
++      "path": "research/coord-20260922/bp1-row8c-nodal-transport-repair/review-luna-max/review.md",
++      "sha256": "5804e04ee2ce7f57d988dcec2858700aaaa60f867a278bb92d0f1f0185428d09",
++      "role": "Independent pass with scope for nodal transport; explicitly excludes Q54/full-link promotion."
++    },
++    {
++      "path": "research/coord-20260922/genus-drop-attack/proof.md",
++      "sha256": "6f59a9ac5f01bfb142130fbb7e36b3631a40b13a0b5e07672c8397b9a9cf7b79",
++      "role": "Theorem A: actual missing curves pairwise disjoint, unibranch, A1-normalized."
++    },
++    {
++      "path": "research/coord-20260922/genus-drop-attack/review-theoremA-sonnet/review.md",
++      "sha256": "f9f74db9a04fa10a0b497263d9d0d2831889ad983094cd1ed23a7b0e59153e35",
++      "role": "Theorem A scope review."
++    },
++    {
++      "path": "research/frontier-global-20260920/C/126-luna-review-t123-branch-separation.md",
++      "sha256": "6bfe38cca99e767a51f7e40a375e3cc380ac8a3215eed668cca2c63748389065",
++      "role": "Local orbit partition and other-branch-meridian fixedness."
++    },
++    {
++      "path": "research/frontier-global-20260920/C/201-actual-keller-source-interface.md",
++      "sha256": "1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be",
++      "role": "Actual finite-normalizer source and complete-boundary interface."
++    },
++    {
++      "path": "research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md",
++      "sha256": "ae6dd997fc7d5bbb31089c180ebe8ea44fa075c15ccb6de70f799d93dafb7236",
++      "role": "Independent review of the actual-source interface."
++    },
++    {
++      "path": "research/coord-20260924/strategy-round2/S01-chau-source-applicability/audit.md",
++      "sha256": "9a4fd972c7c76c40e1d17e495735b0f3cf22934ba498f12092b1386124bc7f64",
++      "role": "Exact primary-source application of CHAU04-T1."
++    },
++    {
++      "path": "docs/literature-statements.yaml",
++      "sha256": "c2f37059002cc9374f328c8a2dda4e1b94e504bc18fe9276089684ff7ed2782b",
++      "role": "Quoted-checked registry records for CHAU04-T1, JEL93-T15, MOH83-DEG100 and GGHV22-125."
++    },
++    {
++      "path": "research/r25-terminal-algebraization/14-nodal-complement-branch-forcing.md",
++      "sha256": "b4efc9028f8bc6517c5028f37f4f412e5ce51e71c5ad59219ac407a2409190e6",
++      "role": "AUTHOR-PROOF that a sole nodal cubic branch component is impossible under the complete source support budget."
++    },
++    {
++      "path": "research/r25-terminal-algebraization/15-local-jet-saturation-and-global-monodromy.md",
++      "sha256": "7b84acb8799d7197c08c77d27c4ff449dc120ac59f23f51825769a8109fee635",
++      "role": "Hostile recheck of the R25 sole-component argument and support-budget inputs."
++    },
++    {
++      "path": "research/r25-terminal-algebraization/reviews/20260920-global-branch-monodromy-consumer-review.md",
++      "sha256": "6915b71a99f71fcbe8d1921bb085e731e6aa4cf616cfa831a2a690dc9174bbb6",
++      "role": "Independent scoped review accepts the sole-nodal-cubic producer; broader R25 consumer verdict is REPAIR."
++    },
++    {
++      "path": "research/r25-terminal-algebraization/reviews/20260920-global-branch-monodromy-consumer-review.md",
++      "sha256": "6915b71a99f71fcbe8d1921bb085e731e6aa4cf616cfa831a2a690dc9174bbb6",
++      "role": "Independent scoped review accepts the sole-nodal-cubic producer; broader R25 consumer verdict is REPAIR."
++    },
++    {
++      "path": "docs/route-ledger.md",
++      "sha256": "da58f59b3b49e4cc7d22404c077b4ad17090d9fd47125699862d76fec5e59141",
++      "role": "Recorded status of the R25 sole-nodal-cubic exclusion."
++    }
++  ],
++  "parallel_audits": [
++    {
++      "path": "research/coord-20260924/strategy-execution/G16-coincident-images/subaudit/four-orbit-audit.md",
++      "sha256": "64dabb13635ad111c0c3866f480bfb873d1f3755dae76f7547479424a82a5b43",
++      "role": "Luna adversarial audit confirms four disjoint orbits conditional on f=1 for both primes."
++    },
++    {
++      "path": "research/coord-20260924/strategy-execution/G16-coincident-images/subaudit-degree/audit.md",
++      "sha256": "55d3de5b334b402a76ac7665635fd8a702a7f2ec661a5e52bd5800291d3a6985",
++      "role": "Luna adversarial audit confirms CHAU/T15 arithmetic conditional on source inputs and R25 scope."
++    }
++  ],
++  "output": {
++    "path": "research/coord-20260924/strategy-execution/G16-coincident-images/result.md",
++    "sha256": "d2289e91e9262dca5a70a2ced4f29ac3a0a19c8f553ff2f1211a785e88b8b12d"
++  },
++  "evidence_boundary": "The local four-orbit conclusion is derived from reviewed source results; the G16 assembly remains AUTHOR-PROOF. The K<=2 T15/R25 consequence is a scoped validation already subsumed by Moh/GGHV degree exclusions."
++}
+diff --git a/research/coord-20260924/strategy-execution/G16-coincident-images/subaudit/four-orbit-audit.md b/research/coord-20260924/strategy-execution/G16-coincident-images/subaudit/four-orbit-audit.md
+new file mode 100644
+index 00000000..d2d88674
+--- /dev/null
++++ b/research/coord-20260924/strategy-execution/G16-coincident-images/subaudit/four-orbit-audit.md
+@@ -0,0 +1,105 @@
++# G16 subaudit: coincident nodal image and four local orbits
++
++Status: scoped derivation from already reviewed actual-source results; no
++claim that the coincident-image profile is realized by a Keller pair.
++
++## Claim and exact hypotheses
++
++Let \(\pi:Y\to\mathbb A^2\) be the finite normalizer of an actual plane
++Keller map of degree \(\mu\), with complete reduced nonproper divisor \(D\).
++Suppose two distinct missing primes \(M,N\subset Y\) map onto the same
++ordinary nodal component \(W\subset D\). Assume for each prime:
++
++1. its normal ramification index is \(e=3\);
++2. its residue degree over \(W\) is \(f=1\); and
++3. its normalization map to \(W^\nu\) is the finite birational map in the
++   actual-source setup.
++
++Then the fiber over the node \(p\in W\) contains four distinct points
++\(q_{M,+},q_{M,-},q_{N,+},q_{N,-}\). The common local monodromy action at \(p\)
++has four disjoint orbits of size three. In particular \(\mu\ge12\). The
++positive meridian of either local branch of \(W\) moves at least two
++disjoint 3-cycles, one from each source prime.
++
++The residue-degree hypothesis is essential to this deduction: \(e=3\) alone
++does not give the three-sheet orbit required by the nodal-transport theorem.
++
++## Derivation
++
++1. Since \(f=1\), the finite map of smooth normalizations
++   \(M^\nu\to W^\nu\) (and likewise \(N^\nu\to W^\nu\)) has degree one,
++   hence is an isomorphism. The two branches of the ordinary node correspond
++   to two distinct points of \(W^\nu\), so each normalization has two
++   distinct points over \(p\).
++2. Theorem A gives that each missing prime is analytically unibranch at every
++   finite point and that distinct missing primes are disjoint. Thus each of
++   the four normalization points yields one point of \(Y\), and the four
++   resulting points are pairwise distinct. They all lie in \(\pi^{-1}(p)\).
++3. Apply the reviewed C/126 local-orbit statement in one small target ball
++   around \(p\), using one connector to a common fiber of the degree-\(\mu\)
++   etale cover over the punctured ball. Its local monodromy orbits are indexed
++   by points \(q\in\pi^{-1}(p)\); distinct points give disjoint subsets of
++   this one fiber. At each of the four points, the unique missing local source
++   branch maps to one smooth local branch \(\beta_+\) or \(\beta_-\) of \(W\).
++   Other target branches, if present, act trivially on that orbit by C/126.
++4. The reviewed nodal-transport local calculation applies separately at each
++   such point: \(e_q=3\), local residue degree \(f_q=1\), and the local orbit
++   is transitive after the other branch meridians are filled. The resulting
++   cyclic one-branch action has one cycle. The C/126 count
++   \(|O_q|=e_qf_q+r_q\), together with this one-cycle property, forces
++   \(r_q=0\), hence \(|O_q|=3\).
++5. The four orbit subsets are disjoint subsets of the same \(\mu\)-element
++   fiber, so \(\mu\ge 4\cdot3=12\). The two points over \(p\) on each prime
++   map to opposite node branches; therefore each branch meridian has a
++   3-cycle on the orbit from \(M\) and another disjoint 3-cycle on the orbit
++   from \(N\).
++
++This count uses C/126's common local fiber and orbit partition. It does not
++identify the global tube-transported sets \(S_M\) and \(S_N\), compare
++whiskers chosen on their normalizations, or infer disjointness from setwise
++preservation. The one-prime nodal longitude theorem is used only for its
++reviewed local-orbit calculation, not its global longitude conclusion.
++
++## Relation to the S14 split face
++
++The reviewed S14 application produces two distinct actual primes at the two
++split roots. Its marked prime has restriction degrees \((2,3)\), and its
++second-prime producer under the complete same-coordinate projection menu
++also has restrictions \((2,3)\). Since these degrees are coprime, both
++primes have residue degree one over their images. If the two image curves
++coincide and are nodal, all hypotheses above are met; that profile is
++therefore impossible for \(\mu\le11\). This is a conditional source
++exclusion, not a proof that the S14 carrier is realized or that all
++coincident-image row-8c sources have this profile.
++
++## Source-pinned evidence
++
++The reviewed source application/review and actual-source nodal
++transport proof/review were read at the following current hashes:
++
++| Input | SHA-256 |
++|---|---|
++| `research/autonomous-20260923/row8c-index-placement-max/application.md` | `97b0d5a1cd44ed1f49b8e9a5e5b3269c9516c217fa0a4458851af82f388e67fe` |
++| `research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md` | `c205c13595965f79f01a1900b01d6bf2b8996348b98ad07d503527137a94d13d` |
++| `research/coord-20260922/bp1-row8c-nodal-transport-repair/proof.md` | `f540e1c9d860b3f881e3bf353ed67fc0e4a489c848a39c876de6db264e807596` |
++| `research/coord-20260922/bp1-row8c-nodal-transport-repair/review-luna-max/review.md` | `5804e04ee2ce7f57d988dcec2858700aaaa60f867a278bb92d0f1f0185428d09` |
++| `research/coord-20260922/genus-drop-attack/proof.md` (Theorem A) | `6f59a9ac5f01bfb142130fbb7e36b3631a40b13a0b5e07672c8397b9a9cf7b79` |
++| `research/coord-20260922/genus-drop-attack/review-theoremA-sonnet/review.md` | `f9f74db9a04fa10a0b497263d9d0d2831889ad983094cd1ed23a7b0e59153e35` |
++| `research/frontier-global-20260920/C/126-luna-review-t123-branch-separation.md` | `6bfe38cca99e767a51f7e40a375e3cc380ac8a3215eed668cca2c63748389065` |
++| `research/frontier-global-20260920/C/201-actual-keller-source-interface.md` | `1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be` |
++| `research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md` | `ae6dd997fc7d5bbb31089c180ebe8ea44fa075c15ccb6de70f799d93dafb7236` |
++
++Theorem A's independent review identifies density/irreducibility of the
++\(\mathbb A^2\) open as a scope condition; the actual finite normalizer is a
++domain and \(\mathbb A^2\) is dense, as supplied by C/201. C/126's review
++requires the full actual-source boundary interface, also supplied by C/201.
++
++## Limits
++
++- If either prime has \(f>1\), the nodal-transport orbit-size argument above
++  does not apply as stated.
++- The deduction is conditional on both image maps being the same nodal
++  component and each prime being residue-one; equality of projection degrees
++  without equality of the target image is not enough.
++- It excludes \(\mu\le11\) in this profile, not arbitrary degree and not
++  unrestricted JC2.
+diff --git a/research/coord-20260924/strategy-execution/G16-coincident-images/subaudit-degree/audit.md b/research/coord-20260924/strategy-execution/G16-coincident-images/subaudit-degree/audit.md
+new file mode 100644
+index 00000000..6654259e
+--- /dev/null
++++ b/research/coord-20260924/strategy-execution/G16-coincident-images/subaudit-degree/audit.md
+@@ -0,0 +1,137 @@
++# G16 downstream degree filter: source-pinned audit
++
++**Finding:** The proposed conditional filter is valid, provided the G16
++four-orbit conclusion and the R25 entire-boundary support theorem are used at
++their stated actual-source hypotheses. It forces (K\ge3). I found no bad
++bridge in the degree argument. The R25 branch-locus consumer remains
++AUTHOR-PROOF / hostile-rechecked rather than independently promoted, so this
++does not change authoritative status.
++
++## Frozen source state
++
++Repository base read: `061ec7d2c27abf19288bc585be142a29ab13d451`.
++No repository files outside this subaudit directory were changed. The
++checkout already contained unrelated untracked research files.
++
++Primary PDFs (SHA-256):
++
++- `literature/chau-2004.pdf`: `68b968f0fd7e69946a10e1dfb5033e56a89e38f9e6eaba9861de0ef7fe9150af`
++- `literature/jelonek-1993-nonproper.pdf`: `30b497466c1c27923a918db1c7277e90485667647fb3f2d6505f3f2c26ef420e`
++
++Relevant source files (SHA-256):
++
++- G16 four-orbit derivation: `research/coord-20260924/strategy-execution/G16-coincident-images/subaudit/four-orbit-audit.md` — `64dabb13635ad111c0c3866f480bfb873d1f3755dae76f7547479424a82a5b43`
++- S14 source producer: `research/autonomous-20260923/row8c-index-placement-max/application.md` — `97b0d5a1cd44ed1f49b8e9a5e5b3269c9516c217fa0a4458851af82f388e67fe`
++- S14 scoped review: `.../review-astra/review.md` — `c205c13595965f79f01a1900b01d6bf2b8996348b98ad07d503527137a94d13d`
++- Same-image curve normal form: `research/coord-20260924/row8c-actual-adapter/proof.md` — `b73bff236fad6c62a93b28368d78ee54ba7eb2a7c21c1582d0e7aed609e7a87e`
++- R25 nodal branch consumer: `research/r25-terminal-algebraization/14-nodal-complement-branch-forcing.md` — `b4efc9028f8bc6517c5028f37f4f412e5ce51e71c5ad59219ac407a2409190e6`
++- R25 support-budget input: `research/r25-terminal-algebraization/15-local-jet-saturation-and-global-monodromy.md` — `7b84acb8799d7197c08c77d27c4ff449dc120ac59f23f51825769a8109fee635`
++- R25 review note: `research/r25-terminal-algebraization/reviews/20260920-global-branch-monodromy-consumer-review.md` — `6915b71a99f71fcbe8d1921bb085e731e6aa4cf616cfa831a2a690dc9174bbb6`
++- Actual-source interface cited by the support result: `research/frontier-global-20260920/C/201-actual-keller-source-interface.md` — `1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be`
++
++## Chau Theorem 1 applies in the fixed output frame
++
++The canonical 2004 PDF, printed pp. 203–204, Theorem 1, assumes a Keller pair
++with
++
++\[
++\deg P=\deg_yP=Kd,\qquad \deg Q=\deg_yQ=Ke,\qquad (d,e)=1.
++\]
++
++It states that every irreducible component of the nonproper-value set (A_f)
++has a polynomial parametrization with coordinate degrees exactly
++\((md,me)\) for an integer (m\ge1). Chau's proof text immediately allows
++choosing source coordinates so that the (y)-degrees equal total degrees;
++a generic **linear** source change preserves the total degrees and leaves
++the output coordinates and (A_f) fixed. No target change is used.
++
++For the actual common image (W), the adapter gives a finite birational
++normalization parametrization of coordinate degrees \((2,3)\), with reduced
++irreducible cubic image. Any polynomial parametrization from Chau factors
++through (W^\nu\cong\mathbb A^1\). If the factor has degree (n\), composition
++with the normalization parametrization has coordinate degrees \((2n,3n)\).
++Thus \((md,me)=(2n,3n)\), so \(d:e=2:3\). Consequently, in this fixed
++output frame,
++
++\[
++\deg P=2K,\qquad \deg Q=3K
++\]
++
++for a positive integer (K). This uses the prime-image residue-one/birational
++normalization hypothesis in G16; degrees \((2,3)\) of one nonbirational map
++would not suffice. The registry's `CHAU04-T1` statement has exactly the same
++hypotheses and scope.
++
++## Jelonek Theorem 15 and arithmetic
++
++The canonical 1993 PDF's Theorem 15 states for a dominant polynomial
++\(f:\mathbb C^n\to\mathbb C^n\) that its nonproper set (S) is empty or a
++uniruled hypersurface of degree at most
++
++\[
++\frac{\prod_i\deg f_i-\mu(f)}{\min_i\deg f_i}.
++\]
++
++For a Keller map the generic fibre is reduced and has size \(\mu(f)=\mu\),
++the sheet degree used by the source-normalizer packet. Here (W\subset S=A_f),
++so (S\ne\varnothing), and \(\deg S\ge\deg W=3\). Combining with
++\(\mu\ge12\):
++
++| (K) | global degrees | Jelonek upper bound | consequence |
++|---:|---:|---:|---|
++| 1 | (2,3) | \((6-\mu)/2\le-3\) | Impossible since \(S\) contains a cubic. |
++| 2 | (4,6) | \((24-\mu)/4\le3\) | \(\deg S=3\); the reduced nonproper set has no component beyond (W), hence (S=W). |
++| \(\ge3\) | (2K,3K) | \((6K^2-\mu)/(2K)\) | No contradiction follows from this bound alone. |
++
++Equivalently, Jelonek Corollary 17 in the same PDF gives
++\(\mu\le6K^2-2K\deg S\). Since \(\deg S\ge3\), K=1 forces \(\mu\le0\),
++and K=2 forces \(\mu\le12\). Combined with \(\mu\ge12\), the K=2 case has
++\(\mu=12\) and \(\deg S=3\) exactly.
++
++The degree here is the degree of the whole hypersurface, not just a selected
++component. Since (W) is an irreducible cubic, any additional reduced
++component would raise the total degree above three. Thus the K=2 inference
++that the *whole* nonproper set equals (W) is valid.
++
++## Does R25 apply when (S=W)?
++
++Yes, conditionally on the actual-source G16 and support-budget inputs. The
++adapter writes each image as
++
++\[
++g=(Y-C(X-B)-E)^2-\lambda^2(X-B)(X-B+\delta)^2.
++\]
++
++The nodal case is \(\delta\ne0\). After affine target rescaling and
++translation this is \(y^2=x(x-1)^2\), precisely the R25 curve
++\(Y^2-X(\beta X+b)^2\) with \(\beta b\ne0\). The two source primes have
++normal ramification index three, so (W) is a branch component of the
++finite normalization. Every branch curve is contained in (S=A_f); if
++\(S=W\), the branch locus is therefore exactly (W).
++
++R25 then uses only:
++
++1. \(\pi_1(\mathbb A^2-W)\cong\mathbb Z\) generated by a meridian;
++2. connectedness of the finite-etale cover over the branch complement, giving
++   transitive degree-\(\mu\) monodromy and hence a \(\mu\)-cycle;
++3. the actual whole-boundary support budget, for that meridian,
++   \(w_W\le\sum_j e_jf_j\le\mu-1\).
++
++These statements contradict each other. The budget is over the **complete**
++source boundary/missing-prime set, not merely the two G16 primes. The G16
++four-orbit derivation alone does not establish that budget; it must be supplied
++by the reviewed actual-source interface cited in R25. No assumption that the
++two primes give two distinct target components is needed here: they provide
++ramification on the single common component (W).
++
++### Evidence-status qualification
++
++The R25 note labels the argument AUTHOR-PROOF and the proof graph records its
++branch-forcing producer as `AUTHOR-PROOF-HOSTILE-RECHECKED`; the 20 September
++review audited a related global consumer at a frozen earlier base and calls
++that consumer a scope repair. I found no fresh independent review specifically
++of applying the R25 branch-forcing argument to this G16 same-image source.
++Therefore the valid conditional conclusion is: **if** the cited actual-source
++support theorem and R25 nodal-complement proof are accepted at their recorded
++scope, then (K=1,2) are excluded and (K\ge3). This is not an unconditional
++promotion of either source application.

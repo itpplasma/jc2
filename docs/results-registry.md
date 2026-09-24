@@ -10,6 +10,12 @@ Base commit 55087cf6 (23 Sep 2026). Merged by the registry merger from eight min
 
 ## By object
 
+### Source-admission and 24 September reviewed packets
+IPWS | Chau 2004 Theorem 1 common-frame application: actual components lie on one primitive degree ray with one weighted leading invariant; rules out the stated common-first/distinct-second, distinct-end, T04/G13, and literal R4 r=5 multicomponent source carriers | C_20260924_CHAU04_COMMON_FRAME_SOURCE_SCREEN; research/coord-20260924/strategy-round2/chau-frame-gate.md; review-luna-max/review.md
+IPWS | G14 mixed-fold quartic consumer: under the reviewed S10 one-active reduction, a complete common-r=4 source whose selected component has the isolated A4/equal-fold profile contradicts the saturated source defect, retaining allowed smooth two-branch contacts | C_20260924_G14_QUARTIC_MIXED_FOLD_CONSUMER; research/coord-20260924/strategy-execution/G14-quartic-profile-admission/result.md and review-luna-max/review.md; actual-source admission of a singleton (4,5) profile remains OPEN
+IPWS | G16 coincident nodal split-prime packet: under its full S14 gate, the node fibre has four disjoint local 3-sheet orbits and mu>=12 | C_20260924_ROW8C_COINCIDENT_NODAL_FOUR_ORBITS; research/coord-20260924/strategy-execution/G16-coincident-images/result.md and review-luna-max/review.md; no Q54/full-link identification or global source obstruction
+IPWS | G08 full-fibre UFC differential/target-polar dictionary: signed blowup, polar-degree and source-coordinate pole-degree identities on one complete model, retaining target-polar components | C_20260924_UFC_TARGET_POLAR_DICTIONARY; research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/result.md and review-luna/review.md; no universal sign or JC2 contradiction
+
 ### Ordinary coprime irreducible curves (only nodes and ordinary cusps)
 IPWS | Irreducible (r,s) coprime 2<=r<s, only ordinary finite nodes and cusps: not a complete nonproper divisor, any mu>1 (non-graph cells cyclic; graph duals via C/84; cubic via Chau 1999) | C/127, C/128, ORDINARY_COPRIME_EXCLUSION
 IPWS | Coprime (r,s), only ordinary nodes: pi_1=Z (Nori 3.27); finite-cost extension E_fin<r+s-1 | C/1, C/2; general ledger C/6, C/11; C/9 rank identity (C/13 consumer repair)
