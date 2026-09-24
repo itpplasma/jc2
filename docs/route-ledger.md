@@ -8294,3 +8294,13 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   presentation for the unperturbed complement
   ([proof](../research/coord-20260924/coprime-union-contacts/proof.md),
   [review](../research/coord-20260924/coprime-union-contacts/review-luna-low/review.md)).
+
+- **The R4 generic-fibre mate equations do not exclude the six passports.**
+  An exact rational degree-eleven mate over `C(u)` has the required
+  three marked poles, irreducible quartic critical factors, residue
+  degrees and cusp critical values. Its partner image normalizes to
+  `P1` minus three points, whereas the actual missing curve must have
+  `A1` normalization. A further attack must impose that global
+  polynomial condition and extension across the special fibres
+  ([control](../research/coord-20260924/r4-global-mate/proof.md),
+  [review](../research/coord-20260924/r4-global-mate/review-luna-low/review.md)).

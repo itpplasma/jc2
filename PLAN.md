@@ -72,6 +72,14 @@ count passports and `s<=2`. This is a necessary reduction; the joint
 embedding of both degree-four missing curves and the actual mate remains
 open.
 
+An exact reviewed degree-eleven rational mate over `C(u)` satisfies the
+generic R4 pole, critical-divisor, residue-degree and cusp-value data,
+but its residual critical image normalizes to a three-punctured
+projective line rather than the required `A1`. Generic-fibre equations
+alone cannot exclude the carrier. The next R4 producer must enforce
+polynomial normalization of both missing curves and extension of the
+same mate across the six special-fibre passports.
+
 A fresh reviewed extension of the same-coprime-type `R_k` reduction
 allows arbitrary finite contacts between two smooth mutual branches,
 away from intrinsic singularities and triple points, with distinct

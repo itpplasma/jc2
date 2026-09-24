@@ -52,6 +52,13 @@ special fibres. A generic-fibre-only cover is a falsifier, not a closure.
 On row 8c, defer further abstract normal-closure/linking controls; the
 next action comparison must produce an actual based Q54 correction word
 and check every factor on its transported sheet cluster.
+The reviewed R4 rational mate control now falsifies a generic-fibre-only
+contradiction even with both irreducible quartic critical divisors and
+the cusp values. Its residual image fails `A1` normalization. Require
+that global missing-curve condition before spending effort on another
+degree-eleven coefficient search. The Q54 audit likewise confirms that
+the fibre word has no actual based target-group image yet; seek its
+marked geometric embedding before further correction algebra.
 
 The reviewed census-free multi-prime cusp budget now supersedes the
 mixed-index item-2 cases `[3,2]` and `[4,2]` at every degree on the

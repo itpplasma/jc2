@@ -15,6 +15,8 @@ A reviewed six-sheet group-action control refutes the inference that a correctio
 
 The reviewed R4 degree-eleven three-polar carrier has exactly six possible special-fibre count passports: `a+2b+2s=4`, where `s` counts omitted seminormal triple-point fibres. This reduces incidence bookkeeping but excludes none of the passports; compatibility with both missing curves and the polynomial mate remains open.
 
+An exact reviewed rational degree-eleven mate realizes the generic R4 pole, critical and cusp-value equations. Its residual image has three punctures in its normalization, violating the required polynomial `A1` missing curve. It is a control against generic-fibre-only closure, not an R4 source.
+
 A reviewed marked-transport extension removes mutual transversality from the same-type coprime `R_k` source reduction when contacts have two smooth branches, no triple point, and distinct weighted ends. Only one component may be active in the actual source action. This is a reduction, not a union exclusion or a product theorem for the original complement.
 
 Use [repo atlas](repo-atlas.md) to find past programmes, [route ledger](route-ledger.md) for exact failed implications and reopening conditions, [literature map](literature.md) and the canonical PDFs in `literature/` for prior work. The [archived frontier snapshot](history/frontier-index-20260924-snapshot.md) preserves the former long tree and dated entries; it is history, not the live queue. Search it by term when a current claim points there. Do not load it wholesale at startup.
