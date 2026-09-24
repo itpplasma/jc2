@@ -1,0 +1,20 @@
+{
+  "base_commit": "1bf19dc05989d338dc28c557f72a7259b8966e86",
+  "candidate": "research/coord-20260924/G14-source-critical-value/discriminant-approach/result.md",
+  "candidate_sha256": "c101226f51e0be3e538d293273bc4b2fe1918b2f20af85a12172d0455d92bc71",
+  "review_scope": "Independently reconstruct the finite-slice module, characteristic-polynomial, marked-fold and discriminant claims, and identify the exact source-global gap.",
+  "inputs": [
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/result.md",
+      "sha256": "f3c9e423b6a42b417c7b1f7b74b953b5bc6fec7b258bc4c8e80a88c34203fcbf"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/review-luna/review.md",
+      "sha256": "236dfd0211af536c045db163ea3ea02f58c2fd5d2bc1e9675052691d539de653"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/review-luna-max/review.md",
+      "sha256": "fe535170a5419c51b6eddb3d27237c74d68e7c16be491aace4d093a8d0961d16"
+    }
+  ]
+}

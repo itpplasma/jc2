@@ -1,0 +1,116 @@
+{
+  "package": "G14 actual-source critical values: full-normalizer discriminants",
+  "status": "AUTHOR-PROOF / NARROWED; fresh independent review pending",
+  "base_commit": "10ae014d99c57b35daf6bb5419780499d8106dfe",
+  "candidate": {
+    "path": "research/coord-20260924/G14-source-critical-value/result.md",
+    "sha256": "4e30c5d7bbae6534202ae1d53feb01edfb1c181af3c397f5e42aaccbc9140aaf"
+  },
+  "patch": {
+    "path": "research/coord-20260924/G14-source-critical-value/candidate.patch",
+    "sha256": "a453246011de9ee3e96a5a0ca20371c235d4abde21eb9bc01db46744d80cce4e"
+  },
+  "review_scope": "Reconstruct the full-normalizer DVR degree sum and finite trace-discriminant identity, check the carrier slice/characteristic-polynomial statements and synthesis, audit source applicability and identify any first gap. Do not edit authoritative docs.",
+  "inputs": [
+    {
+      "path": "docs/frontier-index.md",
+      "sha256": "f7a3027b610f92de93b9d1f3dfd69a3b5379f762ddc0269df8bc3860ef75cf86"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "540de3f43154d8cbd0b55eb37c975d4b9ad0ae5942989165919c62ce0448117c"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "98a9863af9b6dbc3c57eff30c2fa48eeebfab37c4af6e7e8f2209b500869b091"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "docs/agent/review-and-evidence.md",
+      "sha256": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3"
+    },
+    {
+      "path": "docs/finite-boundary-carrier.md",
+      "sha256": "6e2f9611466bd81070350c93b1881a73ad53ede1af10df59b461e5eabddeb9a1"
+    },
+    {
+      "path": "docs/plane-boundary-and-fibers.md",
+      "sha256": "4fc3e88112d05c9cdf11b7e5200691613541f8c5bbb6acf5697a91506565aa7d"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/result.md",
+      "sha256": "06aa33c03e73527f52a50f65ae453f7f2daa4c3ecb65ffbfa8855c1a61ac0256"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/review-luna/review.md",
+      "sha256": "33848a5b9f64f568f4532ecd196635ea28c0a25cbaef4bead0d4d7344f0f931a"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-45-source-admission/result.md",
+      "sha256": "ccfb64c2a0049bd14de012fa2c2258e3286c843850e608f6141872dc0bd5dfe5"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-45-source-admission/review-luna/review.md",
+      "sha256": "3c694b35bb54caf0a2b764264caac273d2d106584c354b69ffe910f866fecd86"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/result.md",
+      "sha256": "347c71ca6ea6cd2d67015950fb89284abddc89de167c5e1a6a2711a956187cab"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/review-luna/review.md",
+      "sha256": "dc74b2168be991dc74983e530cebd3275685d46cbb5f6c7e386a1dde5251d8a0"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/result.md",
+      "sha256": "f3c9e423b6a42b417c7b1f7b74b953b5bc6fec7b258bc4c8e80a88c34203fcbf"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/review-luna/review.md",
+      "sha256": "236dfd0211af536c045db163ea3ea02f58c2fd5d2bc1e9675052691d539de653"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/freeze.json",
+      "sha256": "791bf0da0fccafdb95d70e3eabdac62117527a5454a8489d9bbc1df2083c5bd6"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/result.md",
+      "sha256": "e9baa03879edc3a745c6584d11d40de7ecd32b98531404917eb7934b11d7f58c"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/review-luna-max/review.md",
+      "sha256": "fe535170a5419c51b6eddb3d27237c74d68e7c16be491aace4d093a8d0961d16"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-quartic-fold-value-erasure/result.md",
+      "sha256": "60ceb402121b402c27711a2c2a728ee8eaf3b5a02b273a542a6b9981198a965b"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-quartic-fold-value-erasure/review-luna/review.md",
+      "sha256": "3be90673feb26eb0beb518ac927c07216f4faf0bfbac907f0e222d80c1dca17a"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-based-vankampen-lemma/result.md",
+      "sha256": "29b4df40b7ffa589ca22edd96be5fc8f6c387b0a0f9993bd85eef3d8e0987d1b"
+    },
+    {
+      "path": "research/coord-20260924/G14-source-critical-value/discriminant-approach/result.md",
+      "sha256": "c101226f51e0be3e538d293273bc4b2fe1918b2f20af85a12172d0455d92bc71"
+    },
+    {
+      "path": "research/coord-20260924/G14-source-critical-value/discriminant-approach/review-freeze.json",
+      "sha256": "afbc0692384f57d91a2b07b2b6aa322d9141b88ec222b74a334151f67ffa5909"
+    },
+    {
+      "path": "research/coord-20260924/G14-source-critical-value/normalizer-divisor-approach/result.md",
+      "sha256": "ca8b0a585db1d033e4ffb6b0b2c25b845da4b3095e445fd8199dd4c1e0eafdf5"
+    },
+    {
+      "path": "docs/agent/blocker-sharpness.md",
+      "sha256": "916f012e753ee987ab3ecf20bfabe9a9a02592d14b18573875b958a63ee4ee48"
+    }
+  ]
+}

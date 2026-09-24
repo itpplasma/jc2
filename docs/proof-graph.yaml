@@ -138,17 +138,35 @@ nodes:
   sharpness: L2
   wall: approaching
   statement: Derive an actual-source marked critical-value relation, or extend the full-action consumer beyond equal-fold profiles.
-  boundary: 'Gated reserve: do not repeat the exhausted degree/order/first-normal-jet attack. The isolated-A4 and full based-meridian profile conditions remain additional obligations.'
-  next_test: After a new global input passes review, compare Disc_t(p(t)-X) with the actual finite-normalizer different/conductor and its marked residue maps. A repeated discriminant root encodes equal fold values; local first jets do not.
+  boundary: 'Gated reserve: do not repeat the exhausted degree/order/first-normal-jet attack. The reviewed complete-carrier slice and full-normalizer discriminant identity retain all primes and exact residue/conductor terms, but those terms remain uncontrolled and the identity does not force marked fold coincidence. The isolated-A4 and full based-meridian profile conditions remain additional obligations.'
+  evidence_refs: [G14_FULL_NORMALIZER_DISCRIMINANT]
+  next_test: After a genuinely new global input passes review, compare Disc_t(p(t)-X) with the actual finite-normalizer different/conductor and its marked residue maps, retaining all polar/completion terms and point excesses. A repeated discriminant root encodes equal fold values; local first jets or branch-blind slice length do not.
   output: research/coord-20260924/queue/g14
   files:
   - research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/result.md
   - research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/review-luna/review.md
   - research/coord-20260924/strategy-execution/G14-quartic-profile-admission/review-luna-max/review.md
+  - research/coord-20260924/G14-source-critical-value/result.md
+  - research/coord-20260924/G14-source-critical-value/review-luna-low/review.md
+  - research/coord-20260924/G14-source-critical-value/freeze.json
   start_requires: [G14_GLOBAL_INPUT]
   probe: The archived component control has discriminant -256*X*(X+9)*(3X-5)/3, with distinct smooth-fold values -9 and 5/3.
   controls: Do not use Bodin-Tibar to merge fold values while changing the number of atypical values. Its hypotheses do not give an automatic based-action transport.
   primary_sources: [STACKS02RS, BODINTIBAR]
+- id: G14_FULL_NORMALIZER_DISCRIMINANT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Under the stated singleton (4,5) carrier hypotheses, compute the complete-carrier P-slice length and the trace-discriminant divisor identity on every full-normalizer prime over the missing divisor.
+  result: The carrier slice has length 4r at every P-value and is fold-value blind. For each normalizer prime E, div(Delta_E)=f_E B_p+B_rho_E+2I_E; weighting by every pullback multiplicity gives the exact full-normalizer sum. The normalization discriminant also contains unmarked finite-contact factors.
+  boundary: These are reviewed conditional identities, not an actual-source admission theorem. They do not control the residue-branch, conductor/contact, or signed polar terms well enough to force equal marked fold values.
+  review: research/coord-20260924/G14-source-critical-value/review-luna-low/review.md
+  files:
+  - research/coord-20260924/G14-source-critical-value/result.md
+  - research/coord-20260924/G14-source-critical-value/candidate.patch
+  - research/coord-20260924/G14-source-critical-value/freeze.json
+  - research/coord-20260924/G14-source-critical-value/discriminant-approach/result.md
+  - research/coord-20260924/G14-source-critical-value/discriminant-approach/review-freeze.json
+  - research/coord-20260924/G14-source-critical-value/discriminant-approach/review-luna-max/review.md
+  - research/coord-20260924/G14-source-critical-value/normalizer-divisor-approach/result.md
 - id: UFC_SIGN
   status: OPEN
   sharpness: L3
@@ -322,6 +340,7 @@ nodes:
 - id: G14_GLOBAL_INPUT
   status: OPEN
   statement: A reviewed source-global critical-value/normal-section relation beyond the failed pointwise order and first-jet adapters.
+  boundary: The reviewed complete-carrier/full-normalizer identity G14_FULL_NORMALIZER_DISCRIMINANT retains every prime but leaves residue, conductor/contact and polar terms unconstrained; it does not yet meet this gate or force the marked fold support.
   requires:
     any:
     - all:
