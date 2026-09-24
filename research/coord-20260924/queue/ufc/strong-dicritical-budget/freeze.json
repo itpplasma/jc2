@@ -1,0 +1,39 @@
+{
+  "package": "UFC_SIGN-strong-dicritical-relative-canonical-lattice",
+  "base_commit": "2ea28830635fb6ad9b5c69d73004a268e487e998",
+  "source_ref": "2ea28830635fb6ad9b5c69d73004a268e487e998",
+  "proof_context_query": "python3 scripts/proof_context.py --node UFC_SIGN --deps 1 --list-files",
+  "inputs": {
+    "AGENTS.md": "7ffce1c9ffe04025b2f7f1dd338239b4c9f05b1680077370a1d6b9a6f2c7113f",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/proof-graph.yaml": "32425dcad3335fdda3cc8022a6e7b2e15a9a311eec1853ced681d82099d20f81",
+    "research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/result.md": "22be379e76a0c4d072625cd0c62411e20a535507aceb36812cb585a09db97e07",
+    "research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/review-luna/review.md": "a437201328efd12a67962f198e42b39e9ca39d88cc1adf671d248e1640102274",
+    "research/coord-20260924/strategy-execution/G10d-actual-source-boundary/result.md": "18c8bf71e9616f13759042904d1c5af3a2f3a4654f2499aeef8cb3a2d19e3600",
+    "research/coord-20260924/strategy-execution/G10d-actual-source-boundary/review-luna/review.md": "f435a7c91dce137213415a20d26184ec45e2c6ccb74294c37ad066482ef721a1",
+    "research/coord-20260924/strategy-execution/G10c-leweber-residual/review-luna-v3/review.md": "b1b88c1f66b43d33f2d95b892061fdecb6b7dab1c841b0bdb5205b29c30ca182",
+    "research/coord-20260924/queue/ufc/fiber-rh-budget/result.md": "60fd85ee0c407645b4a521a55855a1a61e897a64f8b2aa05a560160ac459ae4c",
+    "research/coord-20260924/queue/ufc/fiber-rh-budget/review-luna-low/review.md": "a5f823f82e66abbfce236a4e96665ed6abf19f7abcab1f3f1f8dd6a60b2236db",
+    "research/coord-20260924/queue/ufc/fiber-rh-budget/freeze.json": "59de06e21513770ec53ce9f0f0eb241ad04c42866c8eda8e2c1953bba75fdd65",
+    "research/coord-20260924/queue/ufc/finite-ramification-adapter/result.md": "e80158fd63a140ceaa4c0034f87e74dfa2abca8621a639579682d7d7b5e70eba",
+    "research/coord-20260924/queue/ufc/finite-ramification-adapter/freeze.json": "5011630c8faaabf556acd345fabc0a142ad0239a421f68fb8e90b280e84aeaf5",
+    "research/coord-20260924/queue/ufc/finite-ramification-adapter/review-luna-max/review.md": "d3355e1465011eb74579ff96aec8ab192ff2d6fec8b8bae5a0805e35dcc9d98e",
+    "research/coord-20260924/queue/ufc/finite-ramification-adapter/review-luna-max/location-repair-confirmation.md": "8e7a2d3f757bdd4419ebac75b0a6974559c1301bca30c3b5b18c4f0f63c204ab",
+    "research/coord-20260924/queue/ufc/finite-ramification-adapter/review-luna-max/location-repair-freeze.json": "04a0d829ebf9ed1201aab7ef1b1f456ffab00e1c20e3e4488675d5c1160f4019",
+    "research/coord-20260924/UFC-cross-component-gluing/result.md": "8be9ed7c8ff011fa5de210cb64da6cd89152f04ee9d5721a1c72b1a71dce3eb1",
+    "research/coord-20260924/UFC-cross-component-gluing/review-luna-low/review.md": "bb8f975830660c2c492719b981f803addde3ae547418bd4a0aef48517e76cb14",
+    "research/coord-20260924/UFC-cross-component-gluing/freeze.json": "418201d104f363fbab8b01f6e837b5bd2d0b01703bb01e430d536e5d99aad8e1"
+  },
+  "result": "result.md",
+  "result_sha256": "2f07863c728d3a4bd0cb81750441caf45ad348435fa7d96456d4fce69766e4b0",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "a8b57db11432a88c3b88b6faf9013ce06244132ff5594b2428441a79032e1d9e",
+  "evidence_status": "AUTHOR-PROOF WITH SCOPE; source-level bound remains OPEN",
+  "review_status": "PASS WITH SCOPE",
+  "authority_files_edited": false,
+  "commit_or_push": false,
+  "input_origin_notes": {
+    "docs/proof-graph.yaml": "Pinned base-commit blob; verified with git show 2ea28830635fb6ad9b5c69d73004a268e487e998:docs/proof-graph.yaml. Later concurrent graph updates were not used.",
+    "candidate outputs": "candidate.patch contains result.md; all other shared changes were left untouched."
+  }
+}

@@ -274,8 +274,8 @@ nodes:
   sharpness: L3
   wall: unknown
   statement: Exclude or realize positive gradient-ideal order on a target-polar divisor of an actual Keller source.
-  boundary: The reviewed G10b geometry leaves restriction degrees and cross-branch compatibility unbounded. The formal scalar/norm control supplies no global normalizer, and completion divisors are not universal normalizer-membership valuations. A new reviewed local adapter gives e_D-1=k_D and the exact complete weighted sum in RH-P, but its unbounded-index rational control is not a polynomial Keller source and lacks the strong common dicritical. No actual-source sign restriction follows.
-  next_test: Combine the complete finite-valued Jacobian-order sum with the distinct strongly non-equisingular common dicritical and polynomial extension across the same source; derive a source-level bound/contradiction or an exact compatible residual. Retain all component genera, restriction degrees and branches. Do not infer a degree-only bound from the rational control or treat component totals as independent entries.
+  boundary: 'The reviewed relative-canonical identity on the full resolved surface retains every horizontal term and vertical coefficient c_V; its generic-fiber Picard identity refines RH-P but its degrees recover RH-P. A rational full-J family has a strong common divisor of degrees (4,3), polar gap one, and unbounded k_D0, while failing polynomial extension across A2. Thus generic-fiber class data and this rational control supply no actual-source sign restriction.'
+  next_test: Derive a constraint from the actual relative Picard class together with all vertical c_V by specializing across critical finite P-values and using polynomial extension on the same original A2. Keep all horizontal branches, component genera, restriction degrees, and every boundary divisor; seek a source-level bound/contradiction or an exact compatible residual. Do not infer a degree-only bound from the rational control.
   output: research/coord-20260924/queue/ufc
   files:
   - research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/result.md
@@ -293,11 +293,30 @@ nodes:
   - research/coord-20260924/queue/ufc/finite-ramification-adapter/review-luna-max/freeze.json
   - research/coord-20260924/queue/ufc/finite-ramification-adapter/review-luna-max/location-repair-confirmation.md
   - research/coord-20260924/queue/ufc/finite-ramification-adapter/review-luna-max/location-repair-freeze.json
+  - research/coord-20260924/queue/ufc/strong-dicritical-budget/result.md
+  - research/coord-20260924/queue/ufc/strong-dicritical-budget/candidate.patch
+  - research/coord-20260924/queue/ufc/strong-dicritical-budget/freeze.json
+  - research/coord-20260924/queue/ufc/strong-dicritical-budget/review-luna-max/review.md
+  - research/coord-20260924/queue/ufc/strong-dicritical-budget/review-luna-max/freeze.json
   controls: A local determinant/Smith-invariant sum is only J=1 again. Surface noncriticality does not imply degree one on E. G10c supplies a compatible scalar specialization, not a global source. The concurrent identity-automorphism countercontrol forbids intersecting with every completion DVR as a normalizer-membership test.
   consumer: The sign is an intermediate target; UFC_CONSUMPTION still must turn it into a full global contradiction.
   primary_sources: [LW94, BGV11]
   reopen_or_stop: Stop if the proposed lattice relation reduces to the signed G08 identities. Continue only with a new global extension/saturation condition absent from the controls.
-  evidence_refs: [UFC_NORMALIZER_COMPLETION_VALUATION_NOGO, UFC_RH_GENERIC_FIBER_BUDGET, UFC_FINITE_RAMIFICATION_ADAPTER]
+  evidence_refs: [UFC_NORMALIZER_COMPLETION_VALUATION_NOGO, UFC_RH_GENERIC_FIBER_BUDGET, UFC_FINITE_RAMIFICATION_ADAPTER, UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL]
+- id: UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Derive total-surface and generic-fiber relative-canonical divisor identities for an actual Keller source, then test whether those data and a strong common dicritical with positive polar gap force a bound on finite-valued gradient orders.
+  result: 'The total relative divisor identity retains every horizontal finite and polar term and every vertical coefficient c_V; its componentwise generic-fiber class identity refines RH-P but its degrees recover RH-P. A rational full-J family has a strong common divisor with degrees (4,3), polar gap one, and k_D0=n-1 unbounded while satisfying the complete generic-fiber identity.'
+  boundary: The rational family is not polynomial on all of A2 and does not constrain the actual vertical coefficients or relative Picard classes. It gives no actual-source sign exclusion, realization, or JC2 result.
+  next_test: Constrain the actual relative Picard class and every vertical c_V through specialization across critical finite P-values, using the whole-A2 polynomial extension and retaining all marked boundary components.
+  review: research/coord-20260924/queue/ufc/strong-dicritical-budget/review-luna-max/review.md
+  evidence_refs: [UFC_RH_GENERIC_FIBER_BUDGET, UFC_FINITE_RAMIFICATION_ADAPTER]
+  files:
+  - research/coord-20260924/queue/ufc/strong-dicritical-budget/result.md
+  - research/coord-20260924/queue/ufc/strong-dicritical-budget/candidate.patch
+  - research/coord-20260924/queue/ufc/strong-dicritical-budget/freeze.json
+  - research/coord-20260924/queue/ufc/strong-dicritical-budget/review-luna-max/review.md
+  - research/coord-20260924/queue/ufc/strong-dicritical-budget/review-luna-max/freeze.json
 - id: UFC_RH_GENERIC_FIBER_BUDGET
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Derive the complete Q-pole Riemann-Hurwitz budget on a generic P-fiber of one actual Keller source and test whether the full-J identity alone supplies the boundary conclusion.

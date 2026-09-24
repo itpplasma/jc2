@@ -1,0 +1,12 @@
+{
+  "package": "UFC_SIGN-strong-dicritical-relative-canonical-lattice",
+  "base_commit": "2ea28830635fb6ad9b5c69d73004a268e487e998",
+  "result_sha256": "2f07863c728d3a4bd0cb81750441caf45ad348435fa7d96456d4fce69766e4b0",
+  "candidate_patch_sha256": "a8b57db11432a88c3b88b6faf9013ce06244132ff5594b2428441a79032e1d9e",
+  "packet_freeze_sha256": "84dd86e97bb40ab013d5d31ce17c0cf8863124aeddfe6b97be13546a6038a708",
+  "frozen_input_hashes_verified_at_base": 19,
+  "input_hash_mismatches": 0,
+  "review": "review.md",
+  "review_sha256": "164f7a299546004a0d1c56c0471f8d584d44cb55ad970ff1c76f22fd58a9d9a3",
+  "verdict": "PASS WITH SCOPE"
+}
