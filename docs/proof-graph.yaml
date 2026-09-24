@@ -91,8 +91,8 @@ nodes:
   sharpness: L2
   wall: unknown
   statement: Construct an actual source-marked full-complement connector action with a valid consumer, or replace that consumer.
-  boundary: The seven-sheet (3)(3)(1) one-cusp family is excluded at scope; arbitrary degrees, types and multiple-cusp fibres remain. Projection-base lassos act trivially in the literal split first-free carrier under its complete active-projection gate, so they cannot charge connector movement. The reviewed G18 frame does not select a tau_j relative path class or give a complete marked-divisor P-braid trace, so it supplies no actual c_j to reduce. A generic module/path-groupoid consumer cannot fill that source-data gap.
-  next_test: First obtain a source-certified tau_j relative class or complete marked-divisor P-braid trace, thereby specifying c_j=alpha_j*tau_j^(-1). Then reduce the actual word to projection-base lassos and active generic-fibre meridians; if any active meridian remains, test each factor on the inverse-transported protected core A_* or supply a consumer that charges its movement. Do not enlarge the seven-sheet census.
+  boundary: The seven-sheet (3)(3)(1) one-cusp family is excluded at scope; arbitrary degrees, types and multiple-cusp fibres remain. Projection-base lassos act trivially in the literal split first-free carrier under its complete active-projection gate. A reviewed conditional source construction now supplies one endpoint-matched class tau_j and a disk factorization whose factors each fix the base singleton s, but it does not identify tau_j as G18's independently prescribed component tube; its connectors cannot join orbits or charge movement on all of A_*. G18 still supplies no complete marked-divisor P-braid trace, and a generic module/path-groupoid consumer cannot fill these gaps.
+  next_test: Specify the independently intended tube's relative class, source lift, and full marked-divisor braid, then compare it with the constructed tau_j or give a distinct source-selected class. Any orbit-joining consumer must charge support and index across all of A_*; the current construction fixes s and cannot supply that cost. Do not enlarge the seven-sheet census.
   output: research/coord-20260924/queue/connector
   files:
   - research/coord-20260924/row8c-connector-frame/result.md
@@ -107,10 +107,15 @@ nodes:
   - research/coord-20260924/row8c-connector-frame/full-j-active-word/lead/freeze.json
   - research/coord-20260924/row8c-connector-frame/full-j-active-word/review-luna-max/review.md
   - research/coord-20260924/row8c-connector-frame/full-j-active-word/review-luna-max/review-inputs.json
+  - research/coord-20260924/queue/connector/source-certified-producer/result.md
+  - research/coord-20260924/queue/connector/source-certified-producer/candidate.patch
+  - research/coord-20260924/queue/connector/source-certified-producer/freeze.json
+  - research/coord-20260924/queue/connector/source-certified-producer/review-luna-max/review.md
+  - research/coord-20260924/queue/connector/source-certified-producer/review-luna-max/review-freeze.json
   evidence_refs: [ROW8C_PROJECTION_LASSO_NO_GO, ROW8C_FULL_J_WORD_NO_GO]
   controls: Conjugating paths are not extra generators. Added loops move the common fixed core and must pay their cost. A groupoid reformulation without a new actual-source relation is just renaming the missing connector.
   consumer: Seek a replacement for the saturated affordable-core consumer; retain all components and the same original action.
-  reopen_or_stop: No second packet until an explicit source relation or a new charged invariant distinguishes a previously surviving action.
+  reopen_or_stop: No further package for this fixed-singleton path class. Continue only with the independently prescribed tube/braid, a distinct source-selected action, or a consumer charging support and index over the full protected core.
 - id: ROW8C_PROJECTION_LASSO_NO_GO
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Determine whether projection-base lasso connectors can change the source action or transported labels in the literal split first-free row-8c carrier.
@@ -127,7 +132,7 @@ nodes:
   statement: Determine whether the frozen G18 frame or a generic relative module/path-groupoid supplies the missing source-marked active connector word.
   result: G18 specifies fibre access arcs and meridians but no selected tau_j relative path class or complete marked-divisor P-braid trace, so no actual c_j=alpha_j*tau_j^(-1) is instantiated. The module/path-groupoid consumer can analyze a specified word but cannot select the missing source relation.
   boundary: This retires only the claim that the current G18 frame or a generic module/path-groupoid consumer supplies the active connector relation. It does not trivialize active meridians or exclude row 8c, Q54, or JC2.
-  next_test: Obtain a source-certified relative class or full marked-divisor braid trace for an actual connector; then test its active-meridian factors on the inverse-transported protected core or use a charged replacement consumer.
+  next_test: Identify the prescribed component-tube class/lift and its full marked-divisor braid, or produce a distinct source-selected class. The reviewed source construction gives an endpoint-matched class fixing one base singleton but does not identify the prescribed tube or supply a full-core charge.
   review: research/coord-20260924/row8c-connector-frame/full-j-active-word/review-luna-max/review.md
   files:
   - research/coord-20260924/row8c-connector-frame/full-j-active-word/lead/result.md
@@ -135,6 +140,20 @@ nodes:
   - research/coord-20260924/row8c-connector-frame/full-j-active-word/lead/freeze.json
   - research/coord-20260924/row8c-connector-frame/full-j-active-word/review-luna-max/review.md
   - research/coord-20260924/row8c-connector-frame/full-j-active-word/review-luna-max/review-inputs.json
+- id: ROW8C_SOURCE_LIFTED_PATH_CLASS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: From one retained sheet in an affordable fixed core, construct a same-endpoint source-lifted connector path class and a full-complement disk factorization under the literal split first-free G18 hypotheses.
+  result: For a selected active meridian gamma_j moving s with marked cycle length e_j, the path tau_j=gamma_j^(-e_j)alpha_j ends at alpha_j's circle point, lifts from b_s to the same q_s, and c_j=alpha_j tau_j^(-1)=gamma_j^(e_j) in the fixed based frame. A disk in the original A2 gives retained full-complement meridian factors, each fixing the inverse-transported singleton s along its own whisker.
+  boundary: The theorem is conditional on an actual Keller source satisfying the frozen carrier and affordability hypotheses. It does not identify tau_j with the independently prescribed component-tube class or its source lift, supply a complete marked P-braid word, show fixedness of all A_*, or charge orbit-joining support/index; this path construction alone cannot make the action transitive.
+  next_test: Specify and lift the actual component-tube class in the same frame, compare its marked disk word with tau_j, and prove a separate full-core support/index consumer for any orbit-joining conclusion.
+  review: research/coord-20260924/queue/connector/source-certified-producer/review-luna-max/review.md
+  evidence_refs: [ROW8C_FULL_J_WORD_NO_GO]
+  files:
+  - research/coord-20260924/queue/connector/source-certified-producer/result.md
+  - research/coord-20260924/queue/connector/source-certified-producer/candidate.patch
+  - research/coord-20260924/queue/connector/source-certified-producer/freeze.json
+  - research/coord-20260924/queue/connector/source-certified-producer/review-luna-max/review.md
+  - research/coord-20260924/queue/connector/source-certified-producer/review-luna-max/review-freeze.json
 - id: ROW8C_CONTACT
   status: OPEN
   sharpness: L3

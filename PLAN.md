@@ -43,3 +43,7 @@ The UFC vertical-specialization packet is conditional: its componentwise
 canonical equations and branchwise RH identity pass, but the weighted sum
 recovers generic RH-P and loses the vertical correction. The sign lane still
 needs an original-source bound on its special-fibre residual.
+
+For the connector lane, a reviewed source construction gives an endpoint-
+matched path class and singleton-fixed disk factors. It is not yet G18's
+prescribed component tube and cannot supply the full-core orbit-joining cost.
