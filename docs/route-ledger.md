@@ -8338,3 +8338,11 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   global polynomial/source inputs, not another local volume or index
   estimate ([control](../research/coord-20260924/row8c-negative-sector/proof.md),
   [review](../research/coord-20260924/row8c-negative-sector/review-luna-low.md)).
+
+- **The exact R4 `mu=11,f=2,r=4` three-polar carrier is excluded.**
+  The six reviewed incidence passports are exhaustive on one actual
+  source. Smoothness removes all triple-fibre cases; same-mate and
+  disjoint-curve arguments remove all node-only cases. A fresh
+  composition audit checks their common carrier and scopes. This
+  retires this exact R4 carrier, not R4 at `r>=5`, `mu>=12`, or JC2
+  ([composition review](../research/coord-20260924/r4-carrier-closure/review-luna-low.md)).

@@ -1,0 +1,16 @@
+{
+  "status": "AUTHOR-PROOF-CROSS-CHECK",
+  "base_commit": "c76bcfdf61768dd3c3949064718015ee6571f37d",
+  "scope": "R4 four-double h(w)=A w(w-r) marked A1 classes; ordered pole triples (3,3,5), (2,3,6), (3,4,4)",
+  "proof": "6470bfd0b42268607ed99d9f4beb6ba02fd64eea1d41bf6e026b847469a3ae8a",
+  "checks": {
+    "check_coefficients.py": "f188def2d65f59f2dff281f007039d6a047e893d0938bfd1c606a037736813da",
+    "check_hermite.sage": "0b3a32a49183066b237ff2342090247194e924b308dce8f9741a56359c9704d2"
+  },
+  "commands": [
+    "python3 research/coord-20260924/r4-four-double-hermite/check_coefficients.py",
+    "sage research/coord-20260924/r4-four-double-hermite/check_hermite.sage"
+  ],
+  "result": "PASS: exact Hermite remainder construction and lambda-square infinity contradiction",
+  "review_request": "Fresh Luna review must audit the same-Z degree-four infinity budget and r^4=U(lambda) adapter before promotion."
+}

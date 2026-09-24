@@ -1,0 +1,45 @@
+{
+  "base": "c06ec320ddceb6a1fda3d56d0889cf1467cd7fab",
+  "patch_sha256": "e302a6b05e75133dec68a3879ff59c52223949bd5a5249282e83058294af405c",
+  "patch_recipe": "Concatenate git diff --no-index -- /dev/null FILE stdout (exit 1 expected) in files order. This freezes only owned files, independent of shared index/unrelated edits.",
+  "files": {
+    "research/coord-20260924/r4-four-double/proof.md": "f7dfd1d27ad46f647dba1606209863a847383023574e98dc9f5339b264277692",
+    "research/coord-20260924/r4-four-double/check.py": "1b851051f99950d2d742c30bed6ccd5cad4b9cdeffed364d2196a8de37c988a4",
+    "research/coord-20260924/r4-four-double/check-output.json": "61ea350e1f86bf0b36188d078333edc045aaa65906ad3d762ea4fb2165ac69bc",
+    "research/coord-20260924/r4-four-double/scalar-survivors.json": "a14659fc2445ddea558c1838852bd1073b172e8b2fd9d0907e1e35db77882f1e",
+    "research/coord-20260924/r4-four-double/validation.log": "6effac3fa2a8968b28a9b011ed1c80e1060d4f52f8c4da9190b0f1b0c1c5f039"
+  },
+  "dependencies": {
+    "research/coord-20260924/r4-joint-global-mate/proof-v2.md": "2a9cfd1c439b06c67c656b6190f9574baf72ce97c1eff9b3dff04daba9e97b82",
+    "research/coord-20260924/r4-joint-global-mate/review-v2-luna-low/review.md": "5f00578b39686dd549ce904686831d6aa47214f2f6eea09ff62f0837f99bc191",
+    "research/coord-20260924/r4-joint-triad-incidence/proof.md": "3076c64944dabcbe2c680e8dcf4e8fb4f7a60d0ef57bd5e3c009836cbda6bbf4",
+    "research/coord-20260924/r4-joint-triad-incidence/review-luna-low/review.md": "ceebda2e31e52867eab27a4abf22f9dfd74e3632dd7755bfc5420a74f28e1ecb",
+    "research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/proof.md": "460919031de5eb526dda907eab7ccbe39d45076e4eccb2e5b75db6d94f122a06",
+    "research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/review-luna/review.md": "ba29e05c10395a95249ae09e266e95e28464bde231c93be8b5cc9d37e0367aa2",
+    "docs/cubic-ramification-and-residue-cover-bound.md": "a35f88a044655dc693d8e5127b4dcdc28bef2e54f95b7fc598ac81756fc28a7f",
+    "docs/audits/cubic-ramification-luna-20260923.md": "fab03e23aafc0840d3d5a5d1900107b432b8980cc2264dc28f03751ed4b82818",
+    "research/autonomous-20260923/r4-orevkov-l52-adapter-low/proof.md": "3a728e01923758c4388c21cb2f2780fea219f4d05feff0b605f5ac1157173c62",
+    "research/autonomous-20260923/r4-orevkov-l52-adapter-low/review-luna/review.md": "682a4c755bc84979519606284b4b710658f530e06bfc1834f8651b4f91ab5fa5",
+    "research/connector-20260923/torus-cusp-residue/source-applications.md": "07fbb8d75eac2816b42af7f009e0863caba98fef6aca5b23020c8a7a24aa4f7a",
+    "research/connector-20260923/torus-cusp-residue/review-luna/review.md": "a3e0039df6cf3e0a4287ab156226e6207a4a95366e92dba45c8a38144583d662",
+    "research/autonomous-20260922/two-polar-source-sections/rational-residue-triad-max.md": "d17f755d65be4d4fa225700989a7aaffc0dcd36b5dc1aeebd1177cb846ce04fc",
+    "research/autonomous-20260922/two-polar-source-sections/review-triad-astra/review.md": "aebb6f23a8e150cfbd54a30150d765ef2f1c66c03dc03135dbb365cef0859c07",
+    "research/autonomous-20260922/two-polar-source-sections/proof.md": "fe535bb6f1f41070a07826738f65cda8a76a47e4cf0c508297fb73c24a30d837",
+    "research/autonomous-20260922/two-polar-source-sections/review-astra/review.md": "01c2c65055768bc8b3a7de6364c6a03c190f0e2e957bcd2e4eedb08315d92350",
+    "research/coord-20260924/r4-global-mate/proof.md": "f68d1009cb0776d602f640ce074e450c6be7b530e35409f9e3d78b9a977d5929",
+    "research/coord-20260924/r4-global-mate/review-luna-low/review.md": "f40a1f233d885f3fc12b3a2c10e70d4114aea1639edc5d5d890e436f80e29580",
+    "research/coord-20260924/r4-node-only-mate/proof.md": "f201afd10efd0281344a04e3530f5f67475d595d827cb6d04c8fc3173325b921",
+    "research/coord-20260924/r4-node-only-mate/review-luna-low/review.md": "2bf1039b8538d8f0f3891df1e43b80e76e4874b38cf7d92c7939aa42443d4dee"
+  },
+  "status": "AUTHOR-PROOF; fresh independent review required",
+  "claim": "Exclude exact original-plane R4 mu=11,f=2,r=4 four-double passport (4,0,0,4). Broader R4 and JC2 remain open.",
+  "first_meaningful_checkpoint": "Preserve same-source disjoint E,E-prime under marked stabilization; prove exact local kn contraction contributions and account for the unique infinity place of each actual A1 normalization.",
+  "finite_specification": "All positive pole triples summing to 11, cusp k=1 or3 with complementary branch degree bound, three ordinary terminals n=1..3, separate rational-map fibre-degree constraints. No arbitrary cutoff.",
+  "algebra": "Exact characteristic-zero rational identities. Variables z,lambda,b,eta; exceptional lambda=0,+1,-1 excluded geometrically; no division by a potential coefficient zero in row F leading equations.",
+  "validation": {
+    "command": "timeout 120 python3 research/coord-20260924/r4-four-double/check.py",
+    "exit_code": 0,
+    "summary": "PASS: complete positive-pole census, 14 labelled survivors, 8 symmetry classes.\nPASS: 6 infinity-order contradictions; row A exact intersections; row F incompatible coefficients.\nPASS: independent local intersection, excess and parametrization controls."
+  },
+  "review_scope_note": "Does not depend on the concurrently reviewed double-plus-chain proof; all scalar and intersection arguments are restated here."
+}

@@ -132,6 +132,13 @@ admitted sole-active source under the stated branch-separation and
 saturated-defect contracts. The next useful producer is admission of an
 actual residual source to that carrier, or a theorem for profiles
 outside it; the common frame itself needs no bounded-degree rescan.
+A reviewed mixed fold/cusp extension now allows `a_i=0` at isolated
+smooth simple projection folds. Each such edge identifies adjacent
+based meridians and adds zero support cost; the same conditional
+original-source exclusion applies at the parent's high-degree bound.
+The remaining higher-degree coverage task concerns nonsimple critical
+points, folds meeting another branch, low degree or source admission,
+not another scan of this mixed simple-critical carrier.
 The [strategy](docs/strategy-review-20260924-coordinator.md) records
 failure filters and falsifiers. Distinct author and review jobs may run
 concurrently; no one checkpoint is mandatory for every route.
@@ -149,25 +156,30 @@ left `(a,b,s,n)=(4,0,0,4),(2,1,0,4),(0,2,0,4)`.
 A further fresh reviewed same-mate theorem excludes `(0,2,0,4)`:
 the two chain fibres force pole orders `(1,3,7)`, and the marked
 stabilization gives incompatible polynomial fibre degrees on the same
-actual `E≅A1`. A fresh reviewed two-residue-map argument also excludes
-the double-plus-chain `(2,1,0,4)` passport. Only the four-double
-`(4,0,0,4)` passport remains in this exact carrier.
+actual `E≅A1`. A reviewed two-residue-map argument excludes the
+double-plus-chain `(2,1,0,4)` passport. A fresh reviewed global
+intersection argument now excludes the four-double `(4,0,0,4)` case:
+the two disjoint actual missing curves give exact `kn` contributions
+at all four contracted terminals, incompatible with their bidegrees
+and one infinity place. A fresh composition review verifies that all
+six passports are exhausted in this exact `mu=11,f=2,r=4` carrier.
+Broader R4 residue-degree-two sources remain open.
 
 An exact reviewed degree-eleven rational mate over `C(u)` satisfies the
 generic R4 pole, critical-divisor, residue-degree and cusp-value data,
 but its residual critical image normalizes to a three-punctured
 projective line rather than the required `A1`. Generic-fibre equations
-alone cannot exclude the carrier. The next R4 producer must enforce
-polynomial normalization of both missing curves and extension of the
-same mate across the last four-double special-fibre passport.
+alone could not exclude the carrier; the reviewed special-fibre and
+intersection arguments above supply the missing global conditions.
 
 A fresh reviewed all-parameter calculation rules out the constant
 quadratic cusp-graph subclass `R=(t²+at+b)²-u` with pole partition
 `(1,1,9)`: the unique mate either has a reducible/short residual
 critical factor or gives the residue-one residual image two poles in
 its `u` projection, contradicting its required `A1` normalization.
-No reviewed adapter forces an actual R4 source into this subclass;
-the four-double node-only passport remains open.
+No reviewed adapter forces an arbitrary R4 source into this subclass;
+the full `mu=11,f=2,r=4` carrier is closed by the separate arguments
+above. Other R4 source classes remain open.
 
 A fresh reviewed extension of the same-coprime-type `R_k` reduction
 allows arbitrary finite contacts between two smooth mutual branches,

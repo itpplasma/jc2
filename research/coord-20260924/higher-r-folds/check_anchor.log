@@ -1,0 +1,10 @@
+PASS exact mixed T5/cubic anchor
+a = sqrt(5)/8 + 3/8 ; p = 16*t**5 - 20*t**3 + 5*t ; q = t**3 - t*(3*sqrt(5)/8 + 9/8)
+F = x**3 + x**2*y*(-30*sqrt(5) - 30) + x*y**2*(240*sqrt(5) + 960) + x*(-738 - 330*sqrt(5)) - 4096*y**5 + y**3*(1440*sqrt(5) + 4640) + y*(-1880 - 840*sqrt(5))
+disc_y F = 879609302220800000*(x - 1)**4*(x + 1)**4*(x**2 + 2850*sqrt(5) + 6374)**2
+cusps t=±sqrt(a); folds t=±sqrt(b); b= 3/8 - sqrt(5)/8
+node parameters: v²=-a, t²-v*t-4a=0
+node x = 4*v*(17 + 8*sqrt(5)) ; node y = v*(sqrt(5) + 3)/2
+all node x values: ±sqrt(-6374-2850sqrt(5)); disjoint from [-1,1]
+independent pair oracle: two nodes; no other off-diagonal pairs
+mutation disc(p)-only rejected: 2 values versus full 4

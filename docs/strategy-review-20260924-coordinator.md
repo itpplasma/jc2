@@ -26,9 +26,9 @@ as a predecessor for every other attack.
 
 | Priority | Exact next producer | Decisive checkpoint |
 |---|---|---|
-| P1 | Complete the last R4 f=2, mu=11, r=4 four-double passport | Test the same-source residue maps and the uniquely determined degree-eleven mate against all four marked fibres; review any exclusion at its exact scope |
+| P1 | Classify the next R4 f=2, mu=11, r=5 source fork | Derive the unchanged complete-carrier genus/polar alternatives `(g,k)=(0,4),(1,2)` and test source geometry for both before another passport census |
 | P1 | Reduce same-end or mixed-type multi-active supports | Identify a source-preserving marked transport or direct exclusion outside the reviewed distinct-end same-type R_k reduction; test a smallest surviving complete contact diagram |
-| P1 | Higher projection-degree r>=5 source coverage beyond the reviewed cusp frame | Admit a residual actual source to the simple-critical high-degree carrier, or identify and exclude an outside profile; the frame itself is reviewed |
+| P1 | Higher projection-degree r>=5 source coverage beyond the reviewed mixed simple-critical frame | Admit a residual actual source to the high-degree carrier, or identify and exclude nonsimple/low-degree or contact-at-fold profiles |
 | Gate | Row-8c all-order support on one completed polynomial pair | Extend the reviewed polar floor to exclude remaining negative-v(xy) primes without an assumed width bound, or prove the needed entire-polynomial width/capacity bound; finite GI jets do not give it |
 | Gate | R6 multi-prime signed filling | First admit a surviving actual-source I>=2 carrier; the Q3, Q4, and two special (4,6) carriers are excluded at their reviewed scopes |
 | Hedge | Literal polynomial membership/trace regularity or legal RNS descent | One original-plane theorem with a strict consumer; no formal or toric recentering presented as polynomial descent |
@@ -38,15 +38,18 @@ different universal argument. Marked filling and polynomial support may
 exclude different classes. Keep a realization test for a complete surviving
 cover, including the constant Jacobian and a noninvertibility certificate.
 
+The exact R4 `mu=11,f=2,r=4` three-polar carrier is now closed by a
+fresh composition review of all six passports. Broader R4 remains open;
+the nearest unchecked `mu=11,r=5` carrier has a genus/polar fork that
+needs a source-coverage theorem before case enumeration.
 The reviewed distinct-end same-type `R_k` reduction now covers arbitrary
 finite mutual contacts, including intrinsic singularities and triple
 points, while retaining the full nonabelian source action. It does not
 make the original complement a product or exclude the surviving active
 component. New union work should target same-end/mixed-type geometry or
-a compatible sole-active consumer. On R4, reviewed same-source arguments
-exclude every passport except the four-double case. Test its two actual
-degree-four residue maps and one global mate; the generic rational-mate
-control shows why generic-fibre equations alone do not close it.
+a compatible sole-active consumer. The reviewed four-double proof used
+the two actual disjoint missing curves and their global intersection;
+the generic rational-mate control lacked those source conditions.
 The reviewed trigonal composition now excludes complete same-type
 `(3,s)` unions under its two-cusp component contract at arbitrary
 finite mutual contacts. Remaining union work needs mixed or coincident

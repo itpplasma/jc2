@@ -1,0 +1,1709 @@
+diff --git a/research/coord-20260924/r4-four-double/proof.md b/research/coord-20260924/r4-four-double/proof.md
+new file mode 100644
+index 00000000..484edb6c
+--- /dev/null
++++ b/research/coord-20260924/r4-four-double/proof.md
+@@ -0,0 +1,240 @@
++# The R4 four-double passport: disjoint missing curves and infinity
++
++24 September 2026. AUTHOR-PROOF; fresh independent review required.
++Exact base and patch digest: freeze.json. This proof changes no authority file.
++
++## Claim and carrier
++
++The exact original-plane R4 `mu=11,f=2,r=4` carrier cannot have the
++four-double passport `(a,b,s,n)=(4,0,0,4)`. This statement does not
++address larger r, larger mu, other R4 carriers, or unrestricted JC2.
++
++Retain the SAME polynomial mate (u,v), full normalizer Y and smooth
++proper surface `rho:Z->A1_u x P1_v`, with the three exhaustive polar
++sections of positive pole orders m_i summing to 11. The complete disjoint
++missing primes are E~=A1_w and E'~=A1_z. Their actual residue maps are
++
++    u|E=w^4, v|E=w^6;       u|E'=U(z), deg U=4.
++
++The reviewed node allocation gives one E node over 0, with mate branch
++orders (2,6) and E-intersection orders (1,3), and three E' nodes at the
++three simple critical points of U, with mate branch orders (1,1).
++Here all four nodes lie on different fibres, so all three critical
++values of U are distinct and nonzero. Its fibre over zero is reduced.
++
++Use the same three-marked stabilization
++
++    tau:Z -> T=A1_u x P1_t.
++
++The relative line bundle omega_(Z/A1)(sum polar sections) has degree
++zero on the one-mark terminal of each double and degree one on its
++two-mark component. The same fibre cohomology construction as in the
++reviewed two-chain proof gives tau, an isomorphism on the complete
++generic fibre, contracting precisely these four terminals. The four
++terminals are disjoint (-1)-curves and their images are four distinct
++points, since their u-values differ. For each marked label i,
++
++    tau^*(label i) = P_i + sum of terminals carrying i,       (1)
++
++all terminal coefficients one. This follows by intersection with a
++terminal C: C^2=-1, P_i.C=1, and pullback divisors have degree zero on C.
++No new source, arbitrary cover, or replacement rational mate is used.
++
++## 1. Exhaustive scalar census from the same mate
++
++On a terminal carrying pole m let k=E.C and n=E'.C. The mate on its
++P1 normalization is a polynomial of degree m. Its node-adjusted
++Riemann--Hurwitz equation is
++
++    m=2k+n.                                                 (2)
++
++At an E' node, n includes one intersection with E', whose mate branch
++is unramified; the remaining n-1 intersections contribute ramification
++one, and each E intersection contributes two. Thus n is 1,2 or 3,
++and k=(m-n)/2 is a nonnegative integer. At the E node, k is 1 or 3,
++and n=m-2k lies in [0,4]. The other, two-pole component must have mate
++degree at least 6 if k=1, or at least 2 if k=3. Impose this extra bound
++`11-m >= 6` or `11-m >= 2` respectively.
++
++Let K_i,N_i sum k,n over terminals carrying i. Formula (1) makes them
++the finite labelled fibre degrees of h=t|E and q=t|E'. Both maps are
++nonconstant: tau on the complete generic fibre preserves each actual
++degree-four residue field. Each map extends to a rational map on P1.
++Among its three finite label counts, the positive maximum is attained
++at least twice: all complete fibres have its degree, and the unique
++domain infinity point can decrease at most one count. The maximums
++are respectively d=deg h and e=deg q. A deficit d-K_i>0 specifies
++h(infinity)=label i with that local order; if there is no deficit its
++infinity value is unmarked. The same holds for q and N.
++
++Enumerate every positive m_1<=m_2<=m_3 with sum 11; every cusp-terminal
++label and k in {1,3}; and every choice of the three ordinary terminals
++with n in {1,2,3}, satisfying (2) and both maximum-count conditions.
++The finite bounds are geometric, not a degree-search cutoff. There
++are fourteen rows modulo permutation of the three ordinary double
++fibres, or the following eight rows modulo equal-pole label swaps.
++Write a terminal as `label:(k,n)`; a,b distinguish equal pole orders.
++
++| Row | Poles | E-node terminal | Three E'-node terminals |
++|---|---|---|---|
++| A | 1,5a,5b | 5a:(1,3) | 1:(0,1), 1:(0,1), 5b:(1,3) |
++| B | 1,5a,5b | 5a:(1,3) | 5a:(2,1), 5b:(2,1), 5b:(1,3) |
++| C | 1,5a,5b | 5a:(1,3) | 5a:(1,3), 5b:(1,3), 5b:(1,3) |
++| D | 2,3,6 | 2:(1,0) | 3:(1,1), 3:(1,1), 6:(2,2) |
++| E | 2,3,6 | 3:(1,1) | 2:(0,2), 3:(1,1), 6:(2,2) |
++| F | 3a,3b,5 | 3a:(1,1) | 3a:(1,1), 3b:(1,1), 3b:(1,1) |
++| G | 3a,3b,5 | 3a:(1,1) | 3a:(0,3), 3b:(1,1), 3b:(0,3) |
++| H | 3,4a,4b | 4a:(1,2) | 4a:(1,2), 4b:(1,2), 4b:(1,2) |
++
++check.py enumerates every labelled choice and verifies this table. All
++survivors have k=1 at the E node; that is a result, not an assumption.
++
++## 2. A global intersection identity for the two actual curves
++
++Let H,H' be the images of E,E' in T and close them in P1_u x P1_t.
++These are distinct irreducible curves. Tau's generic-fibre isomorphism
++preserves their residue fields, so each parametrization is birational,
++not a quotient map. Consequently their bidegrees are (d,4),(e,4),
++where the first entry is degree in u of a defining equation: projection
++to u has degree four, and projection to t has degrees d,e. Their total
++intersection number in this smooth projective product is 4(d+e).
++
++On T every intersection lies at one of the four contraction centres:
++off them tau is an isomorphism, and the original E,E' are disjoint.
++At a centre with exceptional terminal C, the intersection is EXACTLY
++
++    (H.H')_centre = (E.C)(E'.C)=kn.                         (3)
++
++Indeed tau^*H=E+kC and tau^*H'=E'+nC locally, with coefficients obtained
++by intersecting with C^2=-1. The local blowdown intersection formula
++(or projection formula applied to E') gives E.E'+kn. The strict
++transforms E,E' are disjoint, so the first term is zero, including at
++every point of C. There is one exceptional curve per centre and no
++unaccounted infinitely near intersection. Thus (3) includes tangent
++and multiple-branch image contacts; it is not an assumption that their
++tangent cones are transverse.
++
++Each normalization P1 has exactly ONE point over u=infinity because
++u=w^4 and U is a polynomial of degree four. Hence the entire remaining
++intersection is between those two branches, and
++
++    I_infinity = 4(d+e) - sum_terminals kn.                 (4)
++
++There are no other points or branches over u=infinity to add.
++
++If their limiting t-values differ, I_infinity=0. If they agree at a
++marked value, let delta,epsilon be the positive orders of t-label
++(or 1/t) on the two branches. Both branches have order four in 1/u.
++When delta!=epsilon, their local intersection is
++
++    I_infinity=4 min(delta,epsilon).                       (5)
++
++For clarity, a Weierstrass equation of the first branch has four Puiseux
++roots in the t-direction, each of valuation delta/4 in x=1/u. Along
++the other branch x has order four and the t-coordinate order epsilon.
++Each difference has order min(delta,epsilon), with no cancellation
++because the orders differ. Their product gives (5). This works even
++when either branch is singular or its initial exponents have a gcd.
++
++The exact counts from section 1 give:
++
++| Row | d,e | sum kn | Required I_infinity | Infinity orders | Consequence |
++|---|---|---|---|---|---|
++| A | 1,3 | 6 | 10 | 1,1, same label | section 3 |
++| B | 3,4 | 10 | 18 | 3,4, same label | actual 12 |
++| C | 2,6 | 12 | 20 | 2,6, same label | actual 8 |
++| D | 2,2 | 6 | 10 | 1,2, same label | actual 4 |
++| E | 2,2 | 6 | 10 | first marked, second unmarked | actual 0 |
++| F | 2,2 | 4 | 12 | 2,2, same label | section 4 |
++| G | 1,4 | 2 | 18 | 1,4, same label | actual 4 |
++| H | 2,4 | 8 | 16 | 2,4, same label | actual 8 |
++
++Rows B,C,D,E,G,H are therefore impossible.
++
++## 3. Row A: the two leading coefficients at infinity disagree
++
++Take labels 5a,5b,1 as t=0,1,infinity. H has h linear, h(0)=0,
++and its t=1 point lies above the critical value c3 of the last ordinary
++double. Thus H has equation u=c3 t^4.
++
++For H', let z1,z2,z3 be U's critical parameters in the three ordinary
++doubles. The poles of q are z1,z2 and domain infinity, all simple.
++Its zeros are three of the four ordinary U=0 points; denote the omitted
++one by a. Its ones are the three distinct points over c3, including
++z3 once. Make U monic by a common nonzero scaling of u and translate
++a to zero. For one constant kappa,
++
++    q = kappa [U/z]/[(z-z1)(z-z2)],
++    q-1 = kappa [(U-c3)/(z-z3)]/[(z-z1)(z-z2)].
++
++The leading constants agree because q has a simple pole at infinity.
++Subtract and use U'=4(z-z1)(z-z2)(z-z3). This gives
++
++    kappa[-z3 U+c3 z] = z U'/4.
++
++Leading coefficients force -kappa z3=1. Hence zU'-4U is linear, so
++U=z^4+Bz. At its critical parameter z3, B=-4z3^3 and c3=-3z3^4.
++Rescale z by z3 and u by z3^4. The same two curves now have
++
++    H: u=-3t^4,
++    H': U=z^4-4z, q=(4-z^3)/(z^2+z+1).
++
++At infinity q~-z and U~z^4. Thus U/q^4 tends to 1, whereas H requires
++u/t^4=-3. In local coordinates x=1/u,y=1/t, the smooth branch H is
++x=-y^4/3. Substitution of H' gives a nonzero leading term of order four,
++so I_infinity=4. Equation (4) requires 10. Row A is impossible.
++
++## 4. Row F: degree-four finite intersection forces incompatible jets
++
++Take labels 3a,3b,5 as t=0,1,infinity. Both h,q are polynomials of
++degree two. Normalize the two critical parameters of U with q=1 to
++1,-1, and call the other critical parameter lambda. The other q=0
++point a satisfies U(a)=0. Equality of the sums of the two quadratic
++fibres gives a=-lambda. Thus, after making U monic,
++
++    q=(z^2-lambda^2)/(1-lambda^2),
++    U=z^4-(4lambda/3)z^3-2z^2+4lambda z
++                         +6lambda^2-(7/3)lambda^4.
++
++Here lambda!=0,+1,-1; in particular a cannot coincide with the critical
++parameter lambda because the critical value is nonzero. Write
++
++    h=A w(w-r), A!=0, r!=0,
++    r^4=U(lambda)=(8/3)lambda^2(3-lambda^2).
++
++The reduced equation of H is, putting T=t/A,
++
++    R(u,t)=u^2-u(r^4+4r^2 T+2T^2)+T^4=0.                  (6)
++
++This follows by eliminating w from u=w^4, T=w^2-rw. Its t-degree is
++four, so the preserved degree-four residue field makes it the actual
++irreducible defining equation, not a multiple or unrelated component.
++
++The polynomial R(U(z),q(z)) is nonzero because H,H' are distinct.
++Its finite zero multiplicities sum to the finite intersection number
++4 from (3). Both parametrizations have no finite t-pole here, so no
++intersection is lost. Hence this polynomial has degree exactly four.
++In particular its coefficients of z^8,z^6,z^5 must vanish.
++
++Put eta=1/[A(1-lambda^2)]. The z^8 coefficient is (1-eta^2)^2, so
++eta=epsilon in {1,-1}. Set b=epsilon r^2. Then the same polynomial is
++
++    [U-(z^2-lambda^2)^2]^2-U[b^2+4b(z^2-lambda^2)].
++
++Its z^6 coefficient is 16lambda^2/9-4b, giving b=4lambda^2/9.
++The relation b^2=r^4=U(lambda), with lambda!=0, now gives
++lambda^2=81/29. After this substitution for b, the z^5 coefficient is
++`16lambda(9-5lambda^2)/27`; its vanishing requires lambda^2=9/5.
++These conditions are incompatible. Row F is impossible as well.
++
++## Evidence and scope
++
++check.py gives the complete finite census with all positive pole triples
++and all labels, the infinity-count table, direct rational-map controls,
++and independent symbolic checks of the exact equations and coefficients.
++No experimental cutoff or generic-family-only condition closes a case.
++The decisive extra datum is disjointness of the two ACTUAL missing
++curves on the same Z after retaining every contraction centre and every
++infinity branch. The rational generic-mate control lacks this contract.
++This proves precisely the four-double exclusion; broader R4 and JC2
++remain open pending further work. Fresh independent review is required.
+diff --git a/research/coord-20260924/r4-four-double/check.py b/research/coord-20260924/r4-four-double/check.py
+new file mode 100644
+index 00000000..0bdb66f9
+--- /dev/null
++++ b/research/coord-20260924/r4-four-double/check.py
+@@ -0,0 +1,152 @@
++#!/usr/bin/env python3
++"""Exact complete four-double census and global intersection certificates."""
++from itertools import combinations_with_replacement, permutations, product
++from pathlib import Path
++import json
++import sympy as s
++
++
++def admissible(q):
++    return max(q) > 0 and q.count(max(q)) >= 2
++
++
++def canonical(m, cusp, others):
++    variants = []
++    for p in permutations(range(3)):
++        if any(m[p[i]] != m[i] for i in range(3)):
++            continue
++        i, k, n = cusp
++        variants.append((tuple(m), (p[i], k, n),
++                         tuple(sorted((p[j], kj, nj) for j, kj, nj in others))))
++    return min(variants)
++
++
++full = []
++for m in combinations_with_replacement(range(1, 10), 3):
++    if sum(m) != 11:
++        continue
++    choices = [(i, (m[i]-n)//2, n) for i in range(3) for n in range(1, 4)
++               if m[i] >= n and (m[i]-n) % 2 == 0]
++    for i, k in product(range(3), (1, 3)):
++        n = m[i]-2*k
++        if not 0 <= n <= 4 or 11-m[i] < (6 if k == 1 else 2):
++            continue
++        for others in combinations_with_replacement(choices, 3):
++            K, N = [0]*3, [0]*3
++            K[i], N[i] = k, n
++            for j, kj, nj in others:
++                K[j] += kj
++                N[j] += nj
++            if admissible(K) and admissible(N):
++                full.append((m, (i, k, n), others))
++assert len(full) == 14
++classes = {canonical(*r) for r in full}
++expected = [
++    ((1,5,5), (1,1,3), ((0,0,1),(0,0,1),(2,1,3))),
++    ((1,5,5), (1,1,3), ((1,2,1),(2,2,1),(2,1,3))),
++    ((1,5,5), (1,1,3), ((1,1,3),(2,1,3),(2,1,3))),
++    ((2,3,6), (0,1,0), ((1,1,1),(1,1,1),(2,2,2))),
++    ((2,3,6), (1,1,1), ((0,0,2),(1,1,1),(2,2,2))),
++    ((3,3,5), (0,1,1), ((0,1,1),(1,1,1),(1,1,1))),
++    ((3,3,5), (0,1,1), ((0,0,3),(1,1,1),(1,0,3))),
++    ((3,4,4), (1,1,2), ((1,1,2),(2,1,2),(2,1,2))),
++]
++assert classes == {canonical(*r) for r in expected}
++rows = []
++for letter, (m, cusp, others) in zip('ABCDEFGH', expected):
++    K, N = [0]*3, [0]*3
++    finite = 0
++    for i, k, n in (cusp,)+others:
++        K[i] += k
++        N[i] += n
++        finite += k*n
++    d, e = max(K), max(N)
++    delta = [(i, d-K[i]) for i in range(3) if K[i] < d]
++    epsilon = [(i, e-N[i]) for i in range(3) if N[i] < e]
++    assert len(delta) <= 1 and len(epsilon) <= 1
++    actual = None
++    if bool(delta) != bool(epsilon):
++        actual = 0  # one marked and one unmarked limit
++    elif delta and epsilon:
++        if delta[0][0] != epsilon[0][0]:
++            actual = 0
++        elif delta[0][1] != epsilon[0][1]:
++            actual = 4*min(delta[0][1], epsilon[0][1])
++    required = 4*(d+e)-finite
++    rows.append(dict(row=letter, m=m, cusp=cusp, others=others, K=K, N=N,
++                     d=d, e=e, finite=finite, required=required,
++                     delta=delta, epsilon=epsilon, actual=actual))
++    if letter not in 'AF':
++        assert actual is not None and actual != required
++assert [(r['d'],r['e'],r['finite'],r['required'],r['actual']) for r in rows] == [
++    (1,3,6,10,None),(3,4,10,18,12),(2,6,12,20,8),(2,2,6,10,4),
++    (2,2,6,10,0),(2,2,4,12,None),(1,4,2,18,4),(2,4,8,16,8)]
++
++# Independent local-map controls: same-point strict transforms require
++# an excess term, while disjoint ones give the exact product.
++x,y,t = s.symbols('x y t')
++def order(poly, variable):
++    pp=s.Poly(s.expand(poly), variable)
++    assert not pp.is_zero
++    return min(power[0] for power, coefficient in pp.terms() if coefficient)
++# Blowdown (x,y)->(u=x,v=xy). E:y=0, E':y=1 -> v=0,v=u.
++assert order(t,t)==1
++# E:x=s^3,y=s -> v^3=u^4; E':y=1 -> v=u. Product 3*1.
++assert order(t**3-t**4,t)==3
++# Mutated control: E':y=x meets E at the exceptional point; excess remains.
++assert order(t*t,t)==2 and order(t*t,t)!=1
++# Infinity branches, checked from implicit equations rather than the formula.
++assert order((t**4+t**5)**4-(t**4)**3,t)==12
++r = s.symbols('r')
++implicit = s.resultant(x-r**4, y-r**2-r**3, r)
++assert order(implicit.subs({x:t**4,y:t**4+t**5}),t)==8
++assert order(implicit.subs({x:t**4,y:t**2+2*t**3}),t)>8
++
++# Row A, including all actual finite marked fibres.
++z = s.symbols('z')
++U=z**4-4*z
++q=(4-z**3)/(z*z+z+1)
++assert s.expand(s.diff(U,z)-4*(z-1)*(z*z+z+1))==0
++assert s.expand(U+3-(z-1)**2*(z*z+2*z+3))==0
++assert s.cancel(q-1+(z-1)*(z*z+2*z+3)/(z*z+z+1))==0
++# This direct affine intersection count independently confirms I_inf=4:
++# total 4*(1+3)=16, numerator degree 12, no denominator cancellation.
++num,den=s.fraction(s.cancel(U+3*q**4))
++assert s.degree(num,z)==12 and s.gcd(num,den)==1
++assert 16-s.degree(num,z)==4 and 4!=rows[0]['required']
++assert s.limit(U/q**4,z,s.oo)==1
++
++# Row F equation verified first on its parametrization, then at the mate.
++u,w,A,R = s.symbols('u w A R', nonzero=True)
++T=t/A
++curve=u*u-u*(R**4+4*R*R*T+2*T*T)+T**4
++assert s.expand(curve.subs({u:w**4,t:A*w*(w-R)}))==0
++l,b,eta=s.symbols('l b eta')
++U=z**4-s.Rational(4,3)*l*z**3-2*z*z+4*l*z+6*l*l-s.Rational(7,3)*l**4
++assert s.expand(s.diff(U,z)-4*(z-l)*(z*z-1))==0
++assert s.expand(U.subs(z,-l))==0
++critical=s.factor(U.subs(z,l))
++assert critical==s.Rational(-8,3)*l*l*(l*l-3)
++qeta=eta*(z*z-l*l)
++fullpoly=U*U-U*(b*b+4*b*qeta+2*qeta*qeta)+qeta**4
++assert s.factor(s.expand(fullpoly).coeff(z,8))==(eta-1)**2*(eta+1)**2
++# eta=+/-1 absorbed into b=eta*r^2; its square remains r^4.
++reduced=(U-(z*z-l*l)**2)**2-U*(b*b+4*b*(z*z-l*l))
++assert s.expand(reduced).coeff(z,6)==-4*b+s.Rational(16,9)*l*l
++chosen_b=s.Rational(4,9)*l*l
++assert s.factor((b*b-critical).subs(b,chosen_b))==s.Rational(8,81)*l*l*(29*l*l-81)
++assert s.factor(s.expand(reduced.subs(b,chosen_b)).coeff(z,5))==-s.Rational(16,27)*l*(5*l*l-9)
++assert s.expand(5*(29*l*l-81)-29*(5*l*l-9))==-144
++
++out={'status':'PASS','full_label_survivors':full,'classes':rows,
++     'controls':['disjoint blowdown product','same-point excess mutation',
++                 'unequal infinity orders','equal-order excess',
++                 'row A direct affine intersection polynomial',
++                 'row F direct parametrization identity and exact coefficients'],
++     'scope':'Only exact four-double source carrier; no bounded scan or source construction.'}
++folder=Path(__file__).parent
++(folder/'check-output.json').write_text(json.dumps(out,indent=2)+'\n')
++(folder/'scalar-survivors.json').write_text(json.dumps(full,indent=2)+'\n')
++print('PASS: complete positive-pole census, 14 labelled survivors, 8 symmetry classes.')
++print('PASS: 6 infinity-order contradictions; row A exact intersections; row F incompatible coefficients.')
++print('PASS: independent local intersection, excess and parametrization controls.')
+diff --git a/research/coord-20260924/r4-four-double/check-output.json b/research/coord-20260924/r4-four-double/check-output.json
+new file mode 100644
+index 00000000..d4dedb9d
+--- /dev/null
++++ b/research/coord-20260924/r4-four-double/check-output.json
+@@ -0,0 +1,873 @@
++{
++  "status": "PASS",
++  "full_label_survivors": [
++    [
++      [
++        1,
++        5,
++        5
++      ],
++      [
++        1,
++        1,
++        3
++      ],
++      [
++        [
++          0,
++          0,
++          1
++        ],
++        [
++          0,
++          0,
++          1
++        ],
++        [
++          2,
++          1,
++          3
++        ]
++      ]
++    ],
++    [
++      [
++        1,
++        5,
++        5
++      ],
++      [
++        1,
++        1,
++        3
++      ],
++      [
++        [
++          1,
++          2,
++          1
++        ],
++        [
++          2,
++          2,
++          1
++        ],
++        [
++          2,
++          1,
++          3
++        ]
++      ]
++    ],
++    [
++      [
++        1,
++        5,
++        5
++      ],
++      [
++        1,
++        1,
++        3
++      ],
++      [
++        [
++          1,
++          1,
++          3
++        ],
++        [
++          2,
++          1,
++          3
++        ],
++        [
++          2,
++          1,
++          3
++        ]
++      ]
++    ],
++    [
++      [
++        1,
++        5,
++        5
++      ],
++      [
++        2,
++        1,
++        3
++      ],
++      [
++        [
++          0,
++          0,
++          1
++        ],
++        [
++          0,
++          0,
++          1
++        ],
++        [
++          1,
++          1,
++          3
++        ]
++      ]
++    ],
++    [
++      [
++        1,
++        5,
++        5
++      ],
++      [
++        2,
++        1,
++        3
++      ],
++      [
++        [
++          1,
++          2,
++          1
++        ],
++        [
++          1,
++          1,
++          3
++        ],
++        [
++          2,
++          2,
++          1
++        ]
++      ]
++    ],
++    [
++      [
++        1,
++        5,
++        5
++      ],
++      [
++        2,
++        1,
++        3
++      ],
++      [
++        [
++          1,
++          1,
++          3
++        ],
++        [
++          1,
++          1,
++          3
++        ],
++        [
++          2,
++          1,
++          3
++        ]
++      ]
++    ],
++    [
++      [
++        2,
++        3,
++        6
++      ],
++      [
++        0,
++        1,
++        0
++      ],
++      [
++        [
++          1,
++          1,
++          1
++        ],
++        [
++          1,
++          1,
++          1
++        ],
++        [
++          2,
++          2,
++          2
++        ]
++      ]
++    ],
++    [
++      [
++        2,
++        3,
++        6
++      ],
++      [
++        1,
++        1,
++        1
++      ],
++      [
++        [
++          0,
++          0,
++          2
++        ],
++        [
++          1,
++          1,
++          1
++        ],
++        [
++          2,
++          2,
++          2
++        ]
++      ]
++    ],
++    [
++      [
++        3,
++        3,
++        5
++      ],
++      [
++        0,
++        1,
++        1
++      ],
++      [
++        [
++          0,
++          1,
++          1
++        ],
++        [
++          1,
++          1,
++          1
++        ],
++        [
++          1,
++          1,
++          1
++        ]
++      ]
++    ],
++    [
++      [
++        3,
++        3,
++        5
++      ],
++      [
++        0,
++        1,
++        1
++      ],
++      [
++        [
++          0,
++          0,
++          3
++        ],
++        [
++          1,
++          1,
++          1
++        ],
++        [
++          1,
++          0,
++          3
++        ]
++      ]
++    ],
++    [
++      [
++        3,
++        3,
++        5
++      ],
++      [
++        1,
++        1,
++        1
++      ],
++      [
++        [
++          0,
++          1,
++          1
++        ],
++        [
++          0,
++          1,
++          1
++        ],
++        [
++          1,
++          1,
++          1
++        ]
++      ]
++    ],
++    [
++      [
++        3,
++        3,
++        5
++      ],
++      [
++        1,
++        1,
++        1
++      ],
++      [
++        [
++          0,
++          1,
++          1
++        ],
++        [
++          0,
++          0,
++          3
++        ],
++        [
++          1,
++          0,
++          3
++        ]
++      ]
++    ],
++    [
++      [
++        3,
++        4,
++        4
++      ],
++      [
++        1,
++        1,
++        2
++      ],
++      [
++        [
++          1,
++          1,
++          2
++        ],
++        [
++          2,
++          1,
++          2
++        ],
++        [
++          2,
++          1,
++          2
++        ]
++      ]
++    ],
++    [
++      [
++        3,
++        4,
++        4
++      ],
++      [
++        2,
++        1,
++        2
++      ],
++      [
++        [
++          1,
++          1,
++          2
++        ],
++        [
++          1,
++          1,
++          2
++        ],
++        [
++          2,
++          1,
++          2
++        ]
++      ]
++    ]
++  ],
++  "classes": [
++    {
++      "row": "A",
++      "m": [
++        1,
++        5,
++        5
++      ],
++      "cusp": [
++        1,
++        1,
++        3
++      ],
++      "others": [
++        [
++          0,
++          0,
++          1
++        ],
++        [
++          0,
++          0,
++          1
++        ],
++        [
++          2,
++          1,
++          3
++        ]
++      ],
++      "K": [
++        0,
++        1,
++        1
++      ],
++      "N": [
++        2,
++        3,
++        3
++      ],
++      "d": 1,
++      "e": 3,
++      "finite": 6,
++      "required": 10,
++      "delta": [
++        [
++          0,
++          1
++        ]
++      ],
++      "epsilon": [
++        [
++          0,
++          1
++        ]
++      ],
++      "actual": null
++    },
++    {
++      "row": "B",
++      "m": [
++        1,
++        5,
++        5
++      ],
++      "cusp": [
++        1,
++        1,
++        3
++      ],
++      "others": [
++        [
++          1,
++          2,
++          1
++        ],
++        [
++          2,
++          2,
++          1
++        ],
++        [
++          2,
++          1,
++          3
++        ]
++      ],
++      "K": [
++        0,
++        3,
++        3
++      ],
++      "N": [
++        0,
++        4,
++        4
++      ],
++      "d": 3,
++      "e": 4,
++      "finite": 10,
++      "required": 18,
++      "delta": [
++        [
++          0,
++          3
++        ]
++      ],
++      "epsilon": [
++        [
++          0,
++          4
++        ]
++      ],
++      "actual": 12
++    },
++    {
++      "row": "C",
++      "m": [
++        1,
++        5,
++        5
++      ],
++      "cusp": [
++        1,
++        1,
++        3
++      ],
++      "others": [
++        [
++          1,
++          1,
++          3
++        ],
++        [
++          2,
++          1,
++          3
++        ],
++        [
++          2,
++          1,
++          3
++        ]
++      ],
++      "K": [
++        0,
++        2,
++        2
++      ],
++      "N": [
++        0,
++        6,
++        6
++      ],
++      "d": 2,
++      "e": 6,
++      "finite": 12,
++      "required": 20,
++      "delta": [
++        [
++          0,
++          2
++        ]
++      ],
++      "epsilon": [
++        [
++          0,
++          6
++        ]
++      ],
++      "actual": 8
++    },
++    {
++      "row": "D",
++      "m": [
++        2,
++        3,
++        6
++      ],
++      "cusp": [
++        0,
++        1,
++        0
++      ],
++      "others": [
++        [
++          1,
++          1,
++          1
++        ],
++        [
++          1,
++          1,
++          1
++        ],
++        [
++          2,
++          2,
++          2
++        ]
++      ],
++      "K": [
++        1,
++        2,
++        2
++      ],
++      "N": [
++        0,
++        2,
++        2
++      ],
++      "d": 2,
++      "e": 2,
++      "finite": 6,
++      "required": 10,
++      "delta": [
++        [
++          0,
++          1
++        ]
++      ],
++      "epsilon": [
++        [
++          0,
++          2
++        ]
++      ],
++      "actual": 4
++    },
++    {
++      "row": "E",
++      "m": [
++        2,
++        3,
++        6
++      ],
++      "cusp": [
++        1,
++        1,
++        1
++      ],
++      "others": [
++        [
++          0,
++          0,
++          2
++        ],
++        [
++          1,
++          1,
++          1
++        ],
++        [
++          2,
++          2,
++          2
++        ]
++      ],
++      "K": [
++        0,
++        2,
++        2
++      ],
++      "N": [
++        2,
++        2,
++        2
++      ],
++      "d": 2,
++      "e": 2,
++      "finite": 6,
++      "required": 10,
++      "delta": [
++        [
++          0,
++          2
++        ]
++      ],
++      "epsilon": [],
++      "actual": 0
++    },
++    {
++      "row": "F",
++      "m": [
++        3,
++        3,
++        5
++      ],
++      "cusp": [
++        0,
++        1,
++        1
++      ],
++      "others": [
++        [
++          0,
++          1,
++          1
++        ],
++        [
++          1,
++          1,
++          1
++        ],
++        [
++          1,
++          1,
++          1
++        ]
++      ],
++      "K": [
++        2,
++        2,
++        0
++      ],
++      "N": [
++        2,
++        2,
++        0
++      ],
++      "d": 2,
++      "e": 2,
++      "finite": 4,
++      "required": 12,
++      "delta": [
++        [
++          2,
++          2
++        ]
++      ],
++      "epsilon": [
++        [
++          2,
++          2
++        ]
++      ],
++      "actual": null
++    },
++    {
++      "row": "G",
++      "m": [
++        3,
++        3,
++        5
++      ],
++      "cusp": [
++        0,
++        1,
++        1
++      ],
++      "others": [
++        [
++          0,
++          0,
++          3
++        ],
++        [
++          1,
++          1,
++          1
++        ],
++        [
++          1,
++          0,
++          3
++        ]
++      ],
++      "K": [
++        1,
++        1,
++        0
++      ],
++      "N": [
++        4,
++        4,
++        0
++      ],
++      "d": 1,
++      "e": 4,
++      "finite": 2,
++      "required": 18,
++      "delta": [
++        [
++          2,
++          1
++        ]
++      ],
++      "epsilon": [
++        [
++          2,
++          4
++        ]
++      ],
++      "actual": 4
++    },
++    {
++      "row": "H",
++      "m": [
++        3,
++        4,
++        4
++      ],
++      "cusp": [
++        1,
++        1,
++        2
++      ],
++      "others": [
++        [
++          1,
++          1,
++          2
++        ],
++        [
++          2,
++          1,
++          2
++        ],
++        [
++          2,
++          1,
++          2
++        ]
++      ],
++      "K": [
++        0,
++        2,
++        2
++      ],
++      "N": [
++        0,
++        4,
++        4
++      ],
++      "d": 2,
++      "e": 4,
++      "finite": 8,
++      "required": 16,
++      "delta": [
++        [
++          0,
++          2
++        ]
++      ],
++      "epsilon": [
++        [
++          0,
++          4
++        ]
++      ],
++      "actual": 8
++    }
++  ],
++  "controls": [
++    "disjoint blowdown product",
++    "same-point excess mutation",
++    "unequal infinity orders",
++    "equal-order excess",
++    "row A direct affine intersection polynomial",
++    "row F direct parametrization identity and exact coefficients"
++  ],
++  "scope": "Only exact four-double source carrier; no bounded scan or source construction."
++}
+diff --git a/research/coord-20260924/r4-four-double/scalar-survivors.json b/research/coord-20260924/r4-four-double/scalar-survivors.json
+new file mode 100644
+index 00000000..99076890
+--- /dev/null
++++ b/research/coord-20260924/r4-four-double/scalar-survivors.json
+@@ -0,0 +1,408 @@
++[
++  [
++    [
++      1,
++      5,
++      5
++    ],
++    [
++      1,
++      1,
++      3
++    ],
++    [
++      [
++        0,
++        0,
++        1
++      ],
++      [
++        0,
++        0,
++        1
++      ],
++      [
++        2,
++        1,
++        3
++      ]
++    ]
++  ],
++  [
++    [
++      1,
++      5,
++      5
++    ],
++    [
++      1,
++      1,
++      3
++    ],
++    [
++      [
++        1,
++        2,
++        1
++      ],
++      [
++        2,
++        2,
++        1
++      ],
++      [
++        2,
++        1,
++        3
++      ]
++    ]
++  ],
++  [
++    [
++      1,
++      5,
++      5
++    ],
++    [
++      1,
++      1,
++      3
++    ],
++    [
++      [
++        1,
++        1,
++        3
++      ],
++      [
++        2,
++        1,
++        3
++      ],
++      [
++        2,
++        1,
++        3
++      ]
++    ]
++  ],
++  [
++    [
++      1,
++      5,
++      5
++    ],
++    [
++      2,
++      1,
++      3
++    ],
++    [
++      [
++        0,
++        0,
++        1
++      ],
++      [
++        0,
++        0,
++        1
++      ],
++      [
++        1,
++        1,
++        3
++      ]
++    ]
++  ],
++  [
++    [
++      1,
++      5,
++      5
++    ],
++    [
++      2,
++      1,
++      3
++    ],
++    [
++      [
++        1,
++        2,
++        1
++      ],
++      [
++        1,
++        1,
++        3
++      ],
++      [
++        2,
++        2,
++        1
++      ]
++    ]
++  ],
++  [
++    [
++      1,
++      5,
++      5
++    ],
++    [
++      2,
++      1,
++      3
++    ],
++    [
++      [
++        1,
++        1,
++        3
++      ],
++      [
++        1,
++        1,
++        3
++      ],
++      [
++        2,
++        1,
++        3
++      ]
++    ]
++  ],
++  [
++    [
++      2,
++      3,
++      6
++    ],
++    [
++      0,
++      1,
++      0
++    ],
++    [
++      [
++        1,
++        1,
++        1
++      ],
++      [
++        1,
++        1,
++        1
++      ],
++      [
++        2,
++        2,
++        2
++      ]
++    ]
++  ],
++  [
++    [
++      2,
++      3,
++      6
++    ],
++    [
++      1,
++      1,
++      1
++    ],
++    [
++      [
++        0,
++        0,
++        2
++      ],
++      [
++        1,
++        1,
++        1
++      ],
++      [
++        2,
++        2,
++        2
++      ]
++    ]
++  ],
++  [
++    [
++      3,
++      3,
++      5
++    ],
++    [
++      0,
++      1,
++      1
++    ],
++    [
++      [
++        0,
++        1,
++        1
++      ],
++      [
++        1,
++        1,
++        1
++      ],
++      [
++        1,
++        1,
++        1
++      ]
++    ]
++  ],
++  [
++    [
++      3,
++      3,
++      5
++    ],
++    [
++      0,
++      1,
++      1
++    ],
++    [
++      [
++        0,
++        0,
++        3
++      ],
++      [
++        1,
++        1,
++        1
++      ],
++      [
++        1,
++        0,
++        3
++      ]
++    ]
++  ],
++  [
++    [
++      3,
++      3,
++      5
++    ],
++    [
++      1,
++      1,
++      1
++    ],
++    [
++      [
++        0,
++        1,
++        1
++      ],
++      [
++        0,
++        1,
++        1
++      ],
++      [
++        1,
++        1,
++        1
++      ]
++    ]
++  ],
++  [
++    [
++      3,
++      3,
++      5
++    ],
++    [
++      1,
++      1,
++      1
++    ],
++    [
++      [
++        0,
++        1,
++        1
++      ],
++      [
++        0,
++        0,
++        3
++      ],
++      [
++        1,
++        0,
++        3
++      ]
++    ]
++  ],
++  [
++    [
++      3,
++      4,
++      4
++    ],
++    [
++      1,
++      1,
++      2
++    ],
++    [
++      [
++        1,
++        1,
++        2
++      ],
++      [
++        2,
++        1,
++        2
++      ],
++      [
++        2,
++        1,
++        2
++      ]
++    ]
++  ],
++  [
++    [
++      3,
++      4,
++      4
++    ],
++    [
++      2,
++      1,
++      2
++    ],
++    [
++      [
++        1,
++        1,
++        2
++      ],
++      [
++        1,
++        1,
++        2
++      ],
++      [
++        2,
++        1,
++        2
++      ]
++    ]
++  ]
++]
+diff --git a/research/coord-20260924/r4-four-double/validation.log b/research/coord-20260924/r4-four-double/validation.log
+new file mode 100644
+index 00000000..4a159c82
+--- /dev/null
++++ b/research/coord-20260924/r4-four-double/validation.log
+@@ -0,0 +1,6 @@
++Development: one exit-1 structural-expression assertion corrected to an expanded polynomial identity; no source equation changed.
++Final command: timeout 120 python3 research/coord-20260924/r4-four-double/check.py
++Final exit code: 0
++PASS: complete positive-pole census, 14 labelled survivors, 8 symmetry classes.
++PASS: 6 infinity-order contradictions; row A exact intersections; row F incompatible coefficients.
++PASS: independent local intersection, excess and parametrization controls.

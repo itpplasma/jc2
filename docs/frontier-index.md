@@ -27,7 +27,7 @@ A reviewed rational full-`J` control has a fixed index-three nodal `(2,3)` prime
 
 A reviewed whole-polynomial polar identity now gives `R_P,R_Q>=mu` in the signed ledger. With the reviewed original-source Euler budget, `W(P)>=1+sum e_i+sum_{v_Z(xy)<0}(-v_Z(xy))f_Z n_P(W_Z)`. In the literal split source, complete active projection plus **entire** `W(P)<=11` and positive capacity `C(P)>4` exclude a negative-`xy` ramified prime. Those global support bounds are unproved for arbitrary completions; row 8c remains open. The earlier compatible integer ledger fails this added polar constraint.
 
-The reviewed R4 degree-eleven three-polar incidence theorem first gave six special-fibre count passports `a+2b+2s=4`. Reviewed same-source smoothness excludes every `s>0` triple-fibre passport. Reviewed same-mate arguments now exclude the two-chain `(0,2,0,4)` and double-plus-chain `(2,1,0,4)` passports using actual marked missing-curve residue maps. Only the four-double `(4,0,0,4)` passport remains in this exact carrier; broader R4 is still open.
+The exact original-plane R4 `mu=11,f=2,r=4` three-polar carrier is now closed at reviewed scope. Incidence gives six passports `a+2b+2s=4`; same-source smoothness excludes every `s>0` case, and reviewed same-mate arguments exclude the three node-only cases `(0,2,0,4)`, `(2,1,0,4)` and `(4,0,0,4)`. The last uses the two disjoint actual missing curves, all four contraction centres, and their intersection at infinity. Broader R4 residue-degree-two sources remain open.
 
 An exact reviewed rational degree-eleven mate realizes the generic R4 pole, critical and cusp-value equations. Its residual image has three punctures in its normalization, violating the required polynomial `A1` missing curve. It is a control against generic-fibre-only closure, not an R4 source.
 
@@ -48,6 +48,8 @@ For the distinct `2A4+A2` profile, six reviewed exact anchors and the source quo
 A reviewed polynomial-pencil extension now covers every odd `s>=2a+3` for the `A_(2a)+2A2` quartic source carrier, every `a>=3`, under the same sole-active simple-critical smooth-contact contract. Its collision-curve argument supplies nodal anchors in the four former intermediate strips; the previous minimal and high-degree theorems cover the ends. Other profiles and arbitrary source admission remain open.
 
 A reviewed Chebyshev/Hermite theorem gives a common full affine complement path frame for every coprime projection degree `r>=5` in its simple-critical `r-1` isolated `A_even` cusp carrier when `s>=2 sum(a_i)+2r+1`. A marked contact quotient transfers the original action under the stated branch-separation and saturated-source contracts, excluding the admitted sole-active carrier. It does not admit arbitrary higher-degree sources or close multiple-active cases.
+
+A reviewed extension permits isolated smooth projection folds among those simple critical points. Fold edges identify adjacent based meridians and add zero support cost, so the same path inequality and conditional sole-active exclusion hold for mixed fold/cusp carriers. Folds meeting another branch, nonsimple critical points and arbitrary source admission remain open.
 
 A reviewed marked-transport extension removes mutual transversality from the same-type coprime `R_k` source reduction when contacts have two smooth branches, no triple point, and distinct weighted ends. Only one component may be active in the actual source action. This is a reduction, not a union exclusion or a product theorem for the original complement.
 

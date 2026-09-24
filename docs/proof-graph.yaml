@@ -24038,6 +24038,87 @@ nodes:
   - research/coord-20260924/row8c-global-polar/freeze.json
   - research/coord-20260924/row8c-global-polar/review-luna-low.md
 
+- id: C_20260924_HIGHER_R_MIXED_SIMPLE_FOLDS_CUSPS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/higher-r-folds/review-luna-low.md
+  lane: R7-COVERING
+  depends_on:
+  - C_20260924_HIGHER_PROJECTION_CHEBYSHEV_CUSP_FRAME
+  statement: >-
+    Extend the coprime higher-r Chebyshev full-complement frame to
+    isolated simple smooth projection folds among the A_even cusps.
+  result: >-
+    For r>=5, a_i>=0, s>=2 sum(a_i)+2r+1 and gcd(r,s)=1,
+    fold edges identify adjacent based meridians and contribute zero
+    to the path support bound mu<=w+sum_(a_i>0) delta_i. The parent
+    marked contact quotient gives the same conditional sole-active
+    original-source contradiction. An exact mixed T5 anchor and its
+    full discriminant include all node values.
+  boundary: >-
+    Requires isolated fold images and otherwise only smooth two-branch
+    contacts with p-regular branches. No nonsimple critical points,
+    fold-contact intersections, low-degree admission, multiple-active
+    support, row 8c or JC2 conclusion.
+  files:
+  - research/coord-20260924/higher-r-folds/proof.md
+  - research/coord-20260924/higher-r-folds/check_anchor.py
+  - research/coord-20260924/higher-r-folds/check_anchor.log
+  - research/coord-20260924/higher-r-folds/freeze.json
+  - research/coord-20260924/higher-r-folds/review-luna-low.md
+
+- id: C_20260924_R4_FOUR_DOUBLE_PASSPORT_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/r4-four-double/review-luna-low/review.md
+  lane: R4-SAME-SOURCE
+  depends_on:
+  - C_20260924_R4_SIX_SPECIAL_FIBRE_PASSPORTS
+  - C_20260924_R4_TRIPLE_FIBRE_PASSPORT_EXCLUSION
+  statement: >-
+    Exclude the last four-double (4,0,0,4) passport of the exact
+    original-plane R4 mu=11,f=2,r=4 three-polar carrier.
+  result: >-
+    Complete pole/label/node census leaves eight symmetry classes.
+    The two actual disjoint missing curves map birationally under the
+    same marked stabilization. Their total intersection is
+    4(deg h+deg q), exact finite blowdown contributions sum kn, and
+    each has one infinity place. Six classes violate unequal-order
+    infinity counts; the remaining two violate exact leading or
+    coefficient identities. No passport survives at this scope.
+  boundary: >-
+    Requires the full reviewed R4 three-polar original-source carrier,
+    including disjoint complete A1 missing curves and one global mate.
+    Other R4 residue-degree-two types and JC2 remain open.
+  files:
+  - research/coord-20260924/r4-four-double/proof.md
+  - research/coord-20260924/r4-four-double/check.py
+  - research/coord-20260924/r4-four-double/check-output.json
+  - research/coord-20260924/r4-four-double/scalar-survivors.json
+  - research/coord-20260924/r4-four-double/freeze.json
+  - research/coord-20260924/r4-four-double/review-luna-low/review.md
+
+- id: C_20260924_R4_MU11_F2_R4_THREE_POLAR_CARRIER_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/r4-carrier-closure/review-luna-low.md
+  lane: R4-SAME-SOURCE
+  depends_on:
+  - C_20260924_R4_SIX_SPECIAL_FIBRE_PASSPORTS
+  - C_20260924_R4_TRIPLE_FIBRE_PASSPORT_EXCLUSION
+  - C_20260924_R4_TWO_CHAIN_PASSPORT_EXCLUSION
+  - C_20260924_R4_DOUBLE_PLUS_CHAIN_PASSPORT_EXCLUSION
+  - C_20260924_R4_FOUR_DOUBLE_PASSPORT_EXCLUSION
+  statement: >-
+    Compose the exact exhaustive six-passport split and reviewed
+    exclusions for the original-plane R4 mu=11,f=2,r=4 carrier.
+  result: >-
+    The count a+2b+2s=4 has exactly six passports. Smoothness excludes
+    all three with s>0; same-source marked-mate arguments exclude the
+    three node-only cases. Hence the exact carrier has no source.
+  boundary: >-
+    This closes only the stated three-polar mu=11,f=2,r=4 source
+    carrier. It does not cover r>=5, mu>=12, other R4 strata or JC2.
+  files:
+  - research/coord-20260924/r4-carrier-closure/review-luna-low.md
+
 - id: C_20260924_R4_TWO_CHAIN_PASSPORT_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260924/r4-node-only-mate/review-luna-low/review.md
