@@ -49,13 +49,15 @@ example: its abstract integral-link `H_1=0` did not detect the actual
 source-prime obstruction. The old 25-row README count was a
 contemporaneous miscount; the frozen files contain 26 rows.
 
-The next R7 test is `[4,3]` at its forced `mu=14,u=0` equality case.
-Both cusps have two homogeneous prime orbits and support union ten.
-The exact local pair `a=(0123)(789)`, `b=(3456)(789)` satisfies
-`T(2,7)` with orbits of sizes seven and three, so homogeneity alone
-cannot close it. Couple the same two prime assignments at both cusps
-to infinity or full-complement markings. The `[3,3],mu=12` one-prime
-residue-two case is a separate survivor.
+The reviewed LC-k/ADM composition now excludes `[4,3]` at its forced
+`mu=14,u=0` equality case: both cusps would give distinct quotient
+singularities of order two on the same index-three missing prime.
+This uses the reviewed componentwise one-singular-point bound. The
+abstract local pair `a=(0123)(789)`, `b=(3456)(789)` remains a useful
+control showing why homogeneity alone was insufficient. The next
+trigonal test is `[3,3],mu=12` with one residue-two prime; determine its
+actual chart signature and marked cusp-cover constraints. Broader
+profiles and higher projection degrees remain open.
 
 The exact degree-six Q3 orbit is now excluded as a complete actual-source
 `I=2` R6 carrier at all six embeddings: its ordinary triple point makes
@@ -119,6 +121,10 @@ data alone cannot supply that source separation. The next bridge must
 identify this component-knot mark with the full-link/Q54 JSJ fibre and place
 both actual split-face primes in one source-preserving marked frame, or find
 a direct global polynomial obstruction before that admission.
+The reviewed two-cubic linking control makes this marking obligation
+concrete: a component fibre has full-link vector `(6,5)`, while a
+weighted loop has `(6,6)` and a different Kummer action. A connector
+change cannot identify them. Neither loop is certified as the Q54 fibre.
 
 Fable's proposed affine-ruling classification does not presently apply
 to the possibly singular full normalizer: the cited literature requires

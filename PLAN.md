@@ -7,17 +7,15 @@ available. One universal argument may bypass unfinished historical routes.
 
 **Current agent rules (24 September).** The controller owns routing, queue
 state and integration, and promotes mathematics only from exact evidence and
-an independent review. Luna Max is the default for proof execution and fresh
-independent review.
-Keep a Luna author on a live theorem while it has a concrete next step.
-Escalate a specific stalled derivation,
-source adapter, or review defect to Sol XHigh with its first gap and hostile
-control; use Astra Max if that repair fails or for a route-level pivot. A
-user-requested strategy pass may use its named model directly. The controller
-owns steering, reprioritization, idea-ledger refill, PLAN/graph edits,
+an independent review. Use Astra Low for first proof attempts and Astra Max
+when Low fails or for new strategy and planning. Use a fresh Luna agent for
+each independent review, starting at Luna Low and escalating within Luna
+when needed. A user-requested strategy pass may use its named model directly.
+The controller owns steering, reprioritization, idea-ledger refill, PLAN/graph edits,
 integration and promotion. When admitted ideas run thin, obtain one
 independent big-picture pass, then refill `docs/idea-triage.md` with distinct
-falsifiable tasks for Luna. New reviews use a fresh Luna agent and frozen
+falsifiable tasks for authors. Maintain a dedicated Astra Max big-picture
+task and refresh it after substantive batches. New reviews use frozen
 inputs; unchanged historical reviews keep their scope. Older allocations
 inside dated entries below are historical records, not current rules.
 Parallel authors get distinct theorem-sized gaps and compact source-pinned
@@ -27,9 +25,10 @@ derivation or repeatedly load the full graph, PLAN, and history.
 **Immediate checkpoints.** On row 8c, produce a source-preserving map from
 the two actual index-three split-face primes to one complete Q54 marked
 frame, including the exact full-link fibre and cap placement. The reviewed
-same-prime nodal transport now handles other target components through the
-node, but does not supply that Q54 identification. On the covering side,
-test a genuinely unclosed support class:
+same-prime nodal transport handles other target components through the node.
+A reviewed same-normalizer linking control shows that component-fibre and
+full-link loop markings can differ even there; it does not supply the Q54
+identification. On the covering side, test a genuinely unclosed support class:
 `C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION` already covers the
 coprime two-`A_even` trigonal class at every degree. For R6 `I>=2`, use
 one complete multi-prime signed filling with actual peripheral data.
@@ -45,12 +44,13 @@ satisfies the cusp, node and tacnode relations, but has no global transitive
 action. The next Q4 checkpoint is an exact connector-conjugated complement
 presentation, beginning with the tacnode braid; a timed exact stage-1 run
 has not yet produced those braids.
-On sole-active trigonal R7, the reviewed multi-prime cusp budget now
+On sole-active trigonal R7, the reviewed multi-prime cusp budget
 excludes `[3,2]` and `[4,2]` at every degree without a census, and
-`[3,3]` at `mu=13`. The next mixed-index case is the saturated `[4,3]`,
-`mu=14`, `u=0` source: pair its two homogeneous prime orbits at both
-cusps with infinity and full-complement markings. The `[3,3]`, `mu=12`
-one-prime residue-two case also survives.
+`[3,3]` at `mu=13`. Its saturated `[4,3]`, `mu=14`, `u=0` equality
+case is now excluded by the reviewed LC-k/ADM source chart and
+componentwise one-singular-point bound. The `[3,3]`, `mu=12` one-prime
+residue-two case survives; test its actual prime chart and marked cusp
+cover next. Higher generic profiles and projection degrees remain open.
 The [strategy](docs/strategy-review-20260924-coordinator.md) records
 failure filters and falsifiers. Distinct author and review jobs may run
 concurrently; no one checkpoint is mandatory for every route.
@@ -103,8 +103,18 @@ component, then `mu <= 3s-2c-2H+1-u`. The degree maps of those primes
 strengthen this to `mu <= 3s-3c-H+1-u`. Theorem A keeps their cusp
 orbits distinct; a third meridian can merge at most `s-c` orbits. Thus
 `[3,2]` and `[4,2]` are impossible at every degree on this carrier,
-and `[3,3]` is impossible at `mu=13`. `[4,3]` remains at `mu=14,u=0`
-with equality throughout the budget. This does not close broader R7 or JC2.
+and `[3,3]` is impossible at `mu=13`. The budget alone leaves `[4,3]`
+at `mu=14,u=0` with equality throughout.
+
+**Saturated trigonal [4,3] source exclusion (24 September).** A fresh
+Luna Low review passes
+`C_20260924_R7_TRIGONAL_43_ADM_SOURCE_EXCLUSION` under the reviewed
+LC-k/ADM and BGV componentwise source contract. Each cusp must be
+`T(2,3)` with an index-three quotient point of order two. Both
+cusps lie on the same degree-one missing prime, forcing two distinct
+singular points on that prime, contrary to the reviewed bound of one.
+This closes the sole-active trigonal `[4,3]` equality case, not broader
+R7 or JC2.
 
 **Odd full-product cusp links (24 September).** A fresh Luna Max review
 passes `C_20260924_R7_ODD_FULL_PRODUCT_CUSP_LAT`: for an odd-sheet

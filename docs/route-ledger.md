@@ -8200,3 +8200,22 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   so that case needs paired markings or a global relation
   ([proof](../research/coord-20260922/bp1-r7-multiprime-cusp-budget/proof.md),
   [review](../research/coord-20260922/bp1-r7-multiprime-cusp-budget/review-luna-max/review.md)).
+
+- **The saturated trigonal `[4,3]` equality source is excluded under
+  the reviewed LC-k/ADM contract.** The multi-prime budget forces two
+  residue-one primes at both cusps. Local degree integrality makes both
+  cusps `T(2,3)` and places a quotient singularity of order two on
+  the same index-three prime at each distinct parameter. The reviewed
+  componentwise BGV bound permits at most one singular point there.
+  The `[3,3],mu=12` residue-two source and broader R7 remain open
+  ([proof](../research/coord-20260922/bp1-r7-43-adm-closure/proof.md),
+  [review](../research/coord-20260922/bp1-r7-43-adm-closure/review-luna-low/review.md)).
+
+- **Component-knot fibre winding does not identify a full-link fibre.**
+  A reviewed two-cubic same-normalizer control has component fibre
+  vector `(6,5)` and weighted loop vector `(6,6)`; even their
+  Kummer actions differ. A connector conjugation cannot repair this
+  abelian mismatch. This retires the component-only substitution for
+  that control, while leaving the actual Q54 fibre and row 8c open
+  ([proof](../research/coord-20260922/bp1-row8c-full-link-fibre-control/proof.md),
+  [review](../research/coord-20260922/bp1-row8c-full-link-fibre-control/review-luna-low/review.md)).

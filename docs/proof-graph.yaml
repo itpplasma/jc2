@@ -23075,8 +23075,10 @@ nodes:
     [4,2] are excluded at every degree; [3,3] is excluded at mu=13.
   boundary: >-
     The carrier is one active component with a degree-three target
-    projection. [4,3] survives only at mu=14,u=0 with both cusp budgets
-    saturated; [3,3] at mu=12 has a one-prime residue-two case.
+    projection. This budget alone leaves [4,3] only at mu=14,u=0
+    with both cusp budgets saturated; the later reviewed ADM source
+    composition excludes that equality case. [3,3] at mu=12 has a
+    one-prime residue-two case.
     Higher projection degree, multi-active R7 and JC2 remain OPEN.
   files:
   - research/coord-20260922/bp1-r7-multiprime-cusp-budget/proof.md
@@ -23085,6 +23087,61 @@ nodes:
   - research/coord-20260922/bp1-r7-multiprime-cusp-budget/review-luna-max/review.md
   - research/coord-20260922/bm2-r7v-sole-active-r3-mu7/proof.md
   - research/coord-20260922/bm2-r7v-sole-active-r3-mu7/review-opus/review.md
+
+- id: C_20260924_R7_TRIGONAL_43_ADM_SOURCE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-r7-43-adm-closure/review-luna-low/review.md
+  lane: R7-SOLE-ACTIVE-SOURCE-BUDGET
+  depends_on:
+  - C_20260924_R7_TRIGONAL_MULTIPRIME_CUSP_BUDGET
+  - C_20260923_R4_TORUS_CUSP_SOURCE_PASSPORTS
+  - C_20260922_SINGULAR_RESIDUE_ADMISSION
+  statement: >-
+    Exclude the saturated sole-active trigonal [4,3], mu=14,u=0
+    actual-plane Keller source under the reviewed LC-k/ADM and
+    componentwise BGV source-chart contract.
+  result: >-
+    Each of the two cusp parameters would give an order-two quotient
+    singularity on the same residue-one index-three missing prime.
+    Its normalization maps isomorphically to the active target
+    normalization, so these are distinct singular points, contradicting
+    the reviewed one-singular-point bound for each missing prime.
+  boundary: >-
+    The ADM/BGV source-chart import is essential. The one-prime
+    residue-two [3,3], mu=12 case, higher profiles, multi-active R7
+    and unrestricted JC2 remain OPEN.
+  files:
+  - research/coord-20260922/bp1-r7-43-adm-closure/proof.md
+  - research/coord-20260922/bp1-r7-43-adm-closure/candidate.patch
+  - research/coord-20260922/bp1-r7-43-adm-closure/freeze.json
+  - research/coord-20260922/bp1-r7-43-adm-closure/review-luna-low/review.md
+
+- id: C_20260924_ROW8C_FULL_LINK_FIBRE_LINKING_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-row8c-full-link-fibre-control/review-luna-low/review.md
+  lane: ROW8C-SAME-SOURCE-TOPOLOGY
+  depends_on:
+  - C_20260924_ROW8C_SAME_NORMALIZER_NODE_MEETING_CONTROL
+  - C_20260924_ROW8C_NODAL_E3_TRANSPORT_WITH_CROSSINGS
+  statement: >-
+    Test whether a same-normalizer component-knot fibre can be
+    identified with a full-link weighted loop by connector choice.
+  result: >-
+    In an explicit two-cubic Kummer normalizer the thin component
+    section links the full divisor as (2,5), its component fibre as
+    (6,5), and a weighted loop as (6,6). No integral slope on the
+    thin component torus has the last vector; the Kummer character
+    also gives different actions, of exponents 2 and 0 modulo 3.
+  boundary: >-
+    This is a same-normalizer control, not an original-plane Keller
+    source or a Q54 fibre identification. The general abelian test
+    requires thin-section avoidance of every other component.
+    Row 8c and JC2 remain OPEN.
+  files:
+  - research/coord-20260922/bp1-row8c-full-link-fibre-control/proof.md
+  - research/coord-20260922/bp1-row8c-full-link-fibre-control/candidate.patch
+  - research/coord-20260922/bp1-row8c-full-link-fibre-control/freeze.json
+  - research/coord-20260922/bp1-row8c-full-link-fibre-control/review-luna-low/review.md
 
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
