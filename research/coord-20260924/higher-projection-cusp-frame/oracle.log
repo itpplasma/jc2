@@ -1,0 +1,3 @@
+independent SymPy oracle: degree 19, p'|q', four A2 germs: PASS
+critical x-values: [-1, 1, -1, 1]
+critical y-values: [-25*sqrt(5)/96 - 15/32, -15/32 + 25*sqrt(5)/96, -15/32 + 25*sqrt(5)/96, -25*sqrt(5)/96 - 15/32]

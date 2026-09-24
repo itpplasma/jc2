@@ -53,7 +53,7 @@ the original boundary identifies its actual missing prime. The two
 split primes consume four units; another positive-`xy` ramified prime
 costs at least two. The finite GI10 representative has capacity eight,
 so this does not force global exhaustion. Next seek an original-source
-bound on capacity or exclusion of ramified primes with `v_Z(xy)<=0`;
+bound on capacity or exclusion of ramified primes with `v_Z(xy)<0`;
 finite repaired GI charts alone do not supply either.
 A fresh reviewed finite-level theorem now accounts for all actual
 missing primes with `v_Z(xy)=0`: each has `xy=c!=0` as constant residue,
@@ -63,6 +63,12 @@ retains negative-`xy` primes and output-polar contributions. Its
 compatible integer control leaves a third active image possible; the
 next producer must constrain that negative sector or its polar totals
 using the actual completed polynomial pair and full Jacobian.
+A reviewed rational full-`J` control makes `v_Z(xy)` arbitrarily
+negative at fixed index three and nodal `(2,3)` restriction. It has
+poles on the original plane and an additional meeting omission, so it
+does not satisfy the polynomial split-source contract. It retires a
+pointwise local/volume bound; seek a genuinely global polynomial
+constraint on the common source instead.
 
 On the covering side, test a genuinely unclosed support class:
 `C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION` already covers the
@@ -107,6 +113,14 @@ index, allowing inactive target decorations. The earlier
 multi-prime budget and LC-k profile exclusions remain useful local
 checks. Next test higher projection degree or several active
 components; neither enters the new theorem.
+A reviewed higher-projection Chebyshev/Hermite theorem now supplies one
+full affine complement path frame for every `r>=5` in the coprime
+simple-critical, `r-1` isolated `A_even` cusp carrier at
+`s>=2 sum(a_i)+2r+1`. The same-source contact quotient excludes an
+admitted sole-active source under the stated branch-separation and
+saturated-defect contracts. The next useful producer is admission of an
+actual residual source to that carrier, or a theorem for profiles
+outside it; the common frame itself needs no bounded-degree rescan.
 The [strategy](docs/strategy-review-20260924-coordinator.md) records
 failure filters and falsifiers. Distinct author and review jobs may run
 concurrently; no one checkpoint is mandatory for every route.
@@ -124,7 +138,9 @@ left `(a,b,s,n)=(4,0,0,4),(2,1,0,4),(0,2,0,4)`.
 A further fresh reviewed same-mate theorem excludes `(0,2,0,4)`:
 the two chain fibres force pole orders `(1,3,7)`, and the marked
 stabilization gives incompatible polynomial fibre degrees on the same
-actual `E≅A1`. Only `(4,0,0,4)` and `(2,1,0,4)` remain open.
+actual `E≅A1`. A fresh reviewed two-residue-map argument also excludes
+the double-plus-chain `(2,1,0,4)` passport. Only the four-double
+`(4,0,0,4)` passport remains in this exact carrier.
 
 An exact reviewed degree-eleven rational mate over `C(u)` satisfies the
 generic R4 pole, critical-divisor, residue-degree and cusp-value data,
@@ -132,7 +148,7 @@ but its residual critical image normalizes to a three-punctured
 projective line rather than the required `A1`. Generic-fibre equations
 alone cannot exclude the carrier. The next R4 producer must enforce
 polynomial normalization of both missing curves and extension of the
-same mate across the two surviving node-only special-fibre passports.
+same mate across the last four-double special-fibre passport.
 
 A fresh reviewed all-parameter calculation rules out the constant
 quadratic cusp-graph subclass `R=(t²+at+b)²-u` with pole partition
@@ -140,7 +156,7 @@ quadratic cusp-graph subclass `R=(t²+at+b)²-u` with pole partition
 critical factor or gives the residue-one residual image two poles in
 its `u` projection, contradicting its required `A1` normalization.
 No reviewed adapter forces an actual R4 source into this subclass;
-the two surviving node-only passports remain open.
+the four-double node-only passport remains open.
 
 A fresh reviewed extension of the same-coprime-type `R_k` reduction
 allows arbitrary finite contacts between two smooth mutual branches,
@@ -160,14 +176,28 @@ and arbitrary smooth two-branch mutual contacts away from intrinsic
 singularities and triple points. The proof keeps the original source,
 all index-one omissions and inactive components. Mixed/coincident
 types, triple points and higher projection degree remain open.
+A fresh reviewed common-collar extension now removes the finite
+smooth-contact and no-triple restrictions from the distinct-weighted-end
+same-type coprime `R_k` reduction. It retains arbitrary singular branch
+groups and the original nonabelian action, leaving exactly one active
+component under the full C126 source contract. The reduction alone does
+not exclude that component. Compose it with a reviewed component theorem
+only after checking the intrinsic and retained-label interfaces match.
+A fresh reviewed composition performs that check for same-type
+coprime `(3,s)` unions with distinct weighted ends and two intrinsic
+isolated `A_even` cusps per component. It excludes the complete union
+at arbitrary finite mutual contacts, including cusp-through-component
+and triple meetings, while retaining the original normalizer and every
+index-one omission. Other component profiles and same-end/mixed-type
+unions remain open.
 
 In sole-active projection degree four, a reviewed Hermite theorem
 preserves three isolated `A_(2a_i)` cusp germs and deforms all other
 finite two-branch contacts to nodes when `deg q` is odd and at least
 `2 sum(a_i)+9`. The marked contact quotient is conditional on an
-actual source entering this class. A general quartic full-complement common
-frame or equivalent FF inequality is still missing, and no surviving
-source passport is certified to meet this degree bound.
+actual source entering this class. The later reviewed quartic frame
+theorems below cover admitted profiles at their exact degree bounds;
+arbitrary-source admission remains open.
 
 For the exact quartic `(4,17)` curve with
 `p=t⁴-2t²` and

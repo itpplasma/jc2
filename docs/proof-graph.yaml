@@ -23865,6 +23865,147 @@ nodes:
   - research/coord-20260924/row8c-capacity-next/freeze.json
   - research/coord-20260924/row8c-capacity-next/review-luna-low.md
 
+- id: C_20260924_HIGHER_PROJECTION_CHEBYSHEV_CUSP_FRAME
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/higher-projection-cusp-frame/review-luna-low.md
+  lane: R7-COVERING
+  depends_on:
+  - C_20260921_MISSING_BRANCH_SEPARATION
+  - C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE
+  statement: >-
+    For coprime degree (r,s), r>=5, with r-1 simple projection-critical
+    isolated A_even cusps and only other smooth two-branch contacts,
+    construct one full-complement marked frame and test actual-source
+    sole-active exclusion in the high-degree carrier.
+  result: >-
+    When s>=2 sum(a_i)+2r+1, a connected exact-cusp nodal locus has
+    a Chebyshev anchor with cusp groups on all consecutive edges of one
+    r-meridian path. Every transitive action satisfies
+    mu<=w+sum_i delta_i. The embedded B2 contact quotient transports
+    the original source action and contradicts its positive saturated
+    defect under the stated branch-separation and source contracts.
+  boundary: >-
+    No admission of arbitrary higher-degree Keller sources, nonsimple
+    critical points, other cusp profiles, low-degree carriers, multiple
+    active support, row 8c, or unrestricted JC2.
+  files:
+  - research/coord-20260924/higher-projection-cusp-frame/proof.md
+  - research/coord-20260924/higher-projection-cusp-frame/check_anchor.sage
+  - research/coord-20260924/higher-projection-cusp-frame/check_anchor.log
+  - research/coord-20260924/higher-projection-cusp-frame/oracle.py
+  - research/coord-20260924/higher-projection-cusp-frame/oracle.log
+  - research/coord-20260924/higher-projection-cusp-frame/check-results.json
+  - research/coord-20260924/higher-projection-cusp-frame/freeze.json
+  - research/coord-20260924/higher-projection-cusp-frame/review-luna-low.md
+
+- id: C_20260924_COPRIME_UNION_ARBITRARY_FINITE_CONTACT_REDUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/coprime-union-singular-contacts/review-luna-low/review.md
+  lane: COVERING-REDUCIBLE-SUPPORT
+  depends_on:
+  - C_20260924_COPRIME_UNION_SMOOTH_CONTACT_SOURCE_REDUCTION
+  - C_20260921_BRANCH_PRODUCT_RETAINED_TRANSPORT
+  statement: >-
+    Extend the same-coprime-type distinct-weighted-end R_k source
+    reduction through arbitrary finite mutual contacts, including
+    intrinsic singularity contacts and triple or higher points.
+  result: >-
+    One labelled full-link collar and branchwise singular maps retain
+    the full nonabelian branch factors, peripheral maps and original
+    retained labels through translation. The original transitive action
+    factors through exactly one active component complement.
+  boundary: >-
+    Requires the complete R_k and C126 source interfaces and distinct
+    weighted ends. It does not exclude the surviving component, identify
+    the original complement as a product, or close same-end, mixed-type,
+    row 8c or unrestricted JC2 cases.
+  files:
+  - research/coord-20260924/coprime-union-singular-contacts/proof.md
+  - research/coord-20260924/coprime-union-singular-contacts/check.py
+  - research/coord-20260924/coprime-union-singular-contacts/check.log
+  - research/coord-20260924/coprime-union-singular-contacts/freeze.json
+  - research/coord-20260924/coprime-union-singular-contacts/review-luna-low/review.md
+
+- id: C_20260924_TRIGONAL_UNION_ALL_MUTUAL_CONTACT_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/coprime-union-trigonal-all-contacts/review-luna-low/review.md
+  lane: COVERING-REDUCIBLE-SUPPORT
+  depends_on:
+  - C_20260924_COPRIME_UNION_ARBITRARY_FINITE_CONTACT_REDUCTION
+  - C_20260924_R7_SOLE_ACTIVE_TRIGONAL_UNIFORM_EXCLUSION
+  - C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE
+  statement: >-
+    Exclude a complete same-type coprime (3,s) original Keller union
+    with distinct weighted ends and two intrinsic isolated A_even cusps
+    per component, permitting arbitrary finite mutual contacts.
+  result: >-
+    The union reduction leaves one active component on the unchanged
+    source action. Local deletion retains its cusp images even when
+    inactive branches pass through them or create multiple points.
+    The sole-active trigonal inequality contradicts the same original
+    saturated defect 1+u, retaining every index-one omission.
+  boundary: >-
+    Requires the full R_k/C126 source interface and each component's
+    stated intrinsic two-cusp/smooth-selfcontact profile. Same-end and
+    mixed-type unions, other cusp profiles, row 8c and JC2 remain open.
+  files:
+  - research/coord-20260924/coprime-union-trigonal-all-contacts/proof.md
+  - research/coord-20260924/coprime-union-trigonal-all-contacts/freeze.json
+  - research/coord-20260924/coprime-union-trigonal-all-contacts/review-luna-low/review.md
+
+- id: C_20260924_ROW8C_NEGATIVE_XY_RATIONAL_FULLJ_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/row8c-negative-sector/review-luna-low.md
+  lane: ROW8C-SAME-SOURCE
+  depends_on:
+  - C_20260924_ROW8C_FINITE_LEVEL_SIGNED_XY_LEDGER
+  statement: >-
+    Test a pointwise negative-v(xy) bound from rational full-J,
+    same-field finite normalization, nodal (2,3) image, index and
+    rational Liouville exactness alone.
+  result: >-
+    An explicit rational J_xy=1 family has, at fixed index three, a
+    residue-one nodal prime with arbitrarily negative v(xy), along
+    with a second P-constant omitted prime. The finite normalizer is
+    connected and normal, and the full signed omitted set is computed.
+  boundary: >-
+    This refutes only the stated local/rational bound. The outputs are
+    not polynomials on A2 and the literal split-source, disjointness
+    and complete active-projection contracts fail. It is not an
+    actual-source signed-ledger or JC2 counterexample.
+  files:
+  - research/coord-20260924/row8c-negative-sector/proof.md
+  - research/coord-20260924/row8c-negative-sector/check.py
+  - research/coord-20260924/row8c-negative-sector/check-results.json
+  - research/coord-20260924/row8c-negative-sector/freeze.json
+  - research/coord-20260924/row8c-negative-sector/review-luna-low.md
+
+- id: C_20260924_R4_DOUBLE_PLUS_CHAIN_PASSPORT_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/r4-last-two-passports/review-luna-low.md
+  lane: R4-SAME-SOURCE
+  depends_on:
+  - C_20260924_R4_TWO_CHAIN_PASSPORT_EXCLUSION
+  statement: >-
+    Exclude the (2,1,0,4) double-plus-chain node-only passport in the
+    original-plane R4 mu=11,f=2,r=4 three-polar carrier, using both
+    actual degree-four missing-curve residue maps and one global mate.
+  result: >-
+    Marked stabilization and exact node/pole allocation leave three
+    symmetry classes. The two actual residue maps contradict each:
+    a fourth-root coefficient identity, a quartic critical-value
+    ratio, or an exact polynomial resultant with coprime factors.
+  boundary: >-
+    The four-double passport (4,0,0,4) remains. The generic rational
+    mate control fails actual polynomial A1 missing-curve hypotheses.
+    Broader R4 and JC2 remain open.
+  files:
+  - research/coord-20260924/r4-last-two-passports/proof.md
+  - research/coord-20260924/r4-last-two-passports/check.py
+  - research/coord-20260924/r4-last-two-passports/check-output.json
+  - research/coord-20260924/r4-last-two-passports/freeze.json
+  - research/coord-20260924/r4-last-two-passports/review-luna-low.md
+
 - id: C_20260924_R4_TWO_CHAIN_PASSPORT_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260924/r4-node-only-mate/review-luna-low/review.md

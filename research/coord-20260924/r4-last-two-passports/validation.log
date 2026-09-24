@@ -1,0 +1,5 @@
+Development checks: two exit-1 assertions corrected before freeze: symbolic factor representation comparison replaced by expanded difference; resultant orientation sign corrected in verification assertion. No source equations or claimed contradiction changed.
+Final command: timeout 120 python3 research/coord-20260924/r4-last-two-passports/check.py
+Final exit code: 0
+PASS: 4 away labelled survivors, 2 through labelled survivors; all 3 symmetry classes excluded.
+PASS: independent map controls, coefficient elimination, quadratic norm, resultant and mod-5 certificate.

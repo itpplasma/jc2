@@ -1,0 +1,23 @@
+{
+  "base": "64d9bb08ad73d5e51ca739b196fe63312561f139",
+  "candidate_patch_sha256": "2a319fe91c109ba7f9dabc81abbb5a5b787b64308312ece3807152619458235c",
+  "files": {
+    "research/coord-20260924/coprime-union-singular-contacts/check.py": "857d3cb46dff29a68ba6b27e57db2824e8a8ad1555f46bf103e3029dbe4ac97b",
+    "research/coord-20260924/coprime-union-singular-contacts/check.log": "d83c0ed4ab0fb7821c265131c6959b88503666de82508bf8f4e44c4c921ebed8",
+    "research/coord-20260924/coprime-union-singular-contacts/proof.md": "ef5a388b67eb7dd8c0f91b04b1cb3d5c68852d9cf81246ffbb300d9c531e2166"
+  },
+  "dependencies": {
+    "research/coord-20260922/r3-r6-union-reduction-k/proof.md": "cb8ed9d98d0b27b4594b96a2c566c7eec2fdd425906da85a70fba2d29959f4f9",
+    "research/coord-20260922/r3-r6-union-reduction-k/review-opus/review.md": "1910ae10fea4fe9f2b62d90db9a0be4e530b9ce80dde7d48999dfa94f3403dc1",
+    "research/coord-20260924/coprime-union-contacts/proof.md": "ad928330d846cdd1d989a3ef4855a2f524c131381d9258dc7cc195116fe08273",
+    "research/coord-20260924/coprime-union-contacts/review-luna-low/review.md": "417578934be927597e12cde6919ef81af5d2af40f0d5ecbf2303e75aa9967180",
+    "research/frontier-global-20260920/C/126-luna-review-t123-branch-separation.md": "6bfe38cca99e767a51f7e40a375e3cc380ac8a3215eed668cca2c63748389065",
+    "research/frontier-global-20260920/C/168-branch-product-action-retention.md": "36ec1b7ce5fa160c7f6a0a94a2ebeb5a9fd11cbbc4491e4cfc5ca885eec20a4f",
+    "research/frontier-global-20260920/C/169-luna-review-branch-product-local.md": "0dfcaff456748fb88667b0c7808bb983f82b553bbb0e3cc1f42630e5dcdf4585",
+    "research/frontier-global-20260920/C/170-luna-review-branch-product-global.md": "b5c63a51379828cd3623c87731dbe9cfa8029ba51bfb9422bb56bbb432887374",
+    "research/frontier-global-20260920/C/171-mutual-contact-perturbation-geometry.md": "677438419c2b3fe15b64c7626b9a68e41a10ea5d1461e933d632a5ce071c06f2",
+    "research/frontier-global-20260920/C/172-luna-review-mutual-perturbation-geometry.md": "a1ad04eac6a74c1d4bc053eeee123e7f940258ad2a7858710b39f97a9f8ba92a",
+    "research/frontier-global-20260920/C/186-cyclic-infinity-contact-control.md": "a56edecedcab4c968ebe1ad3518b5c37e56de2df3a640083fde1f8938694542f",
+    "research/frontier-global-20260920/C/187-luna-review-cyclic-infinity-control.md": "53d9c466771a52bb51272fd92eeab7ece5f97c27390b75bbd071ec757109d4ec"
+  }
+}

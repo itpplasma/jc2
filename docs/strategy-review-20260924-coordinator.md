@@ -26,9 +26,9 @@ as a predecessor for every other attack.
 
 | Priority | Exact next producer | Decisive checkpoint |
 |---|---|---|
-| P1 | Complete R4 f=2, mu=11, r=4 on the two remaining node-only passports | Bound both same-source residue maps, then test the uniquely determined degree-eleven mate and every marked fibre; review any exclusion at its exact scope |
-| P1 | Extend marked transport for distinct-kappa coprime R_k unions through intrinsic and multiple contacts | Prove one labelled boundary-link isotopy and compatible collar maps for the full nonabelian source action; a cusp-smooth contact and three-component collision are first falsifiers |
-| P1 | Higher projection-degree r>=5 irreducible cusp frame | Produce a based full-complement frame and source quotient on an unbounded surviving class, or an exact counteraction delimiting it |
+| P1 | Complete the last R4 f=2, mu=11, r=4 four-double passport | Test the same-source residue maps and the uniquely determined degree-eleven mate against all four marked fibres; review any exclusion at its exact scope |
+| P1 | Reduce same-end or mixed-type multi-active supports | Identify a source-preserving marked transport or direct exclusion outside the reviewed distinct-end same-type R_k reduction; test a smallest surviving complete contact diagram |
+| P1 | Higher projection-degree r>=5 source coverage beyond the reviewed cusp frame | Admit a residual actual source to the simple-critical high-degree carrier, or identify and exclude an outside profile; the frame itself is reviewed |
 | Gate | Row-8c full-Keller prime capacity across all original boundary sectors | Constrain the negative-v(xy) primes and output-polar totals on one completed pair; positive and zero sectors now have exact ledgers but leave room for more support |
 | Gate | R6 multi-prime signed filling | First admit a surviving actual-source I>=2 carrier; the Q3, Q4, and two special (4,6) carriers are excluded at their reviewed scopes |
 | Hedge | Literal polynomial membership/trace regularity or legal RNS descent | One original-plane theorem with a strict consumer; no formal or toric recentering presented as polynomial descent |
@@ -38,23 +38,19 @@ different universal argument. Marked filling and polynomial support may
 exclude different classes. Keep a realization test for a complete surviving
 cover, including the constant Jacobian and a noninvertibility certificate.
 
-The reviewed same-type coprime union contact theorem extends the `R_k`
-one-active-component reduction across smooth mutual tangencies. It does
-not make the original complement a product and does not exclude the
-surviving active component. For a new union attack, target contacts at
-intrinsic singularities, shared weighted ends, or a source constraint on
-the remaining active factor; first compare the closest marked-transport
-control. On R4, reviewed smoothness removes all three seminormal
-triple-fibre passports, and a reviewed marked-fibre degree argument
-removes the node-only two-chain passport. The next test concerns the
-**same global mate** across both degree-four missing curves and the
-two surviving node-only passports. A generic-fibre-only cover is a
-falsifier, not a closure.
-The reviewed composition with the sole-active trigonal theorem now
-excludes the complete same-type `(3,s)` smooth-contact union under its
-two-cusp/no-triple contract. Remaining union work needs mixed or
-coincident weighted ends, intrinsic mutual collisions, triple points,
-or higher projection degree.
+The reviewed distinct-end same-type `R_k` reduction now covers arbitrary
+finite mutual contacts, including intrinsic singularities and triple
+points, while retaining the full nonabelian source action. It does not
+make the original complement a product or exclude the surviving active
+component. New union work should target same-end/mixed-type geometry or
+a compatible sole-active consumer. On R4, reviewed same-source arguments
+exclude every passport except the four-double case. Test its two actual
+degree-four residue maps and one global mate; the generic rational-mate
+control shows why generic-fibre equations alone do not close it.
+The reviewed trigonal composition now excludes complete same-type
+`(3,s)` unions under its two-cusp component contract at arbitrary
+finite mutual contacts. Remaining union work needs mixed or coincident
+weighted ends, other component profiles, or higher projection degree.
 
 On row 8c, defer further abstract normal-closure/linking controls; the
 next action comparison must produce an actual based Q54 correction word
@@ -79,6 +75,11 @@ to retain constant-coordinate omissions. The signed ledger leaves
 negative-`xy` missing primes and output-polar totals as the precise
 remaining capacity gap. An integer ledger passes all these equations;
 only an actual-source restriction can exclude it.
+A reviewed rational full-`J` family has a fixed index-three nodal
+prime with arbitrarily negative `v_Z(xy)`, but fails original-plane
+polynomiality and missing-curve separation. It retires a pointwise
+local bound; retain the actual polynomial and common-boundary inputs
+in the next negative-sector attack.
 
 The reviewed R4 rational mate control now falsifies a generic-fibre-only
 contradiction even with both irreducible quartic critical divisors and

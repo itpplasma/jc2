@@ -8327,3 +8327,14 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   `(a,b,s,n)=(0,2,0,4)`; the four-double and double-plus-chain
   passports remain open ([proof](../research/coord-20260924/r4-node-only-mate/proof.md),
   [review](../research/coord-20260924/r4-node-only-mate/review-luna-low/review.md)).
+
+- **Rational full-J data do not bound negative `v_Z(xy)` pointwise.**
+  A reviewed family in the original rational function field has exact
+  Jacobian one, a connected finite normalizer, and a nodal `(2,3)`
+  residue-one prime of fixed index three with arbitrarily negative
+  `v_Z(xy)`. Its complete omitted divisor also has a P-constant prime.
+  The outputs have poles on the original plane, and the split-source and
+  disjoint-omission contracts fail. Reopen this route only with those
+  global polynomial/source inputs, not another local volume or index
+  estimate ([control](../research/coord-20260924/row8c-negative-sector/proof.md),
+  [review](../research/coord-20260924/row8c-negative-sector/review-luna-low.md)).

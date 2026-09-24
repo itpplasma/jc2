@@ -1,0 +1,70 @@
+[
+  {
+    "a": 1,
+    "e": 2,
+    "original_J": "1",
+    "normalizer_degree": 4,
+    "M_index": 2,
+    "N_index": 4,
+    "M_signed_vector": [
+      -2,
+      -3
+    ],
+    "complete_omitted_signed_vector": [
+      -2,
+      -4
+    ],
+    "primitive": "verified"
+  },
+  {
+    "a": 1,
+    "e": 3,
+    "original_J": "1",
+    "normalizer_degree": 6,
+    "M_index": 3,
+    "N_index": 6,
+    "M_signed_vector": [
+      -2,
+      -3
+    ],
+    "complete_omitted_signed_vector": [
+      -2,
+      -4
+    ],
+    "primitive": "verified"
+  },
+  {
+    "a": 4,
+    "e": 3,
+    "original_J": "1",
+    "normalizer_degree": 6,
+    "M_index": 3,
+    "N_index": 6,
+    "M_signed_vector": [
+      -8,
+      -12
+    ],
+    "complete_omitted_signed_vector": [
+      -8,
+      -16
+    ],
+    "primitive": "verified"
+  },
+  {
+    "a": 2,
+    "e": 5,
+    "original_J": "1",
+    "normalizer_degree": 10,
+    "M_index": 5,
+    "N_index": 10,
+    "M_signed_vector": [
+      -4,
+      -6
+    ],
+    "complete_omitted_signed_vector": [
+      -4,
+      -8
+    ],
+    "primitive": "verified"
+  }
+]

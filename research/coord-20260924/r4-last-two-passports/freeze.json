@@ -1,0 +1,43 @@
+{
+  "base": "64d9bb08ad73d5e51ca739b196fe63312561f139",
+  "patch_sha256": "95397f65109a41ba5f49f19112b3194a76988d1aed0e8ea4ff5dbe06a738a479",
+  "patch_recipe": "Concatenate git diff --no-index -- /dev/null FILE stdout (expected exit 1 each) in listed files order; unrelated worktree/index excluded.",
+  "files": {
+    "research/coord-20260924/r4-last-two-passports/proof.md": "7e2f65811949e1d6671b1aabcf9d414f771d6b6e67be2c225c7f2dac5fdc0e40",
+    "research/coord-20260924/r4-last-two-passports/check.py": "613f432d39345850ddbe081af605003f3fc97a4c8858ea9b54cb2d8a58a17249",
+    "research/coord-20260924/r4-last-two-passports/check-output.json": "b74b69f553012d4b095d0561145dfa2015b6523c0d42fd085cdf322e556e892f",
+    "research/coord-20260924/r4-last-two-passports/validation.log": "0a0dbe83d9d67585dbb27b15cd1c118e4f62fdbfc8a9d5dc641223d29f5dafcd"
+  },
+  "dependencies": {
+    "research/coord-20260924/r4-joint-global-mate/proof-v2.md": "2a9cfd1c439b06c67c656b6190f9574baf72ce97c1eff9b3dff04daba9e97b82",
+    "research/coord-20260924/r4-joint-global-mate/review-v2-luna-low/review.md": "5f00578b39686dd549ce904686831d6aa47214f2f6eea09ff62f0837f99bc191",
+    "research/coord-20260924/r4-joint-triad-incidence/proof.md": "3076c64944dabcbe2c680e8dcf4e8fb4f7a60d0ef57bd5e3c009836cbda6bbf4",
+    "research/coord-20260924/r4-joint-triad-incidence/review-luna-low/review.md": "ceebda2e31e52867eab27a4abf22f9dfd74e3632dd7755bfc5420a74f28e1ecb",
+    "research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/proof.md": "460919031de5eb526dda907eab7ccbe39d45076e4eccb2e5b75db6d94f122a06",
+    "research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/review-luna/review.md": "ba29e05c10395a95249ae09e266e95e28464bde231c93be8b5cc9d37e0367aa2",
+    "docs/cubic-ramification-and-residue-cover-bound.md": "a35f88a044655dc693d8e5127b4dcdc28bef2e54f95b7fc598ac81756fc28a7f",
+    "docs/audits/cubic-ramification-luna-20260923.md": "fab03e23aafc0840d3d5a5d1900107b432b8980cc2264dc28f03751ed4b82818",
+    "research/autonomous-20260923/r4-orevkov-l52-adapter-low/proof.md": "3a728e01923758c4388c21cb2f2780fea219f4d05feff0b605f5ac1157173c62",
+    "research/autonomous-20260923/r4-orevkov-l52-adapter-low/review-luna/review.md": "682a4c755bc84979519606284b4b710658f530e06bfc1834f8651b4f91ab5fa5",
+    "research/connector-20260923/torus-cusp-residue/source-applications.md": "07fbb8d75eac2816b42af7f009e0863caba98fef6aca5b23020c8a7a24aa4f7a",
+    "research/connector-20260923/torus-cusp-residue/review-luna/review.md": "a3e0039df6cf3e0a4287ab156226e6207a4a95366e92dba45c8a38144583d662",
+    "research/autonomous-20260922/two-polar-source-sections/rational-residue-triad-max.md": "d17f755d65be4d4fa225700989a7aaffc0dcd36b5dc1aeebd1177cb846ce04fc",
+    "research/autonomous-20260922/two-polar-source-sections/review-triad-astra/review.md": "aebb6f23a8e150cfbd54a30150d765ef2f1c66c03dc03135dbb365cef0859c07",
+    "research/autonomous-20260922/two-polar-source-sections/proof.md": "fe535bb6f1f41070a07826738f65cda8a76a47e4cf0c508297fb73c24a30d837",
+    "research/autonomous-20260922/two-polar-source-sections/review-astra/review.md": "01c2c65055768bc8b3a7de6364c6a03c190f0e2e957bcd2e4eedb08315d92350",
+    "research/coord-20260924/r4-global-mate/proof.md": "f68d1009cb0776d602f640ce074e450c6be7b530e35409f9e3d78b9a977d5929",
+    "research/coord-20260924/r4-global-mate/review-luna-low/review.md": "f40a1f233d885f3fc12b3a2c10e70d4114aea1639edc5d5d890e436f80e29580",
+    "research/coord-20260924/r4-node-only-mate/proof.md": "f201afd10efd0281344a04e3530f5f67475d595d827cb6d04c8fc3173325b921",
+    "research/coord-20260924/r4-node-only-mate/review-luna-low/review.md": "2bf1039b8538d8f0f3891df1e43b80e76e4874b38cf7d92c7939aa42443d4dee"
+  },
+  "status": "AUTHOR-PROOF; fresh independent review required",
+  "claim": "Exclude exact (a,b,s,n)=(2,1,0,4); four-double passport remains open.",
+  "finite_specification": "Proof section 1 derives complete pole/label/multiplicity enumeration from same mate, all nodes and both polynomial A1 residue maps. No arbitrary bound.",
+  "algebra": "Characteristic zero rational coefficients, variables lambda,b,p,q; quadratic reductions and norm; F monic integral; coprime reductions modulo 5 give exact characteristic-zero coprimality.",
+  "exceptions": "c!=0 and distinct critical parameters from the passport; coefficient elimination never divides by C or by numerator scale; 2lambda-1!=0 because c!=0.",
+  "validation": {
+    "command": "timeout 120 python3 research/coord-20260924/r4-last-two-passports/check.py",
+    "exit_code": 0,
+    "summary": "PASS: 4 away labelled survivors, 2 through labelled survivors; all 3 symmetry classes excluded.\nPASS: independent map controls, coefficient elimination, quadratic norm, resultant and mod-5 certificate."
+  }
+}

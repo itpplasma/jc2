@@ -1,0 +1,20 @@
+{
+  "base_commit": "b0664dfa4bbebcf6901dc052053bd4692778b660",
+  "command": "timeout 110 sage -q check_anchor.sage",
+  "exit": 0,
+  "scope": "exact AA Hermite anchor r=5, a_i=1, s=19; endpoint edges r=5..10",
+  "independent_oracle": {
+    "command": "timeout 110 python3 oracle.py",
+    "exit": 0,
+    "scope": "independent SymPy r=5 high-degree anchor; degree, divisibility, A2 germs, repeated-end separation",
+    "log_sha256": "b218aaa2629534bf5acfa5357d3041b14b81018db57ad372098b84e7914a4f4d"
+  },
+  "checks": [
+    "degree 19",
+    "p' divides q'",
+    "four exact A2 jets",
+    "distinct y-values at repeated T_5 critical values",
+    "endpoint pair edges are all path edges"
+  ],
+  "log_sha256": "f4eb4edb595720e7e473de5ea270ba81d2b28d48dbea3e143b370aced9deec94"
+}

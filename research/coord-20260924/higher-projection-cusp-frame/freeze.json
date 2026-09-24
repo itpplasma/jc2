@@ -1,0 +1,11 @@
+{
+  "base_commit": "b0664dfa4bbebcf6901dc052053bd4692778b660",
+  "mode": "AUTHOR-PROOF",
+  "proof_sha256": "64609102d8865b746fae33116b4fdd14eb2b739f1a2f7b5692c765878d8f6c6d",
+  "checker_sha256": "17ccfe6e42362a0bc5ba95169724c4481c1f04dc30aa20a36fc1343ac194d4c7",
+  "oracle_sha256": "71c193686f0e124aab02c5ef5232549e0ba4be091e5c41d04daaad001d5ff296",
+  "oracle_log_sha256": "b218aaa2629534bf5acfa5357d3041b14b81018db57ad372098b84e7914a4f4d",
+  "check_results": "check-results.json",
+  "review_status": "FRESH_INDEPENDENT_REVIEW_REQUIRED",
+  "scope": "r>=5, positive a_i, s>=2*sum(a_i)+2*r+1, gcd(r,s)=1; nodal full complement unconditionally, source exclusion under the existing source contract"
+}
