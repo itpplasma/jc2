@@ -40,15 +40,22 @@ filling and polynomial support are separate methods that may close different
 classes. Keep a counterexample-realization test for a complete surviving
 cover, including the constant Jacobian and a noninvertibility certificate.
 
-The item-2 seven-sheet `[3,2]` orbit 1806 has zero mod-two defect and
-reviewed integral-link `H_1=0` at every admissible exponent, but is now
-excluded at actual-source placement under the frozen sole-active `r=3`,
-`mu=10` contract. One connected cusp orbit mixes 3- and 2-cycles; Theorem
-A/C126 permits only one missing prime and one nontrivial cycle length at
-one normalizer point. This source-specific mechanism, absent from the
-abstract link, is the reusable next test for mixed-index R7 profiles.
-The old 25-row README count was a contemporaneous miscount; the frozen
-files contain 26 rows including 1806.
+The reviewed census-free multi-prime cusp budget now supersedes the
+mixed-index item-2 cases `[3,2]` and `[4,2]` at every degree on the
+sole-active trigonal source. It also excludes `[3,3]` at `mu=13` by
+using the finite ramification budget of each missing prime's polynomial
+map to the target normalization. The frozen orbit 1806 remains a useful
+example: its abstract integral-link `H_1=0` did not detect the actual
+source-prime obstruction. The old 25-row README count was a
+contemporaneous miscount; the frozen files contain 26 rows.
+
+The next R7 test is `[4,3]` at its forced `mu=14,u=0` equality case.
+Both cusps have two homogeneous prime orbits and support union ten.
+The exact local pair `a=(0123)(789)`, `b=(3456)(789)` satisfies
+`T(2,7)` with orbits of sizes seven and three, so homogeneity alone
+cannot close it. Couple the same two prime assignments at both cusps
+to infinity or full-complement markings. The `[3,3],mu=12` one-prime
+residue-two case is a separate survivor.
 
 The exact degree-six Q3 orbit is now excluded as a complete actual-source
 `I=2` R6 carrier at all six embeddings: its ordinary triple point makes

@@ -23054,6 +23054,38 @@ nodes:
   - research/coord-20260922/bm2-r7v-sole-active-r3-mu7/review-opus/review.md
   - research/coord-20260922/bp1-r7-1806-prime-homogeneity/review-luna-max/review.md
 
+- id: C_20260924_R7_TRIGONAL_MULTIPRIME_CUSP_BUDGET
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-r7-multiprime-cusp-budget/review-luna-max/review.md
+  lane: R7-SOLE-ACTIVE-SOURCE-BUDGET
+  depends_on:
+  - C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  statement: >-
+    On an actual sole-active trigonal plane Keller source, with generic
+    meridian support s, c nontrivial cycles, H ramified missing primes,
+    and u index-one omissions, mu <= 3s-2c-2H+1-u and the stronger
+    mu <= 3s-3c-H+1-u.
+  result: >-
+    Each ramified prime contributes a distinct nontrivial local orbit
+    at each of two cusps. The third meridian merges at most s-c orbits.
+    Finite degree-f polynomial maps from missing-curve normalizations
+    to W-normalization supply at least f+1 total points over the two
+    cusp parameters, giving the stronger bound. Sole-active [3,2] and
+    [4,2] are excluded at every degree; [3,3] is excluded at mu=13.
+  boundary: >-
+    The carrier is one active component with a degree-three target
+    projection. [4,3] survives only at mu=14,u=0 with both cusp budgets
+    saturated; [3,3] at mu=12 has a one-prime residue-two case.
+    Higher projection degree, multi-active R7 and JC2 remain OPEN.
+  files:
+  - research/coord-20260922/bp1-r7-multiprime-cusp-budget/proof.md
+  - research/coord-20260922/bp1-r7-multiprime-cusp-budget/freeze.json
+  - research/coord-20260922/bp1-r7-multiprime-cusp-budget/candidate.patch
+  - research/coord-20260922/bp1-r7-multiprime-cusp-budget/review-luna-max/review.md
+  - research/coord-20260922/bm2-r7v-sole-active-r3-mu7/proof.md
+  - research/coord-20260922/bm2-r7v-sole-active-r3-mu7/review-opus/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

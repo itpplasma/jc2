@@ -8185,3 +8185,18 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   abstract integral-link `H1=0` calculation. Other R7 supports remain open
   ([proof](../research/coord-20260922/bp1-r7-1806-prime-homogeneity/result.md),
   [review](../research/coord-20260922/bp1-r7-1806-prime-homogeneity/review-luna-max/review.md)).
+
+- **Multi-prime cusp orbits strengthen the trigonal source budget.**
+  A reviewed census-free theorem counts each ramified missing prime as
+  a separate local orbit at both cubic-projection cusps. Together with
+  the saturated excess budget this gives
+  `mu<=3s-2c-2H+1-u`. The polynomial degree maps of the primes have
+  at most `f-1` finite ramification each, sharpening the two-cusp count
+  to `mu<=3s-3c-H+1-u`. Thus sole-active `[3,2]` and `[4,2]` are
+  excluded at every degree and `[3,3]` at `mu=13` without enumerating
+  Hurwitz triples. The frozen orbit-1806 and h13 `[4,2]` census rows
+  are subsumed at this carrier. `[4,3]` remains at the saturated
+  `mu=14,u=0` case; its homogeneous local pair can satisfy `T(2,7)`,
+  so that case needs paired markings or a global relation
+  ([proof](../research/coord-20260922/bp1-r7-multiprime-cusp-budget/proof.md),
+  [review](../research/coord-20260922/bp1-r7-multiprime-cusp-budget/review-luna-max/review.md)).

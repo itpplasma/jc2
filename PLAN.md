@@ -45,6 +45,12 @@ satisfies the cusp, node and tacnode relations, but has no global transitive
 action. The next Q4 checkpoint is an exact connector-conjugated complement
 presentation, beginning with the tacnode braid; a timed exact stage-1 run
 has not yet produced those braids.
+On sole-active trigonal R7, the reviewed multi-prime cusp budget now
+excludes `[3,2]` and `[4,2]` at every degree without a census, and
+`[3,3]` at `mu=13`. The next mixed-index case is the saturated `[4,3]`,
+`mu=14`, `u=0` source: pair its two homogeneous prime orbits at both
+cusps with infinity and full-complement markings. The `[3,3]`, `mu=12`
+one-prime residue-two case also survives.
 The [strategy](docs/strategy-review-20260924-coordinator.md) records
 failure filters and falsifiers. Distinct author and review jobs may run
 concurrently; no one checkpoint is mandatory for every route.
@@ -88,6 +94,17 @@ it does not close all sole-active sources at those degrees. Separately,
 IPWS for a smooth formal cusp chart with regular outputs and pure
 order-two source Jacobian. No reviewed arbitrary row-8c source admission
 supplies those hypotheses. R7, row 8c and JC2 remain OPEN.
+
+**Multi-prime trigonal cusp budget (24 September).** Fresh Luna Max IPWS
+passes `C_20260924_R7_TRIGONAL_MULTIPRIME_CUSP_BUDGET` on the actual
+sole-active `r=3` source. If the generic meridian has support `s`, `c`
+nontrivial cycles and `H` ramified missing primes over its one active
+component, then `mu <= 3s-2c-2H+1-u`. The degree maps of those primes
+strengthen this to `mu <= 3s-3c-H+1-u`. Theorem A keeps their cusp
+orbits distinct; a third meridian can merge at most `s-c` orbits. Thus
+`[3,2]` and `[4,2]` are impossible at every degree on this carrier,
+and `[3,3]` is impossible at `mu=13`. `[4,3]` remains at `mu=14,u=0`
+with equality throughout the budget. This does not close broader R7 or JC2.
 
 **Odd full-product cusp links (24 September).** A fresh Luna Max review
 passes `C_20260924_R7_ODD_FULL_PRODUCT_CUSP_LAT`: for an odd-sheet
