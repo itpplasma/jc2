@@ -8346,3 +8346,16 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   composition audit checks their common carrier and scopes. This
   retires this exact R4 carrier, not R4 at `r>=5`, `mu>=12`, or JC2
   ([composition review](../research/coord-20260924/r4-carrier-closure/review-luna-low.md)).
+
+- **G18's distinct-fold tree argument does not establish full-complement
+  meridian collapse.** The connected graph of three critical transpositions
+  is valid, and the S10 defect contradiction remains valid if the full
+  complement equals the based A4 subgroup. The unsupported step identifies
+  permutation labels with one common set of based meridians: transports to
+  distinct critical-value disks can act by braid/Hurwitz automorphisms, and
+  no common access system or transport computation was supplied. Repair only
+  with an explicit based van Kampen presentation or stronger geometric
+  hypotheses; this does not reopen the independently reviewed G14 equal-fold
+  profile and does not settle actual `(4,5)` source admission
+  ([author packet](../research/coord-20260924/strategy-execution/G18-quartic-fold-value-erasure/result.md),
+  [review](../research/coord-20260924/strategy-execution/G18-quartic-fold-value-erasure/review-luna/review.md)).

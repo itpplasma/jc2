@@ -47,7 +47,10 @@ open. The literal R4 `(mu,f,r)=(11,2,4)` carrier is closed at its exact
 reviewed scope, while broader R4 and other covering/source profiles remain
 open. G14's quartic consumer and G16's coincident nodal image result are
 reviewed only at their stated conditional scopes; neither supplies general
-source admission or the Q54 identification.
+source admission or the Q54 identification. G18's attempted extension to
+distinct fold values was not established on review: the projection
+transposition tree does not supply the needed equalities among based
+meridians in the full complement. The original G14 scope remains reviewed.
 
 Use the [proof graph](proof-graph.yaml) and [results registry](results-registry.md)
 for exact statuses, scopes, and dependencies. Use the [repo atlas](repo-atlas.md)

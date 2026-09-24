@@ -46,11 +46,13 @@ forms; R19 remains OPEN with the corrected factor.
 - The G14 mixed-fold quartic consumer is independently reviewed PASS WITH
   SCOPE. It excludes its admitted equal-fold/A4 profile while preserving the
   original action. Actual-source admission of the surviving singleton
-  `(4,5)` profile remains OPEN. [G18](research/coord-20260924/strategy-execution/G18-quartic-fold-value-erasure/result.md)
-  has an author proof extending that same-action consumer to the A4-plus-two-
-  fold profile without requiring the fold critical values to coincide; its
-  independent review is pending. It still does not produce actual-source
-  admission.
+  `(4,5)` profile remains OPEN. G18 attempted to extend that same-action
+  consumer to distinct fold values, but independent review did not establish
+  its author proof: the tree of transpositions does not by itself identify
+  based meridians in the full complement. The conditional S10 arithmetic
+  survives; repairing the based fold relations and actual-source admission
+  are separate open tasks. See the [author packet](research/coord-20260924/strategy-execution/G18-quartic-fold-value-erasure/result.md)
+  and [review](research/coord-20260924/strategy-execution/G18-quartic-fold-value-erasure/review-luna/review.md).
 - G16's coincident nodal image packet is independently reviewed PASS WITH
   SCOPE: it gives four distinct local 3-sheet orbits in one node fibre and
   `mu>=12` under its full split-face gate. It gives no Q54 fibre identification
@@ -71,7 +73,7 @@ forms; R19 remains OPEN with the corrected factor.
 |---|---|---|
 | Row-8c based frame | One complete based generating/connector system for the full original complement, retaining both index-three primes, the third component when required, every other active component, and every index-one omission; verify each correction word on each transported cluster. | Running |
 | Row-8c third-component geometry | Derive a joint contact/coefficient restriction for the actual third active component under the common `(2,3)` ratio and leading invariant, or produce a full-premise compatible control. | Running |
-| G14 singleton admission | Map a surviving actual singleton `(4,5)` source to a reviewed profile/consumer, or identify the exact failed source-preserving implication. Preserve G14's conditional suffix. | G18 author proof frozen; independent review pending. Source admission remains open. |
+| G14 singleton admission | Map a surviving actual singleton `(4,5)` source to a reviewed profile/consumer, or identify the exact failed source-preserving implication. Preserve G14's conditional suffix. | G18 based-meridian bridge not established; actual-source admission remains open. |
 | UFC generic-projection sign | Prove or refute whether a source-linear direction can make `m_E>0` and `u_E>=0` on every target-polar component of one full resolution; keep all signed terms from G08. | Running |
 
 Each lead owns a theorem or a hard lemma with multiple substantive approaches.
