@@ -26,18 +26,16 @@ as a predecessor for every other attack.
 
 | Priority | Exact next producer | Decisive checkpoint |
 |---|---|---|
-| P1 | Label actual primes across both output root identities, boundary positions, and meridian cycles on one row-8c source | Exhibit one joint allocation impossible although separate scalar budgets pass, or a complete compatible counterconfiguration |
-| P1 | Full-complement marked relations for a surviving unbounded irreducible family | Prove a source-compatible FF defect bound or find a genuine full-complement action with positive defect; neighbourhood-group actions do not decide this |
-| P1 | Simultaneous R6 signed fillings with at least two actual primes | An integral presentation for one smallest I=2 family retaining every companion, peripheral map, and cap slope; calculate a parameter-uniform obstruction or a compatible survivor |
-| P2 | New R7 local-link type outside the closed sole-active degree-three-projection sector | A chain matrix uniform in exponent with exact modular-rank obstruction, or an exact cyclic-link survivor and stop condition |
-| P2 | Complete R4 f=2, mu=11, r=4 three-polar carrier | Contradiction using all horizontal curves, special fibres and the actual mate, or a complete compatible source model |
+| P1 | Complete R4 f=2, mu=11, r=4 on the two remaining node-only passports | Bound both same-source residue maps, then test the uniquely determined degree-eleven mate and every marked fibre; review any exclusion at its exact scope |
+| P1 | Extend marked transport for distinct-kappa coprime R_k unions through intrinsic and multiple contacts | Prove one labelled boundary-link isotopy and compatible collar maps for the full nonabelian source action; a cusp-smooth contact and three-component collision are first falsifiers |
+| P1 | Higher projection-degree r>=5 irreducible cusp frame | Produce a based full-complement frame and source quotient on an unbounded surviving class, or an exact counteraction delimiting it |
+| Gate | Row-8c full-Keller prime capacity across all original boundary sectors | Constrain the negative-v(xy) primes and output-polar totals on one completed pair; positive and zero sectors now have exact ledgers but leave room for more support |
+| Gate | R6 multi-prime signed filling | First admit a surviving actual-source I>=2 carrier; the Q3, Q4, and two special (4,6) carriers are excluded at their reviewed scopes |
 | Hedge | Literal polynomial membership/trace regularity or legal RNS descent | One original-plane theorem with a strict consumer; no formal or toric recentering presented as polynomial descent |
 
-The first priority is a joint **same-source** test, not another low-degree
-chart cell. The second is a restricted covering theorem on the source classes
-that need it, not an unsupported assertion of unrestricted FF(C). Marked
-filling and polynomial support are separate methods that may close different
-classes. Keep a counterexample-realization test for a complete surviving
+These are current research allocations, not logical prerequisites for a
+different universal argument. Marked filling and polynomial support may
+exclude different classes. Keep a realization test for a complete surviving
 cover, including the constant Jacobian and a noninvertibility certificate.
 
 The reviewed same-type coprime union contact theorem extends the `R_k`
@@ -75,6 +73,12 @@ index-one omissions. The split primes use four, while the finite GI10
 representative has capacity eight. A next producer must bound this
 capacity on an ACTUAL full polynomial Keller completion or rule out
 ramified primes with `v_Z(xy)<=0`; the identity alone has room.
+The reviewed fixed-level width identity now accounts for every
+`v_Z(xy)=0` prime through a nonzero constant `xy=c`, using both outputs
+to retain constant-coordinate omissions. The signed ledger leaves
+negative-`xy` missing primes and output-polar totals as the precise
+remaining capacity gap. An integer ledger passes all these equations;
+only an actual-source restriction can exclude it.
 
 The reviewed R4 rational mate control now falsifies a generic-fibre-only
 contradiction even with both irreducible quartic critical divisors and

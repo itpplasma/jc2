@@ -55,6 +55,14 @@ costs at least two. The finite GI10 representative has capacity eight,
 so this does not force global exhaustion. Next seek an original-source
 bound on capacity or exclusion of ramified primes with `v_Z(xy)<=0`;
 finite repaired GI charts alone do not supply either.
+A fresh reviewed finite-level theorem now accounts for all actual
+missing primes with `v_Z(xy)=0`: each has `xy=c!=0` as constant residue,
+and the width drops on `xy=c` count both output degrees on the same
+prime set, including index-one omissions. A signed two-output ledger
+retains negative-`xy` primes and output-polar contributions. Its
+compatible integer control leaves a third active image possible; the
+next producer must constrain that negative sector or its polar totals
+using the actual completed polynomial pair and full Jacobian.
 
 On the covering side, test a genuinely unclosed support class:
 `C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION` already covers the

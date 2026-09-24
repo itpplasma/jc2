@@ -23836,6 +23836,35 @@ nodes:
   - research/coord-20260924/row8c-global-active-support/freeze.json
   - research/coord-20260924/row8c-global-active-support/review-luna-low/review.md
 
+- id: C_20260924_ROW8C_FINITE_LEVEL_SIGNED_XY_LEDGER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/row8c-capacity-next/review-luna-low.md
+  lane: ROW8C-SAME-SOURCE
+  depends_on:
+  - C_20260924_ROW8C_POSITIVE_XY_PRIME_CAPACITY
+  statement: >-
+    On one actual polynomial plane Keller source, count missing primes
+    with zero valuation of xy by finite-level width drops and retain
+    negative-xy missing primes and polar boundary terms in a signed ledger.
+  result: >-
+    Every zero-xy-valuation missing prime has constant nonzero xy residue c.
+    For T=P,Q, W(T)-W_c(T) is the sum of v_Z(xy-c) f_Z deg_T(image Z)
+    over the same primes at level c. The signed vector ledger has
+    sum_Z v_Z(xy)(delta_P,delta_Q)=(R_P-A(P),R_Q-A(Q)), with R_P,R_Q
+    the output-polar boundary totals. Index-one omissions are retained.
+  boundary: >-
+    The exact identities do not constrain the negative-xy sector or
+    polar totals enough to close row 8c. A compatible integer ledger is
+    an arithmetic control only, not an actual Keller source. GI10 extreme
+    coefficients give a conditional rootless-level test, not an all-order
+    source theorem. Q54 and JC2 remain open.
+  files:
+  - research/coord-20260924/row8c-capacity-next/proof.md
+  - research/coord-20260924/row8c-capacity-next/check.py
+  - research/coord-20260924/row8c-capacity-next/check-results.json
+  - research/coord-20260924/row8c-capacity-next/freeze.json
+  - research/coord-20260924/row8c-capacity-next/review-luna-low.md
+
 - id: C_20260924_R4_TWO_CHAIN_PASSPORT_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260924/r4-node-only-mate/review-luna-low/review.md
