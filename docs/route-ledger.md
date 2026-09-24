@@ -8447,3 +8447,14 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   profile and does not settle actual `(4,5)` source admission
   ([author packet](../research/coord-20260924/strategy-execution/G18-quartic-fold-value-erasure/result.md),
   [review](../research/coord-20260924/strategy-execution/G18-quartic-fold-value-erasure/review-luna/review.md)).
+
+## 24 September 2026: reviewed connector consumer boundary
+
+- **The fixed-core affordable consumer does not automatically absorb
+  connector loops.** For a selected nontransitive meridian set, affordability
+  requires `b(S)-1 >= u+K_S`; if added loops make the subgroup transitive,
+  they must move at least `1+u` points of the common fixed core. No actual
+  source-marked connector action is supplied. Continue only with based words,
+  their permutations, transported labels and the charged orbit-join cost in
+  one source ([packet](../coord-20260924/row8c-connector-frame/result.md),
+  [review](../research/coord-20260924/row8c-connector-frame/review-luna/review.md)).

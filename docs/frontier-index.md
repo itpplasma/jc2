@@ -44,12 +44,13 @@ meridian as the affordable-core set is too costly, even though those
 meridians and the retained vertical lassos generate the actual complement.
 Its reviewed subset continuation proves that no selected subset of these
 meridians that is itself transitive can be affordable for that consumer.
-The remaining frame route needs a nontransitive subset together with actual
-source-derived connector words and pointwise transported-cluster checks, or
-a different consumer. The full based Q54 frame and global active-support
-accounting remain open. Do not infer completion from local link data, normal
-generation, a two-component sub-complement, finite jets or scalar Euler
-counts.
+For a selected set `S` with `b(S)` orbits, the separately reviewed connector
+boundary sharpens the affordability condition to `b(S)-1 >= u+K_S`; added
+loops making its common fixed core transitive must move at least `1+u` core
+points. No actual source-marked connector action is supplied. The full based
+Q54 frame and global active-support accounting remain open. Do not infer
+completion from local link data, normal generation, a two-component
+sub-complement, finite jets or scalar Euler counts.
 For a distinct-image third component, the reviewed joint-contact theorem
 forces at least `5n` affine intersections with one split cubic when the
 subleading coefficients differ. A fresh reviewed route audit tested affine

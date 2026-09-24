@@ -99,6 +99,12 @@ forms; R19 remains OPEN with the corrected factor.
   generators are retained and then shown to act trivially. A smaller matched
   family with source-derived correction words or a different consumer remains
   open; this does not exclude the split carrier or row 8c.
+- A fresh review of the row-8c connector-frame packet derives the necessary
+  orbit condition `b(S)-1 >= u+K_S` for an affordable selected meridian set.
+  If extra connector loops make its fixed-core subgroup transitive, they must
+  move at least `1+u` points of the common fixed set, with connector index cost
+  at least `b(S)-1`. No actual source-marked connector action is supplied;
+  row 8c remains OPEN.
 - The reviewed third-component calculation gives a joint affine-intersection
   identity when the two split cubics have unequal subleading coefficients.
   It forces at least `5n` affine intersections with one marked cubic. Equal
@@ -110,7 +116,7 @@ forms; R19 remains OPEN with the corrected factor.
 
 | Package | Exact checkpoint | Status |
 |---|---|---|
-| Row-8c based frame | Find a nontransitive subset of generic `P`-fibre meridians plus source-derived connector words and pointwise transported-cluster checks, or use a different frame/consumer; retain the full complement. | Fresh review rules out every subset that is itself transitive as an affordable core. Nontransitive subsets with actual connector words remain open. |
+| Row-8c based frame | For a nontransitive selected family, find a source-derived connector action whose orbit join and pointwise transported-cluster data meet the same consumer; otherwise change the consumer while retaining the full complement. | Fresh review gives `b(S)-1 >= u+K_S`; added loops moving the common fixed set pay a separate support/index cost. No actual marked connector action is supplied. |
 | Row-8c third-component geometry | Supply a source theorem relating the finite intersection divisor on the nonproper component `Γ3` to pullback or complete-normalizer divisors; alternatively exclude the equal-coefficient `m=9` endpoint. Do not retry affine pullback counts, the all-prime capacity ledger, or G17 without that correspondence. | Fresh review rules out those three proposed consumers at their stated inputs; the source-to-`Γ3` divisor bridge and `m=9` remain open |
 | G14 singleton admission | Derive the equal-fold/A4 profile from an actual singleton `(4,5)` source, or extend the consumer to other same-ray profiles while preserving the full source action. | A reviewed non-Keller component control has the same `(4,5)` degree ray, one `A4`, and `(1,5)` infinity type but distinct smooth fold values. Component-level S10/Chau data cannot supply the required profile; the missing input must use the actual source and full Jacobian. |
 | UFC generic-projection sign | Exclude or realize the reviewed joint boundary profile: a one-vertex noncritical P-dicritical carrying the Q-pole, over a common derivative basepoint at infinity, plus a distinct strong dicritical common to both outputs of degrees at least two. | G10b narrows the sign failure but does not exclude the profile; the derivative intersection budget and Le–Weber leave it open. |

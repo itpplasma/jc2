@@ -24613,6 +24613,35 @@ nodes:
   - research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/profile-check.log
   - research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/freeze.json
 
+- id: C_20260924_ROW8C_CONNECTOR_FRAME_CONSUMER_BOUNDARY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/row8c-connector-frame/review-luna/review.md
+  lane: ROW8C-SAME-SOURCE
+  depends_on:
+  - C_20260924_ROW8C_TRANSITIVE_SUBSET_AFFORDABILITY_NO_GO
+  - C_20260924_ROW8C_FULL_P_FIBRE_AFFORDABILITY_NO_GO
+  statement: >-
+    On the literal split first-free row-8c carrier, test the affordable-core
+    consumer for a selected nontransitive family of based active generic
+    P-fibre meridians and for connector loops added to that subgroup.
+  result: >-
+    For selected meridians S with b(S) orbits and K_S the sum of their
+    nontrivial-cycle counts, affordability requires b(S)-1 >= u+K_S. If
+    connector loops make the common fixed-core subgroup transitive, they must
+    move at least 1+u points of that core; their transposition indices must
+    also join the original b(S) orbits.
+  boundary: >-
+    No source-marked connector action, transported cluster table, or new
+    source-compatible countermodel is supplied. The result identifies the
+    consumer boundary only; it does not exclude the split carrier, row 8c,
+    Q54, or JC2.
+  files:
+  - research/coord-20260924/row8c-connector-frame/result.md
+  - research/coord-20260924/row8c-connector-frame/review-luna/review.md
+  - research/coord-20260924/row8c-connector-frame/freeze.json
+  - research/coord-20260924/row8c-connector-frame/candidate.patch
+  - research/coord-20260924/row8c-connector-frame/source-manifest.json
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
