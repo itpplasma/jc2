@@ -1,0 +1,37 @@
+{
+  "task": "ROW8C_GEOMETRY/geometry-scope/all-ledger-consumer",
+  "base_commit": "742043426588a88c79c7b669a161ac49a3980de1",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/all-ledger-consumer/result.md",
+    "sha256": "b3e84c0565dc357448e2eee07ad15802e26f4ba566bb964b22cfa5e822c8a603"
+  },
+  "candidate_patch": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/all-ledger-consumer/candidate.patch",
+    "sha256": "c7524582dc1c6f4acdbb7e643ae5e54ce1d5608ef841c3253b1094465a547c33",
+    "base_commit": "742043426588a88c79c7b669a161ac49a3980de1"
+  },
+  "source_pins": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/all-ledger-consumer/source-pins.json",
+    "sha256": "6d1e18a9a9f52a155e802540eb339415f733eb9950d9bf132913843f3b471fe8",
+    "count": 48
+  },
+  "source_hash_audit": {
+    "inputs_checked": 48,
+    "mismatches": 0,
+    "verified_at_utc": "2026-09-24T23:18:26+00:00",
+    "checkout_head_rechecked": "742043426588a88c79c7b669a161ac49a3980de1"
+  },
+  "disposition": "NARROWED",
+  "review": {
+    "status": "EXPLORATORY ONLY; FRESH INDEPENDENT LUNA LOW REVIEW PENDING",
+    "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/all-ledger-consumer/luna-max-answer.md",
+    "sha256": "0fc3d28711ee0975a15a85ff732ad25503cc2daaf9db5d275f9e28a61c946b05",
+    "formal_gate": false
+  },
+  "scope": "m=9 all-prime ledger identities and reviewed missing-prime crossing no-go; not an exclusion of every actual source profile.",
+  "nonclaims": [
+    "No all-profile m=9 exclusion.",
+    "No actual realization of an equation-level hostile curve control.",
+    "No JC2 conclusion."
+  ]
+}

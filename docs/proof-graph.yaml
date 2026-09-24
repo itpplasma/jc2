@@ -1548,6 +1548,34 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/ceiling-falsifier/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/ceiling-falsifier/candidate.patch
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/ceiling-falsifier/review-luna-low/review.md
+- id: ROW8C_M9_ALL_ROOT_EQUATION_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether the m=9 all-root curve contact and Riemann-Hurwitz equations force marked-root ramification or marked-divisor contact.
+  result: A degree-two rational map q(u)=(eta*u^2+gamma)/(u^2+1), with distinct gamma and eta outside both marked root sets, is unramified over all seven roots; its two ramification units lie over the other finite values. Assigning each complete root contact to the aggregate residual satisfies the displayed curve equations.
+  boundary: This is an equation-level curve control with no actual source components or prime in the fixed normalizer. It does not refute an actual-source obstruction or exclude m=9/row-8c/JC2.
+  next_test: Derive a same-source condition on the actual residue maps and component assignments that excludes this control or forces a different complete contact allocation.
+  review: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/all-ledger-consumer/review-luna-low/review.md
+  evidence_refs: [ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/all-ledger-consumer/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/all-ledger-consumer/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/all-ledger-consumer/source-pins.json
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/all-ledger-consumer/luna-max-answer.md
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/all-ledger-consumer/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/all-ledger-consumer/review-luna-low/review.md
+- id: ROW8C_FULL_NORMALIZER_TRACE_EXTENSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Extend both marked polynomial outputs simultaneously as sections of the full relative dualizing module of the same finite normalizer using the field trace.
+  result: For the finite projective normalizer algebra A over the regular target ring R, the trace map a↦(b↦Tr(ab)) embeds A into Hom_R(A,R). Since both outputs lie in R, they give simultaneous global sections and preserve their exact m=7/m=9 pair relations; trace duality is perfect on the retained étale locus.
+  boundary: This concerns the full module only. It does not identify these sections with the dualizing modules of individual normalized branches, extend a branch comparison across marked points outside X, or bound conductor, infinity, T, δ_B, μ, m=7/m=9, row-8c, or JC2.
+  next_test: Compare the full-fiber trace sections with each actual normalized-branch dualizing module and compute the source-specific conductor and infinity corrections.
+  review: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/local-duality/review-luna-low/review.md
+  evidence_refs: [ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/local-duality/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/local-duality/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/local-duality/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/local-duality/review-luna-low/review.md
 # Relevance only; these links NEVER enter Boolean closure or discharge a scope gate.
 research_links:
 - from: SOURCE_AUTOMORPHISM

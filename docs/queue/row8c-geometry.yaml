@@ -299,8 +299,14 @@ packages:
       review: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/review-luna-low/review.md
       evidence_refs: [ROW8C_NATURAL_RELATIVE_PICARD_NO_GO]
       next_test: Reopen only if a source-derived complete residual class/intersection vector or sign relation adds data beyond the existing degree ledger.
-    local-duality: Compute a dualizing-module obstruction to extending the two marked restrictions simultaneously
-      across omitted points of the source.
+    local-duality:
+      task: Compute a dualizing-module obstruction to extending the two marked restrictions simultaneously across omitted points of the source.
+      state: done
+      result: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/local-duality/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/local-duality/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/local-duality/review-luna-low/review.md
+      evidence_refs: [ROW8C_FULL_NORMALIZER_TRACE_EXTENSION]
+      next_test: Compare the full-fiber trace sections with each normalized-branch dualizing module, retaining conductor and infinity corrections.
     conductor-saturation: Test saturation of the complete marked conductor ideal, retaining its local excess lengths;
       do not use the exhausted ordinary W16 conductor route.
     logarithmic-residue: Derive a branch-labelled logarithmic residue relation involving both outputs and every
@@ -330,8 +336,14 @@ packages:
       review: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/repair-20260925/review-luna-independent/review.md
       evidence_refs: [ROW8C_CENTRAL_FIBRE_TRANSFER_SCOPE_REPAIR]
       next_test: Derive Theorem O's sufficient hypotheses from the same actual reducible source, or bypass the historical gate. The irreducible o=1 conclusion does not transfer to arbitrary reducible support.
-    all-ledger-consumer: Check that the m9 terminal argument excludes all actual source profiles rather than only
-      the two-slot control, and state its minimal missing premise.
+    all-ledger-consumer:
+      task: Check that the m9 terminal argument excludes all actual source profiles rather than only the two-slot control, and state its minimal missing premise.
+      state: done
+      result: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/all-ledger-consumer/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/all-ledger-consumer/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/all-ledger-consumer/review-luna-low/review.md
+      evidence_refs: [ROW8C_M9_ALL_ROOT_EQUATION_CONTROL]
+      next_test: In the unchanged normalizer, determine whether B_0=B_1 and compute every actual residue map, root fiber, ramification point, and signed contact term.
     intersection-consumer: Derive the weakest source-specific upper bound that would contradict the existing m7
       or m9 lower budgets; avoid demanding an unnecessarily strong theorem.
     other-sectors: Test whether any new geometry input genuinely applies to G14 or R4 after exact marking transport;
