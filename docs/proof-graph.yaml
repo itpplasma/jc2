@@ -312,9 +312,9 @@ nodes:
   sharpness: L2
   wall: unknown
   statement: Test a coefficient-sensitive global two-chart algebra mechanism for actually admitted W16 charts; seek literal-ring integrality or a lawful descent, not finite-jet agreement.
-  boundary: Admitted as one exploratory global-algebra pilot, not because L2 means easier. Mondal 4.1 applies to a primitive analytic compactification only after its entrance is proved. Contracting everything except a missing prime is NOT automatic and may already force the desired contradiction; stop that variant if it only restates integrality.
-  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE]
-  next_test: Write the exact intersection of the source-open and Kummer-chart polynomial algebras in the same field. Test a conductor/key-form saturation obstruction on the retained-pole control before an all-degree argument. Reconstruct W16_SCOPE_ASSEMBLY in parallel inside this package.
+  boundary: A reviewed all-degree q=1 result now gives the exact same-field source/chart intersection and shows both source-only and chart-only conductors vanish. In the selected n=3,beta=s chart, the ordinary target-relative conductor also vanishes conditionally for an actual Keller chart. None of this derives literal C[A,B]-integrality or covers q>1; the universal source scope remains open.
+  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION]
+  next_test: Derive a genuine key-form, monic equation, strictly decreasing legal descent, or all-degree exclusion from the exact monomial Jacobian and A,B in the shared intersection. Do not retry pair-only or ordinary target-conductor saturation; do not transfer the q=1 same-field calculation to q>1.
   output: research/coord-20260924/queue/w16
   controls: The reviewed all-target-moment/arbitrary-jet control is still nonintegral; its full determinant is not constant. Any invariant also satisfied there is insufficient. Negative-definite graphs give analytic contraction, not the algebraic contraction needed for a key-form criterion.
   consumer: Universal integral u would feed the retained-reciprocal contradiction, but the full singular-source entrance and literal-ring scopes must be reconciled, not inferred from recorded dependencies.
@@ -322,8 +322,34 @@ nodes:
   files:
   - research/autonomous-20260922/singular-chart/review-luna/review.md
   - research/a1-20260922/frontier-max/review-luna-20260922/review.md
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/freeze.json
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/audit.md
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/calibrate.py
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-target-relative/result.md
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-target-relative/freeze.json
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/freeze.json
   review: pending
   reopen_or_stop: Continue only with a new exact full-polynomial relation or a precise mechanism no-go; no longer finite jet/coprime/(4,6) census.
+- id: W16_Q1_TWO_CHART_INTERSECTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Compute the all-degree same-field intersection of a q=1 source-open polynomial ring and its Kummer chart ring, its pair-only conductors, and the actual-chart Jacobian transfer.
+  result: >-
+    For S=C[s,t], T=C[u,c] in K=C(s,t), u=s^-1 and c=s^n t+beta(s), membership G=sum_j p_j(u)c^j in S is equivalent to s^(n*l)G_c^[l](s^-1,beta(s)) in C[s] for every l. Both pair-only conductors vanish. For beta=s, S∩T=C[t,st,...,s^(n-1)t,c]. An admitted q=1 actual chart transfers J(A,B)=kappa*u^(n-2); in the selected n=3,beta=s class, the ordinary target-relative conductor vanishes conditionally because an actual chart has mu>1.
+  boundary: The general intersection and pair-only conductor theorem is q=1 and the stated beta class. The target-relative conductor statement is limited to the selected n=3,beta=s actual-chart class. The arbitrary-jet control does not satisfy the exact Keller equation. No literal C[A,B]-integrality, q>1 result, universal source coverage, inverse theorem or JC2 conclusion follows.
+  next_test: Use the exact full Jacobian plus A,B in the common intersection to derive integrality of u over literal C[A,B], a lawful strictly decreasing descent, or a whole-degree exclusion. The ordinary pair/target conductor route in its reviewed scope is exhausted.
+  review: research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md
+  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE]
+  files:
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/freeze.json
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/audit.md
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/calibrate.py
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-target-relative/result.md
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-target-relative/freeze.json
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/freeze.json
 - id: B0_GLOBAL_SIGN
   status: OPEN
   sharpness: L3

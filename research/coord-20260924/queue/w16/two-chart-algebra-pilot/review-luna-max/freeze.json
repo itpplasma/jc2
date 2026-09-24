@@ -1,0 +1,37 @@
+{
+  "package": "W16 two-chart algebra pilot: independent Luna Max review",
+  "base_commit": "c059980ccebd4c56385a883ba0ee5628e7b0a032",
+  "checkout_head_at_review_completion": "4b1bdcf1f5c95e14fe54e33b8bdc119e0ba376c6",
+  "reviewer_model": "gpt-6-luna, max reasoning",
+  "review_result": {
+    "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md",
+    "sha256": "bb80ad66cf62d8a486df0c81463d511808dd3257432bfe430a28759d733a9196"
+  },
+  "review_patch": {
+    "scope": "new result.md only; freeze.json excluded",
+    "method": "sha256 of git diff --no-index --binary /dev/null research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md",
+    "sha256": "7c3a020d148f889b598d4cd534b1764bb1ba8aa29b9fb5228675c2d3325150e9"
+  },
+  "reviewed_candidate": {
+    "base_commit": "c059980ccebd4c56385a883ba0ee5628e7b0a032",
+    "result_path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md",
+    "result_sha256": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2",
+    "result_only_patch_sha256": "36a2a90b9609f8b598fedbe4175cf9137ecdf31df9d621c0cf64e10fe3b35996",
+    "package_patch_sha256_excluding_freeze": "52b11f486fc595226478f329f6b5e354ee74045275e2c1f0f222e27944f6763d",
+    "package_payload_files_and_source_inputs": "Verified against the hashes and revisions in the candidate freeze.json."
+  },
+  "prior_scoped_reviews": [
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/audit.md",
+      "sha256": "0c56d83ead763f6867f120f25c6076f5dc15274f3178667415deeb87c9982cc7",
+      "scope": "Concrete q=1,n=3,beta=s control only; not the general-beta intersection."
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-target-relative/result.md",
+      "sha256": "58433d6b23bd569994a0c074e790e610f3a1a6fcac48f3a99c8aad823f18fabf",
+      "scope": "q=1,n=3,beta=s ordinary target-conductor calculation and conditional actual-source argument."
+    }
+  ],
+  "separate_child_or_fallback_review": "None obtained; this review relies on its own independent reconstruction.",
+  "verdict": "PASS, with exact scope stated in result.md"
+}

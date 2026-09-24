@@ -1,0 +1,151 @@
+{
+  "package": "W16 two-chart algebra pilot",
+  "task_start_head": "89ff1de7aa86db6d54fa4953728f41499f7f41cd",
+  "frozen_snapshot_head": "c059980ccebd4c56385a883ba0ee5628e7b0a032",
+  "snapshot_note": "The controller advanced HEAD during the task. The only cited tracked input changed between these commits was docs/proof-graph.yaml; its task-start worktree edit was committed in c059980. The lead did not edit it. The source/review inputs below are byte-identical across the two commits.",
+  "lead_result": {
+    "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md",
+    "sha256": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2",
+    "uncommitted_single_file_patch_sha256": "36a2a90b9609f8b598fedbe4175cf9137ecdf31df9d621c0cf64e10fe3b35996"
+  },
+  "inputs": [
+    {
+      "path": "docs/proof-graph.yaml",
+      "revision": "c059980ccebd4c56385a883ba0ee5628e7b0a032",
+      "git_blob": "3bb2484b23f1c258d967f83151c19ee850ed911e",
+      "sha256": "3d0748508729ffc1e05845a04ba4b74f79949237fb0314cdc135eef09f3c118d"
+    },
+    {
+      "path": "research/autonomous-20260922/singular-chart/01-singular-source-retained-chart.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "git_blob": "296a33c3f9d9d0283739b3b4f221270451d499d3",
+      "sha256": "28d11da5b7dcc9b1018842f6030abaf22325eba98639556f1804aa1bee3af324"
+    },
+    {
+      "path": "research/autonomous-20260922/singular-chart/review-luna/review.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "git_blob": "1958770218775872178616c3e19dcdfe59a38554",
+      "sha256": "47f7cad698f8624ea6aaac36a771c5a85c89bab709a188e052a8819d88516a27"
+    },
+    {
+      "path": "research/a1-20260922/frontier-max/proof.md",
+      "revision": "c059980ccebd4c56385a883ba0ee5628e7b0a032",
+      "sha256": "4b825d72d9144b3ac3ef0bf9496d0ed1fe551e4d5fc6f9575cd29df716dea605"
+    },
+    {
+      "path": "research/a1-20260922/frontier-max/review-luna-20260922/review.md",
+      "revision": "c059980ccebd4c56385a883ba0ee5628e7b0a032",
+      "sha256": "c694a9d975f3305e76bfb94c03cc1e7a17458150b7e0d3b87d3dbbb6d0b6301f"
+    },
+    {
+      "path": "research/a1-20260922/retained-pole-first-integrals/proof.md",
+      "revision": "c059980ccebd4c56385a883ba0ee5628e7b0a032",
+      "sha256": "8c38f39bffc43202b8ca66dbdb0090786e06dcd5dd79f9d9de9c552e6d0ad394"
+    },
+    {
+      "path": "research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md",
+      "revision": "c059980ccebd4c56385a883ba0ee5628e7b0a032",
+      "sha256": "cf3aa29f0f419494924aeeee43100aab0b36851e630ea2fa61a64faa5f94257b"
+    },
+    {
+      "path": "research/frontier-prompts-20260922/W16-SOURCE-ADMISSION/02-proof.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "git_blob": "c2a2f44e0ef13b9f552980d4b1ff39bb35ad0958",
+      "sha256": "c9cb54772de16797c466fd5baced32a867414732eb053ca5192a6adefd7fe320"
+    },
+    {
+      "path": "research/frontier-prompts-20260922/W16-SOURCE-ADMISSION/review-luna-20260922/review.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "git_blob": "dda061806cd7b76e69682b3e6f1dd7413ddaa5c3",
+      "sha256": "c46bb1e0c1296725ee540e3d294b2607b879f529ef7534c698da4cf641c98a26"
+    },
+    {
+      "path": "research/final-assembly-20260921/06-coverage-refresh-20260922.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "git_blob": "86f5393c6c6949c649669cebe0a205bcbcf38f32",
+      "sha256": "fe9252f7a960a4c78eeb19ac4715f4cab0e19f5b55b8dae5cda0a84c1da076b8"
+    },
+    {
+      "path": "research/final-assembly-20260921/review-gap-luna-20260922/w16-rl-entrance-gap.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "git_blob": "dffedd1465ab240fd08f296614d748dc08a1e9bb",
+      "sha256": "e9a202f2c5fdd742ac66cd865a841303b461eb8d7249fad79358c8f089472507"
+    },
+    {
+      "path": "research/unblock-round-20260920/torsion/workers-20260921/ONE-PRIME-monomial-jacobian/review-independent-20260921-75bb5782/review.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "git_blob": "ffb50e8d3060913e01e78e5ce94fbae00935e8fd",
+      "sha256": "f14c1ccd10121e5dec293c9603ba0dcfffc0fa500146335e97b6ac6b4c06ee63"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "revision": "c059980ccebd4c56385a883ba0ee5628e7b0a032",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "docs/target.md",
+      "revision": "c059980ccebd4c56385a883ba0ee5628e7b0a032",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    }
+  ],
+  "independent_control_audit": {
+    "reviewer_model": "gpt-6-luna, max reasoning",
+    "review_base": "e087731c5c40f7830cfd666c066154d4e4e4699e",
+    "reviewed_lead_input_sha256": "87300814125226b3b834891469a87e5cae0f82fe97fc38d6458e036cbbd8218f",
+    "scope": "Concrete q=1,n=3,beta=w intersection/conductors/control only; it does not review the later general-beta formula.",
+    "audit_path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/audit.md",
+    "audit_sha256": "0c56d83ead763f6867f120f25c6076f5dc15274f3178667415deeb87c9982cc7",
+    "calibration_script": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/calibrate.py",
+    "calibration_script_sha256": "22c689edf9337ef6e1c5e81865c701c2049a1fba751842146a491a2420bffc8a",
+    "calibration_log": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/calibrate.log",
+    "calibration_log_sha256": "03c9e89fde8f2f7e599439dff27d4cd1734c33d200ff484d43374bf78c1ccdc9",
+    "calibration_scope": "Exact bounded calibration through source total degree 8 and m=1,...,4; not used as an all-degree proof."
+  },
+  "literature": "No external lookup was needed. The reviewed BGV adapter is imported at its recorded scope; Mondal Theorem 4.1 was not invoked.",
+  "package_payload_files_excluding_freeze": [
+    {
+      "path": "result.md",
+      "sha256": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2",
+      "bytes": 13989
+    },
+    {
+      "path": "review-control/audit.md",
+      "sha256": "0c56d83ead763f6867f120f25c6076f5dc15274f3178667415deeb87c9982cc7",
+      "bytes": 5204
+    },
+    {
+      "path": "review-control/calibrate.log",
+      "sha256": "03c9e89fde8f2f7e599439dff27d4cd1734c33d200ff484d43374bf78c1ccdc9",
+      "bytes": 608
+    },
+    {
+      "path": "review-control/calibrate.py",
+      "sha256": "22c689edf9337ef6e1c5e81865c701c2049a1fba751842146a491a2420bffc8a",
+      "bytes": 4571
+    },
+    {
+      "path": "review-target-relative/freeze.json",
+      "sha256": "dc3e1539579e12f9a2e2f3f668467be88307e8a62d90495cae1d9c7094ebf200",
+      "bytes": 2394
+    },
+    {
+      "path": "review-target-relative/result.md",
+      "sha256": "58433d6b23bd569994a0c074e790e610f3a1a6fcac48f3a99c8aad823f18fabf",
+      "bytes": 7599
+    }
+  ],
+  "package_payload_manifest_sha256_excluding_freeze": "0a5b49ab4493c628eece3e9ffe8be39996c0eef26c00808dcf81a8bd0594bf58",
+  "package_worktree_patch_sha256_excluding_freeze": "52b11f486fc595226478f329f6b5e354ee74045275e2c1f0f222e27944f6763d",
+  "package_patch_base_commit": "c059980ccebd4c56385a883ba0ee5628e7b0a032",
+  "review_note": "Independent Luna control audit covers the concrete intersection/control. A second independent Luna check verifies the ordinary target-relative conductor claim and conditional actual-source mu>1 argument on q=1,n=3,beta=s. The general arbitrary-beta intersection and synthesis remain lead-derived.",
+  "target_relative_conductor_audit": {
+    "reviewer_model": "gpt-6-luna, max reasoning",
+    "review_base": "c059980ccebd4c56385a883ba0ee5628e7b0a032",
+    "reviewed_lead_input_sha256": "b3d78b41cce8cf810a75575cb3857fe32dc09d5bc08c8ed377090afbddb3e104",
+    "audit_path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-target-relative/result.md",
+    "audit_sha256": "58433d6b23bd569994a0c074e790e610f3a1a6fcac48f3a99c8aad823f18fabf",
+    "audit_patch_sha256": "306acc996d8cc75f1767b40f666efdd06a86eea340c846a5f102eed4e174c80d",
+    "audit_freeze_sha256": "dc3e1539579e12f9a2e2f3f668467be88307e8a62d90495cae1d9c7094ebf200",
+    "scope": "Exact target-relative ordinary-conductor field-degree calculation in q=1,n=3,beta=s control, plus conditional mu=1 argument for actual q=1 Keller charts; no nonstandard key-form theorem reviewed."
+  }
+}
