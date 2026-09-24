@@ -29,3 +29,7 @@ The reviewed q=1 exact-J key-form reduction now removes every divisible-degree
 case for the selected n=3, beta(s)=s chart by legal target shears. W16 remains
 open at its coprime nondividing residual; this result neither supplies chart
 admission nor transfers to q>1.
+
+For m=9, a fresh reviewed source-tree argument rules out the exact paired
+M0/M1 incidence rows on a single normalizer prime. The lane remains open for
+separate-prime assignments and alternative complete incidence ledgers.

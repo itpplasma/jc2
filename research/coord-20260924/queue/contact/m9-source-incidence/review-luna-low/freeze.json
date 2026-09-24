@@ -1,0 +1,22 @@
+{
+  "package": "ROW8C_M9_SOURCE_INCIDENCE",
+  "reviewer": "independent Luna low",
+  "verdict": "PASS WITH SCOPE",
+  "status": "INDEPENDENT-PASS-WITH-SCOPE",
+  "base_commit": "81d564b813eeea483bf0dd88f844d3b4380bdefe",
+  "candidate": "research/coord-20260924/queue/contact/m9-source-incidence/result.md",
+  "candidate_sha256": "a62f3278edfb682f7c6159f02293ab9f88ede70d7f88ee62b01cac5f4983d074",
+  "candidate_patch": "research/coord-20260924/queue/contact/m9-source-incidence/candidate.patch",
+  "candidate_patch_sha256": "96a8dfcb2269f13cc2b880e3344f3f2b0ffe97b5289fb63894a52055a4fe1252",
+  "review": "research/coord-20260924/queue/contact/m9-source-incidence/review-luna-low/review.md",
+  "review_sha256": "3beb9ee889646accba85b3a284bb13501e79817de7db1a854b8fc6dc6a03f807",
+  "historical_input": {
+    "path": "research/frontier-global-20260920/C/201-actual-keller-source-interface.md",
+    "snapshot_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+    "sha256": "1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be"
+  },
+  "all_listed_input_hashes_verified": true,
+  "scope": "The exact paired selected simple-root incidence profile cannot be carried by one actual normalizer prime B over Gamma3 under the frozen source-completion and source-prime correspondence hypotheses. No general m=9 exclusion; different B primes and alternative ledgers remain open.",
+  "first_bad_bridge": "Realizing the two selected rows on the same C_B requires C_B to meet both M0 and M1, impossible in the full boundary tree after excluding E by ord_E(P,Q)=(-2,-3).",
+  "promotion": "Reviewer does not edit PLAN.md or docs/proof-graph.yaml."
+}

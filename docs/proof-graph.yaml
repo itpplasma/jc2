@@ -140,9 +140,9 @@ nodes:
   sharpness: L3
   wall: unknown
   statement: Exploit the actual m=7 or m=9 split-cubic restriction, with every active component retained.
-  boundary: 'The actual multichart source has m=7 or m=9. For m=9 the pencil, named-prime order-three calculation, per-prime source-boundary Riemann-Hurwitz budget, and pointwise full-J residue identity are reviewed. Their full all-root equation ledger admits a curve-level profile, so actual component incidence is still missing. The earlier unequal-coefficient 5n bound is unavailable: at m=7 the generic contact bound is 2n, and at m=9 it is vacuous.'
-  next_test: For m=9, derive an actual-source restriction on the complete component-incidence table for every root and each B that rules out the reviewed equation-compatible profile. Keep m=7 as a separate source-incidence problem; do not reprove the pencil or infer all-root triplicity from M0,M1 alone.
-  evidence_refs: [ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY]
+  boundary: 'The actual multichart source has m=7 or m=9. For m=9 the pencil, named-prime order-three calculation, per-prime source-boundary Riemann-Hurwitz budget, pointwise full-J residue identity, and source-tree exclusion of the exact paired M0/M1 rows on one B are reviewed. The curve-level all-root ledger may still split those rows across different B primes or use another incidence table. The earlier unequal-coefficient 5n bound is unavailable: at m=7 the generic contact bound is 2n, and at m=9 it is vacuous.'
+  next_test: For m=9, classify complete source-incidence ledgers when the selected M0 and M1 rows lie on different B primes, retaining every root and boundary term. Keep m=7 as a separate source-incidence problem; do not reprove the pencil or infer all-root triplicity from M0,M1 alone.
+  evidence_refs: [ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO]
   output: research/coord-20260924/queue/contact
   files:
   - research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md
@@ -210,7 +210,7 @@ nodes:
   statement: Test whether the combined m=9 pointwise full-J identities, complete divisor-contact sums, and per-prime Riemann-Hurwitz budget force an all-root contradiction.
   result: 'They do not at the equation-ledger level: a degree-three curve profile satisfies every displayed pointwise identity, contact sum, and Riemann-Hurwitz equation, including the two simple-root incidences on M_i. The equations cancel their smooth-root degree terms and leave a profile using exactly the available ramification budget.'
   boundary: This is a curve-level assignment to the equations, not an actual Keller source or finite-normalizer divisor realization. It gives no all-root incidence theorem, m=9 exclusion, or JC2 result.
-  next_test: Derive the actual component-incidence table for every root and every actual B, including all boundary coefficients in rho, all pullback intersections in T, residual terms in beta, and the actual k_i; otherwise find a source-level restriction ruling out this profile.
+  next_test: The exact paired M0/M1 rows cannot lie on one actual B; determine whether a compatible ledger can split them across different B primes while satisfying the full source incidence and all remaining rho,T,beta,k terms.
   review: research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md
   evidence_refs: [ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_SOURCE_BOUNDARY_RH]
   files:
@@ -219,6 +219,20 @@ nodes:
   - research/coord-20260924/normalizer-residue-budget/all-root-incidence/freeze.json
   - research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md
   - research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review-freeze.json
+- id: ROW8C_M9_PAIRED_INCIDENCE_NO_GO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Exclude the reviewed degree-three m=9 equation profile's two selected simple-root incidences from lying on one actual normalizer prime B over Gamma3.
+  result: In the original source completion, M0 and M1 are created over distinct smooth points of E. Boundary point blowups preserve a tree, so E is the only possible common neighbor; its generic target-coordinate orders are (-2,-3), excluding it from the finite normalizer. The exact full-contact rows require the same C_B to meet M0 and M1, so that paired single-B profile is impossible.
+  boundary: This excludes only those two selected rows on one B under the reviewed split-chart and source-prime correspondence hypotheses. It permits different B primes and all alternative complete incidence ledgers; there is no m=9 or JC2 exclusion.
+  next_test: Classify the complete source-incidence table across all B primes, especially the case where the selected M0 and M1 rows lie on different B's, and retain every rho,T,beta,k term.
+  review: research/coord-20260924/queue/contact/m9-source-incidence/review-luna-low/review.md
+  evidence_refs: [ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY]
+  files:
+  - research/coord-20260924/queue/contact/m9-source-incidence/result.md
+  - research/coord-20260924/queue/contact/m9-source-incidence/candidate.patch
+  - research/coord-20260924/queue/contact/m9-source-incidence/freeze.json
+  - research/coord-20260924/queue/contact/m9-source-incidence/review-luna-low/review.md
+  - research/coord-20260924/queue/contact/m9-source-incidence/review-luna-low/freeze.json
 - id: G14_ADMISSION
   status: OPEN
   sharpness: L2

@@ -1,0 +1,68 @@
+{
+  "package": "ROW8C_M9_SOURCE_INCIDENCE",
+  "subclaim": "The actual source boundary graph forbids one Gamma3 normalizer prime from carrying both selected M0 and M1 incidences in the reviewed degree-three m=9 ledger profile.",
+  "base_commit": "81d564b813eeea483bf0dd88f844d3b4380bdefe",
+  "candidate": "research/coord-20260924/queue/contact/m9-source-incidence/result.md",
+  "candidate_sha256": "a62f3278edfb682f7c6159f02293ab9f88ede70d7f88ee62b01cac5f4983d074",
+  "candidate_patch": "research/coord-20260924/queue/contact/m9-source-incidence/candidate.patch",
+  "candidate_patch_sha256": "96a8dfcb2269f13cc2b880e3344f3f2b0ffe97b5289fb63894a52055a4fe1252",
+  "status": "AUTHOR-PROOF; fresh independent review requested; not promoted",
+  "result_class": "NARROWED; excludes the exact paired M0/M1 incidence on one actual B; no m=9 exclusion",
+  "review_scope": "Audit the point-blowup dual-graph argument from the same source completion, the pole orders on E, and the transfer from the two selected rows of the frozen curve profile to intersections of one strict transform C_B with both named primes.",
+  "inputs": [
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md",
+      "sha256": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2",
+      "use": "Actual common source chart, the same E, actual M0/M1 centers, and the exact P,Q pole expansions."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md",
+      "sha256": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94",
+      "use": "Independent scoped audit of the actual-prime and coefficient restrictions."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/freeze.json",
+      "sha256": "328bd683c114291a359172b216f6dd183911688bba47d3128fefe11c868a55b8",
+      "use": "Original frozen source and review provenance."
+    },
+    {
+      "path": "research/frontier-global-20260920/C/201-actual-keller-source-interface.md",
+      "snapshot_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be",
+      "use": "Same-source smooth completion by point blowups at infinity; tree-preserving boundary updates."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+      "use": "Each actual finite-normalizer prime over Gamma3 has a unique rational source-boundary strict transform."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+      "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097",
+      "use": "Independent audit of the same-source completion and normalizer-prime correspondence."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/freeze.json",
+      "sha256": "e5d6002132e417140be9eadbce65797839cc21e33462d77872b40eac837cb3cd",
+      "use": "Frozen source-boundary proof provenance."
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md",
+      "sha256": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1",
+      "use": "Complete pointwise, contact, RH ledger and the two selected rows of the degree-three m=9 curve profile."
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md",
+      "sha256": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1",
+      "use": "Independent audit confirming the profile satisfies every displayed curve-level equation and is not an actual-source realization."
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/freeze.json",
+      "sha256": "e52892cb9b7d168798250638fc890a9ebc3d57bc194146fae1a86e9145f1224f",
+      "use": "Frozen profile and dependency provenance."
+    }
+  ],
+  "first_gap": "Bound or classify the full actual incidence ledger over every B, including cases where M0 and M1 meet different B primes and all remaining rho,T,beta,k terms.",
+  "next_test": "Resolve one actual source completion's boundary graph paths from M0 and M1, then determine which actual Gamma3 primes meet each and compute their complete rootwise rho,T,beta,k ledgers without pooling across primes.",
+  "independent_reviewer": "pending; no reviewer agent was available because the agent thread limit was reached"
+}
