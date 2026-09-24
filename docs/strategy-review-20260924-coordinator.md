@@ -107,6 +107,10 @@ review at odd `s>=2∑a_i+9`, including smooth contacts. Focus next
 quartic work on lowering that degree bound for specific nonordinary
 profiles, on nonsimple projection critical points, or on multiple
 active components. A universal source admission is still unproved.
+The reviewed `2A4+A2` low-degree packet now closes its six odd degrees
+`7` through `17`; the high-degree theorem covers `s>=19`. Do not
+rescan this profile. A next quartic attack must remove a different
+profile/degree gap or a genuine source hypothesis.
 
 The reviewed census-free multi-prime cusp budget now supersedes the
 mixed-index item-2 cases `[3,2]` and `[4,2]` at every degree on the

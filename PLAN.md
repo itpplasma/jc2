@@ -173,6 +173,15 @@ simple-critical `A4+2A2` carrier for every odd `s>=7`, including
 inactive decorations. The review states the five-degree scope
 explicitly; no arbitrary quartic source admission follows.
 
+The distinct `2A4+A2` low-degree carrier is also now independently
+reviewed at `s=7,9,11,13,15,17`. Exact rational anchors have
+`4,7,10,13,16,19` nodes and a connected exact-cusp coefficient locus;
+one marked four-meridian frame and the original smooth-contact quotient
+exclude each admitted source. The reviewed high-degree theorem starts
+at `s=19`, so every odd `s>=7` is covered for this profile. General
+quartic admission, other profiles, nonsimple critical points and
+multiple-active supports remain open.
+
 ## Work backward from the target
 
 For the original Keller pair, prove `C[P,Q]=C[x,y]`: recover both source

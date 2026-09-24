@@ -31,6 +31,8 @@ The high-degree quartic source theorem has now been reviewed for any three isola
 
 For the `A4+2A2` profile, a separate reviewed low-degree theorem supplies exact anchors and the same original-source contact quotient for `s=7,9,11,13,15`. Thus every odd `s>=7` is excluded at that sole-active, simple-critical, smooth-contact carrier. Other cusp profiles at lower degree and arbitrary quartic admission remain open.
 
+For the distinct `2A4+A2` profile, six reviewed exact anchors and the source quotient exclude `s=7,9,11,13,15,17`. Composed with the reviewed `s>=19` theorem, this excludes every odd `s>=7` at the same sole-active simple-critical smooth-contact contract. Other profiles and arbitrary source admission remain open.
+
 A reviewed marked-transport extension removes mutual transversality from the same-type coprime `R_k` source reduction when contacts have two smooth branches, no triple point, and distinct weighted ends. Only one component may be active in the actual source action. This is a reduction, not a union exclusion or a product theorem for the original complement.
 
 Composed with the reviewed sole-active trigonal theorem, that reduction now excludes complete same-type coprime `(3,s)` unions with distinct weighted ends, two isolated `A_even` cusps per component and arbitrary smooth mutual contacts away from intrinsic singularities/triples. The original saturated source and all index-one omissions are retained. Mixed/coincident types and broader reducible supports remain open.

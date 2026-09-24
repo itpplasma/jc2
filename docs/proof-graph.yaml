@@ -23653,6 +23653,35 @@ nodes:
   - research/coord-20260924/row8c-actual-adapter/freeze.json
   - research/coord-20260924/row8c-actual-adapter/review-luna-low/review.md
 
+- id: C_20260924_R7_QUARTIC_LOW_DEGREE_TWO_A4_A2_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/quartic-other-low-degree/review-luna-low/review.md
+  lane: R7-COVERING
+  depends_on:
+  - C_20260924_R7_QUARTIC_ARBITRARY_EVEN_CUSP_TRIPLE_EXCLUSION
+  - C_20260924_R7_QUARTIC_ALL_ODD_SMOOTH_CONTACT_SOURCE_EXCLUSION
+  statement: >-
+    Exclude the sole-active simple-critical quartic 2A4+A2 source
+    carrier with only smooth two-branch other finite contacts at
+    s=7,9,11,13,15,17, allowing inactive decorations.
+  result: >-
+    Exact rational nodal anchors have 4,7,10,13,16,19 nodes. The
+    exact-cusp coefficient space is irreducible and transports one
+    marked four-meridian frame. The original source action factors
+    through a nodal contact quotient and contradicts the positive
+    saturated defect. Together with the reviewed s>=19 theorem this
+    covers every odd s>=7 at this carrier.
+  boundary: >-
+    No arbitrary quartic admission, nonsimple critical points,
+    multiple-active supports, row 8c or JC2 conclusion follows.
+  files:
+  - research/coord-20260924/quartic-other-low-degree/proof.md
+  - research/coord-20260924/quartic-other-low-degree/check.py
+  - research/coord-20260924/quartic-other-low-degree/check.json
+  - research/coord-20260924/quartic-other-low-degree/candidate.patch
+  - research/coord-20260924/quartic-other-low-degree/freeze.json
+  - research/coord-20260924/quartic-other-low-degree/review-luna-low/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
