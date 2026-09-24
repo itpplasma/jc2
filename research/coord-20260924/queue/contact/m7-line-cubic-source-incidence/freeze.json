@@ -1,0 +1,27 @@
+{
+  "task": "m7-line-cubic-source-incidence",
+  "date": "2026-09-24",
+  "base_commit": "3450a34d4f6a132eb9520a61b72d3ab3b33fd60b",
+  "status": "AUTHOR-PROOF",
+  "disposition": "NARROWED",
+  "candidate": {
+    "path": "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/result.md",
+    "sha256": "ac239d75d62931a13a5415f6f39247cb1420dfe18d57e1dfb1acdd9a71b4625a",
+    "patch_path": "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/candidate.patch",
+    "patch_sha256": "c1cb8f367da4410ad921e692fd5d7b54ca378a9797826a9af6ec395de41df519"
+  },
+  "inputs": {
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/freeze.json": "d3b5e4ef388e09eb8c9051452e9c45708917b8ee88bf0fcddd4cfcf09c6c23bc",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-freeze.json": "e8b1971dbd6a85084c64b334e5b33e8cf024e25a097aadffdfc85e9340f1a80a",
+    "research/coord-20260924/row8c-global-active-support/freeze.json": "ff72b4feb41b35ccd084beb67d2caa0e7bcc8d7ac61b0fee3031b3796f318f91",
+    "research/coord-20260924/row8c-global-active-support/proof.md": "bcb9030b1224b74fe15eba36dddd088c57130e551f1dfe08b4ff390ef1c3d152",
+    "research/coord-20260924/row8c-global-active-support/review-luna-low/review.md": "4f71c5efa9e8efe53e2d8a8b914f57585e0486cd95b5005907eedf8b58e20134",
+    "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/autonomous-20260923/row8c-index-placement-max/application.md": "97b0d5a1cd44ed1f49b8e9a5e5b3269c9516c217fa0a4458851af82f388e67fe",
+    "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/autonomous-20260923/row8c-index-placement-max/proof.md": "6ff59b33f4e5d55d2f11903a922d7e0d495b11e8ec6a66d628937beed787ff88",
+    "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md": "c205c13595965f79f01a1900b01d6bf2b8996348b98ad07d503527137a94d13d"
+  },
+  "review": null,
+  "review_note": "No independent review of this result has been run; the disposition is author-level and does not promote proof-graph status."
+}

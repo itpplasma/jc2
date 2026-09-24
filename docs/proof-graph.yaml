@@ -656,8 +656,9 @@ nodes:
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Derive the m=7 same-source marked-cubic difference, complete finite-normalizer pullback ledger, and positive-xy capacity bound in the exact reviewed carrier.
   result: The actual source equations give g1-g0=c(X-x*) and deg((g1-g0)∘ν3)=2n. For every actual B→Γ3, the complete cubic pullback has degree δ_B d_i=3I_iB+T_iB with all other source, missing, and exceptional components in T_iB≥0. The same original source yields C(P)≥4+2nΣ_{B→Γ3,a_B>0}a_Bδ_B.
-  boundary: These identities are conditional on the exact split-chart m=7 carrier and same-output active-projection hypotheses. The target-curve control shows the P=x* line divisor need not meet either cubic zero divisor; no bound on d_i or T_iB, actual-source obstruction, m=9 result, or JC2 conclusion follows.
-  next_test: On every actual B→Γ3, relate the P=x* zero divisor to both complete cubic pullbacks or bound T_iB using original-source incidence, retaining all primes and signs a_B.
+  boundary: These identities are conditional on the exact split-chart m=7 carrier and same-output active-projection hypotheses. The target-curve and reviewed source-fibre controls show that fibre-only data do not assign P=x* line points to the cubic zero divisors. No bound on d_i or T_iB, actual-source obstruction, m=9 result, or JC2 conclusion follows.
+  next_test: On every actual B→Γ3, identify each P=x* line point with its completed source-fibre point and list all cubic components through it, then control cubic zeros with P≠x*. Retain all vertical missing and exceptional components and all signs a_B; do not infer a bound on T_iB from the fibre ledger alone.
+  evidence_refs: [ROW8C_M7_SOURCE_FIBRE_LEDGER]
   review: research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md
   files:
   - research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md
@@ -665,6 +666,19 @@ nodes:
   - research/coord-20260924/queue/normalizer-divisors/m7-source-bound/freeze.json
   - research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md
   - research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-freeze.json
+- id: ROW8C_M7_SOURCE_FIBRE_LEDGER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Derive the complete one-variable source-fibre divisor and Riemann-Hurwitz ledger for the common m=7 cubic zero divisor, and test whether it supplies the missing incidence to each actual B-line divisor.
+  result: For the actual smooth affine fibre P=x*, Q is noncritical on every component and the common cubic restriction is R(Q), including the double-root case. Its projective completion has exact zero-divisor and ramification identities. Restricting the complete total transform to each actual B retains fibre components, vertical missing primes, and exceptional components. These fibre facts do not assign every B-line point to a cubic zero or bound T_iB; the exact one-dimensional control shows the fibre-only implication is false.
+  boundary: Conditional on the exact m=7 carrier and its actual polynomial Keller pair. This is a scoped no-go for fibre-only incidence, not a counterexample to a stronger theorem using the full source, and gives no JC2 conclusion.
+  next_test: Prove a full-source pointwise incidence theorem connecting each B-line point to the completed P=x* fibre and all cubic components, and separately control cubic zeros with P≠x*; retain every vertical and exceptional term.
+  review: research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/review-luna-max/review.md
+  evidence_refs: [ROW8C_M7_SOURCE_NORMALIZER_BUDGET]
+  files:
+  - research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/result.md
+  - research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/candidate.patch
+  - research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/freeze.json
+  - research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/review-luna-max/review.md
 - id: VALUATIVE_DYNAMICS
   status: OPEN
   sharpness: L2

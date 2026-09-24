@@ -49,9 +49,10 @@ slots; if realized by two actual primes it requires mu>=6. Actual prime
 realization and all-source incidence remain open.
 
 The exact m=7 carrier now has a reviewed line-divisor identity, complete
-finite-normalizer pullback ledger, and positive-xy capacity lower bound. Its
-remaining gap is the original-source incidence controlling the residual
-terms in both cubic pullbacks.
+finite-normalizer pullback ledger, positive-xy capacity lower bound, and
+source-fibre divisor ledger. Fibre-only data do not assign the line points to
+cubic zeros or bound the residual terms in either pullback; the remaining gap
+is a full-source incidence theorem.
 
 The UFC vertical-specialization packet is conditional: its componentwise
 canonical equations and branchwise RH identity pass, but the weighted sum
