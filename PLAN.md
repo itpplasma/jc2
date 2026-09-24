@@ -38,6 +38,11 @@ The reviewed degree-eleven Q4 orbit passes that finite-singularity and
 scalar-count screen (two cusps, eight nodes, one tacnode). It is the next
 test carrier, conditional on producing its actual primes and a valid
 nonprimitive multi-prime cap map.
+Its local degree-nine permutation tests also pass: a reviewed witness
+satisfies the cusp, node and tacnode relations, but has no global transitive
+action. The next Q4 checkpoint is an exact connector-conjugated complement
+presentation, beginning with the tacnode braid; a timed exact stage-1 run
+has not yet produced those braids.
 The [strategy](docs/strategy-review-20260924-coordinator.md) records
 failure filters and falsifiers. Distinct author and review jobs may run
 concurrently; no one checkpoint is mandatory for every route.

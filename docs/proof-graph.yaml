@@ -22977,6 +22977,28 @@ nodes:
   - research/coord-20260922/bp1-r6-q4-source-filter/extract_orbit.sage
   - research/coord-20260922/bp1-r6-q4-source-filter/review-luna-max/review.md
 
+- id: C_20260924_R6_Q4_LOCAL_COVER_COMPATIBILITY_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260922/bp1-r6-q4-marked-cover/review-luna-max/review.md
+  lane: R6-I2-COVER-CONTROL
+  depends_on:
+  - C_20260924_R6_Q4_SOURCE_COUNT_SURVIVOR
+  statement: >-
+    The degree-nine Q4 local cusp, node, and tacnode monodromy
+    conditions have a compatible permutation witness.
+  result: >-
+    An exact S9 witness has meridian type 2^2 1^5, cusp B3 orbits
+    3+3+1+1+1, and node/tacnode orbits 2+2+2+2+1. The node pair
+    commutes and satisfies the tacnode sigma^4 relation.
+  boundary: >-
+    The displayed subgroup is nontransitive. Actual connector-conjugated
+    complement relators, a global transitive action, actual source primes,
+    and a marked filling are absent. This does not exclude Q4 or R6.
+  files:
+  - research/coord-20260922/bp1-r6-q4-marked-cover/result.md
+  - research/coord-20260922/bp1-r6-q4-marked-cover/tacnode_common_frame.py
+  - research/coord-20260922/bp1-r6-q4-marked-cover/review-luna-max/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

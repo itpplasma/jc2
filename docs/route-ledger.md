@@ -8151,3 +8151,14 @@ equivalence proof for its route. Such proofs are recorded here and save later wo
   global cover remain unproved
   ([proof](../research/coord-20260922/bp1-r7-1806-integral-link/proof.md),
   [review](../research/coord-20260922/bp1-r7-1806-integral-link/review-luna-max/review.md)).
+
+- **Q4 local branch relations do not exclude its degree-nine cover.**
+  A fresh Luna review reconstructs one exact common-label witness satisfying
+  the cusp braid, disjoint node supports, and tacnode fourth-braid relation,
+  with the required local orbit partitions. The displayed subgroup fixes a
+  sheet and is not a global cover. The attempted exact stage-1 complement
+  calculation timed out before any connector braid was produced. Thus an
+  actual connector-conjugated full-complement presentation is the next input;
+  local branch tests cannot be promoted to a Q4 or R6 exclusion
+  ([packet](../research/coord-20260922/bp1-r6-q4-marked-cover/result.md),
+  [review](../research/coord-20260922/bp1-r6-q4-marked-cover/review-luna-max/review.md)).

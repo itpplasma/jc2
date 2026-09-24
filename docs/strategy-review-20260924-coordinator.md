@@ -61,6 +61,9 @@ two cusps, eight nodes, one tacnode and a consistent two-prime ledger.
 It is the concrete next R6 test. Do not promote scalar compatibility to
 an actual Keller source; establish prime markings, a complete cover,
 and the nonprimitive multi-prime cap adapter before any filling claim.
+The reviewed Q4 local S9 witness passes cusp, node and tacnode tests, so
+the next covering calculation needs the actual connector-conjugated
+Zariski–van Kampen relators; local branch permutations alone cannot decide it.
 
 Subtract reviewed coverage before assigning the covering task:
 `C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION` already excludes every
