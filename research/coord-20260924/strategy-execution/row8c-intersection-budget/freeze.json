@@ -1,0 +1,26 @@
+{
+  "task": "row8c-intersection-budget",
+  "date": "2026-09-24",
+  "base_commit": "e6fb098a5fe70c4ef5fcb75f86e20593569e0a4b",
+  "branch": "main",
+  "candidate": {
+    "path": "research/coord-20260924/strategy-execution/row8c-intersection-budget/result.md",
+    "sha256": "32a57d8e69e2dbb60f8a9f7f18ed26911e65fee8f2c7a1cc0a51bfe18e7205d0",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  "review": {
+    "path": "research/coord-20260924/strategy-execution/row8c-intersection-budget/review-luna/review.md",
+    "sha256": "a8893a7c58969df4852a6c88ad44853c1ad416a5ebdb5fbced13da2e952ef116",
+    "verdict": "PASS WITH SCOPE"
+  },
+  "inputs": {
+    "reviewed_contact_result": "73759b9fce18d08fe8323535364bd4360ba3afc312473b03803626825785e364",
+    "reviewed_contact_review": "0cd88995106692784482d23efaad7dba5d1efd8684bbda6bc20a1b64b9fe6af7",
+    "split_first_free_application": "97b0d5a1cd44ed1f49b8e9a5e5b3269c9516c217fa0a4458851af82f388e67fe",
+    "distinct_third_active_application": "b73bff236fad6c62a93b28368d78ee54ba7eb2a7c21c1582d0e7aed609e7a87e",
+    "complete_active_support_source": "bcb9030b1224b74fe15eba36dddd088c57130e551f1dfe08b4ff390ef1c3d152",
+    "joint_newton_link_adapter_audit": "952e8e08d1a98f90d9ec0c7f0ef984d7d0aeae786e24f44eda5d8bf6ff0342ac",
+    "closest_full_link_control": "d5a9a0cdf1a32e02333fb95c85d9192bab5c1f2e6ba1b4a67e127ea87e032477",
+    "chau_2004_pdf": "68b968f0fd7e69946a10e1dfb5033e56a89e38f9e6eaba9861de0ef7fe9150af"
+  }
+}

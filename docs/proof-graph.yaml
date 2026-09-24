@@ -24479,6 +24479,33 @@ nodes:
   - research/coord-20260924/strategy-execution/row8c-third-component-geometry/freeze.json
   - research/coord-20260924/strategy-execution/row8c-third-component-geometry/candidate.patch
 
+- id: C_20260924_ROW8C_INTERSECTION_BUDGET_ROUTE_AUDIT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/strategy-execution/row8c-intersection-budget/review-luna/review.md
+  lane: ROW8C-SAME-SOURCE
+  depends_on:
+  - C_20260924_ROW8C_THIRD_COMPONENT_JOINT_CONTACT
+  statement: >-
+    Test whether affine pullback/fibre counts, the complete all-prime
+    normalizer capacity ledger, or the reviewed G17 joint Newton/source-link
+    result supplies a source-side upper bound for the finite intersection
+    divisor of an actual third row-8c component with either split cubic.
+  result: >-
+    None of these three consumers at their cited scopes supplies the required
+    divisor correspondence from the original affine source or prime ledger
+    to the normalization of the nonproper-value component Gamma_3. The
+    contact lower bound and its 9n section budget are compatible; the
+    equal-coefficient m=9 endpoint is not excluded.
+  boundary: >-
+    This retires only the three proposed consumers without new source data.
+    It does not prove that every source-intersection theorem fails, realize
+    or exclude the m=9 endpoint in a Keller source, exclude the third
+    component, or resolve row 8c/JC2.
+  files:
+  - research/coord-20260924/strategy-execution/row8c-intersection-budget/result.md
+  - research/coord-20260924/strategy-execution/row8c-intersection-budget/review-luna/review.md
+  - research/coord-20260924/strategy-execution/row8c-intersection-budget/freeze.json
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

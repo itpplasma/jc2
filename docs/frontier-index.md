@@ -46,8 +46,12 @@ link data, normal generation, a two-component sub-complement, finite jets or
 scalar Euler counts.
 For a distinct-image third component, the reviewed joint-contact theorem
 forces at least `5n` affine intersections with one split cubic when the
-subleading coefficients differ; the equal-coefficient stratum remains weak
-and there is no source-derived upper intersection bound yet.
+subleading coefficients differ. A fresh reviewed route audit tested affine
+pullback/fibre counts, the all-prime boundary ledger, and G17's joint
+Newton/source-link theorem; none supplies a divisor correspondence to the
+finite intersection divisor on `Γ3`. The equal-coefficient `m=9` endpoint
+also remains untreated. A new source theorem is needed before an upper-bound
+consumer can be retried.
 
 The alternative UFC route has reviewed G08 signed divisor identities and a
 reviewed G09 criterion: generic direction reduces the target-polar sign to

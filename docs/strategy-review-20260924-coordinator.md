@@ -61,10 +61,12 @@ each transported cluster. G18 shows that taking every active generic
 source-derived matched family or a different consumer is needed. The next
 useful polynomial result must constrain all components simultaneously under
 Chau's common degree ray and leading data. The reviewed third-component
-calculation now gives a joint contact equation in the unequal-coefficient
-case, but no global source bound on those affine intersections; the equal-
-coefficient branch also survives. A two-cubic complement or normal-generation
-argument is insufficient.
+calculation gives a joint contact equation, but a separate reviewed audit
+found that affine pullback/fibre counts, the current all-prime capacity ledger,
+and G17 do not connect those contacts to an original-source divisor. The
+equal-coefficient `m=9` case also survives. Require a new same-source divisor
+correspondence before trying another upper-bound consumer; a two-cubic
+complement or normal-generation argument is insufficient.
 
 The reviewed row-8c capacity and polar results are conditional on whole-source
 support data. Raw width can grow under source shears that preserve the Jacobian

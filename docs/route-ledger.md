@@ -107,6 +107,26 @@ literal split carrier, establish a Q54/full-link identification, use G16's
 four-orbit assertion, or close general row 8c/JC2. Do not mistake identity
 action of vertical lassos for their absence from the full complement.
 
+## Current row-8c intersection consumers lack a source divisor bridge, 24 September 2026
+
+The [reviewed route audit](../research/coord-20260924/strategy-execution/row8c-intersection-budget/result.md)
+tested three proposed ways to turn the third-component contact lower bound
+into a source-side upper bound: count zeros of `g_i(P,Q)` on the affine plane,
+use complete-fibre counts, or add the all-prime normalizer capacity ledger / G17
+joint Newton-source-link condition. None of the cited results identifies a
+source divisor mapping to the normalization of `Γ3`, relates its pullback
+divisor to `Γ3∩Γ_i`, or records the needed intersection multiplicities. The
+first missing bridge is therefore an actual-source divisor correspondence,
+not another scalar capacity estimate. The curve control confirms that the
+`5n` lower bound is sharp for the listed curve data; it is not a Keller source.
+
+Retired at this scope: derive the missing upper bound from those three
+consumers with their current inputs. Reopen only with a new source theorem
+providing the divisor map or other information absent from the audit. The
+equal-coefficient `m=9` case remains open, as do the third-component carrier,
+row 8c, and JC2. This does not prove that every possible source-side
+intersection argument fails.
+
 ## DC2 and HC4 parked as routes to JC2, 22 September 2026
 
 The [assessment](lifts-cannot-escape-jc2-20260922.md) records the evidence
