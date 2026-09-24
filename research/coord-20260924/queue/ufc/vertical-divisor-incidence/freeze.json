@@ -1,0 +1,116 @@
+{
+  "packet": "UFC_SIGN vertical divisor incidence",
+  "date": "2026-09-24",
+  "base_commit": "608cbe36ec7d0fa6b5958ff065f3b2368058a3eb",
+  "source_ref": "608cbe36ec7d0fa6b5958ff065f3b2368058a3eb",
+  "proof_context_query": "python3 scripts/proof_context.py --node UFC_SIGN --deps 1 --list-files",
+  "owned_output": "research/coord-20260924/queue/ufc/vertical-divisor-incidence/",
+  "inputs": [
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "a2d335202b97e1010a2e91ee60b6c5ab97e284f1282a0c0659b533940cc29396"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "docs/agent/repo-safety.md",
+      "sha256": "72c2edd49416b76f4e9ac477b2a8d3c17596ff11ed6be208abea59fe9b4e4d3e"
+    },
+    {
+      "path": "docs/agent/review-and-evidence.md",
+      "sha256": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3"
+    },
+    {
+      "path": "docs/agent/queue-lifecycle.md",
+      "sha256": "8532bcd31eb7908cfcb87ef3fcc57677a410c56c11b0657d444de516dc2dc911"
+    },
+    {
+      "path": "research/coord-20260924/queue/ufc/global-residual-bound/result.md",
+      "sha256": "cc786eb84af376a11ab2c6b56f50f3fd375d6730e03f4ab92ba95f0318f0eb76"
+    },
+    {
+      "path": "research/coord-20260924/queue/ufc/global-residual-bound/freeze.json",
+      "sha256": "523187cfd5e81283ad1c2662c8c4635690716513b5ed2de3d933a23f2f22a266"
+    },
+    {
+      "path": "research/coord-20260924/queue/ufc/global-residual-bound/review-luna-max/review.md",
+      "sha256": "0c97813a24f020c9d7debfa97e4a92545021e25dd2da1aa027d9a68b5548da33"
+    },
+    {
+      "path": "research/coord-20260924/queue/ufc/vertical-specialization/result.md",
+      "sha256": "8ee76d94cd2cf7afbad7011c44bd522c7b65f7a552226f7d1c77823a709d5a19"
+    },
+    {
+      "path": "research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/review.md",
+      "sha256": "f79d06a32d0f5d0d6347006d033fafd7efaf5797c529b9f1889381b7ef6a1afd"
+    },
+    {
+      "path": "research/coord-20260924/queue/ufc/vertical-left-kernel/result.md",
+      "sha256": "9129b3b926162f4e42e4bc62818e3490251bff37dbb943b3d0b7f30485dadd82"
+    },
+    {
+      "path": "research/coord-20260924/queue/ufc/vertical-left-kernel/review-luna-high/review.md",
+      "sha256": "f60cce2f77eee588b0bc18c745a56f05c12cb9dfdf82c1c35d911978c2e67176"
+    },
+    {
+      "path": "research/coord-20260924/queue/ufc/source-contact-ramification/result.md",
+      "sha256": "23f4af889cd6c5c2278fcbb9054b719bff9d747755f4b0e38341e80f4924b35d"
+    },
+    {
+      "path": "research/coord-20260924/queue/ufc/source-contact-ramification/review-luna-low/review.md",
+      "sha256": "c1466b6ae75f875c0178cb0bafdf55fd6def5624e93673afcd8574d19521d74e"
+    },
+    {
+      "path": "research/coord-20260924/queue/ufc/finite-ramification-adapter/result.md",
+      "sha256": "e80158fd63a140ceaa4c0034f87e74dfa2abca8621a639579682d7d7b5e70eba"
+    },
+    {
+      "path": "research/coord-20260924/queue/ufc/finite-ramification-adapter/review-luna-max/review.md",
+      "sha256": "d3355e1465011eb74579ff96aec8ab192ff2d6fec8b8bae5a0805e35dcc9d98e"
+    },
+    {
+      "path": "research/coord-20260924/queue/ufc/strong-dicritical-budget/result.md",
+      "sha256": "2f07863c728d3a4bd0cb81750441caf45ad348435fa7d96456d4fce69766e4b0"
+    },
+    {
+      "path": "research/coord-20260924/queue/ufc/strong-dicritical-budget/review-luna-max/review.md",
+      "sha256": "164f7a299546004a0d1c56c0471f8d584d44cb55ad970ff1c76f22fd58a9d9a3"
+    }
+  ],
+  "result": {
+    "path": "research/coord-20260924/queue/ufc/vertical-divisor-incidence/result.md",
+    "lines": 250,
+    "sha256": "525e82932107909467ee89b3967312dbf5668aa83a3f357b1a0e72674c1e8b37"
+  },
+  "candidate_patch": {
+    "path": "research/coord-20260924/queue/ufc/vertical-divisor-incidence/candidate.patch",
+    "sha256": "af13f67e1b498f88060e2ffae12d2272ace59eba4c7bee1e1c8c1b11e96802fe",
+    "contents": [
+      "result.md"
+    ],
+    "freeze_excluded_to_avoid_self_reference": true
+  },
+  "claim_status": "corrected local theorem with scope; UFC_SIGN remains OPEN",
+  "review_status": "PASS WITH SCOPE for corrected result hash 525e82932107909467ee89b3967312dbf5668aa83a3f357b1a0e72674c1e8b37",
+  "authority_files_edited": false,
+  "commit_or_push": false,
+  "provenance_notes": [
+    "The shared HEAD at task start matched base_commit. Existing untracked work was preserved.",
+    "The identity-pair blowup control is an actual polynomial Keller source. It has no finite-valued horizontal D0; it controls only the point-centred vertical identities and their model dependence.",
+    "No actual-source bound or positive-order D0 example is claimed.",
+    "The initial draft incorrectly subtracted ord_V(dP) from the canonical-line coefficient; the independent audit found an exact m=2 point-control. The corrected result uses c_V=ord_V(dP wedge dQ), distinguishes the base-line frame from its image as a 1-form, and records the upstream adapter discrepancy without editing it."
+  ],
+  "review": {
+    "path": "research/coord-20260924/queue/ufc/vertical-divisor-incidence/review-independent.md",
+    "sha256": "3db6eb89e559556da2666608401a04686ff19cde3e0f1dc07010181009f7d307",
+    "verdict": "PASS WITH SCOPE",
+    "reviewed_result_sha256": "525e82932107909467ee89b3967312dbf5668aa83a3f357b1a0e72674c1e8b37",
+    "reviewed_candidate_patch_sha256": "af13f67e1b498f88060e2ffae12d2272ace59eba4c7bee1e1c8c1b11e96802fe"
+  }
+}
