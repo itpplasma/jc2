@@ -1,0 +1,35 @@
+{
+  "polynomial_automorphism_calibrations": [
+    {
+      "d": 2,
+      "mu": 1,
+      "R_P": 3,
+      "R_Q": 1,
+      "polar_surplus_P": 2
+    },
+    {
+      "d": 3,
+      "mu": 1,
+      "R_P": 4,
+      "R_Q": 1,
+      "polar_surplus_P": 3
+    },
+    {
+      "d": 7,
+      "mu": 1,
+      "R_P": 8,
+      "R_Q": 1,
+      "polar_surplus_P": 7
+    }
+  ],
+  "old_ledger": {
+    "mu_min": 12,
+    "R_P": 9,
+    "required_W_P": 14,
+    "stated_W_P": 11
+  },
+  "split_width_floors": {
+    "any_ramified_negative": 12,
+    "index_three_negative": 13
+  }
+}

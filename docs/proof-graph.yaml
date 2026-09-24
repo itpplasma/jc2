@@ -24006,6 +24006,38 @@ nodes:
   - research/coord-20260924/r4-last-two-passports/freeze.json
   - research/coord-20260924/r4-last-two-passports/review-luna-low.md
 
+- id: C_20260924_ROW8C_ORIGINAL_POLAR_FLOOR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/row8c-global-polar/review-luna-low.md
+  lane: ROW8C-SAME-SOURCE
+  depends_on:
+  - C_20260924_ROW8C_FINITE_LEVEL_SIGNED_XY_LEDGER
+  - C_20260922_KELLER_GENUS_DROP_BUDGET
+  statement: >-
+    Use both whole-plane polynomial outputs and full Jacobian to bound
+    the signed ledger's output-polar totals on the original source.
+  result: >-
+    Every P-horizontal Q-polar component has -v_C(xy)>=-v_C(Q), and
+    total Q-pole degree on generic P fibres is mu. Thus R_P>=mu and
+    R_Q>=mu, with exact nonnegative surplus formulas. The reviewed
+    e-only original-source Euler budget gives
+    W(P)>=1+sum_i e_i+sum_(a_i<0)(-a_i)f_i n_P(W_i).
+    For the literal split two index-three primes, complete active
+    projection, whole-polynomial W(P)<=11 and C(P)>4, no ramified
+    negative-xy missing prime can occur.
+  boundary: >-
+    The whole-polynomial width/capacity assumptions are not known for
+    an arbitrary row-8c completion. The prior integer ledger is
+    incompatible with the polar floor but was only an arithmetic
+    control for weaker identities. No general negative-sector,
+    Q54, row-8c or JC2 closure follows.
+  files:
+  - research/coord-20260924/row8c-global-polar/proof.md
+  - research/coord-20260924/row8c-global-polar/check.py
+  - research/coord-20260924/row8c-global-polar/check-results.json
+  - research/coord-20260924/row8c-global-polar/freeze.json
+  - research/coord-20260924/row8c-global-polar/review-luna-low.md
+
 - id: C_20260924_R4_TWO_CHAIN_PASSPORT_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/coord-20260924/r4-node-only-mate/review-luna-low/review.md

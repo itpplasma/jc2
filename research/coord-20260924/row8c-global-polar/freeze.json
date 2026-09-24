@@ -1,0 +1,17 @@
+{
+  "base": "c06ec320ddceb6a1fda3d56d0889cf1467cd7fab",
+  "patch_sha256": "5940393edf33647edd11911296031ac9b7f0ffcaa1fbcc019f1a0c732f308a43",
+  "files": {
+    "research/coord-20260924/row8c-global-polar/proof.md": "2ee548021d714f326f828a88a391e680373a3b9dcdb0478cc8604ed984ca02d2",
+    "research/coord-20260924/row8c-global-polar/check.py": "75783a08abd3cb3ef9b6105eb6269bdd951354a4131feda69d5d4030a8711ac7",
+    "research/coord-20260924/row8c-global-polar/check-results.json": "95031977d3e3b10a92aae52fe15a4ebf8f37040c2aee470e944294ccb23eb7f3",
+    "research/coord-20260924/row8c-capacity-next/proof.md": "62ffe41cffdea378a9178f73b00fe49a462a969f1aaf0c7c0daa536d30c302b8",
+    "research/coord-20260924/row8c-capacity-next/review-luna-low.md": "47175ea2771b08bbab4aa5058aed422db67c692f238f39db1a7a76c47491652b",
+    "research/coord-20260924/row8c-global-active-support/proof.md": "bcb9030b1224b74fe15eba36dddd088c57130e551f1dfe08b4ff390ef1c3d152",
+    "research/coord-20260924/row8c-global-active-support/review-luna-low/review.md": "4f71c5efa9e8efe53e2d8a8b914f57585e0486cd95b5005907eedf8b58e20134",
+    "research/coord-20260922/genus-drop-attack/proof.md": "6f59a9ac5f01bfb142130fbb7e36b3631a40b13a0b5e07672c8397b9a9cf7b79",
+    "research/coord-20260922/genus-drop-attack/review-sonnet/review.md": "0e5b0522a02c0a7f73f5198c033d6d44df0074a30ec2bfc3b3490f080e7341ca",
+    "research/coord-20260922/genus-drop-attack/review-theoremA-sonnet/review.md": "f9f74db9a04fa10a0b497263d9d0d2831889ad983094cd1ed23a7b0e59153e35",
+    "research/coord-20260924/row8c-negative-sector/proof.md": "c85c5074c2d2ef2861abe117acb87727c0b64261557045269907e27085b3d95f"
+  }
+}

@@ -69,6 +69,17 @@ poles on the original plane and an additional meeting omission, so it
 does not satisfy the polynomial split-source contract. It retires a
 pointwise local/volume bound; seek a genuinely global polynomial
 constraint on the common source instead.
+A fresh reviewed original-plane polar theorem supplies one: each
+output-polar boundary component has `-v_C(xy)` at least its mate-pole
+order, and the mate-pole degrees sum to `mu`. Hence `R_P,R_Q>=mu`, and
+the separately reviewed e-only Euler budget gives
+`W(P)>=1+sum e_i+sum_{v_Z(xy)<0}(-v_Z(xy))f_Z n_P(W_Z)`.
+The old integer ledger is incompatible with this full-source floor.
+Under the literal split, complete active projection, ENTIRE `W(P)<=11`
+and `C(P)>4`, a negative-`xy` ramified prime is excluded. The next
+producer is an all-order bound on that entire polynomial support, or
+a source obstruction not requiring it; GI10 finite jets do not supply
+the bound.
 
 On the covering side, test a genuinely unclosed support class:
 `C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION` already covers the

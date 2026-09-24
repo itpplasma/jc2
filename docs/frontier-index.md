@@ -25,6 +25,8 @@ A reviewed finite-level identity now counts every missing prime with `v_Z(xy)=0`
 
 A reviewed rational full-`J` control has a fixed index-three nodal `(2,3)` prime with arbitrarily negative `v_Z(xy)`. Its outputs have poles on the original plane and its omitted curves meet, so it refutes only a pointwise local bound. The actual polynomial negative sector remains open.
 
+A reviewed whole-polynomial polar identity now gives `R_P,R_Q>=mu` in the signed ledger. With the reviewed original-source Euler budget, `W(P)>=1+sum e_i+sum_{v_Z(xy)<0}(-v_Z(xy))f_Z n_P(W_Z)`. In the literal split source, complete active projection plus **entire** `W(P)<=11` and positive capacity `C(P)>4` exclude a negative-`xy` ramified prime. Those global support bounds are unproved for arbitrary completions; row 8c remains open. The earlier compatible integer ledger fails this added polar constraint.
+
 The reviewed R4 degree-eleven three-polar incidence theorem first gave six special-fibre count passports `a+2b+2s=4`. Reviewed same-source smoothness excludes every `s>0` triple-fibre passport. Reviewed same-mate arguments now exclude the two-chain `(0,2,0,4)` and double-plus-chain `(2,1,0,4)` passports using actual marked missing-curve residue maps. Only the four-double `(4,0,0,4)` passport remains in this exact carrier; broader R4 is still open.
 
 An exact reviewed rational degree-eleven mate realizes the generic R4 pole, critical and cusp-value equations. Its residual image has three punctures in its normalization, violating the required polynomial `A1` missing curve. It is a control against generic-fibre-only closure, not an R4 source.

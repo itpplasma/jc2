@@ -29,7 +29,7 @@ as a predecessor for every other attack.
 | P1 | Complete the last R4 f=2, mu=11, r=4 four-double passport | Test the same-source residue maps and the uniquely determined degree-eleven mate against all four marked fibres; review any exclusion at its exact scope |
 | P1 | Reduce same-end or mixed-type multi-active supports | Identify a source-preserving marked transport or direct exclusion outside the reviewed distinct-end same-type R_k reduction; test a smallest surviving complete contact diagram |
 | P1 | Higher projection-degree r>=5 source coverage beyond the reviewed cusp frame | Admit a residual actual source to the simple-critical high-degree carrier, or identify and exclude an outside profile; the frame itself is reviewed |
-| Gate | Row-8c full-Keller prime capacity across all original boundary sectors | Constrain the negative-v(xy) primes and output-polar totals on one completed pair; positive and zero sectors now have exact ledgers but leave room for more support |
+| Gate | Row-8c all-order support on one completed polynomial pair | Extend the reviewed polar floor to exclude remaining negative-v(xy) primes without an assumed width bound, or prove the needed entire-polynomial width/capacity bound; finite GI jets do not give it |
 | Gate | R6 multi-prime signed filling | First admit a surviving actual-source I>=2 carrier; the Q3, Q4, and two special (4,6) carriers are excluded at their reviewed scopes |
 | Hedge | Literal polynomial membership/trace regularity or legal RNS descent | One original-plane theorem with a strict consumer; no formal or toric recentering presented as polynomial descent |
 
@@ -80,6 +80,13 @@ prime with arbitrarily negative `v_Z(xy)`, but fails original-plane
 polynomiality and missing-curve separation. It retires a pointwise
 local bound; retain the actual polynomial and common-boundary inputs
 in the next negative-sector attack.
+A reviewed original-plane polar theorem now gives `R_P,R_Q>=mu` and
+the source Euler floor `W(P)>=1+sum e_i+N_P`. It rules out the old
+integer ledger once these additional global inputs are imposed. On
+the literal split source, entire `W(P)<=11` and `C(P)>4` exclude a
+negative-`xy` ramified prime under complete active projection. The
+support bounds are not established for an unknown completion; proving
+or bypassing them is the next all-order task.
 
 The reviewed R4 rational mate control now falsifies a generic-fibre-only
 contradiction even with both irreducible quartic critical divisors and
