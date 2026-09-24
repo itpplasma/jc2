@@ -38,3 +38,8 @@ The exact m=7 carrier now has a reviewed line-divisor identity, complete
 finite-normalizer pullback ledger, and positive-xy capacity lower bound. Its
 remaining gap is the original-source incidence controlling the residual
 terms in both cubic pullbacks.
+
+The UFC vertical-specialization packet is conditional: its componentwise
+canonical equations and branchwise RH identity pass, but the weighted sum
+recovers generic RH-P and loses the vertical correction. The sign lane still
+needs an original-source bound on its special-fibre residual.

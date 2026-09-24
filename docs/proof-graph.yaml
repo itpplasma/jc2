@@ -288,8 +288,8 @@ nodes:
   sharpness: L3
   wall: unknown
   statement: Exclude or realize positive gradient-ideal order on a target-polar divisor of an actual Keller source.
-  boundary: 'The reviewed relative-canonical identity on the full resolved surface retains every horizontal term and vertical coefficient c_V; its generic-fiber Picard identity refines RH-P but its degrees recover RH-P. A rational full-J family has a strong common divisor of degrees (4,3), polar gap one, and unbounded k_D0, while failing polynomial extension across A2. Thus generic-fiber class data and this rational control supply no actual-source sign restriction.'
-  next_test: Derive a constraint from the actual relative Picard class together with all vertical c_V by specializing across critical finite P-values and using polynomial extension on the same original A2. Keep all horizontal branches, component genera, restriction degrees, and every boundary divisor; seek a source-level bound/contradiction or an exact compatible residual. Do not infer a degree-only bound from the rational control.
+  boundary: 'The reviewed relative-canonical identity on the full resolved surface retains every horizontal term and vertical coefficient c_V; its generic-fiber Picard identity refines RH-P but its degrees recover RH-P. A conditional special-fibre accounting packet gives component equations, branchwise contact, and RH-p, but its weighted total cancels all vertical corrections and recovers RH-P. The residual (7) remains uncontrolled, and its uniform-bound wording requires a consistent component choice. A rational full-J family has a strong common divisor of degrees (4,3), polar gap one, and unbounded k_D0, while failing polynomial extension across A2. Thus these identities and this rational control supply no actual-source sign restriction.'
+  next_test: Bound the special-fibre residual in (7) for a consistently selected component and actual source, retaining every vertical coefficient, horizontal divisor, and branch incidence. Do not infer a k_D0 bound from RH-p or from the weighted sum, which erases vertical terms; do not infer a degree-only bound from the rational control.
   output: research/coord-20260924/queue/ufc
   files:
   - research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/result.md
@@ -312,7 +312,27 @@ nodes:
   - research/coord-20260924/queue/ufc/strong-dicritical-budget/freeze.json
   - research/coord-20260924/queue/ufc/strong-dicritical-budget/review-luna-max/review.md
   - research/coord-20260924/queue/ufc/strong-dicritical-budget/review-luna-max/freeze.json
+  - research/coord-20260924/queue/ufc/vertical-specialization/result.md
+  - research/coord-20260924/queue/ufc/vertical-specialization/candidate.patch
+  - research/coord-20260924/queue/ufc/vertical-specialization/freeze.json
+  - research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/review.md
+  - research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/freeze.json
   controls: A local determinant/Smith-invariant sum is only J=1 again. Surface noncriticality does not imply degree one on E. G10c supplies a compatible scalar specialization, not a global source. The concurrent identity-automorphism countercontrol forbids intersecting with every completion DVR as a normalizer-membership test.
+  evidence_refs: [UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL, UFC_FINITE_RAMIFICATION_ADAPTER, UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING]
+- id: UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING
+  status: CONDITIONAL
+  statement: Intersect the complete relative-canonical divisor with every component of a finite P-fibre and record branchwise contact and affine-component Riemann–Hurwitz data.
+  result: Under the stated smooth projective model and complete divisor identity, adjunction gives (VS) on each affine or vertical fibre component; fibre multiplicities give equations (2)–(4); the normalized branch contact splits as (5); and each affine component satisfies RH-p because dQ is nonzero on its affine part. Multiplicity-weighted summation cancels all vertical c_V terms and recovers generic RH-P (6).
+  boundary: The review confirms these identities but is CONDITIONAL on the precise model/branch conventions. Residual (7) is an exact rearrangement; the claimed uniform-bound equivalence needs a consistent component-selection rule and careful accounting of D0·C. No uniform bound on k_D0 or c_V, sign exclusion, or JC2 result follows.
+  next_test: Derive an actual-source estimate on the divided residual for a consistently selected component across critical finite P-values, or exhibit a source-compatible residual. Do not treat the weighted RH identity as controlling vertical coefficients.
+  review: research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/review.md
+  evidence_refs: [UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL]
+  files:
+  - research/coord-20260924/queue/ufc/vertical-specialization/result.md
+  - research/coord-20260924/queue/ufc/vertical-specialization/candidate.patch
+  - research/coord-20260924/queue/ufc/vertical-specialization/freeze.json
+  - research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/review.md
+  - research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/freeze.json
   consumer: The sign is an intermediate target; UFC_CONSUMPTION still must turn it into a full global contradiction.
   primary_sources: [LW94, BGV11]
   reopen_or_stop: Stop if the proposed lattice relation reduces to the signed G08 identities. Continue only with a new global extension/saturation condition absent from the controls.

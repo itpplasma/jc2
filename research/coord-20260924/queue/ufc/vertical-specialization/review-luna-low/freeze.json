@@ -1,0 +1,12 @@
+{
+  "review": "review.md",
+  "review_sha256": "f79d06a32d0f5d0d6347006d033fafd7efaf5797c529b9f1889381b7ef6a1afd",
+  "base_commit": "d2fbad65182d5c23f27c9283e72b2b061eee94ea",
+  "source_package": "research/coord-20260924/queue/ufc/vertical-specialization",
+  "source_result_sha256": "8ee76d94cd2cf7afbad7011c44bd522c7b65f7a552226f7d1c77823a709d5a19",
+  "source_patch_sha256": "95f49cf228a8f8783309699edccf0f09e437c49c3f93e34fe2a24fae7050db18",
+  "input_hashes_verified": 12,
+  "result_hash_verified": true,
+  "candidate_patch_hash_verified": true,
+  "verdict": "CONDITIONAL"
+}
