@@ -23804,6 +23804,38 @@ nodes:
   - research/coord-20260924/quartic-high-cusp-strips/freeze.json
   - research/coord-20260924/quartic-high-cusp-strips/review-luna-low/review.md
 
+- id: C_20260924_ROW8C_POSITIVE_XY_PRIME_CAPACITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/coord-20260924/row8c-global-active-support/review-luna-low/review.md
+  lane: ROW8C-SAME-SOURCE
+  depends_on:
+  - C_20260923_ROW8C_SPLIT_FIRST_FREE_PRIMES
+  - C_20260924_ROW8C_SPLIT_DISTINCT_IMAGES_THIRD_ACTIVE
+  statement: >-
+    For an actual plane Keller pair, relate the original P support
+    width and its axis degrees to all actual missing primes with
+    positive valuation of xy, retaining index-one omissions.
+  result: >-
+    W(P)-deg P(x,0)-deg P(0,y) equals the sum of
+    v_Z(xy) f_Z deg_P(image Z) over all missing primes with
+    v_Z(xy)>0. The full Jacobian and original-plane boundary show
+    every positive-xy P-dicritical has finite Q and is an actual
+    missing prime. On the split face the two known primes consume
+    four capacity units; any further positive-xy ramified prime
+    costs at least two under the complete projection hypothesis.
+  boundary: >-
+    This is a necessary global capacity identity, not global active
+    support exhaustion. The finite GI10 representative has capacity
+    eight; actual polynomial completions and primes with
+    v_Z(xy)<=0 remain open. No Q54, row 8c or JC2 closure.
+  files:
+  - research/coord-20260924/row8c-global-active-support/proof.md
+  - research/coord-20260924/row8c-global-active-support/check.py
+  - research/coord-20260924/row8c-global-active-support/check-results.json
+  - research/coord-20260924/row8c-global-active-support/candidate.patch
+  - research/coord-20260924/row8c-global-active-support/freeze.json
+  - research/coord-20260924/row8c-global-active-support/review-luna-low/review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

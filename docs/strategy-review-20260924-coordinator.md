@@ -66,6 +66,13 @@ the exhausted D0 centre; coincident images survive. Before another
 two-prime Q54 comparison, test global active-support accounting across
 the other original boundary centres. The D0 root identity alone is not
 a global exhaustion theorem.
+The reviewed positive-`xy` capacity identity now makes that accounting
+exact for one sign: the original support width minus axis degrees is
+the sum of all positive-`xy` missing-prime contributions, including
+index-one omissions. The split primes use four, while the finite GI10
+representative has capacity eight. A next producer must bound this
+capacity on an ACTUAL full polynomial Keller completion or rule out
+ramified primes with `v_Z(xy)<=0`; the identity alone has room.
 
 The reviewed R4 rational mate control now falsifies a generic-fibre-only
 contradiction even with both irreducible quartic critical divisors and

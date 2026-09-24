@@ -44,8 +44,19 @@ under the original-source contract. A surviving distinct-image source needs
 a third active component outside the exhausted D0 boundary centre;
 coincident images remain possible. Before another Q54 fibre comparison,
 account for active primes at every other original boundary centre. The D0
-`(4,6)` count is not a global exhaustion. On the covering side, test a
-genuinely unclosed support class:
+`(4,6)` count is not a global exhaustion.
+An independently reviewed original-coordinate capacity theorem gives
+`W(P)-deg P(x,0)-deg P(0,y)=sum_{v_Z(xy)>0} v_Z(xy) f_Z n_P(W_Z)`
+over ALL actual missing primes, including index-one omissions. The
+full Jacobian makes each positive-`xy` P-dicritical finite in Q, and
+the original boundary identifies its actual missing prime. The two
+split primes consume four units; another positive-`xy` ramified prime
+costs at least two. The finite GI10 representative has capacity eight,
+so this does not force global exhaustion. Next seek an original-source
+bound on capacity or exclusion of ramified primes with `v_Z(xy)<=0`;
+finite repaired GI charts alone do not supply either.
+
+On the covering side, test a genuinely unclosed support class:
 `C_20260921_COMPLEX_TWO_CUSP_TRIGONAL_EXCLUSION` already covers the
 coprime two-`A_even` trigonal class at every degree. For R6 `I>=2`, use
 one complete multi-prime signed filling with actual peripheral data.
