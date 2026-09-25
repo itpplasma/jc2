@@ -347,8 +347,15 @@ packages:
         Independent Luna Low review PASS WITH SCOPE. At any root of nonconstant rho, the exact transverse Jacobian and leading coefficient arrays rule out constant restriction and characterize the affine/degree-one-coordinate triggers for the one-line theorem. The remaining root restrictions have degree at least two in both coordinates; constant rho has no root. The automorphism/chart contradiction is conditional on actual chart admission. No chart admission, full-source exclusion, W16, or JC2 result follows.
     b2-poisson-derivation-tail:
       task: Express the two source Hamiltonian derivations on the B2 presentation for a subdiagonal pair and derive the exact recurrence across mixed positive and negative weights. Seek a finite-support obstruction or show why a proposed one allows an infinite formal tail without settling finite pairs.
-      state: open
+      state: done
       falsifier: A formal Hamiltonian solution or a named two-layer ansatz is treated as the general pair.
+      result: research/jobs/W16_REFILL/q2-subdiagonal/b2-poisson-derivation-tail/result.md
+      freeze: research/jobs/W16_REFILL/q2-subdiagonal/b2-poisson-derivation-tail/freeze.json
+      candidate_patch: research/jobs/W16_REFILL/q2-subdiagonal/b2-poisson-derivation-tail/candidate.patch
+      verifier: research/jobs/W16_REFILL/q2-subdiagonal/b2-poisson-derivation-tail/verify_controls.py
+      review: research/jobs/W16_REFILL/q2-subdiagonal/b2-poisson-derivation-tail/review-independent.md
+      note: >-
+        Independent Luna review PASS WITH SCOPE. The source Hamiltonian derivations, B2 component brackets, finite mixed-weight recurrence, and q2 controls are exact. The recurrence is equivalent to the full bracket-one equation, so it supplies no independent finite-support obstruction; the remaining interior cancellation system is the original hard problem. No chart admission, W16, or JC2 conclusion follows.
     subdiagonal-two-end-eliminant:
       task: Construct the elimination problem matching the high-degree proportionality constraints with the constant Jacobian row and the lowest nonzero source coefficients. Preserve all intermediate arrays and nonzero leading factors; derive an unbounded-family eliminant or a precise obstruction to making it degree-independent.
       state: open
