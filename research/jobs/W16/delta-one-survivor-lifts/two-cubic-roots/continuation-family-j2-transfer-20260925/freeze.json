@@ -1,0 +1,42 @@
+{
+  "base_commit": "76dc40bec18079f64ef8fae7e85e7dfdc633ced5",
+  "scope": "W16_INTEGRALITY; selected q_chart=1,n=3,beta=s; h=2,k=5; d=2n, every integer n>=2; arbitrary distinct marked roots a,b; nonzero kappa; first-layer caps and R1,R2,J1,J2 only",
+  "disposition": "uniform exact J2 pole-order criterion; explicit cap-compatible same-layer survivor; full R/J/H array open",
+  "parameters": {
+    "n": "integer >=2",
+    "a": "arbitrary complex",
+    "b": "arbitrary complex, b!=a",
+    "alpha": "nonzero complex",
+    "beta": "nonzero complex",
+    "gamma": "nonzero complex",
+    "lambda": "nonzero complex with beta^2=lambda*alpha^5",
+    "kappa": "nonzero complex"
+  },
+  "inputs_sha256": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "PLAN.md": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/children/dual-root-20260925/result.md": "a16f942efbb3c418d0c7b99a70a4578ce8acc2c4220297b269d9ef881b62766a",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/children/dual-root-20260925/verify_first_rows.py": "1e91c780dedc6c21a8f342a7a4a086521c7b30fc9766c246634d86a3e1db0365",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/children/dual-root-20260925/freeze.json": "39eafc9c432a8c61cfec5a7bf9f5e39c64e738563c63dc0c77f46716965a3ba7",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-j2-valuation-obstruction-20260925/result.md": "6b3b2786ed328282d068b2e77bca287f189d5564ee4bc898e31dab50563b5b8d",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-j2-valuation-obstruction-20260925/freeze.json": "2a840331310fb6fa43b29c598ad03a5f21c1132fecfb54916f7a3821e58a499d",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-j2-valuation-obstruction-20260925/verify_j2_obstruction.py": "df865935dcec36f97c3ca958e84545c2efbb02ca2cec03991fe87a42c246b49e",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-j2-valuation-obstruction-20260925/review-independent-luna-low-20260925/review.md": "145d88fe915f29359171ee13b2fa342a2877b430784b326f100ea21dd7e1cc0a",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-R2-20260925/result.md": "53be937c1e3ee591d7ab7f8a4d9af1671a22ce2667f229736d20d1268d1edfc5",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-next-membership-20260925/result.md": "ded7691d464b8a7ae5fd7b8916d8720d13c5830c590c2b3707d0c7a5fe4e9b0a",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-next-membership-20260925/review-independent-luna-low-20260925/review.md": "4ed1062552825e9ac0abb4643c67240a0d12ac6e38e22ed8a38eb6081bd3ea2d"
+  },
+  "artifacts_sha256": {
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-family-j2-transfer-20260925/result.md": "840a15d38a73c10db5743746fbfa923568bd231172461536ef0a06d1e9c49cec",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-family-j2-transfer-20260925/verify_family_j2.py": "30b925923b0afb641ed6b8f66dbcafaee865f21785392c34a7b0a2ae95ea10d4",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-family-j2-transfer-20260925/candidate.patch": "14b9c4ace646f9984d06841e7f65a75417985f3701b8ab72f5e6b396eb149e4b"
+  },
+  "worktree_patch_sha256": "14b9c4ace646f9984d06841e7f65a75417985f3701b8ab72f5e6b396eb149e4b",
+  "reproduction": "python3 research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-family-j2-transfer-20260925/verify_family_j2.py",
+  "closest_control": "The reviewed n=2,a=2,b=5 fixed jet has ord_a(A1)=ord_b(A1)=0<M=2 and fails J2; this construction changes A1 and solves J2. The reviewed next-membership failure applies only to that fixed first jet.",
+  "first_gap": "Tie the constructed G2 to the high power row R_(D+2), then test H^P_(p-2), H^Q_(q-2), and all later rows for this same coefficient array.",
+  "review_handoff": "Fresh independent Luna review required; not promoted.",
+  "limits": "No full R/J/H array, chart admission, source transfer, W16, or JC2 conclusion."
+}

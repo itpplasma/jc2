@@ -622,14 +622,22 @@ packages:
         research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-RD-20260925/freeze.json
       rd_verifier: >-
         research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-RD-20260925/verify_rd.py
+      r30_r31_boundary: >-
+        research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-R30-R31-chart-boundary-20260925/result.md
+      r30_r31_boundary_freeze: >-
+        research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-R30-R31-chart-boundary-20260925/freeze.json
+      r30_r31_boundary_verifier: >-
+        research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-R30-R31-chart-boundary-20260925/verify_chart_boundary.py
+      r30_r31_boundary_review: >-
+        research/jobs/W16/delta-one-survivor-lifts/cubic-root/review-R30-R31-chart-boundary-independent-luna-low-20260925/review.md
       review_policy: fresh-independent-review-required
       note: >-
-        The RD continuation (unreviewed, fixed d=6,h=2,k=3) derives the exact endpoint formula tying
-        every G_j to the same complete A,B via [z^(D+j)](B^h-lambda A^k)=G_j and displays R_28..R_31; it
-        shows the earlier prefix choice G_2=G_3=0 was never checked against R_30,R_31. "No nonzero-kappa
-        full array or obstruction follows." The queue-referenced review
-        children/independent-luna-20260925 (PASS WITH SCOPE, first-jet control) is the review of the
-        base packet, not of this continuation; both files were never committed.
+        The RD continuation (still unreviewed, fixed d=6,h=2,k=3) derives the exact endpoint formula tying
+        every G_j to the same complete A,B via [z^(D+j)](B^h-lambda A^k) and displays R_28..R_31.
+        The new R30/R31 boundary continuation is independently PASS WITH SCOPE: it projects the exact
+        same-array zero rows G_2=G_3=0 into c^6,c^5 chart identities and a sharper lower-u degree band.
+        High A_i/B_i elimination against the remaining power, Jacobian, and membership rows is still open;
+        no nonzero-kappa full array or obstruction follows.
     quintic-root:
       task: >-
         Impose the shifted power rows R_D..R_(D+w) with every G_j derived from the same A,B on the
@@ -733,8 +741,22 @@ packages:
       next_membership_freeze: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-next-membership-20260925/freeze.json
       next_membership_review: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-next-membership-20260925/review-independent-luna-low-20260925/review.md
       next_membership_review_provenance: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-next-membership-20260925/review-independent-luna-low-20260925/provenance.json
+      family_j2_transfer_result: >-
+        research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-family-j2-transfer-20260925/result.md
+      family_j2_transfer_freeze: >-
+        research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-family-j2-transfer-20260925/freeze.json
+      family_j2_transfer_verifier: >-
+        research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-family-j2-transfer-20260925/verify_family_j2.py
+      family_j2_transfer_review: >-
+        research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/review-family-j2-transfer-independent-luna-low-20260925/review.md
       review_policy: fresh-independent-review-required
-      note: The queue's existing next step (coupled J2/membership allowing all A2) stands.
+      note: >-
+        The reviewed all-even-d continuation proves the exact J2 pole-order criterion
+        ord_a(A1),ord_b(A1)>=ceil((3n-3)/2) and constructs a marked-cap-compatible same-layer
+        R1/R2/J1/J2 survivor with A2=0. It does not meet the higher power row or literal top membership
+        rows. The next discriminators are being tested independently on extensions of this same
+        first-layer family: R_(D+2)=[z^(D+2)](B^2-lambda*A^5), and H^P_(p-2),H^Q_(q-2). Neither
+        task may use independent chart coefficients; no full-array claim follows.
     quartic-two-simple:
       task: >-
         Using the corrected general-lambda solved R2 formula, eliminate G_2 against the shifted row
