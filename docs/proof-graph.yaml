@@ -126,13 +126,15 @@ nodes:
 - id: COVERING_R4_RESIDUAL
   status: OPEN
   statement: Discharge the residual higher-residue source contracts, including the recorded e=3, f=2 sector, or match them to already proved R6/R7 exclusions.
-  boundary: The historical coprime irreducible closure is not a universal residue-degree-one theorem. Conditional on the author-proof C3 and boundary-budget inputs, the e=3,f=2 component map is fixed as psi=t^2 with its finite marks and same-image aggregates; complete same-source carrier data and R6/R7 transfer remain open. No implication from narrow Row8c geometry to all R4 is established.
+  boundary: The historical coprime irreducible closure is not a universal residue-degree-one theorem. C3's deductions now have an independent pass with scope, conditional on its named QS/QSE/ZC, boundary-budget, PF/IB, and plane-source inputs; those imported inputs are not certified by that review. Conditional on them, the e=3,f=2 component map is fixed as psi=t^2 with its finite marks and same-image aggregates. Complete same-source carrier data and R6/R7 transfer remain open. No implication from narrow Row8c geometry to all R4 is established.
   next_test: On one unchanged actual F, complete the inventory of every missing component, residue map, projective infinity mark, finite branch mark, retained sheet, and support relation; then test the exact R6/R7 consumers without importing marks from another source.
-  evidence_refs: [COVERING_R4_E3_F2_RESIDUE_MAP_CONDITIONAL]
+  evidence_refs: [COVERING_R4_E3_F2_RESIDUE_MAP_CONDITIONAL, COVERING_R4_C3_UNIFORM_RESIDUE_BOUND, COVERING_R4_RESIDUE_SCOPE_AUDIT]
   files:
   - research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/result.md
   - research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/freeze.json
   - research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/review-independent-luna-low/review.md
+  - research/jobs/COVERING_GLOBAL/r4-residue/c3-author-review-20260925/review.md
+  - research/jobs/COVERING_GLOBAL/r4-residue/review-independent-luna-max/review.md
   primary_sources: [COVERING_CROSSWALK_HISTORY]
 - id: COVERING_R6_RESIDUAL
   status: OPEN
@@ -2625,8 +2627,8 @@ nodes:
 - id: COVERING_R4_E3_F2_RESIDUE_MAP_CONDITIONAL
   status: CONDITIONAL
   statement: Reconstruct the residue map and all finite boundary marks on one actual normalizer component with e=3 and f=2.
-  result: Assuming Theorem C3 and the cited normalization boundary-budget inputs, the same actual component has residue map psi(t)=t^2, one finite simple branch value, the stated pointwise (k,ell,b) marks, a single projective ramification point over infinity, and the same-image aggregate recorded in the result. C3 and its banked inputs remain author-proof pending independent review.
-  boundary: This is conditional component data, not a source witness or complete carrier classification. It leaves every other missing component, support/intersection relation, full infinity germ, retained-sheet action, and R6/R7 transfer unfilled; COVERING_R4_RESIDUAL remains open.
+  result: Assuming Theorem C3 and the cited normalization boundary-budget inputs, the same actual component has residue map psi(t)=t^2, one finite simple branch value, the stated pointwise (k,ell,b) marks, a single projective ramification point over infinity, and the same-image aggregate recorded in the result. An independent review passes the C3 deductions with scope, conditional on its imported inputs.
+  boundary: This is conditional component data, not a source witness or complete carrier classification. The C3 review does not independently certify QS/QSE/ZC, the full boundary budget, PF/IB, or the cited plane inputs. It leaves every other missing component, support/intersection relation, full infinity germ, retained-sheet action, and R6/R7 transfer unfilled; COVERING_R4_RESIDUAL remains open.
   next_test: Produce the complete marked inventory on the same hypothetical Keller pair and test a named full-carrier R6/R7 consumer without importing marks from another source.
   review: research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/review-independent-luna-low/review.md
   evidence_refs: [COVERING_R4_RESIDUAL]
@@ -2635,6 +2637,45 @@ nodes:
   - research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/freeze.json
   - research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/candidate.patch
   - research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/review-independent-luna-low/review.md
+- id: COVERING_R4_C3_UNIFORM_RESIDUE_BOUND
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Bound the residue degree of an actual missing component with normal ramification index e=3, and determine its full f=2 residue-map and same-image budget profile.
+  result: The independent review passes C3's local classification, uniform polynomial-RH argument, f=2 map and finite marks, same-image aggregation, and conditional mu>=11 consequence. The bound is uniform in field degree and polynomial degrees, under the stated actual-plane source hypotheses.
+  boundary: This pass is conditional on the imported QS/QSE/ZC, full boundary-budget, PF/IB, and cited plane-source inputs applying to the same original Keller map. The review does not independently prove those inputs or historical priority, construct a Keller source, exclude the f=2 component, or imply unrestricted JC2.
+  next_test: Review or derive the imported source and normalization inputs independently, then use the f=2 data only on a complete carrier from one unchanged actual source.
+  review: research/jobs/COVERING_GLOBAL/r4-residue/c3-author-review-20260925/review.md
+  evidence_refs: [COVERING_R4_RESIDUAL]
+  files:
+  - docs/cubic-ramification-and-residue-cover-bound.md
+  - research/jobs/COVERING_GLOBAL/r4-residue/c3-author-review-20260925/review.md
+- id: COVERING_R4_RESIDUE_SCOPE_AUDIT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Audit the current f=2 ramification transfer, R4 terminal residual, named R6/R7 adapter predicates, multiple-prime bookkeeping, and the higher-index residue-degree scope.
+  result: The six-packet review verifies the stated conditional branch ledger, identifies why the degree-eleven two-output carrier misses the named sole-active R7 and SP1/SP3 or separated-end R6 entrances, retains fixed sheets and additive multi-prime costs, and limits f<=2 to e=3.
+  boundary: These are conditional source-scope calculations and adapter no-go results, not a Keller-source witness or a universal R4 exclusion. The review does not review or prove C3; imported inputs remain conditional, and COVERING_R4_RESIDUAL stays open.
+  next_test: Build the complete missing-divisor and based-monodromy inventory on one unchanged hypothetical Keller source, then test consumers whose exact support and infinity hypotheses match it.
+  review: research/jobs/COVERING_GLOBAL/r4-residue/review-independent-luna-max/review.md
+  evidence_refs: [COVERING_R4_RESIDUAL, COVERING_R4_C3_UNIFORM_RESIDUE_BOUND]
+  files:
+  - research/jobs/COVERING_GLOBAL/r4-residue/review-independent-luna-max/review.md
+  - research/jobs/COVERING_GLOBAL/r4-residue/residue-branch/result.md
+  - research/jobs/COVERING_GLOBAL/r4-residue/residue-branch/freeze.json
+  - research/jobs/COVERING_GLOBAL/r4-residue/residue-branch/candidate.patch
+  - research/jobs/COVERING_GLOBAL/r4-residue/r4-terminal/result.md
+  - research/jobs/COVERING_GLOBAL/r4-residue/r4-terminal/freeze.json
+  - research/jobs/COVERING_GLOBAL/r4-residue/r4-terminal/candidate.patch
+  - research/jobs/COVERING_GLOBAL/r4-residue/r4-r7-adapter/result.md
+  - research/jobs/COVERING_GLOBAL/r4-residue/r4-r7-adapter/freeze.json
+  - research/jobs/COVERING_GLOBAL/r4-residue/r4-r7-adapter/candidate.patch
+  - research/jobs/COVERING_GLOBAL/r4-residue/r4-r6-adapter/result.md
+  - research/jobs/COVERING_GLOBAL/r4-residue/r4-r6-adapter/freeze.json
+  - research/jobs/COVERING_GLOBAL/r4-residue/r4-r6-adapter/candidate.patch
+  - research/jobs/COVERING_GLOBAL/r4-residue/missing-prime-split/result.md
+  - research/jobs/COVERING_GLOBAL/r4-residue/missing-prime-split/freeze.json
+  - research/jobs/COVERING_GLOBAL/r4-residue/missing-prime-split/candidate.patch
+  - research/jobs/COVERING_GLOBAL/r4-residue/higher-f/result.md
+  - research/jobs/COVERING_GLOBAL/r4-residue/higher-f/freeze.json
+  - research/jobs/COVERING_GLOBAL/r4-residue/higher-f/candidate.patch
 - id: COVERING_R6_DEEP_SEPARATED_TWO_ACTIVE_BYPASS
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test a direct R6 depth exclusion on the complete source family with exactly two active support components and separated projective ends.

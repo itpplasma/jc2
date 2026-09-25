@@ -53,19 +53,59 @@ packages:
       freeze: research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/freeze.json
       review: research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/review-independent-luna-low/review.md
       evidence_refs: [COVERING_R4_E3_F2_RESIDUE_MAP_CONDITIONAL]
-      note: Conditional on author-proof C3 and boundary-budget inputs; component map psi=t^2 and finite marks are fixed, but other components, full infinity data, and R6/R7 transfer remain open.
+      note: C3 deductions independently pass with scope conditional on imported QS/QSE/ZC, boundary-budget, PF/IB, and plane-source inputs; component map psi=t^2 and finite marks are fixed, but other components, full infinity data, and R6/R7 transfer remain open.
       next_test: Record every missing component and its actual residue map, infinity point, finite marks, retained-sheet action, and support relation on the same hypothetical F; then test the named full-carrier consumers.
-    residue-branch: Derive full ramification constraints on the f=2 residue map with all finite and infinite branches
-      included.
-    missing-prime-split: Determine how multiple missing primes over the same component change the higher-residue
-      cap and source-cover contracts.
-    r4-r6-adapter: Prove or refute that a named remaining R4 source satisfies an already reviewed special-infinity
-      R6 exclusion.
-    r4-r7-adapter: Prove or refute that a named remaining R4 source is covered by a full-support R7 theorem.
-    higher-f: Seek a uniform residue-degree obstruction beyond f=2 or a structural reduction with a proved finite
-      scope.
-    r4-terminal: State the exact complete residual after all applicable higher-residue exclusions and identify the
-      next source-produced hypothesis needed.
+    residue-branch:
+      task: Derive the complete finite and projective-infinity ramification ledger for the e=3,f=2 residue map.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/r4-residue/residue-branch/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r4-residue/residue-branch/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r4-residue/review-independent-luna-max/review.md
+      evidence_refs: [COVERING_R4_RESIDUE_SCOPE_AUDIT]
+      note: Completed conditionally within the reviewed C3 profile; infinity ramification is not a plane-infinity germ or finite boundary-budget term.
+      next_test: Continue through the same-source complete-carrier inventory in e3-f2-source.
+    missing-prime-split:
+      task: Determine how multiple missing primes over one image component affect cycle type, fixed sheets, and the e=3 same-image budget.
+      state: narrowed
+      result: research/jobs/COVERING_GLOBAL/r4-residue/missing-prime-split/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r4-residue/missing-prime-split/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r4-residue/review-independent-luna-max/review.md
+      evidence_refs: [COVERING_R4_RESIDUE_SCOPE_AUDIT]
+      note: The conditional bookkeeping is reviewed; it does not prove one prime per image curve or complete source coverage.
+      next_test: Record all primes over each image curve on the same actual source and test a consumer admitting their joint cycle type.
+    r4-r6-adapter:
+      task: Test the named degree-eleven R4 carrier against reviewed R6 special-infinity, SP1/SP3, and separated-end predicates.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/r4-residue/r4-r6-adapter/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r4-residue/r4-r6-adapter/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r4-residue/review-independent-luna-max/review.md
+      evidence_refs: [COVERING_R4_RESIDUE_SCOPE_AUDIT]
+      note: This carrier misses the named entrances because it has two missing primes including f=2 and the two active closures share an infinity point; other R6 consumers remain open.
+    r4-r7-adapter:
+      task: Test the named degree-eleven R4 carrier against the reviewed sole-active one-cycle R7 slice.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/r4-residue/r4-r7-adapter/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r4-residue/r4-r7-adapter/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r4-residue/review-independent-luna-max/review.md
+      evidence_refs: [COVERING_R4_RESIDUE_SCOPE_AUDIT]
+      note: The (3,2) prime contributes two nontrivial cycles and a second active component, so this named carrier does not enter that R7 slice.
+    higher-f:
+      task: Determine what the e=3 residue bound implies for arbitrary index e and higher f.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/r4-residue/higher-f/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r4-residue/higher-f/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r4-residue/review-independent-luna-max/review.md
+      evidence_refs: [COVERING_R4_RESIDUE_SCOPE_AUDIT]
+      note: f<=2 is specific to e=3; the global e*f<=mu-1 bound is not uniform without a mu bound. Universalization is blocked.
+    r4-terminal:
+      task: State the exact complete residual after current higher-residue results and identify the next source-produced input.
+      state: narrowed
+      result: research/jobs/COVERING_GLOBAL/r4-residue/r4-terminal/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r4-residue/r4-terminal/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r4-residue/review-independent-luna-max/review.md
+      evidence_refs: [COVERING_R4_RESIDUE_SCOPE_AUDIT]
+      note: No complete same-source carrier inventory or exact R6/R7 consumer match is supplied; COVERING_R4_RESIDUAL remains open.
+      next_test: Produce the full omitted-divisor, residue-map, infinity, finite-mark, retained-sheet, support, and based-monodromy record for one unchanged actual F.
 - id: r6-deep
   target: Resolve special-infinity depth and protected-rigid residuals without losing source scope.
   consumer: COVERING_R6_RESIDUAL

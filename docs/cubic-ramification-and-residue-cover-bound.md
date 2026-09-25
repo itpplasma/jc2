@@ -2,7 +2,7 @@
 
 9 September 2026. Research base: `itpplasma/jc2@532d4988afe112df2d4aa1777cd2807d844daac4`.
 
-**PROVED HERE, as an author paper argument using the banked QS/QSE, ZC and boundary-budget theorems. Independent mathematical review and historical priority certification remain pending. Original unrestricted JC2 remains OPEN.** The new restriction is uniform in the generic field degree and in the polynomial degrees. It is not a low-degree search and does not assume that every boundary component has index three.
+**PROVED HERE, as an author paper argument using the banked QS/QSE, ZC and boundary-budget theorems. Independent review passed with scope: the C3 deductions are valid conditional on the cited QS/QSE/ZC, boundary-budget, PF/IB, and plane-source inputs; that review does not independently certify those inputs or historical priority.** See [the scoped review](../research/jobs/COVERING_GLOBAL/r4-residue/c3-author-review-20260925/review.md). Original unrestricted JC2 remains OPEN. The new restriction is uniform in the generic field degree and in the polynomial degrees. It is not a low-degree search and does not assume that every boundary component has index three.
 
 ## 1. Original carrier, conventions and statements
 
