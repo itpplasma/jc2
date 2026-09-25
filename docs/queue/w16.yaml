@@ -840,6 +840,11 @@ packages:
         research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/review-independent-luna-r5-refresh/update.md
       r5_residual_family_review_refresh_provenance: >-
         research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/review-independent-luna-r5-refresh/provenance.json
+      continuation_r5_r6_result: research/jobs/W16/continuation-two-cubic-r5-r6-20260926/result.md
+      continuation_r5_r6_freeze: research/jobs/W16/continuation-two-cubic-r5-r6-20260926/freeze.json
+      continuation_r5_r6_verifier: research/jobs/W16/continuation-two-cubic-r5-r6-20260926/verify_r5_r6.py
+      continuation_r5_r6_review: research/jobs/W16/continuation-two-cubic-r5-r6-20260926/review-independent.md
+      continuation_r5_r6_review_provenance: research/jobs/W16/continuation-two-cubic-r5-r6-20260926/review-provenance.json
       review_policy: fresh-independent-review-required
       note: >-
         The reviewed all-even-d continuation proves the exact J2 pole-order criterion
@@ -856,7 +861,11 @@ packages:
         15n-5*ceil(9n/4)>0, independent of polynomial A2,A3,A4,A5. This is one-family progress only: other
         cap-compatible A1 families, later rows and endpoints remain open. The next structural task is to
         classify higher-order first jets or force an R4/R5 contradiction for the full residual family; no
-        independent chart coefficients or full-array claim are allowed.
+        independent chart coefficients or full-array claim are allowed. A new all-even-d R5/R6 packet is
+        independently reviewed PASS WITH SCOPE: for arbitrary same-array first jets, R5 forces both root
+        orders nu>=3n; at equality R6 is exactly ord(A0*A2-A1^2/4)>=7n. The two top membership caps still
+        allow arbitrary A2 jets at both roots, so this boundary condition is not empty. Orders nu>3n, later
+        rows, J2 coupling, full-array existence/exclusion, chart admission and JC2 remain open.
     quartic-two-simple:
       task: >-
         Using the corrected general-lambda solved R2 formula, eliminate G_2 against the shifted row
