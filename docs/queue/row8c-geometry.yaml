@@ -25,14 +25,14 @@ packages:
     pair at each order.
   jobs:
     source-polynomiality:
-      task: Source-polynomial jets match both charts to every finite order with degree depending on that order.
+      task: The all-layer Laurent coefficient convolution is exact J=1 written coefficientwise, while each finite chart approximation uses its own source-polynomial pair.
       state: narrowed
-      evidence_refs:
-      - ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY
-      - ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL
-      next_test: Work in C[D/t^2,t^3/D] and derive one all-layer coefficient constraint from exact J=1 linking
-        positive and negative Laurent layers of the same finite P,Q. Test it on the N-dependent jet family;
-        a finite jet or an arbitrary support cutoff is insufficient.
+      result: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/all-layer-lift-test-20260925/result.md
+      freeze: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/all-layer-lift-test-20260925/freeze.json
+      review: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/all-layer-lift-test-20260925/review-independent-luna-low/review.md
+      evidence_refs: [ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY, ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL]
+      note: PASS at the exact scoped no-go level. The coefficient convolution is equivalent to J=1 for one fixed pair; the N-dependent finite lifts do not yield one exact pair or a common support cap. A separate shortlist-08 source-cone claim is not covered by this review and must use its own corrigendum.
+      next_test: Derive a same-source condition that eliminates solutions of the full coefficient system (or controls its support) using complete normalizer data; do not treat the coefficient expansion itself as a new obstruction.
     root-support:
       task: Every root has a retained index-three branch, but every numerical partition survives the known
         ledgers.
@@ -301,14 +301,14 @@ packages:
     curve.
   jobs:
     conductor-saturation:
-      task: Whole-fibre trace extension and smooth marked conductor cases are completed.
-      state: narrowed
-      evidence_refs:
-      - ROW8C_FULL_NORMALIZER_TRACE_EXTENSION
-      - ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL
-      next_test: Compare branch-normalized dualizing modules with the actual source conductor at unresolved
-        singular m7 contacts, retaining the exact excess lengths. Seek a two-output extension constraint not
-        supplied by whole-fibre duality.
+      task: Test whether finite dualizing-module/conductor duality signs the actual two-output correction at unresolved singular m7 contacts.
+      state: done
+      evidence_refs: [ROW8C_FULL_NORMALIZER_TRACE_EXTENSION, ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL, ROW8C_M7_DUALIZING_CONDUCTOR_SCOPE_NOGO]
+      result: research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/duality-20260925/result.md
+      freeze: research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/duality-20260925/freeze.json
+      review: research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/duality-20260925/review-independent-luna-low/review.md
+      note: PASS WITH SCOPE. Finite duality leaves the actual two-output Tor/conductor correction undetermined; the formal cusp is not an actual source point.
+      next_test: Obtain actual local conductor/module-type data at every singular marked point and control the corresponding two-output correction.
     relative-picard:
       task: The natural Picard calculation is a no-go on missing boundary primes only.
       state: narrowed

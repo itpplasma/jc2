@@ -1,0 +1,57 @@
+{
+  "task": "UFC/relative-picard/normal-function",
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "date": "2026-09-25",
+  "status": "SOURCE-VALID NECESSARY CONDITION; no sign obstruction obtained",
+  "claim_scope": "The complete horizontal divisor of the same source relative differential represents the relative canonical class on each geometric generic fibre component; its Abel defect is zero. In genus >0 this is beyond degree, but no independent evaluation or sign consequence is established.",
+  "result": {
+    "path": "research/jobs/UFC/relative-picard/normal-function/result.md",
+    "sha256": "1321639234485699ac498aab0e78820e120643b2512eb6b65e6f3745499929cd"
+  },
+  "inputs_at_base": [
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "31fa4a9379e75efb36349582f5e355134d2d2a41695687f2feb8521efa201d23"
+    },
+    {
+      "path": "research/coord-20260924/queue/ufc/strong-dicritical-budget/result.md",
+      "sha256": "2f07863c728d3a4bd0cb81750441caf45ad348435fa7d96456d4fce69766e4b0"
+    },
+    {
+      "path": "research/coord-20260924/queue/ufc/strong-dicritical-budget/review-luna-max/review.md",
+      "sha256": "164f7a299546004a0d1c56c0471f8d584d44cb55ad970ff1c76f22fd58a9d9a3"
+    },
+    {
+      "path": "research/coord-20260924/queue/ufc/vertical-specialization/result.md",
+      "sha256": "8ee76d94cd2cf7afbad7011c44bd522c7b65f7a552226f7d1c77823a709d5a19"
+    },
+    {
+      "path": "research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/review.md",
+      "sha256": "f79d06a32d0f5d0d6347006d033fafd7efaf5797c529b9f1889381b7ef6a1afd"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/result.md",
+      "sha256": "cde183eb42df219bd7420f0a8d243171b30ccd24fed2ce931b87e2c89088978b"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/review-luna-low/review.md",
+      "sha256": "f60210df5b71a7fee1f09b325d08ca7594d72c0c306514fa07b10e5bc65cc12b"
+    }
+  ],
+  "limits": [
+    "The generic-fibre class condition is source-valid but is itself induced by d_{X/P}Q.",
+    "No independent complete marked Abel-class evaluation is supplied.",
+    "The rational full-J control is not an actual polynomial Keller source.",
+    "The special-fibre weighted sum cancels vertical corrections and recovers RH-P.",
+    "No sign theorem, source exclusion, parent promotion, or JC2 closure follows."
+  ],
+  "candidate_patch": {
+    "path": "research/jobs/UFC/relative-picard/normal-function/candidate.patch",
+    "sha256": "476869a1f6b7d62505777023ee424ba2f01aa48031e1c9f84779ae1177bb3cbf",
+    "contains": "Unified addition of result.md against the exact base commit."
+  }
+}

@@ -27,8 +27,15 @@ packages:
       across critical P values.
     residual-ideal: Express the pointwise residual as a length or valuation of a named source ideal and test whether
       effectiveness is actually justified.
-    gamma-control: Construct an exact rational full-J control with the same aggregate but mixed pointwise Gamma_A
-      signs, identifying the missing whole-source input.
+    gamma-control:
+      task: Test whether the complete rational full-J Gamma_A aggregate determines pointwise signs.
+      state: done
+      result: research/jobs/UFC/pointwise-gamma/gamma-control/result.md
+      freeze: research/jobs/UFC/pointwise-gamma/gamma-control/freeze.json
+      review: research/jobs/UFC/pointwise-gamma/gamma-control/review-independent-luna-low/review.md
+      evidence_refs: [UFC_POINTWISE_GAMMA_MIXED_SIGN_RATIONAL_CONTROL]
+      note: PASS WITH SCOPE. The rational control has mixed pointwise signs and aggregate -3, but affine poles prevent transfer to polynomial Keller sources.
+      next_test: Find the whole-source polynomial extension condition that rules out or controls this rational profile.
     pointwise-sum: Seek a weighted branch sum retaining label information that avoids reducing to the already known
       generic RH identity.
 - id: vertical-target-points
@@ -107,8 +114,15 @@ packages:
       specialization constraints are nontrivial.
     compact-part: Separate compact Jacobian data from boundary divisor degrees and test whether the exact source
       volume forces an additional restriction.
-    normal-function: Formulate a marked normal-function or Abel-Jacobi obstruction for the complete divisor relation
-      and audit its source entrance.
+    normal-function:
+      task: Formulate the complete same-source marked Abel-Jacobi condition on positive-genus generic-fibre components and audit whether it obstructs the source.
+      state: done
+      result: research/jobs/UFC/relative-picard/normal-function/result.md
+      freeze: research/jobs/UFC/relative-picard/normal-function/freeze.json
+      review: research/jobs/UFC/relative-picard/normal-function/review-independent-luna-low/review.md
+      evidence_refs: [UFC_RELATIVE_PICARD_NORMAL_FUNCTION_SCOPE]
+      note: PASS. The marked Abel defect is zero as a source-valid necessary condition, but the identity is induced by the same differential section and supplies no independent sign or specialization law.
+      next_test: Derive an independent same-source evaluation/specialization law retaining all vertical corrections and horizontal intersections.
     linebundle-triviality: Test whether A2 triviality forces a stronger relation after restriction to the retained
       open source, without extending across missing primes by assumption.
     monodromy-class: Compare the monodromy of the relative class with both output maps and the existing rational

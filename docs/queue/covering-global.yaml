@@ -46,8 +46,15 @@ packages:
   consumer: COVERING_R4_RESIDUAL
   falsifier: A residue-degree-one conclusion is imported from a coprime irreducible or bounded-degree theorem.
   jobs:
-    e3-f2-source: Reconstruct the actual retained e=3,f=2 source map and its complete marked residue cover beyond
-      the closed degree-eleven examples.
+    e3-f2-source:
+      task: C3 conditionally fixes the e=3,f=2 component map and finite marks; complete the remaining same-source carrier inventory and consumer matching.
+      state: narrowed
+      result: research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/review-independent-luna-low/review.md
+      evidence_refs: [COVERING_R4_E3_F2_RESIDUE_MAP_CONDITIONAL]
+      note: Conditional on author-proof C3 and boundary-budget inputs; component map psi=t^2 and finite marks are fixed, but other components, full infinity data, and R6/R7 transfer remain open.
+      next_test: Record every missing component and its actual residue map, infinity point, finite marks, retained-sheet action, and support relation on the same hypothetical F; then test the named full-carrier consumers.
     residue-branch: Derive full ramification constraints on the f=2 residue map with all finite and infinite branches
       included.
     missing-prime-split: Determine how multiple missing primes over the same component change the higher-residue
@@ -82,8 +89,15 @@ packages:
       avoiding another bounded census.
     rigid-protection: Test preservation of the protected-rigid structure under the proposed depth reduction and
       identify an invariant replacement when it fails.
-    r6-independent: Seek a direct source obstruction for the remaining deep family that does not consume the row8c
-      central-fibre gate.
+    r6-independent:
+      task: Apply the reviewed direct bypass to the exact depth-g>=2 branch with two active components separated at infinity; identify the remaining support sectors.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/review-independent-luna-low/review.md
+      evidence_refs: [COVERING_R6_DEEP_SEPARATED_TWO_ACTIVE_BYPASS]
+      note: PASS WITH SCOPE. This same-source subclass is excluded without Row8c; no theorem places all remaining deep carriers in the predicate.
+      next_test: Determine whether an actual complete deep carrier has one active component, shared ends, or at least three active components, and address that exact incidence.
 - id: r7-support
   target: Resolve sole-active and multiple-active complete source supports.
   consumer: COVERING_R7_RESIDUAL
@@ -106,8 +120,15 @@ packages:
       with all local branches retained.
     cyclic-components: Treat cyclic or repeated component arrangements without assuming the dual graph alone determines
       the complement action.
-    sole-active-bypass: Seek a direct full-support obstruction to the sole-active family that bypasses the historical
-      central gate.
+    sole-active-bypass:
+      task: Test whether the positive-xy CAP identity alone closes the reviewed one-cycle sole-active equality slice.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/r7-support/sole-active-bypass/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r7-support/sole-active-bypass/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r7-support/sole-active-bypass/review-independent-luna-low/review.md
+      evidence_refs: [COVERING_R7_SOLE_ACTIVE_CAP_STANDALONE_NOGO]
+      note: PASS WITH SCOPE. CAP has no supplied upper bound, omits v_Z(xy)<=0 primes, and supplies no based-complement generation; this exact bypass is retired.
+      next_test: Prove same-source admission to the GI-visible original-D0 face or supply complete based-complement relations, retaining inactive support and fixed labels.
     r7-completeness: Prove that the proposed R7 family list covers every remaining support configuration, or exhibit
       the exact missing configuration contract.
 - id: central-gate

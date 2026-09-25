@@ -1,0 +1,16 @@
+{
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "c8ccfb337aafacedaacbdebef686065643c381feaf1e086133b38fc5f4fd33c1",
+  "candidate_sha256": {
+    "result.md": "7b499a29d192248e10ba56b38f720e5dc52e1746e6df55b847449e913f722332"
+  },
+  "scope": "COVERING_R7_RESIDUAL sole-active one-cycle CAP bypass audit; no promotion",
+  "inputs": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/result.md": "3936c9b09e027e4f87798e8c421236aa321f070bd5714e6d17a124e7f798a584",
+    "research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/review-independent-luna-low/review.md": "1175eebc0ba6ff4f571e469cfb6123ac6561772b054ddb03fef660812e8ac0ff",
+    "research/coord-20260924/row8c-global-active-support/proof.md": "bcb9030b1224b74fe15eba36dddd088c57130e551f1dfe08b4ff390ef1c3d152",
+    "research/coord-20260924/row8c-global-active-support/review-luna-low/review.md": "4f71c5efa9e8efe53e2d8a8b914f57585e0486cd95b5005907eedf8b58e20134"
+  }
+}

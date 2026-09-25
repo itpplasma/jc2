@@ -126,8 +126,13 @@ nodes:
 - id: COVERING_R4_RESIDUAL
   status: OPEN
   statement: Discharge the residual higher-residue source contracts, including the recorded e=3, f=2 sector, or match them to already proved R6/R7 exclusions.
-  boundary: The historical coprime irreducible closure is not a universal residue-degree-one theorem. No implication from the narrow Row8c geometry theorem to all R4 is established here.
-  next_test: Reconcile the retained f=2 source and its actual residue map with the applicable full-carrier exclusion; do not repeat closed degree-eleven subcases.
+  boundary: The historical coprime irreducible closure is not a universal residue-degree-one theorem. Conditional on the author-proof C3 and boundary-budget inputs, the e=3,f=2 component map is fixed as psi=t^2 with its finite marks and same-image aggregates; complete same-source carrier data and R6/R7 transfer remain open. No implication from narrow Row8c geometry to all R4 is established.
+  next_test: On one unchanged actual F, complete the inventory of every missing component, residue map, projective infinity mark, finite branch mark, retained sheet, and support relation; then test the exact R6/R7 consumers without importing marks from another source.
+  evidence_refs: [COVERING_R4_E3_F2_RESIDUE_MAP_CONDITIONAL]
+  files:
+  - research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/result.md
+  - research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/freeze.json
+  - research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/review-independent-luna-low/review.md
   primary_sources: [COVERING_CROSSWALK_HISTORY]
 - id: COVERING_R6_RESIDUAL
   status: OPEN
@@ -147,13 +152,20 @@ nodes:
     intrinsic I=1; the finite-normalizer projection does not establish
     smoothness, a sole A1 omitted prime, or target residue/ramification data.
     I>=2 and reducible support remain uncovered, and the depth consumer itself
-    still has its g=2 subtree inequality and B_g!=0 branch open.
-  next_test: Produce an actual-source SP1/SP3 adapter for the remaining I>=2 or reducible deep carriers, or prove a direct exclusion; separately close the per-piece depth consumer without importing the Row8c gate outside its scope.
-  evidence_refs: [R6_DEPTH_SP1SP3_ADMISSION_SCOPE]
+    still has its g=2 subtree inequality and B_g!=0 branch open. A reviewed
+    direct bypass excludes the exact subfamily with two active irreducible
+    support components whose closures are disjoint at infinity; no source
+    theorem places every remaining deep carrier in that subfamily.
+  next_test: Resolve the remaining one-active, common-end, and three-or-more-active deep carriers from the complete same-source support record; separately prove the per-piece depth consumer at g=2 and its B_g!=0 branch without importing the Row8c gate outside its scope.
+  evidence_refs: [R6_DEPTH_SP1SP3_ADMISSION_SCOPE, COVERING_R6_DEEP_SEPARATED_TWO_ACTIVE_BYPASS]
   files:
   - research/jobs/COVERING_GLOBAL/r6-deep/sp3/result.md
   - research/jobs/COVERING_GLOBAL/r6-deep/sp3/freeze.json
   - research/jobs/COVERING_GLOBAL/r6-deep/sp3/review-independent-luna-low/review.md
+  - research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/result.md
+  - research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/freeze.json
+  - research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/candidate.patch
+  - research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/review-independent-luna-low/review.md
   primary_sources: [COVERING_CROSSWALK_HISTORY]
 - id: R6_DEPTH_SP1SP3_ADMISSION_SCOPE
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -185,15 +197,21 @@ nodes:
     while all index-one omissions, fixed sheets, and inactive support
     components remain in the complete record. The root-capacity bound leaves
     a one-nonzero-root equality slice; the extra GI-visible original-D0 face
-    or a full based-complement relation is not supplied. Row8c is not
-    necessary for every conceivable proof; independent full-support
-    exclusions can bypass it.
+    or a full based-complement relation is not supplied. A reviewed CAP test
+    shows its positive-xy sum has no supplied upper bound, omits primes with
+    v_Z(xy)<=0, and gives no based-complement generation; CAP alone does not
+    close that slice. Row8c is not necessary for every conceivable proof;
+    independent full-support exclusions can bypass it.
   next_test: For the one-cycle equality slice, derive the GI-visible source-face predicate on the same original chart or supply the actual complete divisor and based connector relations; retain all inactive components and fixed labels.
-  evidence_refs: [R7_SOLE_ACTIVE_SINGLE_CYCLE_MARKING_SCOPE]
+  evidence_refs: [R7_SOLE_ACTIVE_SINGLE_CYCLE_MARKING_SCOPE, COVERING_R7_SOLE_ACTIVE_CAP_STANDALONE_NOGO]
   files:
   - research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/result.md
   - research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/freeze.json
   - research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/review-independent-luna-low/review.md
+  - research/jobs/COVERING_GLOBAL/r7-support/sole-active-bypass/result.md
+  - research/jobs/COVERING_GLOBAL/r7-support/sole-active-bypass/freeze.json
+  - research/jobs/COVERING_GLOBAL/r7-support/sole-active-bypass/candidate.patch
+  - research/jobs/COVERING_GLOBAL/r7-support/sole-active-bypass/review-independent-luna-low/review.md
   primary_sources: [COVERING_CROSSWALK_HISTORY]
 - id: R7_SOLE_ACTIVE_SINGLE_CYCLE_MARKING_SCOPE
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -570,7 +588,12 @@ nodes:
   result: >-
     Two explicit t-adic valuation tests characterize A intersect C[x,y] on this chart pair. Three source polynomials give order-zero separators, and triangular residual lifting proves the restriction map onto the product of both chart rings modulo t^N is surjective for every finite N. The recursive Jacobian corrections can likewise be realized by source-polynomial pairs for every finite N while preserving all seven marked adapters. Thus no obstruction determined only by any fixed finite chart order, these adapters, and source-polynomial membership is available on this carrier.
   boundary: >-
-    Each finite order uses its own pair. No exact global Jacobian equation is obtained, the two charts are not shown to exhaust the full normalizer, and the formal completion is not shown to lie in C[x,y]. No actual Keller pair, prime grouping, m=9 exclusion, or JC2 conclusion follows.
+    Each finite order uses its own pair. The all-layer Laurent convolution is
+    exactly the coefficient form of J=1 for one fixed pair, not an additional
+    source constraint derived from chart geometry. No exact global Jacobian
+    pair is obtained, the two charts are not shown to exhaust the full
+    normalizer, and the formal completion is not shown to lie in C[x,y]. No
+    actual Keller pair, prime grouping, m=9 exclusion, or JC2 conclusion follows.
   next_test: >-
     Derive a source-global compatibility condition for one fixed pair satisfying the exact common-field J=1 equation inside A intersect C[x,y], coupling every retained, missing, exceptional, and infinity contribution in the full normalizer. Finite-order jet obstructions on this two-chart carrier are closed at the stated scope.
   review: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/review-fresh-luna-low/review.md
@@ -588,6 +611,11 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/candidate.patch
   - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/review-fresh-luna-low/review.md
+  - research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/all-layer-lift-test-20260925/result.md
+  - research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/all-layer-lift-test-20260925/freeze.json
+  - research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/all-layer-lift-test-20260925/candidate.patch
+  - research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/all-layer-lift-test-20260925/review-independent-coefficient-check.md
+  - research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/all-layer-lift-test-20260925/review-independent-luna-low/review.md
 - id: ROW8C_M9_SPLIT_PRIME_LEDGER
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test whether the full m=9 root/contact/Riemann-Hurwitz equations permit the two selected simple-root incidences on separate degree-three curve slots, while keeping the actual-prime and retained/missing distinction explicit.
@@ -763,7 +791,7 @@ nodes:
   - research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/review.md
   - research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/freeze.json
   controls: A local determinant/Smith-invariant sum is only J=1 again. Surface noncriticality does not imply degree one on E. G10c supplies a compatible scalar specialization, not a global source. The concurrent identity-automorphism countercontrol forbids intersecting with every completion DVR as a normalizer-membership test.
-  evidence_refs: [UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL, UFC_FINITE_RAMIFICATION_ADAPTER, UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING, UFC_VERTICAL_LEFT_KERNEL_IDENTITY_NO_GO, UFC_BRANCHWISE_CONTACT_RAMIFICATION, UFC_FULL_NORMALIZER_RESIDUAL_BOUND, UFC_VERTICAL_TARGET_POINT_COEFFICIENTS, UFC_POLAR_GAP_INFINITY_BLOWUP_NO_GO]
+  evidence_refs: [UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL, UFC_FINITE_RAMIFICATION_ADAPTER, UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING, UFC_VERTICAL_LEFT_KERNEL_IDENTITY_NO_GO, UFC_BRANCHWISE_CONTACT_RAMIFICATION, UFC_FULL_NORMALIZER_RESIDUAL_BOUND, UFC_VERTICAL_TARGET_POINT_COEFFICIENTS, UFC_POLAR_GAP_INFINITY_BLOWUP_NO_GO, UFC_RELATIVE_PICARD_NORMAL_FUNCTION_SCOPE, UFC_POINTWISE_GAMMA_MIXED_SIGN_RATIONAL_CONTROL]
 - id: UFC_FULL_NORMALIZER_RESIDUAL_BOUND
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Use the full finite normalizer and complete relative-canonical ledger to bound the ramification coefficient of an actual horizontal boundary prime and the signed residual on every affine component.
@@ -1444,7 +1472,7 @@ nodes:
   sharpness: L2
   wall: unknown
   statement: Constrain the uncontrolled residue-map degrees and all nonmarked local intersection terms in the now-reviewed complete finite-normalizer divisor correspondence.
-  boundary: For m=9, the paired tree no-go applies only to one missing boundary prime (B contained in Y minus X). The retained-root adapter assigns each marked root to a retained B_i, and the reviewed branch-support/Riemann-Hurwitz result permits both B_0=B_1 and B_0!=B_1; it gives no mu ceiling. The old mu>=24 antecedent requires distinct missing primes with marked finite crossings, which missing-prime separation excludes. For m=7, the full-normalizer line-ideal/conductor identity and two-output Wronskian pass in the exact carrier, but no source-wide bound for transverse coefficients or T_iB follows. The reviewed relative Picard calculation reduces to degree/principal-divisor ledgers only on actual boundary primes; it does not give P1 or Pic0 vanishing for retained primes in X. No complete actual-source residual is closed.
+  boundary: For m=9, the paired tree no-go applies only to one missing boundary prime (B contained in Y minus X). The retained-root adapter assigns each marked root to a retained B_i, and the reviewed branch-support/Riemann-Hurwitz result permits both B_0=B_1 and B_0!=B_1; it gives no mu ceiling. The old mu>=24 antecedent requires distinct missing primes with marked finite crossings, which missing-prime separation excludes. For m=7, the full-normalizer line-ideal/conductor identity and two-output Wronskian pass in the exact carrier, but no source-wide bound for transverse coefficients or T_iB follows. The reviewed dualizing-module calculation determines a finite length defect, but the actual two-output ideal leaves Tor/conductor corrections undetermined and gives no sign for the full T_iB ledger. The reviewed relative Picard calculation reduces to degree/principal-divisor ledgers only on actual boundary primes; it does not give P1 or Pic0 vanishing for retained primes in X. No complete actual-source residual is closed.
   next_test: For m=9, constrain the simultaneous retained q_B maps, including whether B_0=B_1, their normalization genera/Picard classes, and all finite-boundary/infinity terms, from the same original polynomial source. For m=7, bound the complete divisor of the first nonzero transverse Wronskian coefficient with every resolution correction, then control all T_iB terms and signs; any Picard argument on retained primes must derive its genus/class data from that source. Do not reuse the missing-prime tree bound, target-only degree families, or the boundary-prime Picard calculation as a retained-prime result.
   consumer: The mu>=24 estimate is restricted to two distinct missing boundary primes with the marked incidences, a profile excluded by reviewed missing-prime separation; it is not a live bound for retained primes, whose marked generic coefficients are epsilon=1. The m=7 case needs its own bound. A separate critical-value adapter would still be required for G14. Do not count the correspondence identity or conditional degree cost as root closure.
   controls: 'The two named order-three primes do not exhaust the divisors. Ramification can manufacture triplicity: t=z^3 pulls t=0 back with order three although t has a simple zero. Thus a norm formula or degree divisible by three does not prove pointwise triplicity downstairs. The target-only degree-four control is not a Keller source.'
@@ -1480,7 +1508,7 @@ nodes:
   output: research/coord-20260924/queue/normalizer-divisors
   subtasks: Luna lead owns the complete map; optional separate residue-map lemma, local conductor correction and hostile normalization controls. Fresh review before any source-bound use.
   reopen_or_stop: No further packet proving only the correspondence, norm identity or scalar degree balance. Continue only with new control of residue maps/local terms beyond the concurrent audit.
-  evidence_refs: [ROW8C_M9_CORRESPONDENCE_AUDIT, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_FULL_J_LOCAL_ORDER, ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL, ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION, ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST, ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY, ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET, ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO, ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION, ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL, ROW8C_M9_RELATIVE_AMPLE_CAPACITY_NOGO, ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER, ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL, ROW8C_M9_RETAINED_BRANCH_SUPPORT, ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_NATURAL_RELATIVE_PICARD_NO_GO, ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE, ROW8C_DIFFERENT_NORM_SIGNED_LEDGER, ROW8C_LOGARITHMIC_RESIDUE_IDENTITY]
+  evidence_refs: [ROW8C_M9_CORRESPONDENCE_AUDIT, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_FULL_J_LOCAL_ORDER, ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL, ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION, ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST, ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY, ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET, ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO, ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION, ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL, ROW8C_M9_RELATIVE_AMPLE_CAPACITY_NOGO, ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER, ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL, ROW8C_M9_RETAINED_BRANCH_SUPPORT, ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_NATURAL_RELATIVE_PICARD_NO_GO, ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE, ROW8C_DIFFERENT_NORM_SIGNED_LEDGER, ROW8C_LOGARITHMIC_RESIDUE_IDENTITY, ROW8C_M7_DUALIZING_CONDUCTOR_SCOPE_NOGO]
 - id: ROW8C_M7_SOURCE_NORMALIZER_BUDGET
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Derive the m=7 same-source marked-cubic difference, complete finite-normalizer pullback ledger, and positive-xy capacity bound in the exact reviewed carrier.
@@ -2594,6 +2622,84 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/verify_control.py
   - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/review-luna-low/review.md
   - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/review-luna-low/provenance-addendum.md
+- id: COVERING_R4_E3_F2_RESIDUE_MAP_CONDITIONAL
+  status: CONDITIONAL
+  statement: Reconstruct the residue map and all finite boundary marks on one actual normalizer component with e=3 and f=2.
+  result: Assuming Theorem C3 and the cited normalization boundary-budget inputs, the same actual component has residue map psi(t)=t^2, one finite simple branch value, the stated pointwise (k,ell,b) marks, a single projective ramification point over infinity, and the same-image aggregate recorded in the result. C3 and its banked inputs remain author-proof pending independent review.
+  boundary: This is conditional component data, not a source witness or complete carrier classification. It leaves every other missing component, support/intersection relation, full infinity germ, retained-sheet action, and R6/R7 transfer unfilled; COVERING_R4_RESIDUAL remains open.
+  next_test: Produce the complete marked inventory on the same hypothetical Keller pair and test a named full-carrier R6/R7 consumer without importing marks from another source.
+  review: research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/review-independent-luna-low/review.md
+  evidence_refs: [COVERING_R4_RESIDUAL]
+  files:
+  - research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/result.md
+  - research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/freeze.json
+  - research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/candidate.patch
+  - research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/review-independent-luna-low/review.md
+- id: COVERING_R6_DEEP_SEPARATED_TWO_ACTIVE_BYPASS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test a direct R6 depth exclusion on the complete source family with exactly two active support components and separated projective ends.
+  result: The reviewed source theorem excludes every depth-g>=2 actual Keller carrier whose complete active support consists of exactly two irreducible components with disjoint closures at infinity. It preserves the full complement representation and does not use Row8c.
+  boundary: No result forces every deep source into this predicate. One-active, shared-end, and three-or-more-active carriers remain outside this exclusion; COVERING_R6_RESIDUAL remains open.
+  next_test: Determine the active-support and infinity predicate on one complete same-source deep carrier, then derive a direct source obstruction for each remaining incidence type or a coverage theorem.
+  review: research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/review-independent-luna-low/review.md
+  evidence_refs: [COVERING_R6_RESIDUAL]
+  files:
+  - research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/result.md
+  - research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/freeze.json
+  - research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/candidate.patch
+  - research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/review-independent-luna-low/review.md
+- id: COVERING_R7_SOLE_ACTIVE_CAP_STANDALONE_NOGO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether the positive-xy CAP identity alone excludes or bypasses the reviewed sole-active one-cycle R7 equality slice.
+  result: CAP retains every actual missing prime with v_Z(xy)>0, but has no supplied upper bound, omits primes with v_Z(xy)<=0, and records no based-complement generators. It therefore does not close this equality slice as a stand-alone argument.
+  boundary: This retires only CAP as a stand-alone bypass on the frozen one-cycle slice. It does not show that every independent invariant must pass through Row8c or close any R7 class.
+  next_test: Derive same-source admission to the GI-visible original-D0 face or provide complete based-complement relations, retaining inactive components and fixed labels.
+  review: research/jobs/COVERING_GLOBAL/r7-support/sole-active-bypass/review-independent-luna-low/review.md
+  evidence_refs: [COVERING_R7_RESIDUAL, R7_SOLE_ACTIVE_SINGLE_CYCLE_MARKING_SCOPE]
+  files:
+  - research/jobs/COVERING_GLOBAL/r7-support/sole-active-bypass/result.md
+  - research/jobs/COVERING_GLOBAL/r7-support/sole-active-bypass/freeze.json
+  - research/jobs/COVERING_GLOBAL/r7-support/sole-active-bypass/candidate.patch
+  - research/jobs/COVERING_GLOBAL/r7-support/sole-active-bypass/review-independent-luna-low/review.md
+- id: ROW8C_M7_DUALIZING_CONDUCTOR_SCOPE_NOGO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether finite dualizing-module/conductor duality alone signs the actual two-output correction on the m=7 carrier.
+  result: The finite-duality exact sequence and its finite-length defect are valid, but the actual two-output ideal leaves Tor/conductor corrections undetermined. A formal cusp illustrates the algebra only and is not an actual source point; no sign or bound for the complete T_iB ledger follows.
+  boundary: This is a local m=7 mechanism no-go. It supplies no actual singular-source conductor data, no m=9 transfer, and no Row8c or JC2 exclusion.
+  next_test: Derive the actual source local conductor/module-type data at every singular marked point and control the two-output Tor/conductor correction there.
+  review: research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/duality-20260925/review-independent-luna-low/review.md
+  evidence_refs: [NORMALIZER_DIVISOR_BRIDGE]
+  files:
+  - research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/duality-20260925/result.md
+  - research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/duality-20260925/freeze.json
+  - research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/duality-20260925/candidate.patch
+  - research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/duality-20260925/review-independent-luna-low/review.md
+- id: UFC_RELATIVE_PICARD_NORMAL_FUNCTION_SCOPE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Audit whether the same-source relative canonical divisor supplies a nontrivial marked Abel-Jacobi obstruction on the generic fibre.
+  result: On each positive-genus geometric generic-fibre component, the complete marked divisor represents the relative canonical class and has zero Abel defect; this is a source-valid necessary condition beyond degree. The condition is induced by the same differential section and no independent evaluation or specialization law is supplied.
+  boundary: No pointwise Gamma_A sign, positive-gradient exclusion, source contradiction, or JC2 conclusion follows.
+  next_test: Produce an independent same-source evaluation/specialization law for the complete marked Abel class, retaining vertical corrections and every horizontal intersection.
+  review: research/jobs/UFC/relative-picard/normal-function/review-independent-luna-low/review.md
+  evidence_refs: [UFC_SIGN]
+  files:
+  - research/jobs/UFC/relative-picard/normal-function/result.md
+  - research/jobs/UFC/relative-picard/normal-function/freeze.json
+  - research/jobs/UFC/relative-picard/normal-function/candidate.patch
+  - research/jobs/UFC/relative-picard/normal-function/review-independent-luna-low/review.md
+- id: UFC_POINTWISE_GAMMA_MIXED_SIGN_RATIONAL_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether the complete rational full-J Gamma_A aggregate determines pointwise signs.
+  result: An exact rational Jacobian-one control has normalized fibre divisor [0]+[1]+[1/2]-5[infinity] and pointwise Gamma_A values 0,+1,+1,-5, with aggregate -3. Its affine poles and indeterminacies block polynomial-source transfer.
+  boundary: This is a rational control, not an actual polynomial Keller pair. It shows the aggregate does not determine pointwise sign at this scope; it proves no UFC_SIGN exclusion or JC2 result.
+  next_test: Identify the whole-source polynomial extension condition that forbids or controls this rational mixed-sign profile.
+  review: research/jobs/UFC/pointwise-gamma/gamma-control/review-independent-luna-low/review.md
+  evidence_refs: [UFC_SIGN]
+  files:
+  - research/jobs/UFC/pointwise-gamma/gamma-control/result.md
+  - research/jobs/UFC/pointwise-gamma/gamma-control/freeze.json
+  - research/jobs/UFC/pointwise-gamma/gamma-control/candidate.patch
+  - research/jobs/UFC/pointwise-gamma/gamma-control/review-independent-luna-low/review.md
 # Relevance only; these links NEVER enter Boolean closure or discharge a scope gate.
 research_links:
 - from: SOURCE_AUTOMORPHISM
