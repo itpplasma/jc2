@@ -1,0 +1,51 @@
+{
+  "base_commit": "a2439b1f3295be1737734ebc637f3e85ab535f2e",
+  "scope": "W16_INTEGRALITY; selected q_chart=1,n=3,beta=s; normalized d=4,h=2,k=5, lambda=1, kappa=-2 quartic [4,1,1] prefix; pointwise at x=s-a=2 for a=0 and a=2",
+  "claim": "For every polynomial C(s) of degree at most 18 and theta in C, the displayed perturbations of A2,B2,G2 preserve the reviewed R2,J2,H^P_6,H^Q_18 constraints for each marked position a=0,2. At x=2, theta has nonzero slope c/48 in G2/B0^2, so it can match R28 for any fixed A/B fiber values. No solution to R21-R27 is asserted.",
+  "inputs": [
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/erratum-r2-solved-formula-20260925.md",
+      "sha256": "a3530fd53ae189daa905e58ae65c91e6bfd1ce7149ee4f52b19646000d6ca6e9"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/correction-r2-solved-formula-20260925/result.md",
+      "sha256": "394604ee170a40a1f3bfe00ee29bf244a487486b75cd464d12720ae750533e6c"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-coupled-prefix-20260925/result.md",
+      "sha256": "584c2ab0b4dace3b20f24de83bf7b291dd5a97bf08e30cbfc6fd964e2f1e20f4"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-coupled-prefix-20260925/review-independent-luna-low-20260925/review.md",
+      "sha256": "a58ab965f3e4388c49315afd44a0276b04556f960404dfa33f106324f912334e"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-fiber-obstruction-20260925/result.md",
+      "sha256": "78eb5077b12c5e0a27bd38cc8c11a68d2a70d218cb1c5b6004fe0e2e511f878d"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-fiber-obstruction-20260925/review-independent-luna-max-20260925/review.md",
+      "sha256": "4bea2c7b9124dbcc08ad147691bbc8fbc4bba89156968b5cc57509daa8f87e00"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-adjustable-family-20260925/result.md",
+      "sha256": "c62579155e0f249ce7cab1498f00120d06b069f640bb26766c81b48dd252f0e7"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-adjustable-family-20260925/verify_adjustable_family.py",
+      "sha256": "9c1ca3573a652f94cb48415667218f9e451be154b797352ae2857832ed39a3e1"
+    }
+  ],
+  "worktree_patch_sha256": "17cc48f14b058d351a514da3bef27bcb27e909fa9f8b11d033c5dbe294d2b5dc",
+  "patch_contents": "Only result.md and verify_adjustable_family.py new-file diffs under this dated continuation directory are included; freeze.json is metadata and excluded.",
+  "verification": "python3 verify_adjustable_family.py; exact SymPy symbolic checks over Q with 19 indeterminate coefficients for C, both a=0 and a=2, and a mutated 11/4 J2 coefficient negative control.",
+  "review_status": "Pending fresh independent Luna review.",
+  "first_gap": "Determine whether any fiber choices satisfy R21-R27 with the now-variable A2/B2 values; R28 is then pointwise adjustable by theta.",
+  "limits": [
+    "The pointwise R28 adjustment is shown separately at x=2 for a=0 (s=2) and a=2 (s=4); no simultaneous full-polynomial R28 identity is claimed.",
+    "Only R2, J2, H^P_6, and H^Q_18 are preserved; other membership rows and endpoints remain unresolved.",
+    "No R21-R27 solution, full array, source admission, W16 conclusion, or JC2 conclusion is claimed."
+  ]
+}
