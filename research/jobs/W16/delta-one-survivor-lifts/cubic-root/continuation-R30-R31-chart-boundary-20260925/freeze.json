@@ -1,0 +1,54 @@
+{
+  "task": "W16/delta-one-survivor-lifts/cubic-root: R30/R31 chart boundary with G2=G3=0",
+  "base_commit": "076d0bf1797653416cadda9ff5985bb9656c5cfa",
+  "scope": "Selected q_chart=1,n=3,beta=s; fixed d=6,h=2,k=3; inherited A1=B1=0, G2=G3=0; exact chart projection and lower-u coefficient band only.",
+  "result": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-R30-R31-chart-boundary-20260925/result.md",
+  "result_sha256": "ee518ebe58279bb1e84f5636acd37afeb9a75b1cc8c46e0447f86f32a19119aa",
+  "verifier": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-R30-R31-chart-boundary-20260925/verify_chart_boundary.py",
+  "verifier_sha256": "1a2ef1dba1aebf509d317c8b924525d2704e418019f939abbd4d1fdc64de7022",
+  "worktree_patch": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-R30-R31-chart-boundary-20260925/worktree.patch",
+  "worktree_patch_sha256": "3a1bbf13dadf50d35a3afbe362ed3ab80e5e3516337119a5a55057712b8598c9",
+  "patch_contents": [
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-R30-R31-chart-boundary-20260925/result.md",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-R30-R31-chart-boundary-20260925/verify_chart_boundary.py"
+  ],
+  "inputs": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/result.md": "505f7a2876e0d516a7c7aedcbf8693bcdc4315ea012b7414794ff51014d22ece",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-G23-zero-jet-20260925/result.md": "b82bc20841e28ef46d9be5dc378c681a388471d52950c5d0a83cd351c02119f2",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/review-G23-zero-jet-independent-luna-max-20260925/review.md": "e9bdfb96b71504694d26d15885784b468c5a1db69af67cb3a3482b0acc8b03e5",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-RD-20260925/result.md": "11c63211d2a7a3702c9bce58dcf420ee0bbbc94fb3629fe8efa0455b20d5ee1e",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-RD-20260925/verify_rd.py": "ff36ba22f2410d809eaa04ea324cfc6223020bceef7eac3cd94cc186f613131f",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-lower-H-boundary-jet-20260925/result.md": "6d9b1467b46ea6f0b0c2c1ef78cc7cf3244cc5074a3e0ba8f926c5459cc0ba8a",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-lower-H-boundary-jet-20260925/verify_boundary.py": "e7a39fb0f1daab8d5201548f5991a417dea5560b9d10d1df3c52422c3b0b58fc",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/review-lower-H-boundary-jet-independent-luna-max-20260925/review.md": "aeb4be65e0df6481bc441c84c0a084d4b6443744847e800f29589d6a784a03d3",
+    "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/result.md": "0665e01eaf23926caf274469feb15cf98dd805d72e7d6fda47f9886d8c4df748",
+    "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/verify_profile_control.py": "cb66bee558c2ccd0f5fb67f737ce3b249aad8878b846b444c5b80095ad9078eb"
+  },
+  "coefficient_field": "C with alpha,beta,c0,kappa nonzero and lambda=beta^2/alpha^3; actual marked coordinate a retained.",
+  "variable_order": [
+    "s",
+    "t",
+    "u",
+    "c",
+    "a",
+    "alpha",
+    "beta",
+    "c0",
+    "kappa",
+    "C2"
+  ],
+  "denominators": "Only alpha in lambda and gamma; inherited assumptions alpha,beta,c0,kappa nonzero.",
+  "localization_or_saturation": "No algebraic saturation. Chart identities are exact after u=1/s substitution; all coefficient variables remain in F and Qhat.",
+  "verifier_run": "python3 research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-R30-R31-chart-boundary-20260925/verify_chart_boundary.py",
+  "verifier_result": "PASS: exact c^6/c^5 chart rows, mutated w5/w6 controls, and low-u vanishing bounds.",
+  "hostile_control": "Reviewed exact-profile zero-J control at d=2,h=2,k=3; different profile and kappa=0, so it is not a control for this nonzero-kappa slice.",
+  "limits": [
+    "Does not eliminate the remaining A_i/B_i fibers against R0..R31, all relevant Jacobian rows, and literal membership.",
+    "No exact survivor, certified obstruction, source transfer, or W16 conclusion."
+  ],
+  "review": "pending fresh independent review"
+}
