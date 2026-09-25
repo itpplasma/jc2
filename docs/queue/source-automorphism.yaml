@@ -118,8 +118,14 @@ packages:
   consumer: SOURCE_AUTOMORPHISM
   falsifier: A legal cycle or unbounded family survives all proposed local normalization tests.
   jobs:
-    two-step-cycle: Search for an exact two-step cycle among legal marked shear normalizations and certify equality
-      of the resulting source maps.
+    two-step-cycle:
+      task: Search for an exact two-step cycle among legal marked shear normalizations and certify equality of the resulting source maps.
+      state: done
+      result: research/jobs/SOURCE_AUTOMORPHISM/termination-tests/unbounded-family/result.md
+      freeze: research/jobs/SOURCE_AUTOMORPHISM/termination-tests/unbounded-family/freeze.json
+      review: research/jobs/SOURCE_AUTOMORPHISM/termination-tests/unbounded-family/review-independent-luna-low/review.md
+      evidence_refs: [SOURCE_AUTO_BIDIRECTIONAL_SHEAR_NO_STRICT_DESCENT]
+      next_test: Retain only tasks for a directed selection rule with a named consumer and an exact global-mark preservation contract.
     long-cycle: Derive a structural obstruction to longer normalization cycles rather than relying on a bounded
       word census.
     unbounded-family:
