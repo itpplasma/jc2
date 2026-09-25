@@ -1549,7 +1549,7 @@ nodes:
   statement: Classify the actual-source incidence at all distinct roots of the two reviewed cubic-pencil restrictions, not only the two initially marked simple roots.
   result: Each of the six simple roots lies on a retained branch with intersection multiplicity one and pointwise ramification index three. The double root lies on a retained unibranch cusp with intersection multiplicity two and ramification index three. Missing or exceptional divisors cannot replace these branches.
   boundary: The partition of the seven marks among actual retained primes, each prime's complete residue map, and all remaining fibre contacts are open. The local result gives no m=9 or JC2 exclusion.
-  next_test: Determine the same-prime grouping of the seven marks and compute complete source contact and RH/DVR ledgers for each resulting actual retained prime.
+  next_test: Use the all-partitions ledger in ROW8C_M9_ROOT_PARTITION_LEDGER; the actual partition still needs a same-source relation beyond the equation-level contact and RH constraints.
   review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/review-luna-independent/review.md
   evidence_refs: [ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH]
   files:
@@ -1557,6 +1557,20 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/candidate.patch
   - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/review-luna-independent/review.md
+- id: ROW8C_M9_ROOT_PARTITION_LEDGER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Derive the necessary all-partitions contact, Riemann-Hurwitz, source-degree, and Bézout ledger for the seven forced retained m=9 root branches on the same hypothetical Keller source.
+  result: Every partition of the seven distinct roots satisfies the displayed complete finite-root and target-infinity ledgers. The marked source curves have total degree at least 16, so deg(f3(P,Q))>=16 and max(3d_P,2d_Q)>=16 (equivalently d_P>=6 or d_Q>=8). Exact degree-three curve covers satisfy the curve-level RH/contact equations for every block size.
+  boundary: The degree-three covers are equation-level controls, not normalizer primes or a common Keller source. No partition is excluded, the actual partition is undetermined, and the result supplies no upper bound on any delta_B or on mu; no m=9 or JC2 exclusion follows.
+  next_test: Find a source-valid relation coupling the complete retained residue maps and all finite/infinity ramification to source-proximity remainders, full retained/missing/exceptional contact categories, or the source-line infinity correction. Do not repeat the partition census.
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/review.md
+  evidence_refs: [ROW8C_M9_SEVEN_ROOT_RETAINED_INCIDENCE, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_BEZOUT_CONTACT_CAPACITY, ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/continuation.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/review-freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/review.md
 - id: ROW8C_M9_BASED_NODAL_MONODROMY
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Compute the based Picard-Lefschetz presentation and braid action for the complement of the two finite nodal fibres in the reviewed m=9 cubic pencil.

@@ -152,13 +152,13 @@ packages:
       evidence_refs: [ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
       next_test: Determine each actual marked delta_B modulo three and the complete contact/index table over every root on that same retained prime; one known index-three branch is insufficient.
     root-support:
-      task: All seven marked m=9 roots are reviewed as forced incidences with retained branches of ramification index three. Determine the partition of these marks among actual retained primes and the complete residue maps and residual fibre contacts; missing or exceptional primes do not replace the local branches.
+      task: The all-partitions contact, RH, source-degree, and Bézout ledger is now independently reviewed. Find a new same-source relation that selects or excludes actual root partitions by coupling complete retained maps to source proximity, exceptional/contact terms, or source infinity; do not repeat equation-level partition enumeration.
       state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/review-luna-independent/review.md
-      evidence_refs: [ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH]
-      next_test: Determine which of the seven distinct marked roots share each actual retained prime and compute that prime's full map, all remaining root-fibre indices, and retained/missing/exceptional contact contributions.
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/continuation.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/review.md
+      evidence_refs: [ROW8C_M9_ROOT_PARTITION_LEDGER, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH]
+      next_test: Derive a source-valid relation linking the actual same-prime partition and complete residue maps to source-plane proximity, complete contact categories, or d_P*d_Q−iota_infinity; the current equations admit every partition and give no mu ceiling.
     nonlinear-rh:
       task: The reviewed degree-two profile satisfies the displayed rootwise Jacobian/divisor and RH equations without marked crossings. Seek an actual-source incidence restriction beyond those equations, preserving all prime types and contacts.
       state: narrowed
