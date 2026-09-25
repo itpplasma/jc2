@@ -1,0 +1,15 @@
+{
+  "reviewer_agent": "/root/w16_cross_prime_denominator_constraint/exact_j_valuation_derivation",
+  "model": "gpt-6",
+  "date": "2026-09-25",
+  "base_commit": "833717f0135066a6b0e11a473b77b2f3be62327a",
+  "head_at_review": "4be11e71dc62b745ac4cbd9ecc73cadc80a9d408",
+  "base_is_ancestor_of_head": true,
+  "candidate_result_sha256": "35b5244bfb2730c8e7a25931a11b3b2233749bd8059ae86b000c3672a98b387c",
+  "candidate_patch_sha256": "fa62432583513cac0780dbaf65cfb0075eb6606cde60dbca4327a12162cb4d79",
+  "input_hashes_verified": true,
+  "input_hash_count": 10,
+  "review_sha256": "6bf87b7b850547e8165ea7d6d29c4832e3c8aee047248a38ff43ea4798554454",
+  "disposition": "PASS WITH SCOPE",
+  "graph_or_queue_changed_by_reviewer": false
+}
