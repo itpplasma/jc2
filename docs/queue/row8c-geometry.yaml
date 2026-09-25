@@ -184,19 +184,20 @@ packages:
       evidence_refs: [ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
       next_test: Bound the actual delta_B and the complete pole support/ramification for retained and missing primes using original-source data; a section-only estimate is inapplicable.
     source-polynomiality:
-      task: The actual U0/U1 chart pair has exact pulled-back J=1 and all seven forced retained branches. Test whether simultaneous membership of the same original polynomial pair in these charts yields a source-global obstruction; the current cross-chart packet derives none.
+      task: On the actual U0/U1 carrier, boundary values of source polynomials are now unrestricted. Test whether the exact common-field J=1 equation and the full-normalizer divisor ledger impose a further source-global restriction.
       state: narrowed
-      prior_result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/result.md
-      prior_review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/review-luna-independent/review.md
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/review-independent/audit.md
-      evidence_refs: [ROW8C_M9_CROSS_CHART_SOURCE_IDENTITIES, ROW8C_M9_FINITE_ORDER_POLYNOMIAL_LIFT_CONTROL]
-      sharpness_before: L2
+      prior_result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/result.md
+      prior_review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/review-independent/audit.md
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/review-independent-luna-low/review.md
+      evidence_refs: [ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL, ROW8C_M9_CROSS_CHART_SOURCE_IDENTITIES]
+      sharpness_before: L3
       sharpness_after: L3
-      information_removed: Fixed finite-jet and chartwise formal-Jacobian obstructions on the specified two-chart carrier; arbitrary independent boundary jets lift in the common ring.
+      information_removed: >-
+        Order-zero boundary restrictions cannot obstruct this two-chart source-polynomial carrier: the embedded source-polynomial intersection surjects onto both boundary coordinate rings. The exact-J and full-normalizer bridge remains open.
       wall: unknown
-      next_test: Derive a source-global restriction on the embedded intersection A intersect C[x,y], or an equivalent all-prime valuation/support identity using the same full-J polynomial pair. Formal completion does not imply original-source polynomial membership.
+      next_test: Derive an exact-J compatibility condition inside A intersect C[x,y] that uses information beyond the now-surjective boundary values, or couple the same polynomial pair to all retained, missing, exceptional, and infinity terms of the full normalizer. Do not mistake polynomial boundary realization for a Keller pair.
     profile-exhaustion:
       task: The complete ledger leaves actual root-by-root incidence or a source-valid bound on the full weighted contact capacity as the residual. Advance only with an actual-source condition not already contained in the degree-two equation-level control.
       state: narrowed

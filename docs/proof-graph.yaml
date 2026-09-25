@@ -477,6 +477,20 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/children/common-ring-audit.md
   - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/review-independent/audit.md
+- id: ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Characterize the embedded source-polynomial intersection A intersect C[x,y] on the specified U0/U1 carrier and test whether its two boundary restrictions obstruct the seven m=9 adapters.
+  result: Two explicit t-adic valuation tests characterize A intersect C[x,y] on this chart pair. Three source polynomials give separators showing the order-zero restriction map onto C[w0] x C[w1] is surjective; hence the seven reviewed boundary maps can be realized by source polynomials. Boundary values plus source-polynomial membership alone supply no obstruction on this carrier.
+  boundary: No exact Jacobian equation is imposed by the construction, and the two charts are not shown to exhaust the full normalizer. No actual Keller pair, prime grouping, m=9 exclusion, or JC2 conclusion follows.
+  next_test: Use the exact common-field J=1 equation inside A intersect C[x,y], with every retained, missing, and exceptional component in the full normalizer, to find a compatibility condition beyond order-zero boundary values.
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/review-independent-luna-low/review.md
+  evidence_refs: [ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL, ROW8C_M9_CROSS_CHART_SOURCE_IDENTITIES, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/review-independent-luna-low/review.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/review-independent-luna-low/freeze.json
 - id: ROW8C_M9_SPLIT_PRIME_LEDGER
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test whether the full m=9 root/contact/Riemann-Hurwitz equations permit the two selected simple-root incidences on separate degree-three curve slots, while keeping the actual-prime and retained/missing distinction explicit.
