@@ -369,8 +369,16 @@ packages:
   jobs:
     e1-pure-beta-ring:
       task: For q>=3,e=1,beta=w^q, derive the exact source/chart intersection by the full weight congruence classes. Test the proposed generators Y, Z=X*Y^q, B=X*(Z-(-1)^q) and relation Y^q*B=Z*(Z-(-1)^q); prove generation or exhibit an exact missing generator.
-      state: open
+      state: done
       falsifier: Checking a few generators or bounded degrees is called equality of the full intersection.
+      result: research/jobs/W16_REFILL/general-q-source-intersection/e1-pure-beta-ring/result.md
+      freeze: research/jobs/W16_REFILL/general-q-source-intersection/e1-pure-beta-ring/freeze.json
+      candidate_patch: research/jobs/W16_REFILL/general-q-source-intersection/e1-pure-beta-ring/candidate.patch
+      verifier: research/jobs/W16_REFILL/general-q-source-intersection/e1-pure-beta-ring/verify_e1_pure_beta.py
+      review: research/jobs/W16_REFILL/general-q-source-intersection/e1-pure-beta-ring/review-independent-luna-low/review.md
+      review_provenance: research/jobs/W16_REFILL/general-q-source-intersection/e1-pure-beta-ring/review-independent-luna-low/provenance.sha256
+      note: >-
+        Independent Luna Low review PASS WITH SCOPE. For every q>=3, the exact conditional chart intersection is C[Y,Z,B], with sole relation Y^q*B=Z*(Z-(-1)^q); the proof treats all weight classes, both inclusions, and the kernel. The q=3..8 verifier is finite corroboration only. No actual-source chart admission, source-wide coverage, bracket-one exclusion, W16 closure, or JC2 conclusion follows.
     e1-pure-beta-poisson:
       task: For the same conditional e=1 pure-beta family, compute the source Poisson brackets and all degeneracy loci directly from its embedding. Determine which uniform bracket-one obstructions follow independently of the proposed generation theorem; keep q symbolic and calibrate at the known q=2 adapter.
       state: open

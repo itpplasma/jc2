@@ -1,0 +1,16 @@
+# Independent review provenance
+# Reviewer: independent Luna-low review
+# Frozen base commit: 740781e372c26e529bc2d2b5d2f4901af1741228
+# Review inputs are the author packet at that base; workspace may contain unrelated uncommitted changes.
+d21bd14f82a88c9ea39cdf89a9bd2e13407dfc5feedf6585c3724d941fe08f7f  research/jobs/W16_REFILL/general-q-source-intersection/e1-pure-beta-ring/candidate.patch
+002b528d9f4aae3bcb4f51235881e76633f4171ad5f443bf7e6e0c39113807a3  research/jobs/W16_REFILL/general-q-source-intersection/e1-pure-beta-ring/result.md
+a8bb90541070caf32e0ebd5f318c646dd433b31784fcb1178bfeec1d9564f5ab  research/jobs/W16_REFILL/general-q-source-intersection/e1-pure-beta-ring/verify_e1_pure_beta.py
+b25fd46f3326d053a8d4535b1e9ba4b08e1deeb1ebee8df964d1a00fcee876e8  research/jobs/W16_REFILL/general-q-source-intersection/e1-pure-beta-ring/freeze.json
+# External frozen inputs recorded in author freeze.json
+9bd946c8066b04d02f05dfb144f32cbc7a27d44f72f0910d8166a34d573d1e9  research/lane-depth/W16/chart-coverage/q-greater-one/result.md
+35310257d1808b0b677f19699a28f8c0973ede775aa3d3e688b994391abf5bc1  research/jobs/W16/chart-coverage/q-greater-one/review-independent/review.md
+f5bf8843deff263d4340a1e14c6504541821844fb4ed1117db9b177c1526c4902  research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/result.md
+2f0fec46820cf7417e034f1e83225e7cc0cbcbbf85a13e762b3c229604e5fa7b  research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/review-independent-luna-low/review.md
+36c8b8df21436eb2eeee6538f2458c8df252fd32c7fd67dbdb139f74893f66fa  docs/proof-graph.yaml
+cb04059e157d63fc2525db3ddcd1e6a5ce63a3052f7979048cce0f92ea39c156  docs/queue/w16-refill.yaml
+# Verifier output: PASS for q=3,4,5,6,7,8; finite corroboration only.
