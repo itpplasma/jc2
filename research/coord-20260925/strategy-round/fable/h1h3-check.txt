@@ -1,0 +1,9 @@
+H1 J = 24
+H1 P on x=0 = 4 ; P-4 = x**2*(x**8*y**4 + 4*x**6*y**3 + 6*x**4*y**2 + 4*x**2*y + 4*y + 1)
+H1 x*Q at x=0 = nan
+H1 P even in x: True ; Q odd in x: True
+H1 closedness check (a_y*... ) : True
+H1 coefficient a = x**14*y**5/4 + 5*x**12*y**4/4 + 5*x**10*y**3/2 + 5*x**8*y**2/2 + 3*x**6*y**2/4 + 5*x**6*y/4 + 3*x**4*y/2 + x**4/4 + 3*x**2/4
+H1 coefficient b = -x**9*y**3/6 - x**7*y**2/2 - x**5*y/2 - x**3/6 - x/6
+H3 n=4: d(x,y)/d(s,t) = -s**3 ; d(P,Q)/d(s,t) = -s**3 ; ratio J_(x,y)(P,Q) = 1
+H3b J = 1

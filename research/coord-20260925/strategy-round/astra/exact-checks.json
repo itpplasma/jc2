@@ -1,0 +1,85 @@
+{
+  "H1": {
+    "J": "24",
+    "residue_xQ": "6",
+    "residue_x2_nabla_y": "1/4",
+    "dP_on_x0": "0"
+  },
+  "H3_Kummer_n2": {
+    "J": "1",
+    "residue_y_n_P": "-1",
+    "residue_y_3n_Q": "-1",
+    "residue_y_n1_delta_x": "-2"
+  },
+  "H3_Kummer_n3": {
+    "J": "1",
+    "residue_y_n_P": "-1",
+    "residue_y_3n_Q": "-1",
+    "residue_y_n1_delta_x": "-3"
+  },
+  "H3_Kummer_n5": {
+    "J": "1",
+    "residue_y_n_P": "-1",
+    "residue_y_3n_Q": "-1",
+    "residue_y_n1_delta_x": "-5"
+  },
+  "H3_quotient": {
+    "J": "1",
+    "delta_x": "-1/x"
+  },
+  "polynomial_Henon_positive_control": {
+    "J": "1",
+    "inverse": "(u^2-v,u)",
+    "iterate_degrees": [
+      2,
+      4,
+      8,
+      16
+    ],
+    "scope": "d=2; first four iterates only"
+  },
+  "nonproper_maximum_degree_d1": {
+    "map": "(x^d,x*y^d)",
+    "J": "x",
+    "iterate_degrees": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "scope": "four iterates; x=0 contracted; not a Keller map"
+  },
+  "nonproper_maximum_degree_d2": {
+    "map": "(x^d,x*y^d)",
+    "J": "4*x**2*y",
+    "iterate_degrees": [
+      3,
+      8,
+      20,
+      48
+    ],
+    "scope": "four iterates; x=0 contracted; not a Keller map"
+  },
+  "nonproper_maximum_degree_d3": {
+    "map": "(x^d,x*y^d)",
+    "J": "9*x**3*y**2",
+    "iterate_degrees": [
+      4,
+      15,
+      54,
+      189
+    ],
+    "scope": "four iterates; x=0 contracted; not a Keller map"
+  },
+  "bounded_degree_Keller_control": {
+    "map": "(x,y+x^3)",
+    "J": "1"
+  },
+  "proper_maximum_degree_nonKeller_control": {
+    "map": "(x^2,y^2)",
+    "J": "4*x*y"
+  },
+  "polynomial_nonKeller_mutation": {
+    "J": "x + 1"
+  }
+}

@@ -90,6 +90,25 @@ metadata:
     - [content-fibre joint divisibility system, admitted, W16_INTEGRALITY; content-fibre-joint-elimination]
     - [missing-prime count premise r>=2, admitted, W16_SCOPE_ASSEMBLY; boundary-prime-count; two-prime-coefficient-coupling blocked on it]
     probes: tests/test_replenishment_probes.py reproduces pencil/discriminant/norm checks. They are symbolic calibrations, not full Keller-source realizations.
+  last_strategy_round:
+    date: '2026-09-25'
+    base: b0a75568590c51ad77e8bad553e75a6602b5c758
+    path: research/coord-20260925/strategy-round/synthesis.md
+    method: Admission card with four hostile controls and a five-part bar; three independent strategists (Astra Max via codex, Claude Fable seed A, Claude
+      Opus seed B); controller synthesis; fresh Astra Max falsification review of the shortlist.
+    outcome: Zero mechanisms survive B1-B4 as submitted. Astra A2 was subsumed by the reviewed inequality mu<=lambda (archived 9 September packet); Opus M1
+      fails on the two-knot degree-eleven rational end control; the controller Favre-Jonsson normal-form pilot reduces to ramification/discrepancy data and
+      repeats the archived infinitely singular computation; retained-meridian filling fails on H5. One executable falsifier admitted as job COVERING_GLOBAL/r4-carrier-inertia/infinity-link-end-enumeration.
+      Priors unchanged.
+    controls_added: ['H5 simply connected non-plane source: target-plane section of the three-variable counterexample', 'H6 two-knot degree-eleven rational
+        end control T=(x^10/y, y^2/x^9)', 'H7 rational centre control F=(y^5,(y^10-x-1/y)/(5y^4)) with mu=5', 'H8 volume-preserving divisorial germ G=(u^2
+        w, 2w)']
+    missing_external_inputs: [structure theorem for normal affine surfaces containing A^2 with reducible boundary (many-prime Borisov-Gabber-Vasiu 11.2),
+      realizability criterion for Keller-type representations on complements of curves with A^1-parametrized components, a restriction from the entire polynomial
+        endomorphism on point-centred escaping branches beyond the local volume identities]
+    corrections: In the divisorial eigenvaluation regime lambda is the transverse index e of the invariant prime, the residue degree is f=1, and A(nu*)=0
+      places the eigenvaluation at an end of V_1 (Favre-Jonsson Theorem 4.3 has no Keller case). The reviewed facts mu<=lambda, A(nu*)=0, lambda integer,
+      divisorial => lambda=mu are not registered as live nodes; they live at the archive commit.
 nodes:
 - id: JC2_RESOLUTION
   status: OPEN

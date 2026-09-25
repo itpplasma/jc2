@@ -500,6 +500,24 @@ packages:
       falsifier: >-
         the relations require a single nontrivial cycle, which the r4-r7-adapter already excludes, so
         the test collapses to that record.
+    infinity-link-end-enumeration:
+      task: >-
+        For the second component D'=(t^4,t^6+t), whose affine intersection number with the cusp is seven,
+        derive the actual infinity-link presentation with an independent cross-check, enumerate S_11
+        peripheral representations with image S_11, cusp meridian of type (3,3,1^5), D' meridian a
+        transposition, the two cusp 3-cycles in one orbit of the cusp peripheral subgroup and three cycles
+        on the generic u-circle, and seek one branched cover passing the rational-homology-sphere test,
+        peripheral generation of H_1 and a certified embedding of the knot exterior in S^3.
+      state: open
+      falsifier: >-
+        The two-knot degree-eleven rational control T=(x^10/y, y^2/x^9) does not pass all three tests, or
+        H5 does not fail at the rank step, or passing Budney's piece test alone is reported as an
+        embedding certificate.
+      note: >-
+        Admitted from the 2026-09-25 strategy round as the falsification review's single next executable
+        falsifier (research/coord-20260925/strategy-round/review-astra/review.md). A survivor is a precise
+        block for the end-level route on this carrier, not a source realization; killing every
+        representation narrows one D' only.
 - id: covering-admission-audit
   target: >-
     State the source-admission implication that the terminal synthesis identifies as the first gap and
