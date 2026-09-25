@@ -1,0 +1,133 @@
+{
+  "task": "W16/normalization-exact-j-defect/beta-residue-adapter",
+  "base_commit": "a49fa8585de6c2513b23cbd4e6d954533e34fe73",
+  "head_at_freeze": "a49fa8585de6c2513b23cbd4e6d954533e34fe73",
+  "context_command": "python3 scripts/proof_context.py --node W16_SOURCE_CHART_COVERAGE_PARTITION --tree 2",
+  "scope_graph_ids": [
+    "W16_SOURCE_CHART_COVERAGE_PARTITION",
+    "W16_Q1_SELECTED_CHART_ADMISSION_SCOPE"
+  ],
+  "candidate": {
+    "path": "research/jobs/W16/normalization-exact-j-defect/beta-residue-adapter/result.md",
+    "sha256": "4b1d2150e8c25db92a7ba0aae66902ead2136a1439361820871818addcb2fbf3"
+  },
+  "candidate_patch": {
+    "path": "research/jobs/W16/normalization-exact-j-defect/beta-residue-adapter/candidate.patch",
+    "sha256": "151799277750f15867106b3fcc9c39e25e21f8c71cfaff33e9f02fe71bf7c254",
+    "scope": "adds result.md only"
+  },
+  "frozen_inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "docs/frontier-index.md",
+      "sha256": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "ded38285b3fa6ed4ebd1386f7ba97e604fcce3d641af5dbca93cfbefd053d6f1",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "docs/queue/w16.yaml",
+      "sha256": "c245c020eb34bd08d3b7f398f8cb725dcf7aa26ea017fef45eaed59ea136b8f0",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "scripts/proof_context.py",
+      "sha256": "6cb9aab123c69d2b0497e1e29d06b4d7ff64e11412f41abbab439d91ce3d9f9b",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/volume-boundary-residues/result.md",
+      "sha256": "d3fbc4883523595a76377b049f7eb61b933b657ff6587387f51644d21e1c2bf7",
+      "tracked_at_base": false,
+      "worktree_status": "untracked"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/volume-boundary-residues/freeze.json",
+      "sha256": "07c61786966515e5f205338206e52cc90feb91538312d57b6454d53a36ba7860",
+      "tracked_at_base": false,
+      "worktree_status": "untracked"
+    },
+    {
+      "path": "research/lane-depth/W16/chart-coverage/q-one-admission/result.md",
+      "sha256": "775a1af92ee1f472d9dd1718123128915638fb4ba260cd1176188fff2a84fbd9",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/lane-depth/W16/chart-coverage/q-one-admission/freeze.json",
+      "sha256": "d32bf0928b8cae7331e4a8528c060c73b9d5dd80b9a76abc0c25d31447be5659",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/lane-depth/W16/chart-coverage/q-one-admission/review-independent/review.md",
+      "sha256": "888596cc218d5c6d6af72c841c5e2e2de439c8f873863ba8bf825652fb2e8ce9",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/lane-depth/W16/chart-coverage/q-one-admission/review-independent/review-freeze.json",
+      "sha256": "ce6ce6947fa56894917789fe30ee5df54dca48e8b93962a650cd8fa7cdf7191b",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/general-beta/result.md",
+      "sha256": "aab6f2fe4368d6875e3db3d879d115d4b5e1de3e18bdb8090ad6723404256d4f",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/general-beta/freeze.json",
+      "sha256": "881d7c21215905842d66e4f6dd78f6a6f996161e4c5c5e96ddf0e16e0d32ae60",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/general-beta/review-independent-luna/review.md",
+      "sha256": "1d7a81c4914c8ce17ab2d5c10e88585387305f60f3875f859cf6359b0ef15ac7",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/q-greater-one/review-independent/review.md",
+      "sha256": "35310257d1808b0b677f19699a28f8c0973ede775aa3d3e688b994391abf5bc1",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    }
+  ],
+  "result": "The exact-J primitive identity forces beta_e=0 in every admitted q,e chart. Combined with the reviewed affine-normalizer condition, q=1,e=2 charts normalize legally to beta=w.",
+  "review_status": "INDEPENDENT-PASS-WITH-SCOPE",
+  "external_literature": "none",
+  "authoritative_state_changed": false,
+  "commit_or_push": false,
+  "review": {
+    "path": "research/jobs/W16/normalization-exact-j-defect/beta-residue-adapter/review-independent-luna-low-20260925/review.md",
+    "sha256": "4e3d49355f43208f17811228674afcba20854929b5084cd9a0cb1e118489e7e2"
+  },
+  "reviewer_provenance": "research/jobs/W16/normalization-exact-j-defect/beta-residue-adapter/review-independent-luna-low-20260925/provenance.json"
+}

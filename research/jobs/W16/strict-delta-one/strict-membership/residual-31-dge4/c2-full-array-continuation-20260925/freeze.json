@@ -1,0 +1,27 @@
+{
+  "task": "W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925",
+  "status": "INDEPENDENT-PASS-WITH-SCOPE",
+  "base_commit": "a49fa8585de6c2513b23cbd4e6d954533e34fe73",
+  "candidate": {
+    "result": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/result.md",
+    "result_sha256": "a2d4dfaea56e392d5e8f1f3c4c09ee92b15151e4283700c7ae94a448f952b98c",
+    "patch": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/candidate.patch",
+    "patch_sha256": "af44000b7ef2cb0f6395c2d3f4c9b5112215f961c4a888e5edb7cf4d9d3df815"
+  },
+  "inputs": {
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/continuation.md": "c3c14240ba95ccf889f3dc4b09908c77015bc50a92287b223717204475ed0b23",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/dplus1.md": "0bafd3583e325d8d56b1014f3b30acd203a612030ead7a4c45d92cf9925024e0",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/review-independent-luna-low-dplus1/review.md": "381d51b5da30b60e994a98d3de42ecdace5a84977bf0d5b4e9c0a9471702c4ea",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/common-root-gap/result.md": "7b5bbff9cf4804d2187ebf53b0682c2ed0df0ff601984f36a1d854ed87594fa4",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/common-root-gap/review-independent-luna-low/review.md": "a8e5b04933a96704c1e4e8d103cd82e945f638753441c780da721160e7fd7007"
+  },
+  "scope": "Selected q_chart=1,n=3,beta=s carrier; [3,1] profile; even d>=4; kappa!=0. No source admission, transfer, or proof-state promotion.",
+  "first_open_bridge": "Eliminate c2!=0 endpoint data and the one-bottom-zero stratum using all same-array intermediate R/J/H rows, or give a full finite-array control.",
+  "review": {
+    "path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/review-independent-luna-low-20260925/review.md",
+    "sha256": "eb451dc2efadf46d7baa24ff7fbe47f8081654a138ab376d4bc5bb5dd354435c"
+  },
+  "reviewer_provenance": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/review-independent-luna-low-20260925/provenance.json"
+}

@@ -1,0 +1,13 @@
+{
+  "reviewer_agent": "/root/w16_coordinate_norm_review",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "low",
+  "date": "2026-09-25",
+  "base_commit": "a49fa8585de6c2513b23cbd4e6d954533e34fe73",
+  "result_sha256": "26aa10559aa72c2f80293e6b3f2a0f34d4e178b1fdd706588cab59659208ef41",
+  "candidate_patch_sha256": "76e3187d673e3980f9493e7f8986bceb73df4a4a4159214783354542d99eb138",
+  "review_sha256": "25270d888f313ea9d1db53d49f239183a34335ad25e0bec8eca2b48f469ec354",
+  "disposition": "PASS WITH SCOPE",
+  "graph_worktree_drift": "docs/proof-graph.yaml changed after the frozen base; its base-blob hash matches.",
+  "graph_or_queue_changed_by_reviewer": false
+}

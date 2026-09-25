@@ -1,0 +1,8 @@
+Arithmetic sanity example only; not a claimed Keller source.
+H -> Gamma0: f0=1, norm coefficient=+1
+M1 -> Gamma0: q=2, e=3, f=1; norm=-2, discriminant=2
+M2 -> Gamma1: q=1, e=1, f=2; norm=-2, discriminant=0
+M3 -> Gamma1: q=4, e=4, f=1; norm=-4, discriminant=3
+Aggregated target coefficients:
+Gamma0: norm=-1, discriminant=2, norm+discriminant=1, discriminant-norm=3
+Gamma1: norm=-6, discriminant=3, norm+discriminant=-3, discriminant-norm=9

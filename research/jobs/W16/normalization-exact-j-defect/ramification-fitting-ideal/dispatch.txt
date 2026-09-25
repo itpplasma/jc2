@@ -1,0 +1,314 @@
+job:
+  task: Compute the pullback and saturation of Fitt_0(Omega_A/R) on the source open
+    and on each admitted boundary chart. Decide whether exact source etaleness imposes
+    a relation between the missing-prime components that survives restriction to neither
+    chart separately; vanishing on the source open alone is already automatic.
+  state: open
+  id: W16/normalization-exact-j-defect/ramification-fitting-ideal
+  lane: W16
+  package: normalization-exact-j-defect
+  output: research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal
+consumer: W16_SCOPE_ASSEMBLY
+consumer_leverage_prior: 5
+lane_scope: Exact two-chart algebra and separate source admission. The reviewed selected
+  chart is q_chart=1,n=3,beta=s; no universal entrance is assumed.
+package:
+  id: normalization-exact-j-defect
+  target: Extract a same-source obstruction from the actual finite normalization A
+    and its missing boundary, rather than demand reciprocal integrality from chart
+    gluing.
+  consumer: W16_SCOPE_ASSEMBLY
+  inputs:
+  - W16_ALL_CHARTS_NORMALIZATION_IDENTITY
+  - W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION
+  - W16_RETAINED_POLE_DERIVATION_MODULE_NOGO
+  falsifier: The argument assumes A=S, assumes Keller derivations preserve A, or recreates
+    a finite stable module containing a retained pole.
+  scope: One hypothetical original Keller pair, its actual finite R-normalization
+    and complete boundary; no explicit counterexample is required as input.
+readiness:
+  id: W16/normalization-exact-j-defect/ramification-fitting-ideal
+  lane: W16
+  package: normalization-exact-j-defect
+  consumer: W16_SCOPE_ASSEMBLY
+  runnable: true
+  blocked_by: []
+  state: open
+  output: research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal
+current_graph_context:
+- id: W16_INTEGRALITY
+  status: OPEN
+  sharpness: L2
+  wall: unknown
+  statement: Test a coefficient-sensitive global two-chart algebra mechanism for actually
+    admitted W16 charts; seek literal-ring integrality or a lawful descent, not finite-jet
+    agreement.
+  boundary: Reviewed all-degree q=1 results give the exact same-field source/chart
+    intersection and reduce the selected n=3,beta=s exact-J case to a coprime nondividing
+    key form. The fixed-pair u-integrality shortcut and approximate-root descent are
+    ruled out in that carrier. The delta=1 ODE split and exact R/J/H system are reviewed,
+    but full same-pair elimination remains open; the zero-J control has no nonzero-J
+    first-order perturbation, without excluding higher-order or unrelated pairs. For
+    delta>=2, the global Kummer exactness test excludes additional profiles beyond
+    rootwise residue checks, but exactness passes on other profiles; same-array membership
+    compatibility remains open. Zero-J controls satisfy the full power identity and
+    membership rows across multiple strict-delay profiles, so no stronger D/delta
+    law follows from those rows alone; they do not address kappa!=0. When A0 is a
+    pth power, a reviewed result classifies the homogeneous resonant constants; a
+    full power-and-membership control realizes arbitrary resonance with zero Jacobian,
+    leaving compatibility with nonzero forcing open. The strict Wronskian content
+    is squarefree, with roots exactly the one-output-zero vertical fibres; both-zero
+    and both-nonzero fibres are excluded but one-zero fibres remain. A reviewed Xi
+    calculation shows its differentiated power identity and combined Jacobian row
+    add no condition beyond the existing full system. New reviewed work extends the
+    q=1 exact-J leading-form/shear reduction to arbitrary n,beta, factors the strict
+    Wronskian as z^(D-1)*Xi while showing Xi zeros alone are not critical points,
+    and proves intrinsic presentation syzygies add no cross-tail equation beyond full
+    J. The corrected Xi transport makes its affine and fiber-infinity poles explicit,
+    so Xi cannot be treated as an intrinsic regular section. The all-row resultant
+    packet derives the full recurrences, but its control defeats every fixed finite
+    prefix; an all-order/global constraint remains open. A fresh exact delta=1 calculation
+    on d=2,h=2,k=3,r=s^3(s-1) verifies the complete zero-J power and membership control
+    plus a nonzero-kappa solution only through the first rows; it gives no full-system
+    verdict. For delta=3 on the same leading profile, quotient elimination reduces
+    296 variables to 51 and a reviewed coordinate-nilpotence argument gives a conditional
+    exponent-11 transfer for the desired power membership; all bounded membership
+    runs timed out without a verdict. Actual chart entrance, q>1 universal coverage,
+    source-side production of literal-ring integrality, and W16 remain open.
+  next_test: Eliminate the complete strict-degree coefficient system, coupling B^h-lambda*A^k,
+    every Jacobian coefficient, and all I-membership rows on the same pair; Xi zeros
+    alone do not give critical points. For delta>=2 combine exactness with those same-pair
+    equations. Keep actual chart entrance and q>1 field transfer separate.
+  controls: The reviewed all-target-moment/arbitrary-jet control is still nonintegral;
+    its full determinant is not constant. Any invariant also satisfied there is insufficient.
+    Negative-definite graphs give analytic contraction, not the algebraic contraction
+    needed for a key-form criterion.
+  evidence_refs:
+  - A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE
+  - W16_Q1_TWO_CHART_INTERSECTION
+  - W16_RESULTANT_DIRECT_MONICITY_NOGO
+  - W16_Q_GREATER_ONE_INTERSECTION
+  - W16_EXACT_J_KEYFORM_REDUCTION
+  - W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT
+  - W16_ALL_R_EQUALITY_STRICTNESS
+  - W16_STRICT_COMMON_POWER_RESIDUAL
+  - W16_STRICT_DELTA_ONE_ODE
+  - W16_STRICT_DELTA_ONE_ODE_SHAPES
+  - W16_STRICT_DELTA_ONE_EXACT_SYSTEM
+  - W16_STRICT_DELTA_ONE_POWER_SUBCASES
+  - W16_STRICT_DELTA_ONE_DESCENT_NOGO
+  - W16_STRICT_DELTA_ONE_ZERO_J_CONTROL
+  - W16_DELTA_ONE_XI_NO_ADDITIONAL_SEPARATOR
+  - W16_STRICT_DELAYED_KUMMER_EXACTNESS
+  - W16_STRICT_DELAYED_HOMOGENEOUS_CHAIN
+  - W16_STRICT_DELAYED_COMMON_ROOT_NETWORK
+  - W16_STRICT_DELAYED_PPOWER_RESONANCES
+  - W16_DELAY_BOUND_ZERO_J_FAMILY
+  - W16_STRICT_TAIL_D2_R3_CONTROL
+  - W16_FIRST_FORCING_D2_R3_PROFILE_REMAINS_OPEN
+  - W16_LOWER_EQUALITY_ONE_ROOT
+  - W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT
+  - W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO
+  - W16_GENERAL_N_EXACT_J_REDUCTION
+  - W16_MOSKOWICZ_SOURCE_DEGREE_FILTER
+  - W16_STRICT_WRONSKIAN_DIVISOR
+  - W16_STRICT_WRONSKIAN_VERTICAL_CONTENT
+  - W16_INTRINSIC_INTERSECTION_SYZYGIES_NOGO
+  - W16_RESULTANT_FIXED_PREFIX_NOGO
+  - W16_CHART_TRANSPORT_CORRECTED
+  primary_sources:
+  - BGV11
+  - MONDAL41
+  review: pending
+  files:
+  - research/autonomous-20260922/singular-chart/review-luna/review.md
+  - research/a1-20260922/frontier-max/review-luna-20260922/review.md
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/freeze.json
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/audit.md
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/calibrate.py
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-target-relative/result.md
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-target-relative/freeze.json
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md
+  - research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/freeze.json
+  - research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md
+  - research/coord-20260924/queue/w16/exact-jacobian-keyform/freeze.json
+  - research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/result.md
+  - research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/freeze.json
+  - research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/result.md
+  - research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/verify_profile_control.py
+  - research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/review-independent-luna-low/review.md
+  - research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/result.md
+  - research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/verify_nilpotents.py
+  - research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/review-independent-luna-low/review.md
+  output: research/coord-20260924/queue/w16
+  source_ref: working-tree
+- id: W16_SCOPE_ASSEMBLY
+  status: OPEN
+  statement: Reconstruct universal source coverage and the retained-reciprocal/inverse
+    composition at precisely the proposed W16 theorem scope.
+  boundary: 'The reviewed coverage partition supplies a separate admitted chart for
+    each actual missing prime across smooth and singular partial normalizers, with
+    arbitrary q,e,beta. It already gives a uniform conditional consumer: if u is integral
+    over the literal C[A,B] in K_cover, then u^q=1/x is integral over the normal source
+    ring, a contradiction. BGV Corollary 11.4 identifies the common open of distinct
+    actual per-prime opens as exactly X, with source local rings. A fresh reviewed
+    theorem now chooses one linear source frame for all actual primes and realizes
+    the charts, including q>1 and quotient-point maps, in one normalization of the
+    common Kummer field. This is a new source re-expression, not an automorphism preserving
+    literal R; arbitrary preselected frame coefficients and the target stabilizer
+    remain open. The reviewed all-chart gluing identity gives exactly the integral
+    closure A of literal R in K_source, not S; membership of P,Q is automatic, while
+    x fails chart membership because x=t_i^(-L) has a pole at each missing boundary
+    t_i=0. Separately, 1/x has a pole along the retained divisor x=0, so its nonintegrality
+    over the normal source ring is a distinct reviewed consumer. The literal reciprocal-integrality
+    conclusion remains a contradiction consumer, not a consequence of chart regularity
+    alone.'
+  next_test: Use the exact-J source equations and complete same-source boundary data
+    to derive an impossible condition on A or its complementary divisors, or produce
+    a source-side all-order coefficient obstruction. A source-side implication to
+    literal reciprocal integrality remains a valid contradiction route; the current
+    charts alone do not provide it. Preserve K_source versus K_cover, f versus g,
+    and every actual missing prime; do not repeat common-frame or omitted quotient-map
+    construction.
+  evidence_refs:
+  - W16_SOURCE_CHART_COVERAGE_PARTITION
+  - W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS
+  - W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP
+  - W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION
+  - W16_TWO_FRAME_KUMMER_FIBER_PRODUCT
+  - W16_PAIR_STABILIZER_FAITHFUL_DESCENT
+  - W16_RETAINED_POLE_DERIVATION_MODULE_NOGO
+  - W16_MARKED_BETA_ORBIT
+  - W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION
+  - W16_GENERAL_N_EXACT_J_REDUCTION
+  - W16_MOSKOWICZ_SOURCE_DEGREE_FILTER
+  - W16_Q1_SELECTED_CHART_ADMISSION_SCOPE
+  - W16_Q_GREATER_ONE_INTERSECTION
+  - W16_CHART_OVERLAP_Q1_SOURCE_OPEN
+  - W16_ALL_CHARTS_NORMALIZATION_IDENTITY
+  source_ref: working-tree
+- id: W16_ALL_CHARTS_NORMALIZATION_IDENTITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Identify the source-polynomial intersection of all actual admitted W16
+    chart rings inside the common Kummer normalization.
+  result: 'For an actual Keller pair with S=C[x,y], R=C[P,Q], source field K, and
+    the reviewed common Kummer normalization, the simultaneous chart intersection
+    is A, the integral closure of R in K: A consists of the h in S that also lie in
+    K intersect T_i for every actual i. The common-frame cover and deck invariance
+    prove both inclusions. Since x is regular on the source open but has a pole on
+    every admitted chart, A is strictly smaller than S; the chart gluing computes
+    the ordinary normalization and does not imply source finiteness. Membership of
+    P,Q is automatic and adds no obstruction.'
+  boundary: Conditional on the reviewed per-prime chart coverage and common-frame
+    Kummer normalization for every actual missing prime. It does not prove A=S, construct
+    an actual Keller source, exclude any such source, or close W16/JC2. The retained
+    reciprocal remains nonintegral over literal R by the separate reviewed retained-pole
+    result.
+  next_test: Use the actual exact-J equations and complete source boundary data to
+    derive a contradiction from the nontrivial normalization A or its complementary
+    source divisors, or isolate a source polynomial/integral element in A whose same-pair
+    identities fail. Do not infer A=S from chart membership of P,Q or repeat the open-cover
+    identity.
+  evidence_refs:
+  - W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION
+  - W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP
+  - W16_RETAINED_POLE_DERIVATION_MODULE_NOGO
+  - W16_Q_GREATER_ONE_INTERSECTION
+  review: research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md
+  files:
+  - research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md
+  - research/jobs/W16/inverse-consumer/multichart-gluing-20260925/freeze.json
+  - research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md
+  source_ref: working-tree
+- id: W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Choose one linear source frame for all actual missing primes and realize
+    their admitted charts in one common Kummer normalization, including quotient-point
+    maps.
+  result: For any finite nonempty set of actual missing primes, a generic linear source
+    coordinate has a pole at every prime, and one complementary coordinate is retained
+    in each BGV chart. With L=lcm(q_i), compatible roots give E=K_source(z), z^L=x.
+    The normalization Yhat of the actual finite normalizer in E restricts over X to
+    Spec C[z,y]; each chart lifts to an open Spec C[t,c_i] with u_i=t^(L/q_i), and
+    deck translates cover all boundary components. The local quotient map is the invariant
+    inclusion C[[u_i,c_i]]^(mu_g_i) -> C[[t,c_i]], of local degree (L/q_i)*g_i.
+  boundary: Conditional on the reviewed BGV per-prime admission, the finite normalizer
+    and its complete finite set of actual boundary primes. This gives one newly chosen
+    linear re-expression of the source, not a transition from arbitrary preselected
+    frames and not a source automorphism stabilizing literal R. It supplies no selected
+    q=1,e=2,beta=w cell, source-side literal-ring integrality producer, W16 exclusion,
+    or JC2 proof.
+  next_test: Use the common actual normalization to seek a source-side producer of
+    literal C[P,Q]-integrality or a target-ring stabilizer constraint. Keep the retained
+    source line z=0 and its pole of 1/z explicit; do not infer integrality from the
+    cover construction.
+  evidence_refs:
+  - W16_SOURCE_CHART_COVERAGE_PARTITION
+  - W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS
+  - W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP
+  primary_sources:
+  - BGV11
+  review: research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md
+  files:
+  - research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md
+  - research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/freeze.json
+  - research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md
+  source_ref: working-tree
+- id: W16_RETAINED_POLE_DERIVATION_MODULE_NOGO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether a finite literal-target module containing the retained reciprocal
+    can be stable under both Keller derivations.
+  result: For any actual polynomial pair with J(P,Q)=kappa!=0 and D=(x=0), the derivations
+    delta_P=kappa^(-1)J(-,Q) and delta_Q=kappa^(-1)J(P,-) preserve R=C[P,Q], and at
+    least one is transverse to D. Its iterates on 1/x have valuations -(n+1), so no
+    finitely generated R-submodule of Frac(C[x,y]) can contain 1/x and be stable under
+    both derivations. The stated root-cover extension holds only when the derivation
+    extends and the retained valuation has the specified ramification index.
+  boundary: This retires only the finite R-module containing the reciprocal and stable
+    under both exact-J derivations. It proves neither integrality nor nonintegrality
+    and does not rule out a different finite object, different operators, or different
+    valuation.
+  next_test: Do not retry this module formulation. Any replacement must name a different
+    finite object and prove its existence from the literal source equations without
+    discarding the retained-pole filtration.
+  evidence_refs: []
+  review: research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/review-independent-luna-low/review.md
+  files:
+  - research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/result.md
+  - research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/freeze.json
+  - research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/review-independent-luna-low/review.md
+  source_ref: working-tree
+evidence_files:
+- research/a1-20260922/frontier-max/review-luna-20260922/review.md
+- research/autonomous-20260922/singular-chart/review-luna/review.md
+- research/coord-20260924/queue/w16/exact-jacobian-keyform/freeze.json
+- research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md
+- research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/freeze.json
+- research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/result.md
+- research/coord-20260924/queue/w16/two-chart-algebra-pilot/freeze.json
+- research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md
+- research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/audit.md
+- research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/calibrate.py
+- research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/freeze.json
+- research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md
+- research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-target-relative/freeze.json
+- research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-target-relative/result.md
+- research/jobs/W16/inverse-consumer/multichart-gluing-20260925/freeze.json
+- research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md
+- research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md
+- research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/freeze.json
+- research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/result.md
+- research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/review-independent-luna-low/review.md
+- research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/freeze.json
+- research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md
+- research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md
+- research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/result.md
+- research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/review-independent-luna-low/review.md
+- research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/verify_nilpotents.py
+- research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/result.md
+- research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/review-independent-luna-low/review.md
+- research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/verify_profile_control.py
+instruction: Work only this consumer-scoped capsule. Return proof, narrowing, no-go
+  or block; never promote parents.
+

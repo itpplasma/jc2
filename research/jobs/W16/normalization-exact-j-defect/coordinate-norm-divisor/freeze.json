@@ -1,0 +1,38 @@
+{
+  "job_id": "W16/normalization-exact-j-defect/coordinate-norm-divisor",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "base_commit": "a49fa8585de6c2513b23cbd4e6d954533e34fe73",
+  "repository_head_at_start": "a49fa8585de6c2513b23cbd4e6d954533e34fe73",
+  "input_source_ref": "working-tree evidence, individually hashed",
+  "input_manifest": {
+    "path": "inputs/SHA256SUMS",
+    "sha256": "535d22997a8d5f575635dd43271213b1366275c95d75eefc6c220d0832629aa3",
+    "entries": 19,
+    "job_context_snapshot": "inputs/proof-context-job.txt",
+    "job_context_sha256": "bee6b51080441dfd362b5edae92535accba5dad908112a4410f0d65678b81641"
+  },
+  "candidate_payload": {
+    "paths": [
+      "result.md",
+      "reproduce_divisor.py",
+      "control-ledger.json",
+      "control-output.txt"
+    ],
+    "patch": "candidate.patch",
+    "patch_sha256": "76e3187d673e3980f9493e7f8986bceb73df4a4a4159214783354542d99eb138",
+    "result_sha256": "26aa10559aa72c2f80293e6b3f2a0f34d4e178b1fdd706588cab59659208ef41"
+  },
+  "reproduction": {
+    "command": "python3 research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/reproduce_divisor.py",
+    "output_sha256": "ff2220da86a66ba56aec3013adc2ba946fd47795ae24a3fe77cf59b9c91269af",
+    "control_status": "arithmetic sanity ledger only; not a Keller source"
+  },
+  "review_status": "INDEPENDENT-PASS-WITH-SCOPE",
+  "authoritative_state_changed": false,
+  "preexisting_worktree_changes": "present outside this capsule and preserved",
+  "review": {
+    "path": "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/review-independent-luna-low-20260925/review.md",
+    "sha256": "25270d888f313ea9d1db53d49f239183a34335ad25e0bec8eca2b48f469ec354"
+  },
+  "reviewer_provenance": "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/review-independent-luna-low-20260925/provenance.json"
+}

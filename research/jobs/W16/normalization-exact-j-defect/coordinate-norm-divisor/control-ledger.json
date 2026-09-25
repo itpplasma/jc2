@@ -1,0 +1,30 @@
+{
+  "scope": "Arithmetic sanity example only; not a claimed Keller source.",
+  "retained_zero": {
+    "curve": "Gamma0",
+    "f": 1
+  },
+  "missing": [
+    {
+      "name": "M1",
+      "curve": "Gamma0",
+      "q": 2,
+      "e": 3,
+      "f": 1
+    },
+    {
+      "name": "M2",
+      "curve": "Gamma1",
+      "q": 1,
+      "e": 1,
+      "f": 2
+    },
+    {
+      "name": "M3",
+      "curve": "Gamma1",
+      "q": 4,
+      "e": 4,
+      "f": 1
+    }
+  ]
+}

@@ -225,12 +225,16 @@ packages:
       common_root_gap: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/common-root-gap/result.md
       common_root_gap_freeze: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/common-root-gap/freeze.json
       common_root_gap_review: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/common-root-gap/review-independent-luna-low/review.md
+      c2_endpoint_result: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/result.md
+      c2_endpoint_freeze: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/freeze.json
+      c2_endpoint_review: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/review-independent-luna-low-20260925/review.md
       note: >-
         The original frozen [3,1] packet has the ODE particular-solution sign reversed. Preserve that file and its
         review; the versioned correction and low-row compatibility continuation pass independent review within scope.
         The reviewed D+1 identity forces S^(dh/2-1) to divide A1, but A1=0 remains compatible; full finite-array
-        elimination is open. A second-Wronskian compression gives c0=-n0'/2 and c1=-n1'-(h+k)kappa, yielding
-        polynomial eigenfunction constraints; c2 remains the same-array bottom Wronskian, so no contradiction follows.
+        elimination is open. A second-Wronskian compression gives c0=-n0'/2 and c1=-n1'-(h+k)kappa. The full H rows
+        now give endpoint degree bounds and bottom power-Wronskian divisibilities; the full Jacobian excludes c2=0
+        when both bottom coefficients are nonzero. The nonzero-c2 branch and one-bottom-zero cases remain open.
     power-subcases:
       task: Separate the pth-power and non-power leading-coefficient cases in the delta=1 ODE; determine all
         homogeneous corrections and their exact polynomial membership constraints.
@@ -645,7 +649,14 @@ packages:
         boundary chart. Decide whether exact source etaleness imposes a relation between the missing-prime
         components that survives restriction to neither chart separately; vanishing on the source open alone
         is already automatic.
-      state: open
+      state: narrowed
+      result: research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/result.md
+      freeze: research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/freeze.json
+      review: research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/review-independent-luna-low-20260925/review.md
+      note: >-
+        Independent review verifies the divisorial order e_i-1 and the nonzero effective-boundary class. This adds
+        no numerical relation among the ramification indices; quotient-point Fitting minors still require the actual
+        invariant germs.
     integral-generator-derivative:
       task: Choose a generic actual integral element of A over R and differentiate its monic relation by each
         Keller derivation. Keep the discriminant denominators and every height-one valuation. Test a source-derived
@@ -674,13 +685,27 @@ packages:
         boundary residue sequence. Test whether exactness on the whole affine source constrains simultaneous
         local principal parts at missing primes beyond the scalar canonical divisor; include singular corrections
         and reject branchwise choices that do not glue.
-      state: open
+      state: narrowed
+      result: research/jobs/W16/normalization-exact-j-defect/volume-boundary-residues/result.md
+      freeze: research/jobs/W16/normalization-exact-j-defect/volume-boundary-residues/freeze.json
+      review: research/jobs/W16/normalization-exact-j-defect/volume-boundary-residues/review-independent-luna-low-20260925/review.md
+      note: >-
+        Independent review verifies one polynomial H controls all boundary principal parts and every normal residue
+        of x dy vanishes, including exceptional components. No source-specific restriction on H is yet known; the
+        exact beta coefficient consequence is recorded separately in W16_EXACT_J_BETA_RESIDUE_RESTRICTION.
     coordinate-norm-divisor:
       task: Compute the full target divisor of Norm_{K_source/Frac(R)}(x) for the common source coordinate,
         retaining the retained zero divisor and poles on every missing prime. Compare it with the actual discriminant
         and exact-J ramification data for a new signed relation; a product formula or re-expression of mu
         alone is not progress.
-      state: open
+      state: narrowed
+      result: research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/result.md
+      freeze: research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/freeze.json
+      review: research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/review-independent-luna-low-20260925/review.md
+      note: >-
+        Independent review verifies f_0=1 and the complete signed norm/discriminant divisor. Principality in the
+        factorial target ring adds no restriction by itself; a condition at target infinity or same-source image
+        coupling is still required.
 - id: uniform-chart-exact-j
   target: Extend source-side coefficient obstructions to admitted q,e,beta charts and their common field without
     a selected-cell shortcut.
@@ -693,8 +718,12 @@ packages:
   - W16_MARKED_BETA_ORBIT
   falsifier: A Kummer cover is identified with the original source, beta is normalized by a rational change,
     or a local chart conclusion is claimed for every source.
-  scope: Producers and scope-specific obstruction tests only. A future uniform contradiction must cover every
-    relevant chart class; no claim of such coverage is made here.
+  scope: >-
+    Producers and scope-specific obstruction tests only. The exact-J primitive
+    forces b_e=0 in every admitted q,e chart; this excludes q=1,e=1 by the
+    BGV nonzero-interior condition, and q=1,e=2 normalizes to beta=w
+    conditional on those q,e values. A future uniform contradiction must still
+    cover every relevant chart class; no universal q,e selector is established.
   jobs:
     kummer-character-forcing:
       task: For an admitted q>1 chart, decompose the full coefficient equations into deck characters using
@@ -703,6 +732,13 @@ packages:
       state: done
       result: research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/result.md
       review: research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/review-independent-luna-low-20260925/review.md
+    beta-residue-adapter:
+      task: Pull the exact-J polynomial primitive identity through each admitted BGV chart and extract the normal residue of x dy. Prove the coefficient of w^e in beta vanishes, retaining q>1 as a chart-field extension; determine the exact q=1,e=2 normalization consequence without claiming universal q,e admission.
+      state: done
+      result: research/jobs/W16/normalization-exact-j-defect/beta-residue-adapter/result.md
+      freeze: research/jobs/W16/normalization-exact-j-defect/beta-residue-adapter/freeze.json
+      review: research/jobs/W16/normalization-exact-j-defect/beta-residue-adapter/review-independent-luna-low-20260925/review.md
+      evidence_ref: W16_EXACT_J_BETA_RESIDUE_RESTRICTION
     low-beta-obstruction:
       task: For q=1 and a low beta class not legally equivalent to beta=s, derive how its nonremovable coefficients
         enter the first forced row and the full membership constraints. Seek a new obstruction or an explicit
@@ -710,7 +746,7 @@ packages:
       state: retired
       result: research/jobs/W16/uniform-chart-exact-j/low-beta-20260925/result.md
       review: research/jobs/W16/uniform-chart-exact-j/low-beta-20260925/review-independent-luna-low-20260925/review.md
-      reason: 'Moskowicz 2018 Theorem 2.7 already excludes every characteristic-zero Keller pair with exact t-degree 2 in one component: A=gcd(2,deg_s(lc_t(P))) is 1 or 2, both in the theorem allowed set. The fixed (2,3) low-beta profile therefore has no new source-level scope, regardless of chart membership; keep its coefficient packet as exploratory history only.'
+      reason: 'Moskowicz 2018 Theorem 2.7 already excludes every characteristic-zero Keller pair with exact t-degree 2 in one component: A=gcd(2,deg_s(lc_t(P))) is 1 or 2, both in the theorem allowed set. Independently, the reviewed exact-J residue adapter forces b_2=0 in every actual q=1,e=2 source chart, so the nonzero-quadratic beta class is not an actual source class. Keep its coefficient packet as a valid conditional algebraic consumer and exploratory history.'
       correction_note: research/jobs/W16/uniform-chart-exact-j/low-beta-nonconstant-r-20260925/constant-r-row-correction-note.md
     general-n-tail-obstruction:
       task: For literal q=1 same-source terminal profiles passing the Moskowicz source-degree filter G>=3, couple the reviewed general-n reduction's n-dependent membership end rows to the strict
