@@ -1136,3 +1136,33 @@ statements:
   caveats: This gives existence through the stated algorithm for a projective variety and flag; the family projection must still be made stratumwise submersive away from an explicitly controlled parameter set.
   uses:
   - C_20260921_SIX_SHEET_MARKED_CONTINUATION
+
+- id: MOSKOWICZ18-T27-PARTIAL-DEGREE
+  paper: moskowicz-2018-variation-on-magnus
+  cite: "A variation on Magnus' theorem and its generalizations, arXiv:1810.08202v2, Theorem 2.7, pp. 5-6"
+  url: https://arxiv.org/pdf/1810.08202v2
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: "A field k of characteristic zero; a k-algebra endomorphism f=(p,q) of k[x,y] with Jac(p,q) in k*; p has y-degree n and leading coefficient a_n in k[x], q has y-degree r and leading coefficient c_r in k[x]; A=gcd(n,deg_x(a_n)) and C=gcd(r,deg_x(c_r)); at least one of A,C belongs to {1,4} union the prime numbers."
+  statement: "Then f is an automorphism of k[x,y]. In particular, if either component has exact y-degree 2, 3, or 4, its corresponding invariant A or C divides that degree and lies in {1,4} union primes, so the theorem applies independently of the other component and of the leading-coefficient degree."
+  caveats: "This is a prior result, not a new JC2 proof. It screens only exact partial degrees in the named coordinates; do not confuse partial degree with total degree or transfer it through a rational chart map."
+
+- id: MOSKOWICZ18-T11-TOTAL-DEGREE
+  paper: moskowicz-2018-variation-on-magnus
+  cite: "A variation on Magnus' theorem and its generalizations, arXiv:1810.08202v2, Theorem 1.1, p. 1"
+  url: https://arxiv.org/pdf/1810.08202v2
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: "A field k of characteristic zero; a k-algebra endomorphism f=(p,q) of k[x,y] with Jac(p,q) in k*."
+  statement: "If gcd(deg(p),deg(q)) belongs to {1,8} union the prime numbers union twice the prime numbers, then f is an automorphism of k[x,y]."
+  caveats: "This is a total-degree criterion for the named polynomial coordinates. To apply after a source shear, verify the resulting total degrees exactly; the theorem is not a bound on partial degrees."
+
+- id: MOSKOWICZ18-T26-MATCHED-PARTIAL-DEGREES
+  paper: moskowicz-2018-variation-on-magnus
+  cite: "A variation on Magnus' theorem and its generalizations, arXiv:1810.08202v2, Theorem 2.6, p. 5"
+  url: https://arxiv.org/pdf/1810.08202v2
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: "A field k of characteristic zero; a k-algebra endomorphism f=(p,q) with Jac(p,q) in k*; n=deg_y(p), r=deg_y(q), u=deg_x(lc_y(p)), v=deg_x(lc_y(q)), A=gcd(n,u), C=gcd(r,v), uv!=0; writing n=A*n_tilde, u=A*u_tilde, r=C*r_tilde, v=C*v_tilde, assume u_tilde=v_tilde and n_tilde=r_tilde."
+  statement: "If at least one of A,C belongs to {1,4} union the prime numbers, or gcd(A,C) belongs to {1,2}, then f is an automorphism of k[x,y]."
+  caveats: "The normalized matching and uv!=0 hypotheses are essential to this stated result. Apply it to the actual polynomial pair in one fixed source coordinate frame; chart or normalization degrees alone do not establish these hypotheses."

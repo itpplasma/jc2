@@ -89,6 +89,13 @@ papers:
   access: subscription (De Gruyter)
   why: exact form of the classical degree exclusion and the root-configuration method
   priority: 1
+- key: moskowicz-2018-variation-on-magnus
+  arxiv: "1810.08202v2"
+  cite: Moskowicz, A variation on Magnus' theorem and its generalizations (2018)
+  url: https://arxiv.org/pdf/1810.08202v2
+  access: free (arXiv)
+  why: Theorems 1.1, 2.6 and 2.7 give exact total-degree and partial-degree screens for Keller pairs; Theorem 2.7 already excludes any pair with a component of exact partial degree 2, 3 or 4 in the named coordinates.
+  priority: 1
 - key: appelgate-onishi-1985
   doi: 10.1016/0022-4049(85)90099-4
   cite: Appelgate, Onishi, J. Pure Appl. Algebra 37 (1985) 215-227
