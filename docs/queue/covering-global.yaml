@@ -70,8 +70,14 @@ packages:
       global covering data.
     sp1: Recover the exact uncovered SP1 hypotheses after subtracting reviewed coverage and formulate a concrete
       source-level obstruction.
-    sp3: Recover the exact uncovered SP3 hypotheses and test whether the new finite-normalizer data supply its missing
-      premise.
+    sp3:
+      task: Recover the exact uncovered SP3 hypotheses and test whether the new finite-normalizer data supply its missing premise.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/r6-deep/sp3/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r6-deep/sp3/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r6-deep/sp3/review-independent-luna-low/review.md
+      evidence_refs: [R6_DEPTH_SP1SP3_ADMISSION_SCOPE]
+      next_test: Prove SP1/SP3 or a direct obstruction for actual I>=2 or reducible deep carriers, and independently close the depth consumer at g>=2.
     higher-i: Analyze the remaining higher-I special-infinity family with all depth and residue parameters retained,
       avoiding another bounded census.
     rigid-protection: Test preservation of the protected-rigid structure under the proposed depth reduction and

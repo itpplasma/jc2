@@ -137,11 +137,36 @@ nodes:
     - any:
       - all:
         - COVERING_ROW8C_GATE
-        - unknown: R6-deep-same-source-admission-per-piece-descent-and-consumer
+        - unknown: R6-deep-SP1SP3-on-I>=2-or-reducible-and-per-piece-consumer
       - unknown: independent-exclusion-of-remaining-R6-deep-sources
     - unknown: all-other-R6-source-contracts-including-uncovered-SP1-SP3-and-higher-I
-  boundary: Row8c is a recorded gate for the depth route, not a theorem closing every R6 case. Special-infinity source hypotheses and application to the deeper source remain explicit.
+  boundary: >-
+    Row8c is a recorded gate for the depth route, not a theorem closing every
+    R6 case. The reviewed SP1/SP3 producer admits a depth-g>=2 source only
+    when that same source has complete irreducible A1-normalized support and
+    intrinsic I=1; the finite-normalizer projection does not establish
+    smoothness, a sole A1 omitted prime, or target residue/ramification data.
+    I>=2 and reducible support remain uncovered, and the depth consumer itself
+    still has its g=2 subtree inequality and B_g!=0 branch open.
+  next_test: Produce an actual-source SP1/SP3 adapter for the remaining I>=2 or reducible deep carriers, or prove a direct exclusion; separately close the per-piece depth consumer without importing the Row8c gate outside its scope.
+  evidence_refs: [R6_DEPTH_SP1SP3_ADMISSION_SCOPE]
+  files:
+  - research/jobs/COVERING_GLOBAL/r6-deep/sp3/result.md
+  - research/jobs/COVERING_GLOBAL/r6-deep/sp3/freeze.json
+  - research/jobs/COVERING_GLOBAL/r6-deep/sp3/review-independent-luna-low/review.md
   primary_sources: [COVERING_CROSSWALK_HISTORY]
+- id: R6_DEPTH_SP1SP3_ADMISSION_SCOPE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Audit whether the reviewed SP1/SP3 source producer covers the R6 deep source class and whether its admission closes the depth consumer.
+  result: The producer supplies SP1/SP3 on the same R6-depth source if its complete reduced nonproper divisor is irreducible, its finite normalization is A1, and intrinsic I=1, regardless of end depth g. The reviewed full-normalizer projection alone supplies none of the remaining smoothness, unique A1 omitted prime, or target residue/ramification requirements. Actual I>=2 and reducible deep sources remain uncovered. Even where SP1/SP3 admission applies, the recursive consumer remains open at g=2 and on its B_g!=0 branch; the historical Row8c gate is separate.
+  boundary: This is a source-admission audit and does not establish or refute an actual source in any residual class. The abstract I=2 ledger is a control against a scalar forcing step, not a realized cover or Keller source. No R6 or JC2 conclusion follows.
+  next_test: Prove SP1/SP3 or a direct obstruction for one same-source I>=2 or reducible deep carrier, and independently prove the all-depth consumer.
+  review: research/jobs/COVERING_GLOBAL/r6-deep/sp3/review-independent-luna-low/review.md
+  evidence_refs: [COVERING_CROSSWALK_HISTORY]
+  files:
+  - research/jobs/COVERING_GLOBAL/r6-deep/sp3/result.md
+  - research/jobs/COVERING_GLOBAL/r6-deep/sp3/freeze.json
+  - research/jobs/COVERING_GLOBAL/r6-deep/sp3/review-independent-luna-low/review.md
 - id: COVERING_R7_RESIDUAL
   status: OPEN
   statement: Discharge all remaining sole-active and multiple-active complete source supports after subtracting reviewed R7 coverage.
