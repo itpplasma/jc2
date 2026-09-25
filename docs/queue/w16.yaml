@@ -662,10 +662,12 @@ packages:
         packet is independently reviewed.
     quintic-simple:
       task: >-
-        Compute the globally forced G_2=[z^(D+2)](B^h-lambda A^k) from the same arrays and test the
-        corrected necessary gate (s-a)^(5p/2-1)(s-b)^(p/2-1) | F2_correct with F2_correct=N2-h(h-1)kappa
-        B0^(h-2)B1, uniformly in even d>=4 and delta=b-a, reporting the first failing parameter stratum
-        or a compatible G_2.
+        First, on the fixed (d,h,k,a,b)=(4,3,2,2,5) full-A1 gate locus, compare the polynomial G2
+        supplied by the corrected J2 equation with the same-array coefficient [z^20](B^3-A^2), and
+        determine whether any point on the exact top-cap-compatible locus satisfies that coupling.
+        If it survives, test the next actual power/membership row. Then extend the corrected necessary
+        gate (s-a)^(5p/2-1)(s-b)^(p/2-1) | F2_correct with F2_correct=N2-h(h-1)kappa B0^(h-2)B1
+        uniformly in even d>=4 and delta=b-a; report a first obstruction or a genuine prefix survivor.
       state: narrowed
       result: research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/two-root-compat-20260925/result.md
       freeze: research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/two-root-compat-20260925/freeze.json
@@ -693,12 +695,28 @@ packages:
         research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-correction-20260925/review-independent-luna-low-20260925/review.md
       correction_review_provenance: >-
         research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-correction-20260925/review-independent-luna-low-20260925/provenance.json
+      fixed_full_a1_gate: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-full-a1-family-20260925/result.md
+      fixed_full_a1_gate_freeze: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-full-a1-family-20260925/freeze.json
+      fixed_full_a1_gate_verifier: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-full-a1-family-20260925/verify_family.py
+      fixed_full_a1_gate_review: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-full-a1-family-20260925/review-independent-luna-low-20260925/review.md
+      fixed_full_a1_gate_review_provenance: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-full-a1-family-20260925/review-independent-luna-low-20260925/provenance.json
       note: >-
         Q-cap packet: under R1, R2 and the P-side H^P_(p-2) cap, the Q-side H^Q_(q-2) top cancellation
         is automatic (reviewed "Q-cap PASS"), so the Q cap adds no obstruction at this order.
         Invalidated display: the qcap-j2 J2 right side h*kappa*B0^(h-2)*B1 and its F2 omit the factor
         (h-1); they are exact only for h=2. The correction packet gives the same-pair J2 with
-        h(h-1)kappa B0^(h-2)B1 and the same root exponents (PASS WITH SCOPE).
+        h(h-1)kappa B0^(h-2)B1 and the same root exponents (PASS WITH SCOPE). On the fixed
+        (d,h,k,a,b)=(4,3,2,2,5) full-A1 family, the corrected J2 gate and both second top caps
+        have an exact nonempty locus: rho|H and K=12(H/rho)^2+rho*L, with an explicit survivor
+        H=rho*(s+1)^10, L=30s^14+1050s^13. This does not impose the required same-array equality
+        between the J2 solution G2 and [z^20](B^3-A^2), nor any later power, membership, or endpoint
+        rows. The next discriminator is that exact coefficient coupling; no fixed-slice or uniform
+        full-array exclusion follows from the local gate.
     two-cubic-roots:
       task: >-
         Solve the coupled J2 row and the j=p-2,q-2 literal membership rows for the two-cubic sample
