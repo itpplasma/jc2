@@ -1,0 +1,297 @@
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/first-shifted-slice-20260925/result.md b/research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/first-shifted-slice-20260925/result.md
+new file mode 100644
+index 00000000..d399020b
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/first-shifted-slice-20260925/result.md
+@@ -0,0 +1,135 @@
++# Quintic-root (2,3): the first shifted coefficient slice
++
++25 September 2026. **Exact row narrowing; no full-array verdict.** For the
++reviewed quintic-root branch with even `d>=6`, this identifies the first
++shifted power row and the Jacobian row at the same ordinary `t` degree. Their
++coefficient support is disjoint from the reviewed high-`t` `A1` valuation
++bound. The full membership equations and both endpoints remain the required
++bridge; this packet neither solves that bridge nor constructs a same-array
++survivor.
++
++## Frozen scope and notation
++
++Use the selected `q_chart=1,n=3,beta=s` carrier, with the root and carrier
++coordinates kept distinct:
++
++```text
++x=s-a,
++p=2d, q=3d, w=d+2, D=5d-2, C=5w/2,
++A0=a_p=alpha*x^(5d), B0=b_q=beta*x^(15d/2),
++G0=g_w=c0*x^C, lambda=beta^2/alpha^3,
++alpha*beta*c0*eta*sigma*kappa != 0.
++```
++
++Write the same pair and its difference in ordinary `t` coefficients:
++
++```text
++P(s,t)=sum_(ell=0)^p a_ell(s)t^ell,
++Q(s,t)=sum_(ell=0)^q b_ell(s)t^ell,
++W=Q^2-lambda*P^3=sum_(ell=0)^w g_ell(s)t^ell.
++```
++
++The last line is the full power identity `W=t^w G(s,t^(-1))`; it includes
++the already imposed vanishing of all coefficients of `W` above degree `w`.
++The reviewed shifted-precut result gives
++`A1=a_(p-1)=0` or
++`ord_x(A1)>=5d/2+ceil(5d/6)`. No value of `a` is fixed. Membership remains
++in the original coordinate `s`, so the marked root `x=0` and the carrier
++point `s=0` have not been identified.
++
++## First shifted power row and same-degree Jacobian row
++
++Since `qh=pk=6d` and `6d-D=w`, the coefficient `R_D` is the coefficient of
++`t^w` in `Q^2-lambda*P^3`. In full convolution form it is
++
++```text
++sum_(i+j=w) b_i*b_j
++  - lambda*sum_(i+j+k=w) a_i*a_j*a_k
++= g_w = c0*(s-a)^C.                               (R_D)
++```
++
++Ordered indices in both sums carry their ordinary convolution multiplicity.
++The exact same-array Jacobian identity is
++`J_(s,t)(P,W)=2 Q J_(s,t)(P,Q)=2*kappa*Q`. Its coefficient at `t^w` is
++
++```text
++sum_(i+j=w+1) (j*a_i'*g_j - i*a_i*g_j') = 2*kappa*b_w.   (E_(p-1))
++```
++
++This is precisely the normalized `E_(p-1)` row: in the shifted arrays,
++`A_i=a_(p-i)`, `B_j=b_(q-j)`, and `G_j=g_(w-j)`. The corresponding
++right-hand index is `B_(p-2)=b_w`. The two displayed equations are
++same-pair rows, not free equations for independent `g_j`.
++
++For every even `d>=6`, `w+1=d+3<p-1=2d-1`. Thus `R_D` uses only
++`a_0,...,a_w` and `b_0,...,b_w`; `E_(p-1)` uses only
++`a_0,...,a_(w+1)`, `b_w`, and `g_0,...,g_w`, with every `g_j` derived from
++the same `P,Q`. In particular neither row contains `A1=a_(p-1)` directly.
++The residual order of `A1` therefore gives no termwise valuation comparison
++in this slice. Any obstruction must pass through the global membership
++relations or other full-array rows.
++
++## Membership and endpoint conditions retained
++
++For all `0<=j<=p` and `r>=1`, polynomiality of the exact carrier rows is
++equivalently the coefficient system
++
++```text
++sum_(ell=j)^p (-1)^(ell-j)*binom(ell,j)
++       [s^(2*ell+j+r)] a_ell = 0,                  (H^P_j)
++```
++
++and, for `0<=j<=q`,
++
++```text
++sum_(ell=j)^q (-1)^(ell-j)*binom(ell,j)
++       [s^(2*ell+j+r)] b_ell = 0.                  (H^Q_j)
++```
++
++These are the negative-`u` coefficients of the original `H^P_j,H^Q_j`;
++they couple the low coefficients in `R_D` to all higher coefficients,
++including `a_(p-1)` and the fixed leading coefficient `a_p`. Since `I` is
++a ring, `W` also satisfies its full membership rows. The top `W` membership
++row alone only requires `deg(g_w)<=3w`; the prescribed degree
++`C=5w/2` satisfies this, so that row gives no obstruction by itself.
++
++The two lowest-`t` endpoint equations are still
++
++```text
++g_0=b_0^2-lambda*a_0^3,
++a_0'*b_1-a_1*b_0'=kappa.
++```
++
++No endpoint coefficient has been discarded. The previous shifted-precut
++hostile control sets the low coefficients to zero and consequently fails
++`R_D` as `0=g_w`; it is not a witness. Equations `(R_D)` and
++`(E_(p-1))` record the actual correction and its matching Jacobian row,
++without claiming that either extends through the remaining shifted rows,
++membership, or endpoints.
++
++## Disposition
++
++This proves a uniform support fact and an exact first shifted slice for
++`(h,k)=(2,3)`: the `A1` order cut is not itself an obstruction in `R_D`,
++because `A1` is absent from that row. It does **not** prove that the full
++membership relations permit or forbid the low coefficients needed to solve
++`(R_D)` and `(E_(p-1))`. The precise remaining implication is whether those
++relations, together with the other same-array rows and both endpoints,
++force a contradiction from `A1=0` or the stated higher order.
++
++No exact full-array survivor or uniform obstruction is obtained. No claim is
++made for `(3,2)`, another chart, source admission, literal integrality, or
++JC2. The closest hostile control is
++`children/e-row-prefix-control-20260925/result.md`: it shows why E rows alone
++cannot replace the shifted power equation; the present slice retains that
++equation and does not promote the control to a solution.
++
++## Check
++
++Run `python3 research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/first-shifted-slice-20260925/verify_first_shifted_slice.py`.
++The independent raw-convolution checker tests the `z`-to-`t` index mapping
++for `R_D`, the matching `E_(p-1)` row, and the identity
++`J(P,Q^2-lambda*P^3)=2QJ(P,Q)` on exact integer polynomial fixtures. These
++checks validate coefficient bookkeeping only; the uniform support argument
++is the displayed index calculation, and no full-system elimination is
++claimed.
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/first-shifted-slice-20260925/verify_first_shifted_slice.py b/research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/first-shifted-slice-20260925/verify_first_shifted_slice.py
+new file mode 100644
+index 00000000..0a5c28f9
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/first-shifted-slice-20260925/verify_first_shifted_slice.py
+@@ -0,0 +1,150 @@
++#!/usr/bin/env python3
++"""Independent sparse-polynomial checks for the first shifted slice."""
++
++from itertools import product
++
++
++def bp_add(*polys):
++    out = {}
++    for poly in polys:
++        for mon, c in poly.items():
++            out[mon] = out.get(mon, 0) + c
++    return {m: c for m, c in out.items() if c}
++
++
++def bp_scale(poly, c):
++    return {m: c * a for m, a in poly.items() if c * a}
++
++
++def bp_mul(a, b):
++    out = {}
++    for (ta, sa), ca in a.items():
++        for (tb, sb), cb in b.items():
++            mon = (ta + tb, sa + sb)
++            out[mon] = out.get(mon, 0) + ca * cb
++    return {m: c for m, c in out.items() if c}
++
++
++def bp_ds(poly):
++    return {(t, s - 1): c * s for (t, s), c in poly.items() if s}
++
++
++def bp_dt(poly):
++    return {(t - 1, s): c * t for (t, s), c in poly.items() if t}
++
++
++def bp_tcoeff(poly, degree):
++    return {s: c for (t, s), c in poly.items() if t == degree}
++
++
++def sp_add(*polys):
++    out = {}
++    for poly in polys:
++        for s, c in poly.items():
++            out[s] = out.get(s, 0) + c
++    return {s: c for s, c in out.items() if c}
++
++
++def sp_scale(poly, c):
++    return {s: c * a for s, a in poly.items() if c * a}
++
++
++def sp_mul(a, b):
++    out = {}
++    for i, ca in a.items():
++        for j, cb in b.items():
++            out[i + j] = out.get(i + j, 0) + ca * cb
++    return {s: c for s, c in out.items() if c}
++
++
++def sp_ds(poly):
++    return {s - 1: c * s for s, c in poly.items() if s}
++
++
++def sp_equal(a, b):
++    return {s: c for s, c in a.items() if c} == {s: c for s, c in b.items() if c}
++
++
++def fixture_coefficients(d, count):
++    return [
++        {0: ((11 * i + 3 * d) % 7) - 3,
++         1: ((5 * i + d) % 5) - 2,
++         2: ((3 * i + 2 * d) % 3) - 1}
++        for i in range(count)
++    ]
++
++
++def as_bivariate(coeffs):
++    return {(i, s): c for i, poly in enumerate(coeffs) for s, c in poly.items() if c}
++
++
++def convolution_row(coeffs, degree, power):
++    out = {}
++    for ids in product(range(degree + 1), repeat=power):
++        if sum(ids) != degree:
++            continue
++        term = {0: 1}
++        for i in ids:
++            term = sp_mul(term, coeffs[i])
++        out = sp_add(out, term)
++    return out
++
++
++def check(d):
++    p, q, w, D, lam = 2 * d, 3 * d, d + 2, 5 * d - 2, 3
++    a = fixture_coefficients(p, p + 1)
++    b = fixture_coefficients(q, q + 1)
++    P, Q = as_bivariate(a), as_bivariate(b)
++
++    Q2 = bp_mul(Q, Q)
++    P3 = bp_mul(bp_mul(P, P), P)
++    W = bp_add(Q2, bp_scale(P3, -lam))
++
++    # R_D in original t coefficients and in shifted z coefficients.
++    r_t = sp_add(convolution_row(b, w, 2),
++                 sp_scale(convolution_row(a, w, 3), -lam))
++    A = [a[p - i] for i in range(p + 1)]
++    B = [b[q - i] for i in range(q + 1)]
++    r_z = {}
++    for i in range(D + 1):
++        j = D - i
++        if i < len(B) and j < len(B):
++            r_z = sp_add(r_z, sp_mul(B[i], B[j]))
++    for i in range(D + 1):
++        for j in range(D - i + 1):
++            k = D - i - j
++            if i < len(A) and j < len(A) and k < len(A):
++                r_z = sp_add(r_z, sp_scale(sp_mul(sp_mul(A[i], A[j]), A[k]), -lam))
++    if not sp_equal(r_t, r_z) or not sp_equal(r_t, bp_tcoeff(W, w)):
++        raise AssertionError(f"R_D index/convolution mismatch at d={d}")
++
++    # The full polynomial identity J(P,W)=2QJ(P,Q).
++    Jpq = bp_add(bp_mul(bp_ds(P), bp_dt(Q)), bp_scale(bp_mul(bp_dt(P), bp_ds(Q)), -1))
++    Jpw = bp_add(bp_mul(bp_ds(P), bp_dt(W)), bp_scale(bp_mul(bp_dt(P), bp_ds(W)), -1))
++    if Jpw != bp_scale(bp_mul(Q, Jpq), 2):
++        raise AssertionError(f"Jacobian product identity failed at d={d}")
++
++    # Truncate W at t^w as the target array requires, then compare its t^w
++    # Jacobian coefficient with the shifted-array E_(p-1) convolution.
++    Wlow = {(t, s): c for (t, s), c in W.items() if t <= w}
++    Jlow = bp_add(bp_mul(bp_ds(P), bp_dt(Wlow)),
++                  bp_scale(bp_mul(bp_dt(P), bp_ds(Wlow)), -1))
++    g = [bp_tcoeff(Wlow, j) for j in range(w + 1)]
++    G = [g[w - j] for j in range(w + 1)]
++    e_t = bp_tcoeff(Jlow, w)
++    e_z = {}
++    for i in range(p):
++        j = p - 1 - i
++        if j > w:
++            continue
++        ai, gj = A[i], G[j]
++        term1 = sp_scale(sp_mul(sp_ds(ai), gj), w - j)
++        term2 = sp_scale(sp_mul(ai, sp_ds(gj)), -(p - i))
++        e_z = sp_add(e_z, term1, term2)
++    if not sp_equal(e_t, e_z):
++        raise AssertionError(f"E_(p-1) index/convolution mismatch at d={d}")
++
++
++for degree in (6, 8, 10):
++    check(degree)
++print("PASS: exact raw-convolution checks for R_D, E_(p-1), and the Jacobian product identity; d=6,8,10")

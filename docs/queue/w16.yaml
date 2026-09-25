@@ -661,13 +661,23 @@ packages:
         research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/e-row-prefix-control-20260925/freeze.json
       e_row_control_patch: >-
         research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/e-row-prefix-control-20260925/candidate.patch
+      first_shifted_slice: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/first-shifted-slice-20260925/result.md
+      first_shifted_slice_freeze: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/first-shifted-slice-20260925/freeze.json
+      first_shifted_slice_verifier: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/first-shifted-slice-20260925/verify_first_shifted_slice.py
+      first_shifted_slice_review: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/first-shifted-slice-20260925/review-independent-codex-20260925/review.md
       review_policy: fresh-independent-review-required
       note: >-
         The new e-row-prefix-control is a "scoped no-go for an E-row-only obstruction": the row-local
         assignment A_i=B_i=0 (i>=1), G_1=-(c0 eta/(3 sigma))x^(5w/2-4), G_j=0 satisfies R_m (m<D), every
         E_m and the formal first-row degree tests, but "R_D fails" since G_0!=0; thus no obstruction
-        from E2 or later Jacobian rows alone without the shifted power rows and membership. Neither
-        packet is independently reviewed.
+        from E2 or later Jacobian rows alone without the shifted power rows and membership. The new
+        first-shifted slice is independently PASS WITH SCOPE: it gives the exact R_D and E_(p-1) rows
+        for (h,k)=(2,3), d>=6, and shows neither contains A1 directly. It does not solve their extension
+        with the full H-membership equations, remaining rows, and endpoints; no array verdict follows.
     quintic-simple:
       task: >-
         First, on the fixed (d,h,k,a,b)=(4,3,2,2,5) full-A1 gate locus, compare the polynomial G2
