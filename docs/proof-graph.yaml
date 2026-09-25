@@ -1133,7 +1133,7 @@ nodes:
   statement: Derive the m=7 same-source marked-cubic difference, complete finite-normalizer pullback ledger, and positive-xy capacity bound in the exact reviewed carrier.
   result: The actual source equations give g1-g0=c(X-x*) and deg((g1-g0)∘ν3)=2n. For every actual B→Γ3, the complete cubic pullback has degree δ_B d_i=3I_iB+T_iB with all other source, missing, and exceptional components in T_iB≥0. The same original source yields C(P)≥4+2nΣ_{B→Γ3,a_B>0}a_Bδ_B.
   boundary: These identities are conditional on the exact split-chart m=7 carrier and same-output active-projection hypotheses. A reviewed actual-prime scheme identity now determines the common intersection of P=x* with both cubic pullbacks through R(Q_B), with full local multiplicities; it does not identify either full cubic divisor with the line divisor. The degree cap d_i≤6n−1 yields T_iB≤δ_B(6n−1)−3I_iB, which grows with residue degree. No uniform bound on T_iB, actual-source obstruction, m=9 result, or JC2 conclusion follows.
-  next_test: Use G_B=div_0(P_B−x*)∧div_0(R(Q_B)) to account for the common line-intersection scheme, then bound the full T_iB residual, including cubic zeros away from P=x*, retained-source, other missing, and exceptional terms. Retain every sign a_B; the coarse degree cap is not uniform in δ_B and the line-scheme identity gives no full-divisor containment.
+  next_test: For actual missing B, the normalized-fibre continuation proves the pointwise paired residual identity with G_B. Now evaluate actual B/V/E incidence at each line point, bound root-point exceptional cubic orders and off-line residuals, and include conductor and infinity terms. Retain every sign a_B; the lower bound T_iB≥L_B supplies no residual upper bound and does not cover retained B.
   evidence_refs: [ROW8C_M7_SOURCE_FIBRE_LEDGER]
   review: research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md
   files:
@@ -1185,6 +1185,19 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/candidate.patch
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/review-luna-low/review.md
+- id: ROW8C_M7_NORMALIZED_LINE_ROOT_INCIDENCE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Derive the pointwise common-resolution incidence on every normalized line point of each actual missing m=7 prime B and the paired residual overlap for both marked cubics.
+  result: On the reviewed actual m=7 carrier, the complete B/V/E and cubic supports give a root/nonroot trichotomy on each actual missing B. The common line scheme is entirely root-valued; there the line order is carried by the exceptional support, no strict fibre label or marked M_i passes through the point, and min(tau_0,tau_1)=ell. Coefficientwise, T_0,B wedge T_1,B=G_B, so each full residual degree is at least L_B and their sum at least 2L_B. Vertical-missing, exceptional, signed, conductor, and infinity terms are not discarded.
+  boundary: This is conditional on the reviewed m=7 split-chart source and common embedded resolution, for actual missing primes B only. It does not cover retained B, evaluate the actual B/V/E incidence vector, bound root-point exceptional cubic orders or off-line residuals, provide a uniform T_iB upper bound, admit arbitrary row-8c sources, or exclude m=7 or JC2.
+  next_test: Evaluate the source-specific B/V/E branch placements and both cubic orders at every line point of each actual missing B; bound the root-point exceptional and off-line residuals with all singular-normalization, conductor, and infinity corrections retained. Treat retained primes separately.
+  review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/continuation-20260925/review-luna-independent/review.md
+  evidence_refs: [ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL, ROW8C_M7_SOURCE_FIBRE_LEDGER, ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/continuation-20260925/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/continuation-20260925/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/continuation-20260925/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/continuation-20260925/review-luna-independent/review.md
 - id: ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Derive the codimension-one two-output Jacobian/Wronskian identity and complete signed normalizer capacities on actual m=7 primes over Gamma3.

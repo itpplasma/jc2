@@ -255,12 +255,15 @@ packages:
   falsifier: A line point or off-line cubic zero has no accounted source component or multiplicity.
   jobs:
     normalized-fibre:
-      task: Do not rebuild the already reviewed normalization maps, finite-valued boundary lifts, incidence relation, or local multiplicities. Evaluate the actual branch-labelled incidence table, including every vertical and exceptional correction.
+      task: For each actual missing m=7 prime B, use the reviewed pointwise root/nonroot trichotomy and paired residual identity to evaluate actual B/V/E placements and control root-point exceptional and off-line residuals; treat retained primes separately.
       state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/freeze-20260924.json
-      evidence_refs: [ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION]
-      next_test: For every B-line point, list all source-fibre branches, vertical components and exceptionals with actual incidence and local length; a formal scheme packaging alone is covered by the reviewed branch relation.
+      prior_result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/result.md
+      prior_freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/freeze-20260924.json
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/continuation-20260925/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/continuation-20260925/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/continuation-20260925/review-luna-independent/review.md
+      evidence_refs: [ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL, ROW8C_M7_SOURCE_FIBRE_LEDGER, ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION]
+      next_test: At each actual missing B-line point, record same-point fibre labels, vertical and exceptional components, both cubic orders, and conductor correction. Then bound root-point exceptional cubic orders and off-line terms with every infinity and signed source contribution; T_iB≥L_B is a lower bound, not a capacity estimate. This packet does not cover retained B.
     vertical-incidence:
       task: The pointwise vertical-only contact trichotomy and degree-2d_V divisor on each nonexceptional vertical prime are reviewed. The actual same-resolution B/V/E incidence table and complete residual sum remain open; compute them with every coefficient and signed term retained.
       state: narrowed

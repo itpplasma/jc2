@@ -1,0 +1,50 @@
+{
+  "base_commit": "5c9c0c366e59439176a9131c6fcb939174ffd7f8",
+  "candidate_file": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/continuation-20260925/result.md",
+  "candidate_patch": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/continuation-20260925/candidate.patch",
+  "candidate_patch_sha256": "5a98ce835267546ca5d536d9732372fe4d3d82992a29538fe30da07bec6e856e",
+  "candidate_sha256": "34c03b36fc7d7c1ecc646a392741059f1c6a3d1f8cb59ca9b885d99580b9c982",
+  "claim": "For each actual missing m=7 prime B over Gamma_3, derive branch-labelled incidence at every normalized line point and the coefficientwise paired residual lower bound from the frozen normalizer, common-frame source ideal, and original-plane Keller Jacobian.",
+  "graph_nodes": [
+    "ROW8C_M7_SOURCE_FIBRE_LEDGER",
+    "ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL"
+  ],
+  "graph_sha256": "93eb4cf1fda78d9e043e5766bacb8d18e13803e000379b9cad06cfad5c46944c",
+  "input_sha256_at_base": {
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/review-and-evidence.md": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3",
+    "docs/lane-queue.yaml": "854c705ec447cbb5e4c8094bb80ba5c9ceccb631612e5f8a0edcadd032815690",
+    "docs/proof-graph.yaml": "93eb4cf1fda78d9e043e5766bacb8d18e13803e000379b9cad06cfad5c46944c",
+    "docs/queue/row8c-geometry.yaml": "88c5daa99f0acff9fc88a0fdafcdd67028811dfbce77695f37aeb6b83eab1d0d",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/result.md": "51f81866729c58f72f66f98ecd2091b82e1c1a7f479324f72ba77383822a836e",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/review-luna/review.md": "bd6225ede0689836ecf0f55963829772e67ccb5b5b652e643b0551e29ecbd0ab",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/result.md": "ac239d75d62931a13a5415f6f39247cb1420dfe18d57e1dfb1acdd9a71b4625a",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/review-luna-max/review.md": "4e1008030b6d8d9809c52655eb7f641fef62b57c87a8993487e6be29102a6e6d",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/result.md": "65324ee5fd32e5014bc2481264f85788e6078d603b387bba94a7a21d744ecf1b",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/branch-correspondence/continuation-20260924.md": "0ce1eb1b0c3be542e109b037a18dabe6e184faefeef4a7413e58a38e80231031",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/result.md": "e1a9a1ee1765e28012e49d1db5e7ef0279ee73e13c8a84d7bdb02c7f0d6f2a99",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/review-luna-independent/review.md": "1f6d5d721cb1275d72b8aaf5ebcae026383c60aa5d1083a916f45fb17ba725e9",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/review-20260924/review-20260924.md": "0e1302f438a14abadde1cde98e311ac8b818c888d4364799a6be0795d6ada94d",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/result.md": "3cfe647a632c3b96c4262b54c82df355b5edcbbbf33f0bb20c4bf569e9286bdf",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/review-luna-low/review.md": "d4bf6033f625f2b3e78fe3b7aa54ef2bf92b6e8575c939e2ee548c70b0155211",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-packet.md": "edc45ca9a4c84125b66ed4ae4e7f9ede67c1ecd54840f63e09b85e45990847b1",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/adversarial/result.md": "9938a8238cb24d7094163dcb6f5da0ac569d419c073efe2c3ccfbf597528d3bc",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/result.md": "3020b0f7a1da512c8d8ba3c0b60d40ba56cd42096dd2be1f2c60a5a6c90659dd",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/review-luna-independent/review.md": "f386219903cf448fb99f0f6448cac6a39543350617c3e915fc848313fc09017b",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/continuation-20260925/review-luna-independent/review.md": "5191b49a8467b0acc05ce34a7f8cc406a1801ff6660ed49068361cc1a4ed9adc",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/result.md": "d6a542c305920bab7b08f1483675f58c57e74eed1a4547e47d5c2969ac2ff250",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/simple-root-source-germ/result.md": "416a2679a7e4a0a5d60f15689184a15a265959a0489c429bff2b72a45fcd4272",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/simple-root-source-germ/review-independent/audit.md": "7ea1f76b4a2a6896d89b6404153a49e0fc42b802f8a90f1f268e88f252e52bb8"
+  },
+  "origin_main_at_freeze": "5c9c0c366e59439176a9131c6fcb939174ffd7f8",
+  "queue_authority_sha256": "854c705ec447cbb5e4c8094bb80ba5c9ceccb631612e5f8a0edcadd032815690",
+  "scope": "Reviewed actual m=7 split-chart carrier only; no arbitrary row-8c admission, m=7 exclusion, or JC2 conclusion.",
+  "status": "AUTHOR-PROOF; fresh independent Luna Max review pending",
+  "working_head_note": "HEAD also contains 8a44db0, two unrelated research packets. Every committed dependency below was byte-verified against 5c9c0c36; worktree-only evidence is separately hashed.",
+  "working_head_observed": "8a44db0c56751685010244fb8eb0c421b243ad39",
+  "worktree_only_input_sha256": {
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/review-luna-independent/review.md": "973592e70b40edebd5e72e0272eb5293842439b1a841714e0312511a2fb2d164"
+  }
+}
