@@ -222,11 +222,15 @@ packages:
       correction_review: research/jobs/W16/delta-one-survivor-lifts/control-review-luna-low/review.md
       delayed_row: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/dplus1.md
       delayed_row_review: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/review-independent-luna-low-dplus1/review.md
+      common_root_gap: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/common-root-gap/result.md
+      common_root_gap_freeze: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/common-root-gap/freeze.json
+      common_root_gap_review: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/common-root-gap/review-independent-luna-low/review.md
       note: >-
         The original frozen [3,1] packet has the ODE particular-solution sign reversed. Preserve that file and its
         review; the versioned correction and low-row compatibility continuation pass independent review within scope.
         The reviewed D+1 identity forces S^(dh/2-1) to divide A1, but A1=0 remains compatible; full finite-array
-        elimination is open.
+        elimination is open. A second-Wronskian compression gives c0=-n0'/2 and c1=-n1'-(h+k)kappa, yielding
+        polynomial eigenfunction constraints; c2 remains the same-array bottom Wronskian, so no contradiction follows.
     power-subcases:
       task: Separate the pth-power and non-power leading-coefficient cases in the delta=1 ODE; determine all
         homogeneous corrections and their exact polynomial membership constraints.
@@ -620,7 +624,16 @@ packages:
         uniformizer and residue parameter. Compare their simultaneous pole lattices using commutation and
         exact J on the unchanged source; seek a global compatibility obstruction beyond each local determinant
         identity, without assuming either derivation preserves A.
-      state: open
+      state: narrowed
+      result: research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/result.md
+      freeze: research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/freeze.json
+      review: research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/review-independent-luna-low/review.md
+      review_freeze: research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/review-independent-luna-low/freeze.json
+      note: >-
+        Independent review confirms the commuting derivations and simultaneous local regularity lattices with Smith
+        exponents (0,e_i-1); their global intersection is the existing Der_C(A) coefficient module. This is a
+        compatible valuation ledger, not a contradiction or derivative-integrality producer. The rational control
+        is not source-regular, so source-specific global restriction remains open.
     trace-dual-defect:
       task: Use the actual finite R-algebra A and its trace-dual fractional module to compare regular source
         derivatives with boundary poles of algebra generators. Test whether exact J constrains a cross-prime
