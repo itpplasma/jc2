@@ -22,6 +22,10 @@ Each Luna lead owns exactly one proof consumer and manages seven workers. The
 scheduler anchors them in one package when possible and may fill from another
 package only when it has the same consumer. A lead never mixes consumers.
 
+Before assigning work and integrating results, leads must read
+`docs/agent/rules.md#lead-synthesis` and apply its guidance within their
+dispatched consumer. Pass only the relevant hint to each worker.
+
 Return one exact proof, scoped no-go, genuine narrowing, or precise block.
 Decisive mathematics requires fresh independent Luna review before controller
 promotion. Repeating a completed mechanism is not progress. Detailed rules are
