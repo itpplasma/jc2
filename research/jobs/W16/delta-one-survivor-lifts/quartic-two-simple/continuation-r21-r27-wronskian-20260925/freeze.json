@@ -1,0 +1,51 @@
+{
+  "base_commit": "725ef601136afdfaea48d952acb33f8f2c8a91b4",
+  "scope": "W16_INTEGRALITY; selected q_chart=1,n=3,beta=s; normalized d=4,h=2,k=5, lambda=1, kappa=-2 quartic [4,1,1]; pointwise at x=s-a=2 for marked cases a=0 and a=2; variable R2/J2/H family with deg(C)<=18 and arbitrary theta",
+  "claim": "For the same-array fiber recurrence through R20, the seven R21-R27 targets are equivalent to the exact polynomial differential identity 2*f*W'-5*f'*W=c*z^25*(26+131*z/16), where W is the degree-20 truncation of the unique formal f^(5/2) branch with f(0)=1. This is a reduction, not an existence or exclusion result.",
+  "inputs": [
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-coupled-prefix-20260925/result.md",
+      "sha256": "584c2ab0b4dace3b20f24de83bf7b291dd5a97bf08e30cbfc6fd964e2f1e20f4"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-coupled-prefix-20260925/review-independent-luna-low-20260925/review.md",
+      "sha256": "a58ab965f3e4388c49315afd44a0276b04556f960404dfa33f106324f912334e"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/erratum-r2-solved-formula-20260925.md",
+      "sha256": "a3530fd53ae189daa905e58ae65c91e6bfd1ce7149ee4f52b19646000d6ca6e9"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/correction-r2-solved-formula-20260925/result.md",
+      "sha256": "394604ee170a40a1f3bfe00ee29bf244a487486b75cd464d12720ae750533e6c"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-adjustable-family-20260925/result.md",
+      "sha256": "c62579155e0f249ce7cab1498f00120d06b069f640bb26766c81b48dd252f0e7"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-adjustable-family-20260925/review-independent-luna-20260925/review.md",
+      "sha256": "34418c8bd4eaf89385b6f77833a9b8d6e6bca2f60b04aaf60b401228a3ec1c5e"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r21-r27-wronskian-20260925/result.md",
+      "sha256": "0749f8a16123a593fa4adc43ed9afec3debed3ce7a8bb99606cc9a027b2deb0e"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r21-r27-wronskian-20260925/verify_r21_r27_wronskian.py",
+      "sha256": "ff5976a8e0a105305d443ce6041e22b263bc6328c820afa1f7d12c7dac21f8f2"
+    }
+  ],
+  "worktree_patch_sha256": "03e65878202a90488bd0a148fae90cbdb6edfe715b807e2cead8dfa162d33ec8",
+  "patch_contents": "Concatenate sorted new-file git diff --no-index --binary --no-ext-diff --no-textconv --src-prefix=a/ --dst-prefix=b/ -- /dev/null RELATIVE_FILE outputs for result.md and verify_r21_r27_wronskian.py; exclude freeze.json.",
+  "verification": "python3 research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r21-r27-wronskian-20260925/verify_r21_r27_wronskian.py; exact SymPy rational recurrences check R2/R3-R20 same-array linkage, R21-R27 tail conversion, Wronskian coefficients, and independent binomial expansion of f=r^2+D.",
+  "review_status": "Pending fresh independent Luna review.",
+  "first_gap": "Decide whether any f2,...,f8 satisfy the displayed differential identity with W=[f^(5/2)]_0^20; then test the resulting fiber values against simultaneous global coefficient arrays, remaining membership rows, and endpoints.",
+  "limits": [
+    "Pointwise at x=2; the two marked cases have identical normalized data but no cross-case full polynomial pair is constructed",
+    "The exact R2/J2/H family is retained only through its reviewed R2, J2, H^P_6, and H^Q_18 constraints",
+    "No fiber solution, pointwise no-go, full array, endpoint solve, profile-wide exclusion, source admission, W16 conclusion, or JC2 conclusion"
+  ]
+}

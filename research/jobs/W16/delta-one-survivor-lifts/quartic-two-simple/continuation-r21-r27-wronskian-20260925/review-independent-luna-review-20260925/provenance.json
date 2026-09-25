@@ -1,0 +1,32 @@
+{
+  "task": "Fresh independent review of frozen R21-R27 Wronskian reduction; no candidate edits or promotion.",
+  "reviewer": {
+    "model": "gpt-6-luna",
+    "runner": "independent Codex subagent",
+    "agent": "/root/review_quartic_r21_r27_wronskian"
+  },
+  "verdict": "PASS WITH SCOPE; exact verifier run pending",
+  "frozen_revision": {
+    "base_commit": "725ef601136afdfaea48d952acb33f8f2c8a91b4",
+    "base_commit_exists": true,
+    "current_head_at_review": "b0570961b84f500bc7c2e01f92714d3a2ed9152a",
+    "worktree_patch_sha256_from_freeze": "03e65878202a90488bd0a148fae90cbdb6edfe715b807e2cead8dfa162d33ec8",
+    "recomputed_new_file_diff_sha256": "03e65878202a90488bd0a148fae90cbdb6edfe715b807e2cead8dfa162d33ec8",
+    "patch_digest_matches": true,
+    "patch_convention": "Concatenate sorted new-file git diff --no-index --binary --no-ext-diff --no-textconv --src-prefix=a/ --dst-prefix=b/ -- /dev/null RELATIVE_FILE outputs for result.md and verify_r21_r27_wronskian.py; exclude freeze.json."
+  },
+  "checks": {
+    "input_and_artifact_sha256": "all 8 entries match freeze.json",
+    "same_array_recurrence_and_index_sign_conversion": "independently derived",
+    "differential_identity_and_degree_27_cancellation": "independently derived",
+    "independent_binomial_tail_formula": "independently checked structurally",
+    "marked_fibers_normalized_equality": "checked from common x=2 data",
+    "exact_verifier": "launched multiple times; exceeded 30-second execution window without output; no exit status observed"
+  },
+  "limits": [
+    "Pointwise reduction only; no existence or exclusion",
+    "No global coefficient array or remaining membership and endpoint checks",
+    "No profile-wide, W16, or JC2 conclusion"
+  ],
+  "candidate_modified": false
+}
