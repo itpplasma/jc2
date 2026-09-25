@@ -1,0 +1,48 @@
+{
+  "review_id": "W16/all-row-algebra/filtered-obstruction/independent-audit-20260925",
+  "base": {
+    "branch": "main",
+    "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d"
+  },
+  "subject": {
+    "result": "research/jobs/W16/all-row-algebra/filtered-obstruction-20260925/result.md",
+    "result_sha256": "49620ba25973fc70445c1942053c678e69785a1b7f453bc91c4bbd23b770dc58",
+    "author_freeze": "research/jobs/W16/all-row-algebra/filtered-obstruction-20260925/freeze.json",
+    "author_freeze_sha256": "adc51311a1655c795a84564bc41f90c662c5eccb8eba5f978ca75bd1c3538627",
+    "candidate_patch": "research/jobs/W16/all-row-algebra/filtered-obstruction-20260925/candidate.patch",
+    "candidate_patch_sha256": "a0e535e9c52e786058195f2dafdbcfe6e02d4b5bb3584db41c7c71179bceb5bf"
+  },
+  "review": {
+    "path": "research/jobs/W16/all-row-algebra/filtered-obstruction-20260925/review-independent-audit-20260925/review.md",
+    "sha256": "79f5b73287bda08e5ee5a70c0ba71c650e21c38b7745f630a1e0b0f73e303783",
+    "verdict": "PASS_WITH_SCOPE",
+    "review_only": true
+  },
+  "relied_inputs_sha256": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "docs/agent/rules.md": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/freeze.json": "ad2e028ab08633fdcd7ecc2172b1de0c8d9ce119843b45981469ba4c68013513",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md": "bb80ad66cf62d8a486df0c81463d511808dd3257432bfe430a28759d733a9196"
+  },
+  "author_freeze_audit": {
+    "listed_input_count": 24,
+    "all_listed_hashes_reproduced": true,
+    "method": "Current bytes matched 22 inputs; the two shared tracked files below matched their recorded hashes at the frozen base via git show <base>:<path>.",
+    "author_claimed_source_worktree_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "frozen_base_inputs": {
+      "docs/queue/w16.yaml": "ea1a9eac8b043f879bbb327b35d7e73645e372d9ea47ddf0be552758845cc250",
+      "docs/proof-graph.yaml": "91cd78f91ff8e427792de95fa598dcfb694d570c21d6e497188b27ec6f174ee7"
+    }
+  },
+  "ambient_shared_worktree": {
+    "head_at_review": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+    "current_files_modified_after_author_freeze_and_not_relied_on": {
+      "docs/queue/w16.yaml": "1a618b350f1382450baed4ee67a32ce47cef33f280140fc7796d41b29dbd1ae5",
+      "docs/proof-graph.yaml": "91bb72329024029fa03671d76c65c8d59cd9cae878b8a24b32bdc07ac54c69c0"
+    },
+    "authoritative_state_edited": false
+  },
+  "scope": "Audit of the q=1,n=3,beta=s exact intersection membership and the P_N,Q_N principal-symbol cancellation/Jacobian family only. The separate closest-control paragraph, actual chart admission, all-lower-row criteria, q>1, and W16/JC2 are outside this review."
+}

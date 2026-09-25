@@ -2788,6 +2788,47 @@ nodes:
   - research/jobs/UFC/pointwise-gamma/gamma-control/freeze.json
   - research/jobs/UFC/pointwise-gamma/gamma-control/candidate.patch
   - research/jobs/UFC/pointwise-gamma/gamma-control/review-independent-luna-low/review.md
+- id: W16_ASSOCIATED_GRADED_TAIL_LIFT_NOGO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether exact two-chart membership and cancellation of the principal Jacobian symbol give an automatic exact constant-Jacobian tail lift.
+  result: For every N>=2, P_N=(s^2*t)^N+t and Q_N=(s^2*t)^N+s*t belong to the exact q=1,n=3,beta=s intersection and have equal principal symbols in both charts, but their exact Jacobian is nonconstant of source and chart degree N. The degree gap from the maximum possible 2N-1 is N-1, so the one-step graded implication fails with unbounded gap.
+  boundary: This refutes only a lift from the principal-symbol equation to the exact constant-Jacobian equation. The pair is not a Keller pair, and the result does not refute a criterion using every lower row, establish actual chart admission, transfer to q>1, or prove W16/JC2.
+  next_test: Any tail-lifting argument must control the lower coefficient rows of the same pair; compare its consumer against the full arbitrary-jet and exact-J controls before extending it.
+  review: research/jobs/W16/all-row-algebra/filtered-obstruction-20260925/review-independent-audit-20260925/review.md
+  evidence_refs: [W16_Q1_TWO_CHART_INTERSECTION]
+  files:
+  - research/jobs/W16/all-row-algebra/filtered-obstruction-20260925/result.md
+  - research/jobs/W16/all-row-algebra/filtered-obstruction-20260925/freeze.json
+  - research/jobs/W16/all-row-algebra/filtered-obstruction-20260925/candidate.patch
+  - research/jobs/W16/all-row-algebra/filtered-obstruction-20260925/review-independent-audit-20260925/review.md
+  - research/jobs/W16/all-row-algebra/filtered-obstruction-20260925/review-independent-audit-20260925/review-freeze.json
+- id: W16_SOURCE_OPEN_IDEAL_COMMON_DENOMINATOR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Describe the reduced ideal of all actual missing primes in the finite normalization of one Keller source and derive the simultaneous exact-J denominator identities on a finite principal cover of the source open.
+  result: The actual boundary ideal b=intersection_i p_i is nonprincipal when the affine-plane source open has nonempty complement. For any finite generating set of b, both Keller derivations satisfy the same explicit denominator identity D_b*delta_epsilon(g_alpha) in A, where D_b is a product of monic-relation derivatives in the finite normalization. The identities are compatible on the source-open cover.
+  boundary: Conditional on the actual finite R-normalization A, its nonempty complete boundary, and X=Spec(C[x,y]) as the source open. The common denominator may vanish on the boundary; this does not imply derivative stability, b-stability, a cross-prime obstruction, or a W16/JC2 conclusion. The scoped stability control is not an actual normalization because R is not contained in A.
+  next_test: Derive a cross-generator or cross-prime consequence from the common D_b and full exact-J/discriminant data, or exhibit a compatible valuation ledger; do not infer that D_b is a unit or that either derivation preserves A.
+  review: research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/review.md
+  evidence_refs: [W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO]
+  files:
+  - research/jobs/W16/normalization-exact-j-defect/source-open-ideal-20260925/result.md
+  - research/jobs/W16/normalization-exact-j-defect/source-open-ideal-20260925/freeze.json
+  - research/jobs/W16/normalization-exact-j-defect/source-open-ideal-20260925/correction-addendum-20260925.json
+  - research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/review.md
+  - research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/freeze.json
+- id: W16_QUOTIENT_POINT_FITTING_NO_EXTRA_CONSTRAINT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether the exact quotient-point Jacobian character and divisorial differential Fitting data impose new restrictions on an admitted q>1 Kummer chart.
+  result: The determinant monomial has the required quotient character and its divisorial differential-Fitting orders match the two local covers. This yields no constraint beyond the existing g|q, gcd(g,e)=1, and (for g>1) e>=g+1 conditions. Point-supported Fitting data depend on the actual invariant germs of P,Q and are not determined by the determinant monomial alone.
+  boundary: Local compatibility at the admitted singular quotient point only. The formal invariant-pair control is not an actual source pair, and the result does not assemble distinct primes, give a source obstruction, or close W16/JC2.
+  next_test: For a proposed isolated-point separator, compute the point-local Fitting minors from the actual invariant germs of the same admitted P,Q; do not infer them from the determinant monomial or smooth Kummer cover.
+  review: research/jobs/W16/uniform-chart-exact-j/quotient-point-jacobian-20260925/review-independent-root-20260925/review.md
+  evidence_refs: [W16_Q_GREATER_ONE_INTERSECTION, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION]
+  files:
+  - research/jobs/W16/uniform-chart-exact-j/quotient-point-jacobian-20260925/result.md
+  - research/jobs/W16/uniform-chart-exact-j/quotient-point-jacobian-20260925/freeze.json
+  - research/jobs/W16/uniform-chart-exact-j/quotient-point-jacobian-20260925/review-independent-root-20260925/review.md
+  - research/jobs/W16/uniform-chart-exact-j/quotient-point-jacobian-20260925/review-independent-root-20260925/review-freeze.json
 # Relevance only; these links NEVER enter Boolean closure or discharge a scope gate.
 research_links:
 - from: SOURCE_AUTOMORPHISM

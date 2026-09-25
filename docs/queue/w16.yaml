@@ -323,9 +323,12 @@ packages:
       review: research/jobs/W16/all-row-algebra/intersection-syzygies/review-independent-luna/review.md
       review_recheck: research/jobs/W16/all-row-algebra/intersection-syzygies/review-independent-luna/endpoint-recheck/addendum.md
     filtered-obstruction:
-      task: Construct a filtration compatible with both source charts and exact Jacobian, then prove a tail-lifting
-        criterion; reject associated-graded conclusions whose cancellations cannot be controlled.
-      state: open
+      task: A one-step lift from vanishing of the principal Jacobian symbol is now refuted even for exact two-chart
+        members, with unbounded cancellation gap. Seek a criterion that uses all lower coefficient rows of the same
+        pair, and test it against the full arbitrary-jet control before claiming a source obstruction.
+      state: narrowed
+      result: research/jobs/W16/all-row-algebra/filtered-obstruction-20260925/result.md
+      review: research/jobs/W16/all-row-algebra/filtered-obstruction-20260925/review-independent-audit-20260925/review.md
     resultant-integrality:
       task: Use the full coefficient recurrence for the primitive image equation Phi and the all-row source Jacobian
         to constrain every coefficient d_i along the retained-line image; compare with the complete arbitrary-jet
@@ -566,11 +569,13 @@ packages:
         integrality is a target, never an assumption.
       state: open
     source-open-denominator-ideal:
-      task: Describe the ideal in A cutting out the complement of the actual source open, and compare its
-        generators on a finite principal cover of the source open using both exact-J derivations. Seek a nontrivial
-        constraint on that ideal from source polynomiality; do not assume the open is principal, the ideal
-        is differential-stable, or S is finite over A.
-      state: open
+      task: The actual boundary ideal is nonprincipal, and both exact-J derivations admit a common explicit denominator
+        on its chosen generators. Derive a cross-generator or cross-prime consequence using the full discriminant
+        and exact-J data, or construct a compatible valuation ledger. Do not infer that the common denominator
+        is a unit or that either derivation preserves A.
+      state: narrowed
+      result: research/jobs/W16/normalization-exact-j-defect/source-open-ideal-20260925/result.md
+      review: research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/review.md
     volume-boundary-residues:
       task: Track the exact identity dP wedge dQ=kappa*dx wedge dy through the normalization and its complete
         boundary residue sequence. Test whether exactness on the whole affine source constrains simultaneous
@@ -620,7 +625,9 @@ packages:
         differential Fitting ideals with the transformed Jacobian monomial. Test for an additional constraint
         on allowed q,e and stabilizer characters, including the isolated point; do not treat the smooth Kummer
         cover as the source surface.
-      state: open
+      state: done
+      result: research/jobs/W16/uniform-chart-exact-j/quotient-point-jacobian-20260925/result.md
+      review: research/jobs/W16/uniform-chart-exact-j/quotient-point-jacobian-20260925/review-independent-root-20260925/review.md
     deck-trace-pole-cancellation:
       task: On the reviewed common Kummer normalization, trace the source-derived differential principal parts
         over deck orbits and track the retained z=0 pole. Test a character-sensitive cancellation forced by
