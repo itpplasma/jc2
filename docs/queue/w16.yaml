@@ -8,11 +8,13 @@ scope: Exact two-chart algebra and separate source admission. The reviewed selec
 baseline: Independent review excludes the first equality degree for every nonzero common leading polynomial r,
   including M=0; together with the reviewed lower floor this raises the coefficient floor by one. The selected
   q_chart=1,n=3,beta=s consumer remains a fixed-frame result. The delta=1 forced ODE, its degree-at-most-six
-  rational root-shape classification, and the exact same-pair R/J/H system are reviewed; the full coefficient
-  system remains unsolved. For delta>=2, a reviewed moving-coordinate argument forces ds/R^(1/d) to be exact and
-  excludes d=2,R=s(s-1), while other profiles can pass. A q_chart>1 intersection/Jacobian formula is reviewed
-  only under the singular-normalizer/Kummer admission hypotheses. Strict degree, alternate charts, actual
-  source-wide admission, literal-ring consumers, and universal assembly remain OPEN.
+  rational root-shape classification, exact same-pair R/J/H system, and pth-power/non-power ODE split are reviewed;
+  the full coefficient system remains unsolved. A reviewed no-go shows that the proposed approximate-root residual
+  does not preserve C[P,Q] and cannot yield the fixed t-degree descent by an R-preserving source automorphism.
+  For delta>=2, a reviewed moving-coordinate argument forces ds/R^(1/d) to be exact and excludes d=2,R=s(s-1),
+  while other profiles can pass. A q_chart>1 intersection/Jacobian formula is reviewed only under the
+  singular-normalizer/Kummer admission hypotheses. Strict degree, alternate charts, actual source-wide admission,
+  literal-ring consumers, and universal assembly remain OPEN.
 boundary: Use one fixed polynomial pair, all coefficients, exact J and literal ring membership. A candidate
   review, finite jet, degree bound, algebraic analogy or chart computation alone never closes a source or JC2
   parent.
@@ -143,7 +145,9 @@ packages:
     power-subcases:
       task: Separate the pth-power and non-power leading-coefficient cases in the delta=1 ODE; determine all
         homogeneous corrections and their exact polynomial membership constraints.
-      state: open
+      state: done
+      result: research/jobs/W16/strict-delta-one/power-subcases/result.md
+      review: research/jobs/W16/strict-delta-one/power-subcases-independent-review-20260925/review.md
     loss-comparison:
       task: Couple cancellation depth D and the delta=1 Jacobian delay by the full B^h-lambda*A^k identity.
         Derive a degree-independent compatibility condition on Xi beyond the known D+delta sum.
@@ -151,7 +155,9 @@ packages:
     strict-degree-descent:
       task: Test an approximate-root replacement in the delta=1 case, proving preservation of I and C[P,Q]
         and a strict integer decrease; if it is not a legal change, return the exact failed ring inclusion.
-      state: open
+      state: done
+      result: research/jobs/W16/strict-delta-one/strict-degree-descent/result.md
+      review: research/jobs/W16/strict-delta-one/strict-degree-descent/review-independent-audit/review.md
     strict-one-certificate:
       task: Seek a uniform symbolic obstruction for delta=1 with coprime h,k, proving its quantifier scope;
         use bounded calculations only to falsify the proposed certificate.

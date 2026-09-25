@@ -1,0 +1,46 @@
+{
+  "task": "W16/strict-delta-one/power-subcases",
+  "status": "SCOPED EXACT NARROWING; FULL SYSTEM UNRESOLVED",
+  "base_commit": "7c5a216578e7f41fe57226079e6d3c55d95c809a",
+  "source_worktree_patch": {
+    "base_commit": "7c5a216578e7f41fe57226079e6d3c55d95c809a",
+    "scope": "git diff --binary HEAD -- all source_inputs paths",
+    "sha256": "4086acc620876394c32d599ba75fd1a12cee988acf46ebe636eee41cabb49c51",
+    "bytes": 57466
+  },
+  "claim_scope": "Selected q_chart=1,n=3,beta=s carrier; one unchanged P,Q in I with exact nonzero Jacobian and reviewed leading forms. Separates delta-one rational ODE cases according to whether A0 is a pth power, then imposes the exact same-pair coefficient and membership system.",
+  "source_inputs": [
+    {"path": "docs/queue/w16.yaml", "revision": "working tree", "sha256": "6fd542886566d15e964ffee7410f30607b2db68b05602d180b4c8df44f957ec3"},
+    {"path": "research/coord-20260924/queue/w16/strict-residual/result.md", "revision": "working tree", "sha256": "22bc4a8f53e8527ce1f03e51f457ff024066246e6080b2a30bfb592742f4fd8f"},
+    {"path": "research/coord-20260924/queue/w16/strict-residual/review-luna-low/review.md", "revision": "working tree", "sha256": "84fbe8e776543a0b09d466e500670616aee5f168674dfad0cd211a95cd431246"},
+    {"path": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/result.md", "revision": "working tree", "sha256": "0a3d5e988a40f5d8eeca7b6f467097855165b7cd6c42a97c37bb7d3fe924a560"},
+    {"path": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/review-independent-luna-low/review.md", "revision": "working tree", "sha256": "1bf43a61530a3e4d5befe2996284dafe6bd8f72cf73c0a84dd5c4a340a5084b6"},
+    {"path": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/rational-shape-classification.md", "revision": "working tree", "sha256": "169155d82882f7b069f45585166cc37ba524f7493d90d5c3cc1cdb6a0e3436dc"},
+    {"path": "research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md", "revision": "working tree", "sha256": "03f2302e9c34bb72e16333a95247fafc91a6e9eed8ef9860d978a1ca052a46f9"},
+    {"path": "research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md", "revision": "working tree", "sha256": "2e332f9269127bf5933d348d3f4b16c9d34fd30c8507cba928c99c9d5d89e6c9"},
+    {"path": "research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review-freeze.json", "revision": "working tree", "sha256": "29782abbdca728401b001a10bd6a8936b2d0939b445ad44baeea6fcc8b042f36"},
+    {"path": "research/jobs/W16/strict-delta-one/strict-membership/result.md", "revision": "working tree", "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"},
+    {"path": "research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md", "revision": "working tree", "sha256": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc"},
+    {"path": "research/a1-20260922/frontier-max/proof.md", "revision": "working tree", "sha256": "4b825d72d9144b3ac3ef0bf9496d0ed1fe551e4d5fc6f9575cd29df716dea605"},
+    {"path": "research/a1-20260922/frontier-max/review-luna-20260922/review.md", "revision": "working tree", "sha256": "c694a9d975f3305e76bfb94c03cc1e7a17458150b7e0d3b87d3dbbb6d0b6301f"}
+  ],
+  "result": {
+    "path": "research/jobs/W16/strict-delta-one/power-subcases/result.md",
+    "sha256": "d0221ae7dd9ad6c3cd126835dd4e8b47f1f60722fced31d970692f836ad5b758"
+  },
+  "candidate_patch": {
+    "path": "research/jobs/W16/strict-delta-one/power-subcases/candidate.patch",
+    "sha256": "90bf09d74088999a0a8c85c54158a790c557969e1370c0834df697be31a1b417",
+    "covers": ["research/jobs/W16/strict-delta-one/power-subcases/result.md"]
+  },
+  "first_gap": "The pth-power and non-power ODE survivors, their first membership compatibility row, and the ODE classification do not solve or contradict the same-pair common-power identity, every Jacobian coefficient, and every exact membership row.",
+  "controls": [
+    "The reviewed S=s^3(s-1), Z=eta/s^2 example is an ODE-only survivor.",
+    "The all-target-moment/arbitrary-fixed-jet hostile control is non-Keller, has nonconstant full determinant, and supplies no full pair for the exact system."
+  ],
+  "nonclaims": [
+    "No full source pair or delta-one exclusion.",
+    "No chart admission, q_chart>1 transfer, literal C[P,Q]-integrality, or JC2 conclusion.",
+    "No graph, queue, PLAN, promotion, commit, or push."
+  ]
+}
