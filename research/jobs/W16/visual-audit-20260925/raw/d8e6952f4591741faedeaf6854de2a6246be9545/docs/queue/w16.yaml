@@ -1,0 +1,167 @@
+id: W16
+parents:
+- W16_INTEGRALITY
+- W16_SCOPE_ASSEMBLY
+goal: INVERSE_THEOREM
+scope: Global two-chart algebra; current exact coefficient results are q=1,n=3,beta=s. Other charts require independent
+  admission.
+baseline: Legal shears and the degree floor are reviewed. Positive-M equality has a common unit-series prefix through
+  order N-1 and a prescribed first loss at N=p+q-1; no full pair or terminal exclusion is known.
+boundary: Use all exact Jacobian and I-membership equations. No finite-jet extrapolation, ordinary conductor saturation,
+  q>1 transfer or literal integrality by notation.
+packages:
+- id: positive-m-defect
+  target: Resolve the first-loss defect in the positive-M one-root equality branch.
+  consumer: W16_INTEGRALITY
+  falsifier: A full coefficient solution or an unconstrained tail survives the proposed obstruction.
+  jobs:
+    order-n:
+      task: Couple the prescribed order-N coefficient gamma to the inhomogeneous Jacobian coefficient at the same loss and derive the first new constraint beyond the common-power prefix.
+      state: done
+      covered_by: [W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO]
+      result: research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md
+    root-valuation:
+      task: Compute exact orders at s=s0 of every term entering the order-N convolution and test whether membership permits its required nonzero value.
+      state: done
+      covered_by: [W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO]
+      result: research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md
+    h-two:
+      task: Treat the h=2 branch using the reviewed next-coefficient vanishing and the complete defect identity, not just the first membership rows.
+      state: done
+      covered_by: [W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO]
+      result: research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md
+    k-two:
+      task: Treat the k=2 branch with both Jacobian identities and the full coefficient symmetry; locate any asymmetry introduced by chart membership.
+      state: done
+      covered_by: [W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO]
+      result: research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md
+    hk-large:
+      task: Derive a uniform recurrence for h,k>=3 in the one-root equality branch and test whether its first obstruction has bounded algebraic form.
+      state: done
+      covered_by: [W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO]
+      result: research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md
+    negative-powers:
+      task: Translate the order-N defect into all forbidden u-powers of both source polynomials and identify an uncancellable Laurent coefficient.
+      state: done
+      covered_by: [W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO]
+      result: research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md
+    defect-countermodel:
+      task: Solve the smallest exact full systems beyond the known leading-fragment controls, requiring W=Q^h-lambda P^k and every membership row.
+      state: done
+      covered_by: [W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO]
+      result: research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md
+- id: constant-leading-equality
+  target: Resolve equality with M=0 independently of the positive-root branch.
+  consumer: W16_INTEGRALITY
+  falsifier: The proposed argument assumes a root of r or silently omits lower source coefficients.
+  jobs:
+    constant-ode: Derive the complete leading and next coefficient equations when r is constant, retaining the exact
+      nonzero equality coefficient gamma.
+    constant-membership: Determine the all-row I-membership restrictions for constant leading forms, including low
+      t-degree terms invisible to the top rows.
+    polynomial-primitive: Test whether integrating the constant-leading Jacobian recurrence introduces an unavoidable
+      affine pole in the second chart.
+    constant-elimination: Eliminate the first-loss coefficients in the M=0 full system and seek a symbolic obstruction
+      uniform in coprime h and k.
+    constant-reduction: Identify any lawful target shear or approximate-root replacement that strictly decreases
+      the M=0 residual while preserving the literal ring.
+    constant-control: Build exact truncated M=0 solutions and locate their first mandatory failure under the full
+      power identity; do not call truncations source pairs.
+    constant-terminal: Determine the minimal extra all-degree statement that closes M=0 and whether it is independent
+      of the positive-M first-loss mechanism.
+- id: strict-delta-one
+  target: Treat the first inhomogeneous strict-degree case delta=1.
+  consumer: W16_INTEGRALITY
+  falsifier: A claimed homogeneous next-coefficient relation is used despite the nonzero delta=1 forcing term.
+  jobs:
+    inhomogeneous-z: Solve the exact inhomogeneous rational ODE for Z when delta=1 and classify its polynomial or
+      rational residue obstructions.
+    strict-root-orders: Compare local root orders of A0,G0 and the forcing term in the delta=1 ODE, preserving all
+      common factors.
+    strict-membership: Insert the delta=1 solutions into every I-membership row and isolate forbidden terms not
+      visible in the leading-degree bound.
+    power-subcases: Separate A0 being a pth power from the non-power case and derive the exact allowed homogeneous
+      correction in each.
+    loss-comparison: Couple the cancellation depth D with the delta=1 Jacobian delay through the full B^h-lambda
+      A^k identity.
+    strict-degree-descent: Test a legal approximate-root transformation for the delta=1 residual and prove actual
+      decrease or exhibit a cycle.
+    strict-one-certificate: Seek a parameterized exact obstruction certificate for delta=1 rather than another bounded
+      degree scan.
+- id: strict-delayed
+  target: Treat strict degree with delta>=2 and its common-power leading forms.
+  consumer: W16_INTEGRALITY
+  falsifier: A homogeneous prefix is mistaken for a full solution or a delay bound is unproved.
+  jobs:
+    homogeneous-chain: Derive the full homogeneous coefficient chain through delta-1 and classify its rational integration
+      constants.
+    first-forcing: Couple the first nonzero coefficient at delta with the common-power prefix and the first nonzero
+      power-loss coefficient at D.
+    resonant-constants: Classify resonant integration constants when A0 is a pth power and test their compatibility
+      with literal membership.
+    nonpower-rigidity: Prove or refute rigidity of the delayed coefficient prefix when A0 is not a pth power, keeping
+      lower terms.
+    common-root-network: Track several distinct roots of the common polynomial V through the delayed recurrences
+      and test global compatibility of local choices.
+    delay-bound: Seek a source-sensitive bound on D or delta stronger than their known sum, using both coefficient
+      systems simultaneously.
+    strict-tail-control: Construct a complete delayed strict-case control or identify its first unavoidable full-system
+      obstruction; retain every I row.
+- id: all-row-algebra
+  target: Find an all-degree mechanism for the exact intersection-ring membership system.
+  consumer: W16_INTEGRALITY
+  falsifier: The invariant is also satisfied by the reviewed arbitrary-jet nonintegral control.
+  jobs:
+    intersection-syzygies: Compute structural syzygies among t,st,s2t,c in I and express the exact Jacobian constraint
+      intrinsically in that presentation.
+    filtered-obstruction: Seek a filtration whose associated graded obstruction lifts with controlled tails in both
+      charts; explicitly test cancellation failures.
+    resultant-integrality: Derive a monic eliminant for u over literal C[P,Q] or identify the precise leading-coefficient
+      obstruction to monicity.
+    module-finiteness: Test whether a finite generating module stable under both exact source derivations forces
+      literal integrality without assuming it.
+    valuation-cover: Identify a finite source-justified set of valuations sufficient for the proposed membership
+      argument, rejecting arbitrary completion DVR intersections.
+    polynomial-keyforms: Test polynomiality of the terminal key form on an actually algebraic admitted compactification,
+      separating analytic contraction from algebraicity.
+    uniform-certificate: Formulate a bounded-description symbolic certificate for the entire coefficient family
+      and prove why checking it is uniform in degree.
+- id: chart-coverage
+  target: Supply honest source-to-chart scope for extending the selected W16 computation.
+  consumer: W16_SCOPE_ASSEMBLY
+  falsifier: An original normalizer does not admit the assumed chart or the transition changes the literal target
+    ring.
+  jobs:
+    q-one-admission: Reconstruct the actual singular-normalizer admission of the q=1 chart and identify which hypotheses
+      the selected n=3,beta=s case does not cover.
+    q-greater-one: Derive the correct two-chart intersection and Jacobian transfer for q>1, including quotient singularities
+      and invariant-ring membership.
+    general-beta: Classify legal beta changes preserving the literal source and target rings; do not normalize beta=s
+      by a merely rational substitution.
+    general-n: Determine which all-degree intersection arguments survive general n and what exact Jacobian exponent
+      replaces the selected n=3 equation.
+    singular-points: Track omitted isolated points and exceptional divisors through chart resolution, proving that
+      no source branch is discarded.
+    chart-overlaps: Compute overlap maps between independently admitted charts and test whether local integrality
+      statements descend to one literal target ring.
+    coverage-alternatives: Produce an exhaustive chart-scope partition or an explicit residual source class, without
+      counting the known local K3 exclusions as universal admission.
+- id: inverse-consumer
+  target: Reconstruct the exact terminal handoff from a prospective W16 result.
+  consumer: W16_SCOPE_ASSEMBLY
+  falsifier: The handoff needs rational or localized integrality rather than the proved literal-ring statement.
+  jobs:
+    retained-reciprocal: State and verify the retained-reciprocal contradiction with its precise valuation, integral
+      ring and admitted source hypotheses.
+    localization-descent: Determine whether integrality proved after one localization descends globally and identify
+      every missing coefficient denominator.
+    finite-normalizer-map: Compare the hypothetical W16 finite algebra with the actual normalization A inside L,
+      keeping the source-open embedding fixed.
+    field-degree-one: Derive mu=1 from the exact proposed chart conclusion or exhibit the additional step needed
+      for the original field extension.
+    polynomial-inverse: Reconstruct polynomial descent of a rational inverse from the verified source assumptions,
+      not from birationality alone by assertion.
+    four-compositions: Give an exact algebraic adapter transporting all four inverse identities through each legal
+      source and target transformation.
+    terminal-scope-audit: Independently test the complete W16 candidate route for hidden q, singularity or boundary
+      restrictions and return its smallest unproved implication.

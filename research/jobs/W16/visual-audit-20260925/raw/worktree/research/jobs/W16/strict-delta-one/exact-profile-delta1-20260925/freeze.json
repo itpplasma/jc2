@@ -1,0 +1,34 @@
+{
+  "task": "W16/strict-delta-one/exact-profile-delta1-20260925",
+  "scope": "fixed d=2,h=2,k=3,r=s^3(s-1),p=4,q=6,L=1,delta=1,w=4,D=8; one unchanged P,Q in I with nonzero constant Jacobian required",
+  "base_commit": "770d870f66b58c6869f3ddec12554760425113af",
+  "patch": "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/candidate.patch",
+  "patch_sha256": "61f830c6a0da7cf6af89eeb3e7500e67738f915e8b6f6e9cf275057b4146353c",
+  "patch_bytes": 11770,
+  "patch_files": [
+    {
+      "path": "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/result.md",
+      "sha256": "0665e01eaf23926caf274469feb15cf98dd805d72e7d6fda47f9886d8c4df748"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/verify_profile_control.py",
+      "sha256": "cb66bee558c2ccd0f5fb67f737ce3b249aad8878b846b444c5b80095ad9078eb"
+    }
+  ],
+  "search": {
+    "roots": [
+      "research/jobs/W16/strict-delta-one",
+      "research/jobs/W16/strict-delayed",
+      "research/lane-depth/W16"
+    ],
+    "excluded": ["patches", "pdfs", "jsonl", "this output directory"],
+    "query": "delta=1.*w=4|w=4.*delta=1|d=2, h=2, k=3.*delta=1|h=2,k=3.*delta=1|D=8.*w=4|w=4.*D=8|s^3(s-1).*delta.?1",
+    "result": "no preexisting match"
+  },
+  "verification": {
+    "command": "python3 research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/verify_profile_control.py",
+    "result": "PASS for exact zero-J control membership/power/Jacobian rows and exact nonzero-kappa first-row compatibility; no full nonzero-J verdict",
+    "runtime_seconds": "under 1"
+  },
+  "status": "scoped narrowing; no commit, push, promotion, or shared-state edit"
+}

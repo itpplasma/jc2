@@ -1,0 +1,142 @@
+id: VALUATIVE_DYNAMICS
+parents:
+- VALUATIVE_DYNAMICS
+goal: VALUATIVE_DYNAMICS
+scope: Exploratory actual-map invariant; no registered sufficient inverse theorem is assumed.
+baseline: Dynamical compactification tools exist, but preservation of actual missing primes and source labels under
+  iteration is not supplied.
+boundary: Dynamical degree is not field degree mu. Algebraic stability does not by itself remove a nonproper locus
+  or prove an inverse.
+packages:
+- id: valuation-action
+  target: Compute the actual polynomial map action on the marked boundary valuations.
+  consumer: VALUATIVE_DYNAMICS
+  falsifier: The normalized valuation action is undefined or changes the source marking needed by the consumer.
+  jobs:
+    divisorial-action: Derive the pullback action on each marked divisorial valuation using the unchanged original
+      polynomial outputs.
+    normalization-factor: Compute the normalization factor in the valuation map and distinguish it from both polynomial
+      degree and field degree mu.
+    residue-action: Track residue field embeddings together with valuation orders so that a periodic valuation is
+      not mistaken for a fixed source prime.
+    missing-prime-orbit: Determine whether missing primes map to missing primes under iteration or leave the class
+      consumed by the proposed obstruction.
+    retained-prime-orbit: Track retained primes separately and test whether iteration can exchange retained and
+      omitted boundary behaviours.
+    valuation-controls: Test each proposed valuation formula on polynomial automorphisms and nonproper polynomial
+      maps with nonconstant Jacobian.
+    source-action-certificate: Specify a finite symbolic certificate for the action on one admitted marked boundary
+      configuration without claiming universal coverage.
+- id: stable-compactification
+  target: Test algebraic stability while retaining the actual source and its complete marking.
+  consumer: VALUATIVE_DYNAMICS
+  falsifier: The dynamical model contracts or relabels a divisor essential to the source argument.
+  jobs:
+    blowup-transport: Track source prime labels and residue maps through each blowup used to make the polynomial
+      map algebraically stable.
+    contraction-transport: Identify every contraction in the proposed stable model and prove or refute preservation
+      of the required missing-prime data.
+    singular-model: Check whether quotient singularities in a stable compactification alter the source-volume and
+      intersection formulas.
+    iterate-entrance: Determine the exact iterate needed for stability and transport all source hypotheses from
+      the original map to that iterate.
+    picard-operator: Compute the induced Picard operator with marked divisor classes retained rather than only its
+      spectral radius.
+    model-independence: Test whether the candidate obstruction is invariant under two permissible stable compactifications
+      of the same source.
+    stability-adapter: State a precise source-marked version of the dynamical compactification input and expose
+      the first hypothesis not proved.
+- id: jacobian-volume-dynamics
+  target: Use constant Jacobian in the valuation dynamics without discarding boundary ramification.
+  consumer: VALUATIVE_DYNAMICS
+  falsifier: The volume identity gives only an equality already satisfied by a non-Keller rational control.
+  jobs:
+    volume-pullback: Derive the exact pullback recurrence for the source volume-form divisor on a resolved graph
+      of the map.
+    discrepancy-orbit: Analyze discrepancy growth along a marked valuation orbit and retain every normal and residue
+      ramification term.
+    finite-valued-boundary: Separate finite-valued boundary valuations from poles before applying the constant-Jacobian
+      recurrence.
+    exceptional-orbit: Track exceptional divisors centred at target points through iterates and test whether their
+      discrepancy cost accumulates.
+    periodic-discrepancy: Test whether a periodic marked valuation with positive discrepancy is compatible with
+      the exact volume recurrence.
+    nonperiodic-discrepancy: Seek a monotone quantity on a nonperiodic orbit that is bounded by original-source
+      data rather than a chosen compactification.
+    volume-falsifier: Construct a rational constant-Jacobian control for the proposed recurrence and identify precisely
+      where whole-A2 polynomiality enters.
+- id: degree-growth-coupling
+  target: Relate degree growth to the nonproper source without identifying distinct notions of degree.
+  consumer: VALUATIVE_DYNAMICS
+  falsifier: A bound on the degree of an iterate is asserted to bound mu without a valid inequality.
+  jobs:
+    field-degree-iterate: Track the exact field extension degrees of iterates and compare them with marked local
+      residue and ramification products.
+    polynomial-growth: Compute polynomial degree growth in a source-marked stable model and identify which cancellations
+      preserve the relevant boundary classes.
+    intersection-growth: Relate pullback intersection numbers to actual missing-prime degrees through a complete
+      projection formula.
+    mu-vs-dynamical: Derive or refute a useful inequality connecting mu to the chosen dynamical invariant at the
+      stated source scope.
+    low-growth-class: Analyze actual source implications of a low-growth dynamical class without assuming it is
+      triangular or invertible.
+    high-growth-class: Test whether exponential degree growth amplifies a missing-boundary defect or merely repeats
+      a compatible divisor identity.
+    growth-counterexamples: Stress-test every proposed degree-growth implication on automorphisms with high dynamical
+      degree and elementary nonproper controls.
+- id: boundary-orbit-topology
+  target: Couple boundary orbits to the same marked finite covering action.
+  consumer: VALUATIVE_DYNAMICS
+  falsifier: Actions from different iterates are identified without maps on sheet sets and primes.
+  jobs:
+    iterated-sheet-sets: Construct the exact relation between sheet sets of the original map and an iterate, retaining
+      the intermediate field data.
+    peripheral-iterate: Compute how peripheral meridians of each marked component act on the iterated covering.
+    orbit-cost: Test whether a persistent missing-prime orbit forces a cumulative support or ramification cost in
+      one iterated action.
+    branch-collision: Analyze collisions of branch images under iteration and check whether they reduce or enlarge
+      the full nonproper support.
+    fundamental-group-map: Specify the induced maps of full complements when they exist and identify the removed
+      divisors required for each map.
+    source-lift-iterate: Compare actual source lifts across iterates without inferring full path classes from their
+      finite permutation actions.
+    topology-adapter: Produce a source-faithful bridge from one dynamical orbit invariant to a reviewed covering
+      consumer or show why the bridge fails.
+- id: eigenvaluation-mechanisms
+  target: Explore distinct eigenvaluation mechanisms beyond a bare spectral-radius statement.
+  consumer: VALUATIVE_DYNAMICS
+  falsifier: An eigenvaluation exists but has no relation to an actual omitted divisor.
+  jobs:
+    eigenvaluation-location: Determine whether an eigenvaluation can be chosen in a subtree containing the actual
+      marked missing valuations.
+    attracting-basin: Test whether attraction toward an eigenvaluation constrains the residue degrees of nearby
+      source divisors.
+    valuative-separation: Seek a separation invariant distinguishing retained and omitted valuation branches that
+      is respected by the polynomial map.
+    nef-eigenclass: Compare a nef eigenclass with the full effective missing-boundary divisor and retain all zero-intersection
+      possibilities.
+    energy-functional: Define a concrete valuative or intersection energy and test whether constant Jacobian enforces
+      strict monotonicity on a surviving source.
+    periodic-curve: Determine whether a periodic boundary curve yields a finite algebraic obstruction that includes
+      its residue map and source incidence.
+    eigenvalue-control: Construct a fully marked control with the same eigenvalue data to test whether the proposed
+      mechanism adds more than degree growth.
+- id: dynamical-consumer
+  target: Decide what a successful dynamical invariant would actually prove about the original map.
+  consumer: VALUATIVE_DYNAMICS
+  falsifier: The argument ends at stability or a bound, without a source exclusion or inverse.
+  jobs:
+    properness-bridge: Formulate the exact implication from the candidate invariant to absence of finite nonproper
+      values and test its hypotheses.
+    source-exclusion: Identify a surviving source class excluded by the invariant and distinguish this from a universal
+      inverse theorem.
+    coverage-dynamics: Reconcile all dynamical types left outside the proposed invariant with explicit alternative
+      consumers.
+    iteration-descent: Prove the necessary descent from an inverse or properness statement for an iterate to the
+      original map at the exact algebraic scope.
+    polynomial-inverse: Specify how any final degree-one conclusion supplies polynomial rather than merely rational
+      inverse coordinates.
+    independent-dynamics: Independently reconstruct a proposed dynamical proof on its actual marked source, checking
+      every model change.
+    dynamics-wall: Identify the exact residual if all tested eigenvaluation mechanisms remain compatible with the
+      source and record a non-repetitive reopening condition.

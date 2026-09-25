@@ -281,12 +281,15 @@ packages:
       result: research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/result.md
       review: research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/review-independent-luna-low/review.md
     nilpotence-power-transfer:
-      task: Use the reviewed exponent-11 coordinate-nilpotence transfer to certify (gamma*kappa)^N membership in
-        the original ideal, or produce a verified characteristic-zero unit certificate. Both bounded Singular
-        searches timed out; this is no verdict, so change the certificate method or extract a stronger exact relation.
+      task: Use the reviewed free-coordinate criterion to decide whether any kappa^m belongs to the exact unsaturated
+        177-row ideal J in the fixed delta=3 carrier (equivalently whether (gamma*kappa)^m belongs to its 50-variable
+        ideal), then apply the reviewed exponent-11 transfer if membership is certified. Produce an exact
+        characteristic-zero membership or unit certificate; do not repeat the timed-out full-ring searches.
       state: narrowed
       result: research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/result.md
       review: research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/review-independent-luna-low/review.md
+      auxiliary_result: research/jobs/W16/visual-audit-20260925/clue-free-coordinate/result.md
+      auxiliary_review: research/jobs/W16/visual-audit-20260925/clue-free-coordinate/review-independent-luna-low-20260925/review.md
     common-root-network:
       task: Couple the recurrences at all distinct roots of the common leading polynomial through global rational
         residues; retain infinity and derive any obstruction to simultaneous local choices.
@@ -604,7 +607,9 @@ packages:
       task: For q=1 and a low beta class not legally equivalent to beta=s, derive how its nonremovable coefficients
         enter the first forced row and the full membership constraints. Seek a new obstruction or an explicit
         coefficient-level survivor without repeating the completed legal-beta orbit classification.
-      state: open
+      state: narrowed
+      result: research/jobs/W16/uniform-chart-exact-j/low-beta-20260925/result.md
+      review: research/jobs/W16/uniform-chart-exact-j/low-beta-20260925/review-independent-luna-low-20260925/review.md
     general-n-tail-obstruction:
       task: For the reviewed q=1 general-n reduction, couple the n-dependent membership end rows to the strict
         power-loss and nonzero-J equations. Identify a uniform-in-n tail obstruction or the exact n-dependent

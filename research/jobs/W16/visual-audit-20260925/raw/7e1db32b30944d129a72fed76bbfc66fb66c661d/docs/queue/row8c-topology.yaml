@@ -1,0 +1,142 @@
+id: ROW8C_TOPOLOGY
+parents:
+- ROW8C_CONNECTOR
+- ROW8C_TOPO_SCOPE
+goal: ROW8C_SECTOR
+scope: Full literal row8c source topology with the complete complement and one fixed labelled source cover.
+baseline: Endpoint-matched source paths and singleton-fixed factors are reviewed. Even all-sheet lift endpoints
+  miss kernel winding; the actual geometric tube class and full-core support/index charge remain absent.
+boundary: No pure projection-lasso retry, arbitrary whisker, endpoint-only identification, singleton-to-full-core
+  inference or larger unbounded permutation census.
+packages:
+- id: actual-tube
+  target: Construct the independently prescribed geometric tube in the retained full-complement frame.
+  consumer: ROW8C_CONNECTOR
+  falsifier: The constructed path only matches endpoints or is not admissible in the prescribed geometric isotopy
+    class.
+  jobs:
+    tube-definition: Recover a precise geometric definition of the component tube from the source compactification,
+      including its endpoint-relative isotopy data.
+    source-lift: Lift that prescribed tube through the actual finite etale source cover while retaining every prime-cycle
+      label.
+    normal-disk: Construct a normal disk or annulus realizing the tube near each marked source branch and prove
+      its inclusion in the full complement.
+    relative-isotopy: Determine the endpoint-fixed isotopy obstruction between the prescribed tube and the reviewed
+      producer path tau_j.
+    winding-record: Compute all component windings of the actual tube comparison word and use nonzero winding as
+      a certificate against false identification.
+    tube-kernel: Identify which kernel elements can actually be inserted without leaving the geometric tube class,
+      rather than allowing arbitrary monodromy-trivial loops.
+    tube-existence: Prove the required prescribed tube exists for every source in the claimed scope or isolate the
+      exact geometric entrance still missing.
+- id: marked-braid
+  target: Compute the complete marked-divisor P-braid of a source-selected tube.
+  consumer: ROW8C_CONNECTOR
+  falsifier: An inactive puncture, vertical lasso, prime mark or ordering is absent from the braid trace.
+  jobs:
+    braid-trace: Derive a full van-Kampen braid word along the prescribed tube with every active and inactive puncture
+      retained.
+    vertical-lassos: Compute the role of vertical-component lassos in that same trace without using their projection
+      action to erase full-complement winding.
+    critical-crossings: Resolve braid transport across singular projection values with exact branch and sheet labels,
+      including simultaneous contacts.
+    basepoint-transport: Track all changes of basepoint and whisker explicitly and prove conjugation formulas in
+      the original fixed frame.
+    prime-cycles: Identify each braid factor with the actual decomposition and inertia cycles of the finite normalizer,
+      not an abstract permutation assignment.
+    braid-certificate: Design an exact independently replayable certificate for the marked trace, specifying local
+      equations and continuation assumptions.
+    braid-ambiguity: Classify remaining geometric braid ambiguity after all marks are fixed and determine whether
+      the consumer is invariant under it.
+- id: groupoid-inclusions
+  target: Construct the actual relative gluing diagram rather than a generic groupoid reformulation.
+  consumer: ROW8C_CONNECTOR
+  falsifier: The pushout theorem is invoked without the source-induced inclusion functors or representative basepoints.
+  jobs:
+    open-cover: Choose a source-valid complement cover meeting every required path component and specify the representative
+      basepoint set.
+    inclusion-functors: Compute the inclusion functors for each overlap with full marks, using Brown only after
+      its hypotheses are established.
+    covering-functors: Construct compatible covering functors on the local pieces from the same global source action.
+    triple-overlaps: Check coherence on triple overlaps and detect any nontrivial geometric cocycle left by local
+      path choices.
+    relative-van-kampen: Derive the resulting full-complement presentation without collapsing nonabelian local groups
+      to their abelianizations.
+    source-cocycle: Test whether original A2 simple connectivity kills the actual gluing cocycle or merely a quotient
+      of it.
+    gluing-consumer: Identify the precise additional relation supplied by a valid source gluing diagram and show
+      how the affordable-core consumer would use it.
+- id: full-core-charge
+  target: Replace singleton fixedness by a valid support/index cost across all protected sheets.
+  consumer: ROW8C_TOPO_SCOPE
+  falsifier: An orbit-joining move displaces uncharged sheets of Astar or repeats a cost already counted elsewhere.
+  jobs:
+    support-account: Derive the support moved by one actual tube comparison factor on the full protected core Astar.
+    index-account: Compute a source-valid index cost for that factor, distinguishing cycle length, residue degree
+      and total moved support.
+    orbit-join: Prove the minimum charged cost of joining two protected-core orbits under the actual source-selected
+      action.
+    multiple-factors: Combine costs across several tube factors without double counting support or assuming independent
+      permutations.
+    transported-core: Track the inverse-transported protected set along every factor and determine when the same
+      core can be used globally.
+    charge-control: Seek a small exact labelled action defeating the proposed full-core inequality and identify
+      which actual-source hypothesis it violates or preserves.
+    charge-closure: Derive the weakest full-core inequality sufficient for the topological contradiction, exposing
+      every source premise still required.
+- id: source-faithful-quotient
+  target: Find a useful quotient only after proving the actual action factors through it.
+  consumer: ROW8C_CONNECTOR
+  falsifier: The quotient kills a local commutator or winding element acting nontrivially on source sheets.
+  jobs:
+    orevkov-factor: Test whether the complete source action kills every local commutator required for an Orevkov
+      quotient in the current carrier.
+    relative-module: Construct a relative permutation module retaining the full protected-core action and identify
+      information lost by abelianization.
+    quotient-kernel: Compute the candidate quotient kernel against all marked inertia and connector elements before
+      claiming factorization.
+    local-system: Test a source-selected local system sensitive to kernel winding but compatible with every local
+      covering restriction.
+    twisted-invariant: Determine whether a twisted Alexander or homological invariant adds a source constraint beyond
+      the existing local-H1 controls.
+    quotient-counterexample: Build an exact marked action satisfying scalar budgets but failing proposed quotient
+      factorization and extract a precise admission condition.
+    quotient-consumer: Prove a conditional obstruction in the source-faithful quotient and state the exact full-action
+      lifting or charging step still needed.
+- id: uniform-topological-scope
+  target: Replace finite one-cusp examples by structural statements at their true scope.
+  consumer: ROW8C_TOPO_SCOPE
+  falsifier: The proof extrapolates the seven-sheet one-cusp classification to arbitrary degree or multiple cusps.
+  jobs:
+    one-cusp-uniform: Seek a degree-independent structural obstruction for the actual one-cusp carrier, using its
+      source geometry rather than a larger census.
+    multiple-cusps: Determine how several cusp fibres alter the complete connector and cost relation and identify
+      a uniform new term.
+    higher-singularities: Extend the local marked presentation to a named higher singularity family with a complete
+      source adapter.
+    residue-degree: Track residue degree greater than one through local tube cycles and determine whether the current
+      cost inequality survives.
+    shared-components: Analyze shared or intersecting active components without replacing their complete support
+      by a disjoint union.
+    degeneration-scope: Test a deformation preserving the full labelled covering data; do not infer this from Orevkov
+      invariance or constant scalar budgets.
+    uniform-consumer: Formulate a universal topological consumer and prove precisely which finite classifications
+      it actually needs as base cases.
+- id: topological-transfer
+  target: Connect a full literal row8c theorem to the historical covering consumers.
+  consumer: ROW8C_TOPO_SCOPE
+  falsifier: A historical R6/R7 premise or source marking is stronger than the claimed row8c theorem.
+  jobs:
+    central-statement: Recover the exact historical central-fibre gate and distinguish it from distinct-image m7/m9
+      geometry.
+    r6-depth: Construct a same-source adapter from the prospective topological theorem to each R6 depth-descent
+      use.
+    r7-sole-active: Construct the full-support and generation adapter required by the sole-active R7 consumer.
+    coincident-images: Determine which coincident-image row8c sources remain outside the current split first-free
+      topological carrier.
+    source-coverage: Audit all entrance hypotheses of G18 and identify an explicit exhaustive alternative for sources
+      failing them.
+    bypass-class: Seek a direct full-support obstruction bypassing the historical central gate on one precisely
+      named residual class.
+    full-scope-review: Independently verify a proposed topological-to-covering implication and preserve every unresolved
+      AND sibling in the final assembly.

@@ -1,0 +1,29 @@
+records 1000; status {'seed-failed': 319, 'complete': 521, 'walk-error': 36, 'partial': 115, 'skip-close-critical-values': 9}
+family   curves complete partial generic existsA existsB  chambers  clean%A dirtyA-unbounded incons short-edge-curves
+cc           35       31       4       0      35      35    355979   97.45              277      0     20
+cn           13       12       1       0      13      12     47084   95.59              186      0     10
+fold         84       66      18       0      81       0   2639106   91.77             5930      0     60
+nn           13       13       0       0      13      13     22708   92.82              186      0     12
+nofold      312      252      60     276     312     305   5431606   96.35             5245      0    180
+pfold        66       59       7       6      66       6    160739   96.07              282      0     27
+sparse       87       64      23      30      87      86   1551286   97.96              850      0     47
+trip         26       24       2       0      26      26     40700   96.86               81      0      8
+lowest rule-A clean fractions (frac, family, n, s, cid, clean, reached):
+   (0.0, 'fold', 3, 13, 432, 0, 899)
+   (0.0, 'fold', 5, 9, 515, 0, 3498)
+   (0.0, 'fold', 7, 11, 393, 0, 10578)
+   (0.5745, 'nofold', 4, 7, 299, 27, 47)
+   (0.6157, 'fold', 7, 15, 768, 6135, 9964)
+   (0.6249, 'nofold', 8, 15, 861, 9752, 15605)
+   (0.6879, 'fold', 6, 13, 175, 21486, 31232)
+   (0.6957, 'nn', 5, 8, 409, 32, 46)
+no-fold complete curves over 33 types (n,s); smallest counts: [((7, 15), 2), ((7, 12), 2), ((7, 13), 3), ((7, 11), 4), ((6, 13), 4), ((5, 14), 6)]
+FLAGS (complete walk, no clean chamber): 8
+  !!! cid 117 nofold (5,13) nofold=True cleanA 9362 cleanB 0 chambers 9586 p=[0, 2, -3, -2, 3, 1] q=[0, 25200, -50400, -8400, 73500, -840, -25900, -5400, 2625, -10640, -30912, -2520, 14420, 4200]
+  !!! cid 728 nofold (5,12) nofold=True cleanA 6914 cleanB 0 chambers 6916 p=[0, -2, 3, -10, 2, 1] q=[0, 110880, -138600, 591360, -235620, 931392, -1168860, -993960, 846153, -100408, -210672, 73584, 27720]
+  !!! cid 393 fold (7,11) nofold=False cleanA 0 cleanB 0 chambers 13490 p=[0, 0, 0, 2, 2, 2, -2, 1] q=[0, -2, -1, 0, 1, 1, -2, -2, 2, 1, 2, 1]
+  !!! cid 468 nofold (5,12) nofold=True cleanA 7106 cleanB 0 chambers 7384 p=[0, -2, 3, 0, 3, 1] q=[0, 2640, -5280, 1760, -1320, -1320, 7260, -1320, 7293, 6072, 5412, 5256, 1320]
+  !!! cid 515 fold (5,9) nofold=False cleanA 0 cleanB 0 chambers 3498 p=[0, 0, 0, 1, -1, 1] q=[0, -1, 1, 1, 1, 0, 0, 0, 1, 1]
+  !!! cid 128 cn (4,7) nofold=True cleanA 2 cleanB 0 chambers 2 p=[0, 0, -25, 0, 1] q=[0, 0, -525, 3750, 21, -250, 0, 4]
+  !!! cid 432 fold (3,13) nofold=True cleanA 0 cleanB 0 chambers 899 p=[0, 0, 0, 1] q=[0, 1, -1, 2, -1, -1, 0, -1, 2, 2, -1, -2, -2, 1]
+  !!! cid 696 nofold (5,12) nofold=True cleanA 6550 cleanB 0 chambers 6720 p=[0, 3, 0, -5, 2, 1] q=[0, 0, 5940, -19800, -8910, 72864, -44880, -35640, 27819, 22880, -25740, 1512, 3960]

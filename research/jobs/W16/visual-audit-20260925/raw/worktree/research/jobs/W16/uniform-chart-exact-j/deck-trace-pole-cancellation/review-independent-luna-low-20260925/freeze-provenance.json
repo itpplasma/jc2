@@ -1,0 +1,19 @@
+{
+  "review": "research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/review-independent-luna-low-20260925/review.md",
+  "reviewed_result": "research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/result.md",
+  "reviewed_result_sha256": "00a5fe4cd8bdfa3f588074bff4cd7cd549bd121aec70596ed3cb3c816f2077d2",
+  "candidate_freeze": "research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/freeze.json",
+  "candidate_freeze_sha256": "6a4ef8560658baaed798fccd6e82bcc4aca269f19ebd8a42cf95843c61630532",
+  "checkout_commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "candidate_base_commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "referenced_common_frame_result": {
+    "path": "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md",
+    "sha256": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d"
+  },
+  "referenced_multichart_result": {
+    "path": "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md",
+    "sha256": "39a9c697493fd4766f6198eee52c757c57e8047f9ce70272d836c98e0b1312fb"
+  },
+  "method": "Independent symbolic derivation from the frozen statements; no code or external sources used.",
+  "status": "review only; no promotion or authoritative edits"
+}

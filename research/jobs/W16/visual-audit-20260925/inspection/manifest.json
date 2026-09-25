@@ -1,0 +1,29 @@
+{
+  "purpose": "Lossless pixel crops solely for visual inspection; complete figures remain unchanged.",
+  "crops": [
+    {
+      "source": "figures/proof-matrix.png",
+      "source_sha256": "bb285fa856115efcf60d7fbdb54628643ce42e1d8586370a25c27d747c9af496",
+      "pixel_box": [
+        0,
+        700,
+        4000,
+        2200
+      ],
+      "output": "inspection/proof-labels.png",
+      "output_sha256": "e26f2ce2d92c38597ffa4888116aef393df0dc4edd62d9308683847dbd537f4a"
+    },
+    {
+      "source": "figures/equation-support-gray.png",
+      "source_sha256": "0a6ad02e184f7df023804d365e82310bef0cc96ef6cf2aa10e90f93564e98cdc",
+      "pixel_box": [
+        0,
+        7130,
+        3200,
+        7650
+      ],
+      "output": "inspection/support-targets-gray.png",
+      "output_sha256": "b82f7a6f31942eb9f15333fe93df1f16a4324b1666e71fbb5dc8db830ae882e8"
+    }
+  ]
+}

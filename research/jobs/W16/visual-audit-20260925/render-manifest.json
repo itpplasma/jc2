@@ -1,0 +1,87 @@
+{
+  "python": "3.14.7",
+  "matplotlib": "3.11.2",
+  "numpy": "2.5.3",
+  "outputs": [
+    {
+      "path": "figures/proof-matrix.png",
+      "sha256": "bb285fa856115efcf60d7fbdb54628643ce42e1d8586370a25c27d747c9af496",
+      "bytes": 3290844
+    },
+    {
+      "path": "figures/proof-matrix-gray.png",
+      "sha256": "4b50e3adf5f15a2a8a7521bff4d64d8bc7f402de37402da0ebe8e0f0f53b70ac",
+      "bytes": 3213849
+    },
+    {
+      "path": "figures/frontier-companion.png",
+      "sha256": "f591983e47508e33b9670bf28f209d8e0068b0c3771f6468516c2b7015853263",
+      "bytes": 464427
+    },
+    {
+      "path": "figures/frontier-companion-gray.png",
+      "sha256": "129da77d4b4055136fbda3418710a59b0cfb6dbc1316af2ece0828e01089eade",
+      "bytes": 448437
+    },
+    {
+      "path": "figures/history.png",
+      "sha256": "abc64e3c9430d6d7bd72ac7b921543e6581f410a9a3322d568b8ecadbbbf4372",
+      "bytes": 1220520
+    },
+    {
+      "path": "figures/history-gray.png",
+      "sha256": "c6e225961c1a5cef48fa477803c97f619b45b790f4ce3e5c82b3289b349f103d",
+      "bytes": 1211415
+    },
+    {
+      "path": "figures/cas-runs.png",
+      "sha256": "01aafd45be7c9465b0ad9dd8c5770c8389aa906152937feee3851094a22bcedb",
+      "bytes": 542918
+    },
+    {
+      "path": "figures/cas-runs-gray.png",
+      "sha256": "3644b50bea39a78862a81b6fb71f49cf98a5ddc241cbe19ae374598a394efd83",
+      "bytes": 530645
+    },
+    {
+      "path": "figures/equation-support.png",
+      "sha256": "cce90dcd2252292f93b55893456b8c0fb00e308772a984ea1779f57042f66cf8",
+      "bytes": 822983
+    },
+    {
+      "path": "figures/equation-support-gray.png",
+      "sha256": "0a6ad02e184f7df023804d365e82310bef0cc96ef6cf2aa10e90f93564e98cdc",
+      "bytes": 822066
+    },
+    {
+      "path": "figures/cluster-snapshots.png",
+      "sha256": "7661832770c0e87ece4b3822f94284457f8463f42158f7ef6a73f2f94213231f",
+      "bytes": 877953
+    },
+    {
+      "path": "figures/cluster-snapshots-gray.png",
+      "sha256": "a670997f63ef566e680c0bf48dadc10114e37f7af81dd89e3bcaf899a7fdb0bb",
+      "bytes": 852830
+    },
+    {
+      "path": "figures/support-companion.png",
+      "sha256": "083439e1527c11a19c16d5f21b6fdf866198a550659239d60e52775a1373b646",
+      "bytes": 327477
+    },
+    {
+      "path": "figures/support-companion-gray.png",
+      "sha256": "5469a6c5091aec7e8af0e00906c14e900f2f51cba0a09007a921b4ba0538c703",
+      "bytes": 325086
+    },
+    {
+      "path": "figures/fresh-results.png",
+      "sha256": "2b2caf3eb6b9fd6ee57215a5edf0760f6ca98defd3522bd59337a5c9c631023b",
+      "bytes": 529164
+    },
+    {
+      "path": "figures/fresh-results-gray.png",
+      "sha256": "7d82d0cf14ed3c65ecc3af02d19be3fd74e03b99d739c96f1a3099926d95fbd9",
+      "bytes": 516592
+    }
+  ]
+}

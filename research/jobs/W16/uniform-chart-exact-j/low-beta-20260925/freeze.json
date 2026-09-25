@@ -1,0 +1,36 @@
+{
+  "task": "W16/uniform-chart-exact-j/low-beta-obstruction",
+  "package_path": "research/jobs/W16/uniform-chart-exact-j/low-beta-20260925",
+  "base_commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "base_branch": "main",
+  "base_verified": "HEAD and main both resolved to base_commit before authoring",
+  "scope": "q=1, n=3, beta=s+lambda*s^2 with lambda!=0; exact degree profile (2,3); constant common leading factor r; conditional on actual per-prime chart admission",
+  "inputs_match_base": true,
+  "source_hashes_sha256": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/queue/w16.yaml": "ea1a9eac8b043f879bbb327b35d7e73645e372d9ea47ddf0be552758845cc250",
+    "docs/proof-graph.yaml": "91cd78f91ff8e427792de95fa598dcfb694d570c21d6e497188b27ec6f174ee7",
+    "docs/agent/rules.md": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/chart-coverage/coverage-alternatives/result.md": "7e2273e33f2cbc96062aa1c60a97e3a8eca06390d03d98b21b7b87d2a432be42",
+    "research/jobs/W16/chart-coverage/coverage-alternatives/review-independent-luna/review.md": "e42029a1f5f5d19c963ead0faa5cead146af0465684c2c4f1d031cdb578adf6b",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md": "bb80ad66cf62d8a486df0c81463d511808dd3257432bfe430a28759d733a9196",
+    "research/jobs/W16/chart-coverage/general-beta/result.md": "aab6f2fe4368d6875e3db3d879d115d4b5e1de3e18bdb8090ad6723404256d4f",
+    "research/jobs/W16/chart-coverage/general-beta/review-independent-luna/review.md": "1d7a81c4914c8ce17ab2d5c10e88585387305f60f3875f859cf6359b0ef15ac7",
+    "research/jobs/W16/chart-coverage/general-n/result.md": "d5f391e01d363e2a95a539fdc541c50c788aaa486c1f73be1f049e74710cc35e",
+    "research/jobs/W16/chart-coverage/general-n/review-independent-luna/review.md": "d18e8502faae4fb9769abdce683eb82c18a923b4b58bb87e08cc5e0ca260ceb1",
+    "research/jobs/W16/strict-delayed/delay-bound/result.md": "2df76ca910baf2919a53ce34ad75fa02ba56067e8f2c401c878b80e391666094",
+    "research/jobs/W16/strict-delayed/delay-bound/review-independent-luna/review.md": "6d03d48267d02edab1ac5241087afbd64fd55254d9309f6e77a5fdc0fa129b3e",
+    "research/lane-depth/W16/chart-coverage/q-one-admission/result.md": "775a1af92ee1f472d9dd1718123128915638fb4ba260cd1176188fff2a84fbd9",
+    "research/lane-depth/W16/chart-coverage/q-one-admission/review-independent/review.md": "888596cc218d5c6d6af72c841c5e2e2de439c8f873863ba8bf825652fb2e8ce9"
+  },
+  "candidate": {
+    "path": "research/jobs/W16/uniform-chart-exact-j/low-beta-20260925/result.md",
+    "sha256": "9cadb9963be858e03e861c2f5d72cdb9026dde8c2f07568ad71d0e7f3d34f16b",
+    "result_only_worktree_patch_method": "git diff --binary --no-index /dev/null result.md | sha256sum",
+    "result_only_worktree_patch_sha256": "722e6bf33ec0d7e6e7c891eb238ad3d8a87fe0b996a11eb4115c1d280b952156"
+  },
+  "review_status": "author packet; fresh independent review pending",
+  "promotion": "none"
+}

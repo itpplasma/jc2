@@ -1,0 +1,657 @@
+[
+  {
+    "commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+    "graph_records": 141,
+    "graph_status_counts": {
+      "CONDITIONAL": 2,
+      "INDEPENDENT-PASS-WITH-SCOPE": 99,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 640,
+    "queue_state_counts": {
+      "done": 20,
+      "narrowed": 37,
+      "open": 583
+    },
+    "snapshot": 0,
+    "w16_queue_states": {
+      "done": 7,
+      "open": 42
+    },
+    "w16_records": 10,
+    "w16_reviewed": 8
+  },
+  {
+    "commit": "e9e7c47435aab547c6377a7af2ab6795c1bb414e",
+    "graph_records": 141,
+    "graph_status_counts": {
+      "CONDITIONAL": 2,
+      "INDEPENDENT-PASS-WITH-SCOPE": 99,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 640,
+    "queue_state_counts": {
+      "blocked": 29,
+      "done": 10,
+      "narrowed": 18,
+      "open": 571,
+      "retired": 12
+    },
+    "snapshot": 1,
+    "w16_queue_states": {
+      "blocked": 14,
+      "open": 35
+    },
+    "w16_records": 10,
+    "w16_reviewed": 8
+  },
+  {
+    "commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+    "graph_records": 141,
+    "graph_status_counts": {
+      "CONDITIONAL": 2,
+      "INDEPENDENT-PASS-WITH-SCOPE": 99,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 640,
+    "queue_state_counts": {
+      "blocked": 29,
+      "done": 10,
+      "narrowed": 18,
+      "open": 571,
+      "retired": 12
+    },
+    "snapshot": 2,
+    "w16_queue_states": {
+      "blocked": 14,
+      "open": 35
+    },
+    "w16_records": 10,
+    "w16_reviewed": 8
+  },
+  {
+    "commit": "29ef0948d20c5943b4067776b4044bd7fba859de",
+    "graph_records": 141,
+    "graph_status_counts": {
+      "CONDITIONAL": 2,
+      "INDEPENDENT-PASS-WITH-SCOPE": 99,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 640,
+    "queue_state_counts": {
+      "blocked": 29,
+      "done": 10,
+      "narrowed": 18,
+      "open": 571,
+      "retired": 12
+    },
+    "snapshot": 3,
+    "w16_queue_states": {
+      "blocked": 14,
+      "open": 35
+    },
+    "w16_records": 10,
+    "w16_reviewed": 8
+  },
+  {
+    "commit": "5a1877d61a98c03c7fc9576e70feede489051bda",
+    "graph_records": 149,
+    "graph_status_counts": {
+      "CONDITIONAL": 2,
+      "INDEPENDENT-PASS-WITH-SCOPE": 107,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 634,
+    "queue_state_counts": {
+      "blocked": 21,
+      "done": 18,
+      "narrowed": 21,
+      "open": 562,
+      "retired": 12
+    },
+    "snapshot": 4,
+    "w16_queue_states": {
+      "blocked": 6,
+      "done": 8,
+      "narrowed": 3,
+      "open": 26
+    },
+    "w16_records": 18,
+    "w16_reviewed": 16
+  },
+  {
+    "commit": "5cea22d7450d0efdb1246f35a277f7a2e60f47b2",
+    "graph_records": 151,
+    "graph_status_counts": {
+      "CONDITIONAL": 2,
+      "INDEPENDENT-PASS-WITH-SCOPE": 109,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 634,
+    "queue_state_counts": {
+      "blocked": 21,
+      "done": 20,
+      "narrowed": 21,
+      "open": 560,
+      "retired": 12
+    },
+    "snapshot": 5,
+    "w16_queue_states": {
+      "blocked": 6,
+      "done": 10,
+      "narrowed": 3,
+      "open": 24
+    },
+    "w16_records": 20,
+    "w16_reviewed": 18
+  },
+  {
+    "commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+    "graph_records": 152,
+    "graph_status_counts": {
+      "CONDITIONAL": 2,
+      "INDEPENDENT-PASS-WITH-SCOPE": 110,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 634,
+    "queue_state_counts": {
+      "blocked": 21,
+      "done": 20,
+      "narrowed": 22,
+      "open": 559,
+      "retired": 12
+    },
+    "snapshot": 6,
+    "w16_queue_states": {
+      "blocked": 6,
+      "done": 10,
+      "narrowed": 4,
+      "open": 23
+    },
+    "w16_records": 21,
+    "w16_reviewed": 19
+  },
+  {
+    "commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+    "graph_records": 166,
+    "graph_status_counts": {
+      "CONDITIONAL": 2,
+      "INDEPENDENT-PASS-WITH-SCOPE": 124,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 637,
+    "queue_state_counts": {
+      "blocked": 21,
+      "done": 32,
+      "narrowed": 24,
+      "open": 547,
+      "retired": 13
+    },
+    "snapshot": 7,
+    "w16_queue_states": {
+      "blocked": 6,
+      "done": 22,
+      "narrowed": 6,
+      "open": 11,
+      "retired": 1
+    },
+    "w16_records": 35,
+    "w16_reviewed": 33
+  },
+  {
+    "commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+    "graph_records": 171,
+    "graph_status_counts": {
+      "CONDITIONAL": 2,
+      "INDEPENDENT-PASS-WITH-SCOPE": 129,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 637,
+    "queue_state_counts": {
+      "blocked": 21,
+      "done": 34,
+      "narrowed": 26,
+      "open": 543,
+      "retired": 13
+    },
+    "snapshot": 8,
+    "w16_queue_states": {
+      "blocked": 6,
+      "done": 24,
+      "narrowed": 8,
+      "open": 7,
+      "retired": 1
+    },
+    "w16_records": 40,
+    "w16_reviewed": 38
+  },
+  {
+    "commit": "a9821efa126dfc16b3aedaae61f5784b6879b955",
+    "graph_records": 172,
+    "graph_status_counts": {
+      "CONDITIONAL": 2,
+      "INDEPENDENT-PASS-WITH-SCOPE": 130,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 637,
+    "queue_state_counts": {
+      "blocked": 21,
+      "done": 35,
+      "narrowed": 26,
+      "open": 542,
+      "retired": 13
+    },
+    "snapshot": 9,
+    "w16_queue_states": {
+      "blocked": 6,
+      "done": 24,
+      "narrowed": 8,
+      "open": 7,
+      "retired": 1
+    },
+    "w16_records": 40,
+    "w16_reviewed": 38
+  },
+  {
+    "commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+    "graph_records": 173,
+    "graph_status_counts": {
+      "CONDITIONAL": 2,
+      "INDEPENDENT-PASS-WITH-SCOPE": 131,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 637,
+    "queue_state_counts": {
+      "blocked": 21,
+      "done": 36,
+      "narrowed": 26,
+      "open": 541,
+      "retired": 13
+    },
+    "snapshot": 10,
+    "w16_queue_states": {
+      "blocked": 6,
+      "done": 25,
+      "narrowed": 8,
+      "open": 6,
+      "retired": 1
+    },
+    "w16_records": 41,
+    "w16_reviewed": 39
+  },
+  {
+    "commit": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+    "graph_records": 177,
+    "graph_status_counts": {
+      "CONDITIONAL": 2,
+      "INDEPENDENT-PASS-WITH-SCOPE": 135,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 640,
+    "queue_state_counts": {
+      "blocked": 21,
+      "done": 39,
+      "narrowed": 26,
+      "open": 540,
+      "retired": 14
+    },
+    "snapshot": 11,
+    "w16_queue_states": {
+      "blocked": 6,
+      "done": 28,
+      "narrowed": 8,
+      "open": 5,
+      "retired": 2
+    },
+    "w16_records": 45,
+    "w16_reviewed": 43
+  },
+  {
+    "commit": "559294b3d840adee4f2121a7bf7b14e092650826",
+    "graph_records": 178,
+    "graph_status_counts": {
+      "CONDITIONAL": 2,
+      "INDEPENDENT-PASS-WITH-SCOPE": 136,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 640,
+    "queue_state_counts": {
+      "blocked": 21,
+      "done": 40,
+      "narrowed": 26,
+      "open": 539,
+      "retired": 14
+    },
+    "snapshot": 12,
+    "w16_queue_states": {
+      "blocked": 6,
+      "done": 28,
+      "narrowed": 8,
+      "open": 5,
+      "retired": 2
+    },
+    "w16_records": 45,
+    "w16_reviewed": 43
+  },
+  {
+    "commit": "6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5",
+    "graph_records": 179,
+    "graph_status_counts": {
+      "CONDITIONAL": 2,
+      "INDEPENDENT-PASS-WITH-SCOPE": 137,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 640,
+    "queue_state_counts": {
+      "blocked": 21,
+      "done": 41,
+      "narrowed": 26,
+      "open": 538,
+      "retired": 14
+    },
+    "snapshot": 13,
+    "w16_queue_states": {
+      "blocked": 6,
+      "done": 28,
+      "narrowed": 8,
+      "open": 5,
+      "retired": 2
+    },
+    "w16_records": 45,
+    "w16_reviewed": 43
+  },
+  {
+    "commit": "0a966e3854fee818ac9b9163e14dfd43716571cf",
+    "graph_records": 180,
+    "graph_status_counts": {
+      "CONDITIONAL": 2,
+      "INDEPENDENT-PASS-WITH-SCOPE": 138,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 640,
+    "queue_state_counts": {
+      "blocked": 21,
+      "done": 42,
+      "narrowed": 26,
+      "open": 537,
+      "retired": 14
+    },
+    "snapshot": 14,
+    "w16_queue_states": {
+      "blocked": 6,
+      "done": 28,
+      "narrowed": 8,
+      "open": 5,
+      "retired": 2
+    },
+    "w16_records": 45,
+    "w16_reviewed": 43
+  },
+  {
+    "commit": "c5fbc6e662d6436764db65e59b28d1088c023189",
+    "graph_records": 181,
+    "graph_status_counts": {
+      "CONDITIONAL": 2,
+      "INDEPENDENT-PASS-WITH-SCOPE": 139,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 640,
+    "queue_state_counts": {
+      "blocked": 21,
+      "done": 43,
+      "narrowed": 26,
+      "open": 536,
+      "retired": 14
+    },
+    "snapshot": 15,
+    "w16_queue_states": {
+      "blocked": 6,
+      "done": 28,
+      "narrowed": 8,
+      "open": 5,
+      "retired": 2
+    },
+    "w16_records": 45,
+    "w16_reviewed": 43
+  },
+  {
+    "commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+    "graph_records": 181,
+    "graph_status_counts": {
+      "CONDITIONAL": 2,
+      "INDEPENDENT-PASS-WITH-SCOPE": 139,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 640,
+    "queue_state_counts": {
+      "blocked": 21,
+      "done": 44,
+      "narrowed": 26,
+      "open": 535,
+      "retired": 14
+    },
+    "snapshot": 16,
+    "w16_queue_states": {
+      "blocked": 6,
+      "done": 28,
+      "narrowed": 8,
+      "open": 5,
+      "retired": 2
+    },
+    "w16_records": 45,
+    "w16_reviewed": 43
+  },
+  {
+    "commit": "89c38626386f21f571971dd9279c9006487d414e",
+    "graph_records": 182,
+    "graph_status_counts": {
+      "CONDITIONAL": 2,
+      "INDEPENDENT-PASS-WITH-SCOPE": 140,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 640,
+    "queue_state_counts": {
+      "blocked": 21,
+      "done": 45,
+      "narrowed": 26,
+      "open": 534,
+      "retired": 14
+    },
+    "snapshot": 17,
+    "w16_queue_states": {
+      "blocked": 6,
+      "done": 28,
+      "narrowed": 8,
+      "open": 5,
+      "retired": 2
+    },
+    "w16_records": 45,
+    "w16_reviewed": 43
+  },
+  {
+    "commit": "4d0c752042d81e814ab46f76bf0948bb2481c0e7",
+    "graph_records": 188,
+    "graph_status_counts": {
+      "CONDITIONAL": 3,
+      "INDEPENDENT-PASS-WITH-SCOPE": 145,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 640,
+    "queue_state_counts": {
+      "blocked": 21,
+      "done": 50,
+      "narrowed": 26,
+      "open": 529,
+      "retired": 14
+    },
+    "snapshot": 18,
+    "w16_queue_states": {
+      "blocked": 6,
+      "done": 28,
+      "narrowed": 8,
+      "open": 5,
+      "retired": 2
+    },
+    "w16_records": 45,
+    "w16_reviewed": 43
+  },
+  {
+    "commit": "770d870f66b58c6869f3ddec12554760425113af",
+    "graph_records": 190,
+    "graph_status_counts": {
+      "CONDITIONAL": 3,
+      "INDEPENDENT-PASS-WITH-SCOPE": 147,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 640,
+    "queue_state_counts": {
+      "blocked": 21,
+      "done": 54,
+      "narrowed": 28,
+      "open": 523,
+      "retired": 14
+    },
+    "snapshot": 19,
+    "w16_queue_states": {
+      "blocked": 6,
+      "done": 28,
+      "narrowed": 8,
+      "open": 5,
+      "retired": 2
+    },
+    "w16_records": 45,
+    "w16_reviewed": 43
+  },
+  {
+    "commit": "b4e6aa375090c58608bcbb6081209683740f0763",
+    "graph_records": 191,
+    "graph_status_counts": {
+      "CONDITIONAL": 3,
+      "INDEPENDENT-PASS-WITH-SCOPE": 148,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 642,
+    "queue_state_counts": {
+      "blocked": 21,
+      "done": 55,
+      "narrowed": 30,
+      "open": 522,
+      "retired": 14
+    },
+    "snapshot": 20,
+    "w16_queue_states": {
+      "blocked": 6,
+      "done": 29,
+      "narrowed": 10,
+      "open": 4,
+      "retired": 2
+    },
+    "w16_records": 46,
+    "w16_reviewed": 44
+  },
+  {
+    "commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+    "graph_records": 191,
+    "graph_status_counts": {
+      "CONDITIONAL": 3,
+      "INDEPENDENT-PASS-WITH-SCOPE": 148,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 644,
+    "queue_state_counts": {
+      "blocked": 21,
+      "done": 55,
+      "narrowed": 32,
+      "open": 522,
+      "retired": 14
+    },
+    "snapshot": 21,
+    "w16_queue_states": {
+      "blocked": 6,
+      "done": 29,
+      "narrowed": 12,
+      "open": 4,
+      "retired": 2
+    },
+    "w16_records": 46,
+    "w16_reviewed": 44
+  },
+  {
+    "commit": "c28e70631f0bd829a25459084fdcfc0bed6885ff",
+    "graph_records": 191,
+    "graph_status_counts": {
+      "CONDITIONAL": 3,
+      "INDEPENDENT-PASS-WITH-SCOPE": 148,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 672,
+    "queue_state_counts": {
+      "blocked": 24,
+      "done": 55,
+      "narrowed": 30,
+      "open": 547,
+      "retired": 16
+    },
+    "snapshot": 22,
+    "w16_queue_states": {
+      "blocked": 9,
+      "done": 29,
+      "narrowed": 10,
+      "open": 29,
+      "retired": 4
+    },
+    "w16_records": 46,
+    "w16_reviewed": 44
+  },
+  {
+    "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+    "graph_records": 191,
+    "graph_status_counts": {
+      "CONDITIONAL": 3,
+      "INDEPENDENT-PASS-WITH-SCOPE": 148,
+      "OPEN": 38,
+      "REFUTED": 2
+    },
+    "queue_records": 672,
+    "queue_state_counts": {
+      "blocked": 24,
+      "done": 55,
+      "narrowed": 30,
+      "open": 547,
+      "retired": 16
+    },
+    "snapshot": 23,
+    "w16_queue_states": {
+      "blocked": 9,
+      "done": 29,
+      "narrowed": 10,
+      "open": 29,
+      "retired": 4
+    },
+    "w16_records": 46,
+    "w16_reviewed": 44
+  }
+]

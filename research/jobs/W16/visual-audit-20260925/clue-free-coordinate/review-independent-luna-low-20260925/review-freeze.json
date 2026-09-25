@@ -1,0 +1,67 @@
+{
+  "review": "independent proof audit of clue-free-coordinate",
+  "verdict": "PASS WITH SCOPE",
+  "base_commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "head_at_freeze": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "candidate_sha256": "930a252e097b7f33e37fc9cd3e1165d47973606dc38a3dba0360cf7c31d0b3f4",
+  "checker_sha256": "6221357c24bbc89307d1470209c480ad4531e2b89ab57d3608772a1b8a7d98c2",
+  "review_sha256": "ea7871020e81590b51f9c050be739bdf242fa0dbc28c44e70e50da023a1c7ca9",
+  "author_input_files": [
+    {
+      "path": "research/jobs/W16/visual-audit-20260925/clue-free-coordinate/result.md",
+      "sha256": "930a252e097b7f33e37fc9cd3e1165d47973606dc38a3dba0360cf7c31d0b3f4",
+      "bytes": 2580,
+      "worktree_status": "untracked author input"
+    },
+    {
+      "path": "research/jobs/W16/visual-audit-20260925/clue-free-coordinate/check_exact.py",
+      "sha256": "6221357c24bbc89307d1470209c480ad4531e2b89ab57d3608772a1b8a7d98c2",
+      "bytes": 6213,
+      "worktree_status": "untracked author input"
+    },
+    {
+      "path": "research/jobs/W16/visual-audit-20260925/clue-free-coordinate/freeze.json",
+      "sha256": "ef8c06f582999f28240f72bf1356c1832901a100be2035f840ce9e1f52ef9e27",
+      "bytes": 2258,
+      "worktree_status": "untracked author input"
+    },
+    {
+      "path": "research/jobs/W16/visual-audit-20260925/clue-free-coordinate/sources/source-manifest.json",
+      "sha256": "b07daa232122c5d0d389f848149f13372ba6628b8bb4096dc87478ee9cc5ed21",
+      "bytes": 189935,
+      "worktree_status": "untracked author input"
+    },
+    {
+      "path": "research/jobs/W16/visual-audit-20260925/clue-free-coordinate/sources/unsaturated_radical_quotient.sing",
+      "sha256": "84787867cb59aaa99102d71ee7a301ad49f041fa7c1e3ec2f0b87c9baf34e8a6",
+      "bytes": 96227,
+      "worktree_status": "untracked author input"
+    },
+    {
+      "path": "research/jobs/W16/visual-audit-20260925/clue-free-coordinate/sources/radical_quotient.json",
+      "sha256": "a939baeac3e911666a04af3b62f590aacee5ee543a26eec7b8aa22805c474d5b",
+      "bytes": 45039,
+      "worktree_status": "untracked author input"
+    },
+    {
+      "path": "research/jobs/W16/visual-audit-20260925/clue-free-coordinate/sources/inputs/modular-certificate-20260925/unit_elimination.json",
+      "sha256": "9b522bae5ed95ebf976f77426b65f168be6167cc10469af6cfdfe27fc93f1892",
+      "bytes": 6085,
+      "worktree_status": "untracked author input"
+    },
+    {
+      "path": "research/jobs/W16/visual-audit-20260925/clue-free-coordinate/sources/result.md",
+      "sha256": "1c262387af268d7fff39943e2a4721427dd03c16646827cae32717117b39d0c1",
+      "bytes": 3529,
+      "worktree_status": "untracked author input"
+    }
+  ],
+  "uncommitted_author_input_patch_sha256": "09417a665909d72a2127d23057643d99e94ec4d499d001b5bf194d1924f89f36",
+  "patch_digest_method": "SHA-256 of the concatenated git diff --no-index -- /dev/null <path> outputs in author_input_files order.",
+  "author_freeze_sha256": "ef8c06f582999f28240f72bf1356c1832901a100be2035f840ce9e1f52ef9e27",
+  "source_manifest_sha256": "b07daa232122c5d0d389f848149f13372ba6628b8bb4096dc87478ee9cc5ed21",
+  "checker_run": "python3 research/jobs/W16/visual-audit-20260925/clue-free-coordinate/check_exact.py",
+  "checker_output": "HASHES_PASS=4/4; RING_VARIABLES=50; GENERATORS=177; b0_0_absent=177/177; GAMMA=2*b0_0+gamma0; LEADING_COEFFICIENT=2 in Q^*; KAPPA_VARIABLES=9; KAPPA_HAS_b0_0=false; F_EQUALS_GAMMA_TIMES_KAPPA=true; F_TERMS=1567; [b0_0]F=2*kappa",
+  "scope": "Free-coordinate membership equivalence in the frozen rational 50-variable, 177-generator carrier only.",
+  "no_author_or_graph_changes": true
+}

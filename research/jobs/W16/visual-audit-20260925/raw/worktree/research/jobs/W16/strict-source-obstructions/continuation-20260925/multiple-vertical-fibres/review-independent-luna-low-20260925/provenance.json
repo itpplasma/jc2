@@ -1,0 +1,20 @@
+{
+  "review_kind": "independent proof audit",
+  "review_date": "2026-09-25",
+  "candidate": "research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/result.md",
+  "freeze": "research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/freeze.json",
+  "base_commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "candidate_result_sha256": "63c5797317d6b07311f5b197f6a8e4b7703305ce8b72bdaf5eefa17d43738b96",
+  "candidate_patch_sha256": "ed83fc64f1b06e0c825a0e591d7ed8acdb77c067139495a1647b3a5a9755bf2c",
+  "verified_freeze_inputs": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/proof-graph.yaml": "91cd78f91ff8e427792de95fa598dcfb694d570c21d6e497188b27ec6f174ee7",
+    "docs/queue/w16.yaml": "ea1a9eac8b043f879bbb327b35d7e73645e372d9ea47ddf0be552758845cc250",
+    "research/jobs/W16/equality-strictness/strict-wronskian-divisor/result.md": "2caf6abb2c80c10d03f3036569c69c250dd722bf327afd3ec80fdee4a7029be2",
+    "research/jobs/W16/equality-strictness/strict-wronskian-divisor/review-independent-luna/review.md": "7243d2dbcaee0d543bb568a702ad844f1502ec6ddbdc56a1d2b73b12cf10c23d",
+    "research/jobs/W16/equality-strictness/vertical-content/result.md": "afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47",
+    "research/jobs/W16/equality-strictness/vertical-content/review-independent-luna/review.md": "31fb4d7ff374a9552fb4bc3308d8612bed0fc19842e8a790664efe5b3d25efec"
+  },
+  "disposition": "PASS; conditional claim only; no promotion or authoritative state change",
+  "workspace_note": "Unrelated pre-existing worktree changes were observed and left untouched."
+}

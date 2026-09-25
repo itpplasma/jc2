@@ -1,0 +1,148 @@
+id: B0
+parents:
+- B0_NEW_GLOBAL_INPUT
+- B0_GLOBAL_SIGN
+- RNS_SCOPE_ASSEMBLY
+goal: INVERSE_THEOREM
+scope: Prospective universal RNS route; new joint source input must precede global-sign application.
+baseline: Clean-point Delta=e/gcd(e,I)-1 and arbitrary-order local controls survive. No pointwise sign theorem or
+  complete RNS scope assembly is available.
+boundary: Do not retry a factorwise adjunction sign, a Hamiltonian-every-layer assertion, or extrapolate bounded
+  expansions to every source.
+packages:
+- id: joint-factor-divisors
+  target: Find a cross-factor divisor constraint absent from localized adjunction identities.
+  consumer: B0_NEW_GLOBAL_INPUT
+  falsifier: Independent local factors realize the same candidate invariant without coming from one polynomial Keller
+    source.
+  jobs:
+    shared-principal: Compare the divisors of the two original outputs across all RNS factors and identify a relation
+      lost by factorwise localization.
+    intersection-cross: Derive cross-factor intersection contributions at shared boundary points, retaining each
+      multiplicity rather than adding separate sign formulas.
+    normalization-cross: Compare the normalization of a product of factors with the product of their normalizations
+      and locate an actual-source conductor obstruction.
+    residue-cross: Couple residue maps of different RNS factors through their common target coordinates and test
+      whether ramification assignments remain independent.
+    pole-cross: Use the complete pole divisor of both original outputs to constrain simultaneous positive adjunction
+      contributions on different factors.
+    unit-cross: Test whether the trivial unit group of the original affine plane prevents a candidate factorwise
+      assignment from gluing globally.
+    source-cross: Formulate the minimal joint-factor source theorem needed for the sign consumer and exhibit the
+      first explicit failure of the localized controls.
+- id: global-differential-lattice
+  target: Use a complete differential module rather than separate factor valuations.
+  consumer: B0_NEW_GLOBAL_INPUT
+  falsifier: The proposed lattice condition reduces to the local determinant equation already satisfied by the controls.
+  jobs:
+    log-lattice: Construct the logarithmic differential lattice for the full RNS divisor and retain off-diagonal
+      factor-gluing data.
+    fitting-global: Determine whether a Fitting ideal of the complete source differential module records joint defects
+      invisible to individual valuations.
+    residue-extension: Compute extension classes between residue pieces on intersecting factors and test whether
+      global polynomiality restricts them.
+    dual-module: Use duality on the same finite source module to compare different and conductor contributions without
+      assuming a perfect global pairing.
+    connection-cross: Test whether the two Keller Hamiltonian derivations preserve a finite cross-factor lattice,
+      explicitly exposing the missing denominator bound.
+    exact-forms: Compare global exactness of source differential forms with factorwise exactness and identify any
+      nonzero obstruction class.
+    module-falsifier: Construct a complete algebraic module control with the proposed local data and determine the
+      exact additional source condition it violates.
+- id: rns-polynomial-extension
+  target: Translate RNS boundary restrictions back into simultaneous original-source polynomiality.
+  consumer: B0_NEW_GLOBAL_INPUT
+  falsifier: Formal or rational full-J solutions are admitted without excluding affine poles.
+  jobs:
+    intersection-ring: Compute a same-field intersection of the actual RNS source charts and determine explicit
+      simultaneous membership conditions for both outputs.
+    affine-poles: Track every possible affine pole introduced by factorwise reconstruction and test whether the
+      two-output Jacobian equations force cancellation globally.
+    transition-membership: Derive exact transition conditions between overlapping RNS charts beyond any prescribed
+      finite normal jet.
+    coefficient-coupling: Identify coefficient equations that couple distinct factors rather than adding further
+      independent local expansion terms.
+    source-normal-form: Test whether a legal source change can simplify the joint extension equations while preserving
+      the full factor and boundary marking.
+    normalizer-finite: Determine the finite-normalizer criterion actually needed for the decoded source pair, distinguishing
+      finite normalization from finite polynomial map.
+    whole-source-check: Construct a symbolic whole-source membership checker for one fully specified mixed RNS family
+      and state its finite scope exactly.
+- id: nonlinear-sign-mechanisms
+  target: Seek a genuinely new nonlinear or integral global constraint on the sign ledger.
+  consumer: B0_NEW_GLOBAL_INPUT
+  falsifier: The alleged constraint follows from the exhausted linear or pointwise equations alone.
+  jobs:
+    intersection-lattice: Analyze integral realizability of the complete RNS boundary intersection lattice with
+      all cross-factor incidence constraints fixed.
+    positive-cone: Test whether an actual-source effective cone inequality rules out a positive sign profile that
+      survives numerical intersection equalities.
+    degree-tradeoff: Derive a joint tradeoff between residue degrees and boundary discrepancies rather than an unsupported
+      absolute degree ceiling.
+    monodromy-sign: Connect the full marked monodromy action to simultaneous sign contributions and test whether
+      group data adds a source-specific restriction.
+    cycle-cost: Bound a cycle of interacting factors by one actual source invariant, retaining costs at every shared
+      attachment.
+    nonlinear-eliminate: Eliminate a finite exact cross-factor system and test whether a discovered identity extends
+      structurally to arbitrary factor degree.
+    sign-countercontrol: Seek an exact non-Keller global control for each proposed nonlinear sign mechanism and
+      identify the missing whole-plane assumption.
+- id: rns-new-input-comparison
+  target: Connect new cross-factor candidates to successful scoped mechanisms without silently transferring them.
+  consumer: B0_NEW_GLOBAL_INPUT
+  falsifier: A cited theorem or neighbouring lane uses incompatible rings, primes, or source coordinates.
+  jobs:
+    ufc-compare: Compare the RNS sign defect with the complete UFC source-volume identity and identify a literal
+      same-source map between their quantities.
+    normalizer-compare: Test whether the row8c residue-conductor mechanism has an RNS analogue with identical source
+      and target normalization data.
+    w16-compare: Compare exact RNS chart intersections with W16 membership equations and isolate a transferable
+      algebraic lemma rather than a chart analogy.
+    source-change-compare: Test protected source changes against the complete RNS marking and identify whether their
+      degree reduction preserves the sign consumer.
+    valuation-compare: Relate cross-factor boundary valuations to the map's dynamical action, with explicit checks
+      that the relevant factors survive iteration.
+    topology-compare: Determine whether a full marked complement relation supplies an integral obstruction to the
+      RNS factor-gluing data.
+    minimal-gate: Reduce one surviving cross-route mechanism to an exact B0_NEW_GLOBAL_INPUT statement and define
+      its hostile control and independent review boundary.
+- id: rns-residual-classification
+  target: Separate genuine remaining RNS source types before dispatching the global sign application.
+  consumer: RNS_SCOPE_ASSEMBLY
+  falsifier: A classification excludes only a chosen ansatz or loses a boundary case.
+  jobs:
+    source-entrance: Reconstruct the original-source reduction to the complete RNS carrier and list every hypothesis
+      not already supplied by scoped evidence.
+    multiple-factors: Classify the ways multiple active factors can share boundary components and mark which interactions
+      remain unrestricted.
+    resonance-boundary: Reconcile reviewed resonant-monomial exclusions with the remaining nontransverse cases without
+      reviving the false every-layer claim.
+    first-transition: Identify the exact first generator-transition invariant still needed after the reviewed angular-transition
+      results.
+    singular-factors: Determine how singular or nonreduced factor presentations alter the global sign consumer and
+      its normalization hypotheses.
+    terminal-descent: Specify the legal descent and its well-founded measure that would follow from a correctly
+      scoped sign theorem.
+    coverage-control: Test the proposed RNS coverage list against all archived positive and negative controls and
+      report any source type lacking a consumer.
+- id: rns-application
+  target: Consume an independently accepted global input through full RNS scope and descent.
+  consumer: RNS_SCOPE_ASSEMBLY
+  falsifier: A sign result at one factor or one carrier is applied universally.
+  role: application
+  requires:
+  - B0_NEW_GLOBAL_INPUT
+  jobs:
+    global-sign-apply: Derive the complete cross-factor sign inequality from the accepted B0 global input, retaining
+      every factor and exceptional term.
+    ramification-apply: Check the sign theorem on each ramification and residue-degree case admitted by the original-source
+      reduction.
+    singular-apply: Verify the application across singular and intersecting RNS boundary factors with all normalization
+      corrections retained.
+    descent-apply: Apply the sign result to the legal global descent and prove strict decrease at each allowed transformation.
+    termination-apply: Prove that the descent terminates on every covered source rather than only on finite tested
+      factor sequences.
+    inverse-apply: Transport the terminal source statement to all four polynomial inverse identities in the immutable
+      target.
+    rns-audit: Independently audit the complete source-to-inverse chain and reject any sign-to-JC2 implication missing
+      a scope bridge.

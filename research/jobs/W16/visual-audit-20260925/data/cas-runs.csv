@@ -1,0 +1,11 @@
+run,system,variables,generators,engine,algorithm,cap_seconds,observed_seconds,exit_status,termination,verdict,source,record
+1,saturated,76,297,Singular,"modStd(I,1), dp",120,,124,timeout,none,research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/runs.json,0
+2,saturated,60,240,Singular,"modStd(I,1), dp",120,,124,timeout,none,research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/runs.json,1
+3,saturated,56,210,Singular,"modStd(I,1), dp",120,,124,timeout,none,research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/runs.json,2
+4,saturated,53,180,Singular,"modStd(I,1), dp",120,,124,timeout,none,research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/runs.json,3
+5,saturated,53,180,Singular,"modStd(I,1), lp",120,,124,timeout,none,research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/runs.json,4
+6,saturated,53,180,Singular,"slimgb(I), dp",120,127,,SIGTERM,none,research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/runs.json,5
+7,saturated,51,178,Singular,"modStd(I,1), dp",120,,124,timeout,none,research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/runs.json,6
+8,unsaturated,59,239,Singular,"modStd(I,1), dp; query powers 1 through 8 and lift a rational certificate on a zero remainder",120,,124,timeout,no basis or power membership result,research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/runs.json,0
+9,unsaturated,50,177,Singular,"modStd(I,1), dp; query image(gamma*kappa) powers 1 through 8 and lift a rational certificate on a zero remainder",120,,124,timeout,no basis or power membership result,research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/runs.json,1
+10,unsaturated,50,177,Maple,"Groebner[Basis](J,T,method=maplef4); exact non-modular Maple F4",120,,124,timeout,basis construction timed out; no membership or emptiness verdict,research/jobs/W16/strict-delayed/exact-saturation-certificate/continuation-20260925/runs.json,0

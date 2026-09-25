@@ -1,0 +1,25 @@
+{
+  "reviewer": "independent-luna-low",
+  "review_date": "2026-09-25",
+  "reviewed_packet": "research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block",
+  "packet_base_commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "packet_worktree_patch_digest": "sha256:e26714a01a97429e83196039c930f4363db80be94411abd603be31538040099c",
+  "review_sha256": "2b5107f1995c174e73e025e9016d4d663d1e5dcbedeeca55160d5ca88c9394c0",
+  "verified_candidate_sha256": "2540fbe58d75b78d3b453a5d62ac554e8283c9e9ca63b6064bca684d7bf45d02",
+  "verified_inputs": {
+    "verify_nilpotents.py": "fd601186da43585480fbc030634941dc4b95a8248bc04ed2a11db5e81977bf34",
+    "radical_quotient.json": "a939baeac3e911666a04af3b62f590aacee5ee543a26eec7b8aa22805c474d5b",
+    "unit_elimination.json": "9b522bae5ed95ebf976f77426b65f168be6167cc10469af6cfdfe27fc93f1892",
+    "nilpotent_reduction.json": "eb0e7dea6c45c31a65a5f060eba62cd0b82258fbc8d9cfeff9edcdee4dffae17",
+    "iterative_linear_reduction.json": "ce325b0594d8d75a3d2d76212a95ca8fe8b93724c7dd9549dc22ab098399dd35",
+    "unit_eliminated_modstd.sing": "11862796850ac9b49acc13654cee0e249d7fff078203190c37b1a2c806674423"
+  },
+  "independent_checks": [
+    "recomputed packet result SHA-256 and candidate patch digest",
+    "reran exact nilpotence checker",
+    "compared selected quotient rows and substitutions",
+    "evaluated advertised assignment on selected rows and exact unit rows",
+    "checked Rabinowitsch row scope explicitly"
+  ],
+  "promotion": "none"
+}

@@ -1,0 +1,102 @@
+{
+  "source_files": 467,
+  "history_snapshots": 24,
+  "graph_events_after_baseline": {
+    "added": 50,
+    "content": 35
+  },
+  "graph_relation_counts": {
+    "requires": 65,
+    "evidence": 443,
+    "candidate": 10,
+    "relevance": 6
+  },
+  "source_parents_open_at_all_snapshots": true,
+  "cas_attempts_without_verdict": 10,
+  "collector_totals": {
+    "acluster-ff-live-summary.txt": 9369,
+    "scluster-ff-live-summary.txt": 9970,
+    "scluster-ch1-live-summary.txt": 1000
+  },
+  "ff_outside_class_flags": 2,
+  "ch1_flags": 8,
+  "ch1_cleanA_zero": 3,
+  "exact_unit_coefficient": 2,
+  "kappa_coordinate_independent": true,
+  "clue_checker_exit": 0,
+  "rendered_dimensions": {
+    "figures/proof-matrix.png": [
+      9280,
+      9280
+    ],
+    "figures/proof-matrix-gray.png": [
+      9280,
+      9280
+    ],
+    "figures/frontier-companion.png": [
+      4180,
+      2640
+    ],
+    "figures/frontier-companion-gray.png": [
+      4180,
+      2640
+    ],
+    "figures/history.png": [
+      6300,
+      6000
+    ],
+    "figures/history-gray.png": [
+      6300,
+      6000
+    ],
+    "figures/cas-runs.png": [
+      5000,
+      2500
+    ],
+    "figures/cas-runs-gray.png": [
+      5000,
+      2500
+    ],
+    "figures/equation-support.png": [
+      7130,
+      8370
+    ],
+    "figures/equation-support-gray.png": [
+      7130,
+      8370
+    ],
+    "figures/cluster-snapshots.png": [
+      6750,
+      4860
+    ],
+    "figures/cluster-snapshots-gray.png": [
+      6750,
+      4860
+    ],
+    "figures/support-companion.png": [
+      4560,
+      2400
+    ],
+    "figures/support-companion-gray.png": [
+      4560,
+      2400
+    ],
+    "figures/fresh-results.png": [
+      5500,
+      3000
+    ],
+    "figures/fresh-results-gray.png": [
+      5500,
+      3000
+    ]
+  },
+  "versions": {
+    "python": "3.14.7",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.3",
+    "sympy": "1.14.0",
+    "networkx": "3.6.1",
+    "pyyaml": "6.0.3",
+    "pillow": "12.3.0"
+  }
+}

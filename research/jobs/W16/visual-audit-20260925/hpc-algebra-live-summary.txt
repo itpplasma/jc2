@@ -1,0 +1,65 @@
+== A (acluster): G44 cell (88,132)
+cell88           L=11    692->1363   live 133..227 resid<=120 open=22 jdone=0 unresolved=0 gbto=164 ck=478.7MB cpu=355321s | running | verdict - | in progress L12
+cell88e2         L=20   4805->5656   live 222..406 resid<=300 open=49 jdone=0 unresolved=0 gbto=1097 ck=753.2MB cpu=981947s | running | verdict - | in progress L21
+cell88_nosq      L=11     34->62     live 194..227 resid<=120 open=0 jdone=0 unresolved=0 gbto=290 ck=253.4MB cpu=86969s | running | verdict - | in progress L12
+cell88s4         L=43    154->169    live 195..363 resid<=0 open=1 jdone=0 unresolved=0 gbto=0 ck=1340.8MB cpu=208062s | running | verdict - | in progress L44
+      1 Acell88e2L21 RUNNING
+      1 Acell88e2M21 PENDING
+      1 Acell88L12 RUNNING
+      1 Acell88M12 PENDING
+      1 Acell88_nosqL12 RUNNING
+      1 Acell88_nosqM12 PENDING
+      1 Acell88s4L44 RUNNING
+      1 Acell88s4M44 PENDING
+== C (acluster): (2k,3k) full completion space
+g44_k3_p1000003        running   depth 13/13 nfree 26 resid 48 rdeg 11 | NONEMPTY search: special j=1/26 try 1 -> timeout
+g44_k3_p2000003        UNKNOWN(ERROR) depth 13/13 nfree 26 resid 48 35596s
+g44_k3_p7919           running   depth 13/13 nfree 26 resid 48 rdeg 11 | NONEMPTY search: special j=1/26 try 1 -> timeout
+g44_k4_p1000003        running   depth 16/18 nfree 35 resid 85 rdeg 16 | depth cascade
+g44_k4_p2000003        running   depth 16/18 nfree 35 resid 85 rdeg 16 | depth cascade
+g44_k4_p7919           running   depth 16/18 nfree 35 resid 85 rdeg 16 | depth cascade
+g44_k5_p1000003        running   depth 12/23 nfree 54 resid 88 rdeg 12 | depth cascade
+g44_k5_p2000003        running   depth 12/23 nfree 54 resid 88 rdeg 12 | depth cascade
+g44_k5_p7919           running   depth 12/23 nfree 54 resid 88 rdeg 12 | depth cascade
+g44_k6_p1000003        running   depth 10/28 nfree 78 resid 93 rdeg 10 | depth cascade
+g44_k6_p2000003        running   depth 10/28 nfree 78 resid 93 rdeg 10 | depth cascade
+g44_k6_p7919           running   depth 10/28 nfree 78 resid 93 rdeg 10 | depth cascade
+g44_k7_p1000003        running   depth 9/33 nfree 89 resid 95 rdeg 9 | depth cascade
+g44_k7_p2000003        running   depth 9/33 nfree 89 resid 95 rdeg 9 | depth cascade
+g44_k7_p7919           running   depth 9/33 nfree 89 resid 95 rdeg 9 | depth cascade
+g44_k8_p1000003        running   depth 8/38 nfree 99 resid 97 rdeg 8 | depth cascade
+g44_k8_p2000003        running   depth 9/38 nfree 107 resid 111 rdeg 9 | depth cascade
+g44_k8_p7919           running   depth 8/38 nfree 99 resid 97 rdeg 8 | depth cascade
+g44_k9_p1000003        running   depth 8/43 nfree 117 resid 112 rdeg 8 | depth cascade
+g44_k9_p2000003        running   depth 7/43 nfree 106 resid 96 rdeg 7 | depth cascade
+g44_k9_p7919           running   depth 7/43 nfree 106 resid 96 rdeg 7 | depth cascade
+g44_k10_p1000003       running   depth 6/48 nfree 104 resid 88 rdeg 6 | depth cascade
+g44_k10_p2000003       running   depth 6/48 nfree 104 resid 88 rdeg 6 | depth cascade
+g44_k10_p7919          running   depth 7/48 nfree 118 resid 106 rdeg 7 | depth cascade
+g44_k11_p1000003       running   depth 6/53 nfree 116 resid 98 rdeg 6 | depth cascade
+g44_k11_p2000003       running   depth 6/53 nfree 116 resid 98 rdeg 6 | depth cascade
+g44_k11_p7919          running   depth 6/53 nfree 116 resid 98 rdeg 6 | depth cascade
+== B (scluster): chart cells and [ALG] shapes, 100 < max deg <= 150
+c42              L=38      1->1      live 419..419 resid<=3 open=0 jdone=0 unresolved=0 gbto=1 ck=0.1MB cpu=68031s | running | verdict - | in progress L39
+c45              L=41      1->1      live 396..396 resid<=15 open=0 jdone=0 unresolved=0 gbto=4 ck=0.1MB cpu=46040s | running | verdict - | in progress L42
+c48              L=11     44->87     live 209..249 resid<=141 open=0 jdone=0 unresolved=0 gbto=363 ck=486.6MB cpu=111315s | running | verdict - | in progress L12
+h_100_150_10_40  L=4       1->1      live 317..317 resid<=0 open=0 jdone=0 unresolved=0 gbto=0 ck=0.0MB cpu=581s | running | verdict - | in progress L5
+h_72_108_8_28    L=6     165->25     live 314..327 resid<=20 open=0 jdone=0 unresolved=0 gbto=21 ck=2.3MB cpu=181584s | running | verdict - | in progress L7
+h_72_108_9_27    L=6     154->25     live 296..328 resid<=16 open=0 jdone=0 unresolved=0 gbto=17 ck=1.9MB cpu=170749s | running | verdict - | in progress L7
+h_80_120_8_32    L=6     187->25     live 348..366 resid<=20 open=0 jdone=0 unresolved=0 gbto=21 ck=4.9MB cpu=563151s | running | verdict - | in progress L7
+h_84_126_12_30   L=6     272->30     live 347..385 resid<=20 open=0 jdone=0 unresolved=0 gbto=20 ck=4.0MB cpu=784586s | running | verdict - | in progress L7
+h_84_126_7_35    L=6     180->24     live 367..386 resid<=20 open=0 jdone=0 unresolved=0 gbto=21 ck=7.0MB cpu=734993s | running | verdict - | in progress L7
+h_88_132_11_33   L=5       1->272    live 320..341 resid<=0 open=0 jdone=0 unresolved=0 gbto=0 ck=0.1MB cpu=88163s | running | verdict - | in progress L6
+h_90_135_12_33   L=5       1->289    live 326..348 resid<=0 open=0 jdone=0 unresolved=0 gbto=0 ck=0.1MB cpu=90108s | running | verdict - | in progress L6
+h_90_135_9_36    L=5       1->209    live 327..349 resid<=0 open=0 jdone=0 unresolved=0 gbto=0 ck=0.1MB cpu=117416s | running | verdict - | in progress L6
+h_96_144_12_36   L=4       1->1      live 305..305 resid<=0 open=0 jdone=0 unresolved=0 gbto=0 ck=0.0MB cpu=394s | running | verdict - | in progress L5
+h_96_144_8_40    L=4       1->1      live 304..304 resid<=0 open=0 jdone=0 unresolved=0 gbto=0 ck=0.0MB cpu=486s | running | verdict - | in progress L5
+h_98_147_7_42    L=4       1->1      live 310..310 resid<=0 open=0 jdone=0 unresolved=0 gbto=0 ck=0.0MB cpu=598s | running | verdict - | in progress L5
+      1 Bc42L39 RUNNING
+      1 Bc42M39 PENDING
+      1 Bc45L42 RUNNING
+      1 Bc45M42 PENDING
+      1 Bc48L12 RUNNING
+      1 Bc48M12 PENDING
+      1 Bh_100_150_10_40M3 RUNNING
+      6 Bh_72_108_8_28L7 RUNNING

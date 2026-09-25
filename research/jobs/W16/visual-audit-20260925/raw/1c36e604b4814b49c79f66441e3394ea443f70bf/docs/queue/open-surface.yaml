@@ -1,0 +1,143 @@
+id: OPEN_SURFACE
+parents:
+- OPEN_SURFACE
+goal: OPEN_SURFACE
+scope: Source-specific open-surface or compactification mechanism supporting chart admission or an actual-source
+  exclusion.
+baseline: Analytic contraction is not algebraic contraction. A one-boundary A1-fibration input does not classify
+  arbitrary many-prime normalizers.
+boundary: Keep the original open A2, all missing primes and singularities. No unproved global free cyclic chart
+  or automatic Stein-to-algebraic transfer.
+packages:
+- id: fibration-entrance
+  target: Determine actual-source hypotheses for an A1-fibration on a partial normalizer.
+  consumer: OPEN_SURFACE
+  falsifier: A one-boundary classification is applied to a many-boundary source without an adapter.
+  jobs:
+    irreducible-boundary: Determine exactly when the source construction gives an irreducible omitted boundary rather
+      than an irreducible image with several primes.
+    partial-normalizer: Construct the partial normalizer used by a fibration theorem and retain the inclusion of
+      the original affine plane.
+    affineness-check: Prove or refute affineness and normality of the selected surface using its actual divisor
+      data.
+    fibration-poles: Track both original output pole divisors relative to the proposed A1-fibration and distinguish
+      vertical from horizontal primes.
+    multiple-fibres: Analyze multiple fibres and their residue degrees without equating fibration multiplicity with
+      field degree mu.
+    base-change-chart: Derive the exact normalized base-change chart and locate the line-bundle trivializations
+      actually available.
+    fibration-hypotheses: Audit a proposed fibration theorem against the source and state the first missing hypothesis,
+      not a generic classification analogy.
+- id: many-prime-boundary
+  target: Seek a many-prime source theorem instead of extrapolating the one-boundary case.
+  consumer: OPEN_SURFACE
+  falsifier: Several omitted primes are replaced by a single boundary component or independent one-prime arguments.
+  jobs:
+    boundary-incidence: Classify the actual incidence possibilities for several omitted primes in the same finite
+      normalization.
+    relative-affine: Determine which partial fillings of omitted primes preserve affineness and the original open
+      A2.
+    intersection-obstruction: Test whether the complete missing-boundary intersection form prevents a proposed many-prime
+      configuration.
+    units-boundary: Relate units on partial fillings to actual principal divisors and reject unsupported boundary-rank
+      arguments.
+    singular-attachments: Track singular attachment points of different omitted primes and the exceptional curves
+      introduced by resolution.
+    fibration-extension: Test whether a one-prime fibration extends across another omitted prime while preserving
+      the two output maps.
+    many-prime-consumer: State a precise many-prime theorem that would remove a known source class and identify
+      a concrete control for it.
+- id: algebraic-contraction
+  target: Decide algebraicity of the exact proposed compactification or contraction.
+  consumer: OPEN_SURFACE
+  falsifier: Negative definiteness is treated as sufficient for an algebraic contraction.
+  jobs:
+    keyform-last: Compute the last key form of the actual selected compactification and test polynomiality in the
+      original admissible coordinates.
+    all-keyforms: Determine whether intermediate key forms introduce nonpolynomial terms relevant to the source
+      marking.
+    contracted-source: Track the image of the original affine plane under the proposed contraction and identify
+      lost or newly created boundary points.
+    section-ring: Test finite generation of the relevant section ring with its precise divisor and coefficient data.
+    analytic-control: Compare two compactifications with identical negative-definite graphs but different algebraicity
+      to stress-test the proposed criterion.
+    coordinate-keyforms: Verify invariance or legal transport of the key-form criterion under the allowed source
+      changes.
+    contraction-adapter: Give the exact implication from an algebraicity certificate to the desired source chart
+      or exclusion, including all entrance hypotheses.
+- id: finite-etale-extension
+  target: Test finite or etale extension claims on the complete open source.
+  consumer: OPEN_SURFACE
+  falsifier: Quasi-finiteness, etaleness, or image stabilization is silently promoted to properness.
+  jobs:
+    quasifinite-boundary: Identify the precise boundary obstruction to extending a quasi-finite source map as a
+      finite map.
+    etale-completion: Track ramification introduced by completion and distinguish it from etaleness on the original
+      affine plane.
+    normalization-image: Compare the source image inside its finite normalization with the whole normalization,
+      retaining omitted divisors and isolated omissions.
+    image-stabilization: Test whether stabilization of iterated images supplies any new information on the omitted
+      boundary at the exact source scope.
+    line-bundle-glue: Determine whether local line-bundle charts glue compatibly with both original output functions.
+    purity-entrance: Audit the regularity and codimension assumptions needed for a proposed purity argument on the
+      selected normalizer.
+    finite-extension-control: Construct an exact open-surface control separating the proposed extension implication
+      from properness of the original map.
+- id: singular-source-geometry
+  target: Retain singular-normalizer effects in every chart and boundary argument.
+  consumer: OPEN_SURFACE
+  falsifier: Resolution is assumed to preserve affineness, a Stein trace, or the source volume pairing automatically.
+  jobs:
+    resolution-volume: Compute the complete source-volume divisor through resolution of each admitted singular normalizer
+      point.
+    quotient-charts: Analyze the exact cyclic-quotient chart and its residue action without assuming a globally
+      free cover.
+    exceptional-membership: Determine how exceptional divisors constrain polynomial membership of the two original
+      outputs.
+    singular-fibres: Track fibre multiplicities and contacts through the singular chart, retaining all exceptional
+      components.
+    chern-transport: Test a proposed Chern-class or trace pairing transport through resolution with every orientation
+      and correction explicit.
+    stein-admission: Determine whether the selected resolved domain is actually Stein with the required boundary
+      identification.
+    singular-adapter: State a source-valid adapter from the singular case to an existing smooth consumer or give
+      its first irreparable scope gap.
+- id: open-surface-obstructions
+  target: Explore independent source-global obstructions on a named surviving carrier.
+  consumer: OPEN_SURFACE
+  falsifier: A topological or numerical invariant is compatible with a non-source control or lacks an actual-source
+    map.
+  jobs:
+    log-canonical: Compare the complete log-canonical divisor with the two original output divisors and test a source-specific
+      inequality.
+    affine-homology: Relate homology of the original A2 and its exact boundary attachment to a surviving surface
+      configuration.
+    relative-picard: Determine whether the relative Picard group of the source inclusion obstructs simultaneous
+      extension of both outputs.
+    algebraic-de-rham: Test a de Rham class whose nonvanishing is forced by the boundary but prohibited by an actual
+      source map, retaining compact cycles.
+    foliation-extension: Analyze extension of both commuting Keller Hamiltonian directions across the full surface
+      boundary.
+    source-section: Seek a global source section or multisection constraint that distinguishes a polynomial source
+      from a surface-only model.
+    obstruction-control: Construct the strongest open-surface control preserving the proposed invariants and isolate
+      the genuinely missing source input.
+- id: surface-consumer
+  target: Connect a successful surface theorem to a precise existing proof route.
+  consumer: OPEN_SURFACE
+  falsifier: The argument classifies an abstract surface but never establishes the actual chart or inverse implication.
+  jobs:
+    w16-entrance: Determine exactly which W16 chart entrance is supplied by the new surface result and which q or
+      singular cases remain.
+    row8c-entrance: Test whether the surface theorem constrains the distinct-image row8c source rather than only
+      an unrelated boundary graph.
+    covering-entrance: Match a proved surface exclusion to the complete covering source contracts without assuming
+      the displayed examples are exhaustive.
+    properness-consumer: Derive the precise source-to-properness implication offered by the surface theorem and
+      expose any omitted boundary condition.
+    inverse-consumer: Translate a valid terminal surface conclusion to all four polynomial inverse identities with
+      legal coordinate transport.
+    surface-independent: Independently audit the actual-source chain of a proposed surface argument against analytic-versus-algebraic
+      and many-prime controls.
+    surface-wall: Record the minimal remaining source hypothesis when the surface tools only rephrase the original
+      obstruction, and define a new-input reopening condition.

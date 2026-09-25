@@ -1,0 +1,13 @@
+{
+  "reviewer": "independent-luna-low",
+  "review_date": "2026-09-25",
+  "base_commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "candidate_result": "../result.md",
+  "candidate_result_sha256": "ba15fd255484a0a0c95b28a5858c01e89f8b731beb2ee5dcf2ba026f33b0658c",
+  "candidate_freeze": "../freeze.json",
+  "candidate_freeze_sha256": "ba5df333946d5552a38f9535b7542f7766853c1c66e3592eafbd2fac910eb36c",
+  "review_sha256": "dd0438d8287b6701c41ed6a2308f810dc675eb0f125dce020aa4cec53f50095a",
+  "scope": "q>1 deck-character compatibility only; no solution or inconsistency claim for the complete coefficient system",
+  "authoritative_state_changed": false,
+  "commit_or_push": false
+}

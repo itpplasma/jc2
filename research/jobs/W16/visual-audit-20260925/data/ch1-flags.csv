@@ -1,0 +1,9 @@
+cid,family,n,s,nofold,cleanA,cleanB,chambers,source
+117,nofold,5,13,True,9362,0,9586,research/jobs/W16/visual-audit-20260925/scluster-ch1-live-summary.txt
+728,nofold,5,12,True,6914,0,6916,research/jobs/W16/visual-audit-20260925/scluster-ch1-live-summary.txt
+393,fold,7,11,False,0,0,13490,research/jobs/W16/visual-audit-20260925/scluster-ch1-live-summary.txt
+468,nofold,5,12,True,7106,0,7384,research/jobs/W16/visual-audit-20260925/scluster-ch1-live-summary.txt
+515,fold,5,9,False,0,0,3498,research/jobs/W16/visual-audit-20260925/scluster-ch1-live-summary.txt
+128,cn,4,7,True,2,0,2,research/jobs/W16/visual-audit-20260925/scluster-ch1-live-summary.txt
+432,fold,3,13,True,0,0,899,research/jobs/W16/visual-audit-20260925/scluster-ch1-live-summary.txt
+696,nofold,5,12,True,6550,0,6720,research/jobs/W16/visual-audit-20260925/scluster-ch1-live-summary.txt

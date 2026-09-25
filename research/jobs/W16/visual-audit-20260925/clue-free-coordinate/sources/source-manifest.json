@@ -1,0 +1,4332 @@
+{
+  "base": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "captured_utc": "2026-09-25T11:38:16.829347+00:00",
+  "history_filter": "last 24 first-parent graph/queue-changing commits; append base if needed",
+  "commits": [
+    {
+      "commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+      "committed_at": "2026-09-25T06:29:32+02:00",
+      "subject": "Record reviewed m9 signed-valuation control"
+    },
+    {
+      "commit": "e9e7c47435aab547c6377a7af2ab6795c1bb414e",
+      "committed_at": "2026-09-25T06:54:31+02:00",
+      "subject": "Reprioritize W16 and prune exhausted queue mechanisms"
+    },
+    {
+      "commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+      "committed_at": "2026-09-25T07:24:10+02:00",
+      "subject": "Replace lane-first scheduling with marginal-gain dispatch"
+    },
+    {
+      "commit": "29ef0948d20c5943b4067776b4044bd7fba859de",
+      "committed_at": "2026-09-25T07:46:30+02:00",
+      "subject": "Bundle marginal-gain dispatch into coherent 7x7 leads"
+    },
+    {
+      "commit": "5a1877d61a98c03c7fc9576e70feede489051bda",
+      "committed_at": "2026-09-25T08:32:23+02:00",
+      "subject": "Integrate reviewed W16 coefficient results"
+    },
+    {
+      "commit": "5cea22d7450d0efdb1246f35a277f7a2e60f47b2",
+      "committed_at": "2026-09-25T08:43:37+02:00",
+      "subject": "Record reviewed W16 delta-one results"
+    },
+    {
+      "commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+      "committed_at": "2026-09-25T08:45:46+02:00",
+      "subject": "Record reviewed W16 delta-one control"
+    },
+    {
+      "commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+      "committed_at": "2026-09-25T09:44:18+02:00",
+      "subject": "Record reviewed W16 chart and exactness results"
+    },
+    {
+      "commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+      "committed_at": "2026-09-25T10:08:35+02:00",
+      "subject": "Record reviewed W16 overlap and all-row results"
+    },
+    {
+      "commit": "a9821efa126dfc16b3aedaae61f5784b6879b955",
+      "committed_at": "2026-09-25T10:32:41+02:00",
+      "subject": "Record reviewed terminal degree-one consumer"
+    },
+    {
+      "commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+      "committed_at": "2026-09-25T10:40:39+02:00",
+      "subject": "Record reviewed W16 degree-estimate obstruction"
+    },
+    {
+      "commit": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+      "committed_at": "2026-09-25T11:05:14+02:00",
+      "subject": "Integrate reviewed W16 strategy and diagnostics"
+    },
+    {
+      "commit": "559294b3d840adee4f2121a7bf7b14e092650826",
+      "committed_at": "2026-09-25T11:12:52+02:00",
+      "subject": "Record reviewed source-coverage label audit"
+    },
+    {
+      "commit": "6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5",
+      "committed_at": "2026-09-25T11:17:21+02:00",
+      "subject": "Record reviewed shear termination obstruction"
+    },
+    {
+      "commit": "0a966e3854fee818ac9b9163e14dfd43716571cf",
+      "committed_at": "2026-09-25T11:21:14+02:00",
+      "subject": "Record reviewed polar-gap blowup no-go"
+    },
+    {
+      "commit": "c5fbc6e662d6436764db65e59b28d1088c023189",
+      "committed_at": "2026-09-25T11:26:41+02:00",
+      "subject": "Record R6 depth admission boundary"
+    },
+    {
+      "commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+      "committed_at": "2026-09-25T11:28:45+02:00",
+      "subject": "Reweight source-normalization queue after shear result"
+    },
+    {
+      "commit": "89c38626386f21f571971dd9279c9006487d414e",
+      "committed_at": "2026-09-25T11:41:47+02:00",
+      "subject": "Record reviewed R7 single-cycle source marking scope"
+    },
+    {
+      "commit": "4d0c752042d81e814ab46f76bf0948bb2481c0e7",
+      "committed_at": "2026-09-25T12:16:08+02:00",
+      "subject": "Record scoped covering and source controls"
+    },
+    {
+      "commit": "770d870f66b58c6869f3ddec12554760425113af",
+      "committed_at": "2026-09-25T12:24:40+02:00",
+      "subject": "Review cubic residue restriction and scope R4 residual"
+    },
+    {
+      "commit": "b4e6aa375090c58608bcbb6081209683740f0763",
+      "committed_at": "2026-09-25T12:54:55+02:00",
+      "subject": "Record reviewed W16 chart and coefficient reductions"
+    },
+    {
+      "commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+      "committed_at": "2026-09-25T12:59:32+02:00",
+      "subject": "Record reviewed W16 profile and nilpotence limits"
+    },
+    {
+      "commit": "c28e70631f0bd829a25459084fdcfc0bed6885ff",
+      "committed_at": "2026-09-25T13:10:22+02:00",
+      "subject": "Replenish W16 exact-J and source-side consumer work"
+    },
+    {
+      "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "committed_at": "2026-09-25T13:24:49+02:00",
+      "subject": "Clarify W16 source and reciprocal poles"
+    }
+  ],
+  "sources": [
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+      "raw": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/proof-graph.yaml",
+      "bytes": 242342,
+      "sha256": "bd5c6a3480e7b6be538e741b0e1b0e4177cdbe13c2fbd0c7702922809feabd01",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+      "raw": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/lane-queue.yaml",
+      "bytes": 9346,
+      "sha256": "854c705ec447cbb5e4c8094bb80ba5c9ceccb631612e5f8a0edcadd032815690",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+      "raw": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+      "raw": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+      "raw": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+      "raw": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+      "raw": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+      "raw": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+      "raw": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+      "raw": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/row8c-geometry.yaml",
+      "bytes": 48034,
+      "sha256": "a1b7597849abf7ce1b40ca74d3ca921bb4d7a1d410547f0c1796fadf2bbd1e83",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+      "raw": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+      "raw": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+      "raw": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/ufc.yaml",
+      "bytes": 10116,
+      "sha256": "9f1b0f2f8735e48bc1442c3b9b960c38fdbf72a5d4e0c5f8b03a379f32d85ac5",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+      "raw": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+      "raw": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/w16.yaml",
+      "bytes": 11379,
+      "sha256": "21ea3d85f5fdde5b65d4d321ae841884dd44a3898701c10fece7fe4415724898",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "e9e7c47435aab547c6377a7af2ab6795c1bb414e",
+      "raw": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/proof-graph.yaml",
+      "bytes": 242342,
+      "sha256": "bd5c6a3480e7b6be538e741b0e1b0e4177cdbe13c2fbd0c7702922809feabd01",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "e9e7c47435aab547c6377a7af2ab6795c1bb414e",
+      "raw": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/lane-queue.yaml",
+      "bytes": 10861,
+      "sha256": "92b45c06ef22f1fb70212ab2182e1ff2519916787723f33ae233c9fa81898893",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "e9e7c47435aab547c6377a7af2ab6795c1bb414e",
+      "raw": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "e9e7c47435aab547c6377a7af2ab6795c1bb414e",
+      "raw": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "e9e7c47435aab547c6377a7af2ab6795c1bb414e",
+      "raw": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "e9e7c47435aab547c6377a7af2ab6795c1bb414e",
+      "raw": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "e9e7c47435aab547c6377a7af2ab6795c1bb414e",
+      "raw": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "e9e7c47435aab547c6377a7af2ab6795c1bb414e",
+      "raw": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "e9e7c47435aab547c6377a7af2ab6795c1bb414e",
+      "raw": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "e9e7c47435aab547c6377a7af2ab6795c1bb414e",
+      "raw": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "e9e7c47435aab547c6377a7af2ab6795c1bb414e",
+      "raw": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "e9e7c47435aab547c6377a7af2ab6795c1bb414e",
+      "raw": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "e9e7c47435aab547c6377a7af2ab6795c1bb414e",
+      "raw": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/ufc.yaml",
+      "bytes": 10116,
+      "sha256": "9f1b0f2f8735e48bc1442c3b9b960c38fdbf72a5d4e0c5f8b03a379f32d85ac5",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "e9e7c47435aab547c6377a7af2ab6795c1bb414e",
+      "raw": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "e9e7c47435aab547c6377a7af2ab6795c1bb414e",
+      "raw": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/w16.yaml",
+      "bytes": 18360,
+      "sha256": "b1ef7ec7e4201d2b11ef6cb4e182e44910d236f9d2dc05b714f79a26d35812af",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+      "raw": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/proof-graph.yaml",
+      "bytes": 242342,
+      "sha256": "bd5c6a3480e7b6be538e741b0e1b0e4177cdbe13c2fbd0c7702922809feabd01",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+      "raw": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/lane-queue.yaml",
+      "bytes": 1232,
+      "sha256": "eeb290fa1ba1ba19cb3ecec4cfcef3949752f5e753f601eb33c15c9ce887478d",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+      "raw": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+      "raw": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+      "raw": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+      "raw": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+      "raw": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+      "raw": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+      "raw": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+      "raw": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+      "raw": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+      "raw": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+      "raw": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/ufc.yaml",
+      "bytes": 10116,
+      "sha256": "9f1b0f2f8735e48bc1442c3b9b960c38fdbf72a5d4e0c5f8b03a379f32d85ac5",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+      "raw": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+      "raw": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/w16.yaml",
+      "bytes": 18360,
+      "sha256": "b1ef7ec7e4201d2b11ef6cb4e182e44910d236f9d2dc05b714f79a26d35812af",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "29ef0948d20c5943b4067776b4044bd7fba859de",
+      "raw": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/proof-graph.yaml",
+      "bytes": 242342,
+      "sha256": "bd5c6a3480e7b6be538e741b0e1b0e4177cdbe13c2fbd0c7702922809feabd01",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "29ef0948d20c5943b4067776b4044bd7fba859de",
+      "raw": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "29ef0948d20c5943b4067776b4044bd7fba859de",
+      "raw": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "29ef0948d20c5943b4067776b4044bd7fba859de",
+      "raw": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "29ef0948d20c5943b4067776b4044bd7fba859de",
+      "raw": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "29ef0948d20c5943b4067776b4044bd7fba859de",
+      "raw": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "29ef0948d20c5943b4067776b4044bd7fba859de",
+      "raw": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "29ef0948d20c5943b4067776b4044bd7fba859de",
+      "raw": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "29ef0948d20c5943b4067776b4044bd7fba859de",
+      "raw": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "29ef0948d20c5943b4067776b4044bd7fba859de",
+      "raw": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "29ef0948d20c5943b4067776b4044bd7fba859de",
+      "raw": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "29ef0948d20c5943b4067776b4044bd7fba859de",
+      "raw": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "29ef0948d20c5943b4067776b4044bd7fba859de",
+      "raw": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/ufc.yaml",
+      "bytes": 10116,
+      "sha256": "9f1b0f2f8735e48bc1442c3b9b960c38fdbf72a5d4e0c5f8b03a379f32d85ac5",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "29ef0948d20c5943b4067776b4044bd7fba859de",
+      "raw": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "29ef0948d20c5943b4067776b4044bd7fba859de",
+      "raw": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/w16.yaml",
+      "bytes": 18360,
+      "sha256": "b1ef7ec7e4201d2b11ef6cb4e182e44910d236f9d2dc05b714f79a26d35812af",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "5a1877d61a98c03c7fc9576e70feede489051bda",
+      "raw": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/proof-graph.yaml",
+      "bytes": 258802,
+      "sha256": "8feb1f68750d3494bb9bb2ecc624379e9e1fcceeca7cd7e86859dc75786b2368",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "5a1877d61a98c03c7fc9576e70feede489051bda",
+      "raw": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "5a1877d61a98c03c7fc9576e70feede489051bda",
+      "raw": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "5a1877d61a98c03c7fc9576e70feede489051bda",
+      "raw": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "5a1877d61a98c03c7fc9576e70feede489051bda",
+      "raw": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "5a1877d61a98c03c7fc9576e70feede489051bda",
+      "raw": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "5a1877d61a98c03c7fc9576e70feede489051bda",
+      "raw": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "5a1877d61a98c03c7fc9576e70feede489051bda",
+      "raw": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "5a1877d61a98c03c7fc9576e70feede489051bda",
+      "raw": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "5a1877d61a98c03c7fc9576e70feede489051bda",
+      "raw": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "5a1877d61a98c03c7fc9576e70feede489051bda",
+      "raw": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "5a1877d61a98c03c7fc9576e70feede489051bda",
+      "raw": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "5a1877d61a98c03c7fc9576e70feede489051bda",
+      "raw": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/ufc.yaml",
+      "bytes": 10116,
+      "sha256": "9f1b0f2f8735e48bc1442c3b9b960c38fdbf72a5d4e0c5f8b03a379f32d85ac5",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "5a1877d61a98c03c7fc9576e70feede489051bda",
+      "raw": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "5a1877d61a98c03c7fc9576e70feede489051bda",
+      "raw": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/w16.yaml",
+      "bytes": 17600,
+      "sha256": "6fd542886566d15e964ffee7410f30607b2db68b05602d180b4c8df44f957ec3",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "5cea22d7450d0efdb1246f35a277f7a2e60f47b2",
+      "raw": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/proof-graph.yaml",
+      "bytes": 262565,
+      "sha256": "b399fef6aeb9305af3e00599d71992064ba8690f0d941c0be48fa923a3f996d7",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "5cea22d7450d0efdb1246f35a277f7a2e60f47b2",
+      "raw": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "5cea22d7450d0efdb1246f35a277f7a2e60f47b2",
+      "raw": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "5cea22d7450d0efdb1246f35a277f7a2e60f47b2",
+      "raw": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "5cea22d7450d0efdb1246f35a277f7a2e60f47b2",
+      "raw": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "5cea22d7450d0efdb1246f35a277f7a2e60f47b2",
+      "raw": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "5cea22d7450d0efdb1246f35a277f7a2e60f47b2",
+      "raw": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "5cea22d7450d0efdb1246f35a277f7a2e60f47b2",
+      "raw": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "5cea22d7450d0efdb1246f35a277f7a2e60f47b2",
+      "raw": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "5cea22d7450d0efdb1246f35a277f7a2e60f47b2",
+      "raw": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "5cea22d7450d0efdb1246f35a277f7a2e60f47b2",
+      "raw": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "5cea22d7450d0efdb1246f35a277f7a2e60f47b2",
+      "raw": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "5cea22d7450d0efdb1246f35a277f7a2e60f47b2",
+      "raw": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/ufc.yaml",
+      "bytes": 10116,
+      "sha256": "9f1b0f2f8735e48bc1442c3b9b960c38fdbf72a5d4e0c5f8b03a379f32d85ac5",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "5cea22d7450d0efdb1246f35a277f7a2e60f47b2",
+      "raw": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "5cea22d7450d0efdb1246f35a277f7a2e60f47b2",
+      "raw": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/w16.yaml",
+      "bytes": 18170,
+      "sha256": "23038762d8e3aa0a2687efabd971aeba5d2ffb8d8cc8d07f18999a8292c7658f",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+      "raw": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/proof-graph.yaml",
+      "bytes": 264770,
+      "sha256": "3b6049d6e0dcfc6a9ec051454c5da68f57aa8a2fb02d394c20d85c56867673cf",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+      "raw": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+      "raw": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+      "raw": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+      "raw": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+      "raw": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+      "raw": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+      "raw": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+      "raw": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+      "raw": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+      "raw": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+      "raw": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+      "raw": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/ufc.yaml",
+      "bytes": 10116,
+      "sha256": "9f1b0f2f8735e48bc1442c3b9b960c38fdbf72a5d4e0c5f8b03a379f32d85ac5",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+      "raw": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+      "raw": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/w16.yaml",
+      "bytes": 18585,
+      "sha256": "c4d0760d75bd30b8f585fd89dff4a29070f7da6311388dceeed507813184a17a",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+      "raw": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/proof-graph.yaml",
+      "bytes": 290289,
+      "sha256": "03b35031aa53c03776354a384867a94b58656f04f052911f3fdaba3b261a7b38",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+      "raw": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+      "raw": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+      "raw": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+      "raw": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+      "raw": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+      "raw": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+      "raw": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+      "raw": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+      "raw": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+      "raw": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+      "raw": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+      "raw": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/ufc.yaml",
+      "bytes": 10116,
+      "sha256": "9f1b0f2f8735e48bc1442c3b9b960c38fdbf72a5d4e0c5f8b03a379f32d85ac5",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+      "raw": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+      "raw": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/w16.yaml",
+      "bytes": 24302,
+      "sha256": "a9288195dbb03b9815386bbe83180bfe605256a5cfa5d5171c06921345063034",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+      "raw": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/proof-graph.yaml",
+      "bytes": 299385,
+      "sha256": "3be20e5a58c935e409542e1369ab418f218fcb7c61bbc726033f2de985b05be6",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+      "raw": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+      "raw": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+      "raw": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+      "raw": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+      "raw": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+      "raw": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+      "raw": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+      "raw": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+      "raw": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+      "raw": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+      "raw": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+      "raw": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/ufc.yaml",
+      "bytes": 10116,
+      "sha256": "9f1b0f2f8735e48bc1442c3b9b960c38fdbf72a5d4e0c5f8b03a379f32d85ac5",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+      "raw": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+      "raw": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/w16.yaml",
+      "bytes": 24993,
+      "sha256": "100122a1f0fccbc0f3c41fa7b38ed9f7452f394c7d6349118c34f0a44c771240",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "a9821efa126dfc16b3aedaae61f5784b6879b955",
+      "raw": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/proof-graph.yaml",
+      "bytes": 301997,
+      "sha256": "615d5123dfbaf46f65b634c500f08f9a2da3f1da4a232b6767ca253ee1579911",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "a9821efa126dfc16b3aedaae61f5784b6879b955",
+      "raw": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "a9821efa126dfc16b3aedaae61f5784b6879b955",
+      "raw": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "a9821efa126dfc16b3aedaae61f5784b6879b955",
+      "raw": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "a9821efa126dfc16b3aedaae61f5784b6879b955",
+      "raw": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "a9821efa126dfc16b3aedaae61f5784b6879b955",
+      "raw": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "a9821efa126dfc16b3aedaae61f5784b6879b955",
+      "raw": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "a9821efa126dfc16b3aedaae61f5784b6879b955",
+      "raw": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "a9821efa126dfc16b3aedaae61f5784b6879b955",
+      "raw": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "a9821efa126dfc16b3aedaae61f5784b6879b955",
+      "raw": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "a9821efa126dfc16b3aedaae61f5784b6879b955",
+      "raw": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "a9821efa126dfc16b3aedaae61f5784b6879b955",
+      "raw": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "a9821efa126dfc16b3aedaae61f5784b6879b955",
+      "raw": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/ufc.yaml",
+      "bytes": 10315,
+      "sha256": "aca92cd8a0bef8ff00412a53e315cff5ae45d6e2dd5d9847332478db16e00dbd",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "a9821efa126dfc16b3aedaae61f5784b6879b955",
+      "raw": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "a9821efa126dfc16b3aedaae61f5784b6879b955",
+      "raw": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/w16.yaml",
+      "bytes": 24993,
+      "sha256": "100122a1f0fccbc0f3c41fa7b38ed9f7452f394c7d6349118c34f0a44c771240",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+      "raw": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/proof-graph.yaml",
+      "bytes": 304124,
+      "sha256": "f40d46fec3ac6c26f4d38800133cdd675175bb422ecbe4076cd26c8f3c2e461f",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+      "raw": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+      "raw": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+      "raw": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+      "raw": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+      "raw": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+      "raw": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+      "raw": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+      "raw": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+      "raw": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+      "raw": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+      "raw": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+      "raw": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/ufc.yaml",
+      "bytes": 10315,
+      "sha256": "aca92cd8a0bef8ff00412a53e315cff5ae45d6e2dd5d9847332478db16e00dbd",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+      "raw": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+      "raw": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/w16.yaml",
+      "bytes": 25299,
+      "sha256": "02b812fb6c0e73397f06908888763dd74582018bd2306796d10832841e262241",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+      "raw": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/proof-graph.yaml",
+      "bytes": 311992,
+      "sha256": "8b913b39bf29b9bc2e4a320eae4504704bc1732dd6a7881cc5b6a08452561db5",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+      "raw": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+      "raw": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+      "raw": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+      "raw": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+      "raw": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+      "raw": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+      "raw": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+      "raw": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+      "raw": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+      "raw": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+      "raw": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+      "raw": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/ufc.yaml",
+      "bytes": 10315,
+      "sha256": "aca92cd8a0bef8ff00412a53e315cff5ae45d6e2dd5d9847332478db16e00dbd",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+      "raw": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+      "raw": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/w16.yaml",
+      "bytes": 27998,
+      "sha256": "bc2d988e410fed25ddd4f044aa06de60029524f855444d0494d08f2983bfd186",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "559294b3d840adee4f2121a7bf7b14e092650826",
+      "raw": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/proof-graph.yaml",
+      "bytes": 314387,
+      "sha256": "ccece86d9c4de733715b2806e83cab3e02d2cac1af39eed9988e23cda2c7c384",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "559294b3d840adee4f2121a7bf7b14e092650826",
+      "raw": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "559294b3d840adee4f2121a7bf7b14e092650826",
+      "raw": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "559294b3d840adee4f2121a7bf7b14e092650826",
+      "raw": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/covering-global.yaml",
+      "bytes": 10848,
+      "sha256": "9e163ceed7ece46c059adc694dfa84ca0ae909bb0395b7fe6b175a61cdf1737b",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "559294b3d840adee4f2121a7bf7b14e092650826",
+      "raw": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "559294b3d840adee4f2121a7bf7b14e092650826",
+      "raw": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "559294b3d840adee4f2121a7bf7b14e092650826",
+      "raw": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "559294b3d840adee4f2121a7bf7b14e092650826",
+      "raw": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "559294b3d840adee4f2121a7bf7b14e092650826",
+      "raw": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "559294b3d840adee4f2121a7bf7b14e092650826",
+      "raw": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "559294b3d840adee4f2121a7bf7b14e092650826",
+      "raw": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "559294b3d840adee4f2121a7bf7b14e092650826",
+      "raw": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "559294b3d840adee4f2121a7bf7b14e092650826",
+      "raw": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/ufc.yaml",
+      "bytes": 10315,
+      "sha256": "aca92cd8a0bef8ff00412a53e315cff5ae45d6e2dd5d9847332478db16e00dbd",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "559294b3d840adee4f2121a7bf7b14e092650826",
+      "raw": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "559294b3d840adee4f2121a7bf7b14e092650826",
+      "raw": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/w16.yaml",
+      "bytes": 27998,
+      "sha256": "bc2d988e410fed25ddd4f044aa06de60029524f855444d0494d08f2983bfd186",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5",
+      "raw": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/proof-graph.yaml",
+      "bytes": 316664,
+      "sha256": "549bc2603af60674b7cd2cdc6b991ed909548bf096c3a38a2585fe11065a028e",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5",
+      "raw": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5",
+      "raw": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5",
+      "raw": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/covering-global.yaml",
+      "bytes": 10848,
+      "sha256": "9e163ceed7ece46c059adc694dfa84ca0ae909bb0395b7fe6b175a61cdf1737b",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5",
+      "raw": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5",
+      "raw": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5",
+      "raw": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5",
+      "raw": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5",
+      "raw": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5",
+      "raw": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5",
+      "raw": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5",
+      "raw": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/source-automorphism.yaml",
+      "bytes": 11373,
+      "sha256": "7517577d40351a61d6e058784bcc69c88e8589ef21ef02a5fd696b9922c3c638",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5",
+      "raw": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/ufc.yaml",
+      "bytes": 10315,
+      "sha256": "aca92cd8a0bef8ff00412a53e315cff5ae45d6e2dd5d9847332478db16e00dbd",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5",
+      "raw": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5",
+      "raw": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/w16.yaml",
+      "bytes": 27998,
+      "sha256": "bc2d988e410fed25ddd4f044aa06de60029524f855444d0494d08f2983bfd186",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "0a966e3854fee818ac9b9163e14dfd43716571cf",
+      "raw": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/proof-graph.yaml",
+      "bytes": 319358,
+      "sha256": "151b7d4797cc228d82938bd96a6a9dd9455634d8ee6886a3f842319a84ecd7a1",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "0a966e3854fee818ac9b9163e14dfd43716571cf",
+      "raw": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "0a966e3854fee818ac9b9163e14dfd43716571cf",
+      "raw": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "0a966e3854fee818ac9b9163e14dfd43716571cf",
+      "raw": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/covering-global.yaml",
+      "bytes": 10848,
+      "sha256": "9e163ceed7ece46c059adc694dfa84ca0ae909bb0395b7fe6b175a61cdf1737b",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "0a966e3854fee818ac9b9163e14dfd43716571cf",
+      "raw": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "0a966e3854fee818ac9b9163e14dfd43716571cf",
+      "raw": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "0a966e3854fee818ac9b9163e14dfd43716571cf",
+      "raw": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "0a966e3854fee818ac9b9163e14dfd43716571cf",
+      "raw": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "0a966e3854fee818ac9b9163e14dfd43716571cf",
+      "raw": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "0a966e3854fee818ac9b9163e14dfd43716571cf",
+      "raw": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "0a966e3854fee818ac9b9163e14dfd43716571cf",
+      "raw": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "0a966e3854fee818ac9b9163e14dfd43716571cf",
+      "raw": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/source-automorphism.yaml",
+      "bytes": 11373,
+      "sha256": "7517577d40351a61d6e058784bcc69c88e8589ef21ef02a5fd696b9922c3c638",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "0a966e3854fee818ac9b9163e14dfd43716571cf",
+      "raw": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/ufc.yaml",
+      "bytes": 11231,
+      "sha256": "e01706e4431f3bf10ea78ce3142b39866deabfbc3d999553142094dc74913a71",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "0a966e3854fee818ac9b9163e14dfd43716571cf",
+      "raw": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "0a966e3854fee818ac9b9163e14dfd43716571cf",
+      "raw": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/w16.yaml",
+      "bytes": 27998,
+      "sha256": "bc2d988e410fed25ddd4f044aa06de60029524f855444d0494d08f2983bfd186",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "c5fbc6e662d6436764db65e59b28d1088c023189",
+      "raw": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/proof-graph.yaml",
+      "bytes": 321743,
+      "sha256": "8c906cb775621984cfbf7ea2bc377e0e493fa65c4f4e3c217221565657aa5aab",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "c5fbc6e662d6436764db65e59b28d1088c023189",
+      "raw": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "c5fbc6e662d6436764db65e59b28d1088c023189",
+      "raw": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "c5fbc6e662d6436764db65e59b28d1088c023189",
+      "raw": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/covering-global.yaml",
+      "bytes": 11306,
+      "sha256": "f56ed01614986b3ebad36ae11f74f515130152d77a358c815bf66d87755e31ea",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "c5fbc6e662d6436764db65e59b28d1088c023189",
+      "raw": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "c5fbc6e662d6436764db65e59b28d1088c023189",
+      "raw": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "c5fbc6e662d6436764db65e59b28d1088c023189",
+      "raw": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "c5fbc6e662d6436764db65e59b28d1088c023189",
+      "raw": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "c5fbc6e662d6436764db65e59b28d1088c023189",
+      "raw": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "c5fbc6e662d6436764db65e59b28d1088c023189",
+      "raw": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "c5fbc6e662d6436764db65e59b28d1088c023189",
+      "raw": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "c5fbc6e662d6436764db65e59b28d1088c023189",
+      "raw": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/source-automorphism.yaml",
+      "bytes": 11373,
+      "sha256": "7517577d40351a61d6e058784bcc69c88e8589ef21ef02a5fd696b9922c3c638",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "c5fbc6e662d6436764db65e59b28d1088c023189",
+      "raw": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/ufc.yaml",
+      "bytes": 11231,
+      "sha256": "e01706e4431f3bf10ea78ce3142b39866deabfbc3d999553142094dc74913a71",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "c5fbc6e662d6436764db65e59b28d1088c023189",
+      "raw": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "c5fbc6e662d6436764db65e59b28d1088c023189",
+      "raw": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/w16.yaml",
+      "bytes": 27998,
+      "sha256": "bc2d988e410fed25ddd4f044aa06de60029524f855444d0494d08f2983bfd186",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+      "raw": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/proof-graph.yaml",
+      "bytes": 321743,
+      "sha256": "8c906cb775621984cfbf7ea2bc377e0e493fa65c4f4e3c217221565657aa5aab",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+      "raw": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "4071744dcca346c32a96ec654d28eecce92c005cf09678b4ec56d904b424b3f5",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+      "raw": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+      "raw": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/covering-global.yaml",
+      "bytes": 11306,
+      "sha256": "f56ed01614986b3ebad36ae11f74f515130152d77a358c815bf66d87755e31ea",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+      "raw": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+      "raw": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+      "raw": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+      "raw": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+      "raw": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+      "raw": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+      "raw": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+      "raw": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/source-automorphism.yaml",
+      "bytes": 11914,
+      "sha256": "2fa94a2c9ea16136bf40bc7c83e73064bdd6e9d863ee8134567948b317d0f3d3",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+      "raw": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/ufc.yaml",
+      "bytes": 11231,
+      "sha256": "e01706e4431f3bf10ea78ce3142b39866deabfbc3d999553142094dc74913a71",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+      "raw": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+      "raw": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/w16.yaml",
+      "bytes": 27998,
+      "sha256": "bc2d988e410fed25ddd4f044aa06de60029524f855444d0494d08f2983bfd186",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "89c38626386f21f571971dd9279c9006487d414e",
+      "raw": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/proof-graph.yaml",
+      "bytes": 324477,
+      "sha256": "31fa4a9379e75efb36349582f5e355134d2d2a41695687f2feb8521efa201d23",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "89c38626386f21f571971dd9279c9006487d414e",
+      "raw": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "4071744dcca346c32a96ec654d28eecce92c005cf09678b4ec56d904b424b3f5",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "89c38626386f21f571971dd9279c9006487d414e",
+      "raw": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "89c38626386f21f571971dd9279c9006487d414e",
+      "raw": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/covering-global.yaml",
+      "bytes": 11833,
+      "sha256": "02b285b38c9b71d9dce864bebf17841ee9513123bf2c3a462cc4569ca0b67c00",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "89c38626386f21f571971dd9279c9006487d414e",
+      "raw": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "89c38626386f21f571971dd9279c9006487d414e",
+      "raw": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "89c38626386f21f571971dd9279c9006487d414e",
+      "raw": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "89c38626386f21f571971dd9279c9006487d414e",
+      "raw": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "89c38626386f21f571971dd9279c9006487d414e",
+      "raw": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "89c38626386f21f571971dd9279c9006487d414e",
+      "raw": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "89c38626386f21f571971dd9279c9006487d414e",
+      "raw": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "89c38626386f21f571971dd9279c9006487d414e",
+      "raw": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/source-automorphism.yaml",
+      "bytes": 11914,
+      "sha256": "2fa94a2c9ea16136bf40bc7c83e73064bdd6e9d863ee8134567948b317d0f3d3",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "89c38626386f21f571971dd9279c9006487d414e",
+      "raw": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/ufc.yaml",
+      "bytes": 11231,
+      "sha256": "e01706e4431f3bf10ea78ce3142b39866deabfbc3d999553142094dc74913a71",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "89c38626386f21f571971dd9279c9006487d414e",
+      "raw": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "89c38626386f21f571971dd9279c9006487d414e",
+      "raw": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/w16.yaml",
+      "bytes": 27998,
+      "sha256": "bc2d988e410fed25ddd4f044aa06de60029524f855444d0494d08f2983bfd186",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "4d0c752042d81e814ab46f76bf0948bb2481c0e7",
+      "raw": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/proof-graph.yaml",
+      "bytes": 335617,
+      "sha256": "f964f6b3bb0765168b8f48c5cf171470e9390e5bcd411ab82c5f2b8ce2cdf095",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "4d0c752042d81e814ab46f76bf0948bb2481c0e7",
+      "raw": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "4071744dcca346c32a96ec654d28eecce92c005cf09678b4ec56d904b424b3f5",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "4d0c752042d81e814ab46f76bf0948bb2481c0e7",
+      "raw": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "4d0c752042d81e814ab46f76bf0948bb2481c0e7",
+      "raw": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/covering-global.yaml",
+      "bytes": 14039,
+      "sha256": "0e4802b77296a0c5408130485806b10b7385fb60872e4b6b84b828a3724877a3",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "4d0c752042d81e814ab46f76bf0948bb2481c0e7",
+      "raw": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "4d0c752042d81e814ab46f76bf0948bb2481c0e7",
+      "raw": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "4d0c752042d81e814ab46f76bf0948bb2481c0e7",
+      "raw": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "4d0c752042d81e814ab46f76bf0948bb2481c0e7",
+      "raw": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "4d0c752042d81e814ab46f76bf0948bb2481c0e7",
+      "raw": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "4d0c752042d81e814ab46f76bf0948bb2481c0e7",
+      "raw": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/row8c-geometry.yaml",
+      "bytes": 28131,
+      "sha256": "7eda267c4e785461b11163aaf98974342a5e23002142bcbe2745794a540a54ba",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "4d0c752042d81e814ab46f76bf0948bb2481c0e7",
+      "raw": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "4d0c752042d81e814ab46f76bf0948bb2481c0e7",
+      "raw": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/source-automorphism.yaml",
+      "bytes": 11914,
+      "sha256": "2fa94a2c9ea16136bf40bc7c83e73064bdd6e9d863ee8134567948b317d0f3d3",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "4d0c752042d81e814ab46f76bf0948bb2481c0e7",
+      "raw": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/ufc.yaml",
+      "bytes": 12507,
+      "sha256": "ea594b5ac1be0fa6dca38801c1b71f599a141485216624af756c541971aa85de",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "4d0c752042d81e814ab46f76bf0948bb2481c0e7",
+      "raw": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "4d0c752042d81e814ab46f76bf0948bb2481c0e7",
+      "raw": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/w16.yaml",
+      "bytes": 27998,
+      "sha256": "bc2d988e410fed25ddd4f044aa06de60029524f855444d0494d08f2983bfd186",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "770d870f66b58c6869f3ddec12554760425113af",
+      "raw": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/proof-graph.yaml",
+      "bytes": 340010,
+      "sha256": "9ddb945372c689e036c80f2d8e0e3a3e4bc79003d4f2dbd76875174b6ba87451",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "770d870f66b58c6869f3ddec12554760425113af",
+      "raw": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "4071744dcca346c32a96ec654d28eecce92c005cf09678b4ec56d904b424b3f5",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "770d870f66b58c6869f3ddec12554760425113af",
+      "raw": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "770d870f66b58c6869f3ddec12554760425113af",
+      "raw": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/covering-global.yaml",
+      "bytes": 17340,
+      "sha256": "2cc14d6ab7aaf1634c47e622e9fe0404548976e53756667c57ea8c8d9059183e",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "770d870f66b58c6869f3ddec12554760425113af",
+      "raw": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "770d870f66b58c6869f3ddec12554760425113af",
+      "raw": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "770d870f66b58c6869f3ddec12554760425113af",
+      "raw": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "770d870f66b58c6869f3ddec12554760425113af",
+      "raw": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "770d870f66b58c6869f3ddec12554760425113af",
+      "raw": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "770d870f66b58c6869f3ddec12554760425113af",
+      "raw": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/row8c-geometry.yaml",
+      "bytes": 28131,
+      "sha256": "7eda267c4e785461b11163aaf98974342a5e23002142bcbe2745794a540a54ba",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "770d870f66b58c6869f3ddec12554760425113af",
+      "raw": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "770d870f66b58c6869f3ddec12554760425113af",
+      "raw": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/source-automorphism.yaml",
+      "bytes": 11914,
+      "sha256": "2fa94a2c9ea16136bf40bc7c83e73064bdd6e9d863ee8134567948b317d0f3d3",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "770d870f66b58c6869f3ddec12554760425113af",
+      "raw": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/ufc.yaml",
+      "bytes": 12507,
+      "sha256": "ea594b5ac1be0fa6dca38801c1b71f599a141485216624af756c541971aa85de",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "770d870f66b58c6869f3ddec12554760425113af",
+      "raw": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "770d870f66b58c6869f3ddec12554760425113af",
+      "raw": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/w16.yaml",
+      "bytes": 27998,
+      "sha256": "bc2d988e410fed25ddd4f044aa06de60029524f855444d0494d08f2983bfd186",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "b4e6aa375090c58608bcbb6081209683740f0763",
+      "raw": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/proof-graph.yaml",
+      "bytes": 342433,
+      "sha256": "6db958b0f93a57678080c111d3c73e1f932c0647100932997b1d230747570cfb",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "b4e6aa375090c58608bcbb6081209683740f0763",
+      "raw": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "4071744dcca346c32a96ec654d28eecce92c005cf09678b4ec56d904b424b3f5",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "b4e6aa375090c58608bcbb6081209683740f0763",
+      "raw": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "b4e6aa375090c58608bcbb6081209683740f0763",
+      "raw": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/covering-global.yaml",
+      "bytes": 17340,
+      "sha256": "2cc14d6ab7aaf1634c47e622e9fe0404548976e53756667c57ea8c8d9059183e",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "b4e6aa375090c58608bcbb6081209683740f0763",
+      "raw": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "b4e6aa375090c58608bcbb6081209683740f0763",
+      "raw": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "b4e6aa375090c58608bcbb6081209683740f0763",
+      "raw": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "b4e6aa375090c58608bcbb6081209683740f0763",
+      "raw": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "b4e6aa375090c58608bcbb6081209683740f0763",
+      "raw": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "b4e6aa375090c58608bcbb6081209683740f0763",
+      "raw": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/row8c-geometry.yaml",
+      "bytes": 28131,
+      "sha256": "7eda267c4e785461b11163aaf98974342a5e23002142bcbe2745794a540a54ba",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "b4e6aa375090c58608bcbb6081209683740f0763",
+      "raw": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "b4e6aa375090c58608bcbb6081209683740f0763",
+      "raw": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/source-automorphism.yaml",
+      "bytes": 11914,
+      "sha256": "2fa94a2c9ea16136bf40bc7c83e73064bdd6e9d863ee8134567948b317d0f3d3",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "b4e6aa375090c58608bcbb6081209683740f0763",
+      "raw": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/ufc.yaml",
+      "bytes": 12507,
+      "sha256": "ea594b5ac1be0fa6dca38801c1b71f599a141485216624af756c541971aa85de",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "b4e6aa375090c58608bcbb6081209683740f0763",
+      "raw": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "b4e6aa375090c58608bcbb6081209683740f0763",
+      "raw": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/w16.yaml",
+      "bytes": 29526,
+      "sha256": "572ffeaa8fd598ecfa0cad2782e1a2e4400f0d3262374a6e4969c2c7e036a6d7",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+      "raw": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/proof-graph.yaml",
+      "bytes": 343519,
+      "sha256": "3b9d3e7c1b3c4979abef13f114dd9fb51cffa908737e1277d7f32da5d5103565",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+      "raw": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "4071744dcca346c32a96ec654d28eecce92c005cf09678b4ec56d904b424b3f5",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+      "raw": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+      "raw": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/covering-global.yaml",
+      "bytes": 17340,
+      "sha256": "2cc14d6ab7aaf1634c47e622e9fe0404548976e53756667c57ea8c8d9059183e",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+      "raw": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+      "raw": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+      "raw": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+      "raw": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+      "raw": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+      "raw": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/row8c-geometry.yaml",
+      "bytes": 28131,
+      "sha256": "7eda267c4e785461b11163aaf98974342a5e23002142bcbe2745794a540a54ba",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+      "raw": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+      "raw": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/source-automorphism.yaml",
+      "bytes": 11914,
+      "sha256": "2fa94a2c9ea16136bf40bc7c83e73064bdd6e9d863ee8134567948b317d0f3d3",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+      "raw": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/ufc.yaml",
+      "bytes": 12507,
+      "sha256": "ea594b5ac1be0fa6dca38801c1b71f599a141485216624af756c541971aa85de",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+      "raw": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+      "raw": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/w16.yaml",
+      "bytes": 30748,
+      "sha256": "d43ee780d328f49e98b5c7492c72622d7da54c2d9166f4d4e8ee09a1e1988fb1",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "c28e70631f0bd829a25459084fdcfc0bed6885ff",
+      "raw": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/proof-graph.yaml",
+      "bytes": 343519,
+      "sha256": "3b9d3e7c1b3c4979abef13f114dd9fb51cffa908737e1277d7f32da5d5103565",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "c28e70631f0bd829a25459084fdcfc0bed6885ff",
+      "raw": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "4071744dcca346c32a96ec654d28eecce92c005cf09678b4ec56d904b424b3f5",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "c28e70631f0bd829a25459084fdcfc0bed6885ff",
+      "raw": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "c28e70631f0bd829a25459084fdcfc0bed6885ff",
+      "raw": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/covering-global.yaml",
+      "bytes": 17340,
+      "sha256": "2cc14d6ab7aaf1634c47e622e9fe0404548976e53756667c57ea8c8d9059183e",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "c28e70631f0bd829a25459084fdcfc0bed6885ff",
+      "raw": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "c28e70631f0bd829a25459084fdcfc0bed6885ff",
+      "raw": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "c28e70631f0bd829a25459084fdcfc0bed6885ff",
+      "raw": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "c28e70631f0bd829a25459084fdcfc0bed6885ff",
+      "raw": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "c28e70631f0bd829a25459084fdcfc0bed6885ff",
+      "raw": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "c28e70631f0bd829a25459084fdcfc0bed6885ff",
+      "raw": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/row8c-geometry.yaml",
+      "bytes": 28131,
+      "sha256": "7eda267c4e785461b11163aaf98974342a5e23002142bcbe2745794a540a54ba",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "c28e70631f0bd829a25459084fdcfc0bed6885ff",
+      "raw": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "c28e70631f0bd829a25459084fdcfc0bed6885ff",
+      "raw": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/source-automorphism.yaml",
+      "bytes": 11914,
+      "sha256": "2fa94a2c9ea16136bf40bc7c83e73064bdd6e9d863ee8134567948b317d0f3d3",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "c28e70631f0bd829a25459084fdcfc0bed6885ff",
+      "raw": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/ufc.yaml",
+      "bytes": 12507,
+      "sha256": "ea594b5ac1be0fa6dca38801c1b71f599a141485216624af756c541971aa85de",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "c28e70631f0bd829a25459084fdcfc0bed6885ff",
+      "raw": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "c28e70631f0bd829a25459084fdcfc0bed6885ff",
+      "raw": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/w16.yaml",
+      "bytes": 45747,
+      "sha256": "ea1a9eac8b043f879bbb327b35d7e73645e372d9ea47ddf0be552758845cc250",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/proof-graph.yaml",
+      "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "raw": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/proof-graph.yaml",
+      "bytes": 343707,
+      "sha256": "91cd78f91ff8e427792de95fa598dcfb694d570c21d6e497188b27ec6f174ee7",
+      "local_mtime_utc": "2026-09-25T11:24:05.058585+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/lane-queue.yaml",
+      "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "raw": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "4071744dcca346c32a96ec654d28eecce92c005cf09678b4ec56d904b424b3f5",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/b0.yaml",
+      "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "raw": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd",
+      "local_mtime_utc": "2026-09-24T17:43:43.036779+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/covering-global.yaml",
+      "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "raw": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/covering-global.yaml",
+      "bytes": 17340,
+      "sha256": "2cc14d6ab7aaf1634c47e622e9fe0404548976e53756667c57ea8c8d9059183e",
+      "local_mtime_utc": "2026-09-25T10:24:00.088342+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/g14.yaml",
+      "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "raw": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/kaliman.yaml",
+      "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "raw": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/newton-link.yaml",
+      "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "raw": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/open-surface.yaml",
+      "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "raw": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/poisson.yaml",
+      "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "raw": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030",
+      "local_mtime_utc": "2026-09-25T00:19:51.760370+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-geometry.yaml",
+      "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "raw": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/row8c-geometry.yaml",
+      "bytes": 28131,
+      "sha256": "7eda267c4e785461b11163aaf98974342a5e23002142bcbe2745794a540a54ba",
+      "local_mtime_utc": "2026-09-25T10:09:52.174659+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/row8c-topology.yaml",
+      "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "raw": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/source-automorphism.yaml",
+      "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "raw": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/source-automorphism.yaml",
+      "bytes": 11914,
+      "sha256": "2fa94a2c9ea16136bf40bc7c83e73064bdd6e9d863ee8134567948b317d0f3d3",
+      "local_mtime_utc": "2026-09-25T09:28:04.375125+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/ufc.yaml",
+      "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "raw": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/ufc.yaml",
+      "bytes": 12507,
+      "sha256": "ea594b5ac1be0fa6dca38801c1b71f599a141485216624af756c541971aa85de",
+      "local_mtime_utc": "2026-09-25T10:09:14.606326+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/valuative-dynamics.yaml",
+      "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "raw": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837",
+      "local_mtime_utc": "2026-09-24T17:43:43.038261+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/queue/w16.yaml",
+      "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "raw": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/w16.yaml",
+      "bytes": 45747,
+      "sha256": "ea1a9eac8b043f879bbb327b35d7e73645e372d9ea47ddf0be552758845cc250",
+      "local_mtime_utc": "2026-09-25T11:16:52.574886+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/target.md",
+      "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "raw": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/target.md",
+      "bytes": 1360,
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "local_mtime_utc": "2026-09-09T07:41:10.963130+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "PLAN.md",
+      "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "raw": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/PLAN.md",
+      "bytes": 779,
+      "sha256": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf",
+      "local_mtime_utc": "2026-09-25T05:53:14.214744+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "AGENTS.md",
+      "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "raw": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/AGENTS.md",
+      "bytes": 1748,
+      "sha256": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+      "local_mtime_utc": "2026-09-25T06:29:58.422378+00:00"
+    },
+    {
+      "kind": "git",
+      "path": "docs/agent/mathematical-contract.md",
+      "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "raw": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/agent/mathematical-contract.md",
+      "bytes": 4381,
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "local_mtime_utc": "2026-09-24T12:20:49.613334+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/runs.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/runs.json",
+      "bytes": 2082,
+      "sha256": "105f0dd9f57a70a41c52d9eb03f3d3f0845fdf808251f6ebd0fe57fda0791a41",
+      "local_mtime_utc": "2026-09-25T10:21:14.332825+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/runs.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/runs.json",
+      "bytes": 1364,
+      "sha256": "74071e0fd84934a1b516198e68c9f0c806f52f38dd6ced03527c474716b303b7",
+      "local_mtime_utc": "2026-09-25T10:49:42.207726+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/radical_quotient.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/radical_quotient.json",
+      "bytes": 45039,
+      "sha256": "a939baeac3e911666a04af3b62f590aacee5ee543a26eec7b8aa22805c474d5b",
+      "local_mtime_utc": "2026-09-25T10:50:53.362533+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/unsaturated_radical_quotient.sing",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/unsaturated_radical_quotient.sing",
+      "bytes": 96227,
+      "sha256": "84787867cb59aaa99102d71ee7a301ad49f041fa7c1e3ec2f0b87c9baf34e8a6",
+      "local_mtime_utc": "2026-09-25T10:50:53.020042+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/inputs/fixed_profile_system.sing",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/inputs/fixed_profile_system.sing",
+      "bytes": 108746,
+      "sha256": "c7084e18116829c804047833a46dbe9954d1f7b8f9db6501c3a8d0ecefc66ed4",
+      "local_mtime_utc": "2026-09-25T10:37:24.858744+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/inputs/modular-certificate-20260925/unit_elimination.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/inputs/modular-certificate-20260925/unit_elimination.json",
+      "bytes": 6085,
+      "sha256": "9b522bae5ed95ebf976f77426b65f168be6167cc10469af6cfdfe27fc93f1892",
+      "local_mtime_utc": "2026-09-25T10:43:03.662654+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/strict-delayed/exact-saturation-certificate/continuation-20260925/runs.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-delayed/exact-saturation-certificate/continuation-20260925/runs.json",
+      "bytes": 740,
+      "sha256": "a5b0527fb0aedbb53fe5f96cbd2762fa959a6f6ee4bd0382e2b95a7562e62316",
+      "local_mtime_utc": "2026-09-25T11:14:44.256785+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/strategy-astra-max-20260925/data/exactness-profiles.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strategy-astra-max-20260925/data/exactness-profiles.json",
+      "bytes": 12781,
+      "sha256": "4d787e90afd3dd4548896cd1549a3a73c479191fdc4608f9885a17eef3eb97f4",
+      "local_mtime_utc": "2026-09-25T09:02:07.951408+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/strategy-astra-max-20260925/data/trial-metadata.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strategy-astra-max-20260925/data/trial-metadata.json",
+      "bytes": 360,
+      "sha256": "77551f0303897d028ce54eefb844d1268189bc6f15de27c4fba3c75af35967da",
+      "local_mtime_utc": "2026-09-25T09:04:48.022266+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/result.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/result.md",
+      "bytes": 4849,
+      "sha256": "c614aa3fb3c91c04196d383d6d0bac23bb23f670c8dd29c5e11f555643056066",
+      "local_mtime_utc": "2026-09-25T10:20:45.815565+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/freeze.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/freeze.json",
+      "bytes": 5727,
+      "sha256": "23c821821438ee540a180c58db5b4f6d6a13b8f9d74ddfa9ce66bd09a319b8e9",
+      "local_mtime_utc": "2026-09-25T10:22:22.432181+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/review-independent-luna-low/review.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/review-independent-luna-low/review.md",
+      "bytes": 3641,
+      "sha256": "3430393ec308d8ad5849fe29af6c1b89ab3d8e32f49294d63779af3b34fda46d",
+      "local_mtime_utc": "2026-09-25T10:27:25.190382+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/result.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/result.md",
+      "bytes": 3529,
+      "sha256": "1c262387af268d7fff39943e2a4721427dd03c16646827cae32717117b39d0c1",
+      "local_mtime_utc": "2026-09-25T10:49:27.571607+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/freeze.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/freeze.json",
+      "bytes": 7143,
+      "sha256": "c66bfb0fbd9d0d885329a75a64bd09c849248125e8ca3ea4c5d945e4b6f27054",
+      "local_mtime_utc": "2026-09-25T10:52:46.567328+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/review-independent-luna-low/review.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/review-independent-luna-low/review.md",
+      "bytes": 3562,
+      "sha256": "3c0adb1666fc05b757e7926a77fd0b9053168ba8e2288e391abf106f81dab50d",
+      "local_mtime_utc": "2026-09-25T10:55:19.080127+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/result.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/result.md",
+      "bytes": 5984,
+      "sha256": "0665e01eaf23926caf274469feb15cf98dd805d72e7d6fda47f9886d8c4df748",
+      "local_mtime_utc": "2026-09-25T10:50:10.015953+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/freeze.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/freeze.json",
+      "bytes": 1679,
+      "sha256": "5e00f1ad450064b7186b60d90ea86038d03583980de0877dd15a2d76885db205",
+      "local_mtime_utc": "2026-09-25T10:50:48.343268+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/review-independent-luna-low/review.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/review-independent-luna-low/review.md",
+      "bytes": 3824,
+      "sha256": "62fc765c03a0abb258d4b5c5cfd5874f39b48f888cbfa6db2e24c18728422096",
+      "local_mtime_utc": "2026-09-25T10:53:13.647521+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md",
+      "bytes": 5206,
+      "sha256": "39a9c697493fd4766f6198eee52c757c57e8047f9ce70272d836c98e0b1312fb",
+      "local_mtime_utc": "2026-09-25T10:42:35.054450+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/freeze.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/inverse-consumer/multichart-gluing-20260925/freeze.json",
+      "bytes": 2887,
+      "sha256": "8878049a5439625300d1b45c9acce0ccd2099849eb71cea97913f540e68fc63d",
+      "local_mtime_utc": "2026-09-25T10:42:35.087952+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md",
+      "bytes": 4088,
+      "sha256": "ae45a511847e85f208a4c129b5f42b0de5007bcb0d1c408c6b1ce0200a26631c",
+      "local_mtime_utc": "2026-09-25T10:46:04.481000+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/result.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/result.md",
+      "bytes": 3848,
+      "sha256": "ba15fd255484a0a0c95b28a5858c01e89f8b731beb2ee5dcf2ba026f33b0658c",
+      "local_mtime_utc": "2026-09-25T11:27:15.541244+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/freeze.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/freeze.json",
+      "bytes": 2806,
+      "sha256": "ba5df333946d5552a38f9535b7542f7766853c1c66e3592eafbd2fac910eb36c",
+      "local_mtime_utc": "2026-09-25T11:27:22.229563+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/review-independent-luna-low-20260925/review.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/review-independent-luna-low-20260925/review.md",
+      "bytes": 4381,
+      "sha256": "dd0438d8287b6701c41ed6a2308f810dc675eb0f125dce020aa4cec53f50095a",
+      "local_mtime_utc": "2026-09-25T11:30:14.078809+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/visual-audit-20260925/hpc-algebra-live-summary.txt",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/visual-audit-20260925/hpc-algebra-live-summary.txt",
+      "bytes": 5962,
+      "sha256": "ea8de7569f63b6ab698662ae2de64fca0654da38488a37362bfe09aa954e7c60",
+      "local_mtime_utc": "2026-09-25T11:34:24.603015+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/visual-audit-20260925/acluster-ff-live-summary.txt",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/visual-audit-20260925/acluster-ff-live-summary.txt",
+      "bytes": 1483,
+      "sha256": "24abc94a6a8b0a42c2fa401ef48c4a70cf56a7f7a47b33abaf7e0e9acd7f0402",
+      "local_mtime_utc": "2026-09-25T11:35:18.984495+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/visual-audit-20260925/scluster-ff-live-summary.txt",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/visual-audit-20260925/scluster-ff-live-summary.txt",
+      "bytes": 1508,
+      "sha256": "c919534e0e2e96878cd1cf87a5811dbdd5f043b1f906a77521418a1f8317d9a7",
+      "local_mtime_utc": "2026-09-25T11:35:17.575482+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/jobs/W16/visual-audit-20260925/scluster-ch1-live-summary.txt",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/visual-audit-20260925/scluster-ch1-live-summary.txt",
+      "bytes": 2974,
+      "sha256": "3b591f02b20e3dc283d1ebd59afdc3d8101865136548aa7805785e4beaa7e314",
+      "local_mtime_utc": "2026-09-25T11:35:16.954477+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/A/collect.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/A/collect.py",
+      "bytes": 1631,
+      "sha256": "aab6193a9cd518e9d4949a9624d0291fb6ec65dc32eb7db3b5d71f57ce50122c",
+      "local_mtime_utc": "2026-09-23T20:56:07.954841+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/A/dev_probe.sbatch",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/A/dev_probe.sbatch",
+      "bytes": 499,
+      "sha256": "fb1bbfcc3a45bd714f0949e2f1ab6d9ca211ee577de8016283f6c38fe12fd7d4",
+      "local_mtime_utc": "2026-09-23T19:59:13.495132+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/A/launch.sh",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/A/launch.sh",
+      "bytes": 620,
+      "sha256": "9e9b79a03bf0f69e6a5ccae71c511caf4ed65d6d4bf1a70531d8c6699339122b",
+      "local_mtime_utc": "2026-09-23T20:13:27.925512+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/A/layer.sh",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/A/layer.sh",
+      "bytes": 1294,
+      "sha256": "5313161d20b670c10f6941522567302a8227539f6d85c41ad134d3d22e54f193",
+      "local_mtime_utc": "2026-09-23T20:00:25.481875+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/A/merge.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/A/merge.py",
+      "bytes": 4039,
+      "sha256": "e00966ff0cb89227261ba8df73d32220a27f0c58eef3b10170e754c6fee850c0",
+      "local_mtime_utc": "2026-09-23T20:00:07.273638+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/A/merge.sbatch",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/A/merge.sbatch",
+      "bytes": 1720,
+      "sha256": "c44e2f79c438ebf4d0f24581b475dd7f558faea39fb69f3ac38e7775df6c11ac",
+      "local_mtime_utc": "2026-09-23T20:25:55.531633+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/A/smoke.sbatch",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/A/smoke.sbatch",
+      "bytes": 2202,
+      "sha256": "47836c5ef89dd9d2fd916bd857f3e6e311cb17d35de7fd861fa4b6c8b06b6813",
+      "local_mtime_utc": "2026-09-23T20:13:27.925133+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/A/start.sh",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/A/start.sh",
+      "bytes": 858,
+      "sha256": "a2a7221a1866e7b59b4f1f5460ef18366033de9915b9506d6161ddf9cd9578d0",
+      "local_mtime_utc": "2026-09-23T20:13:27.925366+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/A/task.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/A/task.py",
+      "bytes": 3028,
+      "sha256": "7391a0b44c3f5368475858803b1425267b1b2bdf6e13c0d37b3443f935d7860e",
+      "local_mtime_utc": "2026-09-23T19:59:51.175486+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/A/task.sbatch",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/A/task.sbatch",
+      "bytes": 257,
+      "sha256": "6cc0804254fe4d81ed0665a1841bcbfc368feb62bff2a9cafc5253fc1a426a13",
+      "local_mtime_utc": "2026-09-23T20:00:33.493979+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/B/launch.sh",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/B/launch.sh",
+      "bytes": 858,
+      "sha256": "31b60f1c06da91a181098de9fb71f27fd3e7c073ed34f4853141467703d0a8ce",
+      "local_mtime_utc": "2026-09-23T20:14:58.920867+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/B/shapes.tsv",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/B/shapes.tsv",
+      "bytes": 1308,
+      "sha256": "fcbcd6154983595a6c64a6747054d036943021557042007523cab960e696788b",
+      "local_mtime_utc": "2026-09-23T20:10:10.738721+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/C/array.sbatch",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/C/array.sbatch",
+      "bytes": 685,
+      "sha256": "a266dae9eb17b4f4bd0822b61cac08e5670e3168609d6481459b8120cd687723",
+      "local_mtime_utc": "2026-09-23T20:10:54.755353+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/C/collect.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/C/collect.py",
+      "bytes": 1615,
+      "sha256": "a66d66a6325cba284e9661a262ddda18e4b9c1676866c09be1d549f6f5033f75",
+      "local_mtime_utc": "2026-09-23T20:11:40.284432+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/C/dev_c.sbatch",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/C/dev_c.sbatch",
+      "bytes": 544,
+      "sha256": "14fe3b91d88e546821a187fe73e746d94c8a54a8da65fa97ea39e96692c784a9",
+      "local_mtime_utc": "2026-09-23T20:05:54.007863+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/C/fullspace.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/C/fullspace.py",
+      "bytes": 15897,
+      "sha256": "8c6d074ef2218c718007b99af10fcf8d015610c7eb045daaae7b9aefaa74ffb5",
+      "local_mtime_utc": "2026-09-23T20:10:54.705770+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/C/launch.sh",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/C/launch.sh",
+      "bytes": 583,
+      "sha256": "78d0fe4cc426807b081c1edc29e370dcefee05678216a35081f4d7ce1e0578d7",
+      "local_mtime_utc": "2026-09-23T20:10:28.338911+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/C/oracle_c.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/C/oracle_c.py",
+      "bytes": 2418,
+      "sha256": "b1dc710d87ede1da3bda17868a0885401da743c3460602a300ad157eff43f7fe",
+      "local_mtime_utc": "2026-09-23T22:17:39.826396+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/C/smoke.sbatch",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/C/smoke.sbatch",
+      "bytes": 2054,
+      "sha256": "14fbc05817c2eeffb5752077501c2589efaf1604195bbc23cc90d77ff31d9534",
+      "local_mtime_utc": "2026-09-23T22:19:24.602290+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/C/tasks.tsv",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/C/tasks.tsv",
+      "bytes": 444,
+      "sha256": "aaa11c34f653af8d1afd198f8ccdca8002d1285f599cb3ea7d4e6b211ef87f19",
+      "local_mtime_utc": "2026-09-23T20:10:28.337070+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/README.md",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/README.md",
+      "bytes": 8651,
+      "sha256": "fac6f57174b954a6893b9ce3de9612f08e7f8e54d78114fba73a2a7b7ac26806",
+      "local_mtime_utc": "2026-09-23T22:21:06.771160+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/collect_all.sh",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/collect_all.sh",
+      "bytes": 651,
+      "sha256": "38633d9a4d7753a4b42ea40a934af3c0d258ea6f5a22ed769d626d616a57d48d",
+      "local_mtime_utc": "2026-09-23T20:11:40.285470+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/env.sh",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/env.sh",
+      "bytes": 733,
+      "sha256": "521de34cd1daf1df715c6655fcc8855fcbc01b119095e67c0efd74430f48b2c5",
+      "local_mtime_utc": "2026-09-23T19:57:12.438995+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/lib/families.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/lib/families.py",
+      "bytes": 4697,
+      "sha256": "b6400b0b7c58ed98f0026f92d4738bb27cd13752809558be309ecfdbc36b86d2",
+      "local_mtime_utc": "2026-09-23T19:55:49.799219+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/lib/hstep.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/lib/hstep.py",
+      "bytes": 7955,
+      "sha256": "29ad8a6e990d20fb1e9bd394ba8bdbe5cf3e59de3322d0ce0f116466cbd6775d",
+      "local_mtime_utc": "2026-09-23T20:07:56.801250+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/lib/msolve_io.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/lib/msolve_io.py",
+      "bytes": 3958,
+      "sha256": "ef9a30390f5012a7f8334d9bad100cb21d098449ac1b200a25a2a4bbda2e5978",
+      "local_mtime_utc": "2026-09-23T19:54:23.561411+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/lib/oracle_hpc.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/lib/oracle_hpc.py",
+      "bytes": 4568,
+      "sha256": "b78f56ab1c803fee169ca5040f9ad2a95fa7bc2142f0ab242d6584d30d7721fc",
+      "local_mtime_utc": "2026-09-23T19:58:07.794514+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/lib/regression.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/lib/regression.py",
+      "bytes": 1733,
+      "sha256": "9a9da6773a4f0d487166d02356e79c59b815d5d31d2301f256fa0a27919c6a92",
+      "local_mtime_utc": "2026-09-23T20:13:05.949157+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/lib/runner.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/lib/runner.py",
+      "bytes": 5298,
+      "sha256": "c0114b314562e9145a9fac658129951beda1285b74d21ec230473f9cf6bec03b",
+      "local_mtime_utc": "2026-09-23T19:57:12.427106+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/lib/wcascade.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/lib/wcascade.py",
+      "bytes": 3841,
+      "sha256": "1f21648b59eaa2bd2a5eada5c7207fa786e359146a2759b56a375a78a3a04057",
+      "local_mtime_utc": "2026-09-23T19:54:40.346568+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/manifest.tsv",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/manifest.tsv",
+      "bytes": 727,
+      "sha256": "a72ac7f2e5766ae9629bce7fd1cccd7ef29561698d11dbfc0b919446392c0a86",
+      "local_mtime_utc": "2026-09-23T20:35:58.367214+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-algebra/sync.sh",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-algebra/sync.sh",
+      "bytes": 570,
+      "sha256": "a9f7b82e8adb5d9d465ffd00f869bdd82b93b3faadfd16989399b960df99c723",
+      "local_mtime_utc": "2026-09-23T19:57:12.440995+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/README.md",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/README.md",
+      "bytes": 1358,
+      "sha256": "44d474e700154a6e9ecdd4a96a5ac8996810679bf8007d4eb69c79275b528687",
+      "local_mtime_utc": "2026-09-23T22:18:50.324998+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/collect.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/collect.py",
+      "bytes": 2808,
+      "sha256": "ee765975f6cc10766c484933927fb342bcfd25858acfc5e48f9536c4da02595e",
+      "local_mtime_utc": "2026-09-23T20:25:49.918392+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/collect_ff.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/collect_ff.py",
+      "bytes": 2381,
+      "sha256": "dfb02f941648c91a18be9edb876b58e93663fa3c3b9b6288bd8588a585be7e0e",
+      "local_mtime_utc": "2026-09-23T20:44:25.155373+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/env.sh",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/env.sh",
+      "bytes": 496,
+      "sha256": "ce8c2ba169c54aef27fc93c07b29b07a9d586b81291c8617a8c7898e74cfcccd",
+      "local_mtime_utc": "2026-09-23T20:25:34.466238+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/gap/ff.g",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/gap/ff.g",
+      "bytes": 3206,
+      "sha256": "bd5456653b8e87eba84750815d70dea882274314751131775dab91593c32b9f8",
+      "local_mtime_utc": "2026-09-23T20:47:14.396888+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/lib/arr.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/lib/arr.py",
+      "bytes": 10677,
+      "sha256": "2b841c6f5f7118c2b27ba3f2259c2ad1771a0401a76e9edda4b2c3f81a7ae3cf",
+      "local_mtime_utc": "2026-09-23T20:27:31.193164+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/lib/basis.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/lib/basis.py",
+      "bytes": 7878,
+      "sha256": "72437c6323345108b6e81ea5901e92fceda07b468c366a77d2cd80b74c8cdca7",
+      "local_mtime_utc": "2026-09-23T20:53:49.639260+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/lib/chamb.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/lib/chamb.py",
+      "bytes": 2004,
+      "sha256": "0e84a8259e504567706ec7c89d89eccc51d56759a1e506b05ed9823db1d84ef1",
+      "local_mtime_utc": "2026-09-23T20:09:09.935058+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/lib/curves.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/lib/curves.py",
+      "bytes": 10099,
+      "sha256": "d3ccc74a2cd471702a50ecc3b7bee8e8e25d172c3805289d5518e3a74186c3fe",
+      "local_mtime_utc": "2026-09-23T20:44:04.903353+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/lib/ffjob.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/lib/ffjob.py",
+      "bytes": 5950,
+      "sha256": "9e6651a9a34f6133a957f981df5892759ebcc716fc40e10e63553f425b6cb7fa",
+      "local_mtime_utc": "2026-09-23T20:50:04.917073+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/lib/gapx.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/lib/gapx.py",
+      "bytes": 2805,
+      "sha256": "148c7578c9d8d798e0cc4bb486bccea772e692284f8c2398e4c2bd9835e84c4b",
+      "local_mtime_utc": "2026-09-23T20:40:55.400684+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/lib/job.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/lib/job.py",
+      "bytes": 5093,
+      "sha256": "ff8ca860fe2dd0f04dda3e1587d1ec5def3061222729c88e3ce3a029fec8191f",
+      "local_mtime_utc": "2026-09-23T20:27:31.192889+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/lib/mono.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/lib/mono.py",
+      "bytes": 12828,
+      "sha256": "d1b79d180b95abfb21e3096fb4b425bbe7e43fa575213e3f23283647e6d12f47",
+      "local_mtime_utc": "2026-09-23T20:50:04.916637+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/lib/paths.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/lib/paths.py",
+      "bytes": 817,
+      "sha256": "7c1f605e0bf57c68fae3cc0f6860ed4013a96d0b5602a7524d1519c14ff93c78",
+      "local_mtime_utc": "2026-09-23T20:07:50.700659+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/run_ff.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/run_ff.py",
+      "bytes": 2980,
+      "sha256": "fe62ea3eac2df5478627a973245c3edb3fe36795b63473fc80470a7a6798bf76",
+      "local_mtime_utc": "2026-09-23T20:44:04.905586+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/run_task.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/run_task.py",
+      "bytes": 3056,
+      "sha256": "146835901f1cda092ef172df3542e1baa8b62a0beb156de725f899f008d985e1",
+      "local_mtime_utc": "2026-09-23T20:25:34.490238+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/slurm/campaign.sbatch",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/slurm/campaign.sbatch",
+      "bytes": 335,
+      "sha256": "3302c57587b8a126c5314ed316992af1558714c4e229d7f8353248d8463a24b1",
+      "local_mtime_utc": "2026-09-23T20:26:02.296305+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/slurm/ff.sbatch",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/slurm/ff.sbatch",
+      "bytes": 402,
+      "sha256": "15a13dd1cb32efcb0d6fdaa075c99a651fef6ce9baae804cfa919bb466287d29",
+      "local_mtime_utc": "2026-09-23T20:44:25.156426+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/slurm/smoke.sbatch",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/slurm/smoke.sbatch",
+      "bytes": 661,
+      "sha256": "284fc62d8d80073392595b55e34a6f51bfc63a65c41aa4f2f4f9031c8208a136",
+      "local_mtime_utc": "2026-09-23T20:26:02.294516+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/slurm/smoke_ff.sbatch",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/slurm/smoke_ff.sbatch",
+      "bytes": 291,
+      "sha256": "7119932ad2559e8b3639e731516c700fd9a65221d3a1530eb1e27e84227f5c9b",
+      "local_mtime_utc": "2026-09-23T20:44:25.157346+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/smoke/smoke.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/smoke/smoke.py",
+      "bytes": 7789,
+      "sha256": "1ce5c6c58f7014dd0cc0346103594c8c44352d1d044c8161e24f96e0b98eaf3a",
+      "local_mtime_utc": "2026-09-23T20:25:17.209467+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/smoke/smoke_ff.py",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/smoke/smoke_ff.py",
+      "bytes": 1432,
+      "sha256": "b2f53ef3c84fa12bbce5d55f2376272517bd5b2728d18ba360c9f6292e19f11b",
+      "local_mtime_utc": "2026-09-23T20:41:06.662607+00:00"
+    },
+    {
+      "kind": "worktree",
+      "path": "research/coord-20260922/hpc-generation/sync.sh",
+      "commit": null,
+      "raw": "raw/worktree/research/coord-20260922/hpc-generation/sync.sh",
+      "bytes": 644,
+      "sha256": "5cbacba16a2c26fcce4ce8f056db638da16138f114c6e03617e23abf2303686e",
+      "local_mtime_utc": "2026-09-23T20:25:34.475238+00:00"
+    },
+    {
+      "kind": "worktree-followup",
+      "path": "research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/review-independent-luna-low-20260925/provenance.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/review-independent-luna-low-20260925/provenance.json",
+      "bytes": 683,
+      "sha256": "23019c2f8b2d8b1188df10bd862770c7da530bfefb10b8db469ba67d50285cab",
+      "local_mtime_utc": "2026-09-25T11:30:27.588927+00:00"
+    },
+    {
+      "kind": "worktree-followup",
+      "path": "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/result.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/result.md",
+      "bytes": 9699,
+      "sha256": "28cc4a72e61e31ed9b906e4006f3420497f9773d9f3e2015db88239d19fb9913",
+      "local_mtime_utc": "2026-09-25T11:34:56.477296+00:00"
+    },
+    {
+      "kind": "worktree-followup",
+      "path": "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/freeze.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/freeze.json",
+      "bytes": 5905,
+      "sha256": "1a646eb6490dea37bcf981a0f756a208703201a72652aee374c31e89b771a3b4",
+      "local_mtime_utc": "2026-09-25T11:35:11.877432+00:00"
+    },
+    {
+      "kind": "worktree-followup",
+      "path": "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/review-independent-luna-low-20260925/provenance.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/review-independent-luna-low-20260925/provenance.md",
+      "bytes": 841,
+      "sha256": "6824003a13f33c89a11eaf57a34d0f0be674250ec9b199b5d2d91e05f88ac267",
+      "local_mtime_utc": "2026-09-25T11:38:35.210230+00:00"
+    },
+    {
+      "kind": "worktree-followup",
+      "path": "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/review-independent-luna-low-20260925/review.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/review-independent-luna-low-20260925/review.md",
+      "bytes": 5737,
+      "sha256": "1ab32ac4b1e6f34a9ae2447afe12514f4963dae8847c4e7bb58b321867e38192",
+      "local_mtime_utc": "2026-09-25T11:38:35.209229+00:00"
+    },
+    {
+      "kind": "worktree-followup",
+      "path": "research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/result.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/result.md",
+      "bytes": 4883,
+      "sha256": "63c5797317d6b07311f5a197f6a8e4b7703305ce8b72bdaf5eefa17d43738b96",
+      "local_mtime_utc": "2026-09-25T11:37:33.585685+00:00"
+    },
+    {
+      "kind": "worktree-followup",
+      "path": "research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/freeze.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/freeze.json",
+      "bytes": 3271,
+      "sha256": "2706d84649d896d707a205e3c49a6584dd0639e89963dcf6980b363164366755",
+      "local_mtime_utc": "2026-09-25T11:37:46.539799+00:00"
+    },
+    {
+      "kind": "worktree-followup",
+      "path": "research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/review-independent-luna-low-20260925/review.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/review-independent-luna-low-20260925/review.md",
+      "bytes": 4241,
+      "sha256": "55eb14e9e6a8ed69812824dc22a76bdce72932d704d629c68a26f0f6edc79c19",
+      "local_mtime_utc": "2026-09-25T11:39:37.849784+00:00"
+    },
+    {
+      "kind": "worktree-followup",
+      "path": "research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/review-independent-luna-low-20260925/provenance.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/review-independent-luna-low-20260925/provenance.json",
+      "bytes": 1701,
+      "sha256": "52761cf8afd89310827952a25aa9f8f86883db1f58df4f0cd7bcc78375d80361",
+      "local_mtime_utc": "2026-09-25T11:39:37.850784+00:00"
+    },
+    {
+      "kind": "worktree-followup",
+      "path": "research/jobs/W16/strict-source-obstructions/continuation-20260925/primitive-xi-cofactors/result.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/primitive-xi-cofactors/result.md",
+      "bytes": 5999,
+      "sha256": "4a5c1a56ca69475d0c4a3c26a2a0a1de4192d3e5659abad16c497662a62a020c",
+      "local_mtime_utc": "2026-09-25T11:36:38.140194+00:00"
+    },
+    {
+      "kind": "worktree-followup",
+      "path": "research/jobs/W16/strict-source-obstructions/continuation-20260925/primitive-xi-cofactors/freeze.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/primitive-xi-cofactors/freeze.json",
+      "bytes": 2057,
+      "sha256": "f144ef63e43103eccdaa0863074d1bb2f3edb217c7ed38e9ae8e1b9384eb74ff",
+      "local_mtime_utc": "2026-09-25T11:36:49.177292+00:00"
+    },
+    {
+      "kind": "worktree-followup",
+      "path": "research/jobs/W16/strict-source-obstructions/continuation-20260925/primitive-xi-cofactors/review-independent-luna-low-20260925/review.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/primitive-xi-cofactors/review-independent-luna-low-20260925/review.md",
+      "bytes": 4844,
+      "sha256": "8392473465f852899e43ee9c2050d449d0ac43c80252f52cde00be4c9fa47a67",
+      "local_mtime_utc": "2026-09-25T11:39:11.995555+00:00"
+    },
+    {
+      "kind": "worktree-followup",
+      "path": "research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/result.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/result.md",
+      "bytes": 3905,
+      "sha256": "00a5fe4cd8bdfa3f588074bff4cd7cd549bd121aec70596ed3cb3c816f2077d2",
+      "local_mtime_utc": "2026-09-25T11:28:54.542111+00:00"
+    },
+    {
+      "kind": "worktree-followup",
+      "path": "research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/freeze.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/freeze.json",
+      "bytes": 3384,
+      "sha256": "6a4ef8560658baaed798fccd6e82bcc4aca269f19ebd8a42cf95843c61630532",
+      "local_mtime_utc": "2026-09-25T11:29:03.831192+00:00"
+    },
+    {
+      "kind": "worktree-followup",
+      "path": "research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/review-independent-luna-low-20260925/review.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/review-independent-luna-low-20260925/review.md",
+      "bytes": 4010,
+      "sha256": "9d82eea4d3e83817c1eba5f3b7191962cab61876c5e428e0521635c933d8ab17",
+      "local_mtime_utc": "2026-09-25T11:39:54.124928+00:00"
+    },
+    {
+      "kind": "worktree-followup",
+      "path": "research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/review-independent-luna-low-20260925/freeze-provenance.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/review-independent-luna-low-20260925/freeze-provenance.json",
+      "bytes": 1278,
+      "sha256": "547a4ca46ba11e45fcbfeda8da67d6116ae754ca3659b972d1db2deb1062593b",
+      "local_mtime_utc": "2026-09-25T11:39:54.125928+00:00"
+    },
+    {
+      "kind": "worktree-followup",
+      "path": "research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/result.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/result.md",
+      "bytes": 2733,
+      "sha256": "2540fbe58d75b78d3b453a5d62ac554e8283c9e9ca63b6064bca684d7bf45d02",
+      "local_mtime_utc": "2026-09-25T11:34:10.593557+00:00"
+    },
+    {
+      "kind": "worktree-followup",
+      "path": "research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/freeze.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/freeze.json",
+      "bytes": 2702,
+      "sha256": "a68d01c26404ea63c4c05cf08050925dbdb9cac5e674ed1c095cd917c60ae822",
+      "local_mtime_utc": "2026-09-25T11:34:10.621488+00:00"
+    },
+    {
+      "kind": "worktree-followup",
+      "path": "research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/review-independent-luna-low-20260925/review.md",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/review-independent-luna-low-20260925/review.md",
+      "bytes": 3760,
+      "sha256": "2b5107f1995c174e73e025e9016d4d663d1e5dcbedeeca55160d5ca88c9394c0",
+      "local_mtime_utc": "2026-09-25T11:42:54.197524+00:00"
+    },
+    {
+      "kind": "worktree-followup",
+      "path": "research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/review-independent-luna-low-20260925/review-freeze.json",
+      "commit": null,
+      "raw": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/review-independent-luna-low-20260925/review-freeze.json",
+      "bytes": 1510,
+      "sha256": "6c69c764da480e42474c4eca211ca48973b2745b9f883b978d7448d4562ac8ba",
+      "local_mtime_utc": "2026-09-25T11:43:03.155047+00:00"
+    }
+  ]
+}

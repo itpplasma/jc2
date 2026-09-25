@@ -1,0 +1,147 @@
+id: G14
+parents:
+- G14_GLOBAL_INPUT
+- G14_ADMISSION
+- G14_SCOPE_ASSEMBLY
+goal: G14_SECTOR
+scope: Singleton (4,5) source sector; first produce a genuinely new global critical-value relation.
+baseline: Complete slice and trace-discriminant identities are known and allow distinct marked fold values as formal
+  ledger data. Isolated-A4 and full based-profile admission are additional obligations.
+boundary: Do not repeat degree/order/first-jet or identity-only fold forcing. New-input probes are permitted; consumer
+  applications retain G14_GLOBAL_INPUT as a start gate.
+packages:
+- id: relative-different
+  target: Seek a marked different relation not contained in the reviewed trace ledger.
+  consumer: G14_GLOBAL_INPUT
+  falsifier: The proposed relation survives the exact distinct-fold identity-system control.
+  jobs:
+    basechange-different: Compare relative differents before and after the marked P slice on the actual finite normalizer,
+      retaining all failure-of-flatness corrections.
+    marked-branch: Identify the full different contribution of each marked smooth fold and compare it with unmarked
+      branch contributions.
+    conductor-cross: Derive a cross-fold conductor constraint from one global normalization rather than assigning
+      conductor lengths independently.
+    trace-lattice: Test whether the integral trace pairing lattice carries marked-value information lost by its
+      discriminant divisor.
+    fitting-comparison: Compare the actual Fitting ideals of differentials at both folds with the complete discriminant
+      pullback ideal.
+    polar-correction: Bound or relate every signed polar correction in the discriminant identity using the original
+      source polynomial extension.
+    different-control: Construct a same-normalizer algebra control separating the proposed marked different relation
+      from the already reviewed finite ledger identities.
+- id: critical-value-global
+  target: Produce an actual-source relation between the two marked critical values.
+  consumer: G14_GLOBAL_INPUT
+  falsifier: The argument only constrains each fold locally or assumes the desired equality of values.
+  jobs:
+    value-eliminant: Derive a source-defined eliminant involving both marked critical values and identify a coefficient
+      restriction not determined by first jets.
+    relative-section: Test a global normal-section relation coupling the two fold points in the actual source compactification.
+    source-period: Determine whether a source-selected period or residue couples the marked values while surviving
+      legal output changes.
+    critical-ideal: Compute the global critical-value ideal with all marked and unmarked components and test whether
+      source polynomiality forces its marked factor to repeat.
+    fold-transport: Compare the two fold germs by an actual source correspondence and prove the transport rather
+      than matching local normal forms.
+    whole-pair-constraint: Use both P and Q polynomial extension to derive a relation between fold-value parameters
+      absent from a P-only profile.
+    value-countercontrol: Seek an exact common-source algebraic model with distinct folds satisfying the proposed
+      new relation and isolate the remaining Keller-specific restriction.
+- id: profile-entrance
+  target: Derive the isolated-A4 and complete profile predicates from source geometry.
+  consumer: G14_GLOBAL_INPUT
+  falsifier: One required isolated singularity or full-meridian profile is assumed rather than produced.
+  jobs:
+    isolated-a4: Determine the precise source condition forcing an isolated A4 profile rather than a different local
+      singularity or a nonisolated locus.
+    critical-support: Classify all critical points on the actual marked quartic component while retaining possible
+      unmarked roots.
+    profile-degenerations: Analyze coefficient degenerations of the quartic profile and identify which preserve
+      the full source carrier.
+    residue-profile: Couple the quartic critical profile to the residue degrees of every normalizer prime above
+      the missing component.
+    based-meridians: Construct the complete based-meridian profile from the actual source action, preserving transport
+      between the fold neighbourhoods.
+    infinity-profile: Account for the infinity branch in the profile and determine whether it forces additional
+      finite critical-value information.
+    profile-obstruction: Seek a source-valid exclusion of profiles outside the desired G14 entrance instead of imposing
+      that entrance universally.
+- id: unequal-fold-consumer
+  target: Explore extending the consumer beyond equal-fold profiles.
+  consumer: G14_GLOBAL_INPUT
+  falsifier: The extension discards the extra critical value or changes the full based action.
+  jobs:
+    two-value-action: Compute the complete source action for two distinct marked fold values and identify the exact
+      failure of the equal-fold consumer.
+    separate-lassos: Retain separate fold lassos and test whether a combined charged relation can replace their
+      coalescence.
+    unequal-budget: Derive the correct support and index budget with two critical values and all inactive punctures
+      included.
+    unequal-degeneration: Test a deformation of distinct folds that preserves every required atypical-value and
+      based-action hypothesis, or exhibit its precise failure.
+    unequal-quotient: Seek a source-faithful quotient supporting an obstruction for unequal folds, with an explicit
+      action-factorization proof.
+    unequal-global: Use the complete normalizer geometry to rule out the unequal-fold action without invoking value
+      coincidence.
+    extended-consumer: State and test a full unequal-fold consumer at a precise source scope, exposing any new assumption
+      rather than hiding it in notation.
+- id: global-extension-probes
+  target: Use whole-A2 extension to distinguish actual sources from trace assignments.
+  consumer: G14_GLOBAL_INPUT
+  falsifier: A formal ledger assignment is treated as a polynomial source or a local full-J condition as global
+    extension.
+  jobs:
+    normalization-glue: Determine which distinct-fold trace assignments glue into one finite normalizer with the
+      required open A2 source.
+    coefficient-descent: Test whether trace coefficients simultaneously regular on all source charts descend to
+      the literal target ring.
+    source-units: Compare units and principal divisors on original A2 with those required by a distinct-fold assignment.
+    module-extension: Construct an extension module sensitive to both fold values and test whether its obstruction
+      survives the reviewed ledger equalities.
+    affine-pole: Identify an unavoidable affine pole in any proposed realization of the distinct-fold formal control,
+      or produce a realization at its honest scope.
+    completion-data: Track the full completion data of a candidate source rather than freely choosing signed polar
+      terms.
+    extension-certificate: Formulate a precise polynomial-extension certificate whose failure would exclude a whole
+      admitted profile family.
+- id: g14-independent-tests
+  target: Stress-test new global candidates before reopening G14 admission.
+  consumer: G14_GLOBAL_INPUT
+  falsifier: The claimed source-specific condition is already implied by the failed scalar identities or pointwise
+    jets.
+  jobs:
+    identity-independence: Algebraically test whether a proposed global equation lies in the ideal generated by
+      the reviewed finite trace-ledger identities.
+    jet-independence: Check the proposed relation against arbitrary-order local fold controls to identify whether
+      it genuinely couples distinct marked points.
+    normalizer-independence: Compare the candidate with controls having the same slice length and discriminant degrees
+      but different conductor geometry.
+    coordinate-covariance: Verify the new relation under all legal output changes and reject coordinate-dependent
+      equalities presented as invariant conclusions.
+    source-assumption: Identify the exact whole-source hypothesis used in each candidate proof and test whether
+      it was inadvertently assumed equivalent to the desired admission.
+    minimal-new-input: Reduce a surviving global candidate to the weakest statement needed by G14_ADMISSION and
+      define its independent review scope.
+    g14-gate-review: Independently audit a completed new-input proof against the full distinct-fold controls before
+      requesting acceptance of G14_GLOBAL_INPUT.
+- id: g14-application
+  target: Apply a reviewed global input to the complete G14 consumer.
+  consumer: G14_SCOPE_ASSEMBLY
+  falsifier: A passed new-input gate still fails an isolated-A4 or full-action hypothesis.
+  role: application
+  requires:
+  - G14_GLOBAL_INPUT
+  jobs:
+    admission-apply: Apply the reviewed G14 global relation to the actual marked critical-value profile, recording
+      every surviving alternative.
+    a4-apply: Verify the isolated-A4 entrance on the admitted source without importing an unrelated local singularity
+      criterion.
+    action-apply: Transport the complete based action into the consumer with all component and prime labels fixed.
+    polar-apply: Retain the full polar and conductor corrections when translating the new relation into the profile
+      exclusion.
+    singular-apply: Check that singular-normalizer source cases satisfy the same reviewed application hypotheses
+      or require a separate branch.
+    g14-sector: Assemble the complete singleton (4,5) exclusion from the admitted input and every additional profile
+      hypothesis.
+    g14-transfer: Determine the exact contribution of the proved singleton sector to COVERING_CASE_ASSEMBLY without
+      claiming all R4 or JC2 closure.

@@ -1,0 +1,47 @@
+version: consumer-bundles-v1
+output_prefix: research/jobs
+
+# Only manual scheduling input. Reassess at strategy review / replenishment.
+# 0 = park unless capacity would otherwise go unused; 5 = highest current JC2 leverage.
+leverage_prior:
+  W16_INTEGRALITY: 5
+  W16_SCOPE_ASSEMBLY: 4
+  UFC_SIGN: 3
+  UFC_CONSUMPTION: 3
+  SOURCE_AUTOMORPHISM: 1
+  COVERING_SOURCE_COVERAGE: 2
+  COVERING_R4_RESIDUAL: 2
+  COVERING_R6_RESIDUAL: 2
+  COVERING_R7_RESIDUAL: 2
+  COVERING_CASE_ASSEMBLY: 2
+  COVERING_ROW8C_GATE: 1
+  ROW8C_GEOM_CONSUMPTION: 2
+  NORMALIZER_DIVISOR_BRIDGE: 2
+  ROW8C_CONNECTOR: 1
+  ROW8C_TOPO_SCOPE: 1
+  B0_NEW_GLOBAL_INPUT: 1
+  RNS_SCOPE_ASSEMBLY: 1
+  G14_GLOBAL_INPUT: 1
+  G14_SCOPE_ASSEMBLY: 1
+  NEWTON_SOURCE_MARKS: 1
+  NEWTON_LINK: 1
+  OPEN_SURFACE: 1
+  VALUATIVE_DYNAMICS: 1
+  POISSON_CANDIDATE_ADMISSION: 0
+  POISSON_DECODE_VERIFY: 0
+  KALIMAN_NODROP: 0
+
+lanes:
+  ROW8C_GEOMETRY: docs/queue/row8c-geometry.yaml
+  W16: docs/queue/w16.yaml
+  SOURCE_AUTOMORPHISM: docs/queue/source-automorphism.yaml
+  UFC: docs/queue/ufc.yaml
+  ROW8C_TOPOLOGY: docs/queue/row8c-topology.yaml
+  COVERING_GLOBAL: docs/queue/covering-global.yaml
+  G14: docs/queue/g14.yaml
+  B0: docs/queue/b0.yaml
+  VALUATIVE_DYNAMICS: docs/queue/valuative-dynamics.yaml
+  NEWTON_LINK: docs/queue/newton-link.yaml
+  OPEN_SURFACE: docs/queue/open-surface.yaml
+  POISSON: docs/queue/poisson.yaml
+  KALIMAN: docs/queue/kaliman.yaml

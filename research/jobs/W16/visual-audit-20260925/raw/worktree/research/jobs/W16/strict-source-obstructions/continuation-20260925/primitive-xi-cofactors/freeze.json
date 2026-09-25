@@ -1,0 +1,24 @@
+{
+  "task": "primitive-xi-bezout-cofactors",
+  "scope": "Selected q_chart=1, n=3, beta(s)=s strict W16 coefficient carrier; compute the reduced Bezout pair for P_t,Q_t and test denominator clearing at roots of r when Xi has unit C[s]-content.",
+  "assignment_base_commit": "c28e70631f0bd829a25459084fdcfc0bed6885ff",
+  "full_head": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "frozen_at_head": true,
+  "result": "result.md",
+  "result_sha256": "4a5c1a56ca69475d0c4a3c26a2a0a1de4192d3e5659abad16c497662a62a020c",
+  "candidate_patch": "candidate.patch",
+  "worktree_patch_sha256": "64560d7fcd36d947bd0370eb4e60a58237c2597acc8e7dcdbdeb6192eaa91cf6",
+  "inputs": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/queue/w16.yaml": "ea1a9eac8b043f879bbb327b35d7e73645e372d9ea47ddf0be552758845cc250",
+    "docs/proof-graph.yaml": "91cd78f91ff8e427792de95fa598dcfb694d570c21d6e497188b27ec6f174ee7",
+    "research/jobs/W16/equality-strictness/strict-wronskian-divisor/result.md": "2caf6abb2c80c10d03f3036569c69c250dd722bf327afd3ec80fdee4a7029be2",
+    "research/jobs/W16/equality-strictness/strict-wronskian-divisor/review-independent-luna/review.md": "7243d2dbcaee0d543bb568a702ad844f1502ec6ddbdc56a1d2b73b12cf10c23d",
+    "research/jobs/W16/equality-strictness/vertical-content/result.md": "afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47",
+    "research/jobs/W16/strict-delta-one/loss-comparison/result.md": "d9620739953bbc7a74fd9f60ce1defce915c4c7a800e9ce723e6fd585f95472a"
+  },
+  "method": "Exact symbolic long division and degree comparison over C(s)[t]. No bounded computation or finite-prefix assumption used.",
+  "disposition": "Reduced cofactor identity is exact, but denominator clearing gives no impossible vertical pole: possible denominator zeros are at roots of r where both t-degrees drop, and specialization of the cleared identity is 0=0.",
+  "review": "No fresh independent review claimed.",
+  "promotion": "Evidence only; no authoritative state edited, no commit or push."
+}

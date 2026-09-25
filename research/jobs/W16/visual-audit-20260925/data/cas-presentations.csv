@@ -1,0 +1,9 @@
+system,step,variables,generators,label,source
+saturated,0,76,297,original + Rabinowitsch,research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/result.md
+saturated,1,60,240,linear quotient,research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/result.md
+saturated,2,56,210,nilpotent coordinates set to zero,research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/result.md
+saturated,3,53,180,further linear quotient,research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/result.md
+saturated,4,51,178,unit coefficients eliminated,research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/result.md
+unsaturated,0,75,296,original source ideal,research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/result.md
+unsaturated,1,59,239,linear quotient,research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/result.md
+unsaturated,2,50,177,same nilpotent quotient; unit coefficients eliminated,research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/result.md

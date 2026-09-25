@@ -1,0 +1,1864 @@
+[
+  {
+    "boundary": "",
+    "id": "JC2_RESOLUTION",
+    "kind": "claim",
+    "label": "JC2_RESOLUTION",
+    "statement": "Resolve docs/target.md by the unrestricted polynomial inverse theorem or an exact verified counterexample.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "This is the goal of ROW8C_GEOMETRY, not the full literal Row8c sector or the historical central-fibre gate. Rejecting the exhibited two-degree-three-prime ledger alone does not exclude every m=9 source.",
+    "id": "ROW8C_DISTINCT_IMAGE_SECTOR",
+    "kind": "claim",
+    "label": "ROW8C_DISTINCT_IMAGE_SECTOR",
+    "statement": "Exclude the distinct-image literal split-chart sector, covering both m=7 and m=9 at the declared source hypotheses.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "This is not a claim that no classification exists. The historical cover and each transfer need current applicability checks; overlaps such as R4 inside R6/R7 must be identified, not counted as independent classes. A fresh reviewed audit of FA/12 confirms its named residual labels do not define a finite disjoint predicate partition or actual Keller-source witnesses; its contract assignments are not source realizations. No separate R8 class is asserted from the R1-R7 labels.",
+    "id": "COVERING_SOURCE_COVERAGE",
+    "kind": "claim",
+    "label": "COVERING_SOURCE_COVERAGE",
+    "statement": "Reconcile an exhaustive cover of hypothetical Keller counterexamples with the current scoped exclusions and the historical G0/R1-R7 classification.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "Scope is limited to the frozen FA/12 record and named R6(a') review at the stated archive revision. It is not a complete current-source crosswalk, does not establish realization of any open row, does not close R4/R6/R7 or the Row8c transfer, and proves no JC2 conclusion.",
+    "id": "COVERING_ARCHIVE_LABELS_UNDERDETERMINE_SOURCE_COVERAGE",
+    "kind": "claim",
+    "label": "COVERING_ARCHIVE_LABELS_UNDERDETERMINE_SOURCE_COVERAGE",
+    "statement": "Audit whether the pinned FA/12 residual labels and R6(a') review provide a finite disjoint partition or witnesses on actual Keller sources.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Historical scoped closures stay available; the unknown prefix is an applicability/composition audit, not a demand to reprove those theorems. COVERING_SOURCE_COVERAGE guards completeness of this provisional crosswalk.",
+    "id": "COVERING_CASE_ASSEMBLY",
+    "kind": "claim",
+    "label": "COVERING_CASE_ASSEMBLY",
+    "statement": "Assemble exclusions for every class in the reconciled cover; listed residual families may overlap and are not independent success events.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "The historical coprime irreducible closure is not a universal residue-degree-one theorem. C3's deductions now have an independent pass with scope, conditional on its named QS/QSE/ZC, boundary-budget, PF/IB, and plane-source inputs; those imported inputs are not certified by that review. Conditional on them, the e=3,f=2 component map is fixed as psi=t^2 with its finite marks and same-image aggregates. Complete same-source carrier data and R6/R7 transfer remain open. No implication from narrow Row8c geometry to all R4 is established.",
+    "id": "COVERING_R4_RESIDUAL",
+    "kind": "claim",
+    "label": "COVERING_R4_RESIDUAL",
+    "statement": "Discharge the residual higher-residue source contracts, including the recorded e=3, f=2 sector, or match them to already proved R6/R7 exclusions.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "Row8c is a recorded gate for the depth route, not a theorem closing every R6 case. The reviewed SP1/SP3 producer admits a depth-g>=2 source only when that same source has complete irreducible A1-normalized support and intrinsic I=1; the finite-normalizer projection does not establish smoothness, a sole A1 omitted prime, or target residue/ramification data. I>=2 and reducible support remain uncovered, and the depth consumer itself still has its g=2 subtree inequality and B_g!=0 branch open. A reviewed direct bypass excludes the exact subfamily with two active irreducible support components whose closures are disjoint at infinity; no source theorem places every remaining deep carrier in that subfamily.",
+    "id": "COVERING_R6_RESIDUAL",
+    "kind": "claim",
+    "label": "COVERING_R6_RESIDUAL",
+    "statement": "Discharge the remaining special-infinity/deeper and protected-rigid source contracts after subtracting all reviewed R6 coverage.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "This is a source-admission audit and does not establish or refute an actual source in any residual class. The abstract I=2 ledger is a control against a scalar forcing step, not a realized cover or Keller source. No R6 or JC2 conclusion follows.",
+    "id": "R6_DEPTH_SP1SP3_ADMISSION_SCOPE",
+    "kind": "claim",
+    "label": "R6_DEPTH_SP1SP3_ADMISSION_SCOPE",
+    "statement": "Audit whether the reviewed SP1/SP3 source producer covers the R6 deep source class and whether its admission closes the depth consumer.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The archive calls Row8c necessary but not sufficient for its sole-active route. A reviewed same-source marking audit shows that one generic nontrivial inertia cycle gives one ramified missing prime (e,f)=(e,1), while all index-one omissions, fixed sheets, and inactive support components remain in the complete record. The root-capacity bound leaves a one-nonzero-root equality slice; the extra GI-visible original-D0 face or a full based-complement relation is not supplied. A reviewed CAP test shows its positive-xy sum has no supplied upper bound, omits primes with v_Z(xy)<=0, and gives no based-complement generation; CAP alone does not close that slice. Row8c is not necessary for every conceivable proof; independent full-support exclusions can bypass it.",
+    "id": "COVERING_R7_RESIDUAL",
+    "kind": "claim",
+    "label": "COVERING_R7_RESIDUAL",
+    "statement": "Discharge all remaining sole-active and multiple-active complete source supports after subtracting reviewed R7 coverage.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "This is a source-derived marking and narrowing under the stated sole-active, one-cycle predicate, not an actual source witness or a complete R7 cover. No GI-face admission, based generation, Row8c transfer, R7 exclusion, or JC2 conclusion follows.",
+    "id": "R7_SOLE_ACTIVE_SINGLE_CYCLE_MARKING_SCOPE",
+    "kind": "claim",
+    "label": "R7_SOLE_ACTIVE_SINGLE_CYCLE_MARKING_SCOPE",
+    "statement": "Reconstruct the complete prime and sheet marking for a sole-active R7 support with one nontrivial generic meridian cycle, retaining every inactive support component.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The archived o=1 / e_j-divides-k_j obligation is not identified with the current distinct-image m=7/m=9 chart. This candidate crosswalk records the missing transfer instead of claiming automatic R4-R7 closure.",
+    "id": "COVERING_ROW8C_GATE",
+    "kind": "claim",
+    "label": "COVERING_ROW8C_GATE",
+    "statement": "Discharge the historical central-fibre obligation at the precise source and marking scopes consumed by R6 depth and sole-active R7.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "",
+    "id": "INVERSE_THEOREM",
+    "kind": "claim",
+    "label": "INVERSE_THEOREM",
+    "statement": "The immutable unrestricted target in docs/target.md; all four polynomial inverse identities.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "",
+    "id": "EXACT_COUNTEREXAMPLE",
+    "kind": "claim",
+    "label": "EXACT_COUNTEREXAMPLE",
+    "statement": "An exact characteristic-zero polynomial constant-Jacobian pair with a rigorous noninvertibility certificate.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "",
+    "id": "ROW8C_SECTOR",
+    "kind": "claim",
+    "label": "ROW8C_SECTOR",
+    "statement": "Exclude the full literal row-8c source sector; not an exhaustive reduction of unrestricted JC2 by itself.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "",
+    "id": "G14_SECTOR",
+    "kind": "claim",
+    "label": "G14_SECTOR",
+    "statement": "Exclude the complete actual singleton (4,5) source sector, not arbitrary nonproper support.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "The seven-sheet (3)(3)(1) one-cusp family is excluded at scope; arbitrary degrees, types and multiple-cusp fibres remain. Projection-base lassos act trivially in the literal split first-free carrier under its complete active-projection gate. A reviewed conditional source construction supplies an endpoint-matched class tau_j and singleton-fixed disk factors, but an independent interface audit confirms that current G18 does not specify the intended tube's relative class sigma_j or its complete marked-divisor P-braid. Thus tau_j is not identified with an actual source-selected tube; it cannot join orbits or charge movement on all of A_*.",
+    "id": "ROW8C_CONNECTOR",
+    "kind": "claim",
+    "label": "ROW8C_CONNECTOR",
+    "statement": "Construct an actual source-marked full-complement connector action with a valid consumer, or replace that consumer.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "This retires only projection-base-lasso connectors in the stated carrier and frame. Words containing active generic-fibre meridians remain open; there is no row-8c or JC2 exclusion.",
+    "id": "ROW8C_PROJECTION_LASSO_NO_GO",
+    "kind": "claim",
+    "label": "ROW8C_PROJECTION_LASSO_NO_GO",
+    "statement": "Determine whether projection-base lasso connectors can change the source action or transported labels in the literal split first-free row-8c carrier.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This retires only the claim that the current G18 frame or a generic module/path-groupoid consumer supplies the active connector relation. It does not trivialize active meridians or exclude row 8c, Q54, or JC2.",
+    "id": "ROW8C_FULL_J_WORD_NO_GO",
+    "kind": "claim",
+    "label": "ROW8C_FULL_J_WORD_NO_GO",
+    "statement": "Determine whether the frozen G18 frame or a generic relative module/path-groupoid supplies the missing source-marked active connector word.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The theorem is conditional on an actual Keller source satisfying the frozen carrier and affordability hypotheses. It does not identify tau_j with the independently prescribed component-tube class or its source lift, supply a complete marked P-braid word, show fixedness of all A_*, or charge orbit-joining support/index; this path construction alone cannot make the action transitive.",
+    "id": "ROW8C_SOURCE_LIFTED_PATH_CLASS",
+    "kind": "claim",
+    "label": "ROW8C_SOURCE_LIFTED_PATH_CLASS",
+    "statement": "From one retained sheet in an affordable fixed core, construct a same-endpoint source-lifted connector path class and a full-complement disk factorization under the literal split first-free G18 hypotheses.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The actual multichart source has m=7 or m=9. For m=9 the pencil, named-prime order-three calculation, pointwise full-J residue identity, and equation-level split ledger are reviewed. The tree no-go applies only to one missing/boundary B contained in Y minus X; the retained-root adapter places each marked simple-root point on a retained B_i, and B_0,B_1 may coincide or differ. The conditional mu>=24 cost requires two distinct missing primes with the marked finite crossings, which the reviewed separation result excludes. Retained-prime and other no-crossing profiles remain open. At m=7 the full T_iB residual remains uncontrolled; the reviewed two-output Wronskian adds signed normal-ramification and mu-dependent aggregate identities, but no source-independent residual bound.",
+    "id": "ROW8C_CONTACT",
+    "kind": "claim",
+    "label": "ROW8C_CONTACT",
+    "statement": "Exploit the actual m=7 or m=9 split-cubic restriction, with every active component retained.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "This proof uses B contained in Y minus X to put its strict transform in the source boundary tree; it does not apply to retained primes. It does not determine delta_B, the full ramification profile, or all-root incidence. No m=9 or JC2 exclusion follows.",
+    "id": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+    "kind": "claim",
+    "label": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+    "statement": "Constrain the local terms over roots of H and H+kappa on each actual missing boundary prime B contained in Y minus X and dominating Gamma3 in the reviewed m=9 source.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is an actual-source pointwise restriction under the complete SNC-boundary hypotheses. It does not provide the all-root incidence table or values at unmarked roots. The reviewed all-root ledger has an equation-compatible degree-three profile, but no actual-source realization. No global triplicity, m=9 or JC2 exclusion follows.",
+    "id": "ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE",
+    "kind": "claim",
+    "label": "ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE",
+    "statement": "Derive the pointwise residue-ramification identity from the unchanged full Jacobian at normalized roots of H and H+kappa on an actual finite-normalizer prime over Gamma3.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The calculation is conditional on the stated smooth finite-normalizer chart and transverse target branches. The criterion is necessary, not a realization test; the retained-prime and exceptional controls do not determine the global residue cover, the full finite/infinity incidence table, mu, or any m=9/JC2 exclusion.",
+    "id": "ROW8C_M9_FULL_J_LOCAL_ORDER",
+    "kind": "claim",
+    "label": "ROW8C_M9_FULL_J_LOCAL_ORDER",
+    "statement": "Derive a full-Jacobian necessary order and complete divisor-restriction formulas at finite transverse target-branch points, retaining every source component.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is a curve-level assignment to the equations, not an actual Keller source or finite-normalizer divisor realization. It gives no all-root incidence theorem, m=9 exclusion, or JC2 result.",
+    "id": "ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY",
+    "kind": "claim",
+    "label": "ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY",
+    "statement": "Test whether the combined m=9 pointwise full-J identities, complete divisor-contact sums, and per-prime Riemann-Hurwitz budget force an all-root contradiction.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The exclusion applies only to B contained in Y minus X under the reviewed split-chart and source-boundary correspondence hypotheses. It permits one retained B carrying both incidences, distinct retained B_i, and other complete incidence ledgers; no m=9 or JC2 exclusion follows.",
+    "id": "ROW8C_M9_PAIRED_INCIDENCE_NO_GO",
+    "kind": "claim",
+    "label": "ROW8C_M9_PAIRED_INCIDENCE_NO_GO",
+    "statement": "Exclude the reviewed degree-three m=9 equation profile's two selected simple-root incidences from lying on one actual missing boundary prime B contained in Y minus X over Gamma3.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Applies to distinct actual missing primes under the frozen chart or complete-boundary hypotheses. It does not apply to retained primes or arbitrary exceptional components, and it does not realize or exclude the abstract degree-three curve slots without their marked crossings. No bound for the remaining T_iB terms, signed boundary orders, total mu, all m=9 profiles, or JC2 follows.",
+    "id": "ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION",
+    "kind": "claim",
+    "label": "ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION",
+    "statement": "Determine whether distinct actual missing primes in the reviewed finite-normalizer source can meet over the affine target, including the marked M_i crossings in the split m=9 ledger.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The bound is conditional on existence of the finite smooth transverse crossing. An exact affine-disjoint curve control places all intersection at infinity, so the current coefficient equations do not force that crossing. This proves no unconditional d=0, m=9, row-8c, or JC2 exclusion and supplies no general mu bound.",
+    "id": "ROW8C_M9_COINCIDENT_IMAGE_CROSSING_BOUND",
+    "kind": "claim",
+    "label": "ROW8C_M9_COINCIDENT_IMAGE_CROSSING_BOUND",
+    "statement": "Derive the source-conditional degree cost of a finite smooth transverse crossing between the coincident split-chart image Gamma and another active component Gamma3.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The result is conditional on an actual finite contact. It neither forces one nor bounds mu or the complete prime/norm/infinity/RH residual. The all-at-infinity critical-level profile, the unrestricted d=0 sector, and JC2 remain open; target curve controls are not Keller sources.",
+    "id": "ROW8C_M9_COINCIDENT_IMAGE_FINITE_CONTACT",
+    "kind": "claim",
+    "label": "ROW8C_M9_COINCIDENT_IMAGE_FINITE_CONTACT",
+    "statement": "Classify every finite branch-contact stratum between the two marked coincident-image primes and another active component in the same d=0 source.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This classifies only the no-finite-intersection case. It does not exclude the forced critical-level profile, force a finite crossing, treat finite singular or nontransverse contacts, bound the residual prime or infinity terms, or exclude d=0, m=9, row-8c, or JC2.",
+    "id": "ROW8C_M9_NO_CROSSING_CRITICAL_LEVEL",
+    "kind": "claim",
+    "label": "ROW8C_M9_NO_CROSSING_CRITICAL_LEVEL",
+    "statement": "Classify the complete d=0 profile when an actual active component Gamma3 has no finite intersection with the coincident marked image Gamma.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is exact actual-source bookkeeping, not a capacity bound. Retained and exceptional terms remain unbounded; no \u03bc ceiling, abstract-slot realization, m=9 exclusion, or JC2 conclusion follows.",
+    "id": "ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET",
+    "kind": "claim",
+    "label": "ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET",
+    "statement": "Sum the complete m=9 finite-root divisor contacts over every actual prime above \u03933, keeping transverse multiplicity, residue degree, and residue ramification distinct.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This retires only these proposed controls as stand-alone exclusions. It does not construct a compatible actual source, cover retained-prime contacts, or determine exceptional corrections. No m=9 or JC2 exclusion follows.",
+    "id": "ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO",
+    "kind": "claim",
+    "label": "ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO",
+    "statement": "Test whether source-tree topology, the blowup intersection form, or the same-field DVR degree formula alone excludes remaining m=9 no-crossing profiles after actual missing-prime separation.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is an actual-source classification and conditional ledger reduction, not a source-capacity bound. Abstract residue-map slots do not determine v_B(x),v_B(y); retained and exceptional contacts remain uncontrolled. No m=9, row-8c, or JC2 exclusion follows.",
+    "id": "ROW8C_M9_SOURCE_CENTER_BLOWDOWN_INVARIANCE",
+    "kind": "claim",
+    "label": "ROW8C_M9_SOURCE_CENTER_BLOWDOWN_INVARIANCE",
+    "statement": "Classify actual generic primes over Gamma_3 as retained or missing from the two original source-coordinate valuations, and track their source centers and complete contacts through permitted blowdowns.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is a local actual-source adapter, not a classification of all primes or a global residue-map extension. It does not prove delta_B=3, determine whether B_0=B_1, bound mu, or exclude m=9/row-8c/JC2. The epsilon>=4 boundary-neighbor estimate applies only to missing primes and cannot be transferred to these retained primes.",
+    "id": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+    "kind": "claim",
+    "label": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+    "statement": "Classify the prime over Gamma_3 through each marked simple-root point in the unchanged m=9 finite normalizer, distinguishing retained from missing primes.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is a retained-prime theorem and an exact no-go for the RH-only consumer. It gives no distinction between B_0=B_1 and B_0!=B_1, no global mu bound, and no m=9, row-8c, or JC2 exclusion.",
+    "id": "ROW8C_M9_RETAINED_BRANCH_SUPPORT",
+    "kind": "claim",
+    "label": "ROW8C_M9_RETAINED_BRANCH_SUPPORT",
+    "statement": "Determine the finite-target ramification support of the retained m=9 primes through the marked simple roots and test whether Riemann-Hurwitz separates the same-prime and distinct-prime cases.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is a finite-jet control on model curves with the required coordinate orders, not the actual M_i, retained B_i, complete finite normalizer, other primes, or a Keller source. It refutes only fixed finite-jet/curve-restriction obstructions; no m=9, row-8c, or JC2 exclusion follows.",
+    "id": "ROW8C_M9_FINITE_ORDER_POLYNOMIAL_LIFT_CONTROL",
+    "kind": "claim",
+    "label": "ROW8C_M9_FINITE_ORDER_POLYNOMIAL_LIFT_CONTROL",
+    "statement": "Test whether the two marked retained-root restrictions, shared target-curve equation, and any fixed finite-order transverse Jacobian condition force a polynomial extension obstruction.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This proves compatibility only on the specified chart pair. It does not show that the chart union is affine, that the finite lifts or formal limit lie in the embedded source ring C[x,y], that the equation holds globally away from the boundary, or that any actual Keller pair/normalizer exists. No m=9, row-8c, or JC2 exclusion follows.",
+    "id": "ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL",
+    "kind": "claim",
+    "label": "ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL",
+    "statement": "Determine whether the exact two-chart common ring and the seven m=9 boundary root adapters force a finite-jet or chartwise formal Jacobian obstruction.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Each finite order uses its own pair. The all-layer Laurent convolution is exactly the coefficient form of J=1 for one fixed pair, not an additional source constraint derived from chart geometry. No exact global Jacobian pair is obtained, the two charts are not shown to exhaust the full normalizer, and the formal completion is not shown to lie in C[x,y]. No actual Keller pair, prime grouping, m=9 exclusion, or JC2 conclusion follows.",
+    "id": "ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY",
+    "kind": "claim",
+    "label": "ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY",
+    "statement": "Characterize the embedded source-polynomial intersection A intersect C[x,y] on the specified U0/U1 carrier and test whether source-polynomial membership plus any fixed finite t-jet or finite-order Jacobian congruence obstructs the seven m=9 adapters.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This remains an equation-level curve ledger, not two actual finite-normalizer primes or a Keller source. The conditional mu>=24 source-boundary estimate additionally requires the marked primes to be missing boundary primes with the stated boundary incidences; actual missing-prime separation excludes that paired realization under the reviewed carrier hypotheses. Marked retained primes have generic coefficient epsilon=1, so the mu>=24 estimate does not transfer to them. Other retained-prime and no-crossing profiles remain open.",
+    "id": "ROW8C_M9_SPLIT_PRIME_LEDGER",
+    "kind": "claim",
+    "label": "ROW8C_M9_SPLIT_PRIME_LEDGER",
+    "statement": "Test whether the full m=9 root/contact/Riemann-Hurwitz equations permit the two selected simple-root incidences on separate degree-three curve slots, while keeping the actual-prime and retained/missing distinction explicit.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is a valid conditional estimate only for missing boundary primes. The reviewed actual missing-prime separation theorem excludes their distinct finite marked crossings under the same carrier hypotheses, so this cost has no remaining two-prime source application there. Retained marked primes instead have epsilon=1 and are not covered by the boundary form-order argument. No upper bound for mu or conclusion for retained-prime/no-crossing profiles follows.",
+    "id": "ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST",
+    "kind": "claim",
+    "label": "ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST",
+    "statement": "Bound the generic divisor cost of two distinct missing boundary primes of residue degree three whose strict transforms meet M0 and M1 in the reviewed m=9 source completion.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is conditional on the actual marked-root allocation to retained primes and does not construct that allocation. It does not determine R_B, bound residue degree or mu, or exclude m=9, row-8c, or JC2. The missing-prime boundary-tree argument is not transferred to retained primes.",
+    "id": "ROW8C_M9_RETAINED_PRIME_SOURCE_DEGREE",
+    "kind": "claim",
+    "label": "ROW8C_M9_RETAINED_PRIME_SOURCE_DEGREE",
+    "statement": "Derive an original-source plane-degree constraint for a retained prime over Gamma3 carrying marked roots from the two reviewed charts, retaining every blowup contribution.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is a degree-dependent source bound under the frozen finite-flat and divisor-ledger hypotheses. The pinned inputs give no uniform bound on d_P*d_Q or complete source-infinity profile, so no uniform mu ceiling follows; no unbounded family, m=9 exclusion, or JC2 conclusion is proved.",
+    "id": "ROW8C_M9_BEZOUT_CONTACT_CAPACITY",
+    "kind": "claim",
+    "label": "ROW8C_M9_BEZOUT_CONTACT_CAPACITY",
+    "statement": "Couple the complete all-prime m=9 finite-root contact ledger to generic source-plane Bezout data for the same polynomial Keller pair.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Same hypothetical Keller source and registered distinct-image m=7/m=9 carriers only. All source-infinity, target-infinity, signed valuation, retained, missing, exceptional, and conductor terms remain distinct. No independent \u03bc bound, unbounded source family, carrier exclusion, row-8c closure, or JC2 conclusion follows from the pinned inputs.",
+    "id": "ROW8C_M7_M9_FULL_SOURCE_CANCELLATION",
+    "kind": "claim",
+    "label": "ROW8C_M7_M9_FULL_SOURCE_CANCELLATION",
+    "statement": "Substitute the generic source-plane Bezout identity into the complete same-source m=7 and m=9 normalizer/contact ledgers.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Gated reserve: do not repeat the exhausted degree/order/first-normal-jet attack. The reviewed complete-carrier slice and full-normalizer discriminant identity retain all primes and exact residue/conductor terms, but those terms remain uncontrolled; a reviewed finite identity-system control confirms these displayed identities do not force marked fold coincidence. The isolated-A4 and full based-meridian profile conditions remain additional obligations.",
+    "id": "G14_ADMISSION",
+    "kind": "claim",
+    "label": "G14_ADMISSION",
+    "statement": "Derive an actual-source marked critical-value relation, or extend the full-action consumer beyond equal-fold profiles.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "These are reviewed conditional identities, not an actual-source admission theorem. They do not control the residue-branch, conductor/contact, or signed polar terms well enough to force equal marked fold values.",
+    "id": "G14_FULL_NORMALIZER_DISCRIMINANT",
+    "kind": "claim",
+    "label": "G14_FULL_NORMALIZER_DISCRIMINANT",
+    "statement": "Under the stated singleton (4,5) carrier hypotheses, compute the complete-carrier P-slice length and the trace-discriminant divisor identity on every full-normalizer prime over the missing divisor.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The assignments are formal ledger data, not one common plane model, polynomial mate, actual Keller source, or based action. The source-global G14 admission and scope assembly remain open.",
+    "id": "G14_TRACE_LEDGER_IDENTITY_NO_GO",
+    "kind": "claim",
+    "label": "G14_TRACE_LEDGER_IDENTITY_NO_GO",
+    "statement": "Test whether the complete displayed G14 slice, trace-discriminant, missing-prime Euler, and signed G08 identities force equality of the two marked fold values.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The reviewed relative-canonical identity on the full resolved surface retains every horizontal term and vertical coefficient c_V; its generic-fiber Picard identity refines RH-P but its degrees recover RH-P. The conditional special-fibre accounting packet gives component equations, branchwise contact, and RH-p, but its weighted sum cancels all vertical corrections and recovers RH-P. The reviewed left-kernel calculation shows rational linear elimination of c_V adds no source-uniform bound from (VS), (5), and RH-p alone. The fixed-selector adapter gives the exact branchwise contact-to-ramification identity with every term retained. A new full-normalizer adapter caps k_D0 by mu-1 and gives a signed complete boundary aggregate on every affine component, but no pointwise Gamma_A sign. Its total-contact cap scales with d0, and target-point vertical divisors with exceptional residuals remain open. The new reviewed target-point coefficient theorem gives c_V=m+n-1+epsilon at finite target points and c_V=m-n-1+epsilon over target infinity. The finite formula signs only the complete residual; the infinity formula has no fixed sign. The reviewed polar-gap packet gives the complete same-source RH-P and special-fibre contact identities, but their weighted sum cancels vertical terms. A boundary-only blowup at target infinity raises both the local excess and complete neighbouring residual while preserving the original source and marked G10b data, so those quantities have no source-invariant upper bound across arbitrary allowed resolutions. The rational full-J family has a strong common divisor of degrees (4,3), polar gap one, and unbounded k_D0 while failing polynomial extension across A2. No actual-source sign restriction follows.",
+    "id": "UFC_SIGN",
+    "kind": "claim",
+    "label": "UFC_SIGN",
+    "statement": "Exclude or realize positive gradient-ideal order on a target-polar divisor of an actual Keller source.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "Conditional on the actual-source open immersion into the full finite normalizer and the reviewed LC/BTR/RH-p model. The independent audit checked the coefficient caps and complete aggregates at a snapshot whose final difference is provenance metadata only; it did not re-review upstream inputs. A later coefficient audit corrected an ancillary source statement: for finite nonconstant Q|V, c_V=m_V-1, not 0. The aggregate bound remains valid because this coefficient is retained as uncontrolled data. The node yields no pointwise Gamma_A sign, no fixed-N_A unboundedness claim, no control of codimension-two vertical divisors or their exceptional residuals, and no JC2 conclusion.",
+    "id": "UFC_FULL_NORMALIZER_RESIDUAL_BOUND",
+    "kind": "claim",
+    "label": "UFC_FULL_NORMALIZER_RESIDUAL_BOUND",
+    "statement": "Use the full finite normalizer and complete relative-canonical ledger to bound the ramification coefficient of an actual horizontal boundary prime and the signed residual on every affine component.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The finite-point formula signs only the complete residual H_V+R_V-2p_a(V)+2; it does not sign an individual marked branch term. At target infinity, the excess and complete residual are uncontrolled. This corrects an ancillary c_V=0 sentence in global-residual-bound/result.md; its aggregate remains valid only with c_V retained as uncontrolled. No source-uniform sign or JC2 conclusion follows.",
+    "id": "UFC_VERTICAL_TARGET_POINT_COEFFICIENTS",
+    "kind": "claim",
+    "label": "UFC_VERTICAL_TARGET_POINT_COEFFICIENTS",
+    "statement": "Compute the relative-canonical coefficient and complete-fibre incidence equation for a vertical divisor centred at a target point.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is a no-go for resolution-independent bounds on the raw infinity excess/residual and for promoting the finite-point complete-residual sign by the displayed scalar identities. It proves no bound on a specified minimal model, no pointwise Gamma_A sign, no positive-gradient source, no UFC_SIGN exclusion, and no JC2 conclusion.",
+    "id": "UFC_POLAR_GAP_INFINITY_BLOWUP_NO_GO",
+    "kind": "claim",
+    "label": "UFC_POLAR_GAP_INFINITY_BLOWUP_NO_GO",
+    "statement": "Couple the reviewed G10b strong-common polar gap to complete branchwise contact data and test whether the finite-point residual sign controls target infinity.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The review confirms these identities but is CONDITIONAL on the precise model/branch conventions. Residual (7) is an exact rearrangement; the claimed uniform-bound equivalence needs a consistent component-selection rule and careful accounting of D0\u00b7C. An exact rational-control check at p=4\u03b1/3 for n=2,3 has no vertical components, so equations (2)\u2013(4) are vacuous and do not test nonempty c_V vectors. No uniform bound on k_D0 or c_V, sign exclusion, or JC2 result follows.",
+    "id": "UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING",
+    "kind": "claim",
+    "label": "UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING",
+    "statement": "Intersect the complete relative-canonical divisor with every component of a finite P-fibre and record branchwise contact and affine-component Riemann\u2013Hurwitz data.",
+    "status": "CONDITIONAL"
+  },
+  {
+    "boundary": "This is a rational full-J control with poles on affine loci, not a polynomial map on all A2 or an actual Keller source. It does not test any nonempty c_V vector, bound the actual-source residual, or imply JC2.",
+    "id": "UFC_SPECIAL_FIBRE_EMPTY_VECTOR_CONTROL",
+    "kind": "claim",
+    "label": "UFC_SPECIAL_FIBRE_EMPTY_VECTOR_CONTROL",
+    "statement": "Test the complete vertical-specialization equations on the frozen rational full-J control at the finite value p=4\u03b1/3 for n=2,3.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the reviewed model and complete relative-canonical identity. The no-go covers rational linear elimination/projection of (VS) with (5) and scalar RH-p only; it is not a non-implication theorem for nonlinear or integer-lattice consequences or for additional source geometry. The illustrative intersection matrix is not a Keller source.",
+    "id": "UFC_VERTICAL_LEFT_KERNEL_IDENTITY_NO_GO",
+    "kind": "claim",
+    "label": "UFC_VERTICAL_LEFT_KERNEL_IDENTITY_NO_GO",
+    "statement": "Determine every rational linear combination of the componentwise (VS) equations that cancels all vertical coefficients on a finite P-fibre, and test whether RH-p and branchwise contact (5) produce a new uniform D0 bound.",
+    "status": "CONDITIONAL"
+  },
+  {
+    "boundary": "The rational family is not polynomial on all of A2 and does not constrain the actual vertical coefficients or relative Picard classes. It gives no actual-source sign exclusion, realization, or JC2 result.",
+    "id": "UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL",
+    "kind": "claim",
+    "label": "UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL",
+    "statement": "Derive total-surface and generic-fiber relative-canonical divisor identities for an actual Keller source, then test whether those data and a strong common dicritical with positive polar gap force a bound on finite-valued gradient orders.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The rational control is not a Keller source. The identity neither bounds all finite-valued boundary ramification nor excludes or realizes positive gradient-ideal order.",
+    "id": "UFC_RH_GENERIC_FIBER_BUDGET",
+    "kind": "claim",
+    "label": "UFC_RH_GENERIC_FIBER_BUDGET",
+    "statement": "Derive the complete Q-pole Riemann-Hurwitz budget on a generic P-fiber of one actual Keller source and test whether the full-J identity alone supplies the boundary conclusion.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The adapter's identity is for an actual polynomial Keller source, but the unbounded-index family is rational, not polynomial on all A2, and lacks the separate strong common dicritical of the G10b survivor. No actual-source sign exclusion or realization follows.",
+    "id": "UFC_FINITE_RAMIFICATION_ADAPTER",
+    "kind": "claim",
+    "label": "UFC_FINITE_RAMIFICATION_ADAPTER",
+    "statement": "Relate finite-valued generic-P boundary ramification on an actual Keller source to the order of the source volume form, and insert all such branches into the complete RH-P identity.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Reviewed algebraic scope is q=1, n=3, beta(s)=s. Actual normalizer-chart admission remains separate; there is no terminal key-form exclusion, source example, q>1 transfer, literal-integrality conclusion, or unrestricted JC2 result.",
+    "id": "W16_EXACT_J_KEYFORM_REDUCTION",
+    "kind": "claim",
+    "label": "W16_EXACT_J_KEYFORM_REDUCTION",
+    "statement": "Reduce the exact-J q=1 retained chart with n=3 and beta(s)=s to a coprime nondividing leading key form by legal target shears.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the fixed q=1 same-field chart, P,Q in I, and exact nonzero constant source Jacobian. No actual source admission beyond the reviewed adapter, no q>1 transfer, no exclusion of the terminal key form, no literal-ring integrality, and no W16 or JC2 conclusion.",
+    "id": "W16_GENERAL_N_EXACT_J_REDUCTION",
+    "kind": "claim",
+    "label": "W16_GENERAL_N_EXACT_J_REDUCTION",
+    "statement": "Extend the exact-J leading-form and legal-shear reduction in the same-field q=1 chart to arbitrary n>=2 and beta(s) in s*C[s].",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "A reviewed per-prime coverage partition only. It proves neither a universal selected-cell selector nor a consumer uniform in q,e,beta, and the selected terminal key form itself remains open. It constructs no counterexample and gives no W16 or JC2 exclusion.",
+    "id": "W16_SOURCE_CHART_COVERAGE_PARTITION",
+    "kind": "claim",
+    "label": "W16_SOURCE_CHART_COVERAGE_PARTITION",
+    "statement": "Partition the reviewed source-to-chart witnesses for every actual missing prime, including smooth and singular partial normalizers and q>1 field extensions.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Prime-by-prime coverage only. It supplies no common normalizer overlap, universal chart selector, or resolution lift; for q>1 it does not identify the cover with the source field.",
+    "id": "W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS",
+    "kind": "claim",
+    "label": "W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS",
+    "statement": "Track isolated singular points, omitted infinity components, and the retained-plane map in each actual per-prime source chart.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is the orbit in the marked fibration-preserving group. Literal-target preservation further restricts to the pair-dependent stabilizer phi(R)=R, so normalization sufficiency must be checked inside that stabilizer. The result does not classify unmarked Aut(S,R), select an actual source frame, or close W16.",
+    "id": "W16_MARKED_BETA_ORBIT",
+    "kind": "claim",
+    "label": "W16_MARKED_BETA_ORBIT",
+    "statement": "Classify beta changes under source polynomial automorphisms preserving the chosen base fibration and embedded chart ring, with the literal target-ring stabilizer imposed.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "No actual source-frame automorphism between a selected pair is identified. The q>1 compositum does not specify a fiber-product component or local maps at quotient points and does not give a chart gluing in Y. The independent review verified its frozen inputs before this controller's graph/queue integration; the current graph and queue hashes therefore reflect later index updates.",
+    "id": "W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP",
+    "kind": "claim",
+    "label": "W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP",
+    "statement": "Identify the common open of the actual per-prime partial normalizers and distinguish it from the auxiliary q-Kummer chart covers.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the reviewed BGV per-prime admission, the finite normalizer and its complete finite set of actual boundary primes. This gives one newly chosen linear re-expression of the source, not a transition from arbitrary preselected frames and not a source automorphism stabilizing literal R. It supplies no selected q=1,e=2,beta=w cell, source-side literal-ring integrality producer, W16 exclusion, or JC2 proof.",
+    "id": "W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION",
+    "kind": "claim",
+    "label": "W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION",
+    "statement": "Choose one linear source frame for all actual missing primes and realize their admitted charts in one common Kummer normalization, including quotient-point maps.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is a theorem about the localized fiber product and the stated transverse local control only. It does not compute normalizer local rings at omitted divisors, handle tangencies, or give literal-target integrality, source-pair stabilizer, W16 closure, or JC2.",
+    "id": "W16_TWO_FRAME_KUMMER_FIBER_PRODUCT",
+    "kind": "claim",
+    "label": "W16_TWO_FRAME_KUMMER_FIBER_PRODUCT",
+    "statement": "Determine the Kummer compositum and finite-etale fiber-product components for two actual polynomial source-coordinate frames on their common principal open.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The faithful-kernel lemma applies to every actual plane Keller pair. The involution consequences are conditional on literal ring stabilization; no such actual pair is constructed, and no preservation of C[x], chart selection, W16 closure, or JC2 follows.",
+    "id": "W16_PAIR_STABILIZER_FAITHFUL_DESCENT",
+    "kind": "claim",
+    "label": "W16_PAIR_STABILIZER_FAITHFUL_DESCENT",
+    "statement": "Prove faithful action of the source automorphism stabilizer of the literal target ring of an actual plane Keller pair, and record conditional consequences for a marked source involution.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This retires only the finite R-module containing the reciprocal and stable under both exact-J derivations. It proves neither integrality nor nonintegrality and does not rule out a different finite object, different operators, or different valuation.",
+    "id": "W16_RETAINED_POLE_DERIVATION_MODULE_NOGO",
+    "kind": "claim",
+    "label": "W16_RETAINED_POLE_DERIVATION_MODULE_NOGO",
+    "statement": "Test whether a finite literal-target module containing the retained reciprocal can be stable under both Keller derivations.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This rules out deriving fibration preservation from the source ring S and marked valuation alone. It does not verify phi_m(R)=R for any actual admitted Keller pair, so the literal pair-stabilizer question remains open. The review verified its frozen inputs before this controller's graph/queue integration; the current graph and queue hashes therefore reflect later index updates.",
+    "id": "W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION",
+    "kind": "claim",
+    "label": "W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION",
+    "statement": "Test whether preserving the selected q=1 source boundary valuation forces a polynomial source automorphism to preserve C[x].",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the reduced q=1, n=3, beta=s coefficient chart and its leading-form hypotheses. The all-r equality theorem is independent of I-membership but does not supply actual normalizer-chart admission, exclude the strict-degree residual, construct a pair, transfer to q>1, establish literal integrality, or prove unrestricted JC2.",
+    "id": "W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT",
+    "kind": "claim",
+    "label": "W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT",
+    "statement": "In the selected q=1, n=3, beta(s)=s chart, derive a degree floor for the first coprime nondividing key form and test its leading coefficient equation against the exact source-chart intersection.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The complete-diagram source entrance remains conditional. Together with the N=7 and N=11 packets, this gives local finite-germ exclusions for N=7,...,11 only; it proves neither global Keller realization, universal source admission, nor JC2.",
+    "id": "BORISOV_K3_RESIDUAL_N8_N10",
+    "kind": "claim",
+    "label": "BORISOV_K3_RESIDUAL_N8_N10",
+    "statement": "Under the conditional complete-diagram entrance and pinned multiplicity-four local hypotheses, exclude residual cover degrees N=8,9,10 after the separately reviewed N=7 exclusion.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is an exact local finite-germ exclusion conditional on the complete-diagram entrance, quotient 1/4(1,1), Jacobian divisor 6D, F*(beta)=7D+E with E reduced and unramified, D\u2192beta degree four and residue degree one, deg F=44, and mu(H)=53. Actual complete-diagram realization by a Keller source remains open; no universal source admission or JC2 conclusion follows.",
+    "id": "BORISOV_K3_N11_LOCAL_GERM",
+    "kind": "claim",
+    "label": "BORISOV_K3_N11_LOCAL_GERM",
+    "statement": "Under the pinned conditional complete-diagram entrance and local multiplicity-four hypotheses, exclude N=11 for each allowed branch Milnor value mu_beta in {16,18,20,22,24,28,30}.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Reviewed all-degree q=1 results give the exact same-field source/chart intersection and reduce the selected n=3,beta=s exact-J case to a coprime nondividing key form. The fixed-pair u-integrality shortcut and approximate-root descent are ruled out in that carrier. The delta=1 ODE split and exact R/J/H system are reviewed, but full same-pair elimination remains open; the zero-J control has no nonzero-J first-order perturbation, without excluding higher-order or unrelated pairs. For delta>=2, the global Kummer exactness test excludes additional profiles beyond rootwise residue checks, but exactness passes on other profiles; same-array membership compatibility remains open. Zero-J controls satisfy the full power identity and membership rows across multiple strict-delay profiles, so no stronger D/delta law follows from those rows alone; they do not address kappa!=0. When A0 is a pth power, a reviewed result classifies the homogeneous resonant constants; a full power-and-membership control realizes arbitrary resonance with zero Jacobian, leaving compatibility with nonzero forcing open. The strict Wronskian content is squarefree, with roots exactly the one-output-zero vertical fibres; both-zero and both-nonzero fibres are excluded but one-zero fibres remain. A reviewed Xi calculation shows its differentiated power identity and combined Jacobian row add no condition beyond the existing full system. New reviewed work extends the q=1 exact-J leading-form/shear reduction to arbitrary n,beta, factors the strict Wronskian as z^(D-1)*Xi while showing Xi zeros alone are not critical points, and proves intrinsic presentation syzygies add no cross-tail equation beyond full J. The corrected Xi transport makes its affine and fiber-infinity poles explicit, so Xi cannot be treated as an intrinsic regular section. The all-row resultant packet derives the full recurrences, but its control defeats every fixed finite prefix; an all-order/global constraint remains open. A fresh exact delta=1 calculation on d=2,h=2,k=3,r=s^3(s-1) verifies the complete zero-J power and membership control plus a nonzero-kappa solution only through the first rows; it gives no full-system verdict. For delta=3 on the same leading profile, quotient elimination reduces 296 variables to 51 and a reviewed coordinate-nilpotence argument gives a conditional exponent-11 transfer for the desired power membership; all bounded membership runs timed out without a verdict. Actual chart entrance, q>1 universal coverage, source-side production of literal-ring integrality, and W16 remain open.",
+    "id": "W16_INTEGRALITY",
+    "kind": "claim",
+    "label": "W16_INTEGRALITY",
+    "statement": "Test a coefficient-sensitive global two-chart algebra mechanism for actually admitted W16 charts; seek literal-ring integrality or a lawful descent, not finite-jet agreement.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "The general intersection and pair-only conductor theorem is q=1 and the stated beta class. The target-relative conductor statement is limited to the selected n=3,beta=s actual-chart class. The arbitrary-jet control does not satisfy the exact Keller equation. No literal C[A,B]-integrality, q>1 result, universal source coverage, inverse theorem or JC2 conclusion follows.",
+    "id": "W16_Q1_TWO_CHART_INTERSECTION",
+    "kind": "claim",
+    "label": "W16_Q1_TWO_CHART_INTERSECTION",
+    "statement": "Compute the all-degree same-field intersection of a q=1 source-open polynomial ring and its Kummer chart ring, its pair-only conductors, and the actual-chart Jacobian transfer.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Predicate-level source-to-chart scope audit only. It proves no source-wide existence of a frame entering the selected cell, no classification of alternative-frame changes, no q_chart>1 intersection transfer, and no W16 or JC2 conclusion.",
+    "id": "W16_Q1_SELECTED_CHART_ADMISSION_SCOPE",
+    "kind": "claim",
+    "label": "W16_Q1_SELECTED_CHART_ADMISSION_SCOPE",
+    "statement": "State the exact fixed-frame predicates for the selected q_chart=1, e=2, n=3, beta(s)=s W16 coefficient cell.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Independently reviewed fixed-pair no-go for literal u-integrality in the selected q=1 carrier. It does not construct or exclude a source pair, establish source-chart admission, or constrain all eliminant coefficients; it closes only the direct eliminant-to-monic shortcut under these hypotheses.",
+    "id": "W16_RESULTANT_DIRECT_MONICITY_NOGO",
+    "kind": "claim",
+    "label": "W16_RESULTANT_DIRECT_MONICITY_NOGO",
+    "statement": "Audit the primitive eliminant and test whether exact-Jacobian source coefficients can make the retained reciprocal u monic-integral over literal C[P,Q] in the selected q=1 carrier.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is a bounded-prefix no-go in the selected q_chart=1,n=3,beta=s carrier, not an all-order obstruction and not an exact-J source pair. Exact symbolic replay covered m=2,3; the arbitrary-m claims follow from the packet's algebraic derivation. The reviewer found a one-character SHA typo in a referenced prior freeze digest; current result, checker, patch, and listed mathematical inputs otherwise reproduce. The review checked the frozen graph/queue snapshot before this controller's later index updates.",
+    "id": "W16_RESULTANT_FIXED_PREFIX_NOGO",
+    "kind": "claim",
+    "label": "W16_RESULTANT_FIXED_PREFIX_NOGO",
+    "statement": "Determine whether every fixed finite prefix of the primitive image-equation coefficients and exact source-Jacobian rows can distinguish the selected q=1 carrier from a non-Keller control.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the connected affine normal surface V with open A2 and irreducible reduced A1 complement, the cited characteristic-zero BGV normalized Kummer chart, and the stated singular-normalizer adapter hypotheses. It does not prove that every hypothetical source enters this chart, that u is integral over literal C[A,B], or that a Kummer chart is the original plane.",
+    "id": "W16_Q_GREATER_ONE_INTERSECTION",
+    "kind": "claim",
+    "label": "W16_Q_GREATER_ONE_INTERSECTION",
+    "statement": "Compute the exact Kummer-cover and original-source chart intersections and transformed Jacobian for an admitted q_chart>1 singular-normalizer chart.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The archived 52-luna-review-adjunction-sign-strata says Delta=e/gcd(e,I)-1 at clean points and positive finite ramification survives the known identities. This is a source-global exclusion target, not an easy L3 local sign lemma.",
+    "id": "B0_GLOBAL_SIGN",
+    "kind": "claim",
+    "label": "B0_GLOBAL_SIGN",
+    "statement": "Prove the global cross-factor divisor sign at the complete literal RNS source, not independently on each factor.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "Excluding this fixed surface family is not a proof of unrestricted JC2.",
+    "id": "POISSON_PAIR",
+    "kind": "claim",
+    "label": "POISSON_PAIR",
+    "statement": "Construct an exact genuinely mixed bracket-one pair in the native surface ring and check the polynomial decoder.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "",
+    "id": "UFC_JOINT_GLUING",
+    "kind": "claim",
+    "label": "UFC_JOINT_GLUING",
+    "statement": "Derive a new two-output, cross-component extension restriction on one complete normalizer.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "",
+    "id": "MARKED_QUOTIENT",
+    "kind": "claim",
+    "label": "MARKED_QUOTIENT",
+    "statement": "Construct a quotient through which the actual complete source action factors on one surviving support class.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "The reviewed upper-shear packet gives a full-J-preserving subgroup normal form and shows raw support width can grow while its displayed finite marked chart jet is retained. Reviewed exact D0 valuations exclude every reduced alternating Jung word of syllable length at least three with affine factors outside S and nonlinear triangular factors. The coefficient-complete short-word classification, followed by a reviewed D0/E/M residue audit, leaves exactly the upper shears x->x+h(y), h(0)=0, among its four named-residue survivor families. An independently reviewed full-J lemma now makes one high-tail shear normalize both subleading x-coefficients, with the (1,1) degree pair handled at cutoff N>=2. A fresh independent review of the arbitrary h=y^N family proves that finite-jet-preserving upper shears admit exact two-step cycles, so strict decrease on every legal transition is impossible. Raw support width is not a source invariant. The one-sided coefficient-tail normalizer remains valid; additional global marks, the full marked stabilizer, and a source-preserving terminal consumer remain open.",
+    "id": "SOURCE_AUTOMORPHISM",
+    "kind": "claim",
+    "label": "SOURCE_AUTOMORPHISM",
+    "statement": "Find a legal all-word source normalization with a decreasing invariant and full mark preservation.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "This retires only strict descent on every bidirectional finite-jet-preserving upper-shear transition and raw width as an intrinsic source invariant. It does not defeat a one-sided selection rule, preserve unspecified global marks, construct a noninvertible Keller source, or imply JC2.",
+    "id": "SOURCE_AUTO_BIDIRECTIONAL_SHEAR_NO_STRICT_DESCENT",
+    "kind": "claim",
+    "label": "SOURCE_AUTO_BIDIRECTIONAL_SHEAR_NO_STRICT_DESCENT",
+    "statement": "Test whether a well-founded quantity can strictly decrease on every legal high-tail shear preserving a fixed finite marked chart jet.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This excludes only the stated one-affine-factor reduced word from preserving D0. It does not classify longer Jung words, the full marked stabilizer, actual Keller-source normalizations, or JC2.",
+    "id": "SOURCE_AUTO_AFFINE_FACTOR_D0",
+    "kind": "claim",
+    "label": "SOURCE_AUTO_AFFINE_FACTOR_D0",
+    "statement": "Test the shortest reduced Jung word with one affine factor outside the triangular subgroup against the ordered D0 valuation mark.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This excludes only the reduced A-E-A length-three pattern from preserving D0. Together with SOURCE_AUTO_AFFINE_FACTOR_D0 it excludes both alternating length-three patterns, but says nothing about longer words, the full marked stabilizer, source normalization, or JC2.",
+    "id": "SOURCE_AUTO_AFF_TRI_AFF_D0",
+    "kind": "claim",
+    "label": "SOURCE_AUTO_AFF_TRI_AFF_D0",
+    "statement": "Test the reduced A-E-A Jung word alpha_2 o beta o alpha_1 against the ordered D0 valuation mark.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This excludes only the stated reduced-word family at D0. It does not cover words of length one or two, the full marked stabilizer or other charts, does not provide a terminating all-word normalization, and gives no JC2 conclusion.",
+    "id": "SOURCE_AUTO_LONGER_WORDS_D0",
+    "kind": "claim",
+    "label": "SOURCE_AUTO_LONGER_WORDS_D0",
+    "statement": "Test every reduced alternating Jung word of length at least three, with nonlinear triangular syllables and affine syllables outside the triangular subgroup, against the ordered D0 valuation mark.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is only a D0 valuation classification in the displayed chart. It does not establish the full marked stabilizer, preservation of other global markings, a terminating source normalization, or a JC2 conclusion.",
+    "id": "SOURCE_AUTO_SHORT_WORDS_D0",
+    "kind": "claim",
+    "label": "SOURCE_AUTO_SHORT_WORDS_D0",
+    "statement": "Classify all reduced Jung words of syllable length at most two that satisfy the ordered D0 valuation mark v(XY)=1 in the literal generic chart.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional only on the four short-word families and the literal D0/E/M0/M1 residue definitions. It does not establish preservation of every formal chart coefficient or any unlisted global mark, actual-source existence, a terminating normalization, a full stabilizer theorem, or JC2.",
+    "id": "SOURCE_AUTO_SHORT_MARKED_RESIDUES",
+    "kind": "claim",
+    "label": "SOURCE_AUTO_SHORT_MARKED_RESIDUES",
+    "statement": "Intersect the four coefficient-complete short D0 survivor families with pointwise preservation of the named D0, E, M0, and M1 residues in the unchanged source coordinates.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The theorem is conditional on an existing Keller pair and preserves only the stated finite chart data. It neither constructs a source nor transports unverified global NQ/TD/T, Q54 or minimality predicates; it gives no full-stabilizer normal form, width bound, terminating reduction, row8c exclusion or JC2 result.",
+    "id": "SOURCE_MARKED_SHEAR_SUBGROUP",
+    "kind": "claim",
+    "label": "SOURCE_MARKED_SHEAR_SUBGROUP",
+    "statement": "Prove full-J-preserving upper shears can retain any prescribed finite jet in the displayed first-free boundary chart, inflate coordinate support width, and admit a canonical normal form within a high-shear subgroup.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is a lawful source-coordinate shear result for an existing full-J polynomial pair, modulo the specified high-tail subgroup. It does not preserve every unlisted full-chart or global mark, classify the full marked stabilizer, produce a decreasing all-word normalization, or imply a source bound or JC2 conclusion.",
+    "id": "SOURCE_AUTO_JOINT_REMAINDER_NORMALIZATION",
+    "kind": "claim",
+    "label": "SOURCE_AUTO_JOINT_REMAINDER_NORMALIZATION",
+    "statement": "Prove that the full constant-Jacobian coefficient equations allow one legal high-tail shear to normalize both outputs' subleading x-coefficient quotients.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "",
+    "id": "NEWTON_LINK",
+    "kind": "claim",
+    "label": "NEWTON_LINK",
+    "statement": "Supply complete nonproper support and both source links in one frame before importing Newton/link restrictions.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "",
+    "id": "OPEN_SURFACE",
+    "kind": "claim",
+    "label": "OPEN_SURFACE",
+    "statement": "Test one named finite-etale/log-surface implication on a surviving actual carrier.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "",
+    "id": "KALIMAN_NODROP",
+    "kind": "claim",
+    "label": "KALIMAN_NODROP",
+    "statement": "No finite fibre has compact genus drop in the admitted Kaliman direction.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "Conditional on the reviewed per-prime chart coverage and common-frame Kummer normalization for every actual missing prime. It does not prove A=S, construct an actual Keller source, exclude any such source, or close W16/JC2. The retained reciprocal remains nonintegral over literal R by the separate reviewed retained-pole result.",
+    "id": "W16_ALL_CHARTS_NORMALIZATION_IDENTITY",
+    "kind": "claim",
+    "label": "W16_ALL_CHARTS_NORMALIZATION_IDENTITY",
+    "statement": "Identify the source-polynomial intersection of all actual admitted W16 chart rings inside the common Kummer normalization.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The reviewed coverage partition supplies a separate admitted chart for each actual missing prime across smooth and singular partial normalizers, with arbitrary q,e,beta. It already gives a uniform conditional consumer: if u is integral over the literal C[A,B] in K_cover, then u^q=1/x is integral over the normal source ring, a contradiction. BGV Corollary 11.4 identifies the common open of distinct actual per-prime opens as exactly X, with source local rings. A fresh reviewed theorem now chooses one linear source frame for all actual primes and realizes the charts, including q>1 and quotient-point maps, in one normalization of the common Kummer field. This is a new source re-expression, not an automorphism preserving literal R; arbitrary preselected frame coefficients and the target stabilizer remain open. The reviewed all-chart gluing identity gives exactly the integral closure A of literal R in K_source, not S; membership of P,Q is automatic, while x fails chart membership because x=t_i^(-L) has a pole at each missing boundary t_i=0. Separately, 1/x has a pole along the retained divisor x=0, so its nonintegrality over the normal source ring is a distinct reviewed consumer. The literal reciprocal-integrality conclusion remains a contradiction consumer, not a consequence of chart regularity alone.",
+    "id": "W16_SCOPE_ASSEMBLY",
+    "kind": "claim",
+    "label": "W16_SCOPE_ASSEMBLY",
+    "statement": "Reconstruct universal source coverage and the retained-reciprocal/inverse composition at precisely the proposed W16 theorem scope.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "",
+    "id": "RNS_SCOPE_ASSEMBLY",
+    "kind": "claim",
+    "label": "RNS_SCOPE_ASSEMBLY",
+    "statement": "Reconstruct the universal reduction to the exact B0/RNS carrier and terminal descent, including all boundary cases.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "The conditional terminal consumer is independently reviewed: if an actual Keller map has generic degree mu=1, Ax-Grothendieck yields a polynomial inverse and all four identities. No source-side contradiction or theorem forcing mu=1 is supplied; the actual non-automorphism case mu>1 remains open.",
+    "id": "UFC_CONSUMPTION",
+    "kind": "claim",
+    "label": "UFC_CONSUMPTION",
+    "statement": "Prove the completed global contradiction from a sign theorem; do not assume sign alone proves JC2.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "Conditional on mu=1 only. It does not prove mu=1 for any hypothetical source, exclude mu>1, or derive the UFC sign/source contradiction. Fresh review verified the frozen base, target, result, and patch; `git apply --check` was inapplicable because the untracked result already occupied the patch destination, and this was not treated as proof evidence.",
+    "id": "UFC_MU_ONE_TERMINAL_INVERSE",
+    "kind": "claim",
+    "label": "UFC_MU_ONE_TERMINAL_INVERSE",
+    "statement": "Prove the terminal implication from generic degree mu=1 to a polynomial inverse and all four coordinate identities for a plane Keller map.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "",
+    "id": "ROW8C_TOPO_SCOPE",
+    "kind": "claim",
+    "label": "ROW8C_TOPO_SCOPE",
+    "statement": "Certify coverage and charged connector action in the full based consumer on the complete row-8c source.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "",
+    "id": "ROW8C_GEOM_CONSUMPTION",
+    "kind": "claim",
+    "label": "ROW8C_GEOM_CONSUMPTION",
+    "statement": "Supply the finite-intersection upper bound/divisor bridge and cover both m=7 and m=9.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "",
+    "id": "G14_SCOPE_ASSEMBLY",
+    "kind": "claim",
+    "label": "G14_SCOPE_ASSEMBLY",
+    "statement": "Verify all G14 profile hypotheses and actual full-action transport for the admitted source.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "",
+    "id": "POISSON_DECODE_VERIFY",
+    "kind": "claim",
+    "label": "POISSON_DECODE_VERIFY",
+    "statement": "Verify native polynomial membership, exact constant Jacobian and noninvertibility of the constructed decoded pair.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "For m=9, the paired tree no-go applies only to one missing boundary prime (B contained in Y minus X). The retained-root adapter assigns each marked root to a retained B_i, and the reviewed branch-support/Riemann-Hurwitz result permits both B_0=B_1 and B_0!=B_1; it gives no mu ceiling. The old mu>=24 antecedent requires distinct missing primes with marked finite crossings, which missing-prime separation excludes. For m=7, the full-normalizer line-ideal/conductor identity and two-output Wronskian pass in the exact carrier, but no source-wide bound for transverse coefficients or T_iB follows. The reviewed dualizing-module calculation determines a finite length defect, but the actual two-output ideal leaves Tor/conductor corrections undetermined and gives no sign for the full T_iB ledger. The reviewed relative Picard calculation reduces to degree/principal-divisor ledgers only on actual boundary primes; it does not give P1 or Pic0 vanishing for retained primes in X. No complete actual-source residual is closed.",
+    "id": "NORMALIZER_DIVISOR_BRIDGE",
+    "kind": "claim",
+    "label": "NORMALIZER_DIVISOR_BRIDGE",
+    "statement": "Constrain the uncontrolled residue-map degrees and all nonmarked local intersection terms in the now-reviewed complete finite-normalizer divisor correspondence.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "These identities are conditional on the exact split-chart m=7 carrier and same-output active-projection hypotheses. A reviewed actual-prime scheme identity now determines the common intersection of P=x* with both cubic pullbacks through R(Q_B), with full local multiplicities; it does not identify either full cubic divisor with the line divisor. The degree cap d_i\u22646n\u22121 yields T_iB\u2264\u03b4_B(6n\u22121)\u22123I_iB, which grows with residue degree. No uniform bound on T_iB, actual-source obstruction, m=9 result, or JC2 conclusion follows.",
+    "id": "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+    "kind": "claim",
+    "label": "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+    "statement": "Derive the m=7 same-source marked-cubic difference, complete finite-normalizer pullback ledger, and positive-xy capacity bound in the exact reviewed carrier.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the exact chart t=xy, B=x^3y^2=1+ts, pole orders (2,3), P-leading coefficient h^2 for h=s(s-1), the two actual primes M0,M1 supplied by the reviewed root-to-prime theorem, and n_P(W)>=2 for every active image component. This does not derive those hypotheses for arbitrary row 8c, exclude the m=9 affine-disjoint endpoint, identify the cubics with the full nonproper support, supply a Gamma_3 divisor bridge or G17 input, or prove JC2.",
+    "id": "ROW8C_SPLIT_CHART_TWO_PRIME_GLUING",
+    "kind": "claim",
+    "label": "ROW8C_SPLIT_CHART_TWO_PRIME_GLUING",
+    "statement": "Derive simultaneous two-output coefficient and contact restrictions for the literal split-first-free chart with two root-produced missing primes.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the exact m=7 carrier and its actual polynomial Keller pair. This is a scoped no-go for fibre-only incidence, not a counterexample to a stronger theorem using the full source, and gives no JC2 conclusion.",
+    "id": "ROW8C_M7_SOURCE_FIBRE_LEDGER",
+    "kind": "claim",
+    "label": "ROW8C_M7_SOURCE_FIBRE_LEDGER",
+    "statement": "Derive the complete one-variable source-fibre divisor and Riemann-Hurwitz ledger for the common m=7 cubic zero divisor, and test whether it supplies the missing incidence to each actual B-line divisor.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the exact actual m=7 split-chart carrier and common-frame cubic equations. The reviewed identity controls the line-intersection scheme only; it does not equate full cubic divisors with the line divisor, evaluate singular normalization defects, bound off-line zeros or T_iB, admit arbitrary row-8c data, or conclude JC2.",
+    "id": "ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL",
+    "kind": "claim",
+    "label": "ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL",
+    "statement": "Determine the exact scheme-theoretic intersection of the two cubic pullbacks with P=x* on the full m=7 finite normalizer and each actual normalized B-line divisor.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is conditional on the reviewed m=7 split-chart source and common embedded resolution, for actual missing primes B only. It does not cover retained B, evaluate the actual B/V/E incidence vector, bound root-point exceptional cubic orders or off-line residuals, provide a uniform T_iB upper bound, admit arbitrary row-8c sources, or exclude m=7 or JC2.",
+    "id": "ROW8C_M7_NORMALIZED_LINE_ROOT_INCIDENCE",
+    "kind": "claim",
+    "label": "ROW8C_M7_NORMALIZED_LINE_ROOT_INCIDENCE",
+    "statement": "Derive the pointwise common-resolution incidence on every normalized line point of each actual missing m=7 prime B and the paired residual overlap for both marked cubics.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The initial-form invariance and complete identities pass review under the exact actual m=7 finite-normalizer carrier. They do not bound the first nonzero transverse coefficient or its full singular/exceptional divisor, q' at line roots, mu, individual off-line zeros, or T_iB; no m=7 or JC2 exclusion follows.",
+    "id": "ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY",
+    "kind": "claim",
+    "label": "ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY",
+    "statement": "Derive the codimension-one two-output Jacobian/Wronskian identity and complete signed normalizer capacities on actual m=7 primes over Gamma3.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "In the registered m=7 distinct-image literal split-chart sector, the curve different alone does not bound the complete residual T_iB because its contribution vanishes at unramified finite zeros while the incidence defect is undetermined. This is not a no-go for additional same-source incidence data and gives no m=7 parent, row-8c, or JC2 closure.",
+    "id": "ROW8C_M7_DIFFERENT_INCIDENCE_DECOMPOSITION",
+    "kind": "claim",
+    "label": "ROW8C_M7_DIFFERENT_INCIDENCE_DECOMPOSITION",
+    "statement": "Separate the curve-different contribution from the marked-incidence defect in the m=7 cubic residual, without mixing affine zeros with projective poles.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This retires only the natural relative-Picard/Weil-class mechanism on actual boundary primes in the reviewed m=7/m=9 carrier. It supplies no new incidence, sign, or capacity constraint there. Retained-prime genera and Picard classes remain uncontrolled; the node does not rule out a source-derived constraint on them, a different geometric invariant, or imply JC2.",
+    "id": "ROW8C_NATURAL_RELATIVE_PICARD_NO_GO",
+    "kind": "claim",
+    "label": "ROW8C_NATURAL_RELATIVE_PICARD_NO_GO",
+    "statement": "Test whether the natural Picard and Weil classes of the two marked m=7/m=9 cubic pullbacks on actual boundary primes give a new source-global constraint.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The identity preserves every root, branch, prime, and infinity term but gives no new source bound. Target-pullback weights reduce to target residue data already represented by degree ledgers. A source-dependent non-pullback weight needs the full same-source local principal parts at every point, including infinity. All 21 listed inputs match the frozen base; the auxiliary aggregate pin-set digest is not reproducible by the reviewer and is not used as proof evidence.",
+    "id": "ROW8C_LOGARITHMIC_RESIDUE_IDENTITY",
+    "kind": "claim",
+    "label": "ROW8C_LOGARITHMIC_RESIDUE_IDENTITY",
+    "statement": "Test whether branch-labelled logarithmic residues for both output divisors add a source restriction beyond the complete m=7 and m=9 prime ledgers.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The component comparison is not extended across bad points, singular conductor contributions, or target infinity; those corrections remain undetermined. The result supplies no new global contact bound, m=7/m=9 exclusion, or JC2 conclusion.",
+    "id": "ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE",
+    "kind": "claim",
+    "label": "ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE",
+    "statement": "Establish finite flatness of the actual finite normalizer and compare the full-fiber dualizing/codifferent data after base change to a marked curve.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The correction is not bounded or signed for an actual Keller source. The quotient control is not an original-plane Keller source. Riemann\u2013Hurwitz remains deg R_q=2\u03b4_B\u22122, the m=7 cubic contact ledger gains no bound, and no m=7/m=9 or JC2 exclusion follows.",
+    "id": "ROW8C_FINITE_FLAT_ALL_POINT_COMPLETION",
+    "kind": "claim",
+    "label": "ROW8C_FINITE_FLAT_ALL_POINT_COMPLETION",
+    "statement": "Extract the marked B-component from whole-fiber relative duality and extend its comparison to the normalized projective branch through a complete common-resolution formula, retaining every bad-point, conductor, exceptional, and infinity term.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The exact identities apply to the same hypothetical Keller source and actual finite normalizer under the stated hypotheses. Bad-point, conductor, non-Cartier/non-Gorenstein, resolution, and infinity contributions are not bounded or set to zero. No m=7/m=9 exclusion or JC2 conclusion follows.",
+    "id": "ROW8C_DIFFERENT_NORM_SIGNED_LEDGER",
+    "kind": "claim",
+    "label": "ROW8C_DIFFERENT_NORM_SIGNED_LEDGER",
+    "statement": "Determine whether the norm of the different and componentwise adjunction yield a new source bound for the complete m=7/m=9 contact ledgers.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the actual m=7 split-chart carrier, stated common-frame cubic equations with c!=0, Chau normalization, and each actual finite B\u2192Gamma_3. This excludes simultaneous off-line zeros only; it does not bound individual off-line zeros or the complete T_iB residual, provide m=9 or unrestricted row-8c coverage, or prove JC2.",
+    "id": "ROW8C_M7_RESULTANT_COMMON_ZERO",
+    "kind": "claim",
+    "label": "ROW8C_M7_RESULTANT_COMMON_ZERO",
+    "statement": "Compute the resultant of the two common-frame m=7 cubic restrictions and determine its exact consequence on every actual normalized B over Gamma_3.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is an equation-level target-curve family only. It constructs no Keller pair, finite normalizer, actual prime B, or source-ledger assignment, and does not refute a stronger same-source estimate controlling T_iB with every retained, missing, exceptional, and signed a_B term.",
+    "id": "ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY",
+    "kind": "claim",
+    "label": "ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY",
+    "statement": "Test whether the reviewed m=7 common-frame cubic equations and Chau-normalized target data alone give a cover-independent bound for individual off-line cubic zeros.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The divisor allocation is conditional on the stated actual m=7 carrier. The full-J construction is only a meromorphic surface-germ control; it does not descend to the unchanged source ring C[x,y], construct an actual Keller source, bound the complete residual, or exclude m=7/row-8c/JC2. The finite-map statement is interpreted as a map of surface germs whose boundary maps isomorphically to the smooth image curve germ.",
+    "id": "ROW8C_M7_SIMPLE_ROOT_SOURCE_GERM_CONTROL",
+    "kind": "claim",
+    "label": "ROW8C_M7_SIMPLE_ROOT_SOURCE_GERM_CONTROL",
+    "statement": "Determine the actual-source allocation forced by a simple off-line m=7 root, and test whether preserving both cubic restrictions plus the local full Jacobian excludes it.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "",
+    "id": "VALUATIVE_DYNAMICS",
+    "kind": "claim",
+    "label": "VALUATIVE_DYNAMICS",
+    "statement": "Test whether an eigenvaluation/dynamically stable compactification gives a joint invariant for the actual polynomial Keller map and its missing boundary.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "The reviewed complete-carrier/full-normalizer identity G14_FULL_NORMALIZER_DISCRIMINANT retains every prime but leaves residue, conductor/contact and polar terms unconstrained; the finite identity-system no-go confirms that those displayed equations alone cannot force the marked fold support.",
+    "id": "G14_GLOBAL_INPUT",
+    "kind": "claim",
+    "label": "G14_GLOBAL_INPUT",
+    "statement": "A reviewed source-global critical-value/normal-section relation beyond the failed pointwise order and first-jet adapters.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "",
+    "id": "B0_NEW_GLOBAL_INPUT",
+    "kind": "claim",
+    "label": "B0_NEW_GLOBAL_INPUT",
+    "statement": "A reviewed joint factor/boundary invariant absent from the localized and arbitrary-jet adjunction-sign controls.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "",
+    "id": "NEWTON_SOURCE_MARKS",
+    "kind": "claim",
+    "label": "NEWTON_SOURCE_MARKS",
+    "statement": "The complete nonproper support and both actual source zero-fibre links have been produced in one common frame.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "",
+    "id": "POISSON_CANDIDATE_ADMISSION",
+    "kind": "claim",
+    "label": "POISSON_CANDIDATE_ADMISSION",
+    "statement": "One finite exact genuinely mixed native ansatz survives the recorded exclusions and has an explicit polynomial decoder/checker.",
+    "status": "OPEN"
+  },
+  {
+    "boundary": "Excludes this coefficient locus only. The shear/reflection comparison covers the named q-fixed automorphisms, not all of Aut(B2); no unrestricted B2, universal source adapter, or JC2 conclusion follows. The current result differs from the reviewed result only by a status/header line, documented in its freeze.",
+    "id": "POISSON_THREE_WAY_MIXING_CRITICAL_POINT",
+    "kind": "claim",
+    "label": "POISSON_THREE_WAY_MIXING_CRITICAL_POINT",
+    "statement": "Test the displayed three-weight B2 family for a regular Poisson mate, retaining the full Laurent coefficient system and the whole-plane decoder.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This does not identify the Gamma3 zero divisors with source-normalizer divisors or their multiplicities; m=9 and row 8c remain open.",
+    "id": "ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION",
+    "kind": "claim",
+    "label": "ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION",
+    "statement": "Classify the finite fibers of the split-face m=9 cubic pencil and its restriction to the distinct rational third component.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The order calculation covers only M0 and M1. No exhaustive correspondence proves the triplicity premise or excludes m=9.",
+    "id": "ROW8C_M9_SOURCE_DIVISOR_ORDER",
+    "kind": "claim",
+    "label": "ROW8C_M9_SOURCE_DIVISOR_ORDER",
+    "statement": "Determine the full-J orders of the two marked cubic equations at the named actual first-exceptional primes in the m=9 chart.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This exact accounting identity does not establish all-branch triplicity, an m=9 exclusion, or a Keller-source countermodel. The target-curve control is not an actual Keller source.",
+    "id": "ROW8C_M9_CORRESPONDENCE_AUDIT",
+    "kind": "claim",
+    "label": "ROW8C_M9_CORRESPONDENCE_AUDIT",
+    "statement": "Write the complete finite-normalizer pullback divisor identity over Gamma3 and audit whether the two named order-three primes control it.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The assignment is not a global normalizer or Keller-pair realization. This retires only the scalar-plus-membership inference; a source-specific relation to actual missing primes remains open.",
+    "id": "UFC_NORMALIZER_COMPLETION_VALUATION_NOGO",
+    "kind": "claim",
+    "label": "UFC_NORMALIZER_COMPLETION_VALUATION_NOGO",
+    "statement": "Test whether normalizer membership, the valuation norm and the cited G08/G10 scalar ledger force an additional polar-degree restriction.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This fixed-selector adapter gives no bound on \u0393_A, the coefficients c_V, or contacts on other affine/vertical components. It is conditional on the stated complete divisor identity and resolved model, and yields no source-uniform sign or JC2 conclusion.",
+    "id": "UFC_BRANCHWISE_CONTACT_RAMIFICATION",
+    "kind": "claim",
+    "label": "UFC_BRANCHWISE_CONTACT_RAMIFICATION",
+    "statement": "Relate the selected P|D0 branch contact to finite-Q ramification on one preselected affine component of a finite P-fibre, retaining all source-divisor terms.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is an interface/evidence-boundary finding, not an assertion that the kernel-modified paths are admissible geometric tubes, an inequality for an actual tube, a source countermodel, an orbit join, a row-8c exclusion, or a JC2 result. The full-core support/index cost remains unpaid.",
+    "id": "ROW8C_G18_TUBE_CLASS_INTERFACE",
+    "kind": "claim",
+    "label": "ROW8C_G18_TUBE_CLASS_INTERFACE",
+    "statement": "Determine whether the current G18 source producer specifies the independently intended component-tube relative class and marked source action required by the orbit-joining consumer.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the selected q=1,n=3,beta=s chart, exact Jacobian identity, leading forms and I-membership assumptions. This is a necessary-condition characterization only; it neither excludes nor constructs a full pair and gives no chart admission, q>1 transfer, literal integrality, or JC2 conclusion.",
+    "id": "W16_STRICT_COMMON_POWER_RESIDUAL",
+    "kind": "claim",
+    "label": "W16_STRICT_COMMON_POWER_RESIDUAL",
+    "statement": "Characterize the strict-degree residual in the selected q=1,n=3,beta=s W16 key-form chart using the full coefficient and intersection-membership equations.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the selected q=1,n=3,beta=s chart and exact coefficient/Jacobian and I-membership premises. A first Luna Low review used d(L+1) instead of M(L+1) for the right-side degree; fresh independent Luna Max and Luna Low audits reconstructed the equation and confirm the corrected degree step, next-coefficient formulas, and first membership rows. The earlier review is retained for provenance. This yields necessary conditions only, not an exclusion or full pair.",
+    "id": "W16_LOWER_EQUALITY_ONE_ROOT",
+    "kind": "claim",
+    "label": "W16_LOWER_EQUALITY_ONE_ROOT",
+    "statement": "Determine the leading coefficient and root structure in the positive lower-degree equality case of the selected q=1,n=3,beta=s W16 key-form chart.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the selected q=1,n=3,beta=s coefficient chart and reviewed equality assumptions. It gives a fragment control, not a full polynomial pair, source admission, exclusion, q>1 transfer, literal integrality, or JC2 result.",
+    "id": "W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT",
+    "kind": "claim",
+    "label": "W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT",
+    "statement": "Couple the first two lower Jacobian coefficient equations to the first three exact I-membership rows in the equality branch of the selected q=1,n=3,beta=s chart.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the selected coefficient chart, the positive-M one-root packet, all-order Jacobian identities, and exact I-membership premises. This is a formal coefficient reduction only; it proves neither compatibility of the first-loss defect with all equations nor chart admission, a full pair, literal integrality, or JC2.",
+    "id": "W16_FIRST_LOSS_COMMON_POWER",
+    "kind": "claim",
+    "label": "W16_FIRST_LOSS_COMMON_POWER",
+    "statement": "Determine the exact coefficient prefix and first loss in the positive-M equality branch of the selected q=1,n=3,beta=s W16 chart.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the selected q=1,n=3,beta=s coefficient chart, the reviewed positive-M one-root leading lemma, exact power identity, exact Jacobian identities, and chart hypotheses. This remains a reviewed narrower theorem; W16_ALL_R_EQUALITY_STRICTNESS now covers all nonzero r, including M=0. Neither result proves chart admission, strict-degree exclusion, q>1 transfer, literal C[A,B]-integrality, or JC2.",
+    "id": "W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO",
+    "kind": "claim",
+    "label": "W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO",
+    "statement": "Exclude the positive-M equality coefficient system in the selected q=1,n=3,beta=s W16 chart using the exact first-loss identities and full constant-Jacobian equation.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Fixed-pair coefficient theorem only. It does not provide actual chart admission, q_chart>1 transfer, literal target-ring integrality, strict-degree exclusion, source coverage, or unrestricted JC2. A 48-case exact checker corroborates displayed identities but is not the proof; an earlier review mismatch is recorded with the frozen candidate and later clean reconstruction.",
+    "id": "W16_ALL_R_EQUALITY_STRICTNESS",
+    "kind": "claim",
+    "label": "W16_ALL_R_EQUALITY_STRICTNESS",
+    "statement": "Exclude the first equality degree for every nonzero common leading polynomial r in the exact-J coefficient system.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Fixed pairs in C[s,t] with nonzero constant Jacobian, coprime h,k>=2, degrees dh,dk, and leading coefficients alpha*r^h,beta*r^k, plus the reviewed W16 equality coefficient identity for the equality comparison. This is not a claim that every use of these theories is exhausted; it gives no chart admission, q_chart>1 transfer, literal target-ring integrality, W16 closure, or JC2 proof.",
+    "id": "W16_CLASSICAL_DEGREE_ESTIMATES_NO_STRICT_SUCCESSOR",
+    "kind": "claim",
+    "label": "W16_CLASSICAL_DEGREE_ESTIMATES_NO_STRICT_SUCCESSOR",
+    "statement": "Compare direct positive-integral weighted applications of Shestakov--Umirbaev, Makar-Limanov--Yu Proposition 1.2, and V\u00e9n\u00e9reau with the strict partial-degree floor in the fixed-pair W16 coefficient carrier.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the reviewed selected coefficient chart and strict-residual hypotheses. ODE classification only: no compatibility with the full polynomial relation and all lower Jacobian and I-membership equations, no full strict-degree exclusion, no chart admission, no q_chart>1 transfer, no literal integrality, and no JC2 conclusion.",
+    "id": "W16_STRICT_DELTA_ONE_ODE",
+    "kind": "claim",
+    "label": "W16_STRICT_DELTA_ONE_ODE",
+    "statement": "Classify the exact forced first-correction ODE in the selected q_chart=1, n=3, beta=s strict-degree W16 coefficient carrier.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Exact rational ODE classification only. Neither listed ODE solutions nor root positions are shown to extend to one polynomial pair satisfying the complete power identity, exact Jacobian, and all membership rows. No delta-one exclusion, source admission, W16, or JC2 conclusion follows.",
+    "id": "W16_STRICT_DELTA_ONE_ODE_SHAPES",
+    "kind": "claim",
+    "label": "W16_STRICT_DELTA_ONE_ODE_SHAPES",
+    "statement": "Classify every rationally solvable shape of the forced delta-one ODE 2*S*Z'+S'*Z=eta for nonzero S in C[s] of degree at most six.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Exact system encoding only. It neither solves nor excludes the polynomial system, proves full-pair existence, nor supplies chart admission, q>1 transfer, target descent, or JC2.",
+    "id": "W16_STRICT_DELTA_ONE_EXACT_SYSTEM",
+    "kind": "claim",
+    "label": "W16_STRICT_DELTA_ONE_EXACT_SYSTEM",
+    "statement": "Encode the exact full common-power, Jacobian, and literal membership system for one fixed delta-one pair in the selected q_chart=1,n=3,beta=s carrier.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "ODE case split and first-membership compatibility only. No full-pair existence or delta-one exclusion; no chart admission, q_chart>1 transfer, W16, or JC2 conclusion.",
+    "id": "W16_STRICT_DELTA_ONE_POWER_SUBCASES",
+    "kind": "claim",
+    "label": "W16_STRICT_DELTA_ONE_POWER_SUBCASES",
+    "statement": "Split the selected delta-one ODE survivors by whether the common leading polynomial is a pth power, and impose the exact same-pair membership compatibility.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Scoped no-go for this replacement and invariant under the reviewed q_chart=1,n=3,beta=s strict-carrier hypotheses. It excludes neither the full delta-one coefficient system nor other possible global invariants, and proves nothing about chart admission, W16, or JC2.",
+    "id": "W16_STRICT_DELTA_ONE_DESCENT_NOGO",
+    "kind": "claim",
+    "label": "W16_STRICT_DELTA_ONE_DESCENT_NOGO",
+    "statement": "Test whether the delta-one approximate-root residual supplies a lawful ring-preserving degree descent in the selected W16 carrier.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is a zero-J control and a first-order tangent obstruction only. It proves neither existence nor exclusion for kappa!=0, says nothing about second-or-higher-order deformations or unrelated pairs, and supplies no chart admission or JC2 conclusion.",
+    "id": "W16_STRICT_DELTA_ONE_ZERO_J_CONTROL",
+    "kind": "claim",
+    "label": "W16_STRICT_DELTA_ONE_ZERO_J_CONTROL",
+    "statement": "Construct an unbounded delta-one zero-J family satisfying the exact power identity and all literal membership rows, and rule out a first-order polynomial perturbation to nonzero constant Jacobian.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the selected q_chart=1,n=3,beta=s terminal key-form hypotheses and the reviewed all-r equality exclusion. The exact power identity, all Jacobian rows, and all I-membership rows are retained but not eliminated. No pair exclusion, chart admission, q>1 transfer, target integrality, W16, or JC2 conclusion follows.",
+    "id": "W16_STRICT_WRONSKIAN_DIVISOR",
+    "kind": "claim",
+    "label": "W16_STRICT_WRONSKIAN_DIVISOR",
+    "statement": "Factor the strict-branch Wronskian in the selected q_chart=1,n=3,beta=s key-form carrier and determine what its zeros imply.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the selected q_chart=1,n=3,beta=s strict-key-form carrier. It gives no strict-pair exclusion, chart admission, q>1 transfer, or W16/JC2 conclusion. Fresh review checked the corrected result, patch, erratum, and four mathematical inputs; frozen graph/queue hashes did not match, and the superseded payload was unavailable for hash replay.",
+    "id": "W16_CHART_TRANSPORT_CORRECTED",
+    "kind": "claim",
+    "label": "W16_CHART_TRANSPORT_CORRECTED",
+    "statement": "Compute the corrected coordinate transition, affine divisor, and fiber-infinity pole bound for the strict Wronskian factor in the selected reciprocal chart.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the selected q_chart=1,n=3,beta=s intersection and P,Q in I. The no-go applies to extra coupling from the unary presentation syzygies and fixed boundary-jet prefixes; it does not exclude arguments using the full exact Jacobian and all membership rows, establish source admission, or imply W16 or JC2. Under kappa!=0 the displayed J_m range presumes p+q>=1; p=q=0 is impossible because J=0.",
+    "id": "W16_INTRINSIC_INTERSECTION_SYZYGIES_NOGO",
+    "kind": "claim",
+    "label": "W16_INTRINSIC_INTERSECTION_SYZYGIES_NOGO",
+    "statement": "Determine whether the intrinsic presentation syzygies of the selected two-chart intersection add cross-tail constraints beyond the exact Jacobian system.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the reviewed selected q_chart=1 strict carrier and its exact power/Jacobian identities. The result is a one-profile exclusion and a necessary exactness test. It does not exclude all nonpower profiles, solve the delayed coefficient system, establish chart admission, or conclude W16/JC2. The polynomial control has zero Jacobian and is not an actual Keller source.",
+    "id": "W16_STRICT_DELAYED_KUMMER_EXACTNESS",
+    "kind": "claim",
+    "label": "W16_STRICT_DELAYED_KUMMER_EXACTNESS",
+    "statement": "Derive a necessary Kummer differential exactness condition for the first forced delayed row and exclude the complete profile d=2, R=s(s-1), regardless of lower coefficients.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the frozen strict coefficient hypotheses and selected chart. The recurrence is not a full polynomial-pair construction or exclusion; no delay bound, q>1 transfer, chart admission, literal integrality, W16, or JC2 conclusion follows.",
+    "id": "W16_STRICT_DELAYED_HOMOGENEOUS_CHAIN",
+    "kind": "claim",
+    "label": "W16_STRICT_DELAYED_HOMOGENEOUS_CHAIN",
+    "statement": "Derive the all-order homogeneous recurrence before the first delayed forcing and classify its rational integration constants at every root and infinity.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is a global necessary-condition filter for the selected strict carrier. It neither eliminates every full coefficient array satisfying the power identity, nonzero Jacobian and all membership rows nor constructs one; no chart admission, q>1 transfer, W16, or JC2 conclusion follows.",
+    "id": "W16_STRICT_DELAYED_COMMON_ROOT_NETWORK",
+    "kind": "claim",
+    "label": "W16_STRICT_DELAYED_COMMON_ROOT_NETWORK",
+    "statement": "Couple every delayed coefficient recurrence across the common roots and infinity through one global Kummer differential, and classify its exactness profiles under deg(R)<=3d.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This retires only the proposed Xi separator in the stated carrier. The zero-J and arbitrary-jet controls remain limited to their stated hypotheses; no full nonzero-J pair is constructed or excluded, and no chart admission, W16, or JC2 conclusion follows.",
+    "id": "W16_DELTA_ONE_XI_NO_ADDITIONAL_SEPARATOR",
+    "kind": "claim",
+    "label": "W16_DELTA_ONE_XI_NO_ADDITIONAL_SEPARATOR",
+    "statement": "Test whether differentiating the complete delta-one power identity and combining its Xi relation with the Jacobian yields a new degree-independent separator.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is a formal homogeneous-prefix classification plus a zero-J control under the selected strict carrier. It constructs or excludes no nonzero-J pair and does not establish chart admission, W16, or JC2.",
+    "id": "W16_STRICT_DELAYED_PPOWER_RESONANCES",
+    "kind": "claim",
+    "label": "W16_STRICT_DELAYED_PPOWER_RESONANCES",
+    "statement": "Classify the delayed homogeneous resonance constants in the selected strict system when the leading coefficient A0 is a pth power, and test whether exact power and all membership rows force them to vanish.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the fixed polynomial pair, key-form leading data and nonzero constant Jacobian in the stated strict carrier. It does not prove unit content or exclude strict degree; chart admission, q>1 transfer, W16 and JC2 remain open.",
+    "id": "W16_STRICT_WRONSKIAN_VERTICAL_CONTENT",
+    "kind": "claim",
+    "label": "W16_STRICT_WRONSKIAN_VERTICAL_CONTENT",
+    "statement": "Compute the C[s]-content of the strict Wronskian factor and classify all specializations at its roots under the full constant-Jacobian equation.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "These are full-power and full-membership zero-J controls. They show those rows alone do not impose a stronger D/delta law, but say nothing under kappa!=0 and construct no Keller pair. The independent review verified the result and patch hashes, while one contextual input hash and the source-worktree patch digest in the freeze do not reproduce from the current workspace.",
+    "id": "W16_DELAY_BOUND_ZERO_J_FAMILY",
+    "kind": "claim",
+    "label": "W16_DELAY_BOUND_ZERO_J_FAMILY",
+    "statement": "Test whether the exact power identity and every source-membership row alone impose a stronger numerical law on strict cancellation depth D and Jacobian delay delta.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The control has J=0 and is not a Keller pair. It does not decide whether the displayed full system has a solution with kappa!=0, nor exclude other profiles or establish chart admission/W16/JC2. The reviewer records unreproducible queue/graph input hashes in the freeze; the mathematical source hashes and result/patch were separately checked.",
+    "id": "W16_STRICT_TAIL_D2_R3_CONTROL",
+    "kind": "claim",
+    "label": "W16_STRICT_TAIL_D2_R3_CONTROL",
+    "statement": "Assemble the complete delayed coefficient system for the smallest exactness-passing profile d=2, R=s^3(s-1), retaining all power, Jacobian and membership rows.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "One fixed profile only; the result does not solve the full coefficient system or any other exactness-passing profile. The independent review audited the frozen source state; the proof graph had advanced at commit 5dbb226b and the queue was subsequently updated during controller integration, without changing the mathematical input packets.",
+    "id": "W16_FIRST_FORCING_D2_R3_PROFILE_REMAINS_OPEN",
+    "kind": "claim",
+    "label": "W16_FIRST_FORCING_D2_R3_PROFILE_REMAINS_OPEN",
+    "statement": "Test whether the first-forcing relation or exactness filter excludes the smallest strict exactness-passing delayed profile.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on two actual q=1 chart witnesses for the same source and their actual frame automorphism. It does not identify the full normalizer overlap, restore omitted singular points, or transfer to q>1 Kummer fields; these require separate local-ring and field-gluing data.",
+    "id": "W16_CHART_OVERLAP_Q1_SOURCE_OPEN",
+    "kind": "claim",
+    "label": "W16_CHART_OVERLAP_Q1_SOURCE_OPEN",
+    "statement": "Compute the common-source overlap and exact rational transition for two actually admitted q=1 charts belonging to one source, retaining both source-line denominators.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the reviewed m=7 actual-source carrier and common resolution including B. The source-specific incidence relation is defined but not enumerated; the complete T_iB bound and off-line cubic-zero control remain open. No m=7 carrier exclusion or JC2 conclusion follows.",
+    "id": "ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION",
+    "kind": "claim",
+    "label": "ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION",
+    "statement": "Define the same-resolution branch correspondence between every actual m=7 B-line point and completed affine-fibre branches, retaining vertical-missing and exceptional contributions.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Conditional on the reviewed m=7 carrier, branch correspondence, and actual-prime scheme identities. The result does not enumerate the B/V/exceptional incidence table, bound the complete T_iB or off-line zeros, or close m=7, row 8c, or JC2. The hostile DVR model controls only local scalar inference and is not a Keller source.",
+    "id": "ROW8C_M7_VERTICAL_ONLY_CONTACT_TRICHOTOMY",
+    "kind": "claim",
+    "label": "ROW8C_M7_VERTICAL_ONLY_CONTACT_TRICHOTOMY",
+    "statement": "At an actual m=7 B-line point with no completed affine-fibre branch, derive the two-cubic contact trichotomy and the complete common cubic zero divisor on each nonexceptional vertical missing prime.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is an indexed formula conditional on an admitted source and common resolution, not an evaluated incidence table: the frozen inputs provide no explicit Keller pair or normalizer charts. It gives no upper bound on T_iB; the local and curve controls are not Keller sources. No m=7, row-8c, or JC2 exclusion follows.",
+    "id": "ROW8C_M7_SAME_SOURCE_VERTICAL_LEDGER_TEMPLATE",
+    "kind": "claim",
+    "label": "ROW8C_M7_SAME_SOURCE_VERTICAL_LEDGER_TEMPLATE",
+    "statement": "For a fixed admitted m=7 source and one common resolution, record the complete indexed incidence at each missing-B point over P=x_* and derive its contribution to both cubic ledgers.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is an equation-level profile, not an actual finite-normalizer prime, component-resolved source incidence table, or Keller source. It gives no m=9 exclusion, mu ceiling, or JC2 conclusion.",
+    "id": "ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL",
+    "kind": "claim",
+    "label": "ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL",
+    "statement": "Test whether the full branch-labelled pointwise Jacobian/divisor identities coupled with per-prime Riemann-Hurwitz force root triplicity in the residual m=9 profiles.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This retires only the proposed ample-pairing route from the stated data. It does not show that another source-valid bound for A.H or capacity cannot exist, and gives no m=9 or JC2 exclusion.",
+    "id": "ROW8C_M9_RELATIVE_AMPLE_CAPACITY_NOGO",
+    "kind": "claim",
+    "label": "ROW8C_M9_RELATIVE_AMPLE_CAPACITY_NOGO",
+    "statement": "Determine whether complete ample-divisor pairings on the m=9 completed source yield a source-wide contact-capacity ceiling.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The total genus, horizontal degrees, and infinity-fibre data remain uncontrolled by these formulas. No source-wide ceiling, m=9 exclusion, or JC2 conclusion follows.",
+    "id": "ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER",
+    "kind": "claim",
+    "label": "ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER",
+    "statement": "Compute the complete Riemann-Hurwitz and end-degree ledger over all horizontal components of the m=9 cubic pencil on the finite normalizer.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The algebraic DVR example is not an actual Keller source. This retires only the rank/conductor inference from the stated identities; another source-valid trace or conductor bound remains possible.",
+    "id": "ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL",
+    "kind": "claim",
+    "label": "ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL",
+    "statement": "Test whether trace rank, residue-algebra length, or conductor corrections add a capacity ceiling beyond the full m=9 DVR/contact identity.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The degree-three maps are curve-level controls, not actual normalizer primes. Actual rootwise component incidence, full residue maps, and remaining finite/infinite fibers are unknown; no m=9 or JC2 exclusion follows. The general singular-branch conductor formula is conditional and unused.",
+    "id": "ROW8C_M9_MARKED_CONDUCTOR_ZERO",
+    "kind": "claim",
+    "label": "ROW8C_M9_MARKED_CONDUCTOR_ZERO",
+    "statement": "Determine the conductor correction at the marked finite roots of the frozen m=9 third-component curve and test the complete divisor and ramification equations on the two retained-prime profiles.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The actual retained marked degrees delta_B modulo three and their complete root-fibre allocations remain unknown. The degree-five cover is only a curve-level control; no m=9 or JC2 exclusion follows.",
+    "id": "ROW8C_M9_RESIDUE_MOD3_DESCENT",
+    "kind": "claim",
+    "label": "ROW8C_M9_RESIDUE_MOD3_DESCENT",
+    "statement": "Derive the finite-curve divisibility descent from complete root-fibre contacts when the residue degree is prime to three or a root fibre has a ramification index prime to three.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "No numerical residue degree, actual full branch allocation, identification of B_0=B_1, m=9 exclusion, or JC2 conclusion follows. The source-boundary rationality/RH theorem applies only to missing primes and is not transferred to retained primes.",
+    "id": "ROW8C_M9_RESIDUE_MOD3_CONTACT_TABLE",
+    "kind": "claim",
+    "label": "ROW8C_M9_RESIDUE_MOD3_CONTACT_TABLE",
+    "statement": "Derive the complete rootwise contact/index constraints forced on each actual m=9 prime over the seven roots, and separate retained-prime from missing-prime ramification bounds.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The partition of the seven marks among actual retained primes, each prime's complete residue map, and all remaining fibre contacts are open. The local result gives no m=9 or JC2 exclusion.",
+    "id": "ROW8C_M9_SEVEN_ROOT_RETAINED_INCIDENCE",
+    "kind": "claim",
+    "label": "ROW8C_M9_SEVEN_ROOT_RETAINED_INCIDENCE",
+    "statement": "Classify the actual-source incidence at all distinct roots of the two reviewed cubic-pencil restrictions, not only the two initially marked simple roots.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The degree-three covers are equation-level controls, not normalizer primes or a common Keller source. No partition is excluded, the actual partition is undetermined, and the result supplies no upper bound on any delta_B or on mu; no m=9 or JC2 exclusion follows.",
+    "id": "ROW8C_M9_ROOT_PARTITION_LEDGER",
+    "kind": "claim",
+    "label": "ROW8C_M9_ROOT_PARTITION_LEDGER",
+    "statement": "Derive the necessary all-partitions contact, Riemann-Hurwitz, source-degree, and B\u00e9zout ledger for the seven forced retained m=9 root branches on the same hypothetical Keller source.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "No based inclusion into the full source complement or identification with actual labelled sheet permutations is established. Both B0=B1 and B0!=B1 remain possible under the reviewed RH ledger; no m=9 or JC2 exclusion follows.",
+    "id": "ROW8C_M9_BASED_NODAL_MONODROMY",
+    "kind": "claim",
+    "label": "ROW8C_M9_BASED_NODAL_MONODROMY",
+    "statement": "Compute the based Picard-Lefschetz presentation and braid action for the complement of the two finite nodal fibres in the reviewed m=9 cubic pencil.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "For missing primes only, the source-boundary theorem gives rational completion and total ramification 2delta_B\u22122. Retained B_i instead have total ramification 2g_{B_i}\u22122+2delta_{B_i}, with genus and remaining branch data uncontrolled. Neither the degree-four pencil map nor its pole divisor bounds delta_B, gives an m=9 exclusion, or implies JC2.",
+    "id": "ROW8C_M9_PENCIL_MULTISECTION",
+    "kind": "claim",
+    "label": "ROW8C_M9_PENCIL_MULTISECTION",
+    "statement": "Determine the map to the resolved m=9 elliptic-pencil base induced by every actual retained or missing prime B over Gamma3.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This retires only those upper-bound deductions from the displayed data. It constructs no actual-source countermodel and does not rule out a stronger theorem using additional original-plane information; no m=7, row-8c, or JC2 exclusion follows.",
+    "id": "ROW8C_M7_FIRST_COEFFICIENT_BOUND_NOGO",
+    "kind": "claim",
+    "label": "ROW8C_M7_FIRST_COEFFICIENT_BOUND_NOGO",
+    "statement": "Test whether the full-normalizer different, dualizing base change, relative Picard, Riemann-Hurwitz, and whole-source capacity ledger bound the first nonzero transverse Wronskian coefficient on each actual m=7 prime B.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The estimates depend on the unknown mu, signed a_Z, and delta_Z. They do not bound the full different or assign every cubic zero to a source component. The tested polar and dualizing routes leave conductor/bad-locus, incidence, and infinity terms open; no m=7, row-8c, or JC2 exclusion follows.",
+    "id": "ROW8C_M7_COMPONENTWISE_SOURCE_CAPACITY",
+    "kind": "claim",
+    "label": "ROW8C_M7_COMPONENTWISE_SOURCE_CAPACITY",
+    "statement": "Derive source-valid componentwise Wronskian and cubic-residual capacities for every actual prime over Gamma3 in the m=7 carrier.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The control is not a plane Keller pair or counterexample. Actual same-point branch labels, contacts, vertical/exceptional terms, shared-root Q_B orders, and allocation of all off-line cubic zeros remain open. No m=7, row-8c, or JC2 exclusion follows.",
+    "id": "ROW8C_M7_ACTUAL_INCIDENCE_KUMMER_CONTROL",
+    "kind": "claim",
+    "label": "ROW8C_M7_ACTUAL_INCIDENCE_KUMMER_CONTROL",
+    "statement": "Audit the exact m=7 branch-incidence identities and test whether they determine the actual B-line table and complete cubic residual.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This controls retained source components only. Zariski\u2013Main does not force a missing prime to meet the completion at a specified point or identify equal target values with the same normalizer-resolution point. No bound on complete T_iB, off-line zero allocation, m=7, row-8c, or JC2 exclusion follows.",
+    "id": "ROW8C_M7_ZARISKI_MAIN_CURVE_COMPLETION",
+    "kind": "claim",
+    "label": "ROW8C_M7_ZARISKI_MAIN_CURVE_COMPLETION",
+    "statement": "Factor the preimage of the smooth target cubic under the original m=7 Keller source through finite normalization and identify exactly what this controls about source incidence.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The absence of a contradiction in these displayed identities is not a no-go theorem for stronger original-source arguments. The residual class remains open; no m=9 or JC2 exclusion follows.",
+    "id": "ROW8C_M9_CROSS_CHART_SOURCE_IDENTITIES",
+    "kind": "claim",
+    "label": "ROW8C_M9_CROSS_CHART_SOURCE_IDENTITIES",
+    "statement": "Verify the actual U0/U1 chart pair, common source field, exact pulled-back Jacobian identities, and seven forced retained branches for the m=9 source-polynomiality packet.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The packet does not supply arbitrary row-8c source coverage, an upper bound for C(P), T_iB, delta_B, or mu, or an exclusion of either endpoint. The mu>=24/tree cost remains conditional on missing primes with marked crossings and does not transfer to retained B_i. No JC2 conclusion follows.",
+    "id": "ROW8C_M7_M9_LITERAL_COVERAGE_CAP_REPAIR",
+    "kind": "claim",
+    "label": "ROW8C_M7_M9_LITERAL_COVERAGE_CAP_REPAIR",
+    "statement": "Audit the distinct-image literal split-chart carrier at m=7 and m=9, preserving all active components and the actual missing-versus-retained prime marking.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Theorem O conditions are sufficient, not asserted necessary. No adapter derives them for an actual row-8c source; o=1 is not transferred to arbitrary reducible support, and no row-8c or JC2 conclusion follows.",
+    "id": "ROW8C_CENTRAL_FIBRE_TRANSFER_SCOPE_REPAIR",
+    "kind": "claim",
+    "label": "ROW8C_CENTRAL_FIBRE_TRANSFER_SCOPE_REPAIR",
+    "statement": "Repair the central-fibre budget transfer by distinguishing irreducible global support from sole-active reducible support.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This refutes only the equation-ledger implication. The assignment is not realized by one finite normalizer or an actual Keller source; it gives no actual-source mu bound or counterexample, no m=9 exclusion, and no JC2 conclusion.",
+    "id": "ROW8C_M9_C24_EQUATION_LEDGER_CONTROL",
+    "kind": "claim",
+    "label": "ROW8C_M9_C24_EQUATION_LEDGER_CONTROL",
+    "statement": "Do the complete m=9 local contact, source-Jacobian, Riemann-Hurwitz, and DVR equations plus absence of finite marked crossings force mu<24?",
+    "status": "REFUTED"
+  },
+  {
+    "boundary": "The map h_B=phi composed with qbar_B, its degree 4delta_B, complete pole divisor, marked index-three points, and arbitrary-degree curve-level controls survive. The review gives no source-valid bound for retained genus or delta_B, no m=9 exclusion, and no JC2 conclusion.",
+    "id": "ROW8C_M9_RETAINED_RH_TRANSFER_REFUTED",
+    "kind": "claim",
+    "label": "ROW8C_M9_RETAINED_RH_TRANSFER_REFUTED",
+    "statement": "Does the source-boundary rationality and Riemann-Hurwitz estimate for missing primes apply to every actual prime over Gamma3, including retained B_i?",
+    "status": "REFUTED"
+  },
+  {
+    "boundary": "This is an equation-level curve control with no actual source components or prime in the fixed normalizer. It does not refute an actual-source obstruction or exclude m=9/row-8c/JC2.",
+    "id": "ROW8C_M9_ALL_ROOT_EQUATION_CONTROL",
+    "kind": "claim",
+    "label": "ROW8C_M9_ALL_ROOT_EQUATION_CONTROL",
+    "statement": "Test whether the m=9 all-root curve contact and Riemann-Hurwitz equations force marked-root ramification or marked-divisor contact.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This concerns the full module only. It does not identify these sections with the dualizing modules of individual normalized branches, extend a branch comparison across marked points outside X, or bound conductor, infinity, T, \u03b4_B, \u03bc, m=7/m=9, row-8c, or JC2.",
+    "id": "ROW8C_FULL_NORMALIZER_TRACE_EXTENSION",
+    "kind": "claim",
+    "label": "ROW8C_FULL_NORMALIZER_TRACE_EXTENSION",
+    "statement": "Extend both marked polynomial outputs simultaneously as sections of the full relative dualizing module of the same finite normalizer using the field trace.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "Scope is the reviewed actual m=7 source, affine finite intersections, and the stated common-resolution hypotheses. The integration audit does not review the separate line trichotomy. Infinity remains separate; no bound on the complete residual T_iB, no m=7 or row-8c closure, and no JC2 conclusion follows.",
+    "id": "ROW8C_M7_MARKED_CROSS_LEDGER_RESTRICTION",
+    "kind": "claim",
+    "label": "ROW8C_M7_MARKED_CROSS_LEDGER_RESTRICTION",
+    "statement": "Combine the coefficient-three marked-incidence identity with restriction of the complete target divisor to each degree-one marked normalizer prime in the actual m=7 carrier.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The actual source representation need not factor through the inclusion into the target complement. No based source-complement presentation, actual residue-loop words, source sheet action, m=9 exclusion, or JC2 conclusion is established.",
+    "id": "ROW8C_M9_MARKED_TARGET_ACTION_COUNTERMODEL",
+    "kind": "claim",
+    "label": "ROW8C_M9_MARKED_TARGET_ACTION_COUNTERMODEL",
+    "statement": "Extend the based m=9 nodal-pencil monodromy calculation to the marked actual Gamma3 4-section and test whether the complete target-level marked presentation excludes either retained-prime grouping.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The finite-normalizer prime ledger does not exhaust the boundary of H: source ends with F tending to infinity can have finite limits after cancellation in g(P,Q). Their strata and critical values remain unclassified, so S_H={0,kappa} and the Euler consumer are not established. No d=0, row-8c, or JC2 closure follows.",
+    "id": "ROW8C_M9_SCALAR_ATYPICAL_FULL_BOUNDARY",
+    "kind": "claim",
+    "label": "ROW8C_M9_SCALAR_ATYPICAL_FULL_BOUNDARY",
+    "statement": "Determine which finite atypical values of H=g(P,Q) are controlled by the actual d=0 source data after retaining all active images and the full compactification boundary.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "The explicit pair has J(P,Q)(0,0)=0 and is not a Keller pair. The result refutes only the implication from source membership plus boundary data; the factorwise valuation question under J=1 remains open. The independent review verified source and output hashes and the current review-time authority diff; the author-time concurrent authority snapshot digest remains unreconstructed but is explicitly outside the mathematical inputs.",
+    "id": "ROW8C_M9_FACTORWISE_VALUATION_CONTROL",
+    "kind": "claim",
+    "label": "ROW8C_M9_FACTORWISE_VALUATION_CONTROL",
+    "statement": "Test whether source-polynomial membership and the seven marked m=9 boundary maps alone force individual irreducible factors of G(P,Q)=Q^2-P(P+1)^2 to have nonnegative or zero valuations at both marked divisors.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is conditional component data, not a source witness or complete carrier classification. The C3 review does not independently certify QS/QSE/ZC, the full boundary budget, PF/IB, or the cited plane inputs. It leaves every other missing component, support/intersection relation, full infinity germ, retained-sheet action, and R6/R7 transfer unfilled; COVERING_R4_RESIDUAL remains open.",
+    "id": "COVERING_R4_E3_F2_RESIDUE_MAP_CONDITIONAL",
+    "kind": "claim",
+    "label": "COVERING_R4_E3_F2_RESIDUE_MAP_CONDITIONAL",
+    "statement": "Reconstruct the residue map and all finite boundary marks on one actual normalizer component with e=3 and f=2.",
+    "status": "CONDITIONAL"
+  },
+  {
+    "boundary": "This pass is conditional on the imported QS/QSE/ZC, full boundary-budget, PF/IB, and cited plane-source inputs applying to the same original Keller map. The review does not independently prove those inputs or historical priority, construct a Keller source, exclude the f=2 component, or imply unrestricted JC2.",
+    "id": "COVERING_R4_C3_UNIFORM_RESIDUE_BOUND",
+    "kind": "claim",
+    "label": "COVERING_R4_C3_UNIFORM_RESIDUE_BOUND",
+    "statement": "Bound the residue degree of an actual missing component with normal ramification index e=3, and determine its full f=2 residue-map and same-image budget profile.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "These are conditional source-scope calculations and adapter no-go results, not a Keller-source witness or a universal R4 exclusion. The review does not review or prove C3; imported inputs remain conditional, and COVERING_R4_RESIDUAL stays open.",
+    "id": "COVERING_R4_RESIDUE_SCOPE_AUDIT",
+    "kind": "claim",
+    "label": "COVERING_R4_RESIDUE_SCOPE_AUDIT",
+    "statement": "Audit the current f=2 ramification transfer, R4 terminal residual, named R6/R7 adapter predicates, multiple-prime bookkeeping, and the higher-index residue-degree scope.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "No result forces every deep source into this predicate. One-active, shared-end, and three-or-more-active carriers remain outside this exclusion; COVERING_R6_RESIDUAL remains open.",
+    "id": "COVERING_R6_DEEP_SEPARATED_TWO_ACTIVE_BYPASS",
+    "kind": "claim",
+    "label": "COVERING_R6_DEEP_SEPARATED_TWO_ACTIVE_BYPASS",
+    "statement": "Test a direct R6 depth exclusion on the complete source family with exactly two active support components and separated projective ends.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This retires only CAP as a stand-alone bypass on the frozen one-cycle slice. It does not show that every independent invariant must pass through Row8c or close any R7 class.",
+    "id": "COVERING_R7_SOLE_ACTIVE_CAP_STANDALONE_NOGO",
+    "kind": "claim",
+    "label": "COVERING_R7_SOLE_ACTIVE_CAP_STANDALONE_NOGO",
+    "statement": "Test whether the positive-xy CAP identity alone excludes or bypasses the reviewed sole-active one-cycle R7 equality slice.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is a local m=7 mechanism no-go. It supplies no actual singular-source conductor data, no m=9 transfer, and no Row8c or JC2 exclusion.",
+    "id": "ROW8C_M7_DUALIZING_CONDUCTOR_SCOPE_NOGO",
+    "kind": "claim",
+    "label": "ROW8C_M7_DUALIZING_CONDUCTOR_SCOPE_NOGO",
+    "statement": "Test whether finite dualizing-module/conductor duality alone signs the actual two-output correction on the m=7 carrier.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "No pointwise Gamma_A sign, positive-gradient exclusion, source contradiction, or JC2 conclusion follows.",
+    "id": "UFC_RELATIVE_PICARD_NORMAL_FUNCTION_SCOPE",
+    "kind": "claim",
+    "label": "UFC_RELATIVE_PICARD_NORMAL_FUNCTION_SCOPE",
+    "statement": "Audit whether the same-source relative canonical divisor supplies a nontrivial marked Abel-Jacobi obstruction on the generic fibre.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "boundary": "This is a rational control, not an actual polynomial Keller pair. It shows the aggregate does not determine pointwise sign at this scope; it proves no UFC_SIGN exclusion or JC2 result.",
+    "id": "UFC_POINTWISE_GAMMA_MIXED_SIGN_RATIONAL_CONTROL",
+    "kind": "claim",
+    "label": "UFC_POINTWISE_GAMMA_MIXED_SIGN_RATIONAL_CONTROL",
+    "statement": "Test whether the complete rational full-J Gamma_A aggregate determines pointwise signs.",
+    "status": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  {
+    "id": "JC2_RESOLUTION::any:0",
+    "kind": "operator",
+    "label": "ANY",
+    "status": "ANY"
+  },
+  {
+    "id": "COVERING_CROSSWALK_HISTORY",
+    "kind": "external-reference",
+    "label": "COVERING_CROSSWALK_HISTORY",
+    "status": "EXTERNAL"
+  },
+  {
+    "id": "COVERING_CASE_ASSEMBLY::all:0",
+    "kind": "operator",
+    "label": "ALL",
+    "status": "ALL"
+  },
+  {
+    "id": "GATE:3ffc8de812",
+    "kind": "unknown-gate",
+    "label": "reconcile-reviewed-G0-R1-R3-R5-prefix-and-all-other-scoped-closures",
+    "status": "UNKNOWN"
+  },
+  {
+    "id": "COVERING_R6_RESIDUAL::all:0",
+    "kind": "operator",
+    "label": "ALL",
+    "status": "ALL"
+  },
+  {
+    "id": "COVERING_R6_RESIDUAL::all:0::any:00",
+    "kind": "operator",
+    "label": "ANY",
+    "status": "ANY"
+  },
+  {
+    "id": "COVERING_R6_RESIDUAL::all:0::any:00::all:000",
+    "kind": "operator",
+    "label": "ALL",
+    "status": "ALL"
+  },
+  {
+    "id": "GATE:26ba7f0292",
+    "kind": "unknown-gate",
+    "label": "R6-deep-SP1SP3-on-I>=2-or-reducible-and-per-piece-consumer",
+    "status": "UNKNOWN"
+  },
+  {
+    "id": "GATE:6b2bb29d35",
+    "kind": "unknown-gate",
+    "label": "independent-exclusion-of-remaining-R6-deep-sources",
+    "status": "UNKNOWN"
+  },
+  {
+    "id": "GATE:8a48ac29ec",
+    "kind": "unknown-gate",
+    "label": "all-other-R6-source-contracts-including-uncovered-SP1-SP3-and-higher-I",
+    "status": "UNKNOWN"
+  },
+  {
+    "id": "COVERING_R7_RESIDUAL::all:0",
+    "kind": "operator",
+    "label": "ALL",
+    "status": "ALL"
+  },
+  {
+    "id": "COVERING_R7_RESIDUAL::all:0::any:00",
+    "kind": "operator",
+    "label": "ANY",
+    "status": "ANY"
+  },
+  {
+    "id": "COVERING_R7_RESIDUAL::all:0::any:00::all:000",
+    "kind": "operator",
+    "label": "ALL",
+    "status": "ALL"
+  },
+  {
+    "id": "GATE:b5d7020b80",
+    "kind": "unknown-gate",
+    "label": "R7-sole-active-GI-visible-source-face-or-full-based-generation-and-consumer",
+    "status": "UNKNOWN"
+  },
+  {
+    "id": "GATE:6dfd763c77",
+    "kind": "unknown-gate",
+    "label": "independent-exclusion-of-remaining-R7-sole-active-sources",
+    "status": "UNKNOWN"
+  },
+  {
+    "id": "GATE:db25d7a2ad",
+    "kind": "unknown-gate",
+    "label": "all-other-R7-multiple-active-and-uncovered-support-contracts",
+    "status": "UNKNOWN"
+  },
+  {
+    "id": "COVERING_ROW8C_GATE::any:0",
+    "kind": "operator",
+    "label": "ANY",
+    "status": "ANY"
+  },
+  {
+    "id": "COVERING_ROW8C_GATE::any:0::all:00",
+    "kind": "operator",
+    "label": "ALL",
+    "status": "ALL"
+  },
+  {
+    "id": "GATE:b2fdbc80ea",
+    "kind": "unknown-gate",
+    "label": "transfer-full-literal-row8c-exclusion-to-every-required-central-fibre-configuration",
+    "status": "UNKNOWN"
+  },
+  {
+    "id": "GATE:4d998241ba",
+    "kind": "unknown-gate",
+    "label": "direct-proof-or-bypass-of-the-historical-central-fibre-gate",
+    "status": "UNKNOWN"
+  },
+  {
+    "id": "A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE",
+    "kind": "external-reference",
+    "label": "A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE",
+    "status": "EXTERNAL"
+  },
+  {
+    "id": "A_20260923_CYCLIC_CHART_LOCAL_SURPLUS",
+    "kind": "external-reference",
+    "label": "A_20260923_CYCLIC_CHART_LOCAL_SURPLUS",
+    "status": "EXTERNAL"
+  },
+  {
+    "id": "B0_20260920_CROSS_FACTOR_ADJUNCTION_SIGN",
+    "kind": "external-reference",
+    "label": "B0_20260920_CROSS_FACTOR_ADJUNCTION_SIGN",
+    "status": "EXTERNAL"
+  },
+  {
+    "id": "POISSON_BRACKET_ONE",
+    "kind": "external-reference",
+    "label": "POISSON_BRACKET_ONE",
+    "status": "EXTERNAL"
+  },
+  {
+    "id": "X2_SURFACE_DECODER",
+    "kind": "external-reference",
+    "label": "X2_SURFACE_DECODER",
+    "status": "EXTERNAL"
+  },
+  {
+    "id": "C_20260922_KALIMAN_GENUS_DROP_EXCLUSION",
+    "kind": "external-reference",
+    "label": "C_20260922_KALIMAN_GENUS_DROP_EXCLUSION",
+    "status": "EXTERNAL"
+  },
+  {
+    "id": "ROW8C_GEOM_CONSUMPTION::any:0",
+    "kind": "operator",
+    "label": "ANY",
+    "status": "ANY"
+  },
+  {
+    "id": "ROW8C_GEOM_CONSUMPTION::any:0::all:00",
+    "kind": "operator",
+    "label": "ALL",
+    "status": "ALL"
+  },
+  {
+    "id": "GATE:b66eb9f808",
+    "kind": "unknown-gate",
+    "label": "source-specific-intersection-upper-bound",
+    "status": "UNKNOWN"
+  },
+  {
+    "id": "GATE:5b43312fae",
+    "kind": "unknown-gate",
+    "label": "paired-fibre-source-obstruction-for-both-remaining-cases",
+    "status": "UNKNOWN"
+  },
+  {
+    "id": "G14_GLOBAL_INPUT::any:0",
+    "kind": "operator",
+    "label": "ANY",
+    "status": "ANY"
+  },
+  {
+    "id": "G14_GLOBAL_INPUT::any:0::all:00",
+    "kind": "operator",
+    "label": "ALL",
+    "status": "ALL"
+  },
+  {
+    "id": "GATE:89cadd0948",
+    "kind": "unknown-gate",
+    "label": "critical-value-compatibility-beyond-residual-divisor-control",
+    "status": "UNKNOWN"
+  },
+  {
+    "id": "GATE:f1d9adce7f",
+    "kind": "unknown-gate",
+    "label": "other-reviewed-source-global-critical-value-relation",
+    "status": "UNKNOWN"
+  },
+  {
+    "id": "ROUTE:W16",
+    "kind": "route",
+    "label": "W16",
+    "scope": "prospective universal proof",
+    "status": "candidate-needs-scope-audit"
+  },
+  {
+    "id": "ROUTE:W16::all:0",
+    "kind": "operator",
+    "label": "ALL",
+    "status": "ALL"
+  },
+  {
+    "id": "ROUTE:B0",
+    "kind": "route",
+    "label": "B0",
+    "scope": "prospective universal proof through complete RNS reduction",
+    "status": "candidate-needs-scope-audit"
+  },
+  {
+    "id": "ROUTE:B0::all:0",
+    "kind": "operator",
+    "label": "ALL",
+    "status": "ALL"
+  },
+  {
+    "id": "ROUTE:UFC",
+    "kind": "route",
+    "label": "UFC",
+    "scope": "prospective global source obstruction",
+    "status": "candidate-missing-terminal-consumer"
+  },
+  {
+    "id": "ROUTE:UFC::all:0",
+    "kind": "operator",
+    "label": "ALL",
+    "status": "ALL"
+  },
+  {
+    "id": "ROUTE:ROW8C_TOPOLOGY",
+    "kind": "route",
+    "label": "ROW8C_TOPOLOGY",
+    "scope": "row-8c sector only",
+    "status": "candidate"
+  },
+  {
+    "id": "ROUTE:ROW8C_TOPOLOGY::all:0",
+    "kind": "operator",
+    "label": "ALL",
+    "status": "ALL"
+  },
+  {
+    "id": "ROUTE:ROW8C_GEOMETRY",
+    "kind": "route",
+    "label": "ROW8C_GEOMETRY",
+    "scope": "distinct-image row-8c sector only",
+    "status": "candidate"
+  },
+  {
+    "id": "ROUTE:ROW8C_GEOMETRY::all:0",
+    "kind": "operator",
+    "label": "ALL",
+    "status": "ALL"
+  },
+  {
+    "id": "ROUTE:ROW8C_GEOMETRY_COMPLETE",
+    "kind": "route",
+    "label": "ROW8C_GEOMETRY_COMPLETE",
+    "scope": "full literal Row8c sector, NOT all historical central-fibre configurations",
+    "status": "candidate-needs-complement-coverage"
+  },
+  {
+    "id": "ROUTE:ROW8C_GEOMETRY_COMPLETE::all:0",
+    "kind": "operator",
+    "label": "ALL",
+    "status": "ALL"
+  },
+  {
+    "id": "GATE:7d838f03a4",
+    "kind": "unknown-gate",
+    "label": "exclude-complementary-literal-row8c-cases-and-certify-case-coverage",
+    "status": "UNKNOWN"
+  },
+  {
+    "id": "ROUTE:G14",
+    "kind": "route",
+    "label": "G14",
+    "scope": "singleton (4,5) sector only",
+    "status": "candidate"
+  },
+  {
+    "id": "ROUTE:G14::all:0",
+    "kind": "operator",
+    "label": "ALL",
+    "status": "ALL"
+  },
+  {
+    "id": "ROUTE:POISSON",
+    "kind": "route",
+    "label": "POISSON",
+    "scope": "positive witness route only",
+    "status": "candidate-needs-decoder-reconstruction"
+  },
+  {
+    "id": "ROUTE:POISSON::all:0",
+    "kind": "operator",
+    "label": "ALL",
+    "status": "ALL"
+  },
+  {
+    "id": "ROUTE:KALIMAN",
+    "kind": "route",
+    "label": "KALIMAN",
+    "scope": "terminal reformulation, not a softer producer",
+    "status": "equivalence-recorded-in-history"
+  },
+  {
+    "id": "ROUTE:COVERING_GLOBAL",
+    "kind": "route",
+    "label": "COVERING_GLOBAL",
+    "scope": "exhaustive actual-source covering programme",
+    "status": "incomplete-map"
+  },
+  {
+    "id": "ROUTE:COVERING_GLOBAL::all:0",
+    "kind": "operator",
+    "label": "ALL",
+    "status": "ALL"
+  }
+]

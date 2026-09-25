@@ -1,0 +1,229 @@
+id: COVERING_GLOBAL
+parents:
+- COVERING_SOURCE_COVERAGE
+- COVERING_CASE_ASSEMBLY
+- COVERING_R4_RESIDUAL
+- COVERING_R6_RESIDUAL
+- COVERING_R7_RESIDUAL
+- COVERING_ROW8C_GATE
+goal: INVERSE_THEOREM
+scope: Exhaustive actual-source covering programme; R4/R6/R7 may overlap and row8c is a gate, not an extra R8 partition
+  class.
+baseline: The current typed crosswalk records historical G0/R1-R3/R5 coverage and open R4/R6/R7 transfers. Narrow
+  row8c geometry does not close the full historical central-fibre gate. A fresh reviewed audit finds that the pinned
+  FA/12 residual labels retain overlaps and do not supply a finite disjoint partition or actual-source witnesses;
+  contract-only consistency assignments remain distinct from source realization.
+boundary: Subtract reviewed historical cases; do not reprove them, invent a disjoint R1-R8 partition, or regard
+  a research link as an implication.
+packages:
+- id: exhaustive-cover
+  target: Reconstruct a current exhaustive cover of actual hypothetical Keller sources.
+  consumer: COVERING_SOURCE_COVERAGE
+  falsifier: One source predicate is omitted, overlaps are treated as independent obligations, or completeness is
+    merely asserted.
+  jobs:
+    g0-entrance: Recover the exact G0 finite-normalizer entrance and match every source hypothesis to the unchanged
+      polynomial Keller pair.
+    r1-prefix: Reconcile reviewed R1 exclusions with their complete smoothness, prime-count, residue and cap hypotheses
+      without reopening already closed subclasses.
+    r2-prefix: Reconcile the reviewed two-prime R2 cases with current normalizer incidence data and identify only
+      genuinely uncovered interfaces.
+    r3-r5-prefix: Audit the R3 and R5 reviewed coverage and its transport to the current graph, keeping singular-source
+      and higher-residue conditions separate.
+    partition-predicates: Express the historical source classification as explicit predicates with an exhaustive
+      disjunction rather than an informal row list.
+    overlap-map: Prove the claimed R4 intersections with R6 and R7 and eliminate duplicate obligations from the
+      candidate cover.
+    uncovered-witness:
+      task: Audit whether pinned historical residual labels define a finite disjoint predicate partition or source witnesses; preserve overlaps, bypasses, and the distinction between contract consistency and actual source realization.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/result.md
+      freeze: research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/freeze.json
+      review: research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/review-independent-luna-low/review.md
+      note: PASS WITH SCOPE. The pinned FA/12 and R6(a') records do not define a finite exhaustive partition or actual Keller-source witnesses. The parent coverage node remains open; next useful input is a complete source-derived same-carrier record.
+- id: r4-residue
+  target: Resolve the remaining higher-residue contracts or map them to covered R6/R7 cases.
+  consumer: COVERING_R4_RESIDUAL
+  falsifier: A residue-degree-one conclusion is imported from a coprime irreducible or bounded-degree theorem.
+  jobs:
+    e3-f2-source:
+      task: C3 conditionally fixes the e=3,f=2 component map and finite marks; complete the remaining same-source carrier inventory and consumer matching.
+      state: narrowed
+      result: research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/review-independent-luna-low/review.md
+      evidence_refs: [COVERING_R4_E3_F2_RESIDUE_MAP_CONDITIONAL]
+      note: C3 deductions independently pass with scope conditional on imported QS/QSE/ZC, boundary-budget, PF/IB, and plane-source inputs; component map psi=t^2 and finite marks are fixed, but other components, full infinity data, and R6/R7 transfer remain open.
+      next_test: Record every missing component and its actual residue map, infinity point, finite marks, retained-sheet action, and support relation on the same hypothetical F; then test the named full-carrier consumers.
+    residue-branch:
+      task: Derive the complete finite and projective-infinity ramification ledger for the e=3,f=2 residue map.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/r4-residue/residue-branch/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r4-residue/residue-branch/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r4-residue/review-independent-luna-max/review.md
+      evidence_refs: [COVERING_R4_RESIDUE_SCOPE_AUDIT]
+      note: Completed conditionally within the reviewed C3 profile; infinity ramification is not a plane-infinity germ or finite boundary-budget term.
+      next_test: Continue through the same-source complete-carrier inventory in e3-f2-source.
+    missing-prime-split:
+      task: Determine how multiple missing primes over one image component affect cycle type, fixed sheets, and the e=3 same-image budget.
+      state: narrowed
+      result: research/jobs/COVERING_GLOBAL/r4-residue/missing-prime-split/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r4-residue/missing-prime-split/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r4-residue/review-independent-luna-max/review.md
+      evidence_refs: [COVERING_R4_RESIDUE_SCOPE_AUDIT]
+      note: The conditional bookkeeping is reviewed; it does not prove one prime per image curve or complete source coverage.
+      next_test: Record all primes over each image curve on the same actual source and test a consumer admitting their joint cycle type.
+    r4-r6-adapter:
+      task: Test the named degree-eleven R4 carrier against reviewed R6 special-infinity, SP1/SP3, and separated-end predicates.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/r4-residue/r4-r6-adapter/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r4-residue/r4-r6-adapter/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r4-residue/review-independent-luna-max/review.md
+      evidence_refs: [COVERING_R4_RESIDUE_SCOPE_AUDIT]
+      note: This carrier misses the named entrances because it has two missing primes including f=2 and the two active closures share an infinity point; other R6 consumers remain open.
+    r4-r7-adapter:
+      task: Test the named degree-eleven R4 carrier against the reviewed sole-active one-cycle R7 slice.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/r4-residue/r4-r7-adapter/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r4-residue/r4-r7-adapter/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r4-residue/review-independent-luna-max/review.md
+      evidence_refs: [COVERING_R4_RESIDUE_SCOPE_AUDIT]
+      note: The (3,2) prime contributes two nontrivial cycles and a second active component, so this named carrier does not enter that R7 slice.
+    higher-f:
+      task: Determine what the e=3 residue bound implies for arbitrary index e and higher f.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/r4-residue/higher-f/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r4-residue/higher-f/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r4-residue/review-independent-luna-max/review.md
+      evidence_refs: [COVERING_R4_RESIDUE_SCOPE_AUDIT]
+      note: f<=2 is specific to e=3; the global e*f<=mu-1 bound is not uniform without a mu bound. Universalization is blocked.
+    r4-terminal:
+      task: State the exact complete residual after current higher-residue results and identify the next source-produced input.
+      state: narrowed
+      result: research/jobs/COVERING_GLOBAL/r4-residue/r4-terminal/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r4-residue/r4-terminal/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r4-residue/review-independent-luna-max/review.md
+      evidence_refs: [COVERING_R4_RESIDUE_SCOPE_AUDIT]
+      note: No complete same-source carrier inventory or exact R6/R7 consumer match is supplied; COVERING_R4_RESIDUAL remains open.
+      next_test: Produce the full omitted-divisor, residue-map, infinity, finite-mark, retained-sheet, support, and based-monodromy record for one unchanged actual F.
+- id: r6-deep
+  target: Resolve special-infinity depth and protected-rigid residuals without losing source scope.
+  consumer: COVERING_R6_RESIDUAL
+  falsifier: A depth reduction changes the source or applies a central-fibre gate outside its proved scope.
+  jobs:
+    deep-admission: Identify the actual source and marked component used at each stage of the historical deep N-sheet
+      reduction.
+    per-piece-descent: Prove a legal per-piece descent with a strictly decreasing source quantity and unchanged
+      global covering data.
+    sp1: Recover the exact uncovered SP1 hypotheses after subtracting reviewed coverage and formulate a concrete
+      source-level obstruction.
+    sp3:
+      task: Recover the exact uncovered SP3 hypotheses and test whether the new finite-normalizer data supply its missing premise.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/r6-deep/sp3/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r6-deep/sp3/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r6-deep/sp3/review-independent-luna-low/review.md
+      evidence_refs: [R6_DEPTH_SP1SP3_ADMISSION_SCOPE]
+      next_test: Prove SP1/SP3 or a direct obstruction for actual I>=2 or reducible deep carriers, and independently close the depth consumer at g>=2.
+    higher-i: Analyze the remaining higher-I special-infinity family with all depth and residue parameters retained,
+      avoiding another bounded census.
+    rigid-protection: Test preservation of the protected-rigid structure under the proposed depth reduction and
+      identify an invariant replacement when it fails.
+    r6-independent:
+      task: Apply the reviewed direct bypass to the exact depth-g>=2 branch with two active components separated at infinity; identify the remaining support sectors.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/review-independent-luna-low/review.md
+      evidence_refs: [COVERING_R6_DEEP_SEPARATED_TWO_ACTIVE_BYPASS]
+      note: PASS WITH SCOPE. This same-source subclass is excluded without Row8c; no theorem places all remaining deep carriers in the predicate.
+      next_test: Determine whether an actual complete deep carrier has one active component, shared ends, or at least three active components, and address that exact incidence.
+- id: r7-support
+  target: Resolve sole-active and multiple-active complete source supports.
+  consumer: COVERING_R7_RESIDUAL
+  falsifier: The argument discards an inactive component, assumes based joint generation, or replaces intersecting
+    support by a disjoint union.
+  jobs:
+    sole-active-marks:
+      task: Reconstruct the complete prime and sheet marking of a remaining sole-active source, including every inactive support component.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/review-independent-luna-low/review.md
+      evidence_refs: [R7_SOLE_ACTIVE_SINGLE_CYCLE_MARKING_SCOPE]
+      next_test: Prove same-source admission to the GI-visible original-D0 face or supply complete based-complement relations, retaining all inactive support.
+    based-generation: Prove the required based joint-generation statement from the actual source inclusions, not
+      from abstract local groups.
+    multiple-active: Identify the exact unclosed multiple-active support classes after subtracting the reviewed
+      disjoint and small examples.
+    intersecting-support: Derive a source-faithful gluing relation for intersecting nongraph support components
+      with all local branches retained.
+    cyclic-components: Treat cyclic or repeated component arrangements without assuming the dual graph alone determines
+      the complement action.
+    sole-active-bypass:
+      task: Test whether the positive-xy CAP identity alone closes the reviewed one-cycle sole-active equality slice.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/r7-support/sole-active-bypass/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r7-support/sole-active-bypass/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r7-support/sole-active-bypass/review-independent-luna-low/review.md
+      evidence_refs: [COVERING_R7_SOLE_ACTIVE_CAP_STANDALONE_NOGO]
+      note: PASS WITH SCOPE. CAP has no supplied upper bound, omits v_Z(xy)<=0 primes, and supplies no based-complement generation; this exact bypass is retired.
+      next_test: Prove same-source admission to the GI-visible original-D0 face or supply complete based-complement relations, retaining inactive support and fixed labels.
+    r7-completeness: Prove that the proposed R7 family list covers every remaining support configuration, or exhibit
+      the exact missing configuration contract.
+- id: central-gate
+  target: Supply or bypass the historical row8c central-fibre obligation.
+  consumer: COVERING_ROW8C_GATE
+  falsifier: The historical o=1 or divisibility statement is silently identified with a narrow literal chart theorem.
+  jobs:
+    gate-reconstruction: Extract the precise central-fibre o=1 and e_j-divides-k_j claims and their original same-source
+      hypotheses.
+    literal-admission: Determine which required central-fibre configurations actually enter the full literal row8c
+      sector and prove each adapter.
+    distinct-admission: Determine the further hypotheses needed to enter distinct-image m7/m9 geometry rather than
+      the full literal sector.
+    central-divisibility: Attack the central divisibility condition directly using actual component multiplicities
+      and residue maps.
+    one-orbit: Seek a source-specific one-orbit theorem for the central fibre while preserving all marked sheets
+      and support.
+    central-countercontrol: Test the proposed historical-to-literal transfer on complete marked controls and identify
+      its first invalid map.
+    gate-bypass: Formulate an alternative condition sufficient for both recorded consumers that avoids proving an
+      unnecessarily strong universal central statement.
+- id: source-geometry-imports
+  target: Test additional actual-source inputs against the remaining covering contracts.
+  consumer: COVERING_CASE_ASSEMBLY
+  falsifier: A surface theorem is used without its one-boundary, smoothness, Stein or attachment hypotheses.
+  jobs:
+    normalizer-fibration: Determine which surviving covering sources admit an A1-fibration on the actual normalizer
+      and which require a separate multi-prime theorem.
+    stein-trace: Test the precise source-to-Stein-trace entrance on an unclosed higher-residue or special-infinity
+      class, retaining framing and Chern data.
+    multi-prime-handles: Construct the actual relative handlebody for several missing primes rather than summing
+      single-knot cap inequalities.
+    singular-resolution: Audit a singular-normalizer resolution against the intended topological or affine obstruction,
+      keeping exceptional source data.
+    source-euler-plus: Seek a labelled geometric constraint strengthening the Euler ledger that is not satisfied
+      by the archived scalar controls.
+    two-output-geometry: Compare both coordinate maps on one completed source to derive a joint covering restriction
+      unavailable from either map alone.
+    import-countermodel: For a proposed imported theorem, construct the smallest admissible boundary model violating
+      one required hypothesis and state the missing adapter.
+- id: covering-terminal
+  target: Assemble only genuinely applicable exclusions into the unrestricted inverse conclusion.
+  consumer: COVERING_CASE_ASSEMBLY
+  falsifier: A green scoped result is used as a universal producer or an AND sibling is missing.
+  jobs:
+    case-consumer: Reconstruct the exact implication from exclusion of every reconciled source class to absence
+      of a nonproper Keller counterexample.
+    properness-bridge: Verify the source-to-properness and finite-map steps at their exact hypotheses, including
+      omitted points and singular normalizers.
+    cover-degree: Derive degree one from the complete source covering conclusion with the actual connectedness and
+      base assumptions stated.
+    inverse-polynomial: Prove polynomial rather than merely rational inverse descent for the original pair after
+      the covering obstruction.
+    identity-transport: Track all four inverse identities through every coordinate change used by the source classification.
+    logical-minimization: Identify mathematically proved bypasses and redundant overlapping obligations in the candidate
+      AND/OR route without deleting required scope gates.
+    terminal-adversary: Independently reconstruct the entire proposed covering proof from frozen source contracts
+      and return the first missing implication, not a status-count score.

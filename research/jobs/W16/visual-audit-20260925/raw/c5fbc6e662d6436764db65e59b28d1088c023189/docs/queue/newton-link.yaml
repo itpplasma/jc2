@@ -1,0 +1,141 @@
+id: NEWTON_LINK
+parents:
+- NEWTON_SOURCE_MARKS
+- NEWTON_LINK
+goal: NEWTON_LINK
+scope: Complete source-link production and conditional Newton/discriminant obstruction; not a standalone universal
+  inverse route.
+baseline: Both actual zero-fibre links and complete nonproper support must be produced in one frame before applying
+  link restrictions.
+boundary: Chau degree ratios and a selected subunion do not supply full source marks; coefficient cancellation and
+  unmarked components remain essential.
+packages:
+- id: complete-source-links
+  target: Produce complete original-source zero-fibre links in one shared frame.
+  consumer: NEWTON_SOURCE_MARKS
+  falsifier: The construction omits a branch, changes output coordinates independently, or gives only a degree ratio.
+  jobs:
+    p-zero-link: Resolve the complete P zero fibre at infinity with every source branch, multiplicity and orientation
+      retained.
+    q-zero-link: Resolve the complete Q zero fibre in the same source compactification and identify every branch
+      missing from the P picture.
+    common-frame: Construct the identification of the two link descriptions induced by the unchanged source coordinates.
+    nonproper-support: Recover the full nonproper support and distinguish every component image from the source
+      primes lying over it.
+    finite-branches: Include finite singular and escaping branches needed for the link-to-discriminant comparison,
+      not only the outermost components.
+    marking-certificate: Specify an exact certificate for branch, prime, sheet and orientation marks sufficient
+      for the proposed link theorem.
+    source-mark-falsifier: Test the complete marking construction on a control with identical degree ratios but
+      a different full branch configuration.
+- id: discriminant-support
+  target: Couple the complete discriminant and nonproper support with coefficient-sensitive information.
+  consumer: NEWTON_SOURCE_MARKS
+  falsifier: A Newton polygon is computed after discarding a component or ignoring leading coefficient cancellation.
+  jobs:
+    full-discriminant: Derive the discriminant of a named actual-source projection including its nonproper and conductor
+      contributions.
+    newton-support: Compute the full Newton support of the discriminant equation and record each coefficient whose
+      cancellation changes an edge.
+    nonproper-product: Track how the complete nonproper divisor enters the discriminant-plus-support construction,
+      retaining repeated and shared factors.
+    edge-ramification: Relate edge slopes to actual ramification and residue degrees using the same normalization
+      rather than an abstract polygon.
+    interior-coefficients: Identify interior coefficient constraints imposed by the original two-output Jacobian
+      beyond the edge data.
+    projection-dependence: Determine which discriminant features are stable under allowed changes of projection
+      and which require a new marked frame.
+    discriminant-control: Construct a coefficient-level control sharing the Newton boundary and test whether the
+      proposed source relation distinguishes it.
+- id: puiseux-link-dictionary
+  target: Build the exact dictionary between source expansions, link data and target residues.
+  consumer: NEWTON_SOURCE_MARKS
+  falsifier: Formal branch data are treated as actual global polynomial source data.
+  jobs:
+    puiseux-source: Extract complete Puiseux characteristic data from the actual source branches at infinity with
+      their common coordinate choice.
+    residue-puiseux: Relate each Puiseux branch to its actual residue map on the finite normalizer and retain residue
+      degree greater than one.
+    contact-puiseux: Compute pairwise contacts among distinct marked branches and distinguish shared infinity from
+      finite intersections.
+    splice-orientation: Determine oriented splice weights from the source resolution rather than assigning them
+      from an unmarked abstract tree.
+    semigroup-map: Translate semigroup generators into source-function orders and identify any proposed generator
+      not realized by a global polynomial.
+    conductor-dictionary: Compare conductor contributions in the branch ring and in the finite-normalizer discriminant
+      without identifying different modules.
+    dictionary-audit: Test the dictionary on two controls with the same combinatorial graph but different residue
+      or algebraicity data.
+- id: two-output-link-compatibility
+  target: Find restrictions requiring both output links simultaneously.
+  consumer: NEWTON_SOURCE_MARKS
+  falsifier: Each link can be realized separately but the proposed joint relation is never derived on one source.
+  jobs:
+    common-resolution: Derive the compatibility equations for the P and Q divisors on one complete source resolution.
+    jacobian-link: Translate constant Jacobian into an exact relation among source link and discrepancy data while
+      retaining all exceptional terms.
+    linking-pairings: Compute cross-output linking pairings and compare them with the full source intersection matrix.
+    shared-branches: Analyze source branches shared by both polar divisors and track finite-valued output directions
+      separately.
+    monodromy-pair: Couple the two link monodromies through a common actual-source map rather than matching their
+      cycle types.
+    coefficient-link: Identify a joint coefficient constraint that distinguishes pairs of separately realizable
+      link diagrams from a true Keller source.
+    joint-link-control: Construct an exact compatible pair of abstract link ledgers and determine the additional
+      source condition required to exclude it.
+- id: source-faithful-invariants
+  target: Test link invariants that retain the information needed by the source consumer.
+  consumer: NEWTON_LINK
+  falsifier: The invariant factors through a quotient that forgets the marked source obstruction.
+  jobs:
+    alexander-source: Specify a local system compatible with the full actual covering action before testing a twisted
+      Alexander obstruction.
+    orevkov-source: Determine whether the actual action factors through the Orevkov quotient and retain any local
+      commutators that prevent factorization.
+    link-module: Construct the marked link module with its component labels and test whether it detects the relevant
+      cross-output extension defect.
+    seifert-pairing: Compare Seifert pairings in the common source frame and check every orientation and boundary
+      correction needed for an inequality.
+    semigroup-obstruction: Test a proposed semigroup obstruction against the exact global polynomial membership
+      conditions of both outputs.
+    coefficient-sensitive: Seek a source obstruction that separates controls with the same polygon and link graph
+      but different global coefficients.
+    invariant-consumer: State the weakest source-faithful invariant conclusion sufficient for an existing exclusion
+      and identify its unproved adapter.
+- id: link-coverage-audit
+  target: Audit the complete marking and applicability before accepting the source-link gate.
+  consumer: NEWTON_SOURCE_MARKS
+  falsifier: One unmarked branch or unsupported theorem hypothesis survives the proposed gate certificate.
+  jobs:
+    source-completeness: Test that the proposed two-link certificate includes all primes and every finite or infinite
+      source branch consumed by the argument.
+    coordinate-legality: Verify that all normalizations are legal for the same pair and transport both inverse compositions
+      when a source or target change occurs.
+    residue-completeness: Check residue degrees and splitting over each marked component, not just the total number
+      of link branches.
+    singularity-scope: Compare the actual source singularities with the hypotheses of the chosen Newton or link
+      theorem.
+    primary-theorem: Audit the exact primary theorem relating discriminant and links, listing each hypothesis and
+      the source lemma intended to supply it.
+    control-replay: Reconstruct the marking on archived controls and verify that the new invariant does not silently
+      assume the desired source exclusion.
+    link-gate-review: Formulate the independent acceptance checklist for NEWTON_SOURCE_MARKS and identify the first
+      currently missing source datum.
+- id: link-application
+  target: Use accepted complete source marks in a scope-matched link obstruction.
+  consumer: NEWTON_LINK
+  falsifier: Complete marks are accepted but the invariant-to-exclusion implication still lacks a hypothesis.
+  role: application
+  requires:
+  - NEWTON_SOURCE_MARKS
+  jobs:
+    newton-apply: Apply the selected Newton-discriminant theorem to the accepted complete source frame with all
+      coefficient corrections present.
+    link-apply: Apply the source-faithful link invariant to the full marked support rather than a convenient sublink.
+    residue-apply: Include higher residue degrees and split primes in the link-to-normalizer calculation.
+    singular-apply: Check nonordinary singularities and shared-end branches not covered by an ordinary splice calculation.
+    source-class-apply: State precisely which actual source classes are excluded by the accepted link obstruction.
+    cover-transfer: Map the resulting source exclusion into the correct COVERING_CASE_ASSEMBLY contracts and retain
+      all uncovered cases.
+    link-terminal-audit: Independently audit the full implication from source marks to the claimed sector result,
+      with no automatic JC2 promotion.

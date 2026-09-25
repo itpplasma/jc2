@@ -1,0 +1,109 @@
+{
+  "B0": {
+    "goal": "INVERSE_THEOREM",
+    "logical_status": "candidate-needs-scope-audit",
+    "requires": {
+      "all": [
+        "B0_GLOBAL_SIGN",
+        "RNS_SCOPE_ASSEMBLY"
+      ]
+    },
+    "scope": "prospective universal proof through complete RNS reduction"
+  },
+  "COVERING_GLOBAL": {
+    "goal": "INVERSE_THEOREM",
+    "logical_status": "incomplete-map",
+    "requires": {
+      "all": [
+        "COVERING_SOURCE_COVERAGE",
+        "COVERING_CASE_ASSEMBLY"
+      ]
+    },
+    "scope": "exhaustive actual-source covering programme"
+  },
+  "G14": {
+    "goal": "G14_SECTOR",
+    "logical_status": "candidate",
+    "requires": {
+      "all": [
+        "G14_ADMISSION",
+        "G14_SCOPE_ASSEMBLY"
+      ]
+    },
+    "scope": "singleton (4,5) sector only"
+  },
+  "KALIMAN": {
+    "goal": "INVERSE_THEOREM",
+    "logical_status": "equivalence-recorded-in-history",
+    "requires": "KALIMAN_NODROP",
+    "scope": "terminal reformulation, not a softer producer"
+  },
+  "POISSON": {
+    "goal": "EXACT_COUNTEREXAMPLE",
+    "logical_status": "candidate-needs-decoder-reconstruction",
+    "requires": {
+      "all": [
+        "POISSON_PAIR",
+        "POISSON_DECODE_VERIFY"
+      ]
+    },
+    "scope": "positive witness route only"
+  },
+  "ROW8C_GEOMETRY": {
+    "goal": "ROW8C_DISTINCT_IMAGE_SECTOR",
+    "logical_status": "candidate",
+    "requires": {
+      "all": [
+        "ROW8C_CONTACT",
+        "ROW8C_GEOM_CONSUMPTION"
+      ]
+    },
+    "scope": "distinct-image row-8c sector only"
+  },
+  "ROW8C_GEOMETRY_COMPLETE": {
+    "goal": "ROW8C_SECTOR",
+    "logical_status": "candidate-needs-complement-coverage",
+    "requires": {
+      "all": [
+        "ROW8C_DISTINCT_IMAGE_SECTOR",
+        {
+          "unknown": "exclude-complementary-literal-row8c-cases-and-certify-case-coverage"
+        }
+      ]
+    },
+    "scope": "full literal Row8c sector, NOT all historical central-fibre configurations"
+  },
+  "ROW8C_TOPOLOGY": {
+    "goal": "ROW8C_SECTOR",
+    "logical_status": "candidate",
+    "requires": {
+      "all": [
+        "ROW8C_CONNECTOR",
+        "ROW8C_TOPO_SCOPE"
+      ]
+    },
+    "scope": "row-8c sector only"
+  },
+  "UFC": {
+    "goal": "INVERSE_THEOREM",
+    "logical_status": "candidate-missing-terminal-consumer",
+    "requires": {
+      "all": [
+        "UFC_SIGN",
+        "UFC_CONSUMPTION"
+      ]
+    },
+    "scope": "prospective global source obstruction"
+  },
+  "W16": {
+    "goal": "INVERSE_THEOREM",
+    "logical_status": "candidate-needs-scope-audit",
+    "requires": {
+      "all": [
+        "W16_INTEGRALITY",
+        "W16_SCOPE_ASSEMBLY"
+      ]
+    },
+    "scope": "prospective universal proof"
+  }
+}

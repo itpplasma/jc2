@@ -1,0 +1,22 @@
+version: marginal-gain-v1
+output_prefix: research/jobs
+contract:
+  model: Luna
+  rule: Work one assigned capsule against the current graph and exact evidence. Keep the same source, all marks and all correction terms. Return one proved, narrowed, no-go or blocked result; never promote a parent.
+  review: Decisive mathematics requires a fresh independent Luna review before controller acceptance.
+  ownership: Children and reviewers never push. Leads own only their assigned research/jobs/LANE/PACKAGE subtree. The controller owns shared state.
+  refresh: Reconcile newer evidence before work. Never rerun a completed identity, finite-jet test or exhausted mechanism without a new discriminator.
+lanes:
+  ROW8C_GEOMETRY: docs/queue/row8c-geometry.yaml
+  W16: docs/queue/w16.yaml
+  SOURCE_AUTOMORPHISM: docs/queue/source-automorphism.yaml
+  UFC: docs/queue/ufc.yaml
+  ROW8C_TOPOLOGY: docs/queue/row8c-topology.yaml
+  COVERING_GLOBAL: docs/queue/covering-global.yaml
+  G14: docs/queue/g14.yaml
+  B0: docs/queue/b0.yaml
+  VALUATIVE_DYNAMICS: docs/queue/valuative-dynamics.yaml
+  NEWTON_LINK: docs/queue/newton-link.yaml
+  OPEN_SURFACE: docs/queue/open-surface.yaml
+  POISSON: docs/queue/poisson.yaml
+  KALIMAN: docs/queue/kaliman.yaml

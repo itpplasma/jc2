@@ -1,0 +1,148 @@
+id: KALIMAN
+parents:
+- KALIMAN_NODROP
+goal: INVERSE_THEOREM
+scope: Parked terminal no-genus-drop route; the bank lists new-source-input investigations for a reviewed reopening,
+  not runnable retries of the equivalent terminal assertion.
+baseline: The no-drop wall and source-denominator gap are recorded. Local gauges, scalar counts and compact-cycle
+  invisibility controls do not provide the missing global producer.
+boundary: Remain parked until a reviewed genuinely new source-global ingredient passes a controller scope audit.
+  Finite counting, denominator renaming and equivalent L5 restatements are not new mechanisms.
+state: parked
+reopen: A reviewed new source-global theorem, compared with the archived no-drop equivalence and controls, plus
+  explicit controller scope acceptance. Existing local or scalar identities do not meet this gate.
+packages:
+- id: global-connection-source
+  target: Seek a new original-source producer for a finite stable connection lattice.
+  consumer: KALIMAN_NODROP
+  falsifier: The producer assumes the global denominator bound it is meant to prove.
+  jobs:
+    source-coherence: Test whether a concrete coherent module on the original plane supplies the missing finite
+      lattice rather than merely its localizations.
+    full-boundary-connection: Couple all boundary connection residues through one source extension class and retain
+      compact-cycle contributions.
+    polynomial-transport: Analyze the exact polynomial transport constraint imposed by both original output derivations
+      beyond the reviewed local gauge equations.
+    connection-duality: Seek a source-global duality pairing that forces lattice finiteness and test it on the punctured-plane
+      compact-orbit control.
+    connection-conductor: Relate a complete source conductor ideal to the connection denominator defect without
+      assuming a finite stable submodule exists.
+    connection-specialization: Test whether simultaneous specialization at all finite fibres gives a polynomial
+      lattice bound that single-fibre controls cannot detect.
+    connection-reopening: Formulate a genuinely new source-global connection statement with a cheap falsifier and
+      explain how it avoids the recorded denominator circularity.
+- id: compact-cycle-source
+  target: Investigate a source invariant that sees compact cycles invisible to completion.
+  consumer: KALIMAN_NODROP
+  falsifier: The invariant is defined only on the punctured fibre or ignores the compact part already exposed by
+    controls.
+  jobs:
+    compact-pairing: Construct a pairing on the actual compact fibre cohomology whose compatibility with both source
+      outputs is stronger than residue vanishing.
+    cycle-extension: Test whether a compact cycle class extends through the original affine source with a constrained
+      algebraic extension class.
+    period-polynomial: Relate periods of the exact source time form to polynomial extension of the mate without
+      inferring period vanishing from local residues.
+    vanishing-cycle-source: Track a finite-fibre vanishing cycle in the common source and identify a possible obstruction
+      from the second output.
+    compact-monodromy: Analyze the full compact monodromy representation rather than only its boundary quotient
+      or scalar Euler characteristic.
+    cycle-control: Test each proposed source invariant on the reviewed higher-genus and punctured-plane controls
+      to isolate genuinely new information.
+    compact-reopening: State a source-produced compact-cycle lemma whose conclusion is strictly weaker than no genus
+      drop but useful to its consumer.
+- id: two-output-deformation
+  target: Seek a compatible two-output deformation that constrains genus drop.
+  consumer: KALIMAN_NODROP
+  falsifier: A deformation changes atypical values or the mate without proving preservation of the source hypotheses.
+  jobs:
+    mate-preserving-family: Define an algebraic deformation of the full Keller pair that preserves exact Jacobian
+      and whole-plane polynomiality.
+    atypical-value-control: Determine the exact conditions under which the number and type of atypical values remain
+      fixed in the proposed two-output family.
+    source-fibre-transport: Construct the source-fibre transport maps through the deformation with all escaping
+      branches and compact cycles retained.
+    marked-boundary-family: Track complete boundary and residue markings in the same deformation rather than separately
+      normalizing each fibre.
+    specialization-obstruction: Test whether a special fibre obstruction extends to the whole two-output family
+      by a valid algebraic specialization theorem.
+    deformation-control: Construct a control showing which deformation hypotheses fail when fold or genus data change.
+    deformation-reopening: Isolate one new mate-preserving deformation lemma that does not assume the no-drop conclusion
+      in its entrance conditions.
+- id: global-exactness
+  target: Study a genuinely global exactness obstruction retaining polynomial coefficient descent.
+  consumer: KALIMAN_NODROP
+  falsifier: Exactness over a fraction field is promoted to polynomial exactness or an already-known equivalent
+    statement.
+  jobs:
+    source-exact-sequence: Construct a full source exact sequence relating polynomial forms, boundary terms and
+      compact fibre cohomology.
+    coefficient-obstruction: Identify the coefficient-descent obstruction for a named source class and distinguish
+      it from mere rational exactness.
+    relative-hypercohomology: Test a relative hypercohomology class that couples all finite fibres and the mate
+      simultaneously.
+    source-pairing: Seek a nondegenerate original-source pairing forcing a coefficient obstruction to vanish, with
+      every finiteness hypothesis explicit.
+    completion-kernel: Compute the kernel of passage to boundary completion for the proposed global invariant and
+      retain its compact contribution.
+    exactness-control: Check the proposed global exactness criterion on the canonical-lattice and closed-image controls
+      recorded in history.
+    exactness-reopening: Give a new source-level sufficient condition for coefficient descent and prove it does
+      not simply restate the terminal inverse theorem.
+- id: fibre-geometry-global
+  target: Seek source-fibre restrictions beyond the exhausted scalar genus budget.
+  consumer: KALIMAN_NODROP
+  falsifier: A new genus equation is only a rearranged Euler or Riemann-Hurwitz identity.
+  jobs:
+    joint-fibre-embedding: Analyze simultaneous embeddings of a bad P fibre and a Q fibre in the original affine
+      plane rather than their independent normalizations.
+    all-fibre-incidence: Track incidence of every reducible fibre component with the full boundary in one source
+      compactification.
+    polar-class-global: Test whether the complete divisor class of the mate restricts compact genus loss in a way
+      absent from pole-order counts.
+    fibre-ideal-global: Compare ideals of several bad fibres in the actual polynomial ring and seek a compatibility
+      obstruction beyond separate principal divisors.
+    source-intersection-global: Use a complete source intersection calculation that retains all exceptional corrections
+      and cross-fibre terms.
+    genus-control-global: Test candidate geometric constraints on the reviewed Briancon and higher-genus source
+      controls before proposing a universal statement.
+    fibre-reopening: State a precise global fibre-geometry lemma with a named source producer and consumer that
+      avoids the old counting squeeze.
+- id: kaliman-scope-reconstruction
+  target: Audit a possible new input against the exact admitted Kaliman direction.
+  consumer: KALIMAN_NODROP
+  falsifier: Coordinate reselection or pencil transport is assumed rather than proved.
+  jobs:
+    direction-selection: Reconstruct the exact allowed target-direction reselection and identify which source and
+      fibre hypotheses survive it.
+    fixed-pencil-scope: Separate statements valid for an existential pencil from those needed for a fixed original
+      coordinate.
+    torsion-free-scope: Check the precise torsion-free hypotheses of the reviewed restart against a proposed new
+      global module.
+    consumer-finiteness: Audit every finite-generation and stability hypothesis in the connection consumer without
+      silently supplying the producer.
+    higher-genus-scope: Identify the residual higher-genus and multi-polar source cases left outside any new scoped
+      input.
+    nonordinary-scope: Check singular and nonordinary fibre cases in the proposed no-drop application, retaining
+      all compactification choices.
+    scope-reopening: Produce a minimal exact source-to-consumer contract for a genuinely new ingredient and list
+      all unproved entrance clauses.
+- id: kaliman-terminal-guard
+  target: Prepare a guarded application of a future accepted new source input.
+  consumer: KALIMAN_NODROP
+  falsifier: The application repeats the terminal equivalent problem instead of consuming a new theorem.
+  jobs:
+    new-input-audit: Independently test a proposed new source input against both directions of the recorded terminal
+      wall before reopening the lane.
+    no-drop-application: Determine the precise no-drop conclusion supplied by the new input and identify any remaining
+      finite fibre classes.
+    all-fibres-application: Check that the source argument covers every finite fibre and not just generic or bounded-degree
+      examples.
+    coordinate-application: Transport the completed no-drop result from an admitted direction to the original polynomial
+      map by an explicit legal argument.
+    inverse-application: Reconstruct the polynomial inverse consumer and prove each of the four target identities
+      separately.
+    terminal-independent: Audit the entire new-input-to-inverse implication independently, preserving every scope
+      and polynomiality gate.
+    kaliman-repark: Record the precise surviving obstruction and park the route again if the proposed new ingredient
+      fails to break the documented wall.
