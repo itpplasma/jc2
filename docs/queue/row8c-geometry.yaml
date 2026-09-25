@@ -31,8 +31,13 @@ packages:
     local-rings:
       task: After the reviewed missing-prime separation result, classify the remaining local-ring profiles involving retained primes or exceptional components; give a source-valid criterion or countermodel and do not repeat the excluded M_i crossings.
       state: narrowed
-      reviewed_result: research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md
+      prior_result: research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md
+      prior_review: research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/continuation-retained-exceptional-20260925.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/freeze-residual-20260925.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/review-luna-independent-20260925/review.md
+      evidence_refs: [ROW8C_M9_FULL_J_LOCAL_ORDER]
+      next_test: Compute the complete actual component-incidence table at the remaining finite ramification points and include all Riemann-Hurwitz terms over infinity; the local order criterion alone does not determine the retained residue maps.
     residue-extensions:
       task: Constrain the global retained degree-three maps after proving their finite-target ramification is supported over the source boundary; determine whether the two marked roots can lie on one retained prime.
       state: narrowed

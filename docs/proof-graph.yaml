@@ -297,6 +297,20 @@ nodes:
   - research/coord-20260924/normalizer-residue-budget/candidate.patch
   - research/coord-20260924/normalizer-residue-budget/freeze.json
   - research/coord-20260924/normalizer-residue-budget/review-luna-max/review.md
+- id: ROW8C_M9_FULL_J_LOCAL_ORDER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Derive a full-Jacobian necessary order and complete divisor-restriction formulas at finite transverse target-branch points, retaining every source component.
+  result: If Phi=t^m a and Psi=t^n b along a source divisor D and dPhi wedge dPsi=U Omega_S with U a unit, then j_D=ord_D(Omega_S)>=m+n-1 when m+n>0. Equality holds exactly when the residue one-form m a-bar d b-bar - n b-bar d a-bar is nonzero. Restricting either pullback divisor to a smooth curve sums the multiplicity-weighted intersection with every retained, missing, and exceptional component.
+  boundary: The calculation is conditional on the stated smooth finite-normalizer chart and transverse target branches. The criterion is necessary, not a realization test; the retained-prime and exceptional controls do not determine the global residue cover, the full finite/infinity incidence table, mu, or any m=9/JC2 exclusion.
+  next_test: Determine the complete source-valid component incidence table at all other finite ramification points and infinity, then apply these local inequalities without discarding exceptional or retained terms.
+  consumer: NORMALIZER_DIVISOR_BRIDGE
+  evidence_refs: [ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_RETAINED_BRANCH_SUPPORT]
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/review-luna-independent-20260925/review.md
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/continuation-retained-exceptional-20260925.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/freeze-residual-20260925.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/review-luna-independent-20260925/input-hashes.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/review-luna-independent-20260925/review.md
 - id: ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test whether the combined m=9 pointwise full-J identities, complete divisor-contact sums, and per-prime Riemann-Hurwitz budget force an all-root contradiction.
@@ -1032,7 +1046,7 @@ nodes:
   output: research/coord-20260924/queue/normalizer-divisors
   subtasks: Luna lead owns the complete map; optional separate residue-map lemma, local conductor correction and hostile normalization controls. Fresh review before any source-bound use.
   reopen_or_stop: No further packet proving only the correspondence, norm identity or scalar degree balance. Continue only with new control of residue maps/local terms beyond the concurrent audit.
-  evidence_refs: [ROW8C_M9_CORRESPONDENCE_AUDIT, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL, ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION, ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST, ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY, ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET, ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO, ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION, ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL, ROW8C_M9_RELATIVE_AMPLE_CAPACITY_NOGO, ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER, ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL, ROW8C_M9_RETAINED_BRANCH_SUPPORT, ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_NATURAL_RELATIVE_PICARD_NO_GO, ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE, ROW8C_DIFFERENT_NORM_SIGNED_LEDGER, ROW8C_LOGARITHMIC_RESIDUE_IDENTITY]
+  evidence_refs: [ROW8C_M9_CORRESPONDENCE_AUDIT, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_FULL_J_LOCAL_ORDER, ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL, ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION, ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST, ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY, ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET, ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO, ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION, ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL, ROW8C_M9_RELATIVE_AMPLE_CAPACITY_NOGO, ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER, ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL, ROW8C_M9_RETAINED_BRANCH_SUPPORT, ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_NATURAL_RELATIVE_PICARD_NO_GO, ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE, ROW8C_DIFFERENT_NORM_SIGNED_LEDGER, ROW8C_LOGARITHMIC_RESIDUE_IDENTITY]
 - id: ROW8C_M7_SOURCE_NORMALIZER_BUDGET
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Derive the m=7 same-source marked-cubic difference, complete finite-normalizer pullback ledger, and positive-xy capacity bound in the exact reviewed carrier.

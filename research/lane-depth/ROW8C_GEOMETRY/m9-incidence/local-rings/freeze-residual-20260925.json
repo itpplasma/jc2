@@ -1,0 +1,89 @@
+{
+  "job": "ROW8C_GEOMETRY/m9-incidence/local-rings/residual-retained-exceptional",
+  "status": "AUTHOR DERIVATION; scoped necessary local criterion; independent review not claimed",
+  "frozen_base_commit": "69dce916f1e872fe61059446686550cb1ce9d60f",
+  "initial_checkout_branch": "main",
+  "shared_head_observed_during_work": "99b75cc7fe0b3c1fa65f90432b37968971fa4a5c",
+  "scope": "Necessary full-J local criterion for retained and contracted exceptional components at finite transverse target-branch points; no reuse of the excluded marked M_i crossings; no global m=9 or JC2 conclusion.",
+  "result_path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/continuation-retained-exceptional-20260925.md",
+  "result_sha256": "9467a58c79cf2ef169ac9c2ab13219704077f2215a81ef7e54b4e1bfcc06bc2f",
+  "input_policy": "Every read evidence file is listed with SHA-256. Research evidence paths were unchanged between the frozen base and the observed shared HEAD. The graph digest is explicitly from the frozen base blob, not the later shared worktree copy. Other untracked workspace artifacts were not used as mathematical inputs.",
+  "uncommitted_inputs": [],
+  "inputs": [
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "cfa2c15319a5c11fd495a2d7ffb7f8556e795f8c0db571ccc7ef91a93763fa02",
+      "source": "blob at frozen_base_commit"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "docs/agent/review-and-evidence.md",
+      "sha256": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3"
+    },
+    {
+      "path": "scripts/proof_context.py",
+      "sha256": "6e8c428c903e5193d7cd8761a2351d974d1b3e63852bae25ac1b9801e27a5842"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/result.md",
+      "sha256": "c2f1a4345d216e363c011b9b2730212a64a54149f57c0a8a52d389321e746f82"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/review-luna-low/review.md",
+      "sha256": "24908a63fc1ce50d6171123b95fcddabebed0d2b48514caa1d0123a2fcd827df"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/freeze.json",
+      "sha256": "bf6ff0f990e8b85d9c9b2ed7daa195677c1eaf68fa8d53ffee32e82e60df6545"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md",
+      "sha256": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md",
+      "sha256": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/freeze.json",
+      "sha256": "76ca4d22940eb6e51fc806e5f130ad89ed661f1479805135b40eb71735693e33"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md",
+      "sha256": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md",
+      "sha256": "0ba193d924746817f2263ebfabf9400c6339010f272ef2657403e306af4e6ac7"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/freeze-retained-classification-20260924.json",
+      "sha256": "f2f9dd235b075edd2e90a12e6f7a00e20fe9082fe3da4ea69b70563aea172e2e"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-etale-branching-20260924.md",
+      "sha256": "91dacb80d0eee900eb1289e8e1c29ce7359cb013f6a7dc732aa60a76e65363a1"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-low/review.md",
+      "sha256": "17b086edede150cd602aabdc0c2c6187e60023cf9d73f7cd3e383ee6b088c808"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md",
+      "sha256": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md",
+      "sha256": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1"
+    }
+  ],
+  "consumer": "NORMALIZER_DIVISOR_BRIDGE / ROW8C_CONTACT, after independent review",
+  "nonclaims": [
+    "No actual residual incidence table is proved.",
+    "No degree or mu bound follows from the local inequalities.",
+    "No change to the proof graph, queue, PLAN, or parent status is made."
+  ]
+}
