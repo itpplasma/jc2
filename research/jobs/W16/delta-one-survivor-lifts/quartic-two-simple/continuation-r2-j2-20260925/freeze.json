@@ -1,0 +1,15 @@
+{
+  "base_commit": "6e35546e9a7f8ddf790db44a454f2db52398d515",
+  "scope": "W16_INTEGRALITY; selected q_chart=1,n=3,beta=s carrier; [4,1,1] profile S=sigma*(s-a)^4*((s-a)^2-delta^2); even d>=4; coprime h,k>=2; marked s; kappa!=0; no source admission or promotion",
+  "claim": "General algebraic first-layer formulas are valid over retained parameters. R2 and J2 coefficient reductions are exact; no full same-array elimination verdict.",
+  "inputs": [
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-first-layer-20260925/result.md", "sha256": "a3996dda0c6c84794e041ea6e0b368f74c245617224312fbfa7584c57779073b"},
+    {"path": "research/jobs/W16/strict-delta-one/strict-membership/result.md", "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"}
+  ],
+  "artifacts": [
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/result.md", "sha256": "a31d9be0f1e51d0354595d76f624b39afff6670733fdc15104e98013ba47016b"},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/verify_r2_j2.py", "sha256": "974633cbac99f7caace3c2cae38f993e0599eec207c0aa8b3805cef357dac74e"}
+  ],
+  "verification": "python3 verify_r2_j2.py passed exact SymPy coefficient extraction at exponent pairs (2,3), (3,2), (2,5), (3,4). Symbolic oracle checks row expansions only, not array existence or exclusion.",
+  "limits": ["No full R/J/H solve", "No membership endpoint solve", "No source admission", "No status or graph promotion"]
+}

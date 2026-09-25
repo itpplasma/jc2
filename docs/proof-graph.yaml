@@ -3472,9 +3472,13 @@ nodes:
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test whether the first forced-correction equations and highest literal-membership rows exclude the resonance constants in the three square delta-one ODE profiles.
   result: Exact assignments satisfy the first power and Jacobian rows plus the highest membership degree bounds for every resonance constant in the constant profile and in the aligned quartic and sextic profiles. These are first-layer assignments only; they do not satisfy or solve the full common-power array.
-  boundary: Conditional on the selected q_chart=1,n=3,beta=s carrier and the ODE profiles S=c, c(s-a)^4, and c(s-a)^6. This shows those first rows cannot exclude the profiles or select the resonance constant. It gives no full-array solution or exclusion, chart admission, literal target-ring integrality, W16 closure, or JC2 conclusion.
-  next_test: Impose R2, J2, every later common-power and Jacobian row, all literal membership rows, and both actual endpoints on the same finite arrays; do not infer full-system survival from these first-layer assignments.
+  boundary: >-
+    Conditional on the selected q_chart=1,n=3,beta=s carrier and the ODE profiles S=c, c(s-a)^4, and c(s-a)^6. This shows those first rows cannot exclude the profiles or select the resonance constant. A later coefficient-index audit found the J2 display in the cited continuation had reversed endpoint weights; a separate exact correction is independently reviewed for aligned e=2,3 finite prefixes at (d,h,k)=(3,2,3). Earlier endorsements of the incorrect J2 display are invalidated. Neither result gives full-array solution or exclusion, chart admission, literal target-ring integrality, W16 closure, or JC2.
+  next_test: Apply the corrected J2 row and solve the remaining common-power/Jacobian rows, all literal membership rows, and both actual endpoints on the same finite arrays, beyond the reviewed aligned samples. Do not infer full-system survival from the first-layer assignments.
   review: research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/review-independent-luna-low/review.md
+  correction: research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/result.md
+  correction_review: research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/review-independent-luna-low-20260925/review.md
+  correction_review_provenance: research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/review-independent-luna-low-20260925/provenance.json
   evidence_refs: [W16_STRICT_DELTA_ONE_ODE, W16_STRICT_DELTA_ONE_ODE_SHAPES, W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_STRICT_DELTA_ONE_POWER_SUBCASES]
   files:
   - research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/result.md
@@ -3483,6 +3487,12 @@ nodes:
   - research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/candidate.patch
   - research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/review-independent-luna-low/review.md
   - research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/review-independent-luna-low/provenance.json
+  - research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/result.md
+  - research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/freeze.json
+  - research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/reproduce.py
+  - research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/candidate.patch
+  - research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/review-independent-luna-low-20260925/review.md
+  - research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/review-independent-luna-low-20260925/provenance.json
 - id: W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Prove a local-to-global polynomial primitive criterion for x dy on a complete resolved affine plane boundary.

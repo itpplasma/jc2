@@ -497,12 +497,16 @@ packages:
       review_provenance: research/jobs/W16/delta-one-survivor-lifts/simple-root/review-independent-root-20260925/provenance.sha256
       continuation: research/jobs/W16/delta-one-survivor-lifts/simple-root/children/offline-next-20260925/result.md
       continuation_freeze: research/jobs/W16/delta-one-survivor-lifts/simple-root/children/offline-next-20260925/freeze.json
+      second_jacobian_continuation: research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-minimal-valuation-20260925/result.md
+      second_jacobian_freeze: research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-minimal-valuation-20260925/freeze.json
+      second_jacobian_review: research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-minimal-valuation-20260925/review-independent-luna-low-20260925/review.md
+      second_jacobian_review_provenance: research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-minimal-valuation-20260925/review-independent-luna-low-20260925/provenance.json
       note: >-
         The base R1/J1 root-order result and the line consumers are independently reviewed. The resonant off-line
         continuation derives the all-degree support block [t^w]W_i=0 for i<=mL and identifies the first possible
-        contradiction at i=mL+1, but this continuation has not yet been independently reviewed. A fresh worker
-        must verify its coefficient argument, then couple the required nonzero coefficient to later same-pair
-        R_n,E_n,H rows; the d=6 prefix is not a universal obstruction.
+        contradiction at i=mL+1. A separately reviewed E2 valuation continuation improves v(A1)>=m-1 to
+        v(A1)>=m or A1=0 for h=2,k=3, even d>=6. Neither result closes the full array; couple these constraints
+        to later same-pair R_n,E_n,H rows, and do not promote the d=6 prefix to a universal obstruction.
     simple-root-nonresonant-line:
       task: Apply the actual-source one-line injectivity theorem to the nonresonant simple-root fibre branch and record its exact conditional scope.
       state: done
@@ -531,9 +535,13 @@ packages:
       freeze: research/jobs/W16/delta-one-survivor-lifts/cubic-root/freeze.json
       review: research/jobs/W16/delta-one-survivor-lifts/cubic-root/children/independent-luna-20260925/review.md
       continuation_review_freeze: research/jobs/W16/delta-one-survivor-lifts/cubic-root/children/independent-luna-20260925/freeze.json
+      continuation: research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-20260925-z3.md
+      continuation_review: research/jobs/W16/delta-one-survivor-lifts/cubic-root/review-continuation-luna-low-20260925/review.md
+      continuation_review_provenance: research/jobs/W16/delta-one-survivor-lifts/cubic-root/review-continuation-luna-low-20260925/provenance.json
       note: >-
         Fresh Luna review verifies the cubic ODE pole cancellation and all-even-d first-row degree comparisons.
-        R2/J2 and every H row are retained but not solved; continue from their displayed same-array equations.
+        The reviewed continuation also passes R2/J2, R3/J3 and the top four membership rows for its stated prefix;
+        the first forced power row is D>=28. This is not a full array; continue with later same-array rows.
     quintic-root:
       task: For S_ode=c*(s-a)^5, combine the new polynomiality divisibility of G1 with R2/E2, every later R/E row, all H-membership constraints, and both t-endpoints across arbitrary even d>=6. Prove a uniform obstruction or exhibit a full compatible array; first-row divisibility for selected h,k is not enough.
       state: narrowed
@@ -543,20 +551,28 @@ packages:
       review_provenance: research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-codex-20260925/freeze-provenance.json
       continuation: research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/later-row-20260925/result.md
       continuation_freeze: research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/later-row-20260925/freeze.json
+      r2_continuation: research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/r2-a1-divisibility-20260925/result.md
+      r2_freeze: research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/r2-a1-divisibility-20260925/freeze.json
+      r2_review: research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/r2-a1-divisibility-20260925/review-independent-luna-low-20260925/review.md
+      r2_review_provenance: research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/r2-a1-divisibility-20260925/review-independent-luna-low-20260925/provenance.json
       note: >-
-        The original R1/R2/E2 packet has an independent Codex review. A separate exact child derives extra G1
-        polynomiality divisibility, which strengthens R1 in some coprime exponent cases but not all; this child is
-        author-level and unreviewed. Verify it before use, then test whether its divisibility interacts with later
-        R/E/H rows to give an arbitrary-exponent obstruction.
+        The original R1/R2/E2 packet has an independent Codex review. A separate Luna-reviewed R2 child strengthens
+        the A1 valuation bound for k<h and h<k<2h; it gives no R2 order bound for k>=2h. The distinct later-row
+        continuation remains author-level; test reviewed divisibility against all later R/E/H rows without claiming
+        an arbitrary-exponent obstruction.
     quintic-simple:
       task: For the quintic-simple profile, use the shared two-root correction and A1 divisibility at both marked roots. Couple the compatible first-row assignment to R2/J2, all lower H-membership rows, and both endpoints uniformly in even d>=4 and delta=b-a; do not normalize a,b by an unproved source change.
       state: narrowed
       result: research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/two-root-compat-20260925/result.md
       freeze: research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/two-root-compat-20260925/freeze.json
+      r2_continuation: research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r2-top-cap-20260925/result.md
+      r2_freeze: research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r2-top-cap-20260925/freeze.json
+      r2_review: research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r2-top-cap-20260925/review-independent-luna-low-20260925/review.md
+      r2_review_provenance: research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r2-top-cap-20260925/review-independent-luna-low-20260925/provenance.json
       note: >-
         The exact child checks the forced value at the second root and gives a first-row/top-cap compatible
-        assignment after two-root divisibility. It is not independently reviewed and does not solve R2/J2 or the
-        lower membership/end rows; verify before extending, then continue on the same finite arrays.
+        assignment after two-root divisibility. A separate reviewed continuation solves R2 and the P-side H_(p-2)
+        cap on the same array; J2 still depends on the later R_(D+2) row, and the Q-side cap and endpoints remain.
     two-cubic-roots:
       task: For the two-cubic-root profile, use the reviewed fixed-sample R2 extension, then determine whether the coupled J2 and j=p-2,q-2 literal membership rows eliminate or extend the same array uniformly for even d>=4; retain both marked roots and the original s-coordinate.
       state: narrowed
@@ -566,22 +582,32 @@ packages:
       continuation_freeze: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-R2-20260925/freeze.json
       continuation_review: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/review-independent-luna-low-20260925/review.md
       continuation_review_provenance: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/review-independent-luna-low-20260925/provenance.json
+      next_membership_result: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-next-membership-20260925/result.md
+      next_membership_freeze: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-next-membership-20260925/freeze.json
+      next_membership_review: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-next-membership-20260925/review-independent-luna-low-20260925/review.md
+      next_membership_review_provenance: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-next-membership-20260925/review-independent-luna-low-20260925/provenance.json
       note: >-
         Fresh Luna review verifies the fixed sample d=4,h=2,k=5,a=2,b=5 extends through R2 in the same marked
         s-coordinate, with polynomial B2=120 R^2 Q_A^2. This does not solve J2 or either next literal-membership
-        row and gives no uniform all-even-d array. The parent first-row witness itself remains author-level; keep
-        its scope separate. Continue only at the coupled J2/membership layer or by proving a uniform extension.
+        row and gives no uniform all-even-d array. A separate reviewed calculation shows this specific A2=0 choice
+        fails H^P_6 and H^Q_18; it does not exclude alternative A2. The parent first-row witness remains author-level.
+        Continue with the coupled J2/membership equations allowing all A2.
     quartic-two-simple:
       task: For the [4,1,1] survivor, use the exact symmetric-root condition and the compatible R1/J1/top-membership assignment. Eliminate A2,B2,G2 against R2/J2 and the j=p-2,q-2 rows uniformly in even d>=4, preserving a=0 and a!=0.
       state: narrowed
       result: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-first-layer-20260925/result.md
       freeze: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-first-layer-20260925/freeze.json
+      r2_j2_continuation: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/result.md
+      r2_j2_freeze: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/freeze.json
+      r2_j2_review: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/review-independent-luna-low-20260925/review.md
+      r2_j2_review_provenance: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/review-independent-luna-low-20260925/provenance.json
       note: >-
-        The author packet verifies a compatible first layer, including both a=0 and a!=0, but has no independent
-        review yet. Its verifier covers the displayed exact samples; confirm the all-parameter formulas before
-        extending. The next rows are the shared R2/J2 system and the next membership caps.
+        The base first-layer packet, including both a=0 and a!=0, remains author-level. A separate Luna review
+        confirms the R1/J1 coefficient formulas and R2 solution, including the corrected J2 indexing. Its verifier
+        checks extraction only, not membership or full-array existence/elimination; G2 is still constrained by
+        later R rows and must be coupled to the next membership caps.
     square-resonance:
-      task: For S_ode=c, c*(s-a)^4, and c*(s-a)^6, use the reviewed first-layer assignments and derive the next shared R2/J2 and j=p-2,q-2 membership constraints for source-relevant d>=3. Obtain a uniform obstruction or a genuine same-pair extension; retain both actual endpoints and do not use zero-J controls as nonzero-J evidence.
+      task: For S_ode=c, c*(s-a)^4, and c*(s-a)^6, preserve the reviewed first-layer assignments and use the corrected independently reviewed J2 coefficient formula to derive shared R2/J2 and j=p-2,q-2 membership constraints for source-relevant d>=3. Obtain a uniform obstruction or a genuine same-pair extension; retain both actual endpoints and do not use zero-J controls as nonzero-J evidence.
       state: narrowed
       result: research/jobs/W16/delta-one-survivor-lifts/square-resonance/result.md
       freeze: research/jobs/W16/delta-one-survivor-lifts/square-resonance/freeze.json
@@ -590,10 +616,23 @@ packages:
       continuation_freeze: research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/freeze.json
       continuation_review: research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/review-independent-luna-low/review.md
       continuation_review_provenance: research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/review-independent-luna-low/provenance.json
+      corrected_j2_continuation: research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/result.md
+      corrected_j2_freeze: research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/freeze.json
+      corrected_j2_verifier: research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/reproduce.py
+      corrected_j2_review: research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/review-independent-luna-low-20260925/review.md
+      corrected_j2_review_provenance: research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/review-independent-luna-low-20260925/provenance.json
+      review_caveat: >-
+        The first-layer ODE/R1/J1/M1 and highest-membership checks remain intact. A later exact coefficient-index
+        audit found the displayed J2 weights in the parent result/candidate patch, full-array continuation/candidate
+        patch, and constant/quartic/sextic child results are wrong: the A0'G2 weight is w-2 and the A2'G0 weight is w
+        (the G' weights remain p, p-1, and p-2). A separate corrected packet derives J2 from the full identity and
+        passes fresh independent review for aligned e=2,3 finite prefixes at (d,h,k)=(3,2,3). Earlier endorsements
+        of the incorrect display are invalidated; the correction does not solve other profiles or full arrays.
       note: >-
         Independent review verifies exact first-layer assignments for every resonance constant in all three ODE
-        profiles, including aligned quartic/sextic roots. These assignments are not full arrays. The next live rows
-        are R2, J2, all later membership conditions, and both actual endpoints; no full-array conclusion is claimed.
+        profiles, including aligned quartic/sextic roots. These assignments are not full arrays. The corrected J2
+        sample also passes R2 and the top three membership rows for e=2,3. All later rows, other alignments and both
+        actual endpoints remain open; no full-array conclusion is claimed.
 - id: strict-source-obstructions
   target: Find new exact-J constraints for unbounded q=1 source profiles with G=gcd(d,deg_s(rho))>=3, using vertical fibres or delayed forcing; fixed-profile certificate experiments are retired as source targets.
   consumer: W16_INTEGRALITY

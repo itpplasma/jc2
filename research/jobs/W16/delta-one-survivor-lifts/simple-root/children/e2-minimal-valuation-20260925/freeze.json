@@ -1,0 +1,19 @@
+{
+  "task": "E2 valuation improvement on the simple-root resonant survivor",
+  "base_commit": "6e35546e9a7f8ddf790db44a454f2db52398d515",
+  "source_ref": "working-tree; exact input hashes frozen below",
+  "scope": "q_chart=1,n=3,beta=s; simple-root resonant profile h=2,k=3, even d=2m>=6; same finite R/J/H arrays; kappa nonzero; marked coordinate s preserved",
+  "inputs": {
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/result.md": "bb1d9c221c7e6ddb7da25e76da73f9488287fb39ee136fc807bc7bfe3ed8b00f",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/freeze.json": "a6714cac8b2d88a46f3cb2323aaa030e001b6d5673c4bc483180226c69614643",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/review-independent-root-20260925/review.md": "9d936589de1e9d8670f733ef067b683f20c34c513128d085192c036700d9bb47",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/offline-next-20260925/result.md": "3533e7e5b0d71d5094cf138672e5761ec2c42595a1a7f94cc2a88ef5fc9b92ee",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/offline-next-20260925/freeze.json": "8709d5f044f5b35b4bdc433f5b82e110dd6ecfef692eb2f9470f5945287f94a7"
+  },
+  "outputs": {
+    "result.md": "b57e2565005dbf2f1d0b89230ecfae6342397ee7360c59607909c6dcdb5b57fc",
+    "candidate.patch": "bf769a6d0a89df9ed063cac3e436cc8cd817a8f1e4b692e07d340c8662d262bc"
+  },
+  "disposition": "Scoped narrowing: E2 rules out v=m-1, giving v>=m or A1=0; full array remains open.",
+  "verification": "Exact symbolic valuation proof; no computation."
+}

@@ -1,0 +1,16 @@
+{
+  "task": "W16/delta-one-survivor-lifts/cubic-root continuation independent review",
+  "base_commit_at_review_start": "6e35546e9a7f8ddf790db44a454f2db52398d515",
+  "inputs": {
+    "continuation-20260925-z3.md": "a63a99655b348ccededff2174604ea025375cf24b7abe935b0aabcf156df8e8a",
+    "parent_result.md": "505f7a2876e0d516a7c7aedcbf8693bcdc4315ea012b7414794ff51014d22ece",
+    "parent_freeze.json": "fddb2833ce94e03da3455d42b4aa51d2cc294a160857f845c585b1b452b071a3",
+    "prior_independent_review.md": "93aefbe60b23d0c94c68ab83b0f3ff05f225aa75f536234731dacd05e1acbf93",
+    "coefficient_system.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "coefficient_system_prior_review.md": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc"
+  },
+  "worktree_patch": "worktree.patch",
+  "worktree_patch_sha256": "b93eb16151cb2228428dc89a624a5cc1c67683aa31e38ac730ec95fa699d5bbd",
+  "verdict": "PASS_WITH_SCOPE",
+  "scope": "R2/J2/R3/J3 zero assignment and top four P/Q endpoint membership rows only; no full-array or source-admission claim"
+}

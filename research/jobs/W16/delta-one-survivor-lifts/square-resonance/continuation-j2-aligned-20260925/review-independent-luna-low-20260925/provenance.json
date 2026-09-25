@@ -1,0 +1,45 @@
+{
+  "reviewer": "independent Luna low",
+  "date": "2026-09-25",
+  "base_commit": "6e35546e9a7f8ddf790db44a454f2db52398d515",
+  "candidate": {
+    "result_path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/result.md",
+    "result_sha256": "352799ad3140c3868e95c5698e3579bdd44722070ae95365dfe19cb871eb2f6a",
+    "verifier_path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/reproduce.py",
+    "verifier_sha256": "67cbafa1b4aa15fe28fc496d3fc26a7091b442c6431d2bc2a93fc8824bdfbf21",
+    "scoped_patch_sha256": "50b7ff5eb62b40936c47043af7295a3d3a1d9b91bca122faed00f464d297f15d"
+  },
+  "verdict": "PASS WITH SCOPE",
+  "review_scope": "Correct J2 coefficient and explicit aligned finite prefixes at (d,h,k)=(3,2,3), e=2,3 only.",
+  "checks": [
+    {
+      "command": "python3 reproduce.py",
+      "working_directory": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925",
+      "result": "PASS e=2 and e=3 for R0..R2, J0..J2 and top three P/Q membership expressions; old J2 weights fail; higher rows/endpoints/full arrays limited out.",
+      "duration_seconds": 0.7
+    },
+    {
+      "check": "Independent coefficient extraction from frozen full Jacobian identity",
+      "result": "At z^2, A_i'G_j weights are w-j and A_iG_j' weights are p-i; RHS is h(h-1)kappa*B0^(h-2)*B1. Correct weights are (w-2,w-1,w), derivative weights (p,p-1,p-2)."
+    }
+  ],
+  "first_bad_bridge": "None within corrected coefficient formula and finite sample prefix. Full-array continuation remains unresolved at later R/J rows, all membership rows, and actual endpoints.",
+  "affected_old_review_claims": [
+    "Parent review J2 audit and dependent PASS disposition; report SHA256 8f3d8001a02927d5b232112c61e0ba85681d93dba9161bfd3c757e573f48853a.",
+    "Full-array continuation review claim that displayed J2 agrees with the parent system and dependent PASS disposition; report SHA256 8978f687c608eb2d4b36132c9785afaf3c37abc9155eda2e9b8c17ec9213a8ce."
+  ],
+  "valid_suffix": [
+    "Full Jacobian identity and general J_m coefficient formula.",
+    "J1 / first-layer ODE assignments.",
+    "R2 expansion and p-2/q-2 membership formulas.",
+    "Low and high endpoint index formulas; endpoint equations remain unsolved."
+  ],
+  "nonclaims": [
+    "No J2-valid universal result from either old review.",
+    "No full-array survivor or exclusion, no arbitrary d>=3 theorem, and no source admission/W16/JC2 conclusion."
+  ],
+  "written_paths": [
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/review-independent-luna-low-20260925/review.md",
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/review-independent-luna-low-20260925/provenance.json"
+  ]
+}
