@@ -341,13 +341,13 @@ packages:
       evidence_refs: [ROW8C_DIFFERENT_NORM_SIGNED_LEDGER]
       next_test: Control the full signed completion correction from one actual source, including bad points, conductor, resolution, and infinity; the current identity leaves all these terms open and gives no T_iB, delta_B, or mu bound.
     relative-picard:
-      task: The natural relative Picard and Weil classes in the reviewed m7/m9 carrier reduce to the degree and principal-divisor ledgers; do not repeat this class calculation.
+      task: On actual missing boundary primes over Gamma3, the reviewed natural Picard and Weil classes reduce to degree and principal-divisor ledgers; do not extend their P1/Pic0 conclusion to retained primes.
       state: narrowed
       result: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/result.md
       freeze: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/freeze.json
       review: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/review-luna-low/review.md
       evidence_refs: [ROW8C_NATURAL_RELATIVE_PICARD_NO_GO]
-      next_test: Reopen only if a source-derived complete residual class/intersection vector or sign relation adds data beyond the existing degree ledger.
+      next_test: For retained primes, derive the normalization genus and complete residue maps from the same original source before testing any Picard class; reopen the boundary-prime no-go only for a source-derived residual class/intersection vector or sign relation beyond the existing ledger.
     local-duality:
       task: Compute a dualizing-module obstruction to extending the two marked restrictions simultaneously across omitted points of the source.
       state: done
