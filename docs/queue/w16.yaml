@@ -11,6 +11,8 @@ baseline: Independent review excludes the first equality degree for every nonzer
   rational root-shape classification, exact same-pair R/J/H system, and pth-power/non-power ODE split are reviewed;
   the full coefficient system remains unsolved. A reviewed no-go shows that the proposed approximate-root residual
   does not preserve C[P,Q] and cannot yield the fixed t-degree descent by an R-preserving source automorphism.
+  An exact unbounded delta=1 zero-J family satisfies the power identity and all membership rows, but its first-order
+  polynomial perturbations cannot produce nonzero constant J; the full nonzero-J system remains open.
   For delta>=2, a reviewed moving-coordinate argument forces ds/R^(1/d) to be exact and excludes d=2,R=s(s-1),
   while other profiles can pass. A q_chart>1 intersection/Jacobian formula is reviewed only under the
   singular-normalizer/Kummer admission hypotheses. Strict degree, alternate charts, actual source-wide admission,
@@ -161,7 +163,9 @@ packages:
     strict-one-certificate:
       task: Seek a uniform symbolic obstruction for delta=1 with coprime h,k, proving its quantifier scope;
         use bounded calculations only to falsify the proposed certificate.
-      state: open
+      state: narrowed
+      result: research/jobs/W16/strict-delta-one/strict-one-certificate/result.md
+      review: research/jobs/W16/strict-delta-one/strict-one-certificate-review-independent-20260925/review.md
 - id: strict-delayed
   target: Treat delta>=2 using the first genuinely inhomogeneous coefficient and all source membership equations.
   consumer: W16_INTEGRALITY
