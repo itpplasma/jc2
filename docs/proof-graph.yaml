@@ -1963,6 +1963,20 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-15-infinity-atypical/result.md
   - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-15-infinity-atypical/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-15-infinity-atypical/review-luna-low/review.md
+- id: ROW8C_M9_FACTORWISE_VALUATION_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether source-polynomial membership and the seven marked m=9 boundary maps alone force individual irreducible factors of G(P,Q)=Q^2-P(P+1)^2 to have nonnegative or zero valuations at both marked divisors.
+  result: An exact source-polynomial pair realizes both marked boundary maps and has G(P,Q)=-1/16*x^2*(x^3*y^2-1)*R. The irreducible factor x has valuations (-2,-2); the total product ledger is (0,0). Thus the factorwise sign/zero rule fails without the exact Keller condition.
+  boundary: The explicit pair has J(P,Q)(0,0)=0 and is not a Keller pair. The result refutes only the implication from source membership plus boundary data; the factorwise valuation question under J=1 remains open. The independent review verified source and output hashes and the current review-time authority diff; the author-time concurrent authority snapshot digest remains unreconstructed but is explicitly outside the mathematical inputs.
+  next_test: Derive an exact-J relation in the original source ring that constrains individual factor valuations, while retaining all prime factors and both chart restrictions. Do not revive a boundary-only regularity inference.
+  review: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/review-luna-low/review.md
+  evidence_refs: [ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY, ROW8C_M9_CROSS_CHART_SOURCE_IDENTITIES]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/verify_control.py
+  - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/review-luna-low/review.md
+  - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/review-luna-low/provenance-addendum.md
 # Relevance only; these links NEVER enter Boolean closure or discharge a scope gate.
 research_links:
 - from: SOURCE_AUTOMORPHISM

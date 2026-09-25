@@ -167,6 +167,14 @@ packages:
       review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-independent-luna-20260925/review.md
       evidence_refs: [ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY, ROW8C_M9_SEVEN_ROOT_RETAINED_INCIDENCE, ROW8C_M9_ROOT_PARTITION_LEDGER]
       next_test: In one unchanged pair satisfying the exact Jacobian equation, determine the global grouping and complete inventory of retained, missing, and exceptional primes from the embedded source ring and full normalizer, keeping all root contacts and infinity terms. Order-zero boundary realization and equation-level RH ledgers alone do not supply this adapter.
+    factorwise-valuation-control:
+      task: A reviewed exact polynomial control realizes all seven marked m=9 boundary maps and source-ring membership while an irreducible factor has valuations (-2,-2); the pair fails J=1. This rules out factorwise sign/zero arguments from boundary data alone, but does not settle the exact-J case.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/review-luna-low/review.md
+      evidence_refs: [ROW8C_M9_FACTORWISE_VALUATION_CONTROL, ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY]
+      next_test: Use exact J(P,Q)=1 on the original source ring to constrain the signed factor allocation, or produce an exact-J countercontrol; keep the present non-Keller pair as a control only.
     nodal-monodromy:
       task: >-
         The based marked-fiber presentation now retains the actual Gamma_3 4-section and all four finite exceptional values. A transitive degree-216 target-group action satisfies the marked target presentation with compatible index-three residue types for both B0=B1 and B0!=B1. This is only a target-group countermodel; identify the actual source representation and based residue loops in the complete source complement.
