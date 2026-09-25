@@ -296,8 +296,14 @@ packages:
       review: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/review-luna-low/review.md
       evidence_refs: [ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE]
       next_test: Identify a source-valid contribution from the bad locus, conductor, or infinity divisor that changes the complete marked contact ledger; do not infer a global bound from flatness alone.
-    different-norm: Apply the norm-of-different identity with every residue and conductor term, seeking a bound
-      not already contained in the principal-divisor correspondence.
+    different-norm:
+      task: Apply the norm-of-different identity with every residue and conductor term, seeking a bound not already contained in the principal-divisor correspondence.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/review-luna-independent-20260925/review.md
+      evidence_refs: [ROW8C_DIFFERENT_NORM_SIGNED_LEDGER]
+      next_test: Control the full signed completion correction from one actual source, including bad points, conductor, resolution, and infinity; the current identity leaves all these terms open and gives no T_iB, delta_B, or mu bound.
     relative-picard:
       task: The natural relative Picard and Weil classes in the reviewed m7/m9 carrier reduce to the degree and principal-divisor ledgers; do not repeat this class calculation.
       state: narrowed

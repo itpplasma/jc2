@@ -1032,7 +1032,7 @@ nodes:
   output: research/coord-20260924/queue/normalizer-divisors
   subtasks: Luna lead owns the complete map; optional separate residue-map lemma, local conductor correction and hostile normalization controls. Fresh review before any source-bound use.
   reopen_or_stop: No further packet proving only the correspondence, norm identity or scalar degree balance. Continue only with new control of residue maps/local terms beyond the concurrent audit.
-  evidence_refs: [ROW8C_M9_CORRESPONDENCE_AUDIT, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL, ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION, ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST, ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY, ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET, ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO, ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION, ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL, ROW8C_M9_RELATIVE_AMPLE_CAPACITY_NOGO, ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER, ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL, ROW8C_M9_RETAINED_BRANCH_SUPPORT, ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_NATURAL_RELATIVE_PICARD_NO_GO, ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE, ROW8C_LOGARITHMIC_RESIDUE_IDENTITY]
+  evidence_refs: [ROW8C_M9_CORRESPONDENCE_AUDIT, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY, ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL, ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION, ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST, ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY, ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET, ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO, ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION, ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL, ROW8C_M9_RELATIVE_AMPLE_CAPACITY_NOGO, ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER, ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL, ROW8C_M9_RETAINED_BRANCH_SUPPORT, ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_NATURAL_RELATIVE_PICARD_NO_GO, ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE, ROW8C_DIFFERENT_NORM_SIGNED_LEDGER, ROW8C_LOGARITHMIC_RESIDUE_IDENTITY]
 - id: ROW8C_M7_SOURCE_NORMALIZER_BUDGET
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Derive the m=7 same-source marked-cubic difference, complete finite-normalizer pullback ledger, and positive-xy capacity bound in the exact reviewed carrier.
@@ -1144,6 +1144,23 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/candidate.patch
   - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/review-luna-low/review.md
+- id: ROW8C_DIFFERENT_NORM_SIGNED_LEDGER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Determine whether the norm of the different and componentwise adjunction yield a new source bound for the complete m=7/m=9 contact ledgers.
+  result: The codimension-one discriminant norm, full projective curve Riemann-Hurwitz, pullback/principal-divisor identities, and good-locus adjunction comparison are valid with every prime and infinity term retained. The component comparison is only asserted on the Gorenstein-Cartier locus; its signed completion correction remains unknown. No new bound on T_iB, delta_B, or mu follows.
+  boundary: The exact identities apply to the same hypothetical Keller source and actual finite normalizer under the stated hypotheses. Bad-point, conductor, non-Cartier/non-Gorenstein, resolution, and infinity contributions are not bounded or set to zero. No m=7/m=9 exclusion or JC2 conclusion follows.
+  next_test: Obtain a source-valid formula or bound for the complete signed correction, including every bad point, conductor, resolution term, and infinity contribution, and show it improves the existing full contact ledger.
+  consumer: NORMALIZER_DIVISOR_BRIDGE
+  evidence_refs: [ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M9_CORRESPONDENCE_AUDIT]
+  review: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/review-luna-independent-20260925/review.md
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/review-luna-low/review.md
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/review-luna-independent-20260925/review.md
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/review-luna-independent-20260925/manifest.json
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/review-luna-max/audit-codex.md
 - id: ROW8C_M7_RESULTANT_COMMON_ZERO
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Compute the resultant of the two common-frame m=7 cubic restrictions and determine its exact consequence on every actual normalized B over Gamma_3.
