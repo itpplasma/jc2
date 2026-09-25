@@ -1,0 +1,12 @@
+{
+  "base_commit": "d1e8edd9400b3640abbdb48851e6438710a6f21e",
+  "review_target": "W16 strict-delta-one forced rational ODE, exact residue and finite rational-solvability classification",
+  "candidate_patch": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/candidate.patch",
+  "candidate_patch_sha256": "38d3d1219774c0a1267c16f3359bed8cdc49a15155045f5d4592e34f5254e4ca",
+  "reviewed_files": {
+    "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/result.md": "0a3d5e988a40f5d8eeca7b6f467097855165b7cd6c42a97c37bb7d3fe924a560",
+    "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/freeze.json": "031867fce95dd9e2678e666a83c18a47b6ce6c6d39cec747b62dede17db8ed85"
+  },
+  "inputs_sha256": "Frozen individually in freeze.json; no additional or sibling claims consumed.",
+  "status": "AUTHOR-PROOF; ready for independent Luna audit"
+}
