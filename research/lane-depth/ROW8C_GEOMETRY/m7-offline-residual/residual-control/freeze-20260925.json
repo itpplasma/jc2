@@ -1,0 +1,56 @@
+{
+  "task": "ROW8C_GEOMETRY/m7-offline-residual/residual-control",
+  "date": "2026-09-25",
+  "base_commit": "784e9df58475816e482952e86088ec9897f1a29b",
+  "checkout_head_at_freeze": "784e9df58475816e482952e86088ec9897f1a29b",
+  "scope": "Test whether the reviewed m=7 two-output Wronskian and its full coefficient-divisor corrections improve the complete per-prime T_iB ledger. Output is limited to this residual-control package.",
+  "disposition": "NARROWED; no-go for coefficient-capacity transfer from the frozen identities alone; no actual Keller source or source-level counterexample.",
+  "outputs": {
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/continuation-20260925.md": "d51f48c5e81543e2b6e06dd402a19d40ce9756fad50b1cf430c7c05f87670e10",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/candidate-20260925.patch": "2c33dd38be593c3eec009c76c12ad6b63219184404e09c85df70c68ce228981c"
+  },
+  "inputs_sha256": {
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/source-packet.md": "cf4f6e0104ea4e7b03a7bf4ccb4777fa58c602f5f8cbd9834d7073b96f6ca30d",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/result.md": "be11753a5a44b36158ee13a24c451a92616cd0733477b157312364134e9864bf",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/result.md": "fe4fe7c1831102198c70885b96b5d71dfb302fde51e697207837dbc15fceb9fe",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/continuation-20260924.md": "755e85a81f0b4bafc73d6184560c4838a89bdcf24960f4f5a794ee2ea3df18c9",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/review-luna-low/review.md": "e1b375a0f95f80eb8773efbc548be4ff6c5965e393508879ac546c153757b922",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/freeze-20260924.json": "228dec4305cd5c0db1f5978585aff1ea9f3857e2ea60ddec2a07531db60c220f",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/result.md": "c3e5da076c446836b34e49f80a45c0fb8bff0b4a134e262b80e8a91aba27ee63",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/poles-versus-zeros/result.md": "4950b9e9283b7ee614c8fff6ef03e371b57d1d54bfb79737116499929c691b1a",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/common-zero-saturation/result.md": "2c1d51b5b5f9debb074091bcfbf03945fc2e18c07207ba188b312939fceaf954",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/retained-contribution/result.md": "65dd335308f4e2c48c63510b95d14a5795a219010fa663822f0af2745f0ea736",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/exceptional-contribution/result.md": "d9ce2da9bc6f7936353153bf89b484a5d67934689251aa1c7a1ddfebad2e1b69",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/delta-cancellation/result.md": "ed017e4edf340d83e31a447005581e7d58a4209e14d1e1d2d889396b59b538b7",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/result.md": "c6c97355e6134f4c81ea9741f269e92df8acc9af6d008184f15e1ba67dde0bef",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/review-luna-low/review.md": "5d1a8c4e4f17d736523db64167f02c3a807ac33c21028accf5a862e24a78e325",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/result.md": "3020b0f7a1da512c8d8ba3c0b60d40ba56cd42096dd2be1f2c60a5a6c90659dd",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/review-luna-independent/review.md": "f386219903cf448fb99f0f6448cac6a39543350617c3e915fc848313fc09017b",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/candidate.patch": "bc45d7e6d638bbdd37ba33c0d15ed0a5afe2ee967e83718c5fa85ea89193856d",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/polar/result.md": "d73a66d41b40c858dcd55039eeb73c7519d7e3043daefe2337080b9ef1d26dba",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/dualizing/result.md": "5deb709084aa61823b5d8fdf79477f6bf35aba40686e2e7969934d1721accb91",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/adversarial/result.md": "9938a8238cb24d7094163dcb6f5da0ac569d419c073efe2c3ccfbf597528d3bc",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/result.md": "e1a9a1ee1765e28012e49d1db5e7ef0279ee73e13c8a84d7bdb02c7f0d6f2a99",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/review-luna-independent/review.md": "1f6d5d721cb1275d72b8aaf5ebcae026383c60aa5d1083a916f45fb17ba725e9",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/result.md": "65324ee5fd32e5014bc2481264f85788e6078d603b387bba94a7a21d744ecf1b",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/review-luna-independent/review.md": "973592e70b40edebd5e72e0272eb5293842439b1a841714e0312511a2fb2d164",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/result.md": "3cfe647a632c3b96c4262b54c82df355b5edcbbbf33f0bb20c4bf569e9286bdf",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/review-luna-low/review.md": "d4bf6033f625f2b3e78fe3b7aa54ef2bf92b6e8575c939e2ee548c70b0155211",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/result.md": "51f81866729c58f72f66f98ecd2091b82e1c1a7f479324f72ba77383822a836e",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/review-luna/review.md": "bd6225ede0689836ecf0f55963829772e67ccb5b5b652e643b0551e29ecbd0ab",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373"
+  },
+  "controls": [
+    "The curve-level and local Jacobian profiles falsify transfers from reviewed identities; they are not actual-source counterexamples.",
+    "The displayed rosters contribute 4 to CAP; global C(P) is unassigned because primes over other target curves are outside the profile.",
+    "All actual B over Gamma_3 retain status, residue degree, signed a_B, T^ret/T^miss/T^exc, and singular/conductor, finite-branch, and infinity terms in scope or as explicit unresolved corrections.",
+    "No OpenCode, external lookup, test run, authority edit, commit, or push."
+  ],
+  "independent_review": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/review-luna-max-20260925.md",
+    "sha256": "19f5e89cca378d10dbc701d6d69d7c26e55f02e28b14398c0d0dbfdca9574db1",
+    "verdict": "PASS WITH SCOPE",
+    "reviewer": "independent Luna child profile_audit"
+  }
+}
