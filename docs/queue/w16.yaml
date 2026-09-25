@@ -688,6 +688,23 @@ packages:
         The all-prime weighted primitive is exact, but after the full same-source Jacobian rows vanish its closure
         defect is polynomially exact; the g=P,Q residue rows add no restriction to the complete admitted arrays.
         This retires the weighted-form augmentation alone, not other source-global constraints.
+    residue-primitive-sufficiency:
+      task: On a normal affine finite normalization Y containing X=A^2 as an open subset, with quotient/rational
+        singularities and complete SNC resolution, prove or refute that regular extension of dx wedge dy plus vanishing normal
+        residues of x dy gives one H in C[x,y] with x dy+dH regular along all of the resolved boundary. Keep the
+        exact hypotheses and distinguish the abstract sufficiency theorem from its automatic Keller-primitive instance.
+      state: done
+      result: research/jobs/W16/unweighted-residue-primitive-20260925/result.md
+      freeze: research/jobs/W16/unweighted-residue-primitive-20260925/freeze.json
+      candidate_patch: research/jobs/W16/unweighted-residue-primitive-20260925/candidate.patch
+      review: research/jobs/W16/unweighted-residue-primitive-20260925/review-independent-codex-20260925/review.md
+      review_provenance: research/jobs/W16/unweighted-residue-primitive-20260925/review-independent-codex-20260925/provenance.json
+      prior_review_snapshot: research/jobs/W16/unweighted-residue-primitive-20260925/review-independent-luna-max/review.md
+      note: >-
+        Independent review verifies local polar solvability and global lifting when dx wedge dy is regular, all
+        quotient singularities are rational, and the complete SNC boundary is retained. Residues alone do not
+        supply local solvability. For an actual Keller pair, the known polynomial primitive P dQ-kappa*x dy already
+        gives regularity, so this abstract sufficiency theorem adds no new source constraint or W16 contradiction.
     ramification-fitting-ideal:
       task: Compute the pullback and saturation of Fitt_0(Omega_A/R) on the source open and on each admitted
         boundary chart. Decide whether exact source etaleness imposes a relation between the missing-prime

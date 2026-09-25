@@ -1,0 +1,8 @@
+{
+  "base_commit": "bb3bd1a3ab9a2deb78917c37715110999ae7828f",
+  "reviewed_path": "research/jobs/W16/unweighted-residue-primitive-20260925/result.md",
+  "reviewed_sha256": "caad489776eeec195dd0cf5464d56b62583b97c8065fe1bac44f2958ddba9674",
+  "frozen_patch": "frozen-worktree.patch",
+  "frozen_patch_sha256": "33d7277cff12268f484275ae2ec2e2a8cfb7d44a4a49cb7faf09f87db8740116",
+  "note": "The shared result.md changed after this review snapshot was frozen. These findings apply only to the exact frozen bytes recorded here; re-review later edits separately."
+}

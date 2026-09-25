@@ -1544,8 +1544,12 @@ nodes:
     e and imposes gcd/stabilizer restrictions, but these are necessary chart profiles, not actual Keller
     realizations. Weighted exact-J primitives add no rows beyond the full source Jacobian and polynomial exactness;
     the repaired trace-dual calculation adds no cross-prime restriction beyond the ordinary different ledger.
+    A separate reviewed principal-part criterion shows that on a complete SNC resolution with rational quotient
+    singularities, regular dx wedge dy and vanishing normal residues imply a global polynomial primitive for x dy.
+    For an actual Keller pair this adds no consequence: the known P dQ-kappa*x dy identity already supplies that
+    primitive.
   next_test: For an actual q_i>1 chart, combine the terminal source profile G>=3 with every exact membership row and the source Jacobian to prove incompatibility or produce a full compatible array. For q=1, eliminate the remaining nonzero-J R/J/H systems. Independently, seek a source-side all-order producer of literal reciprocal integrality or an impossible condition on the complete boundary data. Preserve K_source versus K_cover, f versus g, and every actual missing prime; do not repeat common-frame or omitted quotient-map construction.
-  evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION]
+  evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION, W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY]
 - id: RNS_SCOPE_ASSEMBLY
   status: OPEN
   statement: Reconstruct the universal reduction to the exact B0/RNS carrier and terminal descent, including all boundary cases.
@@ -3163,6 +3167,32 @@ nodes:
   - research/jobs/W16/delta-one-survivor-lifts/quintic-root/candidate.patch
   - research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-codex-20260925/review.md
   - research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-codex-20260925/freeze-provenance.json
+- id: W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Prove a local-to-global polynomial primitive criterion for x dy on a complete resolved affine plane boundary.
+  result: >-
+    The necessary-and-sufficient criterion is local polar exactness together with vanishing of the principal-parts
+    connecting class in H^1(Y_tilde,O). If Y is affine with quotient/rational singularities, the complete SNC
+    resolution has H^1(Y_tilde,O)=0. When dx wedge dy extends regularly and every normal boundary residue of x dy
+    vanishes, the local Laurent criterion supplies compatible polar primitives and the global lift is one polynomial
+    H in C[x,y] with x dy+dH regular along the full boundary.
+  boundary: >-
+    Conditional on an affine normal carrier with only rational (in particular quotient) singularities, a complete
+    SNC resolution, regular extension of dx wedge dy, and all-component residue vanishing. Residues alone do not
+    imply local solvability. For an actual Keller pair the known identity P dQ-kappa*x dy=dH already gives the
+    primitive and regularity, so this abstract sufficiency result adds no new source constraint or W16/JC2 contradiction.
+  next_test: Only pursue an application if it supplies cross-chart information beyond the already-known Keller primitive identity.
+  review: research/jobs/W16/unweighted-residue-primitive-20260925/review-independent-codex-20260925/review.md
+  evidence_refs: [W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_ALL_CHARTS_NORMALIZATION_IDENTITY]
+  files:
+  - research/jobs/W16/unweighted-residue-primitive-20260925/result.md
+  - research/jobs/W16/unweighted-residue-primitive-20260925/candidate.patch
+  - research/jobs/W16/unweighted-residue-primitive-20260925/freeze.json
+  - research/jobs/W16/unweighted-residue-primitive-20260925/review-independent-codex-20260925/review.md
+  - research/jobs/W16/unweighted-residue-primitive-20260925/review-independent-codex-20260925/provenance.json
+  - research/jobs/W16/unweighted-residue-primitive-20260925/review-independent-luna-max/review.md
+  - research/jobs/W16/unweighted-residue-primitive-20260925/review-independent-luna-max/provenance.json
+  - research/jobs/W16/unweighted-residue-primitive-20260925/review-independent-luna-max/frozen-worktree.patch
 # Relevance only; these links NEVER enter Boolean closure or discharge a scope gate.
 research_links:
 - from: SOURCE_AUTOMORPHISM

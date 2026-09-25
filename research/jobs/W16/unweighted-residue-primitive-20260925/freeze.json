@@ -1,0 +1,56 @@
+{
+  "schema": "w16-frontier-packet-freeze-v1",
+  "created": "2026-09-25",
+  "base_commit": "bb3bd1a3ab9a2deb78917c37715110999ae7828f",
+  "scope": "Local principal-part solvability and global gluing for x dy on a complete resolved A2 boundary; proof independent of the Keller primitive identity; no W16 conclusion.",
+  "exact_claim_input": {
+    "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/strategy-memo.md",
+    "section": "2. Sufficiency of complete residue vanishing",
+    "sha256": "2a6b6f4d995a9765394167c3561ca2f99f4c897eaf72e229c49890beb7abafed",
+    "added_hypothesis": "dx wedge dy extends regularly on the resolved boundary"
+  },
+  "inputs": [
+    {"path": "research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/freeze.json", "sha256": "d54d4cb29f6b7335e9108b02c37afe0a842705d2626597eb4cab28c39e843e72"},
+    {"path": "docs/target.md", "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"},
+    {"path": "docs/agent/mathematical-contract.md", "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"},
+    {"path": "docs/proof-graph.yaml", "sha256": "a7421dd08c930350a297f11d10c93887534a2736227a6d818b029f31b11df588"},
+    {"path": "docs/queue/w16.yaml", "sha256": "b68bee1563cd244d966a13a3fda6a90286cf4ace2eaa2c82fab4478ac66dfedf"},
+    {"path": "research/jobs/W16/normalization-exact-j-defect/volume-boundary-residues/result.md", "sha256": "d3fbc4883523595a76377b049f7eb61b933b657ff6587387f51644d21e1c2bf7"}
+  ],
+  "worktree_context": {
+    "tracked_diff_sha256_before_packet_creation": "50a425b248a63ce8fbce802c8fdfedf621e6be3d82ecd0f971aeead56534d5d1",
+    "note": "Shared worktree had unrelated tracked and untracked changes. The digest records the tracked diff before this packet was created; unrelated changes were not modified or included as mathematical inputs."
+  },
+  "result": {
+    "path": "research/jobs/W16/unweighted-residue-primitive-20260925/result.md",
+    "sha256": "66d9cae2172c08861dacf705c32e044a29a101638874970b408e356a70957be7"
+  },
+  "candidate_patch": {
+    "path": "research/jobs/W16/unweighted-residue-primitive-20260925/candidate.patch",
+    "sha256": "3607d2d1d02578ecc92cf75bb4ba583d115cd8c5bba6af141be12ccacef18835",
+    "semantics": "Complete current result.md addition relative to base_commit"
+  },
+  "prior_review_snapshot": {
+    "path": "research/jobs/W16/unweighted-residue-primitive-20260925/review-independent-luna-max/review.md",
+    "reviewed_result_sha256": "caad489776eeec195dd0cf5464d56b62583b97c8065fe1bac44f2958ddba9674",
+    "reviewed_patch_sha256": "33d7277cff12268f484275ae2ec2e2a8cfb7d44a4a49cb7faf09f87db8740116",
+    "status": "PASS WITH SCOPE for the exact reviewed snapshot only; the current result has not been re-reviewed"
+  },
+  "post_review_change": {
+    "reviewed_result_sha256": "caad489776eeec195dd0cf5464d56b62583b97c8065fe1bac44f2958ddba9674",
+    "intermediate_result_sha256": "566fc838cceda454c8fece49a67df18ab4ad55126020b911f6a38130f604c92d",
+    "changes": [
+      "Replaced the smooth-projective-compactification H^1(O)=0 argument with the direct resolution argument: quotient singularities are rational, so R^1 mu_*O=0 and mu_*O=O_Y; affineness gives H^1(Ytilde,O)=0 by Leray.",
+      "Stated the resolved affine carrier consistently using Ytilde and H^0(Ytilde, PP^0_E).",
+      "Added an explicit scope ruling: for actual Keller pairs, the known polynomial primitive identity already constructs H and regularizes x dy; this abstract sufficiency result adds no new existence consequence or contradiction for that actual-source class."
+    ],
+    "review_status": "These edits require a fresh review before being cited as independently reviewed."
+  },
+  "evidence_status": "Current theorem: local criterion plus regular-volume sufficiency via H^1(Ytilde,O)=0. Local model shows residues alone do not imply the criterion. The current exact bytes have no independent review.",
+  "non_claims": [
+    "No source identity P dQ-kappa*x dy=dH is used.",
+    "For actual Keller pairs, this adds no consequence beyond the known polynomial primitive identity.",
+    "No W16 contradiction, Keller pair, or nontrivial source is produced.",
+    "The local control is not asserted to satisfy the full normalization hypotheses."
+  ]
+}
