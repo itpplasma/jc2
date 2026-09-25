@@ -368,6 +368,20 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/independent-norm-check.md
   - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/review-luna-independent/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/review-luna-independent/review.md
+- id: ROW8C_M9_NO_CROSSING_CRITICAL_LEVEL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Classify the complete d=0 profile when an actual active component Gamma3 has no finite intersection with the coincident marked image Gamma.
+  result: Under the same-source Chau degree pair (2n,3n), the no-finite-intersection condition makes g(p,q) a nonzero constant. Hence n=1 and Gamma3 is exactly the critical nodal cubic g=4 lambda^2 rho^3/27, with rho=alpha+3 beta/2 nonzero. All nine target intersection units lie at infinity; both distinct marked missing primes, every actual prime over each target component, signed norm terms, exceptional terms, and complete infinity/RH ledgers remain explicit.
+  boundary: This classifies only the no-finite-intersection case. It does not exclude the forced critical-level profile, force a finite crossing, treat finite singular or nontransverse contacts, bound the residual prime or infinity terms, or exclude d=0, m=9, row-8c, or JC2.
+  next_test: Exclude this exact critical-level image from the same complete source normalizer, or handle finite intersections outside the already reviewed smooth-transverse case. Retain every actual prime, signed norm, boundary, exceptional, and ramification term.
+  review: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-no-crossing-20260925/review-independent-luna/review.md
+  evidence_refs: [ROW8C_M9_COINCIDENT_IMAGE_CROSSING_BOUND, ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION, ROW8C_M9_SOURCE_BOUNDARY_RH]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-no-crossing-20260925/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-no-crossing-20260925/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-no-crossing-20260925/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-no-crossing-20260925/review-independent-luna/review.md
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-no-crossing-20260925/review-independent-luna/freeze.json
 - id: ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Sum the complete m=9 finite-root divisor contacts over every actual prime above Γ3, keeping transverse multiplicity, residue degree, and residue ramification distinct.
