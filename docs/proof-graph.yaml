@@ -870,6 +870,32 @@ nodes:
   - research/jobs/W16/chart-coverage/general-beta/result.md
   - research/jobs/W16/chart-coverage/general-beta/freeze.json
   - research/jobs/W16/chart-coverage/general-beta/review-independent-luna/review.md
+- id: W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Identify the common open of the actual per-prime partial normalizers and distinguish it from the auxiliary q-Kummer chart covers.
+  result: BGV Corollary 11.4 makes each V_i=X union M_i an open in the same finite normalizer Y. Distinct actual boundary primes are disjoint, hence V_i intersect V_j=X with source local rings. For q_i=q_j=1 the chart transition follows from the actual source-frame automorphism; when a q exceeds one, the chart field extension cannot be an open of Y, though the covers admit compatible embeddings into a common Kummer compositum.
+  boundary: No actual source-frame automorphism between a selected pair is identified. The q>1 compositum does not specify a fiber-product component or local maps at quotient points and does not give a chart gluing in Y. The independent review verified its frozen inputs before this controller's graph/queue integration; the current graph and queue hashes therefore reflect later index updates.
+  next_test: Supply the actual pair of q=1 source frames and their polynomial transition, or construct the selected fiber-product component and local maps for q>1; keep the literal target-ring integrality producer separate.
+  review: research/jobs/W16/chart-coverage/actual-overlap/review-independent-luna/review.md
+  evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_CHART_OVERLAP_Q1_SOURCE_OPEN]
+  files:
+  - research/jobs/W16/chart-coverage/actual-overlap/result.md
+  - research/jobs/W16/chart-coverage/actual-overlap/freeze.json
+  - research/jobs/W16/chart-coverage/actual-overlap/candidate.patch
+  - research/jobs/W16/chart-coverage/actual-overlap/review-independent-luna/review.md
+  - research/jobs/W16/chart-coverage/actual-overlap/review-independent-luna/provenance.json
+- id: W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether preserving the selected q=1 source boundary valuation forces a polynomial source automorphism to preserve C[x].
+  result: For every m>=1, phi_m(x,y)=(-x-2y^m,y) is a polynomial involution moving C[x] and preserving the selected valuation v at x=u^(-1), y=u^3*c-u^2. Its completed chart change satisfies U=-u+O(u^(2m+2)) and C=-c+O(u^(2m)).
+  boundary: This rules out deriving fibration preservation from the source ring S and marked valuation alone. It does not verify phi_m(R)=R for any actual admitted Keller pair, so the literal pair-stabilizer question remains open. The review verified its frozen inputs before this controller's graph/queue integration; the current graph and queue hashes therefore reflect later index updates.
+  next_test: Prove that the actual pair stabilizer Aut(S) intersect Stab(R) intersect Stab(v) preserves C[x], or find an admitted pair and an element of this intersection that moves C[x].
+  review: research/jobs/W16/chart-coverage/unmarked-stabilizer/review-independent-luna/review.md
+  evidence_refs: [W16_MARKED_BETA_ORBIT, W16_SOURCE_CHART_COVERAGE_PARTITION]
+  files:
+  - research/jobs/W16/chart-coverage/unmarked-stabilizer/result.md
+  - research/jobs/W16/chart-coverage/unmarked-stabilizer/freeze.json
+  - research/jobs/W16/chart-coverage/unmarked-stabilizer/review-independent-luna/review.md
 - id: W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: In the selected q=1, n=3, beta(s)=s chart, derive a degree floor for the first coprime nondividing key form and test its leading coefficient equation against the exact source-chart intersection.
@@ -921,8 +947,8 @@ nodes:
   sharpness: L2
   wall: unknown
   statement: Test a coefficient-sensitive global two-chart algebra mechanism for actually admitted W16 charts; seek literal-ring integrality or a lawful descent, not finite-jet agreement.
-  boundary: Reviewed all-degree q=1 results give the exact same-field source/chart intersection and reduce the selected n=3,beta=s exact-J case to a coprime nondividing key form. The fixed-pair u-integrality shortcut and approximate-root descent are ruled out in that carrier. The delta=1 ODE split and exact R/J/H system are reviewed, but full same-pair elimination remains open; the zero-J control has no nonzero-J first-order perturbation, without excluding higher-order or unrelated pairs. For delta>=2, the global Kummer exactness test excludes additional profiles beyond rootwise residue checks, but exactness passes on other profiles; same-array membership compatibility remains open. Zero-J controls satisfy the full power identity and membership rows across multiple strict-delay profiles, so no stronger D/delta law follows from those rows alone; they do not address kappa!=0. When A0 is a pth power, a reviewed result classifies the homogeneous resonant constants; a full power-and-membership control realizes arbitrary resonance with zero Jacobian, leaving compatibility with nonzero forcing open. The strict Wronskian content is squarefree, with roots exactly the one-output-zero vertical fibres; both-zero and both-nonzero fibres are excluded but one-zero fibres remain. A reviewed Xi calculation shows its differentiated power identity and combined Jacobian row add no condition beyond the existing full system. New reviewed work extends the q=1 exact-J leading-form/shear reduction to arbitrary n,beta, factors the strict Wronskian as z^(D-1)*Xi while showing Xi zeros alone are not critical points, and proves intrinsic presentation syzygies add no cross-tail equation beyond full J. Actual chart entrance, q>1 universal coverage, source-side production of literal-ring integrality, and W16 remain open.
-  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_RESULTANT_DIRECT_MONICITY_NOGO, W16_Q_GREATER_ONE_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_ALL_R_EQUALITY_STRICTNESS, W16_STRICT_COMMON_POWER_RESIDUAL, W16_STRICT_DELTA_ONE_ODE, W16_STRICT_DELTA_ONE_ODE_SHAPES, W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_STRICT_DELTA_ONE_POWER_SUBCASES, W16_STRICT_DELTA_ONE_DESCENT_NOGO, W16_STRICT_DELTA_ONE_ZERO_J_CONTROL, W16_DELTA_ONE_XI_NO_ADDITIONAL_SEPARATOR, W16_STRICT_DELAYED_KUMMER_EXACTNESS, W16_STRICT_DELAYED_HOMOGENEOUS_CHAIN, W16_STRICT_DELAYED_COMMON_ROOT_NETWORK, W16_STRICT_DELAYED_PPOWER_RESONANCES, W16_DELAY_BOUND_ZERO_J_FAMILY, W16_STRICT_TAIL_D2_R3_CONTROL, W16_LOWER_EQUALITY_ONE_ROOT, W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT, W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO, W16_GENERAL_N_EXACT_J_REDUCTION, W16_STRICT_WRONSKIAN_DIVISOR, W16_STRICT_WRONSKIAN_VERTICAL_CONTENT, W16_INTRINSIC_INTERSECTION_SYZYGIES_NOGO]
+  boundary: Reviewed all-degree q=1 results give the exact same-field source/chart intersection and reduce the selected n=3,beta=s exact-J case to a coprime nondividing key form. The fixed-pair u-integrality shortcut and approximate-root descent are ruled out in that carrier. The delta=1 ODE split and exact R/J/H system are reviewed, but full same-pair elimination remains open; the zero-J control has no nonzero-J first-order perturbation, without excluding higher-order or unrelated pairs. For delta>=2, the global Kummer exactness test excludes additional profiles beyond rootwise residue checks, but exactness passes on other profiles; same-array membership compatibility remains open. Zero-J controls satisfy the full power identity and membership rows across multiple strict-delay profiles, so no stronger D/delta law follows from those rows alone; they do not address kappa!=0. When A0 is a pth power, a reviewed result classifies the homogeneous resonant constants; a full power-and-membership control realizes arbitrary resonance with zero Jacobian, leaving compatibility with nonzero forcing open. The strict Wronskian content is squarefree, with roots exactly the one-output-zero vertical fibres; both-zero and both-nonzero fibres are excluded but one-zero fibres remain. A reviewed Xi calculation shows its differentiated power identity and combined Jacobian row add no condition beyond the existing full system. New reviewed work extends the q=1 exact-J leading-form/shear reduction to arbitrary n,beta, factors the strict Wronskian as z^(D-1)*Xi while showing Xi zeros alone are not critical points, and proves intrinsic presentation syzygies add no cross-tail equation beyond full J. The corrected Xi transport makes its affine and fiber-infinity poles explicit, so Xi cannot be treated as an intrinsic regular section. The all-row resultant packet derives the full recurrences, but its control defeats every fixed finite prefix; an all-order/global constraint remains open. Actual chart entrance, q>1 universal coverage, source-side production of literal-ring integrality, and W16 remain open.
+  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_RESULTANT_DIRECT_MONICITY_NOGO, W16_Q_GREATER_ONE_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_ALL_R_EQUALITY_STRICTNESS, W16_STRICT_COMMON_POWER_RESIDUAL, W16_STRICT_DELTA_ONE_ODE, W16_STRICT_DELTA_ONE_ODE_SHAPES, W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_STRICT_DELTA_ONE_POWER_SUBCASES, W16_STRICT_DELTA_ONE_DESCENT_NOGO, W16_STRICT_DELTA_ONE_ZERO_J_CONTROL, W16_DELTA_ONE_XI_NO_ADDITIONAL_SEPARATOR, W16_STRICT_DELAYED_KUMMER_EXACTNESS, W16_STRICT_DELAYED_HOMOGENEOUS_CHAIN, W16_STRICT_DELAYED_COMMON_ROOT_NETWORK, W16_STRICT_DELAYED_PPOWER_RESONANCES, W16_DELAY_BOUND_ZERO_J_FAMILY, W16_STRICT_TAIL_D2_R3_CONTROL, W16_FIRST_FORCING_D2_R3_PROFILE_REMAINS_OPEN, W16_LOWER_EQUALITY_ONE_ROOT, W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT, W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO, W16_GENERAL_N_EXACT_J_REDUCTION, W16_STRICT_WRONSKIAN_DIVISOR, W16_STRICT_WRONSKIAN_VERTICAL_CONTENT, W16_INTRINSIC_INTERSECTION_SYZYGIES_NOGO, W16_RESULTANT_FIXED_PREFIX_NOGO, W16_CHART_TRANSPORT_CORRECTED]
   next_test: Eliminate the complete strict-degree coefficient system, coupling B^h-lambda*A^k, every Jacobian coefficient, and all I-membership rows on the same pair; Xi zeros alone do not give critical points. For delta>=2 combine exactness with those same-pair equations. Keep actual chart entrance and q>1 field transfer separate.
   output: research/coord-20260924/queue/w16
   controls: The reviewed all-target-moment/arbitrary-jet control is still nonintegral; its full determinant is not constant. Any invariant also satisfied there is insufficient. Negative-definite graphs give analytic contraction, not the algebraic contraction needed for a key-form criterion.
@@ -988,6 +1014,20 @@ nodes:
   - research/lane-depth/W16/all-row-algebra/resultant-integrality/result.md
   - research/lane-depth/W16/all-row-algebra/resultant-integrality/freeze.json
   - research/jobs/W16/all-row-algebra/resultant-integrality/review-independent-luna-slot2/review.md
+- id: W16_RESULTANT_FIXED_PREFIX_NOGO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Determine whether every fixed finite prefix of the primitive image-equation coefficients and exact source-Jacobian rows can distinguish the selected q=1 carrier from a non-Keller control.
+  result: The complete Phi coefficient recurrence and all Jacobian rows are derived. The first coupled Phi row cancels by the zeroth Jacobian row. For every fixed cutoff L, a literal-I family has J=1+O(s^(L+1)) and each d_i vanishes on the retained curve Gamma for all i<=L, while its full Jacobian is nonconstant; the first coefficient not vanishing on Gamma occurs at D=3m-1. Thus no fixed-prefix criterion using these tests separates exact-J sources from the control.
+  boundary: This is a bounded-prefix no-go in the selected q_chart=1,n=3,beta=s carrier, not an all-order obstruction and not an exact-J source pair. Exact symbolic replay covered m=2,3; the arbitrary-m claims follow from the packet's algebraic derivation. The reviewer found a one-character SHA typo in a referenced prior freeze digest; current result, checker, patch, and listed mathematical inputs otherwise reproduce. The review checked the frozen graph/queue snapshot before this controller's later index updates.
+  next_test: Find an invariant using the entire unbounded Phi tail and full polynomial Jacobian simultaneously, or prove a genuine global bound on that tail; do not retry a fixed truncation.
+  review: research/jobs/W16/all-row-algebra/resultant-integrality/review-independent-luna/review.md
+  evidence_refs: [W16_RESULTANT_DIRECT_MONICITY_NOGO, W16_Q1_TWO_CHART_INTERSECTION, W16_STRICT_DELTA_ONE_EXACT_SYSTEM]
+  files:
+  - research/jobs/W16/all-row-algebra/resultant-integrality/result.md
+  - research/jobs/W16/all-row-algebra/resultant-integrality/control-check.py
+  - research/jobs/W16/all-row-algebra/resultant-integrality/freeze.json
+  - research/jobs/W16/all-row-algebra/resultant-integrality/review-independent-luna/review.md
+  - research/jobs/W16/all-row-algebra/resultant-integrality/review-independent-luna/provenance.txt
 - id: W16_Q_GREATER_ONE_INTERSECTION
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Compute the exact Kummer-cover and original-source chart intersections and transformed Jacobian for an admitted q_chart>1 singular-normalizer chart.
@@ -1193,9 +1233,9 @@ nodes:
   status: OPEN
   statement: Reconstruct universal source coverage and the retained-reciprocal/inverse composition at precisely the proposed W16 theorem scope.
   boundary: >-
-    The reviewed coverage partition supplies a separate admitted chart for each actual missing prime across smooth and singular partial normalizers, with arbitrary q,e,beta. It already gives a uniform conditional consumer: if u is integral over the literal C[A,B] in K_cover, then u^q=1/x is integral over the normal source ring, a contradiction. For two admitted q=1 charts, the common-source overlap and rational transition are explicit once their actual polynomial source-frame automorphism is supplied. Neither result supplies the needed integrality or identifies the full common open in the normalizer. For q>1 the chart remains a Kummer cover, not the original source field; omitted singular points and all actual primes must be retained.
-  next_test: Derive a source-side producer of literal C[A,B]-integrality for at least one covered chart of every hypothetical source; determine whether the actual pair stabilizer preserves the chart fibration; and identify a genuine common normalizer open with omitted-point local rings or compatible Kummer gluing. Preserve K_source versus K_cover, f versus g, and every actual missing prime.
-  evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_MARKED_BETA_ORBIT, W16_GENERAL_N_EXACT_J_REDUCTION, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN]
+    The reviewed coverage partition supplies a separate admitted chart for each actual missing prime across smooth and singular partial normalizers, with arbitrary q,e,beta. It already gives a uniform conditional consumer: if u is integral over the literal C[A,B] in K_cover, then u^q=1/x is integral over the normal source ring, a contradiction. BGV Corollary 11.4 now identifies the common open of distinct actual per-prime opens as exactly X, with source local rings. For two q=1 charts the transition is explicit once the actual polynomial source-frame automorphism is supplied. Neither result supplies literal-ring integrality or that frame map. For q>1 the chart remains a Kummer cover, not the original source field; its common cover needs a chosen fiber-product component and local maps.
+  next_test: Derive a source-side producer of literal C[A,B]-integrality for at least one covered chart of every hypothetical source; determine whether the actual pair stabilizer preserves the chart fibration; and supply the actual q=1 frame map or q>1 fiber-product local maps. Preserve K_source versus K_cover, f versus g, and every actual missing prime.
+  evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN]
 - id: RNS_SCOPE_ASSEMBLY
   status: OPEN
   statement: Reconstruct the universal reduction to the exact B0/RNS carrier and terminal descent, including all boundary cases.
@@ -1787,6 +1827,19 @@ nodes:
   - research/jobs/W16/equality-strictness/strict-wronskian-divisor/freeze.json
   - research/jobs/W16/equality-strictness/strict-wronskian-divisor/review-independent-luna/review.md
   - research/jobs/W16/equality-strictness/strict-wronskian-divisor/review-independent-luna/provenance.json
+- id: W16_CHART_TRANSPORT_CORRECTED
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Compute the corrected coordinate transition, affine divisor, and fiber-infinity pole bound for the strict Wronskian factor in the selected reciprocal chart.
+  result: With v=uc-1 and epsilon=N-D, Xi=-u^(-3-2*epsilon)*v^(-epsilon)*H, and div(Xi|chart)=div(H)-(3+2*epsilon)V(u)-epsilon V(v). The c=infinity pole order is at most D-1; J_(u,c)(P,Q)=-u*kappa. This records the factor as a coordinate polynomial with explicit poles, not as an intrinsic regular section.
+  boundary: Conditional on the selected q_chart=1,n=3,beta=s strict-key-form carrier. It gives no strict-pair exclusion, chart admission, q>1 transfer, or W16/JC2 conclusion. Fresh review checked the corrected result, patch, erratum, and four mathematical inputs; frozen graph/queue hashes did not match, and the superseded payload was unavailable for hash replay.
+  next_test: Use only the explicit transition and divisor data in a new same-pair invariant; do not infer polynomiality or regularity of Xi in C[u,c].
+  review: research/jobs/W16/equality-strictness/chart-transport/review-independent-luna/review.md
+  evidence_refs: [W16_STRICT_WRONSKIAN_DIVISOR, W16_STRICT_DELTA_ONE_EXACT_SYSTEM]
+  files:
+  - research/jobs/W16/equality-strictness/chart-transport/result.md
+  - research/jobs/W16/equality-strictness/chart-transport/erratum.md
+  - research/jobs/W16/equality-strictness/chart-transport/freeze.json
+  - research/jobs/W16/equality-strictness/chart-transport/review-independent-luna/review.md
 - id: W16_INTRINSIC_INTERSECTION_SYZYGIES_NOGO
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Determine whether the intrinsic presentation syzygies of the selected two-chart intersection add cross-tail constraints beyond the exact Jacobian system.
@@ -1915,6 +1968,18 @@ nodes:
   - research/jobs/W16/strict-delayed/strict-tail-control/candidate.patch
   - research/jobs/W16/strict-delayed/strict-tail-control/review-independent-luna/review.md
   - research/jobs/W16/strict-delayed/strict-tail-control/review-independent-luna/provenance.sha256
+- id: W16_FIRST_FORCING_D2_R3_PROFILE_REMAINS_OPEN
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether the first-forcing relation or exactness filter excludes the smallest strict exactness-passing delayed profile.
+  result: For d=2, R=s^3(s-1), h=2,k=3,p=4,q=6,delta=3,w=6,D=6,N=9, the exactness primitive exists and the first-forcing relation has a primitive, so these two conditions do not contradict the profile. The full same-pair power/Jacobian/membership system is retained; only a kappa=0 control is known, and no kappa!=0 solution or exclusion was obtained.
+  boundary: One fixed profile only; the result does not solve the full coefficient system or any other exactness-passing profile. The independent review audited the frozen source state; the proof graph had advanced at commit 5dbb226b and the queue was subsequently updated during controller integration, without changing the mathematical input packets.
+  next_test: Exact characteristic-zero elimination or a full coefficient construction for this profile with kappa!=0; any conclusion is confined to this profile absent a uniform argument.
+  review: research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/review-independent-luna/review.md
+  evidence_refs: [W16_STRICT_DELAYED_KUMMER_EXACTNESS, W16_STRICT_TAIL_D2_R3_CONTROL]
+  files:
+  - research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/result.md
+  - research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/freeze.json
+  - research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/review-independent-luna/review.md
 - id: W16_CHART_OVERLAP_Q1_SOURCE_OPEN
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Compute the common-source overlap and exact rational transition for two actually admitted q=1 charts belonging to one source, retaining both source-line denominators.

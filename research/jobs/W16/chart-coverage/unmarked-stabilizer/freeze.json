@@ -1,0 +1,17 @@
+{
+  "task": "W16/chart-coverage/unmarked-stabilizer",
+  "base_commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+  "claim_scope": "Selected q=1, e=2, n=3, beta(w)=w source chart: explicit source-ring automorphism preserving the marked divisorial valuation and moving C[x]; literal target-ring stabilizer condition remains unresolved.",
+  "disposition": "NARROWED; no actual-pair countercontrol or unmarked stabilizer theorem",
+  "result": "result.md",
+  "result_sha256": "3c4c9a492b538798a2fc3c91fa43c0b7f33b37b511be174c1a965fc82aba97b6",
+  "inputs": {
+    "research/jobs/W16/chart-coverage/general-beta/result.md": "aab6f2fe4368d6875e3db3d879d115d4b5e1de3e18bdb8090ad6723404256d4f",
+    "research/jobs/W16/chart-coverage/general-beta/review-independent-luna/review.md": "1d7a81c4914c8ce17ab2d5c10e88585387305f60f3875f859cf6359b0ef15ac7",
+    "research/lane-depth/W16/chart-coverage/q-one-admission/result.md": "775a1af92ee1f472d9dd1718123128915638fb4ba260cd1176188fff2a84fbd9",
+    "research/jobs/W16/chart-coverage/coverage-alternatives/result.md": "7e2273e33f2cbc96062aa1c60a97e3a8eca06390d03d98b21b7b87d2a432be42",
+    "research/jobs/W16/chart-coverage/coverage-alternatives/review-independent-luna/review.md": "e42029a1f5f5d19c963ead0faa5cead146af0465684c2c4f1d031cdb578adf6b",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+  },
+  "note": "Unrelated staged and untracked work existed before this capsule; no such files were modified. q>1 Kummer fields are outside the calculation."
+}

@@ -75,7 +75,9 @@ packages:
       task: Express the strict Wronskian and its content under u=1/s,c=s^3*t+s. Derive their full transition
         factors and pole divisors, testing whether the proposed section is intrinsic without discarding affine
         or infinity terms.
-      state: open
+      state: done
+      result: research/jobs/W16/equality-strictness/chart-transport/result.md
+      review: research/jobs/W16/equality-strictness/chart-transport/review-independent-luna/review.md
     accepted-floor-consumer:
       task: 'Record the reviewed consequence of the all-r equality theorem in the strict D/delta system: delta=0 is
         impossible and the remaining integer floor is d*(hk-h-k)+2, without claiming chart admission.'
@@ -133,8 +135,9 @@ packages:
         the finite normalizer and the local rings at their intersections, including omitted singular points. Derive
         the chart-frame transition from the actual source; if the q values differ, give compatible Kummer field
         embeddings/monodromy or prove this case cannot occur. Do not infer a common open from chart parameters alone.
-      state: open
-      output: research/jobs/W16/chart-coverage/actual-overlap
+      state: narrowed
+      result: research/jobs/W16/chart-coverage/actual-overlap/result.md
+      review: research/jobs/W16/chart-coverage/actual-overlap/review-independent-luna/review.md
     coverage-alternatives:
       task: Partition the sources genuinely covered by the cited one-boundary chart theorem and its reviewed
         adapters; expose the multi-prime or singular residual instead of treating K3 local exclusions as universal
@@ -147,8 +150,9 @@ packages:
         and marked boundary valuation forces every source automorphism in the pair stabilizer to preserve C[x]. Prove
         this under explicit actual-source hypotheses or give a control satisfying those same hypotheses that moves the
         fibration. Keep q>1 Kummer covers distinct from the source field and do not assume a chart selector.
-      state: open
-      output: research/jobs/W16/chart-coverage/unmarked-stabilizer
+      state: narrowed
+      result: research/jobs/W16/chart-coverage/unmarked-stabilizer/result.md
+      review: research/jobs/W16/chart-coverage/unmarked-stabilizer/review-independent-luna/review.md
     selected-cell-selector:
       task: Starting from W16_SOURCE_CHART_COVERAGE_PARTITION, prove that every hypothetical source has an actual missing prime and legal original-source frame with q=1,e=2,beta(w)=w, or prove a consumer uniform over all admitted q,e,beta while preserving f versus g and K_source versus K_cover.
       state: retired
@@ -225,7 +229,9 @@ packages:
       task: For profiles passing the reviewed global Kummer exactness filter, couple the forced coefficient at
         delta to the power-loss coefficient at D in the same full A,B array; derive an incompatibility not already
         contained in the exactness condition, or exhibit a surviving full-array control.
-      state: open
+      state: narrowed
+      result: research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/result.md
+      review: research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/review-independent-luna/review.md
     resonant-constants:
       task: Classify resonant integration constants when A0 is a pth power, then test every surviving constant
         against the complete I rows and the exact power identity.
@@ -278,9 +284,9 @@ packages:
       task: Use the full coefficient recurrence for the primitive image equation Phi and the all-row source Jacobian
         to constrain every coefficient d_i along the retained-line image; compare with the complete arbitrary-jet
         control and return a new exact-J invariant or a precise no-go beyond d_0 divisibility.
-      state: narrowed
-      result: research/lane-depth/W16/all-row-algebra/resultant-integrality/result.md
-      review: pending
+      state: done
+      result: research/jobs/W16/all-row-algebra/resultant-integrality/result.md
+      review: research/jobs/W16/all-row-algebra/resultant-integrality/review-independent-luna/review.md
     module-finiteness:
       task: Specify a finitely generated target module stable under both Keller derivations and prove its preservation
         from source equations; do not assume the finite generation or completeness that would already imply

@@ -1,0 +1,26 @@
+{
+  "task": "W16/strict-delayed/first-forcing/continuation-20260925",
+  "status": "SCOPED NO-GO; RESIDUAL SYSTEM OPEN",
+  "frozen_date": "2026-09-25",
+  "base_commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+  "base_is_clean": false,
+  "scope": "Selected q_chart=1,n=3,beta=s strict carrier; first exactness-passing profile d=2,R=s^3(s-1), h=2,k=3,p=4,q=6,delta=3,w=6,D=6,N=9. Same pair must satisfy full power identity, every row of both Jacobian identities, every literal I-membership row, and kappa!=0. No characteristic-zero elimination certificate obtained.",
+  "inputs": [
+    {"path":"docs/queue/w16.yaml","revision":"working tree","sha256":"a9288195dbb03b9815386bbe83180bfe605256a5cfa5d5171c06921345063034"},
+    {"path":"docs/proof-graph.yaml","revision":"working tree","sha256":"d69b9d31480a8f79e39680a60f710785db3fa1a4688d59791dabb980d33dfa84"},
+    {"path":"research/jobs/W16/strict-delayed/first-forcing/result.md","revision":"working tree","sha256":"1499598e8b7403b348ae0ce3689b780787bb88af7f1540f168a644fbaf276c90"},
+    {"path":"research/jobs/W16/strict-delayed/first-forcing/review-independent-luna/review.md","revision":"working tree","sha256":"40a6b667e0170f244954a3fba112b8c57b2fd3c63e8703caf6fca50642693c0e"},
+    {"path":"research/jobs/W16/strict-delayed/strict-tail-control/result.md","revision":"working tree","sha256":"33f82685b03d9f3707cc9dc679ba0e946c23b1673f803ab5589ffbaf1636e675"},
+    {"path":"research/jobs/W16/strict-delayed/strict-tail-control/freeze.json","revision":"working tree","sha256":"2db6d21dc87db48a545c6f1e619fad8ac0e745621f398f15c85ca4e3ccdb687a"},
+    {"path":"research/jobs/W16/strict-delayed/nonpower-rigidity/result.md","revision":"working tree","sha256":"710de2f6dd34ba6de2166299d29ff13214fe8a19fa6ee03645ae05609f684359"},
+    {"path":"research/jobs/W16/strict-delayed/nonpower-rigidity/review-independent-v2/review.md","revision":"working tree","sha256":"e2c04fc5de56ab2cfedd00218599d21ee9dd7b1534ca0a83fae5624c5994a7a1"},
+    {"path":"research/jobs/W16/strict-delayed/common-root-network/result.md","revision":"working tree","sha256":"ef71071760133d0ecb0517e8a8a8a91ffd6420959cdf7d718438dae540194a4a"},
+    {"path":"research/jobs/W16/strict-delayed/common-root-network/review-independent-luna/review.md","revision":"working tree","sha256":"ca0607aaa0424adce8d90959b1fda023c680c681928112454d7c20c4fbb1fdd4"}
+  ],
+  "output": {"path":"research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/result.md","sha256":"afc135d253daa7055f8e25253e005d6ce95e3224b70133537100bd99113a0375"},
+  "nonclaims": [
+    "No solution or exclusion of the kappa-nonzero fixed-profile system.",
+    "No claim for other exactness-passing profiles.",
+    "No chart admission, source-integrality, W16, or JC2 conclusion."
+  ]
+}

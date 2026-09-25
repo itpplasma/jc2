@@ -1,0 +1,13 @@
+{
+  "review_file": "research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/review-independent-luna/review.md",
+  "review_sha256": "7f7ba1fa0a334159660acf2f67977dd0ae2387e8221151cfcdd0285dfab3ea07",
+  "reviewed_result": "research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/result.md",
+  "reviewed_result_sha256": "afc135d253daa7055f8e25253e005d6ce95e3224b70133537100bd99113a0375",
+  "freeze_file": "research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/freeze.json",
+  "freeze_sha256": "196044c26019666f99249507f8a64d612658575cd2dc30282c76c2fd59c83750",
+  "declared_base_commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+  "checkout_commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+  "graph_current_sha256": "03b35031aa53c03776354a384867a94b58656f04f052911f3fdaba3b261a7b38",
+  "graph_frozen_sha256": "d69b9d31480a8f79e39680a60f710785db3fa1a4688d59791dabb980d33dfa84",
+  "verdict": "PASS WITH SCOPE"
+}

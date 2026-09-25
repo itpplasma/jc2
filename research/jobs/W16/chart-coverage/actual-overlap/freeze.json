@@ -1,0 +1,30 @@
+{
+  "job": "W16/chart-coverage/actual-overlap",
+  "task_start_head": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+  "base_note": "The shared worktree contained unrelated staged and untracked edits. This task wrote only research/jobs/W16/chart-coverage/actual-overlap/ and left all other paths untouched.",
+  "status": "AUTHOR_CONDITIONAL_NORMALIZER_OVERLAP_AND_KUMMER_NO_GO",
+  "inputs": [
+    {"path": "research/jobs/W16/chart-coverage/coverage-alternatives/result.md", "sha256": "7e2273e33f2cbc96062aa1c60a97e3a8eca06390d03d98b21b7b87d2a432be42"},
+    {"path": "research/jobs/W16/chart-coverage/coverage-alternatives/review-independent-luna/review.md", "sha256": "e42029a1f5f5d19c963ead0faa5cead146af0465684c2c4f1d031cdb578adf6b"},
+    {"path": "research/jobs/W16/chart-coverage/singular-points/result.md", "sha256": "5f440de433ab8b62252c697b61effa3158e87a3af009a192c99bd4178c0c1830"},
+    {"path": "research/jobs/W16/chart-coverage/singular-points/review-independent-luna/review.md", "sha256": "1b0afa786f793bc2f9335917f0354ecf64f4b9fd493c8e91eb1cdfbb3a986d5e"},
+    {"path": "research/jobs/W16/chart-coverage/general-n/result.md", "sha256": "d5f391e01d363e2a95a539fdc541c50c788aaa486c1f73be1f049e74710cc35e"},
+    {"path": "research/jobs/W16/chart-coverage/general-n/review-independent-luna/review.md", "sha256": "d18e8502faae4fb9769abdce683eb82c18a923b4b58bb87e08cc5e0ca260ceb1"},
+    {"path": "research/jobs/W16/chart-coverage/chart-overlaps/result.md", "sha256": "aa4b0f44d4e92e11a42150239b07542cda68b5542584e4c14ea65120418e3f1b"},
+    {"path": "research/jobs/W16/chart-coverage/chart-overlaps/review-independent-luna/review.md", "sha256": "671c7c213fd03b441c80d8bd12929600d1e05beb68ea6853332cf9377c466e96"},
+    {"path": "research/autonomous-20260922/singular-chart/01-singular-source-retained-chart.md", "sha256": "28d11da5b7dcc9b1018842f6030abaf22325eba98639556f1804aa1bee3af324"},
+    {"path": "research/autonomous-20260922/singular-chart/review-luna/review.md", "sha256": "47f7cad698f8624ea6aaac36a771c5a85c89bab709a188e052a8819d88516a27"},
+    {"path": "docs/agent/mathematical-contract.md", "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"},
+    {"path": "docs/agent/repo-safety.md", "sha256": "1ffc3a99c09ff435123c0182b3baf10e6104cf319f24633e3655f9aedc3d38f0"}
+  ],
+  "result": {
+    "path": "research/jobs/W16/chart-coverage/actual-overlap/result.md",
+    "sha256": "2206c1f30a976eb6a20ac639f8e3ad677e2dc37639d621603bf549d5f771b6c6"
+  },
+  "candidate_patch": {
+    "path": "research/jobs/W16/chart-coverage/actual-overlap/candidate.patch",
+    "sha256": "ec669d27bbc6c8a999be01ae1432d972b5ea5eb91a74301bba808a9ef5eadcf8"
+  },
+  "claim_scope": "For two distinct actual boundary primes, the reviewed open V_i=X union M_i implies the boundary curves are disjoint and V_i intersect V_j=X; omitted boundary local rings are identified as A_p, with the audited cyclic quotient completion at a singular point. For q_i=q_j=1, the actual source-frame automorphism gives the rational chart transition on D_X(s_i*s_j), while companion patches restore the common source X. For q>1, compatible Kummer embeddings into a common algebraic closure and their monodromy are stated, together with the field-degree no-go for treating such covers as opens of the finite normalizer.",
+  "first_gap": "Per-prime admission does not provide the actual source automorphism between any selected pair of frames. For q>1 it also does not specify a fiber-product component and its local maps, so compatible Kummer fields alone do not construct cover-to-cover gluing."
+}
