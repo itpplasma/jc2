@@ -1,0 +1,13 @@
+{
+  "result": "PASS",
+  "finite": true,
+  "checks": [
+    "m9 polynomial substitutions and seven distinct roots",
+    "marked partitions checked against independent coin-change recurrence",
+    "m7 local signed identity on declared finite grid",
+    "m7 control substitution, degree, gcd with source-line equation, root multiplicities for k=1..24",
+    "d0 three exact target-curve substitutions",
+    "smooth contact integer partitions for m=1..18"
+  ],
+  "sympy_version": "1.14.0"
+}

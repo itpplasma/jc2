@@ -188,20 +188,20 @@ packages:
       evidence_refs: [ROW8C_M9_RETAINED_RH_TRANSFER_REFUTED, ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
       next_test: Find an original-source constraint on the genus or full branch divisor of each retained q_B from the exact same (P,Q), coupling all prime/contact terms and the full Jacobian; the known 4delta_B pole divisor alone gives no delta_B ceiling.
     source-polynomiality:
-      task: On the actual U0/U1 carrier, boundary values of source polynomials are now unrestricted. Test whether the exact common-field J=1 equation and the full-normalizer divisor ledger impose a further source-global restriction.
+      task: On the actual U0/U1 carrier, arbitrary finite source-polynomial jets are realizable; for the fixed seven adapters, the Jacobian congruence is matched to every finite order. Test whether one fixed pair satisfying exact common-field J=1 and the full-normalizer divisor ledger imposes a further source-global restriction.
       state: narrowed
       prior_result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/result.md
       prior_review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/review-independent/audit.md
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/review-independent-luna-low/review.md
-      evidence_refs: [ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL, ROW8C_M9_CROSS_CHART_SOURCE_IDENTITIES]
+      result: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/corrected-result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/review-fresh-luna-low/review.md
+      evidence_refs: [ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY, ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL, ROW8C_M9_CROSS_CHART_SOURCE_IDENTITIES]
       sharpness_before: L3
       sharpness_after: L3
       information_removed: >-
-        Order-zero boundary restrictions cannot obstruct this two-chart source-polynomial carrier: the embedded source-polynomial intersection surjects onto both boundary coordinate rings. The exact-J and full-normalizer bridge remains open.
+        No fixed finite jet order, including finite-order Jacobian correction, obstructs the two-chart source-polynomial carrier with the seven adapters. The result uses a different source-polynomial pair at each order; the exact-J and full-normalizer bridge remains open.
       wall: unknown
-      next_test: Derive an exact-J compatibility condition inside A intersect C[x,y] that uses information beyond the now-surjective boundary values, or couple the same polynomial pair to all retained, missing, exceptional, and infinity terms of the full normalizer. Do not mistake polynomial boundary realization for a Keller pair.
+      next_test: Derive an exact-J compatibility condition inside A intersect C[x,y] using information beyond all finite two-chart jets, or couple one fixed polynomial pair to all retained, missing, exceptional, and infinity terms of the full normalizer. Do not mistake N-dependent polynomial corrections for a Keller pair.
     profile-exhaustion:
       task: The complete ledger leaves actual root-by-root incidence or a source-valid bound on the full weighted contact capacity as the residual. Advance only with an actual-source condition not already contained in the degree-two equation-level control.
       state: narrowed

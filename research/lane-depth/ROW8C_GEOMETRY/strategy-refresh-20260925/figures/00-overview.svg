@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1000.8pt" height="515.776387pt" viewBox="0 0 1000.8 515.776387" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>JC2 strategy plots</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 515.776387 
+L 1000.8 515.776387 
+L 1000.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 26.169231 179.225443 
+L 310.707692 179.225443 
+Q 319.243846 179.225443 319.243846 175.378627 
+L 319.243846 115.539267 
+Q 319.243846 111.692451 310.707692 111.692451 
+L 26.169231 111.692451 
+Q 17.633077 111.692451 17.633077 115.539267 
+L 17.633077 175.378627 
+Q 17.633077 179.225443 26.169231 179.225443 
+z
+" clip-path="url(#pf09f6c68ce)" style="fill: #ffffff; stroke: #0072b2; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 358.130769 179.225443 
+L 652.153846 179.225443 
+Q 660.69 179.225443 660.69 175.378627 
+L 660.69 115.539267 
+Q 660.69 111.692451 652.153846 111.692451 
+L 358.130769 111.692451 
+Q 349.594615 111.692451 349.594615 115.539267 
+L 349.594615 175.378627 
+Q 349.594615 179.225443 358.130769 179.225443 
+z
+" clip-path="url(#pf09f6c68ce)" style="fill: #ffffff; stroke: #0072b2; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 699.576923 179.225443 
+L 974.630769 179.225443 
+Q 983.166923 179.225443 983.166923 175.378627 
+L 983.166923 115.539267 
+Q 983.166923 111.692451 974.630769 111.692451 
+L 699.576923 111.692451 
+Q 691.040769 111.692451 691.040769 115.539267 
+L 691.040769 175.378627 
+Q 691.040769 179.225443 699.576923 179.225443 
+z
+" clip-path="url(#pf09f6c68ce)" style="fill: #ffffff; stroke: #0072b2; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 26.169231 266.847363 
+L 310.707692 266.847363 
+Q 319.243846 266.847363 319.243846 263.000547 
+L 319.243846 203.161187 
+Q 319.243846 199.314371 310.707692 199.314371 
+L 26.169231 199.314371 
+Q 17.633077 199.314371 17.633077 203.161187 
+L 17.633077 263.000547 
+Q 17.633077 266.847363 26.169231 266.847363 
+z
+" clip-path="url(#pf09f6c68ce)" style="fill: #ffffff; stroke: #e69f00; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 358.130769 266.847363 
+L 652.153846 266.847363 
+Q 660.69 266.847363 660.69 263.000547 
+L 660.69 203.161187 
+Q 660.69 199.314371 652.153846 199.314371 
+L 358.130769 199.314371 
+Q 349.594615 199.314371 349.594615 203.161187 
+L 349.594615 263.000547 
+Q 349.594615 266.847363 358.130769 266.847363 
+z
+" clip-path="url(#pf09f6c68ce)" style="fill: #ffffff; stroke: #e69f00; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 699.576923 266.847363 
+L 974.630769 266.847363 
+Q 983.166923 266.847363 983.166923 263.000547 
+L 983.166923 203.161187 
+Q 983.166923 199.314371 974.630769 199.314371 
+L 699.576923 199.314371 
+Q 691.040769 199.314371 691.040769 203.161187 
+L 691.040769 263.000547 
+Q 691.040769 266.847363 699.576923 266.847363 
+z
+" clip-path="url(#pf09f6c68ce)" style="fill: #ffffff; stroke: #e69f00; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 26.169231 354.469283 
+L 310.707692 354.469283 
+Q 319.243846 354.469283 319.243846 350.622467 
+L 319.243846 290.783107 
+Q 319.243846 286.936291 310.707692 286.936291 
+L 26.169231 286.936291 
+Q 17.633077 286.936291 17.633077 290.783107 
+L 17.633077 350.622467 
+Q 17.633077 354.469283 26.169231 354.469283 
+z
+" clip-path="url(#pf09f6c68ce)" style="fill: #ffffff; stroke: #cc79a7; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 358.130769 354.469283 
+L 652.153846 354.469283 
+Q 660.69 354.469283 660.69 350.622467 
+L 660.69 290.783107 
+Q 660.69 286.936291 652.153846 286.936291 
+L 358.130769 286.936291 
+Q 349.594615 286.936291 349.594615 290.783107 
+L 349.594615 350.622467 
+Q 349.594615 354.469283 358.130769 354.469283 
+z
+" clip-path="url(#pf09f6c68ce)" style="fill: #ffffff; stroke: #cc79a7; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 699.576923 354.469283 
+L 974.630769 354.469283 
+Q 983.166923 354.469283 983.166923 350.622467 
+L 983.166923 290.783107 
+Q 983.166923 286.936291 974.630769 286.936291 
+L 699.576923 286.936291 
+Q 691.040769 286.936291 691.040769 290.783107 
+L 691.040769 350.622467 
+Q 691.040769 354.469283 699.576923 354.469283 
+z
+" clip-path="url(#pf09f6c68ce)" style="fill: #ffffff; stroke: #cc79a7; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 26.169231 442.091203 
+L 310.707692 442.091203 
+Q 319.243846 442.091203 319.243846 438.244387 
+L 319.243846 378.405027 
+Q 319.243846 374.558211 310.707692 374.558211 
+L 26.169231 374.558211 
+Q 17.633077 374.558211 17.633077 378.405027 
+L 17.633077 438.244387 
+Q 17.633077 442.091203 26.169231 442.091203 
+z
+" clip-path="url(#pf09f6c68ce)" style="fill: #ffffff; stroke: #d55e00; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 358.130769 442.091203 
+L 652.153846 442.091203 
+Q 660.69 442.091203 660.69 438.244387 
+L 660.69 378.405027 
+Q 660.69 374.558211 652.153846 374.558211 
+L 358.130769 374.558211 
+Q 349.594615 374.558211 349.594615 378.405027 
+L 349.594615 438.244387 
+Q 349.594615 442.091203 358.130769 442.091203 
+z
+" clip-path="url(#pf09f6c68ce)" style="fill: #ffffff; stroke: #d55e00; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 699.576923 442.091203 
+L 974.630769 442.091203 
+Q 983.166923 442.091203 983.166923 438.244387 
+L 983.166923 378.405027 
+Q 983.166923 374.558211 974.630769 374.558211 
+L 699.576923 374.558211 
+Q 691.040769 374.558211 691.040769 378.405027 
+L 691.040769 438.244387 
+Q 691.040769 442.091203 699.576923 442.091203 
+z
+" clip-path="url(#pf09f6c68ce)" style="fill: #ffffff; stroke: #d55e00; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start" x="26.169231" y="61.303636" transform="rotate(-0 26.169231 61.303636)">Reviewed input</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start" x="358.130769" y="61.303636" transform="rotate(-0 358.130769 61.303636)">Missing source condition</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start" x="699.576923" y="61.303636" transform="rotate(-0 699.576923 61.303636)">Conditional consumer</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(36.602308 140.161349)">m9: seven forced retained branches</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(36.602308 156.270787)">index 3; full root contact 4δ</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(368.563846 139.153849)">Global prime grouping and complete</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(368.563846 155.793849)">finite + infinity branch inventory</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(710.01 139.153849)">Complete contact / all-root test</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(710.01 155.557412)">ROW8C_CONTACT</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 322.189495 145.458947 
+Q 334.418272 145.458947 345.529014 145.458947 
+" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #222222; stroke-linecap: round"/>
+    <path d="M 341.529014 143.458947 
+L 345.529014 145.458947 
+L 341.529014 147.458947 
+" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #222222; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 663.635649 145.458947 
+Q 675.864426 145.458947 686.975168 145.458947 
+" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #222222; stroke-linecap: round"/>
+    <path d="M 682.975168 143.458947 
+L 686.975168 145.458947 
+L 682.975168 147.458947 
+" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #222222; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(36.602308 227.165769)">m7: τ = m(s−1) + (m−3ι)</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(36.602308 243.415769)">full signed Wronskian retained</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(368.563846 227.783269)">Incidence defect bound at finite zeros</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(368.563846 243.415769)">plus all exceptional / pole terms</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(710.01 226.775769)">Complete residual T bound</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(710.01 243.179332)">NORMALIZER_DIVISOR_BRIDGE</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 322.189495 233.080867 
+Q 334.418272 233.080867 345.529014 233.080867 
+" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #222222; stroke-linecap: round"/>
+    <path d="M 341.529014 231.080867 
+L 345.529014 233.080867 
+L 341.529014 235.080867 
+" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #222222; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 663.635649 233.080867 
+Q 675.864426 233.080867 686.975168 233.080867 
+" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #222222; stroke-linecap: round"/>
+    <path d="M 682.975168 231.080867 
+L 686.975168 233.080867 
+L 682.975168 235.080867 
+" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #222222; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(36.602308 314.397689)">Retained m9: degree 4δ pencil map</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(36.602308 331.037689)">full pole divisor; genus unknown</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(368.563846 314.397689)">Genus / boundary support constraint</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(368.563846 331.037689)">from unchanged polynomial P,Q</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(710.01 315.405189)">Retained ramification test</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(710.01 330.801252)">ROW8C_CONTACT</text>
+   </g>
+   <g id="patch_18">
+    <path d="M 322.189495 320.702787 
+Q 334.418272 320.702787 345.529014 320.702787 
+" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #222222; stroke-linecap: round"/>
+    <path d="M 341.529014 318.702787 
+L 345.529014 320.702787 
+L 341.529014 322.702787 
+" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #222222; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 663.635649 320.702787 
+Q 675.864426 320.702787 686.975168 320.702787 
+" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #222222; stroke-linecap: round"/>
+    <path d="M 682.975168 318.702787 
+L 686.975168 320.702787 
+L 682.975168 322.702787 
+" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #222222; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(36.602308 402.019609)">d=0: finite contact μ floors 7/13/9</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(36.602308 419.667109)">no contact ⇒ critical nodal level</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(368.563846 402.019609)">Source upper bound or incompatible</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(368.563846 418.659609)">complete infinity / fiber ledger</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(710.01 402.019609)">Complement coverage</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'" transform="translate(710.01 418.659609)">full literal row-8c scope</text>
+   </g>
+   <g id="patch_20">
+    <path d="M 322.189495 408.324707 
+Q 334.418272 408.324707 345.529014 408.324707 
+" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #222222; stroke-linecap: round"/>
+    <path d="M 341.529014 406.324707 
+L 345.529014 408.324707 
+L 341.529014 410.324707 
+" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #222222; stroke-linecap: round"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 663.635649 408.324707 
+Q 675.864426 408.324707 686.975168 408.324707 
+" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #222222; stroke-linecap: round"/>
+    <path d="M 682.975168 406.324707 
+L 686.975168 408.324707 
+L 682.975168 410.324707 
+" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #222222; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start" x="7.2" y="20.877187" transform="rotate(-0 7.2 20.877187)">Source hypotheses still needed by the row-8c consumer</text>
+   </g>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(16.56 494.710938)">Dashed arrows name proposed adapters, not proved implications. Distinct-image geometry, literal row-8c coverage, and unrestricted JC2 remain separate.</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(16.56 505.513399)">Frozen graph: 99e6908c. Source identities keep both outputs, every prime, signed valuation, exceptional term and infinity contribution.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf09f6c68ce">
+   <rect x="7.2" y="42.877187" width="986.4" height="427.424"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,54 @@
+{
+  "task": "ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets",
+  "base_commit": "2bbc15bc041e8fed4a4b961c449d4336924e81e5",
+  "workspace_head_at_freeze": "99e6908c17286b38e0cc497e09fe5fe709efb00a",
+  "status": "AUTHOR-PROOF; independent review requested",
+  "scope": "For the specified U0/U1 carrier, prove every finite two-chart t-jet lifts through the embedded B=A intersect C[x,y], then recursively realize each finite Jacobian congruence by one source-polynomial pair while retaining the seven reviewed boundary adapters. Include an N-dependent degree qualification. No exact global Keller pair or complete normalizer conclusion.",
+  "result": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/result.md",
+    "sha256": "f2a832e2b44074cba0031be8938e6c49231f4fc6f1e9c79368897f0a06fbbcc8"
+  },
+  "candidate_patch": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/candidate.patch",
+    "sha256": "48ecc31cc25d8e3540c40efc1fdf825f255be6bad9b66df57b80e6251217276e"
+  },
+  "source_pins": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-20260925/result.md",
+      "sha256": "2cd6cdf4456c95b04854f4ac6fcf17a9494873049d8aa1628dd9567d3b403e71",
+      "role": "Reviewed local seven-root source incidence and exact order-zero source-polynomial boundary surjectivity."
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-independent-luna-20260925/review.md",
+      "sha256": "2df7d61e2dd93ade2444849ca52214f77f52b3db6f6a83bb1ae3cce745e1cedc",
+      "role": "Independent PASS WITH SCOPE audit of the actual-source incidence and boundary restrictions."
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/result.md",
+      "sha256": "2645fd3375256c8caebdfaccae86f309d7877274a8624397b318b62fd8c3cd6b",
+      "role": "Corrected chart carrier, common-ring formal finite-order Jacobian induction, and seven boundary root adapters."
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/review-independent/audit.md",
+      "sha256": "6900d8e01c63dca4089cd3ad27bb3afd686a82d6ab033bcb9bb55a0510ca6cd8",
+      "role": "Independent PASS WITH SCOPE audit of the chart and finite-order Jacobian calculations."
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "0c6021c3865b1cacf923cf4091691ec1d4c8e59e0f8b370576f012261abab873",
+      "role": "Current context for ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY and ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL; not a theorem premise."
+    }
+  ],
+  "comparison_ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/autonomous-20260923/row8c-twoform-boundary-low/proof.md and review-luna/review.md; this prior reviewed construction covers one retained affine line, whereas this result gives simultaneous source-ring jets on the actual two-chart carrier.",
+  "new_claim": "For every finite N, B=A intersect C[x,y] surjects onto C[t,w0]/t^N times C[t,w1]/t^N. The reviewed boundary maps and every finite Jacobian congruence can therefore be realized by a single pair in B, preserving all seven boundary marks and their initialized order-three adapters.",
+  "consumer": "Extend ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY to finite jets in the embedded source ring; refine the scope boundary of ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL to record source-polynomial realizability at every finite stage.",
+  "first_missing_implication": "A single fixed source-polynomial pair satisfying dP wedge dQ = dx wedge dy globally, together with the full normalizer and all retained, missing, and exceptional-prime constraints.",
+  "falsifier": "Failure of the displayed source-polynomial lifts or any finite-jet quotient, or failure of the order-n Jacobian cancellation after lifting corrections through the same B.",
+  "degree_qualification": "The explicit arbitrary-jet lift has degree at most 2(N-1)+max(17d,8) when every coefficient polynomial has degree at most d. The recursive Jacobian construction has the coarse N-dependent bound (7) in result.md and gives no uniform degree ceiling.",
+  "nonclaims": [
+    "No exact global Keller identity for any constructed finite-stage pair.",
+    "No polynomiality of the compatible formal limit.",
+    "No claim that the two charts exhaust the full normalizer.",
+    "No prime partition exclusion, m=9 exclusion, or JC2 conclusion."
+  ]
+}

@@ -1,0 +1,98 @@
+diff --git a/research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/result.md b/research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/result.md
+--- a/research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/result.md
++++ b/research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/result.md
+@@ -67,7 +67,7 @@
+ These are polynomials in each chart ring and give the stated restrictions,
+ so the source polynomials lie in \(B\).
+ 
+-Set \(e_0=1-e_1\), \(u_0=a+b+e_1\), and \(u_1=b\). Their restrictions are
++Set \(e_0=1-e_1\), \(u_0=a+b+e_1\), and \(u_1=b\). Their boundary restrictions modulo \(t\) are
+ \[
+ e_0=(1,0),\quad e_1=(0,1),\quad u_0=(w_0,0),\quad u_1=(0,w_1).
+ \]
+@@ -79,18 +79,26 @@
+ restricts to \((p(w_0),q(w_1))\). This is the reviewed order-zero
+ surjectivity, with its lift explicitly in \(B\).
+ 
+-Now write any target in (1) as
+-\(H_i=\sum_{k=0}^{N-1}t^k h_{i,k}(w_i)\). For each \(k\), let
+-\(F_k=\mathcal L(h_{0,k},h_{1,k})\), using the polynomial \(h_{i,k}\) as
+-the corresponding input in (4). Then
+-\[
+-F=\sum_{k=0}^{N-1}t^kF_k\in B
+-\]
+-because \(t=xy\in B\). On chart \(i\), \(F_k\) has constant \(t\)-coefficient
+-\(h_{i,k}(w_i)\); all its remaining terms gain at least one extra power of
+-\(t\) after multiplication by \(t^k\). Hence \(F\equiv H_i\pmod{t^N}\)
+-on both charts. This proves (1) inside \(A\cap S\), rather than in the
+-larger common chart ring \(A\).
++To prove (1), use a triangular residual correction; the higher \(t\)-terms
++of a lift in (4) must be absorbed at later stages. Let
++\(\mathscr C_m=\prod_{i=0}^1\mathbb C[t,w_i]/(t^m)\), and regard the target
++as \(H\in\mathscr C_N\). Set \(R^{(0)}=H\). At stage \(k<N\), take
++\(h_{i,k}(w_i)\) to be the constant-in-\(t\) coefficient of the two
++components of \(R^{(k)}\in\mathscr C_{N-k}\), and put
++\(G_k=\mathcal L(h_{0,k},h_{1,k})\in B\). Since (4) has the prescribed
++order-zero restrictions, \(R^{(k)}-G_k\) is divisible by \(t\) in both
++components. For \(k<N-1\), define
++\[
++R^{(k+1)}=(R^{(k)}-G_k)/t\in\mathscr C_{N-k-1}.
++\]
++At the final stage \(k=N-1\), subtraction makes the residual zero in
++\(\mathscr C_1\). Inductively,
++\[
++H-\sum_{j<k}t^jG_j=t^kR^{(k)}\quad\text{in }\mathscr C_N,
++\]
++so \(F=\sum_{k=0}^{N-1}t^kG_k\in B\) maps to \(H\). This proves (1)
++inside \(A\cap S\); no exact chart restriction of \(\mathcal L\) beyond
++its order-zero boundary values is used.
+ 
+ ## Recursive Jacobian matching by source polynomials
+ 
+@@ -131,8 +139,9 @@
+ \alpha_i=-R_{i,n}\rho_i/(n+1),\qquad
+ \beta_i=-R_{i,n}\sigma_i/(n+1).
+ \]
+-Use (4) to lift the two \(\alpha_i\) to one \(\alpha\in B\) and the two
+-\(\beta_i\) to one \(\beta\in B\). Replace
++Only the order-zero boundary restrictions in (4) are needed here: lift the
++two \(\alpha_i\) to one \(\alpha\in B\) and the two \(\beta_i\) to one
++\(\beta\in B\), then replace
+ \[
+ (P,Q)\longmapsto(P+t^{n+1}\alpha,\ Q+t^{n+1}\beta).
+ \]
+@@ -164,9 +173,31 @@
+ \[
+ \deg_{x,y}\mathcal L(p,q)\le\max(17d,8).
+ \]
+-If all coefficient polynomials \(h_{i,k}\) in an order-\(N\) jet have
+-degree at most \(d\), the explicit lift above has degree at most
+-\(2(N-1)+\max(17d,8)\). This bound already depends on \(N\).
++For a source polynomial of total degree at most \(D\), each coefficient
++of \(t^r\) in either chart expansion has \(w_i\)-degree at most
++\(D+\lfloor r/2\rfloor\): a monomial is
++\(x^ay^b=t^{-2a+3b}D_i^{a-b}\), where \(-2a+3b\ge-2D\), and each
++factor of \(w_i\) in \(D_i^k=(1+c_it+t^2w_i)^k\), including negative
++integer \(k\) expanded at \(t=0\), costs at least two further \(t\)-orders.
++
++This gives a valid degree recurrence for the triangular lift. Suppose every
++coefficient of the target jet has degree at most \(d\). Let \(m_0=d\),
++\(D(m)=\max(17m,8)\), and recursively set, for \(1\le j<N\),
++\(D_0=D(m_0)\). For \(1\le j<N\), set
++\[
++m_j=\max\left(d,\max_{k<j}\left(D(m_k)+\left\lfloor(j-k)/2\right\rfloor\right)\right),
++\qquad D_j=D(m_j).
++\]
++At stage \(j\), the residual's order-\(j\) coefficient is the original
++target coefficient minus the order-\((j-k)\) chart coefficients of the
++previous lifts \(G_k\), \(k<j\). Since \(\deg G_k\le D(m_k)\), the chart
++coefficient estimate above proves \(\deg h_{i,j}\le m_j\), inductively.
++Thus \(\deg G_j\le D_j\), and the resulting source polynomial satisfies
++\[
++\deg_{x,y}F\le\max_{0\le j<N}(2j+D_j).
++\]
++This is finite for every \(N\) and depends on \(N\); it gives no uniform
++source-degree ceiling.
+ 
+ There is also a crude bound for the Jacobian recursion. For a source
+ polynomial of total degree at most \(d\), a monomial becomes

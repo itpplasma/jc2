@@ -1,0 +1,79 @@
+{
+  "date": "2026-09-25",
+  "base_commit_from_task": "2bbc15bc041e8fed4a4b961c449d4336924e81e5",
+  "observed_shared_head_at_freeze": "99e6908c17286b38e0cc497e09fe5fe709efb00a",
+  "status": "AUTHOR-PROOF / STRATEGY LEAD; fresh independent Luna review required; no live status change",
+  "result": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/canonical-incidence/result.md",
+    "sha256": "a52e6858b47d424e62aaeae176b8710b3b4a54dafefebc4928a302f08a8fcc04"
+  },
+  "candidate_patch": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/canonical-incidence/candidate.patch",
+    "sha256": "73e6e12e6ad9676a3c21b65d631dc4169c9b2e669d48c8e72cdb21444092e1e0"
+  },
+  "frozen_input_bundle_sha256": "4315b7129fe8e98430fff26cf1a1383b0e8f4b2f55e7fd64e46b56015d7432c1",
+  "current_worktree_inputs": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/repair-20260925/result.md",
+      "sha256": "64e5ae3619e2af6f555e9feed4a7b8213897bfb31b63e978a556bf1b03aa2b0c"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md",
+      "sha256": "b9c1c66aa9597be1427f20a6be0a9df7d402cb808ccd042c80544e63a7bb5458"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+      "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/result.md",
+      "sha256": "c6c97355e6134f4c81ea9741f269e92df8acc9af6d008184f15e1ba67dde0bef"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/result.md",
+      "sha256": "f012c10aef419c05dc63fbc772b5e6f56fbc0eccb4fa780ee5f6dadeeb12bc7e"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/review-independent-luna-20260925/review.md",
+      "sha256": "d72878f059178cfa9717c0c5ed39b59d5b6c4a667f5d6f81be401987f61becfe"
+    },
+    {
+      "path": "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md",
+      "sha256": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/result.md",
+      "sha256": "cde183eb42df219bd7420f0a8d243171b30ccd24fed2ce931b87e2c89088978b"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/review-luna-low/review.md",
+      "sha256": "f60210df5b71a7fee1f09b325d08ca7594d72c0c306514fa07b10e5bc65cc12b"
+    }
+  ],
+  "historical_inputs": [
+    {
+      "path": "research/frontier-parallel-20260920/B0/42-global-cross-factor-adjunction.md",
+      "ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "64c8ac7bd66c5056dfe26553352bce66b219f78ee41ededb862db7d8055dd2dd"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/43-independent-review-cross-factor-adjunction.md",
+      "ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "5b7c9a4a5bef60314471e7429992d73ee825e65a09d77259fd7fc95ef3835ae1"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/49-arbitrary-jet-adjunction-sign-control.md",
+      "ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "7d6f92297f260e4f8f6684613577c4f40ba37a9234d3b25981c8762ff390c2b1"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/50-independent-review-arbitrary-jet-sign-control.md",
+      "ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "c72521bc037147938dc13873ccb64b10297d63944afa5c11a2eeba94a5402c1f"
+    }
+  ]
+}

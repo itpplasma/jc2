@@ -1,0 +1,64 @@
+{
+  "kind": "independent_conductor_saturation_review",
+  "base_commit": "fa05a2d86e2c48285ea1786edc3142394d5947f4",
+  "base_tree": "30c7bac88c40851662a1e334ea70a4c300eb1924",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/continuation-20260925/result.md",
+    "sha256": "a8ef9daf936733b4589b11bfe14a3c2aec34664606c79168105915330795e7ef",
+    "matches_author_freeze": true
+  },
+  "candidate_freeze": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/continuation-20260925/freeze.json",
+    "sha256": "243d84f80f8b3d35ecd50212c27551ce152982757c5f242f6f21b84e9e22dcd3",
+    "input_count": 8,
+    "verified_hash_comparisons": 8,
+    "mismatches": 0
+  },
+  "frozen_packet_manifest_sha256": "7d662a345bba4e3dfc7ea8c612ce8a6ecf3c9b76d311b384bfd7446ec0939fa2",
+  "evidence": {
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/result.md": {
+      "sha256": "3cfe647a632c3b96c4262b54c82df355b5edcbbbf33f0bb20c4bf569e9286bdf",
+      "matches_author_freeze": true
+    },
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/continuation-20260925.md": {
+      "sha256": "04476f6a19f42f80eae41f8f42fbab7f58c8f297b0fa93c54eebe14f2968d0f4",
+      "matches_author_freeze": true
+    },
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/review-luna-low/review.md": {
+      "sha256": "4b0cdd28d2654095f3791f6aee6cfabb3944e1c7a927cbb46a7c255af546d94f",
+      "matches_author_freeze": true
+    },
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md": {
+      "sha256": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f",
+      "matches_author_freeze": true
+    },
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md": {
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+      "matches_author_freeze": true
+    },
+    "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/result.md": {
+      "sha256": "8888e9892a86fa2f37d073a596c6ee7001b5a3831e6a10e0a66befe1714d51e3",
+      "matches_author_freeze": true
+    },
+    "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/local-duality/result.md": {
+      "sha256": "185d3795cd20c5c1b38792203639cfffd883107e09d63dcb7b7ae31568de6f6f",
+      "matches_author_freeze": true
+    },
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/result.md": {
+      "sha256": "e1a9a1ee1765e28012e49d1db5e7ef0279ee73e13c8a84d7bdb02c7f0d6f2a99",
+      "matches_author_freeze": true
+    }
+  },
+  "review": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/continuation-20260925/review-independent-luna-max/review.md",
+    "sha256": "2c1c72e10a10e153acfca77b89df51de1f09d2690c772a4490fa60806a2ba582"
+  },
+  "requested_model": "openai/gpt-5.6-luna#max",
+  "luna_invocation": {
+    "status": "provider.no-route",
+    "message": "Model unavailable: openai/gpt-5.6-luna",
+    "interpretation": "tool failure only; not mathematical evidence"
+  },
+  "verdict": "PASS WITH SCOPE",
+  "review_scope": "Local conductor saturation dichotomy, finite-length normalization sequence, exact m=7 common-ideal minimum, and m=9 target-curve conductor/marked-root computation. No actual source realization or parent closure."
+}
