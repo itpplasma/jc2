@@ -269,6 +269,11 @@ packages:
       state: narrowed
       result: research/jobs/W16/strict-delayed/nonpower-rigidity/result.md
       review: research/jobs/W16/strict-delayed/nonpower-rigidity/review-independent-v2/review.md
+    exact-saturation-certificate:
+      task: For the fixed d=2,R=s^3*(s-1),h=2,k=3,delta=3 profile, prove (gamma*kappa)^N belongs to the original unsaturated coefficient ideal for an explicit N, or produce a verified characteristic-zero unit certificate for its Rabinowitsch ideal. Use the reviewed quotient reduction; a timeout or finite-field computation is no verdict.
+      state: narrowed
+      result: research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/result.md
+      review: research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/review-independent-luna-low/review.md
     common-root-network:
       task: Couple the recurrences at all distinct roots of the common leading polynomial through global rational
         residues; retain infinity and derive any obstruction to simultaneous local choices.
@@ -352,7 +357,17 @@ packages:
     finite-normalizer-map:
       task: Compare the algebra actually supplied by each admitted W16 chart with the full normalization of
         C[P,Q] in C(x,y); isolate an equality-of-algebras or finite-generation gap without assuming it.
-      state: open
+      state: done
+      result: research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md
+      review: research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md
+    normalization-source-gap:
+      task: Starting from the reviewed identity that simultaneous chart membership gives the normalization A of
+        C[P,Q] in K_source, use the actual exact-J source equations to derive a contradiction from A or its
+        complementary source divisors; alternatively find a precise source polynomial/integral element whose
+        required same-pair identities are impossible. Do not infer A=C[x,y] from chart gluing or membership of P,Q.
+      state: narrowed
+      result: research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md
+      review: research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md
     field-degree-one:
       task: Derive degree one from a scope-matched accepted chart conclusion while retaining the original field
         extension, rather than restating the standard birational inverse step.

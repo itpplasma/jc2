@@ -1,0 +1,60 @@
+{
+  "task": "W16_SCOPE_ASSEMBLY multi-chart gluing",
+  "base_commit": "770d870f66b58c6869f3ddec12554760425113af",
+  "initial_tracked_worktree_patch_sha256": "50a425b248a63ce8fbce802c8fdfedf621e6be3d82ecd0f971aeead56534d5d1",
+  "candidate_patch_sha256": "ee25e5caae97d600ea84079cf61988b00d9bf5a5fbf6d62c58333f404de75702",
+  "candidate_patch_bytes": 5621,
+  "result_sha256": "39a9c697493fd4766f6198eee52c757c57e8047f9ce70272d836c98e0b1312fb",
+  "inputs": [
+    {
+      "path": "research/jobs/W16/chart-coverage/coverage-alternatives/result.md",
+      "sha256": "7e2273e33f2cbc96062aa1c60a97e3a8eca06390d03d98b21b7b87d2a432be42"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/coverage-alternatives/review-independent-luna/review.md",
+      "sha256": "e42029a1f5f5d19c963ead0faa5cead146af0465684c2c4f1d031cdb578adf6b"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md",
+      "sha256": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md",
+      "sha256": "d453d21cc0e045b83892f0d997f00cbebe50e3c409dafc141f70287456130d23"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/actual-overlap/result.md",
+      "sha256": "2206c1f30a976eb6a20ac639f8e3ad677e2dc37639d621603bf549d5f771b6c6"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/actual-overlap/review-independent-luna/review.md",
+      "sha256": "1afdb5c24ab505c7c89c99cbab5ed4ac937893f5de69c41e8e96df8ff3cdb12c"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/singular-points/result.md",
+      "sha256": "5f440de433ab8b62252c697b61effa3158e87a3af009a192c99bd4178c0c1830"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/singular-points/review-independent-luna/review.md",
+      "sha256": "1b0afa786f793bc2f9335917f0354ecf64f4b9fd493c8e91eb1cdfbb3a986d5e"
+    },
+    {
+      "path": "research/jobs/W16/inverse-consumer/finite-normalizer-map/result.md",
+      "sha256": "f8c6a99e7223754efa00296eb1fcf98b3ebc10c1fe538cdd6df2f5b3a0e3e955"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md",
+      "sha256": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md",
+      "sha256": "bb80ad66cf62d8a486df0c81463d511808dd3257432bfe430a28759d733a9196"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "9ddb945372c689e036c80f2d8e0e3a3e4bc79003d4f2dbd76875174b6ba87451"
+    }
+  ],
+  "scope": "Identifies simultaneous source/chart regularity across all actual admitted charts with the ordinary normalization of literal R in K_source.",
+  "no_authoritative_state_changes": true
+}

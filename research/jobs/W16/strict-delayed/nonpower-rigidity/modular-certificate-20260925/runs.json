@@ -1,0 +1,79 @@
+{
+  "singular_version": "4.4.1",
+  "arithmetic": "characteristic-zero coefficient ring R=0; exact rational arithmetic",
+  "runs": [
+    {
+      "input": "rabinowitsch_modstd.sing",
+      "algorithm": "modStd(I,1), dp",
+      "variables": 76,
+      "generators": 297,
+      "limit_seconds": 120,
+      "exit_status": 124,
+      "stdout": "empty",
+      "verdict": "none"
+    },
+    {
+      "input": "linear_quotient_modstd.sing",
+      "algorithm": "modStd(I,1), dp",
+      "variables": 60,
+      "generators": 240,
+      "limit_seconds": 120,
+      "exit_status": 124,
+      "stdout": "empty",
+      "verdict": "none"
+    },
+    {
+      "input": "nilpotent_quotient_modstd.sing",
+      "algorithm": "modStd(I,1), dp",
+      "variables": 56,
+      "generators": 210,
+      "limit_seconds": 120,
+      "exit_status": 124,
+      "stdout": "empty",
+      "verdict": "none"
+    },
+    {
+      "input": "iterated_linear_modstd.sing",
+      "algorithm": "modStd(I,1), dp",
+      "variables": 53,
+      "generators": 180,
+      "limit_seconds": 120,
+      "exit_status": 124,
+      "stdout": "empty",
+      "verdict": "none"
+    },
+    {
+      "input": "iterated_linear_modstd_lp.sing",
+      "algorithm": "modStd(I,1), lp",
+      "variables": 53,
+      "generators": 180,
+      "limit_seconds": 120,
+      "exit_status": 124,
+      "stdout": "empty",
+      "verdict": "none"
+    },
+    {
+      "input": "iterated_linear_slimgb.sing",
+      "algorithm": "slimgb(I), dp",
+      "variables": 53,
+      "generators": 180,
+      "intended_limit_seconds": 120,
+      "observed_elapsed_seconds": 127,
+      "termination": "SIGTERM",
+      "stdout": "empty",
+      "verdict": "none",
+      "note": "This exploratory process exceeded the intended cap by approximately seven seconds before termination."
+    },
+    {
+      "input": "unit_eliminated_modstd.sing",
+      "algorithm": "modStd(I,1), dp",
+      "variables": 51,
+      "generators": 178,
+      "limit_seconds": 120,
+      "exit_status": 124,
+      "stdout": "empty",
+      "verdict": "none"
+    }
+  ],
+  "certificate_files_written": []
+}
