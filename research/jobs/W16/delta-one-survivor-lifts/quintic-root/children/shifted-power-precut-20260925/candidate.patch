@@ -1,0 +1,460 @@
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/shifted-power-precut-20260925/result.md b/research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/shifted-power-precut-20260925/result.md
+new file mode 100644
+index 00000000..fe1d345b
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/shifted-power-precut-20260925/result.md
+@@ -0,0 +1,186 @@
++# Quintic-root: coupled zero-shift cut for the two near-neighbor profiles
++
++25 September 2026. **Exact same-array narrowing; the shifted tail remains open.**
++This continuation goes beyond the reviewed R2/A1 bounds for `(h,k)=(2,3)` and
++`(3,2)`. It combines the zero-shift power row `R3` with the same-array
++Jacobian rows `E2,E3`. It does not solve the requested shifted rows
++`R_D,...,R_(D+w)` or the full membership/end-point system.
++
++## Frozen scope
++
++Keep the selected `q_chart=1,n=3,beta=s` carrier and the reviewed
++quintic-root profile. Let `x=s-a`, let `d>=6` be even, and keep the same
++polynomial arrays `A,B,G` from one unchanged pair `P,Q` with `kappa!=0`:
++
++```text
++p=dh, q=dk, w=d(hk-h-k)+2, D=d(h+k)-2,
++A0=alpha*x^M, B0=beta*x^N, G0=c0*x^C,
++M=5p/2, N=5q/2, C=5w/2,
++G1=(w*c0/(p*alpha))*x^(C-M)*A1
++   -(c0*eta/(3*sigma))*x^(C-4), alpha*beta*c0*eta*sigma != 0.
++```
++
++For both profiles, `w=d+2` and `D=5d-2>3`, so `R3` is an exact zero-shift
++row. All coefficients are polynomials in the same marked variable. The full
++`R/J/H` system and both lowest-`t` endpoints remain required throughout.
++
++The imported bounds are the reviewed G1/R1 and R2 results: for `(2,3)`,
++`ord_x(A1)>=5(d-2)/2`; for `(3,2)`,
++`ord_x(A1)>=5(d-1)`. The new conclusions below are conditional on those
++reviewed inputs and do not change their scope.
++
++## Pair `(h,k)=(2,3)`
++
++Here `p=2d`, `q=3d`, `M=5d`, `N=15d/2`, and `C=5d/2+5`. The zero-shift
++power equations through `R3` give, in the rational function field,
++
++```text
++B3=(3/2)(B0/A0)A3 +(3/4)(B0/A0^2)A1*A2
++                         -(1/16)(B0/A0^3)A1^3.
++```
++
++Write `v=ord_x(A1)` and `n=ord_x(A2)`, with infinite order for a zero
++coefficient. The three displayed terms have orders at least
++`5d/2`, exactly `v+n-5d/2`, and exactly `3v-15d/2`, respectively. If
++`v<5d/2`, put `delta=5d/2-v>0`. The cubic term has order `-3*delta`, the
++mixed term has order at least `-delta`, and the linear term has nonnegative
++order. Its nonzero cubic coefficient is therefore the unique lowest term,
++contradicting polynomiality of `B3`. Thus
++
++```text
++A1=0  or  ord_x(A1)>=5d/2.                         (1)
++```
++
++There is a further coupled cut. Assume `A1=a*x^v+...` is nonzero and write
++`v=5d/2+epsilon`, `epsilon>=0`. Suppose `epsilon<5d/6`. The E1 identity
++above makes the first term of `G1` uniquely lowest, with
++
++```text
++ord_x(G1)=5+epsilon,
++[G1]_(5+epsilon)=(w*c0/(p*alpha))*a.
++```
++
++In `E2`, the `(A0,G2)` term has order at least `M-1`; the right side
++`2*kappa*B1` has order `M+epsilon`. The `(A1,G1)` term has order
++`C-1+2*epsilon`, strictly below `M-1`. Its only possible cancellation
++below `M-1` is the `(A2,G0)` term. If `A2=b*x^n+...`, its leading
++coefficient factor is `F2(n)=w*n-(p-2)*C`; its kernel order is `5(d-1)`,
++above `2*epsilon` in this range. Therefore cancellation forces
++`n=2*epsilon`. At that order the derivative factors are
++
++```text
++L2=(d-2)*(5*(d-1)/2-epsilon),
++F2(2*epsilon)=(d+2)*(2*epsilon-5*(d-1)),
++```
++
++and matching leading coefficients forces
++
++```text
++ord_x(A2)=2*epsilon,
++[A2]_(2*epsilon)=(d-2)/(4*d*alpha)*a^2.          (2)
++```
++
++Now use `E3`. Its `(A2,G1)` term has order `3*epsilon+4` and nonzero leading
++coefficient: the derivative factor is `4*epsilon-10*(d-1)`. Every other
++left term has strictly higher order: the `(A1,G2)` term is bounded below by
++`5d/2+epsilon-1`, the `(A3,G0)` term by `C-1`, and the `(A0,G3)` term by
++`M-1`. The right side `2*kappa*B2` has order at least `5d/2+2*epsilon`,
++also higher. These comparisons use `epsilon<5d/6` and `d>=6`. Hence `E3`
++cannot hold. Combining with (1), every full same-array solution in this
++profile must satisfy
++
++```text
++A1=0  or  ord_x(A1)>=5d/2+ceil(5d/6).              (3)
++```
++
++## Pair `(h,k)=(3,2)`
++
++Here `p=3d`, `q=2d`, `M=15d/2`, `N=5d`, and `C=5d/2+5`. Start from
++the reviewed bound `ord_x(A1)>=5d-5`. If `A1` is nonzero, write
++`ord_x(A1)=5d-5+delta`. We show `delta` cannot be `0,1,2,3,4`.
++
++For any such `delta`, `G1` has order `delta` and leading coefficient
++`g=(w*c0/(p*alpha))*a`, where `A1=a*x^(5d-5+delta)+...`. In `E2`, the
++`(A0,G2)` term has order at least `M-1`; the right side `6*kappa*B0*B1`
++has order `M-5+delta`, which exceeds the `(A1,G1)` order
++`5d-6+2*delta` by `5d/2+1-delta`. The latter is below `M-1`, so at its
++order only the `(A1,G1)` and `(A2,G0)` terms can cancel. Thus cancellation
++forces
++
++```text
++ord_x(A2)=5d/2-10+2*delta,
++[A2]_(5d/2-10+2*delta)=(d-1)/(3*d*alpha)*a^2.      (4)
++```
++
++For an `A2` leading order `n`, the `(A2,G0)` term has coefficient factor
++`F3(n)=w*n-(p-2)*C`, whose kernel order is `15d/2-5`; this exceeds the
++matching order `5d/2-10+2*delta` for `delta<=4`. At the matching order the
++factor is `w*(2*delta-5*(d+1))`, nonzero in this range.
++
++The exact `R3` coefficient is
++
++```text
++B3=(2/3)(B0/A0)A3 -(2/9)(B0/A0^2)A1*A2
++                         +(4/81)(B0/A0^3)A1^3.
++```
++
++Using (4), its mixed and cubic terms have the same order
++`-5d/2-15+3*delta`, which is strictly below the linear term's lower bound
++`-5d/2`. Polynomiality of `B3` therefore forces their leading coefficients
++to cancel, giving
++
++```text
++[A2]_(5d/2-10+2*delta)=(2/(9*alpha))*a^2.          (5)
++```
++
++Equations (4) and (5) would imply `d=3`, contrary to even `d>=6`. Therefore
++
++```text
++A1=0  or  ord_x(A1)>=5d.                            (6)
++```
++
++## What this does and does not test
++
++These are necessary same-array cuts from `R3,E2,E3`; no coefficient is
++introduced independently from its `A,B,G` array. They are not contradictions
++for `A1=0` or for the higher orders in (3),(6), and they do not use the
++shifted power rows.
++
++## Exact arithmetic check
++
++Run `python3 research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/shifted-power-precut-20260925/verify_shifted_power_precut.py`.
++It reconstructs `R1`--`R3` by raw power-coefficient convolution, then evaluates
++the defining Jacobian sums and right sides in sparse Laurent polynomials with
++exact SymPy coefficients. It checks the displayed `B3` formulas, the leading
++`E2` cancellations, and the `E3` / `R3` nonzero coefficients for even
++`d=6,8,10,12,14`, over every admissible tested `epsilon` and
++`delta=0,...,4`. A deliberate change to one `E2` derivative weight is
++detected. Output: `PASS: 193 exact raw-convolution/Jacobian cases; mutation
++rejected`.
++
++This is a bounded algebra check, not a proof of the order inequalities for all
++even `d`; those use the exact comparisons in the argument above. It does not
++verify any shifted power row, membership row, or endpoint.
++
++The first shifted row is the coefficient of `t^w` in the ordinary power
++identity. Writing `P=sum a_l(s)t^l`, `Q=sum b_l(s)t^l`, it is
++
++```text
++(2,3):  sum_(i+j=w) b_i*b_j - lambda*sum_(i+j+k=w) a_i*a_j*a_k = G0,
++(3,2):  sum_(i+j+k=w) b_i*b_j*b_k - lambda*sum_(i+j=w) a_i*a_j = G0.
++```
++The remaining shifted rows are its lower-`t` coefficients. This packet has
++not eliminated those rows against all `H^P_j,H^Q_j` or the lowest-`t`
++conditions. Those endpoint equations still include
++
++```text
++G_w=b_0^h-lambda*a_0^k,
++a_0'*b_1-a_1*b_0'=kappa,
++```
++with the corresponding last `E` row following from these identities.
++
++**First remaining gap:** relate the high-`t` root-order data in (3),(6) to
++the low-`t` coefficients in the shifted rows using the complete membership
++system, and then test both endpoints. No all-degree full-array verdict,
++chart-admission claim, literal-integrality conclusion, or JC2 conclusion is
++obtained.
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/shifted-power-precut-20260925/verify_shifted_power_precut.py b/research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/shifted-power-precut-20260925/verify_shifted_power_precut.py
+new file mode 100644
+index 00000000..2bc1a9ff
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/shifted-power-precut-20260925/verify_shifted_power_precut.py
+@@ -0,0 +1,262 @@
++#!/usr/bin/env python3
++"""Exact bounded oracle for the quintic-root R3/E2/E3 coefficient packet.
++
++This expands the defining convolution and Jacobian sums in sparse Laurent
++polynomials. It does not encode the packet's displayed closed-form recurrence.
++"""
++import sympy as s
++
++
++class LP:
++    """Laurent polynomial in x with exact SymPy coefficients."""
++    def __init__(self, terms=None):
++        self.t = {}
++        for e, c in (terms or {}).items():
++            c = s.cancel(c)
++            if c:
++                self.t[int(e)] = c
++
++    @staticmethod
++    def mon(e, c=1):
++        return LP({e: c})
++
++    def __add__(self, other):
++        other = other if isinstance(other, LP) else LP({0: other})
++        out = dict(self.t)
++        for e, c in other.t.items():
++            out[e] = s.cancel(out.get(e, 0) + c)
++            if not out[e]:
++                del out[e]
++        return LP(out)
++
++    __radd__ = __add__
++
++    def __neg__(self):
++        return LP({e: -c for e, c in self.t.items()})
++
++    def __sub__(self, other):
++        return self + (-other if isinstance(other, LP) else -s.sympify(other))
++
++    def __rsub__(self, other):
++        return (-self) + other
++
++    def __mul__(self, other):
++        if not isinstance(other, LP):
++            return LP({e: s.cancel(c * other) for e, c in self.t.items()})
++        out = {}
++        for e, c in self.t.items():
++            for f, g in other.t.items():
++                out[e + f] = s.cancel(out.get(e + f, 0) + c * g)
++        return LP(out)
++
++    __rmul__ = __mul__
++
++    def __pow__(self, n):
++        out = LP.mon(0)
++        for _ in range(n):
++            out = out * self
++        return out
++
++    def dx(self):
++        return LP({e - 1: e * c for e, c in self.t.items()})
++
++    def shift_div(self, exponent, coefficient):
++        return LP({e - exponent: s.cancel(c / coefficient)
++                   for e, c in self.t.items()})
++
++    def coeff(self, exponent):
++        return s.cancel(self.t.get(int(exponent), 0))
++
++    def order(self):
++        return min(self.t) if self.t else None
++
++    def __eq__(self, other):
++        other = other if isinstance(other, LP) else LP({0: other})
++        return self.t == other.t
++
++
++ZERO = LP()
++
++
++def power_coefficient(array, power, row):
++    """Raw coefficient of z^row in (sum array[i] z^i)^power."""
++    cur = [LP.mon(0)] + [ZERO] * row
++    for _ in range(power):
++        nxt = [ZERO] * (row + 1)
++        for i, a in enumerate(cur):
++            for j in range(row + 1 - i):
++                b = array[j] if j < len(array) else ZERO
++                nxt[i + j] = nxt[i + j] + a * b
++        cur = nxt
++    return cur[row]
++
++
++def solve_b(A, h, k, M, N, alpha, beta):
++    """Solve the exact zero-shift rows R1,R2,R3 by raw convolutions."""
++    B = [LP.mon(N, beta)]
++    lam = beta**h / alpha**k
++    for m in range(1, 4):
++        arow = power_coefficient(A, k, m)
++        brow = power_coefficient(B, h, m)  # B_m is still zero padded
++        numerator = lam * arow - brow
++        B.append(numerator.shift_div((h - 1) * N,
++                                     h * beta**(h - 1)))
++        assert power_coefficient(B, h, m) == lam * arow
++    return B
++
++
++def jacobian_row(A, G, m, p, w, mutant=False):
++    """Raw E_m left side; optional mutant changes one derivative weight."""
++    out = ZERO
++    for i in range(m + 1):
++        j = m - i
++        ai = A[i] if i < len(A) else ZERO
++        gj = G[j] if j < len(G) else ZERO
++        first_weight = w - j
++        if mutant and (i, j) == (1, 1):
++            first_weight += 1
++        out += first_weight * ai.dx() * gj - (p - i) * ai * gj.dx()
++    return out
++
++
++def jacobian_rhs(B, h, kappa, m):
++    return h * kappa * power_coefficient(B, h - 1, m - 1)
++
++
++def g1_for(A1, C, M, p, w, alpha, c0, eta, sigma):
++    return (w * c0 / (p * alpha)) * LP({e + C - M: c
++                                        for e, c in A1.t.items()}) \
++        - LP.mon(C - 4, c0 * eta / (3 * sigma))
++
++
++def check_b3_closed_form(d, h, k, M, N, A, alpha, beta, a, b, c):
++    B = solve_b(A, h, k, M, N, alpha, beta)
++    ratio = LP.mon(N - M, beta / alpha)
++    if (h, k) == (2, 3):
++        expected = (s.Rational(3, 2) * ratio * A[3]
++                    + s.Rational(3, 4) * LP.mon(N - 2 * M, beta / alpha**2)
++                    * A[1] * A[2]
++                    - s.Rational(1, 16) * LP.mon(N - 3 * M, beta / alpha**3)
++                    * A[1]**3)
++    else:
++        expected = (s.Rational(2, 3) * ratio * A[3]
++                    - s.Rational(2, 9) * LP.mon(N - 2 * M, beta / alpha**2)
++                    * A[1] * A[2]
++                    + s.Rational(4, 81) * LP.mon(N - 3 * M, beta / alpha**3)
++                    * A[1]**3)
++    assert B[3] == expected
++    return B
++
++
++def profile_arrays(d, pair, v, n, alpha, beta, a, b, c):
++    if pair == (2, 3):
++        h, k, p, q = 2, 3, 2*d, 3*d
++    else:
++        h, k, p, q = 3, 2, 3*d, 2*d
++    M, N = 5*p//2, 5*q//2
++    A = [LP.mon(M, alpha), LP.mon(v, a), LP.mon(n, b), LP.mon(0, c)]
++    return h, k, p, q, M, N, A
++
++
++def main():
++    alpha, beta, a, b, c = s.symbols("alpha beta a b c", nonzero=True)
++    c0, eta, sigma, kappa = s.symbols("c0 eta sigma kappa", nonzero=True)
++    cases = 0
++
++    # Raw R1-R3 convolution oracle and the (2,3) R3 lower-order cut.
++    for d in (6, 8, 10, 12, 14):
++        M = 5*d
++        for v in range(M//2):
++            data = profile_arrays(d, (2, 3), v, 0, alpha, beta, a, b, c)
++            h, k, p, q, M, N, A = data
++            B = check_b3_closed_form(d, h, k, M, N, A,
++                                     alpha, beta, a, b, c)
++            target = 3*v - 3*M + N
++            expected = -s.Rational(1, 16) * beta * a**3 / alpha**3
++            assert B[3].order() == target and B[3].coeff(target) == expected
++            cases += 1
++
++    # Direct E2 coefficient cancellation, then direct E3 nonzero lowest term.
++    for d in (6, 8, 10, 12, 14):
++        p, w = 2*d, d+2
++        M, N, C = 5*d, 15*d//2, 5*d//2+5
++        for eps in range((5*d + 5)//6):  # exactly eps < 5d/6
++            v, n = M//2 + eps, 2*eps
++            h, k, p0, q, M0, N0, A = profile_arrays(
++                d, (2, 3), v, n, alpha, beta, a,
++                (d-2)*a**2/(4*d*alpha), c)
++            B = check_b3_closed_form(d, h, k, M0, N0, A,
++                                     alpha, beta, a,
++                                     (d-2)*a**2/(4*d*alpha), c)
++            G0 = LP.mon(C, c0)
++            G1 = g1_for(A[1], C, M0, p, w, alpha, c0, eta, sigma)
++            G = [G0, G1, ZERO, ZERO]
++            row2 = jacobian_row(A, G, 2, p, w) - jacobian_rhs(B, h, kappa, 2)
++            target2 = C - 1 + 2*eps
++            L2 = (d-2) * (s.Rational(5*(d-1), 2)-eps)
++            F2 = (d+2) * (2*eps-5*(d-1))
++            expected2 = c0 * (L2*w*a**2/(p*alpha)
++                              + F2*(d-2)*a**2/(4*d*alpha))
++            assert row2.coeff(target2) == s.cancel(expected2) == 0
++            assert row2.order() is None or row2.order() > target2
++
++            row3 = jacobian_row(A, G, 3, p, w) - jacobian_rhs(B, h, kappa, 3)
++            target3 = 3*eps + 4
++            lead3 = ((d-2)*a**2/(4*d*alpha)) * (w*c0*a/(p*alpha)) \
++                    * (4*eps-10*(d-1))
++            assert row3.order() == target3
++            assert row3.coeff(target3) == s.cancel(lead3)
++            assert s.cancel(lead3) != 0
++            cases += 1
++
++    # For (3,2), E2 and R3 demand incompatible exact leading coefficients.
++    for d in (6, 8, 10, 12, 14):
++        p, w = 3*d, d+2
++        M, N, C = 15*d//2, 5*d, 5*d//2+5
++        for delta in range(5):
++            v = 5*d - 5 + delta
++            n = 5*d//2 - 10 + 2*delta
++            b_e2 = (d-1)*a**2/(3*d*alpha)
++            h, k, p0, q, M0, N0, A = profile_arrays(
++                d, (3, 2), v, n, alpha, beta, a, b_e2, 0)
++            B = check_b3_closed_form(d, h, k, M0, N0, A,
++                                     alpha, beta, a, b_e2, 0)
++            G0 = LP.mon(C, c0)
++            G1 = g1_for(A[1], C, M0, p, w, alpha, c0, eta, sigma)
++            row2 = jacobian_row(A, [G0, G1, ZERO], 2, p, w) \
++                   - jacobian_rhs(B, h, kappa, 2)
++            t2 = 5*d - 6 + 2*delta
++            C11 = (d-1) * (5*(d+1)-2*delta)
++            F3 = (d+2) * (2*delta-5*(d+1))
++            expected2 = c0 * (C11*w*a**2/(p*alpha) + F3*b_e2)
++            assert row2.coeff(t2) == s.cancel(expected2) == 0
++
++            t3 = -5*d//2 - 15 + 3*delta
++            expected3 = 2*(3-d)*beta*a**3/(81*d*alpha**3)
++            assert B[3].coeff(t3) == s.cancel(expected3)
++            assert s.cancel(expected3) != 0
++            cases += 1
++
++    # Deliberately mutate one raw E2 derivative weight: the oracle must reject
++    # the correct packet coefficient under that changed equation.
++    d, eps = 6, 0
++    p, w, M, C = 12, 8, 30, 20
++    h, k, q, N = 2, 3, 18, 45
++    v, n = 15, 0
++    b_good = (d-2)*a**2/(4*d*alpha)
++    _, _, _, _, _, _, A = profile_arrays(d, (2, 3), v, n, alpha,
++                                          beta, a, b_good, 0)
++    B = solve_b(A, h, k, M, N, alpha, beta)
++    G0 = LP.mon(C, c0)
++    G1 = g1_for(A[1], C, M, p, w, alpha, c0, eta, sigma)
++    mutated = jacobian_row(A, [G0, G1, ZERO], 2, p, w, mutant=True) \
++              - jacobian_rhs(B, h, kappa, 2)
++    assert mutated.coeff(C-1) != 0
++
++    print(f"PASS: {cases} exact raw-convolution/Jacobian cases; mutation rejected")
++    print("d even in {6,8,10,12,14}; all (2,3) eps<5d/6; all (3,2) delta=0..4")
++    print("Scope: coefficient identities and bounded exact checks only; no shifted rows or H/endpoints verified.")
++
++
++if __name__ == "__main__":
++    main()
