@@ -1255,6 +1255,17 @@ nodes:
 - id: POISSON_CANDIDATE_ADMISSION
   status: OPEN
   statement: One finite exact genuinely mixed native ansatz survives the recorded exclusions and has an explicit polynomial decoder/checker.
+- id: POISSON_THREE_WAY_MIXING_CRITICAL_POINT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test the displayed three-weight B2 family for a regular Poisson mate, retaining the full Laurent coefficient system and the whole-plane decoder.
+  result: Every coefficient choice in the displayed nonzero-profile locus has an actual B2 critical point. The explicit etale decoder lifts it to a plane critical point, so the decoded polynomial has no polynomial Keller mate. The b=d=0 corner is handled by a degree-ten elimination and reconstruction.
+  boundary: Excludes this coefficient locus only. The shear/reflection comparison covers the named q-fixed automorphisms, not all of Aut(B2); no unrestricted B2, universal source adapter, or JC2 conclusion follows. The current result differs from the reviewed result only by a status/header line, documented in its freeze.
+  review: research/lane-depth/POISSON/native-candidate-admission/three-way-mixing/review-luna-corner/review.md
+  evidence_refs: [POISSON_CANDIDATE_ADMISSION, POISSON_DECODE_VERIFY]
+  files:
+  - research/lane-depth/POISSON/native-candidate-admission/three-way-mixing/result.md
+  - research/lane-depth/POISSON/native-candidate-admission/three-way-mixing/freeze.json
+  - research/lane-depth/POISSON/native-candidate-admission/three-way-mixing/review-luna-corner/review.md
 - id: ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Classify the finite fibers of the split-face m=9 cubic pencil and its restriction to the distinct rational third component.

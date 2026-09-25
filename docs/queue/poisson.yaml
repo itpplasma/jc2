@@ -18,8 +18,14 @@ packages:
   jobs:
     excluded-family-map: Reconstruct exact algebraic membership tests for the archived excluded native families
       before proposing a new mixed ansatz.
-    three-way-mixing: Specify one native ansatz with three independent mixed terms not reducible to the recorded
-      two-layer form, including all coefficient constraints.
+    three-way-mixing:
+      task: Test the three-weight B2 ansatz with its complete coefficient locus, exact Laurent bracket equations, and explicit plane decoder.
+      state: done
+      result: research/lane-depth/POISSON/native-candidate-admission/three-way-mixing/result.md
+      freeze: research/lane-depth/POISSON/native-candidate-admission/three-way-mixing/freeze.json
+      review: research/lane-depth/POISSON/native-candidate-admission/three-way-mixing/review-luna-corner/review.md
+      evidence_refs: [POISSON_THREE_WAY_MIXING_CRITICAL_POINT]
+      next_test: The full nonzero-profile locus is excluded by a decoded critical point. Continue only with a genuinely different nonlinear cross-coupled native family, not coefficient variants or larger support boxes of this ansatz.
     nonlinear-cross: Test a nonlinear cross-coupled native ansatz against the known critical-locus exclusions and
       isolate a surviving finite family.
     chart-asymmetric: Construct a chart-asymmetric ansatz whose asymmetry survives legal native automorphisms and
