@@ -1,0 +1,30 @@
+{
+  "review": "Independent algebraic review of the finite prefix only",
+  "date": "2026-09-25",
+  "base_commit": "7f33c7e49ee6cd4c26e654bc26026f80abb61a89",
+  "base_commit_exists": true,
+  "inputs": [
+    {
+      "path": "../result.md",
+      "sha256": "584c2ab0b4dace3b20f24de83bf7b291dd5a97bf08e30cbfc6fd964e2f1e20f4"
+    },
+    {
+      "path": "../verify_coupled_prefix.py",
+      "sha256": "95bbbb87a124ebc2c3cdf29b7659e31bd7ba1fe4b723d4a1521b2376cf1acd0b"
+    },
+    {
+      "path": "../freeze.json",
+      "sha256": "ca6a0da19fa2624e8326788300999e05da268dee80424c8707953693c3904125"
+    }
+  ],
+  "result_inputs_checked": [
+    {"path": "../../continuation-first-layer-20260925/result.md", "sha256": "a3996dda0c6c84794e041ea6e0b368f74c245617224312fbfa7584c57779073b"},
+    {"path": "../../continuation-r2-j2-20260925/result.md", "sha256": "a31d9be0f1e51d0354595d76f624b39afff6670733fdc15104e98013ba47016b"},
+    {"path": "../../correction-r2-solved-formula-20260925/result.md", "sha256": "394604ee170a40a1f3bfe00ee29bf244a487486b75cd464d12720ae750533e6c"},
+    {"path": "../../correction-r2-solved-formula-20260925/verify_r2_scalar_correction.py", "sha256": "a3e3e131103c497aaa96cb68752b7eaf3d92116046d31779c1ed1a60d75b4803"},
+    {"path": "../../../../strict-delta-one/strict-membership/result.md", "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"}
+  ],
+  "verification": "python3 ../verify_coupled_prefix.py exited 0; exact SymPy checks",
+  "scope": "d=4,h=2,k=5,lambda=1,kappa=-2,a in {0,2}; R2,J1,J2,H^P_6,H^Q_18 only",
+  "limit": "No R28, endpoints, full-array proof, profile closure, source admission, W16 promotion, or JC2 conclusion"
+}
