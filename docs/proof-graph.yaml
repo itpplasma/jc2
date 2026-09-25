@@ -2829,6 +2829,45 @@ nodes:
   - research/jobs/W16/uniform-chart-exact-j/quotient-point-jacobian-20260925/freeze.json
   - research/jobs/W16/uniform-chart-exact-j/quotient-point-jacobian-20260925/review-independent-root-20260925/review.md
   - research/jobs/W16/uniform-chart-exact-j/quotient-point-jacobian-20260925/review-independent-root-20260925/review-freeze.json
+- id: W16_DECK_TRACE_RETAINED_POLE_NOGO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether deck traces and the exact two-output Jacobian cancel retained-source principal parts strongly enough to imply reciprocal integrality.
+  result: In one common Kummer frame z^L=x, Tr(z^(-r_i)) vanishes for q_i>1 while the individual chart reciprocal still has a pole at z=0; for q_i=1 the trace is L/x and remains polar. Exact J further forces at least one of P_y(0,y),Q_y(0,y) to be nonzero, so both dy principal parts cannot vanish simultaneously.
+  boundary: Conditional on the reviewed common source frame and its retained divisor z=0. This is a trace/principal-part no-go, not literal-ring integrality, source-wide chart admission, or a W16/JC2 obstruction.
+  next_test: Any reciprocal-integrality producer must control the individual valuation at the retained divisor or add a source identity beyond trace regularity and the exact-J coefficient-vector noncancellation.
+  review: research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/review-independent-luna-low-20260925/review.md
+  evidence_refs: [W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO]
+  files:
+  - research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/result.md
+  - research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/freeze.json
+  - research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/review-independent-luna-low-20260925/review.md
+  - research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/review-independent-luna-low-20260925/freeze-provenance.json
+- id: W16_Q_GREATER_ONE_DECK_CHARACTER_COMPATIBILITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether the exact q>1 chart-Jacobian character conflicts with invariant source outputs after imposing every source-membership row.
+  result: The chart deck action transforms the forced Jacobian by exactly its determinant character, so no forbidden-character contradiction follows, even with all coefficient membership rows imposed. The coefficient system remains unsolved; q>1 chart field and source field remain distinct.
+  boundary: One admitted q>1 chart only, conditional on its source/chart map. This retires the character-mismatch shortcut; it supplies no full coefficient solution, source admission, W16, or JC2 result.
+  next_test: Use coefficient content beyond deck-character compatibility to solve or exclude the complete all-row exact-J system; do not repeat the character mismatch argument.
+  review: research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/review-independent-luna-low-20260925/review.md
+  evidence_refs: [W16_Q_GREATER_ONE_INTERSECTION, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION]
+  files:
+  - research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/result.md
+  - research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/freeze.json
+  - research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/review-independent-luna-low-20260925/review.md
+  - research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/review-independent-luna-low-20260925/provenance.json
+- id: W16_MULTIPRIME_COMMON_LEADING_FORM_BOUNDS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Derive shared coefficient restrictions for one exact-J source pair satisfying all admitted chart memberships at two or more actual missing primes in one common linear source frame.
+  result: The exact source-Jacobian leading row forces the two positive Y-degrees p=d*h and q=d*k to have leading coefficients alpha*rho^h and gamma*rho^k for a common rho in C[X]. Every actual prime imposes q_i*deg(rho)<=n_i*d; each beta_i residue component off n_i mod q_i gives the sharper corresponding bound on deg(beta_(i,r))+q_i*h*deg(rho) and deg(beta_(i,r))+q_i*k*deg(rho). These are simultaneous restrictions on the same original coefficient arrays.
+  boundary: Conditional on at least two actual missing primes, their reviewed per-prime admissions and common source frame, and one unchanged polynomial pair with constant nonzero Jacobian. The bounds do not eliminate the stacked coefficient system or imply literal-ring integrality, W16 closure, or JC2.
+  next_test: Stack all membership rows and the remaining exact-J coefficient equations on the same rho and coefficient arrays; prove a contradiction for a source-admissible profile or exhibit a compatible full-array control. Do not assign independent coefficient arrays to different primes.
+  review: research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/review-independent-luna-low-20260925/review.md
+  evidence_refs: [W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_Q_GREATER_ONE_INTERSECTION, W16_GENERAL_N_EXACT_J_REDUCTION]
+  files:
+  - research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/result.md
+  - research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/freeze.json
+  - research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/review-independent-luna-low-20260925/review.md
+  - research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/review-independent-luna-low-20260925/provenance.md
 # Relevance only; these links NEVER enter Boolean closure or discharge a scope gate.
 research_links:
 - from: SOURCE_AUTOMORPHISM

@@ -607,7 +607,9 @@ packages:
       task: For an admitted q>1 chart, decompose the full coefficient equations into deck characters using
         the exact invariant source ring and Jac_(u,c)=-q*kappa*u^(e-1). Test whether the nonzero forcing requires
         a forbidden source character after all membership rows; do not reuse the q=1 constant-J recurrence.
-      state: open
+      state: done
+      result: research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/result.md
+      review: research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/review-independent-luna-low-20260925/review.md
     low-beta-obstruction:
       task: For q=1 and a low beta class not legally equivalent to beta=s, derive how its nonremovable coefficients
         enter the first forced row and the full membership constraints. Seek a new obstruction or an explicit
@@ -633,13 +635,17 @@ packages:
         over deck orbits and track the retained z=0 pole. Test a character-sensitive cancellation forced by
         both original outputs that is stronger than deck invariance alone; integrality of a trace never implies
         integrality of the individual reciprocal.
-      state: open
+      state: done
+      result: research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/result.md
+      review: research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/review-independent-luna-low-20260925/review.md
     two-prime-coefficient-coupling:
-      task: For two distinct actual missing primes in the chosen common linear source frame, express both
-        complete chart substitutions of the same P,Q coefficient arrays. Seek a compatibility equation involving
-        their q,e,beta data that independent per-prime models miss; retain common-field embeddings and all
-        other primes instead of reconstructing the known overlap.
-      state: open
+      task: The exact-J leading row gives one common leading factor rho, and every actual prime gives top-row and
+        beta-residue degree bounds on that same rho. Stack all remaining membership rows and exact-J coefficient
+        equations on the same arrays; prove a contradiction for a source-admissible profile or exhibit a compatible
+        full-array control. Do not assign independent coefficients to different primes.
+      state: narrowed
+      result: research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/result.md
+      review: research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/review-independent-luna-low-20260925/review.md
     source-restriction-injectivity:
       task: Restrict the unchanged polynomial Keller pair to the retained coordinate line of the common frame
         and derive its exact divided-difference collision equations from the admitted charts. Test whether
