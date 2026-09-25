@@ -306,13 +306,13 @@ packages:
   falsifier: The mechanism also holds on an existing non-Keller control or loses signed completion terms.
   jobs:
     finite-flat-basechange:
-      task: Global finite flatness and whole-fibre dualizing base change are reviewed; the component comparison holds only on the good Gorenstein/Cartier locus, with bad-point, conductor, and infinity corrections still open.
+      task: The all-point component and projective-resolution formulas are independently reviewed. Compute their signed correction from an actual Keller source; the explicit rank-three finite-flat control has +2/3 and −2/3 terms that cancel, so abstract flatness alone gives no bound.
       state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/review-luna-low/review.md
-      evidence_refs: [ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE]
-      next_test: Identify a source-valid contribution from the bad locus, conductor, or infinity divisor that changes the complete marked contact ledger; do not infer a global bound from flatness alone.
+      result: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/continuation-bad-locus-20260925/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/continuation-bad-locus-20260925/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/continuation-bad-locus-20260925/review-luna-independent-20260925/review.md
+      evidence_refs: [ROW8C_FINITE_FLAT_ALL_POINT_COMPLETION, ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE]
+      next_test: Evaluate the full signed correction for the same actual source ideal, both cubic pullbacks, conductor, and target infinity. Do not repeat whole-fiber duality or treat the quotient control as a Keller source.
     different-norm:
       task: Apply the norm-of-different identity with every residue and conductor term, seeking a bound not already contained in the principal-divisor correspondence.
       state: narrowed

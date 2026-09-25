@@ -1174,7 +1174,7 @@ nodes:
   statement: Establish finite flatness of the actual finite normalizer and compare the full-fiber dualizing/codifferent data after base change to a marked curve.
   result: The actual normal finite surface over the smooth target plane is Cohen-Macaulay of dimension two, so its finite map is flat. The whole nonreduced-fiber dualizing and Kähler-different base-change identities pass; the component formula holds on the stated good Gorenstein/Cartier locus.
   boundary: The component comparison is not extended across bad points, singular conductor contributions, or target infinity; those corrections remain undetermined. The result supplies no new global contact bound, m=7/m=9 exclusion, or JC2 conclusion.
-  next_test: Derive a source-valid signed contribution from the excluded bad locus, conductor, or infinity terms and show it changes the complete marked ledger.
+  next_test: Use ROW8C_FINITE_FLAT_ALL_POINT_COMPLETION for the exact signed formula; compute its correction terms from one actual source. The quotient control's +2/3 and −2/3 corrections cancel and supply no source bound.
   review: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/review-luna-low/review.md
   evidence_refs: [ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M9_CORRESPONDENCE_AUDIT]
   files:
@@ -1182,6 +1182,20 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/candidate.patch
   - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/review-luna-low/review.md
+- id: ROW8C_FINITE_FLAT_ALL_POINT_COMPLETION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Extract the marked B-component from whole-fiber relative duality and extend its comparison to the normalized projective branch through a complete common-resolution formula, retaining every bad-point, conductor, exceptional, and infinity term.
+  result: For the stated m=7 finite-flat carrier, the component module is Ann_(ω_{C/Γ})(I_B), and the normalized/projective formula retains the full signed correction. On a common resolution the generic B′ coefficient cancels; other strict-transform, exceptional, and infinity coefficients remain explicit. In an explicit rank-three finite-flat normal control, the naive +2/3 correction is canceled by −2/3 from resolution.
+  boundary: The correction is not bounded or signed for an actual Keller source. The quotient control is not an original-plane Keller source. Riemann–Hurwitz remains deg R_q=2δ_B−2, the m=7 cubic contact ledger gains no bound, and no m=7/m=9 or JC2 exclusion follows.
+  next_test: Evaluate the complete signed correction using the actual source ideal I_B, normalized dualizing lattice, all j_D−m_D incidences, conductor, and infinity data; couple it to both cubic pullbacks without dropping any category.
+  review: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/continuation-bad-locus-20260925/review-luna-independent-20260925/review.md
+  evidence_refs: [ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE, ROW8C_DIFFERENT_NORM_SIGNED_LEDGER, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M9_CORRESPONDENCE_AUDIT]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/continuation-bad-locus-20260925/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/continuation-bad-locus-20260925/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/continuation-bad-locus-20260925/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/continuation-bad-locus-20260925/review-luna-independent-20260925/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/continuation-bad-locus-20260925/review-luna-independent-20260925/review.md
 - id: ROW8C_DIFFERENT_NORM_SIGNED_LEDGER
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Determine whether the norm of the different and componentwise adjunction yield a new source bound for the complete m=7/m=9 contact ledgers.
