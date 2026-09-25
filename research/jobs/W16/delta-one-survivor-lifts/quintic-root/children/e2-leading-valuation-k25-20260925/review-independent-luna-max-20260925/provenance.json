@@ -1,0 +1,21 @@
+{
+  "review": "research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/e2-leading-valuation-k25-20260925/review-independent-luna-max-20260925/review.md",
+  "verdict": "PASS WITH SCOPE",
+  "base_commit": "16f152f6f5e430ddeea25de90f6a3b0c50b8ffc2",
+  "current_head_at_review": "dc300bdeea4182e2f8f3f548cbf42b2780ea92ad",
+  "reviewer": "fresh independent Luna reviewer",
+  "runtime": "gpt-6-luna, reasoning=max",
+  "date": "2026-09-25",
+  "candidate": "research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/e2-leading-valuation-k25-20260925/result.md",
+  "candidate_sha256": "1dda7c832db5b8638536b991312386829ee2dd66b5e0a97a273ab4f730219c4e",
+  "candidate_patch": "research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/e2-leading-valuation-k25-20260925/candidate.patch",
+  "candidate_patch_sha256": "f27dccab0024e2746595264c0c1feea9294239ef48d6cd5549695e04c3036737",
+  "freeze": "research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/e2-leading-valuation-k25-20260925/freeze.json",
+  "review_basis": "Independent symbolic reconstruction of R1 and E2 at (h,k)=(2,5), including local leading-coefficient nonvanishing, order bounds on every other E2 term, and the residual k>=2h classification. No numerical search.",
+  "frozen_input_hashes_verified": 20,
+  "frozen_artifact_hashes_verified": 2,
+  "worktree_patch_digest_verified": true,
+  "base_commit_exists": true,
+  "scope": "Selected q_chart=1,n=3,beta=s quintic-root profile; even d>=6; same polynomial coefficient arrays; E2 valuation only.",
+  "boundary": "Necessary A1 order bound at (2,5) only. No full-array verdict, source admission, chart transfer, target-integrality conclusion, or JC2 conclusion."
+}

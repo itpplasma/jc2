@@ -1,0 +1,34 @@
+{
+  "base_commit": "16f152f6f5e430ddeea25de90f6a3b0c50b8ffc2",
+  "scope": "W16_INTEGRALITY; selected q_chart=1,n=3,beta=s quintic-root profile; even d>=6; residual k>=2h; same-array R1 and E2 valuation analysis",
+  "claim": "For (h,k)=(2,5), full arrays force ord_(s=a)(A1)>=ceil(5(d-2)/4). In the remaining admissible k>=2h cases, this low-order E2 valuation separation gives no contradiction below order M-1; higher rows and membership remain open.",
+  "inputs": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "PLAN.md": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf",
+    "docs/frontier-index.md": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/lane-queue.yaml": "4cd29eeb7af8a4465ca636a300cf3ac30dbe6588beaac99c79b6e3f8c45d61c9",
+    "docs/proof-graph.yaml": "cf0e8867e17be921853e24ffcedf0d7d3b241ab957fdfac1c8483b603d1c45e6",
+    "docs/queue/w16.yaml": "25b943191489073ac7bfc24240d2a2d9cb7e2200af4c5dcff808c196714a9e1c",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/result.md": "e6895ed331f8c95e5515156f1248159d16a255f841ab4c13177bbc8603fa6fb6",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/freeze.json": "2e2fc26127547cf97c03f1d89957a05ab9b6f77b00e7125176fb96331f98b59e",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-codex-20260925/review.md": "f33ff1a05c28670e3d6f545e44da3e2ebb2636f5bc420886f051a139b00733b7",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-codex-20260925/freeze-provenance.json": "90f0f2dad275a5a5533e310f9626d6085a29df1c99a7ff94bb6bcd8cbea0f202",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/r2-a1-divisibility-20260925/result.md": "8c8215b135f3be8cc64e816adaa593994e3518409c39bcbe18e490c16827ff05",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/r2-a1-divisibility-20260925/freeze.json": "9323228d23bea249366e22f991e1a151ffd50b632c9727859cc2b30f46ee9241",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/r2-a1-divisibility-20260925/review-independent-luna-low-20260925/review.md": "874b727fc96ae9e18a897c833ea868f4f5461157a1ae891e81e3a13656a34b1c",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/r2-a1-divisibility-20260925/review-independent-luna-low-20260925/provenance.json": "57fd57c789447f12d4f440c7e586d05e7d933070003fb2d4bb716207a74e8342",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/later-row-20260925/result.md": "155c9ed0ac69e44786b69183b4ee8285a5428d95b7bf8e12d91a13ba76aa1030",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/later-row-20260925/freeze.json": "780716a2819aaa67afe0c0501230690cafe980fac2e767c4f563c97ba9457cc6",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/e-row-prefix-control-20260925/result.md": "d33418f919631cc981b978fef85694796ffbc80e75ed4a6c3baa3d3b23f37e73",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/e-row-prefix-control-20260925/freeze.json": "c3940f2680ea904d790b860dd1fc0fb8bb6f01bf55e254984f7f3ea71d6bb396"
+  },
+  "artifacts": {
+    "result.md": "1dda7c832db5b8638536b991312386829ee2dd66b5e0a97a273ab4f730219c4e",
+    "candidate.patch": "f27dccab0024e2746595264c0c1feea9294239ef48d6cd5549695e04c3036737"
+  },
+  "worktree_patch_digest": "sha256:f27dccab0024e2746595264c0c1feea9294239ef48d6cd5549695e04c3036737",
+  "review": "not independently reviewed",
+  "verification": "Exact x-adic order derivation from the reviewed R1 and E1/ODE rows and same-array E2; no numerical or approximate computation. Full R/J/H array and endpoint compatibility remains unverified."
+}
