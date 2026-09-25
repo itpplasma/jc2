@@ -362,8 +362,14 @@ packages:
       review: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/m7-m9-cover/repair-20260925/review-luna-independent/review.md
       evidence_refs: [ROW8C_M7_M9_LITERAL_COVERAGE_CAP_REPAIR]
       next_test: For m=7 derive a same-source bound controlling the complete T_iB with every signed, exceptional, conductor, and infinity term; for m=9 determine simultaneous residue/contact data for the retained marked primes. Neither endpoint is excluded by this carrier.
-    distinct-image: Determine the exact additional statement needed to pass from distinct-image geometry to the
-      full literal ROW8C_SECTOR, including coincident images.
+    distinct-image:
+      task: Continue the coincident-image branch from the reviewed finite-crossing adapter. A finite smooth transverse Gamma-Gamma3 crossing forces mu >= 7 under the actual d=0 source hypotheses, but the equations permit all intersection at infinity.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/continuation.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/review-luna-independent/review.md
+      evidence_refs: [ROW8C_M9_COINCIDENT_IMAGE_CROSSING_BOUND]
+      next_test: Prove that an actual d=0 source forces a finite smooth transverse crossing, or derive an independent contradiction for the complete no-finite-crossing ledger while retaining all primes and infinity terms.
     central-fibre-transfer:
       task: Reconstruct the historical central-fibre o=1 or divisibility condition and identify the exact same-source hypotheses needed for any adapter.
       state: narrowed

@@ -353,6 +353,21 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/candidate.patch
   - research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md
+- id: ROW8C_M9_COINCIDENT_IMAGE_CROSSING_BOUND
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Derive the source-conditional degree cost of a finite smooth transverse crossing between the coincident split-chart image Gamma and another active component Gamma3.
+  result: Under the actual d=0 source hypotheses, if Gamma and an active Gamma3 have such a finite crossing, the two distinct missing primes M0,M1 give two distinct source points in their degree-one charts. The full-J calculation makes each marked retained-prime residue map ramification index 3. Whether the two marked primes coincide or not, their total contribution over Gamma3 is at least 6; an actual missing prime over active Gamma3 adds at least 1, so mu >= 7. The corrected norm valuation uses residue-degree weights only; the two known terms over Gamma contribute +2 to a signed sum with unconstrained remaining terms.
+  boundary: The bound is conditional on existence of the finite smooth transverse crossing. An exact affine-disjoint curve control places all intersection at infinity, so the current coefficient equations do not force that crossing. This proves no unconditional d=0, m=9, row-8c, or JC2 exclusion and supplies no general mu bound.
+  next_test: Prove an actual-source theorem forcing a finite smooth transverse crossing, or exclude the complete no-finite-crossing profile using every prime and the infinity terms.
+  review: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/review-luna-independent/review.md
+  evidence_refs: [ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/continuation.md
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/independent-norm-check.md
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/review-luna-independent/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/review-luna-independent/review.md
 - id: ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Sum the complete m=9 finite-root divisor contacts over every actual prime above Γ3, keeping transverse multiplicity, residue degree, and residue ramification distinct.
