@@ -1,0 +1,125 @@
+{
+  "task": "Fresh independent audit of the frozen quartic R28 fiber obstruction; no packet edits, promotion, or publication.",
+  "reviewer": {
+    "model": "gpt-6-luna",
+    "runner": "independent Codex subagent",
+    "agent": "/root/luna_lead_w16_integrality/review_quartic_r28_fiber"
+  },
+  "verdict": "PASS WITH SCOPE",
+  "frozen_revision": {
+    "base_commit": "16f152f6f5e430ddeea25de90f6a3b0c50b8ffc2",
+    "base_commit_exists": true,
+    "current_head_at_review": "4973dd25206c7bed9ecf0ed836b94996c7fb666b",
+    "head_descends_from_base": true,
+    "author_worktree_patch_sha256_from_freeze": "fdedc08d0c1acd74151164c9bd3b2767ae5511e0be2a09c127bf1100ca6cb77b",
+    "recomputed_new_file_diff_sha256": "fdedc08d0c1acd74151164c9bd3b2767ae5511e0be2a09c127bf1100ca6cb77b",
+    "patch_digest_matches": true
+  },
+  "inputs": [
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "031d11ca60df68c0fbd8eb72e97b18ea9c54b72955abcdcf2a8c6518b82abdd0"
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/result.md",
+      "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-fiber-obstruction-20260925/freeze.json",
+      "sha256": "284442e2b2ea82dfc4b8e96c1c3710dfb3c5c90138d3b6351b04e8f9ca945bcf"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-fiber-obstruction-20260925/result.md",
+      "sha256": "78eb5077b12c5e0a27bd38cc8c11a68d2a70d218cb1c5b6004fe0e2e511f878d"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-fiber-obstruction-20260925/verify_r28_fiber.py",
+      "sha256": "3fc98930e7ae81c38430465d5c0d4e99796527015630cd204aaadc76b42576aa"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-coupled-prefix-20260925/freeze.json",
+      "sha256": "ca6a0da19fa2624e8326788300999e05da268dee80424c8707953693c3904125"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-coupled-prefix-20260925/result.md",
+      "sha256": "584c2ab0b4dace3b20f24de83bf7b291dd5a97bf08e30cbfc6fd964e2f1e20f4"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-coupled-prefix-20260925/verify_coupled_prefix.py",
+      "sha256": "95bbbb87a124ebc2c3cdf29b7659e31bd7ba1fe4b723d4a1521b2376cf1acd0b"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-coupled-prefix-20260925/review-independent-luna-low-20260925/review.md",
+      "sha256": "a58ab965f3e4388c49315afd44a0276b04556f960404dfa33f106324f912334e"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-coupled-prefix-20260925/review-independent-luna-low-20260925/freeze-provenance.json",
+      "sha256": "dc5210be2ae13759e9b54b0de75776468533721a7bb00576f4768bd4ff54e947"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/correction-r2-solved-formula-20260925/freeze.json",
+      "sha256": "fdfddf308145019bb9df3cba2ad9ec7489402870bb8b7d0b1a4ac7b88d42b88a"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/correction-r2-solved-formula-20260925/result.md",
+      "sha256": "394604ee170a40a1f3bfe00ee29bf244a487486b75cd464d12720ae750533e6c"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/correction-r2-solved-formula-20260925/verify_r2_scalar_correction.py",
+      "sha256": "a3e3e131103c497aaa96cb68752b7eaf3d92116046d31779c1ed1a60d75b4803"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/correction-r2-solved-formula-20260925/review-independent-luna-max-20260925/review.md",
+      "sha256": "c9185eb58109f566a010dd297044b88f8903b8bd68647e4bcd7db19636f75a28"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/correction-r2-solved-formula-20260925/review-independent-luna-max-20260925/provenance.json",
+      "sha256": "42bde01d5cbc2e7e73bef8a86dd8dbd977ab6d4f102f9fbce45ab874ce9cd095"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/erratum-r2-solved-formula-20260925.md",
+      "sha256": "a3530fd53ae189daa905e58ae65c91e6bfd1ce7149ee4f52b19646000d6ca6e9"
+    }
+  ],
+  "input_manifest_sha256": "6c5e529d7886118105475ef123e129fc971f926d74c3feb1878ed88c15a6e722",
+  "verification": [
+    {
+      "command": "python3 research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-fiber-obstruction-20260925/verify_r28_fiber.py",
+      "exit_code": 0,
+      "output": "PASS; GB_SIZE 1; ONE_REMAINDER 0"
+    },
+    {
+      "command": "python3 research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-coupled-prefix-20260925/verify_coupled_prefix.py",
+      "exit_code": 0,
+      "output": "PASS for R2, J1/J2, and marked H rows at a=0,2"
+    },
+    {
+      "command": "python3 research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/correction-r2-solved-formula-20260925/verify_r2_scalar_correction.py",
+      "exit_code": 0,
+      "output": "PASS; corrected formula has zero residual in non-unit-lambda control, superseded formula has nonzero residual"
+    },
+    "Independent Fraction arithmetic checked B0^2=A0^5, the normalized A/B/G coefficients at x=2, and zero R2 residual.",
+    "Runtime versions: Singular 4.4.1; SymPy 1.14.0."
+  ],
+  "review_artifact": {
+    "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-fiber-obstruction-20260925/review-independent-luna-max-20260925/review.md",
+    "sha256": "4bea2c7b9124dbcc08ad147691bbc8fbc4bba89156968b5cc57509daa8f87e00"
+  },
+  "limits": [
+    "Only the fixed normalized d=4,h=2,k=5,lambda=1,kappa=-2 prefix at x=2, covering a=0/2 via s=2/4.",
+    "No alternative A2/B2/G2 choices or other fibers tested.",
+    "No profile, source-admission, W16, or JC2 conclusion."
+  ]
+}
