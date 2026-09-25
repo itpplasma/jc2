@@ -1,0 +1,54 @@
+gives monic equations modulo every finite thickening. The reviewed `(8,12)`
+W16 source while changing degrees. All first-coordinate fibres may be made
+the corrected C/31 multibranch retained-set inclusion, actual monic affine
+regular-fibre meridian; monicity gives full fibre-to-complement surjection.
+mixed-sign TR-Keller pruning; scoped low-index monic-key exclusion.
+approximate-root/first-generator descent; and the submersion-coupled
+The first shared signed face has a nonzero root. Every split or totally ramified subbranch above a nonzero root has finite `Q` limit. The RNS-to-Chau monic-frame adapter is independently reviewed. For a simple face root (`mu=1` in the local multiplicity notation) the surviving cluster consists of `r` index-one source branches whose target limits form one degree-`r` orbit.
+Raw high D-adic/Faber-channel vanishing; carry-safe-channel extension; Kaliman-to-RNS transfer; residue-pairing rank; Keller-locus connectivity; simultaneous stripping; edge/row-only closure; fixed-support CAS escalation; support-independent finite dual certificates; generic H9/H10; conductor-only closure; raw branch counting; unrestricted approximate-root Tschirnhausen changes mislabeled as legal polynomial RNS moves; target-eliminant polynomiality alone; raw row-4 continuation after `p1=0`; absolute first companion-scalar mismatch; target-only exclusion of the R25 node meeting; local finite-flat node fiber counting; finite isolated-node unit `K` jets; and pure abstract support/conjugacy monodromy.
+The upstream global approximate-root node is also independently reviewed in
+`(u,v,r)=(2,5,2)` instance pass. This supplies polynomial approximate-root
+support or approximate-root hypothesis.
+divisor and purity. The monic projection/transposition bound, Y_a facts (A)--
+classification. The monic-key note also passes: a global monic
+`d=1` chart and, separately, actual survivor -> existence of the monic key.
+The `n=g=1`, unramified, nonmonic and constant-residue survivors remain open.
+## Y2 nonmonic g=n=1 source-adapter control (fresh Luna review)
+The concurrent nonmonic `g=n=n0=1` construction is now independently audited
+**Nonmonic valuation algebra.** For the fixed finite-Laurent family
+all-branch identities, the odd nonmonic period family, the positive-essential
+## Nonmonic surface review 166--167
+The later Luna review of Astra's explicit nonmonic surface candidate is now
+## Y2 finite nodal nonmonic source family (20 September 2026)
+## Y2 all-tail low-index monic key (20 September 2026)
+truncated norm supplies a monic key with nonconstant transverse residue, and
+the monic polynomial basis forces failure of quasi-finiteness. The 178-check
+Keller-specific argument producing the monic-key hypotheses (or a replacement
+`PASS-WITH-SCOPE` in A0/22. The tame finite-jet pairing, its rank and radicals,
+a monic projection reduce by gcd/Bézout to a closed-braid marked complement;
+calibration with review pending. The monic quadratic-projection sector now has
+under the literal irreducible monic quadratic and meridian-preserving
+The incoming W16 one-prime chart continuation is retained as an AUTHOR
+automorphism transports the monic integrality equation back to the original
+resultant monicity and RL handoff. Thus every `(3,N)` chart is excluded after
+repairs, passes the nonconstant-leading chart theorem at the literal W16/RL
+reviewed constant-leading monic equation for `u` transfers to the literal
+The theorem does not supply the W16 chart entrance. Nondividing
+## W16/RL source-admission and degree-coverage audit, 22 September 2026
+## Same-carrier W16 source admission, 22 September 2026
+## Selected-prime W16 coverage, 22 September 2026
+A follow-up independent audit reconciles W16 with the source partition. For
+Thus smoothness of `V_j` is the only remaining W16 admission predicate;
+smooth higher-residue primes enter W16, and the old “non-A1 missing prime”
+displayed representative has an explicit monic integrality certificate.
+constant, so this branch cannot be the reviewed admitted W16 chart whose
+is a genuinely mixed common-`H` face or a uniform monic approximate-root /
+The W16 degree-coverage packet passes independent reconstruction at its
+in `A_20260922_W16_SAME_SOURCE_COMMON_FACE`. If neither reduced degree is
+## Joint period/finite-jet control, 22 September 2026
+actual smooth partial-normalizer family on the reviewed W16 source chart. It
+and [W16 adapter](../research/route-A-20260922/A1-face-time-source-dd6f65e5/review-adapter-astra/review.md)
+Jacobian jet. This retires a finite-jet-only support contradiction;
+- **Automatic approximate-root transfer into the coprime-degree inverse theorem: false.**
+  U=u^2+f and H=U^2+u, H is P's monic quadratic approximate
+  ([proof](../research/autonomous-20260922/a1-approximate-root-descent-low/result.md),

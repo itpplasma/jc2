@@ -24,9 +24,14 @@ baseline: Independent review excludes the first equality degree for every nonzer
   intersection syzygies add no cross-tail equation beyond full J, and finite-jet shortcuts remain ruled out. The
   per-prime chart partition covers smooth and singular partial normalizers but supplies no selector into
   q=1,e=2,beta=w; its uniform retained-reciprocal consumer already works if literal target-ring integrality is
-  supplied in K_cover, while that source-side producer remains open. A q_chart>1 intersection/Jacobian formula
-  remains conditional on the singular-normalizer/Kummer adapter. Strict coefficient elimination, actual source-wide
-  admission, source-side production of literal-ring integrality, and universal assembly remain OPEN.
+  supplied in K_cover, while that source-side producer remains open. A fresh reviewed theorem chooses one linear
+  source frame for all actual missing primes and realizes the admitted charts and quotient-point maps in a common
+  Kummer normalization; it does not preserve literal R or produce reciprocal integrality. The proposed finite
+  module containing 1/x and stable under both exact-J derivations is impossible by retained-pole growth; that
+  exact formulation is retired. The fixed d=2, R=s^3(s-1) profile now has an exact 73-parameter membership
+  parameterization, and full nonzero-J system analysis is in progress. A q_chart>1 intersection/Jacobian formula
+  remains conditional on the singular-normalizer/Kummer adapter. Strict coefficient elimination, source-side
+  production of literal-ring integrality, and universal assembly remain OPEN.
 boundary: Use one fixed polynomial pair, all coefficients, exact J and literal ring membership. A candidate
   review, finite jet, degree bound, algebraic analogy or chart computation alone never closes a source or JC2
   parent.
@@ -141,6 +146,22 @@ packages:
       state: narrowed
       result: research/jobs/W16/chart-coverage/actual-overlap/result.md
       review: research/jobs/W16/chart-coverage/actual-overlap/review-independent-luna/review.md
+      note: The reviewed common-frame theorem now realizes one newly selected frame across all actual primes and supplies the common Kummer normalization/local maps. Keep this job narrowed only for consumers requiring transitions from arbitrary preselected frames.
+    common-frame-normalization:
+      task: For every finite set of actual missing primes, choose one linear source frame and realize the admitted charts in one common Kummer normalization, including local quotient-point maps; do not claim target-ring stabilization or reciprocal integrality.
+      state: done
+      result: research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md
+      review: research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md
+    two-frame-kummer-cover:
+      task: Compute the finite-etale Kummer fiber-product components for two actual coordinate frames and state exactly what is known over the omitted source divisors.
+      state: done
+      result: research/jobs/W16/strategy-astra-max-20260925/children/kummer-common-cover/result.md
+      review: research/jobs/W16/strategy-astra-max-20260925/children/kummer-common-cover/review-independent-luna-low/review.md
+    pair-stabilizer-faithful-descent:
+      task: Prove that the literal target-ring stabilizer of an actual plane Keller pair acts faithfully on R, and keep the selected involution application conditional on phi_m(R)=R.
+      state: done
+      result: research/jobs/W16/strategy-astra-max-20260925/children/pair-stabilizer/result.md
+      review: research/jobs/W16/strategy-astra-max-20260925/children/pair-stabilizer/review-independent-luna-low/review.md
     coverage-alternatives:
       task: Partition the sources genuinely covered by the cited one-boundary chart theorem and its reviewed
         adapters; expose the multi-prime or singular residual instead of treating K3 local exclusions as universal
@@ -291,10 +312,11 @@ packages:
       result: research/jobs/W16/all-row-algebra/resultant-integrality/result.md
       review: research/jobs/W16/all-row-algebra/resultant-integrality/review-independent-luna/review.md
     module-finiteness:
-      task: Specify a finitely generated target module stable under both Keller derivations and prove its preservation
-        from source equations; do not assume the finite generation or completeness that would already imply
-        the desired conclusion.
-      state: open
+      task: Test the proposed finite literal-target module containing 1/x and stable under both exact-J Keller derivations; if impossible, identify the pole-growth obstruction without generalizing it to other finite objects.
+      state: retired
+      result: research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/result.md
+      review: research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/review-independent-luna-low/review.md
+      reason: The reviewed exact-J theorem shows a transverse derivation has unbounded pole growth on 1/x, contradicting every finite R-module's lower valuation bound. This retires only this precise reciprocal-and-two-derivations formulation; alternatives remain admissible.
     valuation-cover:
       task: Derive a source-justified finite valuation test for the particular proposed integral coefficients,
         excluding arbitrary completion divisors and retaining every actual target prime and denominator.

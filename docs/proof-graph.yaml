@@ -875,7 +875,7 @@ nodes:
   statement: Identify the common open of the actual per-prime partial normalizers and distinguish it from the auxiliary q-Kummer chart covers.
   result: BGV Corollary 11.4 makes each V_i=X union M_i an open in the same finite normalizer Y. Distinct actual boundary primes are disjoint, hence V_i intersect V_j=X with source local rings. For q_i=q_j=1 the chart transition follows from the actual source-frame automorphism; when a q exceeds one, the chart field extension cannot be an open of Y, though the covers admit compatible embeddings into a common Kummer compositum.
   boundary: No actual source-frame automorphism between a selected pair is identified. The q>1 compositum does not specify a fiber-product component or local maps at quotient points and does not give a chart gluing in Y. The independent review verified its frozen inputs before this controller's graph/queue integration; the current graph and queue hashes therefore reflect later index updates.
-  next_test: Supply the actual pair of q=1 source frames and their polynomial transition, or construct the selected fiber-product component and local maps for q>1; keep the literal target-ring integrality producer separate.
+  next_test: The existential common-frame route and its q>1 quotient-point maps are now covered by W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION. Retain this result only for consumers that insist on transitions between arbitrary preselected frames; keep the literal target-ring integrality producer separate.
   review: research/jobs/W16/chart-coverage/actual-overlap/review-independent-luna/review.md
   evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_CHART_OVERLAP_Q1_SOURCE_OPEN]
   files:
@@ -884,6 +884,61 @@ nodes:
   - research/jobs/W16/chart-coverage/actual-overlap/candidate.patch
   - research/jobs/W16/chart-coverage/actual-overlap/review-independent-luna/review.md
   - research/jobs/W16/chart-coverage/actual-overlap/review-independent-luna/provenance.json
+- id: W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Choose one linear source frame for all actual missing primes and realize their admitted charts in one common Kummer normalization, including quotient-point maps.
+  result: >-
+    For any finite nonempty set of actual missing primes, a generic linear source coordinate has a pole at every prime, and one complementary coordinate is retained in each BGV chart. With L=lcm(q_i), compatible roots give E=K_source(z), z^L=x. The normalization Yhat of the actual finite normalizer in E restricts over X to Spec C[z,y]; each chart lifts to an open Spec C[t,c_i] with u_i=t^(L/q_i), and deck translates cover all boundary components. The local quotient map is the invariant inclusion C[[u_i,c_i]]^(mu_g_i) -> C[[t,c_i]], of local degree (L/q_i)*g_i.
+  boundary: >-
+    Conditional on the reviewed BGV per-prime admission, the finite normalizer and its complete finite set of actual boundary primes. This gives one newly chosen linear re-expression of the source, not a transition from arbitrary preselected frames and not a source automorphism stabilizing literal R. It supplies no selected q=1,e=2,beta=w cell, source-side literal-ring integrality producer, W16 exclusion, or JC2 proof.
+  next_test: Use the common actual normalization to seek a source-side producer of literal C[P,Q]-integrality or a target-ring stabilizer constraint. Keep the retained source line z=0 and its pole of 1/z explicit; do not infer integrality from the cover construction.
+  review: research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md
+  evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP]
+  files:
+  - research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md
+  - research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/freeze.json
+  - research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md
+  primary_sources: [BGV11]
+- id: W16_TWO_FRAME_KUMMER_FIBER_PRODUCT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Determine the Kummer compositum and finite-etale fiber-product components for two actual polynomial source-coordinate frames on their common principal open.
+  result: >-
+    On D(x_i*x_j), nonassociate coordinate divisors give one connected normal Kummer cover of degree q_i*q_j, including when the divisors intersect. If x_j is a constant multiple of x_i, the fiber product has gcd(q_i,q_j) connected normal components, each of degree lcm(q_i,q_j), with explicit Kummer normalization. At a transverse source-divisor intersection the completed source fiber product is C[[A,B]].
+  boundary: This is a theorem about the localized fiber product and the stated transverse local control only. It does not compute normalizer local rings at omitted divisors, handle tangencies, or give literal-target integrality, source-pair stabilizer, W16 closure, or JC2.
+  next_test: Use only with an actual source-frame pair and retain the omitted-boundary adapter as a separate hypothesis; do not infer a normalizer chart from the localized fiber product.
+  review: research/jobs/W16/strategy-astra-max-20260925/children/kummer-common-cover/review-independent-luna-low/review.md
+  evidence_refs: [W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP]
+  files:
+  - research/jobs/W16/strategy-astra-max-20260925/children/kummer-common-cover/result.md
+  - research/jobs/W16/strategy-astra-max-20260925/children/kummer-common-cover/freeze.json
+  - research/jobs/W16/strategy-astra-max-20260925/children/kummer-common-cover/review-independent-luna-low/review.md
+- id: W16_PAIR_STABILIZER_FAITHFUL_DESCENT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Prove faithful action of the source automorphism stabilizer of the literal target ring of an actual plane Keller pair, and record conditional consequences for a marked source involution.
+  result: >-
+    For an actual plane Keller pair, the kernel of Stab_Aut(S)(R)->Aut(R), R=C[P,Q] subset S=C[x,y], is trivial: a kernel element has finite order because Frac(S)/Frac(R) is finite; every finite-order plane automorphism has a fixed point; the invertible Keller differential makes its derivative the identity there, forcing the finite-order germ and automorphism to be identity. If the selected involution also satisfies the separate unproved premise phi_m(R)=R, its target action is a nontrivial involution with Jacobian -1 and compatible fixed-curve and normalization-branch data.
+  boundary: The faithful-kernel lemma applies to every actual plane Keller pair. The involution consequences are conditional on literal ring stabilization; no such actual pair is constructed, and no preservation of C[x], chart selection, W16 closure, or JC2 follows.
+  next_test: Test the exact target equivariance and branch constraints on a named actual pair or prove they exclude every possible target involution under a source-complete hypothesis. Do not infer phi_m(R)=R or fibration preservation from source-ring and valuation data.
+  review: research/jobs/W16/strategy-astra-max-20260925/children/pair-stabilizer/review-independent-luna-low/review.md
+  evidence_refs: [W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_MARKED_BETA_ORBIT]
+  files:
+  - research/jobs/W16/strategy-astra-max-20260925/children/pair-stabilizer/result.md
+  - research/jobs/W16/strategy-astra-max-20260925/children/pair-stabilizer/freeze.json
+  - research/jobs/W16/strategy-astra-max-20260925/children/pair-stabilizer/review-independent-luna-low/review.md
+  - research/jobs/W16/strategy-astra-max-20260925/children/pair-stabilizer/review-independent-luna-low/review-provenance.json
+- id: W16_RETAINED_POLE_DERIVATION_MODULE_NOGO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether a finite literal-target module containing the retained reciprocal can be stable under both Keller derivations.
+  result: >-
+    For any actual polynomial pair with J(P,Q)=kappa!=0 and D=(x=0), the derivations delta_P=kappa^(-1)J(-,Q) and delta_Q=kappa^(-1)J(P,-) preserve R=C[P,Q], and at least one is transverse to D. Its iterates on 1/x have valuations -(n+1), so no finitely generated R-submodule of Frac(C[x,y]) can contain 1/x and be stable under both derivations. The stated root-cover extension holds only when the derivation extends and the retained valuation has the specified ramification index.
+  boundary: This retires only the finite R-module containing the reciprocal and stable under both exact-J derivations. It proves neither integrality nor nonintegrality and does not rule out a different finite object, different operators, or different valuation.
+  next_test: Do not retry this module formulation. Any replacement must name a different finite object and prove its existence from the literal source equations without discarding the retained-pole filtration.
+  review: research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/review-independent-luna-low/review.md
+  evidence_refs: []
+  files:
+  - research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/result.md
+  - research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/freeze.json
+  - research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/review-independent-luna-low/review.md
 - id: W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test whether preserving the selected q=1 source boundary valuation forces a polynomial source automorphism to preserve C[x].
@@ -1233,9 +1288,9 @@ nodes:
   status: OPEN
   statement: Reconstruct universal source coverage and the retained-reciprocal/inverse composition at precisely the proposed W16 theorem scope.
   boundary: >-
-    The reviewed coverage partition supplies a separate admitted chart for each actual missing prime across smooth and singular partial normalizers, with arbitrary q,e,beta. It already gives a uniform conditional consumer: if u is integral over the literal C[A,B] in K_cover, then u^q=1/x is integral over the normal source ring, a contradiction. BGV Corollary 11.4 now identifies the common open of distinct actual per-prime opens as exactly X, with source local rings. For two q=1 charts the transition is explicit once the actual polynomial source-frame automorphism is supplied. Neither result supplies literal-ring integrality or that frame map. For q>1 the chart remains a Kummer cover, not the original source field; its common cover needs a chosen fiber-product component and local maps.
-  next_test: Derive a source-side producer of literal C[A,B]-integrality for at least one covered chart of every hypothetical source; determine whether the actual pair stabilizer preserves the chart fibration; and supply the actual q=1 frame map or q>1 fiber-product local maps. Preserve K_source versus K_cover, f versus g, and every actual missing prime.
-  evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN]
+    The reviewed coverage partition supplies a separate admitted chart for each actual missing prime across smooth and singular partial normalizers, with arbitrary q,e,beta. It already gives a uniform conditional consumer: if u is integral over the literal C[A,B] in K_cover, then u^q=1/x is integral over the normal source ring, a contradiction. BGV Corollary 11.4 identifies the common open of distinct actual per-prime opens as exactly X, with source local rings. A fresh reviewed theorem now chooses one linear source frame for all actual primes and realizes the charts, including q>1 and quotient-point maps, in one normalization of the common Kummer field. This is a new source re-expression, not an automorphism preserving literal R; arbitrary preselected frame coefficients and the target stabilizer remain open. Neither chart theorem supplies literal-ring integrality.
+  next_test: Derive a source-side producer of literal C[A,B]-integrality for at least one covered chart of every hypothetical source, or exclude all admitted charts through complete same-source data. Test the actual pair stabilizer only with its literal R condition. Preserve K_source versus K_cover, f versus g, and every actual missing prime; do not repeat common-frame or omitted quotient-map construction for the newly selected frame.
+  evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN]
 - id: RNS_SCOPE_ASSEMBLY
   status: OPEN
   statement: Reconstruct the universal reduction to the exact B0/RNS carrier and terminal descent, including all boundary cases.

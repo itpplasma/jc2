@@ -1,0 +1,28 @@
+{
+  "package": "W16/strategy-astra-max-20260925/children/derivation-finiteness",
+  "mode": "DISCOVER / scoped no-go",
+  "base_commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+  "worktree_patch_sha256": "f4917bcfcb4621bb14ef8646b6601414b7e4e258b2db4a9d727791036d411934",
+  "claim_scope": "Conditional exact-J polynomial source pair with retained divisor x=0; no actual chart admission or W16 conclusion.",
+  "input_hashes": {
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/all-row-algebra/resultant-integrality/result.md": "0c07b446424322a03da254dbcf0bad8bd2dbdc9fb36aea9e8239b5622090a193",
+    "research/jobs/W16/all-row-algebra/resultant-integrality/review-independent-luna/review.md": "b6e5240e55db2214d58595d7d0cba82fd28e5c55e7bffdb5ffbc98ae47b979a9",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md": "bb80ad66cf62d8a486df0c81463d511808dd3257432bfe430a28759d733a9196",
+    "research/jobs/W16/strategy-astra-max-20260925/freeze.json": "be7354f15d1e0f0e3bf198d48fbf2dd699cec2688fbfe818e9e6f13ff83846fd"
+  },
+  "result": "result.md",
+  "result_sha256": "e06de44b03d045a8fedfd1165691ae53b2b1f2503ba802dc8cc9443255233b12",
+  "review_status": "AUTHOR-PROOF; fresh independent Luna review required before any promotion",
+  "limitations": [
+    "No actual Keller source or admitted W16 chart is constructed or excluded.",
+    "The impossible finite stable module is not a consequence of integrality and supplies no integrality result.",
+    "No alternative finite object is proposed."
+  ],
+  "provenance_correction": {
+    "path": "research/jobs/W16/all-row-algebra/resultant-integrality/review-independent-luna/review.md",
+    "original_malformed_digest": "b6e5240e55db2214d58595d7d0cba82fd28e5c55e7bffbc98ae47b979a9",
+    "reason": "The 59-character digest omitted five characters. Recomputed from the exact review packet during capsule finalization; the result.md digest is unchanged."
+  }
+}

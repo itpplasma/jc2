@@ -1,0 +1,176 @@
+{
+  "columns": [
+    "Original carrier /\nsource admission",
+    "Literal R\nretained",
+    "Actual common\nframe supplied",
+    "Full nonzero\nJ used",
+    "Complete\ncoefficient tail",
+    "Integrality /\nexclusion obtained"
+  ],
+  "rows": [
+    [
+      "BGV 11.2 + 11.4 (local v1)",
+      "R",
+      "H",
+      "\u2014",
+      "\u2014",
+      "\u2014",
+      "\u2014"
+    ],
+    [
+      "Singular-chart adapter (reviewed)",
+      "R",
+      "R",
+      "\u2014",
+      "R",
+      "\u2014",
+      "\u2014"
+    ],
+    [
+      "Gurjar\u2013Miyanishi 4.1 (local 2005)",
+      "X",
+      "\u2014",
+      "X",
+      "\u2014",
+      "\u2014",
+      "\u2014"
+    ],
+    [
+      "Mondal 4.1 (registry only)",
+      "H",
+      "H",
+      "H",
+      "\u2014",
+      "H",
+      "C"
+    ],
+    [
+      "Marked beta orbit (reviewed)",
+      "H",
+      "R",
+      "H",
+      "\u2014",
+      "\u2014",
+      "\u2014"
+    ],
+    [
+      "Approximate-root descent (reviewed no-go)",
+      "R",
+      "X",
+      "\u2014",
+      "R",
+      "R",
+      "X"
+    ],
+    [
+      "Finite-prefix eliminant test (reviewed no-go)",
+      "H",
+      "R",
+      "\u2014",
+      "X",
+      "X",
+      "X"
+    ],
+    [
+      "Kummer exactness filter (reviewed)",
+      "H",
+      "R",
+      "\u2014",
+      "R",
+      "R",
+      "C"
+    ],
+    [
+      "Zero-J full-array controls (reviewed)",
+      "H",
+      "R",
+      "\u2014",
+      "X",
+      "R",
+      "X"
+    ],
+    [
+      "Wronskian transport (fresh reviewed)",
+      "H",
+      "R",
+      "\u2014",
+      "R",
+      "R",
+      "X"
+    ],
+    [
+      "Kummer common-open theorem (new author)",
+      "H",
+      "H",
+      "H",
+      "\u2014",
+      "\u2014",
+      "\u2014"
+    ],
+    [
+      "Simultaneous source frame (new author)",
+      "R",
+      "R",
+      "R",
+      "R",
+      "\u2014",
+      "\u2014"
+    ],
+    [
+      "Pair-stabilizer kernel (new author)",
+      "R",
+      "R",
+      "X",
+      "R",
+      "R",
+      "\u2014"
+    ],
+    [
+      "Finite derivation module (new author no-go)",
+      "R",
+      "R",
+      "\u2014",
+      "R",
+      "R",
+      "X"
+    ]
+  ],
+  "notes": [
+    "One actual missing prime at a time; characteristic-zero Kummer adapter required.",
+    "Polynomial pullbacks upstairs; quotient point downstairs; fields remain distinct.",
+    "Needs >=2 multiple fibres over A1 or >=3 over P1; W16 has 0 or at most 1.",
+    "Primitive analytic compactification; polynomial key forms test algebraicity; source adapter missing.",
+    "Preservation of C[x] is a premise; source+valuation does not imply it.",
+    "Proposed residual leaves literal C[P,Q]; degree descent is not lawful.",
+    "Every fixed prefix is matched by a nonconstant-J control.",
+    "Necessary exactness excludes some leading profiles; passing full systems remain open.",
+    "Power identity and all membership rows hold, but kappa=0.",
+    "Corrected pole factor retained; one-output-zero fibres remain possible.",
+    "Actual source divisors decide product vs gcd components; omitted points unresolved.",
+    "One pole x, fixed y; full lcm normalization with source and quotient-point maps; author only.",
+    "Target descent is faithful; inherited Jung premise needs primary recheck.",
+    "Transverse derivative iterates have unbounded retained pole order; no finite stable module."
+  ],
+  "codes": {
+    "R": [
+      "R",
+      "supplied in stated packet"
+    ],
+    "H": [
+      "U",
+      "hypothesis / missing source adapter"
+    ],
+    "X": [
+      "N",
+      "failed shortcut / hypothesis mismatch"
+    ],
+    "C": [
+      "C",
+      "conditional or partial conclusion"
+    ],
+    "\u2014": [
+      "NA",
+      "outside this result"
+    ]
+  }
+}

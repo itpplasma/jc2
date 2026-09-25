@@ -1,0 +1,21 @@
+{
+  "task": "W16 actual-frame Kummer compositum and normalization on D(x_i*x_j)",
+  "frozen_at_start": {
+    "head": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+    "git_diff_binary_head_sha256": "f4917bcfcb4621bb14ef8646b6601414b7e4e258b2db4a9d727791036d411934",
+    "worktree_note": "Shared worktree had unrelated modified, staged, and untracked files at intake. This child wrote only its assigned directory; no shared authority files were edited."
+  },
+  "inputs": [
+    {"path":"AGENTS.md","sha256":"96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672"},
+    {"path":"docs/agent/mathematical-contract.md","sha256":"9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"},
+    {"path":"research/jobs/W16/chart-coverage/actual-overlap/result.md","sha256":"2206c1f30a976eb6a20ac639f8e3ad677e2dc37639d621603bf549d5f771b6c6"},
+    {"path":"research/jobs/W16/chart-coverage/actual-overlap/review-independent-luna/review.md","sha256":"1afdb5c24ab505c7c89c99cbab5ed4ac937893f5de69c41e8e96df8ff3cdb12c"},
+    {"path":"research/jobs/W16/chart-coverage/actual-overlap/freeze.json","sha256":"9d6a6865b640a4fe67508767ff7358aa4b25c3aecd4b10ee231712a3868bf67d"},
+    {"path":"research/jobs/W16/chart-coverage/coverage-alternatives/result.md","sha256":"7e2273e33f2cbc96062aa1c60a97e3a8eca06390d03d98b21b7b87d2a432be42"},
+    {"path":"research/jobs/W16/chart-coverage/coverage-alternatives/review-independent-luna/review.md","sha256":"e42029a1f5f5d19c963ead0faa5cead146af0465684c2c4f1d031cdb578adf6b"},
+    {"path":"research/jobs/W16/chart-coverage/coverage-alternatives/freeze.json","sha256":"74c6af4327311ed576858cadc431205b771881d87e76d7322748506297225ae1"}
+  ],
+  "claim": "For two actual source-frame coordinates, distinct irreducible divisors give a connected degree-q_i*q_j Kummer compositum and explicit finite-etale normal algebra on D(x_i*x_j). Associated divisors give gcd(q_i,q_j) components, each of degree lcm(q_i,q_j); explicit normalization is given. Source-divisor boundary claims are limited to the conditional transverse-crossing calculation.",
+  "result": {"path":"research/jobs/W16/strategy-astra-max-20260925/children/kummer-common-cover/result.md","sha256":"58b52732de6d61558b634de7d0f5ecb61f0c7148a9196f912b6d21909187268b"},
+  "scope": "Conditional source algebra only; no assertion of an actual noninvertible Keller source, no map to the finite normalizer at omitted boundaries, no promotion."
+}

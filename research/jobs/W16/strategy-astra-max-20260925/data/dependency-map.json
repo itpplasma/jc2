@@ -1,0 +1,243 @@
+{
+  "nodes": [
+    {
+      "id": "source",
+      "status": "U",
+      "label": "HYPOTHETICAL ACTUAL SOURCE\nR=C[P,Q] in S=C[x,y], J=kappa != 0\nAssume missing boundary nonempty"
+    },
+    {
+      "id": "cover",
+      "status": "R",
+      "label": "PER-PRIME ADMISSION\nEach actual M_i: arbitrary q,e,beta\nSmooth and isolated quotient branches"
+    },
+    {
+      "id": "producer",
+      "status": "O",
+      "label": "UNIVERSAL PRODUCER GAP\nFor every source, find one actual chart\nwith u integral over literal R in K_cover"
+    },
+    {
+      "id": "consumer",
+      "status": "C",
+      "label": "UNIFORM CONDITIONAL CONSUMER\nu integral over R => u^q=1/x\nintegral over normal S"
+    },
+    {
+      "id": "exclude",
+      "status": "C",
+      "label": "CONDITIONAL CONTRADICTION\n1/x is not in S\nProducer premise is still missing"
+    },
+    {
+      "id": "overlap",
+      "status": "R",
+      "label": "ACTUAL NORMALIZER OVERLAP\nDistinct partial opens meet exactly in X\nActual source-frame map is required"
+    },
+    {
+      "id": "frame",
+      "status": "O",
+      "label": "ARBITRARY PRESELECTED FRAMES\nTransition coefficients remain unspecified\nDistinct from choosing coherent new frames"
+    },
+    {
+      "id": "beta",
+      "status": "R",
+      "label": "MARKED BETA ORBIT\nAssumes C[x] and valuation preserved\nNo unmarked normalization theorem"
+    },
+    {
+      "id": "stab",
+      "status": "O",
+      "label": "PAIR-STABILIZER GAP\nDoes phi(R)=R force the needed fibration?\nSource+valuation alone is insufficient"
+    },
+    {
+      "id": "kummer",
+      "status": "A",
+      "label": "NEW AUTHOR CONSUMER\nDistinct source primes => product degree\nAssociated primes => gcd components"
+    },
+    {
+      "id": "kernel",
+      "status": "A",
+      "label": "NEW AUTHOR NARROWING\nPair stabilizer acts faithfully on R\nRegistry-only Jung premise retained"
+    },
+    {
+      "id": "shared",
+      "status": "A",
+      "label": "NEW AUTHOR COMMON NORMALIZATION\nOne pole x, fixed y; z^L=x, L=lcm(q_i)\nSource and quotient-point maps supplied\nNo selected-cell guarantee or integrality"
+    },
+    {
+      "id": "selected",
+      "status": "R",
+      "label": "q=1 CHART ALGEBRA\nExact intersection; arbitrary n,beta\nSelected n=3,beta=s strict system below"
+    },
+    {
+      "id": "floor",
+      "status": "R",
+      "label": "EQUALITY EXCLUDED\nw >= d(hk-h-k)+2\nD+delta=d(h+k)-1"
+    },
+    {
+      "id": "exact",
+      "status": "R",
+      "label": "DELAYED EXACTNESS FILTER\nds / R(s)^(1/d) must be exact\nAll roots and infinity retained"
+    },
+    {
+      "id": "full",
+      "status": "O",
+      "label": "FULL SAME-PAIR GAP\nPower identity + every J row + all I rows\nPassing d=2,R=s^3(s-1), kappa != 0 open"
+    },
+    {
+      "id": "selectedout",
+      "status": "C",
+      "label": "CONDITIONAL SELECTED EXCLUSION\nWould exclude the fixed chart sector\nAll q,e,beta still require a consumer"
+    },
+    {
+      "id": "jets",
+      "status": "N",
+      "label": "REVIEWED FINITE-PREFIX NO-GO\nJ defect 2m; boundary coefficient 3m-1\nFull determinant of control nonconstant"
+    },
+    {
+      "id": "zero",
+      "status": "N",
+      "label": "REVIEWED ZERO-J CONTROLS\nExact power and all membership rows\nNo conclusion about kappa != 0"
+    },
+    {
+      "id": "xi",
+      "status": "N",
+      "label": "REVIEWED WRONSKIAN LIMIT\nXi = -u^(-3-2delta)(uc-1)^(-delta) H\nZeros/content do not exclude strict pairs"
+    },
+    {
+      "id": "module",
+      "status": "A",
+      "label": "NEW AUTHOR MODULE NO-GO\nTransverse derivation raises retained poles\nFinite stable reciprocal module impossible"
+    }
+  ],
+  "edges": [
+    {
+      "source": "source",
+      "target": "cover",
+      "label": "actual prime",
+      "missing": false
+    },
+    {
+      "source": "cover",
+      "target": "producer",
+      "label": "missing implication",
+      "missing": true
+    },
+    {
+      "source": "producer",
+      "target": "consumer",
+      "label": "required premise",
+      "missing": true
+    },
+    {
+      "source": "consumer",
+      "target": "exclude",
+      "label": "normality",
+      "missing": false
+    },
+    {
+      "source": "cover",
+      "target": "overlap",
+      "label": "all M_i",
+      "missing": false
+    },
+    {
+      "source": "overlap",
+      "target": "frame",
+      "label": "map not supplied",
+      "missing": true
+    },
+    {
+      "source": "frame",
+      "target": "producer",
+      "label": "possible route only",
+      "missing": true
+    },
+    {
+      "source": "beta",
+      "target": "stab",
+      "label": "unmarked premise",
+      "missing": true
+    },
+    {
+      "source": "stab",
+      "target": "frame",
+      "label": "possible restriction",
+      "missing": true
+    },
+    {
+      "source": "kummer",
+      "target": "frame",
+      "label": "common source open only",
+      "missing": false
+    },
+    {
+      "source": "kernel",
+      "target": "stab",
+      "label": "faithful target action",
+      "missing": false
+    },
+    {
+      "source": "cover",
+      "target": "shared",
+      "label": "fixed-y transition audited",
+      "missing": false
+    },
+    {
+      "source": "shared",
+      "target": "producer",
+      "label": "coherent cover; producer absent",
+      "missing": true
+    },
+    {
+      "source": "cover",
+      "target": "selected",
+      "label": "q=1 scope",
+      "missing": false
+    },
+    {
+      "source": "selected",
+      "target": "floor",
+      "label": "selected strict carrier",
+      "missing": false
+    },
+    {
+      "source": "floor",
+      "target": "exact",
+      "label": "delta >= 2",
+      "missing": false
+    },
+    {
+      "source": "exact",
+      "target": "full",
+      "label": "necessary, not sufficient",
+      "missing": true
+    },
+    {
+      "source": "full",
+      "target": "selectedout",
+      "label": "if eliminated",
+      "missing": true
+    },
+    {
+      "source": "jets",
+      "target": "producer",
+      "label": "rules out fixed prefixes",
+      "missing": false
+    },
+    {
+      "source": "zero",
+      "target": "full",
+      "label": "hostile control",
+      "missing": false
+    },
+    {
+      "source": "xi",
+      "target": "full",
+      "label": "no intrinsic-section shortcut",
+      "missing": false
+    },
+    {
+      "source": "module",
+      "target": "producer",
+      "label": "rules out stated module",
+      "missing": false
+    }
+  ]
+}
