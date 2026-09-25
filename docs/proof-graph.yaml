@@ -1606,6 +1606,19 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/candidate.patch
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/review-luna-independent/kummer-audit.md
+- id: ROW8C_M7_ZARISKI_MAIN_CURVE_COMPLETION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Factor the preimage of the smooth target cubic under the original m=7 Keller source through finite normalization and identify exactly what this controls about source incidence.
+  result: Each irreducible preimage component is a smooth curve mapping étale and quasi-finitely to the target curve; it is an open subcurve of its finite normalization, with a finite omitted set whose image is exactly the nonproper-value set. The full projective Riemann-Hurwitz boundary is retained. At retained source points, target line contact equals the source fibre contact with all exceptional terms accounted.
+  boundary: This controls retained source components only. Zariski–Main does not force a missing prime to meet the completion at a specified point or identify equal target values with the same normalizer-resolution point. No bound on complete T_iB, off-line zero allocation, m=7, row-8c, or JC2 exclusion follows.
+  next_test: Compute based common-resolution incidence between each completed source curve and every actual missing B, including all vertical and exceptional contacts; separately allocate every off-line cubic zero.
+  review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/incidence-exhaustion/review-luna-independent/review.md
+  evidence_refs: [ROW8C_M7_ACTUAL_INCIDENCE_KUMMER_CONTROL, ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION, ROW8C_M7_SOURCE_FIBRE_LEDGER]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/incidence-exhaustion/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/incidence-exhaustion/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/incidence-exhaustion/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/incidence-exhaustion/review-luna-independent/review.md
 - id: ROW8C_M9_CROSS_CHART_SOURCE_IDENTITIES
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Verify the actual U0/U1 chart pair, common source field, exact pulled-back Jacobian identities, and seven forced retained branches for the m=9 source-polynomiality packet.

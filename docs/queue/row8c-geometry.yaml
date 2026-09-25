@@ -290,13 +290,15 @@ packages:
       evidence_refs: [ROW8C_M7_COMPONENTWISE_SOURCE_CAPACITY, ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_SOURCE_FIBRE_LEDGER]
       next_test: Derive a source-specific componentwise estimate for the full different/incidence divisor that improves on the mu-dependent capacity, including every bad, conductor, exceptional, and infinity term, then allocate all off-line cubic zeros. Do not identify the Wronskian divisor with T_iB without a proved map.
     incidence-exhaustion:
-      task: Prove that the actual-source incidence certificate accounts for every component of both cubic divisors, or isolate the unaccounted source class.
+      task: The Zariski–Main completion covers retained curve components but does not place a missing B at the same normalizer-resolution point; compute the actual based incidence and all residual cubic terms.
       state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/review-luna-independent/kummer-audit.md
-      evidence_refs: [ROW8C_M7_ACTUAL_INCIDENCE_KUMMER_CONTROL]
-      next_test: Supply the common-resolution incidence vector for every actual B and line point, including same-point retained labels and contacts, all vertical/exceptional terms, the lifted normalizer point, and shared-root Q_B orders; separately allocate every off-line cubic zero. The degree-nine Kummer packet is a formal non-Keller control, not an actual source.
+      prior_result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/result.md
+      prior_review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/review-luna-independent/kummer-audit.md
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/incidence-exhaustion/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/incidence-exhaustion/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/incidence-exhaustion/review-luna-independent/review.md
+      evidence_refs: [ROW8C_M7_ZARISKI_MAIN_CURVE_COMPLETION, ROW8C_M7_ACTUAL_INCIDENCE_KUMMER_CONTROL]
+      next_test: Compute the actual based common-resolution incidence for every missing B at each line point with every vertical and exceptional contribution; separately allocate off-line cubic zeros. Target-value equality alone does not assign a branch label.
 - id: joint-divisor-mechanisms
   target: Seek one new source-level residue or conductor restriction useful for both m7 and m9.
   consumer: NORMALIZER_DIVISOR_BRIDGE

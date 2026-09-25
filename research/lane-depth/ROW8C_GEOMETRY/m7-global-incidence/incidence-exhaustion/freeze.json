@@ -1,0 +1,59 @@
+{
+  "task": "ROW8C_GEOMETRY/m7-global-incidence/incidence-exhaustion",
+  "created_utc_date": "2026-09-25",
+  "base_commit": "e1da60420cbd1b98d0f41d08f72f8a59f48199e3",
+  "checkout_head": "e1da60420cbd1b98d0f41d08f72f8a59f48199e3",
+  "base_is_ancestor_of_checkout": true,
+  "head_refresh_note": "Refreshed to the coordinator-integrated checkout before freezing; pinned input hashes reflect this base.",
+  "scope": "Exact Zariski-Main factorization for F^{-1}(Gamma_3^sm), its finite omitted source and target sets, and a retained-source contact suffix. No evaluated incidence table for missing B-primes or complete T_iB.",
+  "authoring_lineage": "/root/m7_source_incidence_etale",
+  "review_status": "authoring; no independent review of this result",
+  "outputs": {
+    "result.md": "dc91f196229ef699328f00720738e1c7d9d77b3f1c581c80400274bfe5a84493",
+    "candidate.patch": "dd083cda104305970df229fad6cf9e3f8d71b649ad2f64601ee4cca91d11c57c"
+  },
+  "candidate_patch_scope": "Adds result.md only.",
+  "proof_context": {
+    "command": "python3 scripts/proof_context.py --job ROW8C_GEOMETRY/m7-global-incidence/incidence-exhaustion",
+    "status": "runnable; narrowed",
+    "first_test": "Zariski-Main completion of the quasi-finite etale restriction to Gamma_3^sm"
+  },
+  "input_sha256": {
+    "scripts/proof_context.py": "6e8c428c903e5193d7cd8761a2351d974d1b3e63852bae25ac1b9801e27a5842",
+    "docs/queue/row8c-geometry.yaml": "4582dfdb2a5e22f4eb882e72aee9efccc95c88883895d648c81f2e9a81dbd0ad",
+    "docs/proof-graph.yaml": "47afb5d9c95f0713ddda8d6bf4aab81a75cf5c195292cde221cececa5086df6a",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-packet.md": "edc45ca9a4c84125b66ed4ae4e7f9ede67c1ecd54840f63e09b85e45990847b1",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/result.md": "3cfe647a632c3b96c4262b54c82df355b5edcbbbf33f0bb20c4bf569e9286bdf",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/review-luna-low/review.md": "d4bf6033f625f2b3e78fe3b7aa54ef2bf92b6e8575c939e2ee548c70b0155211",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/result.md": "65324ee5fd32e5014bc2481264f85788e6078d603b387bba94a7a21d744ecf1b",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/freeze.json": "d31e8488d76fdb790fe25bd604f2d6c35ca99e025ce1c9311d7c51fe6c3c5f2a",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/review-luna-independent/kummer-audit.md": "64c60ba82be05a1f84fd7dbe2f2de3e44d8e49a1b235ac7871553beec76b9a1a",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/branch-correspondence/continuation-20260924.md": "0ce1eb1b0c3be542e109b037a18dabe6e184faefeef4a7413e58a38e80231031",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/review-20260924/review-20260924.md": "0e1302f438a14abadde1cde98e311ac8b818c888d4364799a6be0795d6ada94d",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/review-luna-low/review.md": "5d1a8c4e4f17d736523db64167f02c3a807ac33c21028accf5a862e24a78e325",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/result.md": "3020b0f7a1da512c8d8ba3c0b60d40ba56cd42096dd2be1f2c60a5a6c90659dd",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/freeze.json": "95a50995c14362e891f67ee7159878a34affc214c5f161f546b18928ac21a850",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/result.md": "e1a9a1ee1765e28012e49d1db5e7ef0279ee73e13c8a84d7bdb02c7f0d6f2a99",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/review-luna-independent/review.md": "1f6d5d721cb1275d72b8aaf5ebcae026383c60aa5d1083a916f45fb17ba725e9",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/result.md": "ac239d75d62931a13a5415f6f39247cb1420dfe18d57e1dfb1acdd9a71b4625a",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/review-luna-max/review.md": "4e1008030b6d8d9809c52655eb7f641fef62b57c87a8993487e6be29102a6e6d",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/result.md": "51f81866729c58f72f66f98ecd2091b82e1c1a7f479324f72ba77383822a836e",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/review-luna/review.md": "bd6225ede0689836ecf0f55963829772e67ccb5b5b652e643b0551e29ecbd0ab",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373"
+  },
+  "disposition": "NARROWED; the curve-map avenue does not evaluate incidence at arbitrary missing primes and does not control the complete cubic residual.",
+  "first_gap": "Map every finite completion point to the same actual normalizer/common-resolution point as each B-line point, retaining all missing and exceptional contacts; separately allocate all off-line cubic zeros.",
+  "nonclaims": [
+    "No original Keller source is constructed or refuted.",
+    "No evaluated incidence vector for a missing B-prime is supplied.",
+    "No complete T_iB is computed or bounded.",
+    "The Kummer finite-cover control is not an actual source or counterexample.",
+    "No m=9, unrestricted row-8c, or JC2 conclusion follows."
+  ],
+  "controls": [
+    "Retain the exact omitted source sets Sigma_alpha and their nonproper target values S_alpha.",
+    "Based branch labels require equality in the common normalizer resolution, not equal target values.",
+    "Keep singular affine values, all points at infinity, and all signs of a_B explicit."
+  ]
+}
