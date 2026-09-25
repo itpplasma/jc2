@@ -238,6 +238,13 @@ packages:
       state: narrowed
       result: research/jobs/W16/strict-delta-one/strict-one-certificate/result.md
       review: research/jobs/W16/strict-delta-one/strict-one-certificate-review-independent-20260925/review.md
+    exact-profile-delta1:
+      task: For d=2,h=2,k=3,r=s^3*(s-1),delta=1, extend the reviewed exact first-row calculation to the full
+        nonzero-kappa system or produce an exact characteristic-zero exclusion certificate. Retain every Jacobian
+        and membership row; the zero-J full control and first-order deformation no-go do not settle kappa!=0.
+      state: narrowed
+      result: research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/result.md
+      review: research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/review-independent-luna-low/review.md
 - id: strict-delayed
   target: Treat delta>=2 using the first genuinely inhomogeneous coefficient and all source membership equations.
   consumer: W16_INTEGRALITY
@@ -274,6 +281,13 @@ packages:
       state: narrowed
       result: research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/result.md
       review: research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/review-independent-luna-low/review.md
+    nilpotence-power-transfer:
+      task: Use the reviewed exponent-11 coordinate-nilpotence transfer to certify (gamma*kappa)^N membership in
+        the original ideal, or produce a verified characteristic-zero unit certificate. Both bounded Singular
+        searches timed out; this is no verdict, so change the certificate method or extract a stronger exact relation.
+      state: narrowed
+      result: research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/result.md
+      review: research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/review-independent-luna-low/review.md
     common-root-network:
       task: Couple the recurrences at all distinct roots of the common leading polynomial through global rational
         residues; retain infinity and derive any obstruction to simultaneous local choices.

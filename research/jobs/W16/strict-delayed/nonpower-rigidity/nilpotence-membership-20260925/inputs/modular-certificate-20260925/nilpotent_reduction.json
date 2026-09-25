@@ -1,0 +1,17 @@
+{
+  "source_sha256": "97faa879cdbb93a2b4f849bce43a76b131bc42dd6da4b1115a19fe484421121a",
+  "row_numbering": "1-based rows in the 60-variable linear quotient, before nilpotent coordinates are set to zero",
+  "variables_set_to_zero": {
+    "b5_13": 2,
+    "b5_3": 2,
+    "b5_4": 4,
+    "b5_12": 6
+  },
+  "reduced_variables": 56,
+  "reduced_equations": 210,
+  "nilpotence_argument": [
+    "Exact Groebner remainder checks: rows 79, 99, and (97,99) contain b5_13^2, b5_3^2, and b5_4^4, respectively.",
+    "With c=b5_13, x=b5_12, y=b4_12, exact rows 81 and 122 give x^3 in (c); rows 79,81,122 contain x^6.",
+    "Thus N=(b5_13,b5_3,b5_4,b5_12) is nilpotent modulo the full ideal (N^11=0). Setting N=0 preserves its complex zero set. If the quotient ideal is the unit ideal, then the full Rabinowitsch ideal is also unit."
+  ]
+}
