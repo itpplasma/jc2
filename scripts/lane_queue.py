@@ -91,7 +91,7 @@ class LaneQueue:
             p, js = item
             vals = sorted((self.job_value(j) for j in js), reverse=True)[:self.workers_per_lead]
             affinity = 1 if preferred_package and p == preferred_package else 0
-            return (affinity, sum(vals), len(vals), p)
+            return (affinity, sum(vals)/len(vals), len(vals), p)
         anchor = max(by_package.items(), key=package_key)[0]
         chosen = sorted(by_package[anchor], key=lambda j:(self.job_value(j),j['id']), reverse=True)[:self.workers_per_lead]
         if len(chosen) < self.workers_per_lead:
