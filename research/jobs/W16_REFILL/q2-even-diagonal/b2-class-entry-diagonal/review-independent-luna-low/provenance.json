@@ -1,0 +1,10 @@
+{
+  "review": "independent Luna Low",
+  "base_commit": "f6d2a1a5e06aa30465aa9f8e92e60f89f881f294",
+  "result": "research/jobs/W16_REFILL/q2-even-diagonal/b2-class-entry-diagonal/result.md",
+  "result_sha256": "509eb368fcf150846b02e48d0c5b5136dd14bad7c2110d207850e3a7f5a9deba",
+  "freeze": "research/jobs/W16_REFILL/q2-even-diagonal/b2-class-entry-diagonal/freeze.json",
+  "freeze_input_hashes_verified": true,
+  "verdict": "PASS WITH SCOPE",
+  "scope": "Same-intersection-ring coefficient-array control; no bracket-one pair, full Keller source, chart admission, shear-orbit nonmembership, or W16/JC2 conclusion."
+}

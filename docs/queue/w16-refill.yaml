@@ -199,12 +199,24 @@ packages:
   jobs:
     diagonal-weight-face:
       task: Classify the highest weight polynomials compatible with R=d and both positive source degrees, using all multiplicities at the two weight roots. Derive their exact contribution to the first still-unconstrained source Jacobian coefficient rather than only the already vanishing top two rows.
-      state: open
+      state: done
       falsifier: The weight-root divisor is imposed on each monomial rather than on the whole weight polynomial.
+      result: research/jobs/W16_REFILL/q2-even-diagonal/diagonal-weight-face/result.md
+      freeze: research/jobs/W16_REFILL/q2-even-diagonal/diagonal-weight-face/freeze.json
+      review: research/jobs/W16_REFILL/q2-even-diagonal/diagonal-weight-face/review-independent-luna-low/review.md
+      review_provenance: research/jobs/W16_REFILL/q2-even-diagonal/diagonal-weight-face/review-independent-luna-low/provenance.json
+      note: >-
+        Independent Luna Low review PASS WITH SCOPE. Whole-weight parity and both root multiplicities force the top face to a power of X(1-XY^2); the two top faces commute and contribute zero to J2. This classifies the top face only: lower-weight arrays, nonzero constant Jacobian, actual chart admission, W16, and JC2 remain open.
     diagonal-pure-power-exception:
       task: Treat rho=c*(X-xi)^d, the unique diagonal exception permitting nonzero Z in d*Zprime+(rhoprime/rho)*Z=0. Insert the full nonzero solution into the next two Jacobian and membership rows and keep xi fixed; derive a restriction unavailable in the Z=0 branch.
-      state: open
+      state: done
       falsifier: The nonzero-Z branch is lost by division or an unproved translation of the marked source.
+      result: research/jobs/W16_REFILL/q2-even-diagonal/diagonal-pure-power-exception/result.md
+      freeze: research/jobs/W16_REFILL/q2-even-diagonal/diagonal-pure-power-exception/freeze.json
+      review: research/jobs/W16_REFILL/q2-even-diagonal/diagonal-pure-power-exception/review-independent-luna-low/review.md
+      review_provenance: research/jobs/W16_REFILL/q2-even-diagonal/diagonal-pure-power-exception/review-independent-luna-low/provenance.md
+      note: >-
+        Independent Luna Low review PASS WITH SCOPE. Exact q=2 membership gives deg(A)<=p-2 and deg(B)<=s-2, so Z=O(X^-2), excluding the complete nonzero ODE solution C/(X-xi) while retaining xi. The Z=0 branch, actual chart admission, W16, and JC2 remain open.
     diagonal-nonpower-third-row:
       task: For diagonal rho that is not a dth power, use Z=0 to eliminate the first subleading pair and derive the next Jacobian row on the remaining arrays. Combine it with exact weight membership, keeping multiple roots and A=B=0; produce a new obstruction or a full description of its kernel.
       state: done
@@ -250,12 +262,23 @@ packages:
         and a global Keller pair are not established.
     b2-class-entry-diagonal:
       task: Translate the diagonal source leading-profile restrictions through the reviewed Poisson B2 adapter and test entry into each already excluded one-sided support or named layer class. Produce an exact predicate implication or a source-intersection control outside those classes; do not reprove their exclusions.
-      state: open
+      state: done
       falsifier: A generic B2 element is assumed to satisfy a named excluded class.
+      result: research/jobs/W16_REFILL/q2-even-diagonal/b2-class-entry-diagonal/result.md
+      freeze: research/jobs/W16_REFILL/q2-even-diagonal/b2-class-entry-diagonal/freeze.json
+      review: research/jobs/W16_REFILL/q2-even-diagonal/b2-class-entry-diagonal/review-independent-luna-low/audit.md
+      review_provenance: research/jobs/W16_REFILL/q2-even-diagonal/b2-class-entry-diagonal/review-independent-luna-low/provenance.json
+      note: >-
+        Independent Luna Low review PASS WITH SCOPE. An exact intersection-ring control has the even diagonal leading profile, all-row membership, and top two Jacobian rows, but B2 supports with both signs and five layers. Thus these data do not force the listed fixed-coordinate support classes. No full bracket-one pair, source admission, Poisson-shear orbit exclusion, W16, or JC2 result follows.
     diagonal-opposite-support:
       task: Couple the highest positive-weight and lowest nonzero-weight pieces of a diagonal pair through the exact constant bracket. Determine whether their first cross term forces forbidden support or whether a repair family survives, retaining all intermediate weights as unknowns.
-      state: open
+      state: done
       falsifier: An associated-graded cancellation is substituted for the whole bracket equation.
+      result: research/jobs/W16_REFILL/q2-even-diagonal/diagonal-opposite-support/result.md
+      freeze: research/jobs/W16_REFILL/q2-even-diagonal/diagonal-opposite-support/freeze.json
+      review: research/jobs/W16_REFILL/q2-even-diagonal/diagonal-opposite-support/review-independent-luna-low/review.md
+      note: >-
+        Independent Luna Low review PASS WITH SCOPE. The two endpoint terms cannot supply the constant Jacobian coefficient; the full weight-zero convolution must retain all intermediate weights. The explicit ring control repairs the scalar row but has nonconstant full Jacobian. Cancellation among middle weights and all other bracket slices remain open; no source admission or JC2 result follows.
 - id: q2-subdiagonal
   target: Find source-sensitive obstructions on pure q=2,e=1,beta=w^2 profiles with 0<=R<d and gcd(d,R)>=3, including constant rho.
   consumer: W16_SCOPE_ASSEMBLY

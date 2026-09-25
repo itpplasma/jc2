@@ -1,0 +1,8 @@
+{
+  "task": "W16_REFILL/q2-even-diagonal/diagonal-weight-face",
+  "base_commit": "f6d2a1a5e06aa30465aa9f8e92e60f89f881f294",
+  "scope": "Conditional q=2,e=1,beta=w^2, R=d even d>=4, G=d>=3, p=dh,s=dk, h,k>=2 coprime; coefficient-array result only.",
+  "result_sha256": "3a1a349a922a4c54ab518b3e915d9bfbe8ae90a436e8d629b2cc57bb385e1cb8",
+  "verifier": null,
+  "review_status": "AUTHOR-PROOF; independent review pending"
+}

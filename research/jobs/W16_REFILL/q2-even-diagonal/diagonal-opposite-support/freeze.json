@@ -1,0 +1,16 @@
+{
+  "base_commit": "f6d2a1a5e06aa30465aa9f8e92e60f89f881f294",
+  "claim": "Exact q=2 even-diagonal opposite-weight bracket narrowing; endpoint terms do not alone produce the constant bracket, and the middle-weight convolution remains necessary.",
+  "result": "research/jobs/W16_REFILL/q2-even-diagonal/diagonal-opposite-support/result.md",
+  "result_sha256": "309681c75d706ceede97c7364be869852cd7b62dd6a78930b33be8c3479a92f3",
+  "candidate_patch": "research/jobs/W16_REFILL/q2-even-diagonal/diagonal-opposite-support/candidate.patch",
+  "candidate_patch_sha256": "4c074ef124f11d4afc654fb92f75371cfff72b1968fe2fd95b783a1c0a9f374a",
+  "inputs": {
+    "research/jobs/W16/q2-exact-all-rows-20260925/result.md": "edacaacb6ede5f3c98411825a2b0579794eff5c9371cc2721e3a8cbe6db277c2",
+    "research/jobs/W16/q2-exact-all-rows-20260925/review-independent-luna-low/review.md": "205e4437c2532196200f5068d7179512f46c22329954a2f9be952852ce986026",
+    "research/jobs/W16/q2-weight-residual-control-20260925/result.md": "b278f52b2ea1adbe2cdb3135b10c54f7e3400fa559a4892d11abbd8af3666e56",
+    "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/result.md": "f5bf8843deff263d4340a1e14c6504541821844fb4ed1117db9b177c1526c490"
+  },
+  "status": "AUTHOR-PROOF",
+  "review": "pending"
+}

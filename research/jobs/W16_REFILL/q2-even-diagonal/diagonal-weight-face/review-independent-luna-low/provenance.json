@@ -1,0 +1,9 @@
+{
+  "reviewer": "independent Luna Low",
+  "base_commit": "f6d2a1a5e06aa30465aa9f8e92e60f89f881f294",
+  "candidate_path": "research/jobs/W16_REFILL/q2-even-diagonal/diagonal-weight-face/result.md",
+  "candidate_sha256": "3a1a349a922a4c54ab518b3e915d9bfbe8ae90a436e8d629b2cc57bb385e1cb8",
+  "verdict": "PASS WITH SCOPE",
+  "review_path": "research/jobs/W16_REFILL/q2-even-diagonal/diagonal-weight-face/review-independent-luna-low/review.md",
+  "reconstructed_base_input": "research/jobs/W16/q2-exact-all-rows-20260925/result.md"
+}
