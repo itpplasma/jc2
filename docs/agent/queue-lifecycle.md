@@ -21,6 +21,8 @@ references, all live alternatives/gates, and a precise reopening condition.
 Finish productive in-flight work first. L4/L5, elapsed time, two failures in one
 child, or a long red list alone never exhaust a lane. `wall: proved` retains its
 strict equivalence meaning; research exhaustion is a separate scheduling fact.
+An explicit user-directed reprioritization may change the order without declaring
+a lane exhausted; record its evidence and preserve all frozen work until handoff.
 
 Return one frozen disposition: PROVED (named checkpoint only), NARROWED,
 REFUTED/NO-GO (tested implication only), or BLOCKED. A narrowing keeps its stable
@@ -29,6 +31,10 @@ After two distinct failed mechanisms including repair, stop that attack and
 send its residual to the lead/controller for same-lane renewal or spillover.
 Do not send every hard child to Astra. Leads synthesize; a different Luna lineage
 reviews decisive claims. Reviews occupy available slots, not phantom extras.
+A narrowed capsule runs its new `next_test`, never its completed checkpoint.
+A no-go with no new discriminator is retired or blocked, not counted as ready.
+Release a proof consumer only after positive scope-matched acceptance; a finished
+negative review or author candidate is not an accepted mathematical prerequisite.
 
 At each coherent mathematical checkpoint, including a useful failure/no-go, the
 lead freezes/synthesizes its children and may commit and fast-forward push its

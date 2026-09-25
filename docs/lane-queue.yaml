@@ -1,34 +1,41 @@
 version: lane-depth-7x7-v1
-evidence_ref: 608cbe36ec7d0fa6b5958ff065f3b2368058a3eb
+evidence_ref: d8e6952f4591741faedeaf6854de2a6246be9545
 output_prefix: research/lane-depth
 contract:
   model: Luna
-  inputs: Inherit lane parents, package inputs and consumer from the live proof graph; read their exact proof/review
-    files. Baseline is a screening pin, not permission to ignore newer evidence. Freeze exact sources before dispatch.
-  ownership: One job owns output_prefix/LANE/PACKAGE/JOB. Children/reviewers return artifacts and never push; the
-    Luna lead synthesizes siblings and may fast-forward push coherent checkpoints only inside its owned PACKAGE
-    subtree. The controller alone edits allocation/lifecycle/shared proof state. Do not edit another worker output.
-  git_policy: Leads should push useful proved, narrowed, blocked and scoped no-go checkpoints promptly rather than
-    wait for lane completion. Refresh main before every push; if it advanced, reconcile on the new head and retry.
-    Never force, reset, create a stale-tree overwrite or use a merge commit merely to resolve a concurrent writer.
-  success: Return a proof, scoped counterexample, genuinely narrowed residual, or precise blocked mechanism, with
-    the exact source, full derivation/certificate, consumer and review boundary. No parent closure from job completion.
-  failure: Record first invalid implication, information removed, repair, sharpness before/after, and a distinct
-    next mechanism. Two materially different reviewed failures including repair qualify a package for exhaustion
-    assessment, not automatic Astra.
-  continuation: Keep the stable job ID while sharpening. After review, deepen the same residual using the new constraint;
-    fill idle slots from other same-lane jobs, then soft-spill. A next-test refinement is local Luna renewal, not
-    portfolio replenishment.
-  review: Proof production and independent audit must use different Luna contexts/lineages. An audit needs a frozen
-    artifact; until one exists, execute an independent derivation or falsifier, never claim a review of absent work.
-  parallelism: Jobs share frozen inputs, not unproved sibling conclusions. Each may independently derive its necessary
-    lemmas. Add explicit after/requires gates before consuming a sibling result. Do not duplicate another claimed
-    task merely to fill 49 slots.
-  limits: Respect observed harness/compute caps. Always attempt useful occupancy of seven leads with seven children
-    each; report underfill and blocked gates. Counts are work proposals, never running-agent evidence.
-  refresh: On every dispatch compare current scoped evidence with this job. Retire or narrow completed targets immediately;
-    adding a short covered_by scope-accepted gate is allowed. Never repeat a completed result to preserve queue
-    size.
+  inputs: Inherit lane parents, package inputs and the exact consumer from the live proof graph. Read the current
+    proof and review, not a stale summary; freeze their hashes before work. The screening pin never overrides
+    newer evidence.
+  ownership: One job owns output_prefix/LANE/PACKAGE/JOB. Children and independent reviewers never push. Leads
+    may fast-forward push only their owned package subtree; only the controller edits shared authority. Preserve
+    frozen in-flight work and legacy IDs until safe handoff.
+  git_policy: Refresh main before every push, reconcile concurrent commits, and fast-forward only. Never force,
+    reset, overwrite a stale subtree or merge merely to bypass another writer.
+  success: Return one exact proof, scoped counterexample, genuinely narrower residual or precise no-go, with
+    complete hypotheses, consumer, reproducible artifact and review boundary. Completion never promotes a parent.
+  failure: Record the first failed implication, information removed, repair and genuinely different next mechanism.
+    Two reviewed failures support an exhaustion assessment, not automatic Astra or a theorem-equivalence claim.
+  continuation: For a narrowed capsule, execute its next_test rather than repeat the recorded task/checkpoint.
+    A next_test must use a new input or discriminator; otherwise block or retire the attack. A blocked release
+    condition requires explicit controller acceptance, not merely a done predecessor.
+  review: Use a fresh independent Luna context outside the authoring lineage. A review requires a frozen artifact.
+    The W16 all-equality packet is AUTHOR-CANDIDATE only; a positive exact-scope audit is required before any
+    dependent release or theorem promotion.
+  parallelism: Use disjoint mathematical tests with frozen shared inputs. Never consume an unproved sibling
+    claim. Gate theorem applications explicitly; an independent reconstruction is allowed but must be labelled
+    as such. Do not duplicate work to manufacture 49 occupied slots.
+  limits: Retain seven lead packages with at least seven explicit children per registered lane and strive for
+    useful 7-by-7 occupancy. Blocked, retired, done and conditional tasks are not current capacity. Fill actual
+    vacancies from ordered reserves and report unobserved runtime honestly.
+  pruning: Keep only the next actionable contract plus graph evidence references in live capsules; Git retains
+    old chronology and unchanged proof artifacts. A retired record is a compact reopening guard, not a runnable
+    task. Remove fully consumed packages only when their jobs are already complete.
+  source_scope: Universal arguments may fix a hypothetical Keller source; they do not require constructing
+    a noninvertible pair as an entrance. Do not replace source-wide bounds by numerical evaluation on an unavailable
+    witness, boundary interpolation or a different pair at each jet order.
+  refresh: Reconcile new lead proofs and reviews at each handoff. Never rerun a completed identity, finite-jet
+    test or target-only control; preserve exact scope and every retained/missing, exceptional, conductor and
+    infinity term.
 lanes:
   ROW8C_GEOMETRY: docs/queue/row8c-geometry.yaml
   W16: docs/queue/w16.yaml
@@ -44,85 +51,129 @@ lanes:
   POISSON: docs/queue/poisson.yaml
   KALIMAN: docs/queue/kaliman.yaml
 replenishment:
-  date: '2026-09-24'
-  trigger: explicit user request; one portfolio-wide pass
-  scope: All thirteen live/reserve/parked execution lanes; overlapping mathematical obligations remain in the proof
-    graph. This bank does not create new theorem dependencies.
-  history: Inspected archive c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7 parallel-lane registry, current graph and
-    scoped boundaries, Kaliman commit history and global-stafford protected-source-change description. This is targeted
-    source screening, not a new review of all historical proofs.
-  newer_inputs_consumed:
-  - W16_FIRST_LOSS_COMMON_POWER
-  - SOURCE_AUTO_SHORT_MARKED_RESIDUES
-  - UFC full-normalizer degree/aggregate bounds and target-shear control
-  - ROW8C_DISTINCT_IMAGE_SECTOR and the historical central-gate crosswalk
-  execution: One controller synthesis; no Luna delegation or independent mathematical review was available in this
-    interface. No agents were launched and no proof status was promoted.
-  readiness: 49 independently specifiable investigations per lane. Application gates and the parked Kaliman reopening
-    remain explicit; bank size is not runnable or running capacity.
-  sources:
-  - id: STACKS-DIFFERENT
-    url: https://stacks.math.columbia.edu/tag/0C17
-    read: Primary section statements on quasi-finite Gorenstein different and base change. Exact carrier hypotheses
-      still need job-level verification.
-  - id: STACKS-NORM
-    url: https://stacks.math.columbia.edu/tag/02RS
-    read: Principal-divisor norm pushforward lemma checked; no intersection upper bound follows from the identity
-      alone.
-  - id: STACKS-DISCRIMINANT
-    url: https://stacks.math.columbia.edu/tag/0BW8
-    read: Finite-flat different/discriminant relation located; new source applications require their finite-flat
-      hypotheses.
-  - id: BROWN-VK
-    url: https://groupoids.org.uk/pdffiles/brownvk.pdf
-    read: Theorem 3.4, printed page 392, screenshot and representative-basepoint/inclusion assumptions inspected.
-      This does not select actual source tubes.
-  - id: FAVRE-JONSSON
-    url: https://annals.math.princeton.edu/wp-content/uploads/annals-v173-n1-p06-p.pdf
-    read: Theorem A, printed page 211, screenshot inspected. Stable compactification is not a marked-source inverse
-      theorem.
-  - id: OREVKOV
-    url: https://arxiv.org/html/math/0110286v1
-    read: Definitions 1-2 and Theorem 1 inspected; local-component-preserving deformation and quotient scope retained.
-      Not the full complement action.
-  - id: MONDAL
-    url: https://arxiv.org/abs/1510.00998
-    read: Primary abstract checked; fresh HTML/PDF access failed. Reuse only the existing graph MONDAL41 scoped
-      adapter until the exact text is rechecked.
-  - id: NEWTON-LINK
-    url: https://www.numdam.org/item/AIF_2003__53_2_399_0/
-    read: Primary bibliographic record/abstract checked; no new full-theorem applicability audit claimed.
-  - id: STAFFORD-PATTERN
-    repository: itpplasma/global-stafford
-    path: README.md
-    blob: fe4c9a5c9833f893b0584c838a071e1239a27b95
-    read: Protected source-changing descent read as a method analogy only; no theorem transfer or human review claim.
+  date: '2026-09-25'
+  trigger: explicit user reprioritization, replenishment and pruning request
+  scope: Reweighted the full thirteen-lane order. Rebuilt the two leading banks against current evidence; retained
+    the eleven existing reserve banks and their existing application gates. No mathematical status changed.
+  decision: W16 has a concrete full-polynomial equality candidate and independent scope work. Row8c stays viable
+    as first reserve, concentrated on exact-J factors, retained genus/ramification and the global m7 incidence
+    defect. This user-directed allocation is not an exhaustion declaration.
+  history: Used the live graph/queue contracts and exact current W16 first-loss proof, Row8c retained-prime
+    corrections, signed-factor and finite-jet controls, current strategy packet, existing reserve contracts
+    and prior pinned route review. Not a new independent review of all historical theorems.
+  new_packet: research/controller-20260925/w16-equality-strictness/candidate.md
+  review_gate: Do not mark M=0 or general equality green. The seven legacy M=0 jobs are held behind the candidate
+    audit; positive matching review retires them, failed review releases only its exact residual. Strict degree
+    and source admission remain open.
+  pruned: Removed only the completed seven-child positive-m-defect package from the live W16 bank. Preserved
+    all other legacy job IDs and proof files. Retired twelve exhausted Row8c tests and blocked fifteen consumers
+    or attacks lacking a new premise; full chronology remains at evidence_ref.
+  validation_scope: Queue scheduling and symbolic identity replay only; no mathematical certificate or agent
+    execution is claimed. Readiness is not observed occupancy.
   screened_mechanisms:
-  - 'Admitted: actual-prime local rings and source-tree incidence, beyond the m9 equation ledger.'
-  - 'Admitted: residue-degree tradeoffs coupled to full source boundary costs, not unsupported absolute mu ceilings.'
-  - 'Admitted: m7 off-line saturation and resultant controls retaining every exceptional term.'
-  - 'Admitted: relative different/base-change and conductor obstructions on the complete normalizer.'
-  - 'Admitted: joint Picard and dual-module extension restrictions, with actual-source entrances.'
-  - 'Admitted: W16 first-loss coefficient defect with all exact membership rows.'
-  - 'Admitted: separate constant-leading, positive-root, strict-immediate and strict-delayed W16 residuals.'
-  - 'Admitted: coefficient-sensitive algebraic key forms; analytic contraction alone rejected.'
-  - 'Admitted: complete marked upper-shear stabilization and a well-founded whole-pair reduction.'
-  - 'Admitted: UFC pointwise and target-point-centred vertical corrections beyond the reviewed aggregate bound.'
-  - 'Admitted: shear-invariant capacity ratios instead of a false mu-only total-contact bound.'
-  - 'Admitted: actual tube isotopy and full marked braid, not endpoint or finite-sheet matching.'
-  - 'Admitted: full-core support/index costs in one source action.'
-  - 'Admitted: source-faithful groupoid inclusion and quotient tests; automatic relation generation rejected.'
-  - 'Admitted: covering source-class crosswalk and precise central-gate transfer, not invented R8 partitions.'
-  - 'Admitted: global critical-value relations through differents and source extension; scalar G14 repeats rejected.'
-  - 'Admitted: B0 cross-factor differential and divisor coupling; arbitrary-jet factorwise repeats rejected.'
-  - 'Admitted: source-marked dynamical valuation action and discrepancy recurrences; dynamical degree is not mu.'
-  - 'Admitted: complete two-output link production and coefficient-sensitive discriminant constraints.'
-  - 'Admitted: many-prime open-surface entrances and algebraic contraction checks.'
-  - 'Admitted: finite genuinely mixed native Poisson families with decoder-first exact certificates.'
-  - 'Parked: Kaliman new-global-input investigations; no terminal-equivalence or denominator-renaming retries.'
-  - 'Rejected: endless higher-degree census without a new structural consumer.'
-  - 'Rejected: formal approximation or rational full-J data promoted to a polynomial map on A2.'
-  - 'Rejected: generic seven-role copies counted as seven distinct mathematical tasks.'
-  - 'Rejected: automatic Astra escalation after a single package failure or reaching an L label.'
-  nonclaims: No novelty certification, no universal exhaustion of possible ideas, no proof of completeness of any
-    source partition, no guarantee that every research mechanism will yield a theorem.
+  - - all-equality Wronskian specialization
+    - candidate audit first
+    - Polynomial Delta and the four fibre specializations extend the old positive-root test; independent proof
+      review is required.
+  - - strict Wronskian content and divisor
+    - admitted
+    - Full Xi(s,z), its vertical content and chart transition; no equality-case monomial assumption.
+  - - partial-degree estimates
+    - admitted comparison
+    - Derive the weighted/partial specialization before using total-degree Poisson-bracket inequalities.
+  - - delta=1 rational ODE
+    - admitted
+    - Retain nonzero forcing and all residues/infinity.
+  - - delayed resonant coefficient chains
+    - admitted
+    - Couple first forcing and power loss in one fixed finite pair.
+  - - all-row intersection syzygies
+    - admitted
+    - Use exact source membership, not finite jets.
+  - - source chart coverage
+    - early parallel audit
+    - q_chart,n,beta, isolated points and actual normalizer entrance stay separate.
+  - - ordinary conductor saturation
+    - retired method
+    - Existing pair/target-conductor no-gos remain in force.
+  - - algebraic key-form criterion
+    - gated
+    - Actual source-preserving algebraic compactification needed; analytic contraction alone is insufficient.
+  - - bounded coefficient elimination
+    - gated
+    - A source-complete support theorem must precede any degree cutoff.
+  - - m9 exact-J signed factor allocation
+    - admitted
+    - The non-Keller (-2,-2) control retires boundary-only signs, not the exact-J question.
+  - - m9 complete retained factor restrictions
+    - admitted
+    - Couple irreducible source factors and cofactors at both charts; do not enumerate free partitions again.
+  - - m9 retained cofactor/adjunction
+    - admitted
+    - A new global divisor or class constraint is needed beyond its RH degree.
+  - - m9 cusp proximity and omitted places
+    - admitted
+    - Distinguish retained curve genus and source-plane degree from residue degree.
+  - - m9 target monodromy
+    - retired as sufficient
+    - Degree-216 target control survives; require actual source inclusions and residue loops.
+  - - m9 finite source-polynomial jets
+    - retired
+    - N-dependent source approximants do not constrain one exact global pair.
+  - - m9 missing-prime mu>=24
+    - retired antecedent
+    - The marked roots are retained; separation excludes the old missing-prime incidence profile.
+  - - scalar RH/Bezout/rank/Hodge ceilings
+    - retired or gated
+    - Unknown source degrees and infinity terms cannot be eliminated by restating the ledger.
+  - - m7 unramified incidence defect
+    - admitted
+    - Control m-3*iota across both individual cubic divisors.
+  - - m7 normal coefficient divisor
+    - admitted
+    - Prove a global transition law and retain conductor, exceptional and infinity corrections.
+  - - m7 Tor/conductor excess
+    - admitted
+    - Actual source-curve excess, not ambient normality or a common-zero bound.
+  - - boundary-only natural Picard classes
+    - retired
+    - Their rationality/Picard-zero conclusion does not transfer to retained curves.
+  - - non-pullback logarithmic weights
+    - gated
+    - The weight and every local principal part must come from the same source.
+  - - d=0 scalar source fibration
+    - admitted
+    - Connectedness/composition and complete horizontal/infinity maps precede Euler use.
+  - - source shear normalization
+    - reserve retained
+    - Joint subleading normalization is known; exact global marks and termination are still needed.
+  - - UFC finite and infinity vertical signs
+    - reserve retained
+    - Complete-residual formulas do not provide a marked pointwise sign.
+  - - G14 and B0 global inputs
+    - gated applications retained
+    - No repeated pointwise/jet sign or fold forcing.
+  - - valuative, Newton, open-surface and Poisson methods
+    - ordered reserve retained
+    - Source entrances and exact decoders remain required; no new universal route inferred.
+  - - Kaliman terminal reformulation
+    - parked retained
+    - No new source ingredient; no denominator or equivalent-statement retries.
+  sources:
+  - id: MAKAR-LIMANOV-YU
+    url: https://ems.press/journals/jems/articles/1369
+    scope: Primary publisher abstract and author-posted Proposition 1.2 located. Total-degree differential
+      estimate is a comparison lead, not an audited partial-t-degree theorem.
+  - id: VENEREAU
+    url: https://arxiv.org/abs/0704.1561
+    scope: Primary abstract checked. Generalized degree estimates are a literature comparison task, not a source-admission
+      or equality proof.
+  - id: STACKS-0C17
+    url: https://stacks.math.columbia.edu/tag/0C17
+    scope: 'Remark 49.16.2 checked: quasi-finite Gorenstein hypotheses, base change, finite norm/discriminant
+      and effectiveness assumptions. No residual degree bound follows automatically.'
+  - id: EXISTING-SOURCE-ADAPTERS
+    scope: Use the graph-pinned BGV11 and MONDAL41 exact source reviews. Fresh arXiv full-text retrieval failed;
+      no new reading or stronger applicability is claimed.
+  execution: One controller audit and author candidate; no Luna subagents launched and no independent mathematical
+    review performed in this interface.

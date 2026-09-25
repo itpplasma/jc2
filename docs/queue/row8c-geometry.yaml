@@ -4,434 +4,476 @@ parents:
 - ROW8C_CONTACT
 - ROW8C_GEOM_CONSUMPTION
 goal: ROW8C_DISTINCT_IMAGE_SECTOR
-scope: Distinct-image literal split-chart sources, both m=7 and m=9; not the historical central-fibre gate or unrestricted
-  JC2.
-baseline: The exact m9 paired rows are excluded on one missing boundary prime only; the two marked roots lie on
-  retained B_i, and whether B_0=B_1 remains open. The reviewed actual-source separation also forbids finite M_i
-  crossings when B_j are distinct actual missing primes, so the conditional mu>=24 cost has no such source antecedent.
-  Retained-prime, exceptional, abstract-slot, and other no-crossing profiles remain open. For m7, the full-normalizer
-  line-scheme/conductor identity and two-output Wronskian are reviewed, but the complete same-source T_iB residual remains open.
-boundary: Preserve every actual B prime, its retained/missing status, signed a_B, exceptional terms, and residue degree.
-  Do not re-use the excluded finite marked crossings as an actual missing-prime profile. Neither one ledger exclusion
-  nor a degree divisible by three excludes the sector.
+scope: Distinct-image literal split-chart sources, both m=7 and m=9. The d=0 complement is supporting scope
+  work, not automatic historical central-gate or JC2 coverage.
+baseline: All seven m9 roots force retained index-three branches, but their global prime partition, genera,
+  residue degrees and infinity data are not coupled. Missing-prime separation makes the old two-missing-prime
+  mu>=24 antecedent inapplicable. For m7 the full residual T_iB and unramified incidence defect remain open.
+boundary: Use one hypothetical polynomial Keller pair and its complete actual normalizer, retaining all primes,
+  signed valuations, conductors and infinity. Prove universal structural implications; do not require exhibiting
+  a noninvertible Keller pair as an entrance. Boundary, finite-jet, target-group and scalar controls are not
+  actual sources.
+evidence_policy: The proof graph owns exact result/review paths. Queue evidence_refs identify those records;
+  historical paths and old capsule wording remain recoverable at the bank evidence_ref. Frozen in-flight work
+  keeps its original inputs until handoff.
 packages:
-- id: m9-incidence
-  target: Find a source-level restriction beyond the reviewed tree, intersection-form, and same-field degree controls that rules out a remaining m9 profile, or identify the exact additional data they require.
-  consumer: NORMALIZER_DIVISOR_BRIDGE
-  falsifier: A source-valid no-crossing, retained-prime, or exceptional profile survives the proposed actual-incidence restrictions.
-  boundary: The reviewed separation applies only to distinct actual missing primes and their finite affine crossings; keep retained primes, exceptional components, and unassigned curve slots explicit.
+- id: m9-all-source-obstruction
+  target: Couple exact J, source factors and complete retained maps; these are the highest-value remaining
+    geometry producers.
+  consumer: ROW8C_GEOM_CONSUMPTION
+  falsifier: The relation follows from the already compatible boundary/degree data or uses a different polynomial
+    pair at each order.
   jobs:
-    paired-scope-audit:
-      task: Keep the source-tree no-go restricted to B contained in Y minus X; verify its transfer to the marked retained B_i.
+    source-polynomiality:
+      task: Source-polynomial jets match both charts to every finite order with degree depending on that order.
       state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/paired-scope-audit-luna/report.md
-      scope_audit: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/paired-scope-audit-luna/report.md
-      evidence_refs: [ROW8C_M9_PAIRED_INCIDENCE_NO_GO, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_RETAINED_BRANCH_SUPPORT]
-      next_test: Determine whether B_0=B_1 and constrain the complete retained residue maps; do not treat a retained prime as a source-boundary tree vertex.
-    local-rings:
-      task: After the reviewed missing-prime separation result, classify the remaining local-ring profiles involving retained primes or exceptional components; give a source-valid criterion or countermodel and do not repeat the excluded M_i crossings.
+      evidence_refs:
+      - ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY
+      - ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL
+      next_test: Work in C[D/t^2,t^3/D] and derive one all-layer coefficient constraint from exact J=1 linking
+        positive and negative Laurent layers of the same finite P,Q. Test it on the N-dependent jet family;
+        a finite jet or an arbitrary support cutoff is insufficient.
+    root-support:
+      task: Every root has a retained index-three branch, but every numerical partition survives the known
+        ledgers.
       state: narrowed
-      prior_result: research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md
-      prior_review: research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/continuation-retained-exceptional-20260925.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/freeze-residual-20260925.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/review-luna-independent-20260925/review.md
-      evidence_refs: [ROW8C_M9_FULL_J_LOCAL_ORDER]
-      next_test: Compute the complete actual component-incidence table at the remaining finite ramification points and include all Riemann-Hurwitz terms over infinity; the local order criterion alone does not determine the retained residue maps.
-    residue-extensions:
-      task: Constrain the global retained degree-three maps after proving their finite-target ramification is supported over the source boundary; determine whether the two marked roots can lie on one retained prime.
+      evidence_refs:
+      - ROW8C_M9_ROOT_PARTITION_LEDGER
+      - ROW8C_M9_SEVEN_ROOT_RETAINED_INCIDENCE
+      next_test: Factor Q^2-P(P+1)^2 in the original source ring and derive a compatibility relation between
+        both marked restrictions of one irreducible factor and its cofactor. Keep signed units and the double-root
+        cusp; seek a restriction not selectable by independent boundary interpolation.
+    factorwise-valuation-control:
+      task: A source-polynomial non-Keller pair has individual factor valuations (-2,-2) and total valuation
+        zero.
       state: narrowed
-      prior_result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md
-      prior_review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-etale-branching-20260924.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/freeze-etale-branching-20260924.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-low/review.md
-      evidence_refs: [ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_RETAINED_BRANCH_SUPPORT]
-      next_test: Use simultaneous original-source polynomiality to constrain the full residue maps and infinity terms, and determine B_0=B_1; RH alone admits both cases.
-    source-tree:
-      task: The reviewed tree no-go applies only to missing boundary primes; it cannot place retained B_i in the boundary tree. Seek an actual-source interior-curve relation or use the exact retained residue-map task instead.
+      evidence_refs:
+      - ROW8C_M9_FACTORWISE_VALUATION_CONTROL
+      next_test: Use exact J(P,Q)=1 to constrain the two signed valuations jointly across all irreducible factors
+        and cofactors. Test an explicit implication stronger than the sum-zero ledger without assuming each
+        factor is regular in both boundary charts.
+    nonlinear-rh:
+      task: The retained cofactor differential identity is source-valid but its degree is only Riemann-Hurwitz.
       state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/source-tree/after-separation-20260924.md
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/review-luna-low/review.md
-      evidence_refs: [ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO]
-      scope_audit: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/paired-scope-audit-luna/report.md
-    intersection-matrix:
-      task: The reviewed form/signature control needs actual adjacency and proximity data. Find a source-derived numerical intersection constraint for a surviving profile, or state the missing data that prevent one.
+      evidence_refs:
+      - ROW8C_M9_RETAINED_BRANCH_SUPPORT
+      next_test: Use the complete cofactor and plane-adjunction divisors to constrain ramification away from
+        the seven marks on the same retained factor. Retain the forced positive defects, both node fibres,
+        every unmarked intersection and all infinity orders; return a non-degree relation or a precise no-go.
+    pencil-sections:
+      task: Missing-boundary rationality and Picard-zero do not transfer to retained curves.
       state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/continuation-20260925.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/continuation-freeze-20260925.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/review-luna-independent-20260925/review.md
-      evidence_refs: [ROW8C_M9_RETAINED_PRIME_SOURCE_DEGREE, ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO]
-      next_test: Determine the actual seven-root partition among retained primes and all proximity terms R_B; the reviewed degree lower bound alone does not bound residue degree or mu.
-    conductor-contact:
-      task: Compute conductor corrections for any remaining no-crossing or retained-prime contacts and test their joint compatibility with the complete source divisor.
+      evidence_refs:
+      - ROW8C_M9_RETAINED_RH_TRANSFER_REFUTED
+      - ROW8C_M9_RETAINED_PRIME_SOURCE_DEGREE
+      next_test: Derive a relation coupling retained normalization genus, residue degree and the actual source-plane
+        cusp/proximity divisor. Keep geometric and arithmetic genus distinct and subtract all singularity corrections;
+        a 4*delta pole total alone is not a bound.
+    nodal-monodromy:
+      task: The complete marked target presentation admits a transitive degree-216 action for either retained-prime
+        grouping.
       state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/continuation-20260925.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/continuation-freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/review-luna-low/review.md
-      evidence_refs: [ROW8C_M9_MARKED_CONDUCTOR_ZERO]
-      next_test: Identify the actual retained primes carrying the marked roots, their complete residue maps and rootwise component incidences; the curve-level same-prime and split-prime controls both survive.
-    blowdown-invariance:
-      task: The original-coordinate valuation pair classifies actual generic primes as retained or missing and survives blowdowns. The exact criterion is reviewed; continue only with actual place data or a source-valid bound on complete retained-plus-exceptional contact.
-      state: done
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/blowdown-invariance/result-center-invariant-20260924.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/blowdown-invariance/freeze-center-invariant-20260924.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/blowdown-invariance/review-luna/review.md
-      evidence_refs: [ROW8C_M9_SOURCE_CENTER_BLOWDOWN_INVARIANCE]
-    realization-certificate:
-      task: The reviewed DVR degree formula does not realize curve slots as places or bound μ. Find a source-specific place-identification condition for a residual profile, or give the exact missing input.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/realization-certificate/after-separation-20260924.md
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/review-luna-low/review.md
-      evidence_refs: [ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO]
-- id: m9-degree-ceiling
-  target: Seek a source-valid mu ceiling for remaining no-crossing m9 profiles, or refute that ceiling with a complete signed divisor ledger.
+      evidence_refs:
+      - ROW8C_M9_MARKED_TARGET_ACTION_COUNTERMODEL
+      next_test: Construct the actual source-complement inclusion, based residue-loop words and sheet action;
+        prove the required factorization or isolate its failure. Do not rerun the target-group census or claim
+        that abstract target relators already constrain the source action.
+    residue-mod-three:
+      task: Apply a mod-three residue-degree argument only after a same-source theorem controls every branch
+        and the complete infinity divisor.
+      state: blocked
+      evidence_refs:
+      - ROW8C_M9_RESIDUE_MOD3_CONTACT_TABLE
+      release: A single forced index-three branch and the complete scalar contact table do not force delta_B
+        divisible by three. Consume root-support or another actual global producer first.
+    profile-exhaustion:
+      task: Assemble an all-profile m9 contradiction only from a new source-valid factor, branch or genus restriction
+        covering every remaining prime partition.
+      state: blocked
+      evidence_refs:
+      - ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL
+      release: No such all-source restriction is currently accepted; do not enumerate the already compatible
+        equation-level partitions.
+- id: m9-incidence
+  target: Extract genuinely new retained-curve local or proximity information beyond completed missing-boundary
+    audits.
   consumer: NORMALIZER_DIVISOR_BRIDGE
-  falsifier: A source-compatible term makes the proposed upper bound unbounded; polynomial degree is not mu, and the excluded marked-incidence antecedent cannot be reused.
-  boundary: The conditional mu>=24 cost requires two distinct actual missing primes meeting their marked M_i and is inapplicable after reviewed separation. Preserve no-crossing profiles, retained primes, exceptional corrections, and every signed a_B term.
+  falsifier: A retained curve is inserted into the boundary tree, or a source-plane degree is equated with
+    a residue degree.
+  jobs:
+    intersection-matrix:
+      task: The seven marks give a source-plane degree floor but no residue-degree ceiling.
+      state: narrowed
+      evidence_refs:
+      - ROW8C_M9_RETAINED_PRIME_SOURCE_DEGREE
+      next_test: Compute the full infinitely-near multiplicity and adjunction contribution of the forced double-root
+        cusp on a retained factor, then couple it to simple-root branches on that same factor. Keep all unmarked
+        proximity terms and distinguish d_B from delta_B.
+    conductor-contact:
+      task: Actual conductor saturation is trivial only at the two selected smooth adapter points.
+      state: narrowed
+      evidence_refs:
+      - ROW8C_M9_MARKED_CONDUCTOR_ZERO
+      next_test: Derive actual normalized local rings at the other marked roots, especially the double-root
+        cusp, and compute their conductor lengths and transformation law. Do not substitute the target conductor
+        (z^2+1) for the source-curve conductor.
+    residue-extensions:
+      task: Finite-target ramification of retained maps is centered outside the original etale source.
+      state: narrowed
+      evidence_refs:
+      - ROW8C_M9_RETAINED_BRANCH_SUPPORT
+      next_test: Translate each forced marked branch into omitted-place and puncture data for the retained
+        affine curve in A2, then derive a constraint distinguishing that embedding from the existing C* times
+        A1 controls. Retain all finite omitted places and infinity.
+    local-rings:
+      task: The full-J local order criterion is reviewed, but complete retained branch allocation is unknown.
+      state: narrowed
+      evidence_refs:
+      - ROW8C_M9_FULL_J_LOCAL_ORDER
+      next_test: Apply the exact local order criterion simultaneously to an unmarked finite ramification point
+        and its original-source centre, deriving a source-ideal compatibility condition not contained in separate
+        DVR identities. Do not demand a numerical Keller counterexample to state the universal condition.
+    paired-scope-audit:
+      task: The paired tree argument is already restricted to missing boundary primes and does not constrain
+        retained B_i.
+      state: retired
+      evidence_refs:
+      - ROW8C_M9_PAIRED_INCIDENCE_NO_GO
+      - ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER
+      reason: The reviewed retained-root adapter and separation audit settle this transfer test.
+      reopen: Only a genuinely new exact-source premise and a named implication not already refuted; controller
+        must create or release a distinct test.
+    source-tree:
+      task: Do not retry placing the retained m9 root carriers in the missing-prime boundary tree.
+      state: retired
+      evidence_refs:
+      - ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO
+      reason: Retained interior curves require source adjunction/proximity, not the already rejected boundary-tree
+        transfer.
+      reopen: Only a genuinely new exact-source premise and a named implication not already refuted; controller
+        must create or release a distinct test.
+    blowdown-invariance:
+      task: The original-coordinate criterion for retained versus missing generic primes and its blowdown invariance
+        is completed; consume it only as an input.
+      state: done
+      evidence_refs:
+      - ROW8C_M9_SOURCE_CENTER_BLOWDOWN_INVARIANCE
+    realization-certificate:
+      task: Identify actual retained places from a new exact-source factor or branch relation, with all marked
+        restrictions and infinity fibres.
+      state: blocked
+      evidence_refs:
+      - ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO
+      release: The generic DVR degree formula alone is not a place-realization certificate; release after a
+        concrete new source relation is supplied.
+- id: m7-global-incidence
+  target: Control unramified marked-incidence defects globally rather than re-deriving local ledger templates.
+  consumer: ROW8C_GEOM_CONSUMPTION
+  falsifier: The argument bounds only the different, reverses a lower bound, or confuses a line common ideal
+    with individual off-line divisors.
+  jobs:
+    two-output-coupling:
+      task: The actual marked cross-ledger restriction gives a cap on I_iB and hence only a lower bound on
+        T_iB.
+      state: narrowed
+      evidence_refs:
+      - ROW8C_M7_MARKED_CROSS_LEDGER_RESTRICTION
+      - ROW8C_M7_DIFFERENT_INCIDENCE_DECOMPOSITION
+      next_test: Derive a same-source relation for the incidence defect m-3*iota at unramified individual cubic
+        zeros, coupled across both outputs and all actual primes. The candidate must constrain a term invisible
+        to the different and must retain every exceptional and infinity contribution.
+    source-ideal:
+      task: The source line-ideal and singular normalization/conductor correction are exact, but their excess
+        has no known sign.
+      state: narrowed
+      evidence_refs:
+      - ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL
+      next_test: Derive an exact Tor/conductor comparison for length(K)-length(C/JC) in the actual source local
+        ring and test a justified sign or cancellation across branches. A normal ambient surface does not make
+        its curve normal; controlling this ideal does not control off-line zeros.
+    vertical-incidence:
+      task: Use a new global coefficient or divisor theorem to bound the complete same-resolution vertical
+        and exceptional residual, retaining all local multiplicities.
+      state: blocked
+      evidence_refs:
+      - ROW8C_M7_SAME_SOURCE_VERTICAL_LEDGER_TEMPLATE
+      release: The universal indexed vertical ledger is already known. A numerical source witness is not required,
+        but another unbounded symbolic ledger is not a new test.
+    intersection-excess:
+      task: Propagate a proved sign or cancellation of the complete source excess into both cubic residuals.
+      state: blocked
+      evidence_refs:
+      - ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION
+      release: Needs a genuinely new bound from source-ideal or a global normal-coefficient producer; the current
+        aggregate identity alone is exhausted.
+    incidence-exhaustion:
+      task: Check complete source incidence and off-line coverage for a specific newly proved m7 obstruction.
+      state: blocked
+      evidence_refs:
+      - ROW8C_M7_ZARISKI_MAIN_CURVE_COMPLETION
+      - ROW8C_M7_ACTUAL_INCIDENCE_KUMMER_CONTROL
+      release: No full obstruction is supplied; target-value equality and Zariski-Main completion alone do
+        not locate a missing branch.
+    normalized-fibre:
+      task: The normalized-fibre root/nonroot trichotomy and its paired residual identity have already been
+        derived.
+      state: retired
+      evidence_refs:
+      - ROW8C_M7_SOURCE_FIBRE_LEDGER
+      reason: Their lower residual bound is not the missing upper bound.
+      reopen: Only a genuinely new exact-source premise and a named implication not already refuted; controller
+        must create or release a distinct test.
+    branch-correspondence:
+      task: The same-resolution branch-labelled correspondence formula is completed and must not be redispatched
+        as a new source constraint.
+      state: retired
+      evidence_refs:
+      - ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION
+      reason: A new source inequality is needed; rewriting the indexed table is not additional information.
+      reopen: Only a genuinely new exact-source premise and a named implication not already refuted; controller
+        must create or release a distinct test.
+- id: m7-offline-residual
+  target: Find a global source-divisor restriction controlling individual off-line cubic zeros.
+  consumer: NORMALIZER_DIVISOR_BRIDGE
+  falsifier: The bound still grows with uncontrolled delta_B or mu, or forgets a signed, conductor or infinity
+    term.
+  jobs:
+    residual-control:
+      task: Exact local full-J germs allow a simple off-line root; the Wronskian capacity does not bound the
+        whole residual.
+      state: narrowed
+      evidence_refs:
+      - ROW8C_M7_SIMPLE_ROOT_SOURCE_GERM_CONTROL
+      - ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY
+      next_test: Construct the complete divisor and transition law of the first nonzero transverse coefficient
+        on the original source, including target Jacobians, conductors, exceptional divisors and infinity.
+        Seek a source-controlled incidence term rather than another normal-ramification or mu-dependent bound.
+    resultant-support:
+      task: The common-zero resultant is completed; it determines only the line common intersection and not
+        either off-line cubic divisor.
+      state: done
+      evidence_refs:
+      - ROW8C_M7_RESULTANT_COMMON_ZERO
+    poles-versus-zeros:
+      task: Do not re-express the individual cubic zero count as its already known complete pole degree.
+      state: retired
+      evidence_refs:
+      - ROW8C_M7_SOURCE_NORMALIZER_BUDGET
+      reason: The resulting degree grows with uncontrolled residue degree and supplies no new source bound.
+      reopen: Only a genuinely new exact-source premise and a named implication not already refuted; controller
+        must create or release a distinct test.
+    common-zero-saturation:
+      task: The common-zero saturation is completed and must not be mistaken for a bound on the individual
+        off-line zero divisors.
+      state: done
+      evidence_refs:
+      - ROW8C_M7_RESULTANT_COMMON_ZERO
+    retained-contribution:
+      task: Do not rerun the existing retained-source contribution decomposition without a new bound.
+      state: retired
+      evidence_refs:
+      - ROW8C_M7_SOURCE_NORMALIZER_BUDGET
+      reason: The complete decomposition is retained in the graph; it does not cap the total residual.
+      reopen: Only a genuinely new exact-source premise and a named implication not already refuted; controller
+        must create or release a distinct test.
+    exceptional-contribution:
+      task: Do not repeat the exceptional-divisor transformation ledger without an independently controlled
+        coefficient.
+      state: retired
+      evidence_refs:
+      - ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY
+      reason: Every exceptional term is already retained; a fresh signed source relation is required.
+      reopen: Only a genuinely new exact-source premise and a named implication not already refuted; controller
+        must create or release a distinct test.
+    delta-cancellation:
+      task: Do not retry scalar weighted cancellation of the known cubic and CAP ledgers.
+      state: retired
+      evidence_refs:
+      - ROW8C_M7_SOURCE_NORMALIZER_BUDGET
+      reason: The exact source degree/infinity cancellation still leaves the unknown source and incidence residuals.
+      reopen: Only a genuinely new exact-source premise and a named implication not already refuted; controller
+        must create or release a distinct test.
+- id: joint-divisor-mechanisms
+  target: Test source-dependent classes and conductor excess only where the completed scalar reductions do
+    not apply.
+  consumer: NORMALIZER_DIVISOR_BRIDGE
+  falsifier: The class is a target pullback, a degree identity, or uses boundary rationality on a retained
+    curve.
+  jobs:
+    conductor-saturation:
+      task: Whole-fibre trace extension and smooth marked conductor cases are completed.
+      state: narrowed
+      evidence_refs:
+      - ROW8C_FULL_NORMALIZER_TRACE_EXTENSION
+      - ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL
+      next_test: Compare branch-normalized dualizing modules with the actual source conductor at unresolved
+        singular m7 contacts, retaining the exact excess lengths. Seek a two-output extension constraint not
+        supplied by whole-fibre duality.
+    relative-picard:
+      task: The natural Picard calculation is a no-go on missing boundary primes only.
+      state: narrowed
+      evidence_refs:
+      - ROW8C_NATURAL_RELATIVE_PICARD_NO_GO
+      next_test: Identify a non-pullback source-dependent divisor class on an actual retained curve, derive
+        its genus and complete support before any Abel-Jacobi argument, and test whether simultaneous P/Q restrictions
+        give more than a principal-divisor relation.
+    finite-flat-basechange:
+      task: The all-point finite-flat different/base-change formula and its signed completion are already reviewed.
+      state: retired
+      evidence_refs:
+      - ROW8C_FINITE_FLAT_ALL_POINT_COMPLETION
+      - ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE
+      reason: Abstract flatness allows cancelling corrections; no additional source inequality follows from
+        the identity alone.
+      reopen: Only a genuinely new exact-source premise and a named implication not already refuted; controller
+        must create or release a distinct test.
+    different-norm:
+      task: Apply the completed norm-of-different ledger only after a new source-specific bound on its signed
+        completion terms is provided.
+      state: blocked
+      evidence_refs:
+      - ROW8C_DIFFERENT_NORM_SIGNED_LEDGER
+      release: Do not re-derive the known identity or transfer effectiveness through unbounded conductor/infinity
+        corrections.
+    logarithmic-residue:
+      task: Test a source-derived non-pullback residue weight with all local principal parts, including infinity,
+        on both cubic divisors.
+      state: blocked
+      evidence_refs:
+      - ROW8C_LOGARITHMIC_RESIDUE_IDENTITY
+      release: A concrete new weight and its source construction must exist first; target-pullback weights
+        and unweighted sums are exhausted.
+    local-duality:
+      task: The full-normalizer trace-extension checkpoint is complete; branchwise normalized conductor comparison
+        is owned by conductor-saturation.
+      state: done
+      evidence_refs:
+      - ROW8C_FULL_NORMALIZER_TRACE_EXTENSION
+    shared-application:
+      task: Transport a newly accepted joint source invariant to both exact m7 and m9 carriers, checking all
+        signs and actual-prime labels.
+      state: blocked
+      release: No new invariant has yet passed review; this is a consumer, not ready producer work.
+- id: geometry-scope
+  target: Develop the remaining literal-sector source obstructions and audit only new transfers.
+  consumer: ROW8C_GEOM_CONSUMPTION
+  falsifier: Distinct-image geometry is promoted to the d=0 complement, the historical gate or unrestricted
+    JC2 without an actual adapter.
+  jobs:
+    scalar-atypical-boundary:
+      task: Finite constant boundary maps of H are controlled, but source ends over target infinity and horizontal
+        maps can create additional atypical values.
+      state: narrowed
+      evidence_refs:
+      - ROW8C_M9_SCALAR_ATYPICAL_FULL_BOUNDARY
+      next_test: Classify all same-source horizontal boundary maps and point strata where H=g(P,Q) has finite
+        value over target infinity. Derive their critical-value and omitted-place contributions before using
+        any two-level Euler argument; this job owns the overlap with end-degree.
+    distinct-image:
+      task: Finite contact gives only source-conditional degree floors, while no finite crossing forces one
+        exact critical nodal cubic with all contact at infinity.
+      state: narrowed
+      evidence_refs:
+      - ROW8C_M9_NO_CROSSING_CRITICAL_LEVEL
+      - ROW8C_M9_COINCIDENT_IMAGE_FINITE_CONTACT
+      next_test: Test connectedness and possible composition H=h(H0) in the exact d=0 critical-level profile,
+        using every retained/missing fibre multiplicity and the fixed source J=1. Produce a genuine source
+        restriction or a surviving factorization, not another target nodal classification.
+    intersection-consumer:
+      task: The existing bounds do not contradict the complete residual; a stronger-than-needed degree ceiling
+        would be wasteful.
+      state: narrowed
+      evidence_refs:
+      - ROW8C_M7_MARKED_CROSS_LEDGER_RESTRICTION
+      next_test: Derive the weakest mixed source inequality on marked incidence, cofactor defect and infinity
+        sufficient for either m7 or m9 contradiction. Check inequality directions and give its exact all-prime
+        hypotheses; do not re-count the known scalar ledger.
+    m7-m9-cover:
+      task: The corrected literal m7/m9 carrier and CAP source index have been audited; consume their scope
+        without claiming either endpoint excluded.
+      state: done
+      evidence_refs:
+      - ROW8C_M7_M9_LITERAL_COVERAGE_CAP_REPAIR
+    central-fibre-transfer:
+      task: Apply a new literal-sector theorem to the historical central-fibre consumer only through a proved
+        same-source adapter.
+      state: blocked
+      evidence_refs:
+      - ROW8C_CENTRAL_FIBRE_TRANSFER_SCOPE_REPAIR
+      release: The reviewed transfer scope repair is already complete. New universal central-gate production
+        belongs to COVERING_GLOBAL/central-gate, not a duplicate geometry audit.
+    all-ledger-consumer:
+      task: The all-profile consumer audit is complete and identifies the missing actual retained-map relation;
+        no scalar control is an actual source.
+      state: done
+      evidence_refs:
+      - ROW8C_M9_ALL_ROOT_EQUATION_CONTROL
+    other-sectors:
+      task: Transport a newly accepted geometry invariant to a precisely named G14 or R4 source contract, retaining
+        its marks.
+      state: blocked
+      release: Requires an actual accepted producer; hypothetical research relevance is not a theorem.
+    independent-assembly:
+      task: Independently reconstruct the complete geometry proof only after all of its scope-matched producers
+        have been accepted.
+      state: blocked
+      release: No complete sector proof currently exists; do not review a hypothetical assembly or promote
+        conditional parents.
+- id: m9-degree-ceiling
+  target: Keep scalar ceiling work out of dispatch until a genuinely new source bound is supplied.
+  consumer: NORMALIZER_DIVISOR_BRIDGE
+  falsifier: The proposed ceiling is just DVR rank, RH, Bezout, Hodge index or the excluded missing-prime antecedent.
   jobs:
     sheet-budget:
-      task: Starting from the reviewed identity 4δ_B=T^ret_{i,B}+T^exc_{i,B} for missing B and the complete all-prime contact formula, prove a source-valid bound on the complete weighted retained-plus-exceptional capacity or exhibit a compatible unbounded no-crossing profile. Retain actual multiplicities and distinguish retained, missing, and exceptional components; do not reuse the excluded finite M_i contacts or conditional mu>=24 antecedent.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/result.md
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/review-luna-low/review.md
-      evidence_refs: [ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET]
+      task: The complete all-prime sheet and contact budget is already known and gives no uniform degree ceiling.
+      state: retired
+      evidence_refs:
+      - ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET
+      reason: The retained and exceptional residual must be independently bounded.
+      reopen: Only a genuinely new exact-source premise and a named implication not already refuted; controller
+        must create or release a distinct test.
     relative-ample:
-      task: The complete ample pairing recovers the DVR identity and Hodge index leaves the full horizontal and contracted exceptional terms. Seek a source-valid bound for A.H from original-plane data or a different invariant; do not count the pairing alone as a capacity bound.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/relative-ample/continuation-174a.md
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/relative-ample/review-luna-low/review.md
-      evidence_refs: [ROW8C_M9_RELATIVE_AMPLE_CAPACITY_NOGO]
-    elliptic-fibre:
-      task: The complete smooth-pencil RH/end ledger recovers the prior identity but leaves total genus, horizontal degree, and infinity-fibre data uncontrolled. Seek an independent original-source bound or a new coupling to the prime-contact ledger.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/elliptic-fibre/result.md
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/elliptic-fibre/review-after-genericity/review.md
-      evidence_refs: [ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER]
+      task: Do not rerun ample pairings or Hodge-index signature on the existing unconstrained source ledger.
+      state: retired
+      evidence_refs:
+      - ROW8C_M9_RELATIVE_AMPLE_CAPACITY_NOGO
+      reason: The reviewed pairing recovers rank and retains uncontrolled horizontal and exceptional terms.
+      reopen: Only a genuinely new exact-source premise and a named implication not already refuted; controller
+        must create or release a distinct test.
     trace-rank:
-      task: Rank and conductor identities split or restate mu without a ceiling. Continue only with an original-source relation whose other side is independently bounded and that controls retained plus exceptional contacts.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/result.md
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/review-luna-low/review.md
-      evidence_refs: [ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL]
+      task: Do not reinterpret finite-normalizer rank or conductor splitting as an upper bound on mu.
+      state: retired
+      evidence_refs:
+      - ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL
+      reason: The reviewed formulas restate or split the unknown degree.
+      reopen: Only a genuinely new exact-source premise and a named implication not already refuted; controller
+        must create or release a distinct test.
     source-capacity:
-      task: Combine the actual m=9 contact terms with source-degree and source-infinity data for the same Keller pair. Test for a uniform ceiling without importing the impossible two-prime marked-incidence cost as an active source hypothesis.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/freeze-20260925.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/review-luna-independent-20260925/review.md
-      evidence_refs: [ROW8C_M9_BEZOUT_CONTACT_CAPACITY, ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET]
-      next_test: The reviewed identity C_i=4*d_P*d_Q-4*iota_infinity is degree-dependent and yields no uniform mu ceiling from the pinned inputs. Continue only by bounding or canceling the complete source-degree/infinity terms against the same full contact ledger.
+      task: Use the reviewed Bezout contact identity only after a same-source bound or cancellation of the
+        full source-degree and infinity terms exists.
+      state: blocked
+      evidence_refs:
+      - ROW8C_M9_BEZOUT_CONTACT_CAPACITY
+      release: C_i=4*d_P*d_Q-4*iota_infinity is degree-dependent; the old mu>=24 missing-prime route is not
+        a live antecedent.
+    elliptic-fibre:
+      task: Compare source fibre genus and all ends only after connectedness and the complete same-source boundary
+        map are established.
+      state: blocked
+      evidence_refs:
+      - ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER
+      release: The target elliptic pencil alone says neither source genus nor connectedness; consume the distinct-image
+        and scalar-atypical-boundary jobs.
     end-degree:
-      task: Derive a degree budget from actual source ends for no-crossing profiles over the cubic pencil, retaining horizontal components and unbounded residue degrees.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/continuation-20260925.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/refresh-freeze-20260925.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/review-luna-low/review-20260925.md
-      evidence_refs: [ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER, ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION]
-      next_test: Bound the complete generic-fiber expression from the same actual source, simultaneously retaining every residue map, horizontal component, exceptional correction, and target-infinity end; do not reuse the ruled-out distinct-missing-prime marked crossing.
+      task: Use a proved complete source boundary/end restriction to constrain the retained contact ledger.
+      state: blocked
+      evidence_refs:
+      - ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER
+      release: The new full-boundary producer is geometry-scope/scalar-atypical-boundary; do not run a duplicate
+        generic end count.
     ceiling-falsifier:
-      task: Test whether a proposed source-valid ceiling for a remaining no-crossing profile has an equation-level family satisfying its hypotheses; identify any missing geometric restriction, without treating a target family as a Keller source.
+      task: The equation-level ceiling falsifier is complete; its compatible profiles are not Keller sources
+        or unbounded Keller families.
       state: done
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/ceiling-falsifier/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/ceiling-falsifier/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/ceiling-falsifier/review-luna-low/review.md
-      evidence_refs: [ROW8C_M9_C24_EQUATION_LEDGER_CONTROL]
-      next_test: Derive a source-wide restriction linking an actual residue map, retained contacts, and its generic DVR coefficient in one finite normalizer.
-- id: m9-all-source-obstruction
-  target: Find an all-source alternative to excluding only the exhibited split ledger.
-  consumer: ROW8C_GEOM_CONSUMPTION
-  falsifier: Another complete admissible incidence profile survives; one-profile exclusion is not universal.
-  jobs:
-    residue-mod-three:
-      task: The complete symbolic contact/index allocation over every root on each fixed actual prime is reviewed. For retained marked primes, delta_B>=3 and finite-target ramification is centered outside the original source, but delta_B mod 3 and the actual branch allocation remain unknown.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/continuation-20260925/contact-table/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/continuation-20260925/contact-table/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/continuation-20260925/contact-table/review-independent-luna-20260925/review.md
-      evidence_refs: [ROW8C_M9_RESIDUE_MOD3_CONTACT_TABLE, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
-      next_test: Derive the actual finite and infinity branch allocation on each retained B_i, including centers in the original source or boundary, all indices and complete divisor contacts, and the coupling of both maps to the same source. Do not infer delta_B mod 3 from the single forced index-three branch or apply missing-prime RH to retained B_i.
-    root-support:
-      task: The all-partitions contact, RH, source-degree, and Bézout ledger is now independently reviewed. Find a new same-source relation that selects or excludes actual root partitions by coupling complete retained maps to source proximity, exceptional/contact terms, or source infinity; do not repeat equation-level partition enumeration.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/continuation.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/review.md
-      evidence_refs: [ROW8C_M9_ROOT_PARTITION_LEDGER, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH]
-      next_test: Derive a source-valid relation linking the actual same-prime partition and complete residue maps to source-plane proximity, complete contact categories, or d_P*d_Q−iota_infinity; the current equations admit every partition and give no mu ceiling.
-    nonlinear-rh:
-      task: The reviewed seven-root incidence theorem forces a retained index-three branch at every root, and the exact source-ring intersection surjects onto the two marked boundary rings. Boundary values alone therefore do not select the same-source prime partition; the full-J/common-normalizer bridge remains open.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-20260925/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-20260925/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-independent-luna-20260925/review.md
-      evidence_refs: [ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY, ROW8C_M9_SEVEN_ROOT_RETAINED_INCIDENCE, ROW8C_M9_ROOT_PARTITION_LEDGER]
-      next_test: In one unchanged pair satisfying the exact Jacobian equation, determine the global grouping and complete inventory of retained, missing, and exceptional primes from the embedded source ring and full normalizer, keeping all root contacts and infinity terms. Order-zero boundary realization and equation-level RH ledgers alone do not supply this adapter.
-    factorwise-valuation-control:
-      task: A reviewed exact polynomial control realizes all seven marked m=9 boundary maps and source-ring membership while an irreducible factor has valuations (-2,-2); the pair fails J=1. This rules out factorwise sign/zero arguments from boundary data alone, but does not settle the exact-J case.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/review-luna-low/review.md
-      evidence_refs: [ROW8C_M9_FACTORWISE_VALUATION_CONTROL, ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY]
-      next_test: Use exact J(P,Q)=1 on the original source ring to constrain the signed factor allocation, or produce an exact-J countercontrol; keep the present non-Keller pair as a control only.
-    nodal-monodromy:
-      task: >-
-        The based marked-fiber presentation now retains the actual Gamma_3 4-section and all four finite exceptional values. A transitive degree-216 target-group action satisfies the marked target presentation with compatible index-three residue types for both B0=B1 and B0!=B1. This is only a target-group countermodel; identify the actual source representation and based residue loops in the complete source complement.
-      state: narrowed
-      previous_result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/result.md
-      previous_review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/review-luna-independent/review.md
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/review-independent-luna-low/review.md
-      evidence_refs: [ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_MARKED_TARGET_ACTION_COUNTERMODEL]
-      next_test: Prove that the actual source monodromy factors through the complete marked target presentation, including the based residue-loop words and sheet action; the abstract target action shows that target relations alone do not exclude either prime grouping.
-    pencil-sections:
-      task: >-
-        The induced map h_B=phi composed with qbar_B has degree 4 delta_B and its complete pole divisor is known. Missing-prime rationality/RH and retained-prime genus-dependent RH are separated; no retained-prime genus or branch bound is known.
-      state: narrowed
-      previous_result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/result.md
-      previous_review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/review-independent-luna-20260925/review.md
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/repair-20260925/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/repair-20260925/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/repair-20260925/review-independent-luna-20260925/review.md
-      evidence_refs: [ROW8C_M9_RETAINED_RH_TRANSFER_REFUTED, ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
-      next_test: Find an original-source constraint on the genus or full branch divisor of each retained q_B from the exact same (P,Q), coupling all prime/contact terms and the full Jacobian; the known 4delta_B pole divisor alone gives no delta_B ceiling.
-    source-polynomiality:
-      task: On the actual U0/U1 carrier, arbitrary finite source-polynomial jets are realizable; for the fixed seven adapters, the Jacobian congruence is matched to every finite order. Test whether one fixed pair satisfying exact common-field J=1 and the full-normalizer divisor ledger imposes a further source-global restriction.
-      state: narrowed
-      prior_result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/result.md
-      prior_review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/review-independent/audit.md
-      result: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/corrected-result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/review-fresh-luna-low/review.md
-      evidence_refs: [ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY, ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL, ROW8C_M9_CROSS_CHART_SOURCE_IDENTITIES]
-      sharpness_before: L3
-      sharpness_after: L3
-      information_removed: >-
-        No fixed finite jet order, including finite-order Jacobian correction, obstructs the two-chart source-polynomial carrier with the seven adapters. The result uses a different source-polynomial pair at each order; the exact-J and full-normalizer bridge remains open.
-      wall: unknown
-      next_test: Derive an exact-J compatibility condition inside A intersect C[x,y] using information beyond all finite two-chart jets, or couple one fixed polynomial pair to all retained, missing, exceptional, and infinity terms of the full normalizer. Do not mistake N-dependent polynomial corrections for a Keller pair.
-    profile-exhaustion:
-      task: The complete ledger leaves actual root-by-root incidence or a source-valid bound on the full weighted contact capacity as the residual. Advance only with an actual-source condition not already contained in the degree-two equation-level control.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion/result.md
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion/review-final-174a/review.md
-      evidence_refs: [ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL, ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET]
-- id: m7-offline-residual
-  target: Bound the full off-line contribution to T_iB rather than only its line intersection.
-  consumer: NORMALIZER_DIVISOR_BRIDGE
-  falsifier: The proposed bound still scales uncontrollably with delta_B or discards an off-line zero.
-  jobs:
-    resultant-support:
-      task: Eliminate Q_B between the two cubic restrictions away from P=xstar and determine a resultant condition on every off-line zero with multiplicity.
-      state: done
-      covered_by: [ROW8C_M7_RESULTANT_COMMON_ZERO]
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/result.md
-    poles-versus-zeros:
-      task: Express off-line cubic zeros using their complete pole divisor on normalized B and test a source-sensitive improvement over the coarse delta_B degree bound.
-      state: done
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/poles-versus-zeros/result.md
-    common-zero-saturation:
-      task: Saturate the two cubic pullback ideals by P-xstar to isolate their off-line intersection and compare it with the reviewed line-scheme identity.
-      state: done
-      covered_by: [ROW8C_M7_RESULTANT_COMMON_ZERO]
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/common-zero-saturation/result.md
-    retained-contribution:
-      task: Calculate the retained-A2 contribution to T_iB from the exact source fibre map and determine whether its sign or multiplicity can be bounded independently.
-      state: done
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/retained-contribution/result.md
-    exceptional-contribution:
-      task: Resolve the exceptional-divisor contribution to T_iB and track its change under additional blowups, preserving all signed a_B terms.
-      state: done
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/exceptional-contribution/result.md
-    delta-cancellation:
-      task: Seek a weighted combination of the complete T_iB identities and source CAP inequality in which uncontrolled residue degrees cancel legitimately.
-      state: done
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/delta-cancellation/result.md
-    residual-control:
-      task: Starting from the reviewed 4k equation-level family and the simple-root allocation, derive an original-source bound on the complete divisor of the first nonzero transverse Wronskian coefficient and use it to control the complete T_iB ledger; retain every actual prime, exceptional term, and sign of a_B.
-      state: narrowed
-      prior_result: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/result.md
-      prior_review: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/review-luna-low/review.md
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/simple-root-source-germ/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/simple-root-source-germ/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/simple-root-source-germ/review-independent/audit.md
-      evidence_refs: [ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY, ROW8C_M7_SIMPLE_ROOT_SOURCE_GERM_CONTROL, ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY]
-      sharpness_before: L2
-      sharpness_after: L3
-      information_removed: Pointwise meromorphic germ data, both cubic restrictions, and exact local full-J alone cannot exclude a simple off-line root; an actual-source global divisor restriction is required.
-      wall: unknown
-      next_test: Bound the complete divisor of the first nonzero transverse Wronskian coefficient for the original polynomial source, including singular, exceptional, finite-branch and infinity terms, then test whether it controls the off-line residual without losing any signed T_iB contribution.
-- id: m7-global-incidence
-  target: Connect the line-intersection scheme with the complete source fibre and every cubic divisor.
-  consumer: ROW8C_GEOM_CONSUMPTION
-  falsifier: A line point or off-line cubic zero has no accounted source component or multiplicity.
-  jobs:
-    normalized-fibre:
-      task: For each actual missing m=7 prime B, use the reviewed pointwise root/nonroot trichotomy and paired residual identity to evaluate actual B/V/E placements and control root-point exceptional and off-line residuals; treat retained primes separately.
-      state: narrowed
-      prior_result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/result.md
-      prior_freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/freeze-20260924.json
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/continuation-20260925/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/continuation-20260925/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/continuation-20260925/review-luna-independent/review.md
-      evidence_refs: [ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL, ROW8C_M7_SOURCE_FIBRE_LEDGER, ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION]
-      next_test: At each actual missing B-line point, record same-point fibre labels, vertical and exceptional components, both cubic orders, and conductor correction. Then bound root-point exceptional cubic orders and off-line terms with every infinity and signed source contribution; T_iB≥L_B is a lower bound, not a capacity estimate. This packet does not cover retained B.
-    vertical-incidence:
-      task: The pointwise vertical-only contact trichotomy and degree-2d_V divisor on each nonexceptional vertical prime are reviewed. The actual same-resolution B/V/E incidence table and complete residual sum remain open; compute them with every coefficient and signed term retained.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/continuation-20260925/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/continuation-20260925/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/continuation-20260925/review-luna-independent/review.md
-      hostile_control: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/hostile-control/result-20260924.md
-      evidence_refs: [ROW8C_M7_VERTICAL_ONLY_CONTACT_TRICHOTOMY]
-      next_test: The frozen carrier gives only universal indexed formulas, not an explicit admitted Keller pair or common-resolution charts. Obtain that source object and evaluate every B/V/E entry, both cubic component divisors, and all infinity poles; the current formulas alone do not bound T_iB.
-    source-ideal:
-      task: The full-normalizer ideal equality, branch min-order formula, and exact singular normalization/conductor correction are independently reviewed. Use them only to evaluate source-specific branch incidence and the complete T_iB residual.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/review-luna-low/review.md
-      evidence_refs: [ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL]
-      next_test: Evaluate the branch incidence, both cubic orders and singular normalization defects for every actual B; do not infer full-divisor containment from the common ideal.
-    branch-correspondence:
-      task: The reviewed same-resolution relation is defined but the actual source incidence table is not evaluated. Compute the branch-labelled placements and local multiplicities for every actual B-line point, including shared roots and vertical-missing/exceptional corrections.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/branch-correspondence/continuation-20260924.md
-      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/review-20260924/review-20260924.md
-      evidence_refs: [ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION]
-    intersection-excess:
-      task: The exact aggregate excess identity is known but has source-dependent corrections. Evaluate them from a complete actual-source common resolution and propagate them through both cubic ledgers without dropping signed terms.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/intersection-excess/result-20260924.md
-      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/intersection-excess/review-luna-low/review.md
-      evidence_refs: [ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION]
-    two-output-coupling:
-      task: On the reviewed actual m=7 source, the full coefficient identity and affine target-divisor restriction give a cap on total marked contact over missing primes, hence a lower bound on T_iB only. Find additional same-source data giving a lower bound on marked allocation or an upper bound on the complete residual.
-      state: narrowed
-      prior_result: research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md
-      prior_review: research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md
-      previous_result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/result.md
-      previous_review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/review-luna-independent/review.md
-      previous_scoped_result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/result.md
-      previous_scoped_review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/review-independent-luna-20260925/review.md
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/next-actual-incidence-20260925/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/next-actual-incidence-20260925/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/next-actual-incidence-20260925/review-integration-luna-low/review.md
-      evidence_refs: [ROW8C_M7_DIFFERENT_INCIDENCE_DECOMPOSITION, ROW8C_M7_COMPONENTWISE_SOURCE_CAPACITY, ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_SOURCE_FIBRE_LEDGER, ROW8C_M7_MARKED_CROSS_LEDGER_RESTRICTION]
-      next_test: Find an actual-source lower bound for marked allocation or a complete upper bound on the non-marked cubic residual, retaining retained primes, signed terms, conductor, exceptionals, and infinity. The reviewed cap alone implies only a residual lower bound; do not reverse it into an upper bound or treat the separate line trichotomy as reviewed here.
-    incidence-exhaustion:
-      task: The Zariski–Main completion covers retained curve components but does not place a missing B at the same normalizer-resolution point; compute the actual based incidence and all residual cubic terms.
-      state: narrowed
-      prior_result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/result.md
-      prior_review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/review-luna-independent/kummer-audit.md
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/incidence-exhaustion/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/incidence-exhaustion/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/incidence-exhaustion/review-luna-independent/review.md
-      evidence_refs: [ROW8C_M7_ZARISKI_MAIN_CURVE_COMPLETION, ROW8C_M7_ACTUAL_INCIDENCE_KUMMER_CONTROL]
-      next_test: Compute the actual based common-resolution incidence for every missing B at each line point with every vertical and exceptional contribution; separately allocate off-line cubic zeros. Target-value equality alone does not assign a branch label.
-- id: joint-divisor-mechanisms
-  target: Seek one new source-level residue or conductor restriction useful for both m7 and m9.
-  consumer: NORMALIZER_DIVISOR_BRIDGE
-  falsifier: The mechanism also holds on an existing non-Keller control or loses signed completion terms.
-  jobs:
-    finite-flat-basechange:
-      task: The all-point component and projective-resolution formulas are independently reviewed. Compute their signed correction from an actual Keller source; the explicit rank-three finite-flat control has +2/3 and −2/3 terms that cancel, so abstract flatness alone gives no bound.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/continuation-bad-locus-20260925/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/continuation-bad-locus-20260925/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/continuation-bad-locus-20260925/review-luna-independent-20260925/review.md
-      evidence_refs: [ROW8C_FINITE_FLAT_ALL_POINT_COMPLETION, ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE]
-      next_test: Evaluate the full signed correction for the same actual source ideal, both cubic pullbacks, conductor, and target infinity. Do not repeat whole-fiber duality or treat the quotient control as a Keller source.
-    different-norm:
-      task: Apply the norm-of-different identity with every residue and conductor term, seeking a bound not already contained in the principal-divisor correspondence.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/review-luna-independent-20260925/review.md
-      evidence_refs: [ROW8C_DIFFERENT_NORM_SIGNED_LEDGER]
-      next_test: Control the full signed completion correction from one actual source, including bad points, conductor, resolution, and infinity; the current identity leaves all these terms open and gives no T_iB, delta_B, or mu bound.
-    relative-picard:
-      task: On actual missing boundary primes over Gamma3, the reviewed natural Picard and Weil classes reduce to degree and principal-divisor ledgers; do not extend their P1/Pic0 conclusion to retained primes.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/review-luna-low/review.md
-      evidence_refs: [ROW8C_NATURAL_RELATIVE_PICARD_NO_GO]
-      next_test: For retained primes, derive the normalization genus and complete residue maps from the same original source before testing any Picard class; reopen the boundary-prime no-go only for a source-derived residual class/intersection vector or sign relation beyond the existing ledger.
-    local-duality:
-      task: Compute a dualizing-module obstruction to extending the two marked restrictions simultaneously across omitted points of the source.
-      state: done
-      result: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/local-duality/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/local-duality/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/local-duality/review-luna-low/review.md
-      evidence_refs: [ROW8C_FULL_NORMALIZER_TRACE_EXTENSION]
-      next_test: Compare the full-fiber trace sections with each normalized-branch dualizing module, retaining conductor and infinity corrections.
-    conductor-saturation: Test saturation of the complete marked conductor ideal, retaining its local excess lengths;
-      do not use the exhausted ordinary W16 conductor route.
-    logarithmic-residue:
-      task: Derive a branch-labelled logarithmic residue relation involving both outputs and every B prime; compare it against the existing scalar controls.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/logarithmic-residue/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/logarithmic-residue/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/logarithmic-residue/review-luna-low/review.md
-      evidence_refs: [ROW8C_LOGARITHMIC_RESIDUE_IDENTITY]
-      next_test: A non-pullback weight must be derived from one original source with all branch values and local principal parts, including infinity; reject any weighted sum that reduces to the existing degree ledger.
-    shared-application: Test each proposed joint invariant on both the m7 off-line residual and the m9 split-prime
-      profile, identifying a precise noncircular consumer.
-- id: geometry-scope
-  target: Build exact scope bridges for a future geometry theorem without assuming that theorem.
-  consumer: ROW8C_GEOM_CONSUMPTION
-  falsifier: An admitted source lies outside m7/m9 coverage or a consumer requires a stronger marking.
-  jobs:
-    m7-m9-cover:
-      task: Audit the same-source distinct-image split-chart carrier at m=7 and m=9, preserving every active component and correcting the CAP source-index.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/m7-m9-cover/repair-20260925/result-v2.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/m7-m9-cover/repair-20260925/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/m7-m9-cover/repair-20260925/review-luna-independent/review.md
-      evidence_refs: [ROW8C_M7_M9_LITERAL_COVERAGE_CAP_REPAIR]
-      next_test: For m=7 derive a same-source bound controlling the complete T_iB with every signed, exceptional, conductor, and infinity term; for m=9 determine simultaneous residue/contact data for the retained marked primes. Neither endpoint is excluded by this carrier.
-    distinct-image:
-      task: Finite contacts are now classified branchwise at smooth, nodal, and cuspidal points of Gamma; the source-conditional bounds are mu>=7,13,9. No finite contact is forced, and the all-at-infinity critical-level profile remains open.
-      state: narrowed
-      previous_result: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-no-crossing-20260925/result.md
-      previous_review: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-no-crossing-20260925/review-independent-luna/review.md
-      result: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-contact-complement-20260925/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-contact-complement-20260925/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-contact-complement-20260925/review-independent-luna-max/review.md
-      prior_result: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/continuation.md
-      prior_review: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/review-luna-independent/review.md
-      evidence_refs: [ROW8C_M9_COINCIDENT_IMAGE_FINITE_CONTACT, ROW8C_M9_COINCIDENT_IMAGE_CROSSING_BOUND, ROW8C_M9_NO_CROSSING_CRITICAL_LEVEL]
-      next_test: Bound mu or the complete actual-prime, signed norm, and RH residual from the same source to contradict the finite-contact lower bounds; separately exclude the exact all-at-infinity critical-level profile. Do not assume finite contact or use target-only curve controls as actual sources.
-    scalar-atypical-boundary:
-      task: Exact J and finite-valued active images restrict affine critical values and constant finite boundary maps of H=g(P,Q) to {0,kappa}, but horizontal maps and source ends over target infinity can contribute additional finite atypical values. Classify those full-boundary contributions before using the two-level Euler consumer.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-15-infinity-atypical/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-15-infinity-atypical/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-15-infinity-atypical/review-luna-low/review.md
-      evidence_refs: [ROW8C_M9_SCALAR_ATYPICAL_FULL_BOUNDARY, ROW8C_M9_NO_CROSSING_CRITICAL_LEVEL]
-      next_test: On a compactification of the same source, classify every divisor and point stratum above target infinity where H has a finite value, and compute the finite critical values of each horizontal boundary map. Reconcile with the existing end-degree task before dispatching overlapping work.
-    central-fibre-transfer:
-      task: Reconstruct the historical central-fibre o=1 or divisibility condition and identify the exact same-source hypotheses needed for any adapter.
-      state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/repair-20260925/result-v2.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/repair-20260925/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/repair-20260925/review-luna-independent/review.md
-      evidence_refs: [ROW8C_CENTRAL_FIBRE_TRANSFER_SCOPE_REPAIR]
-      next_test: Derive Theorem O's sufficient hypotheses from the same actual reducible source, or bypass the historical gate. The irreducible o=1 conclusion does not transfer to arbitrary reducible support.
-    all-ledger-consumer:
-      task: Check that the m9 terminal argument excludes all actual source profiles rather than only the two-slot control, and state its minimal missing premise.
-      state: done
-      result: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/all-ledger-consumer/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/all-ledger-consumer/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/all-ledger-consumer/review-luna-low/review.md
-      evidence_refs: [ROW8C_M9_ALL_ROOT_EQUATION_CONTROL]
-      next_test: In the unchanged normalizer, determine whether B_0=B_1 and compute every actual residue map, root fiber, ramification point, and signed contact term.
-    intersection-consumer: Derive the weakest source-specific upper bound that would contradict the existing m7
-      or m9 lower budgets; avoid demanding an unnecessarily strong theorem.
-    other-sectors: Test whether any new geometry input genuinely applies to G14 or R4 after exact marking transport;
-      return an implication or a scope counterexample.
-    independent-assembly: Independently reconstruct the geometry AND/OR closure using exact scoped inputs and produce
-      the first missing map, without promoting conditional parents.
+      evidence_refs:
+      - ROW8C_M9_C24_EQUATION_LEDGER_CONTROL
