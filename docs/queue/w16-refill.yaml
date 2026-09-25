@@ -215,8 +215,18 @@ packages:
       falsifier: Restrictions on the two different boundary lines are conflated.
     two-boundary-jet-coupling:
       task: Using the exact embedding Z=X*Y^2, B=X*(Z-1), compare the jets at Y=0,Z=0 and at Y=0,Z=1 of the same elements of I. Determine whether diagonal leading data force incompatible bracket-one jets, retaining the second line as normalizer boundary rather than source.
-      state: open
+      state: done
       falsifier: Arbitrary independent boundary restrictions are mistaken for restrictions of one element of I.
+      result: research/jobs/W16_REFILL/q2-even-diagonal/two-boundary-jet-coupling/result.md
+      freeze: research/jobs/W16_REFILL/q2-even-diagonal/two-boundary-jet-coupling/freeze.json
+      review: research/jobs/W16_REFILL/q2-even-diagonal/two-boundary-jet-coupling/review-independent-luna-current/review.md
+      review_erratum: research/jobs/W16_REFILL/q2-even-diagonal/two-boundary-jet-coupling/review-independent-luna-current/erratum-2026-09-25.md
+      review_provenance: research/jobs/W16_REFILL/q2-even-diagonal/two-boundary-jet-coupling/review-independent-luna-current/provenance.md
+      note: >-
+        Fresh independent review PASS. The same elements of I satisfy bracket-one first jets on both lines and the
+        prescribed diagonal leading degrees; L1 remains normalizer-only. This retires the proposed incompatibility
+        from these two 1-jets and leading data alone. Higher normal jets, same-array rows, global source admission,
+        and a global Keller pair are not established.
     b2-class-entry-diagonal:
       task: Translate the diagonal source leading-profile restrictions through the reviewed Poisson B2 adapter and test entry into each already excluded one-sided support or named layer class. Produce an exact predicate implication or a source-intersection control outside those classes; do not reprove their exclusions.
       state: open

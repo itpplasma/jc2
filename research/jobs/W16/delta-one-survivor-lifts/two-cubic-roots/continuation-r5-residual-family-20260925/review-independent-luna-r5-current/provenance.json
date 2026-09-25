@@ -1,0 +1,11 @@
+{
+  "reviewer": "independent Luna Low audit",
+  "base_commit": "6e4f0fe925b8df5bccea5e9601a4ccfc3a7354af",
+  "candidate_patch_sha256": "fcf4a1ab67c6579378cd2c8ef6d5843da753608acbd84fc708e6e12741537319",
+  "result_sha256": "eae303f7c5ae2a75495714fd185ef991258e90df269d025c70fd9279cbb57719",
+  "verifier_sha256": "50299ab3455c2d0c6ad65cdc28231085bd2c0a5a99093ddaa8fa0e0f182f422e",
+  "frozen_input_hashes": "all 16 matched pinned base",
+  "frozen_artifact_hashes": "all 3 matched packet",
+  "replay": "detached worktree at base; candidate.patch applied cleanly; result and verifier hashes recreated exactly; verifier PASS for its default n=2 sample",
+  "verdict": "PASS"
+}

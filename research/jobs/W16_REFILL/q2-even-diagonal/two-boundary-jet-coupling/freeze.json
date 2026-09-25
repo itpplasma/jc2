@@ -1,0 +1,33 @@
+{
+  "base_commit": "6e4f0fe925b8df5bccea5e9601a4ccfc3a7354af",
+  "candidate_file": "research/jobs/W16_REFILL/q2-even-diagonal/two-boundary-jet-coupling/result.md",
+  "candidate_sha256": "c855c5607c68f113e6c13ef81324aef9bdd9d7fd66e8d95e55450c4a6b1eaa95",
+  "candidate_patch": "research/jobs/W16_REFILL/q2-even-diagonal/two-boundary-jet-coupling/candidate.patch",
+  "candidate_patch_sha256": "6b39cf99a03a23c212f1528306d5ab6d47a6ab11fd06c694fc6f8cf577453250",
+  "inputs": [
+    {
+      "path": "research/jobs/W16/q2-weight-residual-control-20260925/result.md",
+      "sha256": "b278f52b2ea1adbe2cdb3135b10c54f7e3400fa559a4892d11abbd8af3666e56"
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-residual-control-20260925/review-independent-luna-low/review.md",
+      "sha256": "5c51071014f95c6928248cf784c7114fde52f43d494744799433ec22c3d4d0f1"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/result.md",
+      "sha256": "f5bf8843deff263d4340a1e14c6504541821844fb4ed1117db9b177c1526c490"
+    },
+    {
+      "path": "research/autonomous-20260922/danielewski-bracket/proof.md",
+      "sha256": "37dd1f0410374a4a835d6bc1a53d1ffa80babf733675253d550825605c2a99f7"
+    },
+    {
+      "path": "research/autonomous-20260922/danielewski-bracket/review-luna/review.md",
+      "sha256": "c3b18180ec098e4d5894d3c3bc9208a983278e4b8b20a324c413775f597307f4"
+    },
+    {
+      "path": "research/a1-20260922/surface-scope-crosswalk/README.md",
+      "sha256": "61ac761f2e27a520838b038aaee1f5cbc03a333f5905ea17e520e8ccb74d798e"
+    }
+  ]
+}

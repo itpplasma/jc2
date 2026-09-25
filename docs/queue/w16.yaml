@@ -787,6 +787,18 @@ packages:
         research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-uniform-r4-obstruction-20260925/review-independent-luna-current/review.md
       uniform_r4_review_provenance: >-
         research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-uniform-r4-obstruction-20260925/review-independent-luna-current/provenance.json
+      r5_residual_family_result: >-
+        research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/result.md
+      r5_residual_family_freeze: >-
+        research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/freeze.json
+      r5_residual_family_verifier: >-
+        research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/verify_residual_r5.py
+      r5_residual_family_review: >-
+        research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/review-independent-luna-r5-current/review.md
+      r5_residual_family_review_refresh: >-
+        research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/review-independent-luna-r5-refresh/update.md
+      r5_residual_family_review_refresh_provenance: >-
+        research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/review-independent-luna-r5-refresh/provenance.json
       review_policy: fresh-independent-review-required
       note: >-
         The reviewed all-even-d continuation proves the exact J2 pole-order criterion
@@ -798,10 +810,12 @@ packages:
         a pole at s=2 for every polynomial A2,A3,A4. The fresh reviewed uniform R4 packet now proves that
         every member of the stipulated minimum-order two-cubic A1 family is excluded for all n>=2, even
         with arbitrary polynomial A2,A3,A4; more generally, any local first jet with nu<9n/4 cannot satisfy
-        R1-R4. First jets with nu>=ceil(9n/4), other cap-compatible A1 families, later rows and endpoints
-        remain open. The next structural task is to determine whether the low-layer system admits such higher-
-        order first jets or forces an R4 contradiction by another same-array term; no independent chart
-        coefficients or full-array claim are allowed.
+        R1-R4. The reviewed explicit residual-family continuation also constructs one compatible first jet
+        with nu=ceil(9n/4) for even d=2n>=4 and h=2,k=5, then proves that its R5 coefficient has pole order
+        15n-5*ceil(9n/4)>0, independent of polynomial A2,A3,A4,A5. This is one-family progress only: other
+        cap-compatible A1 families, later rows and endpoints remain open. The next structural task is to
+        classify higher-order first jets or force an R4/R5 contradiction for the full residual family; no
+        independent chart coefficients or full-array claim are allowed.
     quartic-two-simple:
       task: >-
         Using the corrected general-lambda solved R2 formula, eliminate G_2 against the shifted row

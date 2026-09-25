@@ -1,0 +1,15 @@
+{
+  "review_date": "2026-09-25",
+  "prior_verdict": "PASS",
+  "updated_mathematical_claim_changed": false,
+  "prior_result_sha256": "eae303f7c5ae2a75495714fd185ef991258e90df269d025c70fd9279cbb57719",
+  "updated_result_sha256": "b197e5ac9b07b7c139c235dcfc5edceb810f8766dc2fa0c0b890e89b73fcaf7c",
+  "updated_verifier_sha256": "50299ab3455c2d0c6ad65cdc28231085bd2c0a5a99093ddaa8fa0e0f182f422e",
+  "updated_amendment_sha256": "70f6ec1c6b9b73f43b4e28038177ba10b1343cf9dbc88c7f36d0adca34cd680e",
+  "updated_candidate_patch_sha256": "7807dc90334681af6c126e02f0b05c7452d42753b6300ef5a100bff3936c6be0",
+  "input_hashes": "all 16 refreshed frozen input hashes matched pinned base",
+  "artifact_hashes": "all 4 refreshed frozen artifact hashes matched",
+  "replay": "patch applied cleanly at pinned base and recreated updated result, verifier, and amendment hashes exactly",
+  "verifier": "PASS exact n=2 sample on current packet and detached replay",
+  "scope": "wording/amendment refresh only; original mathematical PASS retained"
+}
