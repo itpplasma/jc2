@@ -1,0 +1,28 @@
+{
+  "task": "W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925",
+  "status": "AUTHOR-PACKET-UNREVIEWED",
+  "base_commit": "bb3bd1a3ab9a2deb78917c37715110999ae7828f",
+  "candidate": {
+    "result": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/result.md",
+    "result_sha256": "f8dd0db46615ddd49139afef2cab1ebde0a01354510883789e0bcfba254a3a7b",
+    "patch": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/candidate.patch",
+    "patch_sha256": "86611b2b90f669dbad85442a67b9cb35796ae85f5c1cbebea81410eea1d9646c"
+  },
+  "scope": "Same literal P,Q in I=C[t,st,s^2*t,s^3*t+s], nonzero constant Jacobian, even d>=4, coprime h,k>=2, reviewed q=1,n=3,beta=s [3,1] profile, delta=1; one-bottom-zero branch. Output-swap symmetry checked and used to analyze a_0=0.",
+  "inputs": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/proof-graph.yaml": "a7421dd08c930350a297f11d10c93887534a2736227a6d818b029f31b11df588",
+    "docs/agent/rules.md": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/freeze.json": "3fedc3643dc46e65ec8e33ecc2f310a0584bc86d5ed0af142540d5f6a3265365",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/result.md": "a2d4dfaea56e392d5e8f1f3c4c09ee92b15151e4283700c7ae94a448f952b98c",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/candidate.patch": "af44000b7ef2cb0f6395c2d3f4c9b5112215f961c4a888e5edb7cf4d9d3df815",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/review-independent-luna-low-20260925/review.md": "eb451dc2efadf46d7baa24ff7fbe47f8081654a138ab376d4bc5bb5dd354435c",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/review-independent-luna-low-20260925/provenance.json": "f4673259248d78c12af76a5b148a52f7dcfa3f870346ea9a3aaabb3756dc1a56"
+  },
+  "worktree_note": "HEAD matched base at start. Shared checkout already had unrelated modified and untracked research files; they were left untouched. Candidate patch contains only the new result.md. No graph, queue, plan, or promotion edits.",
+  "first_open_implication": "Eliminate or realize by one full finite pair the simultaneous exact common-power rows, every ordinary Jacobian row, and all literal H membership rows in the one-bottom-zero stratum; the first rows and chart factorization do not decide this."
+}

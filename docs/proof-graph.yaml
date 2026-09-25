@@ -1155,7 +1155,7 @@ nodes:
   wall: unknown
   statement: Test a coefficient-sensitive global two-chart algebra mechanism for actually admitted W16 charts; seek literal-ring integrality or a lawful descent, not finite-jet agreement.
   boundary: Reviewed all-degree q=1 results give the exact same-field source/chart intersection and reduce the selected n=3,beta=s exact-J case to a coprime nondividing key form. The fixed-pair u-integrality shortcut and approximate-root descent are ruled out in that carrier. The delta=1 ODE split and exact R/J/H system are reviewed, but full same-pair elimination remains open; the zero-J control has no nonzero-J first-order perturbation, without excluding higher-order or unrelated pairs. For delta>=2, the global Kummer exactness test excludes additional profiles beyond rootwise residue checks, but exactness passes on other profiles; same-array membership compatibility remains open. Zero-J controls satisfy the full power identity and membership rows across multiple strict-delay profiles, so no stronger D/delta law follows from those rows alone; they do not address kappa!=0. When A0 is a pth power, a reviewed result classifies the homogeneous resonant constants; a full power-and-membership control realizes arbitrary resonance with zero Jacobian, leaving compatibility with nonzero forcing open. The strict Wronskian content is squarefree, with roots exactly the one-output-zero vertical fibres; both-zero and both-nonzero fibres are excluded but one-zero fibres remain. A reviewed Xi calculation shows its differentiated power identity and combined Jacobian row add no condition beyond the existing full system. New reviewed work extends the q=1 exact-J leading-form/shear reduction to arbitrary n,beta, factors the strict Wronskian as z^(D-1)*Xi while showing Xi zeros alone are not critical points, and proves intrinsic presentation syzygies add no cross-tail equation beyond full J. The corrected Xi transport makes its affine and fiber-infinity poles explicit, so Xi cannot be treated as an intrinsic regular section. The all-row resultant packet derives the full recurrences, but its control defeats every fixed finite prefix; an all-order/global constraint remains open. A fresh exact delta=1 calculation on d=2,h=2,k=3,r=s^3(s-1) verifies the complete zero-J power and membership control plus a nonzero-kappa solution only through the first rows; it gives no full-system verdict. For delta=3 on the same leading profile, quotient elimination reduces 296 variables to 51 and a reviewed coordinate-nilpotence argument gives a conditional exponent-11 transfer for the desired power membership; all bounded membership runs timed out without a verdict. Actual chart entrance, q>1 universal coverage, source-side production of literal-ring integrality, and W16 remain open.
-  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_RESULTANT_DIRECT_MONICITY_NOGO, W16_Q_GREATER_ONE_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_ALL_R_EQUALITY_STRICTNESS, W16_STRICT_COMMON_POWER_RESIDUAL, W16_STRICT_DELTA_ONE_ODE, W16_STRICT_DELTA_ONE_ODE_SHAPES, W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_STRICT_DELTA_ONE_POWER_SUBCASES, W16_STRICT_DELTA_ONE_DESCENT_NOGO, W16_STRICT_DELTA_ONE_ZERO_J_CONTROL, W16_DELTA_ONE_XI_NO_ADDITIONAL_SEPARATOR, W16_STRICT_DELAYED_KUMMER_EXACTNESS, W16_STRICT_DELAYED_HOMOGENEOUS_CHAIN, W16_STRICT_DELAYED_COMMON_ROOT_NETWORK, W16_STRICT_DELAYED_PPOWER_RESONANCES, W16_DELAY_BOUND_ZERO_J_FAMILY, W16_STRICT_TAIL_D2_R3_CONTROL, W16_FIRST_FORCING_D2_R3_PROFILE_REMAINS_OPEN, W16_LOWER_EQUALITY_ONE_ROOT, W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT, W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_STRICT_WRONSKIAN_DIVISOR, W16_STRICT_WRONSKIAN_VERTICAL_CONTENT, W16_INTRINSIC_INTERSECTION_SYZYGIES_NOGO, W16_RESULTANT_FIXED_PREFIX_NOGO, W16_CHART_TRANSPORT_CORRECTED, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_STRICT_DELTA_ONE_C2_ENDPOINT_REDUCTION]
+  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_RESULTANT_DIRECT_MONICITY_NOGO, W16_Q_GREATER_ONE_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_ALL_R_EQUALITY_STRICTNESS, W16_STRICT_COMMON_POWER_RESIDUAL, W16_STRICT_DELTA_ONE_ODE, W16_STRICT_DELTA_ONE_ODE_SHAPES, W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_STRICT_DELTA_ONE_POWER_SUBCASES, W16_STRICT_DELTA_ONE_DESCENT_NOGO, W16_STRICT_DELTA_ONE_ZERO_J_CONTROL, W16_DELTA_ONE_XI_NO_ADDITIONAL_SEPARATOR, W16_STRICT_DELAYED_KUMMER_EXACTNESS, W16_STRICT_DELAYED_HOMOGENEOUS_CHAIN, W16_STRICT_DELAYED_COMMON_ROOT_NETWORK, W16_STRICT_DELAYED_PPOWER_RESONANCES, W16_DELAY_BOUND_ZERO_J_FAMILY, W16_STRICT_TAIL_D2_R3_CONTROL, W16_FIRST_FORCING_D2_R3_PROFILE_REMAINS_OPEN, W16_LOWER_EQUALITY_ONE_ROOT, W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT, W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_STRICT_WRONSKIAN_DIVISOR, W16_STRICT_WRONSKIAN_VERTICAL_CONTENT, W16_INTRINSIC_INTERSECTION_SYZYGIES_NOGO, W16_RESULTANT_FIXED_PREFIX_NOGO, W16_CHART_TRANSPORT_CORRECTED, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_STRICT_DELTA_ONE_C2_ENDPOINT_REDUCTION, W16_STRICT_DELTA_ONE_31_ONE_BOTTOM_ZERO_ARRAY, W16_DELTA_ONE_SIMPLE_ROOT_R1_BOUND, W16_DELTA_ONE_QUINTIC_ROOT_ARRAY_NARROWING]
   next_test: Use b_e=0 to focus chart work on proving q=1,e=2 entrance or a consumer uniform over residual q,e; eliminate the full strict coefficient arrays on the same pair, retaining the c2!=0 and one-bottom-zero branches. Preserve the q>1 source/cover field distinction and the literal-ring integrality gap.
   output: research/coord-20260924/queue/w16
   controls: The reviewed all-target-moment/arbitrary-jet control is still nonintegral; its full determinant is not constant. Any invariant also satisfied there is insufficient. Negative-definite graphs give analytic contraction, not the algebraic contraction needed for a key-form criterion.
@@ -1538,8 +1538,14 @@ nodes:
   boundary: >-
     The reviewed coverage partition supplies a separate admitted chart for each actual missing prime across smooth and singular partial normalizers, with arbitrary q,e,beta. It already gives a uniform conditional consumer: if u is integral over the literal C[A,B] in K_cover, then u^q=1/x is integral over the normal source ring, a contradiction. BGV Corollary 11.4 identifies the common open of distinct actual per-prime opens as exactly X, with source local rings. A fresh reviewed theorem now chooses one linear source frame for all actual primes and realizes the charts, including q>1 and quotient-point maps, in one normalization of the common Kummer field. This is a new source re-expression, not an automorphism preserving literal R; arbitrary preselected frame coefficients and the target stabilizer remain open. The reviewed all-chart gluing identity gives exactly the integral closure A of literal R in K_source, not S; membership of P,Q is automatic, while x fails chart membership because x=t_i^(-L) has a pole at each missing boundary t_i=0. Separately, 1/x has a pole along the retained divisor x=0, so its nonintegrality over the normal source ring is a distinct reviewed consumer. The literal reciprocal-integrality conclusion remains a contradiction consumer, not a consequence of chart regularity alone.
     A reviewed exact-J primitive gives one polynomial H and zero normal residues on the complete resolved boundary; each admitted chart forces b_e=0, and q=1,e=2 normalizes to beta=w conditional on those q,e values. Reviewed Fitting and norm/divisor ledgers add compatible boundary-class data but no numerical relation among all source profiles.
-  next_test: Use the exact-J source equations and complete same-source boundary data to derive an impossible condition on A or its complementary divisors, or produce a source-side all-order coefficient obstruction. A source-side implication to literal reciprocal integrality remains a valid contradiction route; the current charts alone do not provide it. Preserve K_source versus K_cover, f versus g, and every actual missing prime; do not repeat common-frame or omitted quotient-map construction.
-  evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER]
+    A reviewed source-degree adapter now applies to any nonempty set of actual admitted charts, including a
+    singleton q_i>1 chart: lawful target shears reach h,k>=2 and the source-only Moskowicz invariant G>=3. It
+    does not transfer q=1 lower-row consumers to q>1. The q>1 beta profile now also excludes its interior index
+    e and imposes gcd/stabilizer restrictions, but these are necessary chart profiles, not actual Keller
+    realizations. Weighted exact-J primitives add no rows beyond the full source Jacobian and polynomial exactness;
+    the repaired trace-dual calculation adds no cross-prime restriction beyond the ordinary different ledger.
+  next_test: For an actual q_i>1 chart, combine the terminal source profile G>=3 with every exact membership row and the source Jacobian to prove incompatibility or produce a full compatible array. For q=1, eliminate the remaining nonzero-J R/J/H systems. Independently, seek a source-side all-order producer of literal reciprocal integrality or an impossible condition on the complete boundary data. Preserve K_source versus K_cover, f versus g, and every actual missing prime; do not repeat common-frame or omitted quotient-map construction.
+  evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION]
 - id: RNS_SCOPE_ASSEMBLY
   status: OPEN
   statement: Reconstruct the universal reduction to the exact B0/RNS carrier and terminal descent, including all boundary cases.
@@ -3015,6 +3021,148 @@ nodes:
   - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/candidate.patch
   - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/review-independent-luna-low-20260925/review.md
   - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/review-independent-luna-low-20260925/provenance.json
+- id: W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Derive a terminal source-degree profile from any nonempty set of actual admitted q_i charts in one common source frame.
+  result: >-
+    The complete top membership rows and the exact source Jacobian yield a finite sequence of lawful target shears,
+    preserving the same pair-generating ring, nonzero Jacobian, and every actual chart membership. The resulting
+    source y-degrees are p=d*h and s=d*k with gcd(h,k)=1 and h,k>=2; their leading coefficients are alpha*rho^h
+    and gamma*rho^k for one rho in C[x]. For R=deg_x(rho), every actual chart gives q_i*R<=n_i*d. The reviewed
+    source-only Moskowicz filter forces G=gcd(d,R)>=3, including when the admitted set is a singleton q_i>1.
+  boundary: >-
+    Conditional on at least one actual admitted per-prime chart for the unchanged hypothetical Keller pair. The
+    degrees and G are source degrees, not chart quotient orders. This does not identify K_source with K_cover,
+    establish a q=1 chart, transfer q=1 lower-row consumers to q>1, or prove W16/JC2.
+  next_test: On an actual q_i>1 terminal profile with G>=3, use every exact H_(i,l,F) row and the source Jacobian to prove incompatibility or exhibit a full compatible array.
+  review: research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/review-independent-codex-20260925/review.md
+  evidence_refs: [W16_Q_GREATER_ONE_INTERSECTION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION]
+  files:
+  - research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/result.md
+  - research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/freeze.json
+  - research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/candidate.patch
+  - research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/review-independent-codex-20260925/review.md
+  - research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/review-independent-codex-20260925/freeze-provenance.json
+- id: W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Combine the exact-J beta residue with the BGV stabilizer conditions in each admitted q>1 chart.
+  result: >-
+    For q>1 and n=q+e, the interior support S_int={k:1<=k<n, b_k!=0} is nonempty and excludes k=e because
+    b_e=0. With g=gcd(q,{n-k:b_k!=0}) over every nonzero beta coefficient, gcd(g,e)=1 and g=1 or e>=g+1.
+    In particular e=1 forces g=1. The q=2,e=1 and q=2,e=2 edge profiles satisfy the stated necessary conditions.
+  boundary: >-
+    Necessary beta-profile conditions for an already admitted q>1 chart only. Profile witnesses are not actual Keller
+    pairs or exclusions, no q,e chart is selected for an arbitrary source, and K_source remains a proper subfield of K_cover.
+  next_test: Apply the source-degree terminal adapter and all exact membership rows to the surviving profiles; do not infer source realizability from numerical compatibility.
+  review: research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/review-independent-luna-low-20260925/review.md
+  evidence_refs: [W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_Q_GREATER_ONE_INTERSECTION, W16_SOURCE_CHART_COVERAGE_PARTITION]
+  files:
+  - research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md
+  - research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/freeze.json
+  - research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/candidate.patch
+  - research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/review-independent-luna-low-20260925/review.md
+  - research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/review-independent-luna-low-20260925/freeze.json
+- id: W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether the actual finite-algebra trace-dual lattice supplies an exact-J cross-prime defect beyond the different ledger.
+  result: >-
+    The repaired completed-DVR calculation handles finite separable residue extensions, unramified and totally
+    ramified parts, and products over all primes above a target divisor. The trace-dual valuation is the ordinary
+    different/codifferent ledger; under the stated derivation-boundary lattice the double dual adds no independent
+    cross-prime condition. The proposed trace-dual defect therefore yields no new source restriction.
+  boundary: >-
+    Conditional on the reviewed finite normalization, source-open and derivation-boundary lattice hypotheses. This
+    narrows only the trace-dual mechanism; it does not rule out other source-global relations or prove W16/JC2.
+  next_test: Any continuation must produce a relation not already determined by the complete different/discriminant ledger.
+  review: research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/review-addendum-independent-luna-low/review.md
+  evidence_refs: [W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS]
+  files:
+  - research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/result.md
+  - research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/addendum-trace-localization-20260925.md
+  - research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/freeze.json
+  - research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/freeze-trace-localization-20260925.json
+  - research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/candidate.patch
+  - research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/addendum-trace-localization-20260925.patch
+  - research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/review-addendum-independent-luna-low/review.md
+  - research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/review-addendum-independent-luna-low/freeze.json
+- id: W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Determine whether polynomially weighted exact-J primitives add restrictions to the complete same-source coefficient arrays.
+  result: >-
+    For every polynomial g, polynomial primitives U_g and H_g satisfy U_g(P,Q)dQ-kappa*H_g dy=dT_g. Their normal
+    residues vanish on all strict and exceptional boundary components using the same source polynomials. For g=P,Q,
+    the weighted closure defects reduce to the full source Jacobian residual; once all exact-J rows vanish, the forms
+    are polynomial-exact on A^2. Thus these weighted residue rows add no restriction to the complete admitted exact-J and membership arrays.
+  boundary: >-
+    This is a scoped no-go for adding these polynomial weights to the full existing system. It does not show that
+    every possible global source identity is redundant, and gives no W16/JC2 contradiction.
+  next_test: Seek a cross-prime source condition not reducible to full Jacobian rows plus polynomial exactness.
+  review: research/jobs/W16/normalization-exact-j-defect/weighted-residue-tower-20260925/review-independent-luna-low/review.md
+  evidence_refs: [W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_ALL_CHARTS_NORMALIZATION_IDENTITY]
+  files:
+  - research/jobs/W16/normalization-exact-j-defect/weighted-residue-tower-20260925/result.md
+  - research/jobs/W16/normalization-exact-j-defect/weighted-residue-tower-20260925/freeze.json
+  - research/jobs/W16/normalization-exact-j-defect/weighted-residue-tower-20260925/candidate.patch
+  - research/jobs/W16/normalization-exact-j-defect/weighted-residue-tower-20260925/review-independent-luna-low/review.md
+  - research/jobs/W16/normalization-exact-j-defect/weighted-residue-tower-20260925/review-independent-luna-low/freeze.json
+- id: W16_STRICT_DELTA_ONE_31_ONE_BOTTOM_ZERO_ARRAY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Record all-row necessary conditions for the one-bottom-zero stratum of the selected [3,1] strict delta-one endpoint.
+  result: >-
+    After a checked output swap it suffices to set a_0=0. The constant Jacobian row forces a_1=alpha and
+    b_0=beta*s+gamma_0 with kappa=-alpha*beta. The packet records every higher Jacobian row, the coupled power
+    equations, all literal H-membership rows, and the chart factorization with J_(u,c)=-kappa*u. No finite prefix
+    is promoted to a full pair; the complete simultaneous polynomial array remains unresolved.
+  boundary: >-
+    Conditional on the reviewed q_chart=1,n=3,beta=s carrier, the [3,1] ODE profile, even d>=4, coprime h,k,
+    and one bottom coefficient zero. This is not an all-degree contradiction, full compatible pair, source admission, or JC2 proof.
+  next_test: Eliminate or realize the full one-bottom-zero array while retaining every J, power, and membership row.
+  review: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/review-independent-luna-low/review.md
+  evidence_refs: [W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_STRICT_DELTA_ONE_C2_ENDPOINT_REDUCTION, W16_Q1_TWO_CHART_INTERSECTION]
+  files:
+  - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/result.md
+  - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/freeze.json
+  - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/candidate.patch
+  - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/review-independent-luna-low/review.md
+  - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/review-independent-luna-low/provenance.json
+- id: W16_DELTA_ONE_SIMPLE_ROOT_R1_BOUND
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Derive the first same-array lower-coefficient restrictions for the simple-root delta-one ODE profile.
+  result: >-
+    In the fixed marked q_chart=1,n=3,beta=s coordinate with S_ode=sigma*(s-a), source filtering leaves even d>=6.
+    The exact R1/J1 parameterization and root valuation argument give v=ord_a(A_1)>=max(0,m(h-k),m(h-L)-1).
+    The full R/J/H arrays are retained; R2,E2 and all later rows remain unresolved.
+  boundary: >-
+    Conditional on this simple-root q=1 profile and the same nonzero-J pair. No source admission, all-degree
+    exclusion, or JC2 conclusion follows.
+  next_test: Couple the R2,E2 and all later power, Jacobian, and literal membership rows to the reviewed valuation bound.
+  review: research/jobs/W16/delta-one-survivor-lifts/simple-root/review-independent-root-20260925/review.md
+  evidence_refs: [W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_STRICT_DELTA_ONE_ODE_SHAPES, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER]
+  files:
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/result.md
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/freeze.json
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/candidate.patch
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/review-independent-root-20260925/review.md
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/review-independent-root-20260925/provenance.sha256
+- id: W16_DELTA_ONE_QUINTIC_ROOT_ARRAY_NARROWING
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Retain the complete first same-pair coefficient equations for the quintic-root delta-one ODE profile.
+  result: >-
+    For the fixed q_chart=1,n=3,beta=s carrier, quintic-root profile and arbitrary even d>=6, the packet records R1,
+    R2, E2, lowest-t power/Jacobian rows, and the complete finite R/J/H system. The forced ODE pole cancels in the
+    first-row compatibility equation; the remaining rows are not eliminated.
+  boundary: >-
+    Conditional on the selected q=1 profile and the same nonzero-J pair. This is a scoped narrowing, not an
+    all-degree contradiction, full compatible pair, source admission, or JC2 proof.
+  next_test: Use higher R/J rows and every literal membership condition to constrain the surviving arbitrary-degree arrays.
+  review: research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-codex-20260925/review.md
+  evidence_refs: [W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_STRICT_DELTA_ONE_ODE_SHAPES, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER]
+  files:
+  - research/jobs/W16/delta-one-survivor-lifts/quintic-root/result.md
+  - research/jobs/W16/delta-one-survivor-lifts/quintic-root/freeze.json
+  - research/jobs/W16/delta-one-survivor-lifts/quintic-root/candidate.patch
+  - research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-codex-20260925/review.md
+  - research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-codex-20260925/freeze-provenance.json
 # Relevance only; these links NEVER enter Boolean closure or discharge a scope gate.
 research_links:
 - from: SOURCE_AUTOMORPHISM

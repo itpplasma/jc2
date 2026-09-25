@@ -1,0 +1,118 @@
+{
+  "base_commit": "bb3bd1a3ab9a2deb78917c37715110999ae7828f",
+  "candidate": {
+    "path": "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/addendum-trace-localization-20260925.md",
+    "scope": "versioned addendum; original result is preserved",
+    "sha256": "53e87f1cfa53865126741c093532df65f55cfdee8ec34f02a0b48e9a10affe6e"
+  },
+  "context_command": "python3 scripts/proof_context.py job W16/normalization-exact-j-defect/trace-dual-defect",
+  "disposition": "trace-dual bridge proved componentwise; original scoped no-go stands; no graph/queue edits or promotion",
+  "frozen_original_packet": {
+    "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/candidate.patch": {
+      "sha256": "5a4293265d434d7a3431a10cd2f1f394d79f59c5ea9f244d9df959a9521da082",
+      "tracked_at_base": false,
+      "worktree_status": "untracked; retained unchanged"
+    },
+    "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/freeze.json": {
+      "sha256": "c8249bd57a4410f750233b72f010d76052955057420de477cbd36f4e5f9f4c82",
+      "tracked_at_base": false,
+      "worktree_status": "untracked; retained unchanged"
+    },
+    "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/result.md": {
+      "sha256": "7b1b4d6d7bdd34eea9846674c64c5b3effa6d26fa30ae3453a19f7230a5822d6",
+      "tracked_at_base": false,
+      "worktree_status": "untracked; retained unchanged"
+    }
+  },
+  "head_at_freeze": "bb3bd1a3ab9a2deb78917c37715110999ae7828f",
+  "inputs": {
+    "AGENTS.md": {
+      "sha256": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    "PLAN.md": {
+      "sha256": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    "docs/agent/mathematical-contract.md": {
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    "docs/agent/repo-safety.md": {
+      "sha256": "1ffc3a99c09ff435123c0182b3baf10e6104cf319f24633e3655f9aedc3d38f0",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    "docs/agent/rules.md": {
+      "sha256": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    "docs/frontier-index.md": {
+      "sha256": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/freeze.json": {
+      "sha256": "8878049a5439625300d1b45c9acce0ccd2099849eb71cea97913f540e68fc63d",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md": {
+      "sha256": "39a9c697493fd4766f6198eee52c757c57e8047f9ce70272d836c98e0b1312fb",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md": {
+      "sha256": "ae45a511847e85f208a4c129b5f42b0de5007bcb0d1c408c6b1ce0200a26631c",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/freeze.json": {
+      "sha256": "8594ae108a1e655e90b03edecb4b4a72c31f1d3b459d9e75304a5db2eac9a212",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/result.md": {
+      "sha256": "1049853fb4941e486af7fda0b81120e060ecdf11f8782b2b25b35cd5661c718a",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/review-independent-luna-low/review.md": {
+      "sha256": "bbc4a03cc6aee16f7d6189d28f41b411cbd3957d257ddcccf2f17e8965e5bf80",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    "research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/addendum.md": {
+      "sha256": "121aa85747cd97fe5f22b6a3730c988b9252338370b55d4d2b03a7b5219a72ab",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    "research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/freeze.json": {
+      "sha256": "7ad74b7fec396843f59a0d6e682c7e0f946381077a4e7d8145ba44af42382b7d",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    "research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/review-independent-luna-low/review.md": {
+      "sha256": "116f82f01dc3780654feac735fbfd47192056ada7bb98556233cd0d5802ace67",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    "scripts/proof_context.py": {
+      "sha256": "6cb9aab123c69d2b0497e1e29d06b4d7ff64e11412f41abbab439d91ce3d9f9b",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    }
+  },
+  "review_status": "author addendum; fresh independent review pending; not promoted",
+  "task": "W16/normalization-exact-j-defect/trace-dual-defect",
+  "version": "trace-localization-addendum-20260925",
+  "worktree_patch": {
+    "path": "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/addendum-trace-localization-20260925.patch",
+    "scope": "adds only the versioned addendum",
+    "sha256": "d88b7b72ef9aed45fbb67e77c08139bcf88fdb9af6262316e947a90d80ddbe8f"
+  }
+}

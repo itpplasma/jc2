@@ -228,13 +228,19 @@ packages:
       c2_endpoint_result: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/result.md
       c2_endpoint_freeze: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/freeze.json
       c2_endpoint_review: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/review-independent-luna-low-20260925/review.md
+      one_bottom_zero_result: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/result.md
+      one_bottom_zero_freeze: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/freeze.json
+      one_bottom_zero_review: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/review-independent-luna-low/review.md
+      one_bottom_zero_review_freeze: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/review-independent-luna-low/freeze.json
       note: >-
         The original frozen [3,1] packet has the ODE particular-solution sign reversed. Preserve that file and its
         review; the versioned correction and low-row compatibility continuation pass independent review within scope.
         The reviewed D+1 identity forces S^(dh/2-1) to divide A1, but A1=0 remains compatible; full finite-array
         elimination is open. A second-Wronskian compression gives c0=-n0'/2 and c1=-n1'-(h+k)kappa. The full H rows
         now give endpoint degree bounds and bottom power-Wronskian divisibilities; the full Jacobian excludes c2=0
-        when both bottom coefficients are nonzero. The nonzero-c2 branch and one-bottom-zero cases remain open.
+        when both bottom coefficients are nonzero. The separately reviewed one-bottom-zero packet records all rows
+        and the checked output swap, but leaves its full array unresolved; the nonzero-c2 branch and the overall
+        [3,1] endpoint system remain open.
     power-subcases:
       task: Separate the pth-power and non-power leading-coefficient cases in the delta=1 ODE; determine all
         homogeneous corrections and their exact polynomial membership constraints.
@@ -474,7 +480,15 @@ packages:
         Moskowicz filter. Substitute its reviewed rational Z into the full R/J/H system and derive the allowed rho
         and lower coefficients. Seek an all-degree nonzero-J contradiction or an explicit surviving obstruction
         equation, keeping a in the fixed marked coordinate; do not merely recheck the ODE.
-      state: open
+      state: narrowed
+      result: research/jobs/W16/delta-one-survivor-lifts/simple-root/result.md
+      freeze: research/jobs/W16/delta-one-survivor-lifts/simple-root/freeze.json
+      review: research/jobs/W16/delta-one-survivor-lifts/simple-root/review-independent-root-20260925/review.md
+      review_provenance: research/jobs/W16/delta-one-survivor-lifts/simple-root/review-independent-root-20260925/provenance.sha256
+      note: >-
+        Independent review verifies the R1/J1 parameterization and the root-order bound
+        v>=max(0,m(h-k),m(h-L)-1) in the fixed marked coordinate. The complete R/J/H system remains open at R2,E2
+        and later rows; no nonzero-J pair or all-degree contradiction is claimed.
     cubic-root:
       task: For S_ode=c*(s-a)^3, retain only source-relevant nonsquare profiles with even d>=6. Couple the pole of the unique rational Z to the full polynomial A1,G1 numerators
         and every membership row. Determine whether exact nonzero J forces an impossible divisibility at a
@@ -487,7 +501,14 @@ packages:
       task: For S_ode=c*(s-a)^5, retain only source-relevant nonsquare profiles with even d>=6. Propagate the forced pole cancellation through the complete finite R/J/H arrays
         and their lowest t-coefficients. Separate genuine same-pair constraints from the already reviewed
         root-order test; preserve all lower coefficients and arbitrary admissible degrees.
-      state: open
+      state: narrowed
+      result: research/jobs/W16/delta-one-survivor-lifts/quintic-root/result.md
+      freeze: research/jobs/W16/delta-one-survivor-lifts/quintic-root/freeze.json
+      review: research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-codex-20260925/review.md
+      review_provenance: research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-codex-20260925/freeze-provenance.json
+      note: >-
+        Independent review verifies the R1/R2/E2 and lowest-t rows for arbitrary even d>=6; the ODE pole cancels in
+        first-row compatibility. No all-degree contradiction or full compatible pair is obtained, and later rows remain open.
     quintic-simple:
       task: For S_ode=c*(s-a)^5*(s-b), a!=b, retain only source-relevant even d>=4 after the reviewed source-degree filter. Compute the compatibility of the rational forced correction at both
         roots within one polynomial coefficient array. Retain the infinity and full membership constraints;
@@ -643,7 +664,30 @@ packages:
         derivatives with boundary poles of algebra generators. Test whether exact J constrains a cross-prime
         defect not already fixed by the different/discriminant degree ledger; do not assert self-duality or
         reciprocal membership without proof.
-      state: open
+      state: narrowed
+      result: research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/result.md
+      addendum: research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/addendum-trace-localization-20260925.md
+      freeze: research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/freeze-trace-localization-20260925.json
+      review: research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/review-addendum-independent-luna-low/review.md
+      review_freeze: research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/review-addendum-independent-luna-low/freeze.json
+      note: >-
+        The repaired completed-DVR calculation identifies the trace-dual valuation with the ordinary different
+        ledger, including residue extensions and all primes over a target divisor. This supplies no additional
+        cross-prime source restriction; only this proposed trace-dual defect is narrowed, while a genuinely new
+        source-global relation remains open.
+    weighted-residue-tower:
+      task: For polynomial weights g(P,Q), derive the exact-J primitive and all-boundary normal-residue identities;
+        test whether the g=P,Q rows add a relation to the complete same-source exact-J and literal-membership arrays.
+        Preserve every actual prime and keep q>1 in the chart field.
+      state: narrowed
+      result: research/jobs/W16/normalization-exact-j-defect/weighted-residue-tower-20260925/result.md
+      freeze: research/jobs/W16/normalization-exact-j-defect/weighted-residue-tower-20260925/freeze.json
+      review: research/jobs/W16/normalization-exact-j-defect/weighted-residue-tower-20260925/review-independent-luna-low/review.md
+      review_freeze: research/jobs/W16/normalization-exact-j-defect/weighted-residue-tower-20260925/review-independent-luna-low/freeze.json
+      note: >-
+        The all-prime weighted primitive is exact, but after the full same-source Jacobian rows vanish its closure
+        defect is polynomially exact; the g=P,Q residue rows add no restriction to the complete admitted arrays.
+        This retires the weighted-form augmentation alone, not other source-global constraints.
     ramification-fitting-ideal:
       task: Compute the pullback and saturation of Fitt_0(Omega_A/R) on the source open and on each admitted
         boundary chart. Decide whether exact source etaleness imposes a relation between the missing-prime
@@ -722,8 +766,11 @@ packages:
     Producers and scope-specific obstruction tests only. The exact-J primitive
     forces b_e=0 in every admitted q,e chart; this excludes q=1,e=1 by the
     BGV nonzero-interior condition, and q=1,e=2 normalizes to beta=w
-    conditional on those q,e values. A future uniform contradiction must still
-    cover every relevant chart class; no universal q,e selector is established.
+    conditional on those q,e values. For q>1, the reviewed profile restriction
+    combines b_e=0 with the interior-support and stabilizer conditions, but its
+    surviving profiles are necessary chart data, not source realizations or
+    exclusions. A future uniform contradiction must still cover every relevant
+    chart class; no universal q,e selector is established.
   jobs:
     kummer-character-forcing:
       task: For an admitted q>1 chart, decompose the full coefficient equations into deck characters using
@@ -739,6 +786,27 @@ packages:
       freeze: research/jobs/W16/normalization-exact-j-defect/beta-residue-adapter/freeze.json
       review: research/jobs/W16/normalization-exact-j-defect/beta-residue-adapter/review-independent-luna-low-20260925/review.md
       evidence_ref: W16_EXACT_J_BETA_RESIDUE_RESTRICTION
+    qgreater-beta-profile:
+      task: Combine exact-J b_e=0 with the BGV interior-support and stabilizer conditions for every actual q>1 chart.
+        Derive the sharp necessary beta-profile restrictions, checking edge cases q=2 and e=1,2, but do not infer
+        actual polynomial Keller realizability, a universal chart selector, or q=1 lower-row transfer.
+      state: done
+      result: research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md
+      freeze: research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/freeze.json
+      review: research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/review-independent-luna-low-20260925/review.md
+      review_freeze: research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/review-independent-luna-low-20260925/freeze.json
+      evidence_ref: W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION
+    source-degree-terminal-adapter:
+      task: For one unchanged actual Keller pair and any nonempty set of actual admitted q_i charts, derive the common
+        source leading form and finite lawful target-shear reduction from the complete top membership rows; apply
+        the reviewed source-degree theorem to obtain the terminal G>=3 profile. Keep q_i, source degrees,
+        K_source, and K_cover distinct and do not transfer q=1 lower-row consumers to q>1.
+      state: done
+      result: research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/result.md
+      freeze: research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/freeze.json
+      review: research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/review-independent-codex-20260925/review.md
+      review_freeze: research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/review-independent-codex-20260925/freeze-provenance.json
+      evidence_ref: W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER
     low-beta-obstruction:
       task: For q=1 and a low beta class not legally equivalent to beta=s, derive how its nonremovable coefficients
         enter the first forced row and the full membership constraints. Seek a new obstruction or an explicit
