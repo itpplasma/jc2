@@ -1,0 +1,23 @@
+{
+  "base_commit": "c8d7a6242c18bb60aed82d528b612e6ab1519f2f",
+  "scope": "W16_INTEGRALITY; selected q_chart=1,n=3,beta=s; fixed d=4,h=2,k=5,a=2,b=5 and frozen A1/B1/G1; arbitrary polynomial A2,G2",
+  "disposition": "narrowing; no polynomial G2 can solve the corrected J2 row for this frozen first jet",
+  "inputs": {
+    "first_layer_result": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/children/dual-root-20260925/result.md",
+    "first_layer_sha256": "a16f942efbb3c418d0c7b99a70a4578ce8acc2c4220297b269d9ef881b62766a",
+    "r2_result": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-R2-20260925/result.md",
+    "r2_sha256": "53be937c1e3ee591d7ab7f8a4d9af1671a22ce2667f229736d20d1268d1edfc5",
+    "membership_result": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-next-membership-20260925/result.md",
+    "membership_sha256": "ded7691d464b8a7ae5fd7b8916d8720d13c5830c590c2b3707d0c7a5fe4e9b0a"
+  },
+  "artifacts": {
+    "result": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-j2-valuation-obstruction-20260925/result.md",
+    "result_sha256": "6b3b2786ed328282d068b2e77bca287f189d5564ee4bc898e31dab50563b5b8d",
+    "verifier": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-j2-valuation-obstruction-20260925/verify_j2_obstruction.py",
+    "verifier_sha256": "df865935dcec36f97c3ca958e84545c2efbb02ca2cec03991fe87a42c246b49e"
+  },
+  "reproduction": "python3 research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-j2-valuation-obstruction-20260925/verify_j2_obstruction.py",
+  "first_gap": "This excludes only the stated first-layer assignment; other compatible A1/G1 first corrections and all other profile parameters remain open.",
+  "review_handoff": "Fresh independent Luna Max review required; not promoted.",
+  "limits": "No uniform two-root profile exclusion, full R/J/H system conclusion, chart admission, source transfer, or JC2 claim"
+}
