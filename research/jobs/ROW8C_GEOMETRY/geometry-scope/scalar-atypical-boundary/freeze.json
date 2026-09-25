@@ -1,0 +1,9 @@
+{
+  "job": "ROW8C_GEOMETRY/geometry-scope/scalar-atypical-boundary",
+  "base_commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "5b7942cc3edee4d9264121048616424966c6625c0f28de7d1bb7b2ba4bdd6615",
+  "result": "result.md",
+  "result_sha256": "cdb060b5520d35eac71003939aa3adce1cdfa2d9a9c68b0703f968d74c1425c8",
+  "review_status": "pending"
+}

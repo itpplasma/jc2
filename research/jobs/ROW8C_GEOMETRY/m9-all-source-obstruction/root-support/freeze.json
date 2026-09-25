@@ -1,0 +1,27 @@
+{
+  "job": "ROW8C_GEOMETRY/m9-all-source-obstruction/root-support",
+  "base_commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "f55022e97e6ac5ab248b77035ab3097111339c42ef80eb3cfbb006ec2d2daf44",
+  "worktree_patch_sha256": "f55022e97e6ac5ab248b77035ab3097111339c42ef80eb3cfbb006ec2d2daf44",
+  "result": "result.md",
+  "result_sha256": "15794eb5576fa221865fadd223ad26ebc842467fd4d3ec829fb5a8fc9f8ee879",
+  "review_status": "pending",
+  "inputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/factorwise-valuation-control/continuation-exact-jacobian.md",
+      "sha256": "e015cdee4db0f37add50600651f0c599fda3b0c810c39022fdfdb657618f2940",
+      "role": "reviewed exact-J squarefreeness and signed factor ledger"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/continuation.md",
+      "sha256": "899fc321d7779126727c3c77a285642bcb4352ac3f94abe209b327d7d87a0cfe",
+      "role": "reviewed simultaneous allocation ledger"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/review.md",
+      "sha256": "998896bf77bd43fbbfd2287ed19a65945413e2ef1f6bcb688b8081743d971d56",
+      "role": "independent review of allocation ledger"
+    }
+  ]
+}
