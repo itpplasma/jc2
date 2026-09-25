@@ -558,14 +558,19 @@ packages:
         assignment after two-root divisibility. It is not independently reviewed and does not solve R2/J2 or the
         lower membership/end rows; verify before extending, then continue on the same finite arrays.
     two-cubic-roots:
-      task: For the two-cubic-root profile, start from the shared rational correction and first-row compatible assignment. Determine whether R2/J2 and the remaining literal H rows eliminate or extend that same array for all even d>=4; keep both marked roots and the original s-coordinate.
+      task: For the two-cubic-root profile, use the reviewed fixed-sample R2 extension, then determine whether the coupled J2 and j=p-2,q-2 literal membership rows eliminate or extend the same array uniformly for even d>=4; retain both marked roots and the original s-coordinate.
       state: narrowed
       result: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/children/dual-root-20260925/result.md
       freeze: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/children/dual-root-20260925/freeze.json
+      continuation: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-R2-20260925/result.md
+      continuation_freeze: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-R2-20260925/freeze.json
+      continuation_review: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/review-independent-luna-low-20260925/review.md
+      continuation_review_provenance: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/review-independent-luna-low-20260925/provenance.json
       note: >-
-        The child provides a first-row interpolation witness with opposite double-pole coefficients and keeps
-        both marked roots; its exact first-row verifier has not had a separate proof review. It does not solve any
-        R2/J2 or later H row. Verify the witness, then continue at the next same-array coefficient layer.
+        Fresh Luna review verifies the fixed sample d=4,h=2,k=5,a=2,b=5 extends through R2 in the same marked
+        s-coordinate, with polynomial B2=120 R^2 Q_A^2. This does not solve J2 or either next literal-membership
+        row and gives no uniform all-even-d array. The parent first-row witness itself remains author-level; keep
+        its scope separate. Continue only at the coupled J2/membership layer or by proving a uniform extension.
     quartic-two-simple:
       task: For the [4,1,1] survivor, use the exact symmetric-root condition and the compatible R1/J1/top-membership assignment. Eliminate A2,B2,G2 against R2/J2 and the j=p-2,q-2 rows uniformly in even d>=4, preserving a=0 and a!=0.
       state: narrowed

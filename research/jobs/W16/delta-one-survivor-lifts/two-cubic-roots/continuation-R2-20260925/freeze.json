@@ -1,0 +1,13 @@
+{
+  "base_commit": "4be11e71dc62b745ac4cbd9ecc73cadc80a9d408",
+  "scope": "W16_INTEGRALITY; selected q_chart=1,n=3,beta=s; two distinct cubic roots; fixed sample d=4,h=2,k=5,a=2,b=5; R2 only",
+  "disposition": "narrowed; explicit polynomial R2 extension of frozen first-row witness; J2 and membership layer unresolved",
+  "parent_result": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/children/dual-root-20260925/result.md",
+  "parent_result_sha256": "a16f942efbb3c418d0c7b99a70a4578ce8acc2c4220297b269d9ef881b62766a",
+  "parent_verifier": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/children/dual-root-20260925/verify_first_rows.py",
+  "parent_verifier_sha256": "1e91c780dedc6c21a8f342a7a4a086521c7b30fc9766c246634d86a3e1db0365",
+  "result": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-R2-20260925/result.md",
+  "result_sha256": "53be937c1e3ee591d7ab7f8a4d9af1671a22ce2667f229736d20d1268d1edfc5",
+  "verification": "Exact coefficient formula plus independent direct convolution at seven integer s-values; no behavior beyond R2 is verified",
+  "limits": "Does not solve J2 or j=p-2,q-2 membership, later R/J/H rows, endpoint equations, arbitrary-profile uniformity, full-array existence/exclusion, chart admission, or source transfer"
+}
