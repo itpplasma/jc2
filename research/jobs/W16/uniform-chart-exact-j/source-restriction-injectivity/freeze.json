@@ -1,0 +1,26 @@
+{
+  "job": "W16/uniform-chart-exact-j/source-restriction-injectivity",
+  "status": "AUTHOR-DERIVATION-PRECISE-BLOCK",
+  "base_commit": "b64656298e6c03aa1b47fb0bba86a9c7caa3f68d",
+  "candidate": {
+    "path": "research/jobs/W16/uniform-chart-exact-j/source-restriction-injectivity/result.md",
+    "sha256": "d001003d4ca3258869f59341ad5f6ef9207269e9a0493f7ce1a087f3c6da63fc",
+    "bytes": 7763
+  },
+  "candidate_patch": {
+    "command": "git diff --no-index --binary /dev/null research/jobs/W16/uniform-chart-exact-j/source-restriction-injectivity/result.md",
+    "sha256": "49f421373573f7d37e2a0ccfb5f3e6d56b4e3f51edff8676eeb43db0f7df5d32"
+  },
+  "inputs": {
+    "research/lane-depth/W16/chart-coverage/q-greater-one/result.md": "9bd946c8066b04d02f05dfb144f32cbc7a27d44f72f0910d8166a34d573d1e9c",
+    "research/jobs/W16/chart-coverage/q-greater-one/review-independent/review.md": "35310257d1808b0b677f19699a28f8c0973ede775aa3d3e688b994391abf5bc1",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md": "d453d21cc0e045b83892f0d997f00cbebe50e3c409dafc141f70287456130d23",
+    "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md": "39a9c697493fd4766f6198eee52c757c57e8047f9ce70272d836c98e0b1312fb",
+    "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md": "ae45a511847e85f208a4c129b5f42b0de5007bcb0d1c408c6b1ce0200a26631c",
+    "research/jobs/W16/chart-coverage/general-n/result.md": "d5f391e01d363e2a95a539fdc541c50c788aaa486c1f73be1f049e74710cc35e",
+    "research/jobs/W16/chart-coverage/general-beta/result.md": "aab6f2fe4368d6875e3db3d879d115d4b5e1de3e18bdb8090ad6723404256d4f"
+  },
+  "verification": "Exact SymPy rational-polynomial checks of control Jacobian, divided differences, collision points and formal h chain rule passed; main reduction has displayed algebraic proofs.",
+  "scope": "No actual Keller countermodel; no claim full chart hypotheses cannot imply line injectivity; independent review required."
+}

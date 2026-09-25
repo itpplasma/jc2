@@ -1,0 +1,17 @@
+{
+  "task": "W16/delta-one-survivor-lifts/cubic-root",
+  "base_commit": "b64656298e6c03aa1b47fb0bba86a9c7caa3f68d",
+  "work_product": "result.md",
+  "work_product_sha256": "505f7a2876e0d516a7c7aedcbf8693bcdc4315ea012b7414794ff51014d22ece",
+  "patch_digest": "c7416ff5f10c9ad97bae0349aba1d20fbabf7586a4db1914a995c190e15b7ea5",
+  "inputs": {
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc",
+    "research/jobs/W16/strict-delta-one/power-subcases/result.md": "d0221ae7dd9ad6c3cd126835dd4e8b47f1f60722fced31d970692f836ad5b758",
+    "research/jobs/W16/strict-delta-one/power-subcases-independent-review-20260925/review.md": "f2c37662345d39c26382264efb724ee62e0e01cf33c2b039cf6a2f43c4bdc07d",
+    "research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md": "2e332f9269127bf5933d348d3f4b16c9d34fd30c8507cba928c99c9d5d89e6c9",
+    "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b"
+  },
+  "scope": "Conditional selected q_chart=1 source profile; no full-system verdict or promotion.",
+  "review": "pending fresh independent review if any decisive mathematical claim is later proposed"
+}

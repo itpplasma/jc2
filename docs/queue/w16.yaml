@@ -8,10 +8,13 @@ scope: Exact two-chart algebra and separate source admission. The reviewed selec
 baseline: The all-r equality exclusion is reviewed; strict nonzero-J systems remain open. The exact delta=1
   R/J/H system and ODE shapes, delayed Kummer exactness filter, general q=1 reduction and admitted q>1 charts
   are inputs, not terminal proofs. The common-source all-chart intersection equals the finite normalization
-  A, not the source ring S. Chart regularity, fixed coefficient prefixes, direct monicity and the finite module
+  A, not the source ring S. The reviewed Moskowicz filter removes exact source partial degrees 2, 3, 4 and,
+  within the q=1 terminal-profile adapter, G=gcd(d,deg_s(rho))<=2; it does not transfer q>1 chart degrees.
+  Chart regularity, fixed coefficient prefixes, direct monicity and the finite module
   containing 1/x supply no integrality producer. The fixed d=2,R=s^3(s-1),h=2,k=3,delta=3 saturation has reviewed
   51-variable/178-generator Rabinowitsch and 50-variable/177-generator unsaturated reductions, with an exponent-11
-  nilpotence transfer but no characteristic-zero certificate.
+  nilpotence transfer but no characteristic-zero certificate. These fixed d=2,G=2 ideal questions remain optional
+  algebraic calibration; the reviewed degree theorem has removed them as source-exclusion jobs.
 boundary: Fix one hypothetical polynomial Keller source; do not demand an explicit noninvertible witness.
   Retain the whole finite coefficient pair, kappa!=0, every membership row, all actual primes and K_source
   versus K_cover. The reciprocal-integrality statement is a contradiction endpoint, not a consequence of chart
@@ -182,6 +185,8 @@ packages:
 - id: strict-delta-one
   target: Eliminate the delta=1 nonzero-J survivors above the reviewed equality floor, with all literal membership rows.
   consumer: W16_INTEGRALITY
+  inputs:
+  - W16_MOSKOWICZ_SOURCE_DEGREE_FILTER
   falsifier: A homogeneous prefix is used where the nonzero delta=1 forcing survives, or only finitely many
     membership rows are imposed.
   jobs:
@@ -205,12 +210,23 @@ packages:
       result: research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md
       review: research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md
     strict-membership:
-      task: Use the reviewed exact R/J/H system and ODE classification to exclude the complete unbounded leading-profile
-        family S=gamma*(s-a)^3*(s-b), a!=b, retaining every allowed even d, arbitrary lower coefficients, all J_m,
-        and every membership row. Do not normalize the marked source coordinate or infer a full pair from a finite prefix.
+      task: Use the reviewed exact R/J/H system on the [3,1] ODE profile S_ode=sigma*(s-a)^3*(s-b), a!=b, with the
+        same-source leading factor rho=c*S_ode^(d/2) and only even d>=4 (the reviewed source-degree filter closes d=1,2).
+        Seek an all-degree nonzero-J contradiction or identify the first still-free equation, retaining arbitrary lower
+        coefficients, every J_m and every membership row. Do not normalize the marked source coordinate or infer a full
+        pair from a finite prefix.
       state: narrowed
       result: research/jobs/W16/strict-delta-one/strict-membership/result.md
       review: research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md
+      correction_note: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/continuation.md
+      correction_review: research/jobs/W16/delta-one-survivor-lifts/control-review-luna-low/review.md
+      delayed_row: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/dplus1.md
+      delayed_row_review: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/review-independent-luna-low-dplus1/review.md
+      note: >-
+        The original frozen [3,1] packet has the ODE particular-solution sign reversed. Preserve that file and its
+        review; the versioned correction and low-row compatibility continuation pass independent review within scope.
+        The reviewed D+1 identity forces S^(dh/2-1) to divide A1, but A1=0 remains compatible; full finite-array
+        elimination is open.
     power-subcases:
       task: Separate the pth-power and non-power leading-coefficient cases in the delta=1 ODE; determine all
         homogeneous corrections and their exact polynomial membership constraints.
@@ -234,19 +250,23 @@ packages:
         the second-order term J(U,V)+J(X,T1) modulo the image of J(X,-), together with full power and membership
         constraints. Seek a polynomial obstruction or a valid second-order lift; neither a lift nor a tangent
         no-go settles unrelated nonzero-J pairs.
-      state: narrowed
+      state: retired
       result: research/jobs/W16/strict-delta-one/strict-one-certificate/result.md
       review: research/jobs/W16/strict-delta-one/strict-one-certificate-review-independent-20260925/review.md
+      reason: Moskowicz Theorem 2.6 covers this entire d=2,rho=s^3 source family (G=1). Preserve its formal second-order deformation analysis as algebraic evidence, but it no longer supplies a W16 source-exclusion consumer.
     exact-profile-delta1:
       task: For d=2,h=2,k=3,r=s^3*(s-1),delta=1, extend the reviewed exact first-row calculation to the full
         nonzero-kappa system or produce an exact characteristic-zero exclusion certificate. Retain every Jacobian
         and membership row; the zero-J full control and first-order deformation no-go do not settle kappa!=0.
-      state: narrowed
+      state: retired
       result: research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/result.md
       review: research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/review-independent-luna-low/review.md
+      reason: The exact source profile has d=2, deg(rho)=4, hence G=2; Moskowicz Theorem 2.6 makes every stated nonzero-J source pair an automorphism. Preserve the full-array and zero-J controls, but retire this profile as a missing-prime source target.
 - id: strict-delayed
-  target: Treat delta>=2 using the first genuinely inhomogeneous coefficient and all source membership equations.
+  target: Treat delta>=2 using the first genuinely inhomogeneous coefficient and all source membership equations; for q=1 source targets apply the reviewed Moskowicz screen first and retain only G=gcd(d,deg_s(rho))>=3.
   consumer: W16_INTEGRALITY
+  inputs:
+  - W16_MOSKOWICZ_SOURCE_DEGREE_FILTER
   falsifier: A formal homogeneous prefix is mistaken for a polynomial pair, or a delay bound is assumed.
   jobs:
     homogeneous-chain:
@@ -256,9 +276,10 @@ packages:
       result: research/jobs/W16/strict-delayed/homogeneous-chain/result.md
       review: research/jobs/W16/strict-delayed/homogeneous-chain/audit-independent-luna/review.md
     first-forcing:
-      task: For profiles passing the reviewed global Kummer exactness filter, couple the forced coefficient at
-        delta to the power-loss coefficient at D in the same full A,B array; derive an incompatibility not already
-        contained in the exactness condition, or exhibit a surviving full-array control.
+      task: For an actual q=1 same-source terminal profile passing both the reviewed global Kummer exactness filter
+        and the Moskowicz source-degree screen (G=gcd(d,deg_s(rho))>=3), couple the forced coefficient at delta to
+        the power-loss coefficient at D in the same full A,B array; derive an incompatibility beyond exactness, or
+        exhibit a surviving full-array control. Do not recycle the covered d=2 profile or transfer q>1 chart degrees.
       state: narrowed
       result: research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/result.md
       review: research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/review-independent-luna/review.md
@@ -272,24 +293,27 @@ packages:
       task: For d=2,R=s^3(s-1), consume the existing exact membership parameterization and quotient reduction.
         Seek a structural nonzero-J obstruction that extends beyond h=2,k=3,delta=3; leave the fixed-profile unit-certificate
         computation to exact-saturation-certificate and do not duplicate its Groebner runs.
-      state: narrowed
+      state: retired
       result: research/jobs/W16/strict-delayed/nonpower-rigidity/result.md
       review: research/jobs/W16/strict-delayed/nonpower-rigidity/review-independent-v2/review.md
+      reason: The fixed d=2,rho=s^3(s-1) source family has G=2 for every h,k,delta and is prior-excluded by Moskowicz Theorem 2.6. Keep its exact coefficient parameterization and controls as evidence; no remaining JC2 source target is attached.
     exact-saturation-certificate:
       task: For the fixed d=2,R=s^3*(s-1),h=2,k=3,delta=3 profile, prove (gamma*kappa)^N belongs to the original unsaturated coefficient ideal for an explicit N, or produce a verified characteristic-zero unit certificate for its Rabinowitsch ideal. Use the reviewed quotient reduction; a timeout or finite-field computation is no verdict.
-      state: narrowed
+      state: retired
       result: research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/result.md
       review: research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/review-independent-luna-low/review.md
+      reason: This fixed d=2,G=2 profile is already excluded as an actual source by Moskowicz Theorem 2.6. Preserve the undecided exact ideal query as CAS calibration; it is no longer a source-level W16 task.
     nilpotence-power-transfer:
       task: Use the reviewed free-coordinate criterion to decide whether any kappa^m belongs to the exact unsaturated
         177-row ideal J in the fixed delta=3 carrier (equivalently whether (gamma*kappa)^m belongs to its 50-variable
         ideal), then apply the reviewed exponent-11 transfer if membership is certified. Produce an exact
         characteristic-zero membership or unit certificate; do not repeat the timed-out full-ring searches.
-      state: narrowed
+      state: retired
       result: research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/result.md
       review: research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/review-independent-luna-low/review.md
       auxiliary_result: research/jobs/W16/visual-audit-20260925/clue-free-coordinate/result.md
       auxiliary_review: research/jobs/W16/visual-audit-20260925/clue-free-coordinate/review-independent-luna-low-20260925/review.md
+      reason: This fixed d=2,G=2 profile is already excluded as an actual source by Moskowicz Theorem 2.6. Keep the exact unsaturated ideal question and exponent-transfer result as algebraic evidence; do not spend W16 source-exclusion capacity on it.
     common-root-network:
       task: Couple the recurrences at all distinct roots of the common leading polynomial through global rational
         residues; retain infinity and derive any obstruction to simultaneous local choices.
@@ -297,15 +321,17 @@ packages:
       result: research/jobs/W16/strict-delayed/common-root-network/result.md
       review: research/jobs/W16/strict-delayed/common-root-network/review-independent-luna/review.md
     delay-bound:
-      task: Seek a new source-sensitive relation constraining both D and delta beyond D+delta=d(h+k)-1, retaining
-        arbitrary d and all coefficient cancellations.
+      task: For actual q=1 terminal source profiles only after the Moskowicz screen G=gcd(d,deg_s(rho))>=3, seek a
+        source-sensitive relation constraining D and delta beyond D+delta=d(h+k)-1, retaining arbitrary degrees and
+        all coefficient cancellations. Keep the full zero-J family as a control, not as a Keller source.
       state: narrowed
       result: research/jobs/W16/strict-delayed/delay-bound/result.md
       review: research/jobs/W16/strict-delayed/delay-bound/review-independent-luna/review.md
     strict-tail-control:
       task: Starting from the reviewed strict-tail zero-J controls, derive necessary equations at the last nonzero
-        t-coefficients imposed by kappa!=0 and the complete power identity. Test whether those end conditions
-        can be propagated to the first forced row uniformly in degree; do not re-enumerate zero-J controls.
+        t-coefficients for an actual q=1 terminal source profile with G=gcd(d,deg_s(rho))>=3, imposed by kappa!=0
+        and the complete power identity. Test propagation to the first forced row uniformly in degree; zero-J controls
+        remain controls and are not source pairs. Do not re-enumerate them.
       state: narrowed
       result: research/jobs/W16/strict-delayed/strict-tail-control/result.md
       review: research/jobs/W16/strict-delayed/strict-tail-control/review-independent-luna/review.md
@@ -323,7 +349,7 @@ packages:
       review: research/jobs/W16/all-row-algebra/intersection-syzygies/review-independent-luna/review.md
       review_recheck: research/jobs/W16/all-row-algebra/intersection-syzygies/review-independent-luna/endpoint-recheck/addendum.md
     filtered-obstruction:
-      task: A one-step lift from vanishing of the principal Jacobian symbol is now refuted even for exact two-chart
+      task: For actual q=1 terminal source profiles with G=gcd(d,deg_s(rho))>=3, a one-step lift from vanishing of the principal Jacobian symbol is now refuted even for exact two-chart
         members, with unbounded cancellation gap. Seek a criterion that uses all lower coefficient rows of the same
         pair, and test it against the full arbitrary-jet control before claiming a source obstruction.
       state: narrowed
@@ -426,59 +452,69 @@ packages:
   - W16_STRICT_DELTA_ONE_ODE_SHAPES
   - W16_STRICT_DELTA_ONE_POWER_SUBCASES
   - W16_STRICT_DELTA_ONE_ZERO_J_CONTROL
+  - W16_MOSKOWICZ_SOURCE_DEGREE_FILTER
   falsifier: A rational ODE solution or zero-J pair is substituted for the same finite nonzero-J R/J/H array,
     or a fixed degree is silently made universal.
   files:
   - research/jobs/W16/strict-delta-one/strict-membership/result.md
-  scope: Selected q_chart=1,n=3,beta=s coefficient carrier. All admissible d,h,k, nonzero scalar c and lower coefficients
-    for each named ODE profile; c is not the chart coordinate. Other charts remain separate.
+  scope: Selected q_chart=1,n=3,beta=s coefficient carrier. Each named ODE profile keeps only its exact source-relevant
+    d range after the Moskowicz filter (even d>=6 for ODE degrees 1,3,5; even d>=4 for degree 6; d>=3 for square
+    resonance). These are conditional q=1 source profiles, not universal source admission; other charts remain separate.
   jobs:
     simple-root:
-      task: For S_ode=c*(s-a), substitute its reviewed rational Z into the full R/J/H system and derive the allowed
-        r,d and lower coefficients. Seek an all-degree nonzero-J contradiction or an explicit surviving obstruction
+      task: For S_ode=c*(s-a), retain only its source-relevant nonsquare profiles with even d>=6 after the reviewed
+        Moskowicz filter. Substitute its reviewed rational Z into the full R/J/H system and derive the allowed rho
+        and lower coefficients. Seek an all-degree nonzero-J contradiction or an explicit surviving obstruction
         equation, keeping a in the fixed marked coordinate; do not merely recheck the ODE.
       state: open
     cubic-root:
-      task: For S_ode=c*(s-a)^3, couple the pole of the unique rational Z to the full polynomial A1,G1 numerators
+      task: For S_ode=c*(s-a)^3, retain only source-relevant nonsquare profiles with even d>=6. Couple the pole of the unique rational Z to the full polynomial A1,G1 numerators
         and every membership row. Determine whether exact nonzero J forces an impossible divisibility at a
         for arbitrary admissible d,h,k; an unconstrained formal prefix is not a pair.
-      state: open
+      state: narrowed
+      result: research/jobs/W16/delta-one-survivor-lifts/cubic-root/result.md
+      freeze: research/jobs/W16/delta-one-survivor-lifts/cubic-root/freeze.json
+      note: Author-level exact row and cutoff narrowing only; no full-array verdict or independent review.
     quintic-root:
-      task: For S_ode=c*(s-a)^5, propagate the forced pole cancellation through the complete finite R/J/H arrays
+      task: For S_ode=c*(s-a)^5, retain only source-relevant nonsquare profiles with even d>=6. Propagate the forced pole cancellation through the complete finite R/J/H arrays
         and their lowest t-coefficients. Separate genuine same-pair constraints from the already reviewed
         root-order test; preserve all lower coefficients and arbitrary admissible degrees.
       state: open
     quintic-simple:
-      task: For S_ode=c*(s-a)^5*(s-b), a!=b, compute the compatibility of the rational forced correction at both
+      task: For S_ode=c*(s-a)^5*(s-b), a!=b, retain only source-relevant even d>=4 after the reviewed source-degree filter. Compute the compatibility of the rational forced correction at both
         roots within one polynomial coefficient array. Retain the infinity and full membership constraints;
         prove an all-degree obstruction or identify the first surviving free coefficient without normalizing
         a,b by an unproved source change.
       state: open
     two-cubic-roots:
-      task: For S_ode=c*(s-a)^3*(s-b)^3, a!=b, compare the two forced principal parts using the same A_i,B_i,G_i.
+      task: For S_ode=c*(s-a)^3*(s-b)^3, a!=b, retain only source-relevant even d>=4 after the reviewed source-degree filter. Compare the two forced principal parts using the same A_i,B_i,G_i.
         Test their simultaneous cancellation against all R/J/H rows and the source s-degree bounds, rather
         than treating the two local solutions independently.
       state: open
     quartic-two-simple:
-      task: For the reviewed [4,1,1] ODE survivor with its exact symmetry condition on the simple roots, substitute
+      task: For the reviewed [4,1,1] ODE survivor, retain only source-relevant even d>=4 after the source-degree filter. With its exact symmetry condition on the simple roots, substitute
         the actual rational correction into the full system. Test whether the symmetry survives nonzero-J
         lower coefficients and literal membership; retain the exceptional parameter locus rather than assuming
         generic roots.
       state: open
     square-resonance:
-      task: For the square ODE survivors S_ode=c, c*(s-a)^4 and c*(s-a)^6, insert the complete particular solution
+      task: For the square ODE survivors S_ode=c, c*(s-a)^4 and c*(s-a)^6 with source-relevant d>=3, insert the complete particular solution
         plus C/rho into the full nonzero-J R/J/H array. Determine which resonance constants survive all membership
         and end-of-array conditions; the zero-J realization of arbitrary constants is not evidence for kappa!=0.
-      state: open
+      state: narrowed
+      result: research/jobs/W16/delta-one-survivor-lifts/square-resonance/result.md
+      freeze: research/jobs/W16/delta-one-survivor-lifts/square-resonance/freeze.json
+      review: research/jobs/W16/delta-one-survivor-lifts/review-independent-luna-low/review.md
+      note: The first unconsumed equations are R2, J2, the p-2/q-2 membership rows, and actual endpoint rows; no full-array conclusion is claimed.
 - id: strict-source-obstructions
-  target: Find new exact-J constraints from vertical fibres, delayed forcing and fixed-profile certificate
-    structure, without repeating Xi identities or blind standard-basis runs.
+  target: Find new exact-J constraints for unbounded q=1 source profiles with G=gcd(d,deg_s(rho))>=3, using vertical fibres or delayed forcing; fixed-profile certificate experiments are retired as source targets.
   consumer: W16_INTEGRALITY
   inputs:
   - W16_STRICT_WRONSKIAN_VERTICAL_CONTENT
   - W16_CHART_TRANSPORT_CORRECTED
   - W16_STRICT_DELAYED_KUMMER_EXACTNESS
   - W16_STRICT_DELTA_ONE_EXACT_SYSTEM
+  - W16_MOSKOWICZ_SOURCE_DEGREE_FILTER
   falsifier: The purported obstruction follows from the known Xi/J rewrite alone, loses a one-output-zero fibre,
     or proves only a finite-field or truncated statement.
   files:
@@ -492,7 +528,15 @@ packages:
         coefficient of J=kappa. Eliminate the affine nonvanishing output and constant transverse derivative
         lawfully; test compatibility of the whole chain with leading-form multiplicities and all membership
         rows, covering both output orientations.
-      state: open
+      state: narrowed
+      result: research/jobs/W16/strict-source-obstructions/vertical-taylor-chain/result.md
+      freeze: research/jobs/W16/strict-source-obstructions/vertical-taylor-chain/freeze.json
+      review: research/jobs/W16/strict-source-obstructions/vertical-taylor-chain/review-independent-luna-low/review.md
+      note: >-
+        Reviewed all-order Taylor recurrence and membership/termination formulas. The first local free datum is the
+        nonvanishing output's transverse derivative; full compatibility with leading multiplicities and exact-J
+        power equations remains open. Review's job-context lookup raced a temporary YAML parse error, but the audit
+        reconstructed the cited equations directly from frozen result and parent system.
     multiple-vertical-fibres:
       task: Using the squarefree Xi-content theorem, couple the affine restrictions and nonzero transverse
         derivatives at distinct content roots by divisibility in C[s,t]. Determine a same-pair constraint
@@ -504,7 +548,13 @@ packages:
         Compare them with the polynomial cofactors -Q_s,P_s, their cross-derivative identities and every membership
         row. Test whether clearing cofactor denominators forces an impossible vertical pole; merely restating
         the unit ideal or Xi zeros is not progress.
-      state: open
+      state: done
+      result: research/jobs/W16/strict-source-obstructions/primitive-xi-bezout-cofactors/result.md
+      freeze: research/jobs/W16/strict-source-obstructions/primitive-xi-bezout-cofactors/freeze.json
+      review: research/jobs/W16/strict-source-obstructions/primitive-xi-bezout-cofactors/review-independent-luna-low/review.md
+      note: >-
+        Reviewed scoped no-go: denominator clearing specializes to 0=0 where both leading degrees drop; G>=3
+        adds no local specialization relation. Same-pair full-system work remains open.
     next-kummer-forcing:
       task: On a delayed profile passing the first Kummer exactness filter, derive the differential for the
         next genuinely forced row from the same finite coefficient array. Test its periods and pole cancellation
@@ -523,14 +573,16 @@ packages:
         exclusions through each elimination and use the existing exponent-11 transfer. Do not reprove that
         transfer or repeat a full standard-basis timeout; this is the structural-block method, separate from
         sparse multipliers.
-      state: open
+      state: retired
+      reason: The fixed d=2,G=2 source profile is covered by Moskowicz Theorem 2.6. Preserve the block-selection packet as an algebraic certificate experiment, not a live source-exclusion target.
     sparse-product-power:
       task: In the reviewed 50-variable/177-generator unsaturated quotient, test powers of the recorded target
         F for membership by a sparse rational-multiplier linear system, without constructing a full standard
         basis. Use the exponent-11 transfer and exact original-row verification for any certificate. A failed
         support search or modular unit test gives no emptiness verdict; nilpotence-power-transfer owns final
         integration.
-      state: open
+      state: retired
+      reason: The fixed d=2,G=2 source profile is covered by Moskowicz Theorem 2.6. Preserve the sparse multiplier experiment as algebraic evidence, not a live source-exclusion target.
 - id: normalization-exact-j-defect
   target: Extract a same-source obstruction from the actual finite normalization A and its missing boundary,
     rather than demand reciprocal integrality from chart gluing.
@@ -614,14 +666,22 @@ packages:
       task: For q=1 and a low beta class not legally equivalent to beta=s, derive how its nonremovable coefficients
         enter the first forced row and the full membership constraints. Seek a new obstruction or an explicit
         coefficient-level survivor without repeating the completed legal-beta orbit classification.
-      state: narrowed
+      state: retired
       result: research/jobs/W16/uniform-chart-exact-j/low-beta-20260925/result.md
       review: research/jobs/W16/uniform-chart-exact-j/low-beta-20260925/review-independent-luna-low-20260925/review.md
+      reason: 'Moskowicz 2018 Theorem 2.7 already excludes every characteristic-zero Keller pair with exact t-degree 2 in one component: A=gcd(2,deg_s(lc_t(P))) is 1 or 2, both in the theorem allowed set. The fixed (2,3) low-beta profile therefore has no new source-level scope, regardless of chart membership; keep its coefficient packet as exploratory history only.'
+      correction_note: research/jobs/W16/uniform-chart-exact-j/low-beta-nonconstant-r-20260925/constant-r-row-correction-note.md
     general-n-tail-obstruction:
-      task: For the reviewed q=1 general-n reduction, couple the n-dependent membership end rows to the strict
+      task: For literal q=1 same-source terminal profiles passing the Moskowicz source-degree filter G>=3, couple the reviewed general-n reduction's n-dependent membership end rows to the strict
         power-loss and nonzero-J equations. Identify a uniform-in-n tail obstruction or the exact n-dependent
         term preventing transfer of a selected-cell proof; do not stop at the already known bound deg_s(r)<=n*d.
-      state: open
+      state: done
+      result: research/jobs/W16/uniform-chart-exact-j/general-n-tail-obstruction/result.md
+      freeze: research/jobs/W16/uniform-chart-exact-j/general-n-tail-obstruction/freeze.json
+      review: research/jobs/W16/uniform-chart-exact-j/general-n-tail-obstruction/review-independent-luna-low/review.md
+      note: >-
+        Reviewed interface no-go: exact membership rows contain n*i and beta-dependent cancellations, so the
+        selected n=3,beta=s elimination does not transfer unchanged. No uniform tail obstruction is established.
     quotient-point-jacobian:
       task: At an admitted singular quotient point, compare the actual invariant local source maps and their
         differential Fitting ideals with the transformed Jacobian monomial. Test for an additional constraint
@@ -651,4 +711,11 @@ packages:
         and derive its exact divided-difference collision equations from the admitted charts. Test whether
         simultaneous missing-prime constraints force those equations to have no off-diagonal solution; do
         not infer line injectivity from J!=0, a generic fibre, or a formal inverse.
-      state: open
+      state: narrowed
+      result: research/jobs/W16/uniform-chart-exact-j/source-restriction-injectivity/result.md
+      freeze: research/jobs/W16/uniform-chart-exact-j/source-restriction-injectivity/freeze.json
+      review: research/jobs/W16/uniform-chart-exact-j/source-restriction-injectivity/review-independent-luna-low/review.md
+      note: >-
+        Reviewed reduction: line injectivity is equivalent to the divided-difference pair generating the unit ideal;
+        the chart restrictions repeat the same equations. No actual-source relation forces that certificate, and the
+        formal collision control is not a Keller counterexample.

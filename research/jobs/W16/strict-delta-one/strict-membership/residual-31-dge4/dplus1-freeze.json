@@ -1,0 +1,24 @@
+{
+  "task": "W16/strict-delta-one/strict-membership/residual-31-dge4/dplus1-continuation",
+  "status": "source-profile divisibility proved; full supported-array extension unresolved",
+  "base_commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+  "frozen_inputs": [
+    {"path":"research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/result.md","sha256":"73f87cdfd3e692b9b1290c5df83f9ba68ecdb961d9f0f5dbf3429ca70146fac8"},
+    {"path":"research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/continuation.md","sha256":"c3c14240ba95ccf889f3dc4b09908c77015bc50a92287b223717204475ed0b23"},
+    {"path":"research/jobs/W16/strict-delta-one/strict-membership/result.md","sha256":"7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"},
+    {"path":"research/lane-depth/W16/strict-delta-one/inhomogeneous-z/result.md","sha256":"0a3d5e988a40f5d8eeca7b6f467097855165b7cd6c42a97c37bb7d3fe924a560"}
+  ],
+  "candidate": {
+    "result":"research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/dplus1.md",
+    "result_sha256":"0bafd3583e325d8d56b1014f3b30acd203a612030ead7a4c45d92cf9925024e0",
+    "script":"research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/check_dplus1_identity.py",
+    "script_sha256":"8f075e120a4cdda959ca759a90e20f5a5919a880bef3c4ab2fff5e662a84fcbf",
+    "check_output":"research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/check_dplus1_identity.output",
+    "check_output_sha256":"c74ebc032da8b40b39dec09c7477e67088857c1f0ad330c3a3c2f4d2bb2d5189",
+    "patch":"research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/dplus1.patch",
+    "patch_sha256":"4b3449d1cf9c8b00651e3f2fd3ce06a6561c4099931281262650c67f9347da02"
+  },
+  "main_result":"N=z^(D-1)*(D*delta*S + delta*S*((D+1)*Z+(D/p)*A1/A0)*z); polynomiality forces A1 divisible by S^(dh/2-1). This is compatible with A1=0 and does not eliminate the z^(D+1) convolution row under finite support.",
+  "next_open_bridge":"Use the common formal root to solve or contradict simultaneous support zeros on max(p,q)+1 <= m <= D-1, then enforce lower H rows and terminal endpoint equations on the same arrays.",
+  "scope":"Conditional q_chart=1 selected carrier and reviewed [3,1] profile; even d>=4. No full pair, source admission, chart transfer, or promotion."
+}

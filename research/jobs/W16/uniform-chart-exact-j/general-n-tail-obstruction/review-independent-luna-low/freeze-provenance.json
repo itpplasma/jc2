@@ -1,0 +1,15 @@
+{
+  "task": "W16/uniform-chart-exact-j/general-n-tail-obstruction",
+  "review": "PASS WITH SCOPE",
+  "task_start_head": "b64656298e6c03aa1b47fb0bba86a9c7caa3f68d",
+  "review_scope": "Literal q=1 same-source carrier; exact-J coefficient formula and all-row membership formula; direct-transfer limitation for the n=3, beta=s elimination. No claim about exact-system emptiness or W16.",
+  "frozen_inputs": {
+    "research/jobs/W16/uniform-chart-exact-j/general-n-tail-obstruction/result.md": "016dd2d936f3109938cd15a520977ac8e88da685c7356b67c7ac48e57d8c6869",
+    "research/jobs/W16/uniform-chart-exact-j/general-n-tail-obstruction/freeze.json": "db9ec5360701b619068e4de1a0477df87eb2bde91d2cdb40d3ffcbcf770e04b7",
+    "research/jobs/W16/chart-coverage/general-n/result.md": "d5f391e01d363e2a95a539fdc541c50c788aaa486c1f73be1f049e74710cc35e",
+    "research/jobs/W16/chart-coverage/general-n/freeze.json": "e10effdca8782cfaf129084f43d4bc1ec7343638414949d4a83f15cb9dd7fd4e",
+    "research/jobs/W16/chart-coverage/general-n/review-independent-luna/review.md": "d18e8502faae4fb9769abdce683eb82c18a923b4b58bb87e08cc5e0ca260ceb1",
+    "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b"
+  },
+  "verdict_basis": "Reconstructed J_m and g_j formulas directly from differentiation and substitution. Verified c^D cancellation, with its use limited to membership and support growth. Confirmed both cited reviews' scope boundaries."
+}

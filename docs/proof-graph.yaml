@@ -953,6 +953,39 @@ nodes:
   - research/jobs/W16/chart-coverage/general-n/freeze.json
   - research/jobs/W16/chart-coverage/general-n/review-independent-luna/review.md
   - research/jobs/W16/chart-coverage/general-n/review-independent-luna/review-freeze.json
+- id: W16_MOSKOWICZ_SOURCE_DEGREE_FILTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Apply Moskowicz's exact source-coordinate degree criteria to the literal q=1 same-source terminal profiles and remove the already-covered W16 coefficient families.
+  result: >-
+    In the reviewed q=1 terminal profile p=dh, q=dk, gcd(h,k)=1, with leading
+    coefficients alpha*rho^h and beta*rho^k, set G=gcd(d,deg_s(rho)) and
+    gcd(d,0)=d. Moskowicz Theorem 2.6 applies when rho is nonconstant and
+    G=1 or 2; for constant rho, a legal source shear plus Theorem 1.1 closes
+    d=1,2. Theorem 2.7 separately closes every literal source pair with an
+    output of exact partial degree 2, 3, or 4. An automorphism is incompatible
+    with an actually admitted W16 chart, because both outputs in its chart
+    intersection would put the source coordinate with a boundary pole in that
+    polynomial ring. Thus the fixed d=2 profiles cited in the W16 queue are
+    not source-level counterexample targets.
+  boundary: >-
+    The terminal-profile filter is conditional on literal source polynomials
+    in the same actual q=1 source frame and the reviewed common-leading-form
+    hypotheses. Within that profile it removes G<=2; the residual is G>=3.
+    The direct partial-degree criterion applies only to those exact source
+    partial degrees. This does not transfer q>1 chart degrees to source
+    degrees, provide a universal chart entrance, prove literal-ring
+    integrality, or close W16/JC2.
+  next_test: Restrict source-level q=1 terminal-profile work to G>=3 and preserve the exact residual d cutoffs of each ODE branch. Keep q>1, sources without this profile, and formal coefficient questions without a source consumer separate.
+  review: research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md
+  evidence_refs: [W16_GENERAL_N_EXACT_J_REDUCTION]
+  primary_sources: [MOSKOWICZ18]
+  files:
+  - research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/quadratic-source-scope/result.md
+  - research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/quadratic-source-scope/candidate.patch
+  - research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/quadratic-source-scope/freeze.json
+  - research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/queue-coverage.md
+  - research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md
+  - research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/freeze-provenance.json
 - id: W16_SOURCE_CHART_COVERAGE_PARTITION
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Partition the reviewed source-to-chart witnesses for every actual missing prime, including smooth and singular partial normalizers and q>1 field extensions.
@@ -1122,7 +1155,7 @@ nodes:
   wall: unknown
   statement: Test a coefficient-sensitive global two-chart algebra mechanism for actually admitted W16 charts; seek literal-ring integrality or a lawful descent, not finite-jet agreement.
   boundary: Reviewed all-degree q=1 results give the exact same-field source/chart intersection and reduce the selected n=3,beta=s exact-J case to a coprime nondividing key form. The fixed-pair u-integrality shortcut and approximate-root descent are ruled out in that carrier. The delta=1 ODE split and exact R/J/H system are reviewed, but full same-pair elimination remains open; the zero-J control has no nonzero-J first-order perturbation, without excluding higher-order or unrelated pairs. For delta>=2, the global Kummer exactness test excludes additional profiles beyond rootwise residue checks, but exactness passes on other profiles; same-array membership compatibility remains open. Zero-J controls satisfy the full power identity and membership rows across multiple strict-delay profiles, so no stronger D/delta law follows from those rows alone; they do not address kappa!=0. When A0 is a pth power, a reviewed result classifies the homogeneous resonant constants; a full power-and-membership control realizes arbitrary resonance with zero Jacobian, leaving compatibility with nonzero forcing open. The strict Wronskian content is squarefree, with roots exactly the one-output-zero vertical fibres; both-zero and both-nonzero fibres are excluded but one-zero fibres remain. A reviewed Xi calculation shows its differentiated power identity and combined Jacobian row add no condition beyond the existing full system. New reviewed work extends the q=1 exact-J leading-form/shear reduction to arbitrary n,beta, factors the strict Wronskian as z^(D-1)*Xi while showing Xi zeros alone are not critical points, and proves intrinsic presentation syzygies add no cross-tail equation beyond full J. The corrected Xi transport makes its affine and fiber-infinity poles explicit, so Xi cannot be treated as an intrinsic regular section. The all-row resultant packet derives the full recurrences, but its control defeats every fixed finite prefix; an all-order/global constraint remains open. A fresh exact delta=1 calculation on d=2,h=2,k=3,r=s^3(s-1) verifies the complete zero-J power and membership control plus a nonzero-kappa solution only through the first rows; it gives no full-system verdict. For delta=3 on the same leading profile, quotient elimination reduces 296 variables to 51 and a reviewed coordinate-nilpotence argument gives a conditional exponent-11 transfer for the desired power membership; all bounded membership runs timed out without a verdict. Actual chart entrance, q>1 universal coverage, source-side production of literal-ring integrality, and W16 remain open.
-  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_RESULTANT_DIRECT_MONICITY_NOGO, W16_Q_GREATER_ONE_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_ALL_R_EQUALITY_STRICTNESS, W16_STRICT_COMMON_POWER_RESIDUAL, W16_STRICT_DELTA_ONE_ODE, W16_STRICT_DELTA_ONE_ODE_SHAPES, W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_STRICT_DELTA_ONE_POWER_SUBCASES, W16_STRICT_DELTA_ONE_DESCENT_NOGO, W16_STRICT_DELTA_ONE_ZERO_J_CONTROL, W16_DELTA_ONE_XI_NO_ADDITIONAL_SEPARATOR, W16_STRICT_DELAYED_KUMMER_EXACTNESS, W16_STRICT_DELAYED_HOMOGENEOUS_CHAIN, W16_STRICT_DELAYED_COMMON_ROOT_NETWORK, W16_STRICT_DELAYED_PPOWER_RESONANCES, W16_DELAY_BOUND_ZERO_J_FAMILY, W16_STRICT_TAIL_D2_R3_CONTROL, W16_FIRST_FORCING_D2_R3_PROFILE_REMAINS_OPEN, W16_LOWER_EQUALITY_ONE_ROOT, W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT, W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO, W16_GENERAL_N_EXACT_J_REDUCTION, W16_STRICT_WRONSKIAN_DIVISOR, W16_STRICT_WRONSKIAN_VERTICAL_CONTENT, W16_INTRINSIC_INTERSECTION_SYZYGIES_NOGO, W16_RESULTANT_FIXED_PREFIX_NOGO, W16_CHART_TRANSPORT_CORRECTED]
+  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_RESULTANT_DIRECT_MONICITY_NOGO, W16_Q_GREATER_ONE_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_ALL_R_EQUALITY_STRICTNESS, W16_STRICT_COMMON_POWER_RESIDUAL, W16_STRICT_DELTA_ONE_ODE, W16_STRICT_DELTA_ONE_ODE_SHAPES, W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_STRICT_DELTA_ONE_POWER_SUBCASES, W16_STRICT_DELTA_ONE_DESCENT_NOGO, W16_STRICT_DELTA_ONE_ZERO_J_CONTROL, W16_DELTA_ONE_XI_NO_ADDITIONAL_SEPARATOR, W16_STRICT_DELAYED_KUMMER_EXACTNESS, W16_STRICT_DELAYED_HOMOGENEOUS_CHAIN, W16_STRICT_DELAYED_COMMON_ROOT_NETWORK, W16_STRICT_DELAYED_PPOWER_RESONANCES, W16_DELAY_BOUND_ZERO_J_FAMILY, W16_STRICT_TAIL_D2_R3_CONTROL, W16_FIRST_FORCING_D2_R3_PROFILE_REMAINS_OPEN, W16_LOWER_EQUALITY_ONE_ROOT, W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT, W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_STRICT_WRONSKIAN_DIVISOR, W16_STRICT_WRONSKIAN_VERTICAL_CONTENT, W16_INTRINSIC_INTERSECTION_SYZYGIES_NOGO, W16_RESULTANT_FIXED_PREFIX_NOGO, W16_CHART_TRANSPORT_CORRECTED]
   next_test: Eliminate the complete strict-degree coefficient system, coupling B^h-lambda*A^k, every Jacobian coefficient, and all I-membership rows on the same pair; Xi zeros alone do not give critical points. For delta>=2 combine exactness with those same-pair equations. Keep actual chart entrance and q>1 field transfer separate.
   output: research/coord-20260924/queue/w16
   controls: The reviewed all-target-moment/arbitrary-jet control is still nonintegral; its full determinant is not constant. Any invariant also satisfied there is insufficient. Negative-definite graphs give analytic contraction, not the algebraic contraction needed for a key-form criterion.
@@ -1472,7 +1505,7 @@ nodes:
   boundary: >-
     The reviewed coverage partition supplies a separate admitted chart for each actual missing prime across smooth and singular partial normalizers, with arbitrary q,e,beta. It already gives a uniform conditional consumer: if u is integral over the literal C[A,B] in K_cover, then u^q=1/x is integral over the normal source ring, a contradiction. BGV Corollary 11.4 identifies the common open of distinct actual per-prime opens as exactly X, with source local rings. A fresh reviewed theorem now chooses one linear source frame for all actual primes and realizes the charts, including q>1 and quotient-point maps, in one normalization of the common Kummer field. This is a new source re-expression, not an automorphism preserving literal R; arbitrary preselected frame coefficients and the target stabilizer remain open. The reviewed all-chart gluing identity gives exactly the integral closure A of literal R in K_source, not S; membership of P,Q is automatic, while x fails chart membership because x=t_i^(-L) has a pole at each missing boundary t_i=0. Separately, 1/x has a pole along the retained divisor x=0, so its nonintegrality over the normal source ring is a distinct reviewed consumer. The literal reciprocal-integrality conclusion remains a contradiction consumer, not a consequence of chart regularity alone.
   next_test: Use the exact-J source equations and complete same-source boundary data to derive an impossible condition on A or its complementary divisors, or produce a source-side all-order coefficient obstruction. A source-side implication to literal reciprocal integrality remains a valid contradiction route; the current charts alone do not provide it. Preserve K_source versus K_cover, f versus g, and every actual missing prime; do not repeat common-frame or omitted quotient-map construction.
-  evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY]
+  evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY]
 - id: RNS_SCOPE_ASSEMBLY
   status: OPEN
   statement: Reconstruct the universal reduction to the exact B0/RNS carrier and terminal descent, including all boundary cases.
@@ -2944,6 +2977,9 @@ routes:
     logical_status: incomplete-map
     requires: {all: [COVERING_SOURCE_COVERAGE, COVERING_CASE_ASSEMBLY]}
 sources:
+  MOSKOWICZ18:
+    url: https://arxiv.org/pdf/1810.08202v2
+    scope: 'Theorems 1.1, 2.6 and 2.7 in characteristic zero. The source-degree adapter is limited to literal polynomial Keller pairs in the stated source coordinates; no chart degree is transferred without an explicit source map.'
   AX69:
     url: https://msp.org/pjm/1969/31-1/pjm-v31-n1-p01-p.pdf
     scope: 'Theorem and Corollary 1, p.1: an injective endomorphism of a finite-type scheme, in particular an algebraic variety over an algebraically closed field, is surjective. The reviewed terminal consumer supplies the specific Keller and generic-degree-one adapter to polynomial invertibility.'

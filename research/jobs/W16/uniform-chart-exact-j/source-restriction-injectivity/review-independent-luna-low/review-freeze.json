@@ -1,0 +1,14 @@
+{
+  "reviewer": "independent-luna-low",
+  "review_date": "2026-09-25",
+  "base_commit": "b64656298e6c03aa1b47fb0bba86a9c7caa3f68d",
+  "candidate_result": "../result.md",
+  "candidate_result_sha256": "d001003d4ca3258869f59341ad5f6ef9207269e9a0493f7ce1a087f3c6da63fc",
+  "candidate_freeze": "../freeze.json",
+  "candidate_freeze_sha256": "4172f3ff86fca8eedddb8fb63bf03e7ec6f572ce45cbf1858cfbb1207f042dc3",
+  "review": "review.md",
+  "review_sha256": "bd488fd3531a75645fde630520ce415909b043744330fed2dc00d5e474c82e67",
+  "scope": "same-source line restriction recovery, divided-difference/unit-ideal equivalence, formal control, and the remaining global coefficient implication; no actual line collision claim",
+  "authoritative_state_changed": false,
+  "commit_or_push": false
+}

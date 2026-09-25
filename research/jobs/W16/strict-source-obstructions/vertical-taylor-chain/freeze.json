@@ -1,0 +1,21 @@
+{
+  "job": "W16/strict-source-obstructions/vertical-taylor-chain",
+  "status": "first-pass precise block; no promotion",
+  "base_commit": "b64656298e6c03aa1b47fb0bba86a9c7caa3f68d",
+  "coefficient_field": "C; scalar localization c*kappa != 0",
+  "result_sha256": "c9047ae20403bf754dac2b235a28157256b4be25943365094e59e2bea6534293",
+  "worktree_patch_sha256": "e22dbff636be8be556603154ad785495d3438941af18804432b9f56cd6bdc9ef",
+  "patch_replay_command": "git diff --no-index -- /dev/null research/jobs/W16/strict-source-obstructions/vertical-taylor-chain/result.md",
+  "input_sha256": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "docs/agent/rules.md": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/equality-strictness/vertical-content/result.md": "afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47",
+    "research/jobs/W16/equality-strictness/vertical-content/review-independent-luna/review.md": "31fb4d7ff374a9552fb4bc3308d8612bed0fc19842e8a790664efe5b3d25efec",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16/equality-strictness/chart-transport/erratum.md": "1b1e09f5f2fe9c563dd51500723d63ae903314978fa7c0f010db4bf6e4926a25",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/result.md": "710de2f6dd34ba6de2166299d29ff13214fe8a19fa6ee03645ae05609f684359",
+    "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b"
+  },
+  "verification": "Direct all-order coefficient derivation and independent logarithmic formal control; no CAS or existence search."
+}
