@@ -673,10 +673,16 @@ nodes:
     target-point coefficient theorem gives c_V=m+n-1+epsilon at finite
     target points and c_V=m-n-1+epsilon over target infinity. The finite
     formula signs only the complete residual; the infinity formula has no
-    fixed sign. The rational full-J family has a strong common divisor of
-    degrees (4,3), polar gap one, and unbounded k_D0 while failing polynomial
-    extension across A2. No actual-source sign restriction follows.
-  next_test: Use the exact point-centred formulas to control the infinity excess and complete neighbouring residual, or find a source-valid consumer for the finite-point complete-residual sign. Keep every horizontal divisor, pole, vertical coefficient, and fibre incidence; neither formula gives a marked branchwise sign by itself.
+    fixed sign. The reviewed polar-gap packet gives the complete same-source
+    RH-P and special-fibre contact identities, but their weighted sum cancels
+    vertical terms. A boundary-only blowup at target infinity raises both the
+    local excess and complete neighbouring residual while preserving the
+    original source and marked G10b data, so those quantities have no
+    source-invariant upper bound across arbitrary allowed resolutions. The
+    rational full-J family has a strong common divisor of degrees (4,3),
+    polar gap one, and unbounded k_D0 while failing polynomial extension
+    across A2. No actual-source sign restriction follows.
+  next_test: Control the infinity excess together with its complete neighbouring residual on a specified invariant model, or prove a branch-labelled transfer from the finite-point complete-residual sign to the marked G10b polar gap. Keep every horizontal divisor, pole, vertical coefficient, affine component, and fibre incidence; the scalar identities do not give a marked branchwise sign by themselves.
   output: research/coord-20260924/queue/ufc
   files:
   - research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/result.md
@@ -705,7 +711,7 @@ nodes:
   - research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/review.md
   - research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/freeze.json
   controls: A local determinant/Smith-invariant sum is only J=1 again. Surface noncriticality does not imply degree one on E. G10c supplies a compatible scalar specialization, not a global source. The concurrent identity-automorphism countercontrol forbids intersecting with every completion DVR as a normalizer-membership test.
-  evidence_refs: [UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL, UFC_FINITE_RAMIFICATION_ADAPTER, UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING, UFC_VERTICAL_LEFT_KERNEL_IDENTITY_NO_GO, UFC_BRANCHWISE_CONTACT_RAMIFICATION, UFC_FULL_NORMALIZER_RESIDUAL_BOUND, UFC_VERTICAL_TARGET_POINT_COEFFICIENTS]
+  evidence_refs: [UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL, UFC_FINITE_RAMIFICATION_ADAPTER, UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING, UFC_VERTICAL_LEFT_KERNEL_IDENTITY_NO_GO, UFC_BRANCHWISE_CONTACT_RAMIFICATION, UFC_FULL_NORMALIZER_RESIDUAL_BOUND, UFC_VERTICAL_TARGET_POINT_COEFFICIENTS, UFC_POLAR_GAP_INFINITY_BLOWUP_NO_GO]
 - id: UFC_FULL_NORMALIZER_RESIDUAL_BOUND
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Use the full finite normalizer and complete relative-canonical ledger to bound the ramification coefficient of an actual horizontal boundary prime and the signed residual on every affine component.
@@ -741,6 +747,18 @@ nodes:
   - research/coord-20260924/queue/ufc/vertical-divisor-incidence/candidate.patch
   - research/coord-20260924/queue/ufc/vertical-divisor-incidence/freeze.json
   - research/coord-20260924/queue/ufc/vertical-divisor-incidence/review-independent.md
+- id: UFC_POLAR_GAP_INFINITY_BLOWUP_NO_GO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Couple the reviewed G10b strong-common polar gap to complete branchwise contact data and test whether the finite-point residual sign controls target infinity.
+  result: On the same source and under the stated LC, branchwise-contact, RH-P, and target-point adapters, the complete RH-P, contact, and fibre-component identities retain every horizontal and vertical term, while multiplicity-weighted summation cancels the vertical terms. A boundary-only blowup at a generic point of a vertical divisor over (p,infinity) preserves the affine source and the marked G10b data but sends epsilon_r=epsilon_0+r and the complete neighbouring residual to m-n+epsilon_0+r. Thus the raw infinity excess and residual have no source-invariant upper bound across arbitrary allowed resolutions. The finite target-point formula signs only the complete residual; it does not sign the marked branch term or transfer the polar gap to finite target points.
+  boundary: This is a no-go for resolution-independent bounds on the raw infinity excess/residual and for promoting the finite-point complete-residual sign by the displayed scalar identities. It proves no bound on a specified minimal model, no pointwise Gamma_A sign, no positive-gradient source, no UFC_SIGN exclusion, and no JC2 conclusion.
+  next_test: Give a source theorem controlling infinity excess and its complete neighbouring residual on a specified invariant model, or a branch-labelled source-valid transfer from the finite-point residual to the marked polar gap.
+  review: research/jobs/UFC/shear-invariant-budget/pole-gap/review-independent-luna-low/review.md
+  evidence_refs: [UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL, UFC_FINITE_RAMIFICATION_ADAPTER, UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING, UFC_BRANCHWISE_CONTACT_RAMIFICATION, UFC_VERTICAL_TARGET_POINT_COEFFICIENTS]
+  files:
+  - research/jobs/UFC/shear-invariant-budget/pole-gap/result.md
+  - research/jobs/UFC/shear-invariant-budget/pole-gap/freeze.json
+  - research/jobs/UFC/shear-invariant-budget/pole-gap/review-independent-luna-low/review.md
 - id: UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING
   status: CONDITIONAL
   statement: Intersect the complete relative-canonical divisor with every component of a finite P-fibre and record branchwise contact and affine-component Riemann–Hurwitz data.

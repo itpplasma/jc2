@@ -5,9 +5,12 @@ parents:
 goal: INVERSE_THEOREM
 scope: Whole-source gradient/divisor sign obstruction and its separate terminal consumer.
 baseline: Complete branch accounting and the full-normalizer bound k_D0=e0-1<=mu-1 are reviewed. The signed aggregate
-  Gamma_A is known; pointwise signs and target-point-centred vertical residuals remain open.
-boundary: 'No repeated scalar RH sum, rational linear vertical elimination, or mu-only total-contact bound: target
-  shears defeat the latter. Keep all horizontal, affine and vertical components.'
+  Gamma_A is known; pointwise signs and target-point-centred vertical residuals remain open. A reviewed same-source
+  polar-gap ledger shows that arbitrary boundary blowups at target infinity make the raw excess and neighbouring
+  residual unbounded across allowed resolutions while preserving the marked source data.
+boundary: 'No repeated scalar RH sum, rational linear vertical elimination, mu-only total-contact bound, or raw
+  resolution-dependent infinity-excess bound: target shears defeat the first and the polar-gap blowup law defeats
+  the last. Keep all horizontal, affine and vertical components; pursue an invariant model or branch-labelled transfer.'
 packages:
 - id: pointwise-gamma
   target: Control pointwise Gamma_A beyond its signed aggregate.
@@ -60,8 +63,14 @@ packages:
       using mu alone.
     contact-excess: Separate shear-created contact from intrinsic finite-normalizer ramification and seek a bound
       on the intrinsic excess.
-    pole-gap: Couple the strong common dicritical polar gap with the complete contact budget, retaining every other
-      horizontal divisor.
+    pole-gap:
+      task: Couple the strong common dicritical polar gap with the complete contact budget, retaining every other horizontal divisor.
+      state: done
+      result: research/jobs/UFC/shear-invariant-budget/pole-gap/result.md
+      freeze: research/jobs/UFC/shear-invariant-budget/pole-gap/freeze.json
+      review: research/jobs/UFC/shear-invariant-budget/pole-gap/review-independent-luna-low/review.md
+      evidence_refs: [UFC_POLAR_GAP_INFINITY_BLOWUP_NO_GO]
+      next_test: Bound the infinity excess and its complete neighbouring residual on a specified invariant model, or prove a branch-labelled transfer from the finite-point residual to the marked polar gap.
     intersection-covariance: Derive transformation formulas for Gamma_A and D0 dot A under a target shear and identify
       invariant combinations.
     minimal-output: Prove or refute existence of a minimal output representative compatible with the same source,
