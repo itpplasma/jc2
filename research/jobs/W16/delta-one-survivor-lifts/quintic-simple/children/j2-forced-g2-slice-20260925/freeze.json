@@ -1,0 +1,27 @@
+{
+  "date": "2026-09-25",
+  "job": "W16/delta-one-survivor-lifts/quintic-simple",
+  "base_commit": "b0a75568590c51ad77e8bad553e75a6602b5c758",
+  "worktree_patch_digest_sha256": "a150dd13d313c0ac9bba02ace2881e9415ce7861b995c73c53bd2650ecd9da6a",
+  "artifacts": {
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-forced-g2-slice-20260925/result.md": "b3ac14225024b2edeefe67eea572bde44a3923371c4131d1220f209b928b1ee6",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-forced-g2-slice-20260925/verify_gate_slice.py": "81b46fbd42c64507c0e66d43f2f753ad177e0269e7e360ded88d8460c416da64"
+  },
+  "input_sha256": {
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/two-root-compat-20260925/result.md": "6d2b991a6d5f46348ea31d0b3eb913bff4b8613fc079e5e74732a975edc9bfff",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r2-top-cap-20260925/result.md": "456403b3e3e58c079f11918b058658830676c267bc7400f9dd54ba0535a30cf3",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r2-top-cap-20260925/verify_r2.py": "b284d53393c3e88d9eda34e56e04405f61965e48add0acb4efe4aef9d297c299",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-20260925/result.md": "e56f5f9ba8487c8a1eb7a380836624c16d4684c94d8bb1a03245520ec634e2d8",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-20260925/verify_qcap.py": "403879e0e68223b15cc030e7ba47dd114ad392f70a30b0af3ffe6b9b5e370e22",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-correction-20260925/result.md": "f1436ebc9fc2c0d2d85d718aa2b64cb0a5611c1e5d22755e5872ce7cd4bdc3a9",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-correction-20260925/verify_correction.py": "2c8da55410f373d8ee911b931f9c08092c5ea75b46b6bedbdfa51748b953c5eb",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-correction-20260925/review-independent-luna-low-20260925/review.md": "04242fdb7dfd1296f997decb09b3d6e94daed1693c0ecffa0654510211eae88a",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-correction-20260925/review-independent-luna-low-20260925/provenance.json": "c0f2dd81f24cc50588c3d860744090e1bda1088d5ed2f696dc79805d3b7cebbc"
+  },
+  "verification": {
+    "command": "python3 research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-forced-g2-slice-20260925/verify_gate_slice.py",
+    "result": "PASS"
+  },
+  "review_status": "worker evidence only; fresh independent review requested before integration/promotion",
+  "scope": "one exact nonzero-kappa prefix; not a full array, uniform profile result, endpoint verification, or source/chart admission"
+}
