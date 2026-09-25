@@ -1,0 +1,39 @@
+{
+  "status": "AUTHOR-PROOF / scope counterexample; controller review required",
+  "task_id": "ROW8C_GEOMETRY/geometry-scope/other-sectors",
+  "base_commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+  "candidate": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/other-sectors/result-20260925.md",
+  "result_sha256": "34cb1a0d35027428f746f3a22d6c2439ada55496853be4b22c81e32716aabad6",
+  "patch_sha256": "966a25fbb6a87cedaa9c6035c131a454dbd84181b17618f537d831915cff492e",
+  "patch_format": "SHA-256 of git diff --no-index -- /dev/null candidate; freeze excluded",
+  "review": "No independent review of this scope comparison. All 8 agent slots were occupied at dispatch; controller review requested.",
+  "scope": "Test exact same-source/prime-marking transport from the reviewed distinct-image m7/m9 split-chart carrier to G14 and R4. Result is contract-level non-overlap only, not an actual source counterexample.",
+  "inputs_sha256": {
+    "AGENTS.md": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/review-and-evidence.md": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3",
+    "docs/agent/repo-safety.md": "e902832fd67aa4f8fde702481733b41c7c5fa44db00e51642a01f593a2908b2b",
+    "docs/queue/row8c-geometry.yaml": "a1b7597849abf7ce1b40ca74d3ca921bb4d7a1d410547f0c1796fadf2bbd1e83",
+    "docs/proof-graph.yaml": "bd5c6a3480e7b6be538e741b0e1b0e4177cdbe13c2fbd0c7702922809feabd01",
+    "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/m7-m9-cover/repair-20260925/result-v2.md": "19117306e947c4c02004f78b0e546c8f882d10cc52eff1a65156f40e22d9e69b",
+    "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/m7-m9-cover/repair-20260925/review-luna-independent/review.md": "d54de0e66d6773b4690b836dfbc1193628ce49fe6f64f514376dd87a814d7112",
+    "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/repair-20260925/result-v2.md": "8ce7766e9514376c43bf156814326103f04b541971bb6e45c2c520e5fb7190ef",
+    "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/repair-20260925/review-luna-independent/review.md": "1a7c5a20352b436d34c9788f1ab44414223d3ba8ef54da60e4511ba65ade7e99",
+    "research/coord-20260924/G14-source-critical-value/result.md": "4e30c5d7bbae6534202ae1d53feb01edfb1c181af3c397f5e42aaccbc9140aaf",
+    "research/coord-20260924/G14-source-critical-value/review-luna-low/review.md": "3efe063b5df772d54590b1a0f7f96f730176108f1a207b40ff887c6f7cb9b186",
+    "research/coord-20260924/G14-source-critical-value/freeze.json": "69802f17dda5c638924b45fa4223eccf9c7eca804c48f7dd614a1bd39867a202",
+    "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/result.md": "e9baa03879edc3a745c6584d11d40de7ecd32b98531404917eb7934b11d7f58c",
+    "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/review-luna-max/review.md": "fe535170a5419c51b6eddb3d27237c74d68e7c16be491aace4d093a8d0961d16",
+    "research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/result.md": "f3c9e423b6a42b417c7b1f7b74b953b5bc6fec7b258bc4c8e80a88c34203fcbf",
+    "research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/review-luna/review.md": "236dfd0211af536c045db163ea3ea02f58c2fd5d2bc1e9675052691d539de653",
+    "research/coord-20260924/r4-r5-coverage/proof.md": "d7e14fd700f3387cf66d9796106a050fecde51fa06594f78e0b1c062d33a698f",
+    "research/coord-20260924/r4-r5-coverage/review-luna-low.md": "35aefc72084b94dfa827e06d5e22fc6b029595fc2744f65764c589d5ac406d51",
+    "research/coord-20260924/r4-r5-coverage/dependencies.md": "0c0af46bcac96608865c6d105512f4fc976a09a35228c89c4aad202fc6b3d28f",
+    "research/coord-20260924/r4-r5-coverage/freeze.json": "392735e1032c04787a55f13c771cead8316bfbd89b5c9851e1b51d21c74decd9"
+  },
+  "recipient_source_freezes": {
+    "G14_source_critical_value": "Base 10ae014d99c57b35daf6bb5419780499d8106dfe; result/review content hashes listed above.",
+    "G14_quartic_profile": "Base 061ec7d2c27abf19288bc585be142a29ab13d451; final reviewed result/review hashes listed above.",
+    "R4_mu11_r5": "Source packet base 22ab5f66124dcb48d133a94acf256a33e9284522; proof/review/freeze content hashes listed above. The proof is untracked in the shared worktree and pinned by content hash."
+  }
+}
