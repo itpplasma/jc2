@@ -1,0 +1,317 @@
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-full-a1-family-20260925/result.md b/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-full-a1-family-20260925/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-full-a1-family-20260925/result.md
+@@ -0,0 +1,145 @@
++# Corrected J2 gate on the full quintic-simple A1 family
++
++25 September 2026. **Exact family characterization and a same-prefix
++survivor.** For the frozen roots and degrees below, the corrected J2 gate is
++not empty after varying the entire degree-34 root-divisible A1 family, the
++R2 top-cap parameter, and the nonzero J1 forcing constant. The gate has an
++exact congruence description; this is not a full-array or source result.
++
++## Scope and complete prefix parametrization
++
++Keep the selected `q_chart=1,n=3,beta=s` carrier, the original marked
++coordinate `s`, and
++
++```text
++x=s-2, y=s-5, rho=x^5*y, d=4, h=3, k=2,
++p=12, q=8, w=6, D=18, lambda=1,
++A0=rho^6, B0=rho^4, G0=rho^3.
++```
++
++The two marked roots remain `2` and `5`; neither is moved to `s=0`. Write
++`H` for any monic degree-16 polynomial. The full degree-34 root-divisible
++first row and its same-pair companions are
++
++```text
++A1=12*x^15*y^3*H,                 B1=(2/3)*rho^(-2)*A1,
++Z=eta*(2*x+3)/(27*x^4),           G1=6*H+G0*Z,
++kappa=-2*eta,                     eta in C^*.
++```
++
++These are all first-row `A1` choices: the two-root divisor is `x^15*y^3`,
++the top P cap fixes the leading coefficient to 12, and the remaining factor
++is exactly an arbitrary monic degree-16 `H`. The J1 row gives
++`E1=-6*eta*rho^8=3*kappa*B0^2`; thus `eta` is the retained nonzero J1
++integration/forcing constant.
++
++Every polynomial R2 completion is parameterized by a polynomial `K`:
++
++```text
++A2=24*H^2+rho^2*K,                 B2=(2/3)*K.
++```
++
++Indeed `A1^2/(6*A0)=24H^2`, and subtraction of this particular R2 solution
++reduces the homogeneous row to `delta(A2)=(3/2)*rho^2*delta(B2)`. The P-side
++`H^P_(p-2)` top cap fixes exactly
++
++```text
++K_20=42,  K_19=84*H_15+1260,
++```
++
++where `H_15=[s^15]H`; the lower coefficients of `K` remain free. R1 and the
++first P/Q caps follow from the displayed leading terms. The reviewed
++coefficient-order implication supplies the Q-side second cap from R1, R2,
++and this P cap.
++
++## Exact corrected-J2 gate for the whole family
++
++Use the corrected residual
++
++```text
++F2=(w-1)A1'*G1-(p-1)A1*G1'
++   +w*A2'*G0-(p-2)A2*G0'
++   -h*(h-1)*kappa*B0^(h-2)*B1.
++```
++
++The reviewed J1/R1 normal form gives, with `a1=A1/A0` and
++`T=rho'/rho`,
++
++```text
++F2/(A0*G0)=M'+T*M,
++M=-1/2*a1^2+6*K/rho^4+5*a1*Z.
++```
++
++Here `A0*G0=rho^9`; hence the corrected root gate
++`x^29*y^5 | F2` is equivalent to `ord_x(M)>=-15` and
++`ord_y(M)>=-3`. Multiplying by `rho^4` turns these into divisibility by
++`rho=x^5*y`. The `Z` term contributes a multiple of `rho` once the gate
++holds. Since
++
++```text
++rho^4*a1^2 = 144*(H/rho)^2
++```
++
++the exact necessary and sufficient conditions on this entire prefix are
++
++```text
++rho | H,       K = 12*(H/rho)^2 + rho*L  for some polynomial L.
++```
++
++The first condition is forced locally: if `ord_2(H)<5` or `ord_5(H)<1`,
++the square term in `M` has a pole too large for the gate, and polynomial `K`
++cannot cancel it. Once `rho|H`, the second condition is precisely the
++remaining local cancellation modulo `x^5` and `y`. It includes every
++possible cancellation between the square and K terms; no generic-root or
++noncancellation assumption is used. The J1 constant `eta` is unrestricted
++apart from `eta!=0` because its term is already divisible by `rho` in this
++test.
++
++This characterization is compatible with the fixed top cap for every monic
++`H` divisible by `rho`. Since `H/rho` is monic of degree 10, the cap on `K`
++is equivalent to
++
++```text
++deg(L)=14,  L_14=30,  L_13=60*H_15+1350;
++```
++
++all lower coefficients of `L` are free at this gate. Thus the full gate
++locus is nonempty and has an explicit free-polynomial description.
++
++## Exact survivor and limits
++
++Take
++
++```text
++H=rho*(s+1)^10,
++L=30*s^14+1050*s^13,
++K=12*(s+1)^20+rho*L,
++eta=1,  kappa=-2.
++```
++
++This preserves the same two marked roots and leaves the coordinate `s`
++unchanged. Exact rational-polynomial arithmetic gives `R1=R2=0`; all P/Q
++second top caps hold. The corrected residual satisfies
++
++```text
++F2 = x^29*y^5 * Q(s),
++Q(2)=1636761600,  Q(5)=-52734375000000.
++```
++
++Thus the gate holds with exact orders `(29,5)`. The normalized J2 differential
++equation has the polynomial solution `G2=(G0/12)*M` (plus any constant
++multiple of `rho^2`); this solution has degree 14 and leading coefficient
++15. It satisfies the exact corrected J2 row, and its G-side second top-cap
++degree bound also holds.
++
++This is a same-prefix survivor for corrected J2 and the stated top caps. It
++does not assert that this `G2` equals the later common-power coefficient
++`[z^20](B^3-A^2)`. The remaining power rows, lower membership rows, bottom
++coefficients, and both ordinary-t endpoints are still imposed on any full
++array and have not been solved here. No profile-wide exclusion, chart
++admission, source transfer, W16, or JC2 conclusion follows.
++
++The adjacent exact verifier checks the complete parameter identities,
++top-cap coefficients, corrected gate factor and local orders, polynomial
++J2 solution, and a constant-K mutation that keeps the top caps but fails the
++gate. Fresh independent review is required before integration or promotion.
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-full-a1-family-20260925/verify_family.py b/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-full-a1-family-20260925/verify_family.py
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-full-a1-family-20260925/verify_family.py
+@@ -0,0 +1,162 @@
++#!/usr/bin/env python3
++"""Exact corrected-J2 gate check for the full degree-34 A1 family slice."""
++
++from hashlib import sha256
++import json
++from pathlib import Path
++
++import sympy as sp
++
++
++HERE = Path(__file__).resolve().parent
++ROOT = HERE.parents[6]
++s, eta = sp.symbols("s eta")
++x, y = s - 2, s - 5
++rho = x**5 * y
++p, q, w, h, k = 12, 8, 6, 3, 2
++A0, B0, G0 = rho**6, rho**4, rho**3
++
++
++def zero(expr):
++    assert sp.cancel(expr) == 0
++
++
++def generic_family_identities():
++    """Check R2, J1, and the corrected-J2 normal form for arbitrary H,K."""
++    H, K = sp.Function("H")(s), sp.Function("K")(s)
++    A1 = 12 * rho**3 * H
++    B1 = sp.Rational(2, 3) * rho**-2 * A1
++    A2 = 24 * H**2 + rho**2 * K
++    B2 = sp.Rational(2, 3) * K
++    Z = eta * (2 * x + 3) / (27 * x**4)
++    G1 = 6 * H + G0 * Z
++    kappa = -2 * eta
++
++    zero(B1 - sp.Rational(2, 3) * rho**-2 * A1)
++    zero(3 * B0**2 * B2 + 3 * B0 * B1**2 - 2 * A0 * A2 - A1**2)
++    E1 = (5 * sp.diff(A0, s) * G1 - 12 * A0 * sp.diff(G1, s)
++          + 6 * sp.diff(A1, s) * G0 - 11 * A1 * sp.diff(G0, s))
++    zero(E1 - 3 * kappa * B0**2)
++
++    a1 = sp.cancel(A1 / A0)
++    M = sp.cancel(6 * A2 / A0 - sp.Rational(3, 2) * a1**2 + 5 * a1 * Z)
++    F2 = (5 * sp.diff(A1, s) * G1 - 11 * A1 * sp.diff(G1, s)
++          + 6 * sp.diff(A2, s) * G0 - 10 * A2 * sp.diff(G0, s)
++          - 6 * kappa * B0 * B1)
++    zero(F2 - A0 * G0 * (sp.diff(M, s) + sp.diff(rho, s) / rho * M))
++    J = H / rho
++    zero(rho**4 * M - 6 * (K - 12 * J**2) - 5 * rho**4 * a1 * Z)
++
++
++generic_family_identities()
++
++# A monic full-family H fixes only these two top coefficients of K.
++c = sp.symbols("c0:16")
++Hgen = s**16 + sum(c[i] * s**i for i in range(16))
++h15 = c[15]
++d = sp.symbols("d0:19")
++Kgen = (42 * s**20 + (84 * h15 + 1260) * s**19
++        + sum(d[i] * s**i for i in range(19)))
++A1gen = 12 * rho**3 * Hgen
++A2gen = 24 * Hgen**2 + rho**2 * Kgen
++V2gen = sp.Poly(sp.expand(s**4 * A2gen - 11 * s**2 * A1gen
++                           + 66 * A0), s)
++assert V2gen.nth(36) == 0 and V2gen.nth(35) == 0
++
++# Concrete gate survivor, with the original roots and marked coordinate.
++J = (s + 1) ** 10
++H = sp.expand(rho * J)
++L = 30 * s**14 + 1050 * s**13
++K = sp.expand(12 * J**2 + rho * L)
++kappa = -2 * eta
++A1 = sp.expand(12 * rho**3 * H)
++B1 = sp.cancel(sp.Rational(2, 3) * rho**-2 * A1)
++Z = eta * (2 * x + 3) / (27 * x**4)
++G1 = sp.cancel(6 * H + G0 * Z)
++A2 = sp.expand(24 * H**2 + rho**2 * K)
++B2 = sp.Rational(2, 3) * K
++
++assert sp.degree(H, s) == 16 and sp.LC(sp.Poly(H, s)) == 1
++assert sp.degree(A1, s) == 34 and sp.LC(sp.Poly(A1, s)) == 12
++assert sp.degree(K, s) == 20 and sp.Poly(K, s).nth(20) == 42
++assert sp.Poly(K, s).nth(19) == 84 * sp.Poly(H, s).nth(15) + 1260
++assert sp.rem(sp.Poly(H, s), sp.Poly(rho, s)).is_zero
++assert sp.rem(sp.Poly(K - 12 * J**2, s), sp.Poly(rho, s)).is_zero
++
++R1 = B1 - sp.Rational(2, 3) * rho**-2 * A1
++R2 = 3 * B0**2 * B2 + 3 * B0 * B1**2 - 2 * A0 * A2 - A1**2
++zero(R1)
++zero(R2)
++
++UP = sp.expand(s**2 * A1 - p * A0)
++VP = sp.expand(s**4 * A2 - (p - 1) * s**2 * A1
++               + sp.binomial(p, 2) * A0)
++UQ = sp.expand(s**2 * B1 - q * B0)
++VQ = sp.expand(s**4 * B2 - (q - 1) * s**2 * B1
++               + sp.binomial(q, 2) * B0)
++assert sp.degree(UP, s) <= 3 * p - 1
++assert sp.degree(VP, s) <= 3 * p - 2
++assert sp.degree(UQ, s) <= 3 * q - 1
++assert sp.degree(VQ, s) <= 3 * q - 2
++
++E1 = (5 * sp.diff(A0, s) * G1 - 12 * A0 * sp.diff(G1, s)
++      + 6 * sp.diff(A1, s) * G0 - 11 * A1 * sp.diff(G0, s))
++zero(E1 - 3 * kappa * B0**2)
++F2 = sp.expand(5 * sp.diff(A1, s) * G1 - 11 * A1 * sp.diff(G1, s)
++               + 6 * sp.diff(A2, s) * G0 - 10 * A2 * sp.diff(G0, s)
++               - 6 * kappa * B0 * B1)
++quotient = sp.cancel(F2 / (x**29 * y**5))
++assert sp.denom(quotient) == 1
++assert quotient.subs(s, 2) == 1636761600
++assert quotient.subs(s, 5) == -52734375000000
++
++a1 = sp.cancel(A1 / A0)
++M = sp.cancel(6 * A2 / A0 - sp.Rational(3, 2) * a1**2 + 5 * a1 * Z)
++G2 = sp.cancel(G0 * M / p)
++assert sp.denom(G2) == 1
++assert sp.degree(G2, s) == 14 and sp.LC(sp.Poly(G2, s)) == 15
++J2 = (4 * sp.diff(A0, s) * G2 - 12 * A0 * sp.diff(G2, s)
++      + 5 * sp.diff(A1, s) * G1 - 11 * A1 * sp.diff(G1, s)
++      + 6 * sp.diff(A2, s) * G0 - 10 * A2 * sp.diff(G0, s)
++      - 6 * kappa * B0 * B1)
++zero(J2)
++UG = sp.expand(s**2 * G1 - w * G0)
++VG = sp.expand(s**4 * G2 - (w - 1) * s**2 * G1
++               + sp.binomial(w, 2) * G0)
++assert sp.degree(UG, s) <= 3 * w - 1
++assert sp.degree(VG, s) <= 3 * w - 2
++
++# Mutate only K's constant term: R2 and the top caps persist, but J2's gate fails.
++Kmut = sp.expand(K + 1)
++A2mut = sp.expand(24 * H**2 + rho**2 * Kmut)
++B2mut = sp.Rational(2, 3) * Kmut
++R2mut = (3 * B0**2 * B2mut + 3 * B0 * B1**2
++         - 2 * A0 * A2mut - A1**2)
++zero(R2mut)
++VPmut = sp.expand(s**4 * A2mut - 11 * s**2 * A1 + 66 * A0)
++VQmut = sp.expand(s**4 * B2mut - 7 * s**2 * B1 + 28 * B0)
++assert sp.degree(VPmut, s) <= 3 * p - 2
++assert sp.degree(VQmut, s) <= 3 * q - 2
++Fmut = sp.expand(5 * sp.diff(A1, s) * G1 - 11 * A1 * sp.diff(G1, s)
++                 + 6 * sp.diff(A2mut, s) * G0 - 10 * A2mut * sp.diff(G0, s)
++                 - 6 * kappa * B0 * B1)
++for root, bound, mutated_order in ((2, 29, 24), (5, 5, 4)):
++    # Re-expand in a local indeterminate to read the exact valuation.
++    t = sp.symbols("t")
++    local = sp.Poly(sp.expand(Fmut.subs({s: root + t, eta: 1})), t)
++    order = min(i[0] for i, coeff in local.terms() if coeff != 0)
++    assert order == mutated_order < bound
++
++freeze = json.loads((HERE / "freeze.json").read_text())
++for rel, expected in freeze["inputs_sha256"].items():
++    assert sha256((ROOT / rel).read_bytes()).hexdigest() == expected, rel
++for rel, expected in freeze["artifacts"].items():
++    assert sha256((ROOT / rel).read_bytes()).hexdigest() == expected, rel
++assert sha256((HERE / "candidate.patch").read_bytes()).hexdigest() == (
++    freeze["worktree_patch_digest_sha256"]
++)
++
++print("generic full-family R2/J1/corrected-J2 identities pass")
++print("exact top-cap formula and the H=rho*(s+1)^10 survivor pass")
++print("corrected F2 orders are exactly (29,5); polynomial G2 satisfies J2 and its G cap")
++print("constant-K mutation fails the corrected gate at both roots")
