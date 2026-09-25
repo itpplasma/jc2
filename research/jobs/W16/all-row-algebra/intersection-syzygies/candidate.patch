@@ -1,0 +1,350 @@
+diff --git a/research/jobs/W16/all-row-algebra/intersection-syzygies/presentation.sing b/research/jobs/W16/all-row-algebra/intersection-syzygies/presentation.sing
+new file mode 100644
+@@ -0,0 +1,55 @@
++// Exact elimination and syzygy computation for I=C[t,st,s^2*t,s^3*t+s].
++ring r=0,(s,t,a,b,c,d),dp;
++ideal source=a-t,b-s*t,c-s^2*t,d-s^3*t-s;
++ideal K=std(eliminate(source,1..2));
++print("elimination kernel Groebner basis:");
++K;
++print("syzygies of the three displayed kernel generators:");
++syz(K);
++
++ring q=0,(a,b,c,d),dp;
++ideal L=c^2-b*d+c,b*c-a*d+b,b^2-a*c;
++ideal G=std(L);
++print("target-ring Groebner basis:");
++G;
++print("leading exponent vectors in variable order (a,b,c,d):");
++leadexp(G[1]); leadexp(G[2]); leadexp(G[3]);
++print("syzygies:");
++syz(G);
++
++ring src=0,(s,t),dp;
++poly x=t;
++poly y=s*t;
++poly z=s^2*t;
++poly w=s^3*t+s;
++print("source brackets in order {x,y},{x,z},{x,w},{y,z},{y,w},{z,w}:");
++diff(x,s)*diff(y,t)-diff(x,t)*diff(y,s);
++diff(x,s)*diff(z,t)-diff(x,t)*diff(z,s);
++diff(x,s)*diff(w,t)-diff(x,t)*diff(w,s);
++diff(y,s)*diff(z,t)-diff(y,t)*diff(z,s);
++diff(y,s)*diff(w,t)-diff(y,t)*diff(w,s);
++diff(z,s)*diff(w,t)-diff(z,t)*diff(w,s);
++print("cross-multiplied checks for {y,w}=-2*w+y/x and {z,w}=-y*w/x:");
++x*(diff(y,s)*diff(w,t)-diff(y,t)*diff(w,s))+2*x*w-y;
++x*(diff(z,s)*diff(w,t)-diff(z,t)*diff(w,s))+y*w;
++poly r1=z^2-y*w+z;
++poly r2=y*z-x*w+y;
++poly r3=y^2-x*z;
++print("kernel relations and both source derivatives (all must be zero):");
++r1; diff(r1,s); diff(r1,t);
++r2; diff(r2,s); diff(r2,t);
++r3; diff(r3,s); diff(r3,t);
++
++ring fib=0,(b,c,d),dp;
++ideal J0=b^2,b*(c+1),c*(c+1)-b*d;
++ideal P1=b,c;
++ideal P2=b^2,c+1+b*d;
++ideal components=intersect(P1,P2);
++ideal J0gb=std(J0);
++ideal componentsgb=std(components);
++print("x=0 fiber Groebner basis:"); J0gb;
++print("intersection of prime (b,c) and primary (b^2,c+1+b*d):"); componentsgb;
++print("fiber/component ideal equality remainders (all must be zero):");
++reduce(J0[1],componentsgb); reduce(J0[2],componentsgb); reduce(J0[3],componentsgb);
++for (int k=1; k<=size(componentsgb); k++) { reduce(componentsgb[k],J0gb); }
++quit;
+diff --git a/research/jobs/W16/all-row-algebra/intersection-syzygies/control.sing b/research/jobs/W16/all-row-algebra/intersection-syzygies/control.sing
+new file mode 100644
+@@ -0,0 +1,33 @@
++// Exact hostile-control check, with m=4 (chart agreement through u^7).
++ring src=0,(s,t),dp;
++int m=4;
++poly kk=s^2*t+1;
++poly vv=kk^2*(kk-1);
++poly aa=-4/27;
++poly Sm=(3*kk+1)/4;
++for (int i=1; i<m; i++) { Sm=Sm+(3*kk+1)/4*(vv/aa)^i; }
++poly P=(s^3*t+s)*(3*kk-2);
++poly Q=t*Sm;
++poly J=diff(P,s)*diff(Q,t)-diff(P,t)*diff(Q,s);
++poly source_check=J-(1-(m+1)*(vv/aa)^m);
++print("source Jacobian formula residual (zero means exact):");
++source_check;
++
++ring chart=0,(u,c),dp;
++int m2=4;
++poly kk2=u*c;
++poly vv2=kk2^2*(kk2-1);
++poly aa2=-4/27;
++poly Sm2=(3*kk2+1)/4;
++for (int j=1; j<m2; j++) { Sm2=Sm2+(3*kk2+1)/4*(vv2/aa2)^j; }
++poly A=c*(3*kk2-2);
++poly B=u^2*(kk2-1)*Sm2;
++poly Jc=diff(A,c)*diff(B,u)-diff(A,u)*diff(B,c);
++poly chart_check=Jc-u*(1-(m2+1)*(vv2/aa2)^m2);
++print("chart Jacobian formula residual (zero means exact):");
++chart_check;
++ideal truncIdeal=u^(2*m2);
++poly truncCheck=reduce((Jc-u)/u,truncIdeal);
++print("(J_chart/u)-1 modulo u^(2m) (zero means exact):");
++truncCheck;
++quit;
+diff --git a/research/jobs/W16/all-row-algebra/intersection-syzygies/inputs.json b/research/jobs/W16/all-row-algebra/intersection-syzygies/inputs.json
+new file mode 100644
+@@ -0,0 +1,29 @@
++{
++  "source_capture_commit": "5cea22d7450d0efdb1246f35a277f7a2e60f47b2",
++  "revalidated_at_commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
++  "inputs": [
++    {
++      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md",
++      "sha256": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2",
++      "use": "Exact q=1,n=3,beta=s intersection presentation and arbitrary-jet control."
++    },
++    {
++      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md",
++      "sha256": "8c0bd9b2ac71daa677ce292d4cc4dab3d34b55d2ff7085b4d0bda58a7f442626",
++      "use": "Source/chart Jacobian transfer and selected carrier scope."
++    },
++    {
++      "path": "research/jobs/W16/strict-delta-one/strict-membership/result.md",
++      "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
++      "use": "Complete exact I-membership rows for the same coefficient tails."
++    }
++  ],
++  "tool": "Singular for x86_64-Linux version 4.4.1, characteristic zero",
++  "independent_review": {
++    "result_path": "research/jobs/W16/all-row-algebra/intersection-syzygies/review-independent/result.md",
++    "result_sha256": "bde30b668dd8a256b5e73107eb61b584255a0eedf579b0a2ab990c7c73f52e09",
++    "check_sha256": "6c2d1a973346c5b23d185f8ffe7e81e369eb9d94162b9b03006ed8c8d7fa2728",
++    "check_output_sha256": "ae83838d4b17557dd3dabd0ed52c5163366d85b128674a6e288c2ebed64d6ab6",
++    "integration_note": "Kernel basis and syzygies corroborated. Its fiber calculation omitted the yw term; the result uses the corrected fiber calculation stated in result.md."
++  }
++}
+diff --git a/research/jobs/W16/all-row-algebra/intersection-syzygies/result.md b/research/jobs/W16/all-row-algebra/intersection-syzygies/result.md
+new file mode 100644
+@@ -0,0 +1,193 @@
++# Exact presentation of the selected intersection and its Jacobian tails
++
++25 September 2026. Scoped algebraic no-go: the intrinsic presentation gives
++an exact encoding of the selected source Jacobian, but its syzygies add no
++independent relation between the two output tails. The known arbitrary-jet
++control defeats every criterion that uses only a fixed boundary-jet prefix.
++No exact-Keller pair is constructed or excluded. Frozen source inputs are
++listed with hashes in `freeze.json`.
++
++## Scope
++
++Work only in the reviewed selected carrier
++`q_chart=1, n=3, beta(s)=s`, with source ring `S=C[s,t]`, chart ring
++`T=C[u,c]`, `u=1/s`, `c=s^3*t+s`, and exact intersection
++`I=S intersect T=C[t,st,s^2*t,c]`. Actual chart admission remains separate.
++The computations below are exact over characteristic zero and all coefficient
++tails are retained.
++
++## Presentation and syzygies
++
++Write `x0=t`, `x1=st`, `x2=s^2*t`, `x3=c=s^3*t+s`. The map
++
++```text
++phi:C[a,b,c,d] -> C[s,t],
++  (a,b,c,d) |-> (x0,x1,x2,x3)
++```
++
++has kernel
++
++```text
++f1=c^2-b*d+c,   f2=b*c-a*d+b,   f3=b^2-a*c.
++```
++
++Thus `I` is exactly `C[a,b,c,d]/(f1,f2,f3)`. To verify exactness, the three
++polynomials vanish under `phi`. In degree-reverse-lex order `(a,b,c,d)`,
++their Groebner basis has leading monomials `c^2, b*c, b^2`, none involving
++`a`; hence `a` is a nonzerodivisor in the quotient. After inverting `a`,
++the relations give `c=b^2/a` and `d=b(c+1)/a`, so the localized quotient is
++`C[a,a^(-1),b]`, and the localized map is an isomorphism under `s=b/a`,
++`t=a`. Regularity of `a` then proves the displayed kernel before localization.
++
++The special fiber at `x0=a=0` is also explicit:
++
++```text
++C[b,c,d]/(b^2, b(c+1), c(c+1)-b*d)
++    ~= C[d] x C[b,d]/(b^2).
++```
++
++Indeed `c(c+1)=b*d` and `b^2=0` give `c^2(c+1)^2=0`; the ideals `(c^2)`
++and `((c+1)^2)` are comaximal, so Chinese remainder separates the two
++factors. The first has `b=c=0`; in the second, `c+1=-b*d`, leaving
++`C[b,d]/(b^2)`. The fiber has two support lines and no embedded associated
++prime. In the total quotient, the initial ideal `(b,c)^2` contains no `a`,
++so `a` is a nonzerodivisor and no component is supported on `a=0`. Together
++with the localization isomorphism this rules out an extra total component
++and proves the kernel claim.
++
++The full first syzygy module is generated by
++
++```text
++(b,-c,d),   (a,-b,c+1),
++```
++
++since `b*f1-c*f2+d*f3=0` and `a*f1-b*f2+(c+1)*f3=0`. Equivalently, these
++columns form the Hilbert-Burch matrix
++
++```text
++       [ b   a ]
++M  =   [-c  -b ]
++       [ d  c+1]
++```
++
++whose signed maximal minors are `f1,f2,f3`; the relation ideal has height two.
++The exact Singular elimination and syzygy output is reproducible by
++`presentation.sing`.
++
++## Exact source Jacobian in this presentation
++
++Let `F,G in C[a,b,c,d]` represent `P=phi(F)`, `Q=phi(G)`, and write
++`F_0=F_a`, `F_1=F_b`, `F_2=F_c`, `F_3=F_d`, and likewise for `G`, evaluated
++at `(a,b,c,d)=(x0,x1,x2,x3)`. Since `s=x1/x0` in `Frac(I)`, the chain rule gives the exact
++identity
++
++```text
++P_s = x0*F_1 + 2*x1*F_2 + (3*x2+1)*F_3,
++P_t = F_0 + s*F_1 + s^2*F_2 + s^3*F_3,
++Q_s = x0*G_1 + 2*x1*G_2 + (3*x2+1)*G_3,
++Q_t = G_0 + s*G_1 + s^2*G_2 + s^3*G_3,
++J_(s,t)(P,Q) = P_s*Q_t - P_t*Q_s.
++```
++
++This expression is independent of the chosen lifts: every relation in the
++kernel and its source differential vanish after pullback. It is an equality
++in the source field, not an associated-graded identity.
++
++Equivalently, the brackets of the four generators in `Frac(I)`, with
++`{F,G}=F_s*G_t-F_t*G_s`, are
++
++```text
++{x0,x1}=-x0,       {x0,x2}=-2*x1,       {x0,x3}=-(3*x2+1),
++{x1,x2}=-x2,       {x1,x3}=-2*x3+x1/x0, {x2,x3}=-x1*x3/x0.
++```
++
++The fractions use `s=x1/x0` and the presentation relations. These signs also
++check the presentation compatibility: each `f_i` pulls back identically to
++zero in `C[s,t]`, so both of its source derivatives vanish and
++`{f_i,x_j}=0` for every generator `x_j`. Thus the generator table defines
++the same bracket on the quotient; it contributes no extra cross-output
++condition beyond the exact determinant.
++
++For `kappa in C*` and full coefficient tails, write
++`P=sum_(i=0)^p alpha_i(s)t^i` and
++`Q=sum_(j=0)^q beta_j(s)t^j`. Then `J_(s,t)(P,Q)=kappa` is equivalent to
++all the rows. Since `kappa != 0`, `p+q >= 1`; the omitted `p=q=0` case gives
++`J_(s,t)(P,Q)=0` and is impossible.
++
++```text
++sum_(i+j=m+1) [j*alpha_i'(s)*beta_j(s)
++               - i*alpha_i(s)*beta_j'(s)] = kappa*[m=0],
++               0 <= m <= p+q-1.                         (J_m)
++```
++
++The exact membership rows for the same coefficients are, for every
++`0<=r<=p` and `0<=r<=q`, respectively,
++
++```text
++H^P_r(u)=sum_(i=r)^p (-1)^(i-r)*binom(i,r)*u^(2*i+r)*alpha_i(1/u) in C[u],
++H^Q_r(u)=sum_(j=r)^q (-1)^(j-r)*binom(j,r)*u^(2*j+r)*beta_j(1/u) in C[u].
++```
++
++These are necessary and sufficient for `P,Q in I`; no tail is dropped. In
++the chart expansions `A=P(1/u,u^3*c-u^2)=sum_(i=0)^p A_i(u)c^i` and
++`B=Q(1/u,u^3*c-u^2)=sum_(j=0)^q B_j(u)c^j`, the same full Jacobian is
++`J_(c,u)(A,B)=u*kappa`. Its coefficient of each `c^r`,
++`0<=r<=p+q-1`, is
++
++```text
++sum_(i+j=r+1) [i*A_i(u)*B_j'(u) - j*A_i'(u)*B_j(u)]
++    = u*kappa*[r=0].
++```
++
++The map determinant is `J_(c,u)(s,t)=u`, so these chart rows are exactly
++equivalent to `(J_m)`, provided the full membership rows hold. They are not
++boundary-jet substitutes.
++
++## Hostile arbitrary-jet control
++
++For the closest reviewed control, put `z=s^2*t+1`, `v=z^2*(z-1)`,
++`a0=-4/27`, and for `m>=1`
++
++```text
++S_m(z)=(3*z+1)/4 * sum_(i=0)^(m-1) (v/a0)^i,
++P_m=c*(3*z-2),       Q_m=t*S_m(z).
++```
++
++Here `c=x3` and `z=x2+1`, so both outputs are literally polynomials in the
++four generators of `I`; every membership tail is satisfied. The exact
++determinants are
++
++```text
++J_(s,t)(P_m,Q_m)=1-(m+1)*(v/a0)^m,
++J_(c,u)(A_m,B_m)=u*[1-(m+1)*(v(uc)/a0)^m].
++```
++
++The run `control.sing` uses `m=4` and returns zero for both formula residuals
++and for `(J_(c,u)/u)-1 mod u^8`. Since `v(uc)` is divisible by `u^2`, the
++same control matches any fixed boundary-`u`-jet prefix by increasing `m`; its
++full source Jacobian remains nonconstant. The reviewed retained-line
++valuation shows `u=1/s` is not integral over the literal `C[P_m,Q_m]`:
++coefficients of a monic relation lie in `C[s,t]`, and a pole of `u` along
++`s=0` cannot satisfy such a relation. Thus presentation syzygies, all
++membership conditions, and any bounded boundary-jet prefix do not give a
++valid integrality criterion.
++
++## No-go and first unresolved bridge
++
++The syzygies are unary: they describe the ambiguity in representing one
++element of `I`. The only equations coupling the `P` and `Q` coefficient tails
++obtained from this presentation are the complete determinant rows `(J_m)`
++(equivalently the complete chart rows). I found no further relation between
++the tails from the presentation or its first syzygies. This is a precise
++no-go for the proposed intrinsic-presentation/finite-prefix route; it is not
++a no-go for the full all-row strict-degree system. That system still needs an
++unbounded invariant that uses its exact constant Jacobian together with the
++same-pair membership tails. No source admission or universal chart transfer
++is claimed. The principal input statements are the exact intersection and
++control in `research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md`,
++the source/chart Jacobian transfer in
++`research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md`, and the
++complete strict membership rows in
++`research/jobs/W16/strict-delta-one/strict-membership/result.md`. An independent
++check corroborated the kernel basis and syzygies; its fiber computation omitted
++the `y*w` term, so the corrected fiber calculation above is the one used here.
+diff --git a/research/jobs/W16/all-row-algebra/intersection-syzygies/run-record.txt b/research/jobs/W16/all-row-algebra/intersection-syzygies/run-record.txt
+new file mode 100644
+@@ -0,0 +1,25 @@
++Patch base: 638e6689db33b17fec5a14e9947e5e32feec6b5d
++Source inputs first captured at: 5cea22d7450d0efdb1246f35a277f7a2e60f47b2
++Source input hashes were rechecked unchanged after the base advanced.
++
++Command: Singular -q presentation.sing
++Elimination kernel basis: c^2-b*d+c, b*c-a*d+b, b^2-a*c.
++Syzygies: (b,-c,d), (a,-b,c+1).
++Target leading exponent vectors in (a,b,c,d): (0,0,2,0), (0,1,1,0), (0,2,0,0).
++Source brackets in order {x,y},{x,z},{x,w},{y,z},{y,w},{z,w}:
++-t, -2*s*t, -3*s^2*t-1, -s^2*t, -2*s^3*t-s, -s^4*t-s^2.
++Cross-multiplied checks of the last two displayed fraction formulas: 0, 0.
++Each kernel relation and both source derivatives: 0.
++
++Command: Singular -q control.sing (m=4)
++Source Jacobian formula residual: 0.
++Chart Jacobian formula residual: 0.
++((J_chart/u)-1) modulo u^8: 0.
++
++The scripts use exact characteristic-zero arithmetic; no finite search is used
++to infer the presentation or the all-tail identities.
++
++The corrected x=0 fiber is `(y^2,y(z+1),z(z+1)-y*w)`. Its exact
++decomposition is `C[w] x C[y,w]/(y^2)`, obtained by the comaximal ideals
++`(z^2)` and `((z+1)^2)`; see the proof in result.md. Singular verifies the
++fiber ideal equals `(y,z) intersect (y^2,z+1+y*w)` with zero remainders.

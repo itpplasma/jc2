@@ -13,10 +13,20 @@ baseline: Independent review excludes the first equality degree for every nonzer
   does not preserve C[P,Q] and cannot yield the fixed t-degree descent by an R-preserving source automorphism.
   An exact unbounded delta=1 zero-J family satisfies the power identity and all membership rows, but its first-order
   polynomial perturbations cannot produce nonzero constant J; the full nonzero-J system remains open.
-  For delta>=2, a reviewed moving-coordinate argument forces ds/R^(1/d) to be exact and excludes d=2,R=s(s-1),
-  while other profiles can pass. A q_chart>1 intersection/Jacobian formula is reviewed only under the
-  singular-normalizer/Kummer admission hypotheses. Strict degree, alternate charts, actual source-wide admission,
-  literal-ring consumers, and universal assembly remain OPEN.
+  For delta>=2, the reviewed global Kummer exactness test retains all roots and infinity and excludes the
+  strict-compatible squarefree quartic d=2 profile despite its zero residues; exactness-passing profiles remain.
+  When A0 is a pth power, every homogeneous resonance constant occurs in a zero-J polynomial control, so its
+  nonzero-forcing compatibility remains open. The delta=1 Xi/J rewrite is reviewed to add no
+  condition beyond the existing full system. The q=1 exact-J
+  leading-form/shear reduction extends to arbitrary n,beta with deg_s(r)<=n*d, but stops at the same terminal key
+  form. A reviewed strict Wronskian factors as z^(D-1)*Xi; its zeros alone do not give critical points. Its
+  squarefree content is exactly the set of one-output-zero vertical fibres; those fibres remain open. Intrinsic
+  intersection syzygies add no cross-tail equation beyond full J, and finite-jet shortcuts remain ruled out. The
+  per-prime chart partition covers smooth and singular partial normalizers but supplies no selector into
+  q=1,e=2,beta=w; its uniform retained-reciprocal consumer already works if literal target-ring integrality is
+  supplied in K_cover, while that source-side producer remains open. A q_chart>1 intersection/Jacobian formula
+  remains conditional on the singular-normalizer/Kummer adapter. Strict coefficient elimination, actual source-wide
+  admission, source-side production of literal-ring integrality, and universal assembly remain OPEN.
 boundary: Use one fixed polynomial pair, all coefficients, exact J and literal ring membership. A candidate
   review, finite jet, degree bound, algebraic analogy or chart computation alone never closes a source or JC2
   parent.
@@ -51,12 +61,16 @@ packages:
       task: For strict degree above the reviewed d*(hk-h-k)+2 floor, factor k*A_z*B-h*A*B_z=z^(D-1)*Xi(s,z); derive
         the exact bound deg_z(Xi)<=N-D and its leading coefficient. Identify when a zero or common factor of Xi forces
         an actual critical point of the same P,Q.
-      state: open
+      state: done
+      result: research/jobs/W16/equality-strictness/strict-wronskian-divisor/result.md
+      review: research/jobs/W16/equality-strictness/strict-wronskian-divisor/review-independent-luna/review.md
     vertical-content:
-      task: Compute the content in C[s] of the strict-case Xi and the exact constant-J equation above the strengthened
+      task: Build on W16_STRICT_WRONSKIAN_DIVISOR. Compute the content in C[s] of the strict-case Xi and the exact constant-J equation above the strengthened
         floor; derive a specialization criterion retaining both identically-zero output cases and all unmarked roots,
         rather than assuming equality-case monomiality.
-      state: open
+      state: done
+      result: research/jobs/W16/equality-strictness/vertical-content/result.md
+      review: research/jobs/W16/equality-strictness/vertical-content/review-independent-luna/review.md
     chart-transport:
       task: Express the strict Wronskian and its content under u=1/s,c=s^3*t+s. Derive their full transition
         factors and pole divisors, testing whether the proposed section is intrinsic without discarding affine
@@ -94,24 +108,52 @@ packages:
     general-beta:
       task: Determine which beta changes are polynomial source and target automorphisms preserving the embedded
         rings, and give an explicit obstruction to any proposed beta=s normalization outside those changes.
-      state: open
+      state: done
+      result: research/jobs/W16/chart-coverage/general-beta/result.md
+      review: research/jobs/W16/chart-coverage/general-beta/review-independent-luna/review.md
     general-n:
-      task: Derive the general-n Jacobian exponent and exact intersection generators; identify which full-polynomial
-        steps in the selected key-form reduction remain valid without assuming n=3.
-      state: open
+      task: Extend the exact-J leading-form and legal-shear reduction in the q=1 chart to arbitrary n>=2 and beta, using the existing exact intersection results; identify the remaining terminal key form.
+      state: done
+      result: research/jobs/W16/chart-coverage/general-n/result.md
+      review: research/jobs/W16/chart-coverage/general-n/review-independent-luna/review.md
     singular-points:
       task: Track all omitted isolated points and exceptional divisors through the claimed source chart entrance;
         prove preservation of the original open source or exhibit the precise missing map.
-      state: open
+      state: done
+      result: research/jobs/W16/chart-coverage/singular-points/result.md
+      review: research/jobs/W16/chart-coverage/singular-points/review-independent-luna/review.md
     chart-overlaps:
       task: Compute overlaps of actually admitted chart types in the same function field, retaining every denominator;
         characterize when their literal integral algebras glue without assuming global admission.
+      state: done
+      result: research/jobs/W16/chart-coverage/chart-overlaps/result.md
+      review: research/jobs/W16/chart-coverage/chart-overlaps/review-independent-luna/review.md
+    actual-overlap:
+      task: For one hypothetical source with at least two distinct actual missing primes, identify the common open in
+        the finite normalizer and the local rings at their intersections, including omitted singular points. Derive
+        the chart-frame transition from the actual source; if the q values differ, give compatible Kummer field
+        embeddings/monodromy or prove this case cannot occur. Do not infer a common open from chart parameters alone.
       state: open
+      output: research/jobs/W16/chart-coverage/actual-overlap
     coverage-alternatives:
       task: Partition the sources genuinely covered by the cited one-boundary chart theorem and its reviewed
         adapters; expose the multi-prime or singular residual instead of treating K3 local exclusions as universal
         coverage.
+      state: done
+      result: research/jobs/W16/chart-coverage/coverage-alternatives/result.md
+      review: research/jobs/W16/chart-coverage/coverage-alternatives/review-independent-luna/review.md
+    unmarked-stabilizer:
+      task: For an actual admitted source chart, determine whether preservation of the source ring, literal target ring,
+        and marked boundary valuation forces every source automorphism in the pair stabilizer to preserve C[x]. Prove
+        this under explicit actual-source hypotheses or give a control satisfying those same hypotheses that moves the
+        fibration. Keep q>1 Kummer covers distinct from the source field and do not assume a chart selector.
       state: open
+      output: research/jobs/W16/chart-coverage/unmarked-stabilizer
+    selected-cell-selector:
+      task: Starting from W16_SOURCE_CHART_COVERAGE_PARTITION, prove that every hypothetical source has an actual missing prime and legal original-source frame with q=1,e=2,beta(w)=w, or prove a consumer uniform over all admitted q,e,beta while preserving f versus g and K_source versus K_cover.
+      state: retired
+      evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION]
+      reason: 'The reviewed per-prime coverage result already gives the uniform conditional consumer: if u is integral over literal C[A,B] in K_cover, then u^q=1/x is integral over the normal source ring. The missing work is a source-side integrality producer or exclusion of every chart class, not another cell selector or restatement of the consumer.'
 - id: strict-delta-one
   target: Treat the first inhomogeneous strict-degree case delta=1, independently of the pending equality candidate.
   consumer: W16_INTEGRALITY
@@ -153,7 +195,9 @@ packages:
     loss-comparison:
       task: Couple cancellation depth D and the delta=1 Jacobian delay by the full B^h-lambda*A^k identity.
         Derive a degree-independent compatibility condition on Xi beyond the known D+delta sum.
-      state: open
+      state: done
+      result: research/jobs/W16/strict-delta-one/loss-comparison/result.md
+      review: research/jobs/W16/strict-delta-one/loss-comparison/review-independent-luna/review.md
     strict-degree-descent:
       task: Test an approximate-root replacement in the delta=1 case, proving preservation of I and C[P,Q]
         and a strict integer decrease; if it is not a legal change, return the exact failed ring inclusion.
@@ -174,15 +218,20 @@ packages:
     homogeneous-chain:
       task: Derive the exact homogeneous recurrence through delta-1 and classify all integration constants
         in C(s); state which constants survive polynomiality at every root and at infinity.
-      state: open
+      state: done
+      result: research/jobs/W16/strict-delayed/homogeneous-chain/result.md
+      review: research/jobs/W16/strict-delayed/homogeneous-chain/audit-independent-luna/review.md
     first-forcing:
-      task: Couple the first nonzero coefficient at delta to the power-loss coefficient at D using the same
-        finite A,B; isolate the first relation not already forced by the formal common-power prefix.
+      task: For profiles passing the reviewed global Kummer exactness filter, couple the forced coefficient at
+        delta to the power-loss coefficient at D in the same full A,B array; derive an incompatibility not already
+        contained in the exactness condition, or exhibit a surviving full-array control.
       state: open
     resonant-constants:
       task: Classify resonant integration constants when A0 is a pth power, then test every surviving constant
         against the complete I rows and the exact power identity.
-      state: open
+      state: done
+      result: research/jobs/W16/strict-delayed/resonant-constants/result.md
+      review: research/jobs/W16/strict-delayed/resonant-constants/review-independent-luna/review.md
     nonpower-rigidity:
       task: For the exactness-passing strict profile d=2,R=s^3*(s-1), combine the forced-row equation with the same-pair
         power identity, full Jacobian, and every literal membership row; prove impossibility or construct a full exact
@@ -193,15 +242,21 @@ packages:
     common-root-network:
       task: Couple the recurrences at all distinct roots of the common leading polynomial through global rational
         residues; retain infinity and derive any obstruction to simultaneous local choices.
-      state: open
+      state: done
+      result: research/jobs/W16/strict-delayed/common-root-network/result.md
+      review: research/jobs/W16/strict-delayed/common-root-network/review-independent-luna/review.md
     delay-bound:
       task: Seek a new source-sensitive relation constraining both D and delta beyond D+delta=d(h+k)-1, retaining
         arbitrary d and all coefficient cancellations.
-      state: open
+      state: narrowed
+      result: research/jobs/W16/strict-delayed/delay-bound/result.md
+      review: research/jobs/W16/strict-delayed/delay-bound/review-independent-luna/review.md
     strict-tail-control:
       task: Construct a full exact delayed system or its first unavoidable obstruction with all H_j rows and
         B^h-lambda*A^k retained. Finite prefixes and degree-limited failure are controls only.
-      state: open
+      state: narrowed
+      result: research/jobs/W16/strict-delayed/strict-tail-control/result.md
+      review: research/jobs/W16/strict-delayed/strict-tail-control/review-independent-luna/review.md
 - id: all-row-algebra
   target: Seek a whole-degree mechanism for the exact embedded intersection, not a formal-jet surrogate.
   consumer: W16_INTEGRALITY
@@ -211,7 +266,10 @@ packages:
     intersection-syzygies:
       task: Compute intrinsic syzygies of t,st,s^2*t,c in I and express the exact bracket condition on that
         presentation; identify a relation involving both coefficient tails that the known jet controls fail.
-      state: open
+      state: done
+      result: research/jobs/W16/all-row-algebra/intersection-syzygies/result.md
+      review: research/jobs/W16/all-row-algebra/intersection-syzygies/review-independent-luna/review.md
+      review_recheck: research/jobs/W16/all-row-algebra/intersection-syzygies/review-independent-luna/endpoint-recheck/addendum.md
     filtered-obstruction:
       task: Construct a filtration compatible with both source charts and exact Jacobian, then prove a tail-lifting
         criterion; reject associated-graded conclusions whose cancellations cannot be controlled.

@@ -1,0 +1,66 @@
+{
+  "task": "W16/strict-delta-one/loss-comparison",
+  "status": "SCOPED NO-GO FOR AN ADDITIONAL XI SEPARATOR",
+  "base_commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+  "claim_scope": "Selected q_chart=1,n=3,beta=s strict delta-one coefficient carrier; one unchanged pair, with exact power identity, full Jacobian, and all literal membership rows.",
+  "source_inputs": [
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/result.md",
+      "sha256": "22bc4a8f53e8527ce1f03e51f457ff024066246e6080b2a30bfb592742f4fd8f"
+    },
+    {
+      "path": "research/jobs/W16/equality-strictness/strict-wronskian-divisor/result.md",
+      "sha256": "2caf6abb2c80c10d03f3036569c69c250dd722bf327afd3ec80fdee4a7029be2"
+    },
+    {
+      "path": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/result.md",
+      "sha256": "0a3d5e988a40f5d8eeca7b6f467097855165b7cd6c42a97c37bb7d3fe924a560"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/result.md",
+      "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-one-certificate/result.md",
+      "sha256": "e54d70021b11e748cf8d13aa0a6dc36b7c04b742b19308856a9b975df34be0fd"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-one-certificate-review-independent-20260925/review.md",
+      "sha256": "1e7080646d13b0a4baad0657a73cb6f3a6ef5c6703c8ae08e319282ad11528ab"
+    },
+    {
+      "path": "research/jobs/W16/all-row-algebra/intersection-syzygies/result.md",
+      "sha256": "f47b509231b539a09c66d9cd23a292994f94f351a6db8c36bb39ac8b89efeba9"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md",
+      "sha256": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-target-relative/result.md",
+      "sha256": "58433d6b23bd569994a0c074e790e610f3a1a6fcac48f3a99c8aad823f18fabf"
+    }
+  ],
+  "result": {
+    "path": "research/jobs/W16/strict-delta-one/loss-comparison/result.md",
+    "sha256": "d9620739953bbc7a74fd9f60ce1defce915c4c7a800e9ce723e6fd585f95472a"
+  },
+  "candidate_patch": {
+    "path": "research/jobs/W16/strict-delta-one/loss-comparison/candidate.patch",
+    "sha256": "795fa7c87878054db6c28104b9c2a86138a8cca661371ab3576ddeab5c6563c8",
+    "covers": [
+      "research/jobs/W16/strict-delta-one/loss-comparison/result.md"
+    ]
+  },
+  "exact_compatibility": "B^(h-1)*Xi=k*z*A_z*G-A*(D*G+z*G_z), and the combined Jacobian identity (Xi-J) in result.md is the existing J(P,W) identity after eliminating derivatives with the complete power relation.",
+  "first_gap": "Prove an incompatibility or construct a pair by coupling all coefficients of B^h-lambda*A^k, every nonzero-forcing Jacobian row, and every membership row for one unchanged pair; the Xi derivative identities do not supply a new separator.",
+  "controls": [
+    "The reviewed unbounded delta-one zero-J family satisfies the complete power identity and all membership rows, but does not meet kappa!=0.",
+    "The reviewed arbitrary-jet/all-target-moment family matches every fixed boundary jet but has nonconstant determinant and no strict-power profile; it defeats finite-jet inferences only."
+  ],
+  "nonclaims": [
+    "No full pair is constructed or excluded.",
+    "No chart admission, q_chart>1 transfer, source-wide coverage, literal C[P,Q]-integrality, or JC2 conclusion.",
+    "No proof-graph, lane-queue, or PLAN promotion."
+  ]
+}

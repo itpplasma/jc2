@@ -1,0 +1,54 @@
+{
+  "job": "W16/chart-coverage/chart-overlaps",
+  "status": "AUTHOR-CONDITIONAL-GLUING-CRITERION",
+  "task_start_head": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+  "base_note": "Shared worktree already contained unrelated staged and untracked edits. This task created only this capsule; no shared graph, queue, plan, or other packet was edited.",
+  "inputs": [
+    {
+      "path": "research/jobs/W16/chart-coverage/coverage-alternatives/result.md",
+      "sha256": "7e2273e33f2cbc96062aa1c60a97e3a8eca06390d03d98b21b7b87d2a432be42"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/coverage-alternatives/freeze.json",
+      "sha256": "74c6af4327311ed576858cadc431205b771881d87e76d7322748506297225ae1"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/general-n/result.md",
+      "sha256": "d5f391e01d363e2a95a539fdc541c50c788aaa486c1f73be1f049e74710cc35e"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/general-n/freeze.json",
+      "sha256": "e10effdca8782cfaf129084f43d4bc1ec7343638414949d4a83f15cb9dd7fd4e"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md",
+      "sha256": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md",
+      "sha256": "bb80ad66cf62d8a486df0c81463d511808dd3257432bfe430a28759d733a9196"
+    },
+    {
+      "path": "research/autonomous-20260922/singular-chart/01-singular-source-retained-chart.md",
+      "sha256": "28d11da5b7dcc9b1018842f6030abaf22325eba98639556f1804aa1bee3af324"
+    },
+    {
+      "path": "research/autonomous-20260922/singular-chart/review-luna/review.md",
+      "sha256": "47f7cad698f8624ea6aaac36a771c5a85c89bab709a188e052a8819d88516a27"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    }
+  ],
+  "candidate": {
+    "result_path": "research/jobs/W16/chart-coverage/chart-overlaps/result.md",
+    "result_sha256": "aa4b0f44d4e92e11a42150239b07542cda68b5542584e4c14ea65120418e3f1b",
+    "result_bytes": 6770,
+    "patch_path": "research/jobs/W16/chart-coverage/chart-overlaps/candidate.patch",
+    "patch_sha256": "ca102a4c278b867071a9023bbddc4e5260ef3d78c37bbb68cde70cf30db922b4",
+    "independent_review": "not obtained; author packet only"
+  },
+  "claim_scope": "For two actually admitted q=1 charts over one hypothetical source, gives the exact rational transition and localization on the common source open D(s_i*s_j), conditional on the actual polynomial frame automorphism. For q>1 it identifies the missing common Kummer-field and overlap data rather than asserting a transition. Reciprocal integrality is shown incompatible with any actual source via normality of S; no global admission, chart gluing across omitted boundary points, or W16 exclusion is proved.",
+  "first_gap": "The current admission results do not provide a simultaneous pairwise boundary overlap in Y, the actual source-frame automorphism for a selected pair, nor (when q>1) compatible Kummer embeddings into a specified common extension with monodromy and omitted-singular-point data."
+}

@@ -1,0 +1,25 @@
+Patch base: 638e6689db33b17fec5a14e9947e5e32feec6b5d
+Source inputs first captured at: 5cea22d7450d0efdb1246f35a277f7a2e60f47b2
+Source input hashes were rechecked unchanged after the base advanced.
+
+Command: Singular -q presentation.sing
+Elimination kernel basis: c^2-b*d+c, b*c-a*d+b, b^2-a*c.
+Syzygies: (b,-c,d), (a,-b,c+1).
+Target leading exponent vectors in (a,b,c,d): (0,0,2,0), (0,1,1,0), (0,2,0,0).
+Source brackets in order {x,y},{x,z},{x,w},{y,z},{y,w},{z,w}:
+-t, -2*s*t, -3*s^2*t-1, -s^2*t, -2*s^3*t-s, -s^4*t-s^2.
+Cross-multiplied checks of the last two displayed fraction formulas: 0, 0.
+Each kernel relation and both source derivatives: 0.
+
+Command: Singular -q control.sing (m=4)
+Source Jacobian formula residual: 0.
+Chart Jacobian formula residual: 0.
+((J_chart/u)-1) modulo u^8: 0.
+
+The scripts use exact characteristic-zero arithmetic; no finite search is used
+to infer the presentation or the all-tail identities.
+
+The corrected x=0 fiber is `(y^2,y(z+1),z(z+1)-y*w)`. Its exact
+decomposition is `C[w] x C[y,w]/(y^2)`, obtained by the comaximal ideals
+`(z^2)` and `((z+1)^2)`; see the proof in result.md. Singular verifies the
+fiber ideal equals `(y,z) intersect (y^2,z+1+y*w)` with zero remainders.
