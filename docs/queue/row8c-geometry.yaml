@@ -186,13 +186,17 @@ packages:
     source-polynomiality:
       task: The actual U0/U1 chart pair has exact pulled-back J=1 and all seven forced retained branches. Test whether simultaneous membership of the same original polynomial pair in these charts yields a source-global obstruction; the current cross-chart packet derives none.
       state: narrowed
-      prior_result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/result.md
-      prior_review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/review-luna-low/review.md
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/review-luna-independent/review.md
+      prior_result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/result.md
+      prior_review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/review-luna-independent/review.md
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/review-independent/audit.md
       evidence_refs: [ROW8C_M9_CROSS_CHART_SOURCE_IDENTITIES, ROW8C_M9_FINITE_ORDER_POLYNOMIAL_LIFT_CONTROL]
-      next_test: Derive an explicit common divisor or coefficient obstruction using the same P,Q in both actual charts and all remaining branches. The chart identities alone are not a no-go theorem; do not infer that no stronger source-global obstruction exists.
+      sharpness_before: L2
+      sharpness_after: L3
+      information_removed: Fixed finite-jet and chartwise formal-Jacobian obstructions on the specified two-chart carrier; arbitrary independent boundary jets lift in the common ring.
+      wall: unknown
+      next_test: Derive a source-global restriction on the embedded intersection A intersect C[x,y], or an equivalent all-prime valuation/support identity using the same full-J polynomial pair. Formal completion does not imply original-source polynomial membership.
     profile-exhaustion:
       task: The complete ledger leaves actual root-by-root incidence or a source-valid bound on the full weighted contact capacity as the residual. Advance only with an actual-source condition not already contained in the degree-two equation-level control.
       state: narrowed
@@ -231,12 +235,19 @@ packages:
       state: done
       result: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/delta-cancellation/result.md
     residual-control:
-      task: Starting from the reviewed 4k equation-level family, derive an original-source incidence condition that forbids or controls it in the complete T_iB ledger; retain every actual prime, exceptional term, and sign of a_B, and do not repeat target-equation bounds.
+      task: Starting from the reviewed 4k equation-level family and the simple-root allocation, derive an original-source bound on the complete divisor of the first nonzero transverse Wronskian coefficient and use it to control the complete T_iB ledger; retain every actual prime, exceptional term, and sign of a_B.
       state: narrowed
       prior_result: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/result.md
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/continuation-20260924.md
-      review: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/review-luna-low/review.md
-      evidence_refs: [ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY]
+      prior_review: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/review-luna-low/review.md
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/simple-root-source-germ/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/simple-root-source-germ/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/simple-root-source-germ/review-independent/audit.md
+      evidence_refs: [ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY, ROW8C_M7_SIMPLE_ROOT_SOURCE_GERM_CONTROL, ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY]
+      sharpness_before: L2
+      sharpness_after: L3
+      information_removed: Pointwise meromorphic germ data, both cubic restrictions, and exact local full-J alone cannot exclude a simple off-line root; an actual-source global divisor restriction is required.
+      wall: unknown
+      next_test: Bound the complete divisor of the first nonzero transverse Wronskian coefficient for the original polynomial source, including singular, exceptional, finite-branch and infinity terms, then test whether it controls the off-line residual without losing any signed T_iB contribution.
 - id: m7-global-incidence
   target: Connect the line-intersection scheme with the complete source fibre and every cubic divisor.
   consumer: ROW8C_GEOM_CONSUMPTION

@@ -436,7 +436,7 @@ nodes:
   statement: Test whether the two marked retained-root restrictions, shared target-curve equation, and any fixed finite-order transverse Jacobian condition force a polynomial extension obstruction.
   result: For two smooth disjoint model curves C_i=(x^3y^2=c_i), one ambient polynomial pair can realize both marked normalized output restrictions and the shared target equation while satisfying J(P_N,Q_N)=1 modulo (h_0h_1)^N for every finite N. The unit-ideal correction gives a compatible formal pair in the completion, not an exact polynomial pair with J=1 globally.
   boundary: This is a finite-jet control on model curves with the required coordinate orders, not the actual M_i, retained B_i, complete finite normalizer, other primes, or a Keller source. It refutes only fixed finite-jet/curve-restriction obstructions; no m=9, row-8c, or JC2 exclusion follows.
-  next_test: Any stronger obstruction must use the actual finite normalizer and all source branches, or an exact whole-plane Jacobian identity; a polynomial pair satisfying the exact extension conditions here would itself be a JC2 counterexample-level object.
+  next_test: The reviewed common-ring continuation now gives finite-order and chartwise formal compatibility on the specified actual two-chart carrier. A stronger obstruction must constrain its embedded intersection with C[x,y] or use the full normalizer and all source branches; formal completion does not imply source-polynomial membership.
   review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/review-luna-low/review.md
   evidence_refs: [ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_RETAINED_BRANCH_SUPPORT]
   files:
@@ -449,6 +449,20 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/children/plane-curve/result.md
   - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/children/two-output-ring/result.md
   - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/review-luna-low/review.md
+- id: ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Determine whether the exact two-chart common ring and the seven m=9 boundary root adapters force a finite-jet or chartwise formal Jacobian obstruction.
+  result: For the specified chart pair, R0 intersect R1 is C[t,s,r] with tr=s(s-1), and the common localization is A=C[t,s,r,D^-1]. The quotients A/M_i^k lift arbitrary independent jets on both boundary components. These lifts preserve all seven marked values and admit recursive exact-J corrections to every finite order; compatible choices give a chartwise formal solution on the two-chart completion.
+  boundary: This proves compatibility only on the specified chart pair. It does not show that the chart union is affine, that the finite lifts or formal limit lie in the embedded source ring C[x,y], that the equation holds globally away from the boundary, or that any actual Keller pair/normalizer exists. No m=9, row-8c, or JC2 exclusion follows.
+  next_test: Derive a source-global restriction on A intersect C[x,y], or an equivalent simultaneous valuation/support identity using the same polynomial P,Q and full-J equation while retaining every actual prime and infinity term.
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/review-independent/audit.md
+  evidence_refs: [ROW8C_M9_FINITE_ORDER_POLYNOMIAL_LIFT_CONTROL, ROW8C_M9_CROSS_CHART_SOURCE_IDENTITIES, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/children/common-ring-audit.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/review-independent/audit.md
 - id: ROW8C_M9_SPLIT_PRIME_LEDGER
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test whether the full m=9 root/contact/Riemann-Hurwitz equations permit the two selected simple-root incidences on separate degree-three curve slots, while keeping the actual-prime and retained/missing distinction explicit.
@@ -1255,6 +1269,19 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/continuation-20260924.md
   - research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/freeze-20260924.json
   - research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/review-luna-low/review.md
+- id: ROW8C_M7_SIMPLE_ROOT_SOURCE_GERM_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Determine the actual-source allocation forced by a simple off-line m=7 root, and test whether preserving both cubic restrictions plus the local full Jacobian excludes it.
+  result: Under the reviewed m=7 carrier and common smooth resolution, a simple off-line root contributes exactly one reduced transverse divisor with tau=1 and is absent from the marked prime; the other cubic is nonzero there. A meromorphic surface-germ construction preserves both cubic restrictions and exact full Jacobian for every normal order rho>=1 and signed xy-order a<=rho, so local germ data alone cannot exclude the root.
+  boundary: The divisor allocation is conditional on the stated actual m=7 carrier. The full-J construction is only a meromorphic surface-germ control; it does not descend to the unchanged source ring C[x,y], construct an actual Keller source, bound the complete residual, or exclude m=7/row-8c/JC2. The finite-map statement is interpreted as a map of surface germs whose boundary maps isomorphically to the smooth image curve germ.
+  next_test: Derive a source-valid divisor bound for the first nonzero transverse Wronskian coefficient of the original polynomial pair, including singular, exceptional, finite-branch and infinity corrections, and test it in the complete T_iB ledger.
+  review: research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/simple-root-source-germ/review-independent/audit.md
+  evidence_refs: [ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/simple-root-source-germ/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/simple-root-source-germ/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/simple-root-source-germ/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/simple-root-source-germ/review-independent/audit.md
 - id: VALUATIVE_DYNAMICS
   status: OPEN
   sharpness: L2

@@ -1,0 +1,34 @@
+{
+  "status": "AUTHOR-PROOF",
+  "base_commit": "f5c791fb8490e8c053f76dc7116faee3ce852100",
+  "inputs": {
+    "AGENTS.md": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531",
+    "PLAN.md": "9a01dd2a14c52487352e34b5ea6d25cb7873013268178214a37b7e75cbf56ae8",
+    "docs/frontier-index.md": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9",
+    "docs/proof-graph.yaml": "7b470d7945b142264c5adc57ae5e6e268439ea9dd18a07f792b86801190c671e",
+    "docs/queue/row8c-geometry.yaml": "718f980ee89c9db6da570a5a0a452d0810ad6ecdb25e5f1e4d82d53bb0fe1eed",
+    "docs/agent/review-and-evidence.md": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/blocker-sharpness.md": "1378f05b9c8b01ca2cbe7475191607c88da6daafacda8682a9db6cfb9c8745f4",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/result.md": "51f81866729c58f72f66f98ecd2091b82e1c1a7f479324f72ba77383822a836e",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/review-luna/review.md": "bd6225ede0689836ecf0f55963829772e67ccb5b5b652e643b0551e29ecbd0ab",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/source-packet.md": "cf4f6e0104ea4e7b03a7bf4ccb4777fa58c602f5f8cbd9834d7073b96f6ca30d",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/continuation-20260924.md": "755e85a81f0b4bafc73d6184560c4838a89bdcf24960f4f5a794ee2ea3df18c9",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/review-luna-low/review.md": "e1b375a0f95f80eb8773efbc548be4ff6c5965e393508879ac546c153757b922",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/result.md": "c3e5da076c446836b34e49f80a45c0fb8bff0b4a134e262b80e8a91aba27ee63",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/review-luna-low/review.md": "5d648242ed8a42b962a16d17c450d4aa92dc6752b687106a263dfa4a0ee08032",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/poles-versus-zeros/result.md": "4950b9e9283b7ee614c8fff6ef03e371b57d1d54bfb79737116499929c691b1a",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/retained-contribution/result.md": "65dd335308f4e2c48c63510b95d14a5795a219010fa663822f0af2745f0ea736",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/branch-correspondence/continuation-20260924.md": "0ce1eb1b0c3be542e109b037a18dabe6e184faefeef4a7413e58a38e80231031",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/review-20260924/review-20260924.md": "0e1302f438a14abadde1cde98e311ac8b818c888d4364799a6be0795d6ada94d",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/result.md": "c6c97355e6134f4c81ea9741f269e92df8acc9af6d008184f15e1ba67dde0bef",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/review-luna-low/review.md": "5d1a8c4e4f17d736523db64167f02c3a807ac33c21028accf5a862e24a78e325"
+  },
+  "outputs": {
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/simple-root-source-germ/result.md": "416a2679a7e4a0a5d60f15689184a15a265959a0489c429bff2b72a45fcd4272",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/simple-root-source-germ/candidate.patch": "5394e51ffa08d0ffdbaed188d108b617fe40bfceac0a4c6bb67c1d4b85416fee"
+  },
+  "scope": "Simple off-line actual-source ledger allocation; local meromorphic full-J no-go only. No actual-source counterexample or residual upper bound."
+}

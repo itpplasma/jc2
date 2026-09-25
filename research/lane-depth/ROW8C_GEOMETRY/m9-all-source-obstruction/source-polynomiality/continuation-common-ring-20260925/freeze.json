@@ -1,0 +1,108 @@
+{
+  "task": "ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925",
+  "base_commit": "784e9df58475816e482952e86088ec9897f1a29b",
+  "workspace_head_at_freeze": "ae13dc02e36201849bdd21b32529d03fce57ad79",
+  "origin_main_at_freeze": "ae13dc02e36201849bdd21b32529d03fce57ad79",
+  "disposition": "NARROWED / OPEN",
+  "claim_scope": "Corrected actual U0/U1 transition and exact common ring A=C[t,s,r,D^-1], tr=s(s-1); arbitrary independent finite boundary jets; finite-order and chartwise formal Jacobian matching with the seven boundary roots, including the double-root (2,3) local cusp. No C[x,y] membership, exact algebraic J=1 pair, global retained-prime identification, or m=9 exclusion.",
+  "strongest_falsifier": "A verified error in the common-ring intersection or in A/M_i^k \u2245 C[t,w_i]/(t^k), or a finite N at which the prescribed jets and Jacobian congruence fail to lift. The open global target is a C[x,y]-membership or complete-normalizer valuation/support identity contradicting the seven-root ledger.",
+  "review_state": "AUTHOR-PROOF; independent review pending",
+  "repo_atlas_note": "docs/repo-atlas.md is absent; docs/frontier-index.md points to the live graph and queue.",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/result.md",
+    "sha256": "2645fd3375256c8caebdfaccae86f309d7877274a8624397b318b62fd8c3cd6b"
+  },
+  "candidate_patch": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/candidate.patch",
+    "sha256": "f29524f9514146800e9770a7e2b4d6b7161e329131680af632ff71827f574fc1"
+  },
+  "input_policy": "Task base is pinned above. Each source digest is the exact live worktree byte sequence at freeze time. Current graph/queue pins are context only, not theorem premises. The corrected child audit is pinned by digest because it is uncommitted.",
+  "source_pins": [
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md",
+      "sha256": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2",
+      "role": "reviewed actual carrier, chart formulas, exact source two-form"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md",
+      "sha256": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94",
+      "role": "independent review and scope of carrier theorem"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md",
+      "sha256": "b9c1c66aa9597be1427f20a6be0a9df7d402cb808ccd042c80544e63a7bb5458",
+      "role": "seven actual-root adapter data and root multiplicities"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/review-luna-independent/review.md",
+      "sha256": "8490ace94b25ab557f125d5275d8aab7d2d2556c5ef003edc76532e531b03b9c",
+      "role": "independent review; root images smooth; global prime grouping open"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md",
+      "sha256": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915",
+      "role": "actual chart-to-normalizer admission data"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md",
+      "sha256": "0ba193d924746817f2263ebfabf9400c6339010f272ef2657403e306af4e6ac7",
+      "role": "independent review of actual chart and local adapter"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/result.md",
+      "sha256": "39daebf147889f1d8d3ac5893af6e1662fcce168928540c3ed4e7b5d108febac",
+      "role": "nearest finite-order polynomial-lifting control"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/review-luna-low/review.md",
+      "sha256": "cfc00fc048df4374e7e249a90feb11d8efe4c3073296cecb7d26eebb1055006d",
+      "role": "review scope of nearest finite-order control"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/result.md",
+      "sha256": "c8d8a9ecda041dd8e00e57be2fe7032b0b32b5d0c4b22c4557db944893b44a9a",
+      "role": "prior actual-chart intersection no-go checkpoint"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/review-luna-independent/review.md",
+      "sha256": "c375e113916ecf664affaf49960a3f36382a7872ad9430df4f6f44ed9b14e0db",
+      "role": "independent review and precise no-go scope"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/source-pins.json",
+      "sha256": "462067998512f8fea667e66fa6cb2c0a915da0197540374084a987f302f0cb34",
+      "role": "prior source manifest"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/children/common-ring-audit.md",
+      "sha256": "8cb8f1e34883ef7a4da64a523f203c42b41b1519f0eaa26b04d4b739c682bf41",
+      "role": "corrected audit of source substitutions and common ring"
+    },
+    {
+      "path": "docs/frontier-index.md",
+      "sha256": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9",
+      "role": "project context pointer"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "9a01dd2a14c52487352e34b5ea6d25cb7873013268178214a37b7e75cbf56ae8",
+      "role": "primary lane and checkpoint context"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "7b470d7945b142264c5adc57ae5e6e268439ea9dd18a07f792b86801190c671e",
+      "role": "current evidence-node context only"
+    },
+    {
+      "path": "docs/queue/row8c-geometry.yaml",
+      "sha256": "718f980ee89c9db6da570a5a0a452d0810ad6ecdb25e5f1e4d82d53bb0fe1eed",
+      "role": "current task and non-duplication context"
+    },
+    {
+      "path": "scripts/proof_context.py",
+      "sha256": "6e8c428c903e5193d7cd8761a2351d974d1b3e63852bae25ac1b9801e27a5842",
+      "role": "context query implementation"
+    }
+  ],
+  "not_used": "No m7 ledger, no later source-partition allocation result, no graph/queue promotion, and no claim that the two charts exhaust the complete normalizer."
+}
