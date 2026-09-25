@@ -358,7 +358,7 @@ nodes:
   statement: Derive the source-conditional degree cost of a finite smooth transverse crossing between the coincident split-chart image Gamma and another active component Gamma3.
   result: Under the actual d=0 source hypotheses, if Gamma and an active Gamma3 have such a finite crossing, the two distinct missing primes M0,M1 give two distinct source points in their degree-one charts. The full-J calculation makes each marked retained-prime residue map ramification index 3. Whether the two marked primes coincide or not, their total contribution over Gamma3 is at least 6; an actual missing prime over active Gamma3 adds at least 1, so mu >= 7. The corrected norm valuation uses residue-degree weights only; the two known terms over Gamma contribute +2 to a signed sum with unconstrained remaining terms.
   boundary: The bound is conditional on existence of the finite smooth transverse crossing. An exact affine-disjoint curve control places all intersection at infinity, so the current coefficient equations do not force that crossing. This proves no unconditional d=0, m=9, row-8c, or JC2 exclusion and supplies no general mu bound.
-  next_test: Prove an actual-source theorem forcing a finite smooth transverse crossing, or exclude the complete no-finite-crossing profile using every prime and the infinity terms.
+  next_test: Finite contacts at smooth, nodal, and cuspidal strata now have separate source-conditional lower bounds, but no contact is forced. Bound mu or the complete actual-prime residual from the same source, or exclude the all-at-infinity critical-level profile.
   review: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/review-luna-independent/review.md
   evidence_refs: [ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION]
   files:
@@ -368,6 +368,20 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/independent-norm-check.md
   - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/review-luna-independent/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/review-luna-independent/review.md
+- id: ROW8C_M9_COINCIDENT_IMAGE_FINITE_CONTACT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Classify every finite branch-contact stratum between the two marked coincident-image primes and another active component in the same d=0 source.
+  result: Under the actual-source contact hypotheses, full-J branch identities imply mu>=7 at a smooth point of Gamma, mu>=13 at its node, and mu>=9 at its cusp. The branchwise identities retain tangency and multiple contacts on Gamma3 and count residue degree separately in each fixed normalization fiber.
+  boundary: The result is conditional on an actual finite contact. It neither forces one nor bounds mu or the complete prime/norm/infinity/RH residual. The all-at-infinity critical-level profile, the unrestricted d=0 sector, and JC2 remain open; target curve controls are not Keller sources.
+  next_test: Obtain a same-source upper bound or incompatible complete ledger for mu and the residual terms, or exclude the exact critical-level no-finite-contact profile with every prime and infinity contribution retained.
+  review: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-contact-complement-20260925/review-independent-luna-max/review.md
+  evidence_refs: [ROW8C_M9_COINCIDENT_IMAGE_CROSSING_BOUND, ROW8C_M9_NO_CROSSING_CRITICAL_LEVEL, ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE, ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-contact-complement-20260925/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-contact-complement-20260925/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-contact-complement-20260925/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-contact-complement-20260925/review-independent-luna-max/review.md
+  - research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-contact-complement-20260925/review-independent-luna-max/freeze.json
 - id: ROW8C_M9_NO_CROSSING_CRITICAL_LEVEL
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Classify the complete d=0 profile when an actual active component Gamma3 has no finite intersection with the coincident marked image Gamma.
@@ -483,14 +497,13 @@ nodes:
   result: Two explicit t-adic valuation tests characterize A intersect C[x,y] on this chart pair. Three source polynomials give separators showing the order-zero restriction map onto C[w0] x C[w1] is surjective; hence the seven reviewed boundary maps can be realized by source polynomials. Boundary values plus source-polynomial membership alone supply no obstruction on this carrier.
   boundary: No exact Jacobian equation is imposed by the construction, and the two charts are not shown to exhaust the full normalizer. No actual Keller pair, prime grouping, m=9 exclusion, or JC2 conclusion follows.
   next_test: Use the exact common-field J=1 equation inside A intersect C[x,y], with every retained, missing, and exceptional component in the full normalizer, to find a compatibility condition beyond order-zero boundary values.
-  review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/review-independent-luna-low/review.md
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-independent-luna-20260925/review.md
   evidence_refs: [ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL, ROW8C_M9_CROSS_CHART_SOURCE_IDENTITIES, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
   files:
-  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/result.md
-  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/candidate.patch
-  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/freeze.json
-  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/review-independent-luna-low/review.md
-  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/review-independent-luna-low/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-20260925/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-20260925/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-independent-luna-20260925/review.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-independent-luna-20260925/freeze.json
 - id: ROW8C_M9_SPLIT_PRIME_LEDGER
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test whether the full m=9 root/contact/Riemann-Hurwitz equations permit the two selected simple-root incidences on separate degree-three curve slots, while keeping the actual-prime and retained/missing distinction explicit.
@@ -1219,7 +1232,7 @@ nodes:
   statement: Derive the codimension-one two-output Jacobian/Wronskian identity and complete signed normalizer capacities on actual m=7 primes over Gamma3.
   result: At each actual prime B, the target two-form has exact normal order rho_B−1 while its source expression is u^(a_B−1)L_B; the first nonzero coefficient is at index rho_B−a_B, so rho_B≥a_B for every sign. The resolved point formula retains every other divisor and exceptional contribution. Summing the complete ledgers over all retained and missing primes gives the exact finite-degree identity and a mu-dependent aggregate capacity.
   boundary: The initial-form invariance and complete identities pass review under the exact actual m=7 finite-normalizer carrier. They do not bound the first nonzero transverse coefficient or its full singular/exceptional divisor, q' at line roots, mu, individual off-line zeros, or T_iB; no m=7 or JC2 exclusion follows.
-  next_test: Obtain a source-valid divisor bound for the first nonzero transverse Wronskian coefficient, including every target/source-resolution, singular, exceptional, finite-branch, and infinity term, then use it in the complete T_iB ledger.
+  next_test: The curve different now controls only the weighted ramification summand at finite cubic zeros; at unramified finite zeros the separate marked-incidence defect remains open. Obtain a source-valid bound for that defect and the first nonzero transverse Wronskian coefficient, retaining target/source-resolution, singular, exceptional, finite-branch, conductor, and infinity terms, then use it in the complete T_iB ledger.
   review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/review-luna-low/review.md
   evidence_refs: [ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL, ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION]
   files:
@@ -1227,6 +1240,20 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/candidate.patch
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/review-luna-low/review.md
+- id: ROW8C_M7_DIFFERENT_INCIDENCE_DECOMPOSITION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Separate the curve-different contribution from the marked-incidence defect in the m=7 cubic residual, without mixing affine zeros with projective poles.
+  result: On finite cubic zeros, tau_{iB,b}=m_i(q_B(b))(s_b-1)+(m_i(q_B(b))-3iota_{iB,b}); the first summand is the weighted curve different, while the second is a distinct incidence defect. The effective finite-zero decomposition and subset sums exclude poles; the signed completed divisor retains poles separately, and full Riemann-Hurwitz includes infinity.
+  boundary: In the registered m=7 distinct-image literal split-chart sector, the curve different alone does not bound the complete residual T_iB because its contribution vanishes at unramified finite zeros while the incidence defect is undetermined. This is not a no-go for additional same-source incidence data and gives no m=7 parent, row-8c, or JC2 closure.
+  next_test: Derive an original-source restriction on the incidence defect at unramified finite zeros, then combine it with the complete signed Wronskian, conductor, exceptional, bad-locus, and infinity terms; do not infer T_iB from the different alone.
+  review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/review-independent-luna-20260925/review.md
+  evidence_refs: [ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_SOURCE_FIBRE_LEDGER]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/change-note.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/review-independent-luna-20260925/review.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/review-independent-luna-20260925/review-freeze.json
 - id: ROW8C_NATURAL_RELATIVE_PICARD_NO_GO
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test whether the natural Picard and Weil classes of the two marked m=7/m=9 cubic pullbacks give a new source-global constraint.
@@ -1657,6 +1684,19 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/result.md
   - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/review-luna-max/review.md
+- id: ROW8C_M9_RESIDUE_MOD3_CONTACT_TABLE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Derive the complete rootwise contact/index constraints forced on each actual m=9 prime over the seven roots, and separate retained-prime from missing-prime ramification bounds.
+  result: The identities give an exhaustive symbolic fibre allocation at every root on each fixed prime and total contact 4 delta_B for either cubic. Each marked retained prime has its specified index-three branch and delta_B>=3, but the remaining indices leave delta_B mod 3 undetermined. Every finite-target ramification point of a retained map is centered outside the original affine source. Missing primes have RH total 2 delta_B-2; retained primes instead have 2 g_B-2+2 delta_B.
+  boundary: No numerical residue degree, actual full branch allocation, identification of B_0=B_1, m=9 exclusion, or JC2 conclusion follows. The source-boundary rationality/RH theorem applies only to missing primes and is not transferred to retained primes.
+  next_test: For each actual retained B_i, classify the normalization branches over all seven finite roots and infinity, their centers, indices, and complete retained/missing/exceptional divisor terms, while coupling the maps to the same original source.
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/continuation-20260925/contact-table/review-independent-luna-20260925/review.md
+  evidence_refs: [ROW8C_M9_RESIDUE_MOD3_DESCENT, ROW8C_M9_SOURCE_DIVISOR_ORDER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_RETAINED_BRANCH_SUPPORT]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/continuation-20260925/contact-table/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/continuation-20260925/contact-table/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/continuation-20260925/contact-table/review-independent-luna-20260925/review.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/continuation-20260925/contact-table/review-independent-luna-20260925/freeze.json
 - id: ROW8C_M9_SEVEN_ROOT_RETAINED_INCIDENCE
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Classify the actual-source incidence at all distinct roots of the two reviewed cubic-pencil restrictions, not only the two initially marked simple roots.
@@ -1701,14 +1741,18 @@ nodes:
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Determine the map to the resolved m=9 elliptic-pencil base induced by every actual retained or missing prime B over Gamma3.
   result: The normalized Gamma3 maps to the pencil base with degree four and has pole divisor 4[infinity]. Each actual B normalization maps onto Gamma3 with degree delta_B and induces a base map of degree 4 delta_B with pole divisor 4 qbar_B^*[infinity].
-  boundary: The number and ramification of points over infinity and every actual delta_B remain uncontrolled. The result blocks section-only substitutions but yields no source-wide degree bound or m=9/JC2 exclusion.
-  next_test: Derive a source-valid bound or congruence for delta_B and its full pole fibre, simultaneously for retained and missing primes and with all exceptional terms preserved.
-  review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/review-luna-independent/review.md
+  boundary: For missing primes only, the source-boundary theorem gives rational completion and total ramification 2delta_B−2. Retained B_i instead have total ramification 2g_{B_i}−2+2delta_{B_i}, with genus and remaining branch data uncontrolled. Neither the degree-four pencil map nor its pole divisor bounds delta_B, gives an m=9 exclusion, or implies JC2.
+  next_test: Derive a same-source genus or branch constraint for each retained B_i, using the exact Jacobian and complete other-prime/contact ledgers; preserve the known 4delta_B pole divisor and do not transfer the missing-prime RH bound.
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/repair-20260925/review-independent-luna-20260925/review.md
   evidence_refs: [ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
   files:
   - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/result.md
   - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/review-luna-independent/review.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/repair-20260925/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/repair-20260925/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/repair-20260925/review-independent-luna-20260925/review.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/repair-20260925/review-independent-luna-20260925/freeze.json
 - id: ROW8C_M7_FIRST_COEFFICIENT_BOUND_NOGO
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test whether the full-normalizer different, dualizing base change, relative Picard, Riemann-Hurwitz, and whole-source capacity ledger bound the first nonzero transverse Wronskian coefficient on each actual m=7 prime B.
@@ -1817,6 +1861,19 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/ceiling-falsifier/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/ceiling-falsifier/candidate.patch
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/ceiling-falsifier/review-luna-low/review.md
+- id: ROW8C_M9_RETAINED_RH_TRANSFER_REFUTED
+  status: REFUTED
+  statement: Does the source-boundary rationality and Riemann-Hurwitz estimate for missing primes apply to every actual prime over Gamma3, including retained B_i?
+  result: No. The cited source-boundary theorem covers B contained in Y minus X. It does not prove retained B_i rational. For retained B_i the correct total ramification is 2g_{B_i}-2+2delta_{B_i}; the genus-dependent retained-prime budget is uncontrolled.
+  boundary: The map h_B=phi composed with qbar_B, its degree 4delta_B, complete pole divisor, marked index-three points, and arbitrary-degree curve-level controls survive. The review gives no source-valid bound for retained genus or delta_B, no m=9 exclusion, and no JC2 conclusion.
+  next_test: Derive a source-valid genus or branch constraint for retained B_i from the same original source; keep the missing-prime rationality and RH estimate confined to missing primes.
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/review-independent-luna-20260925/review.md
+  evidence_refs: [ROW8C_M9_PENCIL_MULTISECTION, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/review-independent-luna-20260925/review.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/review-independent-luna-20260925/freeze.json
 - id: ROW8C_M9_ALL_ROOT_EQUATION_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test whether the m=9 all-root curve contact and Riemann-Hurwitz equations force marked-root ramification or marked-divisor contact.

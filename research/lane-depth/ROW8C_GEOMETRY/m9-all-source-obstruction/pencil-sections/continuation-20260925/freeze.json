@@ -1,0 +1,30 @@
+{
+  "base_commit": "fa05a2d86e2c48285ea1786edc3142394d5947f4",
+  "result": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/result.md",
+  "result_sha256": "fc976f64281ec246d3cc6a81217fa0050a1925820fba2f2e3a04fd0394cfb2a3",
+  "patch_digest_sha256": "fc976f64281ec246d3cc6a81217fa0050a1925820fba2f2e3a04fd0394cfb2a3",
+  "patch_digest_definition": "SHA-256 of exact result.md bytes",
+  "status": "author evidence; independent review pending",
+  "scope": "actual retained and missing primes over Gamma3 on the unchanged m=9 finite normalizer; partial marked-ramification bound and scoped no-go; no source realization or parent promotion",
+  "working_tree_inputs": {
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/result.md": "4a9b274894533a679e08755a7fe2496b4937ee4b0116fffab2f1267187e83dcc",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/freeze.json": "bfcfd801add585b74473c5eadc38dc5f96280414c19abf52b9401c5418d6a2e9",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/review-luna-independent/review.md": "3eddaf37f7569cadbb980125a61a2fff0b1a7a4fdbdc44a01a3910b045656dd1",
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md": "12592ab0f2eea378dda86015bbd1acf12527c9358f9a307f4ddebdff99b51d09",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md": "75b4d3cc7a36d1c10d8195005ac8c796d3e5dad18afb187f4ef7b61b7c17c174",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md": "7690209206a73edf200253b36e617fa55ede6642113298e226571d3079957706",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md": "0ba193d924746817f2263ebfabf9400c6339010f272ef2657403e306af4e6ac7",
+    "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1",
+    "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1",
+    "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review-freeze.json": "3b25c30ba96ab64029ad22f82daa1bd2107daa33a1cecc6a1b762db58e458c4c"
+  },
+  "limitations": [
+    "The arbitrary-degree rational-map family is a curve-level hostile control, not an actual Keller source or full-J counterexample.",
+    "No upper bound on actual delta_B, pole support, or pole indices is proved.",
+    "No retained/missing status, epsilon_B, signed a_B term, exceptional term, or prime is removed from the actual source ledger."
+  ]
+}

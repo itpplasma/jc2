@@ -1,0 +1,50 @@
+{
+  "task": "ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/full-different-bound/repair-20260925/review-independent-luna-20260925",
+  "base_commit": "fa05a2d86e2c48285ea1786edc3142394d5947f4",
+  "candidate_packet_sha256": "2177170d806428b10c2e1891f689d1434befd010d41bb88e02e5f6067a2dc871",
+  "candidate_files": {
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/result.md": "f012c10aef419c05dc63fbc772b5e6f56fbc0eccb4fa780ee5f6dadeeb12bc7e",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/change-note.md": "c9ece9218b2640cd7cd74867a3044d444f3742ef80cc6c05dc3dbff320a5dfd0",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/freeze.json": "249ff947b6e73999c2f023936afc4eb1315d000d81a65d1f431701f5d8da09d5"
+  },
+  "inputs": {
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/freeze.json": "95a50995c14362e891f67ee7159878a34affc214c5f161f546b18928ac21a850",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/result.md": "3020b0f7a1da512c8d8ba3c0b60d40ba56cd42096dd2be1f2c60a5a6c90659dd",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/review-luna-independent/review.md": "f386219903cf448fb99f0f6448cac6a39543350617c3e915fc848313fc09017b",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/result.md": "c6c97355e6134f4c81ea9741f269e92df8acc9af6d008184f15e1ba67dde0bef",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/review-luna-low/review.md": "5d1a8c4e4f17d736523db64167f02c3a807ac33c21028accf5a862e24a78e325",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/result.md": "e1a9a1ee1765e28012e49d1db5e7ef0279ee73e13c8a84d7bdb02c7f0d6f2a99",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/review-luna-independent/review.md": "1f6d5d721cb1275d72b8aaf5ebcae026383c60aa5d1083a916f45fb17ba725e9",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/result.md": "65324ee5fd32e5014bc2481264f85788e6078d603b387bba94a7a21d744ecf1b",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/review-luna-independent/review.md": "973592e70b40edebd5e72e0272eb5293842439b1a841714e0312511a2fb2d164",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-packet.md": "edc45ca9a4c84125b66ed4ae4e7f9ede67c1ecd54840f63e09b85e45990847b1",
+    "AGENTS.md": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531",
+    "docs/frontier-index.md": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9",
+    "PLAN.md": "9a01dd2a14c52487352e34b5ea6d25cb7873013268178214a37b7e75cbf56ae8",
+    "docs/queue/row8c-geometry.yaml": "fef61583d10ab885f22bb111419dbc53e0ad13fa60a69a592845b1f6817a7fe9",
+    "docs/proof-graph.yaml": "392293b8178c80312cc864e72d4013df7c144702af38a1ed551baaf0742fb3bb",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/freeze.json": "63528e3fb4a166a28ef5939b317c561877cd8697fc0e46e5935c14616b32355e",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/result.md": "6a258cd47c11842e87a648028182d2f87d6dcc528924b5a79f13cbfc54e941ca",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/review-independent-luna-max/review.md": "7a5b814ca6680d38d947e0f7370c6ab466ec4a5dc19b92c2bf8fd0175d7a3aff",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/review-independent-luna-max/review-freeze.json": "9badd5b80dd1637a55d94782c22045fe672ad272860ab6a1667abadd06a9fac8",
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097"
+  },
+  "review": "review.md",
+  "sha256_review": "d72878f059178cfa9717c0c5ed39b59d5b6c4a667f5d6f81be401987f61becfe",
+  "verdict": "INDEPENDENT-PASS-WITH-SCOPE",
+  "scope": "Registered actual m=7 distinct-image literal split-chart carrier; verifies finite-zero different/incidence identities and completed divisor/RH accounting only. No parent or JC2 closure.",
+  "input_drift_during_review": {
+    "docs/queue/row8c-geometry.yaml": {
+      "candidate_freeze_sha256": "fef61583d10ab885f22bb111419dbc53e0ad13fa60a69a592845b1f6817a7fe9",
+      "current_sha256": "6884bb0fbd648b2703a7d5fed2322d2a9c1b3d66f4f1bc93407469d773c2754e",
+      "base_commit_sha256": "fef61583d10ab885f22bb111419dbc53e0ad13fa60a69a592845b1f6817a7fe9"
+    },
+    "docs/proof-graph.yaml": {
+      "candidate_freeze_sha256": "392293b8178c80312cc864e72d4013df7c144702af38a1ed551baaf0742fb3bb",
+      "current_sha256": "bf0a811af286fced888fa30a9afc94fde6416677aed6d2d53445f728abf7cd9d",
+      "base_commit_sha256": "b2fa25afe604f413e8649a827d50b316195a49a46f373e18cfec2a3654cee017"
+    }
+  },
+  "input_verification_note": "Candidate freeze hashes for queue/proof graph were observed matching during the initial hash pass. Concurrent edits then changed them before final freeze verification. Other listed inputs matched at final verification; the two divergences are explicit above."
+}

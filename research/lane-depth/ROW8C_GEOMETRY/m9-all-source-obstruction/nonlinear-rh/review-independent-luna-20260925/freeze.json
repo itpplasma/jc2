@@ -1,0 +1,89 @@
+{
+  "task": "independent review of nonlinear-rh/continuation-20260925",
+  "base_commit": "9d7d8075d31beac80fad690d4210bab43c900e4e",
+  "candidate": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-20260925/result.md",
+  "candidate_sha256": "2cd6cdf4456c95b04854f4ac6fcf17a9494873049d8aa1628dd9567d3b403e71",
+  "candidate_freeze": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-20260925/freeze.json",
+  "candidate_freeze_sha256": "db6a5215542f487befe59c801e367e5df628cccba8c4775091c68c50fdf36679",
+  "review": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-independent-luna-20260925/review.md",
+  "review_sha256": "2df7d61e2dd93ade2444849ca52214f77f52b3db6f6a83bb1ae3cce745e1cedc",
+  "worktree_patch_digest": "sha256:2df7d61e2dd93ade2444849ca52214f77f52b3db6f6a83bb1ae3cce745e1cedc (single added review artifact; no candidate edits)",
+  "verdict": "PASS WITH SCOPE",
+  "inputs": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-20260925/result.md",
+      "sha256": "2cd6cdf4456c95b04854f4ac6fcf17a9494873049d8aa1628dd9567d3b403e71",
+      "role": "Frozen candidate reviewed"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-20260925/freeze.json",
+      "sha256": "db6a5215542f487befe59c801e367e5df628cccba8c4775091c68c50fdf36679",
+      "role": "Candidate manifest and cited-input inventory"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md",
+      "sha256": "b9c1c66aa9597be1427f20a6be0a9df7d402cb808ccd042c80544e63a7bb5458",
+      "role": "Actual-source local derivation forcing all seven retained index-three branches."
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/review-luna-independent/review.md",
+      "sha256": "8490ace94b25ab557f125d5275d8aab7d2d2556c5ef003edc76532e531b03b9c",
+      "role": "Independent review of root-local incidence, categories, and unresolved global partition."
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/partition-coupling-20260925/result.md",
+      "sha256": "9c7228965d07f8788b4dc6974a64e8514a269cb3a3eb17d5a7cce3480fa9b694",
+      "role": "Complete-plane proximity, contact, RH, degree and all-prime sum identities; no partition exclusion."
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/result.md",
+      "sha256": "2645fd3375256c8caebdfaccae86f309d7877274a8624397b318b62fd8c3cd6b",
+      "role": "Corrected source substitutions, exact common chart ring, and boundary maps."
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/review-independent/audit.md",
+      "sha256": "6900d8e01c63dca4089cd3ad27bb3afd686a82d6ab033bcb9bb55a0510ca6cd8",
+      "role": "Independent PASS WITH SCOPE audit of common-ring and chart calculations."
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/result.md",
+      "sha256": "ae42573acc610f467e7117c3a65eb21babbd74c779fd8b96ae7d18073c43bc42",
+      "role": "Exact two-valuation source-ring test and explicit surjectivity witnesses; author-proof, review pending."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+      "role": "Actual boundary-prime normalization, complete divisor restriction and full RH budget."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+      "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097",
+      "role": "Independent PASS WITH SCOPE review of the rational-boundary RH result."
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-actual-prime-admission/result.md",
+      "sha256": "055fda7045ceb8ecdc3d8f77074bb24c4924c6c2b6f4603c8374e8b979973e53",
+      "role": "Actual missing-prime separation scope and residual boundary."
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-actual-prime-admission/review-luna/review.md",
+      "sha256": "6a91172c3d8391fac549e395adb3608bf716ce59191b230fc1e836f1cd6df7c6",
+      "role": "Independent scoped review of actual missing-prime separation."
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/paired-scope-audit-luna/report.md",
+      "sha256": "5c27a69920bfb804520e775de4697a192383f5e5f4d13f5bd8ebc6d3466078f0",
+      "role": "Scope control distinguishing retained forced primes from the missing-prime graph theorem."
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/result.md",
+      "sha256": "8fd9085d726e5b144368933e65916969594779ea54eace9bdeea623a0ac37670",
+      "role": "Parent equation-level degree-two no-crossing profile."
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-luna/review.md",
+      "sha256": "58b06da9ecacb5bbafc11e4ccbee86b693036afb9797e945b749b76c053c885f",
+      "role": "Independent PASS WITH SCOPE review of the degree-two curve calculation and limitation."
+    }
+  ]
+}
