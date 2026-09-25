@@ -941,11 +941,28 @@ packages:
       result: research/jobs/W16/strict-source-obstructions/vertical-taylor-chain/result.md
       freeze: research/jobs/W16/strict-source-obstructions/vertical-taylor-chain/freeze.json
       review: research/jobs/W16/strict-source-obstructions/vertical-taylor-chain/review-independent-luna-low/review.md
+      exponent_two_degree_cut_result: >-
+        research/jobs/W16/vertical-fibre-exact-jacobian-20260925/result.md
+      exponent_two_degree_cut_freeze: >-
+        research/jobs/W16/vertical-fibre-exact-jacobian-20260925/freeze.json
+      exponent_two_degree_cut_verifier: >-
+        research/jobs/W16/vertical-fibre-exact-jacobian-20260925/verify_exact_prefix.py
+      exponent_two_degree_cut_review: >-
+        research/jobs/W16/vertical-fibre-exact-jacobian-20260925/review-independent-luna-low/review.md
+      exponent_two_degree_cut_amendment: >-
+        research/jobs/W16/vertical-fibre-exact-jacobian-20260925/review-independent-luna-low/amendment-2026-09-25.md
+      exponent_two_degree_cut_review_provenance: >-
+        research/jobs/W16/vertical-fibre-exact-jacobian-20260925/review-independent-luna-low/amendment-provenance-2026-09-25.json
       note: >-
         Reviewed all-order Taylor recurrence and membership/termination formulas. The first local free datum is the
         nonvanishing output's transverse derivative; full compatibility with leading multiplicities and exact-J
         power equations remains open. Review's job-context lookup raced a temporary YAML parse error, but the audit
-        reconstructed the cited equations directly from frozen result and parent system.
+        reconstructed the cited equations directly from frozen result and parent system. A fresh reviewed exact-J
+        degree cut now excludes only the P-zero branch for fixed (h,k)=(2,3), m=1, and only the Q-zero branch for
+        the swapped (3,2) profile, for every d>=3; it does not cover the other orientation within either profile.
+        The packet also supplies a d=3, (2,5) finite-prefix control that passes all literal membership and initial
+        Jacobian/power rows but fails at x^3. General higher exponents, remaining orientations and the full chain
+        remain open.
     multiple-vertical-fibres:
       task: >-
         For a nonempty content set, combine Pi_P^2 Pi_Q | P_j, Pi_P Pi_Q^2 | Q_j (j>=2), the residue

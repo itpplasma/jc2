@@ -1,0 +1,44 @@
+{
+  "task": "W16/vertical-fibre-exact-jacobian-20260925",
+  "scope": "Conditional q_chart=1,n=3,beta=s carrier; exact-J degree cut for hm=2 with q<=2p and swapped branch; exact d=3,h=2,k=5 finite-prefix control only.",
+  "base_commit": "886aeacd8f61ab7ee22c2b37270cc9670a735f25",
+  "candidate_patch": "research/jobs/W16/vertical-fibre-exact-jacobian-20260925/candidate.patch",
+  "patch_replay_command": "git apply --binary -- research/jobs/W16/vertical-fibre-exact-jacobian-20260925/candidate.patch",
+  "patch_sha256": "fd838369500379c5c3339843ad7de36d3cf2ebace3b1a5e37969f562fa310a9a",
+  "patch_bytes": 12043,
+  "patch_files": [
+    {
+      "path": "research/jobs/W16/vertical-fibre-exact-jacobian-20260925/result.md",
+      "sha256": "4b7f5afe1b3f0d085d94a61aa3eae0e9edf89501a60416cee6819f6006de4cd1"
+    },
+    {
+      "path": "research/jobs/W16/vertical-fibre-exact-jacobian-20260925/verify_exact_prefix.py",
+      "sha256": "0d3b333df04cf8c18ba37ed17fd52ba396d28f94b352aa3f75550df62b9a4870"
+    }
+  ],
+  "input_sha256": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/strict-source-obstructions/vertical-taylor-chain/result.md": "c9047ae20403bf754dac2b235a28157256b4be25943365094e59e2bea6534293",
+    "research/jobs/W16/strict-source-obstructions/vertical-taylor-chain/review-independent-luna-low/review.md": "6492fa88d4c485da86cfce4a696bbd49f67c73a6ab77f44a3d79bd7f9ebbfebd",
+    "research/jobs/W16/equality-strictness/vertical-content/result.md": "afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47",
+    "research/jobs/W16/equality-strictness/vertical-content/review-independent-luna/review.md": "31fb4d7ff374a9552fb4bc3308d8612bed0fc19842e8a790664efe5b3d25efec",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc",
+    "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b",
+    "research/jobs/W16/strict-source-obstructions/multiple-vertical-fibres/result.md": "634b25b6ab6b5fd82f28b44b59048c2b116d4a27f228c0da8b3ac44fa7affe4a",
+    "research/jobs/W16/strict-source-obstructions/multiple-vertical-fibres/review-independent-luna-low/review.md": "77e4375f7dc89cf7dd280b9ddbdb39460091a9e0b70cc40418f5414e8e3327c7",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/result.md": "b2eff5039c80978f31219d29fbed161e70f4e2cb95d5f4837e513b4bfb75bd6e",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-low/review.md": "f473360e0622d8d38c63bd408531f1a704645973911d055fcf77ae50f1c9e189",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/result.md": "d1f278476e73824f15987b382853577a054cab2d42b236c86b53a682afd57c45",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/review-independent-luna-low/review.md": "0c521fac0d53bec363efdce4a92f1dd8ade5d1a78d1bec911386c1e8f6914d20"
+  },
+  "verification": {
+    "command": "python3 research/jobs/W16/vertical-fibre-exact-jacobian-20260925/verify_exact_prefix.py",
+    "result": "PASS: exact symbolic degree cut; all literal membership rows for P,Q and actual W; leading forms; Jacobian/power Taylor rows through x^2; exact x^3 failures; swapped orientation; profile-specific wording amendment.",
+    "runtime_seconds": "under 5"
+  },
+  "status": "scoped obstruction plus finite-prefix control; no full-system verdict, promotion, commit, or push",
+  "amendment": "2026-09-25: narrowed orientation scope only; (2,3) excludes P-zero and swapped (3,2) excludes Q-zero."
+}

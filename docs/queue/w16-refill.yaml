@@ -222,8 +222,18 @@ packages:
         Y^(p+s-4) coupled to the remaining full-array membership constraints.
     retained-line-jet-image:
       task: In I=C[Y,Z,B]/(Y^2*B-Z*(Z-1)), determine the image of the first three Y-adic restriction maps at Z=0 for diagonal source pairs. Couple it to J_source=kappa and test an actual-line injectivity criterion. Do not apply the plane-line theorem to the omitted Z=1 component.
-      state: open
+      state: done
       falsifier: Restrictions on the two different boundary lines are conflated.
+      result: research/jobs/W16_REFILL/q2-even-diagonal/retained-line-3jets/result.md
+      freeze: research/jobs/W16_REFILL/q2-even-diagonal/retained-line-3jets/freeze.json
+      review: research/jobs/W16_REFILL/q2-even-diagonal/retained-line-3jets/review-independent-luna-low/review.md
+      review_provenance: research/jobs/W16_REFILL/q2-even-diagonal/retained-line-3jets/review-independent-luna-low/provenance.sha256
+      note: >-
+        Fresh Luna Low review PASS WITH SCOPE. The completed local ring at the actual source line L0 is
+        C[B][[Y]], so the first three restriction maps have image C[B]^3. A same-element construction
+        realizes the even diagonal and J_source|L0=kappa; hence these three jets alone give no
+        incompatibility. L1 remains normalizer-only. Global injectivity, off-line Jacobian rows, all-row
+        membership, a full pair, and source admission remain open.
     two-boundary-jet-coupling:
       task: Using the exact embedding Z=X*Y^2, B=X*(Z-1), compare the jets at Y=0,Z=0 and at Y=0,Z=1 of the same elements of I. Determine whether diagonal leading data force incompatible bracket-one jets, retaining the second line as normalizer boundary rather than source.
       state: done

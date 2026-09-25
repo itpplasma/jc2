@@ -1,0 +1,13 @@
+{
+  "review": "review.md",
+  "reviewer": "independent Luna Low",
+  "base_commit": "886aeacd8f61ab7ee22c2b37270cc9670a735f25",
+  "candidate_patch_sha256": "076f786dafcd2bdffa9780cc1d8ad26c11e47d052a946376fd09f96b62cbde8c",
+  "candidate_result_sha256": "69ba92b9c089366c286d62daa2664ac88c8098ef4a6637d2adbf4e611a9cd521",
+  "candidate_verifier_sha256": "0d3b333df04cf8c18ba37ed17fd52ba396d28f94b352aa3f75550df62b9a4870",
+  "frozen_input_hashes_verified_from_base": 16,
+  "verification_command": "python3 research/jobs/W16/vertical-fibre-exact-jacobian-20260925/verify_exact_prefix.py",
+  "verification_result": "PASS: symbolic degree cut; all H_j rows for P,Q and actual W; leading forms; Jacobian/power Taylor rows through x^2; exact x^3 failures; swapped orientation.",
+  "disposition": "CONDITIONAL PASS, scoped; qualify fixed-profile orientation wording",
+  "scope": "Audit only. No candidate/freeze/queue/graph/status edits."
+}
