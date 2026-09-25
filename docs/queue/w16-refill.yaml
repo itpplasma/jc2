@@ -314,8 +314,15 @@ packages:
         Corrected continuation independently reviewed PASS WITH SCOPE. It gives the exact next same-pair Jacobian row, the root-stratified affine correction module, and its intersection with the whole-weight membership subspaces; the corrected coefficient ceiling is sharp. The existence or emptiness of this intersection for nonzero U remains open, so the parent task stays open. No chart admission, W16, or JC2 conclusion follows.
     negative-weight-bracket:
       task: On the subrange 2R<=d, determine all nonpositive leading-weight possibilities and the cross-weight terms needed for a constant bracket in I. Compare the exact allowed support with the named B2 halfspace exclusions and preserve mixed-weight repairs.
-      state: open
+      state: done
       falsifier: A leading halfspace is assumed to contain the entire polynomial.
+      result: research/jobs/W16_REFILL/q2-subdiagonal/negative-weight-bracket/result.md
+      freeze: research/jobs/W16_REFILL/q2-subdiagonal/negative-weight-bracket/freeze.json
+      candidate_patch: research/jobs/W16_REFILL/q2-subdiagonal/negative-weight-bracket/candidate.patch
+      review: research/jobs/W16_REFILL/q2-subdiagonal/negative-weight-bracket/review-independent-luna-low/review.md
+      review_provenance: research/jobs/W16_REFILL/q2-subdiagonal/negative-weight-bracket/review-independent-luna-low/provenance.md
+      note: >-
+        Independent Luna Low review PASS WITH SCOPE. The exact degree-bounded B2 normal form allows both signs in lower Y rows, and a mixed-support ring control preserves the top profile, top two Jacobian rows, and nonzero constant row while its next low Jacobian row is nonzero. Thus top-row halfspace data and one bracket slice do not settle the full mixed-weight convolution. No full bracket-one pair, actual chart admission, W16, or JC2 conclusion follows.
     positive-weight-gap:
       task: On d/2<R<d, compute the sharp deficit between the required two-root weight divisor and the available Y-degree at successive lower rows. Test whether the cumulative deficit forces a missing coefficient needed by J=kappa, retaining parity and all same-weight cancellations.
       state: done
