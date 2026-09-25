@@ -1,0 +1,18 @@
+{
+  "base_commit": "d9de6753627dde177fcb79b293289e8f2ed78125",
+  "status": "AUTHOR-NARROWING; independent review pending",
+  "input_sha256": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "docs/agent/rules.md": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/result.md": "710de2f6dd34ba6de2166299d29ff13214fe8a19fa6ee03645ae05609f684359",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/review-independent-v2/review.md": "e2c04fc5de56ab2cfedd00218599d21ee9dd7b1534ca0a83fae5624c5994a7a1"
+  },
+  "output_sha256": {
+    "result.md": "c95725b85c47b1b4f42b1b0b519159e7a825a0b0189d86341b3e82ea5cf93a4a",
+    "verify.py": "66af44ff284475e8e49a0b870b76a24b29b283bbe41492f001f618901358468a",
+    "candidate.patch": "4047051334a8ef3fc4f1416bc8d4afc7152f844eee2cbc058dc41eceaa4d9623"
+  },
+  "patch_scope": "Assigned subtree new result.md and verify.py, represented relative to /dev/null; no shared-state edits.",
+  "verification": "python3 research/jobs/W16/strict-source-obstructions/next-kummer-forcing/verify.py; all exact checks pass"
+}

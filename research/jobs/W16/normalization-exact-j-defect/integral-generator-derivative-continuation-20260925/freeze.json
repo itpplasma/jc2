@@ -1,0 +1,22 @@
+{
+  "task": "W16/normalization-exact-j-defect/integral-generator-derivative",
+  "continuation": "codimension-one ramification step only; original author packet preserved verbatim",
+  "base_commit": "b64656298e6c03aa1b47fb0bba86a9c7caa3f68d",
+  "worktree_patch": {
+    "path": "research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/candidate.patch",
+    "sha256": "c476c31b447eb948eb25bd7351798f54bfb0499d512b72b16bcff12290ade692",
+    "scope": "addendum.md only"
+  },
+  "addendum_sha256": "121aa85747cd97fe5f22b6a3730c988b9252338370b55d4d2b03a7b5219a72ab",
+  "source_inputs": {
+    "docs/proof-graph.yaml": "ded38285b3fa6ed4ebd1386f7ba97e604fcce3d641af5dbca93cfbefd053d6f1",
+    "docs/queue/w16.yaml": "741bdf29bfafcf331d304340fb90d9dbd34641d1b69657042c909ebd93470901",
+    "scripts/proof_context.py": "6cb9aab123c69d2b0497e1e29d06b4d7ff64e11412f41abbab439d91ce3d9f9b",
+    "docs/agent/rules.md": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/normalization-exact-j-defect/integral-generator-20260925/result.md": "da1f9669dfaaba7e65404641821fd75aa24a746100d747cd50d1fc530a9b3b82",
+    "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md": "39a9c697493fd4766f6198eee52c757c57e8047f9ce70272d836c98e0b1312fb",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d"
+  },
+  "scope_result": "finite actual normalization has a ramified height-one prime when degree > 1; derivative valuation conclusion remains a compatible ramification defect, with no W16 contradiction claimed."
+}

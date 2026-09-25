@@ -1,0 +1,12 @@
+{
+  "base_commit": "d9de6753627dde177fcb79b293289e8f2ed78125",
+  "scope": "conditional Xi degree/divisor narrowing; first missing invariant; no promotion",
+  "sha256": {
+    "research/jobs/W16/equality-strictness/chart-transport/result.md": "ceaea7a96161b309065c832fc57e4949ba16bbf679df1177d1ce0655eae8f86b",
+    "research/jobs/W16/equality-strictness/chart-transport/review-independent-luna/review.md": "1384e6a6e744fa8ae22bde7a765cf4e7fe6011013cf28e8063039abffca42382",
+    "research/jobs/W16/equality-strictness/vertical-content/result.md": "afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16/strict-source-obstructions/cross-chart-pole-budget/result.md": "46b14181ca2694bd3ff1ca397ed3cfd4fff53ae31e39fe3ff62675331d196052",
+    "research/jobs/W16/strict-source-obstructions/cross-chart-pole-budget/candidate.patch": "87b2691466a7b205664a847ba0d135239d72e2c450e3a23eab5ac6e045a5ae94"
+  }
+}

@@ -542,7 +542,13 @@ packages:
         derivatives at distinct content roots by divisibility in C[s,t]. Determine a same-pair constraint
         beyond separate local Taylor solutions, retaining all root locations, leading multiplicities and the
         no-content case as an explicit boundary.
-      state: open
+      state: narrowed
+      result: research/jobs/W16/strict-source-obstructions/multiple-vertical-fibres/result.md
+      freeze: research/jobs/W16/strict-source-obstructions/multiple-vertical-fibres/freeze.json
+      review: research/jobs/W16/strict-source-obstructions/multiple-vertical-fibres/review-independent-luna-low/review.md
+      note: >-
+        Reviewed global divisibilities and CRT gluing of finite jets. Xi congruences interpolate modulo chi^2, but
+        polynomial termination with the complete leading, power, exact-J, and membership conditions remains open.
     primitive-xi-bezout-cofactors:
       task: When Xi has no vertical content, compute minimal t-degree Bezout cofactors for P_t,Q_t over C(s)[t].
         Compare them with the polynomial cofactors -Q_s,P_s, their cross-derivative identities and every membership
@@ -560,13 +566,26 @@ packages:
         next genuinely forced row from the same finite coefficient array. Test its periods and pole cancellation
         modulo the already solved row; require a new obstruction involving nonzero kappa, not another exactness
         test of ds/R^(1/d).
-      state: open
+      state: narrowed
+      result: research/jobs/W16/strict-source-obstructions/next-kummer-forcing/result.md
+      freeze: research/jobs/W16/strict-source-obstructions/next-kummer-forcing/freeze.json
+      review: research/jobs/W16/strict-source-obstructions/next-kummer-forcing/review-independent-luna-low/review.md
+      note: >-
+        Reviewed for d>=4, h=2, k=3, R=s^(d+1)(s-1)^(d-1), delta=d-1. The first exactness passes and delta+1
+        cancels; delta+2 rejects the specific slice A1=0,A2=A0 by a nonzero residue. Other coefficients survive
+        this row, so full-array compatibility remains open.
     cross-chart-pole-budget:
       task: Use the corrected Xi transition on the two source charts to write the complete divisor of a specified
         coefficient combination forced by J=kappa. Test whether membership gives a bound retaining every affine,
         fibre-infinity and content contribution; the known transition identity or a missing pole is not a
         new bound.
-      state: open
+      state: narrowed
+      result: research/jobs/W16/strict-source-obstructions/cross-chart-pole-budget/result.md
+      freeze: research/jobs/W16/strict-source-obstructions/cross-chart-pole-budget/freeze.json
+      review: research/jobs/W16/strict-source-obstructions/cross-chart-pole-budget/review-independent-luna-low/review.md
+      note: >-
+        Reviewed complete divisor calculations recover the existing deg(r)<=3d endpoint bound. The queue did not
+        specify an additional same-pair forced coefficient combination; no new source inequality follows yet.
     source-row-elimination-block:
       task: On the reviewed 50-variable/177-generator unsaturated fixed-profile quotient, select an exact
         source-row block forcing the target F into a nilpotent ideal. Track polynomial multipliers and saturation
@@ -619,7 +638,16 @@ packages:
         Keller derivation. Keep the discriminant denominators and every height-one valuation. Test a source-derived
         condition forcing a derivative back into A or obstructing simultaneous pole cancellation; derivative
         integrality is a target, never an assumption.
-      state: open
+      state: narrowed
+      result: research/jobs/W16/normalization-exact-j-defect/integral-generator-20260925/result.md
+      freeze: research/jobs/W16/normalization-exact-j-defect/integral-generator-20260925/freeze.json
+      continuation: research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/addendum.md
+      continuation_freeze: research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/freeze.json
+      review: research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/review-independent-luna-low/review.md
+      note: >-
+        Reviewed finite-normalization argument gives an actual boundary ramification divisor and a generic primitive
+        integral element for which an exact-J derivative has a pole, with the discriminant valuation retained. This
+        is a compatible ramification defect, not a source-side contradiction or reciprocal-integrality producer.
     source-open-denominator-ideal:
       task: The actual boundary ideal is nonprincipal, and both exact-J derivations admit a common explicit denominator
         on its chosen generators. Derive a cross-generator or cross-prime consequence using the full discriminant

@@ -1,0 +1,12 @@
+{
+  "reviewer": "independent Luna",
+  "disposition": "PASS WITH SCOPE",
+  "base_commit": "d9de6753627dde177fcb79b293289e8f2ed78125",
+  "reviewed_files": {
+    "result.md": "c95725b85c47b1b4f42b1b0b519159e7a825a0b0189d86341b3e82ea5cf93a4a",
+    "verify.py": "66af44ff284475e8e49a0b870b76a24b29b283bbe41492f001f618901358468a",
+    "candidate.patch": "4047051334a8ef3fc4f1416bc8d4afc7152f844eee2cbc058dc41eceaa4d9623"
+  },
+  "verification": "python3 research/jobs/W16/strict-source-obstructions/next-kummer-forcing/verify.py; exact checks passed for d=4,5,7 and the symbolic inverse through L2",
+  "scope": "Independent algebra review; finite substitutions are only scoped checks; no complete-pair, source-admission, q>1, W16, or JC2 conclusion."
+}
