@@ -533,13 +533,29 @@ nodes:
   statement: Couple the complete all-prime m=9 finite-root contact ledger to generic source-plane Bezout data for the same polynomial Keller pair.
   result: For generic target values, mu+iota_infinity=d_P*d_Q, where iota_infinity retains every source-line intersection. For nonlinear F, iota_infinity>=1. Summing the complete m=9 contact identity over all actual primes gives C_i=4*mu=4*d_P*d_Q-4*iota_infinity<=4*d_P*d_Q-4.
   boundary: This is a degree-dependent source bound under the frozen finite-flat and divisor-ledger hypotheses. The pinned inputs give no uniform bound on d_P*d_Q or complete source-infinity profile, so no uniform mu ceiling follows; no unbounded family, m=9 exclusion, or JC2 conclusion is proved.
-  next_test: Seek a source-level relation that bounds or cancels the complete source-degree/infinity correction against the m=9 contact ledger, keeping source infinity distinct from target-infinity terms and retaining every prime and exceptional contribution.
+  next_test: The same-source substitution now gives the exact degree-dependent identity. Seek an independent source-level inequality or divisor relation that constrains the complete source-degree/infinity term or contact capacity without merely restating μ; keep source infinity distinct from target infinity and retain every prime and exceptional contribution.
   review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/review-luna-independent-20260925/review.md
   evidence_refs: [ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
   files:
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925.md
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/freeze-20260925.json
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/review-luna-independent-20260925/review.md
+- id: ROW8C_M7_M9_FULL_SOURCE_CANCELLATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Substitute the generic source-plane Bezout identity into the complete same-source m=7 and m=9 normalizer/contact ledgers.
+  result: >-
+    For m=9 the all-prime contact sum is C_i=4μ=4d_Pd_Q−4ι∞. For m=7 the complete missing-contact sum, retained-prime rank terms, and missing-prime ramification excess reconstruct d_iμ=d_i(d_Pd_Q−ι∞). The signed full-J balance Σ_Z(ρ_Z−a_Z)f_Z≥0 remains intact, but the positive-sector CAP supplies no bound on the full contact residual or source-degree term. These are exact source-valid cancellations, not a uniform degree ceiling.
+  boundary: >-
+    Same hypothetical Keller source and registered distinct-image m=7/m=9 carriers only. All source-infinity, target-infinity, signed valuation, retained, missing, exceptional, and conductor terms remain distinct. No independent μ bound, unbounded source family, carrier exclusion, row-8c closure, or JC2 conclusion follows from the pinned inputs.
+  next_test: >-
+    Find an independent same-source relation that bounds or cancels the degree-dependent source-infinity/contact residual. For m=7 it must also constrain the complete signed normal balance, including nonpositive a_Z terms; for m=9 it must control retained and exceptional contacts. Do not repackage μ as a contact sum or import target-infinity data as source infinity.
+  consumer: NORMALIZER_DIVISOR_BRIDGE
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925/full-source-cancellation/review.md
+  evidence_refs: [ROW8C_M9_BEZOUT_CONTACT_CAPACITY, ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925/full-source-cancellation/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925/full-source-cancellation/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925/full-source-cancellation/review.md
 - id: G14_ADMISSION
   status: OPEN
   sharpness: L2
