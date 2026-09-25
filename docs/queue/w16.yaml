@@ -232,15 +232,17 @@ packages:
       one_bottom_zero_freeze: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/freeze.json
       one_bottom_zero_review: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/review-independent-luna-low/review.md
       one_bottom_zero_review_freeze: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/review-independent-luna-low/freeze.json
+      one_bottom_zero_source_line_exclusion: research/jobs/W16/injective-line-one-bottom-zero-20260925/result.md
+      one_bottom_zero_source_line_review: research/jobs/W16/injective-line-one-bottom-zero-20260925/review-independent-luna-low/review.md
       note: >-
         The original frozen [3,1] packet has the ODE particular-solution sign reversed. Preserve that file and its
         review; the versioned correction and low-row compatibility continuation pass independent review within scope.
         The reviewed D+1 identity forces S^(dh/2-1) to divide A1, but A1=0 remains compatible; full finite-array
         elimination is open. A second-Wronskian compression gives c0=-n0'/2 and c1=-n1'-(h+k)kappa. The full H rows
         now give endpoint degree bounds and bottom power-Wronskian divisibilities; the full Jacobian excludes c2=0
-        when both bottom coefficients are nonzero. The separately reviewed one-bottom-zero packet records all rows
-        and the checked output swap, but leaves its full array unresolved; the nonzero-c2 branch and the overall
-        [3,1] endpoint system remain open.
+        when both bottom coefficients are nonzero. The one-bottom-zero packet records all rows and the checked output
+        swap, but that [3,1], delta=1 branch is now excluded by the reviewed Gwozdziewicz injective-line adapter; do
+        not resume its array search. The nonzero-c2 branch and the overall [3,1] endpoint system remain open.
     power-subcases:
       task: Separate the pth-power and non-power leading-coefficient cases in the delta=1 ODE; determine all
         homogeneous corrections and their exact polynomial membership constraints.

@@ -1,0 +1,21 @@
+{
+  "task": "research/jobs/W16/injective-line-one-bottom-zero-20260925",
+  "status": "AUTHOR-PACKET-UNREVIEWED",
+  "base_commit": "107132bda1cfc9f85fab2b3e7a4468c36c4b3212",
+  "candidate": {
+    "result": "research/jobs/W16/injective-line-one-bottom-zero-20260925/result.md",
+    "result_sha256": "e61cc4acc768ae8e2b57edb368d80bd035d2b303e121b2145b75a95ae87d307c",
+    "patch": "research/jobs/W16/injective-line-one-bottom-zero-20260925/candidate.patch",
+    "patch_sha256": "ddff4480c8f5eefcb1ad2abe2db0c645c11d5d57ed287834e0826100b204862a"
+  },
+  "scope": "Selected actual q_chart=1, n=3, beta=s W16 carrier; one-bottom-zero [3,1], delta=1 stratum only.",
+  "inputs": {
+    "docs/literature-statements.yaml": "3599d5368a27658a5d3af32e328b99b3faa895294880e359d34d4992f0f1af9c",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/result.md": "f8dd0db46615ddd49139afef2cab1ebde0a01354510883789e0bcfba254a3a7b",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/review-independent-luna-low/review.md": "a5159079738ec7172fa4dc5719e6551dca815da5506d07a55a52377c8dcc9357",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md": "bb80ad66cf62d8a486df0c81463d511808dd3257432bfe430a28759d733a9196",
+    "literature/gwozdziewicz-1993-injectivity-one-line-v1.pdf": "4cce6a7334640ea47036b1fb8c676e28da7946dbd15d0a48868b30d94c68585a"
+  },
+  "first_open_implication": "Independent verification that the actual source line t=0 in Spec C[s,t] is injectively mapped by the same P,Q, and that the q=1 chart membership contradiction then excludes this stratum."
+}
