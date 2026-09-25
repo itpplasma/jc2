@@ -1,0 +1,17 @@
+{
+  "task": "Resonant simple-root first off-line compatibility and exact prefix control",
+  "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+  "scope": "q_chart=1,n=3,beta=s actual source; resonant simple-root delta-one branch only; exact d=6 prefix control, not full-array closure.",
+  "inputs": {
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/result.md": "bb1d9c221c7e6ddb7da25e76da73f9488287fb39ee136fc807bc7bfe3ed8b00f",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/result.md": "73135a13b38a50f5bae600988a2b10b49471af5f4dba7ca65f53fcb2818a2108",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/verify_control.py": "a77aee7e37050ebf2d2d29f7750fccb2cc1dc2a65bc21521089cbb06f073c3bd"
+  },
+  "result": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/result.md",
+  "result_sha256": "b2eff5039c80978f31219d29fbed161e70f4e2cb95d5f4837e513b4bfb75bd6e",
+  "verifier": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/verify_prefix.py",
+  "verifier_sha256": "fc6b3f687a50a491ba0276817d535c3f4838304ecd05e0a3f9abb16f120e784f",
+  "candidate_patch": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/candidate.patch",
+  "candidate_patch_sha256": "5c23d7364a9ceddf788db7b53c424e9ebc372f55b7aa72db7bf73f7afa47bdf7",
+  "evidence": "Exact Taylor identities plus rational symbolic prefix control; independent review required. No graph/queue/PLAN edits."
+}

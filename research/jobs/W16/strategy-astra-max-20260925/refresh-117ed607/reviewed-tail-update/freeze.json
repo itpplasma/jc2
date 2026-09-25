@@ -1,0 +1,55 @@
+{
+  "schema": "advisory-strategy-update-freeze-v1",
+  "created_utc": "2026-09-25T16:29:20.138803+00:00",
+  "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+  "head_at_freeze": "117ed60745402fe6964669866bd2287c9da192d9",
+  "scope": "W16 strategy update after reviewed quartic tail, B2 adapter and residual control; advisory only",
+  "supersedes_status_and_recommendations_in": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/strategy-memo.md",
+  "prior_frozen_packet_preserved": true,
+  "input_manifest": {
+    "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/reviewed-tail-update/input-records.json",
+    "sha256": "e4d34ce68f4c827bf6f50454dc3b406054558ae9cfd2023c23ac61cd37f68295"
+  },
+  "worktree_input_patch": {
+    "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/reviewed-tail-update/worktree-inputs.patch",
+    "sha256": "b158224ac4e2ab1bee08cceab3c8b7f8f842e032e59fce6496659ec53088a327"
+  },
+  "candidate_patch": {
+    "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/reviewed-tail-update/candidate.patch",
+    "sha256": "23d744ff5d22d3834d5db2954193fd63ae123d90da5e27c6cf9ea78f85e570bd"
+  },
+  "outputs": [
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/reviewed-tail-update/strategy-memo.md",
+      "sha256": "bbaf0ca300f5ee619d244958f6956d07efa0922d171dc544133ae7adc25ee528",
+      "bytes": 8440
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/reviewed-tail-update/visual-report.md",
+      "sha256": "5e0649fd80660c7938fd19d10fa00af6207f684054fbdb6cc3f6f9e61877b3ac",
+      "bytes": 3131
+    }
+  ],
+  "review_scope": {
+    "quartic_beta_tail": "Luna PASS WITH SCOPE; exact intersection and source-curve Jacobian exclusion conditional on the exact actual chart",
+    "quartic_wording_correction": "Original result/review inaccurately use (F)I. Correct source restriction has kernel I intersect F*S=(F,FY,FY^2). Controller requested a separate correction and fresh review; integration pending at this snapshot. The source-curve argument remains sound.",
+    "b2_adapter": "Now independently PASS WITH SCOPE; exact ring/Poisson adapter, no arbitrary bracket-one exclusion or chart admission",
+    "q2_residual": "Independently PASS WITH SCOPE; top-two-J and all-membership compatibility for every residual arithmetic profile, not full exact-J or source realization",
+    "c2_and_resonant_simple_root": "Active author jobs; no new exclusion admitted",
+    "higher_even_tail_generalization": "Unreviewed exact next theorem candidate, including lawful source normal form and proposed M=3/M>=4 intersections",
+    "fixed_q2_freeze_caveats": "Preserved in memo; earlier absent-base scalar-control input and queue hash mismatch not silently repaired"
+  },
+  "visuals": {
+    "rerendered": false,
+    "original_color_grayscale_source_table_hashes_match": true,
+    "interpretation": "Pure-beta plot categories unchanged; quartic exclusion is a different beta profile. Residual top-two-row control adds no source realization."
+  },
+  "verification": {
+    "selected_text_patch_reconstruction": "PASS byte-for-byte in temporary directory",
+    "prose_checker": "PASS for both updated Markdown files",
+    "mathematical_promotion": false,
+    "authoritative_edits": false,
+    "children_spawned_this_update": 0,
+    "committed_or_pushed": false
+  }
+}

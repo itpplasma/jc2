@@ -1,0 +1,15 @@
+{
+  "review": "review.md",
+  "review_scope": "Fresh independent Luna Low audit of frozen resonant simple-root off-line identities and exact d=6,h=2,k=3 prefix; prefix-only scope retained",
+  "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+  "freeze_sha256": "8c66d23210451b4e2d74c45d4e380bc31102d6a79df9f37608d84a2eacd69b9d",
+  "result_sha256": "b2eff5039c80978f31219d29fbed161e70f4e2cb95d5f4837e513b4bfb75bd6e",
+  "verifier_sha256": "fc6b3f687a50a491ba0276817d535c3f4838304ecd05e0a3f9abb16f120e784f",
+  "candidate_patch_sha256": "5c23d7364a9ceddf788db7b53c424e9ebc372f55b7aa72db7bf73f7afa47bdf7",
+  "review_sha256": "f473360e0622d8d38c63bd408531f1a704645973911d055fcf77ae50f1c9e189",
+  "freeze_check": "all frozen source/result/verifier/patch SHA-256 values match; base commit equals current HEAD",
+  "author_verifier": "python3 verify_prefix.py: passed",
+  "independent_exact_check": "Exact SymPy expansion: J0/J1/C0 residuals vanish; W0 and W1 degrees 7 and 5; displayed W1 coefficients, collision values, [t^33] power failure and [s^2 t^0] Jacobian failure match",
+  "generic_identity_check": "Taylor expansion of the full Jacobian and chain-rule bracket identity verifies J0/J1 and C0/C1; top t^w first-normal coefficient is g_w'(a)=0 from g_w(s)=const*(s-a)^(mL+1)",
+  "disposition": "PASS WITH SCOPE; finite prefix control only, no full-array solution or uniform obstruction"
+}

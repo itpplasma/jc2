@@ -1,0 +1,61 @@
+{
+  "schema": "w16-independent-review-provenance-v1",
+  "review": "research/jobs/W16/qgreater-terminal-profile-falsifier-20260925/review-independent-codex-20260925/review.md",
+  "review_sha256": "9206bdbc43a40ffbd3c73dfb743d431347a91a2b45b14b8796118089d5ae190c",
+  "frozen_packet": "research/jobs/W16/qgreater-terminal-profile-falsifier-20260925/freeze.json",
+  "frozen_packet_sha256": "69b22a82bb4e4c5350b529ff2bdfde212851568110556824d18eabfaf5038f52",
+  "frozen_base_commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+  "review_worktree_head": "107132bda1cfc9f85fab2b3e7a4468c36c4b3212",
+  "verified_frozen_inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672"
+    },
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "sha256": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/result.md",
+      "sha256": "1f914b8628d44ff006fed86a0d74327b3f79727e042fdd690721c43da09d5219"
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/review-independent-codex-20260925/review.md",
+      "sha256": "f4ab8ed997b7f5b706b93d62a14d171e133cff8aa9a21f3d1b4926b77e53c634"
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md",
+      "sha256": "5a1f467175789610979514f8461d4af417ad6e51d147c0a9d96d8ef01e0e4556"
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/review-independent-luna-low-20260925/review.md",
+      "sha256": "9e69e8fd7951c1f501f497ef539cc6caa9715f0f8eb07bcd7a7f14682be0e6b1"
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/result.md",
+      "sha256": "28cc4a72e61e31ed9b906e4006f3420497f9773d9f3e2015db88239d19fb9913"
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/review-independent-luna-low-20260925/review.md",
+      "sha256": "1ab32ac4b1e6f34a9ae2447afe12514f4963dae8847c4e7bb58b321867e38192"
+    },
+    {
+      "path": "research/jobs/W16/qgreater-terminal-profile-falsifier-20260925/result.md",
+      "sha256": "0fcd420ea86edf114c7c28bf7d2c528b4017bef2494f738bd7b4ada9d8036eac"
+    },
+    {
+      "path": "research/jobs/W16/qgreater-terminal-profile-falsifier-20260925/candidate.patch",
+      "sha256": "0a68fa0c08657cc2c7276247a7ea5752cd34eab42baf6d2919b253284c32ae8f"
+    }
+  ],
+  "verdict": "PASS WITH SCOPE",
+  "scope": "Exact scalar/profile arithmetic compatibility only; no Keller pair, complete coefficient array, or chart realization."
+}

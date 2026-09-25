@@ -1,0 +1,17 @@
+{
+  "reviewer": "independent review context",
+  "reviewed_at": "2026-09-25",
+  "worktree_head": "107132bda1cfc9f85fab2b3e7a4468c36c4b3212",
+  "candidate_result": "research/jobs/W16/q2-exact-all-rows-20260925/result.md",
+  "candidate_result_sha256": "edacaacb6ede5f3c98411825a2b0579794eff5c9371cc2721e3a8cbe6db277c2",
+  "candidate_patch": "research/jobs/W16/q2-exact-all-rows-20260925/candidate.patch",
+  "candidate_patch_sha256": "f32f37ec5656361c8c6bc4798cf96c63417bbe6c28b05b51e32e3b872e83bc70",
+  "method": "Independent hand derivation of all-row substitution, weight decomposition, and odd-weight divisibility; exact integer recheck of prior scalar tuple. No CAS.",
+  "verdict": "PASS WITH SCOPE",
+  "scope": "Conditional fixed-profile exclusion if an actual admitted q=2,e=1,beta=w^2 chart with the stated terminal source profile exists; does not establish actual chart admission or source-wide exclusion.",
+  "input_caveats": [
+    "The listed qgreater-terminal-profile-falsifier result is absent from the frozen base; its current workspace copy was used only as a scalar compatibility control and its arithmetic was independently rechecked.",
+    "The freeze-listed docs/queue/w16.yaml hash matches neither the specified base version nor the current working version. The base version was read as instructed and is not needed for the reviewed proof."
+  ],
+  "promotion": false
+}

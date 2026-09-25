@@ -1,0 +1,17 @@
+{
+  "reviewer": "independent review context",
+  "reviewed_at": "2026-09-25",
+  "worktree_head": "117ed60745402fe6964669866bd2287c9da192d9",
+  "candidate_result": "research/jobs/W16/q2-weight-degree-family-20260925/result.md",
+  "candidate_result_sha256": "1ce4a975161b08eb80bb2569e1c3866236609b20357930b5b9d2f019cea4d297",
+  "candidate_patch": "research/jobs/W16/q2-weight-degree-family-20260925/candidate.patch",
+  "candidate_patch_sha256": "93f8c8bd28bdef54907dde91cad8c55257b03287dd21bb46fd00461a973a3398",
+  "input_hashes_verified": {
+    "research/jobs/W16/q2-exact-all-rows-20260925/result.md": "edacaacb6ede5f3c98411825a2b0579794eff5c9371cc2721e3a8cbe6db277c2",
+    "research/jobs/W16/q2-exact-all-rows-20260925/review-independent-luna-low/review.md": "205e4437c2532196200f5068d7179512f46c22329954a2f9be952852ce986026"
+  },
+  "method": "Independent hand derivation of weight decomposition, parity multiplicities, terminal leading-degree contradiction, and all stated excluded/surviving ranges. No CAS.",
+  "verdict": "PASS WITH SCOPE",
+  "scope": "Conditional family exclusion for an actually admitted q=2,e=1,beta=w^2 chart; no chart admission, source-wide q>1, or JC2 claim.",
+  "promotion": false
+}

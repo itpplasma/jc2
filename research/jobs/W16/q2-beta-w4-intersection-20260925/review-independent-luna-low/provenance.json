@@ -1,0 +1,16 @@
+{
+  "review": "research/jobs/W16/q2-beta-w4-intersection-20260925/review-independent-luna-low/review.md",
+  "review_sha256": "882d2c02bc944a687ee169955c040135dbd6c952dcd669f672c6bb1c538ddfb0",
+  "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+  "freeze": "research/jobs/W16/q2-beta-w4-intersection-20260925/freeze.json",
+  "result_sha256": "73b79c0e493de7619df5c0af53261652fc3f003f90ea7a48f8da91eb2330af0f",
+  "candidate_patch_sha256": "a1dc3618634a60018dfbbb17dafff01bf6897bcd32af98c92e28675a24ea3f68",
+  "frozen_inputs": {
+    "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md": "5a1f467175789610979514f8461d4af417ad6e51d147c0a9d96d8ef01e0e4556",
+    "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/review-independent-luna-low-20260925/review.md": "9e69e8fd7951c1f501f497ef539cc6caa9715f0f8eb07bcd7a7f14682be0e6b1",
+    "research/lane-depth/W16/chart-coverage/q-greater-one/result.md": "9bd946c8066b04d02f05dfb144f32cbc7a27d44f72f0910d8166a34d573d1e9c",
+    "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/visual-report.md": "19db9b815db09bccd3204e5b22c4275653ee82bdca4a67b16607a91f018f0afa"
+  },
+  "scope": "Independent exact-intersection and conditional nonzero-J review; no chart admission or source-wide claim.",
+  "verdict": "PASS WITH SCOPE"
+}

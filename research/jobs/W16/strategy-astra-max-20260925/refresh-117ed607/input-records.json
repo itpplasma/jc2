@@ -1,0 +1,367 @@
+{
+  "schema": "strategy-visual-inputs-v1",
+  "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+      "bytes": 1748
+    },
+    {
+      "path": "research/AGENTS.md",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+      "bytes": 583
+    },
+    {
+      "path": "PLAN.md",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf",
+      "bytes": 779
+    },
+    {
+      "path": "docs/frontier-index.md",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9",
+      "bytes": 676
+    },
+    {
+      "path": "docs/target.md",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "bytes": 1360
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "7bae849fb3f324daf07a19838b3da0c7abaadeda04ff8a2ade9212d88e4b81e6",
+      "bytes": 390263
+    },
+    {
+      "path": "docs/lane-queue.yaml",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "9d4adae9bb781d796f7a2426c782e4267b48adb2180e04f81e6d85fecfce7998",
+      "bytes": 1404
+    },
+    {
+      "path": "docs/queue/w16.yaml",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "425133a2e210a3adfd181cd7de3ba5be538a264190c900b7ab3ccdda4043bf24",
+      "bytes": 72029
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+      "bytes": 1878
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "bytes": 4381
+    },
+    {
+      "path": "docs/literature-statements.yaml",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "1a3e26be7f5c0f5edebb6592cfd587a0bb6cc7a62aed33aa37709d78d072df84",
+      "bytes": 87023
+    },
+    {
+      "path": "docs/unorthodox-ideas.md",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "365f4040950f7d27c3f4b90614a23b3c158f378e01950d66146d8cf8a3e57d6e",
+      "bytes": 9183
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/result.md",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "1f914b8628d44ff006fed86a0d74327b3f79727e042fdd690721c43da09d5219",
+      "bytes": 6980
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/review-independent-codex-20260925/review.md",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "f4ab8ed997b7f5b706b93d62a14d171e133cff8aa9a21f3d1b4926b77e53c634",
+      "bytes": 4941
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "5a1f467175789610979514f8461d4af417ad6e51d147c0a9d96d8ef01e0e4556",
+      "bytes": 6847
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/review-independent-luna-low-20260925/review.md",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "9e69e8fd7951c1f501f497ef539cc6caa9715f0f8eb07bcd7a7f14682be0e6b1",
+      "bytes": 5503
+    },
+    {
+      "path": "research/jobs/W16/injective-line-one-bottom-zero-20260925/result.md",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "e61cc4acc768ae8e2b57edb368d80bd035d2b303e121b2145b75a95ae87d307c",
+      "bytes": 2289
+    },
+    {
+      "path": "research/jobs/W16/injective-line-one-bottom-zero-20260925/review-independent-luna-low/review.md",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "d20bb165f57cad411fd74afd52ddc71410e52fcf51abf8a0540a386b900053d2",
+      "bytes": 2804
+    },
+    {
+      "path": "research/autonomous-20260922/danielewski-bracket/proof.md",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "37dd1f0410374a4a835d6bc1a53d1ffa80babf733675253d550825605c2a99f7",
+      "bytes": 14148
+    },
+    {
+      "path": "research/autonomous-20260922/danielewski-bracket/review-luna/review.md",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "c3b18180ec098e4d5894d3c3bc9208a983278e4b8b20a324c413775f597307f4",
+      "bytes": 8989
+    },
+    {
+      "path": "research/a1-20260922/surface-scope-crosswalk/README.md",
+      "mode": "base-commit",
+      "commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "61ac761f2e27a520838b038aaee1f5cbc03a333f5905ea17e520e8ccb74d798e",
+      "bytes": 10935
+    },
+    {
+      "path": "research/jobs/W16/q2-exact-all-rows-20260925/result.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "edacaacb6ede5f3c98411825a2b0579794eff5c9371cc2721e3a8cbe6db277c2",
+      "bytes": 5896,
+      "base_sha256": null,
+      "differs_from_base": true
+    },
+    {
+      "path": "research/jobs/W16/q2-exact-all-rows-20260925/freeze.json",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "6b10d0aebafe52746d2c161937b8829823a84dc386f81808e282c220dac5d3da",
+      "bytes": 1505,
+      "base_sha256": null,
+      "differs_from_base": true
+    },
+    {
+      "path": "research/jobs/W16/q2-exact-all-rows-20260925/review-independent-luna-low/review.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "205e4437c2532196200f5068d7179512f46c22329954a2f9be952852ce986026",
+      "bytes": 5179,
+      "base_sha256": null,
+      "differs_from_base": true
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-degree-family-20260925/result.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "1ce4a975161b08eb80bb2569e1c3866236609b20357930b5b9d2f019cea4d297",
+      "bytes": 5006,
+      "base_sha256": null,
+      "differs_from_base": true
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-degree-family-20260925/freeze.json",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "5ed01eb940005e98d6221bf475f81031bf8b9dfc7badeb47cc769c9afb803fa4",
+      "bytes": 2293,
+      "base_sha256": null,
+      "differs_from_base": true
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-degree-family-20260925/review-independent-luna-low/review.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "fd32d58f3a68f01486d99a39a6ae7dc27f133e7ced3cb98ff95d7f8738dd2a8d",
+      "bytes": 3466,
+      "base_sha256": null,
+      "differs_from_base": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/result.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "4c261b7f68df93ab2de876762dfce789eef0ce1ffa30f31c72502e578cd5a8a6",
+      "bytes": 4522,
+      "base_sha256": null,
+      "differs_from_base": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/freeze.json",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "bf98a987547241a7743a0e17c633d7d4ecfd86df845dd550be60345414c12edb",
+      "bytes": 1374,
+      "base_sha256": null,
+      "differs_from_base": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/review-independent-luna-low/review.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "f37aa44d43ffad29d03ae917cef08fbec47e2d2017f65f694974c76b71f92dde",
+      "bytes": 3809,
+      "base_sha256": null,
+      "differs_from_base": true
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/result.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "d1f278476e73824f15987b382853577a054cab2d42b236c86b53a682afd57c45",
+      "bytes": 7156,
+      "base_sha256": null,
+      "differs_from_base": true
+    },
+    {
+      "path": "research/jobs/W16/visual-audit-20260925/report.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "d07b98182fabebdc9b8b371a578f6cb9fc087399173acbddfa66484716cddb05",
+      "bytes": 19192,
+      "base_sha256": "d07b98182fabebdc9b8b371a578f6cb9fc087399173acbddfa66484716cddb05",
+      "differs_from_base": false
+    },
+    {
+      "path": "research/jobs/W16/visual-audit-20260925/package-freeze.json",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "d11f51cb5d51abec3bad45979815637dfcfb560b162da7d766a37777236fe1a6",
+      "bytes": 109564,
+      "base_sha256": "d11f51cb5d51abec3bad45979815637dfcfb560b162da7d766a37777236fe1a6",
+      "differs_from_base": false
+    },
+    {
+      "path": "research/jobs/W16/visual-audit-20260925/clue-free-coordinate/result.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "930a252e097b7f33e37fc9cd3e1165d47973606dc38a3dba0360cf7c31d0b3f4",
+      "bytes": 2580,
+      "base_sha256": "930a252e097b7f33e37fc9cd3e1165d47973606dc38a3dba0360cf7c31d0b3f4",
+      "differs_from_base": false
+    },
+    {
+      "path": "research/jobs/W16/visual-audit-20260925/clue-free-coordinate/review-independent-luna-low-20260925/review.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "ea7871020e81590b51f9c050be739bdf242fa0dbc28c44e70e50da023a1c7ca9",
+      "bytes": 5245,
+      "base_sha256": "ea7871020e81590b51f9c050be739bdf242fa0dbc28c44e70e50da023a1c7ca9",
+      "differs_from_base": false
+    },
+    {
+      "path": "research/jobs/W16/visual-audit-20260925/kappa-radical-test/result.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "0d2f3270167aa3474ce1958a1d6eec91d338680c51ee87c3ef17c1c24dfe67bd",
+      "bytes": 3879,
+      "base_sha256": null,
+      "differs_from_base": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/result.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "f5bf8843deff263d4340a1e14c6504541821844fb4ed1117db9b177c1526c490",
+      "bytes": 5065,
+      "base_sha256": null,
+      "differs_from_base": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/candidate.patch",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "9398ec9b1ff8f7bf96c1c70f5e62f4a20d833f51b4ecd2a0e2d7d36d15d2b9a7",
+      "bytes": 5383,
+      "base_sha256": null,
+      "differs_from_base": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/freeze.json",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "189afa306fc8d0707e52aef0034ca782a6b204460027622e3f0e8c3fd7b32cc1",
+      "bytes": 1605,
+      "base_sha256": null,
+      "differs_from_base": true
+    },
+    {
+      "path": "research/jobs/W16/visual-audit-20260925/figures/proof-matrix.png",
+      "mode": "existing-frozen-visual",
+      "sha256": "bb285fa856115efcf60d7fbdb54628643ce42e1d8586370a25c27d747c9af496",
+      "bytes": 3290844,
+      "package_freeze": "research/jobs/W16/visual-audit-20260925/package-freeze.json",
+      "package_base": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "package_worktree_patch_sha256": "2563e16c7e4715883551fbd52d71743071009f0fd4d29d81c0cfdf73d1c67ce2",
+      "visually_opened": true
+    },
+    {
+      "path": "research/jobs/W16/visual-audit-20260925/figures/frontier-companion.png",
+      "mode": "existing-frozen-visual",
+      "sha256": "f591983e47508e33b9670bf28f209d8e0068b0c3771f6468516c2b7015853263",
+      "bytes": 464427,
+      "package_freeze": "research/jobs/W16/visual-audit-20260925/package-freeze.json",
+      "package_base": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "package_worktree_patch_sha256": "2563e16c7e4715883551fbd52d71743071009f0fd4d29d81c0cfdf73d1c67ce2",
+      "visually_opened": true
+    },
+    {
+      "path": "research/jobs/W16/visual-audit-20260925/figures/equation-support.png",
+      "mode": "existing-frozen-visual",
+      "sha256": "cce90dcd2252292f93b55893456b8c0fb00e308772a984ea1779f57042f66cf8",
+      "bytes": 822983,
+      "package_freeze": "research/jobs/W16/visual-audit-20260925/package-freeze.json",
+      "package_base": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "package_worktree_patch_sha256": "2563e16c7e4715883551fbd52d71743071009f0fd4d29d81c0cfdf73d1c67ce2",
+      "visually_opened": true
+    },
+    {
+      "path": "research/jobs/W16/visual-audit-20260925/figures/support-companion.png",
+      "mode": "existing-frozen-visual",
+      "sha256": "083439e1527c11a19c16d5f21b6fdf866198a550659239d60e52775a1373b646",
+      "bytes": 327477,
+      "package_freeze": "research/jobs/W16/visual-audit-20260925/package-freeze.json",
+      "package_base": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "package_worktree_patch_sha256": "2563e16c7e4715883551fbd52d71743071009f0fd4d29d81c0cfdf73d1c67ce2",
+      "visually_opened": true
+    },
+    {
+      "path": "research/jobs/W16/visual-audit-20260925/inspection/support-targets-gray.png",
+      "mode": "existing-frozen-visual",
+      "sha256": "b82f7a6f31942eb9f15333fe93df1f16a4324b1666e71fbb5dc8db830ae882e8",
+      "bytes": 22540,
+      "package_freeze": "research/jobs/W16/visual-audit-20260925/package-freeze.json",
+      "package_base": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "package_worktree_patch_sha256": "2563e16c7e4715883551fbd52d71743071009f0fd4d29d81c0cfdf73d1c67ce2",
+      "visually_opened": true
+    },
+    {
+      "path": "research/jobs/W16/visual-audit-20260925/figures/cas-runs.png",
+      "mode": "existing-frozen-visual",
+      "sha256": "01aafd45be7c9465b0ad9dd8c5770c8389aa906152937feee3851094a22bcedb",
+      "bytes": 542918,
+      "package_freeze": "research/jobs/W16/visual-audit-20260925/package-freeze.json",
+      "package_base": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "package_worktree_patch_sha256": "2563e16c7e4715883551fbd52d71743071009f0fd4d29d81c0cfdf73d1c67ce2",
+      "visually_opened": true
+    },
+    {
+      "path": "research/jobs/W16/visual-audit-20260925/figures/cluster-snapshots.png",
+      "mode": "existing-frozen-visual",
+      "sha256": "7661832770c0e87ece4b3822f94284457f8463f42158f7ef6a73f2f94213231f",
+      "bytes": 877953,
+      "package_freeze": "research/jobs/W16/visual-audit-20260925/package-freeze.json",
+      "package_base": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+      "package_worktree_patch_sha256": "2563e16c7e4715883551fbd52d71743071009f0fd4d29d81c0cfdf73d1c67ce2",
+      "visually_opened": true
+    }
+  ]
+}

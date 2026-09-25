@@ -1,0 +1,19 @@
+{
+  "reviewer_agent": "/root/review_w16_c2_support_cut_control",
+  "model": "GPT-6 independent reviewer agent",
+  "reasoning_effort": "not reported",
+  "date": "2026-09-25",
+  "base_commit": "bb3bd1a3ab9a2deb78917c37715110999ae7828f",
+  "frozen_head": "117ed60745402fe6964669866bd2287c9da192d9",
+  "candidate_patch_sha256": "df4361045818a37caed85b03a7ebf71c97f9fd57a7af61154317dae74a8f570d",
+  "candidate_result_sha256": "ff0333df9b561e35cf704a0f49020162ae0229ac1da4db7982736f011352cf2d",
+  "candidate_checker_sha256": "a80b347b6e6d6e24033740d9ffac2ada7f1cd2b8a4db8ec8ec012a2a8a37c0dd",
+  "inherited_digests_verified": true,
+  "cited_endpoint_digests_verified": true,
+  "verification": [
+    "python3 check_control.py passed",
+    "independent exact-rational checks of U,V divisibility, degrees, and B_7 identities passed",
+    "general B_n elimination reconstructed directly"
+  ],
+  "disposition": "scoped finite row compatibility verified; no full-pair or general conclusion"
+}

@@ -1,0 +1,5 @@
+bb1d9c221c7e6ddb7da25e76da73f9488287fb39ee136fc807bc7bfe3ed8b00f  research/jobs/W16/delta-one-survivor-lifts/simple-root/result.md
+4c261b7f68df93ab2de876762dfce789eef0ce1ffa30f31c72502e578cd5a8a6  research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/result.md
+f37aa44d43ffad29d03ae917cef08fbec47e2d2017f65f694974c76b71f92dde  research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/review-independent-luna-low/review.md
+c3a16164522e15a49f3ccd86317f575b19d0e85bd8c9a41c9345f7577a117927  docs/literature-statements.yaml
+4cce6a7334640ea47036b1fb8c676e28da7946dbd15d0a48868b30d94c68585a  literature/gwozdziewicz-1993-injectivity-one-line-v1.pdf

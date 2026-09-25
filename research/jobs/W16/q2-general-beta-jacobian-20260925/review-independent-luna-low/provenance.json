@@ -1,0 +1,27 @@
+{
+  "review": "research/jobs/W16/q2-general-beta-jacobian-20260925/review-independent-luna-low/review.md",
+  "review_sha256": "8cf9fc6c7fd129c5b8d43068959ac27668994019a910d557274b4e148f330a91",
+  "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+  "freeze": "research/jobs/W16/q2-general-beta-jacobian-20260925/freeze.json",
+  "freeze_sha256": "63594dc2e1afb2eb16bf530c87908f1157aaa2e1eb05efe310089d4da1deb3c5",
+  "result_sha256": "d27f3a85eb606df234b47e026b444805c9e58662ffd4e9eefedba9a87252a599",
+  "candidate_patch_sha256": "7eca35f066cafb5c7c0c938f5c88fcc5bdfc7574df356fa7bda57622ce4a7c85",
+  "frozen_inputs": {
+    "research/lane-depth/W16/chart-coverage/q-greater-one/result.md": "9bd946c8066b04d02f05dfb144f32cbc7a27d44f72f0910d8166a34d573d1e9c",
+    "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md": "5a1f467175789610979514f8461d4af417ad6e51d147c0a9d96d8ef01e0e4556",
+    "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/review-independent-luna-low-20260925/review.md": "9e69e8fd7951c1f501f497ef539cc6caa9715f0f8eb07bcd7a7f14682be0e6b1",
+    "research/jobs/W16/q2-beta-w4-intersection-20260925/result.md": "73b79c0e493de7619df5c0af53261652fc3f003f90ea7a48f8da91eb2330af0f",
+    "research/jobs/W16/q2-beta-w4-intersection-20260925/review-independent-luna-low/review.md": "882d2c02bc944a687ee169955c040135dbd6c952dcd669f672c6bb1c538ddfb0"
+  },
+  "correction_checked": {
+    "freeze": "research/jobs/W16/q2-beta-w4-intersection-20260925/correction-20260925/freeze.json",
+    "freeze_sha256": "b5ad2e8caf674ebcfe946421760a24392e2c37b2770bf468764918778f1e70c1",
+    "result_correction_sha256": "1993b08ffc23970e6e4cec7695e3f746e8e6208a2e2590f68acd6d446544f8fc",
+    "review_correction_sha256": "47a404b609e944a243744b074a4bf63245001d0e0ef02fa057bd20a759cc06bb",
+    "independent_review_sha256": "d63ec00dc23c035984b572154af0b051144ca0dac9f84f82523c8a2557963528",
+    "verdict": "PASS; prior review's term 'surjection' is a wording typo because the proof shows image C"
+  },
+  "scope": "Independent review of exact all-degree intersection and conditional nonzero-constant source-J obstruction for normalized q=2,e=1 profiles beta=w^2 a(w^2), deg(a)>=1; reviewed marked normalization, without chart admission or source-wide claims.",
+  "verdict": "PASS WITH SCOPE",
+  "method": "Direct Laurent degree/parity and leading-coefficient reconstruction; no CAS."
+}

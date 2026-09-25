@@ -1,0 +1,19 @@
+{
+  "review": "review.md",
+  "review_scope": "Independent review of the two claims in the frozen resonant-line packet; no graph, queue, or plan edits",
+  "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+  "freeze_sha256": "d49b8acea898ec94be61b04e5960a7d3152c65250e801a86f8568d49bb25181a",
+  "input_hash_file_sha256": "c1a1bd999d606389c193a0dd6794ef8d5af9234d9b9dd1970af1ee55fd3ec422",
+  "result_sha256": "73135a13b38a50f5bae600988a2b10b49471af5f4dba7ca65f53fcb2818a2108",
+  "verifier_sha256": "a77aee7e37050ebf2d2d29f7750fccb2cc1dc2a65bc21521089cbb06f073c3bd",
+  "candidate_patch_sha256": "b22000d7c1baa003b01a7da097c9cef5e14fc606445e9272ed661e08964311b3",
+  "review_sha256": "b5918cad086883da3409b53df5651e3bc59f103ebcf42f4e061c4dd9ad5413d3",
+  "input_hashes_check": "sha256sum -c input-hashes.txt: all five entries OK",
+  "compact_checker": "python3 verify_control.py: passed",
+  "independent_exact_check": "fibre identity, polynomial/order of G0, and two-variable leading degrees/coefficients passed with SymPy exact rationals",
+  "primary_sources": [
+    "Gwozdziewicz, arXiv:alg-geom/9305008v1, local PDF, Theorem 1.1 p. 1 and proof p. 2",
+    "Garcia Barroso-Ploski, arXiv:1208.0913v1, Theorem 6.9 p. 24"
+  ],
+  "disposition": "Both claims accepted as scoped; no full-array exclusion and no promotion implied."
+}

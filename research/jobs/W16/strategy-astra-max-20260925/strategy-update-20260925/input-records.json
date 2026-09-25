@@ -1,0 +1,394 @@
+{
+  "schema": "strategy-inputs-v2",
+  "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "snapshot": "base_commit",
+      "sha256": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+      "bytes": 1748
+    },
+    {
+      "path": "research/AGENTS.md",
+      "snapshot": "base_commit",
+      "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+      "bytes": 583
+    },
+    {
+      "path": "PLAN.md",
+      "snapshot": "base_commit",
+      "sha256": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf",
+      "bytes": 779
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "snapshot": "base_commit",
+      "sha256": "7bae849fb3f324daf07a19838b3da0c7abaadeda04ff8a2ade9212d88e4b81e6",
+      "bytes": 390263
+    },
+    {
+      "path": "docs/lane-queue.yaml",
+      "snapshot": "base_commit",
+      "sha256": "9d4adae9bb781d796f7a2426c782e4267b48adb2180e04f81e6d85fecfce7998",
+      "bytes": 1404
+    },
+    {
+      "path": "docs/queue/w16.yaml",
+      "snapshot": "base_commit",
+      "sha256": "425133a2e210a3adfd181cd7de3ba5be538a264190c900b7ab3ccdda4043bf24",
+      "bytes": 72029
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "snapshot": "base_commit",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "bytes": 4381
+    },
+    {
+      "path": "research/jobs/W16/q2-beta-w4-intersection-20260925/result.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "73b79c0e493de7619df5c0af53261652fc3f003f90ea7a48f8da91eb2330af0f",
+      "bytes": 3692,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/q2-beta-w4-intersection-20260925/freeze.json",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "8d63cf3e54b50e3c5da73a0e2676990b96f3f11a88f11af05b79b5cdca473764",
+      "bytes": 1812,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/q2-beta-w4-intersection-20260925/review-independent-luna-low/review.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "882d2c02bc944a687ee169955c040135dbd6c952dcd669f672c6bb1c538ddfb0",
+      "bytes": 3329,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/q2-beta-w4-intersection-20260925/correction-20260925/result-correction.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "1993b08ffc23970e6e4cec7695e3f746e8e6208a2e2590f68acd6d446544f8fc",
+      "bytes": 1511,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/q2-beta-w4-intersection-20260925/correction-20260925/freeze.json",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "b5ad2e8caf674ebcfe946421760a24392e2c37b2770bf468764918778f1e70c1",
+      "bytes": 2042,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/q2-beta-w4-intersection-20260925/correction-20260925/review-independent-luna-low/review.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "d63ec00dc23c035984b572154af0b051144ca0dac9f84f82523c8a2557963528",
+      "bytes": 2419,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/q2-beta-w4-intersection-20260925/correction-20260925/review-independent-luna-low/provenance.json",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "c882eb79a7d8712c5e0a1c3dccf8fd73f825b428457db5beb016ca0a0791d07b",
+      "bytes": 895,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/q2-general-beta-jacobian-20260925/result.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "d27f3a85eb606df234b47e026b444805c9e58662ffd4e9eefedba9a87252a599",
+      "bytes": 5897,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/q2-general-beta-jacobian-20260925/freeze.json",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "63594dc2e1afb2eb16bf530c87908f1157aaa2e1eb05efe310089d4da1deb3c5",
+      "bytes": 2173,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/q2-general-beta-jacobian-20260925/review-independent-luna-low/review.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "8cf9fc6c7fd129c5b8d43068959ac27668994019a910d557274b4e148f330a91",
+      "bytes": 6276,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/q2-general-beta-jacobian-20260925/review-independent-luna-low/provenance.json",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "8ba654f7e3d0878b7a877f54383c9eeb98d76fc825116ea43619bd12735ac2bf",
+      "bytes": 2426,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/result.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "73135a13b38a50f5bae600988a2b10b49471af5f4dba7ca65f53fcb2818a2108",
+      "bytes": 5894,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/verify_control.py",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "a77aee7e37050ebf2d2d29f7750fccb2cc1dc2a65bc21521089cbb06f073c3bd",
+      "bytes": 1112,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/freeze.json",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "d49b8acea898ec94be61b04e5960a7d3152c65250e801a86f8568d49bb25181a",
+      "bytes": 1144,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/review-independent-luna-low/review.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "b5918cad086883da3409b53df5651e3bc59f103ebcf42f4e061c4dd9ad5413d3",
+      "bytes": 3906,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/review-independent-luna-low/provenance.json",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "8fa05de66a096852a9612bcb91be23958ab274feb2fd65e132ef45374712ce12",
+      "bytes": 1330,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/result.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "b2eff5039c80978f31219d29fbed161e70f4e2cb95d5f4837e513b4bfb75bd6e",
+      "bytes": 4535,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/verify_prefix.py",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "fc6b3f687a50a491ba0276817d535c3f4838304ecd05e0a3f9abb16f120e784f",
+      "bytes": 1977,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/freeze.json",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "8c66d23210451b4e2d74c45d4e380bc31102d6a79df9f37608d84a2eacd69b9d",
+      "bytes": 1569,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-low/review.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "f473360e0622d8d38c63bd408531f1a704645973911d055fcf77ae50f1c9e189",
+      "bytes": 3333,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-low/provenance.json",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "4bcc9e5f79f6fab9f2bdba5e7e5eaa2f39075f0235acab6f024da3ac44b9f789",
+      "bytes": 1396,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/result.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "ff0333df9b561e35cf704a0f49020162ae0229ac1da4db7982736f011352cf2d",
+      "bytes": 3933,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/check_control.py",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "a80b347b6e6d6e24033740d9ffac2ada7f1cd2b8a4db8ec8ec012a2a8a37c0dd",
+      "bytes": 3127,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/freeze.json",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "bee8b448cf0c578f379f0eaa454857bb9d4f1a5a5eae207c89f617ceb3741ae0",
+      "bytes": 2318,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/review-independent-luna-low/review.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "d3a6bb96926cbf60e5628315867058464a6f5a5bfe2df351bcc0e6ce0dea7008",
+      "bytes": 2639,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/review-independent-luna-low/provenance.json",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "ed458a3cb7c5bbdff8539c1c57cd342f8898ab41c2bdc823ed90190bfbe57586",
+      "bytes": 980,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-residual-control-20260925/result.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "b278f52b2ea1adbe2cdb3135b10c54f7e3400fa559a4892d11abbd8af3666e56",
+      "bytes": 5931,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-residual-control-20260925/freeze.json",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "9852792ed85352040eb65b701a786c121c89b77369339f771a52b330b450b917",
+      "bytes": 1791,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-residual-control-20260925/review-independent-luna-low/review.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "5c51071014f95c6928248cf784c7114fde52f43d494744799433ec22c3d4d0f1",
+      "bytes": 2271,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-degree-family-20260925/result.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "1ce4a975161b08eb80bb2569e1c3866236609b20357930b5b9d2f019cea4d297",
+      "bytes": 5006,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-degree-family-20260925/review-independent-luna-low/review.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "fd32d58f3a68f01486d99a39a6ae7dc27f133e7ced3cb98ff95d7f8738dd2a8d",
+      "bytes": 3466,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/q2-exact-all-rows-20260925/review-independent-luna-low/review.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "205e4437c2532196200f5068d7179512f46c22329954a2f9be952852ce986026",
+      "bytes": 5179,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/result.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "f5bf8843deff263d4340a1e14c6504541821844fb4ed1117db9b177c1526c490",
+      "bytes": 5065,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/freeze.json",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "189afa306fc8d0707e52aef0034ca782a6b204460027622e3f0e8c3fd7b32cc1",
+      "bytes": 1605,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/review-independent-luna-low/review.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "2f0fec46820cf7417e034f1e83225e7cc0cbcbbf85a13e762b3c229604e5fa7b",
+      "bytes": 3507,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/reviewed-tail-update/strategy-memo.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "bbaf0ca300f5ee619d244958f6956d07efa0922d171dc544133ae7adc25ee528",
+      "bytes": 8440,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/reviewed-tail-update/visual-report.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "5e0649fd80660c7938fd19d10fa00af6207f684054fbdb6cc3f6f9e61877b3ac",
+      "bytes": 3131,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/reviewed-tail-update/freeze.json",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "17e16eeb854c2832897698749a7e6ae41922e981386cf4ef5ae3cddb7b11d6ac",
+      "bytes": 3423,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/freeze.json",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "c272d795727915a82ff9f5be0c3acde7729682154c38ae53250c4a8b0bb1c8d7",
+      "bytes": 5083,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/visual-report.md",
+      "snapshot": "selected_worktree_bytes",
+      "sha256": "19db9b815db09bccd3204e5b22c4275653ee82bdca4a67b16607a91f018f0afa",
+      "bytes": 6119,
+      "base_sha256": null,
+      "included_in_worktree_patch": true
+    }
+  ],
+  "unchanged_visual_artifacts": [
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-residual-map.png",
+      "sha256": "33b9de434acaf4ae2c935a221fdd1f6e9ce54403a4db5df0d70eb8b87d549157",
+      "bytes": 1089900,
+      "matches_original_freeze": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-residual-map-gray.png",
+      "sha256": "b405f4b43f03cd0410d27e1e88f4a66bdf8d13a42ad8e993a1f66c4689097526",
+      "bytes": 1075074,
+      "matches_original_freeze": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-residual-table.csv",
+      "sha256": "47fea552a8e115f4da277674562f32daf3b2977f0b0d53c5f5bec7d74ff4be33",
+      "bytes": 112330,
+      "matches_original_freeze": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/render_q2_residual.py",
+      "sha256": "98d8c6d11d36cd8b75dd3954ea9b9456623f92b7e077c575e687a647acd1d69e",
+      "bytes": 8182,
+      "matches_original_freeze": true
+    }
+  ]
+}

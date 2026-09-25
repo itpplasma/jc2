@@ -1,0 +1,10 @@
+{
+  "review": "research/jobs/W16/q2-beta-w4-intersection-20260925/correction-20260925/review-independent-luna-low/review.md",
+  "reviewer_role": "fresh independent review of correction addendum only",
+  "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+  "head_checked": "117ed60745402fe6964669866bd2287c9da192d9",
+  "freeze": "research/jobs/W16/q2-beta-w4-intersection-20260925/correction-20260925/freeze.json",
+  "hash_verification": "Every path/hash entry in correction-20260925/freeze.json recomputed and matched exactly, including all entries in original_files_sha256 and the corrected result, corrected review, and correction patch hashes.",
+  "method": "Direct ideal restriction and differential reconstruction from frozen original result and correction addendum; no CAS.",
+  "verdict": "PASS; corrected conditional nonzero-J exclusion is supported; no chart admission claim."
+}

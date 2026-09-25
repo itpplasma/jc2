@@ -1155,8 +1155,8 @@ nodes:
   wall: unknown
   statement: Test a coefficient-sensitive global two-chart algebra mechanism for actually admitted W16 charts; seek literal-ring integrality or a lawful descent, not finite-jet agreement.
   boundary: Reviewed all-degree q=1 results give the exact same-field source/chart intersection and reduce the selected n=3,beta=s exact-J case to a coprime nondividing key form. The fixed-pair u-integrality shortcut and approximate-root descent are ruled out in that carrier. The delta=1 ODE split and exact R/J/H system are reviewed, but full same-pair elimination remains open; the zero-J control has no nonzero-J first-order perturbation, without excluding higher-order or unrelated pairs. For delta>=2, the global Kummer exactness test excludes additional profiles beyond rootwise residue checks, but exactness passes on other profiles; same-array membership compatibility remains open. Zero-J controls satisfy the full power identity and membership rows across multiple strict-delay profiles, so no stronger D/delta law follows from those rows alone; they do not address kappa!=0. When A0 is a pth power, a reviewed result classifies the homogeneous resonant constants; a full power-and-membership control realizes arbitrary resonance with zero Jacobian, leaving compatibility with nonzero forcing open. The strict Wronskian content is squarefree, with roots exactly the one-output-zero vertical fibres; both-zero and both-nonzero fibres are excluded but one-zero fibres remain. A reviewed Xi calculation shows its differentiated power identity and combined Jacobian row add no condition beyond the existing full system. New reviewed work extends the q=1 exact-J leading-form/shear reduction to arbitrary n,beta, factors the strict Wronskian as z^(D-1)*Xi while showing Xi zeros alone are not critical points, and proves intrinsic presentation syzygies add no cross-tail equation beyond full J. The corrected Xi transport makes its affine and fiber-infinity poles explicit, so Xi cannot be treated as an intrinsic regular section. The all-row resultant packet derives the full recurrences, but its control defeats every fixed finite prefix; an all-order/global constraint remains open. A fresh exact delta=1 calculation on d=2,h=2,k=3,r=s^3(s-1) verifies the complete zero-J power and membership control plus a nonzero-kappa solution only through the first rows; it gives no full-system verdict. For delta=3 on the same leading profile, quotient elimination reduces 296 variables to 51 and a reviewed coordinate-nilpotence argument gives a conditional exponent-11 transfer for the desired power membership; all bounded membership runs timed out without a verdict. Actual chart entrance, q>1 universal coverage, source-side production of literal-ring integrality, and W16 remain open.
-  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_RESULTANT_DIRECT_MONICITY_NOGO, W16_Q_GREATER_ONE_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_ALL_R_EQUALITY_STRICTNESS, W16_STRICT_COMMON_POWER_RESIDUAL, W16_STRICT_DELTA_ONE_ODE, W16_STRICT_DELTA_ONE_ODE_SHAPES, W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_STRICT_DELTA_ONE_POWER_SUBCASES, W16_STRICT_DELTA_ONE_DESCENT_NOGO, W16_STRICT_DELTA_ONE_ZERO_J_CONTROL, W16_DELTA_ONE_XI_NO_ADDITIONAL_SEPARATOR, W16_STRICT_DELAYED_KUMMER_EXACTNESS, W16_STRICT_DELAYED_HOMOGENEOUS_CHAIN, W16_STRICT_DELAYED_COMMON_ROOT_NETWORK, W16_STRICT_DELAYED_PPOWER_RESONANCES, W16_DELAY_BOUND_ZERO_J_FAMILY, W16_STRICT_TAIL_D2_R3_CONTROL, W16_FIRST_FORCING_D2_R3_PROFILE_REMAINS_OPEN, W16_LOWER_EQUALITY_ONE_ROOT, W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT, W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_STRICT_WRONSKIAN_DIVISOR, W16_STRICT_WRONSKIAN_VERTICAL_CONTENT, W16_INTRINSIC_INTERSECTION_SYZYGIES_NOGO, W16_RESULTANT_FIXED_PREFIX_NOGO, W16_CHART_TRANSPORT_CORRECTED, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_STRICT_DELTA_ONE_C2_ENDPOINT_REDUCTION, W16_STRICT_DELTA_ONE_31_ONE_BOTTOM_ZERO_ARRAY, W16_DELTA_ONE_SIMPLE_ROOT_R1_BOUND, W16_DELTA_ONE_QUINTIC_ROOT_ARRAY_NARROWING, W16_GWOZDZIEWICZ_ONE_BOTTOM_ZERO_EXCLUSION]
-  next_test: Use b_e=0 to focus chart work on proving q=1,e=2 entrance or a consumer uniform over residual q,e; eliminate the full strict coefficient arrays on the same pair, retaining c2!=0 and other unresolved profiles. The selected [3,1], delta=1 one-bottom-zero branch is excluded by W16_GWOZDZIEWICZ_ONE_BOTTOM_ZERO_EXCLUSION. Preserve the q>1 source/cover field distinction and the literal-ring integrality gap.
+  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_RESULTANT_DIRECT_MONICITY_NOGO, W16_Q_GREATER_ONE_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_ALL_R_EQUALITY_STRICTNESS, W16_STRICT_COMMON_POWER_RESIDUAL, W16_STRICT_DELTA_ONE_ODE, W16_STRICT_DELTA_ONE_ODE_SHAPES, W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_STRICT_DELTA_ONE_POWER_SUBCASES, W16_STRICT_DELTA_ONE_DESCENT_NOGO, W16_STRICT_DELTA_ONE_ZERO_J_CONTROL, W16_DELTA_ONE_XI_NO_ADDITIONAL_SEPARATOR, W16_STRICT_DELAYED_KUMMER_EXACTNESS, W16_STRICT_DELAYED_HOMOGENEOUS_CHAIN, W16_STRICT_DELAYED_COMMON_ROOT_NETWORK, W16_STRICT_DELAYED_PPOWER_RESONANCES, W16_DELAY_BOUND_ZERO_J_FAMILY, W16_STRICT_TAIL_D2_R3_CONTROL, W16_FIRST_FORCING_D2_R3_PROFILE_REMAINS_OPEN, W16_LOWER_EQUALITY_ONE_ROOT, W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT, W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_STRICT_WRONSKIAN_DIVISOR, W16_STRICT_WRONSKIAN_VERTICAL_CONTENT, W16_INTRINSIC_INTERSECTION_SYZYGIES_NOGO, W16_RESULTANT_FIXED_PREFIX_NOGO, W16_CHART_TRANSPORT_CORRECTED, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_STRICT_DELTA_ONE_C2_ENDPOINT_REDUCTION, W16_STRICT_DELTA_ONE_31_ONE_BOTTOM_ZERO_ARRAY, W16_DELTA_ONE_SIMPLE_ROOT_R1_BOUND, W16_DELTA_ONE_QUINTIC_ROOT_ARRAY_NARROWING, W16_GWOZDZIEWICZ_ONE_BOTTOM_ZERO_EXCLUSION, W16_Q2_E1_ALL_ROW_DEGREE_EXCLUSION, W16_DELTA_ONE_SIMPLE_ROOT_NONRESONANT_LINE_EXCLUSION, W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_LINE_NOGO, W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_OFFLINE_PREFIX_CONTROL, W16_DELTA_ONE_C2_BOTTOM_RECURRENCE_FIRST_SUPPORT_CUT, W16_DELTA_ONE_C2_FIRST_SUPPORT_ROW_CONTROL, W16_Q2_E1_RESIDUAL_SUBLEADING_CONTROL, W16_Q2_BETA_W4_INTERSECTION_EXCLUSION, W16_Q2_E1_ALL_EVEN_BETA_TAILS_EXCLUSION]
+  next_test: Use b_e=0 to focus chart work on proving q=1,e=2 entrance or a consumer uniform over residual q,e; eliminate the full strict coefficient arrays on the same pair, retaining c2!=0 and other unresolved profiles. The selected [3,1], delta=1 one-bottom-zero branch is excluded by W16_GWOZDZIEWICZ_ONE_BOTTOM_ZERO_EXCLUSION. Preserve the q>1 source/cover field distinction and the literal-ring integrality gap. The nonresonant simple-root delta=1 branch is excluded by W16_DELTA_ONE_SIMPLE_ROOT_NONRESONANT_LINE_EXCLUSION; the resonant line cannot be injective, and the first off-line compatibility package W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_OFFLINE_PREFIX_CONTROL has an exact finite prefix that passes initial constraints but fails later global power/J rows. Continue with higher same-pair coefficients, seeking a uniform obstruction or a fully compatible array. For actually admitted q=2,e=1,beta=w^2 charts, terminal profiles R>d and R=d odd are excluded; the all-even-tail intersection theorem additionally excludes every admitted beta=w^2*a(w^2) with deg(a)>=1. The pure beta=w^2 orbit and actual chart admission remain open. The nonzero-c2 [3,1] continuation passes its first zero-support row in a finite control but fails later; the full same-array system remains open. Actual chart admission and the source-side literal-ring integrality producer remain open.
   output: research/coord-20260924/queue/w16
   controls: The reviewed all-target-moment/arbitrary-jet control is still nonintegral; its full determinant is not constant. Any invariant also satisfied there is insufficient. Negative-definite graphs give analytic contraction, not the algebraic contraction needed for a key-form criterion.
   consumer: 'The retained-reciprocal endpoint is a contradiction consumer: deriving u-integrality from additional actual-source hypotheses would contradict its negative retained-line valuation. Fixed-pair membership alone cannot supply that integrality. Any use of this endpoint must identify the extra source implication explicitly rather than restate monicity.'
@@ -3025,6 +3025,51 @@ nodes:
   - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/candidate.patch
   - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/review-independent-luna-low-20260925/review.md
   - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/review-independent-luna-low-20260925/provenance.json
+- id: W16_DELTA_ONE_C2_BOTTOM_RECURRENCE_FIRST_SUPPORT_CUT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Derive the same-array bottom-row recurrence and first support cut in the nonzero-c2 [3,1], delta-one branch.
+  result: >-
+    For the unchanged exact-J pair, eliminating each ordinary power row and Jacobian row gives the shared
+    r' divisibility equations for a_n,b_n. One finite low-row control fails the first support cut at n=w+1
+    with [t^7](Q^2-P^3)=3*s^16*(21s+2). A separate exact d=4 control passes all ordinary rows through
+    n=w+1, including g_7=0 and J[t^0..t^6]=1,0,...,0, together with every H row for P,Q and actual-degree W;
+    it fails at g_8 and J[t^7]. Neither control is a full pair, so the first support cut alone is not a
+    universal contradiction.
+  boundary: >-
+    Conditional on the selected q=1,n=3,beta=s [3,1] profile, even d>=4, same pair, and c2!=0. The
+    recurrence and support cut are necessary conditions; the illustrative arrays are not a full pair.
+    No all-d exclusion, chart admission, W16, or JC2 conclusion follows.
+  next_test: Couple the n=w+1 cut to the later (B_n), reversed power, Jacobian, and H-membership rows; the reviewed d=4 control shows that the first cut itself can be passed. A full same-array control or a uniform incompatibility is still needed.
+  review: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/review-independent-luna-low/review.md
+  evidence_refs: [W16_STRICT_DELTA_ONE_C2_ENDPOINT_REDUCTION, W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_Q1_TWO_CHART_INTERSECTION]
+  files:
+  - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/result.md
+  - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/freeze.json
+  - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/check_example.py
+  - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/candidate.patch
+  - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/review-independent-luna-low/review.md
+  - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/review-independent-luna-low/provenance.json
+- id: W16_DELTA_ONE_C2_FIRST_SUPPORT_ROW_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Show the first zero-support row n=w+1 is compatible with the preceding exact power/J rows and all chart-membership rows in a finite d=4 control.
+  result: >-
+    The general eliminated B_n equations specialize at g_(w+1)=0 without forcing a contradiction. An exact d=4,
+    h=2,k=3 control satisfies every literal membership row for P,Q and actual-degree W, the exact endpoint data,
+    all B_n rows through n=7=w+1, g_7=0, and J[t^0..t^6]=1,0,...,0. It then fails at the next power row
+    [t^8](Q^2-P^3)=2V-3s^2*rho^2!=0 and at J[t^7]. This is a tactic-level no-go, not a full pair.
+  boundary: >-
+    Scoped to the displayed finite control in the selected q=1,n=3,beta=s [3,1] c2!=0 carrier. It neither
+    constructs a full R/J array nor proves a general surviving source or W16/JC2 result.
+  next_test: Use the later same-array power/Jacobian and reversed membership equations to seek uniform termination beyond the first support cut; do not rely on g_(w+1)=0 alone.
+  review: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/review-independent-luna-low/review.md
+  evidence_refs: [W16_DELTA_ONE_C2_BOTTOM_RECURRENCE_FIRST_SUPPORT_CUT, W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_Q1_TWO_CHART_INTERSECTION]
+  files:
+  - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/result.md
+  - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/freeze.json
+  - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/check_control.py
+  - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/candidate.patch
+  - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/review-independent-luna-low/review.md
+  - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/review-independent-luna-low/provenance.json
 - id: W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Derive a terminal source-degree profile from any nonempty set of actual admitted q_i charts in one common source frame.
@@ -3066,6 +3111,132 @@ nodes:
   - research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/candidate.patch
   - research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/review-independent-luna-low-20260925/review.md
   - research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/review-independent-luna-low-20260925/freeze.json
+- id: W16_Q2_E1_ALL_ROW_DEGREE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Exclude terminal source-degree profiles in the exact admitted q=2,e=1,beta=w^2 chart using every literal membership row.
+  result: >-
+    For an unchanged source pair with an actual chart X=w^2, Y=w^-3(c-w^2) and terminal degrees
+    p=dh, s=dk, gcd(h,k)=1, h,k>=2, leading coefficients alpha*rho^h and gamma*rho^k, let
+    R=deg(rho), G=gcd(d,R)>=3. Grouping coefficients by weight nu=2a-j, the full chart membership rows
+    force (z+1)^ceil(nu/2) to divide each weight polynomial; parity forces the same multiplicity at z=1.
+    The leading terminal monomials then exclude every R>d profile and every R=d profile with odd d.
+    The source top row also gives 2R<=3d. In particular, all d=R=3 terminal profiles are excluded,
+    including every coprime h,k>=2.
+  boundary: >-
+    Conditional on an actually admitted chart with exactly q=2,e=1,beta=w^2 and the stated terminal source
+    profile. This is not a chart-admission or source-realization theorem. R<d and R=d even remain; other
+    (q,e,beta) profiles, W16 generally, and JC2 remain open. K_source stays a proper subfield of K_cover.
+  next_test: The first-subleading equation and a top-two-J-row control now narrow the residual; derive a contradiction from later same-array J, power, and H rows, or prove an additional actual-source restriction.
+  review: research/jobs/W16/q2-weight-degree-family-20260925/review-independent-luna-low/review.md
+  evidence_refs: [W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_Q_GREATER_ONE_INTERSECTION]
+  files:
+  - research/jobs/W16/q2-weight-degree-family-20260925/result.md
+  - research/jobs/W16/q2-weight-degree-family-20260925/freeze.json
+  - research/jobs/W16/q2-weight-degree-family-20260925/candidate.patch
+  - research/jobs/W16/q2-weight-degree-family-20260925/review-independent-luna-low/review.md
+  - research/jobs/W16/q2-weight-degree-family-20260925/review-independent-luna-low/provenance.json
+  - research/jobs/W16/q2-exact-all-rows-20260925/result.md
+  - research/jobs/W16/q2-exact-all-rows-20260925/review-independent-luna-low/review.md
+  - research/jobs/W16/qgreater-terminal-profile-falsifier-20260925/result.md
+- id: W16_Q2_INTERSECTION_DANIELEWSKI_B2_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Compute the q=2,e=1,beta=w^2 source/chart intersection and identify its induced Poisson algebra with the a=1 Danielewski B2 surface.
+  result: >-
+    For S=C[X,Y], T=C[u,c] with X=w^2, c=w^3Y+w^2, u=w^-1, set Z=XY^2 and B=X^2Y^2-X.
+    The exact all-row intersection is S intersect T=C[Y,Z,B], with sole relation Y^2B=Z(Z-1).
+    Under x=Y, v=1-Z, w=B this is the a=1 Danielewski ring x^2w=v(v-1), and the source Poisson
+    bracket {X,Y}=1 gives {x,v}=x^2, {x,w}=2v-1, {v,w}=2xw. The existing B2 exclusions transfer
+    only for their named coordinate/mate classes; the adapter does not exclude arbitrary bracket-one pairs.
+  boundary: >-
+    Conditional on the exact q=2,e=1,beta=w^2 chart. The computation preserves C(X,Y)=C(w^2,Y) as a
+    proper subfield of C(w,Y), does not prove actual chart admission, and supplies no unrestricted W16 or JC2
+    contradiction. No arbitrary B2 bracket-one exclusion is claimed.
+  next_test: Determine whether original-plane constraints place a q=2 pair in a named excluded B2 class, or identify the exact additional source relation needed beyond the abstract B2 bracket-one problem.
+  review: research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/review-independent-luna-low/review.md
+  evidence_refs: [W16_Q2_E1_ALL_ROW_DEGREE_EXCLUSION, W16_Q_GREATER_ONE_INTERSECTION, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION]
+  files:
+  - research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/result.md
+  - research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/freeze.json
+  - research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/candidate.patch
+  - research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/review-independent-luna-low/review.md
+  - research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/review-independent-luna-low/provenance.json
+  - research/autonomous-20260922/danielewski-bracket/proof.md
+  - research/autonomous-20260922/danielewski-bracket/review-luna/review.md
+  - research/a1-20260922/surface-scope-crosswalk/README.md
+  - docs/unorthodox-ideas.md
+- id: W16_Q2_E1_RESIDUAL_SUBLEADING_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Derive the first subleading exact-J equation on the q=2 residual degree profiles and delimit what the top two Jacobian rows can prove.
+  result: >-
+    For the same q=2,e=1,beta=w^2 terminal pair, the coefficient A,B immediately below the common leading
+    powers satisfy d Z' +(rho'/rho)Z=0, where Z=k A/a-h B/b. For 0<R<d this forces Z=0; on R=d even,
+    a nonzero solution requires rho=c(X-xi)^d; at R=0 only constancy follows. The exact lower membership
+    rows give parity-sensitive degree caps for A,B. A one-weight construction satisfies every chart-membership
+    row and the top two exact-J coefficient equations for every residual arithmetic profile, while failing the
+    required power support at a later row. Thus those leading and first-subleading equations alone do not close
+    the residual.
+  boundary: >-
+    Conditional on an actually admitted q=2,e=1,beta=w^2 chart and the terminal source profile with R<d or
+    R=d even, G>=3, and 2R<=3d. The constructed arrays are not full Keller pairs or chart realizations. No
+    q=2 admission, W16, or JC2 conclusion follows; K_source remains proper in K_cover.
+  next_test: Use later same-array Jacobian and power rows, including the constant-J row, or derive an additional actual-source restriction beyond this control.
+  review: research/jobs/W16/q2-weight-residual-control-20260925/review-independent-luna-low/review.md
+  evidence_refs: [W16_Q2_E1_ALL_ROW_DEGREE_EXCLUSION, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER]
+  files:
+  - research/jobs/W16/q2-weight-residual-control-20260925/result.md
+  - research/jobs/W16/q2-weight-residual-control-20260925/freeze.json
+  - research/jobs/W16/q2-weight-residual-control-20260925/candidate.patch
+  - research/jobs/W16/q2-weight-residual-control-20260925/review-independent-luna-low/review.md
+  - research/jobs/W16/q2-weight-residual-control-20260925/review-independent-luna-low/provenance.md
+- id: W16_Q2_BETA_W4_INTERSECTION_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Compute the exact q=2,e=1,beta=w^2+lambda*w^4 source/chart intersection and derive its conditional Jacobian obstruction.
+  result: >-
+    For X=w^2, Y=w^-3(c-w^2-lambda*w^4), u=w^-1, and T=C[u,c], the exact intersection is
+    image(C[X,Y]) intersect T=C[F,FY,FY^2], where F=Y^2-lambda^2*X-2*lambda. The Laurent-leading
+    coefficient in the unique (F,Y) expansion prevents cancellation of any term with b>2a. The restriction
+    map I -> C[X,Y]/(F) has constant image and kernel I intersect (F)C[X,Y]=(F,FY,FY^2)I, larger than
+    (F)I. Since F=0 is smooth, both differentials are proportional to dF along it, forcing J=0 there.
+  boundary: >-
+    Conditional on one actual admitted chart with exactly q=2,e=1,beta=w^2+lambda*w^4 and lambda!=0.
+    The source field C(w^2,Y) remains a proper degree-two subfield of C(w,Y). No chart admission, source
+    realization, generic q=2 exclusion, W16, or JC2 conclusion follows.
+  next_test: Determine whether the exact beta profile follows for a residual actual source class or whether this intersection mechanism extends to an unbounded beta family without assuming chart admission.
+  review: research/jobs/W16/q2-beta-w4-intersection-20260925/review-independent-luna-low/review.md
+  correction_review: research/jobs/W16/q2-beta-w4-intersection-20260925/correction-20260925/review-independent-luna-low/review.md
+  evidence_refs: [W16_Q_GREATER_ONE_INTERSECTION, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER]
+  files:
+  - research/jobs/W16/q2-beta-w4-intersection-20260925/result.md
+  - research/jobs/W16/q2-beta-w4-intersection-20260925/freeze.json
+  - research/jobs/W16/q2-beta-w4-intersection-20260925/candidate.patch
+  - research/jobs/W16/q2-beta-w4-intersection-20260925/review-independent-luna-low/review.md
+  - research/jobs/W16/q2-beta-w4-intersection-20260925/review-independent-luna-low/provenance.json
+  - research/jobs/W16/q2-beta-w4-intersection-20260925/correction-20260925/result-correction.md
+  - research/jobs/W16/q2-beta-w4-intersection-20260925/correction-20260925/freeze.json
+  - research/jobs/W16/q2-beta-w4-intersection-20260925/correction-20260925/review-independent-luna-low/review.md
+  - research/jobs/W16/q2-beta-w4-intersection-20260925/correction-20260925/review-independent-luna-low/provenance.json
+- id: W16_Q2_E1_ALL_EVEN_BETA_TAILS_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Compute the q=2,e=1 source/chart intersection for every admitted marked beta profile with a nonzero even tail, after exact-J profile restrictions and the reviewed legal marked normalization.
+  result: >-
+    After normalization beta=w^2*a(w^2), a(0)=1, m=deg(a)>=1, the exact intersection
+    image(C[X,Y]) intersect C[u,c] is C[F,FY,FY^2] for m=1, C[F] for m=2, and C for m>=3,
+    where F=Y^2-(a(X)^2-1)/X. In every case two elements of the intersection cannot have
+    nonzero constant source Jacobian: for m=1 they restrict to constants on the smooth curve F=0,
+    and for m>=2 their differentials are dependent or zero.
+  boundary: >-
+    Conditional on one actual admitted q=2,e=1 chart and its reviewed residue/interior-support restrictions,
+    and on a nonzero non-removable even beta tail. The pure marked orbit beta=w^2 (m=0), chart admission,
+    all other q,e classes, W16, and JC2 remain open.
+  next_test: Determine whether the pure beta=w^2 orbit can be excluded by same-source lower rows or whether another residual q,e profile admits a uniform consumer; separately pursue actual chart admission.
+  review: research/jobs/W16/q2-general-beta-jacobian-20260925/review-independent-luna-low/review.md
+  evidence_refs: [W16_Q2_BETA_W4_INTERSECTION_EXCLUSION, W16_Q_GREATER_ONE_INTERSECTION, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER]
+  files:
+  - research/jobs/W16/q2-general-beta-jacobian-20260925/result.md
+  - research/jobs/W16/q2-general-beta-jacobian-20260925/freeze.json
+  - research/jobs/W16/q2-general-beta-jacobian-20260925/candidate.patch
+  - research/jobs/W16/q2-general-beta-jacobian-20260925/review-independent-luna-low/review.md
+  - research/jobs/W16/q2-general-beta-jacobian-20260925/review-independent-luna-low/provenance.json
 - id: W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test whether the actual finite-algebra trace-dual lattice supplies an exact-J cross-prime defect beyond the different ledger.
@@ -3171,6 +3342,72 @@ nodes:
   - research/jobs/W16/delta-one-survivor-lifts/simple-root/candidate.patch
   - research/jobs/W16/delta-one-survivor-lifts/simple-root/review-independent-root-20260925/review.md
   - research/jobs/W16/delta-one-survivor-lifts/simple-root/review-independent-root-20260925/provenance.sha256
+- id: W16_DELTA_ONE_SIMPLE_ROOT_NONRESONANT_LINE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Exclude the nonresonant simple-root delta-one branch by proving injectivity on an actual source affine line.
+  result: >-
+    For the unchanged pair on S=C[s,t] in the selected q_chart=1,n=3,beta=s carrier, the actual line
+    V(s-a), parametrized by t, has restriction degrees p-r_A and q-r_B with sum one when
+    k*r_A!=h*r_B. The exact specialized Wronskian makes these nonnegative integer degrees, so one
+    coordinate is affine with nonzero slope and the restriction is injective. Gwozdziewicz's one-line
+    theorem then makes the pair an automorphism, contradicting S=C[P,Q] subset T=C[u,c] and s notin T.
+  boundary: >-
+    Conditional on the reviewed simple-root q=1 profile, even d>=6 source filter, and the nonresonant
+    same-pair branch. The resonant branch, other root profiles, chart admission, W16, and JC2 remain open.
+  next_test: The resonant restriction on this same line is necessarily noninjective; use the full off-line same-pair R/J/H equations rather than seeking line injectivity.
+  review: research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/review-independent-luna-low/review.md
+  evidence_refs: [W16_DELTA_ONE_SIMPLE_ROOT_R1_BOUND, W16_Q1_TWO_CHART_INTERSECTION]
+  literature_refs: [GWOZDZIEWICZ93-INJECTIVE-LINE]
+  files:
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/result.md
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/freeze.json
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/candidate.patch
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/review-independent-luna-low/review.md
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/review-independent-luna-low/provenance.sha256
+- id: W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_LINE_NOGO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Prove same-line injectivity cannot consume the resonant simple-root branch and delimit exact line-level controls.
+  result: >-
+    Under the resonant profile k*r_A=h*r_B, the unchanged source pair has restriction degrees h*N and k*N on
+    the actual line s=a, with gcd(h,k)=1 and h,k>=2. If that line restriction were injective, Gwozdziewicz would
+    force the plane Keller map to be an automorphism, and Abhyankar-Moh would then force one line degree to divide
+    the other, impossible. Thus the line is necessarily noninjective in any hypothetical resonant solution. A finite
+    exact control satisfies the restricted power identity, every literal chart-membership row, and J on the line,
+    but fails the first global power and transverse-J rows; line data alone do not eliminate or realize a pair.
+  boundary: >-
+    Conditional on the reviewed q_chart=1,n=3,beta=s simple-root resonant profile with d even>=6 and N>=1.
+    No full resonant pair, general simple-root exclusion, W16 closure, or JC2 result is proved.
+  next_test: A fresh off-line package derives J0/J1, C0/C1, and the first off-line support relation, but an exact d=6,h=2,k=3 prefix passes them and fails at later global power/J rows. Continue with higher same-pair coefficients; do not try to make the same source-line restriction injective.
+  review: research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/review-independent-luna-low/review.md
+  evidence_refs: [W16_DELTA_ONE_SIMPLE_ROOT_R1_BOUND, W16_DELTA_ONE_SIMPLE_ROOT_NONRESONANT_LINE_EXCLUSION, W16_Q1_TWO_CHART_INTERSECTION]
+  literature_refs: [GWOZDZIEWICZ93-INJECTIVE-LINE, GBP12-ONE-PLACE-PENCIL-AND-EMBEDDING]
+  files:
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/result.md
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/freeze.json
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/verify_control.py
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/candidate.patch
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/review-independent-luna-low/review.md
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/review-independent-luna-low/provenance.json
+- id: W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_OFFLINE_PREFIX_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Derive the first off-line same-pair compatibility relations on the resonant simple-root branch and test whether they exclude the branch.
+  result: >-
+    The full Jacobian gives J0/J1; the differentiated power bracket gives C0/C1; and the ODE top coefficient
+    forces [t^w]W1=0. An exact literal-chart control with d=6,h=2,k=3 satisfies the line power identity,
+    all membership rows, J0/J1, C0, and the first off-line support condition. Its constructed extension then
+    fails at [t^33](Q^2-P^3) and [s^2*t^0](J-1), so the first off-line test alone does not exclude the branch.
+  boundary: >-
+    Conditional on the selected q=1 simple-root resonant carrier. This is a finite prefix control, not a
+    full same-pair solution or a uniform contradiction; source admission and JC2 remain open.
+  next_test: Propagate the same-pair R/J/H system to later coefficients uniformly in admissible d,h,k, or construct a full compatible array satisfying every global row.
+  review: research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-low/review.md
+  evidence_refs: [W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_LINE_NOGO, W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_Q1_TWO_CHART_INTERSECTION]
+  files:
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/result.md
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/freeze.json
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/verify_prefix.py
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-low/review.md
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-low/provenance.json
 - id: W16_DELTA_ONE_QUINTIC_ROOT_ARRAY_NARROWING
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Retain the complete first same-pair coefficient equations for the quintic-root delta-one ODE profile.

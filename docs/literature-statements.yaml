@@ -69,7 +69,7 @@ statements:
   hypotheses: "A polynomial self-map of the affine plane over an algebraically closed field of characteristic zero, constant nonzero Jacobian, injective on one actual source affine line."
   statement: "The map is a polynomial automorphism."
   caveats: "The injective source line must be produced. This is plane-specific; generic lines avoid collisions even for a higher-dimensional counterexample."
-  uses: [W16_GWOZDZIEWICZ_ONE_BOTTOM_ZERO_EXCLUSION]
+  uses: [W16_GWOZDZIEWICZ_ONE_BOTTOM_ZERO_EXCLUSION, W16_DELTA_ONE_SIMPLE_ROOT_NONRESONANT_LINE_EXCLUSION]
 
 - id: GBP12-ONE-PLACE-PENCIL-AND-EMBEDDING
   paper: garcia-barroso-ploski-2012-branches
