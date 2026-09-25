@@ -252,11 +252,12 @@ packages:
     vertical-incidence:
       task: The pointwise vertical-only contact trichotomy and degree-2d_V divisor on each nonexceptional vertical prime are reviewed. The actual same-resolution B/V/E incidence table and complete residual sum remain open; compute them with every coefficient and signed term retained.
       state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/review-luna/review.md
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/continuation-20260925/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/continuation-20260925/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/continuation-20260925/review-luna-independent/review.md
       hostile_control: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/hostile-control/result-20260924.md
       evidence_refs: [ROW8C_M7_VERTICAL_ONLY_CONTACT_TRICHOTOMY]
+      next_test: The frozen carrier gives only universal indexed formulas, not an explicit admitted Keller pair or common-resolution charts. Obtain that source object and evaluate every B/V/E entry, both cubic component divisors, and all infinity poles; the current formulas alone do not bound T_iB.
     source-ideal:
       task: The full-normalizer ideal equality, branch min-order formula, and exact singular normalization/conductor correction are independently reviewed. Use them only to evaluate source-specific branch incidence and the complete T_iB residual.
       state: narrowed

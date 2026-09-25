@@ -1448,6 +1448,24 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/hostile-control/result-20260924.md
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/review-luna/review.md
+- id: ROW8C_M7_SAME_SOURCE_VERTICAL_LEDGER_TEMPLATE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For a fixed admitted m=7 source and one common resolution, record the complete indexed incidence at each missing-B point over P=x_* and derive its contribution to both cubic ledgers.
+  result: The same-resolution vector retains every source branch, horizontal component, nonexceptional vertical V, exceptional E, coefficient nu_V/epsilon_E, contact, and residue data. The line total transform is s_b=c_b+v_b+kappa_b^E. For each output i, alpha_i,b=3m_i,b+tau_i,b with all other-component contacts in tau; min(alpha_i,b,s_b)=min(r_b,s_b), yielding the exact r_b<s_b and r_b>=s_b cubic rows. The full B-normalization zero/pole ledgers retain every infinity order, and each nonexceptional V has the complete common cubic divisor of degree 2d_V. The retained-source smooth slice is separate. Abstract fixed-incidence and off-line controls show these identities alone give no uniform bound on the saturated or off-line residual.
+  boundary: >-
+    This is an indexed formula conditional on an admitted source and common resolution,
+    not an evaluated incidence table: the frozen inputs provide no explicit Keller pair
+    or normalizer charts. It gives no upper bound on T_iB; the local and curve controls
+    are not Keller sources. No m=7, row-8c, or JC2 exclusion follows.
+  next_test: Produce an admitted original Keller pair's full finite normalizer and one common resolution with charts at every missing-B point over P=x_*; then allocate all on/off-line zeros of both cubics and all infinity poles before seeking a source-uniform T_iB bound.
+  review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/continuation-20260925/review-luna-independent/review.md
+  evidence_refs: [ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_SOURCE_FIBRE_LEDGER, ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL, ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION, ROW8C_M7_VERTICAL_ONLY_CONTACT_TRICHOTOMY, ROW8C_M7_ACTUAL_INCIDENCE_KUMMER_CONTROL]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/continuation-20260925/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/continuation-20260925/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/continuation-20260925/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/continuation-20260925/review-luna-independent/review.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/continuation-20260925/review-luna-independent/review-freeze.json
 - id: ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test whether the full branch-labelled pointwise Jacobian/divisor identities coupled with per-prime Riemann-Hurwitz force root triplicity in the residual m=9 profiles.

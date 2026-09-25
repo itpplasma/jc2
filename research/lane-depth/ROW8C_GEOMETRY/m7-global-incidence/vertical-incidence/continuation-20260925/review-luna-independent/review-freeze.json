@@ -1,0 +1,41 @@
+{
+  "review_scope": "Independent review of exact result bytes and listed frozen dependencies; handoff patch/freeze digests mismatched actual files.",
+  "base_commit": "784e9df58475816e482952e86088ec9897f1a29b",
+  "result_sha256": "4b2efc35ba003df27e11260c59df8bd4312864f6b55a29587fd0b8420fc6e52b",
+  "candidate_patch_sha256_actual": "c8fcb78a5d315319425d02f379b4f961c086a09b72d19a22fbeedbef354ffceb",
+  "candidate_patch_sha256_handoff": "9a8c7b0f4aa3d4b34295fbb09d932cb9322e057bfe4851ff7dc013da1644d6f6",
+  "freeze_json_sha256_actual": "f76c17190f290097e7c179ac950226feae97c399fff79c8b93c506f40bd5a809",
+  "freeze_json_sha256_handoff": "dc4c30184edf193efa0d67dc7ecbfade8c622c3aa0564eafd8f856f0e42dab18",
+  "authority_sha256": {
+    "docs/proof-graph.yaml": "5a49556ea906925c9d5782ca58b44e96794e308e3cd62d908ef65049c6060877",
+    "docs/queue/row8c-geometry.yaml": "c6196ad5768f0c5d9fc4ffb00ccb6e184734211db156826a21f00b3f59fd99c8"
+  },
+  "verified_input_sha256": {
+    "AGENTS.md": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531",
+    "PLAN.md": "9a01dd2a14c52487352e34b5ea6d25cb7873013268178214a37b7e75cbf56ae8",
+    "docs/proof-graph.yaml": "5a49556ea906925c9d5782ca58b44e96794e308e3cd62d908ef65049c6060877",
+    "docs/queue/row8c-geometry.yaml": "c6196ad5768f0c5d9fc4ffb00ccb6e184734211db156826a21f00b3f59fd99c8",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/result.md": "d6a542c305920bab7b08f1483675f58c57e74eed1a4547e47d5c2969ac2ff250",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/review-luna/review.md": "120a0db6e311f8ac4f2727517ebb2d0303764bf603fc45f0033814ea6b364d7f",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/hostile-control/result-20260924.md": "64c0ae4c5cb022fbb64d0ac30cc5af75a43d2812e93b0bda1b870fa1095b7358",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/branch-correspondence/continuation-20260924.md": "0ce1eb1b0c3be542e109b037a18dabe6e184faefeef4a7413e58a38e80231031",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/review-20260924/review-20260924.md": "0e1302f438a14abadde1cde98e311ac8b818c888d4364799a6be0795d6ada94d",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/intersection-excess/result-20260924.md": "b0322f178c10a946094c0c39175b10a9768e196839c59115f2609d0fe4d0fa4e",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/intersection-excess/review-luna-low/review.md": "8c4145e32495477139a469504c13cde64cd73c7c3f35894ace198f64e8fff185",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/result.md": "3cfe647a632c3b96c4262b54c82df355b5edcbbbf33f0bb20c4bf569e9286bdf",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/review-luna-low/review.md": "d4bf6033f625f2b3e78fe3b7aa54ef2bf92b6e8575c939e2ee548c70b0155211",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/incidence-exhaustion/result.md": "dc91f196229ef699328f00720738e1c7d9d77b3f1c581c80400274bfe5a84493",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/incidence-exhaustion/review-luna-independent/review.md": "7dc25b8b8225307f4671703eff4fe5f326cbde46dc143c4682c7c7bae3a17825",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/result.md": "65324ee5fd32e5014bc2481264f85788e6078d603b387bba94a7a21d744ecf1b",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/review-luna-independent/review.md": "973592e70b40edebd5e72e0272eb5293842439b1a841714e0312511a2fb2d164",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/continuation-20260924.md": "755e85a81f0b4bafc73d6184560c4838a89bdcf24960f4f5a794ee2ea3df18c9",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/review-luna-low/review.md": "e1b375a0f95f80eb8773efbc548be4ff6c5965e393508879ac546c153757b922",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/result.md": "3020b0f7a1da512c8d8ba3c0b60d40ba56cd42096dd2be1f2c60a5a6c90659dd",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/result.md": "51f81866729c58f72f66f98ecd2091b82e1c1a7f479324f72ba77383822a836e",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/review-luna/review.md": "bd6225ede0689836ecf0f55963829772e67ccb5b5b652e643b0551e29ecbd0ab",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/result.md": "ac239d75d62931a13a5415f6f39247cb1420dfe18d57e1dfb1acdd9a71b4625a",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/review-luna-max/review.md": "4e1008030b6d8d9809c52655eb7f641fef62b57c87a8993487e6be29102a6e6d"
+  },
+  "review_sha256": "5191b49a8467b0acc05ce34a7f8cc406a1801ff6660ed49068361cc1a4ed9adc",
+  "review_result": "scoped conditional formulas survive; no actual-source table or uniform residual bound; package freeze mismatch recorded"
+}
