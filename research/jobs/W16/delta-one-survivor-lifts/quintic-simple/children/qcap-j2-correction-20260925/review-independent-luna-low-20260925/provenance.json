@@ -1,0 +1,35 @@
+{
+  "review_type": "fresh independent Luna Low mathematical review",
+  "review_scope": "W16_INTEGRALITY; uniform coefficient-order H^Q_(q-2) implication and corrected J2 necessary root-divisibility gate for the selected quintic-simple two-root carrier",
+  "review_result": "PASS WITH SCOPE; coefficient identities, corrected h(h-1) J2 right side, and necessary root exponents verified; forced G2 satisfaction and all global/source conclusions remain unresolved",
+  "base_commit_from_freeze": "37614621cb948ae6a9c652a25349f2728cb480a4",
+  "worktree_patch_sha256_from_freeze": "040c1e4dfa290fc1125fffb0883454a527495d8548623cad9f6370ec000e9035",
+  "workspace_head_at_review": "cad10854f569c8a791caef04db8117b521087d25",
+  "frozen_artifact_sha256": {
+    "result.md": "f1436ebc9fc2c0d2d85d718aa2b64cb0a5611c1e5d22755e5872ce7cd4bdc3a9",
+    "verify_correction.py": "2c8da55410f373d8ee911b931f9c08092c5ea75b46b6bedbdfa51748b953c5eb",
+    "candidate.patch": "040c1e4dfa290fc1125fffb0883454a527495d8548623cad9f6370ec000e9035",
+    "freeze.json": "03b5964d4da0f6415b17bf9b8fe8c13e43ef8eafb19dd138e374154b4d1f7d83"
+  },
+  "freeze_input_sha256": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "PLAN.md": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf",
+    "docs/frontier-index.md": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9",
+    "docs/lane-queue.yaml": "4cd29eeb7af8a4465ca636a300cf3ac30dbe6588beaac99c79b6e3f8c45d61c9",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "prior_qcap_result.md": "e56f5f9ba8487c8a1eb7a380836624c16d4684c94d8bb1a03245520ec634e2d8",
+    "prior_qcap_freeze.json": "a175022475de3eaf05b8bd24092fd0b3aa52717b12fa35572414f52d6bc671d9",
+    "prior_qcap_verifier.py": "403879e0e68223b15cc030e7ba47dd114ad392f70a30b0af3ffe6b9b5e370e22",
+    "prior_qcap_patch.sha256": "8b54d609a0fcde661a68eebe9f2ac40d040574d4bdeb30d0e3b33284660714fa",
+    "prior_qcap_independent_review.md": "840bace9ca576ba7ea2a236cd145ac35e0ba92c9df43a8e7c0d2bfdf53139f1e",
+    "prior_qcap_review_provenance.json": "207916349bbea7e4e6f68e4dbb1530bcb37e2d1463633bb113acab5ddac00687",
+    "reviewed_r2_top_cap_result.md": "456403b3e3e58c079f11918b058658830676c267bc7400f9dd54ba0535a30cf3",
+    "reviewed_r2_top_cap_review.md": "8fba340261283b8291826b599eab67cadbb7ce876a2382865d542ad5fc5fced0"
+  },
+  "scoped_check": {
+    "command": "python3 research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-correction-20260925/verify_correction.py",
+    "result": "passed; exact symbolic coefficient factor checks plus preserved sample/control rerun; finite consistency check, not proof that forced G2 satisfies J2"
+  },
+  "review_artifact_sha256": "04242fdb7dfd1296f997decb09b3d6e94daed1693c0ecffa0654510211eae88a"
+}
