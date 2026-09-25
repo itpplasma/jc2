@@ -1,0 +1,10 @@
+{
+  "reviewer": "independent Luna Low",
+  "task": "W16_REFILL/q2-subdiagonal/rho-root-incidence",
+  "candidate_sha256": "62919fe037a9aef4fabad2e6361c31c3bf78bc58a49d2bbe5b45b75d723c57ce",
+  "base_commit": "f6d2a1a5e06aa30465aa9f8e92e60f89f881f294",
+  "verdict": "PASS WITH SCOPE",
+  "scope_note": "Rootwise claims require nonconstant rho; constant rho is allowed upstream and has no root.",
+  "reviewed_inputs": "All seven input SHA-256 values in freeze.json verified against the worktree.",
+  "review_path": "research/jobs/W16_REFILL/q2-subdiagonal/rho-root-incidence/review-independent-luna-low/review.md"
+}

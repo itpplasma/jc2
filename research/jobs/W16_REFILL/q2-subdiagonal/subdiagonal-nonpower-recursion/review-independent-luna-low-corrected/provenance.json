@@ -1,0 +1,13 @@
+{
+  "review": "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/review-independent-luna-low-corrected/review.md",
+  "reviewer": "independent Luna Low audit of corrected revision",
+  "result": "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/result.md",
+  "result_sha256": "2c9ca794276936d86610f1cef7ffd667ad1ddccc0a6d3ab02956b00185b6cc6b",
+  "freeze": "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/freeze.json",
+  "freeze_sha256": "3d8e4dab74099e596a1e8d405be639f1c7560c4e4fe878a946feec9e9bfa771d",
+  "base_commit": "f6d2a1a5e06aa30465aa9f8e92e60f89f881f294",
+  "observed_head": "a71c1c3b97618b502ab90ccf5fa34847ddbfddf3",
+  "verdict": "PASS WITH SCOPE; previous parity ceiling defect repaired",
+  "verifier": "Exact SymPy witness/divisor/parity and odd-ceiling obstruction checks for j=0..30; PASS",
+  "scope": "Audit only; no result, queue, graph, PLAN, or promotion edits"
+}

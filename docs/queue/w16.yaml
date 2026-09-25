@@ -731,6 +731,18 @@ packages:
         research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r20-r3-survivor-20260925/verify_r20_r3.py
       r20_r3_survivor_review: >-
         research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r20-r3-survivor-20260925/review-independent-luna-low/review.md
+      r4_r5_continuation: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r4-r5-divisibility-20260926/result.md
+      r4_r5_freeze: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r4-r5-divisibility-20260926/freeze.json
+      r4_r5_candidate_patch: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r4-r5-divisibility-20260926/candidate.patch
+      r4_r5_verifier: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r4-r5-divisibility-20260926/verify_r45.py
+      r4_r5_review: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r4-r5-divisibility-20260926/review-independent-luna-low/review.md
+      r4_r5_review_provenance: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r4-r5-divisibility-20260926/review-independent-luna-low/provenance.json
       note: >-
         Q-cap packet: under R1, R2 and the P-side H^P_(p-2) cap, the Q-side H^Q_(q-2) top cancellation
         is automatic (reviewed "Q-cap PASS"), so the Q cap adds no obstruction at this order.
@@ -743,9 +755,13 @@ packages:
         between the J2 solution G2 and [z^20](B^3-A^2), nor any later power, membership, or endpoint
         rows. A fresh reviewed fixed-slice packet now constructs one same-array R20 assignment matching
         the corrected G2, also solves R3, and aligns R18/R19 with the fixed G0/G1. This falsifies an
-        obstruction from that coefficient coupling or R3 alone on the stated top-cap locus. R4-R17,
+        obstruction from that coefficient coupling or R3 alone on the stated top-cap locus. R6-R17,
         remaining membership/endpoints, and the requested uniform gate extension remain open; no
-        full-array or profile-wide conclusion follows.
+        full-array or profile-wide conclusion follows. A further fresh Luna Low review PASS WITH SCOPE
+        confirms the R4 criterion `(s-2)^3(s-5)|J` and the R5 local-order test, and verifies an R4
+        survivor that fails every R5 choice. A nonempty same-array rowwise family still satisfies
+        R0-R5 and R18-R20; R6-R17, lower membership and endpoints remain open. This is not a full
+        profile exclusion or all-order result.
     two-cubic-roots:
       task: >-
         Solve the coupled J2 row and the j=p-2,q-2 literal membership rows for the two-cubic sample

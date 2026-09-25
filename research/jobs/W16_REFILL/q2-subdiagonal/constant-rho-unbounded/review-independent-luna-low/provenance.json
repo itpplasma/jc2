@@ -1,0 +1,21 @@
+{
+  "review": "independent audit of constant-rho line-jet control",
+  "reviewer": "Luna Low (independent audit)",
+  "review_date": "2026-09-25",
+  "base_commit": "f6d2a1a5e06aa30465aa9f8e92e60f89f881f294",
+  "result": {
+    "path": "research/jobs/W16_REFILL/q2-subdiagonal/constant-rho-unbounded/result.md",
+    "sha256": "b63ced2042b7c3ff5525a700201df33f89c14049a53c3aac8e6aac2076ed725d"
+  },
+  "frozen_inputs": {
+    "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/result.md": "1f914b8628d44ff006fed86a0d74327b3f79727e042fdd690721c43da09d5219",
+    "research/jobs/W16/q2-weight-degree-family-20260925/result.md": "1ce4a975161b08eb80bb2569e1c3866236609b20357930b5b9d2f019cea4d297",
+    "research/jobs/W16/q2-exact-all-rows-20260925/result.md": "edacaacb6ede5f3c98411825a2b0579794eff5c9371cc2721e3a8cbe6db277c2",
+    "research/jobs/W16/q2-weight-residual-control-20260925/result.md": "b278f52b2ea1adbe2cdb3135b10c54f7e3400fa559a4892d11abbd8af3666e56"
+  },
+  "review_files": [
+    "research/jobs/W16_REFILL/q2-subdiagonal/constant-rho-unbounded/review-independent-luna-low/audit.md",
+    "research/jobs/W16_REFILL/q2-subdiagonal/constant-rho-unbounded/review-independent-luna-low/provenance.json"
+  ],
+  "scope_note": "Audit only; result, queue, proof graph, and PLAN were not changed."
+}

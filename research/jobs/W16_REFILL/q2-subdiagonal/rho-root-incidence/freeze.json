@@ -1,0 +1,17 @@
+{
+  "task": "W16_REFILL/q2-subdiagonal/rho-root-incidence",
+  "base_commit": "f6d2a1a5e06aa30465aa9f8e92e60f89f881f294",
+  "result": "research/jobs/W16_REFILL/q2-subdiagonal/rho-root-incidence/result.md",
+  "result_sha256": "62919fe037a9aef4fabad2e6361c31c3bf78bc58a49d2bbe5b45b75d723c57ce",
+  "scope": "Rootwise coefficient and transverse-Jacobian restrictions for the same terminal q=2 source pair; exact criteria for constant/affine and degree-one-coordinate line triggers; residual degree-at-least-two specializations retained. The one-line contradiction is conditional on actual q=2 chart admission. No chart admission, source/cover identification, W16, or JC2 conclusion.",
+  "inputs": {
+    "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/result.md": "1f914b8628d44ff006fed86a0d74327b3f79727e042fdd690721c43da09d5219",
+    "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/review-independent-codex-20260925/review.md": "f4ab8ed997b7f5b706b93d62a14d171e133cff8aa9a21f3d1b4926b77e53c634",
+    "research/jobs/W16/q2-weight-residual-control-20260925/result.md": "b278f52b2ea1adbe2cdb3135b10c54f7e3400fa559a4892d11abbd8af3666e56",
+    "research/jobs/W16/q2-weight-residual-control-20260925/review-independent-luna-low/review.md": "5c51071014f95c6928248cf784c7114fde52f43d494744799433ec22c3d4d0f1",
+    "research/jobs/W16/injective-line-one-bottom-zero-20260925/result.md": "e61cc4acc768ae8e2b57edb368d80bd035d2b303e121b2145b75a95ae87d307c",
+    "research/jobs/W16/injective-line-one-bottom-zero-20260925/review-independent-luna-low/review.md": "d20bb165f57cad411fd74afd52ddc71410e52fcf51abf8a0540a386b900053d2",
+    "literature/gwozdziewicz-1993-injectivity-one-line-v1.pdf": "4cce6a7334640ea47036b1fb8c676e28da7946dbd15d0a48868b30d94c68585a"
+  },
+  "first_open_implication": "Show that the full same-pair q=2 membership and Jacobian system is inconsistent on the residual where both root restrictions have degree at least two, or forces a degree-one coordinate on an actual root fibre."
+}

@@ -294,12 +294,24 @@ packages:
   jobs:
     constant-rho-unbounded:
       task: For R=0 and d>=3, use the exact source-coordinate degree theorems first, then derive all-row restrictions on the unexcluded d,h,k values. Test whether constant leading coefficients and full q=2 membership force an injective actual source line or a later nonzero Jacobian obstruction.
-      state: open
+      state: done
       falsifier: gcd(d,0)=d is replaced by zero or a theorem for partial degree 2 is applied to arbitrary d.
+      result: research/jobs/W16_REFILL/q2-subdiagonal/constant-rho-unbounded/result.md
+      freeze: research/jobs/W16_REFILL/q2-subdiagonal/constant-rho-unbounded/freeze.json
+      review: research/jobs/W16_REFILL/q2-subdiagonal/constant-rho-unbounded/review-independent-luna-low/audit.md
+      review_provenance: research/jobs/W16_REFILL/q2-subdiagonal/constant-rho-unbounded/review-independent-luna-low/provenance.json
+      note: >-
+        Independent Luna Low review PASS WITH SCOPE. The source-degree theorem gives G=gcd(d,0)=d>=3. Exact q=2 membership permits arbitrary source-line values and first normal jets, including a prescribed nonzero restricted Jacobian, after weight-block completion. This retires the proposed line-only obstruction; higher-X Jacobian rows, an actual full pair, chart admission, W16, and JC2 remain open.
     subdiagonal-nonpower-recursion:
       task: For 0<R<d propagate the exact relation between A and B from Z=0 to the next unconsumed row without fixing either to zero. Compute the polynomial correction module at every root of rho and intersect it with the weight-divisibility conditions.
       state: open
       falsifier: The old A=B=0 control is ruled out by an equation it satisfies.
+      continuation_result: research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/result.md
+      continuation_freeze: research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/freeze.json
+      continuation_review: research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/review-independent-luna-low-corrected/review.md
+      continuation_review_provenance: research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/review-independent-luna-low-corrected/provenance.json
+      note: >-
+        Corrected continuation independently reviewed PASS WITH SCOPE. It gives the exact next same-pair Jacobian row, the root-stratified affine correction module, and its intersection with the whole-weight membership subspaces; the corrected coefficient ceiling is sharp. The existence or emptiness of this intersection for nonzero U remains open, so the parent task stays open. No chart admission, W16, or JC2 conclusion follows.
     negative-weight-bracket:
       task: On the subrange 2R<=d, determine all nonpositive leading-weight possibilities and the cross-weight terms needed for a constant bracket in I. Compare the exact allowed support with the named B2 halfspace exclusions and preserve mixed-weight repairs.
       state: open
@@ -310,8 +322,14 @@ packages:
       falsifier: Separate row deficits are added as if they involved independent coefficients.
     rho-root-incidence:
       task: Use the exact source pair at a zero of rho to derive restrictions on the lower-degree vertical-fibre map and its transverse Jacobian. Determine when a constant or affine restriction actually follows and invokes the one-line theorem; treat every other specialization as an explicit residual.
-      state: open
+      state: done
       falsifier: Vanishing of the leading coefficient is confused with constancy of an output on that line.
+      result: research/jobs/W16_REFILL/q2-subdiagonal/rho-root-incidence/result.md
+      freeze: research/jobs/W16_REFILL/q2-subdiagonal/rho-root-incidence/freeze.json
+      review: research/jobs/W16_REFILL/q2-subdiagonal/rho-root-incidence/review-independent-luna-low/review.md
+      review_provenance: research/jobs/W16_REFILL/q2-subdiagonal/rho-root-incidence/review-independent-luna-low/provenance.json
+      note: >-
+        Independent Luna Low review PASS WITH SCOPE. At any root of nonconstant rho, the exact transverse Jacobian and leading coefficient arrays rule out constant restriction and characterize the affine/degree-one-coordinate triggers for the one-line theorem. The remaining root restrictions have degree at least two in both coordinates; constant rho has no root. The automorphism/chart contradiction is conditional on actual chart admission. No chart admission, full-source exclusion, W16, or JC2 result follows.
     b2-poisson-derivation-tail:
       task: Express the two source Hamiltonian derivations on the B2 presentation for a subdiagonal pair and derive the exact recurrence across mixed positive and negative weights. Seek a finite-support obstruction or show why a proposed one allows an infinite formal tail without settling finite pairs.
       state: open
