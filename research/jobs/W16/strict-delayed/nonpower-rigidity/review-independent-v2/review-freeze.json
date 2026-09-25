@@ -1,0 +1,16 @@
+{
+  "task": "W16/strict-delayed/nonpower-rigidity",
+  "reviewer": "independent-proof-audit-v2",
+  "base_commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+  "candidate_path": "research/jobs/W16/strict-delayed/nonpower-rigidity/result.md",
+  "candidate_sha256": "710de2f6dd34ba6de2166299d29ff13214fe8a19fa6ee03645ae05609f684359",
+  "candidate_freeze_path": "research/jobs/W16/strict-delayed/nonpower-rigidity/freeze.json",
+  "candidate_freeze_sha256": "2ddb07514c75e23f612fb613cf0d64d20fac10adb452f3a563f34f6821c77103",
+  "candidate_patch_path": "research/jobs/W16/strict-delayed/nonpower-rigidity/candidate.patch",
+  "candidate_patch_sha256": "bba4689ec34c2cfa7645c51f9571d37d8d1b1d88be6fc32cdc42aee1a02407a4",
+  "review_path": "research/jobs/W16/strict-delayed/nonpower-rigidity/review-independent-v2/review.md",
+  "review_sha256": "e2c04fc5de56ab2cfedd00218599d21ee9dd7b1534ca0a83fae5624c5994a7a1",
+  "verdict": "PASS",
+  "scope": "Selected q_chart=1,n=3,beta=s strict carrier: full delayed recurrence and moving-coordinate normal form, field membership of C_delta, necessary Kummer exactness and cyclic criterion, full exclusion of d=2,R=s(s-1), examples where (9) passes, and verification that zero-J control is not a Keller pair. No universal profile exclusion, chart admission, q>1 transfer, literal C[P,Q]-integrality, or W16/JC2 closure.",
+  "first_invalid_implication": null
+}

@@ -1,0 +1,20 @@
+{
+  "base_commit": "e9e7c47435aab547c6377a7af2ab6795c1bb414e",
+  "candidate": {
+    "result.md": "775a1af92ee1f472d9dd1718123128915638fb4ba260cd1176188fff2a84fbd9",
+    "freeze.json": "d32bf0928b8cae7331e4a8528c060c73b9d5dd80b9a76abc0c25d31447be5659"
+  },
+  "inputs": [
+    {"path": "docs/queue/w16.yaml", "sha256": "b1ef7ec7e4201d2b11ef6cb4e182e44910d236f9d2dc05b714f79a26d35812af"},
+    {"path": "docs/proof-graph.yaml", "sha256": "bd5c6a3480e7b6be538e741b0e1b0e4177cdbe13c2fbd0c7702922809feabd01"},
+    {"path": "research/autonomous-20260922/singular-chart/01-singular-source-retained-chart.md", "sha256": "28d11da5b7dcc9b1018842f6030abaf22325eba98639556f1804aa1bee3af324"},
+    {"path": "research/autonomous-20260922/singular-chart/review-luna/review.md", "sha256": "47f7cad698f8624ea6aaac36a771c5a85c89bab709a188e052a8819d88516a27"},
+    {"path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md", "sha256": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2"},
+    {"path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md", "sha256": "bb80ad66cf62d8a486df0c81463d511808dd3257432bfe430a28759d733a9196"}
+  ],
+  "review": {
+    "path": "review.md",
+    "sha256": "888596cc218d5c6d6af72c841c5e2e2de439c8f873863ba8bf825652fb2e8ce9",
+    "verdict": "PASS WITH EXACT SCOPE"
+  }
+}

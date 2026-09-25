@@ -1,0 +1,12 @@
+{
+  "task": "W16/strict-delta-one/inhomogeneous-z",
+  "reviewer": "independent-luna-low",
+  "base_commit": "d1e8edd9400b3640abbdb48851e6438710a6f21e",
+  "candidate_patch_sha256": "38d3d1219774c0a1267c16f3359bed8cdc49a15155045f5d4592e34f5254e4ca",
+  "result_sha256": "0a3d5e988a40f5d8eeca7b6f467097855165b7cd6c42a97c37bb7d3fe924a560",
+  "verdict": "PASS WITH SCOPE",
+  "scope": "Conditional q_chart=1,n=3,beta=s strict-degree coefficient carrier; forced delta=1 ODE classification only. No full strict-degree exclusion, chart admission, q_chart>1 transfer, or W16/JC2 closure.",
+  "first_invalid_implication": null,
+  "review": "review.md",
+  "review_sha256": "1bf43a61530a3e4d5befe2996284dafe6bd8f72cf73c0a84dd5c4a340a5084b6"
+}

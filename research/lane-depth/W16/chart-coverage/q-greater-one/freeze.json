@@ -1,0 +1,76 @@
+{
+  "package": "W16 chart coverage: q_chart > 1",
+  "base_commit": "13e9475e0559624a7f0b8c7684cb8c14caa5e6a9",
+  "source_ref": "working-tree (all listed inputs matched base commit at freeze)",
+  "task": "Derive the exact source-image/chart-ring intersection and transformed Jacobian for an admitted q>1 singular-normalizer chart; retain field, quotient, and source-ramification distinctions.",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531",
+      "git_blob": "c87994bfa0cf002c7e32862ef9a6cbc49988d7df",
+      "role": "project instructions"
+    },
+    {
+      "path": "research/AGENTS.md",
+      "sha256": "c28e0f72c451d3a419e796e94aae21461b33663e816d64cc56e1531ed291a321",
+      "git_blob": "e262f746e10993223d9805e486fd8c014abcae37",
+      "role": "research instructions"
+    },
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "git_blob": "de4fa08a07b74bb7659891830e1619e69a063f3c",
+      "role": "immutable JC2 target"
+    },
+    {
+      "path": "docs/lane-queue.yaml",
+      "sha256": "92b45c06ef22f1fb70212ab2182e1ff2519916787723f33ae233c9fa81898893",
+      "git_blob": "cc0a93119632e6e6e9cdddf6870e6c0d7d5de5b0",
+      "role": "project map and live graph context"
+    },
+    {
+      "path": "docs/queue/w16.yaml",
+      "sha256": "b1ef7ec7e4201d2b11ef6cb4e182e44910d236f9d2dc05b714f79a26d35812af",
+      "git_blob": "5cf5da39a5177dfe505623474ec43cf22486cf0c",
+      "role": "assigned executable capsule"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "bd5c6a3480e7b6be538e741b0e1b0e4177cdbe13c2fbd0c7702922809feabd01",
+      "git_blob": "c8c67e6319c36ba58f87bc0dcf54b8e11d49099f",
+      "role": "authoritative claim/evidence context and W16 consumer"
+    },
+    {
+      "path": "docs/agent/review-and-evidence.md",
+      "sha256": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3",
+      "git_blob": "29ddaefea39f44cc1bf1608b568d8d3b866fb9d3",
+      "role": "frozen evidence and review protocol"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "git_blob": "6c504ddd3d47b507d49915d98e439d44605e9594",
+      "role": "source/carrier transfer rules"
+    },
+    {
+      "path": "research/autonomous-20260922/singular-chart/01-singular-source-retained-chart.md",
+      "sha256": "28d11da5b7dcc9b1018842f6030abaf22325eba98639556f1804aa1bee3af324",
+      "git_blob": "296a33c3f9d9d0283739b3b4f221270451d499d3",
+      "role": "current author proof for singular-normalizer chart; scope remains subject to the repair review"
+    },
+    {
+      "path": "research/autonomous-20260922/singular-chart/review-luna/review.md",
+      "sha256": "47f7cad698f8624ea6aaac36a771c5a85c89bab709a188e052a8819d88516a27",
+      "git_blob": "1958770218775872178616c3e19dcdfe59a38554",
+      "role": "current scoped Luna review; REPAIR then PASS WITH SCOPE"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md",
+      "sha256": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2",
+      "git_blob": "68928093ce13b5619a1b5f3661bcedbfd955a396",
+      "role": "context only; q=1 same-field membership result explicitly excluded from the q>1 derivation"
+    }
+  ],
+  "external_source_boundary": "The BGV 2609.05746v1 theorem is used only at the exact quoted-checked scope recorded in the frozen singular-chart review (Theorem 11.2, proof pp. 51-54; Lemma 11.1; Corollary 11.4). This worker did not independently reopen the external PDF.",
+  "dirty_tree_boundary": "Unrelated pre-existing worktree changes were present outside all listed inputs and are preserved. No listed input was modified at freeze."
+}

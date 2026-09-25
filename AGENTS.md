@@ -3,7 +3,9 @@
 `docs/target.md` is immutable. `docs/proof-graph.yaml` owns mathematical
 status and AND/OR logic; `docs/lane-queue.yaml` owns work capsules and the one
 manual scheduling input, `leverage_prior`; `PLAN.md` owns only fixed 7x7
-capacity. `docs/route-ledger.md` is supporting context, not status.
+capacity. The historical route ledger is in the immutable archive named by
+`docs/proof-graph.yaml` `metadata.archive`; read it with
+`git show <archive-commit>:docs/route-ledger.md`.
 
 Workers use only:
 

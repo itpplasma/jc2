@@ -16,6 +16,8 @@ import argparse
 import os
 import re
 import sys
+import subprocess
+from functools import lru_cache
 from pathlib import Path
 
 import yaml
@@ -34,6 +36,7 @@ NOTE_PATH_RE = re.compile(r"`((?:r\d\d-[a-z0-9-]+)/\d\d-[a-z0-9-]+\.md)`")
 # author. These statuses need a tracked path; "pending" is not enough for them.
 REVIEW_PATH_REQUIRED = {
     "INDEPENDENT-PASS",
+    "INDEPENDENT-PASS-WITH-SCOPE",
     "PROVED HERE",
     "CONDITIONAL-REVIEWED-CANDIDATE",
     "AUTHOR-PROOF-CHAT-RECOVERY",
@@ -73,8 +76,26 @@ def load_graph(problems: list[str]):
 
 def check_canonical(problems: list[str]) -> None:
     for rel in CANONICAL:
-        if not (REPO / rel).is_file():
+        if not (REPO / rel).is_file() and rel not in archived_files():
             fail(problems, f"canonical file missing: {rel}")
+
+
+@lru_cache(maxsize=1)
+def archived_files() -> set[str]:
+    """Paths available at the exact immutable archive revision in the graph."""
+    graph = load_graph([])
+    commit = (((graph or {}).get("metadata") or {}).get("archive") or {}).get("commit")
+    if not commit:
+        return set()
+    try:
+        out = subprocess.check_output(
+            ["git", "ls-tree", "-r", "--name-only", "-z", str(commit)],
+            cwd=REPO,
+            timeout=60,
+        )
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
+        return set()
+    return {p.decode("utf-8") for p in out.split(b"\0") if p}
 
 
 def check_no_parallel_dashboard(problems: list[str]) -> None:
@@ -130,15 +151,16 @@ def check_graph(problems: list[str]) -> None:
     nodes = graph.get("nodes", [])
     ids = {n["id"] for n in nodes}
     tracked = tracked_files()
+    archived = archived_files()
     checkered = 0
     for n in nodes:
         files = n.get("files", []) or ([n["file"]] if "file" in n else [])
         for f in files:
-            if not (REPO / f).exists():
+            if not (REPO / f).exists() and f not in archived:
                 fail(problems, f"node {n['id']} points at a missing file: {f}")
-            elif tracked and f not in tracked:
+            elif (REPO / f).exists() and tracked and f not in tracked and f not in archived:
                 # a file present on disk but absent from git is invisible to every
-                # other checkout; this is how research/literature/ was lost for a day
+                # other checkout unless the immutable archive already carries it.
                 fail(problems, f"node {n['id']} points at an UNTRACKED file: {f}")
             if str(f).endswith(".py"):
                 checkered += 1
@@ -159,6 +181,7 @@ def check_review_field(problems: list[str], summary: list[str]) -> None:
     if graph is None:
         return
     tracked = tracked_files()
+    archived = archived_files()
     unreviewed = 0
     for n in graph.get("nodes", []):
         status = n.get("status", "")
@@ -186,9 +209,9 @@ def check_review_field(problems: list[str], summary: list[str]) -> None:
                 )
             unreviewed += 1
             continue
-        if not (REPO / review).is_file():
+        if not (REPO / review).is_file() and review not in archived:
             fail(problems, f"node {n['id']} has review: {review}, which is not a file")
-        elif tracked and review not in tracked:
+        elif (REPO / review).is_file() and tracked and review not in tracked and review not in archived:
             fail(problems, f"node {n['id']} has review: {review}, which is UNTRACKED")
     summary.append(f"unreviewed AUTHOR-PROOF nodes: {unreviewed}")
 
@@ -247,15 +270,19 @@ def check_instruction_files(problems: list[str]) -> None:
 
 
 def check_graph_frontier(problems: list[str]) -> None:
-    """The scoped context entry point must name an existing graph node."""
+    """The graph's explicit terminal target must name an existing node."""
     graph = load_graph(problems)
     if graph is None:
         return
-    frontier = (graph.get("metadata") or {}).get("primary_frontier")
-    if not frontier:
-        fail(problems, "graph metadata names no primary_frontier")
-    elif frontier not in {node["id"] for node in graph.get("nodes", [])}:
-        fail(problems, f"graph primary_frontier names a missing node: {frontier}")
+    metadata = graph.get("metadata") or {}
+    terminal = metadata.get("terminal_node")
+    by_id = {node["id"]: node for node in graph.get("nodes", [])}
+    if not terminal:
+        fail(problems, "graph metadata names no terminal_node")
+    elif terminal not in by_id:
+        fail(problems, f"graph terminal_node names a missing node: {terminal}")
+    elif by_id[terminal].get("status") != metadata.get("repository_status"):
+        fail(problems, f"graph terminal node {terminal} disagrees with repository_status")
 
 
 def check_plan_note_paths(problems: list[str]) -> None:
@@ -287,7 +314,7 @@ def check_claude_entry_point(problems: list[str]) -> None:
 
 def check_agents_pointers(problems: list[str]) -> None:
     agents = (REPO / "AGENTS.md").read_text(encoding="utf-8")
-    for rel in ("PLAN.md", "docs/route-ledger.md", "docs/proof-graph.yaml"):
+    for rel in ("PLAN.md", "docs/proof-graph.yaml", "metadata.archive", "scripts/proof_context.py"):
         if rel not in agents:
             fail(problems, f"AGENTS.md no longer points a new reader at {rel}")
 

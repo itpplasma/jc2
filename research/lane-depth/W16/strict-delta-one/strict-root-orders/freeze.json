@@ -1,0 +1,52 @@
+{
+  "task": "W16/strict-delta-one/strict-root-orders",
+  "status": "AUTHOR-DERIVATION; independent review pending",
+  "base_commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+  "capsule": {
+    "path": "docs/queue/w16.yaml",
+    "task_start_sha256": "b1ef7ec7e4201d2b11ef6cb4e182e44910d236f9d2dc05b714f79a26d35812af",
+    "later_observed_sha256_not_consumed": "56e51812934eda4b3a545ca63547734778ce93e0a7322b7ac82acd2596585442"
+  },
+  "inputs": [
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/result.md",
+      "sha256": "22bc4a8f53e8527ce1f03e51f457ff024066246e6080b2a30bfb592742f4fd8f"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/review-luna/review.md",
+      "sha256": "8182f996bec60b2228fac73cb79ae5e6c85b409e1dcb8cbf8025a5db5c67330d"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/freeze.json",
+      "sha256": "2db7aee872678d2a2ea3be0d63662c9cbdc9b02dd94dfdd644c28ae0ea886773"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/result.md",
+      "sha256": "62b0da392f4bcbbdea0b0a74bc5f8413db60b1019824e7f3a9edf3b998a6fc05"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/review-luna/review.md",
+      "sha256": "4df5b6a8651b3d32ec957a2ab3fff6c1570b412ea3a1f4dffc944465cdaa9479"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/freeze.json",
+      "sha256": "51bf22899ed32fe105dc05eda682750f24aeefb2927204dc6517f9cbd413fdb3"
+    }
+  ],
+  "output": {
+    "path": "research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md",
+    "sha256": "03f2302e9c34bb72e16333a95247fafc91a6e9eed8ef9860d978a1ca052a46f9",
+    "patch_path": "research/lane-depth/W16/strict-delta-one/strict-root-orders/candidate.patch",
+    "patch_sha256": "38a17b10e885a985ae6fa12e6f3734263a99c0e71a15f977b8040aad4c73b906",
+    "patch_scope": "result.md only; this manifest is not part of the candidate patch"
+  },
+  "first_gap": "The root-order and shared ODE classification does not impose the full B^h-lambda*A^k coefficient identity or all exact I-membership rows on one P,Q pair.",
+  "nonclaims": [
+    "No full P,Q pair or strict-degree exclusion is proved.",
+    "No chart admission, q_chart>1 transfer, literal integrality, or unrestricted JC2 conclusion is claimed.",
+    "No sibling inhomogeneous-z result was read or used.",
+    "No commit or push was made."
+  ],
+  "computation": "Exact rational-ODE and polynomial coefficient derivation; no search or test run.",
+  "review_note": "The strict-residual evidence file records a scoped pass and notes its Luna Low audit remains outstanding. This new derivation has not been independently reviewed."
+}

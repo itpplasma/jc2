@@ -1,0 +1,67 @@
+{
+  "task": "W16/strict-delayed/nonpower-rigidity",
+  "status": "AUTHOR-PROOF-SCOPED-RESULT",
+  "review_status": "PENDING-INDEPENDENT-LUNA",
+  "base_commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+  "output": {
+    "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/result.md",
+    "sha256": "710de2f6dd34ba6de2166299d29ff13214fe8a19fa6ee03645ae05609f684359",
+    "patch_path": "research/jobs/W16/strict-delayed/nonpower-rigidity/candidate.patch",
+    "patch_sha256": "bba4689ec34c2cfa7645c51f9571d37d8d1b1d88be6fc32cdc42aee1a02407a4"
+  },
+  "inputs": [
+    {
+      "path": "docs/lane-queue.yaml",
+      "revision": "base commit",
+      "sha256": "eeb290fa1ba1ba19cb3ecec4cfcef3949752f5e753f601eb33c15c9ce887478d"
+    },
+    {
+      "path": "docs/queue/w16.yaml",
+      "revision": "working tree at final freeze; exact context",
+      "sha256": "1da8a0aa528e8ac5c153a917c9033823b29f40299e265c4c380357bb80260d3c"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "revision": "working tree at final freeze; exact context",
+      "sha256": "8514b2e5ba7017674c170e215c2b6e1f377a52251e03d2a2222256aa385adf3b"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/result.md",
+      "revision": "working tree",
+      "sha256": "22bc4a8f53e8527ce1f03e51f457ff024066246e6080b2a30bfb592742f4fd8f"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/freeze.json",
+      "revision": "working tree",
+      "sha256": "2db7aee872678d2a2ea3be0d63662c9cbdc9b02dd94dfdd644c28ae0ea886773"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/review-luna/review.md",
+      "revision": "working tree; scoped reconstruction",
+      "sha256": "8182f996bec60b2228fac73cb79ae5e6c85b409e1dcb8cbf8025a5db5c67330d"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/result.md",
+      "revision": "working tree",
+      "sha256": "62b0da392f4bcbbdea0b0a74bc5f8413db60b1019824e7f3a9edf3b998a6fc05"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/freeze.json",
+      "revision": "working tree",
+      "sha256": "51bf22899ed32fe105dc05eda682750f24aeefb2927204dc6517f9cbd413fdb3"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/review-luna/review.md",
+      "revision": "working tree; scoped reconstruction",
+      "sha256": "4df5b6a8651b3d32ec957a2ab3fff6c1570b412ea3a1f4dffc944465cdaa9479"
+    }
+  ],
+  "scope": "Selected q_chart=1,n=3,beta=s strict-degree coefficient system; no chart admission, q>1 transfer, literal C[P,Q]-integrality, or JC2 conclusion.",
+  "result": "The exact delayed recurrence and moving-coordinate normal form classify the full homogeneous prefix, including nonzero lower coefficients. At the forced order, exact nonzero Jacobian requires ds/R^(1/d) to be exact in the Kummer field. This excludes the squarefree two-root profile R=s(s-1), regardless of lower coefficients, by a nonzero-residue parametrization. Exactness can also hold for one-root and multiple-root profiles, so the general remaining task is compatibility with the full same-pair power/Jacobian/all-membership system.",
+  "nonclaims": [
+    "No full pair with nonzero constant Jacobian is constructed.",
+    "The polynomial control has zero Jacobian and is not a Keller pair or counterexample.",
+    "The Kummer exactness condition is necessary, not sufficient; passing it does not construct a pair.",
+    "No chart admission, q>1 transfer, literal C[P,Q]-integrality, or unrestricted JC2 claim is proved or promoted."
+  ]
+}

@@ -63,6 +63,21 @@ def classify(status):
 def esc(s):
     """Escape plain text for LaTeX; keep it readable, allow breaks after / and -."""
     s = str(s)
+    unicode = {
+        "²": r"\textsuperscript{2}", "³": r"\textsuperscript{3}",
+        "·": r"\ensuremath{\cdot}", "ä": r'\"{a}', "é": r"\'{e}",
+        "Γ": r"\ensuremath{\Gamma}", "Δ": r"\ensuremath{\Delta}",
+        "Σ": r"\ensuremath{\Sigma}", "α": r"\ensuremath{\alpha}",
+        "δ": r"\ensuremath{\delta}", "ε": r"\ensuremath{\epsilon}",
+        "ι": r"\ensuremath{\iota}", "μ": r"\ensuremath{\mu}",
+        "ν": r"\ensuremath{\nu}", "ρ": r"\ensuremath{\rho}",
+        "ω": r"\ensuremath{\omega}", "–": "--",
+        "′": r"\ensuremath{^{\prime}}", "→": r"\ensuremath{\to}",
+        "↦": r"\ensuremath{\mapsto}", "−": r"\ensuremath{-}",
+        "∘": r"\ensuremath{\circ}", "∞": r"\ensuremath{\infty}",
+        "∩": r"\ensuremath{\cap}", "≠": r"\ensuremath{\ne}",
+        "≤": r"\ensuremath{\le}", "≥": r"\ensuremath{\ge}",
+    }
     rep = {
         "\\": r"\textbackslash{}",
         "&": r"\&",
@@ -78,7 +93,7 @@ def esc(s):
         ">": r"\textgreater{}",
         "|": r"\textbar{}",
     }
-    out = "".join(rep.get(ch, ch) for ch in s)
+    out = "".join(unicode.get(ch, rep.get(ch, ch)) for ch in s)
     out = out.replace("/", "/\\allowbreak{}")
     return out
 

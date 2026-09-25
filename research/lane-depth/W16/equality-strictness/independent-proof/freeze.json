@@ -1,0 +1,29 @@
+{
+  "reviewer_task": "W16/equality-strictness/independent-proof",
+  "review_base_commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+  "candidate": {
+    "path": "research/controller-20260925/w16-equality-strictness/candidate.md",
+    "sha256": "bc684b0404a95068a39320fdd4724ab635b2dbd1173ad7e97c2109c583c54382"
+  },
+  "checker": {
+    "path": "research/controller-20260925/w16-equality-strictness/check_candidate.py",
+    "sha256": "ba4e35ecae1de8e573ddb77b6961f60a674593997ece4f565475942dee0edf2d",
+    "result": "48 exact algebra/control checks passed"
+  },
+  "source_proof": {
+    "base_commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+    "path": "research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md",
+    "git_blob": "1efa8eebb76e13f70202718f4111aed3d9a49a1c"
+  },
+  "review": "review.md",
+  "verdict": "FIRST-INVALID-BRIDGE; theorem repairs with the explicitly stated constant-R case",
+  "nonclaims": [
+    "No candidate edit or proof-status promotion",
+    "No W16 parent promotion",
+    "No chart admission or source-coverage result",
+    "No transfer to chart parameter q>1",
+    "No literal target-ring integrality result",
+    "No JC2 result",
+    "The bounded checker is not universal verification"
+  ]
+}

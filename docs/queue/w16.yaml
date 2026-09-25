@@ -5,21 +5,20 @@ parents:
 goal: INVERSE_THEOREM
 scope: Exact two-chart algebra and separate source admission. The reviewed selected chart is q_chart=1,n=3,beta=s;
   no universal entrance is assumed.
-baseline: Positive-M equality is reviewed excluded. M=0, strict degree, general charts and universal assembly
-  remain OPEN. The new full-equality strictness proof is AUTHOR-CANDIDATE only and has not been independently
-  reviewed.
+baseline: Independent review excludes the first equality degree for every nonzero common leading polynomial r,
+  including M=0; together with the reviewed lower floor this raises the coefficient floor by one. The selected
+  q_chart=1,n=3,beta=s consumer remains a fixed-frame result. The delta=1 forced ODE, its degree-at-most-six
+  rational root-shape classification, and the exact same-pair R/J/H system are reviewed; the full coefficient
+  system remains unsolved. For delta>=2, a reviewed moving-coordinate argument forces ds/R^(1/d) to be exact and
+  excludes d=2,R=s(s-1), while other profiles can pass. A q_chart>1 intersection/Jacobian formula is reviewed
+  only under the singular-normalizer/Kummer admission hypotheses. Strict degree, alternate charts, actual
+  source-wide admission, literal-ring consumers, and universal assembly remain OPEN.
 boundary: Use one fixed polynomial pair, all coefficients, exact J and literal ring membership. A candidate
   review, finite jet, degree bound, algebraic analogy or chart computation alone never closes a source or JC2
   parent.
-retired_package:
-  id: positive-m-defect
-  ref: d8e6952f4591741faedeaf6854de2a6246be9545
-  reason: All seven children were already done under W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO; their proofs
-    and reviews remain untouched in Git and the graph.
 packages:
 - id: equality-strictness
-  target: Audit the proposed all-r equality exclusion and extract genuinely new strict-case tests without promoting
-    the candidate.
+  target: Apply the reviewed all-r equality exclusion and exact-J floor to the strict-degree coefficient residual.
   consumer: W16_INTEGRALITY
   falsifier: Any missing leading-coefficient hypothesis, specialization case, sign, or illegitimate division
     invalidates the candidate; bounded checks are not proof.
@@ -33,25 +32,26 @@ packages:
       task: Independently reconstruct candidate.md in a fresh Luna context, checking arbitrary nonzero r, constant
         delta, all four specialized-fibre cases, the differential identity and its scalar signs. Return PASS
         with exact scope or the first counterexample/gap.
-      state: open
+      state: done
       candidate: research/controller-20260925/w16-equality-strictness/candidate.md
+      result: research/lane-depth/W16/equality-strictness/independent-proof-2/review.md
       review_policy: Reviewer must be outside this controller authoring lineage; a failed audit does not release
         proof consumers.
     hostile-algebra:
       task: Independently test the polynomial Wronskian factorization against degree loss, common factors,
         zero specializations and the two one-output-zero cases; replay check_candidate.py and seek a symbolic
         counterexample to an intermediate identity, not to JC2.
-      state: open
+      state: done
       candidate: research/controller-20260925/w16-equality-strictness/candidate.md
     strict-wronskian-divisor:
-      task: For w above the equality floor, factor k*A_z*B-h*A*B_z=z^(D-1)*Xi(s,z); derive the exact bound
-        deg_z(Xi)<=N-D and its leading coefficient. Identify when a zero or common factor of Xi forces an actual
-        critical point of the same P,Q.
+      task: For strict degree above the reviewed d*(hk-h-k)+2 floor, factor k*A_z*B-h*A*B_z=z^(D-1)*Xi(s,z); derive
+        the exact bound deg_z(Xi)<=N-D and its leading coefficient. Identify when a zero or common factor of Xi forces
+        an actual critical point of the same P,Q.
       state: open
     vertical-content:
-      task: Compute the content in C[s] of the strict-case Xi and the exact constant-J equation; derive a specialization
-        criterion retaining both identically-zero output cases and all unmarked roots, rather than assuming
-        equality-case monomiality.
+      task: Compute the content in C[s] of the strict-case Xi and the exact constant-J equation above the strengthened
+        floor; derive a specialization criterion retaining both identically-zero output cases and all unmarked roots,
+        rather than assuming equality-case monomiality.
       state: open
     chart-transport:
       task: Express the strict Wronskian and its content under u=1/s,c=s^3*t+s. Derive their full transition
@@ -59,11 +59,10 @@ packages:
         or infinity terms.
       state: open
     accepted-floor-consumer:
-      task: After a positive independent full-equality review, propagate the accepted integer floor to the
-        strict D/delta system and identify every newly impossible boundary value without claiming chart admission.
-      state: blocked
-      release: Controller must first accept the exact candidate theorem and scope; a completed negative audit
-        or an AUTHOR-CANDIDATE is not sufficient.
+      task: 'Record the reviewed consequence of the all-r equality theorem in the strict D/delta system: delta=0 is
+        impossible and the remaining integer floor is d*(hk-h-k)+2, without claiming chart admission.'
+      state: done
+      result: docs/proof-graph.yaml#W16_ALL_R_EQUALITY_STRICTNESS
     degree-estimate-comparison:
       task: Compare the candidate and strict partial-t-degree bounds with Shestakov-Umirbaev, Makar-Limanov-Yu
         Proposition 1.2 and Venereau. Derive the required weighted or partial-degree specialization explicitly;
@@ -80,11 +79,14 @@ packages:
       task: Reconstruct the actual singular-normalizer q_chart=1 admission from its frozen proof and review;
         identify exactly which sources fail the n=3,beta=s entrance. Return a predicate-level scope table,
         not another assertion of conditional chart existence.
-      state: open
+      state: done
+      result: research/lane-depth/W16/chart-coverage/q-one-admission/review-independent/review.md
     q-greater-one:
       task: Derive the exact invariant two-chart intersection and transformed Jacobian for q_chart>1, retaining
         quotient stabilizers and isolated singular points. Do not reuse the selected q_chart=1 membership formula.
-      state: open
+      state: done
+      result: research/lane-depth/W16/chart-coverage/q-greater-one/result.md
+      review: research/jobs/W16/chart-coverage/q-greater-one/review-independent/review.md
     general-beta:
       task: Determine which beta changes are polynomial source and target automorphisms preserving the embedded
         rings, and give an explicit obstruction to any proposed beta=s normalization outside those changes.
@@ -115,15 +117,29 @@ packages:
     inhomogeneous-z:
       task: Solve the exact delta=1 rational ODE for the first strict correction Z; classify polynomial solvability
         using all finite residues and the infinity term, and retain its nonzero forcing coefficient.
-      state: open
+      state: done
+      result: research/lane-depth/W16/strict-delta-one/inhomogeneous-z/review-independent-luna-low/review.md
+    rational-solvability-shapes:
+      task: Classify every polynomial S of degree at most six for which the exact forced ODE 2*S*Z'+S'*Z=eta!=0 has
+        a rational solution, retaining finite residues, infinity and positive-genus periods; return exact shapes and
+        an exact finite identity check, not an exclusion of the full W16 pair.
+      state: done
+      candidate: research/lane-depth/W16/strict-delta-one/inhomogeneous-z/rational-shape-classification.md
+      result: research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md
+      review: research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review-freeze.json
     strict-root-orders:
       task: Determine the allowed root orders of A0,G0 and the delta=1 forcing at every distinct root; couple
         repeated-root cases through the same source coefficients rather than choosing independent local solutions.
-      state: open
+      state: done
+      result: research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md
+      review: research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md
     strict-membership:
-      task: Insert the delta=1 correction into every exact H_j membership row; identify an unavoidable forbidden
-        term or a full-degree structural survivor without extrapolating a finite jet.
-      state: open
+      task: Use the reviewed exact R/J/H system and ODE classification to exclude the complete unbounded leading-profile
+        family S=gamma*(s-a)^3*(s-b), a!=b, retaining every allowed even d, arbitrary lower coefficients, all J_m,
+        and every membership row. Do not normalize the marked source coordinate or infer a full pair from a finite prefix.
+      state: narrowed
+      result: research/jobs/W16/strict-delta-one/strict-membership/result.md
+      review: research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md
     power-subcases:
       task: Separate the pth-power and non-power leading-coefficient cases in the delta=1 ODE; determine all
         homogeneous corrections and their exact polynomial membership constraints.
@@ -158,9 +174,12 @@ packages:
         against the complete I rows and the exact power identity.
       state: open
     nonpower-rigidity:
-      task: Prove or refute rigidity of the delayed prefix when A0 is not a pth power, accounting for nontrivial
-        lower coefficients rather than inferring rigidity from a leading ODE.
-      state: open
+      task: For the exactness-passing strict profile d=2,R=s^3*(s-1), combine the forced-row equation with the same-pair
+        power identity, full Jacobian, and every literal membership row; prove impossibility or construct a full exact
+        coefficient pair, retaining all lower coefficients and the fixed marked coordinate.
+      state: narrowed
+      result: research/jobs/W16/strict-delayed/nonpower-rigidity/result.md
+      review: research/jobs/W16/strict-delayed/nonpower-rigidity/review-independent-v2/review.md
     common-root-network:
       task: Couple the recurrences at all distinct roots of the common leading polynomial through global rational
         residues; retain infinity and derive any obstruction to simultaneous local choices.
@@ -188,9 +207,12 @@ packages:
         criterion; reject associated-graded conclusions whose cancellations cannot be controlled.
       state: open
     resultant-integrality:
-      task: Derive the full eliminant for u over literal C[P,Q] and isolate the coefficient preventing monicity;
-        constrain that coefficient by exact J rather than declaring a rational eliminant integral.
-      state: open
+      task: Use the full coefficient recurrence for the primitive image equation Phi and the all-row source Jacobian
+        to constrain every coefficient d_i along the retained-line image; compare with the complete arbitrary-jet
+        control and return a new exact-J invariant or a precise no-go beyond d_0 divisibility.
+      state: narrowed
+      result: research/lane-depth/W16/all-row-algebra/resultant-integrality/result.md
+      review: pending
     module-finiteness:
       task: Specify a finitely generated target module stable under both Keller derivations and prove its preservation
         from source equations; do not assume the finite generation or completeness that would already imply
@@ -211,54 +233,6 @@ packages:
         bound exists, including the saturation and every nonzero leading parameter.
       state: blocked
       release: No degree cutoff is authorized until an exact support theorem is accepted.
-- id: constant-leading-equality
-  target: Hold legacy M=0 investigations while the stronger full-equality candidate is independently tested.
-  consumer: W16_INTEGRALITY
-  falsifier: A candidate is mistaken for accepted exclusion, or seven workers repeat an argument already subsumed
-    by the pending audit.
-  jobs:
-    constant-ode:
-      task: Derive the complete M=0 leading and next equations only if the full-equality candidate audit leaves
-        a genuine unmatched assumption; retain the exact nonzero gamma.
-      state: blocked
-      release: Controller releases only the residual actually surviving the independent full-equality audit.
-        A positive matching review retires this capsule; no proof status changes now.
-    constant-membership:
-      task: Determine the complete M=0 membership restrictions for the specific residual left by the full-equality
-        audit, not for a branch already excluded at matching scope.
-      state: blocked
-      release: Controller releases only the residual actually surviving the independent full-equality audit.
-        A positive matching review retires this capsule; no proof status changes now.
-    polynomial-primitive:
-      task: Test primitive integration and affine poles for an M=0 residual specifically identified by the
-        full-equality review; keep the original finite pair fixed.
-      state: blocked
-      release: Controller releases only the residual actually surviving the independent full-equality audit.
-        A positive matching review retires this capsule; no proof status changes now.
-    constant-elimination:
-      task: Eliminate first-loss M=0 coefficients only at the missing hypothesis exposed by the candidate review,
-        retaining arbitrary coprime degrees and all exact equations.
-      state: blocked
-      release: Controller releases only the residual actually surviving the independent full-equality audit.
-        A positive matching review retires this capsule; no proof status changes now.
-    constant-reduction:
-      task: Seek a lawful reducing transformation for any M=0 branch not covered by the candidate after review,
-        with I and the target algebra unchanged.
-      state: blocked
-      release: Controller releases only the residual actually surviving the independent full-equality audit.
-        A positive matching review retires this capsule; no proof status changes now.
-    constant-control:
-      task: Build a control for the exact disputed M=0 implication from the independent equality audit; never
-        launch an unrestricted degree scan or promote a truncation.
-      state: blocked
-      release: Controller releases only the residual actually surviving the independent full-equality audit.
-        A positive matching review retires this capsule; no proof status changes now.
-    constant-terminal:
-      task: Reconcile the accepted scope or failed step of the new equality proof with the original M=0 consumer,
-        explicitly recording any remaining coefficient contract.
-      state: blocked
-      release: Controller releases only the residual actually surviving the independent full-equality audit.
-        A positive matching review retires this capsule; no proof status changes now.
 - id: inverse-consumer
   target: Audit the terminal contract early, but gate conditional applications until a source-complete producer
     exists.

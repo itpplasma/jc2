@@ -1,0 +1,17 @@
+{
+  "review": "Independent audit of frozen W16 q>1 chart candidate",
+  "review_path": "research/jobs/W16/chart-coverage/q-greater-one/review-independent/review.md",
+  "review_sha256": "35310257d1808b0b677f19699a28f8c0973ede775aa3d3e688b994391abf5bc1",
+  "verdict": "PASS WITH SCOPE",
+  "candidate_path": "research/lane-depth/W16/chart-coverage/q-greater-one/result.md",
+  "candidate_sha256": "9bd946c8066b04d02f05dfb144f32cbc7a27d44f72f0910d8166a34d573d1e9c",
+  "candidate_freeze_path": "research/lane-depth/W16/chart-coverage/q-greater-one/result-freeze.json",
+  "candidate_freeze_sha256": "05750d48ba4e9a17f927bf06dfa824ff33a0873d5df67318973075704c6e57c7",
+  "candidate_base_commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+  "candidate_untracked_patch_sha256": "4f49b19eb496adbdec5e2becc36c45b5d1704e8fe8af13fe8fbe53879607e02e",
+  "primary_source_path": "literature/borisov-gabber-vasiu-2026-endomorphisms.pdf",
+  "primary_source_sha256": "814c3f2572f660a47778663384077d6357e9947f1585c1e16372f6cdbe138425",
+  "primary_source_location": "Theorem 11.2 and proof, printed pages 52-54",
+  "review_base_commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+  "scope": "Exact q>1 chart/source algebra, Jacobian signs and ramification, stabilizer and isolated quotient point, e>=g+1 for g>1, conditional BGV adapter applicability. No W16 or JC2 conclusion."
+}

@@ -1,0 +1,23 @@
+{
+  "review": "Independent audit of two related delta-one rational ODE classifications",
+  "review_path": "research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md",
+  "review_sha256": "2e332f9269127bf5933d348d3f4b16c9d34fd30c8507cba928c99c9d5d89e6c9",
+  "review_base_commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+  "candidate_reviews": [
+    {
+      "path": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/rational-shape-classification.md",
+      "sha256": "169155d82882f7b069f45585166cc37ba524f7493d90d5c3cc1cdb6a0e3436dc",
+      "candidate_base_commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+      "candidate_patch_sha256": "6b40f31e75dbc327ab9af9c172f3394b815a67416913609b84161bc7b0639113",
+      "verdict": "PASS WITH SCOPE"
+    },
+    {
+      "path": "research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md",
+      "sha256": "03f2302e9c34bb72e16333a95247fafc91a6e9eed8ef9860d978a1ca052a46f9",
+      "candidate_base_commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+      "candidate_patch_sha256": "38a17b10e885a985ae6fa12e6f3734263a99c0e71a15f977b8040aad4c73b906",
+      "verdict": "PASS WITH SCOPE"
+    }
+  ],
+  "scope": "Exact rational ODE coefficient classification only. No full coefficient-array coupling, delta-one exclusion, W16, or JC2 claim."
+}
