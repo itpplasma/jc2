@@ -58,9 +58,11 @@ packages:
     intersection-matrix:
       task: The reviewed form/signature control needs actual adjacency and proximity data. Find a source-derived numerical intersection constraint for a surviving profile, or state the missing data that prevent one.
       state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/after-separation-20260924.md
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/review-luna-low/review.md
-      evidence_refs: [ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO]
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/continuation-20260925.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/continuation-freeze-20260925.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/review-luna-independent-20260925/review.md
+      evidence_refs: [ROW8C_M9_RETAINED_PRIME_SOURCE_DEGREE, ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO]
+      next_test: Determine the actual seven-root partition among retained primes and all proximity terms R_B; the reviewed degree lower bound alone does not bound residue degree or mu.
     conductor-contact:
       task: Compute conductor corrections for any remaining no-crossing or retained-prime contacts and test their joint compatibility with the complete source divisor.
       state: narrowed
@@ -112,7 +114,14 @@ packages:
       result: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/result.md
       review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/review-luna-low/review.md
       evidence_refs: [ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL]
-    source-capacity: Combine every actual positive- and nonpositive-capacity term for remaining profiles; do not import the impossible two-prime marked-incidence cost as an active source hypothesis.
+    source-capacity:
+      task: Combine the actual m=9 contact terms with source-degree and source-infinity data for the same Keller pair. Test for a uniform ceiling without importing the impossible two-prime marked-incidence cost as an active source hypothesis.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/freeze-20260925.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/review-luna-independent-20260925/review.md
+      evidence_refs: [ROW8C_M9_BEZOUT_CONTACT_CAPACITY, ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET]
+      next_test: The reviewed identity C_i=4*d_P*d_Q-4*iota_infinity is degree-dependent and yields no uniform mu ceiling from the pinned inputs. Continue only by bounding or canceling the complete source-degree/infinity terms against the same full contact ledger.
     end-degree:
       task: Derive a degree budget from actual source ends for no-crossing profiles over the cubic pencil, retaining horizontal components and unbounded residue degrees.
       state: narrowed

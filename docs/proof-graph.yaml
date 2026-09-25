@@ -459,6 +459,30 @@ nodes:
   - research/coord-20260924/queue/contact/m9-split-primes-source-adapter/candidate.patch
   - research/coord-20260924/queue/contact/m9-split-primes-source-adapter/freeze.json
   - research/coord-20260924/queue/contact/m9-split-primes-source-adapter/review-luna-low/review.md
+- id: ROW8C_M9_RETAINED_PRIME_SOURCE_DEGREE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Derive an original-source plane-degree constraint for a retained prime over Gamma3 carrying marked roots from the two reviewed charts, retaining every blowup contribution.
+  result: For a retained prime B carrying marked roots of total contact multiplicity s_B, its projective source-plane closure has degree d_B=2s_B+R_B with R_B>=0. The selected same-prime simple-root profile gives d_B>=4; across all seven forced marks, the carried source curves have total degree at least 16.
+  boundary: This is conditional on the actual marked-root allocation to retained primes and does not construct that allocation. It does not determine R_B, bound residue degree or mu, or exclude m=9, row-8c, or JC2. The missing-prime boundary-tree argument is not transferred to retained primes.
+  next_test: Determine the actual partition of the seven roots among retained primes and compute their complete shared blowup/proximity contributions R_B. Combine with the degree-dependent source-capacity identity only through a source-derived relation; do not infer a mu bound from d_B alone.
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/review-luna-independent-20260925/review.md
+  evidence_refs: [ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_FULL_J_LOCAL_ORDER]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/continuation-20260925.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/continuation-freeze-20260925.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/review-luna-independent-20260925/review.md
+- id: ROW8C_M9_BEZOUT_CONTACT_CAPACITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Couple the complete all-prime m=9 finite-root contact ledger to generic source-plane Bezout data for the same polynomial Keller pair.
+  result: For generic target values, mu+iota_infinity=d_P*d_Q, where iota_infinity retains every source-line intersection. For nonlinear F, iota_infinity>=1. Summing the complete m=9 contact identity over all actual primes gives C_i=4*mu=4*d_P*d_Q-4*iota_infinity<=4*d_P*d_Q-4.
+  boundary: This is a degree-dependent source bound under the frozen finite-flat and divisor-ledger hypotheses. The pinned inputs give no uniform bound on d_P*d_Q or complete source-infinity profile, so no uniform mu ceiling follows; no unbounded family, m=9 exclusion, or JC2 conclusion is proved.
+  next_test: Seek a source-level relation that bounds or cancels the complete source-degree/infinity correction against the m=9 contact ledger, keeping source infinity distinct from target-infinity terms and retaining every prime and exceptional contribution.
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/review-luna-independent-20260925/review.md
+  evidence_refs: [ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/freeze-20260925.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/review-luna-independent-20260925/review.md
 - id: G14_ADMISSION
   status: OPEN
   sharpness: L2

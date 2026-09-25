@@ -1,0 +1,241 @@
+{
+  "kind": "frozen_scoped_mathematical_continuation",
+  "base_commit": "69dce916f1e872fe61059446686550cb1ce9d60f",
+  "checkout_head_at_freeze": "615431bc545d19692ce051b2e10e77b8a6ef3d8d",
+  "requested_freeze": "main at 69dce916f1e872fe61059446686550cb1ce9d60f",
+  "claim": "For a hypothetical original Keller source, if one retained prime carries marked roots of total contact multiplicity s_B across the two reviewed charts, then its original source-plane closure has degree d_B=2s_B+R_B with explicit R_B>=0; selected simple-root same-prime profile gives d_B>=4.",
+  "scope": "Conditional source-derived proximity constraint only; no profile admission, exclusion, residue-degree bound, or JC2 conclusion.",
+  "result": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/continuation-20260925.md",
+    "sha256": "684bc9ff33abc35cbe5a39e4280dccfabb95581c018bdc8d1ca7cb498e8c4dde"
+  },
+  "candidate_patch": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/continuation-20260925.patch",
+    "sha256": "35cc9ad7606806a2196cd0d79c60d98adb04e79f8ef0d45d3e765a1b211218e5",
+    "scope": "continuation-20260925.md only"
+  },
+  "base_blob_inputs": [
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "cfa2c15319a5c11fd495a2d7ffb7f8556e795f8c0db571ccc7ef91a93763fa02"
+    },
+    {
+      "path": "docs/queue/row8c-geometry.yaml",
+      "sha256": "74ed517f5b73a4b7a1bf3b3058185b38328cc776e4cf8cda443b5c21d043078d"
+    },
+    {
+      "path": "scripts/proof_context.py",
+      "sha256": "6e8c428c903e5193d7cd8761a2351d974d1b3e63852bae25ac1b9801e27a5842"
+    }
+  ],
+  "worktree_evidence_inputs": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/source-pins.json",
+      "sha256": "d9b320c092269a48b626eaeb1844cea2fa2312dedecb04a0370feec26085812f",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/freeze.json",
+      "sha256": "5c198dcd329cc0d5af497473beaf8c8c72778d1ef73084ec4851f2d8765a6e8f",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/luna-prompt.md",
+      "sha256": "4cd2d8145d1affa0ad2ddd13a2a803eefabc9ff0b778688ca3c5a6ad7d72476a",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/result.md",
+      "sha256": "9276e60177e6461afe7106aa42f8946a40b6fb0bda8468234507a5fcd8b33400",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/after-separation-20260924.md",
+      "sha256": "438d532abe4baa4f05734ea79b468286fc4fa9206ee241f032e8d31713ff3918",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/source-tree/result.md",
+      "sha256": "ce54ebf6f2e71d5ec3efad5ebb1d7945e89b2ba929d3b26b3fb0ed618a133018",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/source-tree/after-separation-20260924.md",
+      "sha256": "338286e64dd43a756a982e329bef95a126585f691bf551282f37d6a3d3c6c57e",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md",
+      "sha256": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md",
+      "sha256": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/freeze.json",
+      "sha256": "76ca4d22940eb6e51fc806e5f130ad89ed661f1479805135b40eb71735693e33",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/candidate.patch",
+      "sha256": "39318271f9fe0a7dd0a425888a6522b2530f6fd951be191f4b3c30b5eb06c0f3",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md",
+      "sha256": "b9c1c66aa9597be1427f20a6be0a9df7d402cb808ccd042c80544e63a7bb5458",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/review-luna-independent/review.md",
+      "sha256": "8490ace94b25ab557f125d5275d8aab7d2d2556c5ef003edc76532e531b03b9c",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/freeze.json",
+      "sha256": "442627b43f59d5320f263ed81ad5d6472a9271453431a6927dca1934f33618b6",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/candidate.patch",
+      "sha256": "c2f19cbd927203c32c857fb2dabfd047e47a8a77f7a7e5a12eda4d7e15b45411",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/result.md",
+      "sha256": "c2f1a4345d216e363c011b9b2730212a64a54149f57c0a8a52d389321e746f82",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/review-luna-low/review.md",
+      "sha256": "24908a63fc1ce50d6171123b95fcddabebed0d2b48514caa1d0123a2fcd827df",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/review-luna-independent-20260925/review.md",
+      "sha256": "26994db67945b26fdf7a7d93d9f59ab83b5d949a0454ed75a0ac9e74de7bb69b",
+      "git_state": "untracked_worktree"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/continuation-20260925.md",
+      "sha256": "04476f6a19f42f80eae41f8f42fbab7f58c8f297b0fa93c54eebe14f2968d0f4",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/review-luna-low/review.md",
+      "sha256": "4b0cdd28d2654095f3791f6aee6cfabb3944e1c7a927cbb46a7c255af546d94f",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/continuation-freeze.json",
+      "sha256": "f32c340f6d38f538274490fb10df5948aa518a38748ed2a940db99f297ab7391",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/blowdown-invariance/result-center-invariant-20260924.md",
+      "sha256": "b09cc4eca57904124a2143eb230e8fb8c308d807caf3a89f3ac16c2c4bf4baf4",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/blowdown-invariance/review-luna/review.md",
+      "sha256": "4d62d73ada8ff409fafcaa58db9dc85243d777c939365f80a753f8f4fb3380ee",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/blowdown-invariance/freeze-center-invariant-20260924.json",
+      "sha256": "6eae5eb959b5fdc760bf79291ce4cd5335d20a45364643d98731c621514a3384",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/result.md",
+      "sha256": "716060d2300b1ec2e8556ee5c3a6facd7949fd8a8d67b6ec6df02a9e64bd093c",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/review-luna-low/review.md",
+      "sha256": "65fe7bb206bf90d31af15e5104c56a3be2ba3869c0d720d50841d60ebde89568",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/freeze.json",
+      "sha256": "c80f77aeec013a0bbb2247a97091650d77bd25df757bc8ba8d180862bc468d28",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/realization-certificate/after-separation-20260924.md",
+      "sha256": "3bcbe022c47b0ba092c74f311a84fa0e8ceca8df3ae0c4146c1cb69b3ddf615f",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md",
+      "sha256": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md",
+      "sha256": "12592ab0f2eea378dda86015bbd1acf12527c9358f9a307f4ddebdff99b51d09",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+      "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md",
+      "sha256": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md",
+      "sha256": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-source-incidence/result.md",
+      "sha256": "a62f3278edfb682f7c6159f02293ab9f88ede70d7f88ee62b01cac5f4983d074",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-source-incidence/review-luna-low/review.md",
+      "sha256": "3beb9ee889646accba85b3a284bb13501e79817de7db1a854b8fc6dc6a03f807",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-prime/result.md",
+      "sha256": "bc5da39bd4487b5191205afa058eb0c1b02129e5298ee37b7025a8afebe8ee30",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-prime/review-luna-max/review.md",
+      "sha256": "955681f170673406261fc392efcb82c27a0038c329706b160585f110e785334f",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/result.md",
+      "sha256": "0e3913c543b49c803995f2d6fad7e5aac260b6000fc08d091a514d72d88c4aec",
+      "git_state": "tracked"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/review-luna-low/review.md",
+      "sha256": "227bdb083c7457458e5870731cd22b6883dfcbbf6ec90bfe1847103af00cfb8c",
+      "git_state": "tracked"
+    }
+  ],
+  "review_status": "independent Luna audit: PASS WITH SCOPE",
+  "independent_review": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/review-luna-independent-20260925/review.md",
+    "sha256": "75dc767fdda7af6009c11afd44fd1319b28097bf907043c8cac619038cd35684",
+    "reviewer": "/root/m9_intersection_matrix/m9_intersection_proximity_review",
+    "verdict": "PASS WITH SCOPE",
+    "checked": "same-source root contacts; source-plane projection formula and residual; actual intersection matrix/signs; scope and hash pins"
+  }
+}
