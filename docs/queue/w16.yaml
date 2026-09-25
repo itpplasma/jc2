@@ -723,6 +723,14 @@ packages:
         research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-full-a1-family-20260925/review-independent-luna-low-20260925/review.md
       fixed_full_a1_gate_review_provenance: >-
         research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-full-a1-family-20260925/review-independent-luna-low-20260925/provenance.json
+      r20_r3_survivor_result: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r20-r3-survivor-20260925/result.md
+      r20_r3_survivor_freeze: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r20-r3-survivor-20260925/freeze.json
+      r20_r3_survivor_verifier: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r20-r3-survivor-20260925/verify_r20_r3.py
+      r20_r3_survivor_review: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r20-r3-survivor-20260925/review-independent-luna-low/review.md
       note: >-
         Q-cap packet: under R1, R2 and the P-side H^P_(p-2) cap, the Q-side H^Q_(q-2) top cancellation
         is automatic (reviewed "Q-cap PASS"), so the Q cap adds no obstruction at this order.
@@ -731,10 +739,13 @@ packages:
         h(h-1)kappa B0^(h-2)B1 and the same root exponents (PASS WITH SCOPE). On the fixed
         (d,h,k,a,b)=(4,3,2,2,5) full-A1 family, the corrected J2 gate and both second top caps
         have an exact nonempty locus: rho|H and K=12(H/rho)^2+rho*L, with an explicit survivor
-        H=rho*(s+1)^10, L=30s^14+1050s^13. This does not impose the required same-array equality
+        H=rho*(s+1)^10, L=30s^14+1050s^13. The original gate-locus result by itself did not impose the required same-array equality
         between the J2 solution G2 and [z^20](B^3-A^2), nor any later power, membership, or endpoint
-        rows. The next discriminator is that exact coefficient coupling; no fixed-slice or uniform
-        full-array exclusion follows from the local gate.
+        rows. A fresh reviewed fixed-slice packet now constructs one same-array R20 assignment matching
+        the corrected G2, also solves R3, and aligns R18/R19 with the fixed G0/G1. This falsifies an
+        obstruction from that coefficient coupling or R3 alone on the stated top-cap locus. R4-R17,
+        remaining membership/endpoints, and the requested uniform gate extension remain open; no
+        full-array or profile-wide conclusion follows.
     two-cubic-roots:
       task: >-
         Solve the coupled J2 row and the j=p-2,q-2 literal membership rows for the two-cubic sample

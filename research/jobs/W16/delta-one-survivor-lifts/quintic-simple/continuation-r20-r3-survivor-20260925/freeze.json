@@ -1,0 +1,105 @@
+{
+  "task": "W16/delta-one-survivor-lifts/quintic-simple",
+  "date": "2026-09-25",
+  "status": "R20 COUPLING SURVIVES; R3 SOLUBLE; FULL ARRAY OPEN",
+  "base_commit": "886aeacd8f61ab7ee22c2b37270cc9670a735f25",
+  "scope": "Fixed (d,h,k,a,b)=(4,3,2,2,5), corrected-J2 gate and reviewed top-cap locus. One same coefficient array matches R20 and solves the next power row R3; R4..R17 and lower membership/endpoints remain open.",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440"
+    },
+    {
+      "path": "research/AGENTS.md",
+      "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-correction-20260925/result.md",
+      "sha256": "f1436ebc9fc2c0d2d85d718aa2b64cb0a5611c1e5d22755e5872ce7cd4bdc3a9"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-correction-20260925/review-independent-luna-low-20260925/review.md",
+      "sha256": "04242fdb7dfd1296f997decb09b3d6e94daed1693c0ecffa0654510211eae88a"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r2-top-cap-20260925/result.md",
+      "sha256": "456403b3e3e58c079f11918b058658830676c267bc7400f9dd54ba0535a30cf3"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r2-top-cap-20260925/review-independent-luna-low-20260925/review.md",
+      "sha256": "8fba340261283b8291826b599eab67cadbb7ce876a2382865d542ad5fc5fced0"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-full-a1-family-20260925/result.md",
+      "sha256": "0dc6bfe634949da8f834fb0932d9afed8b71a6c7b742586b91e7cf1a2e406b74"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-full-a1-family-20260925/verify_family.py",
+      "sha256": "50c725e6af1825a9fb15e5c6ae99edaf683eb258a91229ac1617fae9fa335dfc"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-full-a1-family-20260925/review-independent-luna-low-20260925/review.md",
+      "sha256": "93fa63a02d434b8472c7b61a585c6ef485d61fbedd9f8804f8036e96b1db6ea1"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-forced-g2-all-K-20260925/result.md",
+      "sha256": "027597b1dd3185f3744e295e3a01ce7841b5b28b6ed3e68917a89b140bcc538e"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-forced-g2-all-K-20260925/review-independent-luna-max-20260925/review.md",
+      "sha256": "33e375abdeb8acc179a4e54afac23a49d32b23f5818779d9ede50eb742a5148b"
+    }
+  ],
+  "source_snapshot": {
+    "base_commit": "886aeacd8f61ab7ee22c2b37270cc9670a735f25",
+    "listed_inputs_match_HEAD": true,
+    "listed_input_worktree_patch": null
+  },
+  "verification": {
+    "command": "python3 research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r20-r3-survivor-20260925/verify_r20_r3.py",
+    "field": "SymPy exact rational/polynomial arithmetic over C[s] with formal eta, gamma, J(s), L(s)",
+    "sympy_version": "1.14.0",
+    "status": "passed",
+    "checks": [
+      "corrected J2 identity for displayed G2",
+      "R0,R1,R2,R3=0 on one array",
+      "R18=G0, R19=G1, R20=G2 on that array"
+    ],
+    "limits": [
+      "R4..R17 and all lower membership/endpoint rows unchecked"
+    ]
+  },
+  "candidate": {
+    "result": {
+      "path": "result.md",
+      "sha256": "74ce003e4a35c40fb4ba0282b4bb3e4fbc3a0102346c5ca8183bfc61e2508fb8"
+    },
+    "verifier": {
+      "path": "verify_r20_r3.py",
+      "sha256": "560c8d23c7d4155ad6c7b931441bc87b7c46b578ed874c7fe57236dc7b8a4d90"
+    },
+    "patch": {
+      "path": "candidate.patch",
+      "sha256": "b6a3d3bc6d12104505f90825cb01a8b1944cf6313a2f6d9af0a4c76d7d6139f7"
+    }
+  },
+  "replay": {
+    "base_commit": "886aeacd8f61ab7ee22c2b37270cc9670a735f25",
+    "patch_paths": [
+      "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r20-r3-survivor-20260925/result.md",
+      "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r20-r3-survivor-20260925/verify_r20_r3.py"
+    ],
+    "check": "git apply --cached --check candidate.patch against a temporary index initialized from base_commit",
+    "status": "passed"
+  },
+  "first_gap": "Simultaneously solve/exclude the omitted coefficient rows R4..R17, then the remaining common-power, Jacobian, literal membership, and endpoint conditions.",
+  "nonclaims": [
+    "No full array or pair.",
+    "No profile-wide exclusion or survivor.",
+    "No source admission, W16 closure, or JC2 conclusion."
+  ]
+}
