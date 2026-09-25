@@ -87,7 +87,10 @@ packages:
       task: Compare the candidate and strict partial-t-degree bounds with Shestakov-Umirbaev, Makar-Limanov-Yu
         Proposition 1.2 and Venereau. Derive the required weighted or partial-degree specialization explicitly;
         return a usable stronger bound or an exact scope obstruction, never substitute total degree silently.
-      state: open
+      state: done
+      result: research/jobs/W16/equality-strictness/degree-estimate-comparison/result.md
+      review: research/jobs/W16/equality-strictness/degree-estimate-comparison/review-independent-luna-low/review.md
+      note: research/jobs/W16/equality-strictness/degree-estimate-comparison/citation-correction.md
 - id: chart-coverage
   target: Audit the actual source-to-chart entrance in parallel with coefficient work, then extend only lawful
     chart scopes.

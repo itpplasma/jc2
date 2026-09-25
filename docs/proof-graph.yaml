@@ -1742,6 +1742,21 @@ nodes:
   - research/lane-depth/W16/equality-strictness/independent-proof-2/freeze.json
   - research/lane-depth/W16/equality-strictness/hostile-algebra/result.md
   - research/lane-depth/W16/equality-strictness/hostile-algebra/freeze.json
+- id: W16_CLASSICAL_DEGREE_ESTIMATES_NO_STRICT_SUCCESSOR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Compare direct positive-integral weighted applications of Shestakov--Umirbaev, Makar-Limanov--Yu Proposition 1.2, and Vénéreau with the strict partial-degree floor in the fixed-pair W16 coefficient carrier.
+  result: For the displayed fixed-pair hypotheses, the legal substitution t=v^M with source weights (1,M) gives M*(w-(d*L+1))+sigma >= L*rho+1, where L=hk-h-k, rho=deg_s(r), and sigma=deg_s([t^w]W). It implies w>=d*L+1; at equality the reviewed W16 leading-coefficient identity already gives sigma>=L*rho+1. Thus these direct classical degree estimates do not independently recover the strict successor w>=d*L+2. The SU application is Theorem 3, as recorded in the citation correction.
+  boundary: Fixed pairs in C[s,t] with nonzero constant Jacobian, coprime h,k>=2, degrees dh,dk, and leading coefficients alpha*r^h,beta*r^k, plus the reviewed W16 equality coefficient identity for the equality comparison. This is not a claim that every use of these theories is exhausted; it gives no chart admission, q_chart>1 transfer, literal target-ring integrality, W16 closure, or JC2 proof.
+  next_test: Continue only with a genuinely new strict-degree coefficient or source-admission constraint; do not repeat these same direct weighted specializations as a strict-successor argument.
+  review: research/jobs/W16/equality-strictness/degree-estimate-comparison/review-independent-luna-low/review.md
+  evidence_refs: [W16_ALL_R_EQUALITY_STRICTNESS]
+  files:
+  - research/jobs/W16/equality-strictness/degree-estimate-comparison/result.md
+  - research/jobs/W16/equality-strictness/degree-estimate-comparison/candidate.patch
+  - research/jobs/W16/equality-strictness/degree-estimate-comparison/freeze.json
+  - research/jobs/W16/equality-strictness/degree-estimate-comparison/review-independent-luna-low/review.md
+  - research/jobs/W16/equality-strictness/degree-estimate-comparison/review-independent-luna-low/provenance.sha256
+  - research/jobs/W16/equality-strictness/degree-estimate-comparison/citation-correction.md
 - id: W16_STRICT_DELTA_ONE_ODE
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Classify the exact forced first-correction ODE in the selected q_chart=1, n=3, beta=s strict-degree W16 coefficient carrier.
