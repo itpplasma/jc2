@@ -767,15 +767,27 @@ packages:
         research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-top-membership-obstruction-20260925/verify_top_membership.py
       top_membership_review: >-
         research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-top-membership-obstruction-20260925/review-independent-luna-low-20260925/review.md
+      fixed_n2_result: >-
+        research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/fixed-n2-j2-r28-20260925/result.md
+      fixed_n2_freeze: >-
+        research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/fixed-n2-j2-r28-20260925/freeze.json
+      fixed_n2_verifier: >-
+        research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/fixed-n2-j2-r28-20260925/verify_fixed_n2.py
+      fixed_n2_review: >-
+        research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/review-fixed-n2-j2-r28-independent-luna-20260925/review.md
+      fixed_n2_review_provenance: >-
+        research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/review-fixed-n2-j2-r28-independent-luna-20260925/provenance.json
       review_policy: fresh-independent-review-required
       note: >-
         The reviewed all-even-d continuation proves the exact J2 pole-order criterion
         ord_a(A1),ord_b(A1)>=ceil((3n-3)/2) and constructs a marked-cap-compatible same-layer
         R1/R2/J1/J2 survivor with A2=0. The fresh reviewed top-membership obstruction proves both
         H^P_(p-2) and H^Q_(q-2) fail uniformly on that A2=0 family by nonzero u^(-2) coefficients.
-        This eliminates only that branch: arbitrary polynomial A2 remains open. The next coupled task
-        must retain arbitrary A2 while imposing R2,J2, the two membership rows, and the first mandatory
-        higher power row; no independent chart coefficients or full-array claim are allowed.
+        The reviewed fixed n=2,a=2,b=5 packet goes further for its displayed first jet: the R2/J2 and
+        two top-membership subsystem has a nonzero A2 affine locus, but mandatory R4 forces B4 to have
+        a pole at s=2 for every polynomial A2,A3,A4. This is a fixed-profile result, not yet a general-n
+        theorem. The next structural task is to derive the uniform R4 root-order cutoff and characterize
+        the higher-order residual; no independent chart coefficients or full-array claim are allowed.
     quartic-two-simple:
       task: >-
         Using the corrected general-lambda solved R2 formula, eliminate G_2 against the shifted row

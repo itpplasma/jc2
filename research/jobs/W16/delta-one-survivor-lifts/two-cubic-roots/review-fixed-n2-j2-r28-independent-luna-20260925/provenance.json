@@ -1,0 +1,20 @@
+{
+  "review_type": "fresh independent mathematical review",
+  "verdict": "PASS WITH SCOPE",
+  "base_commit": "5da28be119c8afb80f635b8c156c632b2e59416b",
+  "checkout_head": "b0570961b84f500bc7c2e01f92714d3a2ed9152a",
+  "packet": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/fixed-n2-j2-r28-20260925/",
+  "freeze_sha256": "d6c9ebc7f3aff749b2471431317de553e2e9055bedbce971314394108a0d15f9",
+  "candidate_patch_sha256": "8e867a9343b09ec74bfe67f13a0e145b4da3aa4e99ba0342daa00f0c9ad2bd28",
+  "result_sha256": "5180cb02196150467fb4ca746074962885b8f89ad662fa6180c231fd2765c9f4",
+  "verifier_sha256": "25d10475978aaa001155ad598c05d3d39c28b00163ac77dedb57698e4d0e7c71",
+  "review_sha256": "8e214af46e3845ad2fc0baba4c3e1403696b9e4358062519c09b928dac78261a",
+  "checks": {
+    "all_frozen_input_and_artifact_hashes": "PASS",
+    "candidate_patch_replay_on_pinned_base": "PASS",
+    "exact_verifier_exit_code": 0,
+    "generic_A2_J2_identity": "PASS"
+  },
+  "scope": "n=2, a=2, b=5; displayed first-layer A1 family only; no general-n or JC2 conclusion",
+  "promotion": "none; controller retains authoritative status"
+}
