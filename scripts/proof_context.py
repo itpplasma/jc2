@@ -2,14 +2,11 @@
 """Small public entry point for JC2 research execution.
 
 Commands:
-  status                 show queue health and derived allocation summary
-  dispatch [--runtime]   rank all runnable jobs by JC2 marginal gain
+  status                 show bundle health and leverage priors
+  dispatch [--runtime]   propose seven coherent 7-worker consumer bundles
   job JOB_ID             print one complete execution capsule
-
-Mathematical graph diagnostics remain internal in _proof_context_graph.py.
 """
 from __future__ import annotations
-
 import argparse
 from pathlib import Path
 import sys
@@ -25,8 +22,6 @@ from lane_queue import LaneQueue
 class State(graph_engine.State):
     def __init__(self, repo=graph_engine.REPO, graph=graph_engine.GRAPH_PATH):
         super().__init__(repo, graph)
-        if self.queue.get('execution', {}).get('mode') != 'marginal-gain':
-            raise ValueError('PLAN must configure marginal-gain execution')
         self.lane_queue = LaneQueue(self)
 
     def validate(self):
@@ -45,27 +40,21 @@ def main(argv=None):
     known, _ = selector.parse_known_args(args)
     try:
         state = State(known.repo, known.graph or known.repo / 'docs/proof-graph.yaml')
-        stripped = []
-        skip = False
+        stripped=[]; skip=False
         for token in args:
-            if skip:
-                skip = False
-                continue
-            if token in {'--repo', '--graph'}:
-                skip = True
-                continue
-            if token.startswith('--repo=') or token.startswith('--graph='):
-                continue
+            if skip: skip=False; continue
+            if token in {'--repo','--graph'}: skip=True; continue
+            if token.startswith('--repo=') or token.startswith('--graph='): continue
             stripped.append(token)
         parser = argparse.ArgumentParser(description=__doc__)
-        parser.add_argument('command', choices=('status', 'dispatch', 'job'))
+        parser.add_argument('command', choices=('status','dispatch','job'))
         parser.add_argument('job_id', nargs='?')
         parser.add_argument('--runtime', type=Path)
         a = parser.parse_args(stripped)
         checks = state.lane_queue.validate()
         if checks['errors']:
             import yaml
-            print(yaml.safe_dump({'errors': checks['errors']}, sort_keys=False))
+            print(yaml.safe_dump({'errors':checks['errors']}, sort_keys=False))
             return 2
         if a.command == 'job':
             if not a.job_id: raise ValueError('job requires JOB_ID')
@@ -79,8 +68,8 @@ def main(argv=None):
         import yaml
         print(yaml.safe_dump(out, sort_keys=False, allow_unicode=True))
         return 0
-    except (ValueError, OSError, KeyError, TypeError) as exc:
-        print('proof_context: ' + str(exc), file=sys.stderr)
+    except (ValueError,OSError,KeyError,TypeError) as exc:
+        print('proof_context: '+str(exc), file=sys.stderr)
         return 2
 
 

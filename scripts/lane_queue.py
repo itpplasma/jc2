@@ -1,4 +1,4 @@
-"""Global marginal-gain scheduler. It proposes work; it never launches agents."""
+"""Automatic 7x7 consumer-bundle scheduler. Proposes work; launches nothing."""
 from __future__ import annotations
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
@@ -29,11 +29,8 @@ class LaneQueue:
     def __init__(self, state):
         self.state, self.repo = state, state.repo
         self.policy = state.queue.get('execution', {})
-        if self.policy.get('mode') != 'marginal-gain' or self.policy.get('objective') != 'maximize_jc2_marginal_gain':
-            raise ValueError('PLAN must use marginal-gain / maximize_jc2_marginal_gain')
-        if {'primary', 'lane_order'} & set(self.policy):
-            raise ValueError('Manual primary/lane_order scheduling is forbidden')
         self.bank = load_yaml(self.repo / self.policy['bank'])
+        self.priors = self.bank.get('leverage_prior', {})
         self.lanes, self.jobs = {}, {}
         for lid, rel in self.bank['lanes'].items():
             lane = load_yaml(self.repo / rel)
@@ -49,7 +46,13 @@ class LaneQueue:
                     job['output'] = self.bank['output_prefix'].rstrip('/') + '/' + key
                     job['_package'], job['_lane'] = pack, lane
                     self.jobs[key] = job
-        self._base_sets = None
+
+    @property
+    def leads(self): return self.policy['leads']
+    @property
+    def workers_per_lead(self): return self.policy['workers_per_lead']
+
+    def consumer(self, job): return job['_package']['consumer']
 
     def gates(self, job):
         p = job['_package']; out = list(p.get('requires', [])) + list(job.get('requires', []))
@@ -63,108 +66,49 @@ class LaneQueue:
         why += ['gate:' + g for g in self.gates(job) if not self.state.accepted(g)]
         why += ['after:' + k for k in job.get('after', []) if k not in self.jobs or self.jobs[k]['state'] != 'done']
         why += ['covered:' + k for k in job.get('covered_by', []) if self.state.accepted(k)]
-        return {'id': job['id'], 'lane': job['lane'], 'package': job['package'], 'runnable': not why,
-                'blocked_by': why, 'state': job['state'], 'output': job['output']}
+        return {'id': job['id'], 'lane': job['lane'], 'package': job['package'], 'consumer': self.consumer(job),
+                'runnable': not why, 'blocked_by': why, 'state': job['state'], 'output': job['output']}
 
     def ready(self): return [self.readiness(self.jobs[k]) for k in sorted(self.jobs)]
 
-    def capsule(self, key):
-        if key not in self.jobs: raise ValueError('Unknown job: ' + key)
-        j = self.jobs[key]; p, lane = j['_package'], j['_lane']
-        refs = list(dict.fromkeys(lane['parents'] + p.get('inputs', []) + [p['consumer']]))
-        ctx = [self.state.compact(r) for r in refs]
-        files = sorted(set(f for n in ctx for f in n.get('files', []) + ([n['file']] if n.get('file') else [])))
-        return {'job': {k:v for k,v in j.items() if not k.startswith('_')}, 'lane_scope': lane['scope'],
-                'baseline': lane['baseline'], 'package': {k:v for k,v in p.items() if k != 'jobs'},
-                'readiness': self.readiness(j), 'current_graph_context': ctx, 'evidence_files': files,
-                'instruction': 'Work only this capsule; keep one unchanged source; return a proved, narrowed, no-go or blocked result; do not promote parents.'}
+    def _package_factor(self, job):
+        siblings = [x for x in self.jobs.values() if x['lane']==job['lane'] and x['package']==job['package'] and x['id']!=job['id']]
+        retired = sum(x['state']=='retired' for x in siblings)
+        return 1 / (1 + 0.35*retired)
 
-    def _routes(self, goal): return self.state.goal_routes(goal)
+    def job_value(self, job):
+        prior = self.priors[self.consumer(job)]
+        state = 1.10 if job['state']=='narrowed' else 1.0
+        review = 1.30 if job.get('candidate') or job.get('review_policy') else 1.0
+        return prior * self._package_factor(job) * state * review
 
-    def _options(self, expr, solved=frozenset(), trail=()):
-        if isinstance(expr, str):
-            if expr in trail: raise ValueError('Logical cycle')
-            if expr in solved or self.state.accepted(expr): return [frozenset()]
-            n = self.state.get(expr)
-            if n.get('status') == 'REFUTED' or n.get('lifecycle') == 'retired': return []
-            if 'requires' in n:
-                if self._routes(expr): raise ValueError('Goal has requires and routes: ' + expr)
-                return self._options(n['requires'], solved, (*trail, expr))
-            routes = self._routes(expr)
-            return self._options({'any':[r['requires'] for _,r in routes]}, solved, (*trail, expr)) if routes else [frozenset([expr])]
-        if not isinstance(expr, dict) or len(expr) != 1: raise ValueError('Bad logic')
-        if 'unknown' in expr: return [frozenset(['UNKNOWN:' + str(expr['unknown'])])]
-        op, children = next(iter(expr.items()))
-        if op not in {'all','any'} or not children: raise ValueError('Bad all/any')
-        pieces = [self._options(c, solved, trail) for c in children]
-        if op == 'any': raw = [x for p in pieces for x in p]
-        else:
-            raw = [frozenset()]
-            for p in pieces:
-                if len(raw)*len(p) > 4096: raise ValueError('Obligation expansion too large')
-                raw = [a|b for a in raw for b in p]
-        uniq = sorted(set(raw), key=lambda s:(len(s),sorted(s)))
-        return [s for s in uniq if not any(t < s for t in uniq)]
-
-    @staticmethod
-    def _cost(s): return sum(1.5 if x.startswith('UNKNOWN:') else 1.0 for x in s)
-
-    def _terminal_sets(self, solved=frozenset()): return self._options('JC2_RESOLUTION', solved)
-
-    def _leverage(self, consumer):
-        before = self._base_sets if self._base_sets is not None else self._terminal_sets()
-        self._base_sets = before
-        after = self._terminal_sets(frozenset([consumer]))
-        if not before: return 0.0
-        before_best = min(map(self._cost,before))
-        best = max(0.0, before_best - min(map(self._cost,after), default=before_best))
-        part = sum(1/(1+self._cost(s)) for s in before if consumer in s)
-        collapse = max(0, len(before)-len(after))/max(1,len(before))
-        return best + .5*part + .5*collapse
-
-    def _unlock(self, consumer):
-        n = 0
-        for j in self.jobs.values():
-            if j['state'] not in OPEN or consumer not in self.gates(j): continue
-            if [x for x in self.readiness(j)['blocked_by'] if x != 'gate:' + consumer] == []: n += 1
-        return n
-
-    def _base_score(self, j):
-        consumer = j['_package']['consumer']; impact = self.state.impact(consumer)
-        siblings = [x for x in self.jobs.values() if x['lane']==j['lane'] and x['package']==j['package'] and x['id']!=j['id']]
-        h = Counter(x['state'] for x in siblings)
-        history = 1/(1 + .55*h['retired'] + .08*h['done'] + .04*h['narrowed'])
-        mapped = int(bool(impact.get('shortest_relevance_paths'))); fanout = len(impact.get('direct_consumers', []))
-        review = int(bool(j.get('candidate') or j.get('review_policy')))
-        return (1 + 4*self._leverage(consumer) + .45*self._unlock(consumer) + .15*fanout + .35*mapped + 1.25*review) * history
-
-    @staticmethod
-    def _diversity(j, counts):
-        return 1/(1 + .85*counts['package'][(j['lane'],j['package'])]
-                  + .35*counts['consumer'][j['_package']['consumer']] + .06*counts['lane'][j['lane']])
-
-    def _select(self, available, slots, running):
-        pool = {r['id']:r for r in available}; base = {k:self._base_score(self.jobs[k]) for k in pool}
-        counts = {'package':Counter(), 'consumer':Counter(), 'lane':Counter()}
-        for r in running:
-            j = self.jobs.get(r.get('job'))
-            if j:
-                counts['package'][(j['lane'],j['package'])]+=1; counts['consumer'][j['_package']['consumer']]+=1; counts['lane'][j['lane']]+=1
-        out=[]
-        while pool and len(out)<slots:
-            scored=[]
-            for k,r in pool.items():
-                d=self._diversity(self.jobs[k],counts); scored.append((base[k]*d,base[k],k,r,d))
-            mg,b,k,r,d=max(scored,key=lambda x:(x[0],x[1],x[2])); j=self.jobs[k]
-            out.append({**r,'marginal_gain':round(mg,6),'base_score':round(b,6),'diversity_multiplier':round(d,6)})
-            counts['package'][(j['lane'],j['package'])]+=1; counts['consumer'][j['_package']['consumer']]+=1; counts['lane'][j['lane']]+=1
-            del pool[k]
-        return out
+    def _bundle(self, consumer, pool, preferred_package=None):
+        candidates = [self.jobs[k] for k in pool if self.consumer(self.jobs[k]) == consumer]
+        if len(candidates) < self.workers_per_lead: return None
+        by_package = defaultdict(list)
+        for j in candidates: by_package[j['package']].append(j)
+        def package_key(item):
+            p, js = item
+            vals = sorted((self.job_value(j) for j in js), reverse=True)[:self.workers_per_lead]
+            affinity = 1 if preferred_package and p == preferred_package else 0
+            return (affinity, sum(vals), len(vals), p)
+        anchor = max(by_package.items(), key=package_key)[0]
+        chosen = sorted(by_package[anchor], key=lambda j:(self.job_value(j),j['id']), reverse=True)[:self.workers_per_lead]
+        if len(chosen) < self.workers_per_lead:
+            rest = [j for j in candidates if j not in chosen]
+            rest.sort(key=lambda j:(self.job_value(j),j['id']), reverse=True)
+            chosen += rest[:self.workers_per_lead-len(chosen)]
+        if len(chosen) < self.workers_per_lead: return None
+        return {'consumer':consumer, 'anchor_package':anchor, 'jobs':chosen,
+                'raw_value':sum(self.job_value(j) for j in chosen)}
 
     def validate(self):
-        errors=[]; tasks={}; outputs=set()
-        if self.policy.get('model')!='Luna' or self.policy.get('leads')!=7 or self.policy.get('children_per_lead')!=7: errors.append('Execution must be Luna 7x7')
-        if {'primary','lane_order'} & set(self.policy): errors.append('Manual scheduling field in PLAN')
+        errors=[]; tasks={}; outputs=set(); consumers=set()
+        allowed_policy={'bank','model','leads','workers_per_lead'}
+        extras=set(self.policy)-allowed_policy
+        if extras: errors.append('Unknown execution option(s): '+', '.join(sorted(extras)))
+        if self.policy.get('model')!='Luna' or self.policy.get('leads')!=7 or self.policy.get('workers_per_lead')!=7:
+            errors.append('Execution is fixed to Luna with 7 leads x 7 workers')
         for lid,lane in self.lanes.items():
             if lane.get('state','available') not in {'available','closed','parked'}: errors.append(lid+': invalid lane state')
             for f in ('scope','baseline','parents','boundary'):
@@ -173,9 +117,14 @@ class LaneQueue:
                 if FORBIDDEN & set(p): errors.append(lid+'/'+p['id']+': manual priority field')
                 for f in ('target','consumer','falsifier','jobs'):
                     if not p.get(f): errors.append(lid+'/'+p['id']+': missing '+f)
+                consumers.add(p.get('consumer'))
                 for ref in lane['parents']+p.get('inputs',[])+[p['consumer'],lane['goal']]:
                     try:self.state.get(ref)
                     except ValueError as e:errors.append(str(e))
+        if set(self.priors) != consumers:
+            errors.append('leverage_prior must list every and only package consumer')
+        for c,v in self.priors.items():
+            if not isinstance(v,int) or isinstance(v,bool) or not 0 <= v <= 5: errors.append(c+': leverage prior must be integer 0..5')
         for k,j in self.jobs.items():
             if j['state'] not in JOB_STATES: errors.append(k+': invalid state')
             if FORBIDDEN & set(j): errors.append(k+': manual priority field')
@@ -190,40 +139,66 @@ class LaneQueue:
                 except ValueError as e:errors.append(str(e))
             for dep in j.get('after',[]):
                 if dep not in self.jobs: errors.append(k+': unknown prerequisite '+dep)
-        return {'errors':errors,'lanes':len(self.lanes),'packages':sum(len(x.get('packages',[])) for x in self.lanes.values()),'jobs':len(self.jobs),'proof_certificate':False}
+        return {'errors':errors,'lanes':len(self.lanes),'packages':sum(len(x.get('packages',[])) for x in self.lanes.values()),'jobs':len(self.jobs)}
+
+    def capsule(self, key):
+        if key not in self.jobs: raise ValueError('Unknown job: ' + key)
+        j=self.jobs[key]; p,lane=j['_package'],j['_lane']; refs=list(dict.fromkeys(lane['parents']+p.get('inputs',[])+[p['consumer']]))
+        ctx=[self.state.compact(r) for r in refs]; files=sorted(set(f for n in ctx for f in n.get('files',[])+([n['file']] if n.get('file') else [])))
+        return {'job':{k:v for k,v in j.items() if not k.startswith('_')},'consumer':self.consumer(j),'consumer_leverage_prior':self.priors[self.consumer(j)],
+                'lane_scope':lane['scope'],'package':{k:v for k,v in p.items() if k!='jobs'},'readiness':self.readiness(j),'current_graph_context':ctx,'evidence_files':files,
+                'instruction':'Work only this consumer-scoped capsule. Return proof, narrowing, no-go or block; never promote parents.'}
 
     def runtime(self, path=None):
         if path is None:return {'observed':False,'running':[],'caps':{}}
-        r=json.loads(Path(path).read_text()); t=datetime.fromisoformat(r['observed_at'].replace('Z','+00:00'))
+        r=json.loads(Path(path).read_text(encoding='utf-8')); t=datetime.fromisoformat(r['observed_at'].replace('Z','+00:00'))
         if t.tzinfo is None or not -30 <= (datetime.now(timezone.utc)-t).total_seconds() <= 300: raise ValueError('Stale runtime')
         if len({x['job'] for x in r['running']}) != len(r['running']): raise ValueError('Duplicate runtime job')
         if len({x['agent'] for x in r['running']}) != len(r['running']): raise ValueError('Duplicate runtime agent')
+        by_lead=defaultdict(set)
+        for x in r['running']:
+            if x['job'] not in self.jobs: raise ValueError('Runtime job is not in current queue: '+x['job'])
+            by_lead[x['lead']].add(self.consumer(self.jobs[x['job']]))
+        if any(len(v)!=1 for v in by_lead.values()): raise ValueError('A lead cannot manage multiple consumers')
+        for k,v in r.get('caps',{}).items():
+            if k not in {'leads','workers_per_lead','workers_total'} or not isinstance(v,int) or isinstance(v,bool) or v<0: raise ValueError('Invalid runtime cap')
         r['observed']=True; return r
 
     def dispatch(self, runtime=None):
-        r=runtime or self.runtime(); caps=r.get('caps',{}); leads=min(7,caps.get('leads',7)); each=min(7,caps.get('children_per_lead',7)); total=min(leads*each,caps.get('children_total',leads*each))
-        running=r['running']; busy={x['job'] for x in running}; selected=self._select([x for x in self.ready() if x['runnable'] and x['id'] not in busy],max(0,total-len(running)),running)
-        occupied=Counter(x['lead'] for x in running); lead_ids=list(dict.fromkeys(x['lead'] for x in running)); n=1
-        while len(lead_ids)<leads:
-            name='luna-lead-'+str(n); n+=1
-            if name not in lead_ids:lead_ids.append(name)
-        cap={x:max(0,each-occupied[x]) for x in lead_ids[:leads]}; home=defaultdict(Counter)
-        for x in running:
-            j=self.jobs.get(x['job'])
-            if j:home[x['lead']][(j['lane'],j['package'])]+=1
-        proposed=[]
-        for row in selected:
-            candidates=[x for x in lead_ids[:leads] if cap[x]>0]
-            if not candidates:break
-            pk=(row['lane'],row['package']); lead=max(candidates,key=lambda x:(home[x][pk],cap[x],-occupied[x])); cap[lead]-=1;occupied[lead]+=1;home[lead][pk]+=1
-            proposed.append({'lead':lead,'job':row['id'],'lane':row['lane'],'package':row['package'],'model':'Luna','output':row['output'],'marginal_gain':row['marginal_gain'],'base_score':row['base_score'],'diversity_multiplier':row['diversity_multiplier']})
-        return {'objective':'maximize_jc2_marginal_gain','target_children':49,'runtime_observed':r['observed'],'observed_running':len(running) if r['observed'] else None,'effective_child_ceiling':total,'proposed':proposed,'proposed_count':len(proposed),'allocation_by_lane':dict(Counter(x['lane'] for x in proposed)),'allocation_by_package':dict(Counter(x['lane']+'/'+x['package'] for x in proposed)),'unfilled_slots':max(0,total-len(running)-len(proposed)),'agents_launched':0}
+        r=runtime or self.runtime(); caps=r.get('caps',{})
+        lead_cap=min(self.leads,caps.get('leads',self.leads)); worker_cap=min(self.workers_per_lead,caps.get('workers_per_lead',self.workers_per_lead)); total_cap=min(lead_cap*worker_cap,caps.get('workers_total',lead_cap*worker_cap))
+        if worker_cap != self.workers_per_lead: raise ValueError('Scheduler requires 7 workers per lead; lower worker cap cannot preserve bundle coherence')
+        running=r['running']; busy={x['job'] for x in running}; pool={x['id'] for x in self.ready() if x['runnable'] and x['id'] not in busy}
+        proposed=[]; leaders=[]; consumer_leads=Counter(); by_running=defaultdict(list)
+        for x in running: by_running[x['lead']].append(x)
+        for lead,rows in by_running.items():
+            c=self.consumer(self.jobs[rows[0]['job']]); consumer_leads[c]+=1; preferred=Counter(self.jobs[x['job']]['package'] for x in rows).most_common(1)[0][0]
+            need=self.workers_per_lead-len(rows); bundle=self._bundle(c,pool,preferred)
+            add=[] if need<=0 or not bundle else bundle['jobs'][:need]
+            for j in add: pool.remove(j['id']); proposed.append(self._proposal(lead,j,c,bundle['anchor_package'],bundle['raw_value']/(1+0.75*(consumer_leads[c]-1))))
+            leaders.append({'lead':lead,'consumer':c,'running':len(rows),'proposed':len(add),'anchor_package':preferred})
+        next_id=1
+        while len(leaders)<lead_cap and len(running)+len(proposed)+self.workers_per_lead <= total_cap:
+            bundles=[]
+            for c in self.priors:
+                b=self._bundle(c,pool)
+                if b:
+                    b['value']=b['raw_value']/(1+0.75*consumer_leads[c]);bundles.append(b)
+            if not bundles: break
+            b=max(bundles,key=lambda x:(x['value'],self.priors[x['consumer']],x['consumer']))
+            while any(x['lead']==f'luna-lead-{next_id}' for x in leaders): next_id+=1
+            lead=f'luna-lead-{next_id}'; next_id+=1; consumer_leads[b['consumer']]+=1
+            for j in b['jobs']:
+                pool.remove(j['id']); proposed.append(self._proposal(lead,j,b['consumer'],b['anchor_package'],b['value']))
+            leaders.append({'lead':lead,'consumer':b['consumer'],'running':0,'proposed':len(b['jobs']),'anchor_package':b['anchor_package'],'bundle_value':round(b['value'],4)})
+        used=len(running)+len(proposed); target=lead_cap*self.workers_per_lead
+        return {'target':'7 leads x 7 workers','runtime_observed':r['observed'],'observed_running':len(running) if r['observed'] else None,'leaders':leaders,'proposed':proposed,'proposed_count':len(proposed),
+                'allocation_by_consumer':dict(Counter(x['consumer'] for x in proposed)),'allocation_by_lane':dict(Counter(x['lane'] for x in proposed)),'unfilled_workers':max(0,min(target,total_cap)-used),'needs_replenishment':used < min(target,total_cap),'agents_launched':0}
+
+    def _proposal(self,lead,j,consumer,anchor,bundle_value):
+        return {'lead':lead,'consumer':consumer,'anchor_package':anchor,'job':j['id'],'lane':j['lane'],'package':j['package'],'model':'Luna','output':j['output'],'job_value':round(self.job_value(j),4),'bundle_value':round(bundle_value,4)}
 
     def health(self, runtime=None):
-        r=runtime or self.runtime(); rows=self.ready(); lanes=[]
-        for lid in sorted(self.lanes):
-            xs=[x for x in rows if x['lane']==lid]; ids=[x['id'] for x in xs if x['runnable']]; best=max((self._base_score(self.jobs[k]) for k in ids),default=None)
-            lanes.append({'lane':lid,'state':self.lanes[lid].get('state','available'),'ready':len(ids),'not_ready':len(xs)-len(ids),'best_base_score':None if best is None else round(best,6)})
-        lanes.sort(key=lambda x:(x['best_base_score'] is not None,x['best_base_score'] or -1,x['lane']),reverse=True)
-        checks=self.validate(); d=self.dispatch(r) if not checks['errors'] else None; productive=any(x.get('productive',True) for x in r['running'])
-        return {'objective':'maximize_jc2_marginal_gain','lanes':lanes,'total_jobs':len(self.jobs),'validation_errors':checks['errors'],'runtime_observed':r['observed'],'automatic_replenishment':bool(r['observed'] and d and d['unfilled_slots'] and not productive),'dispatch_summary':None if not d else {'proposed_count':d['proposed_count'],'allocation_by_lane':d['allocation_by_lane'],'unfilled_slots':d['unfilled_slots']},'agents_launched':0}
+        r=runtime or self.runtime(); d=self.dispatch(r); ready=Counter(x['consumer'] for x in self.ready() if x['runnable'])
+        return {'target':'7 leads x 7 workers','leverage_prior':self.priors,'ready_by_consumer':dict(sorted(ready.items())),'dispatch_summary':{'leaders':d['leaders'],'allocation_by_consumer':d['allocation_by_consumer'],'unfilled_workers':d['unfilled_workers']},
+                'runtime_observed':r['observed'],'automatic_replenishment':bool(r['observed'] and d['needs_replenishment'] and not any(x.get('productive',True) for x in r['running'])),'agents_launched':0}

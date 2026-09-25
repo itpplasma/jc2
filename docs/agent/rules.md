@@ -1,43 +1,41 @@
 # Research execution rules
 
-## Allocation
+## Scheduling
 
-`dispatch` considers every runnable capsule globally. Its score is derived from:
+Execution is always 7 Luna leads x 7 workers. The only manual scheduling datum
+is `leverage_prior[CONSUMER]` in `docs/lane-queue.yaml`, an integer 0-5.
+Review it when strategy is reassessed or the queue is replenished. It represents
+current expected leverage on JC2, not a probability or theorem status.
 
-- structural reduction of the current minimal JC2 obligation sets if the capsule's consumer were solved;
-- currently blocked work that consumer would unlock;
-- registered relevance/fan-out to terminal goals;
-- option value of a frozen candidate review;
-- package history (`done`, `narrowed`, `retired`);
-- a greedy diversity penalty for workers already assigned to the same package,
-  consumer and lane.
+Everything else is automatic:
 
-The diversity penalty is recomputed after every proposed worker, so marginal
-value falls automatically when many workers pile onto one bottleneck. No lane
-rank, success probability or hand-entered priority is permitted in PLAN or queue
-records. Runtime is used only for actual occupancy/capacity, not for invented
-performance data.
+1. remove blocked/done/retired/gated capsules;
+2. group runnable capsules by proof consumer;
+3. form a seven-worker bundle, taking one anchor package first;
+4. value jobs by the consumer prior, a small bonus for a pending decisive
+   review/narrowed continuation, and a penalty for retired sibling mechanisms;
+5. choose the best bundle for the next lead;
+6. reduce the value of assigning another lead to that same consumer and repeat
+   until seven coherent leads are filled.
 
-## Work and replenishment
+One observed lead may contain only one consumer. Runtime records mixing consumers
+under one lead are invalid. If seven full coherent bundles cannot be formed,
+report underfill and replenish rather than mixing unrelated jobs.
 
-A runnable capsule must name a concrete claim, consumer and falsifier. `narrowed`
-means execute its new discriminator, not repeat the old checkpoint. Retire an
-attack when its reviewed result leaves no new discriminator; block applications
-behind their exact accepted gate. Keep historical proofs in Git rather than
-copying chronology into live queue text.
+No other manual priority/rank/score/success-probability field is allowed.
 
-Replenish only when actual capacity cannot be filled with runnable capsules, or
-on an explicit user request. Replenishment searches the graph/history/literature
-for new mechanisms and adds only distinct source-specific tests. It does not
-manufacture 7x7 work per lane; the 7x7 target is global execution capacity.
+## Replenishment
 
-## Evidence and review
+Replenishment occurs on explicit request or when observed capacity cannot form
+seven full bundles. Consume current results, retire exhausted mechanisms, add
+new source-specific tests, and reassess the consumer leverage priors once.
+Do not create per-lane quotas or 49 jobs per lane.
 
-Statuses such as AUTHOR-PROOF, INDEPENDENT-PASS-WITH-SCOPE, CONDITIONAL,
-EXACT-COMPUTATION-SCOPED, REFUTED and OPEN remain distinct. A checker, finite
-search, model agreement or clean CI never promotes a theorem. A fresh reviewer
-reconstructs the decisive proof or returns the first bad bridge and exact
-surviving scope. Only the controller changes authoritative status.
+## Evidence
 
-Sharpness L0-L5 describes how specifically a blocker is formulated; it is not
-difficulty, probability, progress or scheduling priority.
+A runnable capsule names a concrete claim, consumer and falsifier. `narrowed`
+means execute the new discriminator. A checker, finite search, model agreement,
+or clean CI never promotes a theorem. A fresh reviewer reconstructs decisive
+mathematics or returns the first bad bridge. Only the controller changes
+authoritative status. Formulation sharpness L0-L5 is descriptive only and never
+feeds scheduling.

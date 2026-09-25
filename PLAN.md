@@ -1,20 +1,20 @@
 ---
 execution:
-  mode: marginal-gain
   bank: docs/lane-queue.yaml
-  objective: maximize_jc2_marginal_gain
   model: Luna
   leads: 7
-  children_per_lead: 7
+  workers_per_lead: 7
 ---
 # JC2 execution
 
-Allocation is derived at every handoff from the current proof graph, queue state,
-reviewed outcomes and observed occupancy. Lanes are namespaces, not priorities.
-There is no primary lane and no manual lane order.
+Execution is fixed: seven Luna leads with seven workers each. The scheduler
+chooses coherent consumer bundles automatically; lanes are namespaces only.
+
+The only manual scheduling input is `leverage_prior` in
+`docs/lane-queue.yaml`: one integer 0-5 per proof consumer, reassessed during
+strategy review or queue replenishment. It is leverage, not a success
+probability. No other priority, rank, score, lane order or quota is allowed.
 
 Use `python3 scripts/proof_context.py status`, `dispatch`, or `job JOB_ID`.
-`dispatch` greedily assigns each next free slot to the highest current marginal
-gain and recomputes diminishing returns after every assignment. Running frozen
-work is preserved until handoff. Proof status and AND/OR logic remain solely in
-`docs/proof-graph.yaml`.
+One lead manages one consumer. Its seven workers come from one anchor package
+when possible and otherwise only from other packages with that same consumer.

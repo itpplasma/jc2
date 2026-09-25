@@ -1,11 +1,36 @@
-version: marginal-gain-v1
+version: consumer-bundles-v1
 output_prefix: research/jobs
-contract:
-  model: Luna
-  rule: Work one assigned capsule against the current graph and exact evidence. Keep the same source, all marks and all correction terms. Return one proved, narrowed, no-go or blocked result; never promote a parent.
-  review: Decisive mathematics requires a fresh independent Luna review before controller acceptance.
-  ownership: Children and reviewers never push. Leads own only their assigned research/jobs/LANE/PACKAGE subtree. The controller owns shared state.
-  refresh: Reconcile newer evidence before work. Never rerun a completed identity, finite-jet test or exhausted mechanism without a new discriminator.
+
+# Only manual scheduling input. Reassess at strategy review / replenishment.
+# 0 = park unless capacity would otherwise go unused; 5 = highest current JC2 leverage.
+leverage_prior:
+  W16_INTEGRALITY: 5
+  W16_SCOPE_ASSEMBLY: 4
+  UFC_SIGN: 3
+  UFC_CONSUMPTION: 3
+  SOURCE_AUTOMORPHISM: 3
+  COVERING_SOURCE_COVERAGE: 2
+  COVERING_R4_RESIDUAL: 2
+  COVERING_R6_RESIDUAL: 2
+  COVERING_R7_RESIDUAL: 2
+  COVERING_CASE_ASSEMBLY: 2
+  COVERING_ROW8C_GATE: 1
+  ROW8C_GEOM_CONSUMPTION: 2
+  NORMALIZER_DIVISOR_BRIDGE: 2
+  ROW8C_CONNECTOR: 1
+  ROW8C_TOPO_SCOPE: 1
+  B0_NEW_GLOBAL_INPUT: 1
+  RNS_SCOPE_ASSEMBLY: 1
+  G14_GLOBAL_INPUT: 1
+  G14_SCOPE_ASSEMBLY: 1
+  NEWTON_SOURCE_MARKS: 1
+  NEWTON_LINK: 1
+  OPEN_SURFACE: 1
+  VALUATIVE_DYNAMICS: 1
+  POISSON_CANDIDATE_ADMISSION: 0
+  POISSON_DECODE_VERIFY: 0
+  KALIMAN_NODROP: 0
+
 lanes:
   ROW8C_GEOMETRY: docs/queue/row8c-geometry.yaml
   W16: docs/queue/w16.yaml
