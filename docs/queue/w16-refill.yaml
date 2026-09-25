@@ -1,0 +1,351 @@
+# Additional capsules for existing consumers; mathematical authority stays in docs/proof-graph.yaml.
+id: W16_REFILL
+parents:
+- W16_INTEGRALITY
+- W16_SCOPE_ASSEMBLY
+goal: INVERSE_THEOREM
+scope: Continuation work namespace for the existing W16 consumers; not a new proof route or a per-lane quota. Conditional chart conclusions remain separate from universal source coverage.
+baseline: At f32f52b3bb840f24f36338859eabbafd0adf5ac6, W16 has 20 narrowed jobs, no plain open jobs, and 18 retired jobs. The pure q=2 residual, higher q chart systems and full q=1 finite arrays remain unresolved. First-layer compatibility, scalar norm balance and completed low-degree exclusions are not new targets.
+boundary: Work on one unchanged hypothetical polynomial Keller source, retain kappa!=0 and every relevant prime, endpoint and coefficient. G>=3 refers to source degrees. Keep source and cover fields distinct. No finite prefix, local chart test or formal ledger is a complete source or a JC2 conclusion.
+replenishment:
+  base: f32f52b3bb840f24f36338859eabbafd0adf5ac6
+  reason: Explicit user-requested queue refill after the latest reviewed exclusions and no-go results.
+  scope: Eight disjoint mechanism packages of seven investigations each. The existing W16 queue and all existing job IDs, results, reviews and running ownership remain untouched. W16_REFILL is only an output namespace consumed by the unchanged consumer scheduler.
+  parallelism: All capsules are investigation tasks from recorded inputs, not applications of unproved sibling results. New packages own their exact discriminator; original narrowed jobs retain full-family synthesis. Do not launch duplicate copies of an existing per-profile calculation.
+  review: Return one exact theorem, narrower residual, mechanism no-go or precise block with frozen inputs and controls. Decisive mathematics requires fresh independent review before any graph promotion.
+  priors: 'Reassessed and retained: W16_INTEGRALITY=5 and W16_SCOPE_ASSEMBLY=5. No new scheduling option, rank, probability, lane order or quota.'
+  stop: Do not revive a retired first-layer, trace-only, character-only, selected d=2, or scalar-infinity mechanism. If the new discriminator is also exhausted, record its exact boundary rather than generate repeated searches.
+  integration_base: 6e35546e9a7f8ddf790db44a454f2db52398d515
+  concurrent_result: Preserve the independently reviewed fixed-sample two-cubic R2 extension at 6e35546. It settles R2 only for d=4,h=2,k=5,a=2,b=5; J2, the next H rows and uniform extension remain open. The common second-layer package uses it as a control, not a theorem solving a survivor family.
+packages:
+- id: d1-obstruction-operator
+  target: Extract reusable second-layer and endpoint obstruction operators for the surviving q=1 delta=1 profiles, rather than repeat their already compatible first layers.
+  consumer: W16_INTEGRALITY
+  inputs:
+  - W16_STRICT_DELTA_ONE_EXACT_SYSTEM
+  - W16_DELTA_ONE_SQUARE_RESONANCE_FIRST_LAYER_NOGO
+  - W16_MOSKOWICZ_SOURCE_DEGREE_FILTER
+  files:
+  - research/jobs/W16/strict-delta-one/strict-membership/result.md
+  - research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/result.md
+  - research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-R2-20260925/result.md
+  - research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/review-independent-luna-low-20260925/review.md
+  ownership: Existing W16/delta-one-survivor-lifts jobs own individual profile solutions. This package owns common operators, exceptional-locus tests and cross-profile transfer only; do not run another copy of a profile solver.
+  falsifier: A derived obstruction is already in the R0/R1/J0/J1 ideal, assumes an unproved primitive is polynomial, discards a zero leading coefficient, or changes the marked source coordinate.
+  jobs:
+    second-layer-quotient:
+      task: In the frozen R/J/H notation derive the R2/J2 equations for general first-layer-compatible A0,B0,G0,A1,B1,G1. Eliminate only the new second-layer variables over the literal polynomial ring, recording saturation factors. Return an obstruction class modulo the already imposed first-layer ideal and an exact test showing whether it adds information. Use the concurrent fixed-sample two-cubic R2 extension as a passing control; do not repeat its already checked R2 identity or infer J2/membership from it.
+      state: open
+      falsifier: A rational elimination divides by a coefficient allowed to vanish, or merely rewrites J2.
+    rootwise-to-global-image:
+      task: Determine the image of the second-layer polynomial linear operator at every root of the common leading factor and at infinity. Give necessary and sufficient compatibility conditions for one shared polynomial correction, not independent local corrections; retain repeated-root multiplicities and all free first-layer parameters.
+      state: open
+      falsifier: Separate local solvability is silently taken as existence of one global polynomial.
+    rank-drop-stratification:
+      task: Stratify the second-layer coefficient operator by its maximal minors, including A1=0 and resonant rank drops. On each stratum derive the exact compatibility condition with nonzero kappa and the corresponding membership rows. Use bounded examples only to falsify an asserted generic-rank argument.
+      state: open
+      falsifier: A generic minor is inverted without treating its zero locus.
+    reverse-endpoint-operator:
+      task: Write the same finite R/J/H arrays from their bottom endpoint and identify the overlap equations with the top second-layer system. Derive an explicit obstruction to gluing the two polynomial solutions, or show the candidate overlap invariant is already forced; preserve actual array lengths for arbitrary admissible d,h,k.
+      state: open
+      falsifier: Two separately chosen arrays or an infinite formal tail are mistaken for the same finite pair.
+    resonance-orbit-test:
+      task: Classify which changes of the first-layer resonance constant are induced by actual target polynomial automorphisms preserving C[P,Q] and all chart memberships. Compare this orbit with the constants still present in R2/J2; exhibit an invariant residual parameter or prove a legal normalization on its exact scope.
+      state: open
+      falsifier: An approximate-root substitution or rational source change is used as a legal automorphism.
+    membership-end-row-rank:
+      task: On the exact second-layer solution module, compute the ranks of the j=p-2 and j=q-2 literal membership conditions together with the reversed endpoint conditions. Determine whether their simultaneous kernel forces kappa=0 on any unbounded survivor class, with exceptional rank strata retained.
+      state: open
+      falsifier: A degree ceiling replaces the actual membership cancellations or a bounded rank calculation is universalized.
+    prefix-lift-boundary:
+      task: Test whether the accepted first-layer controls can be extended to arbitrary prescribed order while keeping complete chart membership and the nonzero-J rows through that order. Prove a uniform extension mechanism or locate its first parameter-dependent obstruction; distinguish prefixes, convergent series and finite polynomial pairs.
+      state: open
+      falsifier: A few longer examples are called an all-order lift, or formal survival is called a Keller source.
+- id: c2-tail-intersection
+  target: Find a genuine termination obstruction after the first zero-support row in the selected [3,1], delta=1, c2 nonzero branch, with even d>=4.
+  consumer: W16_INTEGRALITY
+  inputs:
+  - W16_DELTA_ONE_C2_BOTTOM_RECURRENCE_FIRST_SUPPORT_CUT
+  - W16_DELTA_ONE_C2_FIRST_SUPPORT_ROW_CONTROL
+  - W16_GWOZDZIEWICZ_ONE_BOTTOM_ZERO_EXCLUSION
+  files:
+  - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/result.md
+  - research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/result.md
+  ownership: W16/strict-delta-one/strict-membership keeps full-family synthesis. Each worker here owns one specified tail compatibility test; the excluded one-bottom-zero branch and the already passing first cut are not new targets.
+  falsifier: The d=4 first-cut control is rejected by an equation it already satisfies, or a new zero-support equation is checked without all remaining free coefficients.
+  jobs:
+    next-two-support-cuts:
+      task: Eliminate the shared B_n recurrence across n=w+2 and n=w+3 after imposing the passing n=w+1 cut. Keep every free a_n,b_n and the exact reversed H rows. Derive a symbolic incompatibility or an explicit description of the remaining freedom for arbitrary admissible d,h,k.
+      state: open
+      falsifier: Failure of the old frozen control is treated as failure of every permitted repair.
+    rprime-cokernel-chain:
+      task: Express the reviewed r-prime divisibility conditions as cokernel classes over C[s] at consecutive tail rows. Determine whether one class propagates to a nonzero kappa multiple that cannot vanish, retaining every root and multiplicity of r-prime and any common factors with r.
+      state: open
+      falsifier: A root of r-prime is removed by division or independent residues are chosen at successive rows.
+    two-end-sylvester-system:
+      task: Build the polynomial compatibility matrix between the bottom recurrence and the reversed top power identity on their common middle coefficients. Calculate a symbolic resultant or invariant-factor condition, keeping degree loss and leading-parameter saturation explicit; identify an obstruction not equal to the known Xi/J identity.
+      state: open
+      falsifier: The matrix uses coefficients from two different candidate pairs.
+    bottom-pair-exceptional-gcd:
+      task: Classify the common-factor and multiple-root strata of the nonzero bottom coefficients allowed by the reviewed c2 endpoint equations. Carry their derivative and power identities into the first still-free intermediate row; keep the c2 nonzero assumption and both output orientations explicit.
+      state: open
+      falsifier: The removed one-bottom-zero case reappears, or coprimality is assumed rather than proved.
+    marked-two-root-saturation:
+      task: At the two distinct marked roots of the [3,1] profile, compute the joint saturation of the later tail equations before applying Chinese remainder interpolation. Test whether the global degree budget prevents simultaneous solutions after the first cut, without normalizing either marked root.
+      state: open
+      falsifier: Finite local jets alone are claimed to violate global polynomiality.
+    d4-repair-eliminant:
+      task: Use the existing d=4 control that first fails at g8 and J[t^7] as a falsifier. Allow all coefficients still free under its earlier equations and derive an exact eliminated relation for those two failures. Return a genuine repair or a rational certificate on this fixed test slice; state separately what parameter identity could generalize.
+      state: open
+      falsifier: A fixed-slice exclusion is promoted to the whole [3,1] branch or an unbounded Groebner timeout is repeated.
+    uniform-tail-descent-test:
+      task: Seek an integer-valued invariant of the coupled forward and backward tail recurrences that strictly changes when a nonzero correction passes the next support cut. Prove its bounds from the finite arrays and exact membership, or exhibit a cycle showing why that proposed termination argument fails.
+      state: open
+      falsifier: The invariant decreases only after changing C[P,Q] or after discarding a legal resonance.
+- id: resonant-line-thickenings
+  target: Use off-line geometry and later coefficients on the resonant simple-root delta=1 branch; the same-line injectivity mechanism is already excluded.
+  consumer: W16_INTEGRALITY
+  inputs:
+  - W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_LINE_NOGO
+  - W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_OFFLINE_PREFIX_CONTROL
+  - W16_DELTA_ONE_SIMPLE_ROOT_NONRESONANT_LINE_EXCLUSION
+  files:
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/result.md
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/result.md
+  ownership: The original simple-root capsule owns full-array propagation. These workers own collision schemes, thickened-line compatibility and alternative-line consumers, not another computation of its passing first off-line rows.
+  falsifier: A resonant restriction is asserted injective on the already tested line, or the d=6 prefix is mistaken for a full pair.
+  jobs:
+    collision-scheme-motion:
+      task: For the actual line s=a form the saturated off-diagonal equations P(a,t1)=P(a,t2), Q(a,t1)=Q(a,t2). Differentiate the same-pair equations transversely using J=kappa and derive the exact motion law of the collision scheme. Retain singular collisions and ramification of its parameter projection.
+      state: open
+      falsifier: An immersed polynomial curve is assumed injective or the diagonal saturation is omitted.
+    second-neighbourhood-matching:
+      task: Compare the two transverse lifts at each line collision through the second infinitesimal neighbourhood. Eliminate their new coefficients against the exact Jacobian and common-power rows, and determine whether the two lifts can belong to one polynomial source pair with the prescribed leading profile.
+      state: open
+      falsifier: Independent transverse germs are chosen without satisfying the common polynomial coefficients.
+    collision-conductor-cost:
+      task: Compute the conductor and delta-invariant contributions of the resonant line image from its exact polynomial parametrization, then derive which of these contributions constrain the transverse exact-J equations. Include infinity and distinguish self-intersections from nonprimitive parametrization.
+      state: open
+      falsifier: A local plane-curve invariant is treated as a source-wide bound without the transverse adapter.
+    late-support-coefficient-ideal:
+      task: Use the reviewed block [t^w]W_i=0 for i<=mL and its next nonzero coefficient to form the eliminated ideal on the transverse coefficients, retaining the full source degree and kappa saturation. Seek a relation beyond the known first off-line support identity, uniform in admissible d,h,k.
+      state: open
+      falsifier: The first passing support relation is relabelled as a new obstruction.
+    parallel-line-consumer:
+      task: Vary the actual affine source lines s=c while retaining the fixed global coordinate system and original chart memberships. Determine whether the resonant profile forces an injective restriction on any other line, or produce the exact off-diagonal condition preventing this. Apply the one-line theorem only after injectivity on an actual source line is proved.
+      state: open
+      falsifier: A curve on the Kummer cover or missing boundary is used as an original source line.
+    off-line-generating-function:
+      task: Encode the transverse recurrence as a generating-function equation with its actual finite endpoint conditions. Determine whether polynomial termination forces a pole or a coefficient incompatibility absent from the formal recurrence; preserve all resonant constants and literal membership equations.
+      state: open
+      falsifier: A formal power series denominator or analytic convergence is substituted for polynomial termination.
+    collision-full-support-control:
+      task: Test the proposed collision and transverse compatibility constraints against an exact family of finite arrays with all membership rows. Either extend the known resonant control beyond its first failing global row or isolate a new obstruction stable under every allowed repair at that order.
+      state: open
+      falsifier: Surviving finitely many rows is described as an actual source or failure of one array as a uniform exclusion.
+- id: delayed-cohomology-return
+  target: Extract new forced differential obstructions after the first Kummer exactness test on G>=3 delayed q=1 profiles.
+  consumer: W16_INTEGRALITY
+  inputs:
+  - W16_STRICT_DELAYED_KUMMER_EXACTNESS
+  - W16_STRICT_DELAYED_COMMON_ROOT_NETWORK
+  - W16_MOSKOWICZ_SOURCE_DEGREE_FILTER
+  files:
+  - research/jobs/W16/strict-source-obstructions/next-kummer-forcing/result.md
+  - research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/result.md
+  ownership: Existing first-forcing, delay-bound and strict-tail-control retain their parent questions. This package owns invariant differential classes, exceptional parameter loci and endpoint transfer rather than repeating ds/R^(1/d) exactness.
+  falsifier: The proposed class is the already vanishing first exactness class, uses rootwise residues without periods, or silently restricts to the retired d=2 family.
+  jobs:
+    next-class-mod-exacts:
+      task: Derive the next nontrivial forced differential on the normalized Kummer curve modulo exact forms and all identities from the preceding rows. Show explicitly how its cohomology class depends on the same source coefficients and nonzero kappa; determine whether it is genuinely independent of the first exactness test.
+      state: open
+      falsifier: A moving-coordinate rewrite produces no new class but is called an obstruction.
+    correction-to-period-map:
+      task: Compute the linear map from permitted next-row corrections to the periods and residues of the new forced differential. Prove a cokernel criterion for simultaneous cancellation on the whole curve, with ramified points and infinity included, or show the corrections span every candidate obstruction.
+      state: open
+      falsifier: A dimension count omits free coefficients, rank-drop loci or positive-genus periods.
+    resonant-kernel-membership:
+      task: Intersect the homogeneous resonant kernel of the next-row operator with all literal source/chart membership conditions and both endpoint constraints. Derive an exact bound on surviving parameters or an explicit all-parameter control, without assuming their first-layer values persist.
+      state: open
+      falsifier: A zero-J resonance realization is used as evidence for the nonzero-forcing system.
+    infinity-forced-principal-part:
+      task: Compute the principal part at every point over infinity of the first unconsumed forced differential after all permitted lower corrections. Test whether exact chart membership forces a nonzero residue or period there, retaining cancellation at degree-drop strata.
+      state: open
+      falsifier: Finite-root information is assumed to exhaust the divisor of the differential.
+    row-return-semigroup:
+      task: Track admissible pole orders of correction coefficients across successive forced rows using the actual ramification semigroups. Prove or falsify a return obstruction tying the forcing delay to finite endpoint support; do not assume a bound on delay or replace a full coefficient by its leading order.
+      state: open
+      falsifier: A numerical semigroup obstruction ignores cancellation between terms with equal valuation.
+    two-chart-primitive-compatibility:
+      task: Compare the primitives solving a forced row in the two literal q=1 charts. Compute their difference in the common field and its permitted constants, then impose polynomiality of the same source coefficients in both charts. Seek a nontrivial mismatch beyond the determinant transition identity.
+      state: open
+      falsifier: A rational primitive is treated as polynomial in either chart or the two field embeddings are changed.
+    delta-plus-two-exceptional-locus:
+      task: For d>=4,h=2,k=3 and R=s^(d+1)(s-1)^(d-1), extend the reviewed delta+2 residue calculation beyond A1=0,A2=A0. Compute the full parameter locus cancelling that residue and test its compatibility with the next source membership and power rows.
+      state: open
+      falsifier: The known rejected coefficient slice is generalized without treating the other A1,A2 values.
+- id: q2-even-diagonal
+  target: Resolve distinct compatibility mechanisms on the pure q=2,e=1,beta=w^2 residual R=d with even d>=4 and G>=3.
+  consumer: W16_SCOPE_ASSEMBLY
+  inputs:
+  - W16_Q2_E1_ALL_ROW_DEGREE_EXCLUSION
+  - W16_Q2_E1_RESIDUAL_SUBLEADING_CONTROL
+  - W16_Q2_INTERSECTION_DANIELEWSKI_B2_ADAPTER
+  files:
+  - research/jobs/W16/q2-weight-residual-control-20260925/result.md
+  - research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/result.md
+  ownership: This package owns the even diagonal only. The subdiagonal package owns R<d; the existing two-prime capsule owns simultaneous distinct-prime coupling. No source admission is assumed beyond the conditional chart hypothesis.
+  falsifier: R>d or odd diagonal cases are reopened, source and cover fields are identified, or a top-two-row control is called a full Jacobian pair.
+  jobs:
+    diagonal-weight-face:
+      task: Classify the highest weight polynomials compatible with R=d and both positive source degrees, using all multiplicities at the two weight roots. Derive their exact contribution to the first still-unconstrained source Jacobian coefficient rather than only the already vanishing top two rows.
+      state: open
+      falsifier: The weight-root divisor is imposed on each monomial rather than on the whole weight polynomial.
+    diagonal-pure-power-exception:
+      task: Treat rho=c*(X-xi)^d, the unique diagonal exception permitting nonzero Z in d*Zprime+(rhoprime/rho)*Z=0. Insert the full nonzero solution into the next two Jacobian and membership rows and keep xi fixed; derive a restriction unavailable in the Z=0 branch.
+      state: open
+      falsifier: The nonzero-Z branch is lost by division or an unproved translation of the marked source.
+    diagonal-nonpower-third-row:
+      task: For diagonal rho that is not a dth power, use Z=0 to eliminate the first subleading pair and derive the next Jacobian row on the remaining arrays. Combine it with exact weight membership, keeping multiple roots and A=B=0; produce a new obstruction or a full description of its kernel.
+      state: open
+      falsifier: The result repeats the already known proportionality of A and B.
+    retained-line-jet-image:
+      task: In I=C[Y,Z,B]/(Y^2*B-Z*(Z-1)), determine the image of the first three Y-adic restriction maps at Z=0 for diagonal source pairs. Couple it to J_source=kappa and test an actual-line injectivity criterion. Do not apply the plane-line theorem to the omitted Z=1 component.
+      state: open
+      falsifier: Restrictions on the two different boundary lines are conflated.
+    two-boundary-jet-coupling:
+      task: Using the exact embedding Z=X*Y^2, B=X*(Z-1), compare the jets at Y=0,Z=0 and at Y=0,Z=1 of the same elements of I. Determine whether diagonal leading data force incompatible bracket-one jets, retaining the second line as normalizer boundary rather than source.
+      state: open
+      falsifier: Arbitrary independent boundary restrictions are mistaken for restrictions of one element of I.
+    b2-class-entry-diagonal:
+      task: Translate the diagonal source leading-profile restrictions through the reviewed Poisson B2 adapter and test entry into each already excluded one-sided support or named layer class. Produce an exact predicate implication or a source-intersection control outside those classes; do not reprove their exclusions.
+      state: open
+      falsifier: A generic B2 element is assumed to satisfy a named excluded class.
+    diagonal-opposite-support:
+      task: Couple the highest positive-weight and lowest nonzero-weight pieces of a diagonal pair through the exact constant bracket. Determine whether their first cross term forces forbidden support or whether a repair family survives, retaining all intermediate weights as unknowns.
+      state: open
+      falsifier: An associated-graded cancellation is substituted for the whole bracket equation.
+- id: q2-subdiagonal
+  target: Find source-sensitive obstructions on pure q=2,e=1,beta=w^2 profiles with 0<=R<d and gcd(d,R)>=3, including constant rho.
+  consumer: W16_SCOPE_ASSEMBLY
+  inputs:
+  - W16_Q2_E1_RESIDUAL_SUBLEADING_CONTROL
+  - W16_Q2_INTERSECTION_DANIELEWSKI_B2_ADAPTER
+  - W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER
+  files:
+  - research/jobs/W16/q2-weight-residual-control-20260925/result.md
+  - research/jobs/W16/q2-exact-all-rows-20260925/result.md
+  ownership: Subdiagonal cases only. Work starts after the known subleading Z relation and its passing all-membership controls; each worker owns the stated mechanism, not a second whole-family solver.
+  falsifier: R=0 is discarded, the pure beta orbit is normalized by a rational map, or only the two known high Jacobian rows are used.
+  jobs:
+    constant-rho-unbounded:
+      task: For R=0 and d>=3, use the exact source-coordinate degree theorems first, then derive all-row restrictions on the unexcluded d,h,k values. Test whether constant leading coefficients and full q=2 membership force an injective actual source line or a later nonzero Jacobian obstruction.
+      state: open
+      falsifier: gcd(d,0)=d is replaced by zero or a theorem for partial degree 2 is applied to arbitrary d.
+    subdiagonal-nonpower-recursion:
+      task: For 0<R<d propagate the exact relation between A and B from Z=0 to the next unconsumed row without fixing either to zero. Compute the polynomial correction module at every root of rho and intersect it with the weight-divisibility conditions.
+      state: open
+      falsifier: The old A=B=0 control is ruled out by an equation it satisfies.
+    negative-weight-bracket:
+      task: On the subrange 2R<=d, determine all nonpositive leading-weight possibilities and the cross-weight terms needed for a constant bracket in I. Compare the exact allowed support with the named B2 halfspace exclusions and preserve mixed-weight repairs.
+      state: open
+      falsifier: A leading halfspace is assumed to contain the entire polynomial.
+    positive-weight-gap:
+      task: On d/2<R<d, compute the sharp deficit between the required two-root weight divisor and the available Y-degree at successive lower rows. Test whether the cumulative deficit forces a missing coefficient needed by J=kappa, retaining parity and all same-weight cancellations.
+      state: open
+      falsifier: Separate row deficits are added as if they involved independent coefficients.
+    rho-root-incidence:
+      task: Use the exact source pair at a zero of rho to derive restrictions on the lower-degree vertical-fibre map and its transverse Jacobian. Determine when a constant or affine restriction actually follows and invokes the one-line theorem; treat every other specialization as an explicit residual.
+      state: open
+      falsifier: Vanishing of the leading coefficient is confused with constancy of an output on that line.
+    b2-poisson-derivation-tail:
+      task: Express the two source Hamiltonian derivations on the B2 presentation for a subdiagonal pair and derive the exact recurrence across mixed positive and negative weights. Seek a finite-support obstruction or show why a proposed one allows an infinite formal tail without settling finite pairs.
+      state: open
+      falsifier: A formal Hamiltonian solution or a named two-layer ansatz is treated as the general pair.
+    subdiagonal-two-end-eliminant:
+      task: Construct the elimination problem matching the high-degree proportionality constraints with the constant Jacobian row and the lowest nonzero source coefficients. Preserve all intermediate arrays and nonzero leading factors; derive an unbounded-family eliminant or a precise obstruction to making it degree-independent.
+      state: open
+      falsifier: A fixed d or h,k computation is advertised as uniform.
+- id: general-q-source-intersection
+  target: Extract uniform intersection and lower-row mechanisms beyond the already treated q=2,e=1 charts, without copying q=1 Jacobian formulas into cover coordinates.
+  consumer: W16_SCOPE_ASSEMBLY
+  inputs:
+  - W16_Q_GREATER_ONE_INTERSECTION
+  - W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION
+  - W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER
+  - W16_Q2_E1_ALL_EVEN_BETA_TAILS_EXCLUSION
+  files:
+  - research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md
+  - research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/result.md
+  ownership: Uniform q-family tests, not chart admission or rediscovery of the common frame. The pure q=2 residual remains owned by the two q2 packages. Each proposed ring equality must be proved in both directions with the actual source embedding.
+  falsifier: A cover coordinate is called a source coordinate, character compatibility is called a contradiction, or the all-even-tail q=2 result is applied to arbitrary beta.
+  jobs:
+    e1-pure-beta-ring:
+      task: For q>=3,e=1,beta=w^q, derive the exact source/chart intersection by the full weight congruence classes. Test the proposed generators Y, Z=X*Y^q, B=X*(Z-(-1)^q) and relation Y^q*B=Z*(Z-(-1)^q); prove generation or exhibit an exact missing generator.
+      state: open
+      falsifier: Checking a few generators or bounded degrees is called equality of the full intersection.
+    e1-pure-beta-poisson:
+      task: For the same conditional e=1 pure-beta family, compute the source Poisson brackets and all degeneracy loci directly from its embedding. Determine which uniform bracket-one obstructions follow independently of the proposed generation theorem; keep q symbolic and calibrate at the known q=2 adapter.
+      state: open
+      falsifier: A hoped-for sibling ring equality or abstract surface isomorphism is assumed without proof.
+    e1-nonzero-tail-family:
+      task: For beta=w^q*a(w^q) with q>=3 and a(0)=1, nonconstant a, derive the complete membership criterion and test whether all members of the intersection are constant on a common smooth source curve or functionally dependent. Identify exact tail-degree exceptions, rather than extrapolating the q=2 tail table.
+      state: open
+      falsifier: The q=2 intersection classification is transferred without deriving the q-dependent cancellations.
+    e2-mixed-support-operator:
+      task: For admitted e=2 charts after b2=0, separate beta support by residue classes modulo q and derive the first lower-row compatibility operator on the unchanged source coefficients. Test whether two nonzero residue classes impose incompatible corrections, preserving all permitted stabilizers and the actual source Jacobian.
+      state: open
+      falsifier: Independent coefficient arrays are assigned to different beta residues.
+    generic-q-lower-jacobian:
+      task: Derive the first genuinely forced lower-row identity in source coordinates for arbitrary admitted q,e,beta after the source terminal-degree reduction. Compare it with the full transformed determinant -q*kappa*u^(e-1); identify the exact extra terms that prevent using the selected q=1 R/J recurrence.
+      state: open
+      falsifier: The transformed determinant is replaced by a nonzero constant in cover coordinates.
+    distinct-q-common-array:
+      task: For two actual admitted primes with unequal q values, stack their exact membership operators on one shared source coefficient vector and compute the first nontrivial joint image condition beyond the common-rho top bounds. Preserve the common Kummer normalization and aggregate coincident target images.
+      state: open
+      falsifier: Each chart is solved independently and the resulting arrays are then combined.
+    tail-profile-admission-test:
+      task: Test whether the full source polynomial maps and exact-J beta residue force any actual missing prime into an already excluded tail class, using the complete set of primes rather than numerical profile witnesses. Return a genuine sufficient source predicate or an explicit missing implication with surviving admissible profiles.
+      state: open
+      falsifier: Numerical compatibility is called a Keller realization or the selected q,e class is assumed universal.
+- id: interior-cancellation-obstruction
+  target: Use regularity on the actual affine source to test cancellation of the common derivation denominator at its forced interior zeros; scalar norm balance alone is exhausted.
+  consumer: W16_SCOPE_ASSEMBLY
+  inputs:
+  - W16_CROSS_PRIME_DENOMINATOR_NORM_BOUND
+  - W16_SOURCE_OPEN_IDEAL_COMMON_DENOMINATOR
+  - W16_RAMIFICATION_FITTING_BOUNDARY_CLASS
+  files:
+  - research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/result.md
+  - research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/children/target-infinity-ledger-20260925/result.md
+  ownership: The old scalar norm/infinity and primitive-growth shortcuts remain retired. These workers must add the specified source-regular cancellation, source-curve or gluing information. A compatible divisor ledger is an allowed scoped no-go, never a constructed Keller map.
+  falsifier: Nonprincipality is made into a unit claim, derivations are assumed to preserve A, or projective divisor balance alone is called a new infinity bound.
+  jobs:
+    retained-zero-cancellation-ideal:
+      task: For a fixed finite boundary-ideal generating list, form the exact numerator ideal of D_b times both Keller derivatives. At every retained prime dividing D_b, use source regularity to derive the simultaneous divisibilities. Determine whether their saturation yields a smaller global denominator in A or leaves a specific boundary ideal-class obstruction.
+      state: open
+      falsifier: Local cancellation on X is silently promoted to global divisibility in A.
+    two-derivation-fitt-saturation:
+      task: Compute the Fitting ideals of the joint two-derivation numerator matrix before and after saturation by the complete source-open ideal. Use commutation and exact J to identify an additional codimension-two condition beyond v_p(D_b)>=e-1, retaining all isolated quotient points.
+      state: open
+      falsifier: Height-one orders are treated as determining a point-supported Fitting ideal.
+    principal-cover-gluing-class:
+      task: On the finite principal cover of X from the actual boundary-ideal generators, write the transition cocycle for the locally cancelled derivation denominators. Identify the exact module and obstruction class to gluing inside A rather than only inside S; prove whether the source exact-J identities annihilate that class or supply no new information.
+      state: open
+      falsifier: Vanishing cohomology on affine X is used as vanishing on its finite normalization without an adapter.
+    source-line-norm-restriction:
+      task: Restrict the fixed-list numerator and denominator identities to a generic actual source line and its normalized image under F. Derive the complete finite and infinite divisor comparison, including self-intersection conductor terms, and test whether transverse exact J adds a relation absent from the scalar target-infinity ledger.
+      state: open
+      falsifier: A freely chosen target line or formal valuation ledger is used in place of the image of the same source line.
+    offdiagonal-pencil-projection:
+      task: For actual parallel source lines x=c, construct the off-diagonal double-point scheme of their polynomial F restrictions with diagonal saturation. Determine exactly when its projection to c is finite or proper, using source exact J and complete boundary data. Test the injective-line consumer only if a genuinely collision-free source fibre is proved.
+      state: open
+      falsifier: Generic immersion or absence of a finite computed collision is taken as injectivity.
+    fixed-list-generator-change:
+      task: Track the joint numerator ideal and its interior cancellation obstruction under elementary changes of the fixed boundary-ideal generating list. Extract a list-independent obstruction, or give an exact transformation law showing why a proposed degree or norm-quotient bound can be changed arbitrarily.
+      state: open
+      falsifier: Changing generators is used to erase an obstruction without tracking monic-relation factors and all primes.
+    source-curve-ramification-length:
+      task: On the normalized image of a generic actual source line, compute the lengths contributed by retained interior zeros of D_b, boundary ramification and conductor corrections. Seek a source-derived upper/lower comparison incompatible with the complete exact-J numerator identities, or isolate the missing genus/infinity hypothesis.
+      state: open
+      falsifier: A genus or target-infinity bound is assumed, or contributions of coincident images are counted twice.

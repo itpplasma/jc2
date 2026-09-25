@@ -34,6 +34,7 @@ leverage_prior:
 lanes:
   ROW8C_GEOMETRY: docs/queue/row8c-geometry.yaml
   W16: docs/queue/w16.yaml
+  W16_REFILL: docs/queue/w16-refill.yaml
   SOURCE_AUTOMORPHISM: docs/queue/source-automorphism.yaml
   UFC: docs/queue/ufc.yaml
   ROW8C_TOPOLOGY: docs/queue/row8c-topology.yaml
