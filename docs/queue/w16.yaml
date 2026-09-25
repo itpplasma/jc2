@@ -5,47 +5,40 @@ parents:
 goal: INVERSE_THEOREM
 scope: Exact two-chart algebra and separate source admission. The reviewed selected chart is q_chart=1,n=3,beta=s;
   no universal entrance is assumed.
-baseline: Independent review excludes the first equality degree for every nonzero common leading polynomial r,
-  including M=0; together with the reviewed lower floor this raises the coefficient floor by one. The selected
-  q_chart=1,n=3,beta=s consumer remains a fixed-frame result. The delta=1 forced ODE, its degree-at-most-six
-  rational root-shape classification, exact same-pair R/J/H system, and pth-power/non-power ODE split are reviewed;
-  the full coefficient system remains unsolved. A reviewed no-go shows that the proposed approximate-root residual
-  does not preserve C[P,Q] and cannot yield the fixed t-degree descent by an R-preserving source automorphism.
-  An exact unbounded delta=1 zero-J family satisfies the power identity and all membership rows, but its first-order
-  polynomial perturbations cannot produce nonzero constant J; the full nonzero-J system remains open.
-  For delta>=2, the reviewed global Kummer exactness test retains all roots and infinity and excludes the
-  strict-compatible squarefree quartic d=2 profile despite its zero residues; exactness-passing profiles remain.
-  When A0 is a pth power, every homogeneous resonance constant occurs in a zero-J polynomial control, so its
-  nonzero-forcing compatibility remains open. The delta=1 Xi/J rewrite is reviewed to add no
-  condition beyond the existing full system. The q=1 exact-J
-  leading-form/shear reduction extends to arbitrary n,beta with deg_s(r)<=n*d, but stops at the same terminal key
-  form. A reviewed strict Wronskian factors as z^(D-1)*Xi; its zeros alone do not give critical points. Its
-  squarefree content is exactly the set of one-output-zero vertical fibres; those fibres remain open. Intrinsic
-  intersection syzygies add no cross-tail equation beyond full J, and finite-jet shortcuts remain ruled out. The
-  per-prime chart partition covers smooth and singular partial normalizers but supplies no selector into
-  q=1,e=2,beta=w; its uniform retained-reciprocal consumer already works if literal target-ring integrality is
-  supplied in K_cover, while that source-side producer remains open. A fresh reviewed theorem chooses one linear
-  source frame for all actual missing primes and realizes the admitted charts and quotient-point maps in a common
-  Kummer normalization; it does not preserve literal R or produce reciprocal integrality. The proposed finite
-  module containing 1/x and stable under both exact-J derivations is impossible by retained-pole growth; that
-  exact formulation is retired. The fixed d=2, R=s^3(s-1) profile now has an exact 73-parameter membership
-  parameterization, and full nonzero-J system analysis is in progress. A q_chart>1 intersection/Jacobian formula
-  remains conditional on the singular-normalizer/Kummer adapter. Strict coefficient elimination, source-side
-  production of literal-ring integrality, and universal assembly remain OPEN.
-boundary: Use one fixed polynomial pair, all coefficients, exact J and literal ring membership. A candidate
-  review, finite jet, degree bound, algebraic analogy or chart computation alone never closes a source or JC2
-  parent.
+baseline: The all-r equality exclusion is reviewed; strict nonzero-J systems remain open. The exact delta=1
+  R/J/H system and ODE shapes, delayed Kummer exactness filter, general q=1 reduction and admitted q>1 charts
+  are inputs, not terminal proofs. The common-source all-chart intersection equals the finite normalization
+  A, not the source ring S. Chart regularity, fixed coefficient prefixes, direct monicity and the finite module
+  containing 1/x supply no integrality producer. The fixed d=2,R=s^3(s-1),h=2,k=3,delta=3 saturation has reviewed
+  51-variable/178-generator Rabinowitsch and 50-variable/177-generator unsaturated reductions, with an exponent-11
+  nilpotence transfer but no characteristic-zero certificate.
+boundary: Fix one hypothetical polynomial Keller source; do not demand an explicit noninvertible witness.
+  Retain the whole finite coefficient pair, kappa!=0, every membership row, all actual primes and K_source
+  versus K_cover. The reciprocal-integrality statement is a contradiction endpoint, not a consequence of chart
+  regularity. No finite-profile result closes its unbounded parent.
+replenishment:
+  ref: 80932048f0b64c9ab831334902cac7f1c68e458f
+  reason: Explicit targeted W16 replenishment; leverage priors and scheduler unchanged.
+  handoff: Preserve all existing job IDs and running frozen packets. Pruning changes future eligibility only.
+    Refresh current evidence before claiming any new job.
+  ownership: New packages own the stated subproblems, not duplicate full-family solvers. Existing strict-membership
+    and exact-saturation-certificate remain their synthesis owners. Shared inputs are not serial gates; unproved
+    sibling results cannot be assumed.
+  return: Return an exact proof, scope-limited control or a genuinely narrower discriminator. Record source
+    scope, information removed, sharpness before/after and first failed implication; two distinct failed mechanisms
+    including repair stop that attack, not the lane.
+  screening: Read current exact R/J/H system, reviewed modular-quotient reduction, all-chart normalization
+    identity and current queue/no-go boundaries. No fresh independent theorem review or running-agent observation
+    is claimed.
 packages:
 - id: equality-strictness
   target: Apply the reviewed all-r equality exclusion and exact-J floor to the strict-degree coefficient residual.
   consumer: W16_INTEGRALITY
-  falsifier: Any missing leading-coefficient hypothesis, specialization case, sign, or illegitimate division
-    invalidates the candidate; bounded checks are not proof.
+  falsifier: A scoped coefficient identity is promoted to a strict-case exclusion or universal source admission.
   inputs:
   - W16_EXACT_J_KEYFORM_REDUCTION
   - W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT
   - W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO
-  candidate: research/controller-20260925/w16-equality-strictness/candidate.md
   jobs:
     independent-proof:
       task: Independently reconstruct candidate.md in a fresh Luna context, checking arbitrary nonzero r, constant
@@ -139,14 +132,18 @@ packages:
       result: research/jobs/W16/chart-coverage/chart-overlaps/result.md
       review: research/jobs/W16/chart-coverage/chart-overlaps/review-independent-luna/review.md
     actual-overlap:
-      task: For one hypothetical source with at least two distinct actual missing primes, identify the common open in
-        the finite normalizer and the local rings at their intersections, including omitted singular points. Derive
-        the chart-frame transition from the actual source; if the q values differ, give compatible Kummer field
-        embeddings/monodromy or prove this case cannot occur. Do not infer a common open from chart parameters alone.
-      state: narrowed
+      task: For one hypothetical source with at least two distinct actual missing primes, identify the common
+        open in the finite normalizer and the local rings at their intersections, including omitted singular points.
+        Derive the chart-frame transition from the actual source; if the q values differ, give compatible Kummer
+        field embeddings/monodromy or prove this case cannot occur. Do not infer a common open from chart parameters
+        alone.
+      state: blocked
       result: research/jobs/W16/chart-coverage/actual-overlap/result.md
       review: research/jobs/W16/chart-coverage/actual-overlap/review-independent-luna/review.md
-      note: The reviewed common-frame theorem now realizes one newly selected frame across all actual primes and supplies the common Kummer normalization/local maps. Keep this job narrowed only for consumers requiring transitions from arbitrary preselected frames.
+      note: The reviewed common-frame theorem supplies the newly selected frame and its common normalization.
+        Only a concrete preselected-frame consumer can reopen this separate transition problem.
+      release: Reopen only for a named consumer requiring transitions between specified preselected frames; the
+        common-frame construction is already reviewed.
     common-frame-normalization:
       task: For every finite set of actual missing primes, choose one linear source frame and realize the admitted charts in one common Kummer normalization, including local quotient-point maps; do not claim target-ring stabilization or reciprocal integrality.
       state: done
@@ -183,7 +180,7 @@ packages:
       evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION]
       reason: 'The reviewed per-prime coverage result already gives the uniform conditional consumer: if u is integral over literal C[A,B] in K_cover, then u^q=1/x is integral over the normal source ring. The missing work is a source-side integrality producer or exclusion of every chart class, not another cell selector or restatement of the consumer.'
 - id: strict-delta-one
-  target: Treat the first inhomogeneous strict-degree case delta=1, independently of the pending equality candidate.
+  target: Eliminate the delta=1 nonzero-J survivors above the reviewed equality floor, with all literal membership rows.
   consumer: W16_INTEGRALITY
   falsifier: A homogeneous prefix is used where the nonzero delta=1 forcing survives, or only finitely many
     membership rows are imposed.
@@ -233,8 +230,10 @@ packages:
       result: research/jobs/W16/strict-delta-one/strict-degree-descent/result.md
       review: research/jobs/W16/strict-delta-one/strict-degree-descent/review-independent-audit/review.md
     strict-one-certificate:
-      task: Seek a uniform symbolic obstruction for delta=1 with coprime h,k, proving its quantifier scope;
-        use bounded calculations only to falsify the proposed certificate.
+      task: For the reviewed common-X zero-J family, impose vanishing of the first Jacobian variation and test
+        the second-order term J(U,V)+J(X,T1) modulo the image of J(X,-), together with full power and membership
+        constraints. Seek a polynomial obstruction or a valid second-order lift; neither a lift nor a tangent
+        no-go settles unrelated nonzero-J pairs.
       state: narrowed
       result: research/jobs/W16/strict-delta-one/strict-one-certificate/result.md
       review: research/jobs/W16/strict-delta-one/strict-one-certificate-review-independent-20260925/review.md
@@ -270,9 +269,9 @@ packages:
       result: research/jobs/W16/strict-delayed/resonant-constants/result.md
       review: research/jobs/W16/strict-delayed/resonant-constants/review-independent-luna/review.md
     nonpower-rigidity:
-      task: For the exactness-passing strict profile d=2,R=s^3*(s-1), combine the forced-row equation with the same-pair
-        power identity, full Jacobian, and every literal membership row; prove impossibility or construct a full exact
-        coefficient pair, retaining all lower coefficients and the fixed marked coordinate.
+      task: For d=2,R=s^3(s-1), consume the existing exact membership parameterization and quotient reduction.
+        Seek a structural nonzero-J obstruction that extends beyond h=2,k=3,delta=3; leave the fixed-profile unit-certificate
+        computation to exact-saturation-certificate and do not duplicate its Groebner runs.
       state: narrowed
       result: research/jobs/W16/strict-delayed/nonpower-rigidity/result.md
       review: research/jobs/W16/strict-delayed/nonpower-rigidity/review-independent-v2/review.md
@@ -301,8 +300,9 @@ packages:
       result: research/jobs/W16/strict-delayed/delay-bound/result.md
       review: research/jobs/W16/strict-delayed/delay-bound/review-independent-luna/review.md
     strict-tail-control:
-      task: Construct a full exact delayed system or its first unavoidable obstruction with all H_j rows and
-        B^h-lambda*A^k retained. Finite prefixes and degree-limited failure are controls only.
+      task: Starting from the reviewed strict-tail zero-J controls, derive necessary equations at the last nonzero
+        t-coefficients imposed by kappa!=0 and the complete power identity. Test whether those end conditions
+        can be propagated to the first forced row uniformly in degree; do not re-enumerate zero-J controls.
       state: narrowed
       result: research/jobs/W16/strict-delayed/strict-tail-control/result.md
       review: research/jobs/W16/strict-delayed/strict-tail-control/review-independent-luna/review.md
@@ -339,7 +339,9 @@ packages:
     valuation-cover:
       task: Derive a source-justified finite valuation test for the particular proposed integral coefficients,
         excluding arbitrary completion divisors and retaining every actual target prime and denominator.
-      state: open
+      state: blocked
+      release: Reopen when a concrete source-derived candidate coefficient and its exact denominator are supplied;
+        do not reprove the generic valuation criterion.
     polynomial-keyforms:
       task: Apply the key-form criterion only after a source-preserving algebraic compactification and its
         primitive-boundary hypotheses are supplied.
@@ -362,7 +364,9 @@ packages:
       task: 'Compare the proposed new coefficient exclusion with the exact retained-reciprocal theorem: identify
         its integral ring, valuation, source entrance and the specific implication still needed; do not reprove
         the accepted reciprocal lemma.'
-      state: open
+      state: retired
+      reason: The uniform reciprocal contradiction and its retained pole are already reviewed in W16_SOURCE_CHART_COVERAGE_PARTITION
+        and W16_ALL_CHARTS_NORMALIZATION_IDENTITY; no new producer is supplied by restating them.
     localization-descent:
       task: Test descent of the proposed integral coefficients from a localization only once a concrete reviewed
         producer specifies those coefficients and every inverted denominator.
@@ -376,12 +380,14 @@ packages:
       review: research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md
     normalization-source-gap:
       task: Starting from the reviewed identity that simultaneous chart membership gives the normalization A of
-        C[P,Q] in K_source, use the actual exact-J source equations to derive a contradiction from A or its
-        complementary source divisors; alternatively find a precise source polynomial/integral element whose
-        required same-pair identities are impossible. Do not infer A=C[x,y] from chart gluing or membership of P,Q.
-      state: narrowed
+        C[P,Q] in K_source, use the actual exact-J source equations to derive a contradiction from A or its complementary
+        source divisors; alternatively find a precise source polynomial/integral element whose required same-pair
+        identities are impossible. Do not infer A=C[x,y] from chart gluing or membership of P,Q.
+      state: blocked
       result: research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md
       review: research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md
+      release: Resume synthesis after a new source-boundary or uniform-chart packet provides a reviewed non-tautological
+        obstruction; do not launch another chart-gluing identity audit.
     field-degree-one:
       task: Derive degree one from a scope-matched accepted chart conclusion while retaining the original field
         extension, rather than restating the standard birational inverse step.
@@ -399,7 +405,232 @@ packages:
       release: Needs a supplied inverse and an actual transformation list; do not manufacture a hypothetical
         proof.
     terminal-scope-audit:
-      task: Independently identify the smallest unproved W16-to-unrestricted-JC2 implication after accounting
-        for the new candidate and existing q_chart=1 results. Separate theorem scope from research relevance
-        and return a named adapter.
+      task: Independently identify the smallest unproved W16-to-unrestricted-JC2 implication after accounting for
+        the new candidate and existing q_chart=1 results. Separate theorem scope from research relevance and return
+        a named adapter.
+      state: retired
+      reason: The source-side producer versus chart-normalization distinction is now explicit in W16_ALL_CHARTS_NORMALIZATION_IDENTITY
+        and W16_SCOPE_ASSEMBLY. Reopen only for an actual new producer whose implication scope needs auditing.
+- id: delta-one-survivor-lifts
+  target: Test complete nonzero-J lifts of disjoint surviving ODE root profiles; the existing strict-membership
+    job owns the [3,1] family.
+  consumer: W16_INTEGRALITY
+  inputs:
+  - W16_STRICT_DELTA_ONE_EXACT_SYSTEM
+  - W16_STRICT_DELTA_ONE_ODE_SHAPES
+  - W16_STRICT_DELTA_ONE_POWER_SUBCASES
+  - W16_STRICT_DELTA_ONE_ZERO_J_CONTROL
+  falsifier: A rational ODE solution or zero-J pair is substituted for the same finite nonzero-J R/J/H array,
+    or a fixed degree is silently made universal.
+  files:
+  - research/jobs/W16/strict-delta-one/strict-membership/result.md
+  scope: Selected q_chart=1,n=3,beta=s coefficient carrier. All admissible d,h,k, nonzero scalar c and lower coefficients
+    for each named ODE profile; c is not the chart coordinate. Other charts remain separate.
+  jobs:
+    simple-root:
+      task: For S_ode=c*(s-a), substitute its reviewed rational Z into the full R/J/H system and derive the allowed
+        r,d and lower coefficients. Seek an all-degree nonzero-J contradiction or an explicit surviving obstruction
+        equation, keeping a in the fixed marked coordinate; do not merely recheck the ODE.
+      state: open
+    cubic-root:
+      task: For S_ode=c*(s-a)^3, couple the pole of the unique rational Z to the full polynomial A1,G1 numerators
+        and every membership row. Determine whether exact nonzero J forces an impossible divisibility at a
+        for arbitrary admissible d,h,k; an unconstrained formal prefix is not a pair.
+      state: open
+    quintic-root:
+      task: For S_ode=c*(s-a)^5, propagate the forced pole cancellation through the complete finite R/J/H arrays
+        and their lowest t-coefficients. Separate genuine same-pair constraints from the already reviewed
+        root-order test; preserve all lower coefficients and arbitrary admissible degrees.
+      state: open
+    quintic-simple:
+      task: For S_ode=c*(s-a)^5*(s-b), a!=b, compute the compatibility of the rational forced correction at both
+        roots within one polynomial coefficient array. Retain the infinity and full membership constraints;
+        prove an all-degree obstruction or identify the first surviving free coefficient without normalizing
+        a,b by an unproved source change.
+      state: open
+    two-cubic-roots:
+      task: For S_ode=c*(s-a)^3*(s-b)^3, a!=b, compare the two forced principal parts using the same A_i,B_i,G_i.
+        Test their simultaneous cancellation against all R/J/H rows and the source s-degree bounds, rather
+        than treating the two local solutions independently.
+      state: open
+    quartic-two-simple:
+      task: For the reviewed [4,1,1] ODE survivor with its exact symmetry condition on the simple roots, substitute
+        the actual rational correction into the full system. Test whether the symmetry survives nonzero-J
+        lower coefficients and literal membership; retain the exceptional parameter locus rather than assuming
+        generic roots.
+      state: open
+    square-resonance:
+      task: For the square ODE survivors S_ode=c, c*(s-a)^4 and c*(s-a)^6, insert the complete particular solution
+        plus C/rho into the full nonzero-J R/J/H array. Determine which resonance constants survive all membership
+        and end-of-array conditions; the zero-J realization of arbitrary constants is not evidence for kappa!=0.
+      state: open
+- id: strict-source-obstructions
+  target: Find new exact-J constraints from vertical fibres, delayed forcing and fixed-profile certificate
+    structure, without repeating Xi identities or blind standard-basis runs.
+  consumer: W16_INTEGRALITY
+  inputs:
+  - W16_STRICT_WRONSKIAN_VERTICAL_CONTENT
+  - W16_CHART_TRANSPORT_CORRECTED
+  - W16_STRICT_DELAYED_KUMMER_EXACTNESS
+  - W16_STRICT_DELTA_ONE_EXACT_SYSTEM
+  falsifier: The purported obstruction follows from the known Xi/J rewrite alone, loses a one-output-zero fibre,
+    or proves only a finite-field or truncated statement.
+  files:
+  - research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/result.md
+  - research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/result.md
+  scope: The two certificate subjobs cover only the pinned finite profile; other jobs retain their full strict-family
+    quantifiers.
+  jobs:
+    vertical-taylor-chain:
+      task: At a reviewed one-output-zero fibre s=a, expand both outputs in powers of s-a and impose every transverse
+        coefficient of J=kappa. Eliminate the affine nonvanishing output and constant transverse derivative
+        lawfully; test compatibility of the whole chain with leading-form multiplicities and all membership
+        rows, covering both output orientations.
+      state: open
+    multiple-vertical-fibres:
+      task: Using the squarefree Xi-content theorem, couple the affine restrictions and nonzero transverse
+        derivatives at distinct content roots by divisibility in C[s,t]. Determine a same-pair constraint
+        beyond separate local Taylor solutions, retaining all root locations, leading multiplicities and the
+        no-content case as an explicit boundary.
+      state: open
+    primitive-xi-bezout-cofactors:
+      task: When Xi has no vertical content, compute minimal t-degree Bezout cofactors for P_t,Q_t over C(s)[t].
+        Compare them with the polynomial cofactors -Q_s,P_s, their cross-derivative identities and every membership
+        row. Test whether clearing cofactor denominators forces an impossible vertical pole; merely restating
+        the unit ideal or Xi zeros is not progress.
+      state: open
+    next-kummer-forcing:
+      task: On a delayed profile passing the first Kummer exactness filter, derive the differential for the
+        next genuinely forced row from the same finite coefficient array. Test its periods and pole cancellation
+        modulo the already solved row; require a new obstruction involving nonzero kappa, not another exactness
+        test of ds/R^(1/d).
+      state: open
+    cross-chart-pole-budget:
+      task: Use the corrected Xi transition on the two source charts to write the complete divisor of a specified
+        coefficient combination forced by J=kappa. Test whether membership gives a bound retaining every affine,
+        fibre-infinity and content contribution; the known transition identity or a missing pole is not a
+        new bound.
+      state: open
+    source-row-elimination-block:
+      task: On the reviewed 50-variable/177-generator unsaturated fixed-profile quotient, select an exact
+        source-row block forcing the target F into a nilpotent ideal. Track polynomial multipliers and saturation
+        exclusions through each elimination and use the existing exponent-11 transfer. Do not reprove that
+        transfer or repeat a full standard-basis timeout; this is the structural-block method, separate from
+        sparse multipliers.
+      state: open
+    sparse-product-power:
+      task: In the reviewed 50-variable/177-generator unsaturated quotient, test powers of the recorded target
+        F for membership by a sparse rational-multiplier linear system, without constructing a full standard
+        basis. Use the exponent-11 transfer and exact original-row verification for any certificate. A failed
+        support search or modular unit test gives no emptiness verdict; nilpotence-power-transfer owns final
+        integration.
+      state: open
+- id: normalization-exact-j-defect
+  target: Extract a same-source obstruction from the actual finite normalization A and its missing boundary,
+    rather than demand reciprocal integrality from chart gluing.
+  consumer: W16_SCOPE_ASSEMBLY
+  inputs:
+  - W16_ALL_CHARTS_NORMALIZATION_IDENTITY
+  - W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION
+  - W16_RETAINED_POLE_DERIVATION_MODULE_NOGO
+  falsifier: The argument assumes A=S, assumes Keller derivations preserve A, or recreates a finite stable
+    module containing a retained pole.
+  scope: One hypothetical original Keller pair, its actual finite R-normalization and complete boundary; no
+    explicit counterexample is required as input.
+  jobs:
+    derivation-boundary-lattice:
+      task: At every actual missing height-one prime of A, compute the two lifted target derivations in a
+        uniformizer and residue parameter. Compare their simultaneous pole lattices using commutation and
+        exact J on the unchanged source; seek a global compatibility obstruction beyond each local determinant
+        identity, without assuming either derivation preserves A.
+      state: open
+    trace-dual-defect:
+      task: Use the actual finite R-algebra A and its trace-dual fractional module to compare regular source
+        derivatives with boundary poles of algebra generators. Test whether exact J constrains a cross-prime
+        defect not already fixed by the different/discriminant degree ledger; do not assert self-duality or
+        reciprocal membership without proof.
+      state: open
+    ramification-fitting-ideal:
+      task: Compute the pullback and saturation of Fitt_0(Omega_A/R) on the source open and on each admitted
+        boundary chart. Decide whether exact source etaleness imposes a relation between the missing-prime
+        components that survives restriction to neither chart separately; vanishing on the source open alone
+        is already automatic.
+      state: open
+    integral-generator-derivative:
+      task: Choose a generic actual integral element of A over R and differentiate its monic relation by each
+        Keller derivation. Keep the discriminant denominators and every height-one valuation. Test a source-derived
+        condition forcing a derivative back into A or obstructing simultaneous pole cancellation; derivative
+        integrality is a target, never an assumption.
+      state: open
+    source-open-denominator-ideal:
+      task: Describe the ideal in A cutting out the complement of the actual source open, and compare its
+        generators on a finite principal cover of the source open using both exact-J derivations. Seek a nontrivial
+        constraint on that ideal from source polynomiality; do not assume the open is principal, the ideal
+        is differential-stable, or S is finite over A.
+      state: open
+    volume-boundary-residues:
+      task: Track the exact identity dP wedge dQ=kappa*dx wedge dy through the normalization and its complete
+        boundary residue sequence. Test whether exactness on the whole affine source constrains simultaneous
+        local principal parts at missing primes beyond the scalar canonical divisor; include singular corrections
+        and reject branchwise choices that do not glue.
+      state: open
+    coordinate-norm-divisor:
+      task: Compute the full target divisor of Norm_{K_source/Frac(R)}(x) for the common source coordinate,
+        retaining the retained zero divisor and poles on every missing prime. Compare it with the actual discriminant
+        and exact-J ramification data for a new signed relation; a product formula or re-expression of mu
+        alone is not progress.
+      state: open
+- id: uniform-chart-exact-j
+  target: Extend source-side coefficient obstructions to admitted q,e,beta charts and their common field without
+    a selected-cell shortcut.
+  consumer: W16_SCOPE_ASSEMBLY
+  inputs:
+  - W16_Q_GREATER_ONE_INTERSECTION
+  - W16_GENERAL_N_EXACT_J_REDUCTION
+  - W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION
+  - W16_ALL_CHARTS_NORMALIZATION_IDENTITY
+  - W16_MARKED_BETA_ORBIT
+  falsifier: A Kummer cover is identified with the original source, beta is normalized by a rational change,
+    or a local chart conclusion is claimed for every source.
+  scope: Producers and scope-specific obstruction tests only. A future uniform contradiction must cover every
+    relevant chart class; no claim of such coverage is made here.
+  jobs:
+    kummer-character-forcing:
+      task: For an admitted q>1 chart, decompose the full coefficient equations into deck characters using
+        the exact invariant source ring and Jac_(u,c)=-q*kappa*u^(e-1). Test whether the nonzero forcing requires
+        a forbidden source character after all membership rows; do not reuse the q=1 constant-J recurrence.
+      state: open
+    low-beta-obstruction:
+      task: For q=1 and a low beta class not legally equivalent to beta=s, derive how its nonremovable coefficients
+        enter the first forced row and the full membership constraints. Seek a new obstruction or an explicit
+        coefficient-level survivor without repeating the completed legal-beta orbit classification.
+      state: open
+    general-n-tail-obstruction:
+      task: For the reviewed q=1 general-n reduction, couple the n-dependent membership end rows to the strict
+        power-loss and nonzero-J equations. Identify a uniform-in-n tail obstruction or the exact n-dependent
+        term preventing transfer of a selected-cell proof; do not stop at the already known bound deg_s(r)<=n*d.
+      state: open
+    quotient-point-jacobian:
+      task: At an admitted singular quotient point, compare the actual invariant local source maps and their
+        differential Fitting ideals with the transformed Jacobian monomial. Test for an additional constraint
+        on allowed q,e and stabilizer characters, including the isolated point; do not treat the smooth Kummer
+        cover as the source surface.
+      state: open
+    deck-trace-pole-cancellation:
+      task: On the reviewed common Kummer normalization, trace the source-derived differential principal parts
+        over deck orbits and track the retained z=0 pole. Test a character-sensitive cancellation forced by
+        both original outputs that is stronger than deck invariance alone; integrality of a trace never implies
+        integrality of the individual reciprocal.
+      state: open
+    two-prime-coefficient-coupling:
+      task: For two distinct actual missing primes in the chosen common linear source frame, express both
+        complete chart substitutions of the same P,Q coefficient arrays. Seek a compatibility equation involving
+        their q,e,beta data that independent per-prime models miss; retain common-field embeddings and all
+        other primes instead of reconstructing the known overlap.
+      state: open
+    source-restriction-injectivity:
+      task: Restrict the unchanged polynomial Keller pair to the retained coordinate line of the common frame
+        and derive its exact divided-difference collision equations from the admitted charts. Test whether
+        simultaneous missing-prime constraints force those equations to have no off-diagonal solution; do
+        not infer line injectivity from J!=0, a generic fibre, or a formal inverse.
       state: open
