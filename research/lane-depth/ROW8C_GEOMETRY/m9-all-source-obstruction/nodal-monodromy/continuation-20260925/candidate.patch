@@ -1,0 +1,1496 @@
+--- /dev/null
++++ b/research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/result.md
+@@ -0,0 +1,484 @@
++# Marked monodromy of the m=9 cubic pencil with the actual third component
++
++25 September 2026. **TARGET-GROUP COUNTERMODEL; SOURCE ADAPTER OPEN.** Keeping
++the actual Γ₃ 4-section adds two non-nodal exceptional values to the
++based pencil: one pair of simultaneous puncture half-twists and one nodal
++curve full twist. The marked-fiber action has no braid relation between the
++two nodal base meridians. An exact transitive finite action realizes the
++marked target presentation and compatible index-three residue branch data,
++both with \(B_0=B_1\) and with \(B_0\ne B_1\). This is not an action proved to
++come from a Keller source.
++
++## Frozen inputs and scope
++
++The mathematical source packets were read at the exact revisions and digests
++listed in freeze.json; the candidate worktree base is pinned separately
++there. This add-only continuation does not alter those inputs.
++
++Use the common target frame
++\[
++ H=Y^2-X(X-3/4)^2,\qquad \kappa=1/16,\qquad
++ \nu_3(z)=(X,Y)=(z^2,z^3+z).
++\]
++Set \(h=H(X,Y)\) and
++\[
++ \varphi(z)=H(\nu_3(z))=\frac7{16}z^2(8z^2+1).
++\]
++The cubic-pencil nodal values are \(h_0=0\) and \(h_-=-1/16\), with nodes
++\((3/4,0)\) and \((1/4,0)\). The based common handle frame from the reviewed
++packet has \(h_*=-1/32\), corresponding to \(\tau_*=-2/27\). Its handle
++automorphisms are
++\[
++ \phi_0(a)=a,\quad \phi_0(b)=ba^{-1};\qquad
++ \phi_-(a)=ab,\quad \phi_-(b)=b.
++\]
++
++## The full exceptional-value set and access paths
++
++The four finite punctures in a smooth affine fiber are the images under
++\(\nu_3\) of the roots of \(\varphi(z)=h\). A locally trivial family of
++four distinct marked points must exclude
++\[
++ \mathcal E=\{0,-1/16,-7/512,49/16\}.
++\]
++The last two values are not cubic-pencil singular fibers:
++\[
++ \varphi'(z)=\frac78z(16z^2+1),\qquad
++ h_c=\varphi(\pm i/4)=-7/512,
++\]
++and \(\nu_3(i)=\nu_3(-i)=(-1,0)\), with
++\(H(-1,0)=h_n=49/16\). At \(h_c\) two pairs of marked points collide;
++at \(h_n\) the two distinct normalization points of the node of \(\Gamma_3\)
++coincide in the target fiber. Thus the base for the marked bundle is
++\(B^\circ=\mathbb C\setminus\mathcal E\), not merely the base with the two
++cubic nodal values deleted.
++
++Fix \(r=1/1024\). In units of \(1/1024\), the exceptional centers and
++common basepoint are
++\[
++h_*=-32/1024,\quad h_c=-14/1024,\quad h_-=-64/1024,\quad
++h_0=0,\quad h_n=3136/1024.
++\]
++Based lassos use positive counterclockwise circles of radius \(r\), and these
++stems from \(h_*=-1/32\):
++
++- \(\alpha_c\): the real segment to \(h_c-r\).
++- \(\alpha_-\): the real segment to \(h_-+r\), then the upper semicircle
++  about \(h_-\) from its rightmost to its leftmost point \(h_--r\).
++- \(\alpha_0\): the real segment to \(h_c-r\), the upper semicircle about
++  \(h_c\) to \(h_c+r\), then the real segment to \(-r\).
++- \(\alpha_n\): the same upper detour about \(h_c\), then along the real axis
++  to \(-r\), the upper semicircle about \(0\) to \(r\), then along the real
++  axis to \(h_n-r\).
++
++For each \(j\in\{c,-,0,n\}\), the based lasso \(\gamma_j\) is the stem
++\(\alpha_j\), followed by the positive counterclockwise circle
++\(|h-h_j|=r\) based at its leftmost point \(h_j-r\), followed by the
++reverse stem. Thus \(\alpha_0\) and \(\alpha_n\) detour above \(h_c\), and
++\(\alpha_n\) additionally passes above \(h_0\).
++
++The corrected \(\alpha_-\) does not cross its deleted center. Its final
++upper semicircle lies in the annular neighborhood of \(h_-\); the resulting
++based loop has winding number \(+1\) there. Since the other exceptional
++values lie outside that disk, it is homotopic in \(B^\circ\) to the usual
++positive lasso obtained by taking the real connector to \(h_-+r\), then one
++positive circle, and returning. Thus the reviewed \(\phi_-\) handle action
++and labels at \(q_*\) are unchanged. The direct real stem in candidate v1
++was invalid and is retained only in the refuted-patch archive.
++Although \(h_-\) is deleted for the pencil, it is a regular value of
++\(\varphi\): there \(1+512h_-/7=-25/7\), so its two \(w=z^2\) roots are
++distinct and nonzero. Hence the four normalized roots continue across a
++small \(h_-\)-disk without permutation; the upper stem detour preserves the
++displayed \(p_i\) labels that this regular continuation would give.
++
++The upper detours are parametrized by \(h=h_-+r e^{i\theta}\),
++\(h=h_c+r e^{i\theta}\), and \(h=r e^{i\theta}\), respectively, with
++\(\theta\) running from \(0\) to \(\pi\) for \(\alpha_-\), and decreasing
++from \(\pi\) to \(0\) for \(\alpha_0,\alpha_n\). Thus every stem avoids
++each deleted exceptional value. The four lasso basepoints are
++\(h_c-r=-15/1024\),
++\(h_- -r=-65/1024\), \(h_0-r=-1/1024\), and \(h_n-r=3135/1024\). Every
++closed lasso disk and every stem lies in
++\(-65/1024\le\operatorname{Re}h\le3137/1024\). The disks are pairwise
++disjoint and avoid the other three exceptional values; these bounds include
++the circle boundaries.
++
++Use the finite basepoint
++\[
++ q_*=(X,Y)=\left(2,-\sqrt{99/32}\right)\in F_*,\qquad H(q_*)=h_*.
++\]
++Use \(q_4=(4,-\sqrt{1351/32})\) as the finite point on the boundary access
++ray for the reviewed frame; the based handle generators and lasso lifts are
++transported from \(q_4\) to \(q_*\) along the reverse truncated ray. The
++full connector to the common point at infinity is the negative real sheet
++\[
++ \lambda_\infty(X)=\left(X,-\sqrt{X(X-3/4)^2-1/32}\right),\qquad X\in[2,\infty),
++\]
++continued to the common point at infinity. Its radicand is positive and
++increasing for \(X\ge2\); the four marked \(X\)-coordinates at \(h_*\) are
++the nonreal values \(w_\pm(h_*)=(-1\pm3i/\sqrt7)/16\), so the connector avoids
++all four marks and all branch points. Transport the reviewed
++boundary-framed handle basis and nodal lasso lifts together along this ray;
++the displayed \(\phi_0,\phi_-\) formulas are in that transported basis.
++
++For every stem and lasso, use the same based section
++\[
++ s_2(h)=\left(2,-\sqrt{h+25/8}\right),
++\]
++where the square root is the branch positive at \(h_*\), with the displayed
++minus sign. This agrees with \(q_*\). The only points of \(\Gamma_3\) with
++\(X=2\) have \(z=\pm\sqrt2\), \(Y=\pm3\sqrt2\), and hence lie over
++\(h=H(2,\pm3\sqrt2)=119/8\). Every named stem and lasso disk lies in
++\(\operatorname{Re}h\le3137/1024<119/8\); also
++\(\operatorname{Re}(h+25/8)\ge3135/1024>0\) throughout, so this branch is
++holomorphic on a neighborhood of their union. Thus \(s_2\) avoids
++\(\Gamma_3\) on every path and disk boundary. In particular
++the \(h_c,h_n\) lassos extend across their disks in \(W\); the \(h_0,h_-\)
++lassos extend only in the ambient complement with their respective nodal
++fibres filled, as required for their monodromy calculation.
++
++The section is asserted only on this lasso-and-disk neighborhood; it is not
++a global section over all of \(B^\circ\) (it meets \(\Gamma_3\) over
++\(h=119/8\)). The detours fix the sheet labels and avoid the false straight marked path
++from \(h_*\) to \(0\), which crosses \(h_c\). After forgetting \(\Gamma_3\),
++the stem \(\alpha_0\) is homotopic to the old real PL stem because \(h_c\)
++does not lie on a deleted pencil fiber.
++
++Let \(w=z^2\). The four roots are
++\[
++ w_\pm(h)=\frac{-1\pm\sqrt{1+512h/7}}{16}.
++\]
++At \(h_*\), choose the square root \(3i/\sqrt7\) in this formula and use
++the principal square roots of \(w_\pm(h_*)\). Label
++\[
++ p_1=-\sqrt{w_-},\quad p_2=+\sqrt{w_+},\quad
++ p_3=-\sqrt{w_+},\quad p_4=+\sqrt{w_-}.
++\]
++Continuation along the specified stems gives:
++
++| value | marked collision / behavior |
++|---|---|
++| \(h_c\) | \(p_1,p_2\to z=i/4\); \(p_3,p_4\to z=-i/4\) |
++| \(h_0=0\) along \(\alpha_0\) | \(p_2,p_3\to z=0\); \(p_1,p_4\to z=\pm i/(2\sqrt2)\) |
++| \(h_-=-1/16\) along \(\alpha_-\) | all four marks remain distinct and avoid the cubic node \((1/4,0)\) |
++| \(h_n=49/16\) along \(\alpha_n\) | \(p_1,p_4\to z=\pm i\), identified at \((-1,0)\); the other two remain distinct |
++
++At \(h_0\), the mark collision is at \((0,0)\), separate from the cubic
++node \((3/4,0)\). At \(h_-\), the four roots have
++\(w=(-7\pm5i\sqrt7)/112\), so none is a preimage of the node
++\((1/4,0)\). At \(h_n\), \(\varphi'(\pm i)=\mp105i/8\ne0\): the two
++normalization branches move linearly and their separation in a local fiber
++coordinate winds once, giving a full twist rather than a half-twist.
++
++## Based marked-fiber action
++
++Let \(F_*\) be the smooth affine cubic fiber at \(h_*\) with its four
++\(\Gamma_3\)-points removed. It is a genus-one surface with five punctures
++(the four marks and the common point at infinity), so
++\(\Pi=\pi_1(F_*)\cong F(a,b,c_1,c_2,c_3,c_4)\). At \(h_c\), the collision centers are
++\(\nu_3(i/4)=(-1/16,15i/64)\) and
++\(\nu_3(-i/4)=(-1/16,-15i/64)\). At the fiber over \(h_c-r\), fix two
++disjoint van-Kampen trees rooted at \(s_2(h_c-r)\), ending in small
++coordinate disks around those points; inside each disk use the straight
++segment in the local \(Y\)-coordinate. Transport these rooted arcs back to
++\(F_*\) along the pinned stem lift \(s_2(\alpha_c)\). Define the positive based
++meridians \(c_1,c_2\) from the \(z=i/4\) disk and \(c_3,c_4\) from the
++\(z=-i/4\) disk, in the label order above. Keep this tree fixed for all
++displayed Artin actions. The point-at-infinity meridian is recovered from the
++oriented boundary word. The locally trivial bundle over \(B^\circ\) has base
++group free on \(\gamma_0,\gamma_-,\gamma_c,\gamma_n\). Its fundamental-group
++extension therefore splits abstractly; the chosen generator lifts are the
++section lifts along the pinned stems. This does not assert a global section
++over \(B^\circ\).
++
++Use the Artin convention
++\[
++ \sigma_i(c_i)=c_i c_{i+1}c_i^{-1},\qquad
++\sigma_i(c_{i+1})=c_i,
++\]
++with other \(c_j\) fixed.
++
++The following access arcs pin the local half-twist arcs in the actual fibers.
++Write \(R(X)=X(X-3/4)^2\) and \(\delta=1/1024\). At \(h_0-r=-\delta\),
++let \(\xi_1,\xi_2,\xi_3\) be the unique roots of \(R(X)=\delta\) in
++\((3/4,4/5),(7/10,3/4),(0,1/100)\), respectively. The access arc from
++\(s_2(-\delta)\) to the collision-arc midpoint is the lift with \(X\)
++decreasing from 2 to \(\xi_3\), using successively
++\[
++Y=-\sqrt{R(X)-\delta}\quad[\xi_1,2],\qquad
++Y=-i\sqrt{\delta-R(X)}\quad[\xi_2,\xi_1],\qquad
++Y=-\sqrt{R(X)-\delta}\quad[\xi_3,\xi_2].
++\]
++The pieces meet at \(Y=0\). All four marks have negative real \(X\) here,
++whereas this access arc has \(X\ge\xi_3>0\), so it avoids them. In the
++local chart \(R(X)=Y^2+\delta\) around \(X=\xi_3\), let \(x_0(Y)\) be the
++unique root with \(|X|<1/20\). For \(|Y|\le1/8\), Rouché applies on
++\(|X|=1/20\), since \(|R(X)|\ge49/2000>17/1024\ge|Y^2+\delta|\); thus this
++root is unique and simple. The collision arc is
++\(Y=it\), \(-a_0\le t\le a_0\), with
++\(a_0=(1+w_+^0)\sqrt{-w_+^0}\) and
++\(w_+^0=(-1+\sqrt{13/14})/16\); its endpoints are \(p_3,p_2\), in that
++order, and \(X=x_0(it)\). Here \(|w_+^0|<1/224\) and \(a_0<1/8\), while
++the other pair has \(|X|>1/16\) and \(|Y|>7/32\); this chart contains just
++\(p_2,p_3\).
++Transport the rooted arc back to \(F_*\) along the pinned stem lift
++\(s_2(\alpha_0)\); call it \(\eta_0\). Let \(d_2,d_3\) be the positive
++meridians based by this access tree.
++
++At \(h_n-r=49/16-\delta\), set
++\(s=\sqrt{3149/14}\), \(w_\pm^n=(-1\pm s)/16\), and let \(\xi_n\) be the
++unique root of \(R(X)+h_n-r=0\) in \((-1,-9/10)\). The access path from
++\(s_2(h_n-r)\) follows \(Y=-\sqrt{R(X)+h_n-r}\) as \(X\) decreases from 2,
++except it detours above the negative-sheet mark at
++\(X=w_+^n\): use \(X=w_+^n+(1/100)e^{i\theta}\), \(0\le\theta\le\pi\),
++from the right to the left endpoint, continuing that square-root branch.
++Along the specified \(\alpha_n\), this negative-sheet mark is \(p_3\); the
++other mark over \(w_+^n\) is on the positive sheet. Then continue on the real
++\(X\)-axis to \((\xi_n,0)\). This avoids every
++mark: the detour avoids the negative-sheet mark over \(w_+^n\); the other
++pair has \(X=w_-^n<\xi_n\), outside the remaining real segment, since
++\(R(w_-^n)+h_n-r=-a_n^2<0\) and \(R'\) is positive on \((-1,-9/10)\).
++The local square-root branch exists across the detour disk because
++\(R(w_+^n)+h_n-r>3\) and \(|R'(X)|<6\) there, so the radicand varies by
++less than \(6/100<3\). In the local chart
++\(R(X)+h_n-r=Y^2\) about \(X=-1\), let \(x_n(Y)\) be the unique root with
++\(|X+1|<1/10\). Writing \(X=-1+u\), the equation is
++\[
++-\delta+\frac{105}{16}u-\frac92u^2+u^3-Y^2=0.
++\]
++On \(|u|=1/10\), the linear term has modulus \(21/32\), exceeding
++\(9/200+1/1000+17/1024\); Rouché gives the unique simple root for
++\(|Y|\le1/8\). Since \(14<s<15\), \(-1<w_-^n<-15/16\), so the two
++\(w_-^n\) marks lie in this chart, while \(w_+^n>13/16\) places the other
++pair outside it. The collision arc is
++\(Y=it\), \(-a_n\le t\le a_n\), where
++\(a_n=\sqrt{-w_-^n}(1+w_-^n)<1/16\), and \(X=x_n(it)\). Its endpoints
++are \(p_1,p_4\), in that order. This pins \(\eta_n\) and its positive
++meridians \(u_-,u_+\), without identifying them with raw \(c_1,c_4\).
++Transport these choices back along \(\alpha_n\). At \(h_c-r\), the two
++collision-pair arcs are straight segments in the local \(Y\)-coordinate,
++rooted by disjoint van-Kampen trees at \(s_2(h_c-r)\), then transported
++along \(\alpha_c\).
++
++The Artin convention for the based \(h_0\) action is
++\[
++ \sigma_{\eta_0}(d_2)=d_2d_3d_2^{-1},\qquad
++ \sigma_{\eta_0}(d_3)=d_2,
++\]
++and it fixes meridians whose access paths lie outside its support disk. This
++geometric description is the based action; it does not identify \(\eta_0\)
++with a standard adjacent arc in the separate \(c_i\) tree.
++
++The four lasso actions are:
++\[
++\begin{array}{c|c|c}
++\text{lasso}&\text{handle action}&\text{marked-point action}\\\hline
++\gamma_0&\phi_0&\text{positive half-twist }\sigma_{\eta_0}\text{ on }(p_2,p_3)\\
++\gamma_-&\phi_-&\text{identity}\\
++\gamma_c&\text{identity}&\sigma_1\sigma_3\text{ (disjoint positive half-twists)}\\
++\gamma_n&\text{identity locally}&\text{positive full twist about }\eta_n
++\end{array}
++\]
++The handle column records the action on the common handle frame after
++forgetting the four marks. The full punctured-fiber mapping class is the
++corresponding PL twist composed with the supported point braid specified by
++the based arcs above. At \(h_0\) the two supports are disjoint. No word
++identifying \(\eta_0\) or \(\eta_n\) with an adjacent arc in the separate
++\(c_i\) tree is assumed.
++At \(h_0-r\), the points \(p_2,p_3\) lie in a small disk about
++\((0,0)\). Since \(H_X(0,0)=-9/16\), use \(Y\) as its fiber coordinate. The local
++equations \(Y=z+z^3\) and \(h=(7/16)z^2(1+8z^2)\) give a positive
++half-twist. At \(h_n-r\), use \(Y\) near \((-1,0)\): the two branch
++positions satisfy
++\[
++Y_{+}(h)-Y_{-}(h)=-\frac{32i}{105}(h-h_n)+O((h-h_n)^2),
++\]
++so a positive base loop gives a positive full twist. These based local arcs
++are kept distinct from the handle vanishing cycles and from the \(c_i\) access
++tree.
++
++The half-twist at \(h_0\) and the handle PL twist have disjoint local
++supports in the limiting singular fiber; its puncture arc is transported by
++\(\alpha_0\). At \(h_-\), the four roots of \(\varphi(z)=h\) extend as
++distinct local sections across the disk and their image points avoid the
++pencil node. Choose the PL support disk about that node disjoint from the
++four section neighborhoods; the marked-point factor is then the identity.
++At \(h_n\), the fiber itself is smooth; its
++monodromy is supported in the transported two-point disk. In the same
++Artin convention, the full twist sends both \(u_+,u_-\) to their conjugates
++by \(u_+u_-\); hence filling its base lasso imposes exactly
++\([u_+,u_-]=1\) on these two local meridians.
++
++## The two target-complement filling relations
++
++Let \(W=\mathbb A^2\setminus(\{H=0\}\cup\{H+1/16=0\}\cup\Gamma_3)\).
++The (h_c) and (h_n) base lassos are filled in (W): neither value is a
++deleted whole fiber, and in each small base disk one can choose a section
++away from \(\Gamma_3\). Van Kampen therefore sets \(\gamma_c=1\) and
++\(\gamma_n=1\) in the local bundle presentation.
++
++- At (h_c), the two disjoint half-twists give the exact based relators
++  \(c_1=c_2\) and \(c_3=c_4\).
++- At (h_n), the full twist is the square of the half-twist about \(\eta_n\).
++  In its local node frame it conjugates both branch meridians by their
++  product; filling its lasso gives \([u_+,u_-]=1\). Here \(u_\pm\) are the
++  transported words defined above. No unproved identification
++  \(u_+=c_1,u_-=c_4\) is made.
++
++The two deleted nodal fibers prevent filling \(\gamma_0,\gamma_-\). Their
++base lassos remain free; the PL braid identity on the handle subgroup is
++not a relation between these base elements. With \(\Gamma_3\) retained,
++\(\gamma_0\) has the additional based half-twist \(\sigma_{\eta_0}\); its
++word in the separate \(c_i\) access tree is not needed for the target-action
++countermodel below.
++
++## Why the finite action satisfies the full marked presentation
++
++Let \(D=\mathbb A^2\setminus(\{H=0\}\cup\{H+1/16=0\})\), the unmarked
++open of the reviewed based PL result, and let \(j:W\hookrightarrow D\) be
++the inclusion that fills \(\Gamma_3\). It kills each fiber meridian \(c_i\).
++The based \(\gamma_c,\gamma_n\) lifts above also die in \(D\), since their
++stems and local sections extend across their base disks there. The images of
++\(\gamma_0,\gamma_-\) are the old based nodal meridians, and the handle
++generators map to the old \(a,b\). Therefore any representation of the
++reviewed unmarked presentation, pulled back by \(j_*\), satisfies the full
++marked presentation and both filling relators, including any point-pushing
++words on the punctured-fiber generators. This is the construction used
++below; it does not guess those words.
++
++These are relations in \(\pi_1(W)\), not automatically in the actual target
++open \(U=\mathbb A^2\setminus S\subset W\) for the Keller cover. Other
++components of \(S\) can obstruct the nullhomotopies used to fill
++\(\gamma_c,\gamma_n\), exactly as in the G18 based van Kampen control. To
++transfer a filling relation, show that its based section disk and access
++paths avoid every other component of \(S\); alternatively derive the
++corresponding relator directly in \(\pi_1(U)\). Then identify the seven
++local residue cycles on the unchanged normalizer with the permutations of
++those based loops. There is no natural homomorphism \(\pi_1(W)\to\pi_1(U)\),
++so the target action below is not an actual-source action.
++
++## Exact transitive finite action and residue-cycle check
++
++Let \(N=\mathbb F_3^2\), \(L=\{1,\ldots,24\}\), and
++\(\Omega=N\times L\) (216 labels). In the \(L\)-coordinate take
++\[
++ A=(1\ 2\ 3)(4\ 5\ 6)(7\ 8\ 9)(10\ 11\ 12)
++   (13\ 14\ 15)(16\ 17\ 18)(19\ 20\ 21)(22\ 23\ 24),
++\]
++\[
++ B=(1\ 23\ 24)(2\ 3\ 4)(5\ 6\ 7)(8\ 9\ 10)
++   (11\ 12\ 13)(14\ 15\ 16)(17\ 18\ 19)(20\ 21\ 22).
++\]
++Both have type \(3^8\), and \(\langle A,B\rangle\) is transitive. On
++column vectors in \(N\), put
++\[
++ T_0(x,y)=(x-y,y),\qquad T_-(x,y)=(x,x+y).
++\]
++These matrices satisfy the reviewed handle braid identity. Define an action
++\(\rho_D\) of the reviewed unmarked group \(\pi_1(D)\) by
++\[
++ a(n,s)=(n+(1,0),s),\quad b(n,s)=(n+(0,1),s),
++\]
++\[
++ \gamma_0(n,s)=(T_0n,A(s)),\qquad
++ \gamma_-(n,s)=(T_-n,B(s)).
++\]
++The matrix factors give exactly the four semidirect conjugation rules for
++\(a,b\). Set \(\rho_W=\rho_D\circ j_*\). Then \(c_i=1\) and
++\(\gamma_c=\gamma_n=1\), so both filling relators hold. The full action is
++transitive: translations \(a,b\) move \(N\), and at \(n=0\), fixed by
++both \(T_0,T_-\), the permutations \(A,B\) move transitively on \(L\).
++
++Nevertheless the nodal base permutations do not braid. With rightmost maps
++applied first, on label \(((0,0),2)\),
++\[
++ (\gamma_0\gamma_-\gamma_0)(((0,0),2))=((0,0),5),\qquad
++ (\gamma_-\gamma_0\gamma_-)(((0,0),2))=((0,0),23).
++\]
++Thus even order-three nodal permutations, compatible with the marked target
++presentation and the two filling relations, need not satisfy the unmarked
++handle braid equation.
++
++For a consistency test with the reviewed \(e=3\) root data, use on each
++orbit of \(\langle\gamma_0,\gamma_-\rangle\) the seven based branch words
++\[
++ \gamma_0,\gamma_0,\gamma_0^2,
++ \gamma_-,\gamma_-,\gamma_-,\gamma_- .
++\]
++The corresponding root sets on the normalization are
++\[
++ Z_0=\{0\text{ (multiplicity 2)},\ i/(2\sqrt2),-i/(2\sqrt2)\},
++ \quad
++ Z_1=\{\pm\sqrt{(-7+5i\sqrt7)/112},\
++             \pm\sqrt{(-7-5i\sqrt7)/112}\}.
++\]
++For this target-group test, assign each simple root over \(h_0\) (resp.
++\(h_-\)) the based word \(\gamma_0\) (resp. \(\gamma_-\)); at the
++double root \(z=0\), the local degree of \(\varphi\) is two, so assign
++\(\gamma_0^2\). This is an explicit compatible assignment of the local
++e=3 cycle conditions, not a claim that the actual source-normalizer inclusion
++has these based words.
++
++The subgroup has three transitive orbits
++\[
++ O_{24}=\operatorname{Orb}(((0,0),1)),\quad
++ O_{96}^{(1)}=\operatorname{Orb}(((0,1),1)),\quad
++ O_{96}^{(2)}=\operatorname{Orb}(((0,1),2)),
++\]
++of sizes \(24,96,96\), respectively. These are literal sheet labels in
++\(\Omega\), with the last coordinate numbered \(1,\ldots,24\). On a
++size-24 orbit, each finite branch word and the inverse product at infinity
++have type \(3^8\); Riemann--Hurwitz gives
++\[
++ R=7(24-8)+(24-8)=128,\qquad 2g-2=-48+128=80,\quad g=41.
++\]
++On either size-96 orbit, the finite types are \(3^{32}\), the inverse
++product at infinity has type \(6^{16}\), and
++\[
++ R=7(96-32)+(96-16)=528,\qquad 2g-2=-192+528=336,\quad g=169.
++\]
++The exact orbit and cycle checks are reproduced by `verify_action.py`.
++These are legitimate connected branched-cover data by Riemann existence;
++their large genus is allowed by the reviewed retained-prime RH ledger.
++
++Both retained-prime groupings survive this same labelled test action. For
++\(B_0=B_1\), choose one 3-cycle over each of the seven root values inside
++\(O_{24}\). For \(B_0\ne B_1\), choose cycles over the three distinct
++\(Z_0\) values inside \(O_{24}\) and over the four \(Z_1\) values
++inside \(O_{96}^{(1)}\). A deterministic choice is the cycle containing
++the least sheet label in that orbit for each root value. The other cycles are
++additional index-three points over those values; the reviewed theorem leaves
++these residual fibers open. The selected cycles have ramification index
++\(e=3\). The permutation action does not encode the valuation coefficient
++\(\epsilon_B\); annotating a selected branch by the reviewed
++\(\epsilon_B=1\) would remain external local data, not something verified by
++this action. These are compatible abstract retained-prime allocations, not
++an identification of actual missing primes.
++
++## First remaining bridge and nonclaims
++
++The marked calculation adds exact target braid data and a finite
++countermodel to deriving a permutation braid equation from the handle
++braid. The root theorem supplies seven local residue indices but no based
++identification of their tangential loops with words in the target marked
++group acting on the same actual prime sheets. The model above supplies one
++consistent identification for a hostile test; it is not proved for the
++Keller source. Nor does it retain or classify every other missing divisor
++over \(\Gamma_3\), every source boundary component, or every based
++connector in \(U\).
++
++**First source gap:** locate the full section disks and based access paths in
++the complete complement \(U\), preserving all other deleted components;
++prove their relators there, or give a same-source representation adapter.
++Then identify the seven transported residue loops with the actual
++\(B_\alpha\) sheets on the unchanged normalizer and test those exact
++relators against the finite target action above.
++
++**Established:** full marked exceptional-value set; explicit access stems
++and labels; puncture motion at both nodal fibers; the two target-level
++filling relations with transported meridians; an exact transitive degree-216
++action violating the nodal permutation braid and compatible with either
++prime grouping and the index-three RH data.
++
++**Not established:** the source-complement adapter; any actual source-sheet
++relator; an m=9 exclusion; a Keller source or counterexample; JC2.
+--- /dev/null
++++ b/research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_action.py
+@@ -0,0 +1,183 @@
++#!/usr/bin/env python3
++"""Exact finite checks for the target-group marked-monodromy countermodel."""
++from collections import Counter, deque
++
++P = 3
++L = 24
++N = P * P
++DEG = N * L
++
++
++def idx(x, y, s):
++    return ((x % P) * P + (y % P)) * L + s
++
++
++def trans(dx, dy):
++    return [idx(i // (P * L), (i // L) % P, i % L)
++            for i in range(DEG)] if (dx, dy) == (0, 0) else [
++        idx((i // (P * L)) + dx, ((i // L) % P) + dy, i % L)
++        for i in range(DEG)]
++
++
++def from_cycles(*cycles):
++    p = list(range(L))
++    for cyc in cycles:
++        cyc = [x - 1 for x in cyc]
++        for a, b in zip(cyc, cyc[1:] + cyc[:1]):
++            p[a] = b
++    return p
++
++
++A = from_cycles((1, 2, 3), (4, 5, 6), (7, 8, 9), (10, 11, 12),
++                (13, 14, 15), (16, 17, 18), (19, 20, 21), (22, 23, 24))
++B = from_cycles((1, 23, 24), (2, 3, 4), (5, 6, 7), (8, 9, 10),
++                (11, 12, 13), (14, 15, 16), (17, 18, 19), (20, 21, 22))
++
++
++def lift(T, perm):
++    out = []
++    for i in range(DEG):
++        x, y, s = i // (P * L), (i // L) % P, i % L
++        u, v = T(x, y)
++        out.append(idx(u, v, perm[s]))
++    return out
++
++
++def T0(x, y):
++    return (x - y, y)
++
++
++def Tm(x, y):
++    return (x, x + y)
++
++
++def comp(f, g):
++    """Function composition f after g (rightmost map acts first)."""
++    return [f[g[i]] for i in range(len(f))]
++
++
++def inv(f):
++    g = [0] * len(f)
++    for i, j in enumerate(f):
++        g[j] = i
++    return g
++
++
++def power(f, n):
++    q = list(range(len(f)))
++    if n < 0:
++        f, n = inv(f), -n
++    for _ in range(n):
++        q = comp(f, q)
++    return q
++
++
++def cycles(p, subset=None):
++    allowed = set(range(len(p))) if subset is None else set(subset)
++    seen, sizes = set(), []
++    for start in sorted(allowed):
++        if start in seen:
++            continue
++        cur, size = start, 0
++        while cur not in seen:
++            assert cur in allowed
++            seen.add(cur)
++            size += 1
++            cur = p[cur]
++        sizes.append(size)
++    return Counter(sizes)
++
++
++def cycle_containing_least(p, subset):
++    """Return the 1-based cycle containing the least label in a subset."""
++    start = min(subset)
++    out, cur = [], start
++    while cur not in out:
++        out.append(cur)
++        cur = p[cur]
++    assert cur == start and len(out) == 3 and set(out) <= set(subset)
++    return tuple(x + 1 for x in out)
++
++
++def orbit(gens, start, universe):
++    gens = gens + [inv(g) for g in gens]
++    seen, todo = {start}, deque([start])
++    while todo:
++        x = todo.popleft()
++        for g in gens:
++            y = g[x]
++            if y not in seen:
++                seen.add(y)
++                todo.append(y)
++    return seen
++
++
++def partition(gens):
++    rest, out = set(range(DEG)), []
++    while rest:
++        o = orbit(gens, min(rest), DEG)
++        out.append(o)
++        rest -= o
++    return sorted(out, key=len)
++
++
++a, b = trans(1, 0), trans(0, 1)
++g0, gm = lift(T0, A), lift(Tm, B)
++assert len(orbit([A, B], 0, L)) == L
++assert comp(g0, comp(a, inv(g0))) == a
++assert comp(g0, comp(b, inv(g0))) == comp(b, inv(a))
++assert comp(gm, comp(a, inv(gm))) == comp(a, b)
++assert comp(gm, comp(b, inv(gm))) == b
++assert comp(g0, comp(gm, g0)) != comp(gm, comp(g0, gm))
++assert comp(power(g0, 3), list(range(DEG))) == list(range(DEG))
++assert comp(power(gm, 3), list(range(DEG))) == list(range(DEG))
++
++full = partition([a, b, g0, gm])
++sub = partition([g0, gm])
++assert list(map(len, full)) == [DEG]
++assert list(map(len, sub)) == [24, 96, 96]
++O24 = orbit([g0, gm], idx(0, 0, 0), DEG)
++O96a = orbit([g0, gm], idx(0, 1, 0), DEG)
++O96b = orbit([g0, gm], idx(0, 1, 1), DEG)
++assert [len(O24), len(O96a), len(O96b)] == [24, 96, 96]
++
++# The two prime-partition annotations use explicit sheet cycles. They are
++# target-group consistency choices, not source-normalizer identifications.
++root_words = [g0, g0, power(g0, 2), gm, gm, gm, gm]
++partition_equal = [cycle_containing_least(p, O24) for p in root_words]
++partition_distinct = ([cycle_containing_least(p, O24) for p in root_words[:3]]
++                      + [cycle_containing_least(p, O96a)
++                         for p in root_words[3:]])
++assert O24.isdisjoint(O96a) and O24.isdisjoint(O96b) and O96a.isdisjoint(O96b)
++
++branches = [g0, g0, power(g0, 2), gm, gm, gm, gm]
++summary = []
++for oi, O in enumerate(sub):
++    branch_types = [cycles(g, O) for g in branches]
++    assert all(t == Counter({3: len(O) // 3}) for t in branch_types)
++    product = list(range(DEG))
++    for g in branches:
++        product = comp(g, product)
++    infinity = inv(product)
++    inf_type = cycles(infinity, O)
++    R = sum(len(O) - sum(t.values()) for t in branch_types)
++    R += len(O) - sum(inf_type.values())
++    two_g_minus_two = -2 * len(O) + R
++    assert two_g_minus_two >= -2 and two_g_minus_two % 2 == 0
++    summary.append({"orbit": oi + 1, "degree": len(O),
++                    "finite_cycle_type": dict(branch_types[0]),
++                    "infinity_cycle_type": dict(inf_type),
++                    "ramification_total": R,
++                    "genus": 1 + two_g_minus_two // 2})
++
++wit = idx(0, 0, 1)  # N-origin, L-label 2 (labels are 1-based in the text).
++print({"degree": DEG, "full_action_orbits": list(map(len, full)),
++       "nodal_subgroup_orbits": list(map(len, sub)),
++       "orbit_seeds_one_based": [((0, 0), 1), ((0, 1), 1), ((0, 1), 2)],
++       "B0_eq_B1_selected_cycles": partition_equal,
++       "B0_ne_B1_selected_cycles": partition_distinct,
++       "gamma0_type": dict(cycles(g0)), "gamma_minus_type": dict(cycles(gm)),
++       "branch_orbit_summaries": summary,
++       "braid_witness_start_label": 2,
++       "gamma0_gamma_minus_gamma0_image": comp(g0, comp(gm, g0))[wit] + 1,
++       "gamma_minus_gamma0_gamma_minus_image": comp(gm, comp(g0, gm))[wit] + 1})
+--- /dev/null
++++ b/research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_geometry.py
+@@ -0,0 +1,98 @@
++#!/usr/bin/env python3
++"""Exact rational checks for the based paths and local marked charts."""
++from fractions import Fraction as Q
++
++r = Q(1, 1024)
++delta = r
++hc, hm, h0, hn = -Q(7, 512), -Q(1, 16), Q(0), Q(49, 16)
++hstar = -Q(1, 32)
++centers = [hc, hm, h0, hn]
++
++def R(x):
++    return x * (x - Q(3, 4)) ** 2
++
++# Exact lasso basepoints, disjoint disks, and avoided exceptional values.
++basepoints = [hc-r, hm-r, h0-r, hn-r]
++assert basepoints == [-Q(15, 1024), -Q(65, 1024),
++                      -Q(1, 1024), Q(3135, 1024)]
++assert min(abs(x-y) for i, x in enumerate(centers)
++           for y in centers[i+1:]) > 2*r
++for i, x in enumerate(centers):
++    assert all(abs(x-y) > r for j, y in enumerate(centers) if i != j)
++
++# Real stem pieces and upper semicircles: all lie in the stated strip and
++# avoid every exceptional center except the center enclosed by each lasso disk.
++obstacles = [Q(0), -Q(64), -Q(14), Q(3136)]
++# alpha_- reaches h_-+r=-63/1024 on the real segment, then follows the
++# upper radius-r semicircle to the lasso basepoint h_--r=-65/1024.
++segments = [(-32, -15), (-32, -63), (-13, -1), (1, 3135)]
++for left, right in segments:
++    lo, hi = sorted((left, right))
++    assert all(not lo <= o <= hi for o in obstacles)
++assert abs(Q(-63)-Q(-64)) == 1 and abs(Q(-65)-Q(-64)) == 1
++assert all(abs(o-Q(-14)) > 1 for o in obstacles if o != -14)
++assert all(abs(o-Q(-64)) > 1 for o in obstacles if o != -64)
++assert all(abs(o) > 1 for o in obstacles if o != 0)
++min_real_h, max_real_h = hm-r, hn+r
++assert min_real_h == -Q(65, 1024) and max_real_h == Q(3137, 1024)
++
++# Section s_2=(2,-sqrt(h+25/8)) avoids Gamma_3 on every stem/disk.
++section_min_rad = min_real_h + Q(25, 8)
++assert section_min_rad == Q(3135, 1024) > 0
++assert max_real_h < Q(119, 8)  # only X=2 intersection with Gamma_3
++assert Q(99, 32) - Q(25, 8) == hstar
++assert R(Q(2)) == Q(25, 8)
++assert Q(1351, 32) - R(Q(4)) == hstar
++assert 1 + Q(512, 7)*hm == -Q(25, 7)  # regular four-root cover at h_-
++assert -Q(2, 7)*hm == Q(1, 56)       # product of the two w-roots is nonzero
++
++# The fixed boundary connector X>=2 has positive increasing radicand.
++def connector_rad(x):
++    return R(x) + hstar
++assert connector_rad(Q(2)) == Q(99, 32) > 0
++assert Q(2)-Q(3, 4) > 0 and 3*Q(2)-Q(3, 4) > 0
++
++# h_0 access: the three roots of R(X)=delta are uniquely isolated by these
++# intervals, using the sign of R'(X) on each interval.
++assert R(Q(4, 5)) > delta > R(Q(3, 4))
++assert R(Q(7, 10)) > delta > R(Q(3, 4))
++assert R(Q(1, 100)) > delta > R(Q(0))
++# Rouché isolates x_0(Y) in |X|<1/20 throughout |Y|<=1/8.
++assert Q(49, 2000) > Q(17, 1024)
++u0 = Q(13, 14)
++assert u0**2 < Q(13, 14)  # sqrt(13/14)>13/14
++assert Q(1, 224) < Q(1, 64)  # sqrt(|w_+^0|)<1/8; also 0<1+w_+^0<1
++# The other h_0-r pair is outside the local Y disk: |Y|>7/32.
++assert Q(7, 32) > Q(1, 8)
++
++# h_n access: s=sqrt(3149/14) lies in (14,15), and w_+ is in (.87,.88).
++assert Q(14)**2 < Q(3149, 14) < Q(15)**2
++assert Q(373, 25)**2 < Q(3149, 14) < Q(377, 25)**2
++# The local real root xi_n is uniquely isolated by monotonicity on (-1,-9/10).
++g_n = lambda x: R(x) + hn-r
++assert g_n(-Q(1)) == -delta < 0 and g_n(-Q(9, 10)) > 0
++# On this interval R'(X)=(X-3/4)(3X-3/4)>0.
++assert -Q(1) < -Q(9, 10) < Q(1, 4)
++# At w_-^n the radicand is -a_n^2<0, so monotonicity gives w_-^n<xi_n.
++assert hn-r > 3
++# The s bounds imply -1<w_-^n<-15/16, hence 0<1+w_-^n<1/16 and a_n<1/16.
++w_minus_interval = (-Q(1), -Q(15, 16))
++assert w_minus_interval[0] < w_minus_interval[1]
++assert Q(1, 16) < Q(1, 8)
++# On |u|=1/10, Rouché isolates x_n(Y) for |Y|<=1/8.
++assert Q(21, 32) > Q(9, 200) + Q(1, 1000) + Q(17, 1024)
++# The square-root branch on the w_+ detour disk cannot vanish: |R'|<6,
++# its variation is <.06, and the central radicand exceeds 3.
++assert 3*Q(89, 100)**2 + 3*Q(89, 100) + Q(9, 16) < 6
++assert Q(6, 100) < 3 and hn-r > 3
++
++print({"lasso_basepoints": [str(x) for x in basepoints],
++       "closed_disks_pairwise_disjoint": True,
++       "all_stems_and_disks_Re_h": [str(min_real_h), str(max_real_h)],
++       "section_min_Re(h+25/8)": str(section_min_rad),
++       "section_first_meets_Gamma3_at": "119/8",
++       "hminus_w_discriminant": "-25/7",
++       "h0_access_root_intervals": ["(3/4,4/5)", "(7/10,3/4)", "(0,1/100)"],
++       "h0_and_hn_local_chart_Rouche_checks": True,
++       "hn_detour_square_root_nonzero": True,
++       "connector_rad_at_2": str(connector_rad(Q(2)))})
+--- /dev/null
++++ b/research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/candidate-v1-refuted.patch
+@@ -0,0 +1,593 @@
++diff --git a/research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/result.md b/research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/result.md
++new file mode 100644
++--- /dev/null
+++++ b/research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/result.md
++@@ -0,0 +1,382 @@
+++# Marked monodromy of the m=9 cubic pencil with the actual third component
+++
+++25 September 2026. **TARGET-GROUP COUNTERMODEL; SOURCE ADAPTER OPEN.** Keeping
+++the actual Γ₃ 4-section adds two non-nodal exceptional values to the
+++based pencil: one pair of simultaneous puncture half-twists and one nodal
+++curve full twist. The marked-fiber action has no braid relation between the
+++two nodal base meridians. An exact transitive finite action realizes the
+++marked target presentation and compatible index-three residue branch data,
+++both with \(B_0=B_1\) and with \(B_0\ne B_1\). This is not an action proved to
+++come from a Keller source.
+++
+++## Frozen inputs and scope
+++
+++Base/current `main` at intake: `5c9c0c366e59439176a9131c6fcb939174ffd7f8`;
+++`origin/main` matched. Exact source digests are recorded in `freeze.json`.
+++The unmarked based PL result and review are used at their reviewed scope.
+++The all-seven-root local index-three theorem is independently reviewed;
+++the pencil-section result supplies the exact 4-section and full pole degree.
+++The G18 based van Kampen control is used for its warning that based braid
+++transport, not the endpoint transposition, determines the meridian word.
+++
+++Use the common target frame
+++\[
+++ H=Y^2-X(X-3/4)^2,\qquad \kappa=1/16,\qquad
+++ \nu_3(z)=(X,Y)=(z^2,z^3+z).
+++\]
+++Set \(h=H(X,Y)\) and
+++\[
+++ \varphi(z)=H(\nu_3(z))=\frac7{16}z^2(8z^2+1).
+++\]
+++The cubic-pencil nodal values are \(h_0=0\) and \(h_-=-1/16\), with nodes
+++\((3/4,0)\) and \((1/4,0)\). The based common handle frame from the reviewed
+++packet has \(h_*=-1/32\), corresponding to \(\tau_*=-2/27\). Its handle
+++automorphisms are
+++\[
+++ \phi_0(a)=a,\quad \phi_0(b)=ba^{-1};\qquad
+++ \phi_-(a)=ab,\quad \phi_-(b)=b.
+++\]
+++
+++## The full exceptional-value set and access paths
+++
+++The four finite punctures in a smooth affine fiber are the images under
+++\(\nu_3\) of the roots of \(\varphi(z)=h\). A locally trivial family of
+++four distinct marked points must exclude
+++\[
+++ \mathcal E=\{0,-1/16,-7/512,49/16\}.
+++\]
+++The last two values are not cubic-pencil singular fibers:
+++\[
+++ \varphi'(z)=\frac78z(16z^2+1),\qquad
+++ h_c=\varphi(\pm i/4)=-7/512,
+++\]
+++and \(\nu_3(i)=\nu_3(-i)=(-1,0)\), with
+++\(H(-1,0)=h_n=49/16\). At \(h_c\) two pairs of marked points collide;
+++at \(h_n\) the two distinct normalization points of the node of \(\Gamma_3\)
+++coincide in the target fiber. Thus the base for the marked bundle is
+++\(B^\circ=\mathbb C\setminus\mathcal E\), not merely the base with the two
+++cubic nodal values deleted.
+++
+++Fix \(r=1/1024\). Based lassos use positive counterclockwise small circles
+++and these stems from \(h_*=-1/32\):
+++
+++- \(\alpha_c\): the real segment to \(h_c\).
+++- \(\alpha_-\): the real segment left to \(-1/16\).
+++- \(\alpha_0\): the real segment to \(h_c-r\), the upper semicircle about
+++  \(h_c\) to \(h_c+r\), then the real segment to \(0\).
+++- \(\alpha_n\): the same upper detour about \(h_c\), then along the real axis
+++  to \(-r\), the upper semicircle about \(0\) to \(r\), then along the real
+++  axis to \(49/16\).
+++
+++Use the finite basepoint
+++\[
+++ q_*=(X,Y)=\left(2,-\sqrt{99/32}\right)\in F_*,\qquad H(q_*)=h_*.
+++\]
+++Use \(q_4=(4,-\sqrt{1351/32})\) as the finite point on the boundary access
+++ray for the reviewed frame; the based handle generators and lasso lifts are
+++transported from \(q_4\) to \(q_*\) along the reverse truncated ray. The
+++full connector to the common point at infinity is the negative real sheet
+++\[
+++ \lambda_\infty(X)=\left(X,-\sqrt{X(X-3/4)^2-1/32}\right),\qquad X\in[2,\infty),
+++\]
+++continued to the common point at infinity. Its radicand is positive and
+++increasing for \(X\ge2\); the four marked \(X\)-coordinates at \(h_*\) are
+++the nonreal values \(w_\pm(h_*)=(-1\pm3i/\sqrt7)/16\), so the connector avoids
+++all four marks and all branch points. Transport the reviewed
+++boundary-framed handle basis and nodal lasso lifts together along this ray;
+++the displayed \(\phi_0,\phi_-\) formulas are in that transported basis.
+++
+++For every stem and lasso, use the same based section
+++\[
+++ s_2(h)=\left(2,-\sqrt{h+25/8}\right),
+++\]
+++where the square root is the branch positive at \(h_*\), with the displayed
+++minus sign. This agrees with \(q_*\). The only points of \(\Gamma_3\) with
+++\(X=2\) have \(z=\pm\sqrt2\), \(Y=\pm3\sqrt2\), and hence lie over
+++\(h=H(2,\pm3\sqrt2)=119/8\). Every named stem and lasso disk lies in
+++\(\operatorname{Re}h\le49/16+1/1024<119/8\); also
+++\(\operatorname{Re}(h+25/8)>0\) throughout, so this branch is holomorphic
+++there. Thus \(s_2\) avoids \(\Gamma_3\) on every path and disk. In particular
+++the \(h_c,h_n\) lassos extend across their disks in \(W\); the \(h_0,h_-\)
+++lassos extend only in the ambient complement with their respective nodal
+++fibres filled, as required for their monodromy calculation.
+++
+++The detours fix the sheet labels and avoid the false straight marked path
+++from \(h_*\) to \(0\), which crosses \(h_c\). After forgetting \(\Gamma_3\),
+++the stem \(\alpha_0\) is homotopic to the old real PL stem because \(h_c\)
+++does not lie on a deleted pencil fiber.
+++
+++Let \(w=z^2\). The four roots are
+++\[
+++ w_\pm(h)=\frac{-1\pm\sqrt{1+512h/7}}{16}.
+++\]
+++At \(h_*\), choose the square root \(3i/\sqrt7\) in this formula and use
+++the principal square roots of \(w_\pm(h_*)\). Label
+++\[
+++ p_1=-\sqrt{w_-},\quad p_2=+\sqrt{w_+},\quad
+++ p_3=-\sqrt{w_+},\quad p_4=+\sqrt{w_-}.
+++\]
+++Continuation along the specified stems gives:
+++
+++| value | marked collision / behavior |
+++|---|---|
+++| \(h_c\) | \(p_1,p_2\to z=i/4\); \(p_3,p_4\to z=-i/4\) |
+++| \(h_0=0\) along \(\alpha_0\) | \(p_2,p_3\to z=0\); \(p_1,p_4\to z=\pm i/(2\sqrt2)\) |
+++| \(h_-=-1/16\) along \(\alpha_-\) | all four marks remain distinct and avoid the cubic node \((1/4,0)\) |
+++| \(h_n=49/16\) along \(\alpha_n\) | \(p_1,p_4\to z=\pm i\), identified at \((-1,0)\); the other two remain distinct |
+++
+++At \(h_0\), the mark collision is at \((0,0)\), separate from the cubic
+++node \((3/4,0)\). At \(h_-\), the four roots have
+++\(w=(-7\pm5i\sqrt7)/112\), so none is a preimage of the node
+++\((1/4,0)\). At \(h_n\), \(\varphi'(\pm i)=\mp105i/8\ne0\): the two
+++normalization branches move linearly and their separation in a local fiber
+++coordinate winds once, giving a full twist rather than a half-twist.
+++
+++## Based marked-fiber action
+++
+++Let \(F_*\) be the smooth affine cubic fiber at \(h_*\) with its four
+++\(\Gamma_3\)-points removed. It is a genus-one surface with five punctures
+++(the four marks and the common point at infinity), so
+++\(\Pi=\pi_1(F_*)\cong F(a,b,c_1,c_2,c_3,c_4)\). At the fiber over
+++\(h_c+r\), fix the two local van-Kampen trees from the section point
+++\(s_2(h_c+r)\) to the disjoint collision disks, with straight local access
+++segments in the \(Y\)-coordinate. Transport this rooted tree back to \(F_*\)
+++along the pinned stem lift \(s_2(\alpha_c)\). Define the positive based
+++meridians \(c_1,c_2\) from the \(z=i/4\) disk and \(c_3,c_4\) from the
+++\(z=-i/4\) disk, in the label order above. Keep this tree fixed for all
+++displayed Artin actions. The point-at-infinity meridian is recovered from the
+++oriented boundary word. The bundle over \(B^\circ\) has base group free on
+++\(\gamma_0,\gamma_-,\gamma_c,\gamma_n\), hence its group is the split
+++extension \(\Pi\rtimes F(\gamma_0,\gamma_-,\gamma_c,\gamma_n)\).
+++
+++Use the Artin convention
+++\[
+++ \sigma_i(c_i)=c_i c_{i+1}c_i^{-1},\qquad
+++\sigma_i(c_{i+1})=c_i,
+++\]
+++with other \(c_j\) fixed. At \(h_n+\epsilon\), use the local fiber
+++coordinate \(Y\) near \((-1,0)\) and the straight segment between the two
+++nearby marked points. The branch \(z\to+i\) has label \(p_4\), and the
+++branch \(z\to-i\) has label \(p_1\). Transport this segment and its two
+++positive local meridians back along \(\alpha_n\), using the same based
+++access convention; call the resulting arc \(\eta_n\) and meridians
+++\(u_+,u_-\), respectively. This pins the words without silently replacing
+++them by raw \(c_1,c_4\). At \(h_c\), the pair arcs use the local \(Y\)
+++coordinate and the same transport convention along \(\alpha_c\).
+++
+++For \(h_0+\epsilon\), define \(\eta_0\) as the straight segment in the
+++local \(Y\)-coordinate from \(p_2\) to \(p_3\), transported back to \(F_*\)
+++along the pinned stem lift \(s_2(\alpha_0)\). Let \(d_2,d_3\) be its local
+++positive meridians with the same access paths. The Artin convention is
+++\[
+++ \sigma_{\eta_0}(d_2)=d_2d_3d_2^{-1},\qquad
+++ \sigma_{\eta_0}(d_3)=d_2,
+++\]
+++and it fixes meridians whose access paths lie outside its support disk. This
+++geometric description is the based action; it does not identify \(\eta_0\)
+++with a standard adjacent arc in the separate \(c_i\) tree.
+++
+++The four lasso actions are:
+++\[
+++\begin{array}{c|c|c}
+++\text{lasso}&\text{handle action}&\text{marked-point action}\\\hline
+++\gamma_0&\phi_0&\text{positive half-twist }\sigma_{\eta_0}\text{ on }(p_2,p_3)\\
+++\gamma_-&\phi_-&\text{identity}\\
+++\gamma_c&\text{identity}&\sigma_1\sigma_3\text{ (disjoint positive half-twists)}\\
+++\gamma_n&\text{identity locally}&\text{positive full twist about }\eta_n
+++\end{array}
+++\]
+++For \(h_0+\epsilon\), the points \(p_2,p_3\) lie in a small disk about
+++\((0,0)\). Since \(H_X(0,0)=-9/16\), use \(Y\) as its fiber coordinate and
+++The local equation \(Y=z+z^3\), \(h=(7/16)z^2(1+8z^2)\) gives a positive
+++half-twist. For \(h_n+\epsilon\), use \(Y\) near \((-1,0)\): the two branch
+++positions satisfy
+++\[
+++Y_{+}(h)-Y_{-}(h)=-\frac{32i}{105}(h-h_n)+O((h-h_n)^2),
+++\]
+++so a positive base loop gives a positive full twist. These based local arcs
+++are kept distinct from the handle vanishing cycles and from the \(c_i\) access
+++tree.
+++
+++The half-twist at \(h_0\) and the handle PL twist have disjoint local
+++supports in the limiting singular fiber; its puncture arc is transported by
+++\(\alpha_0\). At \(h_-\), the section is unramified and avoids the node, so
+++there is no puncture braid. At \(h_n\), the fiber itself is smooth; its
+++monodromy is supported in the transported two-point disk. In the same
+++Artin convention, the full twist sends both \(u_+,u_-\) to their conjugates
+++by \(u_+u_-\); hence filling its base lasso imposes exactly
+++\([u_+,u_-]=1\) on these two local meridians.
+++
+++## The two target-complement filling relations
+++
+++Let \(W=\mathbb A^2\setminus(\{H=0\}\cup\{H+1/16=0\}\cup\Gamma_3)\).
+++The (h_c) and (h_n) base lassos are filled in (W): neither value is a
+++deleted whole fiber, and in each small base disk one can choose a section
+++away from \(\Gamma_3\). Van Kampen therefore sets \(\gamma_c=1\) and
+++\(\gamma_n=1\) in the local bundle presentation.
+++
+++- At (h_c), the two disjoint half-twists give the exact based relators
+++  \(c_1=c_2\) and \(c_3=c_4\).
+++- At (h_n), the full twist is the square of the half-twist about \(\eta_n\).
+++  In its local node frame it conjugates both branch meridians by their
+++  product; filling its lasso gives \([u_+,u_-]=1\). Here \(u_\pm\) are the
+++  transported words defined above. No unproved identification
+++  \(u_+=c_1,u_-=c_4\) is made.
+++
+++The two deleted nodal fibers prevent filling \(\gamma_0,\gamma_-\). Their
+++base lassos remain free; the PL braid identity on the handle subgroup is
+++not a relation between these base elements. With \(\Gamma_3\) retained,
+++\(\gamma_0\) has the additional based half-twist \(\sigma_{\eta_0}\); its
+++word in the separate \(c_i\) access tree is not needed for the target-action
+++countermodel below.
+++
+++## Why the finite action satisfies the full marked presentation
+++
+++Let \(D=\mathbb A^2\setminus(\{H=0\}\cup\{H+1/16=0\})\), the unmarked
+++open of the reviewed based PL result, and let \(j:W\hookrightarrow D\) be
+++the inclusion that fills \(\Gamma_3\). It kills each fiber meridian \(c_i\).
+++The based \(\gamma_c,\gamma_n\) lifts above also die in \(D\), since their
+++stems and local sections extend across their base disks there. The images of
+++\(\gamma_0,\gamma_-\) are the old based nodal meridians, and the handle
+++generators map to the old \(a,b\). Therefore any representation of the
+++reviewed unmarked presentation, pulled back by \(j_*\), satisfies the full
+++marked presentation and both filling relators, including any point-pushing
+++words on the punctured-fiber generators. This is the construction used
+++below; it does not guess those words.
+++
+++These are relations in \(\pi_1(W)\), not automatically in the actual target
+++open \(U=\mathbb A^2\setminus S\subset W\) for the Keller cover. Other
+++components of \(S\) can obstruct the nullhomotopies used to fill
+++\(\gamma_c,\gamma_n\), exactly as in the G18 based van Kampen control. To
+++transfer a filling relation, show that its based section disk and access
+++paths avoid every other component of \(S\); alternatively derive the
+++corresponding relator directly in \(\pi_1(U)\). Then identify the seven
+++local residue cycles on the unchanged normalizer with the permutations of
+++those based loops. There is no natural homomorphism \(\pi_1(W)\to\pi_1(U)\),
+++so the target action below is not an actual-source action.
+++
+++## Exact transitive finite action and residue-cycle check
+++
+++Let \(N=\mathbb F_3^2\), \(L=\{1,\ldots,24\}\), and
+++\(\Omega=N\times L\) (216 labels). In the \(L\)-coordinate take
+++\[
+++ A=(1\ 2\ 3)(4\ 5\ 6)(7\ 8\ 9)(10\ 11\ 12)
+++   (13\ 14\ 15)(16\ 17\ 18)(19\ 20\ 21)(22\ 23\ 24),
+++\]
+++\[
+++ B=(1\ 23\ 24)(2\ 3\ 4)(5\ 6\ 7)(8\ 9\ 10)
+++   (11\ 12\ 13)(14\ 15\ 16)(17\ 18\ 19)(20\ 21\ 22).
+++\]
+++Both have type \(3^8\), and \(\langle A,B\rangle\) is transitive. On
+++column vectors in \(N\), put
+++\[
+++ T_0(x,y)=(x-y,y),\qquad T_-(x,y)=(x,x+y).
+++\]
+++These matrices satisfy the reviewed handle braid identity. Define an action
+++\(\rho_D\) of the reviewed unmarked group \(\pi_1(D)\) by
+++\[
+++ a(n,s)=(n+(1,0),s),\quad b(n,s)=(n+(0,1),s),
+++\]
+++\[
+++ \gamma_0(n,s)=(T_0n,A(s)),\qquad
+++ \gamma_-(n,s)=(T_-n,B(s)).
+++\]
+++The matrix factors give exactly the four semidirect conjugation rules for
+++\(a,b\). Set \(\rho_W=\rho_D\circ j_*\). Then \(c_i=1\) and
+++\(\gamma_c=\gamma_n=1\), so both filling relators hold. The full action is
+++transitive: translations \(a,b\) move \(N\), and at \(n=0\), fixed by
+++both \(T_0,T_-\), the permutations \(A,B\) move transitively on \(L\).
+++
+++Nevertheless the nodal base permutations do not braid. With rightmost maps
+++applied first, on label \(((0,0),2)\),
+++\[
+++ (\gamma_0\gamma_-\gamma_0)(((0,0),2))=((0,0),5),\qquad
+++ (\gamma_-\gamma_0\gamma_-)(((0,0),2))=((0,0),23).
+++\]
+++Thus even order-three nodal permutations, compatible with the marked target
+++presentation and the two filling relations, need not satisfy the unmarked
+++handle braid equation.
+++
+++For a consistency test with the reviewed \(e=3\) root data, use on each
+++orbit of \(\langle\gamma_0,\gamma_-\rangle\) the seven based branch words
+++\[
+++ \gamma_0,\gamma_0,\gamma_0^2,
+++ \gamma_-,\gamma_-,\gamma_-,\gamma_- .
+++\]
+++The corresponding root sets on the normalization are
+++\[
+++ Z_0=\{0\text{ (multiplicity 2)},\ i/(2\sqrt2),-i/(2\sqrt2)\},
+++ \quad
+++ Z_1=\{\pm\sqrt{(-7+5i\sqrt7)/112},\
+++             \pm\sqrt{(-7-5i\sqrt7)/112}\}.
+++\]
+++For this target-group test, assign each simple root over \(h_0\) (resp.
+++\(h_-\)) the based word \(\gamma_0\) (resp. \(\gamma_-\)); at the
+++double root \(z=0\), the local degree of \(\varphi\) is two, so assign
+++\(\gamma_0^2\). This is an explicit compatible assignment of the local
+++e=3 cycle conditions, not a claim that the actual source-normalizer inclusion
+++has these based words.
+++
+++The subgroup has three transitive orbits
+++\[
+++ O_{24}=\operatorname{Orb}(((0,0),1)),\quad
+++ O_{96}^{(1)}=\operatorname{Orb}(((0,1),1)),\quad
+++ O_{96}^{(2)}=\operatorname{Orb}(((0,1),2)),
+++\]
+++of sizes \(24,96,96\), respectively. These are literal sheet labels in
+++\(\Omega\), with the last coordinate numbered \(1,\ldots,24\). On a
+++size-24 orbit, each finite branch word and the inverse product at infinity
+++have type \(3^8\); Riemann--Hurwitz gives
+++\[
+++ R=7(24-8)+(24-8)=128,\qquad 2g-2=-48+128=80,\quad g=41.
+++\]
+++On either size-96 orbit, the finite types are \(3^{32}\), the inverse
+++product at infinity has type \(6^{16}\), and
+++\[
+++ R=7(96-32)+(96-16)=528,\qquad 2g-2=-192+528=336,\quad g=169.
+++\]
+++The exact orbit and cycle checks are reproduced by `verify_action.py`.
+++These are legitimate connected branched-cover data by Riemann existence;
+++their large genus is allowed by the reviewed retained-prime RH ledger.
+++
+++Both retained-prime groupings survive this same labelled test action. For
+++\(B_0=B_1\), choose one 3-cycle over each of the seven root values inside
+++\(O_{24}\). For \(B_0\ne B_1\), choose cycles over the three distinct
+++\(Z_0\) values inside \(O_{24}\) and over the four \(Z_1\) values
+++inside \(O_{96}^{(1)}\). A deterministic choice is the cycle containing
+++the least sheet label in that orbit for each root value. The other cycles are
+++additional index-three points over those values; the reviewed theorem leaves
+++these residual fibers open. The selected cycles have ramification index
+++\(e=3\). The permutation action does not encode the valuation coefficient
+++\(\epsilon_B\); annotating a selected branch by the reviewed
+++\(\epsilon_B=1\) would remain external local data, not something verified by
+++this action. These are compatible abstract retained-prime allocations, not
+++an identification of actual missing primes.
+++
+++## First remaining bridge and nonclaims
+++
+++The marked calculation adds exact target braid data and a finite
+++countermodel to deriving a permutation braid equation from the handle
+++braid. The root theorem supplies seven local residue indices but no based
+++identification of their tangential loops with words in the target marked
+++group acting on the same actual prime sheets. The model above supplies one
+++consistent identification for a hostile test; it is not proved for the
+++Keller source. Nor does it retain or classify every other missing divisor
+++over \(\Gamma_3\), every source boundary component, or every based
+++connector in \(U\).
+++
+++**First source gap:** locate the full section disks and based access paths in
+++the complete complement \(U\), preserving all other deleted components;
+++prove their relators there, or give a same-source representation adapter.
+++Then identify the seven transported residue loops with the actual
+++\(B_\alpha\) sheets on the unchanged normalizer and test those exact
+++relators against the finite target action above.
+++
+++**Established:** full marked exceptional-value set; explicit access stems
+++and labels; puncture motion at both nodal fibers; the two target-level
+++filling relations with transported meridians; an exact transitive degree-216
+++action violating the nodal permutation braid and compatible with either
+++prime grouping and the index-three RH data.
+++
+++**Not established:** the source-complement adapter; any actual source-sheet
+++relator; an m=9 exclusion; a Keller source or counterexample; JC2.
++diff --git a/research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_action.py b/research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_action.py
++new file mode 100644
++--- /dev/null
+++++ b/research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_action.py
++@@ -0,0 +1,162 @@
+++#!/usr/bin/env python3
+++"""Exact finite checks for the target-group marked-monodromy countermodel."""
+++from collections import Counter, deque
+++
+++P = 3
+++L = 24
+++N = P * P
+++DEG = N * L
+++
+++
+++def idx(x, y, s):
+++    return ((x % P) * P + (y % P)) * L + s
+++
+++
+++def trans(dx, dy):
+++    return [idx(i // (P * L), (i // L) % P, i % L)
+++            for i in range(DEG)] if (dx, dy) == (0, 0) else [
+++        idx((i // (P * L)) + dx, ((i // L) % P) + dy, i % L)
+++        for i in range(DEG)]
+++
+++
+++def from_cycles(*cycles):
+++    p = list(range(L))
+++    for cyc in cycles:
+++        cyc = [x - 1 for x in cyc]
+++        for a, b in zip(cyc, cyc[1:] + cyc[:1]):
+++            p[a] = b
+++    return p
+++
+++
+++A = from_cycles((1, 2, 3), (4, 5, 6), (7, 8, 9), (10, 11, 12),
+++                (13, 14, 15), (16, 17, 18), (19, 20, 21), (22, 23, 24))
+++B = from_cycles((1, 23, 24), (2, 3, 4), (5, 6, 7), (8, 9, 10),
+++                (11, 12, 13), (14, 15, 16), (17, 18, 19), (20, 21, 22))
+++
+++
+++def lift(T, perm):
+++    out = []
+++    for i in range(DEG):
+++        x, y, s = i // (P * L), (i // L) % P, i % L
+++        u, v = T(x, y)
+++        out.append(idx(u, v, perm[s]))
+++    return out
+++
+++
+++def T0(x, y):
+++    return (x - y, y)
+++
+++
+++def Tm(x, y):
+++    return (x, x + y)
+++
+++
+++def comp(f, g):
+++    """Function composition f after g (rightmost map acts first)."""
+++    return [f[g[i]] for i in range(len(f))]
+++
+++
+++def inv(f):
+++    g = [0] * len(f)
+++    for i, j in enumerate(f):
+++        g[j] = i
+++    return g
+++
+++
+++def power(f, n):
+++    q = list(range(len(f)))
+++    if n < 0:
+++        f, n = inv(f), -n
+++    for _ in range(n):
+++        q = comp(f, q)
+++    return q
+++
+++
+++def cycles(p, subset=None):
+++    allowed = set(range(len(p))) if subset is None else set(subset)
+++    seen, sizes = set(), []
+++    for start in sorted(allowed):
+++        if start in seen:
+++            continue
+++        cur, size = start, 0
+++        while cur not in seen:
+++            assert cur in allowed
+++            seen.add(cur)
+++            size += 1
+++            cur = p[cur]
+++        sizes.append(size)
+++    return Counter(sizes)
+++
+++
+++def orbit(gens, start, universe):
+++    gens = gens + [inv(g) for g in gens]
+++    seen, todo = {start}, deque([start])
+++    while todo:
+++        x = todo.popleft()
+++        for g in gens:
+++            y = g[x]
+++            if y not in seen:
+++                seen.add(y)
+++                todo.append(y)
+++    return seen
+++
+++
+++def partition(gens):
+++    rest, out = set(range(DEG)), []
+++    while rest:
+++        o = orbit(gens, min(rest), DEG)
+++        out.append(o)
+++        rest -= o
+++    return sorted(out, key=len)
+++
+++
+++a, b = trans(1, 0), trans(0, 1)
+++g0, gm = lift(T0, A), lift(Tm, B)
+++assert len(orbit([A, B], 0, L)) == L
+++assert comp(g0, comp(a, inv(g0))) == a
+++assert comp(g0, comp(b, inv(g0))) == comp(b, inv(a))
+++assert comp(gm, comp(a, inv(gm))) == comp(a, b)
+++assert comp(gm, comp(b, inv(gm))) == b
+++assert comp(g0, comp(gm, g0)) != comp(gm, comp(g0, gm))
+++assert comp(power(g0, 3), list(range(DEG))) == list(range(DEG))
+++assert comp(power(gm, 3), list(range(DEG))) == list(range(DEG))
+++
+++full = partition([a, b, g0, gm])
+++sub = partition([g0, gm])
+++assert list(map(len, full)) == [DEG]
+++assert list(map(len, sub)) == [24, 96, 96]
+++O24 = orbit([g0, gm], idx(0, 0, 0), DEG)
+++O96a = orbit([g0, gm], idx(0, 1, 0), DEG)
+++O96b = orbit([g0, gm], idx(0, 1, 1), DEG)
+++assert [len(O24), len(O96a), len(O96b)] == [24, 96, 96]
+++assert O24.isdisjoint(O96a) and O24.isdisjoint(O96b) and O96a.isdisjoint(O96b)
+++
+++branches = [g0, g0, power(g0, 2), gm, gm, gm, gm]
+++summary = []
+++for oi, O in enumerate(sub):
+++    branch_types = [cycles(g, O) for g in branches]
+++    assert all(t == Counter({3: len(O) // 3}) for t in branch_types)
+++    product = list(range(DEG))
+++    for g in branches:
+++        product = comp(g, product)
+++    infinity = inv(product)
+++    inf_type = cycles(infinity, O)
+++    R = sum(len(O) - sum(t.values()) for t in branch_types)
+++    R += len(O) - sum(inf_type.values())
+++    two_g_minus_two = -2 * len(O) + R
+++    assert two_g_minus_two >= -2 and two_g_minus_two % 2 == 0
+++    summary.append({"orbit": oi + 1, "degree": len(O),
+++                    "finite_cycle_type": dict(branch_types[0]),
+++                    "infinity_cycle_type": dict(inf_type),
+++                    "ramification_total": R,
+++                    "genus": 1 + two_g_minus_two // 2})
+++
+++wit = idx(0, 0, 1)  # N-origin, L-label 2 (labels are 1-based in the text).
+++print({"degree": DEG, "full_action_orbits": list(map(len, full)),
+++       "nodal_subgroup_orbits": list(map(len, sub)),
+++       "orbit_seeds_one_based": [((0, 0), 1), ((0, 1), 1), ((0, 1), 2)],
+++       "gamma0_type": dict(cycles(g0)), "gamma_minus_type": dict(cycles(gm)),
+++       "branch_orbit_summaries": summary,
+++       "braid_witness_start_label": 2,
+++       "gamma0_gamma_minus_gamma0_image": comp(g0, comp(gm, g0))[wit] + 1,
+++       "gamma_minus_gamma0_gamma_minus_image": comp(gm, comp(g0, gm))[wit] + 1})
++diff --git a/research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_geometry.py b/research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_geometry.py
++new file mode 100644
++--- /dev/null
+++++ b/research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_geometry.py
++@@ -0,0 +1,34 @@
+++#!/usr/bin/env python3
+++"""Exact checks for the based section, access ray, and marked-path bounds."""
+++from fractions import Fraction as Q
+++
+++r = Q(1, 1024)
+++h_n = Q(49, 16)
+++max_real_h = h_n + r
+++min_real_h = -Q(1, 16) - r
+++
+++# The fixed-X section can meet Gamma_3 only at z^2=2.
+++assert Q(18) - Q(25, 8) == Q(119, 8)
+++assert max_real_h < Q(119, 8)
+++assert Q(99, 32) - Q(25, 8) == -Q(1, 32)  # H(q_*)=h_*.
+++
+++# The branch of sqrt(h+25/8) is holomorphic on a neighborhood of all stems
+++# and lasso disks: they lie in the right half-plane after this translation.
+++assert min_real_h + Q(25, 8) == Q(3135, 1024) > 0
+++
+++# On the connector X>=2 the fiber radicand is positive and strictly grows.
+++def radicand(x):
+++    return x * (x - Q(3, 4)) ** 2 - Q(1, 32)
+++
+++assert radicand(Q(2)) == Q(99, 32) > 0
+++# R'(X)=(X-3/4)(3X-3/4)>0 for X>=2.
+++assert Q(2) - Q(3, 4) > 0 and 3 * Q(2) - Q(3, 4) > 0
+++# The base-fiber mark projections have real part -1/16 and nonzero
+++# imaginary part +/-3/(16 sqrt(7)); hence none lies on X>=2.
+++assert -Q(1, 16) < Q(2) and Q(3, 16) > 0
+++
+++print({"section_intersection_h": str(Q(119, 8)),
+++       "all_path_max_Re_h": str(max_real_h),
+++       "all_path_min_Re_h_plus_25_8": str(min_real_h + Q(25, 8)),
+++       "connector_rad_at_2": str(radicand(Q(2))),
+++       "connector_derivative_positive_for_X_ge_2": True})
+--- /dev/null
++++ b/research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/freeze-v1-refuted.json
+@@ -0,0 +1,77 @@
++{
++  "packet": "ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925",
++  "claim_scope": "Based marked-fiber monodromy for the m=9 cubic pencil with the actual Gamma_3 4-section; exact target-complement filling relations and a transitive degree-216 target-group countermodel satisfying the pinned local e=3 cycle conditions.",
++  "disposition": "TARGET-GROUP COUNTERMODEL; SAME-SOURCE ADAPTER OPEN",
++  "mathematical_base_commit": "5c9c0c366e59439176a9131c6fcb939174ffd7f8",
++  "worktree_base_commit_at_freeze": "fa05a2d86e2c48285ea1786edc3142394d5947f4",
++  "candidate_patch": "candidate.patch",
++  "candidate_patch_sha256": "3140cdd07940b4370ece4fabe7ab2069199a4061b6b20243566dcafd7076e0ce",
++  "candidate_patch_scope": "Add-only packet: result.md and two executable verification scripts. freeze.json is excluded to avoid a digest cycle.",
++  "candidate_files": {
++    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/result.md": "ac685116a7da6ac98988442e93c80f898c076b145618a6612962c2cb5fa75d0f",
++    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_action.py": "440e7a7e59366b2c53a33faca2444b5a078824d0b8c638c364ea042cf12ad993",
++    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_geometry.py": "3b1edf9fd624fab793d5f43939dc29997ae93c8205f41e363107beca13f57225"
++  },
++  "review_status": "AUTHOR PACKET; independent different-lineage Luna review pending; no source-level promotion.",
++  "inputs": [
++    {
++      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/result.md",
++      "sha256": "82219811e372ed3aa1ec27d3869f52f02fa24ff63f8f7e95c3a70196bc66fab2"
++    },
++    {
++      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/review-luna-independent/review.md",
++      "sha256": "08d35c3a5e06627e048e612f2d4bffab40c16a505ae632c01a1a94db0d5832b8"
++    },
++    {
++      "path": "research/coord-20260924/strategy-execution/G18-based-vankampen-lemma/result.md",
++      "sha256": "29b4df40b7ffa589ca22edd96be5fc8f6c387b0a0f9993bd85eef3d8e0987d1b"
++    },
++    {
++      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md",
++      "sha256": "b9c1c66aa9597be1427f20a6be0a9df7d402cb808ccd042c80544e63a7bb5458"
++    },
++    {
++      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/review-luna-independent/review.md",
++      "sha256": "8490ace94b25ab557f125d5275d8aab7d2d2556c5ef003edc76532e531b03b9c"
++    },
++    {
++      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/result.md",
++      "sha256": "352dfac12aa0e7539c26f8a26e4fe09356105117344ef2fc15cffd2764ae97df"
++    },
++    {
++      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/review-luna-independent/review.md",
++      "sha256": "3eddaf37f7569cadbb980125a61a2fff0b1a7a4fdbdc44a01a3910b045656dd1"
++    },
++    {
++      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md",
++      "sha256": "125db6cc2ec6e621db9bf10560aa71fdf3f0d719bf1d6554f444ecd30b9e4f66"
++    },
++    {
++      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md",
++      "sha256": "62c8c6a198ae2c2e3c0a063fa1db82c8207956b8211f6db71ac70f7a4823b9e8"
++    },
++    {
++      "path": "docs/proof-graph.yaml",
++      "sha256": "b2fa25afe604f413e8649a827d50b316195a49a46f373e18cfec2a3654cee017"
++    },
++    {
++      "path": "scripts/proof_context.py",
++      "sha256": "6e8c428c903e5193d7cd8761a2351d974d1b3e63852bae25ac1b9801e27a5842"
++    }
++  ],
++  "verification": [
++    {
++      "command": "python3 research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_geometry.py",
++      "result": "PASS: X=2 meets Gamma_3 only over 119/8; all named paths/disks have Re(h)<=3137/1024 and Re(h+25/8)>=3135/1024; connector radicand starts at 99/32 and increases."
++    },
++    {
++      "command": "python3 research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_action.py",
++      "result": "PASS: degree-216 action transitive; nodal subgroup orbits 24/96/96; gamma0 and gamma- type 3^72; braid witness 2->5 versus 2->23; RH genera 41/169/169."
++    }
++  ],
++  "nonclaims": [
++    "No actual Keller source or source-sheet relation is established.",
++    "The finite action belongs only to the complete marked target group and is not transferred to the actual normalizer.",
++    "No m=9 exclusion or unrestricted JC2 conclusion is proved."
++  ]
++}
+--- /dev/null
++++ b/research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/review-inputs.patch
+@@ -0,0 +1,43 @@
++--- /dev/null
+++++ b/research/coord-20260924/strategy-execution/G18-based-vankampen-lemma/result.md
++@@ -0,0 +1,40 @@
+++# G18 based van Kampen lemma: the exact common-frame gate
+++
+++24 September 2026. Focused audit of the distinct-fold-value extension.
+++
+++## Conclusion
+++
+++The transposition tree is a graph in the four-sheet permutation representation. It does not itself give equalities between based meridians in the full affine complement. The precise sufficient condition needed by G18 is a **common based geometric edge frame**: one generic fibre, one basepoint, and a distinguished meridian system `g_1,...,g_4`, such that for each of the three critical events its local vanishing pair, transported to that fibre by the chosen access path and braid/Hurwitz transport, is exactly the pair indexed by that event's edge in the tree. In addition, the two fold local van Kampen relations must identify that pair as an equality in the full complement, and the A4 local subgroup must be the based subgroup generated by the corresponding edge pair.
+++
+++Under this condition the desired collapse is immediate and valid: the fold-edge subgraph of the tree has two connected components, each containing one endpoint of the A4 edge. Fold relations identify all `g_i` in each component with its A4 endpoint generator. The four fibre meridians therefore lie in `K=<g_a,g_b>`. Since the regular fibre meridians generate the full affine complement for a monic finite projection, `G_D=K`. G18's inherited S10 action and defect contradiction then apply without changing the original source action, conditional on the already-reviewed S10/C126/C168--C170 contracts.
+++
+++This is a based-presentation lemma, not a theorem that the geometric condition follows from distinct critical values. In standard van Kampen language, if `beta_j` is the braid transport from the fixed fibre to critical disk `j`, the relator is obtained by applying the Artin action of `beta_j` to the local fold relation, not by replacing it with the edge equality `g_a=g_b` unless that transported word is explicitly shown to be that equality (or a consequence of already established relators). Permutation-level agreement of `beta_j` is insufficient: pure braids act trivially on sheet labels and can still conjugate/change meridian words.
+++
+++## The G18 profile itself has equal fold values
+++
+++There is a stronger, elementary observation for the *literal* degree-four profile assumed by G18. Let `p:C->C` be degree four and let `c` be a critical value having two distinct simple critical points above it. The fibre divisor has multiplicity at least `2+2=4`; hence it is exactly `2t_1+2t_2` and has no other points. For a parametrized curve `t |-> (p(t),q(t))`, both critical points consequently map to the same affine image point `(c,q(t_1))=(c,q(t_2))` exactly when their `q` values agree. If the two image points are required to be distinct smooth points of the irreducible curve, that cannot happen: a smooth point of an irreducible curve has one normalization preimage. If instead they are distinct points, they are two points over the *same* critical value and their image coordinates differ in `y`.
+++
+++This does not force two arbitrary fold critical values to coincide with one another. It says that a same-value pair of simple critical points is geometrically separated in the fibre when the image points are distinct smooth folds. For G14's particular quartic normal form `p=t^4-2t^2`, the two folds are at `t=±1` and both have `p=-1`; the explicit real van Kampen corridor in G14 supplies the common based relations `g_1=g_2` and `g_3=g_4`. That G14 result remains valid at its reviewed scope. Its normal form relies on the A4 plus two-fold profile and does not establish a result for arbitrary three distinct critical values.
+++
+++Thus the requested “minimal stronger geometric hypothesis” is not merely that critical values be distinct, or that the transpositions form a tree. It is the common based edge-frame condition above; a practical geometric sufficient hypothesis is a single access corridor/frame in which each critical disk's transported vanishing pair is the stated edge pair and the fold disks impose those edge equalities in the full complement. The existing G14 same-critical-value real corridor is one verified instance. For separated values, one must provide actual braid words and apply their Artin actions, then prove the resulting relators yield `G_D=K`; no such computation is present in G18.
+++
+++## Curve statement versus actual-source statement
+++
+++- **Curve-level conditional:** given the explicit common based edge frame, full-complement fold relations, and based A4 subgroup, `G_D=K` follows by the tree collapse above. This is entirely a statement about the marked curve and its projection.
+++- **G18's actual-source consumer:** if the same marked curve is an actual S10 one-active component and the common-frame premise holds, retain the original action and marks; then the reviewed defect arithmetic contradicts saturation. This is conditional on the exact source interfaces and does not modify the action.
+++- **No actual-source admission:** nothing here proves an actual Keller component has three simple critical points, an A4 point, two smooth fold points, or the common based edge frame. S10/T05 do not imply these profile hypotheses. No source-qualified counterexample/control is produced.
+++
+++## Frozen inputs and provenance
+++
+++Dispatch base and current HEAD: `834ed2a6015c7afa6a43af76eefff28bdac222dd`; `origin/main` matched at inspection. Relevant exact inputs were read in the shared checkout:
+++
+++- G18 author and review: `research/coord-20260924/strategy-execution/G18-quartic-fold-value-erasure/{result.md,review-luna/review.md}`. Review's first unsupported bridge is precisely the based-meridian identification under distinct critical values.
+++- G14 author and independent review: `research/coord-20260924/strategy-execution/G14-quartic-profile-admission/{result.md,review-luna-max/review.md}`. Its real anchor explicitly supplies `g1=g2`, `g3=g4`, and `G_D=<g2,g3>`.
+++- S10 and T05 author/review: `research/coord-20260924/mixed-common-r/{proof.md,review-luna-low.md}` and `research/coord-20260924/strategy-execution/T05/{result.md,review-luna-low/review.md}`. They retain the original source action but do not provide profile admission.
+++- Closest checked based braid/van Kampen source: `research/frontier-global-20260920/C/68-generic-marked-braid-slice.md` and `C/73-luna-review-generic-marked-braid.md`, which explicitly distinguish geometric vanishing trees from based Artin generators and show that braid transport must be tracked. This source is an analogy for the transport obligation, not a direct theorem about the quartic curve.
+++
+++The project was clean with respect to the assigned output path when begun; unrelated pre-existing untracked research files were left untouched. This packet is new and has not been independently reviewed.
+++
+++## Handoff
+++
+++**Disposition:** G18's submitted distinct-fold-value proof is not repaired by the tree argument. The exact repair premise is an explicit common based edge frame / Artin-transport verification. Under that premise, the tree-collapse deduction is rigorous and its source-action consumer survives. G14's equal-fold-value anchor already supplies a reviewed instance. The actual-source profile/frame admission remains OPEN, and the three-distinct-critical-value version remains unproved at curve level absent explicit braid transports.

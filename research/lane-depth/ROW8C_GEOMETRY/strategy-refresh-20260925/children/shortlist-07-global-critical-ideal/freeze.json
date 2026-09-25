@@ -1,0 +1,42 @@
+{
+  "task": "strategy-refresh-20260925 shortlist 07; restriction of the gradient ideal to x=0",
+  "base_commit": "52d985dbccd3bfedf415b08da0ffc47306dfb8f0",
+  "tracked_worktree_patch_sha256_before_child_artifact": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "sources": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/theorem-shortlist.md",
+      "sha256": "2150ef5a216000b0d82027ccc07379163473be08a4ed47a475f5cc10ef79495a"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/evidence-index.md",
+      "sha256": "80ea263689f416407710d96c7b478ee1fbb1718d0ed9d73aa03251d4952b7d9a"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/sources.json",
+      "sha256": "e50eaf7b1023fbc6983a50b044195b33c4b26a64481a4e9092293954115801a7"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/result.md",
+      "sha256": "2645fd3375256c8caebdfaccae86f309d7877274a8624397b318b62fd8c3cd6b"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-20260925/result.md",
+      "sha256": "2cd6cdf4456c95b04854f4ac6fcf17a9494873049d8aa1628dd9567d3b403e71"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-independent-luna-20260925/review.md",
+      "sha256": "2df7d61e2dd93ade2444849ca52214f77f52b3db6f6a83bb1ae3cce745e1cedc"
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-multichart-support-low/proof.md",
+      "git_ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "fa4a5afe6f85d0016fa791e0cc4e0744db19efb6af79b8e2a0045ec4e5a11c28"
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-multichart-support-low/review-luna/review.md",
+      "git_ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "ca519fa9d9dda8f21bd70777c252b360af269bbd139608c8a34e5afa52bab30d"
+    }
+  ],
+  "interpretation": "The m9 inputs are the exact working-tree bytes pinned by the local evidence index; historical support-control bytes were verified directly at the recorded archive commit."
+}

@@ -1,0 +1,94 @@
+{
+  "task": "shortlist-04-cross-factor-ramification",
+  "base_commit": "52d985dbccd3bfedf415b08da0ffc47306dfb8f0",
+  "observed_head_at_freeze": "52d985dbccd3bfedf415b08da0ffc47306dfb8f0",
+  "worktree_input_bundle_sha256": "334271746d5b85959ac98bb7ad6c71f6a47d614ffa5e6231647fad2c6a8fa27b",
+  "bundle_recipe": "SHA-256 of compact sorted-key UTF-8 JSON {base_commit, inputs}; inputs sorted by path, each includes path, origin and SHA-256 of exact bytes.",
+  "inputs": [
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "origin": "working-tree-at-base",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/42-global-cross-factor-adjunction.md",
+      "origin": "git:c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "64c8ac7bd66c5056dfe26553352bce66b219f78ee41ededb862db7d8055dd2dd"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/43-independent-review-cross-factor-adjunction.md",
+      "origin": "git:c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "5b7c9a4a5bef60314471e7429992d73ee825e65a09d77259fd7fc95ef3835ae1"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/49-arbitrary-jet-adjunction-sign-control.md",
+      "origin": "git:c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "7d6f92297f260e4f8f6684613577c4f40ba37a9234d3b25981c8762ff390c2b1"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/50-independent-review-arbitrary-jet-sign-control.md",
+      "origin": "git:c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "c72521bc037147938dc13873ccb64b10297d63944afa5c11a2eeba94a5402c1f"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-20260925/result.md",
+      "origin": "working-tree-at-base",
+      "sha256": "2cd6cdf4456c95b04854f4ac6fcf17a9494873049d8aa1628dd9567d3b403e71"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-independent-luna-20260925/review.md",
+      "origin": "working-tree-at-base",
+      "sha256": "2df7d61e2dd93ade2444849ca52214f77f52b3db6f6a83bb1ae3cce745e1cedc"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/repair-20260925/result.md",
+      "origin": "working-tree-at-base",
+      "sha256": "64e5ae3619e2af6f555e9feed4a7b8213897bfb31b63e978a556bf1b03aa2b0c"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/repair-20260925/review-independent-luna-20260925/review.md",
+      "origin": "working-tree-at-base",
+      "sha256": "aee48147d33561277e692e605d660fdc47f823eb4348e0f80c5e52382a420c7f"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/canonical-incidence/candidate.patch",
+      "origin": "working-tree-at-base",
+      "sha256": "73e6e12e6ad9676a3c21b65d631dc4169c9b2e669d48c8e72cdb21444092e1e0"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/canonical-incidence/freeze.json",
+      "origin": "working-tree-at-base",
+      "sha256": "65ca6ec6c52411a438e26c0899330a7e2bbf14603e03b3f30856b2b1a7653299"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/canonical-incidence/result.md",
+      "origin": "working-tree-at-base",
+      "sha256": "a52e6858b47d424e62aaeae176b8710b3b4a54dafefebc4928a302f08a8fcc04"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/canonical-incidence/review-luna-low-20260925/review.md",
+      "origin": "working-tree-at-base",
+      "sha256": "1c133e8080d45d793ed5e3490ff94a3a7e6ccfa29fe8ae7726fdb40240fe7c5e"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/evidence-index.md",
+      "origin": "working-tree-at-base",
+      "sha256": "80ea263689f416407710d96c7b478ee1fbb1718d0ed9d73aa03251d4952b7d9a"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/sources.json",
+      "origin": "working-tree-at-base",
+      "sha256": "e50eaf7b1023fbc6983a50b044195b33c4b26a64481a4e9092293954115801a7"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/theorem-shortlist.md",
+      "origin": "working-tree-at-base",
+      "sha256": "2150ef5a216000b0d82027ccc07379163473be08a4ed47a475f5cc10ef79495a"
+    }
+  ],
+  "output": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-04-cross-factor-ramification/result.md",
+    "sha256": "b116bdd143f7a9c30ff89e717ab79a33e1a2fa980cce18e221186f6ebdf5090d"
+  },
+  "scope_note": "Scoped frozen inputs only; unrelated concurrent untracked work in the shared checkout is not part of this bundle."
+}

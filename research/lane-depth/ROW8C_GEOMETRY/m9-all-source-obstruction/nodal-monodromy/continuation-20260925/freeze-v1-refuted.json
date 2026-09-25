@@ -1,0 +1,77 @@
+{
+  "packet": "ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925",
+  "claim_scope": "Based marked-fiber monodromy for the m=9 cubic pencil with the actual Gamma_3 4-section; exact target-complement filling relations and a transitive degree-216 target-group countermodel satisfying the pinned local e=3 cycle conditions.",
+  "disposition": "TARGET-GROUP COUNTERMODEL; SAME-SOURCE ADAPTER OPEN",
+  "mathematical_base_commit": "5c9c0c366e59439176a9131c6fcb939174ffd7f8",
+  "worktree_base_commit_at_freeze": "fa05a2d86e2c48285ea1786edc3142394d5947f4",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "3140cdd07940b4370ece4fabe7ab2069199a4061b6b20243566dcafd7076e0ce",
+  "candidate_patch_scope": "Add-only packet: result.md and two executable verification scripts. freeze.json is excluded to avoid a digest cycle.",
+  "candidate_files": {
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/result.md": "ac685116a7da6ac98988442e93c80f898c076b145618a6612962c2cb5fa75d0f",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_action.py": "440e7a7e59366b2c53a33faca2444b5a078824d0b8c638c364ea042cf12ad993",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_geometry.py": "3b1edf9fd624fab793d5f43939dc29997ae93c8205f41e363107beca13f57225"
+  },
+  "review_status": "AUTHOR PACKET; independent different-lineage Luna review pending; no source-level promotion.",
+  "inputs": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/result.md",
+      "sha256": "82219811e372ed3aa1ec27d3869f52f02fa24ff63f8f7e95c3a70196bc66fab2"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/review-luna-independent/review.md",
+      "sha256": "08d35c3a5e06627e048e612f2d4bffab40c16a505ae632c01a1a94db0d5832b8"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-based-vankampen-lemma/result.md",
+      "sha256": "29b4df40b7ffa589ca22edd96be5fc8f6c387b0a0f9993bd85eef3d8e0987d1b"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md",
+      "sha256": "b9c1c66aa9597be1427f20a6be0a9df7d402cb808ccd042c80544e63a7bb5458"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/review-luna-independent/review.md",
+      "sha256": "8490ace94b25ab557f125d5275d8aab7d2d2556c5ef003edc76532e531b03b9c"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/result.md",
+      "sha256": "352dfac12aa0e7539c26f8a26e4fe09356105117344ef2fc15cffd2764ae97df"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/review-luna-independent/review.md",
+      "sha256": "3eddaf37f7569cadbb980125a61a2fff0b1a7a4fdbdc44a01a3910b045656dd1"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md",
+      "sha256": "125db6cc2ec6e621db9bf10560aa71fdf3f0d719bf1d6554f444ecd30b9e4f66"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md",
+      "sha256": "62c8c6a198ae2c2e3c0a063fa1db82c8207956b8211f6db71ac70f7a4823b9e8"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "b2fa25afe604f413e8649a827d50b316195a49a46f373e18cfec2a3654cee017"
+    },
+    {
+      "path": "scripts/proof_context.py",
+      "sha256": "6e8c428c903e5193d7cd8761a2351d974d1b3e63852bae25ac1b9801e27a5842"
+    }
+  ],
+  "verification": [
+    {
+      "command": "python3 research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_geometry.py",
+      "result": "PASS: X=2 meets Gamma_3 only over 119/8; all named paths/disks have Re(h)<=3137/1024 and Re(h+25/8)>=3135/1024; connector radicand starts at 99/32 and increases."
+    },
+    {
+      "command": "python3 research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_action.py",
+      "result": "PASS: degree-216 action transitive; nodal subgroup orbits 24/96/96; gamma0 and gamma- type 3^72; braid witness 2->5 versus 2->23; RH genera 41/169/169."
+    }
+  ],
+  "nonclaims": [
+    "No actual Keller source or source-sheet relation is established.",
+    "The finite action belongs only to the complete marked target group and is not transferred to the actual normalizer.",
+    "No m=9 exclusion or unrestricted JC2 conclusion is proved."
+  ]
+}

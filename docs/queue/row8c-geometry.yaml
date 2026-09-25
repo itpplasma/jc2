@@ -169,13 +169,15 @@ packages:
       next_test: In one unchanged pair satisfying the exact Jacobian equation, determine the global grouping and complete inventory of retained, missing, and exceptional primes from the embedded source ring and full normalizer, keeping all root contacts and infinity terms. Order-zero boundary realization and equation-level RH ledgers alone do not supply this adapter.
     nodal-monodromy:
       task: >-
-        The based Picard-Lefschetz presentation and braid action for the target complement of the two finite nodal fibres are reviewed. The source adapter remains open; establish the based inclusion and actual sheet action in the full complement of the original source.
+        The based marked-fiber presentation now retains the actual Gamma_3 4-section and all four finite exceptional values. A transitive degree-216 target-group action satisfies the marked target presentation with compatible index-three residue types for both B0=B1 and B0!=B1. This is only a target-group countermodel; identify the actual source representation and based residue loops in the complete source complement.
       state: narrowed
-      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/review-luna-independent/review.md
-      evidence_refs: [ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_SOURCE_BOUNDARY_RH]
-      next_test: Prove a based source-complement inclusion/factorization retaining the other deleted components, or delimit the exact additional source relations needed; no target-complement braid relation is yet a source-sheet relator.
+      previous_result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/result.md
+      previous_review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/review-luna-independent/review.md
+      result: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/review-independent-luna-low/review.md
+      evidence_refs: [ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_SOURCE_BOUNDARY_RH, ROW8C_M9_MARKED_TARGET_ACTION_COUNTERMODEL]
+      next_test: Prove that the actual source monodromy factors through the complete marked target presentation, including the based residue-loop words and sheet action; the abstract target action shows that target relations alone do not exclude either prime grouping.
     pencil-sections:
       task: >-
         The induced map h_B=phi composed with qbar_B has degree 4 delta_B and its complete pole divisor is known. Missing-prime rationality/RH and retained-prime genus-dependent RH are separated; no retained-prime genus or branch bound is known.
@@ -298,17 +300,19 @@ packages:
       review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/intersection-excess/review-luna-low/review.md
       evidence_refs: [ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION]
     two-output-coupling:
-      task: The corrected finite-zero decomposition separates weighted curve ramification from the marked-incidence defect and keeps completed poles distinct. The different alone does not bound the complete m=7 residual T_iB.
+      task: On the reviewed actual m=7 source, the full coefficient identity and affine target-divisor restriction give a cap on total marked contact over missing primes, hence a lower bound on T_iB only. Find additional same-source data giving a lower bound on marked allocation or an upper bound on the complete residual.
       state: narrowed
       prior_result: research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md
       prior_review: research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md
       previous_result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/result.md
       previous_review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/review-luna-independent/review.md
-      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/result.md
-      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/freeze.json
-      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/review-independent-luna-20260925/review.md
-      evidence_refs: [ROW8C_M7_DIFFERENT_INCIDENCE_DECOMPOSITION, ROW8C_M7_COMPONENTWISE_SOURCE_CAPACITY, ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_SOURCE_FIBRE_LEDGER]
-      next_test: Bound the incidence defect at unramified finite cubic zeros by a same-source argument, retaining every bad-locus, conductor, exceptional, signed, and infinity term; then test whether the completed Wronskian controls the remaining off-line cubic allocation. Do not infer T_iB from the curve different alone.
+      previous_scoped_result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/result.md
+      previous_scoped_review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/review-independent-luna-20260925/review.md
+      result: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/next-actual-incidence-20260925/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/next-actual-incidence-20260925/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/next-actual-incidence-20260925/review-integration-luna-low/review.md
+      evidence_refs: [ROW8C_M7_DIFFERENT_INCIDENCE_DECOMPOSITION, ROW8C_M7_COMPONENTWISE_SOURCE_CAPACITY, ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_SOURCE_FIBRE_LEDGER, ROW8C_M7_MARKED_CROSS_LEDGER_RESTRICTION]
+      next_test: Find an actual-source lower bound for marked allocation or a complete upper bound on the non-marked cubic residual, retaining retained primes, signed terms, conductor, exceptionals, and infinity. The reviewed cap alone implies only a residual lower bound; do not reverse it into an upper bound or treat the separate line trichotomy as reviewed here.
     incidence-exhaustion:
       task: The Zariski–Main completion covers retained curve components but does not place a missing B at the same normalizer-resolution point; compute the actual based incidence and all residual cubic terms.
       state: narrowed
@@ -393,6 +397,14 @@ packages:
       prior_review: research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/review-luna-independent/review.md
       evidence_refs: [ROW8C_M9_COINCIDENT_IMAGE_FINITE_CONTACT, ROW8C_M9_COINCIDENT_IMAGE_CROSSING_BOUND, ROW8C_M9_NO_CROSSING_CRITICAL_LEVEL]
       next_test: Bound mu or the complete actual-prime, signed norm, and RH residual from the same source to contradict the finite-contact lower bounds; separately exclude the exact all-at-infinity critical-level profile. Do not assume finite contact or use target-only curve controls as actual sources.
+    scalar-atypical-boundary:
+      task: Exact J and finite-valued active images restrict affine critical values and constant finite boundary maps of H=g(P,Q) to {0,kappa}, but horizontal maps and source ends over target infinity can contribute additional finite atypical values. Classify those full-boundary contributions before using the two-level Euler consumer.
+      state: narrowed
+      result: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-15-infinity-atypical/result.md
+      freeze: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-15-infinity-atypical/freeze.json
+      review: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-15-infinity-atypical/review-luna-low/review.md
+      evidence_refs: [ROW8C_M9_SCALAR_ATYPICAL_FULL_BOUNDARY, ROW8C_M9_NO_CROSSING_CRITICAL_LEVEL]
+      next_test: On a compactification of the same source, classify every divisor and point stratum above target infinity where H has a finite value, and compute the finite critical values of each horizontal boundary map. Reconcile with the existing end-degree task before dispatching overlapping work.
     central-fibre-transfer:
       task: Reconstruct the historical central-fibre o=1 or divisibility condition and identify the exact same-source hypotheses needed for any adapter.
       state: narrowed

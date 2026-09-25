@@ -1914,6 +1914,55 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/local-duality/candidate.patch
   - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/local-duality/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/local-duality/review-luna-low/review.md
+- id: ROW8C_M7_MARKED_CROSS_LEDGER_RESTRICTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Combine the coefficient-three marked-incidence identity with restriction of the complete target divisor to each degree-one marked normalizer prime in the actual m=7 carrier.
+  result: At each finite branch b over a zero xi, s_b m_i(xi)=3 iota_iB,b+tau_iB,b with tau_iB,b>=0 and all other total-transform components included. Restricting the full Gamma3 pullback divisor to the normalized M_i gives d_i=sum_Z rho_Z I_iZ plus all resolution-exceptional intersections; since f(M_i/G_i)=1, summing only missing primes yields sum_B rho_B I_iB<=d_i<=6n-1. Combined with delta_B d_i=3 I_iB+T_iB, this yields a lower bound on T_iB, not an upper bound.
+  boundary: Scope is the reviewed actual m=7 source, affine finite intersections, and the stated common-resolution hypotheses. The integration audit does not review the separate line trichotomy. Infinity remains separate; no bound on the complete residual T_iB, no m=7 or row-8c closure, and no JC2 conclusion follows.
+  next_test: Prove a same-source lower bound on marked allocation or a complete componentwise upper bound on the non-marked residual with retained primes, signed terms, conductor, exceptional, and infinity contributions retained.
+  review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/next-actual-incidence-20260925/review-integration-luna-low/review.md
+  evidence_refs: [ROW8C_M7_DIFFERENT_INCIDENCE_DECOMPOSITION, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_SOURCE_FIBRE_LEDGER, ROW8C_M7_ACTUAL_INCIDENCE_KUMMER_CONTROL]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/next-actual-incidence-20260925/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/next-actual-incidence-20260925/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/next-actual-incidence-20260925/review-independent-luna/review.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/next-actual-incidence-20260925/review-local-coefficient-luna/response.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/next-actual-incidence-20260925/review-integration-luna-low/review.md
+- id: ROW8C_M9_MARKED_TARGET_ACTION_COUNTERMODEL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Extend the based m=9 nodal-pencil monodromy calculation to the marked actual Gamma3 4-section and test whether the complete target-level marked presentation excludes either retained-prime grouping.
+  result: The complete marked-fiber base has four finite exceptional values. The audited based lasso and van Kampen calculations admit a transitive degree-216 target-group action with compatible index-three local residue types for both B0=B1 and B0!=B1. This is an abstract target-group countermodel, not an action shown to arise from the original Keller source.
+  boundary: The actual source representation need not factor through the inclusion into the target complement. No based source-complement presentation, actual residue-loop words, source sheet action, m=9 exclusion, or JC2 conclusion is established.
+  next_test: Prove the same-source based inclusion/factorization and identify the actual residue-loop words and sheet action in the complete source complement; do not promote target relations alone to source-sheet relators.
+  review: research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/review-independent-luna-low/review.md
+  evidence_refs: [ROW8C_M9_BASED_NODAL_MONODROMY, ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION, ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER, ROW8C_M9_SOURCE_BOUNDARY_RH]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/candidate.patch
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/review-inputs.patch
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_geometry.py
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_action.py
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/candidate-v1-refuted.patch
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/freeze-v1-refuted.json
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/review-independent-luna-low/review.md
+- id: ROW8C_M9_SCALAR_ATYPICAL_FULL_BOUNDARY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Determine which finite atypical values of H=g(P,Q) are controlled by the actual d=0 source data after retaining all active images and the full compactification boundary.
+  result: Exact J=1 puts affine critical values of H in {0,kappa}. A finite-valued actual active image on which g is constant must lie in one of the two singular cubic levels, so such constants also lie in {0,kappa}; nonconstant active-image maps can have uncontrolled finite critical values. On a resolved compactification, the full atypical-value containment additionally includes images of boundary zero-strata, constant boundary-curve values, and finite critical values of horizontal boundary maps.
+  boundary: >-
+    The finite-normalizer prime ledger does not exhaust the boundary of H:
+    source ends with F tending to infinity can have finite limits after
+    cancellation in g(P,Q). Their strata and critical values remain
+    unclassified, so S_H={0,kappa} and the Euler consumer are not established.
+    No d=0, row-8c, or JC2 closure follows.
+  next_test: Classify every boundary component and point stratum over target infinity for the same H, or prove an original-source theorem controlling all finite limits and critical values there.
+  review: research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-15-infinity-atypical/review-luna-low/review.md
+  evidence_refs: [ROW8C_M9_NO_CROSSING_CRITICAL_LEVEL, ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION]
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-15-infinity-atypical/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-15-infinity-atypical/freeze.json
+  - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-15-infinity-atypical/review-luna-low/review.md
 # Relevance only; these links NEVER enter Boolean closure or discharge a scope gate.
 research_links:
 - from: SOURCE_AUTOMORPHISM
