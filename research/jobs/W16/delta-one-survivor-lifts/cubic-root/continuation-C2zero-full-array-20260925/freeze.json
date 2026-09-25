@@ -1,0 +1,38 @@
+{
+  "task": "W16/delta-one-survivor-lifts/cubic-root: exact full-array obstruction in G2=G3=0 slice",
+  "base_commit": "5bdfe9ac7c8e3f99640d00bf01c27d1aab1b2e58",
+  "scope": "Selected q_chart=1,n=3,beta=s; fixed d=6,h=2,k=3; nonzero alpha,beta,c0,kappa; A1=B1=0; inherited G2=G3=0; exact same-array power/Jacobian rows and polynomial coefficient arrays only.",
+  "result": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-C2zero-full-array-20260925/result.md",
+  "result_sha256": "4c6b76d6fae9763f260b4ea577df3c6aae0725f9b6619a87bb0742db58892692",
+  "verifier": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-C2zero-full-array-20260925/verify_c2zero_full.py",
+  "verifier_sha256": "e5177192a54cf8629d63a6b054852332522ea55ef6c68cd5618d31c6149607f2",
+  "worktree_patch": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-C2zero-full-array-20260925/worktree.patch",
+  "worktree_patch_sha256": "9035ca7cb514b67a71476656734dbabc2fe436a35eb86a475d0ac5880753c32c",
+  "patch_contents": [
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-C2zero-full-array-20260925/result.md",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-C2zero-full-array-20260925/verify_c2zero_full.py"
+  ],
+  "inputs": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "mathematical_contract": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "strict_delta_one_exact_system": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "cubic_root_capsule": "505f7a2876e0d516a7c7aedcbf8693bcdc4315ea012b7414794ff51014d22ece",
+    "g23_result": "b82bc20841e28ef46d9be5dc378c681a388471d52950c5d0a83cd351c02119f2",
+    "g23_verifier": "a12df1370f354aab512684ab9c6bc61883040b5bfedb48f85ca56a94e10e8765",
+    "rd_result": "11c63211d2a7a3702c9bce58dcf420ee0bbbc94fb3629fe8efa0455b20d5ee1e",
+    "rd_verifier": "ff36ba22f2410d809eaa04ea324cfc6223020bceef7eac3cd94cc186f613131f",
+    "chart_boundary_result": "ee518ebe58279bb1e84f5636acd37afeb9a75b1cc8c46e0447f86f32a19119aa",
+    "chart_boundary_verifier": "1a2ef1dba1aebf509d317c8b924525d2704e418019f939abbd4d1fdc64de7022",
+    "chart_boundary_review": "dbbd4bd7abaab25f901fc7604d82692c7d3cae432d33f0d5a93779e17988ef52"
+  },
+  "normalization": "A/alpha, B/beta, G/c0; lambda becomes 1 and rho=kappa*beta/(alpha*c0) remains nonzero.",
+  "coefficient_field": "C; x=s-a; z is the coefficient-array parameter.",
+  "verifier_run": "python3 research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-C2zero-full-array-20260925/verify_c2zero_full.py",
+  "verifier_result": "PASS: exact row induction B_n=F_n through 27; extracted formal-root recurrence at n=29; exact R2/R28/R30 comparison; same-array R/J reductions through m=9; final R28 contradiction.",
+  "limits": [
+    "Fixed d=6,h=2,k=3 and inherited G2=G3=0 slice only.",
+    "Literal H rows are unnecessary for the obstruction and are not separately expanded.",
+    "No source transfer, W16, or JC2 conclusion."
+  ],
+  "review": "fresh independent review required after formal-root derivation repair"
+}

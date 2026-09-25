@@ -1,0 +1,7 @@
+base_commit 5bdfe9ac7c8e3f99640d00bf01c27d1aab1b2e58
+result.md 4c6b76d6fae9763f260b4ea577df3c6aae0725f9b6619a87bb0742db58892692
+verify_c2zero_full.py e5177192a54cf8629d63a6b054852332522ea55ef6c68cd5618d31c6149607f2
+worktree.patch 9035ca7cb514b67a71476656734dbabc2fe436a35eb86a475d0ac5880753c32c
+base resolution PASS; detached exact-base patch check/application PASS; replayed result/verifier hashes PASS
+verifier command: python3 research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-C2zero-full-array-20260925/verify_c2zero_full.py
+verifier result: PASS (all three PASS lines; scoped LIMIT line)

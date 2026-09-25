@@ -608,7 +608,7 @@ packages:
         G_2=G_3=0 is consistent with the displayed same-array rows R_30 and R_31 together with the
         literal rows H^P_0..8 and H^Q_0..8 on a_0..a_8, b_0..b_8, and all Jacobian rows through m=20;
         return the eliminated relation or a revised G_2,G_3 satisfying J2/J3.
-      state: narrowed
+      state: done
       result: research/jobs/W16/delta-one-survivor-lifts/cubic-root/result.md
       freeze: research/jobs/W16/delta-one-survivor-lifts/cubic-root/freeze.json
       review: research/jobs/W16/delta-one-survivor-lifts/cubic-root/children/independent-luna-20260925/review.md
@@ -630,14 +630,28 @@ packages:
         research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-R30-R31-chart-boundary-20260925/verify_chart_boundary.py
       r30_r31_boundary_review: >-
         research/jobs/W16/delta-one-survivor-lifts/cubic-root/review-R30-R31-chart-boundary-independent-luna-low-20260925/review.md
+      zero-g23_full_array_continuation: >-
+        research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-C2zero-full-array-20260925/result.md
+      zero-g23_full_array_freeze: >-
+        research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-C2zero-full-array-20260925/freeze.json
+      zero-g23_full_array_verifier: >-
+        research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-C2zero-full-array-20260925/verify_c2zero_full.py
+      zero-g23_full_array_patch: >-
+        research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-C2zero-full-array-20260925/worktree.patch
+      zero-g23_full_array_review: >-
+        research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-C2zero-full-array-20260925/review-independent-luna-low-corrected-20260926/review.md
+      zero-g23_full_array_review_provenance: >-
+        research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-C2zero-full-array-20260925/review-independent-luna-low-corrected-20260926/provenance.sha256
       review_policy: fresh-independent-review-required
       note: >-
         The RD continuation (still unreviewed, fixed d=6,h=2,k=3) derives the exact endpoint formula tying
         every G_j to the same complete A,B via [z^(D+j)](B^h-lambda A^k) and displays R_28..R_31.
         The new R30/R31 boundary continuation is independently PASS WITH SCOPE: it projects the exact
         same-array zero rows G_2=G_3=0 into c^6,c^5 chart identities and a sharper lower-u degree band.
-        High A_i/B_i elimination against the remaining power, Jacobian, and membership rows is still open;
-        no nonzero-kappa full array or obstruction follows.
+        The fixed d=6,h=2,k=3 inherited G_2=G_3=0 full-array slice is now independently PASS WITH SCOPE
+        as an exclusion: the same-array power/Jacobian rows and coefficient polynomiality force a
+        contradiction, without needing literal H rows. Other G_2/G_3 values, other profiles, actual
+        source admission, and W16 remain open; no JC2 conclusion follows.
     quintic-root:
       task: >-
         Impose the shifted power rows R_D..R_(D+w) with every G_j derived from the same A,B on the
