@@ -175,11 +175,38 @@ nodes:
     - any:
       - all:
         - COVERING_ROW8C_GATE
-        - unknown: R7-sole-active-full-support-marking-generation-and-consumer
+        - unknown: R7-sole-active-GI-visible-source-face-or-full-based-generation-and-consumer
       - unknown: independent-exclusion-of-remaining-R7-sole-active-sources
     - unknown: all-other-R7-multiple-active-and-uncovered-support-contracts
-  boundary: The archive calls Row8c necessary but not sufficient for its sole-active route. It is not necessary for every conceivable proof; independent full-support exclusions can bypass it.
+  boundary: >-
+    The archive calls Row8c necessary but not sufficient for its sole-active
+    route. A reviewed same-source marking audit shows that one generic
+    nontrivial inertia cycle gives one ramified missing prime (e,f)=(e,1),
+    while all index-one omissions, fixed sheets, and inactive support
+    components remain in the complete record. The root-capacity bound leaves
+    a one-nonzero-root equality slice; the extra GI-visible original-D0 face
+    or a full based-complement relation is not supplied. Row8c is not
+    necessary for every conceivable proof; independent full-support
+    exclusions can bypass it.
+  next_test: For the one-cycle equality slice, derive the GI-visible source-face predicate on the same original chart or supply the actual complete divisor and based connector relations; retain all inactive components and fixed labels.
+  evidence_refs: [R7_SOLE_ACTIVE_SINGLE_CYCLE_MARKING_SCOPE]
+  files:
+  - research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/result.md
+  - research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/freeze.json
+  - research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/review-independent-luna-low/review.md
   primary_sources: [COVERING_CROSSWALK_HISTORY]
+- id: R7_SOLE_ACTIVE_SINGLE_CYCLE_MARKING_SCOPE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Reconstruct the complete prime and sheet marking for a sole-active R7 support with one nontrivial generic meridian cycle, retaining every inactive support component.
+  result: On the same actual finite normalizer, one nontrivial cycle implies exactly one ramified missing prime over W with (e,f)=(e,1); the degree formula leaves mu-e fixed letters attached to all index-one primes over W. Inactive Ci remain in the complete divisor and end-link and have identity meridians. The reviewed root-capacity theorem gives at most one distinct nonzero root on the original D0 chart. The root route excludes this equality slice only if the same source additionally enters the GI-visible face; the source predicate does not imply that face and supplies no based connector words or full-complement generating frame.
+  boundary: This is a source-derived marking and narrowing under the stated sole-active, one-cycle predicate, not an actual source witness or a complete R7 cover. No GI-face admission, based generation, Row8c transfer, R7 exclusion, or JC2 conclusion follows.
+  next_test: Prove the GI-visible face for this exact source class or derive a full-complement based relation with every inactive component retained.
+  review: research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/review-independent-luna-low/review.md
+  evidence_refs: [COVERING_CROSSWALK_HISTORY]
+  files:
+  - research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/result.md
+  - research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/freeze.json
+  - research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/review-independent-luna-low/review.md
 - id: COVERING_ROW8C_GATE
   status: OPEN
   kind: scope-audit

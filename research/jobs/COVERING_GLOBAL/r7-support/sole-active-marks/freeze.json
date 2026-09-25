@@ -1,0 +1,46 @@
+{
+  "base_commit": "6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "e013e607363ce7f91b9b0d63d329bac82ed5ba11b3e91f8ee43a0d892a37c844",
+  "candidate_sha256": {
+    "result.md": "3936c9b09e027e4f87798e8c421236aa321f070bd5714e6d17a124e7f798a584"
+  },
+  "scope": "COVERING_R7_RESIDUAL single-cycle sole-active branch, preserving all inactive support; scoped source adapter and exact block, no promotion",
+  "pinned_archive": {
+    "commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+    "docs/route-ledger.md": "afdce1a2ff7ea27f32cc50f9bf9cc560e5e1a40e8151647408693fc9cd28faa3",
+    "research/final-assembly-20260921/12-coverage-refresh-20260923e.md": "c872e4171e6db5baac0700d90bc935123fa0c810f203b5311ae2fb83abf978e4",
+    "research/autonomous-20260923/astra-root-prime-r7-soleactive/proof.md": "7d77c9183eefda76ab95a6bdd9ae9ec094168f76dc122a573309c91fca56b8ae",
+    "research/autonomous-20260923/astra-root-prime-r7-soleactive/review-astra/review.md": "7ca65328a9dfa7bd57aa98ff13e04a2482e76acc5370d8de0fb48548a6abff77"
+  },
+  "input_sha256": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "docs/agent/rules.md": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/proof-graph.yaml": "151b7d4797cc228d82938bd96a6a9dd9455634d8ee6886a3f842319a84ecd7a1",
+    "research/coord-20260922/bp1-r7-multiprime-cusp-budget/proof.md": "149d3098064ee59029409c3fb9c41a726eeac9ba7d653a3c3fa5cd2997d12456",
+    "research/coord-20260922/bp1-r7-multiprime-cusp-budget/review-luna-max/review.md": "b3a3bf7979b5cb2f52c00f9d90426e22b19efc5eb9a2f150e404282bd0d66c50",
+    "research/coord-20260924/row8c-global-active-support/proof.md": "bcb9030b1224b74fe15eba36dddd088c57130e551f1dfe08b4ff390ef1c3d152",
+    "research/coord-20260924/row8c-global-active-support/review-luna-low/review.md": "4f71c5efa9e8efe53e2d8a8b914f57585e0486cd95b5005907eedf8b58e20134",
+    "research/coord-20260924/higher-projection-cusp-frame/proof.md": "64609102d8865b746fae33116b4fdd14eb2b739f1a2f7b5692c765878d8f6c6d",
+    "research/coord-20260924/higher-projection-cusp-frame/review-luna-low.md": "143a2a22c6d483d38e57fd862ffeb844206d811f14a60756b70a136979b9f394"
+  },
+  "input_freezes": {
+    "research/coord-20260924/row8c-global-active-support/freeze.json": {
+      "base_commit": "0df867a136eb4ff95f2f330bd777eaf9b320e15d",
+      "freeze_sha256": "ff72b4feb41b35ccd084beb67d2caa0e7bcc8d7ac61b0fee3031b3796f318f91",
+      "worktree_patch_sha256": "9ac29ffe2d6b1b76b41dd929d057379474b2ebb9008a341b61f1ef101549a716"
+    },
+    "research/coord-20260924/higher-projection-cusp-frame/freeze.json": {
+      "base_commit": "b0664dfa4bbebcf6901dc052053bd4692778b660",
+      "freeze_sha256": "2772ea8fe617c4b9b921934fa17aa7997e174921a35c407424503f7af886f513",
+      "proof_sha256": "64609102d8865b746fae33116b4fdd14eb2b739f1a2f7b5692c765878d8f6c6d"
+    }
+  },
+  "review_status": "The prime-to-sheet and root-capacity inputs are cited at their existing independent scoped reviews. This packet is a source audit/narrowing, not a decisive exclusion; fresh independent review is required before any promotion.",
+  "input_source_overrides": {
+    "docs/proof-graph.yaml": "git:0a966e3854fee818ac9b9163e14dfd43716571cf"
+  },
+  "provenance_note": "The candidate base is 6c4dfbdf. The later proof-graph input bytes are pinned separately to committed snapshot 0a966e38; all other tracked input hashes reproduce from the present checkout, and cited uncommitted source packets have their own nested freezes."
+}

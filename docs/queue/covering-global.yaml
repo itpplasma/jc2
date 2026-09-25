@@ -90,8 +90,14 @@ packages:
   falsifier: The argument discards an inactive component, assumes based joint generation, or replaces intersecting
     support by a disjoint union.
   jobs:
-    sole-active-marks: Reconstruct the complete prime and sheet marking of a remaining sole-active source, including
-      every inactive support component.
+    sole-active-marks:
+      task: Reconstruct the complete prime and sheet marking of a remaining sole-active source, including every inactive support component.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/result.md
+      freeze: research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/review-independent-luna-low/review.md
+      evidence_refs: [R7_SOLE_ACTIVE_SINGLE_CYCLE_MARKING_SCOPE]
+      next_test: Prove same-source admission to the GI-visible original-D0 face or supply complete based-complement relations, retaining all inactive support.
     based-generation: Prove the required based joint-generation statement from the actual source inclusions, not
       from abstract local groups.
     multiple-active: Identify the exact unclosed multiple-active support classes after subtracting the reviewed
