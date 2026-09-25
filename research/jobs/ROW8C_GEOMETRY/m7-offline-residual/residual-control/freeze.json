@@ -1,0 +1,14 @@
+{
+  "job": "ROW8C_GEOMETRY/m7-offline-residual/residual-control",
+  "status": "narrowed",
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "artifact": "research/jobs/ROW8C_GEOMETRY/m7-offline-residual/residual-control/result.md",
+  "artifact_sha256": "a2660e853667e63ee00575b4bd0e1e41c226d6ce0dc729da0e0684c717c38b70",
+  "worktree_patch": "research/jobs/ROW8C_GEOMETRY/m7-offline-residual/residual-control/candidate.patch",
+  "worktree_patch_sha256": "f0f874becc2d35e5d77dcd595990d77c1b88f0c8d1456ccfa2c0cb1dc1ea85da",
+  "inputs": [
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/continuation-20260925.md","sha256":"d51f48c5e81543e2b6e06dd402a19d40ce9756fad50b1cf430c7c05f87670e10","base_commit":"784e9df58475816e482952e86088ec9897f1a29b","patch_sha256":"2c33dd38be593c3eec009c76c12ad6b63219184404e09c85df70c68ce228981c"},
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/review-luna-max-20260925.md","sha256":"19f5e89cca378d10dbc7016d6d9d7c26e55f02e28b14398c0d0dbfdca9574db1","verdict":"PASS WITH SCOPE"},
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/freeze-20260925.json","sha256":"ec8d5d72235eb3fa1735242bae4761c6a4d524692432dd2c33b1241ad40d361d"}
+  ]
+}

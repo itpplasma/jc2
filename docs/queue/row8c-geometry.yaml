@@ -43,6 +43,12 @@ packages:
       next_test: Factor Q^2-P(P+1)^2 in the original source ring and derive a compatibility relation between
         both marked restrictions of one irreducible factor and its cofactor. Keep signed units and the double-root
         cusp; seek a restriction not selectable by independent boundary interpolation.
+      after:
+      - ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/coefficient-table-constraint
+      note: >-
+        Replenishment 2026-09-25: Root-partition coupling is absorbed as an input of
+        m9-factor-cofactor-exact-j; this job resumes full-family synthesis after that package reports
+        its coefficient-table constraint.
     factorwise-valuation-control:
       task: A source-polynomial non-Keller pair has individual factor valuations (-2,-2) and total valuation
         zero.
@@ -52,6 +58,11 @@ packages:
       next_test: Use exact J(P,Q)=1 to constrain the two signed valuations jointly across all irreducible factors
         and cofactors. Test an explicit implication stronger than the sum-zero ledger without assuming each
         factor is regular in both boundary charts.
+      after:
+      - ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/coefficient-table-constraint
+      note: >-
+        Replenishment 2026-09-25: m9-factor-cofactor-exact-j owns the next factor/cofactor exact-J
+        discriminator; this synthesis job resumes after its coefficient-table constraint job is done.
     nonlinear-rh:
       task: The retained cofactor differential identity is source-valid but its degree is only Riemann-Hurwitz.
       state: narrowed
@@ -102,37 +113,101 @@ packages:
     a residue degree.
   jobs:
     intersection-matrix:
-      task: The seven marks give a source-plane degree floor but no residue-degree ceiling.
+      task: >-
+        Derive from the actual source a proximity identity or source relation controlling the remainder
+        R_B in d_B=2s_B+R_B against the complete residue map q_B, retaining the strict line-at-infinity
+        intersection and every exceptional coefficient, and test it on the conditional cusp identity
+        (C1) of the shortlist-05 corrigendum for r=1 and r=2 blocks.
       state: narrowed
       evidence_refs:
       - ROW8C_M9_RETAINED_PRIME_SOURCE_DEGREE
       next_test: Compute the full infinitely-near multiplicity and adjunction contribution of the forced double-root
         cusp on a retained factor, then couple it to simple-root branches on that same factor. Keep all unmarked
         proximity terms and distinguish d_B from delta_B.
+      result: research/jobs/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/result.md
+      freeze: research/jobs/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/freeze.json
+      review: >-
+        research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/review-luna-independent-20260925/review.md
+      note: >-
+        (independently reviewed) Same-prime marked roots of total multiplicity s_B force source-plane
+        degree d_B>=2s_B, with d_B=2s_B+R_B and R_B>=0 retaining the strict line-at-infinity and all
+        exceptional contributions; the two selected simple roots require d_B>=4. "The result leaves R_B,
+        the proximity sequence, seven-root grouping, and complete residue maps unknown; it does not
+        exclude the profile or bound mu." The queue's cusp-adjunction discriminator was executed by the
+        shortlist-05 child: its source-plane delta-1 formula is withdrawn (reviews FAIL / REPAIR) and
+        the corrigendum's identity R_B^rest+2Delta^plane=(d_B-1)(d_B-2)+2delta_B-2r-2 with
+        Delta^infty>=17 is conditional on a same-factor block and excludes no partition.
     conductor-contact:
       task: Actual conductor saturation is trivial only at the two selected smooth adapter points.
-      state: narrowed
+      state: retired
       evidence_refs:
       - ROW8C_M9_MARKED_CONDUCTOR_ZERO
       next_test: Derive actual normalized local rings at the other marked roots, especially the double-root
         cusp, and compute their conductor lengths and transformation law. Do not substitute the target conductor
         (z^2+1) for the source-curve conductor.
+      result: research/jobs/ROW8C_GEOMETRY/m9-incidence/conductor-contact/result.md
+      freeze: research/jobs/ROW8C_GEOMETRY/m9-incidence/conductor-contact/freeze.json
+      review: >-
+        research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/review-luna-low/review.md
+      note: >-
+        (independently reviewed) The packet summarises the already-consumed node
+        ROW8C_M9_MARKED_CONDUCTOR_ZERO: on the frozen target normalization "the conductor support misses
+        all marked zeros and infinity", smooth branches have polar order m-1, and the full Cartier
+        restriction sums every retained, missing and exceptional component with pole term 4
+        q_B^*[infinity]. "Complete Riemann-Hurwitz accounting admits equation-compatible degree-three
+        curve maps for both B_0=B_1 and B_0!=B_1" (controls, not sources). The queue's cusp
+        local-ring/conductor-length discriminator was not executed here; the shortlist-05 corrigendum
+        now fixes the chart cusp (2,1,1), delta 1, source-plane multiplicity 4 and delta>=17, and the
+        remaining conductor question moves to the proposed package m7-singular-marked-conductor (job
+        m9-cusp-conductor-transfer).
     residue-extensions:
-      task: Finite-target ramification of retained maps is centered outside the original etale source.
+      task: >-
+        For one retained prime, derive the complete principal divisors of x and y on its projective
+        normalization from the actual source-line-at-infinity resolution, impose both M_i chart
+        expansions and every pole order of q_B, and test whether q_B^2 and q_B^3+q_B lie in the image of
+        C[x,y] together with the full surface Jacobian identity dP wedge dQ = dx wedge dy.
       state: narrowed
       evidence_refs:
       - ROW8C_M9_RETAINED_BRANCH_SUPPORT
       next_test: Translate each forced marked branch into omitted-place and puncture data for the retained
         affine curve in A2, then derive a constraint distinguishing that embedding from the existing C* times
         A1 controls. Retain all finite omitted places and infinity.
+      result: research/jobs/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result.md
+      freeze: research/jobs/ROW8C_GEOMETRY/m9-incidence/residue-extensions/freeze.json
+      review: >-
+        research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/continuation-20260925/global-residue-maps/review-independent-luna-max/review.md
+      review_provenance: >-
+        research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/continuation-20260925/global-residue-maps/review-independent-luna-max/review-freeze.json
+      note: >-
+        (independently reviewed) A degree-three map q(u)=alpha_0+(alpha_1-alpha_0)u^3/(u^3+1) on one
+        rational normalization meets both index-three requirements, both source-chart valuation profiles
+        and three simple poles over target infinity, so "those curve and local constraints alone do not
+        separate B_0=B_1 from B_0!=B_1"; polynomial membership of q^2, q^3+q in one source coordinate
+        ring and the surface identity are not established. The review notes the Luna Max route was
+        unavailable and the audit is a direct independent calculation. The same adapter is named by
+        root-support/partition-coupling and the batch synthesis as "the exact remaining source adapter".
     local-rings:
-      task: The full-J local order criterion is reviewed, but complete retained branch allocation is unknown.
+      task: >-
+        Compute the component-resolved order table (m_D,n_D,j_D,eta_D) at every relevant boundary centre
+        of the actual m=9 normalizer, including all finite nonroot and infinity terms, and test the
+        equality condition m a d(b)-n b d(a) nonzero of the full-J order criterion at each centre.
       state: narrowed
       evidence_refs:
       - ROW8C_M9_FULL_J_LOCAL_ORDER
       next_test: Apply the exact local order criterion simultaneously to an unmarked finite ramification point
         and its original-source centre, deriving a source-ideal compatibility condition not contained in separate
         DVR identities. Do not demand a numerical Keller counterexample to state the universal condition.
+      result: research/jobs/ROW8C_GEOMETRY/m9-incidence/local-rings/result.md
+      freeze: research/jobs/ROW8C_GEOMETRY/m9-incidence/local-rings/freeze.json
+      review: >-
+        research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/review-luna-independent-20260925/review.md
+      note: >-
+        (independently reviewed) At a finite transverse target-branch crossing the unchanged full-J
+        identity gives j>=m+n-1 with equality exactly when m abar d(bbar)-n bbar d(abar) is nonzero; at
+        retained points of the affine source the local isomorphism forces coefficient-one transverse
+        contact and index one. "The criterion does not generate the missing actual incidence table, sum
+        to a global mu bound, or exclude m=9"; retained-prime and blowup controls are local controls,
+        not source realizations.
     paired-scope-audit:
       task: The paired tree argument is already restricted to missing boundary primes and does not constrain
         retained B_i.
@@ -191,6 +266,12 @@ packages:
       next_test: Derive an exact Tor/conductor comparison for length(K)-length(C/JC) in the actual source local
         ring and test a justified sign or cancellation across branches. A normal ambient surface does not make
         its curve normal; controlling this ideal does not control off-line zeros.
+      after:
+      - ROW8C_GEOMETRY/m7-singular-marked-conductor/actual-normalized-local-ring
+      note: >-
+        Replenishment 2026-09-25: The Tor/conductor comparison is now executed in
+        m7-singular-marked-conductor; this job resumes after its actual normalized local ring job is
+        done.
     vertical-incidence:
       task: Use a new global coefficient or divisor theorem to bound the complete same-resolution vertical
         and exceptional residual, retaining all local multiplicities.
@@ -239,8 +320,11 @@ packages:
     term.
   jobs:
     residual-control:
-      task: Exact local full-J germs allow a simple off-line root; the Wronskian capacity does not bound the
-        whole residual.
+      task: >-
+        Construct the complete divisor and transition law of the first nonzero transverse coefficient on
+        the original m=7 source, including target Jacobians, conductors, exceptional divisors, infinity
+        and every signed term, and extract from it a source-controlled incidence term for T_iB rather
+        than a mu-dependent capacity.
       state: narrowed
       evidence_refs:
       - ROW8C_M7_SIMPLE_ROOT_SOURCE_GERM_CONTROL
@@ -248,6 +332,19 @@ packages:
       next_test: Construct the complete divisor and transition law of the first nonzero transverse coefficient
         on the original source, including target Jacobians, conductors, exceptional divisors and infinity.
         Seek a source-controlled incidence term rather than another normal-ramification or mu-dependent bound.
+      result: research/jobs/ROW8C_GEOMETRY/m7-offline-residual/residual-control/result.md
+      freeze: research/jobs/ROW8C_GEOMETRY/m7-offline-residual/residual-control/freeze.json
+      review: >-
+        research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/review-luna-max-20260925.md
+      note: >-
+        (independently reviewed) Continuation verdict "NARROWED: no-go for transferring the reviewed
+        Wronskian capacity to T_iB using the frozen identities alone": the normal-parameter index
+        rho_B-a_B "is not the degree of the transverse coefficient divisor", and a degree-nine
+        finite-cover profile with formal incidence ledger satisfies the curve-level conditions while the
+        Wronskian coefficient vanishes at a residual zero (hostile control, not a Keller source). The
+        named next test is unchanged from the current queue next_test and, per theorem-shortlist item
+        11, is gated on a fixed coefficient/invariant with transformation law from the active m7 local
+        incidence packet (shortlist 10, OWNED).
     resultant-support:
       task: The common-zero resultant is completed; it determines only the line common intersection and not
         either off-line cubic divisor.
@@ -302,21 +399,51 @@ packages:
   jobs:
     conductor-saturation:
       task: Test whether finite dualizing-module/conductor duality signs the actual two-output correction at unresolved singular m7 contacts.
-      state: done
+      state: retired
       evidence_refs: [ROW8C_FULL_NORMALIZER_TRACE_EXTENSION, ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL, ROW8C_M7_DUALIZING_CONDUCTOR_SCOPE_NOGO]
       result: research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/duality-20260925/result.md
       freeze: research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/duality-20260925/freeze.json
       review: research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/duality-20260925/review-independent-luna-low/review.md
-      note: PASS WITH SCOPE. Finite duality leaves the actual two-output Tor/conductor correction undetermined; the formal cusp is not an actual source point.
+      result_20260925: >-
+        research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/result.md
+      freeze_20260925: >-
+        research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/freeze.json
+      review_20260925: >-
+        research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/duality-20260925/review-independent-audit.md
       next_test: Obtain actual local conductor/module-type data at every singular marked point and control the corresponding two-output correction.
+      note: >-
+        (independently reviewed) Finite duality (0 -> omega_Abar -> omega_A -> Ext^1_A(C,omega_A) -> 0,
+        quotient length length(C)) records the exact normalization defect but "does not bound the m=7
+        two-output conductor correction or the complete T_iB ledger": individual-output corrections
+        cancel, the common ideal (Delta,R(Q)) keeps both contraction excess and C/JC undetermined, and
+        the formal cusp "is not an actual Keller point" (second audit PASS WITH SCOPE). The unreviewed
+        reconciliation continuation adds "SCOPED NO-GO for a new source restriction" from complete
+        marked saturation. Two versions of the duality/saturation mechanism return only known
+        compatibility; the packet's next test (source-derived local rings, conductors, dualizing
+        embeddings and correction values on every actual singular marked prime) is a new producer,
+        proposed as package m7-singular-marked-conductor.
     relative-picard:
       task: The natural Picard calculation is a no-go on missing boundary primes only.
-      state: narrowed
+      state: blocked
       evidence_refs:
       - ROW8C_NATURAL_RELATIVE_PICARD_NO_GO
       next_test: Identify a non-pullback source-dependent divisor class on an actual retained curve, derive
         its genus and complete support before any Abel-Jacobi argument, and test whether simultaneous P/Q restrictions
         give more than a principal-divisor relation.
+      result: research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/result.md
+      freeze: research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/freeze.json
+      review: >-
+        research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/review-luna-low/review.md
+      note: >-
+        (independently reviewed) The job packet restates graph node ROW8C_NATURAL_RELATIVE_PICARD_NO_GO
+        (its lane-depth result and review are already cited there): on actual boundary primes the class
+        equation is exactly 3deg(I_iB)+deg(T_iB)=d_i delta_B and "adds no source restriction beyond the
+        reviewed complete divisor and degree ledgers"; it "does not construct the requested non-pullback
+        class on a retained curve". Missing input named by the packet: "an independently computed
+        complete residual intersection/class vector from the same source, including retained, missing,
+        exceptional, and pole terms", i.e. retained-prime genus and complete residue maps owned by
+        m9-incidence/residue-extensions and intersection-matrix. The natural Picard/Weil-class mechanism
+        itself is exhausted.
     finite-flat-basechange:
       task: The all-point finite-flat different/base-change formula and its signed completion are already reviewed.
       state: retired
@@ -477,3 +604,163 @@ packages:
       state: done
       evidence_refs:
       - ROW8C_M9_C24_EQUATION_LEDGER_CONTROL
+- id: m9-factor-cofactor-exact-j
+  target: >-
+    Derive from dP wedge dQ = dx wedge dy a source-specific constraint on the common Laurent coefficient
+    table of one irreducible factor h_a of G=Q^2-P(P+1)^2 and its cofactor C_a that pairs the two chart
+    initial forms, assigns the double root and restricts the seven-root grouping.
+  consumer: ROW8C_GEOM_CONSUMPTION
+  inputs:
+  - ROW8C_M9_FACTORWISE_VALUATION_CONTROL
+  - ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY
+  - ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL
+  - ROW8C_M9_ROOT_PARTITION_LEDGER
+  - ROW8C_M9_SEVEN_ROOT_RETAINED_INCIDENCE
+  - ROW8C_M9_RETAINED_PRIME_SOURCE_DEGREE
+  - ROW8C_M9_SOURCE_CENTER_BLOWDOWN_INVARIANCE
+  files:
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/factorwise-valuation-control/continuation-20260925-lead3/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/factorwise-valuation-control/continuation-20260925-lead3/review-independent-luna-low/review.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-incidence/realization-certificate/continuation-20260925.md
+  - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-05-double-root-cusp/corrigendum-20260925.md
+  - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-05-double-root-cusp/review-second-independent/review.md
+  - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-08-all-layer-jacobian/corrigendum.md
+  - research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-08-all-layer-jacobian/review-independent/review.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/batch-synthesis-20260925.md
+  - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/partition-coupling-20260925/result.md
+  ownership: >-
+    Owns factor-level exact-J coupling of both marked charts; m9-all-source-obstruction keeps
+    nodal-monodromy and pencil-sections; m9-incidence keeps the local order tables and the residue-map
+    membership test.
+  falsifier: >-
+    The derived relation follows from H_i(h_a)H_i(C_a)=G_i, the sum-zero valuation ledger, order-zero
+    boundary values or Riemann-Hurwitz alone, or uses a different polynomial pair in each chart.
+  jobs:
+    coefficient-table-constraint:
+      task: >-
+        Derive from the full (t,D) Laurent coefficient equation of dP wedge dQ = dx wedge dy one
+        constraint on the table c_{rl}(h_a) of a single irreducible factor not implied by squarefreeness
+        and the sum-zero ledger.
+      state: open
+      falsifier: the constraint is a consequence of H_i(h_a)H_i(C_a)=G_i alone.
+    chart-initial-form-pairing:
+      task: >-
+        Test whether exact J forces which irreducible factor of G_0(w_0)=-(7/16)w_0^2(8w_0^2+1) pairs
+        with which factor of G_1(w_1) on the same source factor, retaining the double root at w_0=0.
+      state: open
+      falsifier: >-
+        every pairing is realized by a source-ring control satisfying the full coefficient equation.
+    f3-factor-certificate:
+      task: >-
+        For one frozen hypothetical pair, formulate the certificate f_3(P,Q)=prod_j H_j in C[x,y],
+        locate the two marked branches among the H_j and compute each inclusion C(z)->Frac(C[x,y]/(H_j))
+        to decide B_0=B_1 and whether 9 divides delta_B.
+      state: open
+      falsifier: >-
+        the test only restates delta_B>=3 or admits an abstract curve slot without an actual factor.
+    cusp-block-budget:
+      task: >-
+        Using R_B^rest+2Delta^plane=(d_B-1)(d_B-2)+2delta_B-2r-2 with Delta^infty>=17, determine the
+        additional degree or residue-degree budget an r=1 or r=2 block containing the double-root cusp
+        needs and test whether the factor table or exact J supplies it.
+      state: open
+      falsifier: the budget reduces to the coarse floors d_B>=2r+2 and delta_B>=3.
+    source-cone-invariant:
+      task: >-
+        Find an exact-J invariant beyond the origin scalar J(P,Q)(0,0)=1 by projecting the coefficient
+        equation, after imposing all four source-cone inequalities, onto a layer that no fixed
+        transverse jet sees.
+      state: open
+      falsifier: every projection collapses to a finite jet or to the origin Jacobian scalar.
+    gradient-ideal-boundary:
+      task: >-
+        Restrict the gradient ideal (P_x,P_y) to a named original source divisor, identify which
+        coefficients exact J fixes, and test whether the two immersed boundary maps with complete
+        support force a finite critical zero or nonconstant J for every polynomial mate.
+      state: open
+      falsifier: >-
+        the invariant depends on a bounded tail cutoff or on the archived unbounded_support ansatz.
+    mutated-cofactor-control:
+      task: >-
+        Construct a source-polynomial control with an actual factorization h*C satisfying both chart
+        product identities and the origin coefficient equation but violating the job-1 constraint,
+        isolating the exact-J hypothesis it uses.
+      state: open
+      falsifier: no such control exists, or the candidate constraint holds for every control.
+- id: m7-singular-marked-conductor
+  target: >-
+    Obtain source-derived local rings, conductors, dualizing-module embeddings and the value or sign of
+    the two-output correction length(K_J)-length(C/JC), J=(Delta,R(Q_B)), at every actual singular
+    marked point of an m=7 prime B over Gamma_3, and allocate it in the component-resolved T_iB ledger.
+  consumer: NORMALIZER_DIVISOR_BRIDGE
+  inputs:
+  - ROW8C_M7_DUALIZING_CONDUCTOR_SCOPE_NOGO
+  - ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL
+  - ROW8C_FULL_NORMALIZER_TRACE_EXTENSION
+  - ROW8C_M7_DIFFERENT_INCIDENCE_DECOMPOSITION
+  - ROW8C_M7_MARKED_CROSS_LEDGER_RESTRICTION
+  - ROW8C_M7_ACTUAL_INCIDENCE_KUMMER_CONTROL
+  - ROW8C_M9_MARKED_CONDUCTOR_ZERO
+  files:
+  - research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/result.md
+  - research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/duality-20260925/review-independent-audit.md
+  - research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/continuation-20260925-reconciliation/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/result.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/review-independent-luna-max/review.md
+  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/review-luna-independent/review.md
+  - research/jobs/ROW8C_GEOMETRY/m7-offline-residual/residual-control/result.md
+  ownership: >-
+    Owns the local algebra at singular marked points (rings, conductors, dualizing embeddings,
+    correction values and their transformation); two-output-coupling keeps the unramified incidence
+    defect; joint-divisor-mechanisms keeps only scalar class mechanisms; source-ideal's Tor/conductor
+    sign question should be merged here (see (c)).
+  falsifier: >-
+    The correction is evaluated only on the formal cusp, its sign is imported from normality of the
+    ambient surface, the target conductor replaces the source-curve conductor, or the resulting bound
+    still grows with mu or delta_B.
+  jobs:
+    singular-marked-census:
+      task: >-
+        Determine from the source-centre criterion and the retained-root adapter which marked points of
+        an actual m=7 prime B over Gamma_3 have non-unit conductor, retaining every prime and both signs
+        of a_B.
+      state: open
+      falsifier: smoothness is assumed from the two selected m9 adapter points.
+    actual-normalized-local-ring:
+      task: >-
+        Derive the actual normalized local ring Abar_y and conductor (A:Abar) at one singular marked
+        point from the source chart rather than the formal cusp, retaining all branches through y.
+      state: open
+      falsifier: the ring is taken to be C[[t^2,t^3]] by assumption rather than by source derivation.
+    dualizing-embedding-length:
+      task: >-
+        Compute the embedding of omega_Abar into omega_A and its quotient length at each actual singular
+        marked point and decide Gorenstein versus non-Gorenstein type from source data.
+      state: open
+      falsifier: >-
+        the length is read off the generic finite-duality sequence without the actual module type.
+    correction-blowup-law:
+      task: >-
+        Derive how length(K_J)-length(C/JC) for J=(Delta,R(Q_B)) transforms under one source blowup at a
+        singular marked point, retaining every exceptional coefficient.
+      state: open
+      falsifier: the law is stated only for a principal ideal, where the two corrections cancel.
+    component-resolved-allocation:
+      task: >-
+        Allocate the evaluated correction at each singular marked point among the retained, missing and
+        exceptional summands of T_iB for both outputs with signed a_B.
+      state: open
+      falsifier: the allocation uses target-value equality instead of common-resolution labels.
+    non-gorenstein-mutated-control:
+      task: >-
+        Construct a mutated control with the same branch data but a non-Gorenstein singular marked point
+        and show which source hypothesis changes the correction value.
+      state: open
+      falsifier: the control satisfies every listed source hypothesis while changing the value.
+    m9-cusp-conductor-transfer:
+      task: >-
+        Test whether the m7 singular-point data transfer to the m=9 double-root cusp on the same
+        normalizer through the source-centre criterion, and compute its conductor length without
+        substituting (z^2+1).
+      state: open
+      falsifier: the target conductor or the chart delta is equated with the source-curve conductor.

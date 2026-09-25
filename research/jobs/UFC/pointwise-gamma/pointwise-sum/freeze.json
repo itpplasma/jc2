@@ -1,0 +1,20 @@
+{
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "candidate": "research/jobs/UFC/pointwise-gamma/pointwise-sum/result.md",
+  "candidate_sha256": "db5905b9a26347fd40d22b6cca31708cd4882438eb727bcfc2f16656409cdae5",
+  "base_to_result_patch": "research/jobs/UFC/pointwise-gamma/pointwise-sum/candidate.patch",
+  "base_to_result_patch_sha256": "3b644e00b652b1db7d7a3dea460093f94a667e19417756783b75c55fda5af43a",
+  "patch_scope": "single added result.md; git diff --no-index /dev/null result.md",
+  "inputs_at_base": {
+    "docs/proof-graph.yaml": "31fa4a9379e75efb36349582f5e355134d2d2a41695687f2feb8521efa201d23",
+    "docs/queue/ufc.yaml": "e01706e4431f3bf10ea78ce3142b39866deabfbc3d999553142094dc74913a71",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+  },
+  "evidence_at_base": {
+    "research/coord-20260924/queue/ufc/source-contact-ramification/result.md": "23f4af889cd6c5c2278fcbb9054b719bff9d747755f4b0e38341e80f4924b35d",
+    "research/coord-20260924/queue/ufc/source-contact-ramification/review-luna-low/review.md": "c1466b6ae75f875c0178cb0bafdf55fd6def5624e93673afcd8574d19521d74e",
+    "research/coord-20260924/queue/ufc/vertical-left-kernel/result.md": "9129b3b926162f4e42e4bc62818e3490251bff37dbb943b3d0b7f30485dadd82",
+    "research/coord-20260924/queue/ufc/vertical-left-kernel/review-luna-high/review.md": "f60cce2f77eee588b0bc18c745a56f05c12cb9dfdf82c1c35d911978c2e67176"
+  },
+  "disposition": "SCOPED NO-GO for the linear weighted-sum class; existing identities remain valid"
+}

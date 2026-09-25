@@ -1,0 +1,25 @@
+{
+  "packet": "W16/strict-delayed/exact-saturation-certificate/continuation-20260925",
+  "task_anchor_commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+  "base_commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+  "worktree_patch_digest": "sha256:7471103650accbdaa78a2de258c8460d086061ac8261a692334c00c1f938ee9f",
+  "patch_digest_method": "SHA-256 of concatenated sorted git diff --no-index --binary /dev/null <candidate> patches; freeze.json excluded.",
+  "candidate_files": {
+    "research/jobs/W16/strict-delayed/exact-saturation-certificate/continuation-20260925/maple_exact_membership.log": "bc453d5c23b2e7edceadf716feac929f3a5d5d8609d862d158e9c031470548fe",
+    "research/jobs/W16/strict-delayed/exact-saturation-certificate/continuation-20260925/maple_exact_membership.mpl": "2aadae677abfb337b1825d4d2719cf061d6c0d47810aab41d56bdafd6a69ceba",
+    "research/jobs/W16/strict-delayed/exact-saturation-certificate/continuation-20260925/radical_quotient.json": "a939baeac3e911666a04af3b62f590aacee5ee543a26eec7b8aa22805c474d5b",
+    "research/jobs/W16/strict-delayed/exact-saturation-certificate/continuation-20260925/result.md": "2308447ec1a02da9ede81a74c2c761e2765e043d87afc525b2014a4226e53925",
+    "research/jobs/W16/strict-delayed/exact-saturation-certificate/continuation-20260925/run_maple_exact.py": "0049965a3ce0cf9105bc131abf24f5bfc5abb2ffbaebc60a4b6bde2caca1bff5",
+    "research/jobs/W16/strict-delayed/exact-saturation-certificate/continuation-20260925/runs.json": "a5b0527fb0aedbb53fe5f96cbd2762fa959a6f6ee4bd0382e2b95a7562e62316",
+    "research/jobs/W16/strict-delayed/exact-saturation-certificate/continuation-20260925/unsaturated_radical_quotient.sing": "84787867cb59aaa99102d71ee7a301ad49f041fa7c1e3ec2f0b87c9baf34e8a6"
+  },
+  "input_hashes": {
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/continuation-20260925/fixed_profile_system.sing": "c7084e18116829c804047833a46dbe9954d1f7b8f9db6501c3a8d0ecefc66ed4",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/verify_nilpotents.py": "fd601186da43585480fbc030634941dc4b95a8248bc04ed2a11db5e81977bf34",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/result.md": "1c262387af268d7fff39943e2a4721427dd03c16646827cae32717117b39d0c1",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/review-independent-luna-low/review.md": "3c0adb1666fc05b757e7926a77fd0b9053168ba8e2288e391abf106f81dab50d",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/result.md": "c614aa3fb3c91c04196d383d6d0bac23bb23f670c8dd29c5e11f555643056066",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/review-independent-luna-low/review.md": "3430393ec308d8ad5849fe29af6c1b89ab3d8e32f49294d63779af3b34fda46d"
+  },
+  "status": "Maple 2023.0 exact MapleF4 basis run on the frozen 50-variable, 177-generator Q ideal timed out at 120 seconds; no power or Q certificate and no verdict."
+}

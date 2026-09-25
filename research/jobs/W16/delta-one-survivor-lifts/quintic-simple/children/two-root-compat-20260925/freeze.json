@@ -1,0 +1,19 @@
+{
+  "base_commit": "4be11e71dc62b745ac4cbd9ecc73cadc80a9d408",
+  "current_head_at_freeze": "4be11e71dc62b745ac4cbd9ecc73cadc80a9d408",
+  "disposition": "two-root first-row narrowing; complete same-pair R/J/H system unresolved",
+  "scope": "W16_INTEGRALITY; selected q_chart=1,n=3,beta=s carrier; S_ode=sigma*(s-a)^5*(s-b), a!=b; even d>=4; coprime h,k>=2; unchanged marked s coordinate",
+  "inputs": {
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16/strict-delta-one/power-subcases/result.md": "d0221ae7dd9ad6c3cd126835dd4e8b47f1f60722fced31d970692f836ad5b758",
+    "research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md": "03f2302e9c34bb72e16333a95247fafc91a6e9eed8ef9860d978a1ca052a46f9",
+    "research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md": "2e332f9269127bf5933d348d3f4b16c9d34fd30c8507cba928c99c9d5d89e6c9",
+    "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b"
+  },
+  "artifacts": {
+    "result.md": "6d2b991a6d5f46348ea31d0b3eb913bff4b8613fc079e5e74732a975edc9bfff"
+  },
+  "reproducibility": "Exact displayed ODE substitution, root valuations, and degree comparisons; no numerical computation or normalization.",
+  "review": "not independently reviewed"
+}

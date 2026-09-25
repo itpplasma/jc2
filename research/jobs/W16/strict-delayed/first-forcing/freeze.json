@@ -1,0 +1,91 @@
+{
+  "task": "W16/strict-delayed/first-forcing",
+  "status": "AUTHOR-PROOF / NARROWED EXACT COEFFICIENT COUPLING; independent review pending",
+  "base_commit": "7c5a216578e7f41fe57226079e6d3c55d95c809a",
+  "claim_scope": "Selected q_chart=1, n=3, beta=s strict carrier; one finite same-pair A,B,G satisfying the full power identity, full Jacobian identities, and every literal I-membership row. Derive the first cross-order coefficient relation at N=D+delta. No full-pair construction or strict-degree exclusion.",
+  "frozen_inputs": [
+    {
+      "path": "docs/target.md",
+      "revision": "base commit",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "revision": "base commit",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "docs/queue/w16.yaml",
+      "revision": "base commit",
+      "sha256": "a17fdd6e0831925a218f25a974edc7506577a2c26c514f32b9fe33ccf728b63d"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "revision": "base commit",
+      "sha256": "52f1c4a87b5632d6ad780af5321f7f888223c10362d14cb9870e442aca24c2f8"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/result.md",
+      "revision": "working-tree exact hash; scoped independent review passed",
+      "sha256": "22bc4a8f53e8527ce1f03e51f457ff024066246e6080b2a30bfb592742f4fd8f"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/freeze.json",
+      "revision": "working-tree exact hash",
+      "sha256": "2db7aee872678d2a2ea3be0d63662c9cbdc9b02dd94dfdd644c28ae0ea886773"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/review-luna-low/review.md",
+      "revision": "working-tree exact hash",
+      "sha256": "84fbe8e776543a0b09d466e500670616aee5f168674dfad0cd211a95cd431246"
+    },
+    {
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/result.md",
+      "revision": "working-tree exact hash; scoped independent v2 review passed",
+      "sha256": "710de2f6dd34ba6de2166299d29ff13214fe8a19fa6ee03645ae05609f684359"
+    },
+    {
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/freeze.json",
+      "revision": "working-tree exact hash",
+      "sha256": "2ddb07514c75e23f612fb613cf0d64d20fac10adb452f3a563f34f6821c77103"
+    },
+    {
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/review-independent-v2/review.md",
+      "revision": "working-tree exact hash",
+      "sha256": "e2c04fc5de56ab2cfedd00218599d21ee9dd7b1534ca0a83fae5624c5994a7a1"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/result.md",
+      "revision": "working-tree exact hash; exact-system review passed",
+      "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/freeze.json",
+      "revision": "working-tree exact hash",
+      "sha256": "ea4b176ab7ebb1eeb828eb70b627461cea6bc1b0ac744a6ad749b3004c144bf6"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md",
+      "revision": "working-tree exact hash",
+      "sha256": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc"
+    }
+  ],
+  "output": {
+    "path": "research/jobs/W16/strict-delayed/first-forcing/result.md",
+    "sha256": "1499598e8b7403b348ae0ce3689b780787bb88af7f1540f168a644fbaf276c90"
+  },
+  "candidate_patch": {
+    "path": "research/jobs/W16/strict-delayed/first-forcing/candidate.patch",
+    "sha256": "51c0dd37a1841563ca880f9d509d34c9eb17e447b51033c1b2272855f011626b"
+  },
+  "checks": [
+    "Exact symbolic checks confirm the profile d=2,h=2,k=3,delta=3 has N=9,D=6,w=6, deg(rho)=4<=3d and that rho*g'+(rho'/2)*g=1 for rho=s^3(s-1), g=2/s^2.",
+    "Result has balanced code fences, no trailing whitespace, and is 177 lines."
+  ],
+  "first_gap": "Use all remaining same-pair coefficients of (R), (J_W), and (J_PQ), plus every literal H row, to obstruct an exactness-passing profile or all such profiles. Equation (3) alone reproduces the reviewed Kummer exactness condition and is not sufficient.",
+  "nonclaims": [
+    "No full A,B,G polynomial system solution or contradiction.",
+    "No inference from a finite prefix to a polynomial pair; no delay bound is assumed.",
+    "No chart admission, literal C[P,Q]-integrality, W16, or unrestricted JC2 conclusion."
+  ]
+}

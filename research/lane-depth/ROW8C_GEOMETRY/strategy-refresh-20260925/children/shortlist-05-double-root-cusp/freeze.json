@@ -1,0 +1,65 @@
+{
+  "task": "shortlist-05-double-root-cusp",
+  "base_commit": "52d985dbccd3bfedf415b08da0ffc47306dfb8f0",
+  "scope": "Conditional same-retained-factor genus/RH coupling; no global prime partition inferred",
+  "inputs": [
+    {
+      "key": "m9_source",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-20260925/result.md",
+      "ref": "99e6908c17286b38e0cc497e09fe5fe709efb00a",
+      "sha256": "2cd6cdf4456c95b04854f4ac6fcf17a9494873049d8aa1628dd9567d3b403e71"
+    },
+    {
+      "key": "m9_source_review",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-independent-luna-20260925/review.md",
+      "ref": "99e6908c17286b38e0cc497e09fe5fe709efb00a",
+      "sha256": "2df7d61e2dd93ade2444849ca52214f77f52b3db6f6a83bb1ae3cce745e1cedc"
+    },
+    {
+      "key": "root_support",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md",
+      "ref": "99e6908c17286b38e0cc497e09fe5fe709efb00a",
+      "sha256": "b9c1c66aa9597be1427f20a6be0a9df7d402cb808ccd042c80544e63a7bb5458"
+    },
+    {
+      "key": "root_support_review",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/review-luna-independent/review.md",
+      "ref": "99e6908c17286b38e0cc497e09fe5fe709efb00a",
+      "sha256": "8490ace94b25ab557f125d5275d8aab7d2d2556c5ef003edc76532e531b03b9c"
+    },
+    {
+      "key": "shortlist",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/theorem-shortlist.md",
+      "ref": "working-tree at base commit",
+      "sha256": "2150ef5a216000b0d82027ccc07379163473be08a4ed47a475f5cc10ef79495a"
+    },
+    {
+      "key": "evidence_index",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/evidence-index.md",
+      "ref": "working-tree at base commit",
+      "sha256": "80ea263689f416407710d96c7b478ee1fbb1718d0ed9d73aa03251d4952b7d9a"
+    },
+    {
+      "key": "mathematical_contract",
+      "path": "docs/agent/mathematical-contract.md",
+      "ref": "52d985dbccd3bfedf415b08da0ffc47306dfb8f0",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    }
+  ],
+  "source_manifest_validation": {
+    "manifest": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/sources.json",
+    "validated_entries": 33,
+    "failures": 0
+  },
+  "historical_search": {
+    "atlas": "Searched archived research/coord-20260922/atlas/recent.md and frontier-global.md; no cusp-specific source-plane genus claim found.",
+    "results_registry": "At c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7, docs/results-registry.md rows 24 and 610 record the m=9 divisor-bridge audit and multichart result, both leaving the complete Gamma_3 divisor bridge open."
+  },
+  "patch": {
+    "path": "candidate.patch",
+    "sha256": "b857e4bd03f2c00cfbb25163bb43da170576145f8adc85f6c152d6a0fbb0b837",
+    "covers": "result.md only; freeze metadata is excluded to avoid a self-referential digest"
+  },
+  "result_sha256": "e8debc2fda3438087604f9fdad1d00a3a37ab6e4b6ac81f91345c15b6d4747ce",
+  "status": "conditional identity with explicit unresolved same-factor/global-data bridge; no promotion"
+}

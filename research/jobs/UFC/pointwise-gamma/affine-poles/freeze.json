@@ -1,0 +1,18 @@
+{
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "candidate": "research/jobs/UFC/pointwise-gamma/affine-poles/result.md",
+  "candidate_sha256": "aa3a2dc9db530ed09aec2f98556af83108edd6076eaf4757928772d2398a1445",
+  "base_to_result_patch": "research/jobs/UFC/pointwise-gamma/affine-poles/candidate.patch",
+  "base_to_result_patch_sha256": "0c1acd0b367ad7c188b04e16eaf4486032384fa5cea6a37c4d96a6ae99f3f24a",
+  "patch_scope": "single added result.md; git diff --no-index /dev/null result.md",
+  "inputs_at_base": {
+    "docs/proof-graph.yaml": "31fa4a9379e75efb36349582f5e355134d2d2a41695687f2feb8521efa201d23",
+    "docs/queue/ufc.yaml": "e01706e4431f3bf10ea78ce3142b39866deabfbc3d999553142094dc74913a71",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "research/coord-20260924/queue/ufc/vertical-divisor-incidence/result.md": "525e82932107909467ee89b3967312dbf5668aa83a3f357b1a0e72674c1e8b37",
+    "research/coord-20260924/queue/ufc/vertical-divisor-incidence/review-independent.md": "3db6eb89e559556da2666608401a04686ff19cde3e0f1dc07010181009f7d307",
+    "research/jobs/UFC/shear-invariant-budget/pole-gap/result.md": "d73e7eef8cedc6d640bff7838968bd7ed3589348379db36ee9bcb01cadef3928",
+    "research/jobs/UFC/shear-invariant-budget/pole-gap/review-independent-luna-low/review.md": "81487b0c0eea34e3c720a7849d2adcfb86b48c6877cea72a836b201a6ca1c51e"
+  },
+  "disposition": "NARROWED; finite-target vertical term sign established, target-infinity source term remains open"
+}

@@ -1,0 +1,25 @@
+{
+  "job_id": "COVERING_GLOBAL/source-geometry-imports/stein-trace",
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "worktree_patch_sha256": "72c57d92c539a149827a3234489dedf38266aec56c7df978a232a86e5d29b998",
+  "artifact_path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/stein-trace/result.md",
+  "artifact_sha256": "252a2261145ffe7ac2ef4a280d8d712826bcc8b7fb68ebd5ade649d80bf6f6e5",
+  "candidate_patch_path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/stein-trace/candidate.patch",
+  "candidate_patch_sha256": "72c57d92c539a149827a3234489dedf38266aec56c7df978a232a86e5d29b998",
+  "candidate_patch_scope": "git diff --no-index --binary /dev/null result.md; one result only",
+  "inputs": [
+    {"path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/result.md", "sha256": "cb28d677a67e43b0474cb0c002d7dc1d53b9e222f66fbb1c8b7432e25fbe6a89", "status": "conditional R4 higher-residue carrier"},
+    {"path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/review-luna-direct/review.md", "sha256": "f4ba20f5f0f68e700287fe03190139662f70f0cb41ed51fdacc702d14478e78f", "status": "independent PASS WITH SCOPE for ledger"},
+    {"path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/multi-prime-handles/result.md", "sha256": "8f2f4a2fdf91d8bd81648942d86ee87d45e369ae2982941231dcf1844e7bcba4", "status": "conditional Q4 boundary block"},
+    {"path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/multi-prime-handles/review-independent-luna-low/review.md", "sha256": "eb342229cef0a00c6d5c3faa29ab3a0b4e6015cb650efdec8d8089a811f5a3e4", "status": "independent PASS WITH SCOPE for boundary calculation"},
+    {"path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/multi-prime-handles/freeze.json", "sha256": "e874627f43614a54af6879be35cd3c336917c6c046ed77f2bbd9fded8ff0c8c9", "status": "pins conditional-source inputs"},
+    {"path": "research/frontier-prompts-20260921/R1-TUBE/multi-prime-stein-e7d79aad-astra/README.md", "source_ref": "git:1d158120919107a036054249cea324539d4253e7", "sha256": "7c1d22de079d20b0a35d5660d0a58418a7f4c1631319a6a8501b502b44d68e26", "status": "AUTHOR-PROOF scope only"}
+  ],
+  "review": {
+    "path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/stein-trace/review-independent-luna-low/review.md",
+    "sha256": "8164cb0d5d1cdbf302fa7123c09abc7f986b7d22d58bb0a47d1415a5c90609a6",
+    "verdict": "PASS WITH SCOPE for the source-to-trace block"
+  },
+  "review_status": "Independent Luna review passed with scope; the archived trace candidate remains AUTHOR-PROOF and no actual Stein trace is claimed.",
+  "scope": "No actual source-to-Stein trace adapter, framing matrix, Stein structure, or Chern pairing for the higher-residue R4 carrier."
+}

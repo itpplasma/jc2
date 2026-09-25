@@ -17,16 +17,71 @@ packages:
   consumer: UFC_SIGN
   falsifier: The pointwise terms retain opposite signs although their aggregate satisfies the reviewed bound.
   jobs:
-    local-gamma: Expand Gamma_A at each selected D0 contact using normalized branch coordinates and isolate sign-indefinite
-      terms after the known aggregate cancellation.
-    affine-poles: Determine which finite-Q poles or affine extension failures can contribute negatively to the pointwise
-      Gamma_A expression.
-    contact-multiplicity: Relate pointwise P-contact multiplicities to the complete local different, preserving
-      the A intersect V correction term.
-    component-selection: Prove a source-valid component-selection rule for which pointwise information can be compared
-      across critical P values.
-    residual-ideal: Express the pointwise residual as a length or valuation of a named source ideal and test whether
-      effectiveness is actually justified.
+    local-gamma:
+      task: >-
+        Prove or refute on an actual Keller source the pointwise estimate r >= k_D0*I_z(D0,A)+1
+        comparing the Q|A ramification index r with the marked P-contact I at every finite-value D0
+        contact, keeping pole points.
+      state: narrowed
+      result: research/jobs/UFC/pointwise-gamma/local-gamma/result.md
+      freeze: research/jobs/UFC/pointwise-gamma/local-gamma/freeze.json
+      note: >-
+        NARROWED (author-level, not independently reviewed): exact local equalities Gamma_A(z)=r-1-k*I
+        at finite values and Gamma_A(z)=-(n+1)-k*I at Q-poles of order n, with all boundary terms
+        retained. Nonnegativity would need r>=kI+1, which no local or reviewed identity supplies; pole
+        points must stay in the ledger. No sign theorem or exclusion claimed.
+    affine-poles:
+      task: >-
+        Determine which finite-Q poles or affine extension failures can contribute negatively to the
+        pointwise Gamma_A expression.
+      state: done
+      result: research/jobs/UFC/pointwise-gamma/affine-poles/result.md
+      freeze: research/jobs/UFC/pointwise-gamma/affine-poles/freeze.json
+      note: >-
+        NARROWED (author-level, not independently reviewed): but its task is answered at scope:
+        polynomiality excludes finite-Q poles on the affine source; finite-target vertical coefficients
+        c_V=m+n-1+eps>=1 cannot be negative channels. Remaining negative channels are target-infinity
+        vertical coefficients (no fixed sign) and horizontal-pole incidences -(q_E+1)I_z(E,A),
+        uncontrolled on an actual source; raw infinity bounds are resolution-dependent per the reviewed
+        blowup control.
+    contact-multiplicity:
+      task: >-
+        Relate pointwise P-contact multiplicities to the complete local different, preserving the A
+        intersect V correction term.
+      state: retired
+      result: research/jobs/UFC/pointwise-gamma/contact-multiplicity/result.md
+      freeze: research/jobs/UFC/pointwise-gamma/contact-multiplicity/freeze.json
+      note: >-
+        SATISFIED BY EXISTING REVIEWED ADAPTER (author-level, not independently reviewed): it repackages
+        the reviewed branchwise identity with the A intersect V correction
+        (UFC_BRANCHWISE_CONTACT_RAMIFICATION, PASS WITH SCOPE) and adds no stronger sign or bound.
+        Suggested covered_by: [UFC_BRANCHWISE_CONTACT_RAMIFICATION]. Gamma_A, c_V and vertical-only
+        contacts stay uncontrolled.
+    component-selection:
+      task: >-
+        Prove a source-valid component-selection rule for which pointwise information can be compared
+        across critical P values.
+      state: blocked
+      result: research/jobs/UFC/pointwise-gamma/component-selection/result.md
+      freeze: research/jobs/UFC/pointwise-gamma/component-selection/freeze.json
+      note: >-
+        PRECISE BLOCK (author-level, not independently reviewed): a fixed selector on one fibre is
+        source-valid, but no rule labels comparable affine components across different critical values;
+        the submersion control P=x+x^2y (not Keller) shows smoothness alone does not fix the component
+        count. Missing input: a source-valid carrier/transport theorem for component and branch labels
+        through one common compactification, including its behaviour under legal target shears.
+    residual-ideal:
+      task: >-
+        Express the pointwise residual as a length or valuation of a named source ideal and test whether
+        effectiveness is actually justified.
+      state: retired
+      result: research/jobs/UFC/pointwise-gamma/residual-ideal/result.md
+      freeze: research/jobs/UFC/pointwise-gamma/residual-ideal/freeze.json
+      note: >-
+        SCOPED NO-GO (author-level, not independently reviewed): the affine Jacobian ideal is the unit
+        ideal and Omega^1_{S/C[P]} is free on dQ, so no affine ideal length can equal the
+        boundary-defined Gamma_A(z). A compactified marked boundary ideal is not ruled out but would
+        need its own construction and effectiveness theorem.
     gamma-control:
       task: Test whether the complete rational full-J Gamma_A aggregate determines pointwise signs.
       state: done
@@ -36,8 +91,18 @@ packages:
       evidence_refs: [UFC_POINTWISE_GAMMA_MIXED_SIGN_RATIONAL_CONTROL]
       note: PASS WITH SCOPE. The rational control has mixed pointwise signs and aggregate -3, but affine poles prevent transfer to polynomial Keller sources.
       next_test: Find the whole-source polynomial extension condition that rules out or controls this rational profile.
-    pointwise-sum: Seek a weighted branch sum retaining label information that avoids reducing to the already known
-      generic RH identity.
+    pointwise-sum:
+      task: >-
+        Seek a weighted branch sum retaining label information that avoids reducing to the already known
+        generic RH identity.
+      state: retired
+      result: research/jobs/UFC/pointwise-gamma/pointwise-sum/result.md
+      freeze: research/jobs/UFC/pointwise-gamma/pointwise-sum/freeze.json
+      note: >-
+        SCOPED NO-GO (author-level, not independently reviewed): every rational linear weighting of the
+        complete component equations that cancels the vertical coefficients is a left-kernel projection
+        already covered by UFC_VERTICAL_LEFT_KERNEL_IDENTITY_NO_GO and leaves the residual uncontrolled.
+        A useful sum must add a source-carried invariant across critical values or a nonlinear relation.
 - id: vertical-target-points
   target: Control vertical divisors whose target centre is a point.
   consumer: UFC_SIGN
@@ -47,12 +112,32 @@ packages:
       task: Classify the local map at a vertical divisor centred at a finite target point and derive its exact Jacobian valuation equation.
       state: done
       covered_by: [UFC_VERTICAL_TARGET_POINT_COEFFICIENTS]
-    vertical-only: Compute D0 contacts lying only on vertical components and determine how they enter the full sign
-      target.
+    vertical-only:
+      task: >-
+        Compute D0 contacts lying only on vertical components and determine how they enter the full sign
+        target.
+      state: done
+      result: research/coord-20260925/queue/ufc/vertical-only-contact/result.md
+      freeze: research/coord-20260925/queue/ufc/vertical-only-contact/freeze.json
+      note: >-
+        (author-level, not independently reviewed) Coordination-level packet (freeze.json names job
+        UFC/vertical-target-points/vertical-only) says "SOURCE-VALID ORBITAL NO-GO WITH SCOPE": for
+        every N a determinant-one shear P->P+h_N(Q) gives a D0 branch of contact exactly N that, after
+        boundary blowups over its finite target point, is carried entirely by point-centred vertical
+        components, with mu and k_0 fixed; the marked contribution k_0*N is unbounded and the
+        finite-point residual (2) is nonnegative on every model. Rules out a mu-only bound on
+        vertical-only contact across the target orbit; no Gamma_A sign claimed. Named next test
+        (orbit-invariant control on the minimal-output representative) belongs to a new package.
     exceptional-chain: Track the residual coefficients through a complete exceptional chain over a target point
       without assuming negativity gives algebraic contraction.
-    intersection-lattice: Test integer-lattice consequences of the vertical intersection system beyond the exhausted
-      rational left-kernel elimination.
+    intersection-lattice:
+      task: >-
+        Test integer-lattice consequences of the vertical intersection system beyond the exhausted
+        rational left-kernel elimination.
+      state: retired
+      note: >-
+        Retired at replenishment 2026-09-25: covered by the congruence-budget continuation, whose exact
+        Smith-form criterion already contains the integer-lattice consequences.
     vertical-different: Compare the vertical different with the full-normalizer ramification index bound and isolate
       terms not controlled by mu.
     nonempty-control: Construct a source-compatible special-fibre model with a nonempty vertical vector; do not
@@ -64,12 +149,32 @@ packages:
   consumer: UFC_SIGN
   falsifier: A legal target shear changes the proposed bound while preserving its purported invariant inputs.
   jobs:
-    normalized-contact: Define total D0 contact after an explicitly legal output normalization and prove what is
-      minimized over target shears.
-    branch-degree-pair: Test a joint P/Q degree budget that transforms covariantly under target shears instead of
-      using mu alone.
-    contact-excess: Separate shear-created contact from intrinsic finite-normalizer ramification and seek a bound
-      on the intrinsic excess.
+    normalized-contact:
+      task: >-
+        Define total D0 contact after an explicitly legal output normalization and prove what is
+        minimized over target shears.
+      state: retired
+      note: >-
+        Retired at replenishment 2026-09-25: covered by minimal-output (degree-sum minimum attained) and
+        intersection-covariance (no mu bound on the minimum); a mu-only normalized-contact cap is
+        defeated by the vertical-only orbital no-go.
+    branch-degree-pair:
+      task: >-
+        Test a joint P/Q degree budget that transforms covariantly under target shears instead of using
+        mu alone.
+      state: retired
+      note: >-
+        Retired at replenishment 2026-09-25: covered by the exact (d_P,d_Q) shear transformation
+        formulas in intersection-covariance.
+    contact-excess:
+      task: >-
+        Separate shear-created contact from intrinsic finite-normalizer ramification and seek a bound on
+        the intrinsic excess.
+      state: retired
+      note: >-
+        Retired at replenishment 2026-09-25: covered by intersection-covariance (k_D0=e0-1 is intrinsic
+        while shears change contact) and by the vertical-only orbital no-go (shear-created contact is
+        unbounded).
     pole-gap:
       task: Couple the strong common dicritical polar gap with the complete contact budget, retaining every other horizontal divisor.
       state: done
@@ -78,10 +183,31 @@ packages:
       review: research/jobs/UFC/shear-invariant-budget/pole-gap/review-independent-luna-low/review.md
       evidence_refs: [UFC_POLAR_GAP_INFINITY_BLOWUP_NO_GO]
       next_test: Bound the infinity excess and its complete neighbouring residual on a specified invariant model, or prove a branch-labelled transfer from the finite-point residual to the marked polar gap.
-    intersection-covariance: Derive transformation formulas for Gamma_A and D0 dot A under a target shear and identify
-      invariant combinations.
-    minimal-output: Prove or refute existence of a minimal output representative compatible with the same source,
-      without assuming genericity.
+    intersection-covariance:
+      task: >-
+        Derive transformation formulas for Gamma_A and D0 dot A under a target shear and identify
+        invariant combinations.
+      state: done
+      result: research/jobs/UFC/shear-invariant-budget/intersection-covariance/result.md
+      note: >-
+        SCOPED SOURCE IDENTITY (author-level, not independently reviewed): shears Q->Q+h(P) leave the
+        fibration, every c_V, D0.A and pointwise Gamma_A literally invariant; shears P->P+h(Q) change
+        the pencil with no same-component rule, and the degree pair transforms as
+        (d_P,d_Q)->(deg(p0+h(q0)),d_Q) so d0 grows without changing mu,e0,f0,k_D0. Exact orbit invariant
+        identified: the subalgebra C[p0,q0] of C[t] and its pole-order semigroup. No freeze.json;
+        independent review pending.
+    minimal-output:
+      task: >-
+        Prove or refute existence of a minimal output representative compatible with the same source,
+        without assuming genericity.
+      state: done
+      result: research/jobs/UFC/shear-invariant-budget/minimal-output/result.md
+      note: >-
+        AUTHOR PROOF, scoped (author-level, not independently reviewed): the degree-sum minimum over
+        determinant-one target automorphisms is attained without genericity, and a minimizer has
+        (d,e)=(1,1) (automorphism) or 2<=d<e with d not dividing e. It bounds neither d0=deg(P|D0), an
+        individual D0.A, nor Gamma_A. Decisive-looking elementary mathematics without freeze.json; fresh
+        independent review is required before any graph use.
     corrected-budget: Formulate the weakest shear-invariant bound sufficient for the sign consumer and test it against
       all archived rational controls.
 - id: nonlinear-branch-coupling
@@ -89,31 +215,146 @@ packages:
   consumer: UFC_SIGN
   falsifier: The new identity is an algebraic consequence of the already controlled weighted RH sum.
   jobs:
-    residue-products: Compare multiplicative residue constraints across several finite P values on the same source,
-      rather than summing degrees independently.
-    branch-crossratios: Test whether marked branch-value cross-ratios are constrained by whole-source polynomiality
-      and both output maps.
-    congruence-budget: Derive exact congruence restrictions on local intersection and ramification data that survive
-      elimination of vertical rational coefficients.
-    positivity-cone: Analyze the integral effective cone of actual fibre divisors, distinguishing it from the larger
-      rational solution space of the component equations.
-    two-fibre-comparison: Compare complete special-fibre ledgers at two different values using one compactification
-      and identify their shared source restrictions.
-    finite-source-units: Test global unit and divisor relations on original A2 against the branch-labelled residue
-      assignments used by rational controls.
-    nonlinear-certificate: Seek an exact nonlinear infeasibility certificate for an admitted source profile, proving
-      the parameter scope rather than extrapolating from a sample.
+    residue-products:
+      task: >-
+        Compare multiplicative residue constraints across several finite P values on the same source,
+        rather than summing degrees independently.
+      state: retired
+      result: research/jobs/UFC/nonlinear-branch-coupling/residue-products/result.md
+      freeze: research/jobs/UFC/nonlinear-branch-coupling/residue-products/freeze.json
+      note: >-
+        finite-fibre modular stacking alone is a scoped no-go for bounding positive k_D0 (author-level,
+        not independently reviewed): stacking the Smith torsion rows of several finite fibres on one
+        model with the shared k_D0 gives a CRT compatibility test (2) and, when solvable, one residue
+        class k=r mod N, i.e. an infinite progression. Only actual cross-fibre Smith data from one
+        source, or a nontrivial zero-row equality, could reject a profile.
+    branch-crossratios:
+      task: >-
+        Derive from J(P,Q)=1 and whole-source polynomiality the labelled critical-value incidence of
+        P|D0 and Q|D0 on the G10b necessary profile, relating Disc_t(p(t)-X) repeated roots to the other
+        output with all poles and infinity retained.
+      state: narrowed
+      result: research/jobs/UFC/nonlinear-branch-coupling/branch-crossratios/result.md
+      freeze: research/jobs/UFC/nonlinear-branch-coupling/branch-crossratios/freeze.json
+      note: >-
+        SCOPED NO-GO for the currently controlled ledgers (author-level, not independently reviewed): no
+        cross-ratio restriction follows from the reviewed valuation, degree, RH-P, vertical-component
+        and Le-Weber identities, which contain no marked branch-value variable. First unsupported bridge
+        named: the labelled critical-value incidence of both restrictions on the marked divisor. The
+        actual-source cross-ratio question remains open.
+    congruence-budget:
+      task: >-
+        Derive exact congruence restrictions on local intersection and ramification data that survive
+        elimination of vertical rational coefficients.
+      state: done
+      result: >-
+        research/jobs/UFC/nonlinear-branch-coupling/congruence-budget/continuation-20260925/result.md
+      freeze: >-
+        research/jobs/UFC/nonlinear-branch-coupling/congruence-budget/continuation-20260925/freeze.json
+      note: >-
+        EXACT ARITHMETIC CRITERION WITH SCOPE (author-level, not independently reviewed): integer
+        solvability of the complete vertical-column system (VS) on one fixed fibre is exactly the Smith
+        criterion (SNF), whose zero rows are the reviewed rational left-kernel equalities and whose
+        divisibility rows are the missing torsion; the marked form sigma_i | T_i - k_D0*a_i restricts
+        k_D0 to residue classes. The 3x3 matrix example is explicitly not source-realized. Next bridge
+        needs one actual-source critical fibre with nontrivial Smith torsion (scope of existing job
+        nonempty-control).
+    positivity-cone:
+      task: >-
+        Analyze the integral effective cone of actual fibre divisors, distinguishing it from the larger
+        rational solution space of the component equations.
+      state: retired
+      result: research/jobs/UFC/nonlinear-branch-coupling/positivity-cone/result.md
+      freeze: research/jobs/UFC/nonlinear-branch-coupling/positivity-cone/freeze.json
+      note: >-
+        SCOPED GEOMETRIC LEMMA / NO NEW UFC_SIGN RESTRICTION (author-level, not independently reviewed):
+        on each connected support block the effective fibre-kernel cone is the ray R_{>=0} m_B and G_B
+        is negative semidefinite, but the vectors b and c of (VS) are not effective divisor vectors, so
+        positivity yields no coefficientwise sign for b, c or k_D0 beyond the SNF congruences.
+    two-fibre-comparison:
+      task: >-
+        Compare complete special-fibre ledgers at two different values using one compactification and
+        identify their shared source restrictions.
+      state: retired
+      result: research/jobs/UFC/nonlinear-branch-coupling/two-fibre-comparison/result.md
+      freeze: research/jobs/UFC/nonlinear-branch-coupling/two-fibre-comparison/freeze.json
+      note: >-
+        PRECISE NO-GO for the proposed difference invariant (author-level, not independently reviewed):
+        both smooth-fibre Abel defects are zero, singular component classes have no canonical
+        cross-fibre identification, and the only canonical whole-fibre comparison is RH-P. Anything
+        beyond needs a source-valid transport of marked components (same missing input as
+        component-selection).
+    finite-source-units:
+      task: >-
+        Test global unit and divisor relations on original A2 against the branch-labelled residue
+        assignments used by rational controls.
+      state: done
+      result: research/jobs/UFC/nonlinear-branch-coupling/finite-source-units/result.md
+      freeze: research/jobs/UFC/nonlinear-branch-coupling/finite-source-units/freeze.json
+      note: >-
+        NARROWING: exact affine-fibre constraints (author-level, not independently reviewed): for an
+        actual Keller pair P-p is square-free with pairwise disjoint components, Q|C is nonconstant and
+        unramified on each, and (Q-q)|C is reduced. The rational controls' residue labels are not
+        identified with affine components, so no contradiction triggers; first missing bridge is a
+        source-valid assignment of marked residue branches to affine components exhausting the branches.
+        Unreviewed.
+    nonlinear-certificate:
+      task: >-
+        Seek an exact nonlinear infeasibility certificate for an admitted source profile, proving the
+        parameter scope rather than extrapolating from a sample.
+      state: blocked
+      result: research/jobs/UFC/nonlinear-branch-coupling/nonlinear-certificate/result.md
+      freeze: research/jobs/UFC/nonlinear-branch-coupling/nonlinear-certificate/freeze.json
+      note: >-
+        EXACT CONDITIONAL CERTIFICATE; precise block (author-level, not independently reviewed): every
+        affine point of P=p,Q=q has intersection multiplicity exactly one for all (p,q), so any profile
+        assigning an affine branch contact n>=2 is impossible parameter-uniformly. The admitted G10b
+        profile places E at the boundary with a Q-pole, so the certificate has no licensed application;
+        missing input is a source-valid branch-transfer theorem from the compactified ledger to affine
+        fibre components.
 - id: relative-picard
   target: Exploit the full relative divisor class rather than only its degree.
   consumer: UFC_SIGN
   falsifier: The class becomes a degree-only identity or uses a line bundle not defined on the actual source model.
   jobs:
-    relative-class: Identify the precise relative Picard class in the canonical identity and compute its restriction
-      on each affine fibre component.
-    specialization: Track that class through critical P values with all vertical corrections and determine which
-      specialization constraints are nontrivial.
-    compact-part: Separate compact Jacobian data from boundary divisor degrees and test whether the exact source
-      volume forces an additional restriction.
+    relative-class:
+      task: >-
+        Identify the precise relative Picard class in the canonical identity and compute its restriction
+        on each affine fibre component.
+      state: retired
+      result: research/jobs/UFC/relative-picard/relative-class/result.md
+      freeze: research/jobs/UFC/relative-picard/relative-class/freeze.json
+      note: >-
+        SOURCE-VALID NECESSARY CLASS; no sign follows; adds no new theorem (author-level, not
+        independently reviewed): the complete marked class restricts to omega on generic components and
+        to omega_{X/P1}|_A with vertical terms on affine closures, degree 2p_a(A)-2-A^2. Covered by
+        UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL and UFC_RELATIVE_PICARD_NORMAL_FUNCTION_SCOPE.
+    specialization:
+      task: >-
+        Track that class through critical P values with all vertical corrections and determine which
+        specialization constraints are nontrivial.
+      state: retired
+      result: research/jobs/UFC/relative-picard/specialization/result.md
+      freeze: research/jobs/UFC/relative-picard/specialization/freeze.json
+      note: >-
+        CONDITIONAL EVIDENCE; No new proof is claimed (author-level, not independently reviewed): it
+        restates the reviewed componentwise specialization constraints (VS), branch contact and RH-p,
+        whose weighted sum returns RH-P, and the left-kernel no-go. Covered by
+        UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING and UFC_VERTICAL_LEFT_KERNEL_IDENTITY_NO_GO. Named
+        discriminator (one actual-source critical fibre with nonempty vertical vector) is the existing
+        nonempty-control job.
+    compact-part:
+      task: >-
+        Separate compact Jacobian data from boundary divisor degrees and test whether the exact source
+        volume forces an additional restriction.
+      state: retired
+      result: research/jobs/UFC/relative-picard/compact-part/result.md
+      freeze: research/jobs/UFC/relative-picard/compact-part/freeze.json
+      note: >-
+        SCOPED NO-GO for an independent compact-part bound (author-level, not independently reviewed):
+        the Abel-Jacobi defect on positive-genus generic components is identically zero because the
+        divisor is div(dQ), and the rational full-J family keeps the generic class identity while k_D0
+        grows. Remaining discriminator is the normal-function next_test already recorded.
     normal-function:
       task: Formulate the complete same-source marked Abel-Jacobi condition on positive-genus generic-fibre components and audit whether it obstructs the source.
       state: done
@@ -123,50 +364,381 @@ packages:
       evidence_refs: [UFC_RELATIVE_PICARD_NORMAL_FUNCTION_SCOPE]
       note: PASS. The marked Abel defect is zero as a source-valid necessary condition, but the identity is induced by the same differential section and supplies no independent sign or specialization law.
       next_test: Derive an independent same-source evaluation/specialization law retaining all vertical corrections and horizontal intersections.
-    linebundle-triviality: Test whether A2 triviality forces a stronger relation after restriction to the retained
-      open source, without extending across missing primes by assumption.
-    monodromy-class: Compare the monodromy of the relative class with both output maps and the existing rational
-      full-J controls.
-    picard-countercontrol: Seek a complete divisor-class control satisfying the proposed restriction yet retaining
-      positive gradient order, keeping rational and polynomial scopes separate.
+    linebundle-triviality:
+      task: >-
+        Test whether A2 triviality forces a stronger relation after restriction to the retained open
+        source, without extending across missing primes by assumption.
+      state: retired
+      result: research/jobs/UFC/relative-picard/linebundle-triviality/result.md
+      freeze: research/jobs/UFC/relative-picard/linebundle-triviality/freeze.json
+      note: >-
+        SCOPED NO-GO for an extra class from A2-triviality (author-level, not independently reviewed):
+        Pic(U)=0 contributes only the divisor of the same dQ; extending a bundle over removed primes
+        needs a separate source argument. Leaves open a relation using actual-source extension across a
+        specified missing-prime set.
+    monodromy-class:
+      task: >-
+        Compare the monodromy of the relative class with both output maps and the existing rational
+        full-J controls.
+      state: retired
+      result: research/jobs/UFC/relative-picard/monodromy-class/result.md
+      freeze: research/jobs/UFC/relative-picard/monodromy-class/freeze.json
+      note: >-
+        SCOPED NO-GO for the full-class monodromy route (author-level, not independently reviewed): the
+        full-class normal function is the zero section of relative Pic^0, so P-monodromy has nothing
+        nonzero to preserve. Not excluded: a proper marked sub-divisor with complement and vertical
+        extension data.
+    picard-countercontrol:
+      task: >-
+        Seek a complete divisor-class control satisfying the proposed restriction yet retaining positive
+        gradient order, keeping rational and polynomial scopes separate.
+      state: retired
+      result: research/jobs/UFC/relative-picard/picard-countercontrol/result.md
+      freeze: research/jobs/UFC/relative-picard/picard-countercontrol/freeze.json
+      note: >-
+        SCOPED NO-GO for generic-class-only bounds (author-level, not independently reviewed): the
+        reviewed rational Kummer family with (d_P,d_Q)=(4,3), polar gap 1 and k_D0=n-1 satisfies the
+        generic class identity with unbounded k_D0; it has affine poles and is not a Keller source.
+        Covered by UFC_STRONG_DICRITICAL_RELATIVE_CANONICAL_CONTROL.
 - id: global-differentials
   target: Use whole-source polynomial extension in the differential identities.
   consumer: UFC_SIGN
   falsifier: The argument holds unchanged on a rational map with affine poles, so it has not used global polynomiality.
   jobs:
-    log-lattice: Construct the exact logarithmic differential lattice on the full resolved source and identify a
-      cross-branch extension condition beyond determinant one.
-    fitting-ideal: Compare Fitting ideals of relative differentials at retained and missing loci, including singular
-      normalizer and conductor corrections.
+    log-lattice:
+      task: >-
+        Construct the exact logarithmic differential lattice on the full resolved source and identify a
+        cross-branch extension condition beyond determinant one.
+      state: retired
+      result: research/jobs/UFC/global-differentials/log-lattice/result.md
+      freeze: research/jobs/UFC/global-differentials/log-lattice/freeze.json
+      note: >-
+        SCOPED NO-GO (author-level, not independently reviewed): the rank-two log lattice spanned by
+        dlogP,dlogQ has determinant divisor equal to the full Jacobian divisor identity (L2), its
+        crossing law is the residue determinant ad-bc with no sign, and every lattice/index condition
+        survives the rational full-J mixed-sign control unchanged. Missing bridge: a
+        polynomial-extension theorem controlling saturation/initial forms at marked branch
+        intersections.
+    fitting-ideal:
+      task: >-
+        Compare Fitting ideals of relative differentials at retained and missing loci, including
+        singular normalizer and conductor corrections.
+      state: retired
+      note: >-
+        Retired at replenishment 2026-09-25: affine Fitting/Jacobian ideals are units or free
+        (residual-ideal) and the determinant ideal equals the determinant-one datum (log-lattice); a
+        Fitting rewrite is not new input.
     source-duality: Test local duality for the full canonical module against a positive-gradient branch and retain
       all non-Gorenstein corrections.
     derivation-stability: Determine whether the two commuting Keller derivations preserve a finite global lattice
       that the rational controls cannot preserve.
-    residue-extension: Derive a same-source extension condition on all finite-valued residues, not independent local
-      choices at each boundary component.
-    volume-poles: Analyze the original polynomial volume form across every affine chart and isolate the first pole
-      required by a positive-gradient candidate.
-    global-differential-test: Produce a precise new differential invariant or a scoped no-go demonstrating that
-      the proposed lattice still forgets the needed source information.
+    residue-extension:
+      task: >-
+        Derive a same-source extension condition on all finite-valued residues, not independent local
+        choices at each boundary component.
+      state: retired
+      note: >-
+        Retired at replenishment 2026-09-25: residues are the valuation vectors already contained in the
+        log-lattice determinant identity; no new information.
+    volume-poles:
+      task: >-
+        Prove or refute A_E >= 2M for the surviving both-pole profiles (0<beta<M, or beta=M>=2 with
+        rho<M) of a Q-polar P-dicritical valuation, using the exact identity q=3M-A_E and polynomial
+        extension on the original plane.
+      state: narrowed
+      result: research/jobs/UFC/global-differentials/volume-poles/continuation-20260925/result.md
+      freeze: research/jobs/UFC/global-differentials/volume-poles/continuation-20260925/freeze.json
+      review_policy: fresh-independent-review-required
+      note: >-
+        NARROWED (author-level, not independently reviewed): on any target-polar dicritical valuation E
+        with pole orders (alpha,beta), M=max, the original volume form gives exactly q=3M-A_E and
+        q<=2M-rho; hence q<=M whenever at most one coordinate has a pole, q-M<=beta for 0<beta<M, and
+        the strict bound q<=2M-1 for equal pole orders (excludes M=1). The rational control
+        P=y/x,Q=-x^2/2 violates (5), locating where polynomiality enters. Decisive mathematics: needs
+        fresh independent review.
+    global-differential-test:
+      task: >-
+        Produce a precise new differential invariant or a scoped no-go demonstrating that the proposed
+        lattice still forgets the needed source information.
+      state: retired
+      note: >-
+        Retired at replenishment 2026-09-25: the log-lattice scoped no-go shows the rank-two log lattice
+        forgets the needed source information; a new global differential test must add source input, not
+        another lattice rewrite.
 - id: ufc-consumer
   target: Prove the missing global implication from a prospective sign theorem.
   consumer: UFC_CONSUMPTION
   falsifier: A positive sign conclusion still permits the complete G10 survivor or loses a source sector.
   jobs:
-    sign-strength: Determine exactly which sign or bound the existing G10 consumer needs, distinguishing positive
-      exclusion from a weaker degree estimate.
-    strong-dicritical: Reconstruct admission of the strong common dicritical on every relevant source and identify
-      exceptions.
-    other-divisors: Verify that a D0 sign theorem controls or separately accounts for all other finite-valued and
-      polar divisors.
-    singular-source: Transport the proposed sign result through singular normalizer resolution while keeping actual
-      Jacobian and volume coefficients.
-    case-universality: Formulate a complete source-sector partition for the sign-to-contradiction argument and expose
-      any uncovered branch.
+    sign-strength:
+      task: >-
+        Determine exactly which sign or bound the existing G10 consumer needs, distinguishing positive
+        exclusion from a weaker degree estimate.
+      state: done
+      result: research/jobs/UFC/ufc-consumer/sign-strength/result.md
+      note: >-
+        scoped no-go for replacing the sign by the available degree bound (author-level, not
+        independently reviewed): the exact threshold the G09 consumer needs is q_E<=M_E on every E in
+        H_P and p_E<=M_E on every E in H_Q, divisor by divisor, equality allowed. The reviewed xy-floor
+        q_E<=alpha+beta only gives 0<delta<=min(alpha,beta) and permits the G10c specialization
+        (alpha=beta=3,q_E=4). Next discriminator: a source-valid positive-gradient exclusion, not
+        another lower bound on q_E.
+    strong-dicritical:
+      task: >-
+        Reconstruct admission of the strong common dicritical on every relevant source and identify
+        exceptions.
+      state: done
+      result: research/jobs/UFC/ufc-consumer/strong-dicritical/result.md
+      note: >-
+        source-level narrowing plus a scoped no-go (author-level, not independently reviewed): for every
+        actual non-automorphism Keller pair, neither output is locally trivial (Abhyankar-Moh plus the
+        Keller identity would give an automorphism), so Le-Weber supplies a strongly non-equisingular
+        common dicritical D with d_P(D),d_Q(D)>=2; D is distinct from the surviving Q-polar noncritical
+        P-dicritical E. The automorphism case is the only exception. No exclusion of the joint (D,E)
+        profile; unreviewed, and the Abhyankar-Moh step needs review before use.
+    other-divisors:
+      task: >-
+        Verify that a D0 sign theorem controls or separately accounts for all other finite-valued and
+        polar divisors.
+      state: done
+      result: research/jobs/UFC/ufc-consumer/other-divisors/result.md
+      note: >-
+        scoped no-go (author-level, not independently reviewed): a D0 sign theorem fixes only its own
+        local coefficient; RH-P, the pole balance mu=sum q_E d_P(E) and the special-fibre equations
+        constrain aggregates only, so other finite-valued k_D, polar orders and c_V can carry the
+        budget. Missing: a source-specific estimate of the remaining boundary residual including
+        vertical extension data.
+    singular-source:
+      task: >-
+        Transport the proposed sign result through singular normalizer resolution while keeping actual
+        Jacobian and volume coefficients.
+      state: done
+      result: research/jobs/UFC/ufc-consumer/singular-source/result.md
+      note: >-
+        NARROWED; Scoped no-go (author-level, not independently reviewed): the sign m_E>=q_E transports
+        through a full-normalizer resolution as a conditional valuation inequality with its actual
+        volume coefficient (k_E+m_E+1=m_E-q_E), but divisors contracted to singular normalizer points
+        are not height-one primes and cannot be appended as membership tests (identity-pair control).
+        Missing bridge: relate signed orders on all target-polar completion divisors to actual
+        height-one primes while controlling every exceptional Omega-coefficient and every c_V on one
+        model.
+    case-universality:
+      task: >-
+        Formulate a complete source-sector partition for the sign-to-contradiction argument and expose
+        any uncovered branch.
+      state: done
+      result: research/jobs/UFC/ufc-consumer/case-universality/result.md
+      note: >-
+        scoped no-go for sign alone (author-level, not independently reviewed): the boundary of one
+        source partitions per pencil into finite-valued horizontal, Q-polar horizontal and vertical
+        sectors; the G09 sign conditions cover only the two polar-horizontal sectors. Exact remaining
+        obligation stated as residual (7) on a component C with D0.C>0: a source-uniform bound with
+        consistent C-selection, or another source-global argument using both sign conditions. Uncovered
+        sectors named.
     terminal-inverse:
       task: Prove that a plane Keller map of generic degree mu=1 has a polynomial inverse and all four coordinate identities in the original coordinates.
       state: done
       result: research/jobs/UFC/ufc-consumer/terminal-inverse/result.md
       review: research/jobs/UFC/ufc-consumer/terminal-inverse/review-independent-luna/review.md
-    consumer-adversary: Independently construct the minimal counterprofile to a proposed UFC terminal implication
-      and distinguish formal ledgers from realizable sources.
+    consumer-adversary:
+      task: >-
+        Independently construct the minimal counterprofile to a proposed UFC terminal implication and
+        distinguish formal ledgers from realizable sources.
+      state: done
+      result: research/jobs/UFC/ufc-consumer/consumer-adversary/result.md
+      note: >-
+        scoped formal counterprofile (author-level, not independently reviewed): the formal ledger mu=2,
+        one E in H_P and one E' in H_Q with (q,d,m)=(2,1,2), plus one missing prime with e_1=1,
+        satisfies both sign inequalities and the reviewed polar, coordinate-degree and Euler equations;
+        it is not glued to a surface and is not a source. Exact missing theorem: sign on all H_P and H_Q
+        implies mu=1 (then UFC_MU_ONE_TERMINAL_INVERSE applies) or a contradiction for mu>1.
+- id: volume-discrepancy-profile
+  target: >-
+    Decide whether the log discrepancy of a Q-polar P-dicritical valuation satisfies A_E>=2M on the
+    both-pole profiles left open by q=3M-A_E.
+  consumer: UFC_SIGN
+  inputs:
+  - UFC_SIGN
+  - UFC_POLAR_GAP_INFINITY_BLOWUP_NO_GO
+  - UFC_VERTICAL_TARGET_POINT_COEFFICIENTS
+  files:
+  - research/jobs/UFC/global-differentials/volume-poles/continuation-20260925/result.md
+  - research/jobs/UFC/pointwise-gamma/affine-poles/result.md
+  - research/jobs/UFC/ufc-consumer/sign-strength/result.md
+  ownership: >-
+    volume-poles keeps its narrowed A_E>=2M task on the abstract valuation; this package owns the
+    chart-level computation of (A_E,rho) and its coupling to the G10b survivor; pole-gap keeps the
+    blowup-law no-go.
+  falsifier: >-
+    a source-valid valuation with A_E<2M and nonconstant P|_E, or a derived bound that holds unchanged
+    on a rational full-J control with affine poles.
+  jobs:
+    center-chain-discrepancy:
+      task: >-
+        Compute A_E from the multiplicity sequence of the point-blowup chain of the centre (0,c) in the
+        x-chart and rewrite q=3M-A_E in that sequence.
+      state: open
+      falsifier: a chain whose A_E contradicts q=3M-A_E on a verified example.
+    unequal-pole-gap:
+      task: >-
+        For 0<beta<M derive rho=M-beta exactly and test whether the gap q-M=beta is attainable with P|_E
+        finite nonconstant, or prove A_E>M+rho strictly.
+      state: open
+      falsifier: an explicit polynomial valuation attaining q-M=beta.
+    equal-pole-center:
+      task: >-
+        For beta=M>=2 and c!=0 test whether vanishing of M*U*dV/dt-rho*V*dU/dt at order M+rho-1 is
+        compatible with the Keller identity and nonconstant P|_E.
+      state: open
+      falsifier: a source-valid local model with rho<M.
+    y-chart-symmetry:
+      task: >-
+        Apply the identity in the y-chart when beta=M and combine both chart discrepancies into one
+        inequality, testing whether it improves q<=2M-1.
+      state: open
+      falsifier: the two chart inequalities coincide identically.
+    g10b-survivor-coupling:
+      task: >-
+        Evaluate q=3M-A_E on the G10b survivor E over the common derivative basepoint and record which
+        (M,rho,delta) triples survive (6).
+      state: open
+      falsifier: no (M,rho) value is excluded for E.
+    hq-symmetric-bound:
+      task: >-
+        Prove the H_Q statement (P pole, Q finite) and test whether a divisor polar for both outputs
+        satisfies both bounds jointly against the G08 dictionary.
+      state: open
+      falsifier: the two bounds are inconsistent on a both-polar divisor.
+    rational-control-suite:
+      task: >-
+        Run all identities on the reviewed rational controls (P=y/x,Q=-x^2/2 and the Kummer family) with
+        exact A_E values to certify where each bound uses polynomial extension.
+      state: open
+      falsifier: a bound holding unchanged on a control with affine poles.
+- id: label-transport
+  target: >-
+    Construct a source-valid transport of affine-component and D0-branch labels across critical values
+    and to affine points, the single missing input named by four packets.
+  consumer: UFC_SIGN
+  inputs:
+  - UFC_SIGN
+  - UFC_BRANCHWISE_CONTACT_RAMIFICATION
+  - UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING
+  files:
+  - research/jobs/UFC/pointwise-gamma/component-selection/result.md
+  - research/jobs/UFC/nonlinear-branch-coupling/two-fibre-comparison/result.md
+  - research/jobs/UFC/nonlinear-branch-coupling/finite-source-units/result.md
+  - research/jobs/UFC/nonlinear-branch-coupling/nonlinear-certificate/result.md
+  ownership: >-
+    component-selection stays blocked until this package supplies the carrier; branch-crossratios keeps
+    its narrowed incidence task; finite-source-units and nonlinear-certificate keep their affine
+    certificates and are only applied here.
+  falsifier: >-
+    a transport rule that reuses one label across a component split, or that assigns a vertical-only or
+    boundary branch to an affine point.
+  jobs:
+    label-carrier:
+      task: >-
+        Define component and branch labels via the normalization of D0 on one common compactification
+        and prove which labels persist across a component split at an exceptional finite value.
+      state: open
+      falsifier: a split fibre where the definition assigns one label to two components.
+    component-count-law:
+      task: >-
+        Using that Q|C is nonconstant and unramified on every affine component, derive a source-valid
+        constraint on the number r_p of affine components and their genera across critical values.
+      state: open
+      falsifier: r_p unconstrained by both outputs.
+    finite-branch-to-affine:
+      task: >-
+        Map each finite-valued horizontal branch over a finite target point (p,q) to an affine point of
+        P=p,Q=q on the fixed compactification and apply the multiplicity-one certificate there.
+      state: open
+      falsifier: a finite-valued branch over (p,q) whose image is not an affine point.
+    fixed-P-shear-transport:
+      task: >-
+        Prove that Q->Q+h(P) transports every label identically and derive the exact re-labelling
+        required by a first-coordinate shear.
+      state: open
+      falsifier: a fixed-P shear that permutes labels.
+    vertical-only-labels:
+      task: >-
+        Extend the label rule to vertical-only branches and target-infinity incidences without assigning
+        them affine ramification.
+      state: open
+      falsifier: a vertical-only branch labelled as an affine contact.
+    residue-assignment-test:
+      task: >-
+        Apply the transported labels to the residue assignments of the rational full-J controls and test
+        whether the finite-source-units conditions now reject them.
+      state: open
+      falsifier: every assignment passes all affine conditions.
+    g10b-profile-labels:
+      task: >-
+        Carry labels through the G10b survivor profile with D and E distinct and record which branches
+        can never map to affine points.
+      state: open
+      falsifier: every branch of the profile is boundary-only, leaving no affine test.
+- id: sign-to-mu-one
+  target: >-
+    Test every named route from the divisorwise sign conditions q_E<=M_E, p_E<=M_E to mu=1, the exact
+    missing theorem of consumer-adversary.
+  consumer: UFC_CONSUMPTION
+  inputs:
+  - UFC_CONSUMPTION
+  - UFC_MU_ONE_TERMINAL_INVERSE
+  - UFC_RH_GENERIC_FIBER_BUDGET
+  files:
+  - research/jobs/UFC/ufc-consumer/consumer-adversary/result.md
+  - research/jobs/UFC/ufc-consumer/sign-strength/result.md
+  - research/jobs/UFC/ufc-consumer/case-universality/result.md
+  ownership: >-
+    terminal-inverse keeps the reviewed mu=1 consumer; consumer-adversary keeps the formal mu=2 ledger;
+    sign-strength keeps the threshold; this package owns every derivation attempt from sign to mu=1.
+  falsifier: >-
+    the formal mu=2 sign-compatible ledger is realized by a surface model satisfying every identity the
+    route uses.
+  jobs:
+    pole-balance-under-sign:
+      task: >-
+        Under q_E<=M_E on all H_P combine mu=sum q_E d_P(E) with the signed coordinate-degree identities
+        and test whether mu>1 forces a violation.
+      state: open
+      falsifier: the formal mu=2 ledger satisfies all combined equations.
+    mu2-ledger-surface:
+      task: >-
+        Attempt to glue the consumer-adversary ledger (mu=2, E, E', one missing prime, optional strong
+        D) to one smooth projective surface with the complete relative-canonical identity and all c_V,
+        or prove none exists.
+      state: open
+      falsifier: a surface (not a source) realizing the ledger.
+    strong-D-under-sign:
+      task: >-
+        Test whether sign on H_P together with the necessary strong common D (d_P,d_Q>=2, k_D>=0) is
+        compatible with RH-P for mu>1.
+      state: open
+      falsifier: an RH-P-consistent assignment with mu>1.
+    both-pencil-sign:
+      task: >-
+        Combine the P-pencil and Q-pencil sign inequalities on primes polar for both outputs and derive
+        the joint constraint.
+      state: open
+      falsifier: no both-polar prime exists in the survivor profile.
+    sign-saturation:
+      task: >-
+        Determine what equality q_E=M_E forces through q=3M-A_E, namely A_E=2M, on the P^2 centre chain
+        of E.
+      state: open
+      falsifier: A_E=2M is realizable for every M.
+    survivor-E-under-sign:
+      task: >-
+        Test whether q_E<=M_E on every Q-polar P-dicritical forces the G10b survivor E over the common
+        derivative basepoint to be absent, using v_E((P_x,P_y))=q_E-M_E.
+      state: open
+      falsifier: E survives with q_E=M_E.
+    residual-7-under-sign:
+      task: >-
+        On a component C with D0.C>0 test whether both sign hypotheses plus the infinity coefficient
+        formula bound residual (7).
+      state: open
+      falsifier: (7) remains unbounded under both sign hypotheses.

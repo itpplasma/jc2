@@ -1,0 +1,19 @@
+{
+  "job": "UFC/relative-picard/monodromy-class",
+  "base": "89c38626386f21f571971dd9279c9006487d414e",
+  "source_ref": "working-tree; base is checkout HEAD at task start",
+  "result": "research/jobs/UFC/relative-picard/monodromy-class/result.md",
+  "result_sha256": "b09d8e7492f23a8f2725498dcfcf0a78570d15565982b9d7cc258b49ece00f2b",
+  "candidate_patch": "research/jobs/UFC/relative-picard/monodromy-class/candidate.patch",
+  "candidate_patch_sha256": "f10d139845ecd970cdad1c1ad6b2fe70c0d6314bf340aa59dc89be075fe2cd8c",
+  "input_hashes_worktree": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/proof-graph.yaml": "165335561f62f03896dc7cb58f3674a92dfccdb574215c57eba5213c58937304",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/UFC/relative-picard/normal-function/result.md": "1321639234485699ac498aab0e78820e120643b2512eb6b65e6f3745499929cd",
+    "research/jobs/UFC/relative-picard/normal-function/review-independent-luna-low/review.md": "86a7592457bba4345b0983575fbacc9501dc017ccf8afd7959b732084b95ba60",
+    "research/coord-20260924/queue/ufc/strong-dicritical-budget/result.md": "2f07863c728d3a4bd0cb81750441caf45ad348435fa7d96456d4fce69766e4b0"
+  },
+  "review_status": "No new independent review claimed; packet reuses the independently reviewed evidence named above."
+}

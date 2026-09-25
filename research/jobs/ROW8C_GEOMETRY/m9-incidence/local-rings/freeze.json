@@ -1,0 +1,14 @@
+{
+  "job": "ROW8C_GEOMETRY/m9-incidence/local-rings",
+  "status": "narrowed",
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "artifact": "research/jobs/ROW8C_GEOMETRY/m9-incidence/local-rings/result.md",
+  "artifact_sha256": "7aa361b0f7d0617c4dcb9a412cadbdbfc5e0fddec3250c95395fda319d8db7eb",
+  "worktree_patch": "research/jobs/ROW8C_GEOMETRY/m9-incidence/local-rings/candidate.patch",
+  "worktree_patch_sha256": "72f5747700515a630dc2bfd833c8efc1cdcb3c3b876f25d9cc1d939d270ff781",
+  "inputs": [
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/continuation-retained-exceptional-20260925.md","sha256":"9467a58c79cf2ef169ac9c2ab13219704077f2215a81ef7e54b4e1bfcc06bc2f","base_commit":"69dce916f1e872fe61059446686550cb1ce9d60f","addition_patch_path":"research/jobs/ROW8C_GEOMETRY/m9-incidence/local-rings/evidence-source.patch","addition_patch_sha256":"1ab81720743af891bf45bdae27ae4ba75bb1bf53f798771fb97c196cef592c030"},
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/review-luna-independent-20260925/review.md","sha256":"26994db67945b26fdf7a7d93d9f59ab83b5d949a0454ed75a0ac9e74de7bb69b","verdict":"PASS-WITH-SCOPE"},
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/freeze-residual-20260925.json","sha256":"e887421392d4c98f982309cd87db82a9401aea3d71bfbf4e7f983393e734274b"}
+  ]
+}

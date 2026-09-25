@@ -1,0 +1,23 @@
+{
+  "job_id": "COVERING_GLOBAL/source-geometry-imports/normalizer-fibration",
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "worktree_patch_sha256": "27dfde544c04aaba1a3fb90c1a41a0d111fe463e8d31214d6d2f021592295977",
+  "artifact_path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/normalizer-fibration/result.md",
+  "artifact_sha256": "a2bb747b940943b69e415d44ebdc54192c98c5201fdcd6eecb618c34fdf24f37",
+  "candidate_patch_path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/normalizer-fibration/candidate.patch",
+  "candidate_patch_sha256": "27dfde544c04aaba1a3fb90c1a41a0d111fe463e8d31214d6d2f021592295977",
+  "candidate_patch_scope": "git diff --no-index --binary /dev/null result.md; one result only",
+  "inputs": [
+    {"path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/result.md", "sha256": "cb28d677a67e43b0474cb0c002d7dc1d53b9e222f66fbb1c8b7432e25fbe6a89", "status": "conditional R4 ledger"},
+    {"path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/review-luna-direct/review.md", "sha256": "f4ba20f5f0f68e700287fe03190139662f70f0cb41ed51fdacc702d14478e78f", "status": "independent PASS WITH SCOPE for ledger"},
+    {"path": "research/jobs/COVERING_GLOBAL/r6-deep/sp3/result.md", "sha256": "cf6e68652ae148e62b6b8fb239a673a4226269f2a1079da2b2bf535c5824ef56", "status": "source-admission audit"},
+    {"path": "research/jobs/COVERING_GLOBAL/r6-deep/sp3/review-independent-luna-low/review.md", "sha256": "f4d9205f124e7661c1bacde2657376ced38b3ee1fa3c295cfaea807082cf1f08", "status": "independent PASS WITH SCOPE"}
+  ],
+  "review": {
+    "path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/normalizer-fibration/review-independent-luna-low/review.md",
+    "sha256": "417f2b98cf6156125bf862eef5810615b0784744ca3ffcb0ccf3f03ae454d576",
+    "verdict": "PASS WITH SCOPE for the conditional coordinate-fibration claim"
+  },
+  "review_status": "Independent Luna review passed with scope. It leaves arbitrary A1-fibrations, source admission, and all parent closures open.",
+  "scope": "The conditional R4 carrier's coordinate projections u and v are not A1-fibrations; no claim about a different morphism on Y."
+}

@@ -186,6 +186,18 @@ packages:
       state: retired
       evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION]
       reason: 'The reviewed per-prime coverage result already gives the uniform conditional consumer: if u is integral over literal C[A,B] in K_cover, then u^q=1/x is integral over the normal source ring. The missing work is a source-side integrality producer or exclusion of every chart class, not another cell selector or restatement of the consumer.'
+      result: research/jobs/W16/chart-coverage/selected-cell-selector/result.md
+      freeze: research/jobs/W16/chart-coverage/selected-cell-selector/freeze.json
+      review: research/jobs/W16/chart-coverage/selected-cell-selector/review-independent-luna/review.md
+      review_freeze: >-
+        research/jobs/W16/chart-coverage/selected-cell-selector/review-independent-luna/review-freeze.json
+      note: >-
+        The packet writes out the uniform retained-reciprocal consumer (if u_i or u_i^q_i=1/x_i is
+        integral over literal C[A_i,B_i] for an actual admitted chart, no such source exists) for every
+        q_i,e_i,beta_i and per actual prime. Review: PASS WITH SCOPE, "consolidation and explicit proof
+        write-up" of the consumer already in coverage-alternatives/result.md lines 40-44 and the q>1
+        packet; "not a new mathematical implication". Consistent with the existing retired reason;
+        attach as evidence only.
 - id: strict-delta-one
   target: Eliminate the delta=1 nonzero-J survivors above the reviewed equality floor, with all literal membership rows.
   consumer: W16_INTEGRALITY
@@ -307,9 +319,23 @@ packages:
         and the Moskowicz source-degree screen (G=gcd(d,deg_s(rho))>=3), couple the forced coefficient at delta to
         the power-loss coefficient at D in the same full A,B array; derive an incompatibility beyond exactness, or
         exhibit a surviving full-array control. Do not recycle the covered d=2 profile or transfer q>1 chart degrees.
-      state: narrowed
+      state: retired
       result: research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/result.md
       review: research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/review-independent-luna/review.md
+      coupling_result: research/jobs/W16/strict-delayed/first-forcing/result.md
+      coupling_freeze: research/jobs/W16/strict-delayed/first-forcing/freeze.json
+      coupling_patch: research/jobs/W16/strict-delayed/first-forcing/candidate.patch
+      coupling_review: research/jobs/W16/strict-delayed/first-forcing/review-independent-luna/review.md
+      coupling_review_provenance: >-
+        research/jobs/W16/strict-delayed/first-forcing/review-independent-luna/provenance.json
+      note: >-
+        The untracked root packet is the predecessor cited by the queue-referenced continuation-20260925
+        freeze. It derives X_N'=c_*/rho^(1/d) coupling the first loss order D to the first forced order
+        delta; review PASS WITH SCOPE but "exactly the Kummer exactness condition already obtained by
+        the global filter" and "does not complete the current queue task"; the review also flags that
+        the frozen queue/graph hashes match no reachable version. With the tracked continuation's
+        "scoped no-go on the present coefficient route", two versions of the coupling mechanism yield
+        only the known filter; next-row forcing is owned by W16_REFILL/delayed-cohomology-return.
     resonant-constants:
       task: Classify resonant integration constants when A0 is a pth power, then test every surviving constant
         against the complete I rows and the exact power identity.
@@ -324,12 +350,32 @@ packages:
       result: research/jobs/W16/strict-delayed/nonpower-rigidity/result.md
       review: research/jobs/W16/strict-delayed/nonpower-rigidity/review-independent-v2/review.md
       reason: The fixed d=2,rho=s^3(s-1) source family has G=2 for every h,k,delta and is prior-excluded by Moskowicz Theorem 2.6. Keep its exact coefficient parameterization and controls as evidence; no remaining JC2 source target is attached.
+      prior_review: research/jobs/W16/strict-delayed/nonpower-rigidity/review-independent/review.md
+      prior_review_freeze: >-
+        research/jobs/W16/strict-delayed/nonpower-rigidity/review-independent/review-freeze.json
+      note: >-
+        The untracked review-independent/review.md is the v1 audit (base a3342a3e, "PASS (scoped
+        result)", no bad bridge; d=2,R=s(s-1) profile excluded by the residue obstruction; general
+        theorem is a necessary Kummer exactness condition). The queue already cites the v2 review; keep
+        v1 as prior evidence. Retirement reason unchanged.
     exact-saturation-certificate:
       task: For the fixed d=2,R=s^3*(s-1),h=2,k=3,delta=3 profile, prove (gamma*kappa)^N belongs to the original unsaturated coefficient ideal for an explicit N, or produce a verified characteristic-zero unit certificate for its Rabinowitsch ideal. Use the reviewed quotient reduction; a timeout or finite-field computation is no verdict.
       state: retired
       result: research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/result.md
       review: research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/review-independent-luna-low/review.md
       reason: This fixed d=2,G=2 profile is already excluded as an actual source by Moskowicz Theorem 2.6. Preserve the undecided exact ideal query as CAS calibration; it is no longer a source-level W16 task.
+      maple_f4_control: >-
+        research/jobs/W16/strict-delayed/exact-saturation-certificate/continuation-20260925/result.md
+      maple_f4_freeze: >-
+        research/jobs/W16/strict-delayed/exact-saturation-certificate/continuation-20260925/freeze.json
+      maple_f4_runs: >-
+        research/jobs/W16/strict-delayed/exact-saturation-certificate/continuation-20260925/runs.json
+      note: >-
+        Maple 2023 exact F4 (maplef4, tdeg) on the 50-variable/177-generator unsaturated quotient hit
+        the 120 s limit (exit 124) with no basis; "This is a no-verdict control." On its own this would
+        be 'open' semantics, but the job's retirement reason (d=2,G=2 profile excluded by Moskowicz
+        Theorem 2.6; ideal question is CAS calibration only) is independent of this run and stands. Do
+        not repeat unbounded basis searches.
     nilpotence-power-transfer:
       task: Use the reviewed free-coordinate criterion to decide whether any kappa^m belongs to the exact unsaturated
         177-row ideal J in the fixed delta=3 carrier (equivalently whether (gamma*kappa)^m belongs to its 50-variable
@@ -389,6 +435,21 @@ packages:
       state: done
       result: research/jobs/W16/all-row-algebra/resultant-integrality/result.md
       review: research/jobs/W16/all-row-algebra/resultant-integrality/review-independent-luna/review.md
+      tail_nonintegrality_result: >-
+        research/jobs/W16/all-row-algebra/continued-tail-bound-20260925/result.md
+      tail_nonintegrality_freeze: >-
+        research/jobs/W16/all-row-algebra/continued-tail-bound-20260925/freeze.json
+      tail_nonintegrality_patch: >-
+        research/jobs/W16/all-row-algebra/continued-tail-bound-20260925/candidate.patch
+      tail_nonintegrality_review: >-
+        research/jobs/W16/all-row-algebra/continued-tail-bound-20260925/review-independent-luna-low/review.md
+      note: >-
+        Scoped theorem (review: "Accept as a correct scoped all-tail nonintegrality theorem"): for every
+        pair in the selected carrier with J=kappa!=0, u=1/s is not integral over R=C[P,Q]; the
+        reciprocal eliminant is primitive with nonunit leading coefficient d_0(P,Q). Consequence
+        (review-corrected): no route can derive integrality of 1/s for an existing pair; a same-pair
+        inconsistency proof is the only use of the full system. Reviewer rejects reading it as a no-go
+        for all contradiction routes.
     module-finiteness:
       task: Test the proposed finite literal-target module containing 1/x and stable under both exact-J Keller derivations; if impossible, identify the pole-growth obstruction without generalizing it to other finite objects.
       state: retired
@@ -489,7 +550,11 @@ packages:
     resonance). These are conditional q=1 source profiles, not universal source admission; other charts remain separate.
   jobs:
     simple-root:
-      task: On the resonant simple-root branch, use the all-degree top-support block [t^w]W_i=0 for 0<=i<=mL and the nonzero coefficient [t^w]W_(mL+1) to derive a contradiction from the same-pair R_n,E_n,H rows, or construct a full compatible nonzero-kappa array. Do not reuse the failing d=6 prefix, pursue same-line injectivity, or revisit the excluded nonresonant branch.
+      task: >-
+        In the two surviving cases ord_a(A_1)>=m+1 and A_1=0, with A_2(a)=0 imposed, evaluate the next
+        same-array rows R_3,E_4 at the marked root and test them against the reviewed nonzero support
+        row [t^w]W_(mL+1)=c0, returning a forced zero, a compatible nonzero value, or the exact next
+        free coefficient.
       state: narrowed
       result: research/jobs/W16/delta-one-survivor-lifts/simple-root/result.md
       freeze: research/jobs/W16/delta-one-survivor-lifts/simple-root/freeze.json
@@ -501,12 +566,21 @@ packages:
       second_jacobian_freeze: research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-minimal-valuation-20260925/freeze.json
       second_jacobian_review: research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-minimal-valuation-20260925/review-independent-luna-low-20260925/review.md
       second_jacobian_review_provenance: research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-minimal-valuation-20260925/review-independent-luna-low-20260925/provenance.json
+      e3_cut_continuation: >-
+        research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-e3-a2-coupling-20260925/result.md
+      e3_cut_freeze: >-
+        research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-e3-a2-coupling-20260925/freeze.json
+      e3_cut_review: >-
+        research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-e3-a2-coupling-20260925/review-independent-luna-low-20260925/review.md
+      e3_cut_review_provenance: >-
+        research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-e3-a2-coupling-20260925/review-independent-luna-low-20260925/provenance.json
+      e3_cut_patch: >-
+        research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-e3-a2-coupling-20260925/candidate.patch
       note: >-
-        The base R1/J1 root-order result and the line consumers are independently reviewed. The resonant off-line
-        continuation derives the all-degree support block [t^w]W_i=0 for i<=mL and identifies the first possible
-        contradiction at i=mL+1. A separately reviewed E2 valuation continuation improves v(A1)>=m-1 to
-        v(A1)>=m or A1=0 for h=2,k=3, even d>=6. Neither result closes the full array; couple these constraints
-        to later same-pair R_n,E_n,H rows, and do not promote the d=6 prefix to a universal obstruction.
+        The tracked but unreferenced e2-e3-a2 child (only its candidate.patch is untracked) proves from
+        R2,E2,E3 for h=2,k=3, even d=2m>=6 that ord_a(A_1)>=m+1 or A_1=0, and A_2(a)=0; Luna review PASS
+        "within the stated scope", a necessary condition, not a full-array obstruction. The R2 identity
+        there has the lambda factors cancelling, as in the quartic correction.
     simple-root-nonresonant-line:
       task: Apply the actual-source one-line injectivity theorem to the nonresonant simple-root fibre branch and record its exact conditional scope.
       state: done
@@ -529,7 +603,11 @@ packages:
       review: research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-low/review.md
       review_freeze: research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-low/provenance.json
     cubic-root:
-      task: For S_ode=c*(s-a)^3, use the reviewed R2/J2 same-array equations after the ODE pole and first-row degree test pass. Couple A2,B2,G2 to all later R/E rows and literal H-membership conditions; prove a uniform obstruction or produce a full nonzero-kappa array, without treating the first-row degree capacity as an exclusion.
+      task: >-
+        For the fixed tuple d=6,h=2,k=3 with nonzero G_0,G_1, test whether the inherited choice
+        G_2=G_3=0 is consistent with the displayed same-array rows R_30 and R_31 together with the
+        literal rows H^P_0..8 and H^Q_0..8 on a_0..a_8, b_0..b_8, and all Jacobian rows through m=20;
+        return the eliminated relation or a revised G_2,G_3 satisfying J2/J3.
       state: narrowed
       result: research/jobs/W16/delta-one-survivor-lifts/cubic-root/result.md
       freeze: research/jobs/W16/delta-one-survivor-lifts/cubic-root/freeze.json
@@ -538,12 +616,26 @@ packages:
       continuation: research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-20260925-z3.md
       continuation_review: research/jobs/W16/delta-one-survivor-lifts/cubic-root/review-continuation-luna-low-20260925/review.md
       continuation_review_provenance: research/jobs/W16/delta-one-survivor-lifts/cubic-root/review-continuation-luna-low-20260925/provenance.json
+      rd_continuation: >-
+        research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-RD-20260925/result.md
+      rd_freeze: >-
+        research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-RD-20260925/freeze.json
+      rd_verifier: >-
+        research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-RD-20260925/verify_rd.py
+      review_policy: fresh-independent-review-required
       note: >-
-        Fresh Luna review verifies the cubic ODE pole cancellation and all-even-d first-row degree comparisons.
-        The reviewed continuation also passes R2/J2, R3/J3 and the top four membership rows for its stated prefix;
-        the first forced power row is D>=28. This is not a full array; continue with later same-array rows.
+        The RD continuation (unreviewed, fixed d=6,h=2,k=3) derives the exact endpoint formula tying
+        every G_j to the same complete A,B via [z^(D+j)](B^h-lambda A^k)=G_j and displays R_28..R_31; it
+        shows the earlier prefix choice G_2=G_3=0 was never checked against R_30,R_31. "No nonzero-kappa
+        full array or obstruction follows." The queue-referenced review
+        children/independent-luna-20260925 (PASS WITH SCOPE, first-jet control) is the review of the
+        base packet, not of this continuation; both files were never committed.
     quintic-root:
-      task: For S_ode=c*(s-a)^5, combine the new polynomiality divisibility of G1 with R2/E2, every later R/E row, all H-membership constraints, and both t-endpoints across arbitrary even d>=6. Prove a uniform obstruction or exhibit a full compatible array; first-row divisibility for selected h,k is not enough.
+      task: >-
+        Impose the shifted power rows R_D..R_(D+w) with every G_j derived from the same A,B on the
+        divisibility survivors x^(5(p-w)/2) | A_1 for (h,k)=(2,3),(3,2), together with H^P_j,H^Q_j and
+        both lowest-t endpoint equations, and return the first row that contradicts the E-row-compatible
+        prefix or a uniform extension.
       state: narrowed
       result: research/jobs/W16/delta-one-survivor-lifts/quintic-root/result.md
       freeze: research/jobs/W16/delta-one-survivor-lifts/quintic-root/freeze.json
@@ -555,13 +647,25 @@ packages:
       r2_freeze: research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/r2-a1-divisibility-20260925/freeze.json
       r2_review: research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/r2-a1-divisibility-20260925/review-independent-luna-low-20260925/review.md
       r2_review_provenance: research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/r2-a1-divisibility-20260925/review-independent-luna-low-20260925/provenance.json
+      e_row_control: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/e-row-prefix-control-20260925/result.md
+      e_row_control_freeze: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/e-row-prefix-control-20260925/freeze.json
+      e_row_control_patch: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/e-row-prefix-control-20260925/candidate.patch
+      review_policy: fresh-independent-review-required
       note: >-
-        The original R1/R2/E2 packet has an independent Codex review. A separate Luna-reviewed R2 child strengthens
-        the A1 valuation bound for k<h and h<k<2h; it gives no R2 order bound for k>=2h. The distinct later-row
-        continuation remains author-level; test reviewed divisibility against all later R/E/H rows without claiming
-        an arbitrary-exponent obstruction.
+        The new e-row-prefix-control is a "scoped no-go for an E-row-only obstruction": the row-local
+        assignment A_i=B_i=0 (i>=1), G_1=-(c0 eta/(3 sigma))x^(5w/2-4), G_j=0 satisfies R_m (m<D), every
+        E_m and the formal first-row degree tests, but "R_D fails" since G_0!=0; thus no obstruction
+        from E2 or later Jacobian rows alone without the shifted power rows and membership. Neither
+        packet is independently reviewed.
     quintic-simple:
-      task: For the quintic-simple profile, use the shared two-root correction and A1 divisibility at both marked roots. Couple the compatible first-row assignment to R2/J2, all lower H-membership rows, and both endpoints uniformly in even d>=4 and delta=b-a; do not normalize a,b by an unproved source change.
+      task: >-
+        Compute the globally forced G_2=[z^(D+2)](B^h-lambda A^k) from the same arrays and test the
+        corrected necessary gate (s-a)^(5p/2-1)(s-b)^(p/2-1) | F2_correct with F2_correct=N2-h(h-1)kappa
+        B0^(h-2)B1, uniformly in even d>=4 and delta=b-a, reporting the first failing parameter stratum
+        or a compatible G_2.
       state: narrowed
       result: research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/two-root-compat-20260925/result.md
       freeze: research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/two-root-compat-20260925/freeze.json
@@ -569,12 +673,37 @@ packages:
       r2_freeze: research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r2-top-cap-20260925/freeze.json
       r2_review: research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r2-top-cap-20260925/review-independent-luna-low-20260925/review.md
       r2_review_provenance: research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r2-top-cap-20260925/review-independent-luna-low-20260925/provenance.json
+      qcap_j2_continuation: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-20260925/result.md
+      qcap_j2_freeze: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-20260925/freeze.json
+      qcap_j2_verifier: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-20260925/verify_qcap.py
+      qcap_j2_review: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-20260925/review-independent-luna-low-20260925/review.md
+      qcap_j2_review_provenance: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-20260925/review-independent-luna-low-20260925/provenance.json
+      correction: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-correction-20260925/result.md
+      correction_freeze: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-correction-20260925/freeze.json
+      correction_verifier: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-correction-20260925/verify_correction.py
+      correction_review: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-correction-20260925/review-independent-luna-low-20260925/review.md
+      correction_review_provenance: >-
+        research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-correction-20260925/review-independent-luna-low-20260925/provenance.json
       note: >-
-        The exact child checks the forced value at the second root and gives a first-row/top-cap compatible
-        assignment after two-root divisibility. A separate reviewed continuation solves R2 and the P-side H_(p-2)
-        cap on the same array; J2 still depends on the later R_(D+2) row, and the Q-side cap and endpoints remain.
+        Q-cap packet: under R1, R2 and the P-side H^P_(p-2) cap, the Q-side H^Q_(q-2) top cancellation
+        is automatic (reviewed "Q-cap PASS"), so the Q cap adds no obstruction at this order.
+        Invalidated display: the qcap-j2 J2 right side h*kappa*B0^(h-2)*B1 and its F2 omit the factor
+        (h-1); they are exact only for h=2. The correction packet gives the same-pair J2 with
+        h(h-1)kappa B0^(h-2)B1 and the same root exponents (PASS WITH SCOPE).
     two-cubic-roots:
-      task: For the two-cubic-root profile, use the reviewed fixed-sample R2 extension, then determine whether the coupled J2 and j=p-2,q-2 literal membership rows eliminate or extend the same array uniformly for even d>=4; retain both marked roots and the original s-coordinate.
+      task: >-
+        Solve the coupled J2 row and the j=p-2,q-2 literal membership rows for the two-cubic sample
+        d=4,h=2,k=5, a=2,b=5 allowing every polynomial A2, using the corrected lambda-free solved R2
+        form, and return the A2 locus surviving H^P_6 and H^Q_18 or its emptiness.
       state: narrowed
       result: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/children/dual-root-20260925/result.md
       freeze: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/children/dual-root-20260925/freeze.json
@@ -586,14 +715,14 @@ packages:
       next_membership_freeze: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-next-membership-20260925/freeze.json
       next_membership_review: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-next-membership-20260925/review-independent-luna-low-20260925/review.md
       next_membership_review_provenance: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-next-membership-20260925/review-independent-luna-low-20260925/provenance.json
-      note: >-
-        Fresh Luna review verifies the fixed sample d=4,h=2,k=5,a=2,b=5 extends through R2 in the same marked
-        s-coordinate, with polynomial B2=120 R^2 Q_A^2. This does not solve J2 or either next literal-membership
-        row and gives no uniform all-even-d array. A separate reviewed calculation shows this specific A2=0 choice
-        fails H^P_6 and H^Q_18; it does not exclude alternative A2. The parent first-row witness remains author-level.
-        Continue with the coupled J2/membership equations allowing all A2.
+      review_policy: fresh-independent-review-required
+      note: The queue's existing next step (coupled J2/membership allowing all A2) stands.
     quartic-two-simple:
-      task: For the [4,1,1] survivor, use the exact symmetric-root condition and the compatible R1/J1/top-membership assignment. Eliminate A2,B2,G2 against R2/J2 and the j=p-2,q-2 rows uniformly in even d>=4, preserving a=0 and a!=0.
+      task: >-
+        Using the corrected general-lambda solved R2 formula, eliminate G_2 against the shifted row
+        R_(D+2)=R_28 that links G_2 to higher entries of the same finite A,B arrays, for both marked
+        positions a=0 and a!=0, and report the first row where the finite prefix through J2,H^P_6,H^Q_18
+        fails or a uniform extension law.
       state: narrowed
       result: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-first-layer-20260925/result.md
       freeze: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-first-layer-20260925/freeze.json
@@ -601,11 +730,33 @@ packages:
       r2_j2_freeze: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/freeze.json
       r2_j2_review: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/review-independent-luna-low-20260925/review.md
       r2_j2_review_provenance: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/review-independent-luna-low-20260925/provenance.json
+      erratum: >-
+        research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/erratum-r2-solved-formula-20260925.md
+      correction: >-
+        research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/correction-r2-solved-formula-20260925/result.md
+      correction_freeze: >-
+        research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/correction-r2-solved-formula-20260925/freeze.json
+      correction_review: >-
+        research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/correction-r2-solved-formula-20260925/review-independent-luna-max-20260925/review.md
+      correction_review_provenance: >-
+        research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/correction-r2-solved-formula-20260925/review-independent-luna-max-20260925/provenance.json
+      coupled_prefix_result: >-
+        research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-coupled-prefix-20260925/result.md
+      coupled_prefix_freeze: >-
+        research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-coupled-prefix-20260925/freeze.json
+      coupled_prefix_review: >-
+        research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-coupled-prefix-20260925/review-independent-luna-low-20260925/review.md
+      coupled_prefix_review_provenance: >-
+        research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-coupled-prefix-20260925/review-independent-luna-low-20260925/freeze-provenance.json
       note: >-
-        The base first-layer packet, including both a=0 and a!=0, remains author-level. A separate Luna review
-        confirms the R1/J1 coefficient formulas and R2 solution, including the corrected J2 indexing. Its verifier
-        checks extraction only, not membership or full-array existence/elimination; G2 is still constrained by
-        later R rows and must be coupled to the next membership caps.
+        Erratum: the general-scalar solved B2 formula in continuation-r2-j2-20260925/result.md is wrong;
+        its bracket "incorrectly included lambda*binom(k,2)*p^2"; correct form B2=(k/h)(B0/A0)A2+B0/(h
+        x^4)(binom(k,2)p^2-binom(h,2)q^2), Luna Max PASS with residual
+        R2(B2_old)=(lambda-1)binom(k,2)p^2 B0^h/x^4. The raw z^2 extractions and J2 weights remain
+        valid; the earlier review's endorsement of the solved formula holds only for lambda=1. The
+        coupled-prefix sample d=4,h=2,k=5,lambda=1 passes R2, J2, H^P_6, H^Q_18 at a=0 and a=2 (reviewed
+        "verified within the stated finite-prefix scope"); it stops before R_28 and the endpoints
+        A8,B20.
     square-resonance:
       task: For S_ode=c, c*(s-a)^4, and c*(s-a)^6, preserve the reviewed first-layer assignments and use the corrected independently reviewed J2 coefficient formula to derive shared R2/J2 and j=p-2,q-2 membership constraints for source-relevant d>=3. Obtain a uniform obstruction or a genuine same-pair extension; retain both actual endpoints and do not use zero-J controls as nonzero-J evidence.
       state: narrowed
@@ -628,11 +779,19 @@ packages:
         (the G' weights remain p, p-1, and p-2). A separate corrected packet derives J2 from the full identity and
         passes fresh independent review for aligned e=2,3 finite prefixes at (d,h,k)=(3,2,3). Earlier endorsements
         of the incorrect display are invalidated; the correction does not solve other profiles or full arrays.
+      boundary_continuation: >-
+        research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-boundary-20260925/result.md
+      boundary_freeze: >-
+        research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-boundary-20260925/freeze.json
       note: >-
-        Independent review verifies exact first-layer assignments for every resonance constant in all three ODE
-        profiles, including aligned quartic/sextic roots. These assignments are not full arrays. The corrected J2
-        sample also passes R2 and the top three membership rows for e=2,3. All later rows, other alignments and both
-        actual endpoints remain open; no full-array conclusion is claimed.
+        Independent review verifies exact first-layer assignments for every resonance constant in all
+        three ODE profiles, including aligned quartic/sextic roots. These assignments are not full
+        arrays. The corrected J2 sample also passes R2 and the top three membership rows for e=2,3. All
+        later rows, other alignments and both actual endpoints remain open; no full-array conclusion is
+        claimed. A later author-level boundary packet records a precise block: no same-pair elimination
+        or full-array construction extends the reviewed aligned (3,2,3) sample, and a uniform corrected
+        J2 formula alone gives no uniform exclusion; the earlier displayed J2 formulas in the parent and
+        full-array results are stale.
 - id: strict-source-obstructions
   target: Find new exact-J constraints for unbounded q=1 source profiles with G=gcd(d,deg_s(rho))>=3, using vertical fibres or delayed forcing; fixed-profile certificate experiments are retired as source targets.
   consumer: W16_INTEGRALITY
@@ -665,17 +824,29 @@ packages:
         power equations remains open. Review's job-context lookup raced a temporary YAML parse error, but the audit
         reconstructed the cited equations directly from frozen result and parent system.
     multiple-vertical-fibres:
-      task: Using the squarefree Xi-content theorem, couple the affine restrictions and nonzero transverse
-        derivatives at distinct content roots by divisibility in C[s,t]. Determine a same-pair constraint
-        beyond separate local Taylor solutions, retaining all root locations, leading multiplicities and the
-        no-content case as an explicit boundary.
+      task: >-
+        For a nonempty content set, combine Pi_P^2 Pi_Q | P_j, Pi_P Pi_Q^2 | Q_j (j>=2), the residue
+        identities Pi_P | (P_0'Q_1-kappa), Pi_Q | (Q_0'P_1+kappa), the fibre values W_j(a), the budgets
+        2|V_P|+|V_Q|<=p+2j and |V_P u V_Q|<=floor(3(epsilon+1)/2) with all power, Jacobian and
+        membership rows; treat Pi=1 as the boundary.
       state: narrowed
       result: research/jobs/W16/strict-source-obstructions/multiple-vertical-fibres/result.md
       freeze: research/jobs/W16/strict-source-obstructions/multiple-vertical-fibres/freeze.json
       review: research/jobs/W16/strict-source-obstructions/multiple-vertical-fibres/review-independent-luna-low/review.md
+      continuation: >-
+        research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/result.md
+      continuation_freeze: >-
+        research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/freeze.json
+      continuation_review: >-
+        research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/review-independent-luna-low-20260925/review.md
+      continuation_review_provenance: >-
+        research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/review-independent-luna-low-20260925/provenance.json
       note: >-
-        Reviewed global divisibilities and CRT gluing of finite jets. Xi congruences interpolate modulo chi^2, but
-        polynomial termination with the complete leading, power, exact-J, and membership conditions remains open.
+        Reviewed PASS: joint same-pair divisibilities across all one-output-zero fibres, residue
+        congruences, W_j specializations, degree budgets deg_s P_j<=p+2j, and the multiplicity budget
+        from ord_a(r)(epsilon+1)>=2d and deg r<=3d. "For Pi=1 the product-divisibility information
+        contributes no restriction." First open bridge: the all-row exclusion/construction. Differs from
+        the tracked multiple-vertical-fibres/result.md (CRT gluing); this is a genuine continuation.
     primitive-xi-bezout-cofactors:
       task: When Xi has no vertical content, compute minimal t-degree Bezout cofactors for P_t,Q_t over C(s)[t].
         Compare them with the polynomial cofactors -Q_s,P_s, their cross-derivative identities and every membership
@@ -685,9 +856,17 @@ packages:
       result: research/jobs/W16/strict-source-obstructions/primitive-xi-bezout-cofactors/result.md
       freeze: research/jobs/W16/strict-source-obstructions/primitive-xi-bezout-cofactors/freeze.json
       review: research/jobs/W16/strict-source-obstructions/primitive-xi-bezout-cofactors/review-independent-luna-low/review.md
+      second_version_result: >-
+        research/jobs/W16/strict-source-obstructions/continuation-20260925/primitive-xi-cofactors/result.md
+      second_version_freeze: >-
+        research/jobs/W16/strict-source-obstructions/continuation-20260925/primitive-xi-cofactors/freeze.json
+      second_version_review: >-
+        research/jobs/W16/strict-source-obstructions/continuation-20260925/primitive-xi-cofactors/review-independent-luna-low-20260925/review.md
       note: >-
-        Reviewed scoped no-go: denominator clearing specializes to 0=0 where both leading degrees drop; G>=3
-        adds no local specialization relation. Same-pair full-system work remains open.
+        Second reviewed version of the same scoped no-go: the reduced Bezout pair u=-R_Q/kappa, v=(P_s-H
+        P_t)/kappa has denominators only at roots of r, where both leading degrees drop and the cleared
+        identity specializes to 0=0; primitive-Xi content does not remove roots of r. Two versions now
+        yield the same no-go; retire the denominator-clearing mechanism.
     next-kummer-forcing:
       task: On a delayed profile passing the first Kummer exactness filter, derive the differential for the
         next genuinely forced row from the same finite coefficient array. Test its periods and pole cancellation
@@ -721,6 +900,19 @@ packages:
         sparse multipliers.
       state: retired
       reason: The fixed d=2,G=2 source profile is covered by Moskowicz Theorem 2.6. Preserve the block-selection packet as an algebraic certificate experiment, not a live source-exclusion target.
+      block_control_result: >-
+        research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/result.md
+      block_control_freeze: >-
+        research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/freeze.json
+      block_control_review: >-
+        research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/review-independent-luna-low-20260925/review.md
+      block_control_review_freeze: >-
+        research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/review-independent-luna-low-20260925/review-freeze.json
+      note: >-
+        Reviewed scoped no-go for the fixed d=2 profile: the five nilpotence rows (79,81,97,99,122) plus
+        linear substitutions give N^11=0 but do not force F=gamma*kappa into N; the assignment
+        a0_0=a1_0=a2_4=b1_3=1 gives F=13 on the block's zero set (not a point of the full ideal).
+        Retirement reason (Moskowicz 2.6) unchanged.
     sparse-product-power:
       task: In the reviewed 50-variable/177-generator unsaturated quotient, test powers of the recorded target
         F for membership by a sparse rational-multiplier linear system, without constructing a full standard
@@ -842,10 +1034,22 @@ packages:
       freeze: research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/freeze.json
       review: research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/review-independent-luna-low/review.md
       review_provenance: research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/review-independent-luna-low/provenance.json
+      hostile_ledger: >-
+        research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator/children/hostile-valuation-ledger/result.md
+      hostile_ledger_freeze: >-
+        research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator/children/hostile-valuation-ledger/freeze.json
+      prior_derivation: >-
+        research/jobs/W16/normalization-exact-j-defect/children/exact-j-derived-constraints/20260925-cross-prime-discriminant-divisibility/result.md
+      intrinsic_defect_control: >-
+        research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/intrinsic-derivation-defect/result.md
       note: >-
-        Independently reviewed all-prime valuation bound v_{p_i}(D_b)>=e_i-1 and literal target-ring divisibility
-        N(D_b)/delta_pi in R. This completes the assigned cross-prime consequence; it supplies no target-infinity
-        bound, derivative stability, source exclusion, or W16/JC2 conclusion.
+        The discriminant-divisibility child restates v(D_b)>=e_i-1 and N(D_b)/delta_pi in R, already
+        recorded as W16_CROSS_PRIME_DENOMINATOR_NORM_BOUND; duplicate derivation. The hostile two-prime
+        ledger exhibits a formal codimension-one assignment meeting every scalar/divisor/denominator
+        inequality with D_b non-unit, so "the ledger does not force D_b to be a unit or yield a
+        contradiction". The intrinsic-defect child proves the sharp pole 1-e_i for a generic primitive
+        theta and identifies v(D_b)>=e_i-1 as the tame different. Scalar-ledger contradictions are
+        exhausted; refill interior-cancellation-obstruction already assumes this.
     volume-boundary-residues:
       task: Track the exact identity dP wedge dQ=kappa*dx wedge dy through the normalization and its complete
         boundary residue sequence. Test whether exactness on the whole affine source constrains simultaneous
@@ -995,6 +1199,23 @@ packages:
       review: research/jobs/W16/uniform-chart-exact-j/low-beta-20260925/review-independent-luna-low-20260925/review.md
       reason: 'Moskowicz 2018 Theorem 2.7 already excludes every characteristic-zero Keller pair with exact t-degree 2 in one component: A=gcd(2,deg_s(lc_t(P))) is 1 or 2, both in the theorem allowed set. Independently, the reviewed exact-J residue adapter forces b_2=0 in every actual q=1,e=2 source chart, so the nonzero-quadratic beta class is not an actual source class. Keep its coefficient packet as a valid conditional algebraic consumer and exploratory history.'
       correction_note: research/jobs/W16/uniform-chart-exact-j/low-beta-nonconstant-r-20260925/constant-r-row-correction-note.md
+      nonconstant_r_result: >-
+        research/jobs/W16/uniform-chart-exact-j/low-beta-nonconstant-r-20260925/result.md
+      nonconstant_r_freeze: >-
+        research/jobs/W16/uniform-chart-exact-j/low-beta-nonconstant-r-20260925/freeze.json
+      literature_adapter: >-
+        research/jobs/W16/uniform-chart-exact-j/low-beta-nonconstant-r-20260925/literature-adapter-moskowicz-theorem-2-7.md
+      correction_patch: >-
+        research/jobs/W16/uniform-chart-exact-j/low-beta-nonconstant-r-20260925/constant-r-row-correction.patch
+      scope_extension: >-
+        research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/degree23-scope-extension.md
+      note: >-
+        The nonconstant-r packet excludes the (2,3) profile for nonconstant common factor r via the t^1
+        row pole of order 3k+1 (unreviewed); the degree23 extension reproves it in any polynomial frame
+        and records that the controller's audit found the class covered by Moskowicz arXiv:1810.08202v2
+        Theorem 2.7. Invalidated display: the base low-beta-20260925 packet's rows carry an extra factor
+        3 on the s^3 terms; correct rows are H_1(P)=s^3 b-2 beta a and H_2(Q)=s^3 e-3 beta d; the
+        constant-r contradiction survives. No live job.
     general-n-tail-obstruction:
       task: For literal q=1 same-source terminal profiles passing the Moskowicz source-degree filter G>=3, couple the reviewed general-n reduction's n-dependent membership end rows to the strict
         power-loss and nonzero-J equations. Identify a uniform-in-n tail obstruction or the exact n-dependent
@@ -1014,6 +1235,15 @@ packages:
       state: done
       result: research/jobs/W16/uniform-chart-exact-j/quotient-point-jacobian-20260925/result.md
       review: research/jobs/W16/uniform-chart-exact-j/quotient-point-jacobian-20260925/review-independent-root-20260925/review.md
+      finite_germ_control: >-
+        research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/finite-quotient-germ/result.md
+      finite_germ_freeze: >-
+        research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/finite-quotient-germ/freeze.json
+      note: >-
+        Exact control: for g=2,e=3k (k odd) the invariant pair F=c^4+4u^k c, G=c^6+6u^k c^3+6u^(2k) is
+        finite with J=-48k u^(e-1); "any all-parameter no-go based only on finiteness and the exact
+        Jacobian [is] false". Other (g,e) undecided; local only, not a source. The finiteness-upgrade of
+        the determinant test is exhausted at these parameters.
     deck-trace-pole-cancellation:
       task: On the reviewed common Kummer normalization, trace the source-derived differential principal parts
         over deck orbits and track the retained z=0 pole. Test a character-sensitive cancellation forced by
@@ -1027,9 +1257,28 @@ packages:
         beta-residue degree bounds on that same rho. Stack all remaining membership rows and exact-J coefficient
         equations on the same arrays; prove a contradiction for a source-admissible profile or exhibit a compatible
         full-array control. Do not assign independent coefficients to different primes.
-      state: narrowed
+      state: blocked
       result: research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/result.md
       review: research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/review-independent-luna-low-20260925/review.md
+      continuation: >-
+        research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260925/result.md
+      continuation_freeze: >-
+        research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260925/freeze.json
+      continuation_patch: >-
+        research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260925/candidate.patch
+      lower_row_control: >-
+        research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/shared-rho-lower-row/result.md
+      lower_row_control_freeze: >-
+        research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/shared-rho-lower-row/freeze.json
+      note: >-
+        Precise block: "The requested all-row cross-prime discriminator has no eligible source stratum
+        in the reviewed inputs"; none of the coverage, common-frame or overlap theorems supplies the
+        r>=2 premise for a hypothetical W16 source, and W16_MULTIPRIME_COMMON_LEADING_FORM_BOUNDS
+        assumes two primes. Release: a source theorem proving at least two actual missing primes
+        conditional on a hypothetical W16 source, or an all-row theorem not requiring r>=2. The
+        shared-rho child adds a scoped no-go: the beta-free quotient of the two first-lower rows equals
+        w_i^n_i phi(w_i^m_i) with rho phi^g constant, and its degree inequality is already implied by
+        the top rows; the beta-bearing n_i mod m_i rows remain open.
     source-restriction-injectivity:
       task: Restrict the unchanged polynomial Keller pair to the retained coordinate line of the common frame
         and derive its exact divided-difference collision equations from the admitted charts. Test whether

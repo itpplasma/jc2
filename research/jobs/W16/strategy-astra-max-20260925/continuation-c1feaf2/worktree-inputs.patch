@@ -1,0 +1,671 @@
+--- a/research/jobs/W16/normalization-exact-j-defect/integral-generator-20260925/result.md
++++ b/research/jobs/W16/normalization-exact-j-defect/integral-generator-20260925/result.md
+@@ -0,0 +1,200 @@
++# Generic integral generators and exact-J derivation poles
++
++25 September 2026. Author proof for `W16/normalization-exact-j-defect/integral-generator-derivative`.
++
++## Frozen mathematical scope
++
++Fix one hypothetical plane Keller pair with
++\[
++ R=\mathbb C[P,Q]\subset S=\mathbb C[x,y],\qquad
++ \kappa=J(P,Q)\in\mathbb C^*.
++\]
++Write \(K_0=\operatorname{Frac}(R)\), \(L=\operatorname{Frac}(S)\),
++\(d=[L:K_0]\), and let \(A\) be the integral closure of \(R\) in
++\(L\). The graph evidence identifies \(A\) as the finite ordinary
++normalization and places \(X=\operatorname{Spec}(S)\) as an open in
++\(Y=\operatorname{Spec}(A)\), with complete boundary
++\(Y\setminus X=\bigcup_{i=1}^r M_i\). The common Kummer normalization is
++used only to justify this same-source boundary and its actual chart cover;
++the element below lies in \(A\subset S\), not merely in a Kummer field.
++
++Define the exact-J lifts
++\[
++ \delta_P(f)=\kappa^{-1}J(f,Q),\qquad
++ \delta_Q(f)=\kappa^{-1}J(P,f).
++\]
++They preserve \(R\) and \(S\), restrict to \(\partial_P,\partial_Q\) on
++\(K_0\), and commute on \(L\): their commutator restricts to zero on
++\(K_0\), and a derivation of the separable algebraic extension \(L/K_0\)
++that vanishes on \(K_0\) vanishes on \(L\). No stability of \(A\) under
++either lift is assumed.
++
++## Theorem: a generic primitive integral element detects boundary ramification
++
++If \(d=1\), then \(A=R\), so there is no nontrivial integral field
++generator to test. Suppose \(d>1\). There is a nonempty Zariski-open set
++of coefficient vectors \(c=(c_1,\ldots,c_m)\in\mathbb C^m\), for a fixed
++finite set of \(R\)-module generators \(a_1,\ldots,a_m\) of \(A\), such
++that \(\theta=\sum_j c_j a_j\) has both properties:
++
++1. \(\theta\in A\) is primitive, so \(L=K_0(\theta)\), but no equality
++   \(A=R[\theta]\) is asserted.
++2. For every actual missing height-one prime \(v_i=v_{M_i}\), and
++   \(D\in\{\delta_P,\delta_Q\}\), its derivative has the exact valuation
++   ledger below. For at least one actual \(M_i\) and at least one of the
++   two derivations, that valuation is negative.
++
++Let the monic minimal polynomial be
++\[
++ F(T)=T^d+\sum_{j=0}^{d-1} f_j(P,Q)T^j\in R[T],
++ \qquad F_T(\theta)\ne0.
++\]
++For \(D=\delta_P\) or \(\delta_Q\), put
++\[
++ N_D(\theta)=\sum_{j=0}^{d-1}D(f_j)\theta^j\in A.
++\]
++Then at **each** actual missing prime \(M_i\), retaining its own valuation
++and the chosen element's discriminant denominator,
++\[
++ \boxed{\quad v_i(D\theta)
++       =v_i\!\left(N_D(\theta)\right)-v_i\!\left(F_T(\theta)\right).
++       \quad}                                                   \tag{1}
++\]
++The value is \(+\infty\) if \(N_D(\theta)=0\). For the generic \(\theta\)
++above, there are an actual \(i\) and one \(D\) for which
++\[
++ v_i\!\left(N_D(\theta)\right)
++   <v_i\!\left(F_T(\theta)\right).                             \tag{2}
++\]
++Thus both derivatives cannot simultaneously cancel all boundary poles
++for a generic primitive integral element. This is a diagnostic about the
++actual normalization, not a contradiction to existence of the Keller pair.
++
++## Proof
++
++### 1. A ramification prime is an actual missing prime
++
++The finite map \(\pi:Y\to\operatorname{Spec}(R)\simeq\mathbb A^2\) is
++generically separable of degree \(d\). If it were unramified in
++codimension one, purity of the branch locus over the smooth surface
++\(\mathbb A^2\) would make it finite étale. A connected finite étale
++cover of \(\mathbb A^2_{\mathbb C}\) has degree one: analytically it is a
++finite covering of the simply connected space \(\mathbb C^2\). Hence for
++\(d>1\) there is a ramification divisor. On \(X\), the map \(\pi\) is the
++original source map and is étale by \(J(P,Q)=\kappa\ne0\). Consequently
++every ramification divisor of \(Y/R\) lies in the deleted boundary, among
++the actual \(M_i\).
++
++Choose a ramified height-one prime \(\mathfrak q\subset A\) over a target
++prime \((h)\subset R\), with ramification index \(e>1\). At the generic
++point of \((h)\), at least one of \(\partial_P h,\partial_Q h\) is a
++unit; choose the corresponding \(D\). In the DVRs at these primes write
++\(h=u\varpi^e\), where \(u\in A_{\mathfrak q}^*\) and \(\varpi\) is a
++uniformizer of \(A_{\mathfrak q}\). If \(D(A_{\mathfrak q})\subseteq
++A_{\mathfrak q}\), then
++\[
++ D(h)=D(u)\varpi^e+e u\varpi^{e-1}D(\varpi)
++\]
++has positive \(\mathfrak q\)-valuation, while the selected \(D(h)\) is a
++unit. This is impossible. Therefore some \(a\in A\) has
++\(v_{\mathfrak q}(D a)<0\): otherwise \(D(A)\subseteq A_{\mathfrak q}\),
++and the quotient rule would extend \(D\) to \(A_{\mathfrak q}\), contrary
++to the calculation.
++
++### 2. One generic coefficient vector is primitive and avoids all pole cancellation
++
++The \(a_j\) span \(L\) over \(K_0\), because localizing the finite
++integral domain \(A\) at \(R\setminus\{0\}\) gives the field \(L\).
++In a normal closure of \(L/K_0\), each pair of distinct embeddings
++\(\sigma\ne\tau\) excludes the coefficient locus
++\[
++ \sum_j c_j\bigl(\sigma(a_j)-\tau(a_j)\bigr)=0.
++\]
++It is a proper \(\mathbb C\)-linear locus since the \(a_j\) span \(L\).
++There are finitely many embedding pairs, so avoiding their union makes
++\(\theta=\sum_jc_ja_j\) primitive.
++
++There are also only finitely many height-one primes at which any of the
++rational functions \(D(a_j)\) has a pole. For each such prime \(\mathfrak p\)
++and derivation \(D\), set \(m=\min_jv_{\mathfrak p}(D a_j)<0\). The
++initial parts of those \(D a_j\) with valuation \(m\) define the nonzero
++\(\mathbb C\)-linear map
++\[
++ (c_j)_j\longmapsto
++ \sum_jc_j\,\operatorname{in}_{\mathfrak p}
++   (\varpi^{-m}D a_j)\in\kappa(\mathfrak p).
++\]
++Its kernel is proper. Avoiding these finitely many kernels ensures
++\(v_{\mathfrak p}(D\theta)=m\) wherever the generators have a pole.
++The primitive-element loci and pole-cancellation loci are a finite union
++of proper linear subspaces in \(\mathbb C^m\); a generic vector avoids
++all of them. In particular, it avoids cancellation at the ramified
++\(\mathfrak q\) found above, so the chosen transverse \(D\) satisfies
++\(v_{\mathfrak q}(D\theta)<0\).
++
++Because \(\theta\) is integral, its monic minimal polynomial has
++coefficients in the normal ring \(R\). Differentiating
++\(F(\theta)=0\) gives
++\[
++ F_T(\theta)D\theta+\sum_jD(f_j)\theta^j=0,
++ \qquad D\theta=-N_D(\theta)/F_T(\theta).
++\]
++This proves (1) at every actual \(M_i\), including primes where the
++numerator cancels and primes where it does not. The ramified \(\mathfrak q\)
++gives strict inequality (2). No numerical order is inferred without a
++specific Keller pair.
++
++Finally, the denominator has not been suppressed:
++\[
++ \operatorname{Norm}_{L/K_0}(F_T(\theta))
++   =(-1)^{d(d-1)/2}\operatorname{Disc}_T(F).
++\]
++This is the discriminant of the order \(R[\theta]\); it is not assumed
++to be the discriminant of \(A\), and \(A\) need not equal \(R[\theta]\).
++
++## First bad bridge and disposition
++
++The invalid bridge for the proposed producer is to infer from
++\(\theta\in A\) and the exact-J identities that \(D\theta\in A\), or
++that the two numerators in (1) must cancel the common derivative
++denominator at every boundary prime. At a ramified missing prime, the
++generic primitive element instead has the strict defect (2) for one of
++the two target coordinate derivations. This failure is the expected
++ramification behavior of a finite normalization. It does not contradict
++anything about \(S\): since \(\delta_P,\delta_Q\) preserve \(S\),
++\(D\theta\) remains regular on \(X\) and fails only to extend across the
++actual deleted boundary.
++
++The result adds the numerator-versus-discriminant valuation defect for a
++generic primitive element, beyond the separate chart determinant
++identities. Relative to the standard branch ledger, the added datum is
++specifically that for generic \(\theta\) the numerator \(N_D(\theta)\) has
++strictly smaller valuation than \(F_T(\theta)\) at at least one actual
++missing prime for one of the two exact-J lifts. The proof predicts neither
++which prime nor the gap size. This is a scoped diagnostic, not an impossible
++simultaneous condition or a new W16 exclusion: the defect is compatible with
++expected branch ramification. A contradiction would require an additional
++source equation forcing the opposite inequality at that same prime.
++
++## Closest controls
++
++| Control | Exact conclusion | Relation to this result |
++|---|---|---|
++| Actual all-chart normalization identity | All actual chart memberships give exactly \(A\subsetneq S\); \(x\) has a pole on every missing chart. | Supplies \(A\), the complete boundary, and \(X\subset Y\); it does not give a chosen integral primitive element or its derivative numerators. |
++| Common source-frame/Kummer normalization | All actual primes have compatible chart opens in one normalization; \(K_{\rm source}\) remains distinct from the auxiliary Kummer field. | Justifies the full boundary used above. \(\theta\) is chosen in \(A\subset S\), so no field transfer is made. |
++| Retained-pole derivation-module no-go | No finite \(R\)-module containing \(1/x\) can be stable under both exact-J derivations. | Different object: the present proof neither contains \(1/x\) in a module nor assumes stability; it forces a pole of a generic element of \(A\). |
++| Finite double-cover control \(R=\mathbb C[P,Q]\subset\mathbb C[z,Q]\), \(P=z^2\) | For \(\theta=z\), \(F=T^2-P\) gives \(\delta_Pz=1/(2z)\). | Reproduces why \(F_T\) cannot be dropped. Its Jacobian is \(2z\), not constant, so it is not a Keller source. |
++| Exact-J identity control \(P=x,Q=y\) | \(A=R\) and \(\delta_P^n(1/x)=(-1)^n n!x^{-n-1}\). | Degree-one case is vacuous for primitive normalization defects; the pole-growth formula is sharp but this is an automorphism. |
++
++The exact local source identities used are \(J(P,Q)=\kappa\),
++\(\delta_P(P,Q)=(1,0)\), and \(\delta_Q(P,Q)=(0,1)\). No chart
++selection, \(A=S\), derivative stability, finite stable module, or
++literal reciprocal integrality is assumed. No graph, queue, PLAN, or
++status file is changed.
++
++## Reproducible exact computations
++
++Run `python3 reproduce_controls.py`. The output is saved in
++`control-output.txt`; it computes the discriminant-denominator control and
++the exact-J pole-growth control. Both computations are illustrative
++controls, not substitutes for the theorem's actual-source hypotheses.
+--- a/research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/result.md
++++ b/research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/result.md
+@@ -0,0 +1,132 @@
++# Joint coefficient divisibility at multiple vertical fibres
++
++## Claim and scope
++
++Fix the selected strict coefficient carrier
++
++```text
++I=C[s,t] intersect C[u,c],  u=s^(-1),  c=s^3*t+s,
++P,Q in I,  J_(s,t)(P,Q)=kappa in C*,
++p=d*h, q=d*k, h,k>=2, gcd(h,k)=1,
++[t^p]P=alpha*r(s)^h, [t^q]Q=beta*r(s)^k,
++W=Q^h-lambda*P^k, lambda=beta^h/alpha^k,
++w=deg_t(W)>=d*(hk-h-k)+2.
++```
++
++Use the reviewed strict-Wronskian content theorem. Its squarefree content
++roots are exactly the fibres where one output vanishes identically. Let
++
++```text
++V_P={a in C : P(a,t)=0},     V_Q={a in C : Q(a,t)=0},
++Pi_P(s)=product_(a in V_P)(s-a),
++Pi_Q(s)=product_(a in V_Q)(s-a),  Pi=Pi_P*Pi_Q.
++```
++
++The two sets are disjoint by `kappa!=0`, and `Pi` is the monic content
++polynomial from that theorem; empty products are `1`. Write
++`P=sum_(j=0)^p P_j(s)t^j`, `Q=sum_(j=0)^q Q_j(s)t^j`, and
++`W=sum_(j=0)^w W_j(s)t^j`.
++
++**Theorem.** For the same pair, every coefficient index obeys
++
++```text
++Pi_P^2 * Pi_Q | P_j,       Pi_P * Pi_Q^2 | Q_j       (2<=j),
++Pi_P^2 | P_1,             Pi_Q^2 | Q_1,
++Pi_P | P_0,               Pi_Q | Q_0,
++Pi_P | (P_0'*Q_1-kappa),  Pi_Q | (Q_0'*P_1+kappa).
++```
++
++For the exact power difference, `Pi_P | W_j` for every `j>h`, and
++`Pi_Q | W_j` for every `j>k`; hence `Pi | W_j` whenever
++`j>max(h,k)`. At roots the remaining coefficients are fixed by
++
++```text
++W_j(a)=binom(h,j)*c_a^j*e_a^(h-j)  (a in V_P, 0<=j<=h),
++W_j(b)=-lambda*binom(k,j)*c_b^j*e_b^(k-j)  (b in V_Q, 0<=j<=k),
++```
++
++where `Q(a,t)=c_a*t+e_a`, `P(b,t)=c_b*t+e_b`, and `c_a,c_b` are nonzero.
++Out-of-range coefficient rows are zero. Also the reviewed identity
++`gamma^d=C*r^w` makes the top coefficient `gamma` vanish at every content
++root, so a nonempty `V_P` forces `w>h` and a nonempty `V_Q` forces `w>k`.
++Thus the constraint couples all content roots through divisors in `C[s]`,
++not through separately chosen local expansions.
++
++## Proof
++
++At `a in V_P`, `P_t(a,t)=0`. The exact Jacobian gives
++`P_s(a,t)*Q_t(a,t)=kappa`; both factors must be nonzero constants in
++`C[t]`. Write `Q_t(a,t)=c_a`, so `Q(a,t)=c_a*t+e_a` and
++`P_s(a,t)=kappa/c_a`. Comparing powers of `t` gives
++
++```text
++P_j(a)=0 for all j;   P_j'(a)=0 for j>=1;   P_0'(a)=kappa/c_a,
++Q_j(a)=0 for j>=2;   Q_1(a)=c_a;             Q_0(a)=e_a.
++```
++
++At `b in V_Q`, the Jacobian instead gives
++`-P_t(b,t)*Q_s(b,t)=kappa`. Hence `P_t(b,t)=c_b` and
++`Q_s(b,t)=-kappa/c_b`, with `P(b,t)=c_b*t+e_b`. Coefficient comparison
++gives
++
++```text
++Q_j(b)=0 for all j;   Q_j'(b)=0 for j>=1;   Q_0'(b)=-kappa/c_b,
++P_j(b)=0 for j>=2;   P_1(b)=c_b;             P_0(b)=e_b.
++```
++
++These value and derivative conditions give the displayed `Pi_P,Pi_Q`
++divisibilities. The two residue identities follow by evaluating
++`P_0'*Q_1-kappa` on `V_P` and `Q_0'*P_1+kappa` on `V_Q`. Evaluating
++`W=Q^h-lambda*P^k` on the same fibres gives the stated exact coefficient
++values and the high-degree divisibilities.
++
++Membership supplies a degree budget for every row. If
++`F=sum_(j=0)^M f_j(s)t^j` lies in `I`, then in `C[u,c]` it has a unique
++expression `F=sum_(r=0)^M H_r(u)c^r`, `H_r in C[u]`: its `c`-degree equals
++its `t`-degree because `c=s^3*t+s` has nonzero leading `t` coefficient.
++Expanding gives
++
++```text
++f_j(s)=sum_(r=j)^M binom(r,j)*s^(r+2*j)*H_r(1/s),
++```
++
++so `deg_s(f_j)<=M+2*j`. In particular
++`deg_s(P_j)<=p+2*j`, `deg_s(Q_j)<=q+2*j`, and
++`deg_s(W_j)<=w+2*j`. For `j>=2`, each nonzero coefficient gives its own
++numerical constraint:
++
++```text
++2*|V_P|+|V_Q| <= p+2*j,
++|V_P|+2*|V_Q| <= q+2*j.
++```
++
++No nonvanishing is assumed for a subleading coefficient. The leading rows
++`P_p=alpha*r^h`, `Q_q=beta*r^k` are nonzero, so the corresponding bounds at
++`j=p,q` always apply.
++
++The reviewed content theorem also gives, for each `a in V_P union V_Q`,
++`ord_a(r)*(epsilon+1)>=2*d`, where
++`epsilon=w-d*(hk-h-k)-1>=1`. Summing over these distinct roots and using
++`deg_s(r)<=3*d` yields the global multiplicity budget
++
++```text
++sum_(a in V_P union V_Q) ord_a(r) <= 3*d,
++|V_P union V_Q| <= floor(3*(epsilon+1)/2).
++```
++
++## Closest control, first gap, and non-claims
++
++The reviewed vertical-content result is the closest control: it excludes
++both-zero and both-nonzero content fibres but explicitly leaves the
++one-output-zero fibres above. Its exact root specializations are the local
++input here; the present product divisibilities add a joint same-pair
++constraint across all roots. The proof uses no inference from an Xi zero to a
++critical point.
++
++The first gap is to combine these product divisibilities, residue identities,
++all power/Jacobian rows, and all literal membership rows into an incompatibility
++or a full nonzero-`kappa` coefficient-array construction. When `Pi=1` (the
++no-content case), the divisibility conditions are vacuous and provide no
++information. No Xi zero is treated as a critical point. No exact strict pair,
++chart admission, q-chart transfer, literal-ring integrality, or JC2 conclusion
++is established.
+--- a/research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/review-independent-luna-low-20260925/review.md
++++ b/research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/review-independent-luna-low-20260925/review.md
+@@ -0,0 +1,27 @@
++VERDICT: PASS
++REVIEWED SCOPE:
++Conditional coefficient theorem for the frozen selected carrier, assuming the reviewed strict-Wronskian content theorem and its same-pair exact Jacobian/power identities. This review does not certify source admission, chart transfer, or any universal W16 assertion.
++
++FIRST BAD BRIDGE: none in the claimed coefficient theorem. The first open bridge after it is the stated problem of combining these divisibilities/residues with every power, Jacobian, and membership row to exclude or construct a full nonzero-\u03ba coefficient array.
++
++EVIDENCE:
++- The freeze's result, candidate patch, and all seven listed input hashes match their SHA-256 entries. The named base commit exists. The candidate result path is absent from that base, as expected for an addition. The worktree contains unrelated modifications; none were touched.
++- On a fibre a in V_P, P_t(a,t)=0 and the exact Jacobian gives P_s(a,t)Q_t(a,t)=\u03ba. Since the product is a nonzero constant in C[t], both factors are nonzero constants. Thus Q(a,t)=c_a t+e_a, P_s(a,t)=\u03ba/c_a. Coefficient comparison gives P_j(a)=0 for every j, P'_j(a)=0 for j>=1, Q_j(a)=0 for j>=2, and Q_1(a)=c_a. At b in V_Q the signed equation is -P_t(b,t)Q_s(b,t)=\u03ba, yielding P(b,t)=c_b t+e_b, Q_s(b,t)=-\u03ba/c_b, Q_j(b)=0 for every j, Q'_j(b)=0 for j>=1, P_j(b)=0 for j>=2, and P_1(b)=c_b. These give exactly Pi_P^2 Pi_Q | P_j and Pi_P Pi_Q^2 | Q_j for j>=2, plus the stated lower-row divisibilities and residue identities.
++- V_P and V_Q are disjoint: a common root would make P_t=Q_t=0 on that fibre and force J=0. Each product polynomial is squarefree by definition over distinct roots; the reviewed content theorem identifies their union with the squarefree content support.
++- Restricting W=Q^h-\u03bbP^k to each fibre gives the displayed binomial coefficient rows. Above degrees h on V_P and k on V_Q the restrictions vanish, giving Pi_P | W_j for j>h and Pi_Q | W_j for j>k; coprimality gives Pi | W_j above max(h,k). The reviewed identity \u03b3^d=C r^w puts every content root among the roots of r, so \u03b3 vanishes there; combined with the fibre power identity this forces w>h or w>k in the respective nonempty cases.
++- For F in I, its unique C[u,c] expansion has c-degree M=deg_t F because c=s^3t+s has nonzero leading t coefficient. Substitution yields f_j(s)=sum_{r=j}^M binom(r,j)s^(r+2j)H_r(1/s), hence deg_s f_j<=M+2j. The individual coefficient divisibility budgets therefore follow for every nonzero row, without assuming subleading rows are nonzero; the leading P_p and Q_q rows are nonzero and their budgets apply.
++- The root multiplicity sum uses the reviewed bound ord_a(r)(epsilon+1)>=2d at each content root and deg_s r<=3d, giving the stated total and cardinality bounds. Empty products give Pi=1 when there are no content fibres, so the divisibility assertions are vacuous in the no-content case as stated.
++
++REPLACEMENT ARGUMENT: none needed for the scoped theorem. No argument is supplied or claimed for the subsequent all-row exclusion/construction gap.
++
++CONDITIONAL SUFFIX THAT SURVIVES:
++All coefficient divisibilities, residue congruences, W_j specializations, degree budgets, and multiplicity bounds survive under the reviewed strict-Wronskian theorem. For Pi=1 the product-divisibility information contributes no restriction. The report correctly retains this case and does not infer a contradiction from it.
++
++UNNECESSARY DEPENDENCIES:
++The selected chart membership is needed only for the coefficient degree budgets, not for the fibre/Jacobian comparisons. The strict-Wronskian theorem is needed for the squarefree content identification, gamma-root implication, and multiplicity budget; the local fibre coefficient comparisons follow directly from the fixed-pair exact-J premise.
++
++NON-CLAIMS:
++No exact strict pair is excluded or constructed; no Xi zero is identified with a critical point; no chart admission, q_chart>1 transfer, literal-ring integrality, or unrestricted JC2 conclusion follows.
++
++REOPENING CONDITION:
++A same-pair argument or construction satisfying the full power identity, all Jacobian identities, and all literal I-membership rows, with the frozen conditional hypotheses, is needed to settle the remaining bridge.
+--- a/research/jobs/W16/strict-source-obstructions/continuation-20260925/primitive-xi-cofactors/result.md
++++ b/research/jobs/W16/strict-source-obstructions/continuation-20260925/primitive-xi-cofactors/result.md
+@@ -0,0 +1,152 @@
++# Reduced derivative Bézout cofactors: exact form and denominator gap
++
++**Disposition: exact reduction, no vertical-pole obstruction.** In the strict
++selected-chart carrier, the unique reduced Bézout pair for `P_t,Q_t` is
++obtained by one division of `Q_s` by `Q_t`. Its denominators can occur only
++over roots of the common leading polynomial `r`. Those are precisely places
++where the global `t`-degrees drop, so a cleared denominator vanishing there
++does not contradict the specialized Jacobian. The full power, Jacobian, and
++membership rows remain coupled; this calculation does not eliminate them.
++
++## Scope and exact setup
++
++Assume the reviewed strict Wronskian carrier over `C`:
++
++```text
++P,Q in I=C[t,st,s^2*t,c], c=s^3*t+s,
++J_(s,t)(P,Q)=kappa in C*,
++p=d*h, q=d*k, d>=1, h,k>=2, gcd(h,k)=1,
++[t^p]P=a0=alpha*r(s)^h, [t^q]Q=b0=beta*r(s)^k,
++alpha,beta in C*, r in C[s] nonzero.
++```
++
++For `F=P_t` and `G=Q_t`, the exact Jacobian identity is the polynomial
++Bézout identity
++
++```text
++(-Q_s/kappa)*F + (P_s/kappa)*G = 1.                       (1)
++```
++
++Thus `F,G` are coprime in `C(s)[t]`. Since `deg_t F=p-1` and
++`deg_t G=q-1`, there is a unique reduced pair `(u,v)` satisfying
++
++```text
++u*F+v*G=1,  deg_t(u)<q-1,  deg_t(v)<p-1.                 (2)
++```
++
++These are the standard Euclidean degree bounds. Under the stated setup,
++`p,q>=2`, so `deg_t(P_t)=p-1>=1` and `deg_t(Q_t)=q-1>=1`.
++
++## Exact computation of the reduced pair
++
++Perform polynomial long division over `C(s)`:
++
++```text
++Q_s = H*Q_t + R_Q,       deg_t(R_Q)<q-1.
++```
++
++The quotient has degree at most one. Define
++
++```text
++u = -R_Q/kappa,
++v = (P_s-H*P_t)/kappa.                                  (3)
++```
++
++Substitution into `J=P_sQ_t-P_tQ_s=kappa` gives `uP_t+vQ_t=1` exactly.
++By construction `deg_t u<=q-2`. The leading coefficient of `H` is
++`b0'/(q*b0)=r'/(d*r)`. Since `a0'/a0=h*r'/r` and `p=dh`, the degree-`p`
++terms in `P_s-H P_t` cancel, so `deg_t v<=p-1`. In (3), if `v` had degree
++`p-1`, then `vQ_t` would have degree `p+q-2`, while `uP_t` has degree at
++most `p+q-3`; this contradicts their sum being 1. Hence `deg_t v<=p-2`.
++Thus (3) is the reduced pair in (2); uniqueness follows by subtracting two
++solutions, whose difference is `(K*Q_t,-K*P_t)` for some `K in C(s)[t]`.
++
++For an explicit quotient, write
++`Q_s=sum_(j=0)^q b_j'(s)t^(q-j)` and
++`Q_t=sum_(j=0)^(q-1) (q-j)b_j(s)t^(q-j-1)`. Then
++
++```text
++H=H1*t+H0,
++H1=b0'/(q*b0),
++H0=(b1'-(q-1)*b1*H1)/(q*b0).                            (4)
++```
++
++The remainder is exactly `R_Q=Q_s-H Q_t`. Equations (3)-(4) are a complete
++symbolic computation, not a finite-prefix approximation.
++
++## Comparison with the polynomial cofactors and exact rows
++
++The polynomial pair in (1) and the reduced pair satisfy
++
++```text
++u=-Q_s/kappa + (H/kappa)*Q_t,
++v= P_s/kappa - (H/kappa)*P_t.                            (5)
++```
++
++The correction is a syzygy of `(P_t,Q_t)`. Therefore reducing cofactor
++degrees does not produce a new identity: it changes the explicit
++polynomial cofactors by the exact derivative syzygy (5). Differentiating
++(1) in `s` and `t` gives the cross-derivative rows
++
++```text
++P_ss*Q_t + P_s*Q_st - P_st*Q_s - P_t*Q_ss = 0,
++P_st*Q_t + P_s*Q_tt - P_tt*Q_s - P_t*Q_st = 0.         (6)
++```
++
++They also follow by differentiating `uP_t+vQ_t=1` after inserting (5); they
++are consequences of the same constant-J equation, not additional
++constraints.
++
++The complete strict system still includes every coefficient of
++`B^h-lambda*A^k=z^D G`, every source-Jacobian row, both cross-Jacobian
++identities with `W`, and every literal membership row. In the notation
++`F=t^M sum_m f_m(s)z^m`, the membership rows for each of `P,Q,W` are, for
++all `0<=r0<=M` and integers `ell>=1`,
++
++```text
++sum_(m=0)^r0 (-1)^(r0-m)*binom(M-m,r0-m)
++       *[s^(3*M-r0-2*m+ell)] f_m(s) = 0.                 (7)
++```
++
++Rows (7) constrain the original coefficient arrays. They do not assert that
++the rational cofactors (3) lie in `I`, nor do they cancel denominators in
++(4). The polynomial cofactors `-Q_s,P_s` need not themselves satisfy the
++membership rows; membership is required of `P,Q,W`, not of their
++derivatives.
++
++## Denominator clearing and first gap
++
++The only divisions in (4) are by `b0=beta*r^k`; hence a common denominator
++for (3) is supported on roots of `r` (indeed the displayed two-step division
++uses at most `b0^2`). Any reduced denominator `delta(s)` can therefore be
++chosen with zeros only among roots of `r`. If `r(s0)=0`, both leading
++coefficients `a0(s0),b0(s0)` vanish, so both global `t`-degrees drop on
++that vertical fibre. Clearing denominators yields
++
++```text
++delta*u*P_t + delta*v*Q_t = delta.                       (8)
++```
++
++At `s=s0`, if `delta(s0)=0`, (8) reduces to `0=0`. This is consistent with
++the degree drop. Meanwhile the original exact identity still gives
++`P_s(s0,t)Q_t(s0,t)-P_t(s0,t)Q_s(s0,t)=kappa`; in particular the specialized
++derivatives have no common affine root. A fibre-specific reduced Bézout pair
++exists, but its degree bounds use the smaller specialized degrees and need
++not be the specialization of (3). Thus denominator vanishing alone supplies
++no impossible vertical pole.
++
++The primitive-Xi hypothesis says the content of `Xi` in `C[s]` is a unit.
++By the reviewed content theorem, no fibre has exactly one output identically
++zero. It does not remove the possible roots of `r`: at each such root the
++leading terms of both outputs vanish, while neither output is identically
++zero. Consequently it does not repair the specialization gap in (8).
++
++**First unresolved bridge.** One needs a new same-pair consequence of the
++full convolution, all Jacobian/cross-Jacobian rows, and all membership rows
++that controls the specialization or pole order of the reduced cofactors at
++each root of `r` and contradicts the fiber-specific Bézout identity. No such
++consequence follows from the reduced Euclidean identity or its denominator
++clearing alone.
++
++No pair is constructed or excluded. No selected-chart admission, transfer
++to another chart, target-ring integrality, W16, or JC2 conclusion follows.
+--- a/research/jobs/W16/strict-source-obstructions/continuation-20260925/primitive-xi-cofactors/review-independent-luna-low-20260925/review.md
++++ b/research/jobs/W16/strict-source-obstructions/continuation-20260925/primitive-xi-cofactors/review-independent-luna-low-20260925/review.md
+@@ -0,0 +1,27 @@
++VERDICT: PASS
++REVIEWED SCOPE:
++Frozen selected-chart strict W16 carrier in `result.md`: reduction of the exact Jacobian Bézout pair for `P_t,Q_t` over `C(s)[t]`, degree bounds, derivative syzygy/cross identities, and the claimed absence of a contradiction from clearing denominators at roots of `r`. No chart-admission or JC2 inference reviewed as a theorem.
++
++FIRST BAD BRIDGE: none
++
++EVIDENCE:
++- Provenance: `freeze.json` pins base `c28e70631f0bd829a25459084fdcfc0bed6885ff` and frozen head `7e1db32b30944d129a72fed76bbfc66fb66c661d`; both resolve as commits. SHA-256 of `result.md` is `4a5c1a56ca69475d0c4a3c26a2a0a1de4192d3e5659abad16c497662a62a020c`, matching the freeze. `candidate.patch` hashes to `64560d7fcd36d947bd0370eb4e60a58237c2597acc8e7dcdbdeb6192eaa91cf6`, also matching. All seven listed input hashes match files read from the frozen head. The packet does not claim a fresh prior review.
++- From `J=P_s Q_t-P_t Q_s=kappa`, the displayed cofactors `(-Q_s/kappa,P_s/kappa)` give an exact identity. Since a common factor of `P_t,Q_t` in `C(s)[t]` would divide 1, they are coprime. For nonconstant degrees `m=p-1,n=q-1`, Euclidean theory gives one unique representative with `deg u<n, deg v<m`; uniqueness follows because a difference is `(K Q_t,-K P_t)`, and the strict degree bounds force `K=0`. The setup has `p,q>=2`, so both degrees are positive and the ordinary reduced bounds apply.
++- Dividing `Q_s=H Q_t+R_Q` yields `deg R_Q<q-1`; the quotient has degree at most one since `deg_t Q_s<=q`. Substitution into the Jacobian gives exactly `u=-R_Q/kappa`, `v=(P_s-H P_t)/kappa`. The top coefficients are `a0=alpha r^h`, `b0=beta r^k`; hence `H_1=b0'/(q b0)=r'/(d r)`. The possible `t^p` term of `P_s-H P_t` cancels because `a0'/a0=h r'/r=p r'/(d r)`. Thus `deg v<=p-1`. If it were exactly `p-1`, `vQ_t` would have degree `p+q-2`, while `uP_t` has degree at most `p+q-3`; their sum could not equal 1. This proves `deg v<=p-2`, including the cases where the actual degrees are smaller.
++- Equations (5) are the direct difference between the original and reduced cofactors, and their correction is the syzygy `(H Q_t,-H P_t)/kappa`. Differentiating the constant identity with respect to `s` gives `P_ss Q_t+P_s Q_st-P_st Q_s-P_t Q_ss=0`; differentiating with respect to `t` gives `P_st Q_t+P_s Q_tt-P_tt Q_s-P_t Q_st=0`. Signs and mixed derivatives agree with the stated rows. These are consequences of `J=kappa`.
++- Division in the two long-division coefficients uses `q b0=q beta r^k`; after forming `H`, the coefficients of `u,v` use at most one further such division. A common denominator supported on `r=0` exists (the stated upper bound `b0^2` is safe). For a reduced denominator its zeros remain a subset of `r`'s roots. At such a root both `a0,b0` vanish, so the specialized global degrees drop. Clearing gives (8), whose evaluation is `0=0`; it gives no contradiction. The original polynomial Jacobian still specializes to `kappa`, so no common affine root of the two specialized derivatives exists. Its fiberwise Euclidean pair may have the smaller specialized degree bounds and need not be the specialization of the generic reduced pair. Unit content of `Xi` rules out exactly-one-output-zero fibres by the cited content result, but does not imply `r` has no roots; with both leading coefficients zero, the specialization gap remains.
++- The result explicitly leaves all convolution, exact Jacobian/cross-Jacobian, and literal membership rows coupled and claims only that this proposed denominator/pole obstruction fails. Its suffix does not claim existence of a pair, selected-chart admission, or survival of the full system.
++
++REPLACEMENT ARGUMENT: none
++
++CONDITIONAL SUFFIX THAT SURVIVES:
++The reduced Bezout construction and bounds are exact over `C(s)[t]`. Its poles are supported on roots of `r`; at those points the cleared identity specializes trivially because both global degrees drop. No pole contradiction follows from this calculation alone. The full coupled equations remain uneliminated.
++
++UNNECESSARY DEPENDENCIES:
++The primitive-`Xi` content hypothesis is not needed for the generic reduced-pair computation or for the `0=0` specialization calculation; it only narrows the possible fibre types and still does not exclude roots of `r`.
++
++NON-CLAIMS:
++No exact pair is constructed or excluded. The conclusion is not that the full strict system survives or is consistent. No selected-chart source admission, transfer, integrality, W16, or JC2 conclusion follows.
++
++REOPENING CONDITION:
++Supply a same-pair consequence of the complete convolution, all Jacobian/cross-Jacobian identities, and every literal membership row that controls the reduced cofactor specialization or pole order at a root of `r` and contradicts the fiberwise Bézout identity; alternatively provide a complete exact pair satisfying the whole system.
+--- a/research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/result.md
++++ b/research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/result.md
+@@ -0,0 +1,41 @@
++# Source-row block control: nilpotence rows do not force the target into N
++
++## Scope and exact block
++
++This tests only the fixed profile `d=2, R=s^3(s-1), h=2, k=3, delta=3, D=6`, with the reviewed unsaturated 50-variable/177-generator quotient and target `F=gamma*kappa`. The selected block is the exact nilpotence derivation in the reviewed 59-variable linear quotient: quotient rows 79, 81, 97, 99, 122, together with the reviewed initial linear quotient and the exact substitutions `b4_0=b4_11=b4_12=0`. These are quotient-row indices, not indices in the original 296-row source list.
++
++The verifier's exact row identities are
++
++```text
++79:  -b5_13^2/3
++81:  2*b4_12 - 2*b5_11*b5_13/3 - b5_12^2/3
++97:  -2*b5_3*b5_5/3 - b5_4^2/3
++99:  -b5_3^2
++122: 2*b4_11*b5_13 - 8*b4_12*b5_12/3 - 8*b4_12*b5_13/3 - 6*b5_13^2
++```
++
++As reviewed, these imply `N^11=0` for `N=(b5_13,b5_3,b5_4,b5_12)`, with coordinate exponents `2,2,4,6`. The block does **not** force `F` into `N`.
++
++## Exact control against this block
++
++In the 53-variable stage used by the reviewed unit-elimination packet, set every variable to zero except
++
++```text
++a0_0 = 1, a1_0 = 1, a2_4 = 1, b1_3 = 1.
++```
++
++Set `b5_13=b5_3=b5_4=b5_12=0` (and `b4_0=b4_11=b4_12=0` through the exact linear substitutions). This satisfies all five displayed block rows. Direct substitution into the packet's exact pre-elimination expressions gives
++
++```text
++gamma = -13,   kappa = -1,   F = gamma*kappa = 13.
++```
++
++Thus `F` does not vanish on the zero set of this selected row block plus `N`; in particular these identities alone cannot certify `F in N`. This is a control for the selected block, not a point of the full 177-generator ideal.
++
++## Disposition
++
++**Scoped no-go:** the reviewed coordinate-nilpotence source rows and their exact linear substitutions establish the exponent-11 transfer but do not provide the requested structural `F`-in-`N` step. A further source-row block or an explicit multiplier identity is needed. The first gap is membership of a power `F^m` in the complete 50-variable unsaturated ideal; neither this control nor the prior bounded basis timeouts decide that membership. No saturation or Rabinowitsch relation is used in the 50-variable query.
++
++Closest control: the exact zero-J full power-and-membership controls in the fixed-profile packet; they do not have `kappa != 0` and therefore do not settle this target. The sparse-multiplier product-power search remains a distinct method and was not repeated.
++
++Non-claims: no full-profile emptiness or existence result, no certificate `F^m` in the 50-variable ideal, no characteristic-zero nonmembership result, no consequence for other profiles, source admission, W16 as a whole, or JC2. The prior timeout remains no verdict.
+--- a/research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/review-independent-luna-low-20260925/review.md
++++ b/research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/review-independent-luna-low-20260925/review.md
+@@ -0,0 +1,28 @@
++VERDICT: PASS
++REVIEWED SCOPE:
++The frozen scoped no-go in `source-row-block/result.md`: whether the five selected quotient rows, the initial linear quotient, and substitutions `b4_0=b4_11=b4_12=0` force the nilpotent-coordinate conclusion `F in N`, and whether the stated control is correctly limited to that block. No claim about the full 50-variable ideal is reviewed as established.
++
++FIRST BAD BRIDGE:
++None in the stated scoped no-go. The first unsupported bridge for any stronger conclusion would be from this selected row block to membership of a power `F^m` in the complete 50-variable unsaturated ideal. The result explicitly identifies this as open and makes no such inference.
++
++EVIDENCE:
++- Recomputed the result freeze: current `HEAD` equals base `7e1db32b30944d129a72fed76bbfc66fb66c661d`; candidate result SHA-256 and concatenated patch digest match `freeze.json`; every listed input hash matches.
++- Independently inspected the pinned 59-variable quotient. Its selected rows are exactly: `79 = -b5_13^2/3`; `81 = 2*b4_12 - 2*b5_11*b5_13/3 - b5_12^2/3`; `97 = -2*b5_3*b5_5/3 - b5_4^2/3`; `99 = -b5_3^2`; `122 = 2*b4_11*b5_13 - 8*b4_12*b5_12/3 - 8*b4_12*b5_13/3 - 6*b5_13^2`. These agree with `verify_nilpotents.py`'s exact checks. The substitutions yield `b5_13^2=0`, `b5_3^2=0`, `b5_4^4=0`, and `b5_12^6=0` modulo the selected block; the bundled exact checker completed with `NILPOTENCE_CHECK=PASS` and ideal exponent 11.
++- Evaluated the 53-variable packet's pre-elimination unit rows (74 for gamma, 92 for kappa) at the advertised assignment. They give `gamma=-13`, `kappa=-1`, hence `F=13`. In the 59-variable quotient, all five selected rows evaluate to zero, and `b5_13=b5_3=b5_4=b5_12=0`. Therefore the point witnesses that the selected rows plus `N` do not force `F` to vanish and cannot alone certify `F in N`.
++- This is not a point of the full ideal. In particular, the 53-variable file also contains `kappa*gamma*rho-1`; with the stated all-other-variables-zero assignment, `rho=0` and that row evaluates to `-1`. This confirms the control must be read exactly as scoped. It does not weaken the selected-block counterexample and does not supply a full-system membership or nonmembership result.
++- No saturation/Rabinowitsch premise is used in the selected-block argument. The unsaturated 50-variable quotient record says the unique Rabinowitsch row (178) was removed, leaving 177 generators. The separate 53-variable packet contains a Rabinowitsch row, but the control is not claimed to satisfy that packet or its Rabinowitsch condition. In particular, its failure of that row is not used to infer anything about the unsaturated ideal.
++
++REPLACEMENT ARGUMENT:
++None needed for the scoped no-go. A full power-membership conclusion would require an explicit multiplier/certificate in the complete 50-variable unsaturated ideal (or a different valid argument).
++
++CONDITIONAL SUFFIX THAT SURVIVES:
++The exponent-11 transfer remains valid conditionally: if `F^m` is proved in the complete 50-variable quotient by the nilpotence ideal, then `(gamma*kappa)^(11m)` lies in the original 296-row unsaturated ideal, as stated in the frozen source result. This audit does not establish the antecedent.
++
++UNNECESSARY DEPENDENCIES:
++None for the selected-block counterexample beyond the pinned quotient, exact substitutions, and exact unit-row evaluation.
++
++NON-CLAIMS:
++No point of the full 177-generator ideal; no membership or nonmembership verdict for `F^m`; no saturation consequence; no result beyond the fixed profile/block; no source admission or JC2 conclusion.
++
++REOPENING CONDITION:
++Provide a fresh exact identity or multiplier proving a power of `F` in the complete 50-variable unsaturated ideal, with the source-to-equations map and freeze preserved.
+--- a/research/jobs/W16/visual-audit-20260925/kappa-radical-test/result.md
++++ b/research/jobs/W16/visual-audit-20260925/kappa-radical-test/result.md
+@@ -0,0 +1,40 @@
++# Kappa radical test: exact status
++
++## Claim and scope
++
++Let `J` be the ideal in the 49 variables other than `b0_0`, generated by the 177 frozen rows over `Q`. The target is
++
++```text
++kappa = -a1_0*b1_3 + a1_0*b2_5 - a1_0*b3_7 + a1_0*b4_9 - a1_0*b5_11
++        + a1_3*b1_0 - a2_5*b1_0 + (2/3)*b1_0*b5_11.
++```
++
++The question is whether `kappa` is nilpotent modulo this unsaturated ideal, equivalently whether `kappa^m` belongs to `J` for some `m >= 1`, or whether the Rabinowitsch ideal `J + (1-z*kappa)` contains 1.
++
++## Established reduction
++
++The frozen 50-variable source has no `b0_0` in any of its 177 rows, while its target is `F = gamma*kappa`, with `gamma = gamma0 + 2*b0_0` and `kappa` in the other 49 variables. Thus the 50-variable ideal is the polynomial extension `J Q[vars,b0_0]`. For every `m >= 1`, coefficient extraction in `b0_0` gives the exact equivalence
++
++```text
++F^m belongs to J Q[vars,b0_0]  iff  kappa^m belongs to J.
++```
++
++The leading coefficient is `2^m`, a nonzero rational unit. This transfers a coefficient-ideal nilpotence certificate but does not establish one.
++
++## Computations and limits
++
++- An exact characteristic-zero block elimination targeted the 9 variables `a1_0,a1_3,a2_5,b1_0,b1_3,b2_5,b3_7,b4_9,b5_11`, eliminating the other 40 variables from the 49-variable `J`. Singular 4.4.1 `elim.lib::elim(...,"slimgb")` did not finish within 110 seconds (exit 124); it printed no basis. Therefore the full contraction `J intersect Q[active]` was not obtained. See `eliminate_active.sing` and `elimination-run.log`.
++- Exact sparse rational row reduction found that projection of the 177 source rows onto monomials involving any of the 40 eliminated variables has rank 152 and kernel dimension 25. Every kernel vector reconstructs to the zero polynomial in the full ring; there is no nonzero active-only polynomial among constant-coefficient `Q`-linear combinations of source rows. This is only a row-span statement, not a computation of the ideal contraction, which also permits polynomial multipliers. The exact script and summary are `active_row_span.py` and `active-row-span.json`.
++- The exact constant-coefficient row-span reduction of `kappa` leaves `kappa` itself as its residual. This rules out only a constant-coefficient source-row certificate for `kappa`, not ideal membership.
++- Numerical real least-squares searches with `kappa` constrained near 1 did not find a zero of the 177 rows: the best normalized residual norms were about `0.1599` and `0.1410` in the two bounded runs. These are candidate searches only.
++- A separate exact rational slice search tried 320 affine slices made linear by selecting independent nonactive supports (at most 9 free coordinates); it found no exact point with nonzero `kappa`. This restricted search does not rule out points elsewhere or over algebraic extensions.
++
++No saturation or finite-field-only verdict was used. No power-membership certificate, Rabinowitsch unit certificate, or exact point with `kappa != 0` was obtained. In particular, nilpotence of `kappa` in `Q[vars]/J` remains undecided; timeout and bounded-search failure are not evidence of nonmembership.
++
++## First gap and next exact step
++
++The unresolved step is the exact contraction/elimination with multipliers, or a direct characteristic-zero certificate for some `kappa^m in J` / `1 in J+(1-z*kappa)`. Alternatively, an exact algebraic point/map satisfying all 177 rows with nonzero `kappa` would refute nilpotence. The current computations establish neither. This sidecar makes no full-source or JC2 conclusion.
++
++## Frozen inputs
++
++The inputs and this report's supporting artifacts are pinned by `freeze.json` to source base `7e1db32b30944d129a72fed76bbfc66fb66c661d`; `runs.json` records command, version, exit status, and hashes for the bounded computations. `verify_freeze.py` passes for the exact source quartet and output inventory.

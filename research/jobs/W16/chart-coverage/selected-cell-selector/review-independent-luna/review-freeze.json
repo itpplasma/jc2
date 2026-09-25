@@ -1,0 +1,79 @@
+{
+  "task": "W16/chart-coverage/selected-cell-selector independent review",
+  "verdict": "PASS WITH SCOPE",
+  "base_commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+  "observed_HEAD": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+  "base_matches_HEAD": true,
+  "author_freeze_sha256": "60b11b0b0e4ac81dfb808ad6a73c5b53e7281c0d91809f38b39614f7107341ad",
+  "author_candidate_sha256": "1fec12a11a56c90b68d63b7f782ac088d6677f388d34e7d41e3f96b458600091",
+  "author_patch_sha256": "2dcceabb9912fa22c114b34aef1259c8471fef20d06a2bb46d04fadf4bc83218",
+  "all_frozen_hashes_match": true,
+  "reviewed_files": [
+    {
+      "path": "research/jobs/W16/chart-coverage/coverage-alternatives/result.md",
+      "expected_sha256": "7e2273e33f2cbc96062aa1c60a97e3a8eca06390d03d98b21b7b87d2a432be42",
+      "observed_sha256": "7e2273e33f2cbc96062aa1c60a97e3a8eca06390d03d98b21b7b87d2a432be42",
+      "matches": true
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/coverage-alternatives/review-independent-luna/review.md",
+      "expected_sha256": "e42029a1f5f5d19c963ead0faa5cead146af0465684c2c4f1d031cdb578adf6b",
+      "observed_sha256": "e42029a1f5f5d19c963ead0faa5cead146af0465684c2c4f1d031cdb578adf6b",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/W16/chart-coverage/q-greater-one/result.md",
+      "expected_sha256": "9bd946c8066b04d02f05dfb144f32cbc7a27d44f72f0910d8166a34d573d1e9c",
+      "observed_sha256": "9bd946c8066b04d02f05dfb144f32cbc7a27d44f72f0910d8166a34d573d1e9c",
+      "matches": true
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/q-greater-one/review-independent/review.md",
+      "expected_sha256": "35310257d1808b0b677f19699a28f8c0973ede775aa3d3e688b994391abf5bc1",
+      "observed_sha256": "35310257d1808b0b677f19699a28f8c0973ede775aa3d3e688b994391abf5bc1",
+      "matches": true
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md",
+      "expected_sha256": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2",
+      "observed_sha256": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2",
+      "matches": true
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md",
+      "expected_sha256": "8c0bd9b2ac71daa677ce292d4cc4dab3d34b55d2ff7085b4d0bda58a7f442626",
+      "observed_sha256": "8c0bd9b2ac71daa677ce292d4cc4dab3d34b55d2ff7085b4d0bda58a7f442626",
+      "matches": true
+    },
+    {
+      "path": "research/autonomous-20260922/singular-chart/01-singular-source-retained-chart.md",
+      "expected_sha256": "28d11da5b7dcc9b1018842f6030abaf22325eba98639556f1804aa1bee3af324",
+      "observed_sha256": "28d11da5b7dcc9b1018842f6030abaf22325eba98639556f1804aa1bee3af324",
+      "matches": true
+    },
+    {
+      "path": "research/autonomous-20260922/singular-chart/review-luna/review.md",
+      "expected_sha256": "47f7cad698f8624ea6aaac36a771c5a85c89bab709a188e052a8819d88516a27",
+      "observed_sha256": "47f7cad698f8624ea6aaac36a771c5a85c89bab709a188e052a8819d88516a27",
+      "matches": true
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/selected-cell-selector/result.md",
+      "expected_sha256": "1fec12a11a56c90b68d63b7f782ac088d6677f388d34e7d41e3f96b458600091",
+      "observed_sha256": "1fec12a11a56c90b68d63b7f782ac088d6677f388d34e7d41e3f96b458600091",
+      "matches": true
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/selected-cell-selector/candidate.patch",
+      "expected_sha256": "2dcceabb9912fa22c114b34aef1259c8471fef20d06a2bb46d04fadf4bc83218",
+      "observed_sha256": "2dcceabb9912fa22c114b34aef1259c8471fef20d06a2bb46d04fadf4bc83218",
+      "matches": true
+    }
+  ],
+  "overlap_citations": {
+    "coverage_alternatives_result": "lines 40-44 and 74-80; per-prime chart equations lines 27-43",
+    "q_greater_one_result": "research/lane-depth/W16/chart-coverage/q-greater-one/result.md lines 191-197",
+    "q_greater_one_independent_audit": "research/jobs/W16/chart-coverage/q-greater-one/review-independent/review.md lines 19-25 and 42-45",
+    "assessment": "Exact retained-reciprocal implication is already stated in substance in both predecessor result packets. This reviewed packet is a consolidation and explicit standalone reconstruction; it does not produce integrality or close the selector."
+  }
+}

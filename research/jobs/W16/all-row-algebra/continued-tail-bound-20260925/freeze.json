@@ -1,0 +1,20 @@
+{
+  "package": "W16/all-row-algebra/continued-tail-bound-20260925",
+  "base_commit": "770d870f66b58c6869f3ddec12554760425113af",
+  "claim_scope": "Selected q_chart=1,n=3,beta=s carrier; same pair P,Q in I with exact J_(s,t)=kappa in C*. No actual chart admission or K_cover transfer claimed.",
+  "disposition": "SCOPED ALL-TAIL NO-GO: the primitive reciprocal eliminant has nonunit leading coefficient d_0(P,Q), so 1/s cannot be integral over C[P,Q]. Any useful full-system argument must exclude all same-pair solutions rather than derive integrality for a hypothetical solution.",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "3d19167bfdb77721cee118fd9ee8ee0fd3687a45df23c341c5df3b26c65eb41f",
+  "result": "result.md",
+  "result_sha256": "aabb13141976a99650e7d93df02daf4026b674478072dc9e4482fe16b6977e4d",
+  "frozen_inputs": {
+    "research/jobs/W16/all-row-algebra/resultant-integrality/result.md": "0c07b446424322a03da254dbcf0bad8bd2dbdc9fb36aea9e8239b5622090a193",
+    "research/jobs/W16/all-row-algebra/resultant-integrality/review-independent-luna/review.md": "b6e5240e55db2214d58595d7d0cba82fd28e5c55e7bffdb5ffbc98ae47b979a9",
+    "research/jobs/W16/all-row-algebra/resultant-integrality/review-independent-luna-slot2/review.md": "d1cb38ec8aaa625741e1d3d287f07b67ccf6b8ce1266b2470457d5356ddff698"
+  },
+  "limitations": [
+    "Does not prove the full exact-J plus literal-I system has no solutions.",
+    "Does not establish actual chart admission, universal chart transfer, or any statement in K_cover.",
+    "The exact-J same-pair exclusion remains an open JC2-strength problem in this carrier."
+  ]
+}

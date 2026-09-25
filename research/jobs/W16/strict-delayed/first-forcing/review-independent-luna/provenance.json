@@ -1,0 +1,95 @@
+{
+  "review": "review.md",
+  "review_sha256": "40a6b667e0170f244954a3fba112b8c57b2fd3c63e8703caf6fca50642693c0e",
+  "base_commit": "7c5a216578e7f41fe57226079e6d3c55d95c809a",
+  "checkout_head": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+  "result": {
+    "path": "research/jobs/W16/strict-delayed/first-forcing/result.md",
+    "sha256": "1499598e8b7403b348ae0ce3689b780787bb88af7f1540f168a644fbaf276c90"
+  },
+  "candidate_patch": {
+    "path": "research/jobs/W16/strict-delayed/first-forcing/candidate.patch",
+    "sha256": "51c0dd37a1841563ca880f9d509d34c9eb17e447b51033c1b2272855f011626b"
+  },
+  "source_inputs": [
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "matches_freeze": true
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "matches_freeze": true
+    },
+    {
+      "path": "docs/queue/w16.yaml",
+      "sha256": "ba40b37d548dd0210046d90ffc98b3b2da43de24a6491f201cae0ee9d78d094f",
+      "matches_freeze": false,
+      "matches_declared_base": false,
+      "note": "Current bytes and declared-base bytes both fail the frozen SHA-256; no reachable historical version matched."
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "9e12889abcc4638678a68b101085d0df458555ad29f022b148428870b9c8e7b7",
+      "matches_freeze": false,
+      "matches_declared_base": false,
+      "note": "Current bytes and declared-base bytes both fail the frozen SHA-256; no reachable historical version matched."
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/result.md",
+      "sha256": "22bc4a8f53e8527ce1f03e51f457ff024066246e6080b2a30bfb592742f4fd8f",
+      "matches_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/freeze.json",
+      "sha256": "2db7aee872678d2a2ea3be0d63662c9cbdc9b02dd94dfdd644c28ae0ea886773",
+      "matches_freeze": true
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/review-luna-low/review.md",
+      "sha256": "84fbe8e776543a0b09d466e500670616aee5f168674dfad0cd211a95cd431246",
+      "matches_freeze": true
+    },
+    {
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/result.md",
+      "sha256": "710de2f6dd34ba6de2166299d29ff13214fe8a19fa6ee03645ae05609f684359",
+      "matches_freeze": true
+    },
+    {
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/freeze.json",
+      "sha256": "2ddb07514c75e23f612fb613cf0d64d20fac10adb452f3a563f34f6821c77103",
+      "matches_freeze": true
+    },
+    {
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/review-independent-v2/review.md",
+      "sha256": "e2c04fc5de56ab2cfedd00218599d21ee9dd7b1534ca0a83fae5624c5994a7a1",
+      "matches_freeze": true
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/result.md",
+      "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+      "matches_freeze": true
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/freeze.json",
+      "sha256": "ea4b176ab7ebb1eeb828eb70b627461cea6bc1b0ac744a6ad749b3004c144bf6",
+      "matches_freeze": true
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md",
+      "sha256": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc",
+      "matches_freeze": true
+    }
+  ],
+  "disposition": "PASS WITH SCOPE; current queue residual remains open",
+  "freeze_audit": {
+    "matching_result_and_patch": true,
+    "matching_all_source_inputs": false,
+    "mismatches": [
+      "docs/queue/w16.yaml",
+      "docs/proof-graph.yaml"
+    ],
+    "declared_base_is_ancestor": true
+  }
+}

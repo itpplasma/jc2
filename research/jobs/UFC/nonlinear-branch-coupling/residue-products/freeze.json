@@ -1,0 +1,24 @@
+{
+  "job": "UFC/nonlinear-branch-coupling/residue-products",
+  "base": "833717f0135066a6b0e11a473b77b2f3be62327a",
+  "source_ref": "working-tree inputs pinned by SHA256 below; checkout HEAD was the stated base",
+  "claim_scope": "For one fixed actual-source model and marked finite-valued horizontal D0, finitely many Smith torsion rows across finite P-fibres reduce to generalized CRT compatibility for the one shared integer k_D0. Compatible congruences leave an infinite arithmetic progression unless zero-row equalities or an independent source bound further restrict k. No actual-source Smith data at multiple fibres is supplied.",
+  "result": "research/jobs/UFC/nonlinear-branch-coupling/residue-products/result.md",
+  "result_sha256": "31265c7ea911ea59bff9387b9e37ca00a929fbcac38c936a845b245dd2eaa30b",
+  "candidate_patch": "research/jobs/UFC/nonlinear-branch-coupling/residue-products/candidate.patch",
+  "candidate_patch_sha256": "8a5695cc4068fcb325b7aa4ad4a77bfdf968fd789c14c4099d073c123ddc8571",
+  "inputs_worktree": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/proof-graph.yaml": "f334f08ed5dcb1d045a82fc805fe4047f7537fb2ac4890bf2497588ce7564734",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260924/queue/ufc/vertical-specialization/result.md": "8ee76d94cd2cf7afbad7011c44bd522c7b65f7a552226f7d1c77823a709d5a19",
+    "research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/review.md": "f79d06a32d0f5d0d6347006d033fafd7efaf5797c529b9f1889381b7ef6a1afd",
+    "research/coord-20260924/queue/ufc/vertical-left-kernel/result.md": "9129b3b926162f4e42e4bc62818e3490251bff37dbb943b3d0b7f30485dadd82",
+    "research/coord-20260924/queue/ufc/vertical-left-kernel/review-luna-high/review.md": "f60cce2f77eee588b0bc18c745a56f05c12cb9dfdf82c1c35d911978c2e67176",
+    "research/jobs/UFC/nonlinear-branch-coupling/congruence-budget/continuation-20260925/result.md": "f0edeefd9b950602c9f3f63094331b8ccd54179dee5931398f9d5b1ce9efd470",
+    "research/jobs/UFC/nonlinear-branch-coupling/congruence-budget/continuation-20260925/freeze.json": "3b76af1896703cc6fe310348551cdae353ea2c42329e829fe4759d5d979784ab",
+    "research/jobs/UFC/nonlinear-branch-coupling/two-fibre-comparison/result.md": "ff349d4916af9a83952999ab52ef746a522e77f3ffe72581efff3890d57e2e81",
+    "research/jobs/UFC/nonlinear-branch-coupling/two-fibre-comparison/freeze.json": "d1c6b58935abcce9c013b9484f8263f9b68b57b5e43ce651200b02b815c73eee"
+  },
+  "review_status": "No fresh independent review claimed. No graph, queue, plan, or promotion state changed. No tests added or run."
+}

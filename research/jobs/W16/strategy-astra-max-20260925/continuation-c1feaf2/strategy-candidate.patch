@@ -1,0 +1,396 @@
+diff --git a/home/ert/proj/jc2/research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/strategy-memo.md b/home/ert/proj/jc2/research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/strategy-memo.md
+new file mode 100644
+index 00000000..16a527a0
+--- /dev/null
++++ b/home/ert/proj/jc2/research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/strategy-memo.md
+@@ -0,0 +1,188 @@
++# W16 strategy after the c1feaf2 batch
++
++25 September 2026. Advisory synthesis for the JC2 controller. Input base:
++`c1feaf2b07555dfc8c2b5c1da993b1c67edcf508`. No canonical state or theorem
++status is changed. W16_INTEGRALITY and W16_SCOPE_ASSEMBLY remain OPEN.
++
++**The next source theorem to review and integrate is the uniform arithmetic
++coverage adapter.** The controller's primary-source check of Moskowicz,
++arXiv:1810.08202v2, changes the frontier more than another coefficient cell.
++For the exact-J source leading profile
++
++```
++deg_y(P)=d*h, deg_y(Q)=d*k, gcd(h,k)=1,
++lc_y(P)=alpha*rho^h, lc_y(Q)=gamma*rho^k,
++G=gcd(d,deg_x rho), with gcd(d,0)=d,
++```
++
++the paper's Theorem 2.6 excludes `G=1,2` when rho is nonconstant. For constant
++rho the explicit large prime source shear and its Theorem 1.1 give the same
++conclusion for `d=1,2`. Theorem 2.7 separately covers every source pair with
++one partial degree 2. These conclusions use the original polynomial source
++pair and exact nonzero constant Jacobian. They are independent of chart
++`q,e,beta`, the number of missing primes, strict delay, or root positions.
++
++The resulting automorphism is incompatible with membership in even one
++admitted W16 chart: `R=S` would put the source coordinate x in the chart,
++although its image is `w^q`, polar at `u=0`. This is a missing-boundary
++contradiction. It does not infer reciprocal integrality, and does not confuse
++that missing pole with the retained pole of `1/x`.
++
++The exact literature adapter is frozen in
++[the source coverage packet](children/quadratic-source-scope/result.md).
++Its proof and applicability await fresh independent review. The live
++terminal family outside this adapter has **`G>=3`**, which is stronger than
++`d>=3`. This is the source class to retain in future W16 capsules.
++
++The concrete scheduling consequence is substantial. Both fixed `(4,6)`
++systems with `d=2,rho=x^3(x-1)` are source-covered, for every strict delay.
++So is the whole d=2 nonpower-rigidity task, even when `h,k` vary. The new
++low-beta `(2,3)` proof and its nonconstant-r extension add no source scope
++beyond the paper. Correct their displayed membership rows and preserve the
++proofs, but retire them as new JC2 exclusion targets. The exact per-capsule
++mapping is in [queue-coverage.md](queue-coverage.md).
++
++## The source frontier
++
++The immutable target remains every polynomial Keller pair, with the four
++polynomial inverse identities or an exact counterexample. Use
++`R=C[P,Q] subset S=C[x,y]`, target field `K=Frac(R)`, source field
++`L=Frac(S)`, and finite normalization `A=Norm_R(L)`.
++
++The current geometry supplies every actual missing prime, one common linear
++source frame, and the full common Kummer normalization, including quotient
++points. All-chart source membership computes A. The actual boundary ideal
++is nonprincipal and has an explicit common derivative denominator. None of
++these facts proves `A=S`. In the common frame each chart has
++`x=w_i^q_i`, `c_i=w_i^(q_i+e_i)*y+beta_i(w_i)`, and both unchanged outputs
++satisfy every exact membership row. These inputs apply to a single missing
++prime as well as several; a result requiring at least two primes cannot
++replace the one-prime case.
++
++The first universal gap is a consequence of the complete polynomial source
++pair that excludes the nonempty missing boundary after the arithmetic
++filter. The reviewed reciprocal consumer already works at every admitted
++q; another proof of that consumer cannot supply its hypothesis.
++
++At q>1 the arithmetic implication is applied to the literal source
++coefficient array, not to the chart pair with monomial Jacobian. The
++existing general-n reduction is reviewed at q=1. Its arbitrary-q source
++shear extension is an author lemma in the first-lower-row child and needs
++review before it becomes an established terminal reduction at that scope.
++
++| Reviewed batch input | Information added | Source class still live |
++|---|---|---|
++| Low-beta `(2,3)`, constant rho | Correct fixed-profile exclusion, with corrected membership factors | The whole degree-2 source class was already covered by Moskowicz; it is not a new surviving frontier. |
++| Associated-graded cancellation | Exact membership and equal leading symbols can leave an unbounded lower Jacobian gap | Every all-row or complete-source producer; no automatic principal-symbol lift. |
++| Actual boundary ideal and common denominator | Nonprincipality and simultaneous denominator identities in the literal finite normalization | Denominators may vanish; no differential stability or cross-prime contradiction follows. |
++| Quotient-point divisorial Fittings | Correct local exponents and canonical characters, with quotient point retained | Point data and full source extension; the determinant alone supplies no new `q,e,g` restriction. |
++| Deck characters | The forcing monomial has the required determinant character | Invariant source membership plus all exact coefficients remain unsolved. |
++| Deck trace | Trace zero can coexist with an individual retained pole | Integrality still needs a source producer. |
++| Multi-prime common leading factor | One rho and beta-sensitive bounds constrain the same source arrays | Constant rho and compatible degree bounds survive; all beta-bearing lower rows remain necessary. |
++
++The newly surfaced strict-source packets also remain properly scoped.
++Multiple vertical fibres yield product divisibilities and budgets, but are
++vacuous in the no-content case. Reduced derivative Bézout cofactors can have
++poles exactly where the global degrees drop; clearing the denominator there
++gives no contradiction. The selected nilpotence block does not force its
++target into the nilpotent-coordinate ideal. Fresh PASS reviews now exist
++for all three packets. Preserve these controls and advance only their stated
++missing implications, with `G>=3` imposed on any source producer.
++
++## Four continuation probes
++
++Four distinct Luna children returned author-level packets. None is promoted
++here; each freeze retains the requested base and exact worktree evidence.
++
++1. [Source prior coverage](children/quadratic-source-scope/result.md).
++   This job was redirected as soon as the prior theorem was identified.
++   It proves the applicability formulas `A=h*G,C=k*G` and checks both the
++   nonconstant and constant-rho branches. Its consumer is
++   W16_SCOPE_ASSEMBLY, with immediate consequences for W16_INTEGRALITY's
++   queue. The closest hostile controls have zero or nonconstant Jacobian;
++   they do not satisfy the theorem's Keller hypothesis.
++2. [First lower source row](children/shared-rho-lower-row/result.md).
++   For `phi=b/(p*a)-d1/(q*c)` the homogeneous exact-J row gives
++   `(rho*phi^d)'=0`. Subtracting normalized membership rows cancels beta
++   exactly; its degree inequality is already implied by the top-row bounds.
++   This retires that subtraction as a new cross-prime discriminator. It
++   leaves the individual beta-bearing rows open, and also supplies the
++   conditional target-shear reduction at arbitrary chart q directly in the
++   original source arrays.
++3. [Intrinsic derivative defect](children/intrinsic-derivation-defect/result.md).
++   One generic primitive element of the actual boundary ideal has valuation
++   one at every missing prime. At a ramified prime of index e, its two
++   derivative principal parts share the normal gradient direction, and at
++   least one has pole order e-1. The common denominator must have that much
++   vanishing. This is precisely the tame different, including arbitrary
++   separable residue extensions; finite simultaneous genericity creates no
++   extra cross-prime obstruction. Primitivity alone does not give sharpness.
++4. [Finite quotient germ](children/finite-quotient-germ/result.md).
++   The stronger local obstruction also fails. For `g=2,e=3`, the invariant
++   finite pair `F=c^4+4*u*c`, `H=c^6+6*u*c^3+6*u^2` has
++   `J_(u,c)(F,H)=-48*u^2` and local degree 8. Replacing u by `u^k` gives
++   `g=2,e=3k` for every positive odd k. This repairs the old monomial
++   control's failure of finiteness. It is a local control, not a Keller source.
++
++The last control identifies the missing source predicate particularly well.
++For `q=2,e=3,beta(w)=w`, put `z=1+x^2*y`. Its rational source pullback is
++
++```
++P=x^2*z^4+4*z,
++Q=x^3*z^6+6*x*z^3+6/x,
++J_(x,y)(P,Q)=24.
++```
++
++Direct exact differentiation verifies the identity; `x*Q` has residue 6
++at the retained line `x=0`. Thus this one model meets finiteness, invariant
++germs, and exact chart J, while failing original-source polynomiality in Q.
++A proposed stronger local Fitting obstruction must distinguish this model
++using the full source membership, rather than another local determinant.
++
++## Subsequent theorem work
++
++After the arithmetic adapter is reviewed, the most concrete surviving
++coefficient theorem is the existing **unbounded delta-one source family**,
++with the exact cutoffs in the queue table. Keep the square branch at `d>=3`
++and the nonsquare `[3,1]` branch at even `d>=4` as separate families; do not
++replace the covered d=2 calculation by one isolated d=3 or d=4 cell.
++
++For a first continuation I would use the square-branch capsule. Its exact
++claim is that no same-pair full R/J/H array exists for `delta=1`,
++`rho=eta^d`, `d>=3`, coprime `h,k>=2`, with eta constant, a double root,
++or a triple root in the selected chart. The first decisive checkpoint is
++the next genuinely forced differential modulo the already-solved first row
++and its `C/eta` resonance: compute its actual polynomial numerator from the
++same finite P,Q, and test every root and infinity together with the end
++membership rows. Return a new incompatibility or an exact no-go for that
++test. Recomputing `ds/eta` exactness is not a result. This would remove an
++unbounded surviving source family; it would still leave nonsquare delta-one,
++higher delay, and arbitrary chart classes open.
++
++The next distinct coefficient choice is `strict-membership` on the
++nonsquare `[3,1]` family: `rho=c*((x-a)^3*(x-b))^(d/2)`, `a!=b`, even
++`d>=4`, with all `h,k` and every lower coefficient retained. Its first
++correction is unique, so there is no rational homogeneous resonance to
++remove a later pole. The next checkpoint is a common numerator constraint
++at both roots and infinity from the next forced row and the end membership
++rows. The complete d=2 zero-J controls remain diagnostics of weakened
++equations; their already-covered nonzero-J locus is not a new target.
++
++For universal scope, retain one common-array producer using all actual
++beta-bearing chart rows and exact source J on `G>=3`. Its next claim must
++use those rows individually or an invariant of the full pair. The new
++beta-free no-go supplies the first hostile check. The derivative-denominator
++and local-finite-germ packets show why filling this role with ordinary
++different data or local compatibility will not advance it.
++
++Stop the seven retired shortcuts named in the task. Also consume the new
++controls before reopening beta-free row subtraction, sharp local derivative
++poles, or local finiteness as universal separators. Preserve the current
++CAS logs: the 49-variable kappa query still has no explicit exponent or
++multiplier certificate, and the source theorem does not invent one.
++
++Canonical queue changes and any consumer-prior reassessment belong to the
++controller. First remove covered source targets and reconcile the residual
++unbounded capsules; then run dispatch. The current prior values 5 and 4
++should not be used to retain redundant d=2 jobs merely to fill capacity.
++No host compute, canonical file edit, commit, or push was performed here.
+diff --git a/home/ert/proj/jc2/research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/queue-coverage.md b/home/ert/proj/jc2/research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/queue-coverage.md
+new file mode 100644
+index 00000000..602486cc
+--- /dev/null
++++ b/home/ert/proj/jc2/research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/queue-coverage.md
+@@ -0,0 +1,99 @@
++# W16 queue coverage by the source degree theorem
++
++25 September 2026. Advisory audit for the controller, against the exact queue
++at `c1feaf2b07555dfc8c2b5c1da993b1c67edcf508`. No canonical edits or
++promotion. The primary source is Moskowicz, *A variation on Magnus' theorem
++and its generalizations*, arXiv:1810.08202v2, Theorems 1.1, 2.6, 2.7,
++pages 1 and 5–6. The local PDF and exact adapter are recorded in
++`children/quadratic-source-scope/`.
++
++For the literal source pair write
++
++```
++p=deg_y(P)=d*h, q=deg_y(Q)=d*k, gcd(h,k)=1,
++lc_y(P)=alpha*rho^h, lc_y(Q)=gamma*rho^k,
++M=deg_x(rho), G=gcd(d,M), with gcd(d,0)=d.
++```
++
++The arithmetic invariant `G` is unrelated to a chart's quotient stabilizer.
++Moskowicz's two invariants are `A=h*G`, `C=k*G`. If `M>0`, both leading
++degrees are positive and their normalized slopes are equal:
++`(u/A,n/A)=(M/G,d/G)=(v/C,r/C)`. Theorem 2.6 therefore makes the pair
++an automorphism whenever `G=1` or `2`. If `M=0`, apply the polynomial source
++shear `y -> y+x^L`, with `L` prime and larger than every coefficient degree.
++The resulting total degrees are `L*p,L*q`, with gcd `L*d`. Theorem 1.1
++gives the same conclusion for `d=1,2`. The shear is explicitly invertible;
++no stabilization of the original literal target subring is assumed.
++
++An automorphism cannot have both outputs in one admitted W16 intersection:
++then `C[P,Q]=C[x,y]` would put `x` in that intersection, although its chart
++image `w^q` is not polynomial in `u=1/w`. This contradiction uses the
++original source inclusion, works at every admitted `q,e,beta`, and needs
++only one actual missing prime. It gives no monic reciprocal equation.
++
++Consequently a remaining W16 terminal source must have `G>=3`, hence
++`d>=3`. The converse is not asserted: many profiles with `d>=3` still have
++`G=1` or `2` and are already covered. Theorem 2.7 also closes any profile
++with `h*G` or `k*G` in `{1,4}` or the primes; after terminal reduction
++`h,k>=2`, this adds nothing to the `G>=3` remainder.
++
++The following dispositions concern JC2 source value. They do not manufacture
++an explicit ideal-membership certificate or answer an infinitesimal lifting
++query from an automorphism theorem.
++
++| Capsule | Actual fixed scope | Proposed disposition after adapter review |
++|---|---|---|
++| `strict-delta-one/exact-profile-delta1` | `d=2,h=2,k=3,rho=x^3(x-1)`, so `M=4,G=2`; literal partial degrees `(4,6)` | Source exclusion already covered; retire as a source producer. Preserve the full-array and zero-J controls. |
++| `strict-delta-one/strict-one-certificate` | Its common-X control has `d=2,rho=x^3`, arbitrary `h` and `k=m*h+1`, hence `M=3,G=1` | Its nonzero-J source target is covered for the whole unbounded family. A second-order formal question may remain algebraically open, but it has no remaining exclusion consumer here. |
++| `strict-delayed/nonpower-rigidity` | The current task fixes `d=2,rho=x^3(x-1)` while varying `h,k,delta` | Entire stated source family covered by Theorem 2.6, not just the fixed `(4,6)` example. |
++| `strict-delayed/exact-saturation-certificate` | Fixed `d=2,h=2,k=3,delta=3,D=6,M=4,G=2` | Gate explicit certificate production as optional algebraic verification; source exclusion is already covered. |
++| `strict-delayed/nilpotence-power-transfer` | Same fixed source profile, represented by the 49-variable/177-row kappa query | Same gate. The recorded CAS outcome remains no explicit certificate/no point; do not call a timeout a new theorem. |
++| `strict-source-obstructions/source-row-elimination-block` | Same fixed quotient; its selected nilpotence block does not force F into N | Keep the exact scoped countercontrol; retire this covered profile as a new source target. |
++| `strict-source-obstructions/sparse-product-power` | Same fixed d=2 quotient, using polynomial multipliers | Same gate as the certificate owner; no duplicate source target. |
++| `uniform-chart-exact-j/low-beta-obstruction` | Literal degrees `(2,3)`, initially constant rho, then the active nonconstant-r follow-up | Both are fully covered by Theorem 2.7. Correct and preserve existing evidence, but do not dispatch another degree-2 cell. |
++
++These source classes are broader than the numerical partial-degree-2 case.
++For example, `strict-one-certificate` has arbitrary partial degrees `2h,2k`;
++its coverage follows from `G=1`, not by confusing its profile parameter
++`d=2` with `deg_y(P)=2`.
++
++The following live capsules do not fix `d=1` or `2` in their target scope.
++Their completed or current d=2 examples are covered, while a residual
++unbounded family remains.
++
++| Capsule or family | Exact residual after the filter |
++|---|---|
++| `strict-delta-one/strict-membership`, ODE shape `[3,1]` | The reviewed split gives `rho=c*S_ode^(d/2)`, `deg(S_ode)=4`, and even `d`. Thus `M=2d,G=d`; retain only even `d>=4`. |
++| `delta-one-survivor-lifts/{simple-root,cubic-root,quintic-root}` | Nonsquare ODE degrees `1,3,5`, even d. Then `M=d*deg(S_ode)/2`, `G=d/2`; retain only even `d>=6`. |
++| `delta-one-survivor-lifts/{quintic-simple,two-cubic-roots,quartic-two-simple}` | Nonsquare ODE degree 6, even d. Then `M=3d,G=d`; retain only even `d>=4`, including the exact symmetry condition in `[4,1,1]`. |
++| `delta-one-survivor-lifts/square-resonance` | `rho=eta^d`, with eta constant, a double root, or a triple root. Thus `M/d=0,2,3`, `G=d`; retain `d>=3`. |
++| `strict-delayed/first-forcing` | General passing profiles remain only when `G>=3`. The named continuation at `d=2,rho=x^3(x-1)` is covered and must not be reused as the next source checkpoint. |
++| `strict-delayed/strict-tail-control` | The result dossier and current explicit control fix `(4,6),d=2`; that instance is covered. Its queue request for a theorem uniform in degree remains live only after a precise `G>=3` input is supplied. |
++| `strict-delayed/delay-bound` | Explicitly arbitrary d; retain the `G>=3` exact-J question. Its zero-J family with constant rho remains a valid hostile control, including when d>=3. |
++| `strict-source-obstructions/{vertical-taylor-chain,multiple-vertical-fibres,primitive-xi-bezout-cofactors,next-kummer-forcing,cross-chart-pole-budget}` | No fixed d in their target quantifiers. Impose `G>=3`; the reviewed cofactor denominator no-go should be consumed rather than rerun. |
++| `all-row-algebra/filtered-obstruction` and its gated coefficient/key-form/valuation consumers | No fixed d. Restrict any proposed producer to `G>=3` and retain the full lower-row and degree-dependent-support requirements. |
++| Chart coverage, inverse assembly, actual-normalization defect, and remaining uniform-chart producers | No fixed source degree in their quantifiers. The new arithmetic filter is an input; it supplies no general integrality or missing-boundary obstruction. |
++
++The delta-one cutoffs above come from the exact reviewed power-case split,
++not from counting ODE profiles. Its symbol `S_ode` is a polynomial in the
++marked source coordinate and is not the source ring `S=C[x,y]`.
++
++The earliest residual delta-one family in d is therefore the pth-power
++branch at `d=3`; a source-relevant nonsquare `[3,1]` branch begins at
++`d=4`, and odd-degree nonsquare ODE shapes begin at `d=6`.
++This is an applicability partition, not a recommendation to enumerate those
++first cells. The existing unbounded-family capsules should own any next
++coefficient theorem.
++
++The current CAS sidecar has a 110-second exact contraction timeout, a
++constant-coefficient row-span no-go, and bounded search failures. It has no
++explicit kappa-power or unit certificate. Once the source adapter and the
++faithful full-row encoding are independently checked, source impossibility
++can imply a radical-membership existence statement by Nullstellensatz;
++that still supplies neither an exponent nor polynomial multipliers. Keep
++these statements distinct in the graph and queue.
++
++Recommended scheduling change: remove the covered source targets before
++dispatch, then reassess the two consumer priors against the residual jobs.
++Do not fill a seven-worker bundle by renaming covered d=2 computations.
++The fixed 7x7 capacity and all other consumers remain the controller's remit.
+diff --git a/home/ert/proj/jc2/research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/degree23-scope-extension.md b/home/ert/proj/jc2/research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/degree23-scope-extension.md
+new file mode 100644
+index 00000000..924f67a9
+--- /dev/null
++++ b/home/ert/proj/jc2/research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/degree23-scope-extension.md
+@@ -0,0 +1,91 @@
++# Source degree (2,3) scope extension
++
++25 September 2026. Author-level independent reconstruction for the controller.
++Strategy base: `c1feaf2b07555dfc8c2b5c1da993b1c67edcf508`.
++This is not an independent review or a promoted theorem. The live low-beta
++packet remains under its owner's correction and fresh audit. The controller's
++subsequent primary-source audit found this entire source class already covered
++by Moskowicz, arXiv:1810.08202v2, Theorem 2.7. The calculation is retained as
++a checked algebraic method and correction record; it adds no JC2 scope and
++must not become a new live exclusion job.
++
++Let `P,Q in C[s,t]` have exact `t`-degrees 2 and 3 and suppose
++`J_(s,t)(P,Q)=kappa in C*`. Their leading coefficients are
++`alpha*r^2,delta*r^3` for a polynomial `r!=0`, by the highest Jacobian row.
++Rescale outputs, retaining a nonzero constant Jacobian, and write
++
++```
++P=r^2*t^2+b*t+c,
++Q=r^3*t^3+e*t^2+f*t+g.
++```
++
++Every coefficient here is in `C[s]`. No chart or degree bound on `r` is
++used below. The `t^3` row yields `e=3*r*b/2+E*r^2`. The legal target
++shear `Q <- Q-E*P` lets us set `e=3*r*b/2`.
++The next rows and their rational first integrals are
++
++```
++t^2: 2*r*r'*f-2*r^2*f'+3*(r*b*b'-r'*b^2)/2+3*r^3*c'=0,
++v=b/r,        f/r=3*v^2/8+3*c/2+C2,
++t^1: b'*f-b*f'+3*r*b*c'-2*r^2*g'=0,
++2*g'=W',     W=-v^3/8+(3*c/2+C2)*v,
++t^0: c'*f-b*g'=kappa.
++```
++
++Assume `r` has a root `sigma` of multiplicity `ell>0`. If
++`b(sigma)!=0`, the `-3*r'*b^2/2` term in the `t^2` row has order
++`ell-1`, smaller than every other term, a contradiction. Thus
++`b(sigma)=0`, and `t^0` forces `f(sigma)!=0` and `c'(sigma)!=0`.
++If `b` is identically zero, `2*r*r'*f` has uncancelled lowest order
++`2*ell-1`; this also contradicts `t^2`.
++
++Otherwise write `z=s-sigma`, `r=R*z^ell+...`, `b=B*z^m+...`, and
++`f=F+...`, where `R,B,F!=0` and `m>=1`. The first two terms in `t^2`
++have nonzero initial term `2*ell*R^2*F*z^(2*ell-1)`. The grouped `b`
++terms have initial term
++`3*(m-ell)*R*B^2*z^(ell+2*m-1)/2` when `m!=ell`.
++The last term has order at least `3*ell`. If `m=ell`, the grouped
++`b` terms start at order at least `3*ell`, so they cannot cancel the
++first term. In every other case cancellation forces `2*m=ell`.
++This conclusion holds for every positive multiplicity `ell`.
++
++Consequently `v=b/r` has a pole of order `m`. The polynomial `c` makes
++`(3*c/2+C2)*v` have pole order at most `m`, while `-v^3/8` has pole
++order exactly `3*m`. Thus `W'` has pole order `3*m+1` in
++characteristic zero, contradicting the polynomial `2*g'`. Hence `r`
++has no root and is a nonzero constant.
++
++The constant case can also be excluded without chart membership. Make the
++polynomial source coordinate change `z=r*t+b/(2*r)`. It has nonzero
++constant Jacobian, with explicit polynomial inverse. After subtracting an
++appropriate constant multiple of `P` from `Q`, rescale to write
++
++```
++P=z^2+C(s),       Q=z^3+F(s)*z+G(s).
++```
++
++The exact Jacobian rows give `F'=3*C'/2`, `G'=0`, and
++`C'*F=nonzero constant`. Hence `F=3*C/2+C0`. If `C` is constant the
++last identity vanishes; otherwise its left side has degree
++`2*deg(C)-1>=1`. Both cases are impossible. Thus no polynomial Keller
++pair has these exact partial degrees in any polynomial source frame.
++
++The source coordinate change above is used as an explicitly invertible
++re-expression of the same polynomial equations. It is not asserted to be
++an automorphism stabilizing the literal target ring.
++
++The corrected low-beta membership rows are
++`H_1(P)=s^3*b-2*beta*a` and `H_2(Q)=s^3*e-3*beta*d`.
++The erroneous factor 3 on their first terms does not change the degree
++envelopes used by the existing proofs: those factors are nonzero constants,
++the leading rows are unchanged, and `H_0(P)` is unchanged. In particular,
++the constant-leading proof still gets `deg(b)<=3`, and its degree-8/7
++end rows still give `c_2=lambda*b_3`, `c_1=b_3+lambda*b_2`.
++Claims to have displayed the exact full membership system require the
++correction and a new freeze; the scope extension above uses none of those
++membership rows.
++
++Prior coverage supersedes a new consumer for this degree pair. The redirected
++quadratic-source child now audits the exact Moskowicz adapter on the entire
++W16 leading profile, including the `(4,6)` strict systems. Any future use of
++the pole mechanism needs a source class beyond that prior coverage.

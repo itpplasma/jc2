@@ -1,0 +1,21 @@
+{
+  "job": "UFC/nonlinear-branch-coupling/congruence-budget",
+  "base": "80932048f0b64c9ab831334902cac7f1c68e458f",
+  "source_ref": "working-tree inputs pinned by SHA256 below; checkout HEAD was the stated base",
+  "claim_scope": "For one fixed actual-source fibre model, integer solvability of the complete vertical-column (VS) system is equivalent to the Smith divisibility conditions plus the rational left-kernel equalities. The matrix example only shows that torsion can exceed rational elimination; no source realization, sign bound, or JC2 conclusion is claimed.",
+  "result": "research/jobs/UFC/nonlinear-branch-coupling/congruence-budget/continuation-20260925/result.md",
+  "result_sha256": "f0edeefd9b950602c9f3f63094331b8ccd54179dee5931398f9d5b1ce9efd470",
+  "candidate_patch": "research/jobs/UFC/nonlinear-branch-coupling/congruence-budget/continuation-20260925/candidate.patch",
+  "candidate_patch_sha256": "c3ec61bc4d6242b516556e66507b5d3f0c2c428f060310cfe37d410318ca6aa1",
+  "inputs_worktree": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/proof-graph.yaml": "3b9d3e7c1b3c4979abef13f114dd9fb51cffa908737e1277d7f32da5d5103565",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260924/queue/ufc/vertical-specialization/result.md": "8ee76d94cd2cf7afbad7011c44bd522c7b65f7a552226f7d1c77823a709d5a19",
+    "research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/review.md": "f79d06a32d0f5d0d6347006d033fafd7efaf5797c529b9f1889381b7ef6a1afd",
+    "research/coord-20260924/queue/ufc/vertical-left-kernel/result.md": "9129b3b926162f4e42e4bc62818e3490251bff37dbb943b3d0b7f30485dadd82",
+    "research/coord-20260924/queue/ufc/vertical-left-kernel/review-luna-high/review.md": "f60cce2f77eee588b0bc18c745a56f05c12cb9dfdf82c1c35d911978c2e67176",
+    "research/coord-20260924/queue/ufc/source-contact-ramification/result.md": "23f4af889cd6c5c2278fcbb9054b719bff9d747755f4b0e38341e80f4924b35d"
+  },
+  "review_status": "No fresh independent Luna review claimed for this continuation; no authoritative status or plan was changed."
+}

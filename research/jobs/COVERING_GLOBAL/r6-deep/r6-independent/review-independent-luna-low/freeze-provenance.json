@@ -1,0 +1,11 @@
+{
+  "review_path": "review-independent-luna-low/review.md",
+  "review_sha256": "eda76884a03f9c7926a312b991154a440588f171f3eb7ebda1bfdef9a4a94691",
+  "candidate_sha256_verified": "774fbae1d403cc47312b4d146698b44f982117d1ebc7b8edbaec72a3994770b6",
+  "candidate_patch_sha256_verified": "ee956ce2290c7675ed2293955fa30ab425702987c5ddaabfa8067c0c2bcf2572",
+  "inputs_declared": 23,
+  "inputs_hashes_verified": 23,
+  "base_commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "verdict": "PASS WITH SCOPE"
+}

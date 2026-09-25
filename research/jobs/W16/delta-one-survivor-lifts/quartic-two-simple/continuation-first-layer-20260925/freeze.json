@@ -1,0 +1,21 @@
+{
+  "base_commit": "833717f0135066a6b0e11a473b77b2f3be62327a",
+  "scope": "W16_INTEGRALITY; selected q_chart=1,n=3,beta=s carrier; [4,1,1] ODE profile S=sigma*(s-a)^4*((s-a)^2-delta^2), simple roots symmetric about marked quartic root; even d>=4; no source admission or promotion",
+  "claim": "The exact rational first correction admits a polynomial R1/J1 assignment and satisfies the top-two membership compatibility, including a=0 and a!=0. No full-array verdict.",
+  "inputs_at_base": [
+    {"path": "docs/target.md", "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"},
+    {"path": "docs/proof-graph.yaml", "sha256": "f334f08ed5dcb1d045a82fc805fe4047f7537fb2ac4890bf2497588ce7564734"},
+    {"path": "research/jobs/W16/strict-delta-one/strict-membership/result.md", "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"},
+    {"path": "research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md", "sha256": "03f2302e9c34bb72e16333a95247fafc91a6e9eed8ef9860d978a1ca052a46f9"},
+    {"path": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/rational-shape-classification.md", "sha256": "169155d82882f7b069f45585166cc37ba524f7493d90d5c3cc1cdb6a0e3436dc"},
+    {"path": "research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md", "sha256": "2e332f9269127bf5933d348d3f4b16c9d34fd30c8507cba928c99c9d5d89e6c9"},
+    {"path": "research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/quadratic-source-scope/result.md", "sha256": "be664bcaac251124027e97a81969860dc8641b898544e24773c3355bd0225069"},
+    {"path": "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md", "sha256": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b"}
+  ],
+  "artifacts": [
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-first-layer-20260925/result.md", "sha256": "a3996dda0c6c84794e041ea6e0b368f74c245617224312fbfa7584c57779073b"},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-first-layer-20260925/verify_first_layer.py", "sha256": "4ad3e82232c44931fb51b68daff6146378203889077c23eb773f2304f9018ea6"}
+  ],
+  "verification": "python3 .../verify_first_layer.py passed on exact d=4,h=2,k=3 with a=1,delta=2 and symbolic a=0 specialization. The report's algebraic first-layer formulas are general over even d>=4 and coprime h,k>=2.",
+  "limits": ["No R2/J2 solve", "No lower membership rows", "No endpoint solve", "No full-array existence or exclusion", "No status or graph promotion"]
+}

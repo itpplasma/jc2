@@ -1,0 +1,225 @@
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-20260925/result.md b/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-20260925/result.md
+new file mode 100644
+index 00000000..01de7314
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-20260925/result.md
+@@ -0,0 +1,122 @@
++# Quintic-simple: the next Q cap follows from the P cap
++
++25 September 2026. **Exact finite-prefix narrowing only.** Keep
++`rho=(s-a)^5(s-b)`, `a!=b`, `delta=b-a`, even `d>=4`, coprime `h,k>=2`,
++`p=dh`, `q=dk`, `w=d(hk-h-k)+2`, `D=d(h+k)-2`, the original coordinate
++`s`, and one same pair with `kappa!=0`. The roots and full endpoint conditions
++remain in the system.
++
++## Uniform cap coupling
++
++Use the reviewed R2 identity, derived directly from the `z^2` coefficient of
++`B^h-lambda*A^k= z^D G` (here `D>2`):
++
++```text
++B2/B0 = (k/h)*(A2/A0) + binom(k/h,2)*(A1/A0)^2.
++```
++
++Write the leading and next coefficients at infinity as
++
++```text
++A0 = alpha*s^(3p)*(1+a0/s+O(s^-2)),
++A1 = p*alpha*s^(3p-2)*(1+a1/s+O(s^-2)),
++A2 = binom(p,2)*alpha*s^(3p-4)*(1+a2/s+O(s^-2)).
++```
++
++The literal `H^P_(p-2)` row is
++`deg(s^4*A2-(p-1)*s^2*A1+binom(p,2)*A0)<=3p-2`. Its `s^(3p-1)`
++coefficient forces `a2=2*a1-a0`. Also `R1` gives
++`B1/B0=(k/h)*(A1/A0)`. Put `r=k/h=q/p` and
++`e=a1-a0`. Then
++
++```text
++A1/A0 = p*s^-2*(1+e/s+O(s^-2)),
++A2/A0 = binom(p,2)*s^-4*(1+2*e/s+O(s^-2)),
++B1/B0 = q*s^-2*(1+e/s+O(s^-2)).
++```
++
++Substitution in R2 gives
++`B2/B0=binom(q,2)*s^-4*(1+2*e/s+O(s^-2))`, using
++`r*binom(p,2)+binom(r,2)*p^2=binom(q,2)`. If
++`B0=beta*s^(3q)*(1+b0/s+O(s^-2))`, the Q-side row
++`H^Q_(q-2)` requires the second coefficient of `B2` to be
++`2*b1-b0`, where `b1=b0+e` follows from R1. That is exactly the
++coefficient supplied by R2. Thus the P and Q second top caps are compatible
++for every admissible `d,h,k,a,b`; the Q cap gives no new obstruction at this
++order. This comparison never identifies either root with `s=0`.
++
++For `k<h`, the same identity can be written directly as
++`A2=((h-k)/(2h))*A1^2/A0+rho^((p-q)/2)*K`,
++`B2=(k*beta/(h*alpha))*K`. It follows by exact coefficient extraction,
++without importing a formula from another profile. The free next coefficient
++of `K` that meets `H^P_(p-2)` is precisely the one meeting
++`H^Q_(q-2)`.
++
++## Exact sample and control
++
++`verify_qcap.py` constructs the admissible sample
++`(d,h,k,a,b)=(4,3,2,2,5)` with `rho=(s-2)^5*(s-5)`, `p=12`, `q=8`,
++`w=6`, `D=18`, `A0=rho^6`, `B0=rho^4`, and
++`A1=12*(s-2)^15*(s-5)^3*s^16`. It sets
++`A2=(1/6)*A1^2/A0+rho^2*K`, `B2=(2/3)*K`, with
++`K=42*s^20+1260*s^19`. Exact expansion verifies R2 and the literal
++`H_(p-1), H_(p-2), H_(q-1), H_(q-2)` rows directly. The control changes
++the coefficient of `s^19` in `K` by one: R2 still holds, while both second
++H rows acquire a negative `u` power. Both marked roots remain distinct and
++the membership coordinate remains `s`.
++
++This sample checks only the R2/top-cap algebra. It is not a nonzero-J full
++array witness and makes no endpoint claim. The exact-system requirement
++`kappa!=0` is retained in the next row below; the zero-J control is not used.
++
++## First remaining coupling
++
++The next Jacobian row is
++
++```text
++(w-2)*A0'*G2 - p*A0*G2'
++ +(w-1)*A1'*G1 -(p-1)*A1*G1'
++ +w*A2'*G0 -(p-2)*A2*G0'
++ = h*kappa*B0^(h-2)*B1.
++```
++
++With `W=rho^((w-2)/2)`, its first two terms in `G2` combine as
++`-p*A0*W*(G2/W)'`. But `G2` is fixed by the same full power array:
++`G2=[z^(D+2)](B^h-lambda*A^k)`, where `D+2=p+q`; it is not an
++independent correction. More explicitly, put
++
++```text
++N2=(w-1)*A1'*G1-(p-1)*A1*G1' + w*A2'*G0-(p-2)*A2*G0',
++F2=N2-h*kappa*B0^(h-2)*B1.
++```
++
++For a polynomial `G2`, the rational function `G2/W` can have poles at the
++marked roots of order at most `ord(W)`. Since `J2` says
++`(G2/W)'=F2/(p*A0*W)`, its numerator must therefore satisfy the exact
++necessary root divisibility
++
++```text
++(s-a)^(5p/2-1) * (s-b)^(p/2-1) divides F2.
++```
++
++This is a coupled two-root J2 gate on the same `A1,A2,G0,G1,B0,B1`; it is
++not yet a contradiction. The P/Q cap identity above does not establish that
++the globally forced `G2` solves `J2`. The remaining `R_m`, `J_m`, all lower
++`H^P_j,H^Q_j`, the ordinary-t endpoints, and actual chart/source admission
++remain unresolved. No full pair, uniform obstruction, or W16/JC2 conclusion
++follows.
++
++The nearest hostile controls do not transfer: the exact unbounded
++delta-one control satisfies all power and membership rows but has
++`kappa=0`; the reviewed resonant simple-root prefix control passes its first
++off-line support test but fails a later global power row and a Jacobian row.
++Neither addresses this quintic-simple two-root branch.
++
++## Provenance
++
++The uniform coefficient comparison above is symbolic and exact. The adjacent
++verifier uses exact SymPy rational arithmetic on one two-root sample and a
++mutated next-coefficient negative control. Its sample is an arithmetic oracle,
++not a uniform proof or an independent review. Input hashes and the base commit
++are in `freeze.json`. No shared state, queue, proof graph, or plan file was
++changed.
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-20260925/verify_qcap.py b/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-20260925/verify_qcap.py
+new file mode 100644
+index 00000000..813d81aa
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-20260925/verify_qcap.py
+@@ -0,0 +1,91 @@
++#!/usr/bin/env python3
++"""Exact two-root sample for the coupled R2 and top P/Q membership caps."""
++
++import sympy as sp
++
++
++s, u = sp.symbols("s u")
++a, b = sp.Integer(2), sp.Integer(5)
++d, h, k = 4, 3, 2
++p, q = d * h, d * k
++L = h * k - h - k
++w = d * L + 2
++rho = (s - a) ** 5 * (s - b)
++A0, B0 = rho ** (p // 2), rho ** (q // 2)
++
++# Keep both roots and the original marked coordinate s.  These are the
++# reviewed two-root orders, strengthened only as in the R2 continuation.
++ua = max(5 * (p - w) // 2, 5 * d * (h - k) // 2, (5 * p + 3) // 4)
++vb = max((p - w) // 2, d * (h - k) // 2, (p + 3) // 4)
++N = 3 * p - 2 - ua - vb
++assert (ua, vb, N) == (15, 3, 16)
++A1 = p * (s - a) ** ua * (s - b) ** vb * s**N
++
++# For k<h, direct R2 coefficient extraction gives
++# A2=((h-k)/(2h))*A1^2/A0 + rho^((p-q)/2)*K, B2=(k/h)*K.
++C = sp.cancel(A1**2 / A0)
++R = rho ** ((p - q) // 2)
++c = sp.Rational(h - k, 2 * h)
++K = 42 * s ** (3 * q - 4) + 1260 * s ** (3 * q - 5)
++A2 = sp.expand(c * C + R * K)
++B1 = sp.cancel(sp.Rational(k, h) * rho ** ((q - p) // 2) * A1)
++B2 = sp.Rational(k, h) * K
++
++
++def has_negative_u_power(expr):
++    for term in sp.Add.make_args(sp.expand(expr)):
++        exponent = sp.sympify(sp.sympify(term).as_powers_dict().get(u, 0))
++        if exponent.is_negative is True:
++            return True
++    return False
++
++
++def top_h1(A0_, A1_, n):
++    return sp.expand(
++        u ** (3 * n - 3) * A1_.subs(s, 1 / u)
++        - n * u ** (3 * n - 1) * A0_.subs(s, 1 / u)
++    )
++
++
++def top_h2(A0_, A1_, A2_, n):
++    return sp.expand(
++        u ** (3 * n - 6) * A2_.subs(s, 1 / u)
++        - (n - 1) * u ** (3 * n - 4) * A1_.subs(s, 1 / u)
++        + sp.binomial(n, 2) * u ** (3 * n - 2) * A0_.subs(s, 1 / u)
++    )
++
++
++lam = sp.Integer(1)
++R2 = sp.expand(
++    h * B0 ** (h - 1) * B2
++    + sp.binomial(h, 2) * B0 ** (h - 2) * B1**2
++    - lam * k * A0 ** (k - 1) * A2
++    - lam * sp.binomial(k, 2) * A0 ** (k - 2) * A1**2
++)
++assert R2 == 0
++assert not has_negative_u_power(top_h1(A0, A1, p))
++assert not has_negative_u_power(top_h2(A0, A1, A2, p))
++assert not has_negative_u_power(top_h1(B0, B1, q))
++assert not has_negative_u_power(top_h2(B0, B1, B2, q))
++assert all(sp.Poly(f, s).degree() >= 0 for f in (A0, A1, A2, B0, B1, B2))
++
++# A one-unit mutation of K's next coefficient preserves R2, but violates
++# both literal H_(p-2) and H_(q-2) rows (negative u-power survives).
++K_bad = K + s ** (3 * q - 5)
++A2_bad = sp.expand(c * C + R * K_bad)
++B2_bad = sp.Rational(k, h) * K_bad
++R2_bad = sp.expand(
++    h * B0 ** (h - 1) * B2_bad
++    + sp.binomial(h, 2) * B0 ** (h - 2) * B1**2
++    - lam * k * A0 ** (k - 1) * A2_bad
++    - lam * sp.binomial(k, 2) * A0 ** (k - 2) * A1**2
++)
++assert R2_bad == 0
++assert has_negative_u_power(top_h2(A0, A1, A2_bad, p))
++assert has_negative_u_power(top_h2(B0, B1, B2_bad, q))
++
++print(
++    f"R2 and literal H_(p-1), H_(p-2), H_(q-1), H_(q-2) pass; "
++    f"mutated next coefficient preserves R2 and fails both second caps; "
++    f"sample=(d,h,k,a,b)=({d},{h},{k},{a},{b}), (p,q,w)=({p},{q},{w})"
++)

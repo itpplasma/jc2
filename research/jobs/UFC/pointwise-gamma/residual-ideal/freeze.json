@@ -1,0 +1,19 @@
+{
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "candidate": "research/jobs/UFC/pointwise-gamma/residual-ideal/result.md",
+  "candidate_sha256": "32aadcedc2d32111760230b94cb0a0a298eeef099f8a33308ad5b2c9ddc8d212",
+  "base_to_result_patch": "research/jobs/UFC/pointwise-gamma/residual-ideal/candidate.patch",
+  "base_to_result_patch_sha256": "3b59808283aa776d2837b85d26c4fdbaefa143301de4b60fad8c8aec26d7fd1a",
+  "patch_scope": "single added result.md; git diff --no-index /dev/null result.md",
+  "inputs_at_base": {
+    "docs/proof-graph.yaml": "31fa4a9379e75efb36349582f5e355134d2d2a41695687f2feb8521efa201d23",
+    "docs/queue/ufc.yaml": "e01706e4431f3bf10ea78ce3142b39866deabfbc3d999553142094dc74913a71",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+  },
+  "worktree_evidence": {
+    "research/jobs/UFC/pointwise-gamma/gamma-control/result.md": "caad3f77397337a6704bd905c39714a6e75e06bca799d66075b3a7a32b5a4511",
+    "research/jobs/UFC/pointwise-gamma/gamma-control/freeze.json": "69fbfc84fd8df29955c4cc73a84f688d6fc6424f0657b238bb74800a3e479b0e",
+    "research/jobs/UFC/pointwise-gamma/gamma-control/review-independent-luna-low/review.md": "a038fbb2492888a1e1ce332e5d26d75d0b819df83b017952ecbd972e436ce86a"
+  },
+  "disposition": "SCOPED NO-GO; no new source-level theorem or fresh independent review claimed"
+}

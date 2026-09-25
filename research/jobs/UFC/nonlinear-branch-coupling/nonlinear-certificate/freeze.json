@@ -1,0 +1,18 @@
+{
+  "job": "UFC/nonlinear-branch-coupling/nonlinear-certificate",
+  "base": "833717f0135066a6b0e11a473b77b2f3be62327a",
+  "source_ref": "working-tree inputs pinned by SHA256 below; checkout HEAD was the stated base",
+  "claim_scope": "For every actual polynomial Keller pair and every affine parameter pair (p,q) in C^2, the affine point fibre is reduced and each point has local intersection multiplicity one; Q is unramified on every affine component of every finite P-fibre. A higher affine contact profile is impossible uniformly in (p,q). No transfer to the G10b target-polar boundary divisor is established.",
+  "result": "research/jobs/UFC/nonlinear-branch-coupling/nonlinear-certificate/result.md",
+  "result_sha256": "218a6dca94dc27f34b8001abdd7590a514362122828358bb84985ef7293b66b8",
+  "candidate_patch": "research/jobs/UFC/nonlinear-branch-coupling/nonlinear-certificate/candidate.patch",
+  "candidate_patch_sha256": "1a137aba0a6cb13ab69a51d739e2ece57f3923ab826e2343ad94b63e8394f737",
+  "inputs_worktree": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "research/jobs/UFC/nonlinear-branch-coupling/finite-source-units/result.md": "deb5df12ee4b2a104305abe28fe3ce22084fa61a20d3f7fad32777d3ec083565",
+    "research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/result.md": "22be379e76a0c4d072625cd0c62411e20a535507aceb36812cb585a09db97e07",
+    "research/coord-20260924/strategy-execution/G10d-actual-source-boundary/result.md": "18c8bf71e9616f13759042904d1c5af3a2f3a4654f2499aeef8cb3a2d19e3600",
+    "research/coord-20260924/strategy-execution/G10d-actual-source-boundary/review-luna/review.md": "f435a7c91dce137213415a20d26184ec45e2c6ccb74294c37ad066482ef721a1"
+  },
+  "review_status": "No fresh independent review claimed; no authoritative status or plan was changed."
+}

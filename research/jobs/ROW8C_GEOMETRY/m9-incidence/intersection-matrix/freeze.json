@@ -1,0 +1,14 @@
+{
+  "job": "ROW8C_GEOMETRY/m9-incidence/intersection-matrix",
+  "status": "narrowed",
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "artifact": "research/jobs/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/result.md",
+  "artifact_sha256": "f2b86b280518341ff23fae379d5779bc45a181705c4dca200c409348bc70f444",
+  "worktree_patch": "research/jobs/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/candidate.patch",
+  "worktree_patch_sha256": "91cb1e459428d9b8f17fe941b2380d281ff019368cdfff6c7613757ecedeabf2",
+  "inputs": [
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/continuation-20260925.md","sha256":"684bc9ff33abc35cbe5a39e4280dccfabb95581c018bdc8d1ca7cb498e8c4dde","base_commit":"69dce916f1e872fe61059446686550cb1ce9d60f","patch_sha256":"35cc9ad7606806a2196cd0d79c60d98adb04e79f8ef0d45d3e765a1b211218e5"},
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/review-luna-independent-20260925/review.md","sha256":"75dc767fdda7af6009c11afd44fd1319b28097bf907043c8cac619038cd35684","verdict":"PASS WITH SCOPE"},
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/continuation-freeze-20260925.json","sha256":"1a90dc245abc320a2d361f0138b20e9b76d0d8b97955c1195788a214eb4c5e7e"}
+  ]
+}

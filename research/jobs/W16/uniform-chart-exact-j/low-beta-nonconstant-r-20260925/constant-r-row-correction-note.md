@@ -1,0 +1,5 @@
+# Constant-r row correction and proof audit
+
+The exact formula in the base packet gives `P:H_1=s^3*b-2*beta*A` and `Q:H_2=s^3*e-3*beta*D`. The base packet currently displays an extra factor 3 on each `s^3` term. This two-line correction is isolated in `constant-r-row-correction.patch`; no base file was changed in this capsule.
+
+The constant-r contradiction survives the correction. The corrected `P:H_1` row still gives `deg(b)<=3`, because `deg(beta*A)=2` and `deg(H_1)<=6`. The exact P `H_0` row and Q `H_1` row, used for the coefficient constraints and `deg(c),deg(f),deg(g)`, are unchanged. The corrected Q `H_2` row has degree at most 5 once the unchanged `t^3` Jacobian row gives `deg(e)<=3`, so it remains automatic under the bound 9. The exact Jacobian rows are unchanged, including the contradiction from the `t^2`, `t^1`, and `t^0` equations. Thus the proof's used degree bounds and final contradiction remain valid, although the prior review does not validate the old incorrect row displays.

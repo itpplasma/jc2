@@ -1,0 +1,58 @@
+{
+  "job_id": "COVERING_GLOBAL/covering-terminal/terminal-adversary",
+  "consumer": "COVERING_CASE_ASSEMBLY",
+  "base_commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+  "base_was_HEAD_at_task_start": true,
+  "frozen_at": "2026-09-25",
+  "state": "scoped-no-go-source-admission-open",
+  "result_path": "research/jobs/COVERING_GLOBAL/covering-terminal/terminal-adversary/continuation-20260925/result.md",
+  "result_sha256": "aaf9f207c259d0c52463d88772234b75ab2f832326189603bdc0d9c7deeb756e",
+  "candidate_patch_path": "research/jobs/COVERING_GLOBAL/covering-terminal/terminal-adversary/continuation-20260925/candidate.patch",
+  "candidate_patch_format": "git diff --no-index --binary /dev/null result.md; one-file result artifact",
+  "candidate_patch_sha256": "39509efa6bb2c7b9b43210ec4c30b01d8d85895a4a026b49784d0dff81c93f09",
+  "worktree_patch_scope": "This report patch only; unrelated tracked and untracked worktree changes were preserved and are not incorporated.",
+  "review_status": "No fresh independent review. Existing source-coverage review retains its narrower family-level scope.",
+  "assigned_job_ids_retained_for_followup": [
+    "COVERING_GLOBAL/covering-terminal/terminal-adversary",
+    "COVERING_GLOBAL/covering-terminal/properness-bridge",
+    "COVERING_GLOBAL/covering-terminal/logical-minimization",
+    "COVERING_GLOBAL/covering-terminal/inverse-polynomial",
+    "COVERING_GLOBAL/covering-terminal/identity-transport",
+    "COVERING_GLOBAL/covering-terminal/cover-degree",
+    "COVERING_GLOBAL/covering-terminal/case-consumer"
+  ],
+  "agent_capacity_note": "No child reviewer could be launched: all eight agent slots were occupied by the controller and the six other lane leads.",
+  "controller_supplied_control": "Read-only scluster/acluster results reported by the controller on 2026-09-25: 9,970 abstract records including replay-confirmed adj-nofold (8,9), mu=9, D=2 node-rule seed; acluster mu=6, D=1 seed. Used only as abstract local-cover controls; exact remote packets are not part of this report patch.",
+  "inputs": [
+    {"path": "AGENTS.md", "sha256": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672"},
+    {"path": "PLAN.md", "sha256": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf"},
+    {"path": "docs/frontier-index.md", "sha256": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9"},
+    {"path": "docs/target.md", "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"},
+    {"path": "docs/proof-graph.yaml", "sha256": "3b9d3e7c1b3c4979abef13f114dd9fb51cffa908737e1277d7f32da5d5103565"},
+    {"path": "docs/lane-queue.yaml", "sha256": "4071744dcca346c32a96ec654d28eecce92c005cf09678b4ec56d904b424b3f5"},
+    {"path": "scripts/proof_context.py", "sha256": "6cb9aab123c69d2b0497e1e29d06b4d7ff64e11412f41abbab439d91ce3d9f9b"},
+    {"path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/result.md", "sha256": "51218ba2d43bab1b7309c40f1702ebde60c2f62952e013194f92cb7abca00394"},
+    {"path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/freeze.json", "sha256": "813e76d717eaec0ee0bc2ae2d792d1ad48d73e9e7c2e147cc245f21f7039735f"},
+    {"path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/review-independent-luna-low/review.md", "sha256": "e30d2946b9283e178445c5c6b407e4e8bcd7c499520fdb05228a7b13df60c1e1"},
+    {"path": "research/jobs/COVERING_GLOBAL/r6-deep/sp3/review-independent-luna-low/review.md", "sha256": "f4d9205f124e7661c1bacde2657376ced38b3ee1fa3c295cfaea807082cf1f08"},
+    {"path": "research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/review-independent-luna-low/review.md", "sha256": "1175eebc0ba6ff4f571e469cfb6123ac6561772b054ddb03fef660812e8ac0ff"},
+    {"path": "research/jobs/COVERING_GLOBAL/r7-support/sole-active-bypass/review-independent-luna-low/review.md", "sha256": "46800d57a0b6533652fc41356437bcb647da56312d05283fad63e04f010e8991"}
+  ],
+  "archived_inputs": [
+    {
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/final-assembly-20260921/12-coverage-refresh-20260923e.md",
+      "sha256": "c872e4171e6db5baac0700d90bc935123fa0c810f203b5311ae2fb83abf978e4"
+    },
+    {
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "docs/route-ledger.md",
+      "sha256": "afdce1a2ff7ea27f32cc50f9bf9cc560e5e1a40e8151647408693fc9cd28faa3"
+    }
+  ],
+  "nonclaims": [
+    "No actual Keller source realizes an open contract.",
+    "No JC2 theorem, counterexample, graph status, or parent consumer is promoted.",
+    "The cluster controls do not instantiate the actual-source carrier."
+  ]
+}

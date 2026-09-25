@@ -1,0 +1,14 @@
+{
+  "job": "ROW8C_GEOMETRY/m9-incidence/conductor-contact",
+  "status": "narrowed",
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "artifact": "research/jobs/ROW8C_GEOMETRY/m9-incidence/conductor-contact/result.md",
+  "artifact_sha256": "d9254dfd51abee3573ad4254c91f0055b7afdbef43408416770d6eb736b325fc",
+  "worktree_patch": "research/jobs/ROW8C_GEOMETRY/m9-incidence/conductor-contact/candidate.patch",
+  "worktree_patch_sha256": "a0e3d88ecb5f8b12449fd9208a11aaa4218a76523ce2002d3e3e0684690fdb83",
+  "inputs": [
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/continuation-20260925.md","sha256":"04476f6a19f42f80eae41f8f42fbab7f58c8f297b0fa93c54eebe14f2968d0f4","base_commit":"c4ad863afae3fafd483e8d34ec5c6bfae6e714dc","patch_sha256":"eb9439c83cbe4d70220bd195a47b2f8a2b6bd93a7517c2a9471742160628a903"},
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/review-luna-low/review.md","sha256":"4b0cdd28d2654095f3791f6aee6cfabb3944e1c7a927cbb46a7c255af546d94f","verdict":"PASS"},
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/continuation-freeze.json","sha256":"f32c340f6d38f538274490fb10df5948aa518a38748ed2a940db99f297ab7391"}
+  ]
+}

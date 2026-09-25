@@ -22,18 +22,82 @@ packages:
   falsifier: One source predicate is omitted, overlaps are treated as independent obligations, or completeness is
     merely asserted.
   jobs:
-    g0-entrance: Recover the exact G0 finite-normalizer entrance and match every source hypothesis to the unchanged
-      polynomial Keller pair.
-    r1-prefix: Reconcile reviewed R1 exclusions with their complete smoothness, prime-count, residue and cap hypotheses
-      without reopening already closed subclasses.
-    r2-prefix: Reconcile the reviewed two-prime R2 cases with current normalizer incidence data and identify only
-      genuinely uncovered interfaces.
-    r3-r5-prefix: Audit the R3 and R5 reviewed coverage and its transport to the current graph, keeping singular-source
-      and higher-residue conditions separate.
-    partition-predicates: Express the historical source classification as explicit predicates with an exhaustive
-      disjunction rather than an informal row list.
-    overlap-map: Prove the claimed R4 intersections with R6 and R7 and eliminate duplicate obligations from the
-      candidate cover.
+    g0-entrance:
+      task: >-
+        Recover the exact G0 finite-normalizer entrance and match every source hypothesis to the
+        unchanged polynomial Keller pair.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/exhaustive-cover/g0-entrance/result.md
+      note: >-
+        reviewed at the literal G0 scope; no new proof required by this capsule (author-level, not
+        independently reviewed): It matches the actual F->(Y,pi,M,D) object (M nonempty pure
+        one-dimensional, D=(pi(M))_red complete, components A1-normalized) to the tracked review
+        research/coord-20260922/g0-closure-review/review.md. Closes only the G0 entry of
+        COVERING_SOURCE_COVERAGE; R1-R7 and the parent remain open. No review file sits next to this
+        packet.
+    r1-prefix:
+      task: >-
+        Reconcile reviewed R1 exclusions with their complete smoothness, prime-count, residue and cap
+        hypotheses without reopening already closed subclasses.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/exhaustive-cover/r1-prefix/result.md
+      note: >-
+        scoped exclusion verified; no universal R1 transfer (author-level, not independently reviewed):
+        The FA/08 bundle (complete irreducible coprime divisor 2<=r<s, smooth Y, one smooth reduced A1
+        missing prime, residue degree one, named cap/source interfaces) is excluded by CAP_hM plus the
+        reviewed one-prime Stein consumer. G0 does not imply smoothness, one prime, residue degree one
+        or coprimality, so all complementary sources stay elsewhere in the cover.
+    r2-prefix:
+      task: >-
+        Reconcile the reviewed two-prime R2 cases with current normalizer incidence data and identify
+        only genuinely uncovered interfaces.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/exhaustive-cover/r2-prefix/result.md
+      note: >-
+        scoped exclusion by reviewed composition; same-source admission remains part of the global cover
+        (author-level, not independently reviewed): The two-prime bundle (smooth Y, two disjoint smooth
+        A1 primes, both residue degree one, C/201-202/C126 interfaces) is excluded via CAP_hM at h_M=2
+        and the reviewed two-prime Stein consumer. Higher residue degree and singular Y or primes remain
+        separate admission cases; no broader R2 or global exclusion follows.
+    r3-r5-prefix:
+      task: >-
+        Review the same-source R3 composition CAP_hM implies T_hM clause by clause and obtain the
+        Seifert S^3 classification QC receipt that T_hM cites, retaining all R4/R5/R6/R7 admission
+        residuals.
+      state: narrowed
+      result: research/jobs/COVERING_GLOBAL/exhaustive-cover/r3-r5-prefix/result.md
+      note: >-
+        narrowed; composition remains open at R3 (author-level, not independently reviewed): CAP_hM
+        (producer, all finite prime counts) and T_hM (conditional consumer) are each reviewed, but "the
+        composition itself was not freshly reviewed" and T_hM cites the Seifert classification of S^3
+        without a QC receipt. R5(ii) follows FA/12: one-prime, mixed, two-prime singular and
+        all-singular H>=3 cases are excluded at the irreducible non-special coprime marked-end contract;
+        special and reducible ends stay in R6/R7.
+    partition-predicates:
+      task: >-
+        Express the historical source classification as explicit predicates with an exhaustive
+        disjunction rather than an informal row list.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/exhaustive-cover/partition-predicates/result.md
+      note: >-
+        proved as a census of the complete divisor; not an exclusion theorem (author-level, not
+        independently reviewed): Under G0 the exhaustive disjoint split is h=1 with (r,m) cases and
+        finite-singularity strata (nodes/cusps, first-E6, unibranch, multibranch with W subset C[p] or
+        not) versus h>=2 disjoint or meeting components. It partitions divisor geometry only; it does
+        not partition R1-R7 labels (R4/R6/R7 overlap, Row8c is a gate) and proves no source realization.
+    overlap-map:
+      task: >-
+        Prove the claimed R4 intersections with R6 and R7 and eliminate duplicate obligations from the
+        candidate cover.
+      state: blocked
+      result: research/jobs/COVERING_GLOBAL/exhaustive-cover/overlap-map/result.md
+      note: >-
+        predicate-level overlap recorded; no actual-source intersection or theorem containment proved
+        (author-level, not independently reviewed): The FA/12 label "R4 inside R6/R7" (e=3, f=2, smooth
+        Y, mu>=11) is a classification statement, and the R6(c) absorption phrase does not cover the e=3
+        smooth-Y contract. Missing input, outside this job: a source-derived marked certificate for the
+        retained e=3,f=2 carrier matching every hypothesis of one named full-carrier R6/R7 exclusion or
+        naming the failed clause (the r4-terminal next_test under COVERING_R4_RESIDUAL).
     uncovered-witness:
       task: Audit whether pinned historical residual labels define a finite disjoint predicate partition or source witnesses; preserve overlaps, bypasses, and the distinction between contract consistency and actual source realization.
       state: done
@@ -136,6 +200,8 @@ packages:
       freeze: research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/freeze.json
       review: research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/review-independent-luna-low/review.md
       evidence_refs: [COVERING_R6_DEEP_SEPARATED_TWO_ACTIVE_BYPASS]
+      review_provenance: >-
+        research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/review-independent-luna-low/freeze-provenance.json
       note: PASS WITH SCOPE. This same-source subclass is excluded without Row8c; no theorem places all remaining deep carriers in the predicate.
       next_test: Determine whether an actual complete deep carrier has one active component, shared ends, or at least three active components, and address that exact incidence.
 - id: r7-support
@@ -195,20 +261,130 @@ packages:
   consumer: COVERING_CASE_ASSEMBLY
   falsifier: A surface theorem is used without its one-boundary, smoothness, Stein or attachment hypotheses.
   jobs:
-    normalizer-fibration: Determine which surviving covering sources admit an A1-fibration on the actual normalizer
-      and which require a separate multi-prime theorem.
-    stein-trace: Test the precise source-to-Stein-trace entrance on an unclosed higher-residue or special-infinity
-      class, retaining framing and Chern data.
-    multi-prime-handles: Construct the actual relative handlebody for several missing primes rather than summing
-      single-knot cap inequalities.
-    singular-resolution: Audit a singular-normalizer resolution against the intended topological or affine obstruction,
-      keeping exceptional source data.
-    source-euler-plus: Seek a labelled geometric constraint strengthening the Euler ledger that is not satisfied
-      by the archived scalar controls.
-    two-output-geometry: Compare both coordinate maps on one completed source to derive a joint covering restriction
-      unavailable from either map alone.
-    import-countermodel: For a proposed imported theorem, construct the smallest admissible boundary model violating
-      one required hypothesis and state the missing adapter.
+    normalizer-fibration:
+      task: >-
+        Determine which surviving covering sources admit an A1-fibration on the actual normalizer and
+        which require a separate multi-prime theorem.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/source-geometry-imports/normalizer-fibration/result.md
+      freeze: research/jobs/COVERING_GLOBAL/source-geometry-imports/normalizer-fibration/freeze.json
+      review: >-
+        research/jobs/COVERING_GLOBAL/source-geometry-imports/normalizer-fibration/review-independent-luna-low/review.md
+      note: >-
+        NARROWED for the two coordinate projections; arbitrary fibrations and source admission remain
+        open (independently reviewed): On the conditional R4 carrier the profiles (g_u,k_u)=(0,3) and
+        2g_v+k_v=9 are never (0,1), so neither coordinate projection is an A1-fibration; carriers with
+        several missing primes need a separate multi-prime theorem. The remaining step (source
+        admission, or a fibration by a different function) is outside this job; the different-function
+        test is carried by the proposed r4-carrier-inertia package.
+    stein-trace:
+      task: >-
+        Test the precise source-to-Stein-trace entrance on an unclosed higher-residue or
+        special-infinity class, retaining framing and Chern data.
+      state: blocked
+      result: research/jobs/COVERING_GLOBAL/source-geometry-imports/stein-trace/result.md
+      freeze: research/jobs/COVERING_GLOBAL/source-geometry-imports/stein-trace/freeze.json
+      review: >-
+        research/jobs/COVERING_GLOBAL/source-geometry-imports/stein-trace/review-independent-luna-low/review.md
+      note: >-
+        BLOCKED at same-source trace construction (independently reviewed): The R4 contract has f_E=2,
+        outside the archived residue-one coprime trace candidate; the Q4 (4,14) calculation has no Stein
+        trace or c_1 pairing. Missing input: admission of an actual source to the complete multi-prime
+        boundary contract and construction of the simultaneous oriented Stein trace with its relative
+        form and c_1, or a source theorem supplying a weaker trace contract at residue degree two.
+    multi-prime-handles:
+      task: >-
+        Construct the actual relative handlebody for several missing primes rather than summing
+        single-knot cap inequalities.
+      state: blocked
+      result: research/jobs/COVERING_GLOBAL/source-geometry-imports/multi-prime-handles/result.md
+      freeze: research/jobs/COVERING_GLOBAL/source-geometry-imports/multi-prime-handles/freeze.json
+      review: >-
+        research/jobs/COVERING_GLOBAL/source-geometry-imports/multi-prime-handles/review-independent-luna-low/review.md
+      note: >-
+        (independently reviewed) Under the conditional Q4 (4,14) contract with one degree-nine action,
+        the packet retains the genuine joint relations 2 = -24(nu_i + lk(K_i,K_(3-i))) + sum_a
+        lk(K_i,R_a) and the shared edge lattices L_U, but "Block: no actual source-to-Stein-handlebody
+        adapter for several missing primes is established"; framings and linking numbers stay
+        undetermined and no Stein form exists. Missing input: an actual Keller source meeting the
+        simultaneous smooth marked-collar contract (or a theorem deriving a weaker one) plus its
+        oriented relative trace with framing matrix and c_1 pairing. Summing single-knot cap
+        inequalities is recorded as the first failed transfer and must not be revived; the joint adapter
+        itself is not claimed impossible.
+    singular-resolution:
+      task: >-
+        Audit a singular-normalizer resolution against the intended topological or affine obstruction,
+        keeping exceptional source data.
+      state: blocked
+      result: research/jobs/COVERING_GLOBAL/source-geometry-imports/singular-resolution/result.md
+      freeze: research/jobs/COVERING_GLOBAL/source-geometry-imports/singular-resolution/freeze.json
+      review: >-
+        research/jobs/COVERING_GLOBAL/source-geometry-imports/singular-resolution/review-independent-luna-low/review.md
+      note: >-
+        NARROWED by the general actual-source resolution; BLOCKED at the singular-carrier-specific
+        obstruction adapter (independently reviewed): The general model W° -> X with the (F3)
+        discrepancy identity and one dicritical root per affine-boundary forest component is confirmed;
+        exceptional curves are never finite-normalizer primes. Missing input: a single actual Keller
+        pair with singular finite normalizer, its complete finite map and omitted support, on which
+        every exceptional curve, Jacobian order and attachment can be listed.
+    source-euler-plus:
+      task: >-
+        Seek a labelled geometric constraint strengthening the Euler ledger that is not satisfied by the
+        archived scalar controls.
+      state: retired
+      result: research/jobs/COVERING_GLOBAL/source-geometry-imports/source-euler-plus/result.md
+      freeze: research/jobs/COVERING_GLOBAL/source-geometry-imports/source-euler-plus/freeze.json
+      review: >-
+        research/jobs/COVERING_GLOBAL/source-geometry-imports/source-euler-plus/review-independent-luna-low/review.md
+      note: >-
+        NARROWED to the existing two-output ledger; no additional source constraint is established
+        (independently reviewed): The per-prime counts (R_u,R_v)=(12,18) and the five v-profiles are
+        exactly the sibling two-output result, and "repeating it would not be a new mechanism". Covered
+        by the reviewed two-output-geometry job; the packet's named next input (the completed generic
+        v-fibre, or a same-source invariant excluding a profile) is carried by the proposed
+        r4-carrier-inertia package.
+    two-output-geometry:
+      task: >-
+        Compare both coordinate maps on one completed source to derive a joint covering restriction
+        unavailable from either map alone.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/result.md
+      freeze: research/jobs/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/freeze.json
+      review: >-
+        research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/review-luna-direct/review.md
+      monodromy_continuation: >-
+        research/jobs/COVERING_GLOBAL/source-geometry-imports/continuation-20260925/result.md
+      monodromy_freeze: >-
+        research/jobs/COVERING_GLOBAL/source-geometry-imports/continuation-20260925/freeze.json
+      monodromy_review: >-
+        research/jobs/COVERING_GLOBAL/source-geometry-imports/continuation-20260925/review-independent-luna-low/review.md
+      note: >-
+        (independently reviewed) Same-source two-direction ledger on the degree-eleven carrier: R_w =
+        sum (e_j-1) f_j deg(w|D_j) = mu+2g_w+k_w-2 gives (R_u,R_v)=(12,18), confirms (g_u,k_u)=(0,3) and
+        forces 2g_v+k_v=9, i.e. (g_v,k_v) in {(0,9),(1,7),(2,5), (3,3),(4,1)}. The direct Luna review
+        finds no bad bridge and its crosswalk wording repair is applied in the job result; the OpenCode
+        dispatch returned no verdict (provider.no-route) and is not evidence. Open: the completed
+        generic v-fibre and its k_v; no profile, passport, R4/R6/R7 cell or parent is closed. The
+        separately reviewed monodromy continuation (PASS WITH SCOPE) shows that, conditional on the
+        complete degree-eleven carrier, inertia (2,1^9) forces the monodromy S_11 and the other inertia
+        is (3,3,1^5); the next test is an exact same-carrier Hurwitz or incidence discriminator, not an
+        unconditional source exclusion.
+    import-countermodel:
+      task: >-
+        For a proposed imported theorem, construct the smallest admissible boundary model violating one
+        required hypothesis and state the missing adapter.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/source-geometry-imports/import-countermodel/result.md
+      freeze: research/jobs/COVERING_GLOBAL/source-geometry-imports/import-countermodel/freeze.json
+      review: >-
+        research/jobs/COVERING_GLOBAL/source-geometry-imports/import-countermodel/review-independent-luna-low/review.md
+      note: >-
+        CONDITIONAL HYPOTHESIS COUNTERMODEL; not a Keller-source witness (independently reviewed): The
+        R4 degree-eleven contract (support D union D', primes E(3,2), E'(2,1)) violates the residue-one
+        hypothesis of the archived coprime two-prime Stein trace author proof at f_E=2 and also its
+        irreducible-curve hypothesis, so "direct transfer ... is blocked". Missing adapter: a source
+        theorem covering a residue-degree-two prime with reducible support, or a same-source exclusion
+        of the R4 contract; the author proof stays AUTHOR-PROOF and unrefuted.
 - id: covering-terminal
   target: Assemble only genuinely applicable exclusions into the unrestricted inverse conclusion.
   consumer: COVERING_CASE_ASSEMBLY
@@ -225,5 +401,183 @@ packages:
     identity-transport: Track all four inverse identities through every coordinate change used by the source classification.
     logical-minimization: Identify mathematically proved bypasses and redundant overlapping obligations in the candidate
       AND/OR route without deleting required scope gates.
-    terminal-adversary: Independently reconstruct the entire proposed covering proof from frozen source contracts
-      and return the first missing implication, not a status-count score.
+    terminal-adversary:
+      task: >-
+        Independently reconstruct the entire proposed covering proof from frozen source contracts and
+        return the first missing implication, not a status-count score.
+      state: done
+      result: >-
+        research/jobs/COVERING_GLOBAL/covering-terminal/terminal-adversary/continuation-20260925/result.md
+      freeze: >-
+        research/jobs/COVERING_GLOBAL/covering-terminal/terminal-adversary/continuation-20260925/freeze.json
+      note: >-
+        scoped no-go at actual-source admission; no JC2 conclusion (author-level, not independently
+        reviewed): The first unsupported implication is "a hypothetical nonproper Keller map -> its own
+        complete source carrier lies in a reconciled case -> a same-source reviewed consumer excludes
+        it"; a conditional terminal suffix (proper -> finite etale -> mu=1 -> isomorphism) is drafted
+        but is lead synthesis, not fresh review. The freeze states "No fresh independent review" and
+        that no child reviewer could be launched; the six sibling covering-terminal job ids are retained
+        for follow-up and remain open. Next artifact named by the packet: one frozen source-derived
+        carrier with its complete omitted set and markings, with every R4/R6/R7/Row8c consumer applied
+        clause by clause (see proposals).
+- id: r4-carrier-inertia
+  target: >-
+    Turn the reviewed conditional S_11 inertia types and the five v-fibre profiles of the degree-eleven
+    R4 carrier into exact finite tests that eliminate profiles or same-carrier adapters.
+  consumer: COVERING_R4_RESIDUAL
+  inputs:
+  - COVERING_R4_E3_F2_RESIDUE_MAP_CONDITIONAL
+  - COVERING_R4_RESIDUE_SCOPE_AUDIT
+  - COVERING_ARCHIVE_LABELS_UNDERDETERMINE_SOURCE_COVERAGE
+  - R7_SOLE_ACTIVE_SINGLE_CYCLE_MARKING_SCOPE
+  files:
+  - research/jobs/COVERING_GLOBAL/source-geometry-imports/continuation-20260925/result.md
+  - research/jobs/COVERING_GLOBAL/source-geometry-imports/continuation-20260925/review-independent-luna-low/review.md
+  - research/jobs/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/result.md
+  - research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/review-luna-direct/review.md
+  - research/jobs/COVERING_GLOBAL/source-geometry-imports/normalizer-fibration/result.md
+  - research/jobs/COVERING_GLOBAL/source-geometry-imports/source-euler-plus/result.md
+  ownership: >-
+    Every test is run on the one frozen carrier (mu=11, support D union D', primes E(3,2) and E'(2,1),
+    Chau (2,3) ray, u-profile (0,3)) with all eleven sheets retained; no profile, tuple or adapter is
+    promoted to a source witness.
+  falsifier: >-
+    A test deletes the nine index-one sheets, replaces the carrier by an abstract cover, or reads a
+    Hurwitz-tuple non-existence as an unconditional source exclusion.
+  jobs:
+    u-fibre-hurwitz-tuple:
+      task: >-
+        Decide by exact search whether S_11 permutations with two (3,3,1^5) factors, four transpositions
+        and three pole cycles summing to eleven multiply to one and generate a transitive group.
+      state: open
+      falsifier: >-
+        no such tuple exists, contradicting the reviewed u-profile (0,3) and forcing a ledger recount.
+    v-profile-hurwitz-exclusion:
+      task: >-
+        For each profile (g_v,k_v) in {(0,9),(1,7),(2,5),(3,3),(4,1)}, decide whether three (3,3,1^5)
+        factors, six transpositions and k_v pole cycles admit a genus-g_v product-one transitive tuple.
+      state: open
+      falsifier: every profile admits a tuple, so this test eliminates nothing.
+    pencil-fibration-ledger:
+      task: >-
+        Compute the directional ledger for the general target pencil w=au+bv and for any target
+        polynomial coordinate, and decide whether any pulled-back function has generic fibre profile
+        (0,1).
+      state: open
+      falsifier: >-
+        some target function yields (g,k)=(0,1), giving an A1-fibration candidate that the coordinate
+        test missed.
+    r6-r7-action-degree-match:
+      task: >-
+        Test each reviewed R6/R7 same-carrier action (the degree-nine Q4 action, the sole-active
+        one-cycle slice) against the degree-eleven S_11 and transposition requirement and return the
+        first mismatched label.
+      state: open
+      falsifier: >-
+        an existing action matches degree, D' transposition and D (3,3,1^5) type, so the crosswalk gains
+        a genuine same-carrier match.
+    van-kampen-incidence-audit:
+      task: >-
+        List the D union D' incidence data (affine intersections, cusp, infinity attachments, D'
+        singularities on the (2,3) ray) needed for a Zariski-van Kampen presentation and record which
+        the contract fixes.
+      state: open
+      falsifier: >-
+        the contract already fixes all data, in which case the presentation itself must be written and
+        tested.
+    passport-clause-table:
+      task: >-
+        Apply the inertia types, S_11 and the five v-profiles as clauses to the three surviving
+        node-only passports (4,0,0,4), (2,1,0,4), (0,2,0,4) and record satisfied, failed and unknown per
+        passport.
+      state: open
+      falsifier: all clauses are unknown for all passports, so inertia has no incidence content.
+    based-meridian-relations:
+      task: >-
+        Test whether the D' transposition and the two D 3-cycles satisfy the based-complement relations
+        of the reviewed sole-active-marks packet when both active components are retained.
+      state: open
+      falsifier: >-
+        the relations require a single nontrivial cycle, which the r4-r7-adapter already excludes, so
+        the test collapses to that record.
+- id: covering-admission-audit
+  target: >-
+    State the source-admission implication that the terminal synthesis identifies as the first gap and
+    test it clause by clause on the G0 object, the frozen degree-eleven carrier and the controller
+    cluster seeds.
+  consumer: COVERING_CASE_ASSEMBLY
+  inputs:
+  - COVERING_ARCHIVE_LABELS_UNDERDETERMINE_SOURCE_COVERAGE
+  - COVERING_R4_RESIDUE_SCOPE_AUDIT
+  - R6_DEPTH_SP1SP3_ADMISSION_SCOPE
+  - COVERING_R6_DEEP_SEPARATED_TWO_ACTIVE_BYPASS
+  - COVERING_R7_SOLE_ACTIVE_CAP_STANDALONE_NOGO
+  - R7_SOLE_ACTIVE_SINGLE_CYCLE_MARKING_SCOPE
+  files:
+  - research/jobs/COVERING_GLOBAL/covering-terminal/terminal-adversary/continuation-20260925/result.md
+  - research/jobs/COVERING_GLOBAL/exhaustive-cover/partition-predicates/result.md
+  - research/jobs/COVERING_GLOBAL/exhaustive-cover/r1-prefix/result.md
+  - research/jobs/COVERING_GLOBAL/exhaustive-cover/r2-prefix/result.md
+  - research/jobs/COVERING_GLOBAL/source-geometry-imports/singular-resolution/result.md
+  - research/jobs/COVERING_GLOBAL/source-geometry-imports/import-countermodel/result.md
+  - research/jobs/COVERING_GLOBAL/source-geometry-imports/stein-trace/result.md
+  ownership: >-
+    Only the G0 object F->(Y,pi,M,D), the frozen R4 carrier and the two cluster seeds are used as
+    carriers; every clause outcome is recorded as satisfied, failed or unknown, never as a closure.
+  falsifier: >-
+    A clause is marked satisfied from compatible abstract data, a divisor-level consumer is applied
+    without its omitted-strata argument, or a bundle is counted twice as an independent obligation.
+  jobs:
+    predicate-derivation-table:
+      task: >-
+        For each reviewed R1, R2, R3 and R5 predicate bundle, record which clauses follow from the G0
+        object alone and which require a separate same-source derivation.
+      state: open
+      falsifier: >-
+        every clause follows from G0, which would make the bundles universal and contradict the packets.
+    disjunction-landing:
+      task: >-
+        Evaluate the partition-predicates disjunction on the G0 object and assign each branch its
+        residual label among R1-R7 and the Row8c gate, or exhibit the first branch without a label.
+      state: open
+      falsifier: a divisor branch has no assigned residual label, exposing an uncovered predicate.
+    carrier-clause-matrix:
+      task: >-
+        Apply the r6-independent incidence trichotomy (one active component, shared ends, at least three
+        active components) and the Row8c o=1, e_j|k_j gate to the frozen degree-eleven carrier and
+        record every clause outcome.
+      state: open
+      falsifier: >-
+        the carrier satisfies a reviewed bypass predicate completely, giving a same-carrier exclusion
+        that must be independently reviewed.
+    omitted-strata-audit:
+      task: >-
+        Identify the strata and incidences (cusp of D, D meets D', infinity attachments) that the
+        generic-fibre ledgers do not see and state the separate argument each divisor-level consumer
+        needs there.
+      state: open
+      falsifier: no consumer depends on those strata, so the generic-fibre ledgers suffice.
+    residue-two-clause-audit:
+      task: >-
+        List every clause of the archived coprime residue-one two-prime trace author proof that fails at
+        f_E=2 or reducible support and state the weakest surviving trace contract.
+      state: open
+      falsifier: >-
+        no clause survives at f_E=2, so a residue-two trace contract needs an entirely new construction.
+    singular-normalizer-test:
+      task: >-
+        Determine from the (3,2) and (2,1) prime data and the etale source whether the carrier
+        normalizer is singular over the cusp of D or over D meets D', and if so specialize the (F3)
+        discrepancy identity there.
+      state: open
+      falsifier: >-
+        the normalizer is smooth everywhere, so the singular-resolution block has no carrier in this
+        bundle.
+    cluster-seed-controls:
+      task: >-
+        Run the admission clause table on the scluster adj-nofold (8,9), mu=9, D=2 seed and the acluster
+        mu=6, D=1 seed and record the first failed clause for each.
+      state: open
+      falsifier: >-
+        a seed passes every clause, contradicting the synthesis that cluster records are not Keller
+        carriers.

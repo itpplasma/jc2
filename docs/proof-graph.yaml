@@ -36,45 +36,57 @@ metadata:
   - research/coord-20260922
   - research/coord-20260924
   last_replenishment:
-    base: 6d683cd8b2b4faf1e1709d9f071f01b1ce06ff53
-    integration_base: 1bf19dc05989d338dc28c557f72a7259b8966e86
-    date: '2026-09-24'
-    evidence_scope: Targeted exact repo proofs/reviews, historical graph and route records already inspected, fresh primary literature, and exact symbolic probes. Not a re-review of every historical theorem.
-    execution: Frontier synthesis in this session. No Luna subagents could be spawned through available tools; no independent mathematical review is claimed.
-    decisions: Preserve three moving packages, gate isolated G14 repetition, add a joint local-multiplicity/residue-map control package and one W16 global-algebra pilot. The new joint package starts after the concurrently reviewed correspondence, not at its already-proved formula. No selection by L level.
-    concurrent_results_consumed:
-    - ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION
-    - ROW8C_M9_SOURCE_DIVISOR_ORDER
-    - ROW8C_M9_CORRESPONDENCE_AUDIT
-    - UFC_NORMALIZER_COMPLETION_VALUATION_NOGO
-    concurrency_note: The prepared refill was not pushed after main advanced. Preserve all four concurrent scoped results and their files; advance the two overlapping checkpoints beyond the now-reviewed pencil/correspondence rather than repeat them.
+    base: 7f33c7e49ee6cd4c26e654bc26026f80abb61a89
+    integration_base: 974d848a2fde971e46de76d8751b771d2bc20409
+    date: '2026-09-25'
+    evidence_scope: The unconsumed 25 September worker packets and reviews in UFC, COVERING_GLOBAL, SOURCE_AUTOMORPHISM, ROW8C_GEOMETRY and W16 (66 job results,
+      61 result and review files plus lane-depth continuations), the two W16 strategy memos and the row-8c theorem shortlist. Not a re-review of historical
+      theorems.
+    execution: Controller integration with four parallel read-only digest agents, one per lane group, returning per-job dispositions and package proposals;
+      the controller adopted, edited or rejected each proposal and recorded reviewed versus author-level status per job. No independent mathematical review
+      is claimed by this session.
+    decisions: 'Consumed every listed result into the queue (done 30, narrowed 16, blocked 9, retired 20 including nine covered jobs), gated three narrowed
+      row-8c syntheses behind their new discriminators, added nine packages of seven jobs for six consumers, and reassessed the priors once: W16_SCOPE_ASSEMBLY
+      5->4, UFC_CONSUMPTION 2->1, COVERING_SOURCE_COVERAGE 3->2, COVERING_R4_RESIDUAL 3->4; all others retained. Proposals that apply an unreviewed sibling
+      theorem (orbit-invariant contact budget, joint D-E profile) were not admitted.'
+    new_packages: [UFC/volume-discrepancy-profile (UFC_SIGN), UFC/label-transport (UFC_SIGN), UFC/sign-to-mu-one (UFC_CONSUMPTION), COVERING_GLOBAL/r4-carrier-inertia
+        (COVERING_R4_RESIDUAL), COVERING_GLOBAL/covering-admission-audit (COVERING_CASE_ASSEMBLY), ROW8C_GEOMETRY/m9-factor-cofactor-exact-j (ROW8C_GEOM_CONSUMPTION),
+      ROW8C_GEOMETRY/m7-singular-marked-conductor (NORMALIZER_DIVISOR_BRIDGE), W16_REFILL/content-fibre-joint-elimination (W16_INTEGRALITY), W16_REFILL/boundary-prime-count
+        (W16_SCOPE_ASSEMBLY)]
+    concurrency_note: Luna leads committed W16 delta-one-survivor-lifts packets to main during this integration (37614621 through 974d848a). Their newest
+      packets (cubic lower-H boundary jet, quartic r28 fibre obstruction, quintic e2 leading valuation, simple-root e4 coupling and higher Taylor narrowing)
+      are not digested here; they remain author-level under their jobs and the recorded next tasks.
     screened_mechanisms:
-    - [finite-normalizer Cartier restriction and norm, consumed then advanced, 'The concurrent correspondence audit supplies the identity; NORMALIZER_DIVISOR_BRIDGE now targets uncontrolled residue-map degrees and other local intersection terms.']
-    - [different/Fitting base-change to marked discriminant, gated reserve, 'G14_ADMISSION; needs G14_GLOBAL_INPUT']
-    - [m9 constant-difference elliptic pencil, consumed then advanced, 'The concurrent pencil classification and named-prime orders are reviewed. ROW8C_CONTACT now targets joint source-fibre constraints, not rediscovery of the pencil.']
-    - [m7 affine intersection and residue-degree budget, inside active, 'NORMALIZER_DIVISOR_BRIDGE; retain other components, bound must beat 2n not obsolete 5n']
-    - [two-chart intersection/conductor saturation, admitted, 'W16_INTEGRALITY; full polynomial intersection rather than jets']
-    - [primitive compactification key forms, restricted pilot, 'W16_INTEGRALITY/OPEN_SURFACE; contraction entrance is not automatic or assumed algebraic']
-    - [relative logarithmic differential lattice, admitted, 'UFC_SIGN; must add cross-branch data beyond determinant and scalar identities']
-    - [relative permutation module and charged connector action, admitted, 'ROW8C_CONNECTOR; actual source relation required before generalization']
-    - [same-action marked quotient, merged, 'ROW8C_CONNECTOR; do not duplicate a second worker']
-    - [source-changing descent with protected marks, reserve, 'SOURCE_AUTOMORPHISM; Stafford is a method analogy, not a transferred theorem']
-    - [dynamical eigenvaluation, reserve, 'VALUATIVE_DYNAMICS; test actual boundary preservation']
-    - [joint Newton/discriminant link constraints, gated reserve, 'NEWTON_LINK; require complete source marks first']
-    - [twisted Alexander invariant of full marked complement, parked, 'Need a source-compatible local system and nontrivial comparison to known local-H1 controls']
-    - [mixed-Hodge or perverse extension of retained local system, parked, 'No precise source obstruction or cheap falsifier yet; not an admitted theorem task']
-    - [tropical elimination with coefficient cancellation, parked, 'Newton support alone has controls; reopen with a coefficient-sensitive global certificate']
-    - [universal Groebner certificate on fixed ansatz, gated reserve, 'POISSON_PAIR only after finite candidate admission; no arbitrary-degree inference']
-    - [all-divisor trace/norm regularity, parked, 'Norm identity alone does not put coefficients into the literal target ring']
-    - [dual/SOS certificates for finite orbit budgets, parked, 'Existing scalar passports survive; only useful after new source equations']
-    - [positive-characteristic deformation then lift, parked, 'Characteristic-p counterexamples and inseparability forbid a naive transfer; need char0 certificate']
-    - [Bodin-Tibar deformation across fold collision, rejected as automatic bridge, 'Atypical-value count changes; theorem does not identify the required based action']
-    - [Artin approximation implies global polynomial source, rejected, 'Formal approximation does not remove retained affine poles or supply global polynomiality']
-    - [raw support-width bound from finite marks, rejected, 'Marked shears preserve finite data while inflating coordinate-dependent width']
-    - [more pointwise G14 Jacobian jets, rejected, 'Formal distinct-fold control survives; need a relation between different marked points']
-    - [B0 pointwise nonpositive adjunction sign, gated not routine, 'Existing review makes it a source-global exclusion, not a local inequality']
-    - [pure Euler/Bezout/dual-graph squeeze, rejected, 'Existing scalar controls and analytic/algebraic contraction distinction prevent this inference']
-    - [degree-eight continuation of connector census, rejected as default, 'No uniform bound or new consumer; complete one-cusp seven-sheet result does not justify unbounded census']
+    - ['rational linear branch sums, left-kernel eliminations and modular fibre stacking', retired, 'UFC_SIGN; pointwise-sum, intersection-lattice, residue-products,
+        two-fibre-comparison scoped no-gos']
+    - [affine Jacobian/Fitting length for the pointwise residual, retired, 'UFC_SIGN; residual-ideal and fitting-ideal: affine ideals are units or free']
+    - [rank-two log lattice and residue extension, retired, UFC_SIGN; log-lattice determinant equals the Jacobian divisor identity]
+    - ['relative Picard, monodromy, compact-part and line-bundle classes', retired, UFC_SIGN; four scoped no-gos plus the Kummer countercontrol]
+    - [volume-form discrepancy identity q=3M-A_E, admitted, UFC_SIGN; volume-discrepancy-profile; volume-poles needs fresh independent review]
+    - [source-valid label transport across critical values, admitted, UFC_SIGN; label-transport releases component-selection and nonlinear-certificate]
+    - [divisorwise sign implies mu=1, admitted conditional, UFC_CONSUMPTION; sign-to-mu-one is conditional on a sign theorem]
+    - [orbit-invariant contact budget and joint D-E profile, deferred, UFC; would apply the unreviewed minimal-output theorem; revisit after review]
+    - [degree-eleven carrier Hurwitz and inertia tests, admitted, COVERING_R4_RESIDUAL; r4-carrier-inertia from the reviewed S_11 monodromy continuation]
+    - [source-admission clause audit, admitted, COVERING_CASE_ASSEMBLY; covering-admission-audit at the first gap of the terminal synthesis]
+    - [coprime residue-one trace import at f_E=2, retired, COVERING; import-countermodel; stein-trace and multi-prime-handles blocked at admission]
+    - [relabelled Euler ledgers beyond the two-output ledger, retired, COVERING; source-euler-plus]
+    - [shear-based termination and finite-jet stabilizers, retired at shear-subgroup scope, SOURCE_AUTOMORPHISM; long-cycle narrowed to the shortest affine-containing
+        word]
+    - [conductor saturation and finite duality, retired, NORMALIZER_DIVISOR_BRIDGE; local rings and conductors move to m7-singular-marked-conductor]
+    - [natural relative Picard class, blocked, NORMALIZER_DIVISOR_BRIDGE; waits for a retained genus/residue-map vector]
+    - [m9 factor/cofactor exact-J coupling, admitted, ROW8C_GEOM_CONSUMPTION; m9-factor-cofactor-exact-j gates factorwise-valuation-control and root-support]
+    - [all-layer Laurent scalar projection, retired, 'ROW8C_GEOM_CONSUMPTION; shortlist-08 collapses to J(0,0)=1']
+    - [E-row-only and first-layer/top-cap obstructions on delta-one profiles, retired, 'W16_INTEGRALITY; witnesses on quintic, cubic, quintic-simple, quartic
+        and two-cubic']
+    - [first-loss/first-forcing coupling, retired, W16_INTEGRALITY; equals the reviewed Kummer exactness filter]
+    - [reduced Bezout cofactor denominator clearing, retired, W16_INTEGRALITY; two reviewed versions specialize to 0=0]
+    - [fixed d=2 CAS certificates and nilpotence row blocks, retired, W16; covered by Moskowicz 2.6/2.7; no-verdict runs must not reopen them]
+    - [integrality of 1/s for an existing pair, retired, W16_INTEGRALITY; reviewed all-tail nonintegrality theorem]
+    - ['scalar norm, discriminant, different and trace-dual contradictions', retired, W16_SCOPE_ASSEMBLY; hostile two-prime ledger and intrinsic tame different]
+    - [finiteness-only quotient-germ obstruction, retired, 'W16_SCOPE_ASSEMBLY; finite invariant germ at g=2, e=3k']
+    - [beta-free lower-row subtraction, retired, W16_SCOPE_ASSEMBLY; shared-rho lower row]
+    - [content-fibre joint divisibility system, admitted, W16_INTEGRALITY; content-fibre-joint-elimination]
+    - [missing-prime count premise r>=2, admitted, W16_SCOPE_ASSEMBLY; boundary-prime-count; two-prime-coefficient-coupling blocked on it]
     probes: tests/test_replenishment_probes.py reproduces pencil/discriminant/norm checks. They are symbolic calibrations, not full Keller-source realizations.
 nodes:
 - id: JC2_RESOLUTION

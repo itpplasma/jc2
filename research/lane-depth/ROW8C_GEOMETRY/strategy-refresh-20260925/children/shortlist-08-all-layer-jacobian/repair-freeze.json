@@ -1,0 +1,17 @@
+{
+  "task": "corrigendum for shortlist-08-all-layer-jacobian",
+  "base_commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+  "prior_author_freeze": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-08-all-layer-jacobian/freeze.json",
+    "sha256": "b246d357e78b46a5fb487f957d8115e8410424a165bc988ac661fd016aad77a1"
+  },
+  "repair_patch": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-08-all-layer-jacobian/corrigendum.patch",
+    "sha256": "06d0590d98db47fd50823f23257d9617dfc668476a88b3200bbe4ff1326a5b25"
+  },
+  "corrigendum": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-08-all-layer-jacobian/corrigendum.md",
+    "sha256": "0615bcd823d1de96fba10700868eca7d3a9112d17ae2ca0d8556641fd418a999"
+  },
+  "status": "author corrigendum; independent audit requested; no promotion"
+}

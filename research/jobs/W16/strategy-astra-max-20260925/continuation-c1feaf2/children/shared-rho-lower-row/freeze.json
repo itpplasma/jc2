@@ -1,0 +1,25 @@
+{
+  "task": "W16_SCOPE_ASSEMBLY/shared-rho-lower-row",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "status": "conditional scoped no-go; full lower-row stack unresolved; no promotion",
+  "base_commit": "c1feaf2b07555dfc8c2b5c1da993b1c67edcf508",
+  "requested_task_base_commit": "c1feaf2b07555dfc8c2b5c1da993b1c67edcf508",
+  "working_head_observed_after_dispatch": "e6b175fc4991ac5162f318828eb69411ac3b4646",
+  "base_note": "The checkout was at the requested base when this task began. The shared branch advanced during the work; this capsule records the exact requested base and hashes every read input. No commit or promotion was made by this worker.",
+  "preexisting_tracked_worktree_diff_sha256": "50a425b248a63ce8fbce802c8fdfedf621e6be3d82ecd0f971aeead56534d5d1",
+  "preexisting_worktree_note": "The shared worktree already contained unrelated tracked and untracked research. This worker wrote only result.md and freeze.json in its assigned child directory. The tracked diff digest excludes untracked files.",
+  "claim_scope": "For one unchanged hypothetical Keller source pair in the reviewed common frame, with at least two actual admitted missing-prime charts, the beta-free normalized combination of the p-1 and q-1 rows yields no new cross-prime degree restriction beyond the top bounds and the exact-J recurrence when p+q>2. The individual beta-bearing rows and lower exact-J equations remain unresolved.",
+  "inputs": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/result.md": "28cc4a72e61e31ed9b906e4006f3420497f9773d9f3e2015db88239d19fb9913",
+    "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/review-independent-luna-low-20260925/review.md": "1ab32ac4b1e6f34a9ae2447afe12514f4963dae8847c4e7bb58b321867e38192",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d",
+    "research/jobs/W16/chart-coverage/general-n/result.md": "d5f391e01d363e2a95a539fdc541c50c788aaa486c1f73be1f049e74710cc35e"
+  },
+  "output": "research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/shared-rho-lower-row/result.md",
+  "output_sha256": "15d45e4f31eb15199ab4baa5611fbfa4bbd325a320d1e05ee31b31aa5d68d361",
+  "candidate_patch_sha256": "7a228d76e0b9a48f18803ad8bb04d209218f31f6b7c4e41e6301fac9d326c06d",
+  "candidate_patch_basis": "git diff --binary --no-index /dev/null result.md; freeze.json is the provenance record and is not included in the result patch digest",
+  "no_authoritative_state_changes": true
+}

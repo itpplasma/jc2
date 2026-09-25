@@ -1,0 +1,48 @@
+{
+  "base_commit": "99b75cc7fe0b3c1fa65f90432b37968971fa4a5c",
+  "candidate": "result.md",
+  "candidate_sha256": "2f60e5afb073a3eb36f24a594b02bc5a73819f4a71311b19394d69fcbef8be20",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "f6097f4a3d27da203383a6186ea947bf26218a26be6b0c83c6d4e63e07918d40",
+  "worktree_patch_sha256": "f6097f4a3d27da203383a6186ea947bf26218a26be6b0c83c6d4e63e07918d40",
+  "patch_files": [
+    "result.md"
+  ],
+  "input_manifest": "inputs/SHA256SUMS",
+  "input_manifest_sha256": "34d26f77c64f349100d35156a6e8bbefe68b6c159ce6608c09c3ef3500111dad",
+  "scope": "Exact t-adic action and trivial stabilizer of the specified full marked chart under the high-tail upper-shear subgroup; finite jets remain preservable.",
+  "status": "AUTHOR-PROOF; independent review not performed",
+  "consumer": "SOURCE_AUTOMORPHISM",
+  "first_gap": "The consuming normalization has not specified whether it requires the entire formal E/M chart or only named residues/a finite jet; it still needs an exact global mark set and a legal decreasing selection/termination invariant.",
+  "reviewed_controls": [
+    {
+      "path": "research/connector-20260924/marked-shear-normal-form/proof.md",
+      "sha256": "604d7458464c9153faccfdf975bd80f1d80b74c9e517991b41db908f552224ec"
+    },
+    {
+      "path": "research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md",
+      "sha256": "00e08ab6b93cdd909a36fa4bd0aceb7356c26408370666c1dc5a2aaccb7fb919"
+    },
+    {
+      "path": "research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/result.md",
+      "sha256": "2ae28471de0abc6244c54426df7dfcdfb15ec0284f3f8264c4a6ad2c134c1efe"
+    },
+    {
+      "path": "research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/review-luna-max/review.md",
+      "sha256": "10e0fb6d363b02ae7f31609d433ec2686fa51d64dfd005c25b7c9cd4318ddfc2"
+    },
+    {
+      "path": "research/coord-20260924/queue/source-normalization/full-marked-short-survivors/result.md",
+      "sha256": "f75e9e3cd2379ab22519bd8092433aee2e50f93a42e74c82fc7ea1921dc84f82"
+    },
+    {
+      "path": "research/coord-20260924/queue/source-normalization/full-marked-short-survivors/review-luna-low/review.md",
+      "sha256": "9fa2af1ad010428c24636aa5bdc8b5a83437db2054f009e310ba880be7272309"
+    }
+  ],
+  "nonclaims": [
+    "No full polynomial-automorphism stabilizer classification.",
+    "No preservation of unlisted global marks or normalization termination.",
+    "No actual Keller-source conclusion or unrestricted JC2 result."
+  ]
+}

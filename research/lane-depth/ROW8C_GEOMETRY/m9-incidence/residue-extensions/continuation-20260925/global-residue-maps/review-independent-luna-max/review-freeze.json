@@ -1,0 +1,69 @@
+{
+  "kind": "independent_global_residue_map_review",
+  "base_commit": "fa05a2d86e2c48285ea1786edc3142394d5947f4",
+  "base_tree": "30c7bac88c40851662a1e334ea70a4c300eb1924",
+  "base_commit_exists": true,
+  "base_is_ancestor_of_head": true,
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/continuation-20260925/global-residue-maps/result.md",
+    "sha256": "df171344bc2f54aa1f27a61ae38ebc3318434e929c47ad5733edf5d45c1a351e",
+    "matches_author_freeze": true,
+    "present_at_base": false
+  },
+  "candidate_freeze": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/continuation-20260925/global-residue-maps/freeze.json",
+    "sha256": "326dc34cac20106566e8426e9246c6330bdc885955f2c6b74012acb778ee564b",
+    "input_count": 6,
+    "verified_hash_comparisons": 6,
+    "mismatches": 0
+  },
+  "worktree_packet_patch_sha256": "c40cd3f8d9611163a7a964b352ff0f1adeee6eccdb260cda04ba9c7ce882eed2",
+  "frozen_packet_manifest_sha256": "0d3543824c74730b5ac81754035ecdc2597b15e6bc9d33c269234f5ae50432ad",
+  "evidence": {
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md": {
+      "sha256": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915",
+      "worktree_matches": true,
+      "base_matches": true
+    },
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-etale-branching-20260924.md": {
+      "sha256": "91dacb80d0eee900eb1289e8e1c29ce7359cb013f6a7dc732aa60a76e65363a1",
+      "worktree_matches": true,
+      "base_matches": true
+    },
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md": {
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+      "worktree_matches": true,
+      "base_matches": true
+    },
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md": {
+      "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097",
+      "worktree_matches": true,
+      "base_matches": true
+    },
+    "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md": {
+      "sha256": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877",
+      "worktree_matches": true,
+      "base_matches": true
+    },
+    "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md": {
+      "sha256": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d",
+      "worktree_matches": true,
+      "base_matches": true
+    }
+  },
+  "requested_model": "openai/gpt-5.6-luna#max",
+  "luna_invocation": {
+    "status": "provider.no-route",
+    "message": "Model unavailable: openai/gpt-5.6-luna",
+    "interpretation": "tool failure only; not mathematical evidence",
+    "prompt_sha256": "4777c9fab7dc0a46c11cefd98b7fce4ced50a9b19495e41d9abd715136692b9a",
+    "log_sha256": "098381a8eae82f2b382b18afcc09929e33959d41646285e48f5bc0203216d44a"
+  },
+  "reviewer_context": "Direct independent algebraic audit; not a Luna Max model response.",
+  "review": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/continuation-20260925/global-residue-maps/review-independent-luna-max/review.md",
+    "sha256": "f481670e076a1f1bf8030a9dae3cae1d793b1abf542a6e2bbdaabda99d7ffc19"
+  },
+  "verdict": "PASS WITH SCOPE",
+  "review_scope": "Degree-three rational map; complete ramification and infinity fiber; target-coordinate local orders; all source-coordinate poles and marked chart-center expansions; source-open versus finite-over-affine curve distinction. No actual source/Keller realization."
+}

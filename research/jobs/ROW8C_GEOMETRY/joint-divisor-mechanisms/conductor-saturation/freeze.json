@@ -1,0 +1,15 @@
+{
+  "job": "ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation",
+  "status": "narrowed",
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "artifact": "research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/result.md",
+  "artifact_sha256": "4cf0092a4f97b5a88211271e01e7f5471d3892aee550c165df89473efe9e3db4",
+  "worktree_patch": "research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/candidate.patch",
+  "worktree_patch_sha256": "f31da5a127d374b615c5537c1fc48ef3b7b7d7e15ffc734b88017f3f272d44c6",
+  "inputs": [
+    {"path":"research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/duality-20260925/result.md","sha256":"da5ca2172842629aa4704b3b797cf70048eb8ff7891ed2c31dd47075330f8e40","base_commit":"89c38626386f21f571971dd9279c9006487d414e","patch_sha256":"f238de862f54c5dcced1da8bf3f173ca0ada6fea2238db988cad8a249a8dcda3"},
+    {"path":"research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/duality-20260925/review-independent-luna-low/review.md","sha256":"0d5497073468aeeadf8cbf92837cb440b6e95c056234b9f53b77b662ea655ff2","verdict":"PASS-WITH-SCOPE"},
+    {"path":"research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/duality-20260925/freeze.json","sha256":"6c761926111dd7efd9dd19b4e92f3596b7ca936a92da590f745c1fc3a256576e"},
+    {"path":"research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/duality-20260925/review-independent-audit.md","sha256":"cf35242cb3d39dfc2b0992d2626b518fab086d84c2a2db6b0765d7abf24b2175"}
+  ]
+}

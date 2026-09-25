@@ -1,0 +1,18 @@
+{
+  "job_id": "COVERING_GLOBAL/source-geometry-imports/two-output-geometry (monodromy continuation)",
+  "base_commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+  "worktree_patch_sha256": "087f9b968944e8f5adc6e8b70f9c2c73efb48f5ee95beab8267d8291c2b5ced8",
+  "artifact_path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/continuation-20260925/result.md",
+  "artifact_sha256": "25db3646ca6a3e244c1e90dc0cb4ca5adb6f3534a5aea1f103d019f3edbf207d",
+  "candidate_patch_path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/continuation-20260925/candidate.patch",
+  "candidate_patch_sha256": "087f9b968944e8f5adc6e8b70f9c2c73efb48f5ee95beab8267d8291c2b5ced8",
+  "candidate_patch_scope": "git diff --no-index --binary /dev/null result.md; one dated continuation result only",
+  "review_status": "Fresh independent review pending. Conditional deduction only; no actual source realization or status promotion.",
+  "inputs": [
+    {"path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/result.md", "sha256": "de5c257cc890f40e1225c68e8169eec83db5d1ebd8b13893d384836f700f00cb", "status": "conditional degree-eleven carrier"},
+    {"path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/review-luna-direct/review.md", "sha256": "f4ba20f5f0f68e700287fe03190139662f70f0cb41ed51fdacc702d14478e78f", "status": "independent PASS WITH SCOPE on exact carrier and prime data"},
+    {"path": "docs/normalization-boundary-budget.md", "sha256": "c6d4358394230a4d23f9919827508f2a47bb49ba2f956743865994fd8a965b74", "status": "finite divisor degree conservation; see B7"},
+    {"path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/result.md", "sha256": "51218ba2d43bab1b7309c40f1702ebde60c2f62952e013194f92cb7abca00394", "status": "no actual-source witness supplied by pinned labels"},
+    {"path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/review-independent-luna-low/review.md", "sha256": "e30d2946b9283e178445c5c6b407e4e8bcd7c499520fdb05228a7b13df60c1e1", "status": "independent PASS for family-level source-admission no-go"}
+  ]
+}

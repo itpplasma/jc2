@@ -349,3 +349,131 @@ packages:
       task: On the normalized image of a generic actual source line, compute the lengths contributed by retained interior zeros of D_b, boundary ramification and conductor corrections. Seek a source-derived upper/lower comparison incompatible with the complete exact-J numerator identities, or isolate the missing genus/infinity hypothesis.
       state: open
       falsifier: A genus or target-infinity bound is assumed, or contributions of coincident images are counted twice.
+- id: content-fibre-joint-elimination
+  target: >-
+    Turn the reviewed joint one-output-zero fibre divisibilities into an all-row same-pair constraint
+    for strict q=1 profiles with G>=3, with the no-content case Pi=1 as an explicit boundary.
+  consumer: W16_INTEGRALITY
+  inputs:
+  - W16_STRICT_WRONSKIAN_VERTICAL_CONTENT
+  - W16_STRICT_WRONSKIAN_DIVISOR
+  - W16_STRICT_DELTA_ONE_EXACT_SYSTEM
+  - W16_STRICT_DELTA_ONE_ODE_SHAPES
+  - W16_MOSKOWICZ_SOURCE_DEGREE_FILTER
+  files:
+  - research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/result.md
+  - research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/review-independent-luna-low-20260925/review.md
+  ownership: >-
+    the joint divisibility/residue system across content roots; Taylor chains stay with
+    vertical-taylor-chain; Bezout cofactors are retired.
+  falsifier: >-
+    the obstruction survives when Pi=1, uses a zero-J pair, or infers a critical point from an Xi zero.
+  jobs:
+    single-content-residue:
+      task: >-
+        For |V_P|=1 and V_Q empty, combine Pi_P^2|P_j (j>=1), Pi_P|P_0, P_0'(a)Q_1(a)=kappa and
+        W_j(a)=binom(h,j)c_a^j e_a^(h-j) with deg_s P_j<=p+2j and return the exact constraint on
+        ord_a(r).
+      state: open
+      falsifier: a same-pair assignment meeting all listed rows.
+    delta-one-content-budget:
+      task: >-
+        With epsilon=1, |V_P u V_Q|<=3 and 2 ord_a(r)>=2d at each content root; intersect with the seven
+        reviewed ODE root profiles and list which can carry a content root at all.
+      state: open
+      falsifier: a profile wrongly excluded or admitted.
+    content-root-power-values:
+      task: >-
+        Test whether W_j(a) for j<=h, Pi_P|W_j for j>h and gamma(a)=0 are compatible with B^h-lambda
+        A^k=z^D G restricted to s=a for each admitted profile.
+      state: open
+      falsifier: a specialization meeting all displayed values.
+    both-sided-content:
+      task: >-
+        For |V_P|=|V_Q|=1 couple both residue identities with Pi_P^2 Pi_Q|P_j, Pi_P Pi_Q^2|Q_j and
+        2|V_P|+|V_Q|<=p+2j to derive the joint constraint on P_1,Q_1 at both roots.
+      state: open
+      falsifier: a compatible two-root coefficient prefix.
+    content-membership-rows:
+      task: >-
+        Substitute P_j=Pi_P^2 Pi_Q P~_j into every literal H^P_j row and decide whether membership
+        bounds |V_P|,|V_Q| more sharply than the multiplicity budget.
+      state: open
+      falsifier: rows satisfied at the budget.
+    content-versus-ode-root:
+      task: >-
+        Decide whether the marked ODE root of a delta-one profile can be a content root given the forced
+        correction Z and P(a,t)=0 identically.
+      state: open
+      falsifier: an exact prefix with a content root at the marked point.
+    content-boundary-control:
+      task: >-
+        Construct or refute an exact finite same-pair control with Pi!=1 satisfying the fibre
+        conditions, R rows through the first forced row and the top membership rows.
+      state: open
+      falsifier: a control passing all of them with kappa!=0.
+- id: boundary-prime-count
+  target: >-
+    Decide what the reviewed source theorems give when a hypothetical source has exactly one actual
+    missing prime, and prove or refute that a W16 source must have at least two.
+  consumer: W16_SCOPE_ASSEMBLY
+  inputs:
+  - W16_SOURCE_CHART_COVERAGE_PARTITION
+  - W16_ALL_CHARTS_NORMALIZATION_IDENTITY
+  - W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION
+  - W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP
+  - W16_MULTIPRIME_COMMON_LEADING_FORM_BOUNDS
+  - W16_SOURCE_OPEN_IDEAL_COMMON_DENOMINATOR
+  - W16_COORDINATE_NORM_DISCRIMINANT_LEDGER
+  files:
+  - research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260925/result.md
+  - research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/shared-rho-lower-row/result.md
+  ownership: >-
+    the count r of actual missing height-one primes and the r=1 case; the two-prime stack stays with
+    two-prime-coefficient-coupling and refill.
+  falsifier: >-
+    r>=2 is assumed from chart parameters or a permutation action, or an r=1 conclusion is transferred
+    to r>=2 sources.
+  jobs:
+    single-prime-denominator-ledger:
+      task: >-
+        Specialize the source-open denominator theorem and norm/discriminant ledger to r=1 and decide
+        whether a formal assignment like the hostile two-prime ledger exists.
+      state: open
+      falsifier: a claimed inconsistency with a dropped term.
+    single-prime-norm-divisor:
+      task: >-
+        Compute div_R N(x) when r=1 (one polar curve of multiplicity q_1 f_1 plus the retained zero) and
+        test it against the reviewed target-infinity orders.
+      state: open
+      falsifier: a compatible rank-two divisor ledger.
+    hidden-two-prime-premises:
+      task: >-
+        Audit the coverage partition, actual-overlap and common-frame proofs for uses of a second prime
+        and list which conclusions survive at r=1.
+      state: open
+      falsifier: a listed survivor that needs r>=2.
+    prime-count-from-extension-degree:
+      task: >-
+        From sum e_i f_i over each target fibre and the missing-sheet degrees derive which
+        (mu,q_1,e_1,f_1) permit r=1.
+      state: open
+      falsifier: an admissible tuple omitted from the list.
+    single-prime-chart-class:
+      task: >-
+        Decide whether an r=1 source lies inside the selected q=1 carrier after Moskowicz G>=3 or must
+        have q_1>1.
+      state: open
+      falsifier: an r=1 admission with q_1=1 outside the selected class.
+    single-prime-stabilizer:
+      task: >-
+        Test whether faithful descent (W16_PAIR_STABILIZER_FAITHFUL_DESCENT) gives a stronger conclusion
+        when only one marked boundary valuation exists.
+      state: open
+      falsifier: the same conclusion as for r>=2.
+    leading-form-bounds-at-r1:
+      task: >-
+        Rederive the common-leading-form top-row and beta-residue bounds on rho with one prime and name
+        the bound that needs the second prime.
+      state: open
+      falsifier: a bound proved without the second prime that the two-prime packet marks as two-prime.

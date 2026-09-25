@@ -1,0 +1,26 @@
+{
+  "job": "ROW8C_GEOMETRY/m9-all-source-obstruction/factorwise-valuation-control",
+  "base_commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+  "status": "source-level narrowing; no exact-J factor pairing or parent promotion",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "798f675b006af3d2ac99c91d8863262bd4c2457537dde570aaa1508aa1d5eff6",
+  "result": "result.md",
+  "result_sha256": "306190bb55c33a0f4087d5eb54e91a8dee0f6d16fc615668c21882acfd7e7051",
+  "inputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/factorwise-valuation-control/continuation-exact-jacobian.md",
+      "sha256": "e015cdee4db0f37add50600651f0c599fda3b0c810c39022fdfdb657618f2940",
+      "status": "reviewed exact-J squarefreeness and signed ledger"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/factorwise-valuation-control/review-independent-luna/review.md",
+      "sha256": "29a5eb160e8c0e4a6ec04216d9daa39c433654f9adf9598c935b63dc7996ae05",
+      "status": "independent pass"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md",
+      "sha256": "b9c1c66aa9597be1427f20a6be0a9df7d402cb808ccd042c80544e63a7bb5458",
+      "status": "scoped no-go on paired source-factor restrictions"
+    }
+  ]
+}

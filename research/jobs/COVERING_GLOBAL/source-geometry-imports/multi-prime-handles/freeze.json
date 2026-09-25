@@ -1,0 +1,74 @@
+{
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "tracked_worktree_patch": {
+    "sha256": "50a425b248a63ce8fbce802c8fdfedf621e6be3d82ecd0f971aeead56534d5d1",
+    "command": "git diff --binary 89c38626386f21f571971dd9279c9006487d414e",
+    "note": "Digest includes the repository's complete tracked worktree diff at freeze time; candidate and untracked source overrides are separately hashed below."
+  },
+  "candidate": {
+    "path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/multi-prime-handles/result.md",
+    "sha256": "8f2f4a2fdf91d8bd81648942d86ee87d45e369ae2982941231dcf1844e7bcba4"
+  },
+  "candidate_patch_path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/multi-prime-handles/candidate.patch",
+  "candidate_patch_sha256": "c4e1d67b71fd83d3c88170a5ac154c830113c4c4e987bc3598d8c23846e6ccc9",
+  "candidate_patch_scope": "git diff --no-index --binary /dev/null result.md; exact packet add-file patch on base_commit",
+  "worktree_patch_sha256": "c4e1d67b71fd83d3c88170a5ac154c830113c4c4e987bc3598d8c23846e6ccc9",
+  "source_overrides": [
+    {
+      "path": "research/coord-20260922/bp1-r6-multi-prime-cap/proof.md",
+      "sha256": "5833c6bd37e0da6fb83d1d2135f0fabdffeb4af4e92470ac4e48d28884883622",
+      "status": "untracked local evidence; conditional author proof"
+    },
+    {
+      "path": "research/coord-20260922/bp1-r6-multi-prime-cap/review-luna-low/review.md",
+      "sha256": "2a2de2db2673739813f4b8f2ee0c055be465a3a9d64371b9e17b2514213f1c90",
+      "status": "untracked local evidence; independent PASS under full contract"
+    },
+    {
+      "path": "research/coord-20260922/bp1-r6-q4-source-filter/proof.md",
+      "sha256": "c2cfa9f567adc4aa95da10eab73e3554a18d45a78e482f88013b4fe09375776d",
+      "status": "local source-filter control; explicitly not a Keller-source construction"
+    },
+    {
+      "path": "research/coord-20260922/bp1-r6-q4-source-filter/review-luna-max/review.md",
+      "sha256": "17a728a6f42ce3519ecd6342965d32ec8300099b541929e6caca235513ece1c4",
+      "status": "local independent review control"
+    },
+    {
+      "path": "research/coord-20260922/bp1-r6-two-prime-filling/review-luna-max/review.md",
+      "sha256": "ebe4e44aea010932416033e785bbf3e4b6207b2a659cad64c8d494e52583409a",
+      "status": "local Q3 failed-transfer control"
+    }
+  ],
+  "archived_source_overrides": [
+    {
+      "commit": "1d158120919107a036054249cea324539d4253e7",
+      "path": "research/frontier-prompts-20260921/R1-TUBE/multi-prime-stein-e7d79aad-astra/proof.md",
+      "git_blob": "ce7e1c0f0e2332ac35350944e238fee28651259e",
+      "sha256": "a17c1a14af30b44638d667b880ea16a223711c6b141863dca545a0409a86923e",
+      "status": "AUTHOR-PROOF; simultaneous actual two-prime trace under coprime complete-curve contract; README says independent reconstruction is the first open implication"
+    },
+    {
+      "commit": "1d158120919107a036054249cea324539d4253e7",
+      "path": "research/frontier-prompts-20260921/R1-TUBE/multi-prime-stein-e7d79aad-astra/README.md",
+      "git_blob": "b6e2a1a5e74fc0e424dd97b9d8637ae4186613b9",
+      "sha256": "7c1d22de079d20b0a35d5660d0a58418a7f4c1631319a6a8501b502b44d68e26",
+      "status": "source scope and review contract for the author proof"
+    },
+    {
+      "commit": "d409cf33572d13aeb0e2f21169174537872db555",
+      "path": "research/autonomous-20260923/r6-i2-sp-producer-low/proof.md",
+      "git_blob": "414b6ee15c655411c619c42079d486e5ae0640e9",
+      "sha256": "ca90540eeb06e7a79f251338f9952810d76b6ee07ce74061942814002c136d67",
+      "status": "I=2 scalar route-kill author proof; explicitly no global branched cover or Keller map"
+    },
+    {
+      "commit": "d409cf33572d13aeb0e2f21169174537872db555",
+      "path": "research/autonomous-20260923/r6-i2-sp-producer-low/review-luna/review.md",
+      "git_blob": "99f2e5c7c2396971838e8aa53df47c2ee8562e12",
+      "sha256": "bb1ad6d15becc40f0cae446bb643c17c94bec46728e60222182f712b97381da3",
+      "status": "INDEPENDENT-PASS-WITH-SCOPE; route kill only, no source exclusion"
+    }
+  ],
+  "scope": "Reviewed conditional same-source two-prime boundary calculation for the noncoprime Q4 end; archived coprime two-prime Stein handlebody is author-level only and does not transfer to (4,14)."
+}

@@ -1,0 +1,13 @@
+{
+  "task": "W16/strict-delayed/nonpower-rigidity",
+  "reviewer": "independent-proof-audit",
+  "base_commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+  "candidate_path": "research/jobs/W16/strict-delayed/nonpower-rigidity/result.md",
+  "candidate_sha256": "6edf559cb90f5309afea59bab7735e34ac75d7139300f25627b356175eb418a1",
+  "candidate_patch_sha256": "e5ba8d55acbc4b5656ec79c40a5bee97a3adb8e8119eb2d157dce50289a3ee55",
+  "review_path": "research/jobs/W16/strict-delayed/nonpower-rigidity/review-independent/review.md",
+  "review_sha256": "5ba7ee63ba46bcd97aa36feaf0fd87bc309d24e8b3925df3e2c5e45922d90204",
+  "verdict": "PASS",
+  "scope": "Selected q_chart=1,n=3,beta=s strict carrier: exact delayed recurrence and moving-coordinate normal form, necessary Kummer exactness condition, cyclic eigenspace criterion, and complete exclusion of d=2,R=s(s-1). No universal nonpower-profile exclusion, chart admission, q>1 transfer, literal C[P,Q]-integrality, or W16/JC2 closure.",
+  "first_invalid_implication": null
+}

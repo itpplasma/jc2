@@ -1,0 +1,19 @@
+{
+  "base_commit": "4be11e71dc62b745ac4cbd9ecc73cadc80a9d408",
+  "scope": "W16_INTEGRALITY; selected q_chart=1,n=3,beta=s; S_ode=sigma*(s-a)^3*(s-b)^3, a!=b; even d>=4; coprime h,k>=2",
+  "disposition": "narrowed; shared two-root ODE principal parts and one exact first-row compatibility witness; full nonzero-kappa R/J/H unresolved",
+  "inputs": {
+    "docs/agent/rules.md": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md": "03f2302e9c34bb72e16333a95247fafc91a6e9eed8ef9860d978a1ca052a46f9",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/result.md": "0665e01eaf23926caf274469feb15cf98dd805d72e7d6fda47f9886d8c4df748"
+  },
+  "artifacts": {
+    "result.md": "a16f942efbb3c418d0c7b99a70a4578ce8acc2c4220297b269d9ef881b62766a",
+    "verify_first_rows.py": "1e91c780dedc6c21a8f342a7a4a086521c7b30fc9766c246634d86a3e1db0365"
+  },
+  "evidence_digest": "5641214ee64e522bdb84a56dc0fa091c43f0c3e22758d38591f6a66e6ba2322e",
+  "reproduction": "python3 research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/children/dual-root-20260925/verify_first_rows.py",
+  "limits": "Verifier checks exact ODE identity and the first power row plus top-two P/Q/W membership rows only (d=4,h=2,k=5,a=2,b=5). No higher R/J/H rows, source admission, or promotion."
+}

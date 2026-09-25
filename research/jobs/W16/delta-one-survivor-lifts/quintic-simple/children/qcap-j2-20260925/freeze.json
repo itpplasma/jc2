@@ -1,0 +1,45 @@
+{
+  "base_commit": "c8d7a6242c18bb60aed82d528b612e6ab1519f2f",
+  "workspace_head_at_start": "c8d7a6242c18bb60aed82d528b612e6ab1519f2f",
+  "workspace_head_at_finalize": "ac1310b2e2f6d70076f243f27e240c25f786c227",
+  "scope": "W16_INTEGRALITY; selected q_chart=1,n=3,beta=s carrier; rho=(s-a)^5(s-b), a!=b; even d>=4; coprime h,k>=2; unchanged marked coordinate s; same-pair kappa!=0 system retained",
+  "disposition": "exact R2 coupling shows H^Q_(q-2) follows from H^P_(p-2) at the top two coefficients; J2 and full array unresolved",
+  "inputs_sha256": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "AGENTS.md_at_finalize": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "PLAN.md": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf",
+    "docs/frontier-index.md": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9",
+    "docs/lane-queue.yaml": "4cd29eeb7af8a4465ca636a300cf3ac30dbe6588beaac99c79b6e3f8c45d61c9",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/two-root-compat-20260925/result.md": "6d2b991a6d5f46348ea31d0b3eb913bff4b8613fc079e5e74732a975edc9bfff",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/two-root-compat-20260925/freeze.json": "c4b6b6a26017e818635e2748f44fe2897c4c4dcb7e74754e53c35cd06559a099",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r2-top-cap-20260925/result.md": "456403b3e3e58c079f11918b058658830676c267bc7400f9dd54ba0535a30cf3",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r2-top-cap-20260925/freeze.json": "99bea9c994f68a3f1657397962024b1f493776c628d7af5f2810ef352f4ec247",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r2-top-cap-20260925/verify_r2.py": "b284d53393c3e88d9eda34e56e04405f61965e48add0acb4efe4aef9d297c299",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r2-top-cap-20260925/review-independent-luna-low-20260925/review.md": "8fba340261283b8291826b599eab67cadbb7ce876a2382865d542ad5fc5fced0",
+    "research/jobs/W16/strict-delta-one/strict-one-certificate/result.md": "e54d70021b11e748cf8d13aa0a6dc36b7c04b742b19308856a9b975df34be0fd",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/result.md": "b2eff5039c80978f31219d29fbed161e70f4e2cb95d5f4837e513b4bfb75bd6e",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/freeze.json": "8c66d23210451b4e2d74c45d4e380bc31102d6a79df9f37608d84a2eacd69b9d",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-low/review.md": "f473360e0622d8d38c63bd408531f1a704645973911d055fcf77ae50f1c9e189"
+  },
+  "artifacts_sha256": {
+    "result.md": "e56f5f9ba8487c8a1eb7a380836624c16d4684c94d8bb1a03245520ec634e2d8",
+    "verify_qcap.py": "403879e0e68223b15cc030e7ba47dd114ad392f70a30b0af3ffe6b9b5e370e22"
+  },
+  "worktree_patch_sha256": "8b54d609a0fcde661a68eebe9f2ac40d040574d4bdeb30d0e3b33284660714fa",
+  "workspace_note": "HEAD advanced during work to ac1310b2; the only change in the consulted paths is a new AGENTS.md instruction for leads, which does not change this worker's mathematical inputs. Base and worktree patch hashes remain explicit.",
+  "oracle": {
+    "command": "python3 research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-20260925/verify_qcap.py",
+    "field": "Q(s,u) exact SymPy rational arithmetic",
+    "sample": "d=4,h=3,k=2,a=2,b=5; rho=(s-2)^5(s-5); marked coordinate s unchanged",
+    "checks": [
+      "direct z^2 coefficient R2 is zero",
+      "literal H_(p-1), H_(p-2), H_(q-1), H_(q-2) are polynomials",
+      "mutating K's s^(3q-5) coefficient preserves R2 and makes both second H rows nonpolynomial"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 1.1,
+    "status": "passed"
+  },
+  "review": "not independently reviewed"
+}

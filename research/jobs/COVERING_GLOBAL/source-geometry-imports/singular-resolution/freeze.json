@@ -1,0 +1,25 @@
+{
+  "job_id": "COVERING_GLOBAL/source-geometry-imports/singular-resolution",
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "worktree_patch_sha256": "592f51e870a29f906a81da3ec90b234e92738a0cfec7775674c466970af60f1f",
+  "artifact_path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/singular-resolution/result.md",
+  "artifact_sha256": "a845aeb243c9a5063116ea12963af19377d826be01cf734ecf3193cc1a39000a",
+  "candidate_patch_path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/singular-resolution/candidate.patch",
+  "candidate_patch_sha256": "592f51e870a29f906a81da3ec90b234e92738a0cfec7775674c466970af60f1f",
+  "candidate_patch_scope": "git diff --no-index --binary /dev/null result.md; one result only",
+  "inputs": [
+    {"path": "docs/plane-boundary-and-fibers.md", "sha256": "4fc3e88112d05c9cdf11b7e5200691613541f8c5bbb6acf5697a91506565aa7d", "status": "general actual-source resolution and discrepancy identity"},
+    {"path": "docs/normalization-boundary-budget.md", "sha256": "c6d4358394230a4d23f9919827508f2a47bb49ba2f956743865994fd8a965b74", "status": "complete source boundary tree and finite-normalizer primes"},
+    {"path": "research/jobs/COVERING_GLOBAL/r6-deep/sp3/result.md", "sha256": "cf6e68652ae148e62b6b8fb239a673a4226269f2a1079da2b2bf535c5824ef56", "status": "actual normalizer projection and scope audit"},
+    {"path": "research/jobs/COVERING_GLOBAL/r6-deep/sp3/review-independent-luna-low/review.md", "sha256": "f4d9205f124e7661c1bacde2657376ced38b3ee1fa3c295cfaea807082cf1f08", "status": "independent PASS WITH SCOPE"},
+    {"path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/result.md", "sha256": "51218ba2d43bab1b7309c40f1702ebde60c2f62952e013194f92cb7abca00394", "status": "open source-family matrix"},
+    {"path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/review-independent-luna-low/review.md", "sha256": "e30d2946b9283e178445c5c6b407e4e8bcd7c499520fdb05228a7b13df60c1e1", "status": "independent PASS"}
+  ],
+  "review": {
+    "path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/singular-resolution/review-independent-luna-low/review.md",
+    "sha256": "b7b1e84c35078ea3577890c5ce083dd137b7a1c16357f3251815ef5e8150e085",
+    "verdict": "PASS WITH SCOPE for general resolution data and the missing singular-carrier adapter"
+  },
+  "review_status": "Independent Luna review passed with scope; no singular-carrier theorem or parent closure is claimed.",
+  "scope": "No singular same-source normalizer resolution graph is available; exceptional divisors remain distinct from finite-normalizer primes."
+}

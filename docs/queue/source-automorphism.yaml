@@ -24,8 +24,22 @@ packages:
     prime-labels: Track every retained and missing prime, not just D0/E/M, under an upper shear and test label preservation.
     projection-mark: Determine whether the active-projection gate remains valid in the same output coordinate after
       every proposed legal shear.
-    full-chart: Compare preservation of the full formal chart with preservation of a finite jet and isolate the
-      first coefficient that restricts h.
+    full-chart:
+      task: >-
+        Compare preservation of the full formal chart with preservation of a finite jet and isolate the
+        first coefficient that restricts h.
+      state: done
+      result: research/lane-depth/SOURCE_AUTOMORPHISM/global-marks/full-chart/result.md
+      freeze: research/lane-depth/SOURCE_AUTOMORPHISM/global-marks/full-chart/freeze.json
+      review: research/jobs/SOURCE_AUTOMORPHISM/termination-tests/termination-audit/result.md
+      note: >-
+        (independently reviewed) Mapped from the unmapped lane-depth packet (freeze status
+        "AUTHOR-PROOF; independent review not performed", consumer SOURCE_AUTOMORPHISM). It answers the
+        job task exactly: the first chart coefficient changed by a shear of least exponent N is the
+        t^(L-2) coefficient of w, by (m+1) a_N c^(-N), so the full-chart stabilizer inside y^N0 C[y] is
+        {0} while every finite jet admits nonidentity high-tail shears. The only review is the worker
+        audit termination-audit (verdict PASS, algebra reconstructed directly), not a review-* stamp;
+        the controller decides whether that suffices before citing it as reviewed.
     minimal-mark-set: Prove a minimal sufficient set of global marks for the proposed consumer or exhibit a shear
       preserving the set but invalidating the consumer.
 - id: coefficient-normalization
@@ -81,10 +95,24 @@ packages:
   jobs:
     functional-equations: Translate all required global-mark equations into functional equations for h(y) and classify
       their common solution space.
-    finite-versus-infinite: Determine when the remaining marked shear stabilizer is finite-dimensional or contains
-      arbitrarily high-degree elements.
-    jet-determinacy: Prove or refute finite determinacy of the full mark-preservation problem using the known arbitrary-jet
-      shear controls.
+    finite-versus-infinite:
+      task: >-
+        Determine when the remaining marked shear stabilizer is finite-dimensional or contains
+        arbitrarily high-degree elements.
+      state: retired
+      note: >-
+        Retired at replenishment 2026-09-25: the same full-chart result answers it for the shear
+        subgroup (zero-dimensional under full-chart marks, arbitrarily high degree under any finite-jet
+        mark).
+    jet-determinacy:
+      task: >-
+        Prove or refute finite determinacy of the full mark-preservation problem using the known
+        arbitrary-jet shear controls.
+      state: retired
+      note: >-
+        Retired at replenishment 2026-09-25: covered at the upper-shear subgroup scope by the full-chart
+        stabilizer result and its termination-audit reconstruction (full-chart high-tail stabilizer is
+        {0}; every finite jet is preserved by some shear).
     residue-automorphisms: Separate pointwise residue preservation from allowed residue automorphisms and compute
       the resulting stabilizer difference.
     conjugated-charts: Test whether changing the chart presentation introduces new stabilizer elements not represented
@@ -126,8 +154,21 @@ packages:
       review: research/jobs/SOURCE_AUTOMORPHISM/termination-tests/unbounded-family/review-independent-luna-low/review.md
       evidence_refs: [SOURCE_AUTO_BIDIRECTIONAL_SHEAR_NO_STRICT_DESCENT]
       next_test: Retain only tasks for a directed selection rule with a named consumer and an exact global-mark preservation contract.
-    long-cycle: Derive a structural obstruction to longer normalization cycles rather than relying on a bounded
-      word census.
+    long-cycle:
+      task: >-
+        Compute the exact D0 valuation of the shortest reduced Jung-van der Kulk word containing an
+        affine factor and decide whether it preserves the ordered mark v(xy)=1.
+      state: narrowed
+      result: research/jobs/SOURCE_AUTOMORPHISM/termination-tests/long-cycle/result.md
+      note: >-
+        (author-level, not independently reviewed) The packet is itself a scoped audit (verdict "PASS
+        WITH SCOPE") of the untracked candidate
+        research/coord-20260924/queue/source-normalization/full-stabilizer/result.md: the valuation
+        recurrence (a,b)->(db,b)->(a,ea) gives v(XY)<0 for every finite alternating word of nonlinear
+        additive shears with a lower factor, an all-length no-go that subsumes bounded word checks in
+        that class. Not covered: affine or linear factors and arbitrary Jung-van der Kulk words; "the
+        first extension remains the shortest reduced affine-containing word". No stabilizer theorem,
+        selection rule or invariant follows.
     unbounded-family:
       task: Test the candidate invariant on h=y^N for arbitrary N, retaining the reviewed finite-jet preservation mechanism.
       state: done
@@ -142,8 +183,21 @@ packages:
       cancellations or multiple roots.
     mark-repair: Analyze whether repairing a lost global mark necessarily reverses the proposed descent and identify
       a corrected invariant.
-    termination-audit: Independently verify every decrease and well-foundedness assertion in a proposed full normalization,
-      returning the first unsupported transition.
+    termination-audit:
+      task: >-
+        Independently verify every decrease and well-foundedness assertion in a proposed full
+        normalization, returning the first unsupported transition.
+      state: blocked
+      result: research/jobs/SOURCE_AUTOMORPHISM/termination-tests/termination-audit/result.md
+      note: >-
+        (author-level, not independently reviewed) Independent scoped audit (verdict "PASS") of the
+        lane-depth full-chart calculation: t'/t-1, B'-B, s'-s, w'-w have nonzero leading coefficients at
+        orders L, L, L-1, L-2 with L=(m+1)N+m, so no nonzero high-tail shear preserves the full formal
+        chart while any finite K-jet is preserved when L-2>=K+1. "The first unsupported bridge to any
+        broader termination conclusion is the choice of mark package and legal move set"; missing input
+        is the required global mark set and its preserving subgroup (global-marks/minimal-mark-set
+        scope). Shear-based termination with the entire formal chart as a pointwise mark is a scoped
+        no-go and should not be revived.
 - id: source-change-transfer
   target: Connect a valid normalization to an actual proof consumer.
   consumer: SOURCE_AUTOMORPHISM

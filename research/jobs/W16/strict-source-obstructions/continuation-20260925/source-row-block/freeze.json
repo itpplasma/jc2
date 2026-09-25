@@ -1,0 +1,27 @@
+{
+  "packet": "W16/strict-source-obstructions/continuation-20260925/source-row-block",
+  "base_commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "worktree_patch_digest": "sha256:e26714a01a97429e83196039c930f4363db80be94411abd603be31538040099c",
+  "patch_digest_method": "SHA-256 of concatenated sorted git diff --no-index --binary /dev/null <candidate> patches; freeze.json excluded.",
+  "candidate_files": {
+    "research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/result.md": "2540fbe58d75b78d3b453a5d62ac554e8283c9e9ca63b6064bca684d7bf45d02"
+  },
+  "input_hashes": {
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/verify_nilpotents.py": "fd601186da43585480fbc030634941dc4b95a8248bc04ed2a11db5e81977bf34",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/radical_quotient.json": "a939baeac3e911666a04af3b62f590aacee5ee543a26eec7b8aa22805c474d5b",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/unit_elimination.json": "9b522bae5ed95ebf976f77426b65f168be6167cc10469af6cfdfe27fc93f1892",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/nilpotent_reduction.json": "eb0e7dea6c45c31a65a5f060eba62cd0b82258fbc8d9cfeff9edcdee4dffae17",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/iterative_linear_reduction.json": "ce325b0594d8d75a3d2d76212a95ca8fe8b93724c7dd9549dc22ab098399dd35",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/unit_eliminated_modstd.sing": "11862796850ac9b49acc13654cee0e249d7fff078203190c37b1a2c806674423"
+  },
+  "result": "Scoped no-go for the selected nilpotence-row block: exact control has F=13 with N=0. The exponent-11 transfer itself remains valid.",
+  "closest_control": "Fixed-profile zero-J full power-and-membership controls; they have kappa=0 and do not settle the nonzero target.",
+  "first_gap": "No identity or multiplier from this selected block proves F^m in the complete 50-variable unsaturated ideal.",
+  "non_claims": [
+    "No point of the full 177-generator ideal is produced.",
+    "No membership or nonmembership verdict for any F^m.",
+    "No result for other profiles, source admission, W16 globally, or JC2."
+  ],
+  "saturation_exclusions": "The query and target use the unsaturated quotient after deleting the unique Rabinowitsch row; the control concerns only the selected block and makes no saturation inference.",
+  "reviewed_transfer": "N^11=0 for N=(b5_13,b5_3,b5_4,b5_12); if F^m is proved in the complete reduced ideal then (gamma*kappa)^(11m) lies in the original 296-row ideal."
+}

@@ -1,0 +1,23 @@
+{
+  "job_id": "COVERING_GLOBAL/source-geometry-imports/source-euler-plus",
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "worktree_patch_sha256": "0b386ee64f1b4fa057a1d26ea0f6cfb849e531dde9c3ee1b2e675dc29c668c0c",
+  "artifact_path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/source-euler-plus/result.md",
+  "artifact_sha256": "42e21c131fd17cf72c8e32463ffc892ba2788f9bdb1ecc7ec3889d6a9bb67afd",
+  "candidate_patch_path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/source-euler-plus/candidate.patch",
+  "candidate_patch_sha256": "0b386ee64f1b4fa057a1d26ea0f6cfb849e531dde9c3ee1b2e675dc29c668c0c",
+  "candidate_patch_scope": "git diff --no-index --binary /dev/null result.md; one result only",
+  "inputs": [
+    {"path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/result.md", "sha256": "cb28d677a67e43b0474cb0c002d7dc1d53b9e222f66fbb1c8b7432e25fbe6a89", "status": "conditional joint Euler ledger"},
+    {"path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/review-luna-direct/review.md", "sha256": "f4ba20f5f0f68e700287fe03190139662f70f0cb41ed51fdacc702d14478e78f", "status": "independent PASS WITH SCOPE for formula and counts"},
+    {"path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/result.md", "sha256": "51218ba2d43bab1b7309c40f1702ebde60c2f62952e013194f92cb7abca00394", "status": "family-level no-witness audit"},
+    {"path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/review-independent-luna-low/review.md", "sha256": "e30d2946b9283e178445c5c6b407e4e8bcd7c499520fdb05228a7b13df60c1e1", "status": "independent PASS"}
+  ],
+  "review": {
+    "path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/source-euler-plus/review-independent-luna-low/review.md",
+    "sha256": "865e00564a440035221429001352be849fc30088ceb7a43ab652004c78006c82",
+    "verdict": "PASS WITH SCOPE for arithmetic and non-claim limits"
+  },
+  "review_status": "Independent Luna review passed with scope; no source realization or profile exclusion is claimed.",
+  "scope": "The five allowed v-genus/pole profiles remain unresolved; no source existence or class closure."
+}

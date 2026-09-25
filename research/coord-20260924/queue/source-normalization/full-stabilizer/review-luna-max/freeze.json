@@ -1,0 +1,17 @@
+{
+  "status": "FROZEN",
+  "verdict": "REPAIR",
+  "reviewer_model": "gpt-6-luna",
+  "reasoning_effort": "max",
+  "base_commit": "2ea28830635fb6ad9b5c69d73004a268e487e998",
+  "candidate": "../result.md",
+  "candidate_sha256": "337a52ad0d78b73aa422d6e26d9d9d56edb42fca65925c4507d91ea22fa30412",
+  "candidate_patch": "../candidate.patch",
+  "candidate_patch_sha256": "ed866773ec12df8f450b5692410434d66d06bcdfb4d03418f062b2539e8eaeec",
+  "candidate_freeze": "../freeze.json",
+  "candidate_freeze_sha256": "015b1aa0fa941f13fc42e99a25b9ff420fc936cf36288b153e88dad139c2b133",
+  "input_manifest_sha256": "471918d73bce2c3c7c7fd4ba36c18da05c958cf36ef0560cd48e2e2c7f23cb88",
+  "worktree_input_patch_sha256": "b674bcda34d709e902f3929f865192f7cec5e3376df1e8f065f925710ec7572b",
+  "review": "review.md",
+  "review_sha256": "408ddf00859551861d498ccd606e99751becb47eb03853f74cb87987fc29f859"
+}

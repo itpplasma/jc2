@@ -1,0 +1,20 @@
+{
+  "job": "UFC/relative-picard/specialization",
+  "base": "89c38626386f21f571971dd9279c9006487d414e",
+  "source_ref": "working-tree; base is checkout HEAD at task start",
+  "result": "research/jobs/UFC/relative-picard/specialization/result.md",
+  "result_sha256": "06191385ce803f7516718f1fecd46953d81ca7ea3e14ff8596a30d86575343a3",
+  "candidate_patch": "research/jobs/UFC/relative-picard/specialization/candidate.patch",
+  "candidate_patch_sha256": "a2b89176681c3430647cdf617792b5d9b26e9521f0a081156109ad0c7b35d50a",
+  "input_hashes_worktree": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/proof-graph.yaml": "165335561f62f03896dc7cb58f3674a92dfccdb574215c57eba5213c58937304",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260924/queue/ufc/vertical-specialization/result.md": "8ee76d94cd2cf7afbad7011c44bd522c7b65f7a552226f7d1c77823a709d5a19",
+    "research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/review.md": "f79d06a32d0f5d0d6347006d033fafd7efaf5797c529b9f1889381b7ef6a1afd",
+    "research/coord-20260924/queue/ufc/vertical-left-kernel/result.md": "9129b3b926162f4e42e4bc62818e3490251bff37dbb943b3d0b7f30485dadd82",
+    "research/coord-20260924/queue/ufc/vertical-left-kernel/review-luna-high/review.md": "f60cce2f77eee588b0bc18c745a56f05c12cb9dfdf82c1c35d911978c2e67176"
+  },
+  "review_status": "No new independent review claimed; packet reuses the independently reviewed evidence named above."
+}
