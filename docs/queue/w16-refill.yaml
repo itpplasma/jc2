@@ -318,8 +318,16 @@ packages:
       falsifier: A leading halfspace is assumed to contain the entire polynomial.
     positive-weight-gap:
       task: On d/2<R<d, compute the sharp deficit between the required two-root weight divisor and the available Y-degree at successive lower rows. Test whether the cumulative deficit forces a missing coefficient needed by J=kappa, retaining parity and all same-weight cancellations.
-      state: open
+      state: done
       falsifier: Separate row deficits are added as if they involved independent coefficients.
+      result: research/jobs/W16_REFILL/q2-subdiagonal/positive-weight-gap/result.md
+      freeze: research/jobs/W16_REFILL/q2-subdiagonal/positive-weight-gap/freeze.json
+      candidate_patch: research/jobs/W16_REFILL/q2-subdiagonal/positive-weight-gap/candidate.patch
+      verifier: research/jobs/W16_REFILL/q2-subdiagonal/positive-weight-gap/verify_positive_gap.py
+      review: research/jobs/W16_REFILL/q2-subdiagonal/positive-weight-gap/review-independent-luna-low/review.md
+      review_provenance: research/jobs/W16_REFILL/q2-subdiagonal/positive-weight-gap/review-independent-luna-low/provenance.md
+      note: >-
+        Independent Luna Low review PASS WITH SCOPE. Each positive weight block has one shared polynomial parameter H; in d/2<R<d the top block retains N>=1 free coefficients, and an exact membership-preserving adjustment realizes the required constant-in-Y Jacobian coefficient. This retires the cumulative-membership-deficit argument for forcing that coefficient to vanish. Higher Jacobian rows, a full pair, actual chart admission, W16, and JC2 remain open.
     rho-root-incidence:
       task: Use the exact source pair at a zero of rho to derive restrictions on the lower-degree vertical-fibre map and its transverse Jacobian. Determine when a constant or affine restriction actually follows and invokes the one-line theorem; treat every other specialization as an explicit residual.
       state: done
