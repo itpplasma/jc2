@@ -2884,7 +2884,7 @@ nodes:
   statement: Describe the reduced ideal of all actual missing primes in the finite normalization of one Keller source and derive the simultaneous exact-J denominator identities on a finite principal cover of the source open.
   result: The actual boundary ideal b=intersection_i p_i is nonprincipal when the affine-plane source open has nonempty complement. For any finite generating set of b, both Keller derivations satisfy the same explicit denominator identity D_b*delta_epsilon(g_alpha) in A, where D_b is a product of monic-relation derivatives in the finite normalization. The identities are compatible on the source-open cover.
   boundary: Conditional on the actual finite R-normalization A, its nonempty complete boundary, and X=Spec(C[x,y]) as the source open. The common denominator may vanish on the boundary; this does not imply derivative stability, b-stability, a cross-prime obstruction, or a W16/JC2 conclusion. The scoped stability control is not an actual normalization because R is not contained in A.
-  next_test: Derive a cross-generator or cross-prime consequence from the common D_b and full exact-J/discriminant data, or exhibit a compatible valuation ledger; do not infer that D_b is a unit or that either derivation preserves A.
+  next_test: Derive a source-specific restriction on the target-infinity divisor or degree of N(D_b)/delta_pi, or another relation that excludes the actual source; do not infer that D_b is a unit or that either derivation preserves A.
   review: research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/review.md
   evidence_refs: [W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO]
   files:
@@ -2893,6 +2893,27 @@ nodes:
   - research/jobs/W16/normalization-exact-j-defect/source-open-ideal-20260925/correction-addendum-20260925.json
   - research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/review.md
   - research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/freeze.json
+- id: W16_CROSS_PRIME_DENOMINATOR_NORM_BOUND
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Derive a simultaneous all-prime lower bound for one common denominator of the exact-J derivations and compare its source-field norm with the full target discriminant.
+  result: >-
+    For any fixed finite generating list of the reduced ideal of all actual missing primes, the product D_b of the
+    monic-relation derivatives satisfies v_{p_i}(D_b) >= e_i-1 at every actual boundary prime. Consequently
+    N_{L/K_0}(D_b)/delta_pi lies in the literal target ring R, with coincident image curves aggregated. If any
+    e_i>1, D_b has an interior zero as well as its effective boundary different divisor.
+  boundary: >-
+    Conditional on one hypothetical Keller source, its actual finite normalization R subset A subset S, complete
+    nonempty boundary, reviewed exact-J different ledger, and normal factorial target R. This gives no degree or
+    target-infinity bound on the norm quotient, no derivative stability, no contradiction, and no W16/JC2 closure.
+  next_test: Obtain a source-derived target-infinity or degree restriction on the norm quotient, or an independent relation among the fixed-list monic factors; do not turn nonprincipality into a unit claim.
+  review: research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/review-independent-luna-low/review.md
+  evidence_refs: [W16_SOURCE_OPEN_IDEAL_COMMON_DENOMINATOR, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER]
+  files:
+  - research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/result.md
+  - research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/freeze.json
+  - research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/candidate.patch
+  - research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/review-independent-luna-low/review.md
+  - research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/review-independent-luna-low/provenance.json
 - id: W16_QUOTIENT_POINT_FITTING_NO_EXTRA_CONSTRAINT
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test whether the exact quotient-point Jacobian character and divisorial differential Fitting data impose new restrictions on an admitted q>1 Kummer chart.

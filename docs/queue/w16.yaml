@@ -774,9 +774,15 @@ packages:
         on its chosen generators. Derive a cross-generator or cross-prime consequence using the full discriminant
         and exact-J data, or construct a compatible valuation ledger. Do not infer that the common denominator
         is a unit or that either derivation preserves A.
-      state: narrowed
-      result: research/jobs/W16/normalization-exact-j-defect/source-open-ideal-20260925/result.md
-      review: research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/review.md
+      state: done
+      result: research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/result.md
+      freeze: research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/freeze.json
+      review: research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/review-independent-luna-low/review.md
+      review_provenance: research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/review-independent-luna-low/provenance.json
+      note: >-
+        Independently reviewed all-prime valuation bound v_{p_i}(D_b)>=e_i-1 and literal target-ring divisibility
+        N(D_b)/delta_pi in R. This completes the assigned cross-prime consequence; it supplies no target-infinity
+        bound, derivative stability, source exclusion, or W16/JC2 conclusion.
     volume-boundary-residues:
       task: Track the exact identity dP wedge dQ=kappa*dx wedge dy through the normalization and its complete
         boundary residue sequence. Test whether exactness on the whole affine source constrains simultaneous
