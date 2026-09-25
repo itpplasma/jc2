@@ -1171,10 +1171,14 @@ nodes:
     among its four named-residue survivor families. An independently reviewed
     full-J lemma now makes one high-tail shear normalize both subleading
     x-coefficients, with the (1,1) degree pair handled at cutoff N>=2.
-    Additional global marks, the full marked stabilizer, and a terminating
-    all-word reduction remain open.
+    A fresh independent review of the arbitrary h=y^N family proves that
+    finite-jet-preserving upper shears admit exact two-step cycles, so strict
+    decrease on every legal transition is impossible. Raw support width is
+    not a source invariant. The one-sided coefficient-tail normalizer remains
+    valid; additional global marks, the full marked stabilizer, and a
+    source-preserving terminal consumer remain open.
   statement: Find a legal all-word source normalization with a decreasing invariant and full mark preservation.
-  next_test: Identify any additional coordinate-bound global marks required by the proposed normalization and test the surviving upper-shear family against them; then prove a legal selection rule with a strictly decreasing whole-pair invariant. Named D0/E/M residues alone do not select a unique representative.
+  next_test: Identify the exact consumer-required global mark set. Do not seek strict decrease on every legal bidirectional finite-jet-preserving shear; instead test whether the one-sided canonical tail selection preserves those marks and supplies a consumer-relevant source reduction. Named D0/E/M residues alone do not select a unique representative.
   files:
   - research/connector-20260924/marked-shear-normal-form/proof.md
   - research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md
@@ -1182,9 +1186,21 @@ nodes:
   - research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/result.md
   - research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/freeze.json
   - research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/review-luna-max/review.md
-  evidence_refs: [SOURCE_MARKED_SHEAR_SUBGROUP, SOURCE_AUTO_JOINT_REMAINDER_NORMALIZATION, SOURCE_AUTO_AFFINE_FACTOR_D0, SOURCE_AUTO_AFF_TRI_AFF_D0, SOURCE_AUTO_LONGER_WORDS_D0, SOURCE_AUTO_SHORT_WORDS_D0, SOURCE_AUTO_SHORT_MARKED_RESIDUES]
+  evidence_refs: [SOURCE_MARKED_SHEAR_SUBGROUP, SOURCE_AUTO_JOINT_REMAINDER_NORMALIZATION, SOURCE_AUTO_BIDIRECTIONAL_SHEAR_NO_STRICT_DESCENT, SOURCE_AUTO_AFFINE_FACTOR_D0, SOURCE_AUTO_AFF_TRI_AFF_D0, SOURCE_AUTO_LONGER_WORDS_D0, SOURCE_AUTO_SHORT_WORDS_D0, SOURCE_AUTO_SHORT_MARKED_RESIDUES]
   output: research/coord-20260924/queue/source-normalization
   primary_sources: [STAFFORD_PATTERN]
+- id: SOURCE_AUTO_BIDIRECTIONAL_SHEAR_NO_STRICT_DESCENT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Test whether a well-founded quantity can strictly decrease on every legal high-tail shear preserving a fixed finite marked chart jet.
+  result: For every sufficiently large N, the source automorphism phi_N(x,y)=(x+y^N,y) and its inverse both preserve the full constant Jacobian and any prescribed finite jet in the reviewed chart. They form an exact two-step cycle. On the actual polynomial automorphism F=(x,y+x^2), raw total degree and support width grow unboundedly while the tested capacity remains zero. Therefore no quantity can strictly decrease on every transition in this bidirectional move set, and raw width is not invariant under the source-coordinate orbit. The reviewed one-sided simultaneous coefficient-tail normalizer still terminates in one selected step within its subgroup.
+  boundary: This retires only strict descent on every bidirectional finite-jet-preserving upper-shear transition and raw width as an intrinsic source invariant. It does not defeat a one-sided selection rule, preserve unspecified global marks, construct a noninvertible Keller source, or imply JC2.
+  next_test: Specify the consumer-required global marks and test whether the one-sided canonical tail normalizer preserves all of them and yields an actual source reduction.
+  review: research/jobs/SOURCE_AUTOMORPHISM/termination-tests/unbounded-family/review-independent-luna-low/review.md
+  evidence_refs: [SOURCE_MARKED_SHEAR_SUBGROUP, SOURCE_AUTO_JOINT_REMAINDER_NORMALIZATION]
+  files:
+  - research/jobs/SOURCE_AUTOMORPHISM/termination-tests/unbounded-family/result.md
+  - research/jobs/SOURCE_AUTOMORPHISM/termination-tests/unbounded-family/freeze.json
+  - research/jobs/SOURCE_AUTOMORPHISM/termination-tests/unbounded-family/review-independent-luna-low/review.md
 - id: SOURCE_AUTO_AFFINE_FACTOR_D0
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test the shortest reduced Jung word with one affine factor outside the triangular subgroup against the ordered D0 valuation mark.

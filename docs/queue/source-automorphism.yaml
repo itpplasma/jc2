@@ -4,9 +4,11 @@ parents:
 goal: SOURCE_AUTOMORPHISM
 scope: Legal marked-source normalization as a supporting mechanism, not an independent unrestricted inverse theorem.
 baseline: Long Jung words and the short D0 families are already classified. Named D0/E/M residue preservation leaves
-  exactly upper shears x->x+h(y), h(0)=0.
-boundary: Do not repeat the D0 or named-residue classification. Finite-jet preservation and raw support width do
-  not establish global marks or terminating normalization.
+  exactly upper shears x->x+h(y), h(0)=0. The reviewed h=y^N family and its inverse give a legal two-step cycle while
+  preserving any prescribed finite jet in the stated chart; raw support width can grow without bound on the same source orbit.
+boundary: Do not seek strict decrease on every bidirectional finite-jet-preserving shear or use raw support width as a
+  source invariant. The one-sided canonical coefficient-tail normalization remains valid in its stated subgroup, but
+  neither its global-mark preservation nor a source-relevant consumer is established.
 packages:
 - id: global-marks
   target: Determine which genuinely required global marks constrain the surviving upper shears.
@@ -120,8 +122,14 @@ packages:
       of the resulting source maps.
     long-cycle: Derive a structural obstruction to longer normalization cycles rather than relying on a bounded
       word census.
-    unbounded-family: Test the candidate invariant on h=y^N for arbitrary N, retaining the reviewed finite-jet preservation
-      mechanism.
+    unbounded-family:
+      task: Test the candidate invariant on h=y^N for arbitrary N, retaining the reviewed finite-jet preservation mechanism.
+      state: done
+      result: research/jobs/SOURCE_AUTOMORPHISM/termination-tests/unbounded-family/result.md
+      freeze: research/jobs/SOURCE_AUTOMORPHISM/termination-tests/unbounded-family/freeze.json
+      review: research/jobs/SOURCE_AUTOMORPHISM/termination-tests/unbounded-family/review-independent-luna-low/review.md
+      evidence_refs: [SOURCE_AUTO_BIDIRECTIONAL_SHEAR_NO_STRICT_DESCENT]
+      next_test: Specify the exact global marks required by a consumer and verify that the one-sided canonical tail selection preserves them.
     nonunique-choice: Determine whether two equally reducing legal shear choices can lead to incompatible terminal
       forms or different consumers.
     coefficient-specialization: Check whether a normalization valid for generic coefficients fails at special coefficient

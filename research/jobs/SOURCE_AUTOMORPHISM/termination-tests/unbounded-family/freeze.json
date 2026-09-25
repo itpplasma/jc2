@@ -1,0 +1,19 @@
+{
+  "job": "SOURCE_AUTOMORPHISM/termination-tests/unbounded-family",
+  "base_commit": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+  "candidate": "research/jobs/SOURCE_AUTOMORPHISM/termination-tests/unbounded-family/result.md",
+  "candidate_sha256": "284c3c28a007b95bb64340b2914a3a8baf952b2c268019f21b917900f3f09ba6",
+  "worktree_patch_sha256": "2b6cc11192fbaf837590dda45de87a1ea1260057995ae8e5823a48df3c367fc3",
+  "inputs": {
+    "research/connector-20260924/marked-shear-normal-form/proof.md": "604d7458464c9153faccfdf975bd80f1d80b74c9e517991b41db908f552224ec",
+    "research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md": "00e08ab6b93cdd909a36fa4bd0aceb7356c26408370666c1dc5a2aaccb7fb919",
+    "research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/result.md": "2ae28471de0abc6244c54426df7dfcdfb15ec0284f3f8264c4a6ad2c134c1efe",
+    "research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/review-luna-max/review.md": "10e0fb6d363b02ae7f31609d433ec2686fa51d64dfd005c25b7c9cd4318ddfc2",
+    "research/jobs/SOURCE_AUTOMORPHISM/termination-tests/termination-audit/result.md": "794f8a7fc7cc97860b35a352f2633c3f17af6fd935f63ad62d35ea73c7e38651",
+    "research/jobs/SOURCE_AUTOMORPHISM/termination-tests/long-cycle/result.md": "4c1cb79dbee359d19852bec891b4aa1d22bee36ee67eb9c37492f6708b006e4e",
+    "research/coord-20260924/row8c-shear-width-control/proof.md": "ce02e79f8cbcd2ad43083d25ac640d625bf162036217aa4e8dea75780b926812",
+    "research/coord-20260924/row8c-shear-width-control/review-luna-low.md": "962d2756c26f18b706e40e2f870f1e095175d50fc98dc47d9505c7295d4f87bb",
+    "research/coord-20260924/row8c-width-orbit/review-luna-low/review.md": "e3566faa199dbb0ad565594a85b71bbf524548ecad7aff58792fd021c2757951"
+  },
+  "scope": "Worker evidence only; no parent status or project state promoted."
+}
