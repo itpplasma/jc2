@@ -1,0 +1,33 @@
+{
+  "base_commit": "725ef601136afdfaea48d952acb33f8f2c8a91b4",
+  "scope": "W16_INTEGRALITY; selected two-cubic family q_chart=1,n=3,beta=s; h=2,k=5; d=2n, integer n>=2; marked a!=b; A2=0 and displayed B2,G2; only H^P_(p-2), H^Q_(q-2)",
+  "disposition": "uniform exact obstruction: both highest literal membership rows fail by their u^(-2) coefficients",
+  "parameters": {
+    "n": "integer >=2",
+    "a": "arbitrary complex",
+    "b": "arbitrary complex, b!=a",
+    "alpha": "nonzero complex",
+    "beta": "nonzero complex",
+    "lambda": "nonzero complex with beta^2=lambda*alpha^5",
+    "kappa": "nonzero complex; not used by these membership rows",
+    "H": "monic polynomial of degree 12n-2-2*ceil((3n-3)/2), with H(a)H(b)!=0"
+  },
+  "inputs_sha256": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "PLAN.md": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "source_family_result.md": "840a15d38a73c10db5743746fbfa923568bd231172461536ef0a06d1e9c49cec",
+    "source_family_freeze.json": "6109014a098afc3ec40aee0ca0db4094bbe1e2b24300ee5719479b7384dfceee",
+    "source_independent_review.md": "6cda16d71d59059667ff0c159dfc4a61c5a3878c350da3679ad1f0494e55a11f"
+  },
+  "artifacts_sha256": {
+    "result.md": "46f5081dda034ad7f8f62443d6f993afd7d6a7aa71565414dd1bc3344c8b8549",
+    "verify_top_membership.py": "aadcef8fae2237efb9e4a91e5fee7b2d5034c1b65e58ff8b1e3812b51c1295d4",
+    "candidate.patch": "5f5ce9db8054a8c68f60ca1775b94f59ff093ed6ea2254120d38cefefbdaa348"
+  },
+  "worktree_patch_sha256": "5f5ce9db8054a8c68f60ca1775b94f59ff093ed6ea2254120d38cefefbdaa348",
+  "reproduction": "python3 research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-top-membership-obstruction-20260925/verify_top_membership.py",
+  "first_gap": "Any alternative with nonzero A2 can change the P row and requires separate coupled analysis; this packet does not test R_(D+2), later rows, source transfer, or full-array survival.",
+  "limits": "No claim about nonzero A2, higher power rows, later membership rows, chart admission, source transfer, W16, or JC2."
+}

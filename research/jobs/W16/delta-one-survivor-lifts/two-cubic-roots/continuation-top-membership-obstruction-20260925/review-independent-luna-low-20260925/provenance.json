@@ -1,0 +1,13 @@
+{
+  "review": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-top-membership-obstruction-20260925/review-independent-luna-low-20260925/review.md",
+  "base_commit": "725ef601136afdfaea48d952acb33f8f2c8a91b4",
+  "scope": "W16_INTEGRALITY; two-cubic family; A2=0; H^P_(p-2), H^Q_(q-2) only",
+  "disposition": "PASS WITH SCOPE",
+  "frozen_candidate": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-top-membership-obstruction-20260925",
+  "checks": [
+    "Verified all freeze input and artifact SHA-256 values and patch digest",
+    "Replayed verify_top_membership.py successfully",
+    "Independently reconstructed both literal rows, iff degree tests, and leading coefficients"
+  ],
+  "limits": "No claim for nonzero A2, R_(D+2), later rows, chart admission, source transfer, full-array survival, W16, or JC2."
+}
