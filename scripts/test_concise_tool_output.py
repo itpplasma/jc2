@@ -8,7 +8,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 import check_evidence_consistency as evidence
-import proof_context as context
+import _proof_context_graph as context
 
 
 def run_main(module, args):

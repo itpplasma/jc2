@@ -10,7 +10,7 @@ content reconciliation, never a stale tree overwrite.
 
 Children and independent reviewers do not commit or push. A Luna lead may push
 small coherent checkpoints directly to `main` only inside its owned
-`research/lane-depth/LANE/PACKAGE/**` subtree, or an explicitly grandfathered
+`research/jobs/LANE/PACKAGE/**` subtree, or an explicitly grandfathered
 legacy package. Proofs, narrowed residuals, useful failures and exact no-gos are
 all valid checkpoint commits. The lead integrates child/reviewer artifacts and
 owns the commit.

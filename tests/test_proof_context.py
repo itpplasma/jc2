@@ -8,7 +8,7 @@ import io
 from pathlib import Path
 import yaml
 
-SPEC = importlib.util.spec_from_file_location('proof_context', Path(__file__).parents[1]/'scripts/proof_context.py')
+SPEC = importlib.util.spec_from_file_location('proof_context', Path(__file__).parents[1]/'scripts/_proof_context_graph.py')
 pc = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(pc)
 

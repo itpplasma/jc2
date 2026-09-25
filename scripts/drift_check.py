@@ -241,7 +241,7 @@ def check_agent_surface(problems: list[str]) -> None:
 
 def check_instruction_files(problems: list[str]) -> None:
     """Instruction documents must exist; their vocabulary is not a gate."""
-    for rel in ("AGENTS.md", "PLAN.md", "docs/agent/research-workflow.md", "research/AGENTS.md"):
+    for rel in ("AGENTS.md", "PLAN.md", "docs/agent/rules.md", "research/AGENTS.md"):
         if not (REPO / rel).is_file():
             fail(problems, f"active instruction file missing: {rel}")
 

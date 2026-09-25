@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Author regression tests, not an independent mathematics review."""
 import unittest
-from proof_context import index_nodes, diagnostics, dependency_closure, render_tree
+from _proof_context_graph import index_nodes, diagnostics, dependency_closure, render_tree
 
 class Integrity(unittest.TestCase):
     def node(self,name,status='OPEN',deps=None):
