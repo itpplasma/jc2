@@ -1,0 +1,22 @@
+{
+  "task": "ROW8C_GEOMETRY/geometry-scope/distinct-image/coincident-image-continuation-review",
+  "reviewer_lineage": "fresh independent Luna lineage",
+  "verdict": "PASS-WITH-SCOPE",
+  "base_commit": "784e9df58475816e482952e86088ec9897f1a29b",
+  "observed_head_at_review": "2660a0a366ea7bbbbb66b5b23cb9900a8021cd4b",
+  "candidate": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/continuation.md",
+  "candidate_sha256": "b13df3cffbcd1d9a107342d76de3983594c47e9ea04541c76386d4f4ff309f14",
+  "independent_norm_check": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/independent-norm-check.md",
+  "independent_norm_check_sha256": "1d29b636ca501540378b8b7a8b95fa6229ea91d4e3d2b0e3979c23d7939fe98d",
+  "candidate_patch": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/candidate.patch",
+  "candidate_patch_sha256": "64b639b49b76d71793ed24e57a80c686f55ae1ff8437f145ebc739d2ec454075",
+  "author_freeze": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/freeze.json",
+  "author_freeze_sha256": "fc545a3eb52ac804fae99c9031adee361f14934b4daad25836455396864729e0",
+  "checked_input_count": 27,
+  "input_check": "Every author-freeze input hash matched bytes read from its exact declared Git origin or exact untracked worktree packet input.",
+  "review": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/review-luna-independent/review.md",
+  "review_sha256": "16b2e5f57dce8ca706457d1169bbb2997b1946c992bc70560aba5cb887deaaf2",
+  "scope": "Degree/norm formulas; source-chart separation and finite smooth transverse-crossing adapter; conditional mu >= 7; full finite/infinity/RH ledger; affine-disjoint all-at-infinity control.",
+  "first_unproved_bridge": "No source implication forces a finite smooth transverse Gamma intersect Gamma_3 point or excludes the all-at-infinity profile. No such crossing is assumed for an unconditional conclusion.",
+  "promotion": "None; reviewer writes no authority state."
+}
