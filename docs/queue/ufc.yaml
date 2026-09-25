@@ -140,7 +140,10 @@ packages:
       Jacobian and volume coefficients.
     case-universality: Formulate a complete source-sector partition for the sign-to-contradiction argument and expose
       any uncovered branch.
-    terminal-inverse: Derive the path from the complete source contradiction to mu=1 and all four polynomial inverse
-      identities at the original coordinates.
+    terminal-inverse:
+      task: Prove that a plane Keller map of generic degree mu=1 has a polynomial inverse and all four coordinate identities in the original coordinates.
+      state: done
+      result: research/jobs/UFC/ufc-consumer/terminal-inverse/result.md
+      review: research/jobs/UFC/ufc-consumer/terminal-inverse/review-independent-luna/review.md
     consumer-adversary: Independently construct the minimal counterprofile to a proposed UFC terminal implication
       and distinguish formal ledgers from realizable sources.

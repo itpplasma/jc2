@@ -1,0 +1,19 @@
+{
+  "task": "UFC/ufc-consumer/terminal-inverse",
+  "base_commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+  "claim_scope": "Conditional terminal implication: a polynomial Keller map C^2->C^2 with nonzero constant Jacobian and generic degree mu=1 is a polynomial automorphism, yielding all four inverse identities.",
+  "input_patch_paths": [
+    "research/jobs/UFC/ufc-consumer/terminal-inverse/candidate.patch"
+  ],
+  "input_patch_sha256": "8b19d44009d044345276014124f3babf6644729608fbae0e5c9f674f44f1f229",
+  "inputs": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+  },
+  "result": "research/jobs/UFC/ufc-consumer/terminal-inverse/result.md",
+  "result_sha256": "3ea790b61c602b3307cde7175fe3e45e1f17ac90d1afb23241fcbd85d54a14ca",
+  "review_status": "AUTHOR-PROOF; fresh independent Luna review required",
+  "nonclaims": [
+    "No UFC sign or source contradiction is proved.",
+    "No parent or JC2 node is promoted."
+  ]
+}

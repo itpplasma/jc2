@@ -16,6 +16,17 @@
 
 statements:
 
+- id: AX69-INJECTIVE-ENDOMORPHISM
+  paper: ax-1969-injective-endomorphisms
+  cite: "Theorem and Corollary 1, p.1"
+  url: https://msp.org/pjm/1969/31-1/pjm-v31-n1-p01-p.pdf
+  read: primary-statement
+  status: QUOTED-CHECKED
+  hypotheses: "For the theorem, an endomorphism of a scheme of finite type over a base scheme; for Corollary 1, a morphism of a variety over an algebraically closed field that is injective on rational points."
+  statement: "An injective endomorphism of a finite-type scheme is surjective; in particular, injectivity on rational points of a variety over an algebraically closed field implies surjectivity on those points."
+  caveats: "The theorem supplies surjectivity. The terminal JC2 lemma's polynomial inverse additionally uses its reviewed source-specific argument and must not be read as a general inverse theorem for arbitrary injective morphisms."
+  uses: [UFC_MU_ONE_TERMINAL_INVERSE]
+
 - id: STACKS-CONNECTED-BOUNDARY-RESIDUE-TOOLS
   paper: stacks-project
   cite: "Lemma 54.4.3; Lemma 50.17.1; Theorems 37.53.4 and 37.53.5; Lemma 48.27.1 and Remark 48.27.6; Lemma 30.5.2"

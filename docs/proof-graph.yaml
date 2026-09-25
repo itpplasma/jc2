@@ -1242,6 +1242,25 @@ nodes:
 - id: UFC_CONSUMPTION
   status: OPEN
   statement: Prove the completed global contradiction from a sign theorem; do not assume sign alone proves JC2.
+  boundary: "The conditional terminal consumer is independently reviewed: if an actual Keller map has generic degree mu=1, Ax-Grothendieck yields a polynomial inverse and all four identities. No source-side contradiction or theorem forcing mu=1 is supplied; the actual non-automorphism case mu>1 remains open."
+  evidence_refs: [UFC_MU_ONE_TERMINAL_INVERSE]
+  source_ref: working-tree
+- id: UFC_MU_ONE_TERMINAL_INVERSE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: "Prove the terminal implication from generic degree mu=1 to a polynomial inverse and all four coordinate identities for a plane Keller map."
+  result: "Nonzero constant Jacobian gives algebraic independence and a generically finite morphism. If the function-field degree is one, the generic one-point fiber locus is dense. A hypothetical double fiber would, by local biholomorphism at both points, create an analytic open of target points with at least two preimages, contradicting that locus. Thus the polynomial map is injective; Ax-Grothendieck makes it a polynomial automorphism, and the inverse morphism identities give all four polynomial identities in the original coordinates."
+  boundary: "Conditional on mu=1 only. It does not prove mu=1 for any hypothetical source, exclude mu>1, or derive the UFC sign/source contradiction. Fresh review verified the frozen base, target, result, and patch; `git apply --check` was inapplicable because the untracked result already occupied the patch destination, and this was not treated as proof evidence."
+  next_test: "Derive a source-level contradiction for every actual non-automorphism or a valid implication forcing mu=1; do not present this terminal lemma as UFC_CONSUMPTION closure."
+  review: research/jobs/UFC/ufc-consumer/terminal-inverse/review-independent-luna/review.md
+  evidence_refs: []
+  files:
+  - research/jobs/UFC/ufc-consumer/terminal-inverse/result.md
+  - research/jobs/UFC/ufc-consumer/terminal-inverse/candidate.patch
+  - research/jobs/UFC/ufc-consumer/terminal-inverse/freeze.json
+  - research/jobs/UFC/ufc-consumer/terminal-inverse/review-independent-luna/review.md
+  - research/jobs/UFC/ufc-consumer/terminal-inverse/review-independent-luna/provenance.md
+  - docs/target.md
+  primary_sources: [AX69]
 - id: ROW8C_TOPO_SCOPE
   status: OPEN
   statement: Certify coverage and charged connector action in the full based consumer on the complete row-8c source.
@@ -2476,6 +2495,9 @@ routes:
     logical_status: incomplete-map
     requires: {all: [COVERING_SOURCE_COVERAGE, COVERING_CASE_ASSEMBLY]}
 sources:
+  AX69:
+    url: https://msp.org/pjm/1969/31-1/pjm-v31-n1-p01-p.pdf
+    scope: 'Theorem and Corollary 1, p.1: an injective endomorphism of a finite-type scheme, in particular an algebraic variety over an algebraically closed field, is surjective. The reviewed terminal consumer supplies the specific Keller and generic-degree-one adapter to polynomial invertibility.'
   COVERING_CROSSWALK_HISTORY:
     repo: itpplasma/jc2
     ref: c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7

@@ -5,6 +5,12 @@
 # known cost. Bibliographic data is the verified data of docs/literature.md.
 
 papers:
+- key: ax-1969-injective-endomorphisms
+  cite: Ax, Pacific J. Math. 31(1) (1969), 1-7
+  url: https://msp.org/pjm/1969/31-1/pjm-v31-n1-p01-p.pdf
+  access: free (publisher PDF)
+  why: Exact injective-endomorphism theorem used in the reviewed terminal implication from generic degree one to a polynomial inverse
+  priority: 1
 - key: heitmann-1990
   doi: 10.1016/0022-4049(90)90005-3
   cite: Heitmann, J. Pure Appl. Algebra 64 (1990) 35-72
