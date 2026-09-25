@@ -10,7 +10,9 @@ goal: INVERSE_THEOREM
 scope: Exhaustive actual-source covering programme; R4/R6/R7 may overlap and row8c is a gate, not an extra R8 partition
   class.
 baseline: The current typed crosswalk records historical G0/R1-R3/R5 coverage and open R4/R6/R7 transfers. Narrow
-  row8c geometry does not close the full historical central-fibre gate.
+  row8c geometry does not close the full historical central-fibre gate. A fresh reviewed audit finds that the pinned
+  FA/12 residual labels retain overlaps and do not supply a finite disjoint partition or actual-source witnesses;
+  contract-only consistency assignments remain distinct from source realization.
 boundary: Subtract reviewed historical cases; do not reprove them, invent a disjoint R1-R8 partition, or regard
   a research link as an implication.
 packages:
@@ -32,8 +34,13 @@ packages:
       disjunction rather than an informal row list.
     overlap-map: Prove the claimed R4 intersections with R6 and R7 and eliminate duplicate obligations from the
       candidate cover.
-    uncovered-witness: Construct a complete formal source-contract witness for every uncovered predicate combination,
-      clearly separating contract consistency from source existence.
+    uncovered-witness:
+      task: Audit whether pinned historical residual labels define a finite disjoint predicate partition or source witnesses; preserve overlaps, bypasses, and the distinction between contract consistency and actual source realization.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/result.md
+      freeze: research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/freeze.json
+      review: research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/review-independent-luna-low/review.md
+      note: PASS WITH SCOPE. The pinned FA/12 and R6(a') records do not define a finite exhaustive partition or actual Keller-source witnesses. The parent coverage node remains open; next useful input is a complete source-derived same-carrier record.
 - id: r4-residue
   target: Resolve the remaining higher-residue contracts or map them to covered R6/R7 cases.
   consumer: COVERING_R4_RESIDUAL

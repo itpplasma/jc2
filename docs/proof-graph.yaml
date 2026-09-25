@@ -89,9 +89,28 @@ nodes:
   status: OPEN
   kind: scope-audit
   statement: Reconcile an exhaustive cover of hypothetical Keller counterexamples with the current scoped exclusions and the historical G0/R1-R7 classification.
-  boundary: This is not a claim that no classification exists. The historical cover and each transfer need current applicability checks; overlaps such as R4 inside R6/R7 must be identified, not counted as independent classes. No separate R8 class is asserted from the R1-R7 labels.
-  next_test: Read the pinned covering records and their exact proofs/reviews; match every survivor to one current contract, preserve bypasses, and name every uncovered case.
+  boundary: This is not a claim that no classification exists. The historical cover and each transfer need current applicability checks; overlaps such as R4 inside R6/R7 must be identified, not counted as independent classes. A fresh reviewed audit of FA/12 confirms its named residual labels do not define a finite disjoint predicate partition or actual Keller-source witnesses; its contract assignments are not source realizations. No separate R8 class is asserted from the R1-R7 labels.
+  next_test: Build a source-derived same-carrier record carrying the actual normalization, omitted divisor, residue maps, infinity data, depth and complete marked support; test every applicable consumer on that carrier and preserve direct bypasses. Do not turn abstract contract assignments into source witnesses.
+  evidence_refs: [COVERING_ARCHIVE_LABELS_UNDERDETERMINE_SOURCE_COVERAGE]
   primary_sources: [COVERING_CROSSWALK_HISTORY]
+  files:
+  - research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/result.md
+  - research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/freeze.json
+  - research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/review-independent-luna-low/review.md
+- id: COVERING_ARCHIVE_LABELS_UNDERDETERMINE_SOURCE_COVERAGE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Audit whether the pinned FA/12 residual labels and R6(a') review provide a finite disjoint partition or witnesses on actual Keller sources.
+  result: >-
+    The reviewed family-level matrix preserves the named R4, R6, R7 and Row8c residuals, their stated overlaps and bypasses, and the corrected R5(ii) and R6(b) scopes. Contract-only consistent assignments show that the pinned clauses do not contradict one another, but do not interpret any assignment as an actual source. The pinned labels do not determine a finite disjoint predicate partition or an actual Keller-source witness or contradiction.
+  boundary: >-
+    Scope is limited to the frozen FA/12 record and named R6(a') review at the stated archive revision. It is not a complete current-source crosswalk, does not establish realization of any open row, does not close R4/R6/R7 or the Row8c transfer, and proves no JC2 conclusion.
+  next_test: Obtain a source-derived record on one unchanged hypothetical Keller carrier with its full normalization, omitted divisor, residue maps, infinity data, depth, support and markings; keep all consumer applications conditional on that same carrier.
+  review: research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/review-independent-luna-low/review.md
+  evidence_refs: [COVERING_CROSSWALK_HISTORY]
+  files:
+  - research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/result.md
+  - research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/freeze.json
+  - research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/review-independent-luna-low/review.md
 - id: COVERING_CASE_ASSEMBLY
   status: OPEN
   kind: scope-audit

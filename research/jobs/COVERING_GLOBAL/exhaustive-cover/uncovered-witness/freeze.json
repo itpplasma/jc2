@@ -1,0 +1,37 @@
+{
+  "task": "COVERING_GLOBAL/exhaustive-cover/uncovered-witness",
+  "base_commit": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+  "candidate": {
+    "path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/result.md",
+    "sha256": "51218ba2d43bab1b7309c40f1702ebde60c2f62952e013194f92cb7abca00394",
+    "bytes": 12132
+  },
+  "candidate_patch_sha256": "a6526f3ccff410364d3d398a19a5b87146cb9ca892f72bf21eb0fa0e69ea2ae2",
+  "inputs": {
+    "docs/target.md": {
+      "revision": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    "docs/proof-graph.yaml": {
+      "revision": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+      "sha256": "8b913b39bf29b9bc2e4a320eae4504704bc1732dd6a7881cc5b6a08452561db5"
+    },
+    "docs/lane-queue.yaml": {
+      "revision": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0"
+    },
+    "docs/queue/covering-global.yaml": {
+      "revision": "1c36e604b4814b49c79f66441e3394ea443f70bf",
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618"
+    },
+    "research/final-assembly-20260921/12-coverage-refresh-20260923e.md": {
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "c872e4171e6db5baac0700d90bc935123fa0c810f203b5311ae2fb83abf978e4"
+    },
+    "research/coord-20260922/w7r3-r6a-cap-si-scope-audit/review-opus/review.md": {
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "ee2e16bf1d34170fdc77fa40db70aab8332e613871c57ee273d9f8a163091e68"
+    }
+  },
+  "review_scope": "Audit the family-level missing-case matrix, contract-only consistency assignments, historical R5/R3 corrections, and the conclusion that the pinned labels do not determine a finite disjoint exhaustive partition or actual Keller-source witnesses. Do not require constructing a JC counterexample to establish a scope-audit claim."
+}
