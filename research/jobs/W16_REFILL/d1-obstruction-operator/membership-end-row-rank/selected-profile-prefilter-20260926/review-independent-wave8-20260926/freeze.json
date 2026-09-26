@@ -1,0 +1,22 @@
+{
+  "reviewer": "/root/wave8_lead4_integrality/l4_review_selected_ten_rows",
+  "verdict": "PASS",
+  "review_base_commit": "196642868c22f29d04d89336babe05c6e4fc2e88",
+  "review_result_sha256": "7270d13e40876f5ddc164ee0389a4ba8fc68134bbea3fce838bcb9299afea4a9",
+  "review_patch_sha256": "d1a49e60553b2fcfc2bf30edeef92f3fe81208f5e76e4cab8983ea7458826a51",
+  "review_patch_scope": "Standalone review.md patch; freeze.json excluded.",
+  "repair_input": {
+    "path": "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/selected-profile-prefilter-20260926/result.md",
+    "sha256": "01e3c1186b6620ceea6e43ab3591120ebf734e3bbdf94fe5da25173f2de2bb43",
+    "freeze": "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/selected-profile-prefilter-20260926/freeze.json"
+  },
+  "original_candidate": {
+    "path": "research/jobs/W16_BRIDGES/delta-one-closure-bridges/selected-profile-exhaustion/result.md",
+    "sha256": "ed4629c24cec5bc93caeb3e3cbfe85c435649d36555fb69193b5bf0c26df41e2",
+    "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+    "worktree_patch_sha256": "d47127e0e089e01ad6a16131950429e1b5021d2961240c8228f64c0a27dfba54"
+  },
+  "audit_scope": "Only d=1,2 source-degree prefilter and exact actual q=1 source-frame transfer.",
+  "promotion": false,
+  "push": false
+}

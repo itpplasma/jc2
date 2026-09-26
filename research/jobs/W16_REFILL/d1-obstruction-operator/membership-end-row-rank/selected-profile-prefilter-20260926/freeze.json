@@ -1,0 +1,34 @@
+{
+  "job": "W16_INTEGRALITY selected-profile d=1,2 source-degree prefilter repair",
+  "packet_base_commit": "196642868c22f29d04d89336babe05c6e4fc2e88",
+  "result_sha256": "01e3c1186b6620ceea6e43ab3591120ebf734e3bbdf94fe5da25173f2de2bb43",
+  "standalone_result_patch_sha256": "bb3d26d2125e5c891f0ee8c4e524042a508232e204b507dce9dda5ea58243636",
+  "patch_scope": "Standalone revised statement/proof result.md; freeze.json excluded.",
+  "original_candidate": {
+    "commit": "196642868c22f29d04d89336babe05c6e4fc2e88",
+    "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+    "result_path": "research/jobs/W16_BRIDGES/delta-one-closure-bridges/selected-profile-exhaustion/result.md",
+    "result_sha256": "ed4629c24cec5bc93caeb3e3cbfe85c435649d36555fb69193b5bf0c26df41e2",
+    "worktree_patch_sha256": "d47127e0e089e01ad6a16131950429e1b5021d2961240c8228f64c0a27dfba54"
+  },
+  "source_degree_filter_inputs": {
+    "result": "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/result.md",
+    "result_sha256": "1f914b8628d44ff006fed86a0d74327b3f79727e042fdd690721c43da09d5219",
+    "independent_audit": "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md",
+    "audit_sha256": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b",
+    "canonical_reference": "W16_MOSKOWICZ_SOURCE_DEGREE_FILTER; cited, not edited."
+  },
+  "initial_review": {
+    "path": "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/selected-profile-prefilter-20260926/initial-review/review.md",
+    "sha256": "30ce14377cccee555520be5c0ca871f66e0f6933402c12a5be098522d82d1592"
+  },
+  "review_status": "PASS WITH SCOPE; fresh independent Luna review of the d=1,2 repair completed.",
+  "review": {
+    "path": "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/selected-profile-prefilter-20260926/review-independent-wave8-20260926/review.md",
+    "freeze": "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/selected-profile-prefilter-20260926/review-independent-wave8-20260926/freeze.json",
+    "sha256": "7270d13e40876f5ddc164ee0389a4ba8fc68134bbea3fce838bcb9299afea4a9",
+    "verdict": "PASS"
+  },
+  "promotion": false,
+  "push": false
+}

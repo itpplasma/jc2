@@ -1,0 +1,18 @@
+{
+  "reviewer": "/root/wave8_lead4_integrality/l4_review_selected_ten_rows",
+  "verdict": "REPAIR",
+  "candidate_commit": "196642868c22f29d04d89336babe05c6e4fc2e88",
+  "candidate_base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "candidate_result": "research/jobs/W16_BRIDGES/delta-one-closure-bridges/selected-profile-exhaustion/result.md",
+  "candidate_result_sha256": "ed4629c24cec5bc93caeb3e3cbfe85c435649d36555fb69193b5bf0c26df41e2",
+  "candidate_worktree_patch_sha256": "d47127e0e089e01ad6a16131950429e1b5021d2961240c8228f64c0a27dfba54",
+  "review_sha256": "30ce14377cccee555520be5c0ca871f66e0f6933402c12a5be098522d82d1592",
+  "review_patch_sha256": "bc00af1d3a8bfeb4a282932923c01ff13bf0f103db1f2c3d9881be56a0b35df7",
+  "review_patch_scope": "Standalone review.md patch; freeze.json excluded.",
+  "review_path": "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/selected-profile-prefilter-20260926/initial-review/review.md",
+  "review_scope": "Ten-row same-source assembly, exact selected q_chart=1,n=3,beta=s,delta=1 carrier and endpoint scope, reviewed row inputs, and [3,3] coordinate repair.",
+  "first_gap": "Constant-S and [4] rows are only scoped to d>=3, but exact-system permits d>0.",
+  "repair": "Apply W16_MOSKOWICZ_SOURCE_DEGREE_FILTER before those rows for d=1,2 under the same-source q=1 and actual-chart hypotheses.",
+  "promotion": false,
+  "push": false
+}
