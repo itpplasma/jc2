@@ -51,16 +51,17 @@ packages:
       task: Use the saturated local congruences and hatted infinity condition as one exact second-layer parameterization.
         Then prove a full-power/termination restriction on those affine fibres coupled to the retained low endpoint.
         For deg r=3d infinity solvability is automatic; a new global-patching or J2-residue obstruction is not available.
-        Keep the unchanged polynomial Keller pair over C, complete finite P,Q arrays, exact nonzero Jacobian, all literal
-        source membership/endpoints and actual missing primes; no q=1-to-q>1 or source-to-cover transfer without its
-        exact adapter.
+        Use the corrected fixed-profile membership rows in the frozen Luna review; the older full-array-cut H^Q_2
+        exponent is superseded. Keep the unchanged polynomial Keller pair over C, complete finite P,Q arrays, exact
+        nonzero Jacobian, all literal source membership/endpoints and actual missing primes; no q=1-to-q>1 or
+        source-to-cover transfer without its exact adapter.
       falsifier: Separate local solvability is silently taken as existence of one global polynomial.
-      freeze: research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/astra-xhigh-20260926T013522Z/freeze.json
-      evidence_scope: The marked-projective-line J2 patching problem is solved at its stated scope. Imported author/Astra
-        evidence; not fresh Luna certification.
+      freeze: research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-global-image-correction-20260926/review-receipt.json
+      evidence_scope: Fresh independent Luna review corrects H^Q_2 for d=1,p=2,q=3,deg(r)=3. Its leading u^-1 terms
+        cancel; the complete same-array residual remains undecided. No full-array exclusion or source transfer follows.
       state: narrowed
-      result: "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-finite-image-audit-20260926/result.md"
-      next_test: "Complete the same-array system or prove fixed-fibre emptiness for all residual rows and constraints."
+      result: "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-global-image-correction-20260926/result.md"
+      next_test: "Solve or exclude the same-array R0-R6, K1-K2, E0, shared T/B3 endpoint system with all seven corrected membership rows and polynomial termination; do not infer a full polynomial from separate local solutions."
     rank-drop-stratification:
       task: Insert the actual shifted power coefficient for G2, eliminate the single scalar C, and retain saturated
         compatibility, all membership rows, high endpoint and a0_prime*b1-a1*b0_prime=kappa. The target is a nonzero
