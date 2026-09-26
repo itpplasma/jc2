@@ -1,0 +1,27 @@
+{
+  "job": "W16_BRIDGES/global-constant-field-adapters/all-q-euler-adapter-review",
+  "base_commit": "4d967f008699ed1548b17e5db8da5bc41682c136",
+  "inputs": [
+    {
+      "path": "research/coord-20260926/connector-global-bridges/architecture-fallbacks.md",
+      "sha256": "c5dc7678a758a15e35824059a8bbb7c822928360c562e632e37cf6c1f61dc173"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/proofs.md",
+      "sha256": "7f79b5109e504c8595a33b6c02d6de3ed37401623d0cdb5738871e4ed689ed96"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md",
+      "sha256": "7b27ffa4e3b8aefe2beeaa49dba35326925e7285a8453bb30f3b24d03eae3512"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/fallbacks-verification.json",
+      "sha256": "edaf6e5f2df271bf716ca6133126324ec670712c9cfe084703753d1339f3e06c"
+    }
+  ],
+  "result_path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-q-euler-adapter-review/result.md",
+  "result_sha256": "59a4d44d2faa01ac2a28e888d65ce8ee4691eaf3634b31e5593e209b57ad1119",
+  "result_addition_patch_sha256": "ce1fbdfe3d1e795e71b7bacf1e70359c701aecf7f07e76797277377a8424ee79",
+  "review_status": "Luna worker audit pass with scope for algebraic identities only; no independent source-adapter review",
+  "promotion": "none"
+}

@@ -1,0 +1,23 @@
+{
+  "job": "W16_BRIDGES/global-constant-field-adapters/rational-slice-family-review",
+  "base_commit": "4d967f008699ed1548b17e5db8da5bc41682c136",
+  "inputs": [
+    {
+      "path": "research/coord-20260926/connector-global-bridges/proofs.md",
+      "sha256": "7f79b5109e504c8595a33b6c02d6de3ed37401623d0cdb5738871e4ed689ed96"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/architecture-fallbacks.md",
+      "sha256": "c5dc7678a758a15e35824059a8bbb7c822928360c562e632e37cf6c1f61dc173"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/fallbacks-verification.json",
+      "sha256": "edaf6e5f2df271bf716ca6133126324ec670712c9cfe084703753d1339f3e06c"
+    }
+  ],
+  "result_path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/rational-slice-family-review/result.md",
+  "result_sha256": "aac460d490a00e0269a890af1e93e6d32d67e11112cce3695d5089799381d3a9",
+  "result_addition_patch_sha256": "c5714b5bae3e14d69769ae79f9632a95d5f2e56424092e4c8681abac98bb2310",
+  "review_status": "Luna review of conditional lemmas: PASS WITH SCOPE; no actual-source adapter",
+  "promotion": "none"
+}

@@ -1,0 +1,35 @@
+{
+  "job": "W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage",
+  "base_commit": "4d967f008699ed1548b17e5db8da5bc41682c136",
+  "inputs": [
+    {
+      "path": "research/coord-20260926/connector-global-bridges/architecture-fallbacks.md",
+      "sha256": "c5dc7678a758a15e35824059a8bbb7c822928360c562e632e37cf6c1f61dc173"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/proofs.md",
+      "sha256": "7f79b5109e504c8595a33b6c02d6de3ed37401623d0cdb5738871e4ed689ed96"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md",
+      "sha256": "7b27ffa4e3b8aefe2beeaa49dba35326925e7285a8453bb30f3b24d03eae3512"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/fallbacks-verification.json",
+      "sha256": "edaf6e5f2df271bf716ca6133126324ec670712c9cfe084703753d1339f3e06c"
+    },
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q3-mixed-beta-field-transfer/result.md",
+      "sha256": "f33f3a4b1696a65234c41febf552ba209a3e10666a7f5cd05d1cc3c4741d1bcb"
+    },
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/result.md",
+      "sha256": "b5966dccc36f9c3d7ea27f0bd6fab06dd4ed0c494d638be4bb7499d9a6223a64"
+    }
+  ],
+  "result_path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/result.md",
+  "result_sha256": "1b43d612b94a3806634c390ef06dacb4d02222dba0ab6cb569db958559d080e0",
+  "result_addition_patch_sha256": "ae5bb22c900bb011dc3b906ed2618e23ed2958dc7e6017305b22bd4b512faa2a",
+  "review_status": "Scoped worker result; no promotion",
+  "promotion": "none"
+}

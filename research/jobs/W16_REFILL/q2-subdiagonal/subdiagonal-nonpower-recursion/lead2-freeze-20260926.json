@@ -1,0 +1,49 @@
+{
+  "job": "W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion",
+  "base_commit": "4d967f008699ed1548b17e5db8da5bc41682c136",
+  "inputs": [
+    {
+      "path": "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/result.md",
+      "sha256": "2c9ca794276936d86610f1cef7ffd667ad1ddccc0a6d3ab02956b00185b6cc6b"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/continuation.md",
+      "sha256": "a61c97471eacdd197840fdda79813733266d8e9fca64ebcfce0c3ad72617374e"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/exceptional-homogeneous-membership-control-20260926.md",
+      "sha256": "6e06414fa21c7171a49f7339db5509df5e669c664bdac7c7f1b2b48a9940561b"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/intermediate-row-hostile-control-20260926.md",
+      "sha256": "ffa6e6030a7f447946726c694aa9161086cd6e1874ae669ac6b2e1f4d4296eaf"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/review-independent-luna-low-corrected/review.md",
+      "sha256": "a2ad7724e028fdbb5d3669e09b7253583021128252fd1b1ef92cb8a44c9bbf0f"
+    }
+  ],
+  "result_path": "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/lead2-continuation-20260926.md",
+  "result_sha256": "a595c65b27f567e49f913f053c178de90eb9318bae8c0d4b61f4be0f46e032f2",
+  "result_addition_patch_sha256": "e74e4536379958c68e41cf2b4747bcde8732cd76d7f5cbeb00d9c41355f53f17",
+  "review_status": "Scoped worker result; no promotion",
+  "promotion": "none",
+  "worker_review": {
+    "worker": "subdiagonal_recursion",
+    "verdict": "precise block",
+    "audited_existing_files": [
+      "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/result.md",
+      "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/continuation.md",
+      "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/exceptional-homogeneous-membership-control-20260926.md",
+      "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/intermediate-row-hostile-control-20260926.md",
+      "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/review-independent-luna-low-corrected/review.md"
+    ],
+    "worker_report_hashes": {
+      "result.md": "2c9ca794276936d86610f1cef7ffd667ad1ddccc0a6d3ab02956b00185b6cc6b",
+      "continuation.md": "a61c97471eacdd197840fdda79813733266d8e9fca64ebcfce0c3ad72617374e",
+      "exceptional-control.md": "6e06414fa21c7171a49f7339db5509df5e669c664bdac7c7f1b2b48a9940561b",
+      "intermediate-control.md": "ffa6e6030a7f447946726c694aa9161086cd6e1874ae669ac6b2e1f4d4296eaf",
+      "freeze.json": "3d8e4dab74099e596a1e8d405be639f1c7560c4e4fe878a946feec9e9bfa771d"
+    }
+  }
+}

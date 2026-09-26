@@ -1,0 +1,27 @@
+{
+  "job": "W16_BRIDGES/global-constant-field-adapters/q3-mixed-beta-field-transfer",
+  "base_commit": "4d967f008699ed1548b17e5db8da5bc41682c136",
+  "review_scope": "Corrected chart expansion and conditional t!=0 semigroup exclusion; no source-wide promotion",
+  "inputs": [
+    {
+      "path": "research/jobs/W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1/astra-xhigh-20260926T013522Z/pivot-beta/pivot.md",
+      "sha256": "16cd7c80c651cc65f07177588bc84a27a7a6ecb40bf586e266323eb67ee2bef3",
+      "git_blob": "2366a3030a9e588734a1775240a12c9445eb326b"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1/review-independent-luna-20260926/review.md",
+      "sha256": "dc533336643cd74161cfe5ecb096c3ed880bbd6e8f1c6724738b5513b11fc335",
+      "git_blob": "494e550fc51eedeaea07ae62ecb0d3ab5a615107"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1/continuation-codex-luna-20260926/result.md",
+      "sha256": "4e0a5f2fbfc01a833fa4de845889a2ff01c7af622073d72e408a3d0834518851",
+      "git_blob": "f32f1b7cb02361ae6bdb8a93bb48846582e3d0c4"
+    }
+  ],
+  "result_path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q3-mixed-beta-field-transfer/result.md",
+  "result_sha256": "f33f3a4b1696a65234c41febf552ba209a3e10666a7f5cd05d1cc3c4741d1bcb",
+  "result_addition_patch_sha256": "2b3abebc1f8633209038c30d13481f18a5f5e80a719c8745bf3ec994c30a03fd",
+  "author_audit": "Lead independently reconstructed the Gauss-valuation semigroup proof from the frozen pivot chart; the prior review is preserved and shown to audit a different chart. Fresh independent review remains required before any controller promotion.",
+  "promotion": "none"
+}

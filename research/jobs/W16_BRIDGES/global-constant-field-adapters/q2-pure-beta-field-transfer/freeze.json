@@ -1,0 +1,27 @@
+{
+  "job": "W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer",
+  "base_commit": "4d967f008699ed1548b17e5db8da5bc41682c136",
+  "inputs": [
+    {
+      "path": "research/jobs/W16/q2-exact-all-rows-20260925/result.md",
+      "sha256": "edacaacb6ede5f3c98411825a2b0579794eff5c9371cc2721e3a8cbe6db277c2"
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-residual-control-20260925/result.md",
+      "sha256": "b278f52b2ea1adbe2cdb3135b10c54f7e3400fa559a4892d11abbd8af3666e56"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/architecture-fallbacks.md",
+      "sha256": "c5dc7678a758a15e35824059a8bbb7c822928360c562e632e37cf6c1f61dc173"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/proofs.md",
+      "sha256": "7f79b5109e504c8595a33b6c02d6de3ed37401623d0cdb5738871e4ed689ed96"
+    }
+  ],
+  "result_path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/result.md",
+  "result_sha256": "b5966dccc36f9c3d7ea27f0bd6fab06dd4ed0c494d638be4bb7499d9a6223a64",
+  "result_addition_patch_sha256": "d705e40684c399dca752d821adeb53c9af0b47489c6ef349e032c992f0121057",
+  "worker_outcome": "Precise block; full chart Euler interface found, no forced Fermat/stable-curve adapter or exact primitive",
+  "promotion": "none"
+}

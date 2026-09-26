@@ -1,0 +1,27 @@
+{
+  "job": "W16_REFILL/interior-cancellation-obstruction/source-curve-ramification-length",
+  "base_commit": "4d967f008699ed1548b17e5db8da5bc41682c136",
+  "inputs": [
+    {
+      "path": "research/jobs/W16_REFILL/interior-cancellation-obstruction/source-curve-ramification-length/same-source-secants-conductor-20260926/result.md",
+      "sha256": "66d640ae162df35318eef79958602bd7c44aa75f987ddd25b4ba233b25fb5752"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/interior-cancellation-obstruction/source-curve-ramification-length/luna-full-pair-audit-20260926/result.md",
+      "sha256": "4d36960b772ac9bc61aaf81faa454173180fcbcc15b0c23a3fa97ca9cb73ef33"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/interior-cancellation-obstruction/source-curve-ramification-length/luna-unrestricted-secant-dominance-20260926/result.md",
+      "sha256": "a0f395d4a59e567be65c730b2e9f567da1726c46b270d7d4152c6bbd164390b6"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/interior-cancellation-obstruction/source-curve-ramification-length/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "bcc7d992c4cadc27d73ab0af8cc287ab78317a90f618132b970269f09b59ac36"
+    }
+  ],
+  "result_path": "research/jobs/W16_REFILL/interior-cancellation-obstruction/source-curve-ramification-length/result.md",
+  "result_sha256": "44aaf7fcdd53290073f3f5e727156b231a97ae2058ecef2adc521931348fc887",
+  "result_addition_patch_sha256": "3733265f6a31195bf8a9f1095d9314cf5439af58611837cfc3e0a2bcbba8e6bf",
+  "review_status": "Scoped worker result; no promotion",
+  "promotion": "none"
+}

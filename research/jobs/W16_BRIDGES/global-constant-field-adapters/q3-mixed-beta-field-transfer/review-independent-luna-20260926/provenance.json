@@ -1,0 +1,20 @@
+{
+  "reviewer": "slice_review (gpt-6-luna)",
+  "reviewer_assignment": "W16_BRIDGES/global-constant-field-adapters/rational-slice-family-review",
+  "review_status": "PASS WITH SCOPE",
+  "base_commit": "4d967f008699ed1548b17e5db8da5bc41682c136",
+  "reviewed_inputs": [
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q3-mixed-beta-field-transfer/result.md",
+      "sha256": "f33f3a4b1696a65234c41febf552ba209a3e10666a7f5cd05d1cc3c4741d1bcb"
+    },
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q3-mixed-beta-field-transfer/freeze.json",
+      "sha256": "4bbde8413c1786e8f79a67e459780d19823a38e4d5e42a1dfcceb1055f1d8197"
+    }
+  ],
+  "review_path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q3-mixed-beta-field-transfer/review-independent-luna-20260926/review.md",
+  "review_sha256": "f67b4e0c2097cbf9a9714cd4a152234115cb6caa354faf0b85ee1d5a88b85948",
+  "review_addition_patch_sha256": "7d8fe452a82441f2796f9262eeda815606cc4d8cd5b4a44102b5b1dc10f4fba9",
+  "scope": "Exact pivot chart, expansion, Gauss valuation, semigroup intersection, H=0 source-line Jacobian contradiction, and prior review mismatch. Conditional on actual admitted chart and beta normalization. No source-wide selection or W16 promotion."
+}
