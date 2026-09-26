@@ -1,0 +1,43 @@
+{
+  "schema": "jc2-two-high-plane-result/1",
+  "status": "INTERVAL_COMPLETE",
+  "kernel": {
+    "event": "complete",
+    "prime": 8191,
+    "config": 0,
+    "plane": 14,
+    "coordinates": [
+      4,
+      5
+    ],
+    "start": 0,
+    "next": 4096,
+    "requested_end": 4096,
+    "visited": 4096,
+    "domain_exhausted": false,
+    "interval_complete": true,
+    "counts": [
+      4096,
+      0,
+      0,
+      0
+    ],
+    "seconds": 0.077647
+  },
+  "counts": {
+    "modular_fixed_degree_exclusions": 4096,
+    "modular_sy_root_charts": 0,
+    "identically_zero_pencil_charts": 0,
+    "degree_drop_charts": 0
+  },
+  "bitmap_sha256_uncompressed": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+  "bitmap_bytes_compressed": 40,
+  "exact_followups": 0,
+  "exact_characteristic_zero_lift_exclusions": 0,
+  "exact_algebraic_or_rank_systems_pending": 0,
+  "queued_modular_charts": 0,
+  "queue_address": "every nonzero bitmap entry at id=start+offset; all are retained even when not duplicated in sample logs. Re-evaluate kernel eval to reconstruct its exact finite-field sy polynomial.",
+  "seconds_including_followups": 0.08391383290290833,
+  "verified_plane_keller_candidates": 0,
+  "nonclaim": "finite-field coverage and characteristic-zero checks of specified lifts only; shared full tails, original Q descent, direct plane Jacobian and noninvertibility still required."
+}

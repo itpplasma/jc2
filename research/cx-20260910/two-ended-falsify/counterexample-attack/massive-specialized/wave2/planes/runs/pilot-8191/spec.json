@@ -1,0 +1,37 @@
+{
+  "schema": "jc2-two-high-plane/1",
+  "config": 0,
+  "alpha": 5,
+  "beta": 9,
+  "a": -1,
+  "b": -1,
+  "plane": 14,
+  "coordinates": [
+    4,
+    5
+  ],
+  "prime": 8191,
+  "start": 0,
+  "end": 4096,
+  "domain_size": 67076100,
+  "seconds": 30,
+  "source_sha256": {
+    "wave2/planes/kernel.cpp": "b71048df1b8b352ca31f8ddd462c2992601ae18cf478e5cf80afe792649f805a",
+    "wave2/planes/build.py": "a44a5823c33d4e0d7596d6803d4f556b1876bebefa9ab4348051eba40a578d29",
+    "wave2/planes/run.py": "c903a21e16f8889c72bc9bbaff3a1f3fa90c8c0884e4710f2b01bddaa8fb257a",
+    "wave2/planes/check.py": "9c3ac9a4e1f120bade556ea8955792df382e383552ca4cf3ee5b1742c27945c3",
+    "wave2/planes/exact.py": "30ec060faa69753b58362b0855df6f695318fc4c41c5b31e4c8e9c122892c675",
+    "kernel.cpp": "e617c7d2a6ab5f53bb5e435826352d1819221a35e0974e4226ca744dd3e6d554",
+    "intersection_kernel.cpp": "3088f72a261ef8f0aa76f0c23b570f2b868721759160249962cae5046965f2de",
+    "exact_intersection.py": "79031e6909f62e3e047f74c0774fa36843ac0d3dcd2f10cd5770731c8eed5c70",
+    "refine.py": "c1b66653d59b5057b3664859faddfd3edc1d2d1487c8c59f7ac038c5f93183ff",
+    "oracle.py": "b3f77ef1c8ee547bc3807f35e7d5863e8309002c7b8fd64262e7a19f301953b5"
+  },
+  "binary_sha256": "4a9b498f259fab76a1264f55c5ad09e4f13d003e17978f98a71ef4c1f62fe07d",
+  "host": "faepmac1.tugraz.at",
+  "job_id": null,
+  "array_task": null,
+  "domain": "exactly two nonzero HIGH coordinates in F_p; axes excluded; all six LOW coefficients and all Magnus constants remain existential. Distinct primes are distinct finite-field experiments, not distinct characteristic-zero families.",
+  "bitmap": "2 bits per state, low bits first; code0=fixed degree(4,4) resultant nonzero;1=nonconstant common polynomial in sy;2=both pencils identically zero;3=degree-drop chart with actual gcd constant. All nonzero codes remain queued.",
+  "scope": "finite-field modular chart exploration; no global complex-plane exclusion or Keller claim"
+}

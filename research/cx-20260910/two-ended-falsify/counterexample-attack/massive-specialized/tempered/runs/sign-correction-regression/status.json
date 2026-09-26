@@ -1,0 +1,27 @@
+{
+  "schema": "jc2-tempered-result/1",
+  "status": "BOUNDED_DISCOVERY_COMPLETE",
+  "kernel": {
+    "event": "complete",
+    "reason": "FLAT_EXACT_SCORE_STOP",
+    "visited": 4096,
+    "proposals": 4349,
+    "accepted": 4090,
+    "swaps": 126,
+    "duplicates": 257,
+    "closed_box_skipped": 0,
+    "modular_exceptions": 1,
+    "seconds": 0.113008,
+    "energy_histogram": {
+      "28": 1,
+      "32": 4095
+    }
+  },
+  "exact_characteristic_zero_exclusions": 1,
+  "unresolved_early_pencil_systems": 0,
+  "seconds_with_controls_followup": 0.1698650000616908,
+  "visited_sha256_uncompressed": "acbfdbb3cd92ca413307c9200ad60b427ad123433af241721bc60566538da52e",
+  "coverage": "heuristic visited states only; no exhaustive-domain exclusion; modular nonsurvivors not promoted to characteristic-zero exclusions",
+  "next_action": "change to algebraically solved exceptional chart before scaling",
+  "plane_keller_candidates": 0
+}

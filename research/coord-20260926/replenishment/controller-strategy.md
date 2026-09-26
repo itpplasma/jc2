@@ -76,12 +76,21 @@ with the exact original-chart adapter and complete eigenfunction recurrence.
 Fifty exact identity/control checks passed; the universal classification still
 needs independent Luna reconstruction. No polynomial eigenpair is supplied.
 
-This replaces generic field-parameter surveys with a concrete global problem:
-decide whether that fixed field has two polynomial eigenfunctions of weights
-2 and3 with constant nonzero Jacobian. The complete recurrence suggests an
-explicit degree-of-coefficient bound to prove before any finite matrix pilot.
-A uniform nonexistence theorem would close this selected sextic profile after
-source-adapter review; it would not supply all-chart or q>1 coverage.
+The final cross-field pivot now supplies an all-degree author exclusion for
+that fixed field. An exact rational adapter identifies a quadratic subfield
+with the special Fisher travelling-wave derivation. Its weighted decomposition
+D=E+delta proves that every polynomial Darboux factor is a power of one explicit
+weight-six polynomial. The rational constant field is C and remains C in the
+finite extension back to the original variables. A weight-two/three eigenpair
+would supply a nonconstant first integral, giving a contradiction.
+
+Two independent Astra derivations agree and 42 exact controls pass; this is
+still an author candidate requiring fresh Luna reconstruction. The proof is
+self-contained and does not import a real travelling-wave theorem. See
+fisher-eigenfield-audit.md and fisher-literature-adapter.md. Review this uniform
+argument before doing any finite eigenfunction survey. If both this proof and
+the separate exhaustive field/source reduction pass, the selected sextic
+profile is excluded. All-chart and q>1 coverage are still open.
 
 The whole-proof gap challenge also adds a distinct cross-lane test: can
 pairwise-disjoint actual missing primes prohibit the finite retained-fibre

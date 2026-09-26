@@ -1,0 +1,644 @@
+{
+  "approval_note": "User explicitly requested push or delete historical files; controller removes only audited regenerable/duplicate checkout paths and retains recovery copies.",
+  "created_at": "2026-09-26T02:56:36.353428+00:00",
+  "entries": [
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T16:47:46+00:00",
+      "size_bytes_before": 128772569,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/proof-miner/inputs/line-25.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/proof-miner/inputs/line-25.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T16:46:35+00:00",
+      "size_bytes_before": 21375272,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/proof-miner/inputs/line-29.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/proof-miner/inputs/line-29.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T16:44:28+00:00",
+      "size_bytes_before": 2666185,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/proof-miner/inputs/line-53.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/proof-miner/inputs/line-53.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:17:26+00:00",
+      "size_bytes_before": 47909709,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600000.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600000.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T17:59:57+00:00",
+      "size_bytes_before": 5102526,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600000.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600000.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:17:34+00:00",
+      "size_bytes_before": 48004180,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600001.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600001.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:00:10+00:00",
+      "size_bytes_before": 5110285,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600001.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600001.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:17:34+00:00",
+      "size_bytes_before": 48011659,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600002.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600002.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T17:59:57+00:00",
+      "size_bytes_before": 5116882,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600002.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600002.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:17:54+00:00",
+      "size_bytes_before": 47939820,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600003.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600003.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:00:11+00:00",
+      "size_bytes_before": 5130338,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600003.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600003.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:07:37+00:00",
+      "size_bytes_before": 136576504,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600004.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600004.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:07:20+00:00",
+      "size_bytes_before": 136575906,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600004.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600004.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:08:09+00:00",
+      "size_bytes_before": 136705117,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600005.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600005.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:07:36+00:00",
+      "size_bytes_before": 136704520,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600005.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600005.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:08:00+00:00",
+      "size_bytes_before": 136554149,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600006.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600006.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:07:28+00:00",
+      "size_bytes_before": 136553552,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600006.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600006.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:08:09+00:00",
+      "size_bytes_before": 136859934,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600007.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600007.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:07:34+00:00",
+      "size_bytes_before": 136859336,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600007.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600007.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:25:35+00:00",
+      "size_bytes_before": 47763729,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600008.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600008.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:08:02+00:00",
+      "size_bytes_before": 4972048,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600008.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600008.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:25:08+00:00",
+      "size_bytes_before": 47777713,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600009.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600009.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:08:17+00:00",
+      "size_bytes_before": 4985122,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600009.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600009.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:25:34+00:00",
+      "size_bytes_before": 47789922,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600010.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600010.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:08:38+00:00",
+      "size_bytes_before": 4995780,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600010.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600010.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:25:06+00:00",
+      "size_bytes_before": 47761387,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600011.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600011.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:08:38+00:00",
+      "size_bytes_before": 4970046,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600011.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600011.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:19:42+00:00",
+      "size_bytes_before": 133271576,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600012.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600012.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:19:09+00:00",
+      "size_bytes_before": 133270979,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600012.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600012.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:20:17+00:00",
+      "size_bytes_before": 133761854,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600013.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600013.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:19:39+00:00",
+      "size_bytes_before": 133761257,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600013.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600013.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:20:00+00:00",
+      "size_bytes_before": 133445636,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600014.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600014.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:19:25+00:00",
+      "size_bytes_before": 133445039,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600014.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600014.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:20:24+00:00",
+      "size_bytes_before": 133806866,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600015.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600015.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:19:49+00:00",
+      "size_bytes_before": 133806270,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600015.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600015.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:34:35+00:00",
+      "size_bytes_before": 45904644,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800000.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800000.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:20:05+00:00",
+      "size_bytes_before": 4794255,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800000.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800000.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:34:49+00:00",
+      "size_bytes_before": 45900629,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800001.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800001.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:20:22+00:00",
+      "size_bytes_before": 4791162,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800001.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800001.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:35:44+00:00",
+      "size_bytes_before": 45900498,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800002.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800002.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:20:38+00:00",
+      "size_bytes_before": 4791084,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800002.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800002.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:35:49+00:00",
+      "size_bytes_before": 45904834,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800003.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800003.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:20:46+00:00",
+      "size_bytes_before": 4794414,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800003.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800003.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:27:13+00:00",
+      "size_bytes_before": 135301007,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800004.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800004.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:26:41+00:00",
+      "size_bytes_before": 135300409,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800004.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800004.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:27:15+00:00",
+      "size_bytes_before": 135232417,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800005.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800005.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:26:44+00:00",
+      "size_bytes_before": 135231819,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800005.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800005.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:27:46+00:00",
+      "size_bytes_before": 135232249,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800006.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800006.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:27:17+00:00",
+      "size_bytes_before": 135231652,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800006.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800006.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:27:41+00:00",
+      "size_bytes_before": 135301261,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800007.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800007.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:27:15+00:00",
+      "size_bytes_before": 135300664,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800007.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800007.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:41:54+00:00",
+      "size_bytes_before": 45148213,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800008.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800008.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:27:27+00:00",
+      "size_bytes_before": 4510718,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800008.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800008.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:42:40+00:00",
+      "size_bytes_before": 45555161,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800009.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800009.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:27:28+00:00",
+      "size_bytes_before": 4483576,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800009.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800009.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:42:16+00:00",
+      "size_bytes_before": 45555375,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800010.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800010.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:27:59+00:00",
+      "size_bytes_before": 4483737,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800010.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800010.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:42:19+00:00",
+      "size_bytes_before": 45148106,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800011.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800011.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:28:01+00:00",
+      "size_bytes_before": 4510604,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800011.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800011.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:36:48+00:00",
+      "size_bytes_before": 128969596,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800012.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800012.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:36:21+00:00",
+      "size_bytes_before": 128968998,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800012.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800012.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:36:48+00:00",
+      "size_bytes_before": 129227262,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800013.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800013.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:36:20+00:00",
+      "size_bytes_before": 129226664,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800013.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800013.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:37:47+00:00",
+      "size_bytes_before": 129227316,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800014.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800014.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:37:17+00:00",
+      "size_bytes_before": 129226719,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800014.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800014.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:37:56+00:00",
+      "size_bytes_before": 128969658,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800015.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800015.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:37:31+00:00",
+      "size_bytes_before": 128969060,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800015.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800015.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:47:15+00:00",
+      "size_bytes_before": 33515285,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800000.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800000.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:37:12+00:00",
+      "size_bytes_before": 4115449,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800000.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800000.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:47:10+00:00",
+      "size_bytes_before": 33512562,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800001.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800001.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:37:12+00:00",
+      "size_bytes_before": 4112726,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800001.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800001.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:48:14+00:00",
+      "size_bytes_before": 33523808,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800002.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800002.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:38:03+00:00",
+      "size_bytes_before": 4123085,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800002.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800002.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:48:23+00:00",
+      "size_bytes_before": 33521942,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800003.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800003.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:38:16+00:00",
+      "size_bytes_before": 4121072,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800003.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800003.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:44:00+00:00",
+      "size_bytes_before": 133181551,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800004.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800004.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:43:38+00:00",
+      "size_bytes_before": 133180954,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800004.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800004.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:44:11+00:00",
+      "size_bytes_before": 132995433,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800005.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800005.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:43:48+00:00",
+      "size_bytes_before": 132994835,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800005.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800005.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:44:13+00:00",
+      "size_bytes_before": 132992909,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800006.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800006.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:43:52+00:00",
+      "size_bytes_before": 132992312,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800006.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800006.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:44:28+00:00",
+      "size_bytes_before": 133522657,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800007.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800007.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:44:12+00:00",
+      "size_bytes_before": 133522059,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800007.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800007.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:05:39+00:00",
+      "size_bytes_before": 300987067,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000012.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000012.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:04:28+00:00",
+      "size_bytes_before": 300986469,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000012.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000012.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:05:15+00:00",
+      "size_bytes_before": 300319204,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000013.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000013.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:04:06+00:00",
+      "size_bytes_before": 300318606,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000013.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000013.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:05:40+00:00",
+      "size_bytes_before": 300244555,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000014.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000014.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:04:29+00:00",
+      "size_bytes_before": 300243957,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000014.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000014.projection.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:05:43+00:00",
+      "size_bytes_before": 300807479,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000015.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000015.json"
+    },
+    {
+      "kind": "file",
+      "mtime_before": "2026-09-10T18:04:32+00:00",
+      "size_bytes_before": 300806882,
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000015.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000015.projection.json"
+    }
+  ],
+  "schema_version": 1
+}

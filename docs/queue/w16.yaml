@@ -1475,20 +1475,19 @@ packages:
         sextic field survives. Do not run a generic parameter scan or rediscover the buried quartic exclusion.
       next_test: 'Coordinate with sextic-global-euler/field-classification-review: this capsule owns exact independent
         computational oracles and deliberate mutations, the review capsule owns the universal proof. If the classification
-        passes, every equilibrium-only cluster survey is finished. Forward only the fixed global polynomial eigenfunction
-        recurrence and explicit unresolved full-support systems.'
+        passes, every equilibrium-only cluster survey is finished. Also test the exact Fisher adapter and mutated
+        Darboux identities; the new uniform exclusion candidate takes precedence over finite eigenfunction surveys.'
     full-support-compatibility-pilot:
-      state: open
+      state: blocked
       after:
       - W16/global-mechanism-surveys/euler-strata-pilot
       task: For one exact residual field component, impose its global polynomial eigenfunction equations simultaneously
         with the complete P,Q-induced field identity, full Jacobian, power support and both chart memberships. Test
         the all-support augmented compatibility on every pivot patch for at most two explicitly admissible degree
         labels, with independent exact reconstruction.
-      next_test: Use the explicit fixed sextic field and FIRST prove the recurrence support bound before forming
-        finite matrices. Freeze at most two degree labels that distinguish a stated candidate uniform obstruction;
-        keep the exact top coefficient and bottom equation. Finite eigenspaces only suggest or falsify a formula.
-        Stop if no new all-degree mechanism appears; no generic equilibrium or arbitrary-degree escalation.
+      next_test: The all-degree Fisher eigenfield exclusion now supersedes a fixed-sextic finite-degree survey.
+        Reopen only after independent review identifies an exact failed bridge and a concrete residual system
+        that a bounded complete-support computation would discriminate. No generic equilibrium scan or degree escalation.
     numerical-exceptional-strata:
       state: blocked
       task: Given an unresolved frozen finite FULL-system compatibility component and a named generic obstruction
@@ -1522,14 +1521,16 @@ packages:
         eigenfunctions, full source membership, or a Keller pair. Keep the existing nested quartic proof under its
         separate square-resonance review.
     normalized-polynomial-eigenpair:
-      state: open
-      task: For the explicit normalized sextic vector field in euler-jumpstart equation9 (e=1, alpha=3/8), decide
-        whether global polynomials H2,H3 can satisfy V(H2)=2H2, V(H3)=3H3 and constant nonzero Jacobian. Work in
-        the whole polynomial ring without a degree bound. A no-pair theorem there excludes the admitted source profile
-        after the separate field-reduction review; any survivor still needs the original a,e chart, power identity
-        and endpoints.
-      next_test: 'Use COMPLETE recurrence10, including j0 and j=n+1. First prove or refute the proposed support
-        bound deg(p_j)<=n+2j for t-degree n: descending recursion divides by alpha*x^5, raises degree by at most
-        two per t level, and retains the resonant homogeneous term x^(3j); polynomial divisibility and resonances
-        need explicit checks. Then seek a degree-uniform obstruction, not just finite kernel ranks. Study polynomial
-        eigenfunctions/rational first integrals in adjacent-field literature without assuming complete flow.'
+      state: narrowed
+      candidate: research/coord-20260926/replenishment/fisher-eigenfield-audit.md
+      freeze: research/coord-20260926/replenishment/fisher-eigenfield-freeze.json
+      review_policy: Fresh independent Luna reconstruction; two Astra author audits and exact checks are not promotion.
+      task: Independently reconstruct the new all-degree exclusion for the explicit normalized sextic field.
+        Audit the rational Fisher adapter, weighted decomposition D=E+delta, kernel(delta)=C[H] and
+        image(delta) intersect C[H]=0, constant Darboux cofactors, and the finite-extension constant-field argument.
+        Conclude the weight-two/three eigenpair contradiction only after every bridge passes. Keep this review
+        separate from field-classification-review, which owns the exhaustive actual-source reduction.
+      next_test: Reconstruct the leading-r-degree argument over C[H] and the highest-weight equations without
+        a cutoff. Check that the quadratic field inclusion is injective and does not discard polynomial data
+        at x=0. The ratio H2^3/H3^2 must force zero Jacobian. A pass is only a normalized-field exclusion;
+        source transfer, the separate quartic proof, q>1 and all-chart coverage remain separate obligations.

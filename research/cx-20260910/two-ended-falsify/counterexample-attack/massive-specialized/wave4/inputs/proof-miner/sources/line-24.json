@@ -1,0 +1,22 @@
+{
+  "status": "TIMEOUT_UNRESOLVED",
+  "alpha": 5,
+  "beta": 11,
+  "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "direction": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "budget_seconds": 115
+}

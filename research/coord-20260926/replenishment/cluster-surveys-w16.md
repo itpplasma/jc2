@@ -1,5 +1,11 @@
 # W16 cluster surveys for global mechanisms
 
+Final update: `fisher-eigenfield-audit.md` now gives an all-degree author
+exclusion for the fixed sextic field. Review that argument and its separate
+source reduction first. The fixed-field finite-degree survey below is blocked
+unless review finds a concrete failed bridge. Exact independent controls remain
+useful; allocating cluster jobs to rediscover this proposed exclusion does not.
+
 Strategy only, for a later authorized pilot on acluster and scluster Slurm. No cluster was contacted, no configuration was assumed, and nothing was calculated or scheduled for this note. The aim is a reusable obstruction or an exact exceptional stratum, not a longer list of passing coefficient rows.
 
 Use the surviving quartic/sextic task in `idea-selection-w16.md`. Keep the two clusters complementary: one can run independent exact algebra shards, while the other explores exceptional coefficient strata and reconstructs candidate relations. Actual placement depends on a later check of installed software, quotas, partitions, and memory limits.

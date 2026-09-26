@@ -1,0 +1,24 @@
+{
+  "schema": "jc2-tempered-build/1",
+  "command": [
+    "c++",
+    "-std=c++17",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-I",
+    "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/tempered/build",
+    "-I",
+    "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized",
+    "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/tempered/kernel.cpp",
+    "-o",
+    "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/tempered/build/tempered"
+  ],
+  "sources": {
+    "kernel.cpp": "e617c7d2a6ab5f53bb5e435826352d1819221a35e0974e4226ca744dd3e6d554",
+    "intersection_kernel.cpp": "3088f72a261ef8f0aa76f0c23b570f2b868721759160249962cae5046965f2de",
+    "tempered/kernel.cpp": "21b3d2a7977d75f873a4e70f911abe31850125b9b9b918d141ebb7f9031a3359",
+    "tempered/build.py": "b5d760367be379278b53ae661c1640cb387e181acc454f121390ae800c879fb8"
+  },
+  "binary_sha256": "e3829224f01e754dd2d152ed616be894841a5050e10fa3efa3919341b983f8fc"
+}

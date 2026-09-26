@@ -1,0 +1,19 @@
+{
+  "input": "line-38.json",
+  "input_sha256": "ef1cd2af51915dbafa76e219098bc9c69c8313bc99cf43d72eddef29a2dbf53b",
+  "source_status": "PROJECTED_LOCUS_COMPUTED",
+  "status": "ALL_COMPLEX_HIGH_LINE_EXCLUDED",
+  "factors": [
+    {
+      "index": 0,
+      "parameter_root_count": 1,
+      "status": "HIGH_ZERO_EXCLUDED_BY_LINEAR_REMAINDER_THEOREM"
+    }
+  ],
+  "seconds": 9.914026595652103,
+  "budget_seconds": 60,
+  "error": null,
+  "full_tail_certificate_sha256": "3f06a5d10a9bba2594d84683dfcf0d58a4f21a051a7aeb4fb1791e54a1eb7981",
+  "postprocess_sha256": "41c4d3d1ab316f35965ae5d771e051994e06b8df05b8197b38b0474664fcce1e",
+  "full_tail_source_sha256": "4c6a011ea1e4112903f0c17c01e8889755f72c165dec0eb157678d10f931fac1"
+}

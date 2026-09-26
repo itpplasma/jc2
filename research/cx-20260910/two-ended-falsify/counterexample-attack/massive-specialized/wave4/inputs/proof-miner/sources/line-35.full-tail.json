@@ -1,0 +1,14 @@
+{
+  "schema": "jc2-algebraic-locus-full-tail/1",
+  "source": "locus-runs/line-35.json",
+  "source_sha256": "9b1f34e603be7cdd3713a0ca9b317d9ddf5aa2bf21d45f8ab8ea3e2879978e4f",
+  "checker_sha256": "4c6a011ea1e4112903f0c17c01e8889755f72c165dec0eb157678d10f931fac1",
+  "seconds": 0.38190705701708794,
+  "results": [
+    {
+      "factor_index": 0,
+      "status": "NOT_LINEAR_LOCUS_UNRESOLVED"
+    }
+  ],
+  "scope": "fixed exact high-parameter locus and sy relation; all normalized sx and all complex permitted Magnus constants; z=1 full high tails only; no candidate acceptance"
+}
