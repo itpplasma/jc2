@@ -1,0 +1,17 @@
+{
+  "base_commit": "b4a3da812af20f519c470e4c6edd3c67e8cf3e15",
+  "worktree_patch_sha256": "5a30e9ca55bf8446fd99d6f72886d2313c3448737ab280021d8b6aa41747aa69",
+  "input_sha256": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/reverse-endpoint-operator/continuation-luna-low-coefficient-constraint-20260926/result.md": "02bd4369919172fdf581494f86290c3be5dacd4e82b9a9c4ee3e3508c996f1d2",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/reverse-endpoint-operator/continuation-luna-20260926/result.md": "eae105867a2eca7af418be0d421858a8c4890aa8d47b19c0c3fc30ae55b672e1",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/reverse-endpoint-operator/worker-reverse-endpoint-audit-20260926/result.md": "18522bb3e7b114984f30273f9f10d1f1d6255ca83496d49d71b5c0fa8652f458",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/reverse-endpoint-operator/astra-xhigh-20260926T013522Z/result.md": "e75dbeb01954ced59ec479498a997b155a7baaa35e9fc448ea69bc009cda5511",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/reverse-endpoint-operator/astra-xhigh-20260926T013522Z/verify_endpoint.py": "2feee4eaed21301a8d8fcdd6a09b3820b9eadf3021626cf2082d769e910d9d8d"
+  },
+  "scope": "W16_REFILL/d1-obstruction-operator/reverse-endpoint-operator; corrected endpoint/all-row gap only",
+  "output_sha256": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/reverse-endpoint-operator/continuation-luna-all-row-gap-20260926/result.md": "cc0d5a4dd97636b2eeb674c67c7136f82d26335d35b9ebf9cddb9a88202ec15e",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/reverse-endpoint-operator/continuation-luna-support-cut-20260926/result.md": "4acd5dd1dfa0b7c924fe7b8a838115daee721779b1de4c22028453eb59b7c611"
+  }
+}

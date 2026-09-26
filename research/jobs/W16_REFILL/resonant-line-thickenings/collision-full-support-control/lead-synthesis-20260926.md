@@ -1,0 +1,7 @@
+# Lead synthesis — collision full-support control
+
+26 September 2026. Consumer: `W16_INTEGRALITY`. The lower-jet audit and freeze are in `all-lower-jets-audit-20260926/`.
+
+For the fixed source pair, `p'` and `q'` are coprime, so all polynomial first jets have the form `(r0+lambda*p', v0+lambda*q')`; terminal degree bounds yield `deg(lambda)<=9`. Moving collision endpoints have first-order constraints involving velocities `tau1,tau2`; they do not separately impose `r(1)=r(-1)` or `v(1)=v(-1)`. Later power equations are nonlinear in `lambda` and coupled jets. The tested `U,V<=7` cap is not proved universal, so rank defects across the seven tested lower-jet fibers are only exclusions on those fibers. The strongest hostile same-source passing prefix is `lambda=1+t`, which satisfies the displayed power/J/membership rows and endpoints before its fixed order-six repair obstruction. The `lambda=t^2,1+t^2` outcomes only fail the bounded second-jet ansatz.
+
+First open implication: derive a valid degree bound for every lower jet from actual source admission, then eliminate the all-parameter coupled continuation, or produce a terminated full same-pair array with `kappa!=0`. No computation was rerun because this environment lacks SymPy; the rank data are inherited from frozen existing verifiers. Scope is residual-array exclusion on seven fixed fibers only: no literal target-ring integrality, no q-transfer, and no singleton/multiple-prime split.

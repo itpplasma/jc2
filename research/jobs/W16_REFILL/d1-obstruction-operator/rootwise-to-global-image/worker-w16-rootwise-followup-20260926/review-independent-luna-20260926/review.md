@@ -1,0 +1,9 @@
+# Independent review: same-array endpoint compatibility cut
+
+Decision: **PASS WITH SCOPE** for the fixed `d=1, p=2, q=3, deg(r)=3` same-source polynomial system in the reviewed artifact.
+
+The coefficient argument is valid. Write `A0(s)=alpha*r(s)^2` with `deg(r)=3`; its degree-six leading coefficient is nonzero. In `H^P_1=u^3*A1(1/u)-2*u^5*A0(1/u)`, the `A0` term has lowest exponent `-1` and nonzero coefficient. Any nonzero `s^j` coefficient of `A1` with `j>4` gives a negative exponent `3-j<-1`, where the `A0` term has no support, so polynomiality forces all such coefficients to vanish. At exponent `-1`, only the degree-four coefficient of `A1` can cancel the nonzero degree-six contribution from `A0`; consequently that degree-four coefficient is nonzero and `deg(A1)=4`.
+
+The cross-multiplied row `2*A0*B1=3*B0*A1`, with `B0=beta*r^3`, implies `2*alpha*r^2*B1=3*beta*r^3*A1`. Since `C[s]` is a domain and `r` is nonzero, cancellation of `r^2` is valid and yields `B1=(3*beta/(2*alpha))*r*A1`. The scalar and both leading coefficients are nonzero, so `deg(B1)=7`. Then `u^4*B1(1/u)` has a nonzero `u^-3` term in `H^Q_2`, while `u^8*B0(1/u)` has lowest exponent `-1`; it cannot cancel that term. Signs and indices therefore produce the claimed contradiction.
+
+This argument uses only `H^P_1`, R1, and `H^Q_2`, plus the stated nonzero scalars and cubic `r`. It is uniform over all cubic root multiplicities and coefficient/root strata; no division by `A1`, `B1`, an endpoint coefficient, or a derivative is involved. The E0 cut and endpoint rows remain retained rows of the full target system, but are not used as premises. The result excludes only this fixed same-source `d=1,p=2,q=3,deg(r)=3` residual system. It proves no `q>1` transfer, source-wide statement, literal-ring integrality claim, or universal W16 conclusion.

@@ -1,0 +1,12 @@
+{
+  "review": "PASS WITH SCOPE",
+  "base_commit": "4d967f008699ed1548b17e5db8da5bc41682c136",
+  "result_path": "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-w16-rootwise-followup-20260926/result.md",
+  "result_sha256": "5aeac9903545c7c6035b6a12ed98c2c55dce4b285eab421e4bc3846fbc0903e4",
+  "source_inputs": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-w16-rootwise-20260926/full-array-cut.md": "c3753ae002ec0f3c4f996fe583242faf516474270b28b34c92e34b013783610a",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-w16-rootwise-20260926/endpoint-overlap.md": "5f5a502b6d816f4fa006c55b3a4dba1775adfabe253a2df5a8bd74115fd1e0bc"
+  },
+  "reviewed_worktree_patch_sha256": "8d0ae4394dc6464424f79f008dc421eb710b7a48da54ad1ab797c73a869c9ef1",
+  "scope": "fixed same-source d=1, p=2, q=3, deg(r)=3 residual system only"
+}

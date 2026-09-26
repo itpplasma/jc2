@@ -1,0 +1,28 @@
+{
+  "base_commit": "990fdd2cdd5ce8ae020dda4fbd2a56e568e9cb28",
+  "observed_head": "990fdd2cdd5ce8ae020dda4fbd2a56e568e9cb28",
+  "capsule": "W16_REFILL/resonant-line-thickenings/collision-full-support-control",
+  "scope": "Exact first-jet parameterization and audit of the all-lower-jets implication for the fixed collision source pair; no full-array conclusion",
+  "artifact": "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/all-lower-jets-audit-20260926/result.md",
+  "artifact_sha256": "12841b5ffb1d86de21f168cb7825f612f05acec186ab30154315f807b354aa22",
+  "candidate_patch": "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/all-lower-jets-audit-20260926/candidate.patch",
+  "worktree_patch_sha256": "f8158f70d6598a53290fb395a2a21b8202d51a0612822d171eaa910ec45a2f6e",
+  "patch_scope": "One new result.md; freeze.json excluded from patch digest to avoid self-reference",
+  "inputs": {
+    "docs/agent/rules.md": "09e887d21a8f4beabf3fc278734713830df152d0df7c9ccb2385ea7c75c51809",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "research/coord-20260926/proof-paths/controller-paths.md": "ed1567e473da853c2a3f2a7238847050b8a93c730579e583b59b5881f4a505d5",
+    "research/coord-20260926/proof-paths/w16-assembly.md": "9830e9b197dcf5cbac48eb528e576ad84e85ef0c443e53da2156f7658e8a5d10",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/result.md": "bea66335bb766264e9c20b7fda7342cc180e9c4664adfca197e1de4e88ceca44",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/verify_repair.py": "b7b90f4f95552ec8cd584e15c371149b13a90e2001276de6ef06ef6db4c56288",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/verify_jet_variants.py": "a69dfe19fd910628e0437ae5afa038ea59f4ab60d975d5554056fd79fdd26749",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-scheme-motion/result.md": "d7bb6ec90583e51dc42b968ce59d6f65579ebec4f17251e3b52df6fa80a56dfb",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-scheme-motion/dzero-stratum-20260926.md": "a11b4e74730a7a3135b60cb185d467da557adbadffa6b767a175f24f6787438e"
+  },
+  "verification": {
+    "command": "Not rerun: /usr/bin/python3 has no SymPy; rank data are frozen in the hashed existing capsule result/scripts",
+    "independent_verification": false
+  },
+  "disposition": "AUTHOR-LEVEL scoped narrowing; no promotion, commit, or push"
+}

@@ -1,0 +1,14 @@
+{
+  "base_commit": "71e0359783b27bab767c4b8a39c4145a482c592b",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "7060e4ac091bc8befe3e5751e49a86d48ba9eff1a6d2ace7e1f9ea6552e2c024",
+  "result_sha256": "df2d1490996e723bdedae2aaf736128f457984597f9b5dbbc4a5fbfccb6d6d88",
+  "inputs": {
+    "worker_shifted_coefficient": "211b3f7ae0039313c5535438b3169e2e7f787de015f6937541e290eb9247ea58",
+    "monomial_spectrum_pivot": "2842c2e5aa5cda912e012b7db9d431ca88ac9206b79046db74bcc09cc4d75f30",
+    "strict_delta_one_exact_system": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "fixed_profile_full_ideal_target": "8b91ae9ca79a6093f85a45d31a7835a1df3c72816ddb232f39af819d8495c11",
+    "same_source_endpoint_controls": "e75dbeb01954ced59ec479498a997b155a7baaa35e9fc448ea69bc009cda5511"
+  },
+  "scope": "d=3,h=2,k=3,r=s^6 on selected q_chart=1 same-source carrier; exact full ideal target and precise unresolved implication; no unit certificate or admissible point"
+}

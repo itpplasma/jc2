@@ -1,0 +1,24 @@
+{
+  "date": "2026-09-26",
+  "task": "W16_REFILL/resonant-line-thickenings/collision-scheme-motion",
+  "base_commit": "35294bce6ab26ad06d13c49d14046853f68b70c9",
+  "evidence_status": "SCOPED-BLOCK",
+  "scope": "Saturated off-diagonal D=0 collision scheme for the selected q=1 resonant-line continuation. Exact rank/ramification implication only; no full-array exclusion, source-wide claim, literal integrality, q>1 transfer, or prime-count split.",
+  "result": "research/jobs/W16_REFILL/resonant-line-thickenings/collision-scheme-motion/dzero-full-array-block-20260926.md",
+  "result_sha256": "dafe345a4e290b8e6f153dc05f49424472f12d8dab169ff719d1767e52135868",
+  "candidate_patch": "research/jobs/W16_REFILL/resonant-line-thickenings/collision-scheme-motion/candidate-dzero-full-array-block-20260926.patch",
+  "candidate_patch_sha256": "7c163867fa3fe5432725920f2cbb21319118a051a5bc9e6ae0ae2d01c42a1e72",
+  "inputs": [
+    {"path": "research/jobs/W16_REFILL/resonant-line-thickenings/collision-scheme-motion/dzero-ramification-20260926.md", "sha256": "6025878647bf3004579794e1a70251ab59d7a0f2709452a2d25ff59cce5e9e17"},
+    {"path": "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/result.md", "sha256": "bea66335bb766264e9c20b7fda7342cc180e9c4664adfca197e1de4e88ceca44"},
+    {"path": "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/verify_repair.py", "sha256": "b7b90f4f95552ec8cd584e15c371149b13a90e2001276de6ef06ef6db4c56288"},
+    {"path": "research/coord-20260926/proof-paths/controller-paths.md", "sha256": "ed1567e473da853c2a3f2a7238847050b8a93c730579e583b59b5881f4a505d5"},
+    {"path": "research/coord-20260926/proof-paths/w16-assembly.md", "sha256": "9830e9b197dcf5cbac48eb528e576ad84e85ef0c443e53da2156f7658e8a5d10"},
+    {"path": "docs/agent/mathematical-contract.md", "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"}
+  ],
+  "verification": {
+    "type": "symbolic derivation and provenance freeze",
+    "executable_verifier": null,
+    "reason": "The rank-one conormal and endpoint determinant identities are algebraic derivations. The continuation did not produce a full coefficient-ideal elimination, so no computation is claimed as a full-array verifier."
+  }
+}
