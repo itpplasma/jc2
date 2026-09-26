@@ -1,0 +1,15 @@
+{
+  "reviewer": "independent Luna agent review_rootwise_no_go",
+  "disposition": "PASS WITH SCOPE",
+  "base_commit": "787e9a8cf043b12a1e2fedf00d590361be97f4c6",
+  "author_result": "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-rootwise-global-20260926/result.md",
+  "author_result_sha256": "1442a41cde87fd6a963e67a7e99f4552f74756f990035e09bc5a65c05ffc80cb",
+  "author_scoped_patch_sha256": "633df57116953dc1d0cfb258b794dfcc1395b4d14b68041e8e5727df059705a2",
+  "input_sha256": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-w16-rootwise-20260926/full-array-cut.md": "c3753ae002ec0f3c4f996fe583242faf516474270b28b34c92e34b013783610a",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-w16-rootwise-20260926/endpoint-overlap.md": "5f5a502b6d816f4fa006c55b3a4dba1775adfabe253a2df5a8bd74115fd1e0bc"
+  },
+  "review_method": "Independent symbolic reconstruction of the three coefficient rows and leading exponents; no computation",
+  "scope": "Excludes only the d=1,p=2,q=3,deg(r)=3 same-source branch",
+  "promotion": "None"
+}

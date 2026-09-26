@@ -1,0 +1,17 @@
+{
+  "status": "PRECISE BLOCKER; no full-row image computed",
+  "consumer": "W16_INTEGRALITY",
+  "base_commit": "787e9a8cf043b12a1e2fedf00d590361be97f4c6",
+  "inputs_sha256": {
+    "research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/endpoint-uniform-restriction-20260926/result.md": "d35de83269f84b765f23f71e5427a893d0baf60e74d20dbc3d5d020e8fdfe800",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/astra-xhigh-20260926T013522Z/review-astra-xhigh-period/review.md": "1caf74cd54e2c0f58e8b37daaddbd2d48d1ae3b9739a14aceada28a0e9603ea2"
+  },
+  "outputs_sha256": {
+    "result.md": "89a60a1e7527a363520b974f82a8c6b2a2a5e1903af4c53d81e196243133e82e"
+  },
+  "verification": {
+    "command": null,
+    "scope": "No new exact computation or verifier run; this artifact records the precise unresolved full-array image and the zero-J failure of the known spanning family."
+  },
+  "first_gap": "Determine the scalar image of the exact simultaneous finite power/Jacobian locus with kappa nonzero and both literal membership endpoints retained."
+}

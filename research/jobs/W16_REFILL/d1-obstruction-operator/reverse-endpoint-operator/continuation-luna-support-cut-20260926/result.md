@@ -1,101 +1,42 @@
-# WITHDRAWN — invalid linear-C endpoint support cut
+# Withdrawn: invalid (z=0) endpoint cut
 
-This file is retained as a record of the attempted argument. Its claim that
-complete support forces `W_t(s,0)=0` is invalid under the strict-array
-coefficient convention; the resulting divisibility and exclusion claims must
-not be used. See the lead's durable correction in
-`erratum-lead-20260926.md`. The earlier endpoint-lift result
-`continuation-luna-20260926/result.md` remains valid within its stated scope.
+26 September 2026. This proposed cut is withdrawn. It incorrectly read the
+strict-array notation `W=t^w G(s,t^-1)` as divisibility by `t^w`. With
+`G(s,zeta)=sum_(i=0)^w G_i(s) zeta^i`, the ordinary expansion is
+`W=sum_i G_i(s)t^(w-i)`, so the actual endpoint derivative is
+`W_t(s,0)=G_(w-1)(s)`, which need not vanish. Full power support fixes the
+top degree and its coefficient rows; it does not imply `W_t(s,0)=0`.
 
-26 September 2026. Consumer W16_INTEGRALITY. This is a same-pair obstruction
-on the saturated linear-C endpoint stratum. It rules out every finite
-correction preserving the prescribed endpoints, top data, full power support,
-and nonzero bottom Jacobian. It does not transfer between source and cover or
-establish universal chart admission.
+Consequently, the divisibilities `r'|g^(h-1)` and `r'|f^(k-1)` and both
+root-stratum exclusions in the earlier version of this note are invalid and
+must not be used. The degree-16 defect control also does not justify that
+step: it fails the prescribed top degree, while the valid finite-array
+endpoint equation retains the actual coefficient `z=G_(w-1)`.
 
-## Setup
-
-Keep one pair `P,Q` in the marked source ring and the saturated endpoint data
-from the preceding reverse-endpoint packet. Write
+The corrected first-coefficient analysis, including the exact same-pair
+constraints
 
 ```text
-f=P(s,0), g=Q(s,0), r=W(s,0),
-u=P_t(s,0), v=Q_t(s,0), z=W_t(s,0),
-kappa=f'v-u*g' != 0,
-W=Q^h-lambda*P^k=t^w G.
+z = h*g^(h-1)*v - lambda*k*f^(k-1)*u,
+f'*z - u*r' = h*kappa*g^(h-1),
+g'*z - v*r' = lambda*k*kappa*f^(k-1),
+r' | (f'*z-h*kappa*g^(h-1)),
+r' | (g'*z-lambda*k*kappa*f^(k-1)),
+deg z <= w+2,
 ```
 
-Here `h,k>=2` are coprime, `d>=1`, `w=d(hk-h-k)+2`, and the saturated
-endpoint assumptions give `deg r=w` and the linear-C classification recorded
-in `continuation-luna-20260926/result.md`: either `gcd(f,g)=1`, or
-`gcd(f,g)=s-xi` with both endpoint polynomials simple at `xi`. The coprime
-case includes the possible one-double-root stratum (whether its double root
-lies in `f`, `g`, or `r`).
+and the separate shared-root / double-root analysis is recorded in
+[`continuation-luna-low-coefficient-constraint-20260926/result.md`](../continuation-luna-low-coefficient-constraint-20260926/result.md).
+The first exact discriminator that remains is to combine these actual
+`G_(w-1)` constraints with the full same-pair power rows, all Jacobian rows,
+membership rows, and both endpoints. This note claims no exclusion or
+automatic-lift conclusion.
 
-Since `w>=3`, exact power support implies `z=0`. Differentiating the defining
-identity for `W` and combining it with the same-pair endpoint Jacobian gives
-the exact identities
-
-```text
-f'*z-u*r' = h*kappa*g^(h-1),
-g'*z-v*r' = lambda*k*kappa*f^(k-1).
-```
-
-With `z=0`, `kappa!=0`, and nonzero `lambda`, they imply
-
-```text
-r' | g^(h-1),       r' | f^(k-1).                    (1)
-```
-
-No coefficient arrays have been changed between these equations: they concern
-the one pair whose complete identity supplies `z=0` and whose endpoint row
-supplies `kappa`.
-
-## Separate root strata
-
-If `gcd(f,g)=1`, then the two powers on the right of (1) are coprime. Hence
-`r'` is a nonzero constant. But `deg r=w`, so characteristic zero gives
-`deg r'=w-1>=2`, a contradiction. This excludes both the all-simple
-coprime stratum and the possible double-root stratum, without needing to
-locate its exceptional root.
-
-If `gcd(f,g)=s-xi`, the classification says this is their only common root
-and both are simple there. Thus
-
-```text
-gcd(g^(h-1), f^(k-1)) = (s-xi)^min(h-1,k-1).
-```
-
-Equation (1) forces `deg r'<=min(h,k)-1`. Put `m=min(h,k)` and `M=max(h,k)`.
-Since coprime `h,k>=2`, `M>=3`; and
-
-```text
-w-m >= (hk-h-k)+2-m = (m-1)(M-2) > 0.
-```
-
-Therefore `deg r'=w-1>m-1`, again a contradiction. This excludes the
-shared-simple-root stratum too.
-
-## Conclusion and control
-
-There is no finite lift on either linear-C root stratum that simultaneously
-has the saturated endpoint degrees, full support `W=t^wG`, and a nonzero
-bottom Jacobian. The discriminator is just the first support row `z=0` plus
-the bottom Jacobian: they force `r'` to divide both endpoint powers, whose
-common divisor has degree strictly below `deg r'` in both strata. Higher power
-rows and the interior Jacobian rows are unnecessary for this conditional
-exclusion.
-
-The exact degree-16 endpoint control remains consistent with this result: its
-same-pair `Q^2-P^3` has degree 16 instead of required `w=5`, so the premise
-`z=0` from complete support fails. Running the capsule verifier reports that
-defect and separately confirms the zero-J full-support control; those controls
-are not spliced into a candidate pair. Verification command:
-`timeout 120s python3 research/jobs/W16_REFILL/d1-obstruction-operator/reverse-endpoint-operator/astra-xhigh-20260926T013522Z/verify_endpoint.py`.
-
-Scope: saturated linear-C profiles with the fixed source frame, same finite
-`P,Q`, endpoint degrees and nonzero prescribed leading coefficients. Lower
-endpoint-degree strata, other endpoint operators, q>1 source/cover transfer,
-chart admission, literal target-ring integrality, W16 closure, and JC2 remain
-open. Decisive mathematics still needs fresh independent Luna review before
-controller promotion.
+Provenance: the strict-array convention is in
+`research/jobs/W16/strict-delta-one/strict-membership/result.md`; the exact
+finite degree-16 and zero-J controls are in
+`astra-xhigh-20260926T013522Z/result.md`, with arithmetic checked by
+`astra-xhigh-20260926T013522Z/verify_endpoint.py` (PASS: degree 16 versus
+required degree 5; separate zero-J full-support control). This withdrawal
+supersedes the prior invalid version of this file. No shared state or parent
+status is changed.
