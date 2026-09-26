@@ -1,0 +1,22 @@
+{
+  "task": "Wave 10 next test for COVERING_GLOBAL/disjoint-boundary-retention/same-normalizer-adapter",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "base_was_HEAD_at_freeze": true,
+  "base_worktree_state": "preexisting unrelated modifications and untracked packets present; this result is an isolated one-file addition",
+  "output": "research/jobs/COVERING_GLOBAL/disjoint-boundary-retention/same-normalizer-adapter/next-test-20260926/result.md",
+  "output_sha256": "2fe56bd57a34f15323bde65a826ac090819e365ec3cbc46b770dde9a24893770",
+  "candidate_patch": "research/jobs/COVERING_GLOBAL/disjoint-boundary-retention/same-normalizer-adapter/next-test-20260926/candidate.patch",
+  "candidate_patch_sha256": "e722f50e18dda1cf94debf7d9818d20594041df394632bf0d66d92b2f28f8894",
+  "candidate_patch_scope": "git diff --no-index --binary /dev/null result.md; one result addition relative to base_commit",
+  "inputs": {
+    "prior_adapter_result": "7d3aae7248122162b3c6e691331c38a6c6eb89a183c6a5e68d8f405c7f1784f9",
+    "prior_independent_review": "4bb8417af9b048a1a78652ad2418109027d57d9b313de7c98f9afff520092f6d",
+    "shared_linear_frame_result": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d",
+    "shared_linear_frame_independent_review": "d453d21cc0e045b8b83892f0d997cbeb50e3c409dafc141f70287456130d23",
+    "actual_overlap_result": "2206c1f30a976eb6a20ac639f8e3ad677e2dc37639d621603bf549d5f771b6c6",
+    "c3_component_result": "b9cc60b7fc23748110b79930779de567ab8fc740fe920409b83e86c982ea94ee",
+    "c3_component_freeze": "58110a2a2dd4d84178dfc94f4ad0ff0f20c9eda0f5c6652d76beef98a0bfc39f"
+  },
+  "disposition": "scoped no-go for instantiating the arrow: no actual Keller source witness is supplied; conditional compatibility and one duplicated frame-selection obligation are recorded",
+  "status": "evidence only; no graph, queue, or parent-state change"
+}

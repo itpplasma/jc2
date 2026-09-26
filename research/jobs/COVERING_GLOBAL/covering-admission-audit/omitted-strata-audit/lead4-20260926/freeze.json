@@ -1,0 +1,13 @@
+{
+  "task": "COVERING_GLOBAL/covering-admission-audit/omitted-strata-audit",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "worktree": "/tmp/jc2-wave10-lead4-20260926",
+  "result": "research/jobs/COVERING_GLOBAL/covering-admission-audit/omitted-strata-audit/lead4-20260926/result.md",
+  "result_sha256": "1c78268d5818359fc5e859bce12cb959c6e1913a2ce3aa0acd8cfaa366383680",
+  "candidate_patch": "research/jobs/COVERING_GLOBAL/covering-admission-audit/omitted-strata-audit/lead4-20260926/candidate.patch",
+  "candidate_patch_sha256": "5fff73294513a03464fbd2abcb13c3407dee1a5cca8bf97ebccb2f137aa89a3a",
+  "scope": "One result only; no shared graph, queue, script, or promotion edits.",
+  "input_freeze": "research/jobs/COVERING_GLOBAL/covering-admission-audit/omitted-strata-audit/fresh-clean-luna/freeze.json",
+  "disposition": "precise source-admission block; no same-carrier cusp, crossing, or infinity inventory can be instantiated from admitted actual-source evidence",
+  "artifact_base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd"
+}

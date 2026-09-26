@@ -1,0 +1,17 @@
+{
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "job_id": "COVERING_GLOBAL/covering-admission-audit/predicate-derivation-table",
+  "result": "research/jobs/COVERING_GLOBAL/covering-admission-audit/predicate-derivation-table/next-test-20260926/result.md",
+  "result_sha256": "910e2a0e53bbeeb8194c8f1a3af15147f718a3799a06cdbb9a912fd83fda6f7e",
+  "candidate_patch": "research/jobs/COVERING_GLOBAL/covering-admission-audit/predicate-derivation-table/next-test-20260926/candidate.patch",
+  "candidate_patch_sha256": "baa8096e8dfa1f4eb1d50c457d69c4e89d218e21134974daadb393afa4669003",
+  "scope": "Same-source clause audit of G0 schema, conditional degree-eleven ledger, and abstract cluster controls; no cross-carrier transfer or status promotion.",
+  "provenance": [
+    "Existing predicate-derivation-table/fresh-clean-luna result and freeze",
+    "Existing carrier-clause-matrix/fresh-clean-luna result",
+    "Existing r4-residue/e3-f2-source result and freeze",
+    "Existing source-geometry-imports/two-output-geometry result",
+    "Existing r4-carrier-inertia/r6-r7-action-degree-match/lead-integration-20260926 result",
+    "Existing predicate-derivation-table/cluster-seed-controls/isolated-clean-luna result and freeze"
+  ]
+}

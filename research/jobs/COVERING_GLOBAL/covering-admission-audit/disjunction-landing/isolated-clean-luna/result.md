@@ -26,3 +26,18 @@ Thus the first gap occurs before a full consumer landing is established: the ear
 I used the immutable target, the mathematical-contract source-transfer section, the current controller route `research/coord-20260926/proof-paths/covering-assembly.md`, the partition-predicates census, the G0 review, R1/R2 prefix audits, the uncovered-family matrix, and the current R6/R7 same-source admission results. The historical `COVERING_GLOBAL` route ledger is from archive `c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7`; it likewise records R1/R2/R3 only at scoped admission and R5/R4 as complements.
 
 No abstract assignment, local carrier model, or combination of evidence from different sources is used as a source-level disjunction. All clause values not proved above remain unknown. No graph, queue, script, or parent status is changed.
+
+## First-atom next-test: clause ledger (2026-09-26)
+
+Keep the census carrier fixed: the same hypothetical actual Keller pair `F`, its full normalizer `Y`, omitted set `M`, and reduced target divisor `D`. The `(h,r,m)=(1,1,1)` data are a divisor-geometry atom, not additional source data. On that carrier the present evidence gives:
+
+| Consumer/route clause | Status on this atom | Evidence and reason |
+|---|---|---|
+| R1 complete irreducible coprime bundle | **fails the recorded degree entrance** | Here `r=1`; R1 requires `2≤r<s`, as well as smooth `Y`, exactly one smooth reduced `A1` omitted prime, residue degree one, and its same-source interfaces. G0 supplies only nonempty complete reduced `D` and A1-normalized components. |
+| R2 / R3 prime count | **inapplicable by `h=1`** | Their reviewed bundles require respectively two or at least three actual omitted primes, with further smoothness, residue-one, and interface clauses. |
+| R4 higher-residue selector | **unknown** | No residue map or residue degree for this omitted prime is computed on `F`. |
+| R5 singular-normalizer / non-`A1` selector | **unknown** | Neither smoothness of `Y` nor smoothness of the actual omitted prime follows from A1-normalization of its component. |
+| R6 | **not source-admitted; conditional residual label only** | The archived ledger says the `r=1` wall is outside the reviewed generic-nonprimitive closure and “remains in R6.” Its stated priority partition reaches that residual only after the applicable prime-count, residue, singularity, and smooth residue-one selectors. Those predicates are not established on this carrier. Even when admitted to R6, the current R6 residual and its special-infinity/depth consumers remain open. |
+| R7 / Row8c | **unknown / gate not reached** | No complete same-source support, infinity marking, based action, or central-fibre data are supplied by this divisor atom. Row8c is only a gate on its named route. |
+
+Thus the archived `r=1` bookkeeping narrows the possible home to the R6 residual **if** its upstream source selectors hold; it does not prove R6 admission from G0 and does not give a reviewed exclusion recipient. The first missing implication is a same-carrier derivation of the actual omitted-prime/residue and `Y`-smoothness predicates needed to select among R4, R5, and the smooth residue-one residual rows, followed—if the R6 row is selected—by its still-open exact source contract. No cited result supplies this implication for `(1,1,1)`. No abstract carrier is promoted to an actual Keller source, and no claim that this geometric atom is realized or impossible is made.

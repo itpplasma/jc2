@@ -1,0 +1,18 @@
+# Wave 10 next test: same-carrier adapter
+
+**Disposition: conditional narrowing; concrete same-carrier arrow blocked at the source witness.** The added, independently reviewed W16 common-frame theorem repairs the missing simultaneous-frame dependency noted in the wave 9 review. Under its hypotheses, one actual Keller source with finite actual boundary has one linear source frame for every actual missing prime, and the actual finite normalizer in the common Kummer field contains the chart opens with the stated local maps. The actual-overlap theorem supplies the common source open and keeps the auxiliary Kummer covers distinct from the original normalizer.
+
+This removes one duplicated admission obligation: for a fixed source, the adapter need not choose a separate linear source frame for each missing prime or invent pairwise frame transitions. The q_i are source-coordinate pole orders, while the common extension degree is L=lcm(q_i); neither is the C3 residue degree f=2 nor deg(psi)=2. For a C3 component on that same source, retain the C3 map psi(t)=t^2 and its actual finite marks as data on the unchanged (Y,U,M,pi). The shared-frame theorem does not alter those markings or identify an auxiliary chart with Y.
+
+**First missing datum preventing the requested arrow:** no actual Keller source F, hence no instantiated common carrier (A,pi,U,M,D) on which the C3 component and the W16 chart maps can both be named and checked. C3 fixes one component conditionally but explicitly leaves the other components, complete retained-sheet action, full support/intersections, and plane-branch infinity data unmarked. The common-frame theorem is conditional on the actual finite list of missing primes and does not provide such an F or those C3 carrier entries. Thus the frozen evidence proves a compatible conditional adapter, but not the requested map into a complete covering record on one selected residual carrier.
+
+No incompatible map has been found: compatibility remains conditional. Stop here rather than relabeling the two existing diagrams as a constructed arrow. Once an actual source record is supplied, the first concrete check is to identify its C3 component among the actual M_i and compare its valuation, residue inclusion, retainedness, infinity mark and support entries with that component's W16 chart and its invariant local map. No R4/R6/R7 entrance clause is discharged by this packet.
+
+## Frozen provenance
+
+- Original conditional adapter: `same-normalizer-adapter/result.md` (sha256 `7d3aae7248122162b3c6e691331c38a6c6eb89a183c6a5e68d8f405c7f1784f9`); its wave 9 independent review says PASS WITH SCOPE and identifies the then-missing common-frame input.
+- W16 common-frame result: `W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md` (sha256 `99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d`); independent review: `.../review-independent-luna-low/review.md` (sha256 `d453d21cc0e045b8b83892f0d997f00cbebe50e3c409dafc141f70287456130d23`). Its scope excludes literal-ring integrality and any actual source realization.
+- W16 actual-overlap result: `W16/chart-coverage/actual-overlap/result.md` (sha256 `2206c1f30a976eb6a20ac639f8e3ad677e2dc37639d621603bf549d5f771b6c6`).
+- C3 same-source component result: `COVERING_GLOBAL/r4-residue/e3-f2-source/result.md` (sha256 `b9cc60b7fc23748110b79930779de567ab8fc740fe920409b83e86c982ea94ee`); frozen input state sha256 `58110a2a2dd4d84178dfc94f4ad0ff0f20c9eda0f5c6652d76beef98a0bfc39f`.
+
+This is a scoped no-go for instantiating the requested arrow from currently supplied evidence, not a claim that such a source or arrow cannot exist. No graph or queue state is changed.

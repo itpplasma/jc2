@@ -1,0 +1,11 @@
+{
+  "job_id": "COVERING_GLOBAL/disjoint-boundary-retention/disjoint-defect-countercontrol",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "artifact": "research/jobs/COVERING_GLOBAL/disjoint-boundary-retention/disjoint-defect-countercontrol/independent-check.md",
+  "artifact_sha256": "b7670eba4fcf38d51f8f61058ecb53f086c9889205973cc91f58a3ab3d124721",
+  "patch_sha256": "59954a790a6621702e7c590fe7be85bf4c4cfaa5d0e06a36cd4a7c77a531252c",
+  "patch_scope": "one added independent-check.md file, diff --no-index --binary /dev/null",
+  "source": "research/coord-20260926/connector-global-bridges/proofs.md §4",
+  "source_sha256": "7f79b5109e504c8595a33b6c02d6de3ed37401623d0cdb5738871e4ed689ed96",
+  "disposition": "independent reconstruction confirms only a disjointness-alone retained-count countercontrol; no source or JC2 exclusion"
+}

@@ -26,5 +26,28 @@
     "research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/result.md": "51218ba2d43bab1b7309c40f1702ebde60c2f62952e01394f92cb7abca00394",
     "research/jobs/COVERING_GLOBAL/r6-deep/sp3/result.md": "cf6e68652ae148e62b6b8fb239a673a4226269f2a1079da2b2bf535c5824ef56",
     "research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/result.md": "3936c9b09e027e4f87798e8c421236aa321f070bd5714e6d17a124e7f798a584"
+  },
+  "continuation_20260926": {
+    "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+    "worktree": "/tmp/jc2-wave10-lead4-20260926",
+    "result_sha256": "394e62813e778c88b4ffbe7a52d8127e405bc517c8ae70b5762e7daeba137c88",
+    "scoped_patch_digest": {
+      "algorithm": "sha256",
+      "scope": "git diff --binary HEAD -- assigned result.md only; freeze excluded",
+      "value": "cf1ed5c1735572dec796508f17126f7f57a0c16cf155f6f387eda13a9cd9238d"
+    },
+    "inputs": {
+      "research/jobs/COVERING_GLOBAL/exhaustive-cover/partition-predicates/result.md": "6fb7b3dae6b633e1d22a23e3fad67f7429c81feb9fafb37ff5f7f7be4b3403bc",
+      "research/jobs/COVERING_GLOBAL/exhaustive-cover/r1-prefix/result.md": "4268edb561d1ec71c50036a7bf3440a399bf378f612181bbde6ac551748dd2ef",
+      "research/jobs/COVERING_GLOBAL/r6-deep/sp3/result.md": "cf6e68652ae148e62b6b8fb239a673a4226269f2a1079da2b2bf535c5824ef56",
+      "research/jobs/COVERING_GLOBAL/r6-deep/sp3/freeze.json": "6d65c80463001ac57965eab46be453079fabc4cbb3931fea5054f09e6e3f6627",
+      "docs/proof-graph.yaml": "3cbb9c530b511c2ae2baaf9e980489b328af102b54c9f33f6f52e8131bc274fa"
+    },
+    "historical_route": {
+      "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "docs/route-ledger.md",
+      "content_sha256": "afdce1a2ff7ea27f32cc50f9bf9cc560e5e1a40e8151647408693fc9cd28faa3"
+    },
+    "disposition": "scoped conditional narrowing; no source admission or reviewed exclusion for (h,r,m)=(1,1,1)"
   }
 }

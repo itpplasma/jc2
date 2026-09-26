@@ -1,0 +1,21 @@
+{
+  "job_id": "COVERING_GLOBAL/covering-admission-audit/carrier-clause-matrix",
+  "worker": "/root/wave10_lead4_covering/worker_carrier_clause_matrix",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "base_was_HEAD_at_freeze": true,
+  "base_worktree_state": "other concurrent capsule edits were present; preserved and excluded from this scoped artifact",
+  "artifact": "result.md",
+  "artifact_sha256": "f5ad2c80b77f1b39efb34cd8b653030f23c5e51282c68e60562cf45615b46eb1",
+  "patch_path": "candidate.patch",
+  "patch_sha256": "1d73cf09464163eb4962536dbedc0072c566465b6622a2c6d24713a13ef3d46a",
+  "patch_scope": "git diff --no-index --binary /dev/null result.md; exact one-file addition in next-test-20260926/",
+  "inputs": [
+    {"path": "research/jobs/COVERING_GLOBAL/covering-admission-audit/carrier-clause-matrix/fresh-clean-luna/result.md", "sha256": "1a9b64e08598dface98be9360adb2e74a4fe4a3c2634f54a8e863cabcae66d1a"},
+    {"path": "research/jobs/COVERING_GLOBAL/covering-admission-audit/carrier-clause-matrix/fresh-clean-luna/freeze.json", "sha256": "c4cc3e19f75c267daad33dfae9e5a1f21c9093f2b280d196dcc01b759ba5f12d"},
+    {"path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/result.md", "sha256": "cb28d677a67e43b0474cb0c002d7dc1d53b9e222f66fbb1c8b7432e25fbe6a89"},
+    {"path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/result.md", "sha256": "b9cc60b7fc23748110b79930779de567ab8fc740fe920409b83e86c982ea94ee"},
+    {"path": "research/coord-20260926/proof-paths/covering-assembly.md", "sha256": "e8224d984f6ab1519afe539e2f6a7dbf3e44907a83cdbde15dddf44eaa6d5db1"}
+  ],
+  "disposition": "precise source-admission block; conditional narrowing only",
+  "scope": "carrier-clause-matrix/next-test-20260926 only; no shared-state edits"
+}

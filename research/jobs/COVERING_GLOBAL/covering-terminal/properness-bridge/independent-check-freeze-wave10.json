@@ -1,0 +1,19 @@
+{
+  "job_id": "COVERING_GLOBAL/covering-terminal/properness-bridge",
+  "artifact_base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "artifact": "research/jobs/COVERING_GLOBAL/covering-terminal/properness-bridge/independent-check.md",
+  "artifact_sha256": "9779b0f171ac6038b67c1daef7a2f5d6ecfa7fa91c690c0239ed3c8540f42992",
+  "patch": "research/jobs/COVERING_GLOBAL/covering-terminal/properness-bridge/independent-check.patch",
+  "patch_sha256": "b7c5322ff4ec94fcf6ee86253202c26bafdb1343289f54f8953ef231d75848f7",
+  "patch_scope": "single added independent-check.md artifact",
+  "source_inputs_verified_at_artifact_base": {
+    "docs/proof.md": "fcf5feab4357cb00b28821aafbe53afd58478c5a0772f464b361b65b2bcc9534",
+    "docs/full-normalization-ruling.md": "323082eafa97b020b9c9b925abfe1af85a613449091459873466e913d05f7a7c",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "research/coord-20260922/bp1-normalizer-ruling-pilot/review-luna-max/review.md": "091d8053fa3ed1c49a1871c4d68d6f784247246f64f1e9a435b91252d3b0393d",
+    "research/coord-20260926/proof-paths/covering-assembly.md": "e8224d984f6ab1519afe539e2f6a7dbf3e44907a83cdbde15dddf44eaa6d5db1"
+  },
+  "prior_job_freeze_base": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "prior_job_inputs_match_current_artifact_base": true,
+  "scope": "Independent pass-with-scope proof audit; no source-complete coverage or inverse conclusion"
+}
