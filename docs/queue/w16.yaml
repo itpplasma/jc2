@@ -664,7 +664,7 @@ packages:
         C, complete finite P,Q arrays, exact nonzero Jacobian, all literal source membership/endpoints and actual missing
         primes; no q=1-to-q>1 or source-to-cover transfer without its exact adapter.
       state: narrowed
-      result: research/jobs/W16/delta-one-survivor-lifts/quintic-root/astra-xhigh-20260926T013522Z/result.md
+      result: "research/jobs/W16/delta-one-survivor-lifts/quintic-root/lead-synthesis-20260926/result.md"
       freeze: research/jobs/W16/delta-one-survivor-lifts/quintic-root/astra-xhigh-20260926T013522Z/freeze.json
       review_provenance: "research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-gpt-6-20260926/provenance.json"
       continuation: research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/later-row-20260925/result.md
@@ -840,7 +840,7 @@ packages:
         source membership/endpoints and actual missing primes; no q=1-to-q>1 or source-to-cover transfer without its
         exact adapter.
       state: narrowed
-      result: "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-epsilon-r2-j2-20260926/result.md"
+      result: "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/lead-synthesis-20260926/result.md"
       freeze: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/astra-xhigh-20260926T013522Z/freeze.json
       r2_j2_continuation: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/result.md
       r2_j2_freeze: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/freeze.json

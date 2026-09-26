@@ -599,6 +599,7 @@ packages:
       freeze: research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/astra-xhigh-20260926T013522Z/freeze.json
       evidence_scope: The paired intersection inequality is sharp for polynomiality and the seven germs alone. Imported
         author/Astra evidence; not fresh Luna certification.
+      review: "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/intersection-luna-check-20260926/result.md"
     m7-m9-cover:
       task: The corrected literal m7/m9 carrier and CAP source index have been audited; consume their scope
         without claiming either endpoint excluded.
