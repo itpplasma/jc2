@@ -1,0 +1,34 @@
+{
+  "date": "2026-09-26",
+  "job": "W16_REFILL/resonant-line-thickenings/late-support-coefficient-ideal",
+  "review": "review-independent-newton-20260926/review.md",
+  "base_commit": "9666eb140230b154f3437f1f521cd888a997f8de",
+  "worktree_patch_sha256_for_reviewed_inputs": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "inputs": {
+    "candidate": {
+      "path": "research/jobs/W16_REFILL/resonant-line-thickenings/late-support-coefficient-ideal/result.md",
+      "sha256": "a60d77f1c163f11e6600108898d2dd50c66795bee97e455859faba187a69b2f1"
+    },
+    "newton_source": {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "9b0a79e49bc47af15ae5da7c16d8888f959a1e1952d6137c388078056acd6977"
+    },
+    "independent_newton_audit": {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/independent-newton-audit-20260926/result.md",
+      "sha256": "37dea18f2f2c9019d4ee47e672ab0eb52a6c69f5782cd3af2a9ec3217606c7d7"
+    },
+    "finite_prefix_control": {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/result.md",
+      "sha256": "b2eff5039c80978f31219d29bbed161e70f4e2cb95d5f4837e513b4bfb75bd6e"
+    },
+    "strict_system": {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/result.md",
+      "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"
+    },
+    "strict_system_review": {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md",
+      "sha256": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc"
+    }
+  },
+  "scope": "Conditional full-array exclusion for the selected resonant simple-root profile only; no chart admission or global W16/JC2 conclusion."
+}

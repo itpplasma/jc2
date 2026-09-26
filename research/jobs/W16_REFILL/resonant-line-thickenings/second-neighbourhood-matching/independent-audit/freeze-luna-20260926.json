@@ -1,0 +1,28 @@
+{
+  "base_commit": "9666eb140230b154f3437f1f521cd888a997f8de",
+  "review": "research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/independent-audit/review-luna-20260926.md",
+  "review_sha256": "519db381827cdbb235bedc7b266e1958a8753bf1803336ff8b901c6f40be968a",
+  "verdict": "PASS simple-root theorem and selected adapter; repeated-root narrowed, open",
+  "inputs_sha256": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+    "docs/agent/rules.md": "f9d62ad015b6134fb6a887e4b07017bb2426d3479b722cb34592ffe213b7926a",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "scripts/proof_context.py": "6cb9aab123c69d2b0497e1e29d06b4d7ff64e11412f41abbab439d91ce3d9f9b",
+    "docs/proof-graph.yaml": "6c376fe81112205abbd4c7d0403c20e7924290b92b8deb9dea447499c7a3c9b2",
+    "docs/lane-queue.yaml": "31e63aa43bb3369aec663561165bc6ba3348b84cafd08852e85f2ebbffb04edd",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/astra-xhigh-20260926T013522Z/freeze.json": "4adf3ad5c17044d595d18744e5d1ab9b89b3e974f21f7bfba355e5501b3fc2ee",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/astra-xhigh-20260926T013522Z/result.md": "01b84f1cc2058183d18c6292ba2a3e9447c97b49896b5549364a80fbacfa7e14",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/astra-xhigh-20260926T013522Z/verify_obstruction.py": "ea31e9b4ea217ce93d7c174cb73a9e69a97fec36e11b8325a2c88c3bd180f494",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/astra-xhigh-20260926T013522Z/verification.json": "752f4c7023060718e3324e942d5b5d776d0cb2613155c6778b037c14283e281b",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/independent-audit/review.md": "2bc09b32d9ed12bef0db333cb16bdda9a5c7257ee744fb5e333d0f38f769fa53",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/independent-audit/provenance.json": "e483a1fe92721adbf876cd055b0231b06bfcd3aa74cea8ff1ea4368eb6ce1fb1",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/lead-synthesis-20260926/result.md": "9dfc5d06b90aca62de3b1ca8f461e3dcb1fc093a05e2d7f40936822a5251dd03",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/result.md": "bb1d9c221c7e6ddb7da25e76da73f9488287fb39ee136fc807bc7bfe3ed8b00f",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/review-independent-root-20260925/review.md": "9d936589de1e9d8670f733ef067b683f20c34c513128d085192c036700d9bb47",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/repeated-root-fiber-split-20260926/result.md": "f807d6626f7dc3a531bb63c260d733349728df3d620c138bffdd79bf071ddad9",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/repeated-root-operator-20260926/result.md": "86920e73c5e8760083fc1fab07b312bedf286c0c441d5bbcd2839cfa693ad241"
+  },
+  "patch_scope": "Only review-luna-20260926.md and this freeze file under independent-audit/",
+  "promotion": "None; controller retains integration and W16 status"
+}
