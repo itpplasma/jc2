@@ -100,3 +100,38 @@ selected q=1 R/J recurrence for arbitrary admitted q,e,beta is unjustified.
 The remaining task for this consumer is to use the full source arrays and all
 actual `H` rows to prove incompatibility or exhibit a compatible pair. No
 source-wide q>1 conclusion follows here.
+
+## Refined generic-q discriminator in the retained source arrays
+
+There is an exact way to state the first lower chart test without treating
+any cover coefficient as a source coefficient. For one actual chart let
+`n=q+e`; for the unchanged terminal source outputs of y-degrees `p,s`, put
+
+```text
+U_l(w)=w^(n*p) H_(l,P)(w),   V_l(w)=w^(n*s) H_(l,Q)(w),  l=0,1.
+```
+
+These are simply `A_l(1/w), B_l(1/w)` as Laurent polynomials. Substituting
+`u=1/w` in the actual lowest determinant row and using
+`d/du=-w^2 d/dw` gives the necessary source-array identity
+
+```text
+U_0'(w) V_1(w) - U_1(w) V_0'(w) = q*kappa*w^(-(e+1)).   (G_q)
+```
+
+Here `U_l,V_l` are explicitly the binomial beta-mixtures of the *same* source
+arrays in the displayed H formula, with `f_j(w^q)` and the actual `n`; the
+prime in (G_q) is `d/dw`. The complete discriminator is (G_q), all higher
+`D_m=0` rows, all bounds `deg H_(l,F)<=n deg_y(F)`, and the source lower row
+`L_source`. Thus an incompatibility proof can work wholly in the source
+coefficient arrays while retaining the actual chart conditions. The pole
+order `e+1` and factor `q` in (G_q) make explicit why even this first test is
+not the selected q=1, e=1 recurrence unless those parameters and its other
+hypotheses are separately established.
+
+This refines the next test, but does not yet solve it: no contradiction from
+the full system (G_q), higher rows, H bounds, and source Jacobian has been
+derived for arbitrary admitted q,e,beta. Accordingly the exact conclusion
+remains a scoped no-go for the q=1 adapter, with a source-array discriminator
+for the independent generic-q route; the surviving system is open rather than
+a compatible-pair witness.
