@@ -1,0 +1,14 @@
+{
+  "date": "2026-09-26",
+  "scope": "W16_INTEGRALITY fixed profile d=1,p=2,q=3,deg(r)=3; same-array R0-R2 and nonzero endpoint",
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "result_path": "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-root-multiplicity-endpoint-20260926/result.md",
+  "result_sha256": "44b1039b962fb07933108317959873b7589b5498f4a811d8c53df616a467f896",
+  "patch_path": "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-root-multiplicity-endpoint-20260926/candidate.patch",
+  "patch_sha256": "8c391a9463276efb9fb679faff481b611c154c3ab836e922b04a229cd1b51636",
+  "corrected_system_path": "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-global-image-correction-20260926/result.md",
+  "corrected_system_sha256": "91648fc8bcb700fe10078fbd90c98c42ddc982bac6a80e422fd19fd051c3320d",
+  "independent_review_path": "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-global-image-correction-20260926/review-independent-luna-final-20260926/review.md",
+  "independent_review_sha256": "8689fcaa310d4929bc5c404ec2b41973b7c7ee6bfad017e78a25c0f060b81c98",
+  "status": "uncommitted worker evidence; fresh independent review required for new decisive root-multiplicity argument"
+}

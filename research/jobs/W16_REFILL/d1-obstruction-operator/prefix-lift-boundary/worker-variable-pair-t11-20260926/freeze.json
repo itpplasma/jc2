@@ -1,0 +1,16 @@
+{
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "b4f1220417a71117d94bd16d59aa007c8c88bf1066e98f502671c5429a29b0ef",
+  "input_sha256": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/worker-variable-class-q2-identity-20260926/result.md": "fdf9b3f5da0016a3cb6abaea6a614cf24ea65aae211126a3cf029efff539f909",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/worker-principal-part-boundary-20260926/result.md": "d84028e89f849af29c78377bf90b70a0196709edc918e09a20f4768c5a783f41",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/worker-uniform-class-boundary-20260926/result.md": "7a00e31c8ccb151769e5da71ce2f3532ab75424b624855e4a53226e0169454ca",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/lead-synthesis-20260926.md": "326cd9e78696c1b2f612c6cf2c390a729177e0bb735d802f9f20a098443b2cfd"
+  },
+  "output_sha256": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/worker-variable-pair-t11-20260926/result.md": "e3b9f749095d4aa0d95bd5fea24ef764e4e3703d00e3e2dabf24dca6ed8ae6f5",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/worker-variable-pair-t11-20260926/verify.py": "3a532fe9aea5dbd7faae68809ff9cd2f3c98a344173bc5b02aca9bdb48207c8f"
+  },
+  "scope": "W16_INTEGRALITY; one variable-P (d,h,k)=(3,2,3) common-root class point, full literal polynomial pair and exact t^11 recurrence; no class-wide exclusion or source admission"
+}

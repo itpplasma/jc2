@@ -1,0 +1,29 @@
+{
+  "date": "2026-09-26",
+  "consumer": "W16_INTEGRALITY",
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "head_at_freeze": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "lead_result": "research/jobs/W16_REFILL/d1-obstruction-operator/lead-wave8-20260926/result.md",
+  "lead_result_sha256": "1f1f4988fdf0c0fefdefd9bb453771dcd21a993499493898d9024b0e74e91320",
+  "worker_evidence_patch_sha256": "e9890f742fca758857e6794c742c120b0bc4de048acd7cc72230e2e011b30c83",
+  "patch_scope": "Staged worker evidence paths for the six changed capsules; second-layer-quotient reuses committed input and has no wave-8 patch.",
+  "worker_ids": {
+    "membership-end-row-rank": "/root/wave8_lead2_integrality/w16_membership_minor",
+    "second-layer-quotient": "/root/wave8_lead2_integrality/w16_second_layer",
+    "rootwise-to-global-image": "/root/wave8_lead2_integrality/w16_rootwise_global",
+    "rank-drop-stratification": "/root/wave8_lead2_integrality/w16_rank_strata",
+    "prefix-lift-boundary": "/root/wave8_lead2_integrality/w16_prefix_lift",
+    "collision-full-support-control": "/root/wave8_lead2_integrality/w16_collision_control",
+    "row-return-semigroup": "/root/wave8_lead2_integrality/w16_row_return"
+  },
+  "review_status": {
+    "membership-end-row-rank": "fresh independent Luna review pending",
+    "rootwise-to-global-image": "fresh independent Luna review pending"
+  },
+  "nonclaims": [
+    "No uniform W16_INTEGRALITY exclusion",
+    "No q=1-to-q>1 or source-to-cover transfer",
+    "No target-ring integrality result",
+    "No controller promotion"
+  ]
+}

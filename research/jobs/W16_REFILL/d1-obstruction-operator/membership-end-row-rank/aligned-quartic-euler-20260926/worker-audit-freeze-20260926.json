@@ -1,0 +1,30 @@
+{
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "head_at_freeze": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "status": "worker audit; scoped aligned-profile evidence only; no promotion",
+  "consumer": "W16_INTEGRALITY",
+  "scope": "Audit exact converse and uniform all-maximal-minor exclusion for aligned (d,h,k)=(3,2,3) profile only",
+  "input_sha256": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/aligned-quartic-euler-20260926/result.md": "a9d0d037542c94975999a40e201484b35c528a43c5902ad8437f20d7d51c025d",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/independent-luna-20260926/result.md": "c891f19b9ce2a61766a9dd77984b42278651822f60bd4006af9bb506a0e09ef6",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/worker-audit-luna-20260926/result.md": "e2984bd54c3a226524041b6a39158b9f6130b44c4f2bfa9b811385f6312570fd",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/result.md": "628a14513f291a570fd2a8df3c5d18d00f9e5a4632b984689843b18b4e8f793a"
+  },
+  "artifact_sha256": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/aligned-quartic-euler-20260926/worker-audit-20260926.md": "2315491261730f916346737687914a465d689444fa0d8396420629a59242382f"
+  },
+  "worktree_patch_sha256": "d38be50663066db768d812cb4c63449408172668576db2ea27a6ab4d16c1f7da",
+  "patch_reconstruction": "git diff --no-index -- /dev/null research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/aligned-quartic-euler-20260926/worker-audit-20260926.md stdout",
+  "coefficient_field": "C",
+  "localization": "The source proof treats s=0 separately; no pivot minor or source fibre is discarded.",
+  "verification": {
+    "method": "Manual audit of exact polynomial and formal-coordinate identities in the frozen scoped proof; no independent CAS certificate or Luna review claimed."
+  },
+  "nonclaims": [
+    "No all-profile W16 exclusion",
+    "No q=1-to-q>1 transfer",
+    "No source-to-cover transfer",
+    "No target-ring integrality result",
+    "No controller promotion"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "capsule": "W16_REFILL/d1-obstruction-operator/rank-drop-stratification",
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "status": "scoped block; no promotion",
+  "patch_scope": [
+    "research/jobs/W16_REFILL/d1-obstruction-operator/rank-drop-stratification/worker-rank-drop-saturation-audit-20260926/result.md"
+  ],
+  "worktree_patch_sha256": "6c40ea1baf9af1fe1d11a0de06a54007af8884e3c5d29bd7594d407163defeec",
+  "artifact_sha256": {
+    "result.md": "13b2cb20b6a0f4e777976223510736d9d4d130091e0178118eb4ef7e6fc8a24a"
+  },
+  "inputs": {
+    "worker_repeated_root_saturation_20260926/result.md": "9f24e2884d741416dc7ca16d69fd07b194d763673f074a99b3bcf0916bb05d3b",
+    "worker_repeated_root_rank_stratification_20260926/result.md": "caf3f2f0c157522765e4ac24c83668efc6bd8f7941faf82785f5a45d78699c14",
+    "worker_full_array_shifted_power_20260926/result.md": "f637a10b9b8d24e5f44efe74dade5850f99a47960715869a8fd03a3a49269692",
+    "rules.md": "09e887d21a8f4beabf3fc278734713830df152d0df7c9ccb2385ea7c75c51809"
+  },
+  "verification": null,
+  "nonclaims": [
+    "No unit-ideal certificate for the complete saturation",
+    "No admissible kappa-nonzero point",
+    "No W16 or JC2 conclusion"
+  ]
+}
