@@ -1,0 +1,68 @@
+{
+  "job_id": "COVERING_GLOBAL/covering-admission-audit/predicate-derivation-table",
+  "worker": "/root/wave8_lead5_covering/w8l5_predicate",
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "base_was_HEAD_at_task_start": true,
+  "observed_HEAD_when_frozen": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "base_worktree_state": "clean detached exact-base worktree before this integration",
+  "candidate_path": "research/jobs/COVERING_GLOBAL/covering-admission-audit/predicate-derivation-table/result.md",
+  "candidate_sha256": "878cf9dab4cd8aeb1eae8cde840f8f587d3c245c0758f6a8fc0a2fb23a5c65a9",
+  "candidate_patch_path": "research/jobs/COVERING_GLOBAL/covering-admission-audit/predicate-derivation-table/candidate.patch",
+  "candidate_patch_sha256": "8704749852e1f33439195f0ea3574cacb782a6bba203d511d91751868da6b3aa",
+  "candidate_patch_scope": "git diff --no-index --binary /dev/null result.md; exact one-file result addition at base_commit",
+  "inputs": [
+    {
+      "source": "worktree at base_commit",
+      "path": "docs/proof.md",
+      "sha256": "fcf5feab4357cb00b28821aafbe53afd58478c5a0772f464b361b65b2bcc9534"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "docs/proof-graph.yaml",
+      "sha256": "6c376fe81112205abbd4c7d0403c20e7924290b92b8deb9dea447499c7a3c9b2"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/coord-20260926/proof-paths/covering-assembly.md",
+      "sha256": "e8224d984f6ab1519afe539e2f6a7dbf3e44907a83cdbde15dddf44eaa6d5db1"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/partition-predicates/result.md",
+      "sha256": "6fb7b3dae6b633e1d22a23e3fad67f7429c81feb9fafb37ff5f7f7be4b3403bc"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/r1-prefix/result.md",
+      "sha256": "4268edb561d1ec71c50036a7bf3440a399bf378f612181bbde6ac551748dd2ef"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/r2-prefix/result.md",
+      "sha256": "d2d9623a22905e639c822b168343c1a32c122265ecf96376c443743e70ab6a4a"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/r3-r5-prefix/result.md",
+      "sha256": "a901cf5ab2d29b82a87287f8445949b28a3883cacc70f96478557518bacf8c83"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/result.md",
+      "sha256": "51218ba2d43bab1b7309c40f1702ebde60c2f62952e013194f92cb7abca00394"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/coord-20260922/g0-closure-review/review.md",
+      "sha256": "27b569702d9373dac4ba96eed054244c973a30932cd70bc43680c1525246146c"
+    }
+  ],
+  "scope": "G0 consequences versus separate same-source admission for R1/R2/R3/R5(ii); no closure claims.",
+  "status": "scoped evidence; no graph, queue or shared-state change",
+  "review_status": "independent Luna worker evidence returned; integrated lead packet has not had a separate independent review"
+}

@@ -1,0 +1,38 @@
+{
+  "job_id": "COVERING_GLOBAL/disjoint-boundary-retention/same-normalizer-adapter",
+  "worker": "/root/wave8_lead5_covering/w8l5_adapter",
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "base_was_HEAD_at_task_start": true,
+  "observed_HEAD_when_frozen": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "base_worktree_state": "clean detached exact-base worktree before this integration",
+  "candidate_path": "research/jobs/COVERING_GLOBAL/disjoint-boundary-retention/same-normalizer-adapter/result.md",
+  "candidate_sha256": "7d3aae7248122162b3c6e691331c38a6c6eb89a183c6a5e68d8f405c7f1784f9",
+  "candidate_patch_path": "research/jobs/COVERING_GLOBAL/disjoint-boundary-retention/same-normalizer-adapter/candidate.patch",
+  "candidate_patch_sha256": "d97d52cecff036ba3754599c46523abfad2a22d0efccb1159677b4d1c63aa738",
+  "candidate_patch_scope": "git diff --no-index --binary /dev/null result.md; exact one-file result addition at base_commit",
+  "inputs": [
+    {
+      "source": "worktree at base_commit",
+      "path": "research/coord-20260926/proof-paths/covering-assembly.md",
+      "sha256": "e8224d984f6ab1519afe539e2f6a7dbf3e44907a83cdbde15dddf44eaa6d5db1"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/W16/chart-coverage/actual-overlap/result.md",
+      "sha256": "2206c1f30a976eb6a20ac639f8e3ad677e2dc37639d621603bf549d5f771b6c6"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/result.md",
+      "sha256": "b9cc60b7fc23748110b79930779de567ab8fc740fe920409b83e86c982ea94ee"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/freeze.json",
+      "sha256": "58110a2a2dd4d84178dfc94f4ad0ff0f20c9eda0f5c6652d76beef98a0bfc39f"
+    }
+  ],
+  "scope": "Conditional same-Y arrow and duplicated source-frame obligation only; no R4-to-R6/R7 closure.",
+  "status": "scoped evidence; no graph, queue or shared-state change",
+  "review_status": "independent Luna worker evidence returned; integrated lead packet has not had a separate independent review"
+}

@@ -1,0 +1,5 @@
+# First unlanded atom of the G0 divisor census
+
+**Disposition: scoped narrowing.** The geometry census is exhaustive for the G0 divisor, but it is not a partition of the modern source predicates R1–R7. Its first unlanded atom is `(h,r,m)=(1,1,1)`: G0 verifies one normalized divisor component, while R1’s reviewed admission requires the narrower `2≤r<s` range, a smooth normalizer and omitted prime, residue degree one, and same-source interfaces. R2/R3 require two/at least three disjoint smooth residue-one omitted primes, which this atom does not establish. R4, R5, R6, R7 and Row8c predicates are also unknown on this carrier. Row8c is an overlay gate, not a separate class.
+
+**First missing bridge:** derive either every clause of a reviewed recipient or a named R4/R6/R7 residual predicate on this unchanged carrier. Later h=1 atoms and h≥2 incidence/singularity siblings remain open; no actual source witness or contradiction is asserted. The R4/R6/R7 predicates may overlap. Independent Luna evidence: `w8l5_disjunction`; census and residual scopes are in `exhaustive-cover/partition-predicates/result.md` and the covering proof path.

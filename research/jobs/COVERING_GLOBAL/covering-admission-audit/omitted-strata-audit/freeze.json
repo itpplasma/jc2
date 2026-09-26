@@ -1,0 +1,58 @@
+{
+  "job_id": "COVERING_GLOBAL/covering-admission-audit/omitted-strata-audit",
+  "worker": "/root/wave8_lead5_covering/w8l5_omitted",
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "base_was_HEAD_at_task_start": true,
+  "observed_HEAD_when_frozen": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "base_worktree_state": "clean detached exact-base worktree before this integration",
+  "candidate_path": "research/jobs/COVERING_GLOBAL/covering-admission-audit/omitted-strata-audit/result.md",
+  "candidate_sha256": "eac5306a8f6a9b64a490d1f3a47835a387a94e19583790e52238f4b96b5b2bc0",
+  "candidate_patch_path": "research/jobs/COVERING_GLOBAL/covering-admission-audit/omitted-strata-audit/candidate.patch",
+  "candidate_patch_sha256": "90dfc1fe6df0f3900653cf929b1050095e576371b103ca8237d9018d2db06395",
+  "candidate_patch_scope": "git diff --no-index --binary /dev/null result.md; exact one-file result addition at base_commit",
+  "inputs": [
+    {
+      "source": "worktree at base_commit",
+      "path": "docs/normalization-boundary-budget.md",
+      "sha256": "c6d4358394230a4d23f9919827508f2a47bb49ba2f956743865994fd8a965b74"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "docs/plane-boundary-and-fibers.md",
+      "sha256": "4fc3e88112d05c9cdf11b7e5200691613541f8c5bbb6acf5697a91506565aa7d"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/coord-20260926/proof-paths/covering-assembly.md",
+      "sha256": "e8224d984f6ab1519afe539e2f6a7dbf3e44907a83cdbde15dddf44eaa6d5db1"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/result.md",
+      "sha256": "b9cc60b7fc23748110b79930779de567ab8fc740fe920409b83e86c982ea94ee"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/singular-resolution/result.md",
+      "sha256": "a845aeb243c9a5063116ea12963af19377d826be01cf734ecf3193cc1a39000a"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/stein-trace/result.md",
+      "sha256": "252a2261145ffe7ac2ef4a280d8d712826bcc8b7fb68ebd5ade649d80bf6f6e5"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/covering-admission-audit/omitted-strata-audit/fresh-clean-luna/result.md",
+      "sha256": "aae7345cc5f77b93ab857d1aeaf981c91fe442786fbae89b07500aa0bea9c9f9"
+    }
+  ],
+  "scope": "Cusp, shared image intersection, and infinity data required by divisor-level consumers on one unchanged source carrier.",
+  "status": "scoped evidence; no graph, queue or shared-state change",
+  "review_status": "independent Luna worker evidence returned; integrated lead packet has not had a separate independent review"
+}

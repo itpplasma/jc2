@@ -1,0 +1,8 @@
+# Exact control against disjointness-only retained-count divisibility
+
+**Disposition: exact scoped countercontrol.** Put `R=x²+y³−y²`, `Q=y⁴−(4/3)y³+4x²y`, `π(x,y)=(x,Q)`, `M=V(R)`, and `U= A²\M`. The map is finite of degree four because `Q` is monic in `y`; `Q_y=4R`, so `π|U` is étale. The sole missing prime is irreducible. Its normalization is `(x,y)=(t(1−t²),1−t²)`, with only `t=±1` identified at a node, so `χ(M)=0` and `χ(U)=1`.
+
+For every target `(a,b)`, the complete retained fibre is exactly
+`n_{a,b}=#{ distinct roots y of f_{a,b}(y)=0 with g_a(y)≠0 }`, where `f_{a,b}=y⁴−(4/3)y³+4a²y−b` and `g_a=a²+y³−y²`. This formula retains multiplicity/jump strata through the distinct root set and the omitted condition. Off `D=π(M)`, `n=4`; generically on `D`, one omitted double point leaves `n=2`. At `(0,0)`, `f=y³(y−4/3)` and `g=y²(y−1)`, so the complete retained fibre has one point, `4/3`, and `n_{0,0}=1`. The other point `(0,1)∈M` maps to `(0,−1/3)`, not the origin.
+
+Thus disjoint missing primes, `χ(U)=1`, and an even generic retained count do not force every exceptional retained fibre count to be even. This retires disjointness-only divisibility at the singleton control. It does not satisfy original-plane `U=A²`, smooth-`A¹` boundary, or r≥2 assumptions and is not a Keller source; no universal divisibility, source exclusion, or JC2 claim follows. Independent Luna evidence: `w8l5_countercontrol`; full construction is in `coord-20260926/connector-global-bridges/proofs.md` §4. Symbolic corroboration was unavailable (`sympy` absent); displayed identities are direct substitutions.

@@ -1,0 +1,13 @@
+diff --git a/result.md b/result.md
+new file mode 100644
+index 000000000..7bc25f4a1
+--- /dev/null
++++ b/result.md
+@@ -0,0 +1,7 @@
++# Source-to-properness and normalizer bridge audit
++
++**Disposition: no invalid bridge found under the actual Keller hypotheses; terminal source coverage remains open.** For `R=C[P,Q]⊂S=C[x,y]` and the full integral closure `A` of `R` in `Frac(S)`, `docs/proof.md` §§3–5 establish `A` finite over `R`, `A⊂S`, and the canonical `j:U=Spec(S)→X=Spec(A)` open immersion by Zariski Main and finite birational descent. The complement `X\U` has curves only, no isolated omitted points. Its finite image is exactly the nonproper-value locus; branch locus is merely contained in it because omitted unramified sheets remain part of the complement.
++
++The reviewed full-normalization ruling constructs `τ:X→P¹` for a suitable linear source coordinate with `τ⁻¹(A¹)=U` and positive pole orders on every omitted divisor. Its proper graph descent has finite set-theoretic fibers even over singular points of the normalizer; normality gives the finite-birational isomorphism. The independent review is PASS-WITH-SCOPE. These pole orders are source-coordinate orders, not target residue degrees or ramification indices. The result is not an A¹-fibration and proves no properness or degree-one conclusion by itself.
++
++If an exhaustive same-source argument separately makes `M` empty, `j` is all of `X` and `F=π∘j` is finite; finite étale plus simply connected complex `A²` gives degree one, after which the existing inverse consumer applies. The worker audit does not establish that premise. **Remaining discriminator:** source-complete coverage of all nonproper carriers and applicability of every residual exclusion on the unchanged carrier. Independent Luna evidence: `w8l5_properness`; review: `bp1-normalizer-ruling-pilot/review-luna-max/review.md`.

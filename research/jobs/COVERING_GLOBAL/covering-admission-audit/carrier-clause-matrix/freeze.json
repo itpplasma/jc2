@@ -1,0 +1,43 @@
+{
+  "job_id": "COVERING_GLOBAL/covering-admission-audit/carrier-clause-matrix",
+  "worker": "/root/wave8_lead5_covering/w8l5_carrier",
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "base_was_HEAD_at_task_start": true,
+  "observed_HEAD_when_frozen": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "base_worktree_state": "clean detached exact-base worktree before this integration",
+  "candidate_path": "research/jobs/COVERING_GLOBAL/covering-admission-audit/carrier-clause-matrix/result.md",
+  "candidate_sha256": "3cfe8a8f59d38c7ec3528ef1611c4881c2963713d67c302ff366b4d0bdf760e9",
+  "candidate_patch_path": "research/jobs/COVERING_GLOBAL/covering-admission-audit/carrier-clause-matrix/candidate.patch",
+  "candidate_patch_sha256": "880a53610abc2b533b45a50ae14200f87bf50c6e7b9d1207a587f23b955a8157",
+  "candidate_patch_scope": "git diff --no-index --binary /dev/null result.md; exact one-file result addition at base_commit",
+  "inputs": [
+    {
+      "source": "worktree at base_commit",
+      "path": "research/coord-20260926/proof-paths/covering-assembly.md",
+      "sha256": "e8224d984f6ab1519afe539e2f6a7dbf3e44907a83cdbde15dddf44eaa6d5db1"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/result.md",
+      "sha256": "de5c257cc890f40e1225c68e8169eec83db5d1ebd8b13893d384836f700f00cb"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/result.md",
+      "sha256": "b9cc60b7fc23748110b79930779de567ab8fc740fe920409b83e86c982ea94ee"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/result.md",
+      "sha256": "774fbae1d403cc47312b4d146698b44f982117d1ebc7b8edbaec72a3994770b6"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/r7-support/sole-active-bypass/result.md",
+      "sha256": "7b499a29d192248e10ba56b38f720e5dc52e1746e6df55b847449e913f722332"
+    }
+  ],
+  "scope": "Incidence and Row8c clause audit of the frozen conditional degree-eleven carrier only; no source realization.",
+  "status": "scoped evidence; no graph, queue or shared-state change",
+  "review_status": "independent Luna worker evidence returned; integrated lead packet has not had a separate independent review"
+}

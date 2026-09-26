@@ -1,0 +1,13 @@
+diff --git a/result.md b/result.md
+new file mode 100644
+index 000000000..1626d2a09
+--- /dev/null
++++ b/result.md
+@@ -0,0 +1,7 @@
++# Conditional same-normalizer/common-frame adapter
++
++**Disposition: conditional adapter with source-completion block.** If the C3 `(e,f)=(3,2)` record belongs to one actual Keller source with its complete finite normalizer, W16’s common-frame result supplies a single generic linear source frame for all actual missing primes and an auxiliary normalization `Ŷ→Y`. Downstairs the covering record is the identity on the same `Y`, `U`, `M`, and `π`; it preserves the selected component’s intrinsic valuation, residue inclusion/map `ψ=t²`, finite `k,ℓ,b` marks and singular point. The auxiliary q-chart opens coexist upstairs, but `Ŷ` is not identified with `Y`.
++
++Keep the q-data distinct: `q_i=−v_{M_i}(x′)` is a source-coordinate pole order; Kummer field degrees are `q_i` or `L`. Neither equals residue degree `f=2` or the degree of `ψ`. At a quotient point the local map is the invariant inclusion in W16, not an isomorphism. This adapter removes the duplicated burden of choosing a separate source frame for each missing prime or inventing pairwise frame transitions. It does not discharge R6/R7 entrance clauses, including inactive components, index-one omissions, shared ends, and full residue degree.
++
++**First missing source datum:** an actual C3 source with complete `M`, all other image components, retained-sheet action, infinity data, support/intersections and R6/R7 fields. The C3 artifact remains conditional and does not instantiate this full arrow on an admitted residual source. Independent Luna evidence: `w8l5_adapter`; W16 common-frame result is `W16/chart-coverage/actual-overlap/result.md`.

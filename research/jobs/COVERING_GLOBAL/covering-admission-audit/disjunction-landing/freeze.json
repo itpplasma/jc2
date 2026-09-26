@@ -1,0 +1,58 @@
+{
+  "job_id": "COVERING_GLOBAL/covering-admission-audit/disjunction-landing",
+  "worker": "/root/wave8_lead5_covering/w8l5_disjunction",
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "base_was_HEAD_at_task_start": true,
+  "observed_HEAD_when_frozen": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "base_worktree_state": "clean detached exact-base worktree before this integration",
+  "candidate_path": "research/jobs/COVERING_GLOBAL/covering-admission-audit/disjunction-landing/result.md",
+  "candidate_sha256": "f405aa4a9a7182aaf7a01099565f9d1373ba249b405ada0ba5f93c7a36c445c1",
+  "candidate_patch_path": "research/jobs/COVERING_GLOBAL/covering-admission-audit/disjunction-landing/candidate.patch",
+  "candidate_patch_sha256": "55fbfda6b85a056cf14b6fbf24660e6d0ee076654b56124f4f57f547e6b43f42",
+  "candidate_patch_scope": "git diff --no-index --binary /dev/null result.md; exact one-file result addition at base_commit",
+  "inputs": [
+    {
+      "source": "worktree at base_commit",
+      "path": "docs/proof-graph.yaml",
+      "sha256": "6c376fe81112205abbd4c7d0403c20e7924290b92b8deb9dea447499c7a3c9b2"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/coord-20260926/proof-paths/covering-assembly.md",
+      "sha256": "e8224d984f6ab1519afe539e2f6a7dbf3e44907a83cdbde15dddf44eaa6d5db1"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/partition-predicates/result.md",
+      "sha256": "6fb7b3dae6b633e1d22a23e3fad67f7429c81feb9fafb37ff5f7f7be4b3403bc"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/g0-entrance/result.md",
+      "sha256": "19e1647afe654241e853e5945ce4f771ffd30d04f8e048072b5d8ac75021b444"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/r1-prefix/result.md",
+      "sha256": "4268edb561d1ec71c50036a7bf3440a399bf378f612181bbde6ac551748dd2ef"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/r2-prefix/result.md",
+      "sha256": "d2d9623a22905e639c822b168343c1a32c122265ecf96376c443743e70ab6a4a"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/r3-r5-prefix/result.md",
+      "sha256": "a901cf5ab2d29b82a87287f8445949b28a3883cacc70f96478557518bacf8c83"
+    },
+    {
+      "source": "worktree at base_commit",
+      "path": "research/jobs/COVERING_GLOBAL/covering-terminal/terminal-adversary/continuation-20260925/result.md",
+      "sha256": "aaf9f207c259d0c52463d88772234b75ab2f832326189603bdc0d9c7deeb756e"
+    }
+  ],
+  "scope": "First missing source-level landing from the divisor census; no classification closure.",
+  "status": "scoped evidence; no graph, queue or shared-state change",
+  "review_status": "independent Luna worker evidence returned; integrated lead packet has not had a separate independent review"
+}
