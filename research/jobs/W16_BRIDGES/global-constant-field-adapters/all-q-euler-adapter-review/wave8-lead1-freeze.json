@@ -1,0 +1,13 @@
+{
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "capsule": "W16_BRIDGES/global-constant-field-adapters/all-q-euler-adapter-review",
+  "result": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-q-euler-adapter-review/wave8-lead1-result.md",
+  "result_sha256": "de881c2cd96e2fd57ddadbd7b19c712c08b0a518f8940bd2b18b644de7ea96dd",
+  "result_addition_patch_sha256": "90c7638ce2eb768464f88d58c44a5c615c5ed4b7033e422a7cfa004b2acc0219",
+  "inputs": {
+    "research/coord-20260926/connector-global-bridges/architecture-fallbacks.md": "c5dc7678a758a15e35824059a8bbb7c822928360c562e632e37cf6c1f61dc173",
+    "research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md": "7b27ffa4e3b8aefe2beeaa49dba35326925e7285a8453bb30f3b24d03eae3512"
+  },
+  "disposition": "conditional Euler adapter and general-ell exact division verified under same-pair hypotheses; no source obstruction or promotion",
+  "promotion": "none"
+}

@@ -1,0 +1,19 @@
+{
+  "job": "W16_REFILL/boundary-prime-count/single-prime-chart-class",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "working_tree_patch_sha256": "7c959829ada227b5d24db84121d686179942cb2307a95f00f756f2ae4ad0489d",
+  "patch": "research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/wave8-worker6-20260926/candidate.patch",
+  "patch_scope": [
+    "research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/wave8-worker6-20260926/result.md"
+  ],
+  "result": "research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/wave8-worker6-20260926/result.md",
+  "disposition": "precise block",
+  "inputs": [
+    "research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/continuation-single-prime-codex-luna-20260926/result.md",
+    "research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/continuation-q1-ege3-discriminator-block-codex-20260926/result.md",
+    "research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/astra-xhigh-20260926T013522Z/result.md",
+    "research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/astra-xhigh-20260926T013522Z/review-astra-xhigh/review.md"
+  ],
+  "note": "Uncommitted capsule artifact frozen by exact base commit and SHA-256 of git diff --no-index output. Does not establish a source theorem or claim fresh independent review."
+}

@@ -1,0 +1,9 @@
+{
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "capsule": "W16_REFILL/general-q-source-intersection/e2-mixed-support-operator",
+  "result": "research/jobs/W16_REFILL/general-q-source-intersection/e2-mixed-support-operator/wave8-worker5-mixed-residue-audit-20260926.md",
+  "result_sha256": "dcfe55f924950a604b844b5262de56358d78bb24118a5d5a30601bc53ba517d0",
+  "result_addition_patch_sha256": "a73356749c00ac0e8ef44fec0d7d745c4085b44e1927e8cee129f533b7cea729",
+  "disposition": "no residue-only contradiction; complete same-pair exact-J coupling unresolved",
+  "promotion": "none"
+}

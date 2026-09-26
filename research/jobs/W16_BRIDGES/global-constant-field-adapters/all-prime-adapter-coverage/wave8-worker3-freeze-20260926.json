@@ -1,0 +1,9 @@
+{
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "capsule": "W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage",
+  "result": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/wave8-worker3-selector-audit-20260926.md",
+  "result_sha256": "c467ad2eb5d4231a593bc24ea6de93cdb94e4db9c809d12a4587bab08608ede8",
+  "result_addition_patch_sha256": "dab5e5951b85a053cce1ed956e4b24052f4d9c5ffef73967d29ac65f2bf0deee",
+  "disposition": "precise block on source-quantified OR; no selector or direct contradiction",
+  "promotion": "none"
+}

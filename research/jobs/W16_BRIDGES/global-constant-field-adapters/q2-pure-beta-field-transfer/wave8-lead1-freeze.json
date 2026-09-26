@@ -1,0 +1,16 @@
+{
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "capsule": "W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer",
+  "result": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/review-affine-generator-exclusion.md",
+  "result_sha256": "f936c77bcb5aa01bd1d2c2c1c63344ddf3f87ebddf90ba279f9e9f76964b0a01",
+  "result_addition_patch_sha256": "a9bd7e9d356ee41fcc09c87344c67b885f6fbdd3a4a0d7bb427cba4de7cdc122",
+  "inputs": {
+    "research/coord-20260926/connector-global-bridges/pure-beta-affine-generator-exclusion.md": "548ef2c49093916179d0a6ba06360fdfd9380c3a029446b7d72823e319c2660b",
+    "research/coord-20260926/connector-global-bridges/pure-beta-euler-frontier.md": "8d9e4e7be020cea1cb74d8921a1e4f1b75a899d8793f1bbb73c70d2dab8d15f6",
+    "research/coord-20260926/connector-global-bridges/check_pure_beta_affine.py": "3f39effb65edbdbf487afa712d014edd56e3f639540eb29fc1fb550d29b68edf",
+    "research/coord-20260926/connector-global-bridges/architecture-fallbacks.md": "c5dc7678a758a15e35824059a8bbb7c822928360c562e632e37cf6c1f61dc173",
+    "research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md": "7b27ffa4e3b8aefe2beeaa49dba35326925e7285a8453bb30f3b24d03eae3512"
+  },
+  "disposition": "review finds no failed implication in requested strata; checker unavailable because SymPy is absent; no chart coverage or JC2 conclusion",
+  "promotion": "none"
+}

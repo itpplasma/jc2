@@ -1,0 +1,9 @@
+{
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "capsule": "W16_REFILL/general-q-source-intersection/generic-q-lower-jacobian",
+  "result": "research/jobs/W16_REFILL/general-q-source-intersection/generic-q-lower-jacobian/wave8-worker4-lower-row-review-20260926.md",
+  "result_sha256": "06f4a46052d38c75c0ba636012a605a6f8be014e263404a865c4c397983c27e5",
+  "result_addition_patch_sha256": "3f85427bad2a297dfc0dfa8d3a78840500ed3bb4ec5ab0ab7fa20fc1af755a6a",
+  "disposition": "first source lower row audited; d-th-power branch survives; q=1 recurrence transfer rejected",
+  "promotion": "none"
+}
