@@ -414,6 +414,19 @@ statements:
   our_notation: "After Kaliman's irreducible-fibre reduction, a hypothetical counterexample must have varying fibre topology; this is prior art. A high-genus/infinity route must prove a new Keller-specific implication beyond this."
   uses: [R30_IRREDUCIBLE_FIBER_GENUS_FILTER]
 
+- id: NGUYEN14-RATFIBRES
+  paper: nguyen-van-chau-2014-rational-polynomials
+  cite: "Nguyen Van Chau, Vietnam J. Math. 42 (2014), 401-406, DOI 10.1007/s10013-014-0088-9; publisher abstract"
+  url: https://doi.org/10.1007/s10013-014-0088-9
+  read: publisher-primary-abstract
+  status: QUOTED-CHECKED
+  novelty: CLASSICAL-IMPORTED
+  hypotheses: "A plane Jacobian pair with nonzero constant Jacobian whose two components both have irreducible rational generic fibres."
+  statement: "The pair has a polynomial inverse."
+  our_notation: "Two generic independent linear combinations of a hypothetical source provide the two components to which the rational-fibre criterion is applied."
+  caveats: "Only the two-component rational-fibre statement is imported. The proof and comparison of the journal text with arXiv versions have not been audited in the M-place packet; the stronger one-component assertion in arXiv v2 is not used."
+  uses: []
+
 - id: NGUYEN25-DEG104
   paper: nguyen-2025-degree104
   cite: "Thuy Nguyen, Quaestiones Mathematicae 48(9) (2025) 1291-1305, DOI 10.2989/16073606.2025.2482655; publisher abstract"
