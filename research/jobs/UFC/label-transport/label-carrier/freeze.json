@@ -1,0 +1,8 @@
+{
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "worktree_patch": "research/jobs/UFC/label-transport/label-carrier/candidate.patch",
+  "worktree_patch_sha256": "0655aa4d0b051731c9b72ba58d971acc285e58ad9ff52f2dcfb542248726b14b",
+  "result_sha256": "2a2f29ede0d28c2fb3488643c3ff78f20b586f92b47aa2f415401797cbb107ae",
+  "scope": "UFC_SIGN label-carrier capsule only",
+  "review": "not independently reviewed"
+}

@@ -1,0 +1,18 @@
+{
+  "package": "UFC_SIGN-label-transport-component-count-law",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "source_ref": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "result": "result.md",
+  "result_sha256": "4ca989cc10d13f04972c639f8fb08c350c109d9a332497fc36f789f65e8a17fb",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "1d88efafd38d2838847a299645e8ef0170055fee1536e41901f8dc26143c5bb3",
+  "claim_status": "EXACT NARROWING; no cross-critical-value component-label transport",
+  "review_status": "not independently reviewed in this package",
+  "authority_files_edited": false,
+  "commit_or_push": false,
+  "input_origin_notes": {
+    "base": "Exact assigned base commit confirmed as shared HEAD before writing.",
+    "candidate_outputs": "candidate.patch is the unified addition of result.md; both output hashes recorded.",
+    "scope": "Componentwise RH law for affine fibre components under actual Keller nonvanishing; no cross-fibre label transport, T1 sign, or T2 degree-one claim."
+  }
+}

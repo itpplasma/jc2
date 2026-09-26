@@ -1,0 +1,8 @@
+{
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "147044239d18b57a1062808b9fa288f9b9fe9389af8690bd7ca102ee61ad36ea",
+  "result_sha256": "f147457104796f2751b18d6eb114960b27bf5ce9da18229c7cefb54fee1ae38b",
+  "scope": "research/jobs/UFC/label-transport/residue-assignment-test",
+  "evidence_base": "clean working tree at base commit; four package results and UFC_SIGN architecture sections A-B"
+}

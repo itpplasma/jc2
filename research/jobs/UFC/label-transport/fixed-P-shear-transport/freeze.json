@@ -1,0 +1,8 @@
+{
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "worktree_patch": "research/jobs/UFC/label-transport/fixed-P-shear-transport/candidate.patch",
+  "worktree_patch_sha256": "6422ede18d79321d815f68a5eb094ebf532f08414a0c6f0a1ec1e16cef94242b",
+  "result_sha256": "2ed87ec3b3123a8ff0a8065511996161fe7d13d355204989efcb678391b6377a",
+  "scope": "UFC_SIGN fixed-P-shear-transport capsule only",
+  "review": "not independently reviewed"
+}

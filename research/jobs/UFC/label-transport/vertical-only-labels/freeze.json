@@ -1,0 +1,7 @@
+{
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "77be08d205e3810258a15318448577fae793b7d59d6f70906f25435a4595b575",
+  "scope": "research/jobs/UFC/label-transport/vertical-only-labels",
+  "evidence_base": "clean working tree at base commit; four package inputs and UFC_SIGN architecture sections A-B"
+}

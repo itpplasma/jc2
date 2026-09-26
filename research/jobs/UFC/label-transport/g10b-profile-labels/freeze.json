@@ -1,0 +1,23 @@
+{
+  "job_id": "UFC/label-transport/g10b-profile-labels",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "source_ref": "working-tree inputs pinned by SHA256; checkout HEAD equals base",
+  "claim_scope": "G10b D/E remain distinct boundary divisors; the source-certified affine-fibre certificate does not transfer to either without a branch transport. T1 remains open; T2 separate.",
+  "artifact_path": "research/jobs/UFC/label-transport/g10b-profile-labels/result.md",
+  "artifact_sha256": "7d12f7f28e9d6b55f7e5ae3e888efb269587265598218b4ad8f875824a7528db",
+  "candidate_patch_path": "research/jobs/UFC/label-transport/g10b-profile-labels/candidate.patch",
+  "candidate_patch_sha256": "d8320c5497ecb21a17ad1420615ac47640d0091b513062019a1c3e51b27a2b13",
+  "worktree_patch_sha256": "d8320c5497ecb21a17ad1420615ac47640d0091b513062019a1c3e51b27a2b13",
+  "candidate_patch_scope": "git diff --no-index --binary /dev/null result.md; this capsule only",
+  "inputs_worktree": {
+    "research/jobs/UFC/pointwise-gamma/component-selection/result.md": "3350684ec0ca11bd077faa4238566f348180a73313bfb1e23f0d875715f50de1",
+    "research/jobs/UFC/nonlinear-branch-coupling/two-fibre-comparison/result.md": "ff349d4916af9a83952999ab52ef746a522e77f3ffe72581efff3890d57e2e81",
+    "research/jobs/UFC/nonlinear-branch-coupling/finite-source-units/result.md": "deb5df12ee4b2a104305abe28fe3ce22084fa61a20d3f7fad32777d3ec083565",
+    "research/jobs/UFC/nonlinear-branch-coupling/nonlinear-certificate/result.md": "218a6dca94dc27f34b8001abdd7590a514362122828358bb84985ef7293b66b8",
+    "research/jobs/UFC/volume-discrepancy-profile/g10b-survivor-coupling/result.md": "8c3b49c109720adb768f3c34b899912c28cfcc550e78f0eeb6226068d42bf576",
+    "research/jobs/UFC/volume-discrepancy-profile/y-chart-symmetry/result.md": "e4048b2d323b290c3f7c775aef34c4ae7e2bcd5f235ccc3925e7f434b4744ed2",
+    "research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/result.md": "22be379e76a0c4d072625cd0c62411e20a535507aceb36812cb585a09db97e07",
+    "docs/proof-graph.yaml": "6c376fe81112205abbd4c7d0403c20e7924290b92b8deb9dea447499c7a3c9b2"
+  },
+  "review_status": "Author synthesis; fresh independent review pending; no promotion claimed."
+}

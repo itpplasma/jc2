@@ -1,0 +1,7 @@
+{
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "20bb672bdff253d8b27edb266192bdbd23a83b265e86a21f73fe8036c4ee62a0",
+  "scope": "research/jobs/UFC/label-transport/finite-branch-to-affine",
+  "evidence_base": "clean working tree at base commit; four package inputs and UFC_SIGN architecture sections A-B"
+}
