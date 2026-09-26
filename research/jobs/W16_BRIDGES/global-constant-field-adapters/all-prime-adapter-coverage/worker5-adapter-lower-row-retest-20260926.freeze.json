@@ -1,0 +1,10 @@
+{
+  "job": "W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage",
+  "base_commit": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "result_path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/worker5-adapter-lower-row-retest-20260926.md",
+  "result_sha256": "dc0b0ad1d74ec0b5a30d102a71c380e0439e8185fe9b8c16fb3799341d4cb8c6",
+  "result_addition_patch_sha256": "c7fd64021bfd92fa12bb64f430c04661f2baba8a7dbe9ed1c2ff4117cb76a1dd",
+  "scope": "W16_SCOPE_ASSEMBLY / all-prime-adapter-coverage",
+  "disposition": "scoped narrowing and precise q>1 lower-row block",
+  "promotion": "none"
+}

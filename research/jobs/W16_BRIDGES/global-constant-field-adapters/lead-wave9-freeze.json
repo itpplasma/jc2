@@ -1,0 +1,22 @@
+{
+  "lead": "luna-lead-1",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "base_commit": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "worktree_patch_sha256_excluding_this_freeze": "34630f4bec4b5c163bde60ccf45e0d8ddbdbdf7dbbf22fd5dbacfa8db6f543c5",
+  "scope": [
+    "research/jobs/W16_BRIDGES/global-constant-field-adapters/**",
+    "research/jobs/W16_REFILL/general-q-source-intersection/{generic-q-lower-jacobian,e2-mixed-support-operator}/**",
+    "research/jobs/W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1/**"
+  ],
+  "artifact_sha256": {
+    "research/jobs/W16_BRIDGES/global-constant-field-adapters/lead-wave9-result.md": "8be9239a31e6f756c47678aeb69f82e84c5d0adb5b17c0021e8f066ffdd5c1e8",
+    "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/next-test-20260926.md": "238b7bc399932954cbc51c5f9bc3217c586c9ed201b7d6ebdb0809074f3d2f05",
+    "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-q-euler-adapter-review/result-ell3-membership-wave7.md": "0fbde3c503738a656dc7b199096c4de7c90af7af7b65f18c7a0faae37fc6bac4",
+    "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/worker5-adapter-lower-row-retest-20260926.md": "dc0b0ad1d74ec0b5a30d102a71c380e0439e8185fe9b8c16fb3799341d4cb8c6",
+    "research/jobs/W16_REFILL/general-q-source-intersection/generic-q-lower-jacobian/full-system-split-20260926.md": "4c896c47b6012cf45c51da5db9dd46f82132c36fce6eed97ed4c0d9c17e63aed",
+    "research/jobs/W16_REFILL/general-q-source-intersection/e2-mixed-support-operator/same-array-lower-row-coupling-20260926.md": "6e83bd2386569899296edb47d0f1595f711e9182454e66bcfd1b417f0041c868",
+    "research/jobs/W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1/wave8-worker7-mixed-support-20260926/result.md": "635bc748de76beb625afd48e3edc12dbc72b455c59b10cc57f00e3a487a865c1",
+    "research/jobs/W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1/wave8-worker7-mixed-support-20260926/review-independent-luna-wave8-20260926/review.md": "86eebcaf6c9e3509f9b68bb21c901bc965ebdbee2f5c82ac77d568dcd75799ad"
+  },
+  "promotion": "none"
+}

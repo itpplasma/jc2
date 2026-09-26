@@ -68,3 +68,60 @@ energy-curve argument, all-support obstruction, source exclusion, or theorem
 promotion follows. Next, expand both multiplied membership equations in powers
 of `u,chi` and solve their coupled rows together with the actual same-array
 Jacobian/power equations; keep `a2!=0` throughout.
+
+## General ell>=3 multiplied membership equations on the same arrays
+
+Keep the source field and coefficients fixed as in section D of
+`architecture-fallbacks.md`:
+
+```text
+U(s,t) = sum_{j=0}^{ell-1} a_j(s)t^j,
+Z(s,t) = c(s)+(h+k)t-sum_{j=0}^{ell-1} a_j'(s)t^(j+1)/(j+1),
+```
+
+with the exact same-source identities `V(P)=hP`, `V(Q)=kQ`,
+`div(V)=h+k`, the common-leading-form hypotheses, and the nonzero exact
+Jacobian of the actual pair retained. For the same actual chart
+`s=a+b(u^3 chi-u^2)`, `t=1/u`, `b!=0`, put
+`X=u^3 chi-u^2` and `F_a(X)=F(a+bX)` for any source coefficient polynomial
+`F(s)`. Thus every occurrence below is on the same arrays and has the
+explicit finite expansion
+
+```text
+F_a(X) = sum_{m>=0} b^m F^(m)(a) X^m/m!,
+X^m = sum_{r=0}^m binom(m,r)(-1)^(m-r) u^(2m+r) chi^r.
+```
+
+The actual chart Jacobian is `j=b*kappa*u`, so polynomiality of
+`Dhat=j*V_lift` is exactly polynomiality of both `u*V(u)` and
+`u*V(chi)`. Substitution gives the two multiplied equations
+
+```text
+E_u = u*V(u)
+    = -u^3 c_a(X) -(h+k)u^2
+      + sum_{j=0}^{ell-1} a_j'_a(X) u^(2-j)/(j+1),
+
+E_chi = u*V(chi)
+      = sum_{j=0}^{ell-1} a_j_a(X)/(b*u^(j+2))
+        +(3u^2 chi-2u)c_a(X) +(h+k)(3u chi-2)
+        -sum_{j=0}^{ell-1} a_j'_a(X)
+             (3u^(1-j)chi-2u^(-j))/(j+1).
+```
+
+Here `a_j_a(X)=a_j(a+bX)` and likewise for derivatives. These are explicit
+Laurent polynomials in `u,chi`; expand each coefficient with the displayed
+finite Taylor/binomial formula and require that every coefficient of
+`u^n chi^r` with `n<0` vanish. This is the complete membership test for this
+adapter. In `E_u`, the only potentially negative powers start at `j>=3`,
+with lowest exponent `3-ell`; `E_chi` also contains the displayed negative
+powers and its cancellations must be checked jointly, not termwise.
+
+Correction to the preceding ell=3 paragraph: its displayed expression
+`u^2*c+(h+k)u-u*a0'-a1'/2-a2'/(3u)` is `-V(u)`, not `u*V(u)`.
+The required first equation is `E_u` above. For ell=3 it is
+`-u^3*c_a-(h+k)u^2+a0'_a*u^2+a1'_a*u/2+a2'_a/3`, which is already
+polynomial after substitution. Thus that first membership equation imposes
+no restriction at ell=3; this says nothing about the second equation. Do not
+infer ell=2 classification, set a_{ell-1}=0, or replace the source arrays
+by abstract chart outputs. No claim of solving the coupled coefficient rows
+or excluding a source pair follows from these expansions.
