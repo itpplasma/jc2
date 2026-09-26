@@ -1,0 +1,48 @@
+{
+  "job": "W16_BRIDGES/delta-one-closure-bridges/two-cubic-all-weights",
+  "consumer_edge_advanced": "W16_INTEGRALITY",
+  "disposition": "PASS-WITH-SCOPE; selected q_chart=1,n=3,beta=s,delta=1,[3,3] only; conditional on actual chart admission; no W16 or JC2 claim",
+  "base_commit": "4d967f008699ed1548b17e5db8da5bc41682c136",
+  "candidate_inputs": {
+    "two-cubic-all-weights-exclusion.md": {
+      "sha256": "22b6cc1d819ef4c8fa4a7985474bcbd083ab52002271fcb3f9f6ce669b2bd258",
+      "git_blob": "f641ddfb2de246301dbcdf638b321924ce6761f2"
+    },
+    "two-cubic-weight-system.md": {
+      "sha256": "1af15a36608d07374533c7f14722c82e90390f7721a4ece86a0a6dc9447742b4",
+      "git_blob": "79e7331dcac15f5e4cd5845c9fb79e561eafacb1"
+    },
+    "delta-one-and-chart-adapters.md": {
+      "sha256": "7b27ffa4e3b8aefe2beeaa49dba35326925e7285a8453bb30f3b24d03eae3512",
+      "git_blob": "c7b6511e74a4ff1d58902eb4e94c28292b30436e"
+    },
+    "check_two_cubic_all_weights.py": {
+      "sha256": "537f0dfca3a524ce79876aaf680ef264007c95f6d004df11c0a48d795be6cedf",
+      "git_blob": "aa670d43ff734b1c89dab98eac84c0d7f00fe3e0"
+    },
+    "gwozdziewicz-1993-injectivity-one-line-v1.pdf": {
+      "sha256": "4cce6a7334640ea47036b1fb8c676e28da7946dbd15d0a48868b30d94c68585a",
+      "version": "arXiv:alg-geom/9305008v1",
+      "read_depth": "full local 2-page PDF; Theorem 1.1 read on p.1"
+    },
+    "docs/agent/rules.md": "f9d62ad015b6134fb6a887e4b07017bb2426d3479b722cb34592ffe213b7926a",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "fallbacks-verification.json": "edaf6e5f2df271bf716ca6133126324ec670712c9cfe084703753d1339f3e06c"
+  },
+  "checker": {
+    "command": "timeout 120s uv run --with sympy python research/coord-20260926/connector-global-bridges/check_two_cubic_all_weights.py",
+    "exit_code": 0,
+    "runtime_observed_seconds": 0.8,
+    "sympy": "1.14.0",
+    "named_checks_passed": 35,
+    "mod7_values": [2, 5, 2, 3, 4, 3, 3],
+    "linear_RL_leading_coefficient_mod7": 6,
+    "scope": "Exact coefficient identities, four-stratum eliminants, exceptional factors, rational-root table, and mutations; checker does not validate source adapter."
+  },
+  "review_notes": [
+    "The candidate's t=T/ell^2 notation does not yield its claimed alpha=A6*ell^3 if T is the old fibre coordinate. Use explicit corrected change t_new=ell^2*T_old; then alpha=A6*ell^3 and the rest of the affine normalization follows.",
+    "Endpoint admission checked against the exact hypotheses of Gwozdziewicz, Injectivity on one line, arXiv:alg-geom/9305008v1, Theorem 1.1 p.1; map is polynomial Keller and its restriction is injective on an actual affine source line.",
+    "The proof remains conditional on selected chart admission and is not a JC2 claim."
+  ],
+  "next_discriminator": "Replay source-chart coefficient restrictions plus the corrected affine scaling and endpoint line argument for one unchanged pair; then transfer the reviewed all-weight exclusion to selected-profile exhaustion."
+}
