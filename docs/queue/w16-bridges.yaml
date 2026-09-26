@@ -113,6 +113,8 @@ packages:
   - research/coord-20260926/connector-global-bridges/source-delay-one-slope-barrier.md
   - research/coord-20260926/connector-global-bridges/higher-delay-simple-root-chart.md
   - research/coord-20260926/connector-global-bridges/check_source_slope_barrier.py
+  - research/coord-20260926/connector-global-bridges/pure-beta-euler-frontier.md
+  - research/coord-20260926/connector-global-bridges/check_pure_beta_euler.py
   target: Review the source-delay-one e>=2q barrier and actual higher-delay chart construction, then apply them or the exact field fallbacks at source-complete scope.
   falsifier: The source ratio is lost, the extension is not finite, a place is omitted, or a leading-form model replaces the complete derivation.
   jobs:
@@ -141,20 +143,24 @@ packages:
         A failed special-field adapter leaves the exact general Dhat available. Higher ell requires its own
         full coefficient constraints, not an extrapolation of the affine-in-t equilibrium formulas.
     q2-pure-beta-field-transfer:
-      state: open
+      state: narrowed
+      candidate: research/coord-20260926/connector-global-bridges/pure-beta-euler-frontier.md
+      review_policy: Fresh independent reconstruction of the actual source lift, complete membership strip and both equilibrium branches; author checks are not review.
       task: >-
-        Derive the FULL Euler field of one unchanged actual q=2,e=1,pure-beta source using all membership
-        rows. Try an exact finite-field/time-change Fermat-Hamiltonian adapter. If that form fails, test
-        an actual stable curve field K and T with D(T)=1, compute every pole of its dual differential,
-        and use the proved d L(D_omega) test. Return an exact adapter, primitive countercontrol or first
-        unforced source coefficient. Keep B2, source and Kummer fields distinct throughout.
-        First compute original-source ell. On ell=2, inspect the pending e>=2q proof instead of fitting
-        another field model. On ell>=3 with a simple leading-source-slope root, use the pending finite
-        chart construction; otherwise retain the repeated-root/full-array and curve-exactness alternatives.
+        Review the supplied actual-source Euler compression V=tau*D0+Hamiltonian(H), including H in the
+        literal two-chart intersection, and run check_pure_beta_euler.py. Check the all-q>=2 pure-beta,e=1
+        strip proof, both a=0 and a!=0 exclusions, complex coefficients, root simplicity and every division.
+        At the same common-leading-form source verify deg_y V(x)>=q_chart and ell>=q_chart+1. If accepted,
+        continue at the complete first remaining potential H=f(y)+(a0+a1*y)*G+(b0+b1*y)*Z, not another
+        affine-field prefix. Retain full polynomial P,Q eigenidentities and all original chart membership.
+        The concurrent e>=2q candidate also addresses ell=2; the new pure-beta cutoff additionally tests
+        ell=3,...,q_chart for q_chart>=3. For surviving ell>=3 with a simple source-slope root, retain the
+        higher-delay chart construction but recompute all degrees after its coordinate change.
       next_test: >-
-        Follow architecture-fallbacks.md E: one failed adapter plus a substantive repair ends that adapter.
-        Without a forced stable curve field, hand the exact missing equation to the existing general-q
-        full-array owner; do not manufacture a curve or rerun the completed sextic field as discovery.
+        Section 7 gives a regular next-strip field with positive equilibrium and a nonconstant rational
+        first integral; it is not a Keller source. A universal no-slice claim for those necessary fields
+        fails this control. Test polynomial eigenfunction termination or a source-forced stricter subfamily.
+        No q=3 mixed-beta, e>1 or universal chart-selection transfer follows; preserve existing running packets.
     q3-mixed-beta-field-transfer:
       state: open
       task: >-
