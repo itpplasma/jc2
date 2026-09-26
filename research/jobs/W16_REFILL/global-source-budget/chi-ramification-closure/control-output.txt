@@ -1,0 +1,12 @@
+C2 minus line          (E): 0 vs chi(C_l)=0   (G): 0 vs chi(X)=0
+C2 minus axes          (E): -1 vs chi(C_l)=-1   (G): 0 vs chi(X)=0
+(a,s^2) on CxC*        (E): 0 vs chi(C_l)=0   (G): 0 vs chi(X)=0
+(a,s^3) on CxC*        (E): 0 vs chi(C_l)=0   (G): 0 vs chi(X)=0
+automorphism           (E): 1 vs chi(C_l)=1   (G): 1 vs chi(X)=1
+(X,Y+X^2): sum c=0, 2delta=0, ord omega=-2 (expect -2)
+(X,Y+X^3): sum c=2, 2delta=2, ord omega=-2 (expect -2)
+(X,Y+X^4): sum c=6, 2delta=6, ord omega=-2 (expect -2)
+(X,Y+X^5): sum c=12, 2delta=12, ord omega=-2 (expect -2)
+(X,Y+X^6): sum c=20, 2delta=20, ord omega=-2 (expect -2)
+(X,Y+X^7): sum c=30, 2delta=30, ord omega=-2 (expect -2)
+ALL OK

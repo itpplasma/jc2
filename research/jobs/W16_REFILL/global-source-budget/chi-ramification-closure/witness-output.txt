@@ -1,0 +1,10 @@
+d=4 chi=0 g=0 s=2 cM=0 cW=6
+m>=E+1 True
+sum EF=mu True
+(U) chi<=0 True
+g>=0 even-ok True
+cM>=0 True
+cW>=0 True
+sum c = d(d-3)+chi+s True
+(G) mu-1 True
+WITNESS CONSISTENT
