@@ -20,7 +20,13 @@ allocation is automatic.
 
 Each Luna lead owns exactly one proof consumer and manages seven workers. The
 scheduler anchors them in one package when possible and may fill from another
-package only when it has the same consumer. A lead never mixes consumers.
+package only when it has the same consumer and universal target. A lead never
+mixes consumers or W16 targets.
+
+W16 dispatch is gated by `docs/agent/rules.md#w16-globality-gate`.
+`status` exposes U1/U2/U3 from the live queue, not a second proof-status registry.
+Uncontracted profile jobs remain a readable lemma library, not fresh assignments.
+Preserve frozen running packets; do not refill them with more profile cases.
 
 Before assigning work and integrating results, leads must read
 `docs/agent/rules.md#lead-synthesis` and apply its guidance within their

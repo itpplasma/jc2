@@ -1,0 +1,404 @@
+id: W16_GLOBAL
+state: available
+goal: INVERSE_THEOREM
+parents:
+- W16_INTEGRALITY
+- W16_SCOPE_ASSEMBLY
+scope: Three candidate universal targets; not three additional certified proof implications. Existing W16 namespaces
+  remain a resolvable lemma library.
+baseline: f7b99af22720df59f829fb1a3933c6700b394ab0; consume later exact reviews before using any candidate.
+boundary: The proof graph alone owns theorem status. No proof status changes here. Do not interrupt frozen runtime
+  packets, duplicate their current mathematical assignment, or infer acceptance from a DONE review. Source-complete
+  U1, U2 or U3 could discharge the W16 obligations; none is established by queue admission.
+packages:
+- id: ramified
+  consumer: W16_INTEGRALITY
+  universal_target: U1
+  target: Universal ramified obstruction or a terminating source-faithful reduction covering the entire residual
+    domain.
+  source_contract: For every hypothetical nonautomorphic P,Q in S=C[x,y] with J(P,Q)=kappa in C*, use the same R=C[P,Q],
+    finite normalization A in Frac(S), and complete actual boundary. The reviewed selector supplies a ramified actual
+    prime; e_chart=s*e_M, not e_M by definition. Do not assume r>=2, q=1, e=2, pure beta, a simple root, bounded
+    degree or bounded delay.
+  falsifier: A result loses an actual source hypothesis, omits a residual quantifier, repeats a known identity or
+    treats a bounded control as a universal theorem.
+  inputs:
+  - W16_SOURCE_CHART_COVERAGE_PARTITION
+  - W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION
+  files:
+  - research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/review-ramified-selector-20260926/review.md
+  - research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/mixed-beta-source-reductions-20260926.md
+  - research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/primitive-residue-exact-contact-20260926.md
+  - research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/ramified-pure-beta-descent-20260926.md
+  - research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/outer-face-scalar-synchronization-20260926.md
+  jobs:
+    well-founded-source-reduction:
+      state: open
+      task: On an arbitrary admitted ramified record, construct a source-faithful reduction using the primitive
+        quotient, key-polynomial steps and lawful source/target automorphisms. Prove a well-founded ordinal or integer-tuple
+        measure decreases at EVERY nonterminal step, including interacting beta residues and higher poles. Recompute
+        degrees and delay after each source change. Name and characterize the entire terminal set; a new infinite
+        subclass without control of its complement is not the deliverable. Consume incoming primitive and simple-pole
+        reviews before rebuilding their proofs.
+      globality:
+        kind: theorem
+        claim: Every admissible ramified record admits a strict lawful reduction or belongs to an explicitly characterized
+          terminal set.
+        quantifiers: All q,e,beta and finite source supports, with no a priori bound on any parameter.
+        gain: Replace unbounded chart-case expansion by a proved terminating reduction on the complete domain.
+        failure: Stop at the first legal move that fails to decrease the measure or loses an actual source hypothesis.
+      wait_for_runtime:
+      - W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage
+    mixed-residue-normal-form:
+      state: open
+      task: Derive an exact original-source intersection normal form for arbitrary finite beta with interacting
+        residue classes. Use a finite valuation/key-polynomial chain and prove absence or exact accounting of leading
+        cancellations at every step. Seek a uniform curve-contraction or one-variable-image criterion on the resulting
+        terminal algebra. Match the source field, quotient residue coordinate and all coefficients; do not identify
+        a Kummer cover with the source or enumerate supports. State the remaining predicate needed by the well-founded
+        reduction.
+      globality:
+        kind: theorem
+        claim: Arbitrary mixed-beta membership has a terminating exact algebraic normal form with an explicit obstruction
+          interface.
+        quantifiers: Every finite beta and every actual ramified chart, including nonprimitive slopes and all residue
+          interactions.
+        gain: Remove the beta-support enumeration variable from U1 rather than adding another family exclusion.
+        failure: A cancellation between residue classes or an omitted nonprimitive tail falsifies the proposed normal
+          form.
+      wait_for_runtime:
+      - W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage
+    nondividing-full-remainder:
+      state: open
+      task: 'Read the ramified pure-beta descent and outer-face scalar-synchronization packets and their current
+        reviews. Conditional on exactly the accepted hypotheses, analyze T=Q^h-c*P^k on the SAME finite pair for
+        arbitrary coprime h,k>=2. Couple both ends and every intervening membership and Jacobian row. Prove a uniform
+        obstruction or lawful further descent. J(P,T)=h*kappa*Q^(h-1) is not constant: replacing the Keller pair
+        by (P,T) without a new theorem is forbidden. A width interval or synchronized scalar alone is not closure.'
+      globality:
+        kind: theorem
+        claim: The complete nondividing remainder system either contradicts nonzero J or admits a genuinely lawful
+          strict reduction.
+        quantifiers: All coprime h,k>=2 and all supports in the exact reviewed ramified pure-beta domain.
+        gain: Eliminate the entire terminal exponent family used by U1 or remove its terminality with a proved descent.
+        failure: Return a precise block if the two-ended estimates remain compatible; do not launch fixed h,k children.
+      wait_for_runtime:
+      - W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer
+    all-delay-source-termination:
+      state: open
+      task: Starting from the full same-source R/J/H identities and Euler compression, seek a support/termination
+        theorem valid at every delay. Keep repeated-root and root-free branches, both endpoints and nonconstant
+        cofactors. A source-field invariant or recurrence must control the entire finite polynomial, not a fixed
+        prefix. Give an explicit well-founded step or contradiction driven by kappa!=0; the zero-J arbitrary-delay
+        controls must be rejected by a named premise.
+      globality:
+        kind: theorem
+        claim: The nonzero-J source equations force all-delay termination or a uniform obstruction without a simple-root
+          assumption.
+        quantifiers: Every finite support and every delay on the unchanged source, with all root multiplicities
+          retained.
+        gain: Remove delay as an unbounded case index in the residual q=1 and transferred-source systems.
+        failure: An arbitrary-delay zero-J control or failure of the repeated-root step blocks the claim, not just
+          a sample.
+      wait_for_runtime:
+      - W16_BRIDGES/global-constant-field-adapters/all-q-euler-adapter-review
+    exceptional-record-selection:
+      state: open
+      task: On the complete actual boundary of one source, test whether a minimal ramified record can lie in the
+        exceptional complement of the current reductions. Prove the required additional source relation using all
+        primes on the same pair; allow a singleton. The deliverable is a source-quantified selector into a precisely
+        named reviewed obstruction or descending domain, with every exceptional predicate justified. Do not choose
+        convenient charts, equate chart and normalizer ramification, or assume every prime is ramified.
+      globality:
+        kind: theorem
+        claim: Every hypothetical source supplies at least one ramified record in a named obstruction or strict-reduction
+          domain.
+        quantifiers: All actual sources, every boundary cardinality r>=1, and all companion primes on that source.
+        gain: Discharge a source-wide entrance condition rather than classify each exceptional chart separately.
+        failure: If selection needs r>=2 or an unproved pure-beta assumption, record that exact global gap.
+      wait_for_runtime:
+      - W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage
+    full-derivation-constant-field:
+      state: open
+      task: Construct a source-faithful invariant-field/derivation reduction for the arbitrary terminal record,
+        using the exact derivation rather than its leading part. Exhibit every finite field extension and rational
+        time multiplier. Then prove a full constant-field obstruction incompatible with the actual ratio P^k/Q^h,
+        or identify the precise unforced coefficient. Rational time rescaling preserves constants, not constant
+        eigenvalues or divergence. Do not launch isolated eigenfield classifications without this arbitrary-source
+        adapter.
+      globality:
+        kind: theorem
+        claim: The entire terminal source derivation has a uniform constant-field obstruction or an explicit source-derived
+          reduction.
+        quantifiers: All terminal ramified records and their complete derivations, including nonconstant multipliers
+          and cofactors.
+        gain: Replace local eigenfield classifications with one all-order source-transfer theorem for U1.
+        failure: A dropped derivation term, infinite field extension, or counterexample to constant-field transfer
+          stops this mechanism.
+    reduction-hostile-test:
+      state: open
+      task: Falsify the exact well-founded-source-reduction claim, not JC2 and not an unspecified family. Test boundary
+        ramification versus Kummer inertia, mixed-residue cancellation, invariant zero-J controls, repeated roots
+        and source-coordinate delay changes. Use finite calculations only to expose a failed universal implication.
+        Return the smallest countercontrol with its missing Keller/source premise or a precise untested quantifier;
+        do not add successor experiments.
+      globality:
+        kind: falsifier
+        claim: The proposed U1 reduction survives its stated hostile controls without losing source data or well-foundedness.
+        quantifiers: Tests target the complete quantified reduction claim, not an increasing parameter census.
+        gain: Reject an invalid universal lemma early or identify its exact missing hypothesis for the theorem owner.
+        failure: A passing finite test proves nothing universal and generates no child jobs.
+      tests_claim: W16_GLOBAL/ramified/well-founded-source-reduction
+- id: boundary
+  consumer: W16_SCOPE_ASSEMBLY
+  universal_target: U2
+  target: A complete-boundary, same-pencil source inequality contradicting every hypothetical noninverse.
+  source_contract: For every hypothetical nonautomorphic P,Q in S=C[x,y] with J(P,Q)=kappa in C*, use the same R=C[P,Q],
+    finite normalization A in Frac(S), and complete actual boundary. The reviewed selector supplies a ramified actual
+    prime; e_chart=s*e_M, not e_M by definition. Do not assume r>=2, q=1, e=2, pure beta, a simple root, bounded
+    degree or bounded delay.
+  falsifier: A result loses an actual source hypothesis, omits a residual quantifier, repeats a known identity or
+    treats a bounded control as a universal theorem.
+  inputs:
+  - W16_SOURCE_CHART_COVERAGE_PARTITION
+  - W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION
+  files:
+  - research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/chart-conductor-contact-20260926.md
+  - research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/primitive-residue-exact-contact-20260926.md
+  - research/coord-20260926/proof-paths/w16-assembly.md
+  jobs:
+    complete-pencil-contact-elimination:
+      state: open
+      task: On one complete projective generic pencil of the unchanged source, combine all missing-prime and target-infinity
+        branches into the symmetric contact matrix. Consume current primitive/residue/contact reviews; never count
+        two cover lifts as two branches. Derive a global elimination of the local excess/contact variables with
+        correct diagonal conductor and double-counting terms. Identify the new exact-J constraint beyond adjunction;
+        returning adjunction in new notation is a no-gain result.
+      globality:
+        kind: theorem
+        claim: The complete same-pencil contact matrix satisfies a source-specific global constraint beyond local
+          contact identities.
+        quantifiers: Every generic pencil and all its actual branches, with arbitrary ramification and primitive
+          characteristic sequences.
+        gain: Replace independently adjustable local contact budgets by one source-derived global restriction.
+        failure: If the result is only adjunction or nonnegative free contacts, stop and report no new information.
+      wait_for_runtime:
+      - W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage
+    source-degree-upper-bound:
+      state: open
+      task: Test the precise candidate D<=mu+sum_i q_i*f_i*deg(Gamma_i) in the common generic source frame for a
+        source with NONEMPTY missing boundary. First read and independently check the actual-source infinity identity
+        and its primitive conventions. Seek a whole-polynomial source proof, not a scalar norm rewrite. If this
+        exact inequality is false at its stated hypotheses, replace it only by a proved bound strong enough to contradict
+        the reviewed lower identity, or return a scoped failure.
+      globality:
+        kind: theorem
+        claim: A nonproper Keller source obeys the stated source-degree upper bound or a stronger usable replacement.
+        quantifiers: All source degrees, all actual missing primes and all target-infinity places on one source;
+          r>=1 is essential.
+        gain: Close U2 in one inequality if the independently reviewed lower identity contradicts the bound.
+        failure: A proof using source properness, dropping W-places, or applying the bound at r=0 is invalid.
+      wait_for_runtime:
+      - W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage
+    missing-infinity-contact-coupling:
+      state: open
+      task: Derive a uniform restriction on the OTHER-prime and W-place contact sum using the same polynomial pencil
+        and its exact-J origin. Retain the actual target-infinity valuation and branch maps. Aim at an upper bound
+        on cross-contacts incompatible with the complete local lower identities; an independent choice of nonnegative
+        integers is not a source model. Stop if all equations reduce to the existing different, norm or primitive
+        ledger.
+      globality:
+        kind: theorem
+        claim: Actual missing and target-infinity branches cannot realize every nonnegative contact budget permitted
+          by the local ledger.
+        quantifiers: All branches and all degrees on the same pencil, without separation or transverse-contact assumptions.
+        gain: Supply the missing joint-source restriction needed to turn conductor identities into a contradiction.
+        failure: If a claimed relation follows from the old scalar ledger alone, record that exact no-go instead
+          of extending examples.
+      wait_for_runtime:
+      - W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage
+    genus-cover-defect:
+      state: open
+      task: Combine the normalized complete generic-pencil map to the target line with Riemann-Hurwitz, the full
+        conductor-genus formula and exact-J ramification. Retain arbitrary genus, all W-places and singular image
+        branches. Determine whether the shared source yields a sign-definite defect not already an identity. Do
+        not assume rationality, connectedness or one place at infinity without proof; scope-check each needed property.
+      globality:
+        kind: theorem
+        claim: The combined global genus and covering identities produce a nontrivial exact-J defect or a uniform
+          no-go for that mechanism.
+        quantifiers: Every actual generic pencil, with all genera, residue degrees and infinity branches preserved.
+        gain: Obtain a global obstruction independent of local beta and degree case enumeration.
+        failure: If elimination gives zero identically or assumes genus zero, stop rather than adding genus cases.
+    complete-boundary-intersection:
+      state: open
+      task: Use a single resolved compactification of the original plane map and its complete boundary intersection
+        form. Test whether the exact volume-form divisor and the actual ramified-prime entrance force an impossible
+        sign or class. Retain horizontal, vertical, exceptional and target-infinity components. Do not replace algebraic
+        contraction by analytic negative-definiteness or discard branches to obtain the desired sign.
+      globality:
+        kind: theorem
+        claim: The complete source-boundary intersection data force a sign or divisor-class obstruction not supplied
+          by local discrepancy identities.
+        quantifiers: All actual resolutions and their complete boundary, with no fixed dual graph or bounded blow-up
+          depth.
+        gain: Remove boundary graph enumeration by a resolution-independent global obstruction.
+        failure: A sign that depends on deleting a component or an unproved contraction is a failed universal implication.
+    same-source-image-capacity:
+      state: open
+      task: Prove or falsify a global image-degree/contact capacity inequality tying all Gamma_i to the retained
+        source divisors of the SAME P,Q. Cover r=1 directly and r>=2 jointly; never import two-prime input into
+        the singleton. Use the complete pencil and source-polynomial relations rather than treating image curves
+        and residue degrees as independent ledger variables.
+      globality:
+        kind: theorem
+        claim: The full actual image-curve configuration has a source-derived capacity bound uniform in the number
+          of missing primes.
+        quantifiers: All r>=1 and every singular image configuration on one unchanged source.
+        gain: Replace the singleton versus multiprime case tree by one global capacity statement.
+        failure: A bound valid only for disjoint abstract curves or requiring an extra prime does not close this
+          obligation.
+    budget-hostile-test:
+      state: open
+      task: Test the named source-degree-upper-bound derivation against triangular automorphisms with r=0, nonconstant-J
+        polynomial controls and finite normal covers whose etale open is not A2. Check frame conventions, residue
+        versus stabilizer degree and every omitted W-place. Explain exactly which source premise rejects each control.
+        These are falsifiers for the argument, not Keller counterexamples; no sequence of higher-degree tests is
+        authorized.
+      globality:
+        kind: falsifier
+        claim: The U2 degree-bound proof uses every essential actual-source hypothesis and keeps the entire infinity
+          contribution.
+        quantifiers: The target is the complete degree-bound implication, not any bounded source-degree range.
+        gain: Expose a false global upper-bound derivation before it can drive profile expansion or promotion.
+        failure: Finite agreement does not establish the bound and cannot spawn another test chain.
+      tests_claim: W16_GLOBAL/boundary/source-degree-upper-bound
+- id: algebra
+  consumer: W16_SCOPE_ASSEMBLY
+  universal_target: U3
+  target: A source-global algebra producer of a forbidden character, literal integrality, or another precise contradiction.
+  source_contract: For every hypothetical nonautomorphic P,Q in S=C[x,y] with J(P,Q)=kappa in C*, use the same R=C[P,Q],
+    finite normalization A in Frac(S), and complete actual boundary. The reviewed selector supplies a ramified actual
+    prime; e_chart=s*e_M, not e_M by definition. Do not assume r>=2, q=1, e=2, pure beta, a simple root, bounded
+    degree or bounded delay.
+  falsifier: A result loses an actual source hypothesis, omits a residual quantifier, repeats a known identity or
+    treats a bounded control as a universal theorem.
+  inputs:
+  - W16_SOURCE_CHART_COVERAGE_PARTITION
+  - W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION
+  files:
+  - research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/multiplicative-factor-obstruction-20260926.md
+  - research/coord-20260926/proof-paths/w16-assembly.md
+  jobs:
+    full-algebra-interface-review:
+      state: open
+      task: Independently review the frozen multiplicative-factor-obstruction packet as the exact U3 algebra interface.
+        Check C=A tensor_R S=S x C_off as ALGEBRAS, normality and finite local freeness, section/field-automorphism
+        correspondence, and the singleton no-second-character scope. Separate the full-boundary source-preservation
+        condition from the singleton shortcut. Preserve the multiplication tensor; a module unit block or differentiated
+        identity is insufficient.
+      globality:
+        kind: review
+        claim: The full finite-algebra and source-preserving-character interface is valid at precisely its stated
+          hypotheses.
+        quantifiers: All actual finite normalizations for the algebra split; the singleton conclusion remains explicitly
+          conditional on r=1.
+        gain: Certify the exact algebraic consumer needed by U3 without claiming a source-global producer exists.
+        failure: Reject any passage from module splitting to multiplicativity or from a field automorphism to source
+          preservation without proof.
+      wait_for_runtime:
+      - W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage
+      candidate: research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/multiplicative-factor-obstruction-20260926.md
+    source-preserving-character:
+      state: open
+      task: For arbitrary actual R subset A subset S, retain the complete multiplication tensor of C_off and all
+        boundary ideals. Seek a polynomial character C_off->S whose associated K-automorphism preserves the original
+        source open; prove BOTH existence and source preservation. Use the full equations sum u_i t_i=1 and sum
+        c_ij^k t_k=t_i t_j. The singleton obstruction is only a consumer; for multiple primes source preservation
+        is a separate necessary theorem.
+      globality:
+        kind: theorem
+        claim: Actual source structure forces a nonidentity source-preserving algebra character of the off-diagonal
+          factor.
+        quantifiers: Every noninverse source and its entire boundary, not just r=1 or a Galois field extension.
+        gain: Produce a source-global contradiction through the reviewed faithful-action consumer without chart
+          classification.
+        failure: A second free summand, unimodular row or non-source-preserving field symmetry does not satisfy
+          the claim.
+      wait_for_runtime:
+      - W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage
+    ramified-connection-obstruction:
+      state: open
+      task: Keep both exact target derivations on L and their genuine ramification poles in A and C_off. Seek a
+        global incompatibility between their meromorphic connection, the multiplication tensor and regular extension
+        to the original polynomial source. Specify the precise new module or cohomology class and prove source-forced
+        existence before using it. Do not assume the derivations preserve A or reuse a finite stable module containing
+        1/x, already excluded by the retained-pole no-go.
+      globality:
+        kind: theorem
+        claim: The actual two-derivation algebra data have a global obstruction to a nonempty missing boundary.
+        quantifiers: All finite normalization degrees and ramified divisors of one Keller source, including singular
+          points.
+        gain: Extract a new global algebraic restriction rather than another automatic differentiated matrix identity.
+        failure: A merely entrywise derivative or an assumed regular connection at ramification falsifies the mechanism.
+    new-literal-monicity-producer:
+      state: open
+      task: Identify and prove existence of a genuinely new source-derived finite algebraic object whose characteristic
+        relation makes one actual retained reciprocal integral over literal R. Track coefficients before any localization
+        and prove each denominator is removed. Use the full multiplication/source equations, not finite jets, trace
+        regularity, normalization membership or the retired stable-reciprocal module. If no new existence theorem
+        is available, return that precise block; do not rename an exhausted monicity argument.
+      globality:
+        kind: theorem
+        claim: One actual source with missing boundary produces a literal-R monic reciprocal relation through a
+          new proved finite object.
+        quantifiers: Every hypothetical noninverse source, with one existentially selected actual reciprocal and
+          all retained poles preserved.
+        gain: Discharge the universal producer feeding the already reviewed retained-pole contradiction.
+        failure: Any coefficient remaining localized, assumed finiteness, or reuse of the retired module is a failed
+          producer.
+    boundary-ideal-multiplication:
+      state: open
+      task: Use the actual boundary ideal b in A, its extension bS=S and the algebra product S x C_off after source
+        base change. Determine whether the full source Bezout relations together with multiplication and exact-J
+        derivations force a forbidden character or ramification pole. Keep arbitrary boundary cardinality. Compare
+        with the S[T]/(T^4-X) module-control and identify the precise R subset A subset S premise absent there.
+      globality:
+        kind: theorem
+        claim: The actual extended boundary ideal and full multiplication enforce a new source-global restriction
+          beyond matrix factorization.
+        quantifiers: All actual boundary ideals, all algebra ranks and every r>=1 on the unchanged source.
+        gain: Turn a formal unit-ideal fact into a proved global algebra constraint, or retire that inference uniformly.
+        failure: A conclusion also satisfied by the recorded non-Keller matrix control supplies no new source information.
+    global-obstruction-descent:
+      state: open
+      task: For the finite-normalization connection and character approaches, prove the precise descent criterion
+        from source base change back to the literal target. Identify all non-faithful/localized steps and retain
+        their cokernels instead of assuming them zero. Seek an obstruction class whose vanishing is forced by S=C[x,y]
+        yet whose boundary valuation is nonzero. A conditional descent theorem must name its actual source-produced
+        input; no diagram alone closes U3.
+      globality:
+        kind: theorem
+        claim: A specified actual-source obstruction descends with all missing-boundary defects retained rather
+          than discarded by base change.
+        quantifiers: Every finite normalization and actual source open, with no assumption that the source map is
+          finite or faithfully flat.
+        gain: Remove a genuine global source-to-target descent gap for the U3 producer.
+        failure: If the needed source input is absent or descent assumes properness, return that exact unproved
+          implication.
+    algebra-hostile-test:
+      state: open
+      task: Falsify the source-preserving-character mechanism using the frozen normal-algebra control S x S[T]/(T^4-X),
+        where unit module blocks and differentiated identities do not give a character. Also separate a field symmetry
+        from preservation of the original source open. Test the exact quadratic multiplication and unit equations,
+        not a selected matrix minor. Return the first dropped source premise; no parameterized descendants are allowed.
+      globality:
+        kind: falsifier
+        claim: The U3 character producer uses full multiplication and genuine source preservation rather than module-level
+          substitutes.
+        quantifiers: The named arbitrary-r source-character implication is the object tested; no bounded-rank inference
+          is authorized.
+        gain: Reject a false universal algebra producer before any parent promotion or case-tree expansion.
+        failure: A passing finite algebra control proves no universal character theorem and creates no successor
+          jobs.
+      tests_claim: W16_GLOBAL/algebra/source-preserving-character

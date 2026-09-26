@@ -5,6 +5,7 @@ from datetime import datetime, timezone
 import json
 from pathlib import Path
 import yaml
+from w16_globality import Globality
 
 OPEN = {'open', 'narrowed'}
 JOB_STATES = OPEN | {'blocked', 'done', 'retired'}
@@ -46,6 +47,7 @@ class LaneQueue:
                     job['output'] = self.bank['output_prefix'].rstrip('/') + '/' + key
                     job['_package'], job['_lane'] = pack, lane
                     self.jobs[key] = job
+        self.globality = Globality(self)
 
     @property
     def leads(self): return self.policy['leads']
@@ -60,7 +62,7 @@ class LaneQueue:
         return list(dict.fromkeys(out))
 
     def readiness(self, job):
-        why = []
+        why = self.globality.problems(job)
         if job['_lane'].get('state', 'available') in {'closed', 'parked'}: why.append('lane:' + job['_lane']['state'])
         if job['state'] not in OPEN: why.append('job:' + job['state'])
         why += ['gate:' + g for g in self.gates(job) if not self.state.accepted(g)]
@@ -82,25 +84,36 @@ class LaneQueue:
         review = 1.30 if job.get('candidate') or job.get('review_policy') else 1.0
         return prior * self._package_factor(job) * state * review
 
-    def _bundle(self, consumer, pool, preferred_package=None):
+    def _bundle(self, consumer, pool, preferred_package=None, required_target=None, size=None):
+        size = self.workers_per_lead if size is None else size
         candidates = [self.jobs[k] for k in pool if self.consumer(self.jobs[k]) == consumer]
-        if len(candidates) < self.workers_per_lead: return None
-        by_package = defaultdict(list)
-        for j in candidates: by_package[j['package']].append(j)
-        def package_key(item):
-            p, js = item
-            vals = sorted((self.job_value(j) for j in js), reverse=True)[:self.workers_per_lead]
-            affinity = 1 if preferred_package and p == preferred_package else 0
-            return (affinity, sum(vals)/len(vals), len(vals), p)
-        anchor = max(by_package.items(), key=package_key)[0]
-        chosen = sorted(by_package[anchor], key=lambda j:(self.job_value(j),j['id']), reverse=True)[:self.workers_per_lead]
-        if len(chosen) < self.workers_per_lead:
-            rest = [j for j in candidates if j not in chosen]
-            rest.sort(key=lambda j:(self.job_value(j),j['id']), reverse=True)
-            chosen += rest[:self.workers_per_lead-len(chosen)]
-        if len(chosen) < self.workers_per_lead: return None
-        return {'consumer':consumer, 'anchor_package':anchor, 'jobs':chosen,
-                'raw_value':sum(self.job_value(j) for j in chosen)}
+        # U2 and U3 share a proof consumer, but never share an execution lead.
+        groups = defaultdict(list)
+        for job in candidates:
+            groups[self.globality.target(job)].append(job)
+        bundles = []
+        for target, candidates in groups.items():
+            if required_target is not None and target != required_target:
+                continue
+            if len(candidates) < size:
+                continue
+            by_package = defaultdict(list)
+            for j in candidates:
+                by_package[j['package']].append(j)
+            def package_key(item):
+                name, js = item
+                vals = sorted((self.job_value(j) for j in js), reverse=True)[:size]
+                affinity = int(bool(preferred_package and name == preferred_package))
+                return (affinity, sum(vals) / len(vals), len(vals), name)
+            anchor = max(by_package.items(), key=package_key)[0]
+            chosen = sorted(by_package[anchor], key=lambda j: (self.job_value(j), j['id']), reverse=True)[:size]
+            rest = sorted((j for j in candidates if j not in chosen),
+                          key=lambda j: (self.job_value(j), j['id']), reverse=True)
+            chosen += rest[:size-len(chosen)]
+            bundles.append({'consumer': consumer, 'universal_target': target,
+                            'anchor_package': anchor, 'jobs': chosen,
+                            'raw_value': sum(self.job_value(j) for j in chosen)})
+        return max(bundles, key=lambda b: (b['raw_value'], b['anchor_package'])) if bundles else None
 
     def validate(self):
         errors=[]; tasks={}; outputs=set(); consumers=set()
@@ -139,6 +152,7 @@ class LaneQueue:
                 except ValueError as e:errors.append(str(e))
             for dep in j.get('after',[]):
                 if dep not in self.jobs: errors.append(k+': unknown prerequisite '+dep)
+        errors += self.globality.validate()
         return {'errors':errors,'lanes':len(self.lanes),'packages':sum(len(x.get('packages',[])) for x in self.lanes.values()),'jobs':len(self.jobs)}
 
     def capsule(self, key):
@@ -147,7 +161,7 @@ class LaneQueue:
         ctx=[self.state.compact(r) for r in refs]; files=sorted(set(f for n in ctx for f in n.get('files',[])+([n['file']] if n.get('file') else [])))
         return {'job':{k:v for k,v in j.items() if not k.startswith('_')},'consumer':self.consumer(j),'consumer_leverage_prior':self.priors[self.consumer(j)],
                 'lane_scope':lane['scope'],'package':{k:v for k,v in p.items() if k!='jobs'},'readiness':self.readiness(j),'current_graph_context':ctx,'evidence_files':files,
-                'instruction':'Work only this consumer-scoped capsule. Return proof, narrowing, no-go or block; never promote parents.'}
+                'instruction':'Run only when readiness is true and runtime ownership is clear. Preserve frozen running work. Report the quantified claim before/after, exact gain or no gain, and next falsifier. No profile descendants or parent promotion.'}
 
     def runtime(self, path=None):
         if path is None:return {'observed':False,'running':[],'caps':{}}
@@ -156,10 +170,13 @@ class LaneQueue:
         if len({x['job'] for x in r['running']}) != len(r['running']): raise ValueError('Duplicate runtime job')
         if len({x['agent'] for x in r['running']}) != len(r['running']): raise ValueError('Duplicate runtime agent')
         by_lead=defaultdict(set)
+        targets=defaultdict(set)
         for x in r['running']:
             if x['job'] not in self.jobs: raise ValueError('Runtime job is not in current queue: '+x['job'])
             by_lead[x['lead']].add(self.consumer(self.jobs[x['job']]))
+            targets[x['lead']].add(self.globality.target(self.jobs[x['job']]))
         if any(len(v)!=1 for v in by_lead.values()): raise ValueError('A lead cannot manage multiple consumers')
+        if any(len(v)!=1 for v in targets.values()): raise ValueError('A lead cannot mix universal targets or old and new W16 work')
         for k,v in r.get('caps',{}).items():
             if k not in {'leads','workers_per_lead','workers_total'} or not isinstance(v,int) or isinstance(v,bool) or v<0: raise ValueError('Invalid runtime cap')
         r['observed']=True; return r
@@ -169,14 +186,22 @@ class LaneQueue:
         lead_cap=min(self.leads,caps.get('leads',self.leads)); worker_cap=min(self.workers_per_lead,caps.get('workers_per_lead',self.workers_per_lead)); total_cap=min(lead_cap*worker_cap,caps.get('workers_total',lead_cap*worker_cap))
         if worker_cap != self.workers_per_lead: raise ValueError('Scheduler requires 7 workers per lead; lower worker cap cannot preserve bundle coherence')
         running=r['running']; busy={x['job'] for x in running}; pool={x['id'] for x in self.ready() if x['runnable'] and x['id'] not in busy}
+        waiting = {k: self.globality.runtime_waits(self.jobs[k], busy) for k in pool}
+        waiting = {k: v for k, v in waiting.items() if v}
+        pool -= set(waiting)
         proposed=[]; leaders=[]; consumer_leads=Counter(); by_running=defaultdict(list)
         for x in running: by_running[x['lead']].append(x)
         for lead,rows in by_running.items():
             c=self.consumer(self.jobs[rows[0]['job']]); consumer_leads[c]+=1; preferred=Counter(self.jobs[x['job']]['package'] for x in rows).most_common(1)[0][0]
-            need=self.workers_per_lead-len(rows); bundle=self._bundle(c,pool,preferred)
-            add=[] if need<=0 or not bundle else bundle['jobs'][:need]
+            targets = {self.globality.target(self.jobs[x['job']]) for x in rows}
+            if len(targets) != 1: raise ValueError('A lead cannot mix universal targets')
+            target = next(iter(targets))
+            drain = any(self.globality.problems(self.jobs[x['job']]) for x in rows)
+            need=min(self.workers_per_lead-len(rows), max(0, total_cap-len(running)-len(proposed)))
+            bundle=None if drain or need<=0 else self._bundle(c,pool,preferred,target,need)
+            add=[] if not bundle else bundle['jobs']
             for j in add: pool.remove(j['id']); proposed.append(self._proposal(lead,j,c,bundle['anchor_package'],bundle['raw_value']/(1+0.75*(consumer_leads[c]-1))))
-            leaders.append({'lead':lead,'consumer':c,'running':len(rows),'proposed':len(add),'anchor_package':preferred})
+            leaders.append({'lead':lead,'consumer':c,'running':len(rows),'proposed':len(add),'anchor_package':preferred,'universal_target':target,'draining_frozen_work':drain})
         next_id=1
         while len(leaders)<lead_cap and len(running)+len(proposed)+self.workers_per_lead <= total_cap:
             bundles=[]
@@ -190,15 +215,16 @@ class LaneQueue:
             lead=f'luna-lead-{next_id}'; next_id+=1; consumer_leads[b['consumer']]+=1
             for j in b['jobs']:
                 pool.remove(j['id']); proposed.append(self._proposal(lead,j,b['consumer'],b['anchor_package'],b['value']))
-            leaders.append({'lead':lead,'consumer':b['consumer'],'running':0,'proposed':len(b['jobs']),'anchor_package':b['anchor_package'],'bundle_value':round(b['value'],4)})
+            leaders.append({'lead':lead,'consumer':b['consumer'],'running':0,'proposed':len(b['jobs']),'anchor_package':b['anchor_package'],'universal_target':b['universal_target'],'bundle_value':round(b['value'],4)})
         used=len(running)+len(proposed); target=lead_cap*self.workers_per_lead
         return {'target':'7 leads x 7 workers','runtime_observed':r['observed'],'observed_running':len(running) if r['observed'] else None,'leaders':leaders,'proposed':proposed,'proposed_count':len(proposed),
+                'allocation_by_universal_target':dict(Counter(x['universal_target'] for x in proposed if x.get('universal_target'))),'runtime_waits':waiting,
                 'allocation_by_consumer':dict(Counter(x['consumer'] for x in proposed)),'allocation_by_lane':dict(Counter(x['lane'] for x in proposed)),'unfilled_workers':max(0,min(target,total_cap)-used),'needs_replenishment':used < min(target,total_cap),'agents_launched':0}
 
     def _proposal(self,lead,j,consumer,anchor,bundle_value):
-        return {'lead':lead,'consumer':consumer,'anchor_package':anchor,'job':j['id'],'lane':j['lane'],'package':j['package'],'model':'Luna','output':j['output'],'job_value':round(self.job_value(j),4),'bundle_value':round(bundle_value,4)}
+        return {'lead':lead,'consumer':consumer,'universal_target':self.globality.target(j),'anchor_package':anchor,'job':j['id'],'lane':j['lane'],'package':j['package'],'model':'Luna','output':j['output'],'job_value':round(self.job_value(j),4),'bundle_value':round(bundle_value,4)}
 
     def health(self, runtime=None):
         r=runtime or self.runtime(); d=self.dispatch(r); ready=Counter(x['consumer'] for x in self.ready() if x['runnable'])
-        return {'target':'7 leads x 7 workers','leverage_prior':self.priors,'ready_by_consumer':dict(sorted(ready.items())),'dispatch_summary':{'leaders':d['leaders'],'allocation_by_consumer':d['allocation_by_consumer'],'unfilled_workers':d['unfilled_workers']},
+        return {'target':'7 leads x 7 workers','universal_frontier':self.globality.frontier(),'leverage_prior':self.priors,'ready_by_consumer':dict(sorted(ready.items())),'dispatch_summary':{'leaders':d['leaders'],'allocation_by_consumer':d['allocation_by_consumer'],'unfilled_workers':d['unfilled_workers']},
                 'runtime_observed':r['observed'],'automatic_replenishment':bool(r['observed'] and d['needs_replenishment'] and not any(x.get('productive',True) for x in r['running'])),'agents_launched':0}

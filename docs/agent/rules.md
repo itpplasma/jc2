@@ -4,117 +4,121 @@
 
 Execution is always 7 Luna leads x 7 workers. The only manual scheduling datum
 is `leverage_prior[CONSUMER]` in `docs/lane-queue.yaml`, an integer 0-5.
-Review it when strategy is reassessed or the queue is replenished. It represents
-current expected leverage on JC2, not a probability or theorem status.
+Review it at strategy review or replenishment. It measures expected leverage
+on JC2, not a success probability or theorem status.
 
-Everything else is automatic:
-
-1. remove blocked/done/retired/gated capsules;
-2. group runnable capsules by proof consumer;
-3. form a seven-worker bundle, taking one anchor package first;
-4. value jobs by the consumer prior, a small bonus for a pending decisive
-   review/narrowed continuation, and a penalty for retired sibling mechanisms;
-5. choose the best bundle for the next lead;
-6. reduce the value of assigning another lead to that same consumer and repeat
-   until seven coherent leads are filled.
-
-One observed lead may contain only one consumer. Runtime records mixing consumers
-under one lead are invalid. If seven full coherent bundles cannot be formed,
-report underfill and replenish rather than mixing unrelated jobs.
-
+Dispatch removes blocked/done/retired/gated capsules, groups runnable work by
+consumer, anchors each seven-worker bundle in one package, and values it by
+the consumer prior, pending-review/narrowed-continuation bonus and retired-sibling
+penalty. Additional leads on the same consumer have diminishing value.
+A W16 bundle must also have exactly one universal target. Neither target mixing
+nor profile filler may be used to manufacture a full bundle. Report underfill
+and replenish with genuine obligations; never add 49 jobs per lane or quotas.
 No other manual priority/rank/score/success-probability field is allowed.
+
+## W16 globality gate
+
+The active strategic frontier is the three candidate targets in
+`docs/queue/w16-global.yaml`: U1 arbitrary ramified-source obstruction or lawful
+terminating reduction; U2 complete-boundary/same-pencil contradiction; U3 global
+algebra producer. They are candidate OR mechanisms, not three new certified
+proof implications. `docs/proof-graph.yaml` alone owns mathematical status.
+The dynamic `status` view reads the queue; do not maintain a duplicate diagram
+or status registry. Historical profile results remain lemmas, not an obligation
+to complete every profile tree.
+
+Every new W16 assignment needs a package `universal_target` and a job
+`globality` contract with exactly `kind`, `claim`, `quantifiers`, `gain`,
+`failure`. Kind is `theorem`, `review` or `falsifier`. State the exact quantified
+claim, the unbounded domain it covers, the source hypothesis used, the universal
+obligation or well-founded measure it reduces, and its first failure condition.
+An infinite family alone is insufficient: identify its role in a terminating
+reduction or a source-global implication, with the complement still explicit.
+A formula, a JC2-equivalent restatement, another compatible row, or an assertion
+that extra global constraints must exist is not a mechanism.
+
+The scheduler holds every uncontracted W16 capsule as `globality:lemma-library`,
+regardless of review bonus. This applies across W16 namespaces and both existing
+W16 proof consumers. Holding is not retirement, refutation, or loss of evidence.
+The controller may admit a useful old capsule by adding a substantive contract;
+renaming a profile task or merely writing "for all" does not qualify. Mechanical
+validation checks declarations and routing, not the truth of universal claims.
+Fresh mathematical review is still indispensable.
+
+A `review` names an exact candidate and the reviewer freezes its actual inputs.
+A finite calculation is allowed only as a `falsifier` with `tests_claim` naming
+one theorem job in the same target and consumer. It cannot become the parent of
+another experiment through `after`, `wait_for_runtime`, or a renamed task.
+A failed universal claim goes back to its theorem owner for a substantive repair;
+it does not generate a tree of special cases. Two distinct failed versions,
+including a substantive repair, end that mechanism unless a new source premise
+is supplied and independently checked. Record a no-go or precise block rather
+than filling capacity. Do not reassign yourself or declare a whole lane exhausted.
+
+Preserve one actual polynomial source, literal R=C[P,Q], exact nonzero J, all
+relevant primes/branches, and source versus cover fields. The ramified selector
+permits choosing an actual ramified missing prime; it does not force q=1, e=2,
+pure beta, a simple root, a bounded delay, or r>=2. Keep e_chart=s*e_M distinct.
+A U2 proof must retain the complete pencil and W-places. A U3 proof must produce
+its finite object or algebra character, not assume it: module unit blocks,
+entrywise differentiated identities, localized monicity and trace regularity
+are not the missing producer. Existing scoped no-gos remain binding.
+
+Consume current reviews before rediscovering their mathematics. Running frozen
+packets finish unchanged, but uncontracted leads receive no new profile workers.
+`wait_for_runtime` protects named overlapping owners; refresh observed runtime
+before assignment and reconcile other overlaps before launch. A proposal without
+observed runtime is not permission to duplicate an existing worker. Scheduler
+commands launch nothing. Preserve original result paths and review provenance.
+
+In the existing result packet report: quantified claim before and after; the
+actual source/field map; universal obligation removed or well-founded decrease;
+exact residual and first falsifier; and review status. If no quantifier or
+obligation changed, say `NO NEW INFORMATION` or the precise block. Counts of
+cases, jobs, green lemmas, checks and documents are not proof progress. Do not
+add a separate progress registry. Replenishment requires this accounting and
+must not revive a failed mechanism under new notation.
 
 ## Lead synthesis
 
-Optimize for uniform mechanisms, not deeper finite prefixes. These hints guide
-work inside the dispatched capsule and consumer; they do not override dispatch,
-change priors, or authorize duplicate workers. Use current graph/evidence scopes.
+For every lane, use `research/coord-20260926/proof-paths/controller-paths.md`
+to locate the architecture relevant to the dispatched consumer; pass only that
+section. Read it against current evidence, not as a substitute for later reviews.
+It records the source-to-JC2 path, missing producer, AND siblings and fallbacks.
+A supporting sector is not an independent inverse route. Row8c distinct-image,
+full literal, and historical central-gate scopes remain separate. Derive universal
+statements on an arbitrary hypothetical source; a numerical Keller counterexample
+is not an input requirement.
 
-For EVERY lane, use `research/coord-20260926/proof-paths/controller-paths.md`
-to find the one architecture relevant to the dispatched consumer; pass only
-that section to the worker. It records the precise source-to-JC2 path, missing
-producer, recipient AND siblings and fallbacks. A supporting sector is not an
-independent inverse route. Row8c distinct-image, full literal, and historical
-central-gate scopes remain separate. Derive universal statements on an arbitrary
-hypothetical source; do not demand a numerical Keller counterexample as an input.
-
-The six `CROSS_LANE_BRIDGES` jobs review the supplied L1-L5 claims in
+The six `CROSS_LANE_BRIDGES` jobs review L1-L5 in
 `research/coord-20260926/cross-lane-bridges/lemmas.md`. Existing m7, m9,
-topology, UFC, B0 and G14 owners retain application and synthesis; no duplicate
-full-family solvers are authorized. The local normalization sign is not a
-complete m7 incidence bound, and a conditional orbit or rank-one consumer does
-not supply its source budget or support. Preserve running frozen packets and
-apply only independently accepted claims at their exact hypotheses.
+topology, UFC, B0 and G14 owners retain application and synthesis; do not duplicate
+full-family solvers. The local normalization sign is not a complete m7 incidence
+bound; conditional orbit or rank-one consumers do not supply their source budget.
+For field transfers, the handoff in
+`research/coord-20260926/connector-global-bridges/` requires an actual-source
+adapter. Its nodal countercontrol defeats disjointness alone, not the stronger
+plane or smooth-A1-boundary hypotheses. Retire only a reviewed defeated scope.
 
-Current W16 handoff: `research/coord-20260926/connector-global-bridges/`.
-Before extending [3,1], [4,1,1], or cubic-root prefixes, read the exact
-pending-review adapters and cubic proof in `delta-one-and-chart-adapters.md`.
-The `W16_BRIDGES` capsules own these new reviews/transfers, not duplicate
-full-family solvers; existing owners retain synthesis. A queue DONE task is
-not a universal theorem: the older two-cubic review covers (h,k)=(2,5).
-The new `two-cubic-all-weights-exclusion.md` supplies an all-weight candidate
-with exact eliminants; review it before returning to `two-cubic-weight-system.md`.
-Use `architecture-fallbacks.md` for the exhaustive selected-delta-one table,
-source-quantified terminal contract, and exact curve-exactness fallbacks.
-A failed proof reopens only its affected scope. Completion of a review job
-is not acceptance; assembly must inspect its verdict and every hypothesis.
+Compress full equations into a recurrence, global operator, valuation, module,
+determinant or endpoint mechanism; prove uniform termination instead of extending
+prefixes. Synthesize across profiles only toward the admitted universal contract.
+Do not import q=1 equations into a q>1 cover. An abstract B2 identification is not
+an actual-source subclass selector. A scalar norm/different/Fitting rewrite is not
+new infinity input. Apply injectivity or inverse criteria at their exact source
+hypotheses; a one-line theorem does not apply to an arbitrary curve. Preserve all
+source-transfer safeguards in `docs/agent/mathematical-contract.md`.
 
-For global field transfers, `proofs.md` supplies a pending-review rational-slice
-criterion and an unbounded Hamiltonian family. Prove the actual source-field
-adapter before applying it. The existing covering `disjoint-defect-countercontrol`
-owner should review its section 4 exact nodal countercontrol instead of launching
-another blind search: it defeats disjointness alone, not the stronger plane or
-smooth-A1-boundary hypotheses. Retire only the reviewed defeated scope. Preserve
-running frozen packets and do not promote these author results without fresh review.
+## Replenishment and evidence
 
-- **Compress the equations.** When several R/J/H rows survive, seek a recurrence,
-  generating-function or differential identity, valuation/module obstruction,
-  determinant, or endpoint argument controlling the whole finite array. Extend
-  a prefix only to test a named discriminator or extract such a mechanism, not
-  to report another passing row. Prove any uniform termination/support bound.
-- **Synthesize across profiles.** For the surviving q=1 source profiles, compare
-  root multiplicities, the common leading factor, G>=3, and both endpoints.
-  Seek a shared obstruction with explicit exceptional cases. A common formula
-  is not a common exclusion; do not import q=1 lower-row arguments into q>1.
-- **Keep one actual source.** Couple the same P,Q coefficient arrays and all
-  actual missing primes; identify and prove the source hypothesis absent from
-  a control. Preserve polynomial termination, exact nonzero J, all membership
-  rows and source/cover fields. Do not assume extra global constraints exist.
-- **Use the q=2 structure.** In the reviewed B2/Danielewski chart, test whether
-  the actual pair enters an already-excluded Poisson subclass. Prove that
-  entrance with the explicit source/ring maps; the ring identification alone
-  supplies neither subclass admission nor a new source obstruction.
-- **Seek new infinity input.** For the global normalization consumer, seek an
-  additional source-derived restriction on target-infinity poles/degrees or
-  joint missing-prime image curves. Test it against the compatible norm/divisor
-  ledgers; another scalar balance, trace or Fitting rewrite is not new input.
-- **Reuse geometric consumers.** When an actual source line or distinguished
-  curve appears, test a precise injectivity, degree-one or other automorphism
-  criterion at its exact hypotheses. Do not transfer a one-line theorem to an
-  arbitrary curve or retry the recorded resonant same-line injectivity no-go.
-- **Stop exhausted mechanisms.** After two distinct tested versions, including
-  a substantive repair, still yield only the known compatibility or a failed
-  implication, record the scoped no-go or unresolved block and propose that
-  mechanism's retirement to the controller. Do not declare the lane exhausted,
-  self-reassign, or revive the same idea under new notation. Fresh independent
-  review and controller promotion remain required.
-
-At integration, use the existing result packet to state the uniform mechanism
-obtained or the exact missing implication and next falsifier. Share relevant
-cross-profile findings through the controller; add no separate status registry.
-
-## Replenishment
-
-Replenishment occurs on explicit request or when observed capacity cannot form
-seven full bundles. Consume current results, retire exhausted mechanisms, add
-new source-specific tests, and reassess the consumer leverage priors once.
-Do not create per-lane quotas or 49 jobs per lane.
-
-## Evidence
+Replenish on explicit request or when observed capacity cannot form seven bundles.
+Consume current results, retire exhausted mechanisms, add only concrete admitted
+obligations, and reassess consumer leverage priors once. Keep existing ownership
+and read every review verdict and scope: DONE means the job completed, not that
+its mathematical claim passed. A failed proof reopens only the affected scope.
 
 A runnable capsule names a concrete claim, consumer and falsifier. `narrowed`
 means execute the new discriminator. A checker, finite search, model agreement,
 or clean CI never promotes a theorem. A fresh reviewer reconstructs decisive
 mathematics or returns the first bad bridge. Only the controller changes
-authoritative status. Formulation sharpness L0-L5 is descriptive only and never
-feeds scheduling.
+mathematical status. Sharpness L0-L5 is descriptive and never feeds scheduling.

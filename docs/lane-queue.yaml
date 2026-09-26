@@ -24,6 +24,9 @@ output_prefix: research/jobs
 # Existing runtime owners and all other priors are preserved. See the bridge handoff.
 # Cross-lane path continuation: six reviews of supplied L1-L5 helper proofs reuse
 # existing consumers. No priority change or new independent proof lane is implied.
+# W16 globality pivot 2026-09-26: priors retained; new dispatch requires a U1/U2/U3
+# contract. Old W16 records remain readable and running packets drain unchanged.
+# No fixed target quotas, second score, or proof-status promotion is introduced.
 leverage_prior:
   W16_INTEGRALITY: 5
   W16_SCOPE_ASSEMBLY: 5
@@ -57,6 +60,7 @@ lanes:
   W16: docs/queue/w16.yaml
   W16_REFILL: docs/queue/w16-refill.yaml
   W16_BRIDGES: docs/queue/w16-bridges.yaml
+  W16_GLOBAL: docs/queue/w16-global.yaml
   CROSS_LANE_BRIDGES: docs/queue/cross-lane-bridges.yaml
   SOURCE_AUTOMORPHISM: docs/queue/source-automorphism.yaml
   UFC: docs/queue/ufc.yaml
