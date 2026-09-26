@@ -3506,13 +3506,19 @@ nodes:
   result: >-
     The full Jacobian gives J0/J1; the differentiated power bracket gives C0/C1; and the ODE top coefficient
     forces [t^w]W1=0. An exact literal-chart control with d=6,h=2,k=3 satisfies the line power identity,
-    all membership rows, J0/J1, C0, and the first off-line support condition. Its constructed extension then
-    fails at [t^33](Q^2-P^3) and [s^2*t^0](J-1), so the first off-line test alone does not exclude the branch.
+    all membership rows, J0/J1, C0, and the first off-line support condition. Erratum: its displayed second jets
+    satisfy J1 but fail coefficientwise W2 support in the s^2 row, whose leading offending term is [t^10]. The cited
+    [t^33] term remains the first nonzero term when scanning the full constructed extension by descending t-degree.
+    The corrected fixed collision prefix in the linked collision-control packet passes through
+    rows s^0..s^5 and has no degree-compatible order-six repair, but this remains a fixed-prefix result.
   boundary: >-
     Conditional on the selected q=1 simple-root resonant carrier. This is a finite prefix control, not a
     full same-pair solution or a uniform contradiction; source admission and JC2 remain open.
-  next_test: Propagate the same-pair R/J/H system to later coefficients uniformly in admissible d,h,k, or construct a full compatible array satisfying every global row.
+  next_test: Vary the lower collision jets and couple every later power-support row to the exact Jacobian and membership rows; prove a uniform obstruction or construct a full array.
   review: research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-low/review.md
+  correction: research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/erratum-w2-support-20260926.md
+  correction_review: research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-w2-erratum-20260926/review.md
+  correction_review_provenance: research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-w2-erratum-20260926/provenance.json
   evidence_refs: [W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_LINE_NOGO, W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_Q1_TWO_CHART_INTERSECTION]
   files:
   - research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/result.md
@@ -3520,18 +3526,26 @@ nodes:
   - research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/verify_prefix.py
   - research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-low/review.md
   - research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-low/provenance.json
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/erratum-w2-support-20260926.md
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-w2-erratum-20260926/review.md
+  - research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-w2-erratum-20260926/provenance.json
+  - research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/result.md
+  - research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/verify_repair.py
 - id: W16_DELTA_ONE_QUINTIC_ROOT_ARRAY_NARROWING
   status: INDEPENDENT-PASS-WITH-SCOPE
-  statement: Retain the complete first same-pair coefficient equations for the quintic-root delta-one ODE profile.
+  statement: Exclude the quintic-root delta-one ODE profile under the selected q=1 source hypotheses.
   result: >-
-    For the fixed q_chart=1,n=3,beta=s carrier, quintic-root profile and arbitrary even d>=6, the packet records R1,
-    R2, E2, lowest-t power/Jacobian rows, and the complete finite R/J/H system. The forced ODE pole cancels in the
-    first-row compatibility equation; the remaining rows are not eliminated.
+    For the fixed q_chart=1,n=3,beta=s carrier, quintic-root profile, even d>=6, and coprime h,k>=2, the independently
+    reviewed Euler-field argument excludes b0=0 by the invariant-line automorphism theorem. For b0!=0, the root count
+    excludes deg R>=3, and exact coefficient/positivity checks exclude degrees 0, 1, and 2. The endpoint membership
+    bounds and equilibrium similarity hold for the unchanged same-pair source under the full literal hypotheses.
   boundary: >-
-    Conditional on the selected q=1 profile and the same nonzero-J pair. This is a scoped narrowing, not an
-    all-degree contradiction, full compatible pair, source admission, or JC2 proof.
-  next_test: Use higher R/J rows and every literal membership condition to constrain the surviving arbitrary-degree arrays.
-  review: research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-codex-20260925/review.md
+    Conditional on the selected q=1 quintic-root profile, same nonzero-J pair, complete literal membership in both
+    charts, both endpoints, and the frozen common-source hypotheses. No other profile, chart admission, W16 closure,
+    or JC2 conclusion follows.
+  next_test: Keep this profile excluded within its stated hypotheses; pursue chart admission or another ODE profile only with a separately derived source adapter and endpoint bounds.
+  review: research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-luna-final-20260926/review.md
+  review_provenance: research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-luna-final-20260926/provenance.json
   evidence_refs: [W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_STRICT_DELTA_ONE_ODE_SHAPES, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER]
   files:
   - research/jobs/W16/delta-one-survivor-lifts/quintic-root/result.md
@@ -3539,6 +3553,9 @@ nodes:
   - research/jobs/W16/delta-one-survivor-lifts/quintic-root/candidate.patch
   - research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-codex-20260925/review.md
   - research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-codex-20260925/freeze-provenance.json
+  - research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/generic-audit-20260926/result.md
+  - research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-luna-final-20260926/review.md
+  - research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-luna-final-20260926/provenance.json
 - id: W16_DELTA_ONE_SQUARE_RESONANCE_FIRST_LAYER_NOGO
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test whether the first forced-correction equations and highest literal-membership rows exclude the resonance constants in the three square delta-one ODE profiles.

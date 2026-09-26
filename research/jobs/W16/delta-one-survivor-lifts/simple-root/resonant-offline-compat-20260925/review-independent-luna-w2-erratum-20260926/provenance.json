@@ -1,0 +1,47 @@
+{
+  "model_identity": "internal Codex gpt-6-luna (independent peer review; no external provider or CLI)",
+  "base_commit": "f429fa2302bc0934ae2c9005b69f3be41d5cb8f0",
+  "outcome": "PASS WITH SCOPE: W2 exact coefficients and J1 claim confirmed; coefficientwise support first fails by s-order at s^2, with leading offending t-degree 10; t^33 remains first nonzero in the full old extension by descending t-degree; corrected fixed-prefix/order-six obstruction verified and limited to those fixed lower jets.",
+  "scope": "Read-only mathematical review of frozen W2 source, exact mathematical contract, erratum, and corrected fixed collision prefix; no proof-graph or queue promotion.",
+  "inputs": [
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "source": "base commit"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/result.md",
+      "sha256": "b2eff5039c80978f31219d29fbed161e70f4e2cb95d5f4837e513b4bfb75bd6e",
+      "source": "base commit"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/verify_prefix.py",
+      "sha256": "fc6b3f687a50a491ba0276817d535c3f4838304ecd05e0a3f9abb16f120e784f",
+      "source": "base commit"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/erratum-w2-support-20260926.md",
+      "sha256": "f62e0e5d02818f41e29bad0babd62f0cf08cfc86b0b914445909371a1be285fe",
+      "source": "worktree at review"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/result.md",
+      "sha256": "0c76bbf2ed76f3b2a80970e78f6890f96637ecc54ca4fd66010d9bd3792c48de",
+      "source": "worktree at review"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/verify_repair.py",
+      "sha256": "b7b90f4f95552ec8cd584e15c371149b13a90e2001276de6ef06ef6db4c56288",
+      "source": "worktree at review"
+    }
+  ],
+  "verification": [
+    "Independent exact SymPy recomputation of J1 and W2, including [t^10], [t^9], and zero coefficients [t^11..t^18].",
+    "python3 research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/verify_prefix.py: PASS; confirms the particular full extension still has [t^33] nonzero and [t^34..t^36] zero.",
+    "python3 research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/verify_repair.py: PASS; reports exact order-six matrix ranks 27 and 28."
+  ],
+  "review_file": {
+    "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-w2-erratum-20260926/review.md",
+    "sha256": "6ac6ca5899d02f25c2d0dcd45b743e517d358e5e83e3a4ff97463e7a98b8ce7d"
+  }
+}

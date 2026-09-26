@@ -607,6 +607,11 @@ packages:
       freeze: research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/freeze.json
       review: research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-low/review.md
       review_freeze: research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-low/provenance.json
+      next_test: >-
+        Vary lower collision jets and couple every later power-support row to exact Jacobian and membership rows; seek a uniform obstruction or full array.
+      correction: research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/erratum-w2-support-20260926.md
+      correction_review: research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-w2-erratum-20260926/review.md
+      correction_review_provenance: research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-w2-erratum-20260926/provenance.json
     cubic-root:
       task: >-
         For the fixed tuple d=6,h=2,k=3 with nonzero G_0,G_1, test whether the inherited choice
@@ -663,10 +668,7 @@ packages:
         to other profiles, rederiving their slope and endpoint bounds. Keep the unchanged polynomial Keller pair over
         C, complete finite P,Q arrays, exact nonzero Jacobian, all literal source membership/endpoints and actual missing
         primes; no q=1-to-q>1 or source-to-cover transfer without its exact adapter.
-      state: narrowed
-      result: "research/jobs/W16/delta-one-survivor-lifts/quintic-root/lead-synthesis-20260926/result.md"
       freeze: research/jobs/W16/delta-one-survivor-lifts/quintic-root/astra-xhigh-20260926T013522Z/freeze.json
-      review_provenance: "research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-gpt-6-20260926/provenance.json"
       continuation: research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/later-row-20260925/result.md
       continuation_freeze: research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/later-row-20260925/freeze.json
       r2_continuation: research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/r2-a1-divisibility-20260925/result.md
@@ -688,11 +690,14 @@ packages:
         the shifted power rows and membership. The new first-shifted slice is independently PASS WITH SCOPE: it gives
         the exact R_D and E_(p-1) rows for (h,k)=(2,3), d>=6, and shows neither contains A1 directly. It does not solve
         their extension with the full H-membership equations, remaining rows, and endpoints; no array verdict follows.'
-      next_test: "Obtain a fresh independent Luna reconstruction of the frozen generic audit. Check both endpoint membership bounds, equilibrium similarity, and the b0=0 injective-line case for every even d>=6 and coprime h,k>=2; keep other profiles separate."
-      review: "research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-gpt-6-20260926/review.md"
-      evidence_scope: Uniform even-d quintic exclusion supersedes another lower-row continuation. Imported author/Astra
-        evidence; not fresh Luna certification.
       candidate: research/jobs/W16/delta-one-survivor-lifts/quintic-root/astra-xhigh-20260926T013522Z/result.md
+      state: done
+      result: research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/generic-audit-20260926/result.md
+      next_test: >-
+        No further quintic-row extension; another profile needs its own source adapter and endpoint bounds.
+      review: research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-luna-final-20260926/review.md
+      review_provenance: research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-luna-final-20260926/provenance.json
+      evidence_scope: Fresh independent internal gpt-6-luna review passes the uniform even-d quintic exclusion under the frozen same-pair, q=1, endpoint, membership, and coprime h,k hypotheses. Other profiles and chart admission remain open.
     quintic-simple:
       task: Reconstruct the global affine Wronskian and radical-division equilibrium bound; verify the four saturated
         eliminants, positivity and actual source-line adapter. Review the entire [5,1] exclusion. A [3,3], [4,1,1] or
@@ -839,8 +844,6 @@ packages:
         the unchanged polynomial Keller pair over C, complete finite P,Q arrays, exact nonzero Jacobian, all literal
         source membership/endpoints and actual missing primes; no q=1-to-q>1 or source-to-cover transfer without its
         exact adapter.
-      state: narrowed
-      result: "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/lead-synthesis-20260926/result.md"
       freeze: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/astra-xhigh-20260926T013522Z/freeze.json
       r2_j2_continuation: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/result.md
       r2_j2_freeze: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/freeze.json
@@ -868,14 +871,12 @@ packages:
         remain valid; the earlier review''s endorsement of the solved formula holds only for lambda=1. The coupled-prefix
         sample d=4,h=2,k=5,lambda=1 passes R2, J2, H^P_6, H^Q_18 at a=0 and a=2 (reviewed "verified within the stated
         finite-prefix scope"); it stops before R_28 and the endpoints A8,B20.'
-      next_test: Review that scoped exclusion, then apply the global Xi/content criterion to every proposed corrected
-        first layer with nonzero epsilon. Couple corrected R2/J2 to complete power support and both membership endpoints;
-        do not resume the old R21-R27 subsystem. A necessary first-layer repair is not a full compatible pair. Keep
-        the unchanged polynomial Keller pair over C, complete finite P,Q arrays, exact nonzero Jacobian, all literal
-        source membership/endpoints and actual missing primes; no q=1-to-q>1 or source-to-cover transfer without its
-        exact adapter.
       evidence_scope: The old A1/A0=p/(s-a)^2 branch cannot terminate. Imported author/Astra evidence; not fresh Luna
         certification.
+      state: narrowed
+      result: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/refresh-synthesis-20260926/result.md
+      next_test: >-
+        Eliminate the corrected C2 family against G2 and the actual A_p,B_q endpoints in one fixed epsilon != 0 profile.
     square-resonance:
       task: Fresh Luna review of the imported constant-slope theorem AND the nested quartic-refill all-degree exclusion,
         including polynomial chart membership, degree-two/no-equilibrium exceptions and the monomial termination obstruction.
@@ -1403,8 +1404,6 @@ packages:
         the common leading-factor bounds and retired beta-free subtraction. Retain each actual q_i,e_i,beta_i,
         all finite endpoints and the same polynomial arrays. Prove a contradiction at the stated conditional
         profile scope or give a full-array control; no universal r>=2 theorem is needed for this branch.
-      state: narrowed
-      result: research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/result.md
       review: research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/review-independent-luna-low-20260925/review.md
       continuation: >-
         research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260925/result.md
@@ -1428,6 +1427,10 @@ packages:
         The shared-rho child retains its scoped no-go: the beta-free quotient of the two first-lower rows equals
         w_i^n_i phi(w_i^m_i) with rho phi^g constant, and its degree inequality is already implied by
         the top rows. The new discriminator is the beta-bearing row coupling, not a repeat of that subtraction.
+      state: narrowed
+      result: research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260926/result.md
+      next_test: >-
+        Eliminate shared source coefficients from beta-bearing rows across actual primes with remaining exact-J equations; test beyond top and off-residue bounds.
     source-restriction-injectivity:
       task: Restrict the unchanged polynomial Keller pair to the retained coordinate line of the common frame
         and derive its exact divided-difference collision equations from the admitted charts. Test whether

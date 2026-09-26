@@ -114,20 +114,19 @@ packages:
       task: Review the fixed-degree non-Keller normalization controls at their exact failed source hypotheses. Then
         require complete original-source infinity and retained-mark data for any incidence bound; intrinsic curve marks
         alone are insufficient.
-      state: narrowed
-      result: "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/lead-synthesis-20260926/result.md"
       evidence_refs:
       - COVERING_R4_E3_F2_RESIDUE_MAP_CONDITIONAL
       note: C3 deductions independently pass with scope conditional on imported QS/QSE/ZC, boundary-budget, PF/IB, and
         plane-source inputs; component map psi=t^2 and finite marks are fixed, but other components, full infinity data,
         and R6/R7 transfer remain open.
-      next_test: Review the fixed-degree non-Keller normalization controls at their exact failed source hypotheses.
-        Then require complete original-source infinity and retained-mark data for any incidence bound; intrinsic curve
-        marks alone are insufficient.
       candidate: research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/astra-xhigh-20260926T013522Z/result.md
       review_policy: Fresh independent Luna reconstruction of this exact imported author/Astra scope before promotion;
         preserve all source admission gates.
       freeze: research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/astra-xhigh-20260926T013522Z/freeze.json
+      state: blocked
+      result: research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/probe-20260926/result.md
+      next_test: >-
+        Supply one unchanged actual Keller pair with complete carrier, plane-infinity, support, and intersection ledger; evaluate R6 and R7 on that same source.
     residue-branch:
       task: Derive the complete finite and projective-infinity ramification ledger for the e=3,f=2 residue map.
       state: done
@@ -141,20 +140,19 @@ packages:
       task: Review the conditional deck restriction |Aut_K(L)| divides gcd(mu,1+n1) and the actual retained/missing
         exchange. Do not construct a deck transformation from this bound. Couple the admitted actual action to whole-plane
         regularity before any exclusion.
-      state: narrowed
-      result: "research/jobs/COVERING_GLOBAL/r4-residue/missing-prime-split/lead-synthesis-20260926/result.md"
       evidence_refs:
       - COVERING_R4_RESIDUE_SCOPE_AUDIT
       note: The conditional bookkeeping is reviewed; it does not prove one prime per image curve or complete source
         coverage.
-      next_test: Review the conditional deck restriction |Aut_K(L)| divides gcd(mu,1+n1) and the actual retained/missing
-        exchange. Do not construct a deck transformation from this bound. Couple the admitted actual action to whole-plane
-        regularity before any exclusion.
       candidate: research/jobs/COVERING_GLOBAL/r4-residue/missing-prime-split/astra-xhigh-20260926T013522Z/result.md
       review_policy: Fresh independent Luna reconstruction of this exact imported author/Astra scope before promotion;
         preserve all source admission gates.
       freeze: research/jobs/COVERING_GLOBAL/r4-residue/missing-prime-split/astra-xhigh-20260926T013522Z/freeze.json
       review: research/jobs/COVERING_GLOBAL/r4-residue/missing-prime-split/astra-xhigh-20260926T013522Z/fresh-astra-deck-review.md
+      state: blocked
+      result: research/jobs/COVERING_GLOBAL/r4-residue/missing-prime-split/worker-probe-20260926/result.md
+      next_test: >-
+        On one actual complete marked carrier, list compatible based generators and test any proposed lift against all of them.
     r4-r6-adapter:
       task: Test the named degree-eleven R4 carrier against reviewed R6 special-infinity, SP1/SP3, and separated-end predicates.
       state: done
@@ -183,20 +181,19 @@ packages:
       task: Review the same-source tangent-fibre genus lower bound g_w>=2m-2 and its additive same-value variant. Derive
         a conflicting upper bound from the complete actual source, retaining all tangent components and infinity marks;
         the conditional genus bound does not close R4.
-      state: narrowed
-      result: "research/jobs/COVERING_GLOBAL/r4-residue/r4-terminal/lead-synthesis-20260926/result.md"
       evidence_refs:
       - COVERING_R4_RESIDUE_SCOPE_AUDIT
       note: No complete same-source carrier inventory or exact R6/R7 consumer match is supplied; COVERING_R4_RESIDUAL
         remains open.
-      next_test: Review the same-source tangent-fibre genus lower bound g_w>=2m-2 and its additive same-value variant.
-        Derive a conflicting upper bound from the complete actual source, retaining all tangent components and infinity
-        marks; the conditional genus bound does not close R4.
       candidate: research/jobs/COVERING_GLOBAL/r4-residue/r4-terminal/astra-xhigh-20260926T013522Z/result.md
       review_policy: Fresh independent Luna reconstruction of this exact imported author/Astra scope before promotion;
         preserve all source admission gates.
       freeze: research/jobs/COVERING_GLOBAL/r4-residue/r4-terminal/astra-xhigh-20260926T013522Z/freeze.json
       review: research/jobs/COVERING_GLOBAL/r4-residue/r4-terminal/astra-xhigh-20260926T013522Z/fresh-astra-genus-review.md
+      state: blocked
+      result: research/jobs/COVERING_GLOBAL/r4-residue/r4-terminal/probe-20260926/result.md
+      next_test: >-
+        Find an actual (3,2) source outside the conditionally excluded three-polar carrier, with complete generic-v infinity ledger and same-level tangent census; test the genus bound.
 - id: r6-deep
   target: Resolve special-infinity depth and protected-rigid residuals without losing source scope.
   consumer: COVERING_R6_RESIDUAL
@@ -532,29 +529,31 @@ packages:
     u-fibre-hurwitz-tuple:
       task: Review the uniform construction for all ten three-pole partitions. If accepted, stop isolated u-tuple nonexistence;
         the missing work is simultaneous same-carrier incidence and source admission.
-      state: narrowed
       falsifier: no such tuple exists, contradicting the reviewed u-profile (0,3) and forcing a ledger recount.
-      next_test: "Couple the label-preserving tuple to one source’s complete u/v branch transports, marked polar sections, missing multisections, and nodal degenerations; establish actual source realization."
-      result: "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/u-fibre-hurwitz-tuple/lead-synthesis-20260926/result.md"
       candidate: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/u-fibre-hurwitz-tuple/astra-xhigh-20260926T013522Z/result.md
       review_policy: Fresh independent Luna reconstruction of this exact imported author/Astra scope before promotion;
         preserve all source admission gates.
       freeze: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/u-fibre-hurwitz-tuple/astra-xhigh-20260926T013522Z/freeze.json
       review: "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/u-fibre-hurwitz-tuple/review-independent-luna-low/review.md"
       review_freeze: "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/u-fibre-hurwitz-tuple/review-independent-luna-low/freeze.json"
+      state: blocked
+      result: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/u-fibre-hurwitz-tuple/result.md
+      next_test: >-
+        Establish source admission for enriched carrier and supply common u/v transports, marked incidences, and nodal data for one eleven-sheet tuple.
     v-profile-hurwitz-exclusion:
       task: Review the product-one transitive S11 constructions for all five profiles and 28 compatible partitions.
         If accepted, stop isolated v-Hurwitz exclusion and couple the actual u/v fibres with the full common carrier.
-      state: narrowed
       falsifier: every profile admits a tuple, so this test eliminates nothing.
-      next_test: "Couple the 28 product-one transitive S11 constructions by based braid transport on one marked carrier, retaining all eleven sheets and source-admission data."
-      result: "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/v-profile-hurwitz-exclusion/lead-synthesis-20260926/result.md"
       candidate: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/v-profile-hurwitz-exclusion/astra-xhigh-20260926T013522Z/result.md
       review_policy: Fresh independent Luna reconstruction of this exact imported author/Astra scope before promotion;
         preserve all source admission gates.
       freeze: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/v-profile-hurwitz-exclusion/astra-xhigh-20260926T013522Z/freeze.json
       review: "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/v-profile-hurwitz-exclusion/review-independent-luna-low-20260926/review.md"
       review_freeze: "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/v-profile-hurwitz-exclusion/review-independent-luna-low-20260926/freeze.json"
+      state: blocked
+      result: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/v-profile-hurwitz-exclusion/d-braid-partial-20260926/result.md
+      next_test: >-
+        Provide D prime parametrization and marked fibre points, common based access paths, eleven-sheet transports, and exceptional-fibre/infinity data; then test joint braid relations.
     pencil-fibration-ledger:
       task: >-
         Compute the directional ledger for the general target pencil w=au+bv and for any target
@@ -567,31 +566,30 @@ packages:
     r6-r7-action-degree-match:
       task: Review the exact action-compression obstruction below eleven sheets. R6/R7 transfer needs an actual source/cover
         and retained-mark adapter; matching scalar degree or sign representation is insufficient.
-      state: narrowed
       falsifier: an existing action matches degree, D' transposition and D (3,3,1^5) type, so the crosswalk gains a
         genuine same-carrier match.
-      next_test: Review the exact action-compression obstruction below eleven sheets. R6/R7 transfer needs an actual
-        source/cover and retained-mark adapter; matching scalar degree or sign representation is insufficient.
-      result: "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/r6-r7-action-degree-match/lead-synthesis-20260926/result.md"
       candidate: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/r6-r7-action-degree-match/astra-xhigh-20260926T013522Z/result.md
       review_policy: Fresh independent Luna reconstruction of this exact imported author/Astra scope before promotion;
         preserve all source admission gates.
       freeze: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/r6-r7-action-degree-match/astra-xhigh-20260926T013522Z/freeze.json
+      state: blocked
+      result: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/r6-r7-action-degree-match/lead-integration-20260926/result.md
+      next_test: >-
+        Produce source-derived action and field/cover map on same complete carrier; for nonfactoring action exhibit gamma with rho(gamma)=1 != q(gamma).
     van-kampen-incidence-audit:
       task: Fresh independent Luna audit of the frozen all-six-passport composition and all46 commit-pinned inputs.
         Preserve every C3/ADM/QS and actual-source import as a separate premise. A conditional carrier exclusion does
         not prove those premises or unrestricted R4. If a bridge fails, retain the valid suffix and name the exact repair.
-      state: narrowed
       falsifier: the contract already fixes all data, in which case the presentation itself must be written and tested.
-      next_test: Fresh independent Luna audit of the frozen all-six-passport composition and all46 commit-pinned inputs.
-        Preserve every C3/ADM/QS and actual-source import as a separate premise. A conditional carrier exclusion does
-        not prove those premises or unrestricted R4. If a bridge fails, retain the valid suffix and name the exact repair.
-      result: "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/van-kampen-incidence-audit/lead-synthesis-20260926/result.md"
       candidate: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/van-kampen-incidence-audit/astra-xhigh-20260926T013522Z/lead-composition-candidate.md
       review_policy: Fresh independent Luna reconstruction of this exact imported author/Astra scope before promotion;
         preserve all source admission gates.
       freeze: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/van-kampen-incidence-audit/astra-xhigh-20260926T013522Z/lead-composition-freeze.json
       review: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/van-kampen-incidence-audit/astra-xhigh-20260926T013522Z/fresh-astra-composition-review.md
+      state: narrowed
+      result: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/van-kampen-incidence-audit/lead-integration-20260926/u-profile-branch-audit.md
+      next_test: >-
+        Exclude genus-one one-pole u-fibre from actual Keller source hypotheses, or derive three-polar profile without assuming adapter.
     passport-clause-table:
       task: >-
         Apply the inertia types, S_11 and the five v-profiles as clauses to the three surviving

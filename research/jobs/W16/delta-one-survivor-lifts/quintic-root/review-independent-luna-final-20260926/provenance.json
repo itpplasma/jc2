@@ -1,0 +1,26 @@
+{
+  "review_base_commit": "f429fa2302bc0934ae2c9005b69f3be41d5cb8f0",
+  "review_inputs_match_base": true,
+  "candidate_packet_declared_base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "reviewer_model_identity": "gpt-6-luna internal Codex agent",
+  "outcome": "PASS",
+  "reviewed_scope": "Conditional quintic-root delta-one exclusion for one unchanged pair in I=C[t,st,s^2t,s^3t+s], even d>=6, coprime h,k>=2, full power identity and nonzero constant Jacobian; no chart admission or transfer claim.",
+  "source_sha256": {
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/astra-xhigh-20260926T013522Z/result.md": "a9895fe3fdaf4e8692174b7936958248fa5e4f5d8ece2c61f3fccf333a9a61d3",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/astra-xhigh-20260926T013522Z/lead-quintic-exclusion.md": "baa5b3d745f92ca64f4b9f3ab0d7209b7f56a97b4b64d02a8a9de7749d6926b8",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/astra-xhigh-20260926T013522Z/verify_euler.py": "fd7991f185cb6b4db5b6e8b05afa9207d135ffd6861921c5fd58dabf17408733",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/astra-xhigh-20260926T013522Z/candidate.patch": "71f2e225e09fb7f51dfc091ef63361ab13b06c4bf1b6d6045a4792c8348d6c98",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/astra-xhigh-20260926T013522Z/freeze.json": "540567de4c2dca744a1d27c8a71f0fbdfe63a12aa68d99de468c582c089aede0",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/astra-xhigh-20260926T013522Z/checks.txt": "4867ea9cbc43d8206de2788c0ce72e7e7427655317028db16d5f8301c6ab1b6b",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/generic-audit-20260926/result.md": "c7c0741e4c4fac47660cf331e9102a5e3b75dfd29afc8d4d17f14ee9d840c018"
+  },
+  "external_primary_source": {
+    "citation": "Janusz Gwozdziewicz, Injectivity on one line, arXiv:alg-geom/9305008v1, Theorem 1.1 and proof, pp. 1-2.",
+    "url": "https://arxiv.org/abs/alg-geom/9305008v1",
+    "sha256_from_candidate_freeze": "4cce6a7334640ea47036b1fb8c676e28da7946dbd15d0a48868b30d94c68585a",
+    "note": "Primary PDF path named by the packet was absent locally; theorem statement and proof were checked from the cited arXiv PDF. The hash is the packet freeze's recorded PDF hash."
+  },
+  "first_bad_bridge": null,
+  "verifier_role": "Corroborates exact algebraic identities; it is not the proof and no degree or exponent sampling is used to establish universality.",
+  "review_file": "research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-luna-final-20260926/review.md"
+}
