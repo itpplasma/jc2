@@ -84,22 +84,26 @@ packages:
         fails, return only the affected stratum to two-cubic-weight-system.md; preserve the reviewed (2,5)
         case. The linear eliminant has positive REAL roots, so dropping rational weights is not a valid repair.
     selected-profile-exhaustion:
-      state: narrowed
+      state: done
       result: "research/jobs/W16_BRIDGES/delta-one-closure-bridges/selected-profile-exhaustion/result.md"
+      repair: research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/selected-profile-prefilter-20260926/result.md
+      initial_review: research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/selected-profile-prefilter-20260926/initial-review/review.md
+      review: research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/selected-profile-prefilter-20260926/review-independent-wave8-20260926/review.md
+      review_freeze: research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/selected-profile-prefilter-20260926/review-independent-wave8-20260926/freeze.json
       after:
       - W16_BRIDGES/delta-one-closure-bridges/local-unit-transfer-review
       - W16_BRIDGES/delta-one-closure-bridges/cubic-source-compression-review
       - W16_BRIDGES/delta-one-closure-bridges/cubic-equilibria-termination-review
       - W16_BRIDGES/delta-one-closure-bridges/two-cubic-all-weights
-      review_policy: Fresh independent scope/continuity audit of the ten-row assembly; do not re-prove already reviewed row theorems.
+      review_policy: Independent Luna audit found and repaired the d=1,2 source-degree gap; the repair-only recheck passes with scope.
       task: >-
         Review selected-profile-exhaustion/result.md as a finite same-source assembly. Verify that the reviewed
         ODE classification is exhaustive at this carrier, every one of its ten rows lands in a passed exclusion
         at the exact h,k,d and endpoint scope, and the repaired [3,3] coordinate scaling is used. Check that no
         row silently imports another source pair or converts conditional chart admission into universal admission.
       next_test: >-
-        On a pass, promote only the selected q_chart=1,n=3,beta=s,delta=1 exclusion. Retain other q=1 parameters,
-        higher delay, q>1 and the source-wide selector as separate open obligations.
+        Continue on other q=1 chart parameters, higher delay, q>1 profiles, or the source-wide selector. This excludes
+        only the selected q_chart=1,n=3,beta=s,delta=1 profile under its actual-chart and same-source hypotheses.
 
 - id: global-constant-field-adapters
   consumer: W16_SCOPE_ASSEMBLY
