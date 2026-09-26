@@ -183,25 +183,29 @@ packages:
       state: narrowed
       result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/singleton-boundary-matrix-factorization-20260926.md"
       literature_audit: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/global-source-low-multiplicity-orevkov-audit-20260926.md"
+      singleton_image_narrowing: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/singleton-singular-image-20260926.md"
       prior_result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/worker4-source-wide-branch-application-20260926.md"
       review_policy: >-
         First independently audit the source-global claims: A and the reduced boundary ideal are finite free
         R=C[P,Q] modules of rank mu; the determinant divisor of b->A; the singleton matrix factorization
         MN=NM=h I_mu; and the source-diagonal split after etale base change. Separately verify the primary
-        literature adapter that a noninvertible Keller map has field degree mu>=5. Do not promote the matrix
-        factorization itself to an exclusion.
+        literature adapter that a noninvertible Keller map has field degree mu>=5, and audit the derived
+        singleton theorem that its unique image curve Gamma must be singular by combining the retained-sheet
+        deficit with the generic-line Euler formula. Do not promote the matrix factorization itself to an exclusion.
       task: >-
-        Work only on the load-bearing source-wide residual. For r=1 use the singleton finite-free matrix
-        factorization and both Keller derivations to force a second trivial source factor, a forbidden pole/zero,
-        or literal-R reciprocal integrality. In parallel derive an actual-source semigroup/conductor lower bound
-        at the unique missing M-place from the BGV chart and generic Keller pencil. The global-budget audit has
+        Work only on the load-bearing source-wide residual. For r=1 exploit that the unique image Gamma is
+        forced to be a singular rational plane curve, together with the singleton finite-free matrix factorization
+        and both Keller derivations, to force a second trivial source factor, a forbidden pole/zero, or literal-R
+        reciprocal integrality. In parallel derive an actual-source semigroup/conductor lower bound at the unique
+        missing M-place from the BGV chart and generic Keller pencil. The global-budget audit has
         proved Euler/Riemann-Hurwitz/adjunction/Bezout counting alone insufficient, so do not add another scalar
         ledger. Orevkov section 2.4 may be used only after proving its one-dicritical/two-characteristic-pair/(*) 
         hypotheses on the same source. Retain all r>=2 records as a separate same-source branch.
       next_test: >-
         Prove one genuinely new source implication: either (i) a differential residual-block theorem for the
-        singleton matrix factorization, or (ii) an M-place semigroup/conductor bound strong enough to contradict
-        the global budget. Apply the independently reviewed mu>=5 prefilter before any fixed-degree branch.
+        singleton matrix factorization on the forced singular Gamma, or (ii) an M-place semigroup/conductor bound
+        strong enough to contradict the global budget. Split f=1 first, where A/p is the normalization module of
+        Gamma, from f>1. Apply the independently reviewed mu>=5 prefilter before any fixed-degree branch.
     source-delay-one-barrier-review:
       state: done
       result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/source-delay-one-barrier-review/result.md"
