@@ -1,0 +1,24 @@
+{
+  "task": "d4-repair-eliminant",
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "consumer": "W16_INTEGRALITY",
+  "worker_id": "/root/wave8_lead3_integrality/wave8_d4_repair",
+  "inputs": {
+    "research/jobs/W16_REFILL/c2-tail-intersection/d4-repair-eliminant/worker-wave7-luna-20260926/reproduce.py": "5222dde49ca3d8a3b69286d4e06092a42d213087a127630537c51e1829bb4daa",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/result.md": "ff0333df9b561e35cf704a0f49020162ae0229ac1da4db7982736f011352cf2d"
+  },
+  "result_sha256": "bdd047c1b395322f46f7e40fdefe7d826c68948e7fbc6f600abcc3a44c0e388c",
+  "worktree_patch_sha256": "12199387e2d2a1e948feb475b70ed2357b89a09a2d6e0986aff5145e6274c7ac",
+  "independent_review": {
+    "reviewer_id": "/root/wave8_lead3_integrality/wave8_d4_independent_review",
+    "status": "confirmed direct row extraction and exact remainder; evidence only",
+    "reviewed_base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+    "review_input_files_sha256": {
+      "research/jobs/W16_REFILL/c2-tail-intersection/d4-repair-eliminant/worker-wave7-luna-20260926/reproduce.py": "5222dde49ca3d8a3b69286d4e06092a42d213087a127630537c51e1829bb4daa",
+      "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/result.md": "ff0333df9b561e35cf704a0f49020162ae0229ac1da4db7982736f011352cf2d"
+    },
+    "reviewed_patch_sha256": "12199387e2d2a1e948feb475b70ed2357b89a09a2d6e0986aff5145e6274c7ac",
+    "patch_note": "Digest identifies the exact frozen result patch associated with the independently checked row derivation; reviewer derived from the base control and independently recomputed the remainder."
+  },
+  "scope": "fixed n<=7 lower prefix, both a8,b8 free; no whole-branch conclusion"
+}

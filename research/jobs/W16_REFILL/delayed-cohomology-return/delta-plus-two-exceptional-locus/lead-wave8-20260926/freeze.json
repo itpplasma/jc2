@@ -1,0 +1,13 @@
+{
+  "task": "delta-plus-two-exceptional-locus",
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "consumer": "W16_INTEGRALITY",
+  "worker_id": "/root/wave8_lead3_integrality/wave8_delayed_exceptional",
+  "inputs": {
+    "research/jobs/W16_REFILL/delayed-cohomology-return/delta-plus-two-exceptional-locus/worker8-endpoint-specializations-20260926.md": "e6bde742a45cf6ca654e33e0bb8fa010da65c4ab1981516265aee840d00b8a1f",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/delta-plus-two-exceptional-locus/worker8-freeze-20260926.json": "454f1a3e8599a01ec1ac8b6fcf0d849f1152cdbb833071158c0f1b28178cc9f4"
+  },
+  "result_sha256": "1bb726d676af0e774898a359ca1996d5a23d8daf2ce31e3b8f285c17c9201151",
+  "worktree_patch_sha256": "1676169f01ff991463df12668e6a0ecf4a95a56fe3f86eaf640284b0e6a2ec0f",
+  "review_status": "No independent review claimed; scoped block/narrowing only, no promotion."
+}

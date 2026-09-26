@@ -1,0 +1,12 @@
+{
+  "task": "marked-two-root-saturation",
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "consumer": "W16_INTEGRALITY",
+  "worker_id": "/root/wave8_lead3_integrality/wave8_marked_saturation",
+  "inputs": {
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/result.md": "ff0333df9b561e35cf704a0f49020162ae0229ac1da4db7982736f011352cf2d"
+  },
+  "result_sha256": "b23d9123afcb536cadb79f8816fd45779da27e2cde3e7f7c2c14266a19085a43",
+  "worktree_patch_sha256": "f1843947bfaf92969baea8fa9e86d878aa00bc3b5151a5000559ea55a9cdb6c5",
+  "review_status": "No independent review claimed; scoped block/narrowing only, no promotion."
+}

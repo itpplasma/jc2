@@ -1,0 +1,12 @@
+{
+  "task": "rprime-cokernel-chain",
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "consumer": "W16_INTEGRALITY",
+  "worker_id": "/root/wave8_lead3_integrality/wave8_rprime_cokernel",
+  "inputs": {
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/result.md": "ff0333df9b561e35cf704a0f49020162ae0229ac1da4db7982736f011352cf2d"
+  },
+  "result_sha256": "d8e6edce238b3eeeb4614477939b78c1fffd1b1bca8ead86ce6a289701899170",
+  "worktree_patch_sha256": "2a91c382560ddedbabdbd33b182bfcae794e7e057073131a04271ebfb2b15d3b",
+  "review_status": "No independent review claimed; scoped block/narrowing only, no promotion."
+}

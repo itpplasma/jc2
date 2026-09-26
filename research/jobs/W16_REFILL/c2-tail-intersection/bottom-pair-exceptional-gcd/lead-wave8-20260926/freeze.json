@@ -1,0 +1,12 @@
+{
+  "task": "bottom-pair-exceptional-gcd",
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "consumer": "W16_INTEGRALITY",
+  "worker_id": "/root/wave7_lead4_scope/wave7_lead4_w4",
+  "inputs": {
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/result.md": "d1f278476e73824f15987b382853577a054cab2d42b236c86b53a682afd57c45"
+  },
+  "result_sha256": "7946d8aa2565af67357d224247b9752595212dee07c084abf1f2afb77d1fa905",
+  "worktree_patch_sha256": "59cc5d67ee38ad4a519fc0b5e6287982077c34002575363a4470d527d2da01ec",
+  "review_status": "No independent review claimed; scoped block/narrowing only, no promotion."
+}
