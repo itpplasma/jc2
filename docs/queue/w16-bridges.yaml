@@ -282,7 +282,9 @@ packages:
       state: open
       candidate: research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/mixed-beta-source-reductions-20260926.md
       freeze: research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/mixed-beta-source-reductions-20260926.freeze.json
-      review_policy: Fresh independent Luna reconstruction; the 406 exact checks are corroboration, not acceptance.
+      continuation_candidate: research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/mixed-beta-coprime-poles-20260926.md
+      continuation_freeze: research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/coprime-poles-20260926.freeze.json
+      review_policy: Fresh independent Luna reconstruction; the original 406 checks and continuation's 225 checks are corroboration, not acceptance.
       task: >-
         Review Theorem A's simple-pole source-coordinate construction, affine residue and equality of WHOLE
         source intersections. Check a1=q*beta_e, the actual e=2 selected-chart transfer and its zero-branch
@@ -291,8 +293,15 @@ packages:
         all lower beta coefficients, sigma positive/zero/negative, and the symbolic q=3,e=2 mixed family.
         Run check_mixed_beta_source_reductions_20260926.py. Read the supplied full proof before launching
         another source-degree or beta-degree census. Return exact accepted scopes or the first failed bridge.
+        Separately reconstruct mixed-beta-coprime-poles-20260926.md: the FULL cyclic norm, its missing
+        x^-1*Y^(q-1) coefficient, both discarded-term bounds, and the no-cancellation normal form for
+        gcd(q,r)=1 and e<=min(q,r). Check the exact low-band test, lawful source shear, prime-q corollary
+        and the symbolic degree-seven family. Run check_coprime_poles_and_phase_20260926.py; its matrix-norm
+        oracle is independent of its resultant calculation. Do not infer any result on noncoprime poles.
       next_test: >-
-        On acceptance send the same-source q=1 transfer to the existing e2 mixed-support and selected-profile
-        owners, recomputing source degrees and delay. Apply the tail exclusion only on its actual residue
-        predicate. Keep higher poles outside the certificate, interacting beta residue classes, other e,
-        higher delay and terminal nondividing forms open. This review is not a duplicate full-family solver.
+        On acceptance send the same-source q=1 transfer and coprime-pole exclusion to existing source
+        owners, recomputing all source degrees and delay. Prime q>=e leaves only positive poles r<e after
+        the stated source shear; e=2 leaves r=1, handled by Theorem A only at its accepted scope.
+        Keep noncoprime composite-q poles, no-positive-pole records, short poles outside the accepted
+        certificate, higher delay and terminal nondividing forms open. Preserve separate verdicts for
+        the original and continuation claims; this is the same review owner, not another full-family solver.
