@@ -1,0 +1,28 @@
+{
+  "read_base": "67bf904b89c94de760bbe61871a4eab73056298f",
+  "integration_refresh": "e1f16a1a63a7928f02d73c31127039eb6d095cb0",
+  "proof_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "checker_commit": "94cbdf702ca707cedef47751f47f94b89f1096c4",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "status": "AUTHOR-PROOFS-PENDING-INDEPENDENT-REVIEW",
+  "artifacts": {
+    "mixed-beta-source-reductions-20260926.md": {
+      "sha256": "56b183c876ece799dac5ba74ef64bae55dfbed6dbedf053bbcc560833e6f7251",
+      "git_blob": "c12b66745f18b0a1b2f169a2c3f17043c794fb04"
+    },
+    "check_mixed_beta_source_reductions_20260926.py": {
+      "sha256": "da36c9a94eab6aaa81920b38d24f5423ad22b3316181c2680ad0cbadb7f07630",
+      "git_blob": "56c8ef269e8d3ddc8ae9d38fe7932b625aab620b"
+    }
+  },
+  "verification": {
+    "status": "PASS",
+    "checks_passed": 406,
+    "sympy": "1.14.0",
+    "scope": "finite exact corroboration; not independent mathematical review",
+    "command": "python3 check_mixed_beta_source_reductions_20260926.py"
+  },
+  "boundary": "No full ramified-chart coverage, no e=2 selector, no delay preservation, no terminal nondividing exclusion; W16 and JC2 remain OPEN.",
+  "review_queue_commit": "8b7d57b71cd3b0aec1da9b85c85c730ce174933f",
+  "publication_refresh": "7db8500481b22e250fe85f7a43afc855d90f42e4"
+}
