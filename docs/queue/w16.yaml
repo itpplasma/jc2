@@ -1470,15 +1470,13 @@ packages:
   jobs:
     euler-strata-pilot:
       state: open
-      task: Freeze the complete source-derived Euler-field coefficient locus and exact review scopes before a bounded
-        CAS pilot. Remove constant/quartic branches only after their reviews. On the surviving sextic strata retain
-        the repeated-root fibre, all equilibria and no-equilibrium cases, and every necessary chart condition. Return
-        a complete exact residual parameter component or an exclusion certificate; matching spectra alone is not
-        a polynomial eigenpair.
-      next_test: Use the exact jump-start coefficient table when available. Split only disjoint declared parameter
-        strata. Stop once a compatible global field is isolated; pass it to full polynomial eigenfunctions instead
-        of extending local jets. Any acluster/scluster pilot first checks actual software, allocation and limits;
-        none was launched in this strategy wave.
+      task: Validate the frozen exact Euler jump-start as the input to any computation. Replay all source-chart
+        equations and five equilibrium strata, then independently attack the claim that only the explicit weights{2,3}
+        sextic field survives. Do not run a generic parameter scan or rediscover the buried quartic exclusion.
+      next_test: 'Coordinate with sextic-global-euler/field-classification-review: this capsule owns exact independent
+        computational oracles and deliberate mutations, the review capsule owns the universal proof. If the classification
+        passes, every equilibrium-only cluster survey is finished. Forward only the fixed global polynomial eigenfunction
+        recurrence and explicit unresolved full-support systems.'
     full-support-compatibility-pilot:
       state: open
       after:
@@ -1487,9 +1485,10 @@ packages:
         with the complete P,Q-induced field identity, full Jacobian, power support and both chart memberships. Test
         the all-support augmented compatibility on every pivot patch for at most two explicitly admissible degree
         labels, with independent exact reconstruction.
-      next_test: A finite certificate proves only its declared scope. Continue only if it exposes an exceptional
-        component or a candidate degree-uniform identity; stop before default degree escalation. Retain discarded
-        denominators and all nonzero conditions, and use positive Keller and false finite-jet controls.
+      next_test: Use the explicit fixed sextic field and FIRST prove the recurrence support bound before forming
+        finite matrices. Freeze at most two degree labels that distinguish a stated candidate uniform obstruction;
+        keep the exact top coefficient and bottom equation. Finite eigenspaces only suggest or falsify a formula.
+        Stop if no new all-degree mechanism appears; no generic equilibrium or arbitrary-degree escalation.
     numerical-exceptional-strata:
       state: blocked
       task: Given an unresolved frozen finite FULL-system compatibility component and a named generic obstruction
@@ -1499,3 +1498,38 @@ packages:
         four documented seeds each and32 paths each under the strategy pilot cap; exact algebraic reconstruction
         and an independent full-system check are mandatory. Numerical nonexistence, small residuals or failed reconstruction
         give no verdict.
+
+- id: sextic-global-euler
+  consumer: W16_INTEGRALITY
+  inputs:
+  - W16_INTEGRALITY
+  target: Test the exhaustive necessary sextic-field reduction and then the exact global polynomial eigenpair problem;
+    this is a scoped W16 source obstruction, not unrestricted JC2.
+  falsifier: A missed source-chart/equilibrium stratum invalidates exhaustion, or a proposed uniform eigenfunction
+    obstruction is contradicted by exact finite polynomials satisfying the complete equations.
+  strategy: research/coord-20260926/replenishment/euler-jumpstart.md
+  jobs:
+    field-classification-review:
+      state: narrowed
+      candidate: research/coord-20260926/replenishment/euler-jumpstart.md
+      freeze: research/coord-20260926/replenishment/euler-jumpstart-freeze.json
+      review_policy: Fresh independent Luna reconstruction; author/Astra exact checks are not promotion.
+      task: Independently review the necessary source-chart Euler compression and exhaustive sextic equilibrium
+        classification in the frozen jump-start. Check both field membership tests plus V(z), all five strata including
+        degree-two and absent-equilibrium cases, every eliminated denominator, the positive-weight resultant, and
+        the legal normalization retaining a,e in the original chart.
+      next_test: A scoped pass identifies one residual FIELD with weights{2,3}; it does not establish polynomial
+        eigenfunctions, full source membership, or a Keller pair. Keep the existing nested quartic proof under its
+        separate square-resonance review.
+    normalized-polynomial-eigenpair:
+      state: open
+      task: For the explicit normalized sextic vector field in euler-jumpstart equation9 (e=1, alpha=3/8), decide
+        whether global polynomials H2,H3 can satisfy V(H2)=2H2, V(H3)=3H3 and constant nonzero Jacobian. Work in
+        the whole polynomial ring without a degree bound. A no-pair theorem there excludes the admitted source profile
+        after the separate field-reduction review; any survivor still needs the original a,e chart, power identity
+        and endpoints.
+      next_test: 'Use COMPLETE recurrence10, including j0 and j=n+1. First prove or refute the proposed support
+        bound deg(p_j)<=n+2j for t-degree n: descending recursion divides by alpha*x^5, raises degree by at most
+        two per t level, and retains the resonant homogeneous term x^(3j); polynomial divisibility and resonances
+        need explicit checks. Then seek a degree-uniform obstruction, not just finite kernel ranks. Study polynomial
+        eigenfunctions/rational first integrals in adjacent-field literature without assuming complete flow.'

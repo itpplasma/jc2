@@ -65,6 +65,30 @@ source-budgeted separation certificate on the complete two-point correspondence.
 They reopen when the named cluster/support or independent pole budget is supplied.
 Their missing inputs are not assumed merely to create more runnable work.
 
+## Detailed update: one explicit residual field
+
+The final audit recovered an already-imported all-degree quartic exclusion in
+square-resonance/quartic-refill. It is queued for independent Luna review,
+not counted as a new discovery. The new Euler jump-start then retains every
+source-chart condition and all five equilibrium strata. Its author calculation
+leaves a single normalized necessary sextic field with weights {2,3}, together
+with the exact original-chart adapter and complete eigenfunction recurrence.
+Fifty exact identity/control checks passed; the universal classification still
+needs independent Luna reconstruction. No polynomial eigenpair is supplied.
+
+This replaces generic field-parameter surveys with a concrete global problem:
+decide whether that fixed field has two polynomial eigenfunctions of weights
+2 and3 with constant nonzero Jacobian. The complete recurrence suggests an
+explicit degree-of-coefficient bound to prove before any finite matrix pilot.
+A uniform nonexistence theorem would close this selected sextic profile after
+source-adapter review; it would not supply all-chart or q>1 coverage.
+
+The whole-proof gap challenge also adds a distinct cross-lane test: can
+pairwise-disjoint actual missing primes prohibit the finite retained-fibre
+defect on an admitted common-prime class? Its sharp existing control fails
+disjointness, so a new exact countercontrol or a complete source-retention
+lemma is informative. Keep generic-divisibility and exhaustive-cover gates.
+
 ## Sorting and parallel capacity
 
 Six Astra screens covered the 2020 bank records at claim/family level, with a

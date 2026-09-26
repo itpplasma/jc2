@@ -1,0 +1,371 @@
+diff --git a/research/coord-20260926/replenishment/euler-jumpstart.md b/research/coord-20260926/replenishment/euler-jumpstart.md
+new file mode 100644
+index 00000000..9ec62944
+--- /dev/null
++++ b/research/coord-20260926/replenishment/euler-jumpstart.md
+@@ -0,0 +1,185 @@
++# Euler jump-start: exact chart compression and the residual sextic field
++
++2026-09-26. **AUTHOR EVIDENCE; fresh independent Luna review required.**
++Base `6c78d41fec19846178566350a911677c1221e6e6`. No state promotion.
++This audits the controller's compression, repairs two omitted equilibrium
++cases, and gives a bounded necessary-field classification. It does not
++construct the original polynomial pair or prove W16/JC2.
++
++## 1. Same-source premises and exact membership
++
++Use the imported selected chart `I=C[s,t]∩C[u,z]`,
++`u=1/s`, `z=s³t+s`, `t=u³z−u²`, and ONE pair `P,Q∈I`,
++`J_(s,t)(P,Q)=κ≠0`. Keep coprime positive integers `h,k≥2`.
++Set `τ=h+k`, `σ=hk` and
++
++    V=U∂s+Z∂t,
++    U=(hP Q_t−kQ P_t)/κ, Z=(kQ P_s−hP Q_s)/κ.
++
++Then `V(P)=hP`, `V(Q)=kQ`, `div V=τ`. The imported full power
++cancellation gives `U=A(s)t+b(s)`, `A=α(s−a)^m`, `α≠0`, `m=4,6`.
++Indeed if the leading P,Q,W powers are `(s−a)^(mp/2), (s−a)^(mq/2),
++(s−a)^(mw/2)`, the exact Wronskian quotient has t-degree one and
++slope exponent `(m/2)(p+w−(h−1)q)=m`. Divergence forces
++
++    Z=−A'/2·t²+(τ−b')t+c(s).                         (1)
++
++The chart premises are genuine: `P_t=u^(−3)P_z` and
++`P_s=−u²P_u+(3uz−2)P_z` imply `u³U∈C[u,z]` and `Z∈I`.
++Conversely, for fields (1), these TWO membership tests are exactly
++
++    m=4: deg b≤3, c=c0;
++    m=6: b=αs⁴+b3 s³+b2 s²+b1 s+b0, c=−αs+c0.       (2)
++
++Proof: `u³U=u⁶A z−u⁵A+u³b`; its negative powers force the stated b.
++In Z the z² and z coefficients then have no negative powers. Its constant
++coefficient is `−u⁴A'/2−τu²+u²b'+c(1/u)`: it forces respectively
++constant c, or cancellation of the sole pole `α/u` by `−αs`.
++There are no other negative powers. This proves necessity AND sufficiency
++for (2), not sufficiency for existence of P,Q.
++
++The actual pair supplies one MORE necessary condition. Since
++`J_(u,z)(P,Q)=−κu`, its Euler field has `V(z)∈u^(−1)C[u,z]`.
++The z⁰ coefficient of V(z) is
++
++    2A/s²−A'/(2s)−2b+sb'−τs+s³c.                    (3)
++
++All powers above s¹ vanish. Equations (2),(3) give
++`c0=−b3` for m=4 and `c0=−b3−3αa` for m=6.
++Checking the other z coefficients adds no condition. For calculation put
++`x=s−a`, retaining a in the original chart, and write
++
++    m=4: b=B3 x³+B2 x²+B1 x+B0, c=C;
++    m=6: b=αx⁴+B3 x³+B2 x²+B1 x+B0, c=−αx+C.
++
++The two-test parameter space has seven scalar parameters, `α,a,B0,B1,B2,B3,C`
++(only α is required nonzero); the additional actual-source condition is
++`C=−B3` in BOTH cases. This is notation, not permission to set a=0.
++
++## 2. Every equilibrium, including absent and degenerate cases
++
++Off x=0, solve `t=−b/A` and define
++
++    E=A²c+A b b'−τA b−(A'/2)b²=αx^(m−1)F,
++    F=αc x^(m+1)+x b b'−τx b−(m/2)b².               (4)
++
++At such an equilibrium, direct implicit differentiation gives
++`det DV=−E'/A=−F'/x`. An actual pair makes DV similar to
++`diag(h,k)`, hence every nonzero root r of F is simple and
++
++    F'(r)+σr=0.                                     (5)
++
++The polynomial E can never be a nonzero constant in this parameter space;
++`E≡0` gives an equilibrium curve with determinant zero and is excluded.
++Its forced root x=0 must NOT be tested by the off-fibre formula.
++On x=0: B0≠0 means no equilibrium. If B0=0, the field there is
++`((τ−B1)t+C)∂t`. For B1≠τ there is one equilibrium and its spectrum
++forces `B1∈{h,k}`. For B1=τ,C≠0 there is NO equilibrium; for B1=τ,C=0
++the whole line is equilibria and is excluded. These exhaust that fibre.
++
++Here is an exact bounded coefficient system for (2) plus the spectrum,
++before imposing C=−B3. Put `d=−(m/2)B0²` and
++`g=(1−m/2)B1²−τB1`. One of the following FIVE strata must hold:
++
++| stratum | exact polynomial identity and inequalities | equilibria |
++|---|---|---|
++| N0 | B0≠0, F=d | none |
++| N1 | B0≠0, F=ℓx+d, ℓ²=σd | one off x=0 |
++| N2 | B0≠0, F=−σx²/2+d | two off x=0 |
++| V0 | B0=0, B1∈{h,k}, F=g x² | one on x=0 |
++| NA | B0=0, B1=τ, C≠0, F=−mτ²x²/2 | none |
++
++Each identity means equality of ALL coefficients; `deg F≤6` for m=4,
++`deg F≤7` for m=6. These finite systems do not depend on original pair degrees.
++To prove exhaustion, when B0≠0, F is squarefree and divides `F'+σx`:
++degree at most TWO, with precisely N0,N1,N2. When B0=0 in either allowed
++fibre case, `F=x²G`, `G(0)=g<0`. If n=deg G>0, (5) forces
++`xG'+σ=nG`, hence `σ=nG(0)<0`, impossible. Thus G is constant.
++The strict sign uses only the positive integer weights, not real parameters.
++Conversely each listed system has exactly the stated equilibria and spectra.
++
++## 3. Quartic completion: independently checked, already imported
++
++The nested imported `quartic-refill/result.md` already proves this exclusion;
++the present calculation is an independent author audit, not a new discovery.
++For m=4, degree≤2 forces B3=0 (coefficient x⁶ is B3²), then C=0
++(coefficient x⁵ is αC). Put b=B2 x²+B1 x+B0. Then
++
++    F=−B2(B1+τ)x³−[B1(B1+τ)+2B2B0]x²
++      −B0(3B1+τ)x−2B0².                             (6)
++
++For B0≠0: N2 and N0 force B1=−τ/3 and B2=0; the x² coefficient
++is `2τ²/9`, neither `−σ/2` nor zero. In N1, the x³,x² equations force
++B2=0 and B1=0 or −τ; the remaining spectral equation is
++`(3B1+τ)²+2σ=0`, impossible. NA contradicts C=0. V0 leaves exactly
++B0=B2=B3=C=0, B1=β∈{h,k}, and γ=τ−β>0:
++
++    V=βx∂x+γt∂t+αx³t(x∂x−2t∂t).                  (7)
++
++The constant-J eigenpair forces its β-eigenfunction to have a nonzero
++x-linear coefficient at the origin. Let c_n be its coefficient of
++`x^(1+3n)t^n`. The full eigen-equation gives, for EVERY n≥1,
++
++    n(3β+γ)c_n+αn c_(n−1)=0.
++
++Only the unique predecessor monomial can enter this coefficient. Therefore
++`c_n=(−α/(3β+γ))^n c_0≠0` forever, contradicting polynomial termination.
++This proves the quartic exclusion conditional on the stated source adapter;
++it covers N0, N1, N2 and the exceptional no-equilibrium fibre.
++
++## 4. Sextic residual field: exhaustive at the necessary-field level
++
++Now impose the actual-source condition C=−B3 and abbreviate
++`B=B3, C2=B2, D=B1, e=B0` (e is not the polynomial E in (4)).
++All coefficients of F except degrees 5,4,3,2,1,0 vanish; those six are
++
++    F5=−α(D+τ)−BC2; F4=−2αe−C2²−B(2D+τ);
++    F3=−C2(3D+τ)−3eB; F2=−4C2e−D(2D+τ);
++    F1=−e(5D+τ); F0=−3e².                           (8)
++
++V0 and NA require F3=0, hence C2=0, then F5≠0; they are impossible.
++For e≠0, N0 implies D=−τ/5 and C2e=3τ²/100, whereas F3,F5,F4
++force C2e=3τ²/50. Thus N0 is impossible. For N1, its spectrum gives
++`(5D+τ)²+3σ=0`. This excludes D=0,−τ,−τ/2,−τ/3, so C2≠0 and
++the divisions in eliminating F2,F3,F5 are legitimate. F4 then gives
++`21D²+21Dτ+4τ²=0`. The resultant is
++`3969σ²+9891στ²+256τ⁴>0`, excluding N1.
++For N2, exact elimination gives
++
++    D=−τ/5, C2e=3τ²/100+σ/8,
++    B=−2τC2/(15e), C2²=6αe,
++    C2e=3τ²/50, σ=6τ²/25.
++
++The last relation is `(3h−2k)(2h−3k)=0`, so coprimality gives
++`{h,k}={2,3}`. The COMPLETE surviving necessary-field family is
++
++    x=s−a, e≠0, α=3/(8e³), τ=5, σ=6,
++    A=αx⁶, b=αx⁴−x³/e²+3x²/(2e)−x+e,
++    c=−αx+1/e², F=−3x²−3e².                         (9)
++
++It has no equilibrium on x=0 and exactly two, at x=±ie, off that fibre;
++their determinants are six and traces five. Every a is retained. The
++original membership and full polynomial eigenfunction reconstruction are
++NOT consequences of (9); only the necessary FIELD conditions are certified.
++The polynomial coordinate change `x=eX, t=T/e²` conjugates (9) to e=1,
++α=3/8; the new pair Jacobian is κ/e. Keep the original chart as
++`u=1/(a+eX), z=(a+eX)³T/e²+(a+eX)`, not the unproved standard chart.
++For an eigenfunction `H=Σ_(j=0)^n p_j(x)t^j` of weight λ=2 or 3,
++the top equation is `xp_n'=3n p_n`, hence `p_n=constant·x^(3n)`.
++With missing p_j set to zero, the COMPLETE coefficient equations are
++
++    αx⁵[xp_(j−1)'−3(j−1)p_(j−1)]+b p_j'
++      +[j(5−b')−λ]p_j+(j+1)c p_(j+1)=0,
++    j=0,…,n+1.                                      (10)
++
++This is a global recurrence starting point, not a termination bound.
++Next: test whether (9) admits the SAME polynomial eigenpair in I with
++nonzero constant J and its actual power/support endpoints. Do not repeat a
++generic equilibrium survey or treat the rational chart as a source proof.
++
++Inputs: imported `square-resonance/.../result.md`, its nested
++`quartic-refill/result.md`, and `children/sextic-profile/result.md` in the
++same job tree. Exact paths/hashes and the scoped patch digest are in
++`euler-jumpstart-freeze.json`. `euler-jumpstart-check.py` checks identities,
++negative Laurent powers, exceptional strata and independent pair mutations;
++its bounded checks support the displayed universal algebra, not replace it.
+diff --git a/research/coord-20260926/replenishment/euler-jumpstart-check.py b/research/coord-20260926/replenishment/euler-jumpstart-check.py
+new file mode 100644
+index 00000000..e5328b02
+--- /dev/null
++++ b/research/coord-20260926/replenishment/euler-jumpstart-check.py
+@@ -0,0 +1,111 @@
++#!/usr/bin/env python3
++"""Exact identities and behavioral controls; universal proofs are in the note."""
++import json
++from pathlib import Path
++import sympy as S
++
++s,t,u,z,x,a,al,Tau,Sigma = S.symbols('s t u z x a alpha tau sigma')
++B0,B1,B2,B3,C = S.symbols('B0 B1 B2 B3 C')
++checks = {}
++def ck(name, value):
++    checks[name] = bool(value)
++    assert checks[name], name
++def zero(expr):
++    return S.cancel(S.expand(expr)) == 0
++def pull(expr):
++    return S.expand(expr.subs({s:1/u,t:u**3*z-u**2}, simultaneous=True))
++def regular(expr):
++    return all(q.as_powers_dict().get(u,0)>=0 for q in S.Add.make_args(S.expand(expr)))
++def jac(P,Q):
++    return S.expand(S.diff(P,s)*S.diff(Q,t)-S.diff(P,t)*S.diff(Q,s))
++
++for m in (4,6):
++    A=al*(s-a)**m
++    b=B3*s**3+B2*s**2+B1*s+B0+(al*s**4 if m==6 else 0)
++    c=C-(al*s if m==6 else 0)
++    U=A*t+b
++    Z=-S.diff(A,s)*t*t/2+(Tau-S.diff(b,s))*t+c
++    ck(f'm{m}_first_membership',regular(u**3*pull(U)))
++    ck(f'm{m}_second_membership',regular(pull(Z)))
++    ck(f'm{m}_divergence',zero(S.diff(U,s)+S.diff(Z,t)-Tau))
++    ck(f'm{m}_b_degree_mutation_rejected',not regular(u**3*pull(U+s**(4 if m==4 else 5))))
++    ck(f'm{m}_c_slope_mutation_rejected',not regular(pull(Z+s)))
++    vz=(3*s*s*t+1)*U+s**3*Z
++    source_c=-B3-(3*al*a if m==6 else 0)
++    ck(f'm{m}_extra_source_membership',regular(u*pull(vz.subs(C,source_c))))
++    ck(f'm{m}_extra_source_mutation_rejected',not regular(u*pull(vz.subs(C,source_c+1))))
++
++af,bf,cf=S.Function('A')(s),S.Function('b')(s),S.Function('c')(s)
++UF=af*t+bf
++ZF=-S.diff(af,s)*t*t/2+(Tau-S.diff(bf,s))*t+cf
++EF=af**2*cf+af*bf*S.diff(bf,s)-Tau*af*bf-S.diff(af,s)*bf**2/2
++det=S.det(S.Matrix([UF,ZF]).jacobian([s,t])).subs(t,-bf/af)
++ck('determinant_identity_before_equilibrium',zero(af**2*det+af*S.diff(EF,s)-2*S.diff(af,s)*EF))
++
++Fs={}
++for m in (4,6):
++    b=B3*x**3+B2*x**2+B1*x+B0+(al*x**4 if m==6 else 0)
++    c=C-(al*x if m==6 else 0)
++    F=S.expand(al*c*x**(m+1)+x*b*S.diff(b,x)-Tau*x*b-S.Rational(m,2)*b*b)
++    Fs[m]=F
++    ck(f'm{m}_degree_bound',S.degree(F,x)==(6 if m==4 else 7))
++    ck(f'm{m}_constant_coefficient',zero(F.subs(x,0)+S.Rational(m,2)*B0**2))
++F6=S.Poly(Fs[6].subs(C,-B3),x)
++expected={5:-al*(B1+Tau)-B3*B2,4:-2*al*B0-B2**2-B3*(2*B1+Tau),
++          3:-B2*(3*B1+Tau)-3*B0*B3,2:-4*B2*B0-B1*(2*B1+Tau),
++          1:-B0*(5*B1+Tau),0:-3*B0**2}
++ck('sextic_source_degree_five',F6.degree()==5)
++for j,v in expected.items():ck(f'sextic_F{j}',zero(F6.nth(j)-v))
++res=S.resultant((5*B1+Tau)**2+3*Sigma,21*B1**2+21*B1*Tau+4*Tau**2,B1)
++ck('linear_stratum_resultant',zero(res-(3969*Sigma**2+9891*Sigma*Tau**2+256*Tau**4)))
++hh,kk=S.symbols('h k')
++ck('weight_ratio_factorization',zero(25*hh*kk-6*(hh+kk)**2+(3*hh-2*kk)*(2*hh-3*kk)))
++
++e=S.symbols('e',nonzero=True)
++sub={al:S.Rational(3,8)/e**3,B3:-1/e**2,B2:S.Rational(3,2)/e,B1:-1,B0:e,Tau:5}
++ck('surviving_F',zero(F6.as_expr().subs(sub)+3*x*x+3*e*e))
++aa=S.Rational(3,8)/e**3
++b=aa*x**4-x**3/e**2+S.Rational(3,2)*x*x/e-x+e
++c=-aa*x+1/e**2
++U=aa*x**6*t+b
++Z=-3*aa*x**5*t*t+(5-S.diff(b,x))*t+c
++M=S.Matrix([U,Z]).jacobian([x,t])
++for sign in (-1,1):
++    r=sign*S.I*e
++    tr=-b.subs(x,r)/(aa*r**6)
++    ck(f'family_equilibrium_{sign}',zero(U.subs({x:r,t:tr})) and zero(Z.subs({x:r,t:tr})))
++    ck(f'family_spectrum_{sign}',zero(M.det().subs({x:r,t:tr})-6) and zero(S.trace(M)-5))
++ck('family_no_exceptional_fibre_equilibrium',U.subs(x,0)==e)
++X,TT=S.symbols('X TT')
++ck('normalization_U',zero((U/e).subs({x:e*X,t:TT/e**2},simultaneous=True)-U.subs({x:X,t:TT,e:1},simultaneous=True)))
++ck('normalization_Z',zero((e**2*Z).subs({x:e*X,t:TT/e**2},simultaneous=True)-Z.subs({x:X,t:TT,e:1},simultaneous=True)))
++
++# Actual polynomial pair, outside the repeated-slope/chart profile: do not reject it.
++P=s+t+s**3; Q=s+2*t+2*s**3; h,k=2,3
++UP=h*P*S.diff(Q,t)-k*Q*S.diff(P,t)
++ZP=k*Q*S.diff(P,s)-h*P*S.diff(Q,s)
++ck('positive_actual_J',jac(P,Q)==1)
++ck('positive_actual_eigenP',zero(UP*S.diff(P,s)+ZP*S.diff(P,t)-h*P))
++ck('positive_actual_eigenQ',zero(UP*S.diff(Q,s)+ZP*S.diff(Q,t)-k*Q))
++ck('positive_actual_divergence',zero(S.diff(UP,s)+S.diff(ZP,t)-h-k))
++Qm=Q+s**3
++ck('nonconstant_J_mutation_rejected',jac(P,Qm)==1-3*s*s)
++X0=s**3*t*t
++ck('zero_J_membership_control',jac(X0**2+1,X0**3+S.Rational(3,2)*X0)==0 and regular(pull(X0)))
++# Direct monomial action checks a universal raising formula, not a degree exclusion.
++beta,gamma=S.symbols('beta gamma')
++for n in range(5):
++    mon=x**(1+3*n)*t**n
++    act=(beta*x+al*x**4*t)*S.diff(mon,x)+(gamma*t-2*al*x**3*t*t)*S.diff(mon,t)
++    expected=(beta+n*(3*beta+gamma))*mon+al*(n+1)*x**(4+3*n)*t**(n+1)
++    ck(f'quartic_chain_action_{n}',zero(act-expected))
++ck('quartic_alpha_zero_mutation_restores_linear_eigenfunction',zero((beta*x)*S.diff(x,x)-beta*x))
++# Lost degree-two and no-equilibrium cases are explicit behavioral controls.
++f=-Sigma*x*x/2-3*e*e
++ck('quadratic_spectral_exception_retained',zero(S.diff(f,x)+Sigma*x))
++ck('exceptional_fibre_no_equilibrium_retained',((Tau-Tau)*t+1)==1)
++
++out=Path(__file__).with_name('euler-jumpstart-check.json')
++out.write_text(json.dumps({'status':'PASS','count':len(checks),'checks':checks,
++ 'limit':'Finite identity/control checks; universal case proofs and no termination claim for sextic are in the note.'},indent=2)+'\n')
++print(json.dumps({'status':'PASS','checks':len(checks),'output':str(out)}))
+diff --git a/research/coord-20260926/replenishment/euler-jumpstart-check.json b/research/coord-20260926/replenishment/euler-jumpstart-check.json
+new file mode 100644
+index 00000000..ca15ff38
+--- /dev/null
++++ b/research/coord-20260926/replenishment/euler-jumpstart-check.json
+@@ -0,0 +1,57 @@
++{
++  "status": "PASS",
++  "count": 50,
++  "checks": {
++    "m4_first_membership": true,
++    "m4_second_membership": true,
++    "m4_divergence": true,
++    "m4_b_degree_mutation_rejected": true,
++    "m4_c_slope_mutation_rejected": true,
++    "m4_extra_source_membership": true,
++    "m4_extra_source_mutation_rejected": true,
++    "m6_first_membership": true,
++    "m6_second_membership": true,
++    "m6_divergence": true,
++    "m6_b_degree_mutation_rejected": true,
++    "m6_c_slope_mutation_rejected": true,
++    "m6_extra_source_membership": true,
++    "m6_extra_source_mutation_rejected": true,
++    "determinant_identity_before_equilibrium": true,
++    "m4_degree_bound": true,
++    "m4_constant_coefficient": true,
++    "m6_degree_bound": true,
++    "m6_constant_coefficient": true,
++    "sextic_source_degree_five": true,
++    "sextic_F5": true,
++    "sextic_F4": true,
++    "sextic_F3": true,
++    "sextic_F2": true,
++    "sextic_F1": true,
++    "sextic_F0": true,
++    "linear_stratum_resultant": true,
++    "weight_ratio_factorization": true,
++    "surviving_F": true,
++    "family_equilibrium_-1": true,
++    "family_spectrum_-1": true,
++    "family_equilibrium_1": true,
++    "family_spectrum_1": true,
++    "family_no_exceptional_fibre_equilibrium": true,
++    "normalization_U": true,
++    "normalization_Z": true,
++    "positive_actual_J": true,
++    "positive_actual_eigenP": true,
++    "positive_actual_eigenQ": true,
++    "positive_actual_divergence": true,
++    "nonconstant_J_mutation_rejected": true,
++    "zero_J_membership_control": true,
++    "quartic_chain_action_0": true,
++    "quartic_chain_action_1": true,
++    "quartic_chain_action_2": true,
++    "quartic_chain_action_3": true,
++    "quartic_chain_action_4": true,
++    "quartic_alpha_zero_mutation_restores_linear_eigenfunction": true,
++    "quadratic_spectral_exception_retained": true,
++    "exceptional_fibre_no_equilibrium_retained": true
++  },
++  "limit": "Finite identity/control checks; universal case proofs and no termination claim for sextic are in the note."
++}

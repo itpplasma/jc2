@@ -1,0 +1,12 @@
+{
+  "scope": "Algebraic calibration on explicit triangular-composition automorphism only; not source admission or hypothesis validation",
+  "P": "x + y**2",
+  "Q": "y + (x + y**2)**2",
+  "checks": {
+    "J": true,
+    "P_G": true,
+    "Q_G": true,
+    "PP_G": true,
+    "QP_G": true
+  }
+}
