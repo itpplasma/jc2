@@ -1,0 +1,5 @@
+# Exact-J source-cone projection
+
+**Disposition: scoped no-go; no new factor invariant.** The fixed-layer projection route is exhausted: each fixed coefficient has finite support and the sole nonzero extraction is the already imposed origin Jacobian coefficient. An attempted reformulation of the same-factor identity along a marked chart branch reduces to the existing reviewed local identity in research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/intersection-luna-check-20260926/result.md. It adds no root grouping, double-root assignment, or bound on the complete component map.
+
+The exact missing implication remains a relation from the full exact-J tower and the same actual factor/cofactor that is independent of the marked local derivative identity, chart product equations, and valuation ledger, and that constrains the seven-root grouping or a complete divisor budget. The arbitrary-degree fixed-projection result and existing local marked calculation do not supply it. No m9 exclusion follows.

@@ -1,0 +1,34 @@
+{
+  "status": "independent Luna audit; narrowed only; no degree bound or source exclusion",
+  "base_commit": "ea10db79a05c6e966d3e18a352542f3403fc4101",
+  "consumer": "ROW8C_GEOM_CONSUMPTION",
+  "capsule": "ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections",
+  "claim": "The same-factor exact-J divisor identities and all finite allocations are correct; aggregate infinity product orders are 3 delta and 4 delta, but neither delta nor the individual cofactor/gradient pole split is bounded.",
+  "inputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-luna-20260926/result.md",
+      "sha256": "b85ab6f3f48df70d2450b8b02316c4055df01afbbedf51535fc8b69c284d536b"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-luna-20260926/freeze.json",
+      "sha256": "808f56e6208a8fe2a124bc0006ce53091b70574177ce960296f62b4c9350d320"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/luna-exact-j-infinity-20260926/result.md",
+      "sha256": "6d111dcc0af7edc43aaf3d6a2f081292457e3910ad76101692fd5dbba70a694e"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "0628d293a67c9cff3f7c828118a8db9c851045952e6de3fcf818e984d676dce7"
+    }
+  ],
+  "artifact": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/review-independent-worker-20260926/result.md",
+    "sha256": "6061f66ba02a57cf4a4c7dec495c63c44abbe0eaf96456c0292adb4abc153b36"
+  },
+  "output_only_worktree_patch": {
+    "sha256": "02e9f5724d64f5663fff44e1138e3874a41266d3986ba922c6dda487fe1a9112",
+    "reproduce": "git diff --no-index --binary /dev/null research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/review-independent-worker-20260926/result.md; hash stdout (exit 1 expected)"
+  },
+  "scope": "audit of same-factor exact-J divisor equations; no line-factor or nonlinear-factor exclusion; no parent promotion"
+}

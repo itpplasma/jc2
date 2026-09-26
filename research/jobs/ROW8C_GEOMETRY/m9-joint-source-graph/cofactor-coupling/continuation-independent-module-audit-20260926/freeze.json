@@ -1,0 +1,46 @@
+{
+  "status": "worker scoped no-go; fresh independent Luna review required; not promoted",
+  "base_commit": "ea10db79a05c6e966d3e18a352542f3403fc4101",
+  "consumer": "ROW8C_GEOM_CONSUMPTION",
+  "capsule": "ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling",
+  "claim": "The mixed-gradient determinant and first graph differential module reduce to the same-source exact-J identity. They yield no additional cofactor or incidence restriction; the first open bridge is a higher multiplication/normal-extension class forcing an M9-INCIDENCE source restriction.",
+  "inputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-mixed-gradient-20260926/result.md",
+      "sha256": "6718ecea2a3b086a6fc1669ed1fa237ad2e82721071fae4f376234a039d988bd"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-mixed-gradient-20260926/freeze.json",
+      "sha256": "d3931018b618c16bf80363ee89a18c20a51e45ceff17654d11146ce0b98293e5"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-joint-module-ledger-20260926/result.md",
+      "sha256": "f10370e41088c5b5309229359f36299703501c28796bb82d2ab7298166efcf39"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-joint-module-ledger-20260926/freeze.json",
+      "sha256": "d73ce32a2e0d5816d533be8b77a8a3b3b35d17ad2c810956fd3fdac0832c9415"
+    },
+    {
+      "path": "research/coord-20260926/proof-paths/geometry-path.md",
+      "sha256": "9f441ca30fd595d222147ddc025176d76391da279173b5932a730a4f0d364287"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-arbitrary-degree-automorphism-20260926/result.md",
+      "sha256": "ec7d6b7cd0007f961931ea35a07363a0e9994d500a933d740cbe0f35e1f53add"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-arbitrary-degree-automorphism-20260926/review-independent-luna-20260926/review.md",
+      "sha256": "89ef0556ce6146aa64501c68fd6ae05d8c567438b86d33d6cb1d8844c77bcb28"
+    }
+  ],
+  "artifact": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-independent-module-audit-20260926/result.md",
+    "sha256": "a266a1e4675f2f5d3ae15869105e40120d9af7e1ebbdef16e96e42158813df76"
+  },
+  "output_only_worktree_patch": {
+    "sha256": "d0954bf230436233158a51d6c79bcfc178cd3e424ab59f0b16302c5658ed8513",
+    "reproduce": "From repository root: git diff --no-index --no-ext-diff --no-color -- /dev/null research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-independent-module-audit-20260926/result.md | sha256sum; freeze.json excluded. This hashes only the owned result artifact, not unrelated worktree changes."
+  },
+  "scope": "independent audit of mixed-gradient and first differential layer against m9 geometry path; no higher-module proof, forbidden-edge producer, m9 exclusion, or promotion"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "scoped no-go; no new factor invariant or route promotion",
+  "base_commit": "ea10db79a05c6e966d3e18a352542f3403fc4101",
+  "consumer": "ROW8C_GEOM_CONSUMPTION",
+  "claim": "Fixed-layer exact-J projections yield only J(0,0)=1; the attempted same-factor marked branch consequence is already the reviewed local factor-gradient identity and gives no root grouping or global degree bound.",
+  "inputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/source-cone-invariant/continuation-luna-20260926/result.md",
+      "sha256": "c55c0ab5878dfb716f02f7c68fbd9c653a6eaac25b79e4ae3e8595f4b4d1a564"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/intersection-luna-check-20260926/result.md",
+      "sha256": "717101d92c1826c4cf632169de960d4c09162194864725d09cffa29c58481e69"
+    },
+    {
+      "path": "research/coord-20260926/proof-paths/geometry-path.md",
+      "sha256": "9f441ca30fd595d222147ddc025176d76391da279173b5932a730a4f0d364287"
+    }
+  ],
+  "artifact": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/source-cone-invariant/lead-synthesis-20260926/result.md",
+    "sha256": "da7a422b1682ac4ed02f40ccc9b27b4c758e070e0140477d825e0bf54595e2b7"
+  },
+  "output_only_worktree_patch": {
+    "sha256": "72af01269595c68a6a1b9adda548cdaf486503f0df7b769cff6e06b61d565e53",
+    "reproduce": "git diff --no-index --binary /dev/null research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/source-cone-invariant/lead-synthesis-20260926/result.md; hash stdout (exit 1 expected)"
+  }
+}

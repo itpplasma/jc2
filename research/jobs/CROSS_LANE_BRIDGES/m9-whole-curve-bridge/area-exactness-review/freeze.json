@@ -1,0 +1,27 @@
+{
+  "status": "INDEPENDENT LUNA REVIEW; conditional exactness theorem only; no m9 exclusion",
+  "base_commit": "4958b19cbb629e2af87fdef79e22cd78bef1712b",
+  "consumer": "ROW8C_GEOM_CONSUMPTION",
+  "capsule": "CROSS_LANE_BRIDGES/m9-whole-curve-bridge/area-exactness-review",
+  "claim": "For every actual normalized component, the same-source polynomial primitive proves x dy is exact, hence in d L(D_omega) with every omitted finite-z and infinity place retained. Profile-specific orders are unavailable without the actual component equations.",
+  "inputs": [
+    {
+      "path": "research/coord-20260926/cross-lane-bridges/lemmas.md",
+      "commit": "4958b19cb",
+      "sha256": "05ebb977141f144c535d53f4ac140b2b9f35ef2eb9d95bd65fc2c47e71e5dc1d"
+    }
+  ],
+  "artifact": {
+    "path": "research/jobs/CROSS_LANE_BRIDGES/m9-whole-curve-bridge/area-exactness-review/result.md",
+    "sha256": "3d3a2a2bc237cc14bef0ed0d0f0e014626b93f7bd8d2191a52a2c714cfbdde72"
+  },
+  "output_only_worktree_patch": {
+    "sha256": "2fbf14ab728124d9ee96ec0b6a43ce46a629ea0d5a12c0097c251aed244ea8d6"
+  },
+  "review_scope": [
+    "same-source polynomial primitive on every normalized component",
+    "complete-pole dL(D_omega) test",
+    "finite-z omitted ends and all infinity points",
+    "source-forced nonexactness is unavailable"
+  ]
+}

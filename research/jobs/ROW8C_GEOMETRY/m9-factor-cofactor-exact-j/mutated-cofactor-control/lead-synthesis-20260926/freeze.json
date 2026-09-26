@@ -1,0 +1,20 @@
+{
+  "status": "precise block; no exact-J factor/cofactor conclusion",
+  "base_commit": "ea10db79a05c6e966d3e18a352542f3403fc4101",
+  "consumer": "ROW8C_GEOM_CONSUMPTION",
+  "claim": "The mutated-control request is contradictory because job-1 is the origin coefficient equation the control must also satisfy.",
+  "inputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/mutated-cofactor-control/continuation-luna-20260926/result.md",
+      "sha256": "a1e668a1416f63bf7c4f6c318d370011a5195ced5b25d37f1600f9dd2a7a1277"
+    }
+  ],
+  "artifact": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/mutated-cofactor-control/lead-synthesis-20260926/result.md",
+    "sha256": "58b9f8b37f031e6d5fc09625d1af32e105fc22882c5dd4b830e657b8541263ce"
+  },
+  "output_only_worktree_patch": {
+    "sha256": "ecd4965e8b7be4fe0ed9a4894be921fde348ed7a20db3b00d36ece2b3dd3dccc",
+    "reproduce": "git diff --no-index --binary /dev/null research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/mutated-cofactor-control/lead-synthesis-20260926/result.md; hash stdout (exit 1 expected)"
+  }
+}
