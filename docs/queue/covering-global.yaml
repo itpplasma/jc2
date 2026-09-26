@@ -473,8 +473,15 @@ packages:
   jobs:
     case-consumer: Reconstruct the exact implication from exclusion of every reconciled source class to absence
       of a nonproper Keller counterexample.
-    properness-bridge: Verify the source-to-properness and finite-map steps at their exact hypotheses, including
-      omitted points and singular normalizers.
+    properness-bridge:
+      task: Verify the source-to-properness and finite-map steps at their exact hypotheses, including omitted points and singular normalizers.
+      state: done
+      result: research/jobs/COVERING_GLOBAL/covering-terminal/properness-bridge/independent-check.md
+      review: research/jobs/COVERING_GLOBAL/covering-terminal/properness-bridge/independent-check.md
+      note: >-
+        Wave 10 independent audit PASS WITH SCOPE. The source-to-properness and conditional finite-etale
+        steps survive at their exact hypotheses. The finite-map suffix still requires a separate
+        source-complete proof that M is empty; this audit does not provide it.
     cover-degree: Derive degree one from the complete source covering conclusion with the actual connectedness and
       base assumptions stated.
     inverse-polynomial: Prove polynomial rather than merely rational inverse descent for the original pair after
@@ -656,17 +663,24 @@ packages:
       task: >-
         For each reviewed R1, R2, R3 and R5 predicate bundle, record which clauses follow from the G0
         object alone and which require a separate same-source derivation.
-      state: narrowed
-      result: "research/jobs/COVERING_GLOBAL/covering-admission-audit/predicate-derivation-table/fresh-clean-luna/result.md"
+      result: "research/jobs/COVERING_GLOBAL/covering-admission-audit/predicate-derivation-table/next-test-20260926/result.md"
+      state: blocked
+      note: >-
+        Wave 10 advanced the same-source test and found a precise source-admission block. The frozen
+        degree-eleven and cluster records are conditional controls, not actual Keller carriers; no full
+        M, residue, infinity, support and marking record is available on one unchanged source.
       next_test: "Produce one same-source record of full M, residue maps, infinity/end data, support and markings, then check every applicable consumer on that unchanged carrier."
-      freeze: "research/jobs/COVERING_GLOBAL/covering-admission-audit/predicate-derivation-table/fresh-clean-luna/freeze.json"
+      freeze: "research/jobs/COVERING_GLOBAL/covering-admission-audit/predicate-derivation-table/next-test-20260926/freeze.json"
       falsifier: >-
         every clause follows from G0, which would make the bundles universal and contradict the packets.
     disjunction-landing:
       task: Evaluate the partition-predicates disjunction on the G0 object and assign each branch its residual label
         among R1-R7 and the Row8c gate, or exhibit the first branch without a label.
-      state: narrowed
       result: "research/jobs/COVERING_GLOBAL/covering-admission-audit/disjunction-landing/isolated-clean-luna/result.md"
+      state: blocked
+      note: >-
+        Wave 10 identifies (h,r,m)=(1,1,1) as the first unlanded branch. No source admission or reviewed
+        recipient is established; the divisor census does not supply either implication.
       freeze: "research/jobs/COVERING_GLOBAL/covering-admission-audit/disjunction-landing/isolated-clean-luna/freeze.json"
       falsifier: a divisor branch has no assigned residual label, exposing an uncovered predicate.
       next_test: "Source-admit the (h,r,m)=(1,1,1) case on one unchanged carrier, or prove it lands in a reviewed recipient."
@@ -675,10 +689,13 @@ packages:
         Apply the r6-independent incidence trichotomy (one active component, shared ends, at least three
         active components) and the Row8c o=1, e_j|k_j gate to the frozen degree-eleven carrier and
         record every clause outcome.
-      state: narrowed
-      result: "research/jobs/COVERING_GLOBAL/covering-admission-audit/carrier-clause-matrix/fresh-clean-luna/result.md"
+      state: blocked
+      result: "research/jobs/COVERING_GLOBAL/covering-admission-audit/carrier-clause-matrix/next-test-20260926/result.md"
+      note: >-
+        Wave 10 leaves the degree-eleven marks conditional. The shared projective end does not determine
+        the plane-branch infinity germs, and the listed carrier has no actual source realization.
       next_test: "Source-admit the conditional degree-11 data and supply full-carrier markings to evaluate all clauses."
-      freeze: "research/jobs/COVERING_GLOBAL/covering-admission-audit/carrier-clause-matrix/fresh-clean-luna/freeze.json"
+      freeze: "research/jobs/COVERING_GLOBAL/covering-admission-audit/carrier-clause-matrix/next-test-20260926/freeze.json"
       falsifier: >-
         the carrier satisfies a reviewed bypass predicate completely, giving a same-carrier exclusion
         that must be independently reviewed.
@@ -687,10 +704,13 @@ packages:
         Identify the strata and incidences (cusp of D, D meets D', infinity attachments) that the
         generic-fibre ledgers do not see and state the separate argument each divisor-level consumer
         needs there.
-      state: narrowed
-      result: "research/jobs/COVERING_GLOBAL/covering-admission-audit/omitted-strata-audit/fresh-clean-luna/result.md"
+      state: blocked
+      result: "research/jobs/COVERING_GLOBAL/covering-admission-audit/omitted-strata-audit/lead4-20260926/result.md"
+      note: >-
+        Wave 10 reaches the exact admission block: no unchanged actual Keller carrier supplies the
+        complete cusp, crossing and resolved-infinity data with source-derived markings.
       next_test: "Obtain complete same-carrier cusp, crossing and infinity data with source-derived markings."
-      freeze: "research/jobs/COVERING_GLOBAL/covering-admission-audit/omitted-strata-audit/fresh-clean-luna/freeze.json"
+      freeze: "research/jobs/COVERING_GLOBAL/covering-admission-audit/omitted-strata-audit/lead4-20260926/freeze.json"
       falsifier: no consumer depends on those strata, so the generic-fibre ledgers suffice.
     residue-two-clause-audit:
       task: >-
@@ -787,7 +807,13 @@ packages:
   strategy: research/coord-20260926/replenishment/whole-proof-gap-challenge.md
   jobs:
     disjoint-defect-countercontrol:
-      state: open
+      state: done
+      result: research/jobs/COVERING_GLOBAL/disjoint-boundary-retention/disjoint-defect-countercontrol/independent-check.md
+      freeze: research/jobs/COVERING_GLOBAL/disjoint-boundary-retention/disjoint-defect-countercontrol/freeze-wave10-20260926.json
+      note: >-
+        Wave 10 independent reconstruction confirms a disjointness-only countercontrol: the complete
+        retained fibre has one point at the exceptional target. This refutes divisibility from
+        disjointness alone, not the stronger original-plane, smooth-boundary or Keller-source claims.
       task: Independently reconstruct the exact disjoint-missing-prime source input and the full finite-stratum
         retention formula. On a declared common-prime-divisibility class, first seek an exact algebraic countercontrol
         with disjoint missing primes and the forced exceptional retained count; a permutation ledger is insufficient.
@@ -798,7 +824,13 @@ packages:
         only on its fully admitted class. Do not claim generic divisibility, exhaustive source coverage or JC2 from
         the Euler suffix.
     same-normalizer-adapter:
-      state: open
+      state: blocked
+      result: research/jobs/COVERING_GLOBAL/disjoint-boundary-retention/same-normalizer-adapter/next-test-20260926/result.md
+      freeze: research/jobs/COVERING_GLOBAL/disjoint-boundary-retention/same-normalizer-adapter/next-test-20260926/freeze.json
+      note: >-
+        Wave 10 supplies a conditional common-frame comparison but cannot instantiate the requested
+        arrow: no actual Keller source provides one carrier on which the C3 component and W16 maps can
+        be matched. No incompatibility of such an arrow is claimed.
       task: On one selected residual carrier, construct commuting maps from the reviewed actual W16 normalizer/common
         source frame to the complete covering record. Match actual prime valuations, residue maps, source opens,
         retainedness, singular points and all q>1 cover fields. Identify one duplicated admission obligation this

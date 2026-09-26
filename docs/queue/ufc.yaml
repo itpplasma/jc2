@@ -586,12 +586,16 @@ packages:
         For 0<beta<M derive rho=M-beta exactly and test whether the gap q-M=beta is attainable with P|_E
         finite nonconstant, or prove A_E>M+rho strictly.
       result: "research/jobs/UFC/volume-discrepancy-profile/unequal-pole-gap/result.md"
-      next_test: "Find a source-wide restriction on the remaining positive-gap range 1<=e<=beta-1 while retaining every branch."
+      next_test: "Supply a same-source whole-polynomial identity that controls positive excess and every branch, then test the remaining positive-gap range."
       review: "research/jobs/UFC/volume-discrepancy-profile/unequal-pole-gap/review-independent-luna/review.md"
       review_provenance: "research/jobs/UFC/volume-discrepancy-profile/unequal-pole-gap/review-independent-luna/provenance.md"
       evidence_scope: "Fresh Luna PASS WITH SCOPE: the unequal endpoint q-M=beta is excluded under the stated source hypotheses; remaining positive gaps are open."
-      note: "The wording was corrected to every nonconstant polynomial and the reviewer approved that correction. The audit covers only the endpoint exclusion; remaining gaps are open."
-      state: narrowed
+      note: >-
+        The wording was corrected to every nonconstant polynomial and the reviewer approved that
+        correction. Wave 10 preserves the strict endpoint exclusion q-M<=beta-1 but finds no relation
+        controlling the remaining positive-gap range while retaining every branch; the required
+        whole-source polynomial identity is still missing.
+      state: blocked
       falsifier: an explicit polynomial valuation attaining q-M=beta.
     equal-pole-center:
       task: >-
@@ -614,16 +618,23 @@ packages:
         Evaluate q=3M-A_E on the G10b survivor E over the common derivative basepoint and record which
         (M,rho,delta) triples survive (6).
       result: "research/jobs/UFC/volume-discrepancy-profile/g10b-survivor-coupling/result.md"
-      next_test: "Complete independent Luna review, then test actual-source realization or exclusion of the residual G10b profile."
-      state: narrowed
+      next_test: "Provide a source-carried boundary-to-affine transfer or a polynomial-extension theorem controlling the cancellation depth at E."
+      note: >-
+        Wave 10 retains the exact necessary integer-triple region but supplies neither an actual-source
+        realization nor an exclusion of the residual profile. The source-carried transfer remains absent.
+      state: blocked
       falsifier: no (M,rho) value is excluded for E.
     hq-symmetric-bound:
       task: >-
         Prove the H_Q statement (P pole, Q finite) and test whether a divisor polar for both outputs
         satisfies both bounds jointly against the G08 dictionary.
       result: "research/jobs/UFC/volume-discrepancy-profile/hq-symmetric-bound/result.md"
-      next_test: "Derive an actual polynomial-source H_Q valuation with p>M or prove a source theorem excluding it."
-      state: narrowed
+      next_test: "Supply a source-global relation coupling the H_Q volume identity to the other-polar data without importing a second G08 identity on a common-pole divisor."
+      note: >-
+        The symmetric source-volume identity is exact, but a divisor polar for both outputs belongs to
+        neither G08 target-polar set, so the proposed joint contradiction does not apply. No source-wide
+        compatibility or residual-profile exclusion is established.
+      state: blocked
       falsifier: the two bounds are inconsistent on a both-polar divisor.
     rational-control-suite:
       task: >-
@@ -659,18 +670,25 @@ packages:
       task: >-
         Define component and branch labels via the normalization of D0 on one common compactification
         and prove which labels persist across a component split at an exceptional finite value.
-      state: narrowed
+      state: blocked
       result: "research/jobs/UFC/label-transport/label-carrier/result.md"
-      next_test: "Construct cross-fibre affine component transport preserving branch and split incidence."
+      next_test: "Supply a source-valid carrier that distinguishes affine irreducible components across critical fibres while preserving branch and split incidence."
+      note: >-
+        Wave 10 constructs a connected-fibre branch carrier, but it is strictly coarser than affine
+        irreducible-component labels at split fibres. The demanded cross-fibre affine transport remains
+        unproved.
       freeze: "research/jobs/UFC/label-transport/label-carrier/freeze.json"
       falsifier: a split fibre where the definition assigns one label to two components.
     component-count-law:
       task: >-
         Using that Q|C is nonconstant and unramified on every affine component, derive a source-valid
         constraint on the number r_p of affine components and their genera across critical values.
-      state: narrowed
+      state: blocked
       result: "research/jobs/UFC/label-transport/component-count-law/result.md"
-      next_test: "Prove cross-critical transport and constancy of r_p and the genera; fibrewise Riemann-Hurwitz alone is insufficient."
+      next_test: "Prove a source-valid cross-critical transport theorem ruling out affine component splits or controlling the change in component genera."
+      note: >-
+        Wave 10 proves each affine component restriction is nonconstant and unramified and derives a
+        fibrewise genus count. It gives no cross-critical constancy of component counts or genera.
       freeze: "research/jobs/UFC/label-transport/component-count-law/freeze.json"
       falsifier: r_p unconstrained by both outputs.
     finite-branch-to-affine:
@@ -686,18 +704,24 @@ packages:
       task: >-
         Prove that Q->Q+h(P) transports every label identically and derive the exact re-labelling
         required by a first-coordinate shear.
-      state: narrowed
+      state: blocked
       result: "research/jobs/UFC/label-transport/fixed-P-shear-transport/result.md"
-      next_test: "Find cross-critical selector transport, allowing Q-polar marks to be reselected while preserving all incidences."
+      next_test: "Supply a cross-critical selector transport theorem allowing Q-polar marks to be reselected while preserving all incidences."
+      note: >-
+        Wave 10 proves exact target-coordinate transport for a Q-shear and identifies the first-coordinate
+        relabeling, but no affine component selector is carried across critical values.
       freeze: "research/jobs/UFC/label-transport/fixed-P-shear-transport/freeze.json"
       falsifier: a fixed-P shear that permutes labels.
     vertical-only-labels:
       task: >-
         Extend the label rule to vertical-only branches and target-infinity incidences without assigning
         them affine ramification.
-      state: narrowed
+      state: blocked
       result: "research/jobs/UFC/label-transport/vertical-only-labels/result.md"
-      next_test: "Extend source-valid label transport across critical values while preserving every branch and split incidence."
+      next_test: "Supply source-valid label transport across critical values that preserves vertical-only branches, target-infinity incidences, and every component split."
+      note: >-
+        Wave 10 records safe fibre-local incidences, including vertical-only contacts and target infinity,
+        but no source-valid transport across critical values.
       freeze: "research/jobs/UFC/label-transport/vertical-only-labels/freeze.json"
       falsifier: a vertical-only branch labelled as an affine contact.
     residue-assignment-test:

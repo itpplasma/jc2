@@ -85,9 +85,13 @@ packages:
       freeze: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/astra-xhigh-20260926T013522Z/freeze.json
       evidence_scope: Finite torus projection forces both full Laurent endpoint coefficients to be monomials. Imported
         author/Astra evidence; not fresh Luna certification.
-      state: narrowed
-      result: "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-luna-20260926/result.md"
-      next_test: "Find a source-global relation for one fixed exact-J pair linking m=9 boundary data to an extreme coefficient or full divisor."
+      state: blocked
+      result: "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/source-global-relation-20260926/result.md"
+      note: >-
+        Wave 10 finds that the two-chart restriction map is onto the boundary polynomial rings. Endpoint
+        and exact-J equations reduce to a finite-support elimination problem but give no source-global
+        relation without control of the unknown support or other normalizer divisors.
+      next_test: "Supply a same-source identity controlling the unknown support or other normalizer divisors, then rerun the finite-support elimination."
     pencil-sections:
       task: Derive a joint exact-J factor/cofactor restriction on the actual pullback Q^2-P(P+1)^2 at every source-infinity
         point. If a line factor is forced, prove its full cofactor restriction quadratic; otherwise prove the corresponding
@@ -98,12 +102,16 @@ packages:
       evidence_refs:
       - ROW8C_M9_RETAINED_RH_TRANSFER_REFUTED
       - ROW8C_M9_RETAINED_PRIME_SOURCE_DEGREE
-      freeze: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/freeze.json
+      freeze: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/common-shift-20260926/freeze.json
       evidence_scope: The N-46 infinity remainder is sharp for arbitrary-degree scalar controls. Imported author/Astra
         evidence; not fresh Luna certification.
-      state: narrowed
-      result: "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/split-audit-20260926/result.md"
-      next_test: "Bound the common shift in gradient orders from the same exact-J data, or force an actual line factor at infinity."
+      state: blocked
+      result: "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/common-shift-20260926/result.md"
+      note: >-
+        Wave 10 identifies the common infinity shift with the order of a scalar relating the source
+        tangent to the factor gradient. Bounding it requires normalization expansions of (x,y) and the
+        homogenized factor gradient for every branch over source infinity on the same ambient source.
+      next_test: "Provide the complete same-source projective normalization expansions at every source-infinity branch and bound the resulting scalar order."
     nodal-monodromy:
       task: Construct the source filling subgroup from actual polynomial factors of the pullback of the complete nonproper
         divisor, with common based paths. A nonzero quotient character after all allowed fixed meridians are killed
@@ -560,13 +568,17 @@ packages:
         m=9 constants require a separate m=7 adapter.
       evidence_refs:
       - ROW8C_M7_MARKED_CROSS_LEDGER_RESTRICTION
-      freeze: research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/astra-xhigh-20260926T013522Z/freeze.json
+      freeze: "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/m7-full-divisor-20260926.freeze.json"
       evidence_scope: The paired intersection inequality is sharp for polynomiality and the seven germs alone. Imported
         author/Astra evidence; not fresh Luna certification.
       review: "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/intersection-luna-check-20260926/result.md"
-      state: narrowed
-      result: "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/continuation-luna-20260926/result.md"
-      next_test: "Bound the full same-factor divisor, including unmarked places and correction terms, enough to contradict a paired row."
+      state: blocked
+      result: "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/m7-full-divisor-20260926.md"
+      note: >-
+        Wave 10 puts the complete paired rows and exact-J divisor identity on one retained factor, but
+        the identity supplies no upper bound on the residual divisor or resolution/conductor corrections.
+        The tested route gives no negative paired remainder.
+      next_test: "Derive a source-global upper bound for the same-factor residual divisor and all resolution/conductor corrections."
     m7-m9-cover:
       task: The corrected literal m7/m9 carrier and CAP source index have been audited; consume their scope
         without claiming either endpoint excluded.
@@ -707,7 +719,13 @@ packages:
         For one frozen hypothetical pair, formulate the certificate f_3(P,Q)=prod_j H_j in C[x,y],
         locate the two marked branches among the H_j and compute each inclusion C(z)->Frac(C[x,y]/(H_j))
         to decide B_0=B_1 and whether 9 divides delta_B.
-      state: open
+      state: blocked
+      result: research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/f3-factor-certificate/result.md
+      freeze: research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/f3-factor-certificate/followup-freeze-20260926/freeze-20260926.json
+      note: >-
+        Wave 10 confirms the factor certificate cannot be instantiated from the admitted evidence: no
+        frozen exact pair and source-chart maps for both marked branches are supplied.
+      next_test: "Supply one frozen exact Keller pair with its complete factorization and source-chart maps for both marked branches."
       falsifier: >-
         the test only restates delta_B>=3 or admits an abstract curve slot without an actual factor.
     cusp-block-budget:
@@ -731,7 +749,14 @@ packages:
         Restrict the gradient ideal (P_x,P_y) to a named original source divisor, identify which
         coefficients exact J fixes, and test whether the two immersed boundary maps with complete
         support force a finite critical zero or nonconstant J for every polynomial mate.
-      state: open
+      state: blocked
+      result: research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/gradient-ideal-boundary/continuation-20260926.md
+      freeze: research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/gradient-ideal-boundary/freeze-20260926.json
+      note: >-
+        Wave 10 finds that exact-J fixes the boundary gradient ratio but no coefficient bridge forces
+        the proposed finite critical zero or nonconstant J for every polynomial mate. Full support and
+        the same-source gradient-ideal restriction remain uncontrolled.
+      next_test: "Supply a source-global coefficient relation coupling the complete gradient ideal to both marked boundary maps."
       falsifier: >-
         the invariant depends on a bounded tail cutoff or on the archived unbounded_support ansatz.
     mutated-cofactor-control:
@@ -845,14 +870,18 @@ packages:
   strategy: research/coord-20260926/replenishment/idea-selection-geometry.md
   jobs:
     cofactor-coupling:
-      result: "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-higher-module-boundary-control-20260926/result.md"
-      state: narrowed
+      result: "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-normal-extension-discriminant-20260926/result.md"
+      state: blocked
       task: Couple both primitive coordinate eliminants E_x and E_y through the actual graph ideal (U-P(X,Y),V-Q(X,Y))
         in the same source field; independent root pairings are forbidden. On one common resolution retain the entire
         nodal pullback Q^2-P(P+1)^2, every actual cofactor, all retained/missing primes and source/target infinity.
         Derive a mixed coefficient or module constraint beyond the marginal eliminant and complete factor-gradient
         identities, and test its persistence for one finite pair at arbitrary degree.
-      next_test: "Find a source-admitted higher multiplication or normal-extension relation constraining the complete m=9 cofactor."
+      note: >-
+        Wave 10 derives the same-source power-basis discriminant relation, but no valuation of its
+        determinant or discriminants is available on the nodal target curve or its infinity places;
+        therefore it gives no bound on the complete cofactor divisor.
+      next_test: "Provide same-source valuations of the basis-change determinant and both discriminants along the full nodal pullback and its infinity places."
 - id: joint-graph-literature
   consumer: ROW8C_GEOM_CONSUMPTION
   inputs:
@@ -862,7 +891,13 @@ packages:
     one unmarked conductor sum.
   jobs:
     double-point-conductor-theorems:
-      state: open
+      state: done
+      result: research/jobs/ROW8C_GEOMETRY/joint-graph-literature/double-point-conductor-theorems/result.md
+      freeze: research/jobs/ROW8C_GEOMETRY/joint-graph-literature/double-point-conductor-theorems/followup-freeze-20260926.json
+      note: >-
+        Wave 10 identifies the finite-map conductor theorem and its exact curve adapter. The theorem
+        supplies no mixed eliminant relation; that missing source multiplication or extension invariant
+        is a separate blocked producer.
       task: Study primary singularity and elimination literature on double-point schemes, conductors, polar varieties
         and finite-map graph algebras. Seek an exact relation between both original-coordinate eliminants and full
         factor/cofactor normal data on one source, with all finite and infinity branches. Return a theorem and exact
