@@ -12,6 +12,10 @@ boundary: >-
   job is not acceptance of its claim; assembly must read the verdict and every scope condition explicitly.
   New source-slope and higher-delay candidates require their own independent reviews; neither retires a whole
   q>1 job. Compute ell in the ORIGINAL source coordinates before consuming a source-delay-one exclusion.
+  The new ramified-prime selector, descent and conductor packets are AUTHOR proofs pending independent review.
+  Once its scope passes, the existential route may select an actual ramified missing prime e_M>=2;
+  it need not exclude all e_chart=1 companions. Keep e_chart=s*e_M and the source/cover distinction explicit.
+  A unit matrix block is not an algebra character. Differentiated identities alone are not new source constraints.
 packages:
 - id: delta-one-closure-bridges
   consumer: W16_INTEGRALITY
@@ -121,7 +125,14 @@ packages:
   - research/coord-20260926/connector-global-bridges/check_pure_beta_euler.py
   - research/coord-20260926/connector-global-bridges/pure-beta-affine-generator-exclusion.md
   - research/coord-20260926/connector-global-bridges/check_pure_beta_affine.py
-  target: Review the source-delay-one e>=2q barrier and actual higher-delay chart construction, then apply them or the exact field fallbacks at source-complete scope.
+  - research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/ramified-prime-selector-20260926.md
+  - research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/two-ended-descent-20260926.md
+  - research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/ramified-pure-beta-descent-20260926.md
+  - research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/chart-conductor-contact-20260926.md
+  - research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/multiplicative-factor-obstruction-20260926.md
+  - research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/check_frontier_unblocking_20260926.py
+  - research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/frontier-unblocking-20260926.freeze.json
+  target: Review the source-wide ramified-prime selector and exact ramified pure-beta descent; then attack the nondividing and mixed-beta ramified residuals or a genuine singleton multiplicative/conductor obstruction.
   falsifier: The source ratio is lost, the extension is not finite, a place is omitted, or a leading-form model replaces the complete derivation.
   jobs:
     rational-slice-family-review:
@@ -147,23 +158,35 @@ packages:
         invariant A^k/B^h. Audit architecture-fallbacks.md section D general ell=w-d*(hk-h-k) compression
         and polynomial exact division. Distinguish q_out from q_chart and explicitly reject transport of
         constant eigenvalues through a nonconstant multiplier. Return the complete faithful field interface.
-      next_test: "Expand both multiplied membership equations for ell>=3 on the same source arrays."
+      next_test: "After the ramified-prime selector review, expand both multiplied membership equations for ell>=3 on an actual ramified record using the same source arrays. Preserve nonconstant cofactors; the selector does not force a simple root or small delay."
     q2-pure-beta-field-transfer:
       state: narrowed
-      freeze: "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/weight-convolution-20260926.freeze.json"
-      result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/weight-convolution-20260926.md"
-      candidate: research/coord-20260926/connector-global-bridges/pure-beta-affine-generator-exclusion.md
+      freeze: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/frontier-unblocking-20260926.freeze.json"
+      prior_freeze: "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/weight-convolution-20260926.freeze.json"
+      result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/ramified-pure-beta-descent-20260926.md"
+      base_descent: "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/two-ended-descent-20260926.md"
+      prior_result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/weight-convolution-20260926.md"
+      candidate: "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/ramified-pure-beta-descent-20260926.md"
       review: "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/review-affine-generator-exclusion.md"
-      review_policy: Fresh independent reconstruction of the new weight normal form and bracket convolution; the affine-generator Euler barrier already has an independent pass with scope.
+      review_scope: The linked old review accepts only the earlier affine-generator barrier; none of the new descent or selector results has independent acceptance yet.
+      review_policy: >-
+        Independently reconstruct the supplied two-ended proof and its coprime q,e ramified source-ring adapter.
+        Check the exact all-row normal form, both signs, positivity on e*r+q*s>0, continuous common degree ratio,
+        common-root membership by normality, and strict integer width decrease under legal target shears.
+        Keep the possibly negative bracket shift q-e and recompute the actual source degrees after every shear.
+        Run the frozen 452-check script as corroboration only. Review each implication, not the number of checks.
       task: >-
-        Review weight-convolution-20260926.md and run check_weight_convolution.py. Verify the exact
-        all-weight membership parametrization in the actual q=2 source/chart intersection, the source
-        bracket operator, both z=0 and z=1 determinant laws, and the homogeneous complementary-weight
-        no-constant-bracket theorem. Preserve the same finite P,Q and source/cover distinction. On a pass,
-        combine the commuting extreme weight components with the independently reviewed pure-beta Euler
-        barrier deg_y V(x)>=3 (ell>=4) and the existing common-leading-form/key-form data. Do not assume
-        exponent divisibility or import a q=1 target shear.
-      next_test: "Prove a legal I_2-preserving target shear raises the lowest or lowers the highest weight, or isolate the first nondividing extreme-power pair and impose its adjacent one-variable convolution equations."
+        First review the supplied uniform descent, not another finite prefix or divisible-edge survey. On acceptance,
+        use its terminal SAME-pair form with coprime h,k>=2 at both weight ends in an actual ramified pure-beta
+        chart. Couple both roots H_plus,H_minus and both power-cancellation constants through the complete
+        Jacobian, power and membership equations. Seek a nondividing obstruction or a valid mixed-beta
+        ramified extension; neither fractional target powers nor an assumed equality of the two constants is lawful.
+        The e=1 Danielewski class is not a mandatory child of the existential ramified-prime route; retain its
+        results as inputs to this proven transfer rather than continuing it solely for case accumulation.
+      next_test: >-
+        Exclude the terminal nondividing h,k>=2 system with every endpoint, or prove a source-faithful
+        mixed-beta outer-face/normal-form adapter. A failed review reopens only its exact gap; do not promote
+        a source-wide exclusion or infer a pure-beta selector from the ramified-prime theorem.
     q3-mixed-beta-field-transfer:
       state: done
       freeze: "research/jobs/W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1/wave8-worker7-mixed-support-20260926/provenance.json"
@@ -181,31 +204,37 @@ packages:
 
     all-prime-adapter-coverage:
       state: narrowed
-      result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/singleton-boundary-matrix-factorization-20260926.md"
+      freeze: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/frontier-unblocking-20260926.freeze.json"
+      result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/ramified-prime-selector-20260926.md"
+      matrix_input: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/singleton-boundary-matrix-factorization-20260926.md"
+      multiplicative_input: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/multiplicative-factor-obstruction-20260926.md"
+      conductor_input: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/chart-conductor-contact-20260926.md"
       literature_audit: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/global-source-low-multiplicity-orevkov-audit-20260926.md"
       singleton_image_narrowing: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/singleton-singular-image-20260926.md"
       prior_result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/worker4-source-wide-branch-application-20260926.md"
       review_policy: >-
-        First independently audit the source-global claims: A and the reduced boundary ideal are finite free
-        R=C[P,Q] modules of rank mu; the determinant divisor of b->A; the singleton matrix factorization
-        MN=NM=h I_mu; and the source-diagonal split after etale base change. Separately verify the primary
-        literature adapter that a noninvertible Keller map has field degree mu>=5, and audit the derived
-        singleton theorem that its unique image curve Gamma must be singular by combining the retained-sheet
-        deficit with the generic-line Euler formula. Do not promote the matrix factorization itself to an exclusion.
+        Independently verify purity gives an actual ramified missing prime for every hypothetical noninverse,
+        with e_chart=s*e_M rather than an unproved equality. Audit the full source algebra split, singleton
+        Aut_K(L)=1 and the distinction between a module unit and a multiplicative character. Audit the exact
+        conductor and contact formulas on primitive maximal-pole chart records, including all cross-branches
+        and the exceptional gcd/tail strata. Earlier finite-free, low-multiplicity and singular-image inputs
+        retain their separate review obligations; author proofs and checker PASS do not promote any graph node.
       task: >-
-        Work only on the load-bearing source-wide residual. For r=1 exploit that the unique image Gamma is
-        forced to be a singular rational plane curve, together with the singleton finite-free matrix factorization
-        and both Keller derivations, to force a second trivial source factor, a forbidden pole/zero, or literal-R
-        reciprocal integrality. In parallel derive an actual-source semigroup/conductor lower bound at the unique
-        missing M-place from the BGV chart and generic Keller pencil. The global-budget audit has
-        proved Euler/Riemann-Hurwitz/adjunction/Bezout counting alone insufficient, so do not add another scalar
-        ledger. Orevkov section 2.4 may be used only after proving its one-dicritical/two-characteristic-pair/(*) 
-        hypotheses on the same source. Retain all r>=2 records as a separate same-source branch.
+        After scope review select a RAMIFIED actual record e_M>=2 on the unchanged original source.
+        Use the supplied two-ended descent on its coprime pure-beta subfamily; derive the missing source-ring
+        and outer-face adapter for mixed beta instead of assuming all charts are pure beta. In the conductor
+        route use the actual identity D*q-N*I_chart=E_p+T_p with same-pencil contacts and every W-place;
+        derive new source restrictions on those terms, not another freely satisfiable numerical ledger.
+        For r=1 retain the singular rational image and f=1 versus f>1 split, but force or obstruct the FULL
+        multiplication-tensor character equations, not a second unimodular row. The two differentiated
+        matrix identities alone are automatic and do not supply a regular connection or second algebra factor.
+        Orevkov formulas still require their exact source hypotheses. Preserve all r>=2 companions whenever
+        the joint argument uses them, without making their separate e_chart=1 exclusion an AND prerequisite.
       next_test: >-
-        Prove one genuinely new source implication: either (i) a differential residual-block theorem for the
-        singleton matrix factorization on the forced singular Gamma, or (ii) an M-place semigroup/conductor bound
-        strong enough to contradict the global budget. Split f=1 first, where A/p is the normalization module of
-        Gamma, from f>1. Apply the independently reviewed mu>=5 prefilter before any fixed-degree branch.
+        Supply a uniform nondividing/mixed-beta RAMIFIED exclusion, or a genuinely new same-source
+        multiplicative/conductor contradiction. The selector does not force q=1,e=2, a simple slope root,
+        or bounded delay. Keep those unsolved steps explicit and leave W16/JC2 open until the source-wide
+        obstruction is independently established.
     source-delay-one-barrier-review:
       state: done
       result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/source-delay-one-barrier-review/result.md"
