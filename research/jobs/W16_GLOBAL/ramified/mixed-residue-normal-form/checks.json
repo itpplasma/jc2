@@ -1,0 +1,196 @@
+{
+  "status": "PASS",
+  "sympy": "1.14.0",
+  "scope": "Exact finite falsifiers; no independent review or U1 closure",
+  "records": [
+    {
+      "name": "selected-q1",
+      "q": 1,
+      "e": 2,
+      "g": 1,
+      "D": 1,
+      "basis_values": [
+        0
+      ],
+      "sigma": 3,
+      "initial_defect": 0,
+      "steps": 0,
+      "G": "y + x**(-2)",
+      "basis": [
+        "1"
+      ]
+    },
+    {
+      "name": "pure-beta-q2",
+      "q": 2,
+      "e": 1,
+      "g": 1,
+      "D": 2,
+      "basis_values": [
+        0,
+        1
+      ],
+      "sigma": 4,
+      "initial_defect": 0,
+      "steps": 0,
+      "G": "y**2 - 1/x",
+      "basis": [
+        "1",
+        "y"
+      ]
+    },
+    {
+      "name": "composite-two-characteristics",
+      "q": 4,
+      "e": 2,
+      "g": 1,
+      "D": 4,
+      "basis_values": [
+        0,
+        -6,
+        -11,
+        -17
+      ],
+      "sigma": -11,
+      "initial_defect": 2,
+      "steps": 2,
+      "G": "x**6 - x**5 + 4*x**4*y + 8*x**4 - 2*x**3*y**2 + 8*x**2 + 8*x*y**2 + 16*x*y + y**4 - 16/x",
+      "basis": [
+        "1",
+        "y",
+        "-x**3 + y**2",
+        "-x**3*y + y**3"
+      ]
+    },
+    {
+      "name": "composite-leading-gcd-two",
+      "q": 6,
+      "e": 2,
+      "g": 1,
+      "D": 6,
+      "basis_values": [
+        0,
+        -4,
+        -8,
+        -11,
+        -15,
+        -19
+      ],
+      "sigma": -11,
+      "initial_defect": 3,
+      "steps": 3,
+      "G": "x**4 + 6*x**3*y - 7*x**3 + 2*x**2*y**3 + 3*x**2*y**2 - 12*x**2*y + 9*x**2 - 3*x*y**4 + 12*x*y**3 - 9*x*y**2 - 2*x + y**6 - 6*y**2 + 6*y - 1/x",
+      "basis": [
+        "1",
+        "y",
+        "y**2",
+        "x**2 + y**3",
+        "x**2*y + y**4",
+        "x**2*y**2 + y**5"
+      ]
+    },
+    {
+      "name": "nonprimitive-g-two",
+      "q": 6,
+      "e": 3,
+      "g": 2,
+      "D": 3,
+      "basis_values": [
+        0,
+        -4,
+        -8
+      ],
+      "sigma": 1,
+      "initial_defect": 0,
+      "steps": 0,
+      "G": "x**2 - 6*x + y**3 + 12 - 8/x",
+      "basis": [
+        "1",
+        "y",
+        "y**2"
+      ]
+    },
+    {
+      "name": "polynomial-key-contraction",
+      "q": 4,
+      "e": 20,
+      "g": 1,
+      "D": 4,
+      "basis_values": [
+        0,
+        -6,
+        -11,
+        -17
+      ],
+      "sigma": 7,
+      "initial_defect": 2,
+      "steps": 2,
+      "G": "x**6 - x**5 - 4*x**4*y - 2*x**3*y**2 + y**4",
+      "basis": [
+        "1",
+        "y",
+        "-x**3 + y**2",
+        "-x**3*y + y**3"
+      ]
+    },
+    {
+      "name": "positive-monomial",
+      "q": 3,
+      "e": 2,
+      "g": 1,
+      "D": 3,
+      "basis_values": [
+        0,
+        2,
+        4
+      ],
+      "sigma": 9,
+      "initial_defect": 0,
+      "steps": 0,
+      "G": "y**3 - 1/x**2",
+      "basis": [
+        "1",
+        "y",
+        "y**2"
+      ]
+    },
+    {
+      "name": "zero-beta",
+      "q": 4,
+      "e": 2,
+      "g": 4,
+      "D": 1,
+      "basis_values": [
+        0
+      ],
+      "sigma": 6,
+      "initial_defect": 0,
+      "steps": 0,
+      "G": "y",
+      "basis": [
+        "1"
+      ]
+    },
+    {
+      "name": "negative-x-basis-operations",
+      "q": 3,
+      "e": 7,
+      "g": 1,
+      "D": 3,
+      "basis_values": [
+        0,
+        7,
+        14
+      ],
+      "sigma": 24,
+      "initial_defect": 3,
+      "steps": 3,
+      "G": "y**3 - 3*y**2/x**2 + 3*y/x**4 - 1/x**6 - 1/x**7",
+      "basis": [
+        "1",
+        "y - 1/x**2",
+        "y**2 - 2*y/x**2 + x**(-4)"
+      ]
+    }
+  ]
+}

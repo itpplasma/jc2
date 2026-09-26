@@ -1,0 +1,40 @@
+{
+  "job": "W16_GLOBAL/ramified/mixed-residue-normal-form",
+  "universal_target": "U1",
+  "consumer": "W16_INTEGRALITY",
+  "read_base": "91b938751a052672cebf5c0bf1478ed816e536a6",
+  "integration_base": "392656b5858b237d941729a0af76c4b076dd48ae",
+  "status": "AUTHOR-PROOF-PENDING-INDEPENDENT-REVIEW",
+  "mathematical_promotion": false,
+  "claim": "A terminating monic valuation-basis algorithm gives an exact all-degree mixed-beta chart membership formula, with original-source polynomiality retained as an explicit additional condition.",
+  "scope": "Every q,e>=1 and finite beta in w*C[w]; arbitrary finite source degrees; composite poles and nonprimitive supports included.",
+  "residual": "This does not exclude the full nonzero-J system or terminal nondividing pairs, remove source-end cancellations, or close U1/W16/JC2.",
+  "artifacts": {
+    "result.md": {
+      "git_blob": "a0200c0443ba1f245ee77206cfade2f1d8f19847",
+      "sha256": "945c4f83fb0909ba5a910aa49174dda741dcca0eacc840c6da1dd2fbd851859b"
+    },
+    "check_normal_form.py": {
+      "git_blob": "1abbfd9c0a8e099b0062486b55ae8e45b1f9c8aa",
+      "sha256": "94504667152f1fefc38932a13ed17087b7d9f17cb3de77160dc6d4b61ac969e8"
+    },
+    "checks.json": {
+      "git_blob": "5ed0d134e9630e9e2cde90c43f7bbeaace531734",
+      "sha256": "a48a66498c17e5bd2627619a0b5b31889f78a2864bee14483fa77fc3b764da22"
+    }
+  },
+  "execution": {
+    "command": "python check_normal_form.py",
+    "result": "PASS",
+    "sympy": "1.14.0",
+    "records": 9,
+    "scope": "Finite exact falsifiers and identity checks only; no independent review, universal computation, or agents launched.",
+    "published_code_matches_executed_blob": true
+  },
+  "concurrency": {
+    "comparison": "91b93875...2bf78266 and 2bf78266...392656b5: five commits; no overlapping output path",
+    "preserved": "Concurrent ramified-pole-descent-and-terminal-bound, its corrections/checker, and U2 genus-cover-defect files are unchanged.",
+    "new_pole_reduction_read": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/ramified-pole-descent-and-terminal-bound-20260926.md",
+    "boundary": "No theorem from the concurrent author-level pole reduction is an input to this proof."
+  }
+}
