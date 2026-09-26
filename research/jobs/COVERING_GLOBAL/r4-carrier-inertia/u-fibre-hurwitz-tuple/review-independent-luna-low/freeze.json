@@ -1,0 +1,40 @@
+{
+  "review_id": "u-fibre-hurwitz-tuple-independent-luna-low-20260926",
+  "review_date": "2026-09-26",
+  "reviewer": {
+    "identity": "gpt-5.6-luna",
+    "route": "gpt-delegate.sh",
+    "reasoning": "xhigh",
+    "fresh_run": true
+  },
+  "verdict": "PASS within isolated permutation scope; scoped no-go for isolated-fibre obstruction",
+  "candidate_base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "review_inputs": [
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/u-fibre-hurwitz-tuple/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "269f0c8f065131f36d1632aa0f8dfe4cf468a3676ddee8818b18fae7c0e71fbe"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/u-fibre-hurwitz-tuple/astra-xhigh-20260926T013522Z/certificate.json",
+      "sha256": "c8db3c33d411dd9af27d36407b2fdf90b479409a519b92c218f34be5a18cb663"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/u-fibre-hurwitz-tuple/astra-xhigh-20260926T013522Z/verify.py",
+      "sha256": "466709d93d0b6aa8768bd3e17b281ce4b5787981fcefffe209489f7d9b37249e"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/u-fibre-hurwitz-tuple/astra-xhigh-20260926T013522Z/freeze.json",
+      "sha256": "e9d745d6ff84b37c9361ef47d8c47c46321580aca13c07a069557d4dbcf0768e"
+    }
+  ],
+  "review_file": {
+    "path": "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/u-fibre-hurwitz-tuple/review-independent-luna-low/review.md",
+    "sha256": "3496df97e6c7c3631f2a07009aade638ae0f3670a2607d2f9d06c7d56c478469"
+  },
+  "review_patch_sha256": "ddc99ce601ea8c40d14d19ba0f4bd6379a24fad203ca4bc483954f95dbe06ed9",
+  "verifier": {
+    "command": "timeout 120s python3 research/jobs/COVERING_GLOBAL/r4-carrier-inertia/u-fibre-hurwitz-tuple/astra-xhigh-20260926T013522Z/verify.py",
+    "returncode": 0
+  },
+  "scope": "Abstract u-fibre permutation consistency only; no actual Keller source, source admission, or global promotion."
+}

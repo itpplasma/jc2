@@ -1,0 +1,38 @@
+{
+  "task": "COVERING_GLOBAL/r4-carrier-inertia/v-profile-hurwitz-exclusion",
+  "review": "fresh independent Luna audit of the frozen 28-row v-profile Hurwitz certificate",
+  "verdict": "PASS WITH SCOPE",
+  "base_commit": "230ce6c1b2e00ee692d581ba58fa671dcaf4e22a",
+  "author_freeze": {
+    "path": "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/v-profile-hurwitz-exclusion/astra-xhigh-20260926T013522Z/freeze.json",
+    "sha256": "29734041f3be851e6eb4f80ca6aaa08fa323d3744fd8b542e7f6e3c6ce68ff3d"
+  },
+  "candidate_result": {
+    "path": "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/v-profile-hurwitz-exclusion/astra-xhigh-20260926T013522Z/result.md",
+    "sha256": "f023da950399973224f61c932e9910506aa432ac73559c2533b932d7d2434b54"
+  },
+  "candidate_verify": {
+    "path": "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/v-profile-hurwitz-exclusion/astra-xhigh-20260926T013522Z/verify.py",
+    "sha256": "44c372733a09acc8cb11fd101d793557f1766a92cdd821684a5439e000d555d4"
+  },
+  "candidate_witnesses": {
+    "path": "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/v-profile-hurwitz-exclusion/astra-xhigh-20260926T013522Z/witnesses.json",
+    "sha256": "153daf96bde7edcc2ef3e3088fa97cee8cf744a2d35dbc3af12476196950a009"
+  },
+  "candidate_patch": {
+    "path": "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/v-profile-hurwitz-exclusion/astra-xhigh-20260926T013522Z/candidate.patch",
+    "sha256": "b6288c354fb93ac56af8b23f8e285a4892e5aab09230f43448c217a1bf9ac195"
+  },
+  "validation": {
+    "command": "python3 research/jobs/COVERING_GLOBAL/r4-carrier-inertia/v-profile-hurwitz-exclusion/astra-xhigh-20260926T013522Z/verify.py",
+    "exit_code": 0,
+    "stdout": "PASS: 28 exact S_11 tuples; profile counts {0: 2, 1: 5, 2: 10, 3: 10, 4: 1}; uniform family and controls pass"
+  },
+  "independent_checks": [
+    "direct recomputation of all 28 products, types, transitivity, RH counts, and complete partitions",
+    "direct recomputation of the five displayed uniform products",
+    "conjugacy closure of one transposition gives a connected graph for every row"
+  ],
+  "scope": "Finite abstract Hurwitz realizability only; no source admission or residual exclusion.",
+  "disposition": "Review artifact only; no shared status, rules, scripts, or promotion edits."
+}
