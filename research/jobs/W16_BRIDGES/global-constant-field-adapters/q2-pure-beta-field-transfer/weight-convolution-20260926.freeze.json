@@ -1,0 +1,16 @@
+{
+  "job": "W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "initial_base_commit": "da7d4113e5bfdec3cdd40ec27161112b0bd1ded0",
+  "result": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/weight-convolution-20260926.md",
+  "checker": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/check_weight_convolution.py",
+  "result_sha256": "6d45865dbaed025fe4569387cfa6ddff73fa7e1545be1c18a7d1ac148d7bda38",
+  "checker_sha256": "d52775bc81c158ab9940d1e3ee96d66e0a75cbb0323328c03a350d1e2be28b90",
+  "checker_status": "PASS",
+  "named_checks_passed": 315,
+  "sympy": "1.14.0",
+  "result_commit": "9ff389f61218b7228c5a19796503e2513e4af3dd",
+  "checker_commit": "1485d8af1fcf154c34e0f3419c5128671b740bf3",
+  "disposition": "AUTHOR NARROWING; exact membership normal form and one-variable Jacobian convolution; fresh independent review required",
+  "promotion": "none"
+}
