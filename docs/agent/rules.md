@@ -35,8 +35,13 @@ Before extending [3,1], [4,1,1], or cubic-root prefixes, read the exact
 pending-review adapters and cubic proof in `delta-one-and-chart-adapters.md`.
 The `W16_BRIDGES` capsules own these new reviews/transfers, not duplicate
 full-family solvers; existing owners retain synthesis. A queue DONE task is
-not a universal theorem: the inspected two-cubic review covers (h,k)=(2,5).
-Use `two-cubic-weight-system.md` for the explicit remaining weight test.
+not a universal theorem: the older two-cubic review covers (h,k)=(2,5).
+The new `two-cubic-all-weights-exclusion.md` supplies an all-weight candidate
+with exact eliminants; review it before returning to `two-cubic-weight-system.md`.
+Use `architecture-fallbacks.md` for the exhaustive selected-delta-one table,
+source-quantified terminal contract, and exact curve-exactness fallbacks.
+A failed proof reopens only its affected scope. Completion of a review job
+is not acceptance; assembly must inspect its verdict and every hypothesis.
 
 For global field transfers, `proofs.md` supplies a pending-review rational-slice
 criterion and an unbounded Hamiltonian family. Prove the actual source-field
