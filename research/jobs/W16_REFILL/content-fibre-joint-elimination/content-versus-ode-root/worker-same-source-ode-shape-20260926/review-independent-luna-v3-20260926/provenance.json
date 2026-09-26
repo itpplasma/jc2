@@ -1,0 +1,19 @@
+{
+  "task": "W16_REFILL/content-fibre-joint-elimination/content-versus-ode-root/worker-same-source-ode-shape-20260926",
+  "review": "independent re-audit of exact v3 result and full-fibre argument",
+  "base_commit": "1fa6ef28b36d8865b7d04ead0531b732a6ef8cbc",
+  "head_at_review": "445aa12b375b86c617eff43bc31569f183a6a0ec",
+  "freeze_sha256": "6d89f333436fb9e12b7a72d109c741671da203ee2043b4b9a4740b95e7fe4c0c",
+  "result_sha256": "1082225344974c187636b46f9e89e477c850a5f42abba22ff8c1f1e44b31c4a5",
+  "candidate_patch_sha256": "26822cc36d370d75d36e2465fe15ce59c8863479c3ce8a35c280aeeeb2c4584c",
+  "scoped_patch_sha256": "6fc4078bb2730cb926a74ac8bd2a9d2a55a956c84e39abced621bba572a7bf51",
+  "review_sha256": "f2aafc544700c59bc3d904e0e44bd80f827521ea6e2a137e77dea65799a3c4dd",
+  "verified_frozen_inputs": {
+    "docs/queue/w16-refill.yaml": "e43a5fb577dd81728407ac488bf1105da12a0b091ccb9bd24581c7b1086f7059",
+    "research/jobs/W16/equality-strictness/vertical-content/result.md": "afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47",
+    "research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md": "03f2302e9c34bb72e16333a95247fafc91a6e9eed8ef9860d978a1ca052a46f9",
+    "research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md": "2e332f9269127bf5933d348d3f4b16c9d34fd30c8507cba928c99c9d5d89e6c9",
+    "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b"
+  },
+  "verification": "Frozen base commit exists. HEAD differs from the frozen base; all five input hashes matched both worktree files and git show at the frozen base. At the v3 audit read, result and candidate_patch hashes matched freeze.json, and the scoped patch hash reproduced as SHA-256 of git diff --binary <base_commit> -- result.md candidate.patch. During finalization the shared result worktree advanced to SHA-256 923eee7fcc44338c3560621cfdaae5240f9a3e2d92646adc5d2f453c938bd25c while freeze.json still records v3 result SHA-256 1082225344974c187636b46f9e89e477c850a5f42abba22ff8c1f1e44b31c4a5. This later content was not reviewed."
+}

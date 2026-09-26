@@ -1,0 +1,5 @@
+# Lead synthesis — content fibre versus ODE root
+
+26 September 2026. Consumer `W16_INTEGRALITY`. The current result is a precise block: for a marked one-output-zero fibre, the exact Jacobian rows force the other specialized output to be linear with nonzero derivative, while the full reversed-array power identity gives a polynomial row in `z=1/t`. These rows are compatible with polynomiality when `w>h,k`; they do not exclude either fibre.
+
+The prior v3 full-fibre exclusion is withdrawn because it treated `G(s,1/t)` as a polynomial in `t`. Its frozen input and FAIL WITH SCOPE review remain in `superseded-v3-frozen/` and `review-independent-luna-v3-20260926/`; `ERRATUM.md` records the correction. The exact v4 result and PASS review are linked in `worker-same-source-ode-shape-20260926/result.md` and `worker-same-source-ode-shape-20260926/review-independent-luna-v4-20260926/review.md`. The full same-array compatibility with remaining power, Jacobian, endpoint, and literal membership rows is unresolved. No exclusion, source admission, or W16 promotion follows.

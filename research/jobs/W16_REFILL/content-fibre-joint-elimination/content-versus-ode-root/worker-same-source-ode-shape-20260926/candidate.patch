@@ -182,7 +182,7 @@ index 7440f40e4..c89b0b139 100644
 +`ceil(w/h)>=2` at `t=0`, contradicting its nonzero constant derivative.
 +
 +If `Q(a,t)=0`, the specialized Jacobian instead gives
-+`-lambda*P_t(a,t)*Q_s(a,t)=kappa`, hence `P_t(a,t)` is a nonzero constant.
++`-P_t(a,t)*Q_s(a,t)=kappa`, hence `P_t(a,t)` is a nonzero constant.
 +But the full power identity gives `-lambda*P(a,t)^k=t^wG(a,t)`. Since
 +`w>k`, it forces `P(a,t)` to vanish to order at least two at `t=0`, again
 +contradicting the derivative. Thus neither endpoint is possible, regardless

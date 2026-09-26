@@ -1,0 +1,22 @@
+{
+  "task": "W16_REFILL/content-fibre-joint-elimination/content-versus-ode-root/worker-same-source-ode-shape-20260926",
+  "review": "fresh independent review of frozen corrected result and candidate patch",
+  "base_commit": "1fa6ef28b36d8865b7d04ead0531b732a6ef8cbc",
+  "freeze_sha256": "2416d20c6fbfadeaba1ed7261d4c4837c76057fe164f451762be60d2096364d8",
+  "result_sha256": "48d11f02f48e4e17149d13c1da98f64d522aed4f771cd8daff31e91f0f4e0c60",
+  "candidate_patch_sha256": "26822cc36d370d75d36e2465fe15ce59c8863479c3ce8a35c280aeeeb2c4584c",
+  "scoped_patch_sha256": "1792f6e5e2c00024c3db0382a57374221a41b578d0973329cd3478f8abac0c8c",
+  "review_sha256": "e909be8b3480ceb362fc51a6000cd6e8984433e4e5072ef2b4579b33998be9af",
+  "verified_frozen_inputs": {
+    "docs/queue/w16-refill.yaml": "e43a5fb577dd81728407ac488bf1105da12a0b091ccb9bd24581c7b1086f7059",
+    "research/jobs/W16/equality-strictness/vertical-content/result.md": "afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47",
+    "research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md": "03f2302e9c34bb72e16333a95247fafc91a6e9eed8ef9860d978a1ca052a46f9",
+    "research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md": "2e332f9269127bf5933d348d3f4b16c9d34fd30c8507cba928c99c9d5d89e6c9",
+    "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b"
+  },
+  "verification": "HEAD equals base_commit and the commit exists. Result/candidate_patch hashes match freeze.json. All five frozen input hashes match both worktree files and git show at base_commit. The scoped patch hash reproduces as SHA-256 of git diff --binary <base_commit> -- result.md candidate.patch.",
+  "additional_reviewed_context": {
+    "research/jobs/W16/equality-strictness/vertical-content/result.md": "afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47",
+    "note": "The same vertical-content file is already a frozen input above; included here as the criterion used to interpret a content root and its one-output-zero fibres."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "task": "W16_REFILL/content-fibre-joint-elimination/content-versus-ode-root/worker-same-source-ode-shape-20260926",
+  "review": "independent audit of exact v4 result and freeze",
+  "base_commit": "1fa6ef28b36d8865b7d04ead0531b732a6ef8cbc",
+  "head_at_review": "445aa12b375b86c617eff43bc31569f183a6a0ec",
+  "freeze_sha256": "4dd218f4e37e350a06a80fdc66c5ae9696659dfd8228c3113c85075148739f5b",
+  "result_sha256": "923eee7fcc44338c3560621cfdaae5240f9a3e2d92646adc5d2f453c938bd25c",
+  "candidate_patch_sha256": "26822cc36d370d75d36e2465fe15ce59c8863479c3ce8a35c280aeeeb2c4584c",
+  "scoped_patch_sha256": "93abd72affbb7060b38e7a1b45f06f01b5349c04ec9a02c6a416ff73b0f629a1",
+  "review_sha256": "952ead1f33e288e27185dc5a2de01f2be69a6fa9e968209419ed644349cd6455",
+  "verified_inputs": {
+    "docs/queue/w16-refill.yaml": "e43a5fb577dd81728407ac488bf1105da12a0b091ccb9bd24581c7b1086f7059",
+    "research/jobs/W16/equality-strictness/vertical-content/result.md": "afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47",
+    "research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md": "03f2302e9c34bb72e16333a95247fafc91a6e9eed8ef9860d978a1ca052a46f9",
+    "research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md": "2e332f9269127bf5933d348d3f4b16c9d34fd30c8507cba928c99c9d5d89e6c9",
+    "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b"
+  },
+  "verification": "The frozen base exists and HEAD differs from it. The result, candidate patch, and five inputs match freeze.json. Every input hash also matches git show at base_commit. The scoped patch hash reproduces as SHA-256 of git diff --binary <base_commit> -- result.md candidate.patch."
+}

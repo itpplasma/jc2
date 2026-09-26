@@ -1,0 +1,18 @@
+{
+  "base_commit": "1fa6ef28b36d8865b7d04ead0531b732a6ef8cbc",
+  "scope": "Selected strict delta-one same-array system with retained source filter gcd(d,M)>=3; exclude only marked one-output-zero content fibres. No source admission or W16 promotion.",
+  "result": "research/jobs/W16_REFILL/content-fibre-joint-elimination/content-versus-ode-root/worker-same-source-ode-shape-20260926/result.md",
+  "result_sha256": "1082225344974c187636b46f9e89e477c850a5f42abba22ff8c1f1e44b31c4a5",
+  "candidate_patch": "research/jobs/W16_REFILL/content-fibre-joint-elimination/content-versus-ode-root/worker-same-source-ode-shape-20260926/candidate.patch",
+  "candidate_patch_sha256": "26822cc36d370d75d36e2465fe15ce59c8863479c3ce8a35c280aeeeb2c4584c",
+  "scoped_patch_sha256": "6fc4078bb2730cb926a74ac8bd2a9d2a55a956c84e39abced621bba572a7bf51",
+  "patch_scope": "Lead correction to result.md and its candidate.patch only; freeze excluded.",
+  "inputs": {
+    "docs/queue/w16-refill.yaml": "e43a5fb577dd81728407ac488bf1105da12a0b091ccb9bd24581c7b1086f7059",
+    "research/jobs/W16/equality-strictness/vertical-content/result.md": "afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47",
+    "research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md": "03f2302e9c34bb72e16333a95247fafc91a6e9eed8ef9860d978a1ca052a46f9",
+    "research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md": "2e332f9269127bf5933d348d3f4b16c9d34fd30c8507cba928c99c9d5d89e6c9",
+    "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b"
+  },
+  "review_status": "pending fresh independent Luna review of the repaired explicit w>h,k bound and full-fibre argument"
+}

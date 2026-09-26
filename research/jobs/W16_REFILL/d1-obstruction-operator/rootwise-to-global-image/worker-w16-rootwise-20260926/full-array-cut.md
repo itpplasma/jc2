@@ -81,6 +81,16 @@ form is equivalent to the required full `J(P,W)=2*kappa*Q`: substituting
 `2*Q*(J(P,Q)-kappa)=0`, and `Q` is nonzero since `B0` is nonzero. This
 argument divides by no coefficient that might vanish.
 
+## Corrected membership row and supersession
+
+The canonical formula is `H^Q_j = sum_ell (-1)^(ell-j) C(ell,j) u^(2*ell+j) B_ell(1/u)`. Thus for `q=3,j=2`, the exact row is
+
+```text
+H^Q_2 = u^6*B1(1/u) - 3*u^8*B0(1/u) in C[u].
+```
+
+The earlier frozen version `full-array-cut-v1-superseded.md` transcribed `u^4*B1`. Under R1 and `H^P_1`, the leading terms of the corrected row both have exponent `u^-1` and cancel; it supplies no contradiction. The fixed-profile exclusion and its earlier PASS WITH SCOPE review are withdrawn. The remaining same-pair test is the complete R0--R6, K1--K2, E0-cut, and all seven literal membership rows below. The reviewed correction and its independent review are in `worker-global-image-correction-20260926/`.
+
 ## Complete literal membership rows
 
 For the same ordinary coefficients, all rows required for `P,Q in I` are
@@ -94,7 +104,7 @@ H^P_2 = u^6*A0 in C[u],
 
 H^Q_0 = B3 - u^2*Y + u^4*B1 - u^6*B0 in C[u],
 H^Q_1 = u^3*Y - 2*u^5*B1 + 3*u^7*B0 in C[u],
-H^Q_2 = u^4*B1 - 3*u^8*B0 in C[u],
+H^Q_2 = u^6*B1 - 3*u^8*B0 in C[u],
 H^Q_3 = u^9*B0 in C[u].
 ```
 

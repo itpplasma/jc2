@@ -1,13 +1,18 @@
 {
-  "base_commit": "4d967f008699ed1548b17e5db8da5bc41682c136",
-  "scope": "W16_REFILL/content-fibre-joint-elimination/content-versus-ode-root/worker-same-source-ode-shape-20260926",
-  "result_sha256": "7cfc4805d1067bceb32e4237b2661625fedad4101ac7d6c2b6f7530975b062ff",
-  "candidate_patch_sha256": "16a008f252067d87bdf878101c51b2faab3a27f78f216ef01c35bba121fa1015",
-  "evidence": [
-    "research/jobs/W16/equality-strictness/vertical-content/result.md",
-    "research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md",
-    "research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md",
-    "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md"
-  ],
-  "verification": "Full-fibre valuation/Jacobian separator for both one-output-zero cases; complete power and Jacobian identities retained, membership rows remain imposed. No prefix falsifier."
+  "base_commit": "1fa6ef28b36d8865b7d04ead0531b732a6ef8cbc",
+  "scope": "Selected strict delta-one same-array system with retained source filter gcd(d,M)>=3; record exact specialized content-fibre rows and the remaining full-array block. No exclusion, source admission, or W16 promotion.",
+  "result": "research/jobs/W16_REFILL/content-fibre-joint-elimination/content-versus-ode-root/worker-same-source-ode-shape-20260926/result.md",
+  "result_sha256": "923eee7fcc44338c3560621cfdaae5240f9a3e2d92646adc5d2f453c938bd25c",
+  "candidate_patch": "research/jobs/W16_REFILL/content-fibre-joint-elimination/content-versus-ode-root/worker-same-source-ode-shape-20260926/candidate.patch",
+  "candidate_patch_sha256": "26822cc36d370d75d36e2465fe15ce59c8863479c3ce8a35c280aeeeb2c4584c",
+  "scoped_patch_sha256": "93abd72affbb7060b38e7a1b45f06f01b5349c04ec9a02c6a416ff73b0f629a1",
+  "patch_scope": "Lead correction to result.md and its candidate.patch only; freeze excluded.",
+  "inputs": {
+    "docs/queue/w16-refill.yaml": "e43a5fb577dd81728407ac488bf1105da12a0b091ccb9bd24581c7b1086f7059",
+    "research/jobs/W16/equality-strictness/vertical-content/result.md": "afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47",
+    "research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md": "03f2302e9c34bb72e16333a95247fafc91a6e9eed8ef9860d978a1ca052a46f9",
+    "research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md": "2e332f9269127bf5933d348d3f4b16c9d34fd30c8507cba928c99c9d5d89e6c9",
+    "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b"
+  },
+  "review_status": "pending independent Luna confirmation of the corrected block; superseded v3 exclusion is recorded in ERRATUM.md"
 }

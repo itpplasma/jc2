@@ -1,0 +1,13 @@
+{
+  "candidate_result": "result.md",
+  "candidate_sha256": "923eee7fcc44338c3560621cfdaae5240f9a3e2d92646adc5d2f453c938bd25c",
+  "candidate_freeze": "freeze.json",
+  "candidate_freeze_sha256": "4dd218f4e37e350a06a80fdc66c5ae9696659dfd8228c3113c85075148739f5b",
+  "review": "review-independent-luna-v4-20260926/review.md",
+  "review_sha256": "952ead1f33e288e27185dc5a2de01f2be69a6fa9e968209419ed644349cd6455",
+  "verdict": "PASS: corrected block only; marked content-root full-array exclusion withdrawn",
+  "base_commit": "1fa6ef28b36d8865b7d04ead0531b732a6ef8cbc",
+  "scoped_patch_sha256": "93abd72affbb7060b38e7a1b45f06f01b5349c04ec9a02c6a416ff73b0f629a1",
+  "superseded_candidate": "superseded-v3-frozen/result.md",
+  "superseded_verdict": "FAIL WITH SCOPE: reciprocal-variable valuation contradiction invalid"
+}
