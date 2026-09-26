@@ -1,0 +1,16 @@
+{
+  "task": "d4-repair-eliminant",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "scope": "W16_REFILL/c2-tail-intersection/d4-repair-eliminant",
+  "worker": "/root/wave3_lead3_w16_integrality/w16_boundary_lift",
+  "result_sha256": "243114c3ad66968c903dc309ce11d11962357989c4ba3726197dda8826f3b199",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "a814c25616f5a916c73aee933114f9996f05c73d0dd1057db5080ccd1978be42",
+  "worker_artifacts": {
+    "review.md": "fdf48db3b436f5cac08e5761ee1f3a04d693134fd92413517183966a57079f32",
+    "reproduce.py": "5222dde49ca3d8a3b69286d4e06092a42d213087a127630537c51e1829bb4daa",
+    "provenance.json": "6648c84aa26e991bad23362708ad7782b3b49c98d0dbc1814f8025595bdadb8e"
+  },
+  "verification": "python3 reproduce.py passed exact Fraction reconstruction and degree-18 eliminant",
+  "scope_boundary": "fixed d=4 prefix only"
+}

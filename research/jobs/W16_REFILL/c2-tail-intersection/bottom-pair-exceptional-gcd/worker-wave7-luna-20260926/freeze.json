@@ -1,0 +1,31 @@
+{
+  "task": "independent audit of bottom-pair exceptional gcd capsule",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "scope": "Audit local orders, both explicit orientations, and the n=2 row only; no graph, queue, or proof promotion.",
+  "disposition": "PASS_WITH_SCOPE",
+  "inputs": {
+    "research/jobs/W16_REFILL/c2-tail-intersection/bottom-pair-exceptional-gcd/lead-wave7-20260926/result.md": "b44d8de8db2eea3fab41b011849701d34b8cb8d7a91bf5b606ed4ef1774c33df",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/result.md": "a2d4dfaea56e392d5e8f1f3c4c09ee92b15151e4283700c7ae94a448f952b98c",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/result.md": "d1f278476e73824f15987b382853577a054cab2d42b236c86b53a682afd57c45",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/result.md": "ff0333df9b561e35cf704a0f49020162ae0229ac1da4db7982736f011352cf2d"
+  },
+  "review": {
+    "path": "review.md",
+    "sha256": "3d7e50f4fbaeab1989553a6126e21ea0f40bb7eae19f0662a3f70974244f6c6c",
+    "check": "verify_review.py",
+    "check_sha256": "93c7e0aecf3c02882a6e622faca239e500d377c4cbc199cd10759c17c4c41da6",
+    "check_command": "python3 research/jobs/W16_REFILL/c2-tail-intersection/bottom-pair-exceptional-gcd/worker-wave7-luna-20260926/verify_review.py",
+    "check_result": "PASS: both orientation H0 expansions, endpoint identities, and n=2 power/Jacobian rows"
+  },
+  "isolated_uncommitted_review_patch": {
+    "path": "candidate.patch",
+    "sha256": "c8a63885b946fdab7736affda35825b64617a3b63b21df3cfe6aca88ac55d44a",
+    "includes": ["review.md", "verify_review.py"]
+  },
+  "environment_limit": "Inherited check_example.py and check_control.py require SymPy; python3 reports ModuleNotFoundError: No module named 'sympy'.",
+  "scope_boundary": "The corrected controls satisfy the displayed membership argument and low rows but still fail higher power/Jacobian requirements; no full pair or contradiction follows.",
+  "nonclaims": [
+    "No inference about gcd(a0,b0) is made from endpoint identities.",
+    "No shared-state edit, stage, commit, push, or promotion was made."
+  ]
+}

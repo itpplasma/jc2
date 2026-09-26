@@ -1,0 +1,28 @@
+{
+  "job": "W16/delta-one-survivor-lifts/quartic-two-simple",
+  "consumer": "W16_INTEGRALITY",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "disposition": "INDEPENDENT PASS WITH SCOPE; ADDITIVE R2 ERRATUM",
+  "scope": "Selected q_chart=1, n=3, beta=s, delta=1 [4,1,1] full same-pair profile under the simple-root adapter hypotheses; separate exact correction to the retained d=4,h=2,k=5,epsilon=1 R2 sample.",
+  "inputs_sha256": {
+    "research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md": "7b27ffa4e3b8aefe2beeaa49dba35326925e7285a8453bb30f3b24d03eae3512",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-epsilon-j2-sample-20260926/result.md": "07d57d783b960d55c752ad09751c055a94e022e1ad5c8c638b2e749d90464448",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/worker-wave7-luna-20260926/result.md": "e506e18dc9e2e85c07eaa13b40e41122ea77e27931a094328857425cba88e46f",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/worker-wave7-luna-20260926/review.md": "7e80ad61ba4c129bd8fd6da95b864b9aad1a53af037111827d563771d1105b53",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/worker-wave7-luna-20260926/provenance.json": "ed6835312a009b5388062700e97845132c37cba1f7265b4e0c0764093451a4ca"
+  },
+  "result_sha256": "fb2a9aaf0dbb478d318a31f96f01086006c323fa187902eb7ee81682ca70031b",
+  "worker_patch_sha256": "5c2c18a7ae24bb33cb6f1bc3fdba4840133e2ef7eb00ff64444a1e384fa7156d",
+  "worker_review_verdict": "PASS WITH SCOPE for local-unit transfer; FAIL for epsilon sample R2 formula; no support/endpoints elimination of the corrected sample.",
+  "worktree_patch": {
+    "path_scope": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple",
+    "sha256": "999362638013d89bb078e8105770af99aac6bd9623ac8a2389f1e2e1d9731c3e",
+        "reproduction": "git diff --cached --binary 8f80d6be36f361b5f86190bea776a5c936a6eca6 -- research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple ':(exclude)research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/lead-wave7-20260926/freeze.json' | shasum -a 256."
+  },
+  "verification": "Worker independently reconstructed the local leading-unit cancellation and z^2 identity by exact algebra. No executable verifier was run for these universal claims; existing verify_sample.py omits R2 and does not certify the erroneous sample assertion.",
+  "nonclaims": [
+    "No universal source-chart admission or W16 conclusion.",
+    "No completed corrected epsilon lift or fixed-sample full support/endpoints elimination.",
+    "No queue, proof graph, shared rule, or promotion change."
+  ]
+}

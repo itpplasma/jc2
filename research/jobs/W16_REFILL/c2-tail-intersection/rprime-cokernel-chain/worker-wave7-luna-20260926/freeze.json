@@ -1,0 +1,15 @@
+{
+  "task": "rprime-cokernel-chain",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "scope": "W16_REFILL/c2-tail-intersection/rprime-cokernel-chain",
+  "worker": "/root/wave7_lead3_integrality/wave7_content_boundary",
+  "inputs": {
+    "interface": "python3 scripts/proof_context.py job W16_REFILL/c2-tail-intersection/rprime-cokernel-chain",
+    "capsule_result_sha256": "a56201be01aead7365fb99a54d5aaa99484793c9e28d40cd7a8b71876fa5eb03"
+  },
+  "result_sha256": "0b2d4ddeb62e21d6f6117bb307de9b270f294959533ebefb45984fdf157afc99",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "e1de75e40cae0a8506da946e86014a8fcbfd5ee333e735e1b53bc2183500b637",
+  "reported_worker_patch_sha256": "a6b51c1da51fe761ac8816a7de61ca63f75128286519df595c741d86f321b4b6",
+  "status": "scoped narrowing; no independent review or promotion"
+}

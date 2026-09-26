@@ -1,0 +1,17 @@
+{
+  "task": "bottom-pair-exceptional-gcd",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "scope": "W16_REFILL/c2-tail-intersection/bottom-pair-exceptional-gcd",
+  "worker": "/root/next_lead4_w16_operator/w16_second_layer",
+  "inputs": {
+    "capsule_result_sha256": "a2d4dfaea56e392d5e8f1f3c4c09ee92b15151e4283700c7ae94a448f952b98c",
+    "full_array_result_sha256": "d1f278476e73824f15987b382853577a054cab2d42b236c86b53a682afd57c45",
+    "support_cut_result_sha256": "ff0333df9b561e35cf704a0f49020162ae0229ac1da4db7982736f011352cf2d"
+  },
+  "result_sha256": "b44d8de8db2eea3fab41b011849701d34b8cb8d7a91bf5b606ed4ef1774c33df",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "b71573c14508eb089d1ec5b52cd01a9aae57b73a72d061f34d0b5ab7ee5b2896",
+  "independent_review_sha256": "3d7e50f4fbaeab1989553a6126e21ea0f40bb7eae19f0662a3f70974244f6c6c",
+  "verification": "worker verify_review.py passed both orientation H0 expansions, endpoint identities, and n=2 power/Jacobian rows; inherited SymPy checks unavailable",
+  "status": "scoped narrowing; no full-array verdict"
+}

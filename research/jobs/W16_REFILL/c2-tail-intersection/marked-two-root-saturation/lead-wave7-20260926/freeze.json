@@ -1,0 +1,14 @@
+{
+  "task": "marked-two-root-saturation",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "scope": "W16_REFILL/c2-tail-intersection/marked-two-root-saturation",
+  "worker": "/root/wave7_lead3_integrality/wave7_content_root",
+  "inputs": {
+    "interface": "python3 scripts/proof_context.py job W16_REFILL/c2-tail-intersection/marked-two-root-saturation",
+    "capsule_result_sha256": "8f111e3832a93f1b4ecac0430cd9a291809ec52cc9101ba44c880de91379ebc3"
+  },
+  "result_sha256": "7191e3831b7c0b7d18af123527b7760acc46f198b24db3ed463bfaccd383beec",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "fa9f1db720720f37f3a7d6af4cdd56260f41b221a0f16c50d54d11203af4964a",
+  "status": "exact row derivation; scoped mechanism block, no independent review or promotion"
+}

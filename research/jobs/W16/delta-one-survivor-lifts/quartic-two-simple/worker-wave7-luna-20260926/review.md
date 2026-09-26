@@ -1,0 +1,7 @@
+# Independent review notes
+
+I reconstructed the simple-root transfer from the common-leading-form profile and checked it at a simple root of `S=sigma*x^4*(x^2-delta^2)`. Since `delta!=0`, either root `x=+delta` or `x=-delta` is simple. The order equation `ord(S)=2 ord(r)/d` gives `ord(r)=2`, so the theorem’s local `m=2` case applies. The leading scalar ratio is unchanged because the same local unit occurs to powers `h` and `k`; its contributions cancel after raising to the opposite exponents. The `G0` order is `2L+1`, which is exactly `mL+1`. No normalization of the marked coordinate, source pair, or arrays is used. This is consistent with the independently reviewed Newton-support proof’s allowance for arbitrary higher local-unit terms.
+
+I independently expanded the second power row. The epsilon-sample result omits the term proportional to `H^2-p^2/x^4`; therefore its claimed B2 is not an R2 solution when epsilon is nonzero. The exact residual is recorded in `result.md`. This is a localized correction to the sample’s stated same-array scope, not a claim that the full profile survives.
+
+Verdict: **PASS WITH SCOPE** for the simple-root adapter transfer to the full quartic two-simple profile; **FAIL** for the epsilon sample’s stated R2 formula. Full support/endpoints elimination after correcting that formula remains unperformed and is unnecessary for the conditional profile exclusion if the adapter theorem is accepted.

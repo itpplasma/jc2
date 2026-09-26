@@ -1,0 +1,49 @@
+{
+  "job": "W16/delta-one-survivor-lifts/quartic-two-simple",
+  "worker": "wave7 worker 3/7; isolated capsule review only",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "observed_head": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "inputs_sha256": {
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/astra-xhigh-20260926T013522Z/freeze.json": "10ddf5c0365649a45acf64d04e351a503557e0edf78f5cfc8877cc712da96dc7",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-first-layer-20260925/result.md": "a3996dda0c6c84794e041ea6e0b368f74c245617224312fbfa7584c57779073b",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/result.md": "a31d9be0f1e51d0354595d76f624b39afff6670733fdc15104e98013ba47016b",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/correction-r2-solved-formula-20260925/result.md": "394604ee170a40a1f3bfe00ee29bf244a487486b75cd464d12720ae750533e6c",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/correction-r2-solved-formula-20260925/review-independent-luna-max-20260925/review.md": "c9185eb58109f566a010dd297044b88f8903b8bd68647e4bcd7db19636f75a28",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-epsilon-r2-j2-20260926/result.md": "de8bbc02a526e9038cd281f5470d44b4c570f59db37952f6a164af28374d5caa",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-epsilon-j2-sample-20260926/result.md": "07d57d783b960d55c752ad09751c055a94e022e1ad5c8c638b2e749d90464448",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-epsilon-j2-sample-20260926/verify_sample.py": "5f9a28b0299b79c600cc4d8b77b2f3fed4056a468d82b55017c8bb400ecdb61d",
+    "research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md": "7b27ffa4e3b8aefe2beeaa49dba35326925e7285a8453bb30f3b24d03eae3512",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/result.md": "9b0a79e49bc47af15ae5da7c16d8888f959a1e1952d6137c388078056acd6977",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/independent-newton-audit-20260926/review.md": "603f9fc6d7827559f55b524b434297681920a50b1028acf93ac631faede2a392",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"
+  },
+  "artifacts_sha256": {
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/worker-wave7-luna-20260926/result.md": "e506e18dc9e2e85c07eaa13b40e41122ea77e27931a094328857425cba88e46f",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/worker-wave7-luna-20260926/review.md": "7e80ad61ba4c129bd8fd6da95b864b9aad1a53af037111827d563771d1105b53"
+  },
+  "isolated_artifact_patch": {
+    "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/worker-wave7-luna-20260926/candidate.patch",
+    "sha256": "5c2c18a7ae24bb33cb6f1bc3fdba4840133e2ef7eb00ff64444a1e384fa7156d",
+    "bytes": 6339,
+    "scope": [
+      "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/worker-wave7-luna-20260926/result.md",
+      "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/worker-wave7-luna-20260926/review.md"
+    ]
+  },
+  "reproduction": [
+    "Read delta-one-and-chart-adapters.md section 1 and its audited source theorem.",
+    "At a simple root, substitute ord(r)=d/2 and compute local leading constants; verify beta0^h/alpha0^k=lambda and ord(G0)=mL+1.",
+    "Expand the exact z^2 row with A1/A0=B1*h/(B0*k)=H; compare epsilon-dependent H^2 term.",
+    "In the retained d=4,h=2,k=5 sample, simplify H^2-64/x^4=16/(x^6 F)+1/(x^8 F^2), then calculate residual -2*B0*DeltaB2."
+  ],
+  "verifiers": {
+    "run": false,
+    "reason": "manual exact algebra audit; no external runner used"
+  },
+  "disposition": "PASS WITH SCOPE for transfer of simple-root full-array exclusion to this quartic profile; FAIL for epsilon sample claimed R2 formula; support/endpoints elimination after repair not performed",
+  "limits": [
+    "No chart admission or source-wide W16 conclusion.",
+    "No full R28/A8/B20 elimination after correcting R2.",
+    "The conditional simple-root exclusion applies to the unchanged pair with all full R/E identities and stated local orders."
+  ]
+}

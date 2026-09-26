@@ -1,0 +1,16 @@
+{
+  "task": "Independent audit of fixed-prefix d=4 J_7/W_8 elimination",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "input_sha256": {
+    "research/jobs/W16_REFILL/c2-tail-intersection/d4-repair-eliminant/lead-wave7-20260926/result.md": "243114c3ad66968c903dc309ce11d11962357989c4ba3726197dda8826f3b199",
+    "research/jobs/W16_REFILL/c2-tail-intersection/uniform-tail-descent-test/result.md": "33c3e5734623500bc9287e9700bc675d7a8ae3d01fcf1af3927931d8cf0495d8",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/result.md": "ff0333df9b561e35cf704a0f49020162ae0229ac1da4db7982736f011352cf2d"
+  },
+  "artifacts": {
+    "review.md": "fdf48db3b436f5cac08e5761ee1f3a04d693134fd92413517183966a57079f32",
+    "reproduce.py": "5222dde49ca3d8a3b69286d4e06092a42d213087a127630537c51e1829bb4daa"
+  },
+  "scope": "Fixed d=4 support-cut prefix only; no other earlier coefficients or branch parameters varied.",
+  "reproduction": "From this directory run python3 reproduce.py. The script uses exact Fraction polynomial arithmetic to reconstruct U,V, substitute the J_7-forced b_8 into W_8, and check deg(W_8)=18 with leading coefficient -3 while all competing terms have degree at most 17.",
+  "result": "PASS: the fixed prefix has no polynomial b_8 satisfying both J_7=0 and W_8=0."
+}

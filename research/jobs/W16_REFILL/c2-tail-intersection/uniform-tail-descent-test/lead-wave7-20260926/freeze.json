@@ -1,0 +1,14 @@
+{
+  "task": "uniform-tail-descent-test",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "scope": "W16_REFILL/c2-tail-intersection/uniform-tail-descent-test",
+  "worker": "/root/wave7_lead3_integrality/wave7_content_membership",
+  "inputs": {
+    "interface": "python3 scripts/proof_context.py job W16_REFILL/c2-tail-intersection/uniform-tail-descent-test",
+    "reported_existing_test": "Fixed d=4 prefix through n=8 only; no full H/R/J invariant."
+  },
+  "result_sha256": "4e7ab2d2f5504aa3e02e5f1adf5925c31411429513a389425101acef2e1a790c",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "93189de003e1ef7957530acf560eafe9bcae8b91b613de70879681e7e6c71863",
+  "reproduction": "The fixed-prefix statement is carried in the exact job evidence and response; this artifact records a scoped block, not a general obstruction."
+}
