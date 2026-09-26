@@ -1,0 +1,44 @@
+{
+  "base_commit": "7807689016905cba70efca78805f1d2d36465573",
+  "purpose": "Independent Luna review of the committed conditional q=2,e=1 actual-prime-count proof.",
+  "claim_scope": "Only if the same hypothetical source has an actually admitted missing prime with q=2,e=1; no chart admission or W16/JC2 conclusion.",
+  "result_author": "hidden_premises worker",
+  "reviewer_must_be_distinct": true,
+  "frozen_inputs": [
+    {
+      "path": "research/jobs/W16_REFILL/boundary-prime-count/hidden-two-prime-premises/luna-q2-e1-20260926/result.md",
+      "git_blob": "3476520751c131fba754b54801b7e471dcaacce5",
+      "sha256": "e1708446818578a14a5c0689d4580986deb93ae99d9c5413c8e4c2502413acd3"
+    },
+    {
+      "path": "research/lane-depth/W16/chart-coverage/q-greater-one/result.md",
+      "git_blob": "f582a369f73757dfd0788ed4887779306f0ed413",
+      "sha256": "9bd946c8066b04d02f05dfb144f32cbc7a27d44f72f0910d8166a34d573d1e9c"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/q-greater-one/review-independent/review.md",
+      "git_blob": "5c8ca8c2ea8842900e072e14f87df4c5b9da9c5e",
+      "sha256": "35310257d1808b0b677f19699a28f8c0973ede775aa3d3e688b994391abf5bc1"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/addendum.md",
+      "git_blob": "11912b1a1049b9d290ddbb57f9a54ab98b60d7a0",
+      "sha256": "121aa85747cd97fe5f22b6a3730c988b9252338370b55d4d2b03a7b5219a72ab"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/review-independent-luna-low/review.md",
+      "git_blob": "dc2a68098daebc8633d681f502460b5e18de9d90",
+      "sha256": "116f82f01dc3780654feac735fbfd47192056ada7bb98556233cd0d5802ace67"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/actual-overlap/result.md",
+      "git_blob": "2ddc15b3c048df264478138682c05f776b31556b",
+      "sha256": "2206c1f30a976eb6a20ac639f8e3ad677e2dc37639d621603bf549d5f771b6c6"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/actual-overlap/review-independent-luna/review.md",
+      "git_blob": "3c41181a7d318bd8b41a91aad22545f5dcec9dcd",
+      "sha256": "1afdb5c24ab505c7c89c99cbab5ed4ac937893f5de69c41e8e96df8ff3cdb12c"
+    }
+  ]
+}

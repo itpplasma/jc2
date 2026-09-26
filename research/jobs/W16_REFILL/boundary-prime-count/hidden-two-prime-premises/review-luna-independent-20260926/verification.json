@@ -1,0 +1,13 @@
+{
+  "base_commit": "7807689016905cba70efca78805f1d2d36465573",
+  "result_path": "research/jobs/W16_REFILL/boundary-prime-count/hidden-two-prime-premises/luna-q2-e1-20260926/result.md",
+  "result_sha256": "e1708446818578a14a5c0689d4580986deb93ae99d9c5413c8e4c2502413acd3",
+  "result_worktree_matches_base": true,
+  "frozen_input_count": 7,
+  "all_frozen_git_blobs_and_sha256_match_base": true,
+  "review_path": "research/jobs/W16_REFILL/boundary-prime-count/hidden-two-prime-premises/review-luna-independent-20260926/review.md",
+  "review_sha256": "82d332f1cf1bbf88faf14de319cd57e700b71a520e28a14e5b8d8acdda31b845",
+  "existing_verifier": "research/jobs/W16_REFILL/boundary-prime-count/hidden-two-prime-premises/astra-xhigh-20260926T013522Z/verify_control.py",
+  "verifier_result": "PASS; exact cubic finite-map control checks consistent",
+  "verifier_scope": "This verifies the prior control example only, not the conditional prime-count proof; independent Luna review supplies the mathematical audit."
+}
