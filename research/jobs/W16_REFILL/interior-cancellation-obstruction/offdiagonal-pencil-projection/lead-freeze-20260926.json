@@ -1,0 +1,8 @@
+{
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "patch_sha256": "658ea40eb0a6dbb58250a9e7b18e892bfce29f6cf65fa05f1fed67a9c5b05e38",
+  "patch_files": [
+    "research/jobs/W16_REFILL/interior-cancellation-obstruction/offdiagonal-pencil-projection/luna-transverse-jet-ledger-20260926/result.md"
+  ],
+  "freeze_scope": "capsule result files; excludes this freeze metadata"
+}

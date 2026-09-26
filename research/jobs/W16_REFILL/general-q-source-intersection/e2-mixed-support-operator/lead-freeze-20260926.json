@@ -1,0 +1,8 @@
+{
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "patch_sha256": "05548bf783644433d834ce0189400448c0cb3a28c04f820388f4f4e92a1d6c9a",
+  "patch_files": [
+    "research/jobs/W16_REFILL/general-q-source-intersection/e2-mixed-support-operator/continuation-codex-luna-20260926/top-row-narrowing.md"
+  ],
+  "freeze_scope": "capsule result files; excludes this freeze metadata"
+}

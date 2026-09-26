@@ -1,0 +1,8 @@
+{
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "patch_sha256": "8cdd458230e3b7ab76afcb3bb583ca5d0a814aa5ed1bd3cf77438f3520bb3ae3",
+  "patch_files": [
+    "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/endpoint-low-tail-control.md"
+  ],
+  "freeze_scope": "capsule result files; excludes this freeze metadata"
+}

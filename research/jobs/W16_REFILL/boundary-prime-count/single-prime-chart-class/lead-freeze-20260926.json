@@ -1,0 +1,8 @@
+{
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "patch_sha256": "e1a39fe927e2a4443b8ad8b9482edb5763305c403d3c043dd86327e4341028d2",
+  "patch_files": [
+    "research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/continuation-single-prime-codex-luna-20260926/result.md"
+  ],
+  "freeze_scope": "capsule result files; excludes this freeze metadata"
+}

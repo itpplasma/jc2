@@ -1,0 +1,8 @@
+{
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "patch_sha256": "6f09f588ef74435d0a17140706c320b930ae1c34ea952621c74081c96b9f78c8",
+  "patch_files": [
+    "research/jobs/W16_REFILL/interior-cancellation-obstruction/source-curve-ramification-length/closure-divisor-connection-20260926.md"
+  ],
+  "freeze_scope": "capsule result files; excludes this freeze metadata"
+}

@@ -1,0 +1,8 @@
+{
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "patch_sha256": "39896dbb151e4733425c222b2067d95b589f8da5d7d45aa8a1afbc0b69e51a97",
+  "patch_files": [
+    "research/jobs/W16_REFILL/general-q-source-intersection/generic-q-lower-jacobian/source-lower-row-reduction-20260926.md"
+  ],
+  "freeze_scope": "capsule result files; excludes this freeze metadata"
+}

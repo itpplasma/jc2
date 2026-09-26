@@ -1,0 +1,8 @@
+{
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "patch_sha256": "2f0dd714aeccceed3795b66637f9cce22dcb8472f89dbab359a04864ba0b0065",
+  "patch_files": [
+    "research/jobs/W16_REFILL/general-q-source-intersection/distinct-q-common-array/continuation-codex-luna-full-system-20260926.md"
+  ],
+  "freeze_scope": "capsule result files; excludes this freeze metadata"
+}
