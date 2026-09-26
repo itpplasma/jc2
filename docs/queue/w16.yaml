@@ -556,10 +556,10 @@ packages:
         Do not transfer to multiple-only roots, delta>=2 or q>1 by profile name. Keep the unchanged polynomial Keller
         pair over C, complete finite P,Q arrays, exact nonzero Jacobian, all literal source membership/endpoints and
         actual missing primes; no q=1-to-q>1 or source-to-cover transfer without its exact adapter.
-      state: narrowed
-      result: research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/result.md
+      state: "done"
+      result: "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/independent-newton-audit-20260926/result.md"
       freeze: research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/freeze.json
-      review_provenance: research/jobs/W16/delta-one-survivor-lifts/simple-root/review-independent-root-20260925/provenance.sha256
+      review_provenance: "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/independent-newton-audit-20260926/provenance.json"
       continuation: research/jobs/W16/delta-one-survivor-lifts/simple-root/children/offline-next-20260925/result.md
       continuation_freeze: research/jobs/W16/delta-one-survivor-lifts/simple-root/children/offline-next-20260925/freeze.json
       second_jacobian_continuation: research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-minimal-valuation-20260925/result.md
@@ -580,7 +580,7 @@ packages:
         units. Do not transfer to multiple-only roots, delta>=2 or q>1 by profile name. Keep the unchanged polynomial
         Keller pair over C, complete finite P,Q arrays, exact nonzero Jacobian, all literal source membership/endpoints
         and actual missing primes; no q=1-to-q>1 or source-to-cover transfer without its exact adapter.
-      review: research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/review-independent-astra-xhigh/review.md
+      review: "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/independent-newton-audit-20260926/review.md"
       evidence_scope: Uniform Newton-support/residue exclusion supersedes finite simple-root lifts. Imported author/Astra
         evidence; not fresh Luna certification.
       candidate: research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/result.md
@@ -666,7 +666,7 @@ packages:
       state: narrowed
       result: research/jobs/W16/delta-one-survivor-lifts/quintic-root/astra-xhigh-20260926T013522Z/result.md
       freeze: research/jobs/W16/delta-one-survivor-lifts/quintic-root/astra-xhigh-20260926T013522Z/freeze.json
-      review_provenance: research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-codex-20260925/freeze-provenance.json
+      review_provenance: "research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-gpt-6-20260926/provenance.json"
       continuation: research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/later-row-20260925/result.md
       continuation_freeze: research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/later-row-20260925/freeze.json
       r2_continuation: research/jobs/W16/delta-one-survivor-lifts/quintic-root/children/r2-a1-divisibility-20260925/result.md
@@ -688,12 +688,8 @@ packages:
         the shifted power rows and membership. The new first-shifted slice is independently PASS WITH SCOPE: it gives
         the exact R_D and E_(p-1) rows for (h,k)=(2,3), d>=6, and shows neither contains A1 directly. It does not solve
         their extension with the full H-membership equations, remaining rows, and endpoints; no array verdict follows.'
-      next_test: Audit both endpoint membership bounds, equilibrium similarity and the b0=0 injective-line case for
-        every even d>=6 and coprime h,k>=2. Stop quintic-row extension after a scoped pass; transfer only the Euler
-        construction to other profiles, rederiving their slope and endpoint bounds. Keep the unchanged polynomial Keller
-        pair over C, complete finite P,Q arrays, exact nonzero Jacobian, all literal source membership/endpoints and
-        actual missing primes; no q=1-to-q>1 or source-to-cover transfer without its exact adapter.
-      review: research/jobs/W16/delta-one-survivor-lifts/quintic-root/astra-xhigh-20260926T013522Z/review-quintic-independent-astra-xhigh/review.md
+      next_test: "Obtain a fresh independent Luna reconstruction of the frozen generic audit. Check both endpoint membership bounds, equilibrium similarity, and the b0=0 injective-line case for every even d>=6 and coprime h,k>=2; keep other profiles separate."
+      review: "research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-gpt-6-20260926/review.md"
       evidence_scope: Uniform even-d quintic exclusion supersedes another lower-row continuation. Imported author/Astra
         evidence; not fresh Luna certification.
       candidate: research/jobs/W16/delta-one-survivor-lifts/quintic-root/astra-xhigh-20260926T013522Z/result.md
@@ -703,7 +699,7 @@ packages:
         square transfer requires a separately derived complete polynomial identity. Keep the unchanged polynomial Keller
         pair over C, complete finite P,Q arrays, exact nonzero Jacobian, all literal source membership/endpoints and
         actual missing primes; no q=1-to-q>1 or source-to-cover transfer without its exact adapter.
-      state: narrowed
+      state: "done"
       result: research/jobs/W16/delta-one-survivor-lifts/quintic-simple/astra-xhigh-20260926T013522Z/result.md
       freeze: research/jobs/W16/delta-one-survivor-lifts/quintic-simple/astra-xhigh-20260926T013522Z/freeze.json
       r2_continuation: research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r2-top-cap-20260925/result.md
@@ -760,14 +756,16 @@ packages:
       candidate: research/jobs/W16/delta-one-survivor-lifts/quintic-simple/astra-xhigh-20260926T013522Z/result.md
       review_policy: Fresh independent Luna reconstruction of this exact frozen scope before controller promotion; do
         not repeat the superseded finite-prefix task.
+      review: "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/review-independent-luna-20260926/review.md"
+      review_provenance: "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/review-independent-luna-20260926/provenance.json"
     two-cubic-roots:
       task: 'Independently reconstruct the complete h=2,k=5, d=2n>=4 exclusion: full membership gives the pole bound,
         the lawful Euler-field conjugacy and equilibrium ideal are incompatible. After a scoped pass, stop this profile
         search; any other profile needs its own endpoint/source adapter. Keep the unchanged polynomial Keller pair over
         C, complete finite P,Q arrays, exact nonzero Jacobian, all literal source membership/endpoints and actual missing
         primes; no q=1-to-q>1 or source-to-cover transfer without its exact adapter.'
-      state: narrowed
-      result: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/astra-xhigh-20260926T013522Z/result.md
+      state: "done"
+      result: "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/independent-two-cubic-audit-20260926/result.md"
       freeze: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/astra-xhigh-20260926T013522Z/freeze.json
       continuation: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-R2-20260925/result.md
       continuation_freeze: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-R2-20260925/freeze.json
@@ -829,10 +827,11 @@ packages:
         profile search; any other profile needs its own endpoint/source adapter. Keep the unchanged polynomial Keller
         pair over C, complete finite P,Q arrays, exact nonzero Jacobian, all literal source membership/endpoints and
         actual missing primes; no q=1-to-q>1 or source-to-cover transfer without its exact adapter.'
-      review: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/astra-xhigh-20260926T013522Z/review-independent-astra-xhigh/review.md
+      review: "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/independent-two-cubic-audit-20260926/review.md"
       evidence_scope: Uniform profile exclusion supersedes the dispatched A2/H6/H18 prefix task. Imported author/Astra
         evidence; not fresh Luna certification.
       candidate: research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/astra-xhigh-20260926T013522Z/result.md
+      review_provenance: "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/independent-two-cubic-audit-20260926/provenance.json"
     quartic-two-simple:
       task: Review that scoped exclusion, then apply the global Xi/content criterion to every proposed corrected first
         layer with nonzero epsilon. Couple corrected R2/J2 to complete power support and both membership endpoints;
@@ -841,7 +840,7 @@ packages:
         source membership/endpoints and actual missing primes; no q=1-to-q>1 or source-to-cover transfer without its
         exact adapter.
       state: narrowed
-      result: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/astra-xhigh-20260926T013522Z/result.md
+      result: "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-epsilon-r2-j2-20260926/result.md"
       freeze: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/astra-xhigh-20260926T013522Z/freeze.json
       r2_j2_continuation: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/result.md
       r2_j2_freeze: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/freeze.json
@@ -882,8 +881,8 @@ packages:
         including polynomial chart membership, degree-two/no-equilibrium exceptions and the monomial termination obstruction.
         Preserve all source assumptions. If accepted, retire those exact branches and hand the surviving sextic field
         to the global eigenfunction continuation; do not rediscover the buried quartic proof.
-      state: narrowed
-      result: research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z/result.md
+      state: "done"
+      result: "research/jobs/W16/delta-one-survivor-lifts/square-resonance/review-gpt6-preliminary-20260926/result.md"
       freeze: research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z/quartic-refill/freeze.json
       continuation: research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/result.md
       continuation_freeze: research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/freeze.json
@@ -917,6 +916,8 @@ packages:
       candidate: research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z/quartic-refill/result.md
       review_policy: Fresh independent Luna; root/Astra verification is author evidence only.
       strategy: research/coord-20260926/replenishment/idea-selection-w16.md
+      review: "research/jobs/W16/delta-one-survivor-lifts/square-resonance/review-gpt6-preliminary-20260926/review.md"
+      review_provenance: "research/jobs/W16/delta-one-survivor-lifts/square-resonance/review-gpt6-preliminary-20260926/provenance.json"
 - id: strict-source-obstructions
   target: Find new exact-J constraints for unbounded q=1 source profiles with G=gcd(d,deg_s(rho))>=3, using vertical fibres or delayed forcing; fixed-profile certificate experiments are retired as source targets.
   consumer: W16_INTEGRALITY

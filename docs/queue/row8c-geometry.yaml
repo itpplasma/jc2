@@ -33,7 +33,7 @@ packages:
         branches, exact nonzero Jacobian, one common target/source frame and complete finite P,Q support; m=9 constants
         require a separate m=7 adapter.
       state: narrowed
-      result: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/astra-xhigh-20260926T013522Z/result.md
+      result: "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/luna-endpoint-bridge-20260926/result.md"
       freeze: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/astra-xhigh-20260926T013522Z/freeze.json
       evidence_refs:
       - ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY
@@ -95,7 +95,7 @@ packages:
         contribution. Keep the unchanged plane Keller source, complete reduced nonproper divisor, all actual retained/missing
         primes and infinity branches, exact nonzero Jacobian, one common target/source frame and complete finite P,Q
         support; m=9 constants require a separate m=7 adapter.'
-      result: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/astra-xhigh-20260926T013522Z/result.md
+      result: "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/luna-endpoint-intersection-20260926/result.md"
       freeze: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/astra-xhigh-20260926T013522Z/freeze.json
       evidence_scope: Finite torus projection forces both full Laurent endpoint coefficients to be monomials. Imported
         author/Astra evidence; not fresh Luna certification.
@@ -116,7 +116,7 @@ packages:
         unchanged plane Keller source, complete reduced nonproper divisor, all actual retained/missing primes and infinity
         branches, exact nonzero Jacobian, one common target/source frame and complete finite P,Q support; m=9 constants
         require a separate m=7 adapter.
-      result: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/result.md
+      result: "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/luna-exact-j-infinity-20260926/result.md"
       freeze: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/freeze.json
       evidence_scope: The N-46 infinity remainder is sharp for arbitrary-degree scalar controls. Imported author/Astra
         evidence; not fresh Luna certification.
@@ -136,7 +136,7 @@ packages:
         uniform over all admitted actual actions. Keep the unchanged plane Keller source, complete reduced nonproper
         divisor, all actual retained/missing primes and infinity branches, exact nonzero Jacobian, one common target/source
         frame and complete finite P,Q support; m=9 constants require a separate m=7 adapter.
-      result: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/astra-xhigh-20260926T013522Z/result.md
+      result: "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/source-factor-filling/result.md"
       freeze: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/astra-xhigh-20260926T013522Z/freeze.json
       evidence_scope: Connected full pencil fibres and full source filling are stronger than target-group census. Imported
         author/Astra evidence; not fresh Luna certification.
@@ -554,7 +554,7 @@ packages:
         target-infinity coefficients. Keep the unchanged plane Keller source, complete reduced nonproper divisor, all
         actual retained/missing primes and infinity branches, exact nonzero Jacobian, one common target/source frame
         and complete finite P,Q support; m=9 constants require a separate m=7 adapter.
-      result: research/jobs/ROW8C_GEOMETRY/geometry-scope/scalar-atypical-boundary/astra-xhigh-20260926T013522Z/result.md
+      result: "research/jobs/ROW8C_GEOMETRY/geometry-scope/scalar-atypical-boundary/luna-discriminant-euler/result.md"
       freeze: research/jobs/ROW8C_GEOMETRY/geometry-scope/scalar-atypical-boundary/astra-xhigh-20260926T013522Z/freeze.json
       evidence_scope: A finite discriminant contains all scalar atypical values; two nodal values alone are not exhaustive.
         Imported author/Astra evidence; not fresh Luna certification.
@@ -575,7 +575,7 @@ packages:
         plane Keller source, complete reduced nonproper divisor, all actual retained/missing primes and infinity branches,
         exact nonzero Jacobian, one common target/source frame and complete finite P,Q support; m=9 constants require
         a separate m=7 adapter.
-      result: research/jobs/ROW8C_GEOMETRY/geometry-scope/distinct-image/astra-xhigh-20260926T013522Z/result.md
+      result: "research/jobs/ROW8C_GEOMETRY/geometry-scope/distinct-image/codex-luna-20260926/result.md"
       freeze: research/jobs/ROW8C_GEOMETRY/geometry-scope/distinct-image/astra-xhigh-20260926T013522Z/freeze.json
       evidence_scope: Primitivity and own-node retained capacity are available; global coverage is still missing. Imported
         author/Astra evidence; not fresh Luna certification.
@@ -595,7 +595,7 @@ packages:
         Keep the unchanged plane Keller source, complete reduced nonproper divisor, all actual retained/missing primes
         and infinity branches, exact nonzero Jacobian, one common target/source frame and complete finite P,Q support;
         m=9 constants require a separate m=7 adapter.
-      result: research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/astra-xhigh-20260926T013522Z/result.md
+      result: "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/codex-luna-exact-jacobian-20260926/result.md"
       freeze: research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/astra-xhigh-20260926T013522Z/freeze.json
       evidence_scope: The paired intersection inequality is sharp for polynomiality and the seven germs alone. Imported
         author/Astra evidence; not fresh Luna certification.
