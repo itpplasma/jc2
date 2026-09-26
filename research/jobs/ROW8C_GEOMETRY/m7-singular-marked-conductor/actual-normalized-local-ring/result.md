@@ -79,3 +79,39 @@ compute its normalization quotient and conductor, then evaluate
 omitted branch or a mismatch in the normalization-sequence length identity
 falsifies that computation. **Consumer:** `NORMALIZER_DIVISOR_BRIDGE`; local
 m=7 scope only.
+
+## Capsule edge and first missing implication
+
+**Actual-source hypothesis:** the claim sought here is conditional on one
+literal split-chart Keller pair \(F=(P(x,y),Q(x,y))\) with \(J(F)=1\), its
+actual finite normalizer, an actual prime \(B\mid\Gamma_3\), and a specified
+singular marked point \(y\in B\) satisfying
+\(\Delta_B(y)=R(Q_B)(y)=0\). No such tuple with original-coordinate branch
+expansions is present in the frozen inputs. The universal actual-prime ideal
+identity is not that tuple.
+
+**Proof-graph status:** no graph edge is closed. This is a narrowing within
+`NORMALIZER_DIVISOR_BRIDGE`, not a completed edge: the global route advances
+only after a downstream source-specific consumer receives the actual local
+ring and full divisor data. The capsule sharpens the first open step to the
+local-source adapter: from original-coordinate expansions on every branch over \(y\), form
+the actual image subring \(A\subset\prod_{b\mapsto y}\mathbb C[[t_b]]\), then
+derive its normalization quotient and conductor. Existing branch-order
+identities advance only the normalized quotient; they do not identify \(A\).
+
+**Hostile falsifier:** if a purported source result sets
+\(A=\mathbb C[[t^2,t^3]]\), or assigns its conductor \(t^2\mathbb C[[t]]\),
+without obtaining that subring from all original-coordinate branch
+expansions of the same actual source, it fails the capsule's source-witness
+criterion. Likewise, omitting one branch in constructing the image subring
+invalidates the claimed local ring and conductor. The cusp calculation above
+is only a control for this falsifier, not evidence that the hostile local type
+occurs.
+
+**Global path boundary:** the controller-path map identifies actual-source
+joint geometry as a global backup. This local ring criterion supplies neither
+a same-source chart/marked-ring adapter nor the complete component and
+infinity ledger needed downstream. The first missing implication is from the
+original-coordinate source chart to the actual completed image subring on all
+branches of a marked point; the separate downstream intersection bound also
+remains open.
