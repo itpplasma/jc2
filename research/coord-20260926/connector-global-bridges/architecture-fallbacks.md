@@ -95,7 +95,13 @@ If the field parameters vary, provide valid parameter patches and treat all zero
 
 The temptation to choose a convenient vector field first is the main risk. Derive it from the same P,Q first.
 
-In source coordinates (s,t), suppose p=d*h, q_out=d*k, L0=hk-h-k and W=Q^h-lambda*P^k has degree w in t with nonzero leading coefficient g0(s), w<d*h*k. Put ell=w-d*L0. The exact identity
+In source coordinates (s,t), assume the exact common-leading-form input
+
+    deg_t P=p=d*h, deg_t Q=q_out=d*k,
+    lc_t P=alpha*r(s)^h, lc_t Q=beta*r(s)^k,
+    alpha*beta!=0, r(s)!=0, lambda=beta^h/alpha^k.
+
+Let L0=hk-h-k and let W=Q^h-lambda*P^k have degree w in t with nonzero leading coefficient g0(s), w<d*h*k. Put ell=w-d*L0. These are hypotheses of this compression; common leading forms are not inferred from the two numerical degrees alone. The exact identity
 
     Q^(h-1)*(h*P*Q_t-k*Q*P_t)=P*W_t-k*W*P_t
 
@@ -121,7 +127,7 @@ satisfies Dhat(A)=h*j*A, Dhat(B)=k*j*B, div Dhat=(h+k)*j, and Dhat(A^k/B^h)=0. W
 
 The same existing q2/q3 field-transfer capsule owns the following tests; these are alternatives within a task, not new lane quotas.
 
-**Primary:** derive exact generators realizing the complete source derivation, up to a nonzero rational multiplier, in the previously supplied Fermat-Hamiltonian family. Prove the field extension is finite and the original source ratio is retained. Apply the independently reviewed family theorem.
+**Primary:** derive exact generators realizing the complete source derivation, up to a nonzero rational multiplier, in the previously supplied Fermat-Hamiltonian family. Prove the field extension is finite and the original source ratio is retained. After its independent review, apply the accepted family theorem at its exact scope.
 
 **Fallback 1:** if the full field does not have the Fermat form, test an exact stable curve field K and coordinate T with D|K=delta and D(T)=1. Use (EX), not genus or residues alone, to decide rational exactness of the actual dual differential. A faithful finite extension transfers the constant-field contradiction to A^k/B^h.
 
