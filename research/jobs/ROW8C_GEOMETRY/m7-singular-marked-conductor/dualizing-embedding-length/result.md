@@ -129,6 +129,32 @@ must retain all branches and the same source throughout; an abstract
 semigroup-ring mutation or target-only curve does not falsify or establish
 the actual-source statement.
 
+## Independent audit of the formal calculation
+
+For the cusp, \(A_0\simeq\mathbb C[[x,y]]/(y^2-x^3)\) with \(x=t^2,y=t^3\).
+The hypersurface residue generator is \(dx/(2y)=dt/t^2\), so
+\(\omega_{A_0}=A_0dt/t^2\). The normalization differential module is
+\(\mathbb C[[t]]dt=t^2\mathbb C[[t]]dt/t^2\); it is contained in
+\(\omega_{A_0}\), and the quotient is
+\(A_0/(t^2\mathbb C[[t]])\), spanned by the class of \(1\), hence has length
+one. For \(J_0=(t^2,t^3)A_0\), one has
+\(J_0\bar A_0=t^2\bar A_0\subset A_0\), so
+\(K_{J_0}=(J_0\bar A_0\cap A_0)/J_0=0\); also \(C_0\) is spanned by
+the class of \(t\), and \(J_0C_0=0\). Thus the two-output identity gives
+\(1=2+0-1\), while the dualizing quotient separately has length one.
+
+In general, tensoring the normalization sequence by \(A/J\) gives the exact
+sequence with kernel \(K_J=(J\bar A\cap A)/J\) and cokernel \(C/JC\);
+the normalization quotient is the sum over every branch above \(y\). Its
+length identity retains both correction terms with signs
+\(+\ell(K_J)-\ell(C/JC)\). The duality sequence instead gives only
+\(\ell(\omega_A/\omega_{\bar A})=\ell(C)\). Neither this equality nor the
+cusp's Gorenstein module type evaluates either correction for an actual
+source point. The registered m=7 source evidence selects the ideal
+\(J=(\Delta,R(Q_B))\), but supplies no actual singular marked local ring,
+normalization branch expansions, or module type; no source-specific
+dualizing embedding or conductor correction follows.
+
 ## Proof-graph and global-path status
 
 No proof-graph edge is closed by this local result. `NORMALIZER_DIVISOR_BRIDGE` remains open, including the source-specific-intersection input to `ROW8C_GEOM_CONSUMPTION`. The controller path map keeps an actual-source joint-geometry bridge as a global backup; these results supply neither the same-source marked-ring adapter nor the complete component and infinity data needed by that route.

@@ -32,6 +32,24 @@ The requested non-unit-conductor points are exactly the marked points lying in t
 
 ## Why the requested census does not follow
 
+**Audit outcome.** The marked-support narrowing above is valid on each already
+actual normalized m=7 prime: the line-ideal identity is scheme-theoretic, so
+it retains both roots of $R$, any root multiplicity, and the minimum of the
+two branch orders. It yields no further prime-by-prime classification. In
+particular, it does not say which roots occur on which $B$, which $B$ is
+retained or missing, or whether the image local ring at a marked point is
+normal. These are separate source-adapter data, not consequences of the
+normalized support identity.
+
+The center test requires the ordered pair $(v_B(x),v_B(y))$: both entries
+nonnegative means retained, while either negative means missing. Its sum
+$a_B=v_B(xy)$ cannot replace that pair, and no prime or sign sector is
+discarded by this block. The m=9 `ROW8C_M9_MARKED_CONDUCTOR_ZERO` result
+concerns smooth marked branches of the m=9 target curve and its target-curve
+conductor. Its scope does not assert smoothness of m=7 source primes. The
+separate m=9 cusp branch calculation is also conditional m=9 source data and
+supplies no m=7 local ring or conductor.
+
 The m=7 source packet fixes the carrier as an actual-source scope and records equations/identities valid for every admitted $B$, but it contains no selected concrete Keller pair, no source-coordinate formulas for all generic $B\mid\Gamma_3$, and no branch-by-branch solution of $\Delta_B=R(Q_B)=0$. The reviewed line-ideal and incidence results explicitly leave the branch labels, local orders, singular normalization defects, and complete incidence vector unevaluated.
 
 The two-coordinate center criterion says for any actual generic prime that it is retained exactly when $v_B(x),v_B(y)\ge0$, missing exactly when at least one is negative. It classifies a prime only after those two valuations are known. A signed value $a_B=v_B(xy)=v_B(x)+v_B(y)$ does not recover the pair and may have either sign; therefore this criterion does not provide the requested all-prime census from the current m=7 ledgers. The m=9 retained-root adapter proves smoothness/transversality only at its two selected m=9 points. It supplies no local-ring data on m=7 primes or their other marked points.

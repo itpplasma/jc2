@@ -1,0 +1,18 @@
+{
+  "task": "ROW8C_GEOMETRY/m7-singular-marked-conductor/m9-cusp-conductor-transfer",
+  "base_commit": "075839cf83adaedef6a47540453b9ad72e1af460",
+  "scope": "Independent audit of chart-cusp versus pushed-down source-plane branch; no m7 transfer",
+  "result": "research/jobs/ROW8C_GEOMETRY/m7-singular-marked-conductor/m9-cusp-conductor-transfer/result.md",
+  "result_sha256": "1b65bd40e2cd279a2472aec64a65727620688377fd8b632940acd8e0c9b2104b",
+  "patch_digest_definition": "SHA-256 of git diff --binary for result.md against base_commit",
+  "result_patch_sha256": "ef3aa7768aebbddd503167038be2d35d3e9e36203d460b3ea7bdc83abe76e2aa",
+  "input_sha256": {
+    "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-05-double-root-cusp/corrigendum-20260925.md": "d5f25839a0e1bf5400a0ae42c2b2e84860556da9655d48920fa0b1cabc4765e3",
+    "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-05-double-root-cusp/review-luna-low/review.md": "773455f1ff7fec6b08572c7d8bdcf5be105bfafa97fc33171170f424a8cf2369",
+    "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-05-double-root-cusp/review-second-independent/review.md": "5f55348ad6a739813fadffa7332165e49b0d69da6a30acffa755d59a38752135"
+  },
+  "review": "research/jobs/ROW8C_GEOMETRY/m7-singular-marked-conductor/m9-cusp-conductor-transfer/review-independent-luna-20260926/review.md",
+  "review_sha256": "a2429b6957c99d15429bda6350ab7235ca3447709903eea3f2743fd945842222",
+  "status": "frozen after terminology clarification; independent Luna review confirms the scoped correction",
+  "no_tests": true
+}

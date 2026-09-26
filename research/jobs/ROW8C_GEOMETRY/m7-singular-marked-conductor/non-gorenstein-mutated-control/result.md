@@ -12,6 +12,14 @@ fail for any actual m=7 marked prime. The controls preserve the abstract
 normalization, one-branch condition, named ideal generators, and their orders,
 but do not preserve or verify the full polynomial Keller-source hypotheses.
 
+The dispatched packet gives the actual ideal's form
+\(J=(\Delta_B,R(Q_B))\), but supplies no concrete singular marked \((B,y)\),
+completed local ring, or branch expansions for those generators. Accordingly,
+the lengths below are computed for matched-order algebra controls with the
+same two-generator form; they are not values of either correction term at an
+actual m=7 point. Substituting \((\Delta_B,R(Q_B))=(t^3,t^5)\) is a control
+choice, not source-derived data.
+
 ## Matched branch data
 
 Use the common normalization \(\bar A=\mathbb C[[t]]\), with
