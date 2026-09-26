@@ -1,0 +1,65 @@
+{
+  "session": "2026-09-26 all-lane architecture and Row8c bridge continuation",
+  "initial_read_base": "4d967f008699ed1548b17e5db8da5bc41682c136",
+  "author_lemma_checkpoint": "32cdf24a3618b300882305bae842f84dda471cbe",
+  "architecture_index_checkpoint": "edfeb95c648d6e78b7d7592c0b081ca70c1dd74d",
+  "integration_checkpoint": "a1a54b0a0df772acde2920dd8d2d2d7b7816ce7d",
+  "review_status": "AUTHOR PROOFS AND CONDITIONAL ARCHITECTURES; independent mathematical review required",
+  "graph_promotions_by_this_pass": [],
+  "checks": {
+    "command": "python research/coord-20260926/cross-lane-bridges/check_lemmas.py",
+    "exit_code": 0,
+    "sympy_version": "1.14.0",
+    "named_checks_passed": 50,
+    "checker_sha256": "9639547b128faf3454aa5512ee6688f513cc5aacab0ed6b7142f81c6cc161841",
+    "checker_git_blob_sha": "3641b49400a5b5375b0b176d2348237b1dd8810a",
+    "readback_blob_matches_executed_local_bytes": true,
+    "stdout_sha256": "a3e2eb15c621ef24868862d3d69be82b28f712a6eab75d70043cb7c3bcd17cec",
+    "proof_git_blob_sha": "a912512b2b432e575750b042d34e07fe185eafc4",
+    "controls": [
+      "Cusp, node and non-Gorenstein normalization-length controls at conductor-derived cutoffs",
+      "Four polynomial-automorphism Jacobian, closed-form and primitive identities with sign mutations",
+      "m9 identity-source node, cofactor differential, area primitive and cancelling residues",
+      "Hyperbola nonexact area-form control",
+      "All 576 pairs of S4 permutations for the proved full-sheet orbit-index inequality",
+      "All 512 binary 3x3 incidence matrices and eight row subsets for the necessary Hall inequalities",
+      "Anchored rank-one identity and rank-two linear-image countercontrol"
+    ],
+    "scope": "Exact finite controls and identity corroboration for supplied universal arguments; not independent proof review, actual-source realization, or universal source coverage"
+  },
+  "queue_validation": {
+    "status": "PASS",
+    "file": "docs/queue/cross-lane-bridges.yaml",
+    "git_blob_sha": "02c983d9d0a2e4f7fd60661daf5711456eee30fa",
+    "sha256": "1bb24676a18fa915b4c9cd0a0c22e26464bef091578257703c7341f6189e8b67",
+    "byte_exact_readback_match": true,
+    "new_jobs": 6,
+    "existing_consumers": ["NORMALIZER_DIVISOR_BRIDGE", "ROW8C_GEOM_CONSUMPTION", "ROW8C_TOPO_SCOPE", "UFC_SIGN"],
+    "checks": ["unique YAML keys", "required package fields", "valid states", "unique tasks and job IDs", "task lengths", "candidate and review policy supplied", "no extra manual scoring fields", "existing consumer names"],
+    "scope": "New queue document and integration diff only; full repository regression suite, graph loader and dispatcher were not executed"
+  },
+  "routing": {
+    "index": "research/coord-20260926/proof-paths/controller-paths.md",
+    "index_git_blob_sha": "2cf3077c00c6d8e835dc09ac951482b2ff076a4d",
+    "lanes_and_namespaces_mapped": 16,
+    "documents_updated": ["geometry-path.md", "covering-assembly.md", "ufc-sign-path.md", "dynamics-path.md", "controller-paths.md"],
+    "documents_added": ["b0-path.md", "supporting-paths.md"],
+    "rule": "Read only the dispatched consumer's architecture; existing lane owners retain source applications and synthesis",
+    "mathematical_boundary": "Local helper proofs and explicit conditional terminal chains do not prove the missing global producers, historical Row8c transfer, recipient AND siblings or exhaustive source coverage"
+  },
+  "priority_changes": {},
+  "scheduler_changes": [],
+  "integration_diff": {
+    "base": "4d967f008699ed1548b17e5db8da5bc41682c136",
+    "head": "a1a54b0a0df772acde2920dd8d2d2d7b7816ce7d",
+    "status": "ahead",
+    "commits_including_concurrent_work": 22,
+    "proof_graph_changed": false,
+    "target_changed": false,
+    "lane_index_change": "Two explanatory comment lines and one new namespace; all existing priors and lane paths preserved",
+    "concurrency": "Concurrent W16 and UFC proofs, reviews and worker packets preserved by additive Contents API commits and SHA-guarded updates"
+  },
+  "runtime_observed": false,
+  "agents_launched": 0,
+  "preservation": "No force push, history rewrite, deletion, authoritative theorem promotion or direct modification of worker result packets by this pass"
+}
