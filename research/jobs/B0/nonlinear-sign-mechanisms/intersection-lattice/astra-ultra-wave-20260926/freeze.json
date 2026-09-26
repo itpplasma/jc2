@@ -1,0 +1,20 @@
+{
+  "review_base": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "initial_base": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "patch_method": "concatenated git diff --no-index /dev/null for files in recorded order",
+  "patch_files": [
+    "check.py",
+    "certificate.json",
+    "result.md",
+    "inputs.json"
+  ],
+  "patch_sha256": "ed04ebe05cdcc5c66a2970297e079f13dbf0ffc83f46b0e88e8d4da83d9e516c",
+  "artifacts": {
+    "check.py": "242ce823898a41b700a519ea094863d1983c7b4aef43102f520a6d73dbed920f",
+    "certificate.json": "9e3610ec321e0ff08ebdb2f7b919e3aa22940b8e8aba9ed06e9414cfed6dd7c9",
+    "result.md": "755ae8780ad2c8b8c5e0ddf03b1ccb7fadbebd3b445c2fc64bae44f8658c9d13",
+    "inputs.json": "6b064a672362b6503bbd1114a42a17bc9fb8b9a619120dcb8e5f8a0feb14f863"
+  },
+  "verification": "python3 check.py: PASS, seven branches per tested point, determinant 1, defect 1, four mutations rejected",
+  "review_status": "worker evidence; independent Luna review pending"
+}

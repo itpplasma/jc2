@@ -1,0 +1,15 @@
+{
+  "status": "unreviewed worker evidence; independent Luna review required",
+  "base_commit": "fee96b67c543684cac7a329bba8dca8c3d714fb7",
+  "review_patch": "review-inputs.patch",
+  "review_patch_sha256": "e7359ad581652ab0b3a2303dd4f1e190e8c32865b54151cc271563ff33c8a3b9",
+  "review_patch_scope": "three source paths plus result.md and evidence-freeze.json, preserving untracked new-file additions",
+  "result_sha256": "4081a1921f0f864ee658ff0f8798d629eacb7c09200156e0610f85e65d379414",
+  "evidence_freeze_sha256": "4d87fde40c970897c4efa5ff4c7b534c1bb5bb1317058fc0b57cb1aca3bacd7f",
+  "archive_evidence": {
+    "git_object": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/keller-iteration-discrepancy-20260909.md",
+    "sha256": "53505c58e6a85589ca5f6501763e7e4455bcd64b2fc8f9aac751cc4823fbf897",
+    "read_scope": "final section: A bounded curve repair and its own endpoint",
+    "bytes": 9037
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "controls": [
+    {
+      "name": "constant_defects_nonconstant_B",
+      "defects": [
+        "1",
+        "0"
+      ],
+      "boundary_q_derivative": "-2",
+      "literal_one_positive_monomial": false,
+      "shift_regular": false
+    },
+    {
+      "name": "zero_defects_nonconstant_B",
+      "defects": [
+        "0",
+        "0"
+      ],
+      "boundary_q_derivative": "-6",
+      "literal_one_positive_monomial": false,
+      "shift_regular": false
+    },
+    {
+      "name": "regular_shift_repair",
+      "defects": [
+        "1",
+        "0"
+      ],
+      "boundary_q_derivative": "-26",
+      "literal_one_positive_monomial": false,
+      "shift_regular": true
+    },
+    {
+      "name": "constant_B_positive_control",
+      "defects": [
+        "1",
+        "0"
+      ],
+      "boundary_q_derivative": "-8",
+      "literal_one_positive_monomial": true,
+      "shift_regular": false
+    }
+  ],
+  "scope": "Exact algebra controls only; proof is in result.md."
+}

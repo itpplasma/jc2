@@ -1,0 +1,66 @@
+{
+  "job": "B0/joint-factor-divisors/pole-cross",
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "observed_head_at_freeze": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "status": "unreviewed; no promotion",
+  "inputs": [
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "source": "working-tree",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/jobs/B0/joint-factor-divisors/source-cross/astra-ultra-wave-20260926/result.md",
+      "source": "working-tree",
+      "sha256": "16c5358ad1c005429723bfe0202a4658a4618a77e8924d3a8b6e49e768c1a0a7"
+    },
+    {
+      "path": "/Users/ert/.codex/skills/math-frontier/SKILL.md",
+      "source": "working-tree",
+      "sha256": "9c005138a2048f4abec734e03d4d4dab0dccc80ec44a927c82efaa2d08e734e6"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/52-luna-review-adjunction-sign-strata.md",
+      "source": "git:c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec"
+    },
+    {
+      "command": "python3 scripts/proof_context.py job B0/joint-factor-divisors/pole-cross",
+      "sha256": "2e33bdc2d31e04f3d229d150d4d4de20eb1a887675ed8d1eb4ce8cb2e4fcf4f4"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "research/jobs/B0/joint-factor-divisors/pole-cross/astra-ultra-wave-20260926/result.md",
+      "sha256": "2b59bf4f2396a1c0e8c61f47f849ad0b70cd9c7bf4101f63f4c890becf3db539"
+    },
+    {
+      "path": "research/jobs/B0/joint-factor-divisors/pole-cross/astra-ultra-wave-20260926/certificate.py",
+      "sha256": "cc8d7b3be3f8fd6e561b4bf30325bbc120c831645f3a7a302f967db886f0adc9"
+    },
+    {
+      "path": "research/jobs/B0/joint-factor-divisors/pole-cross/astra-ultra-wave-20260926/certificate-output.json",
+      "sha256": "415eeca9dc8a2715c51c946ba738e22a9eaf51c3400a5925ccc813d4b869da29"
+    }
+  ],
+  "worktree_patch_sha256": "754639b9b7b2b10e2451e9293d3035c582fcaca448fcee1968b2ea7ac15f6ae2",
+  "patch_recipe": "Concatenate git diff --no-index --binary -- /dev/null PATH for output paths in listed order. Metadata files excluded to avoid self-reference.",
+  "certificate": {
+    "checks": 82,
+    "result": "PASS",
+    "command": "python3 research/jobs/B0/joint-factor-divisors/pole-cross/astra-ultra-wave-20260926/certificate.py"
+  },
+  "review_scopes": [
+    "Complete six-blowup common resolution and all pole coefficients",
+    "Complete carrier marks and adjunction valuations",
+    "Uniform polynomial Jacobian-jet formula and fixed-P ambient obstruction"
+  ],
+  "nonclaims": [
+    "Polynomial Keller counterexample",
+    "Literal RNS control",
+    "Global sign",
+    "B0 promotion",
+    "Universal pole-method no-go"
+  ]
+}

@@ -1,0 +1,389 @@
+diff --git a/research/jobs/POISSON/cubic-residue-defects/bottom-source-coupling/astra-ultra-wave-20260926/result.md b/research/jobs/POISSON/cubic-residue-defects/bottom-source-coupling/astra-ultra-wave-20260926/result.md
+new file mode 100644
+index 00000000..5bd39089
+--- /dev/null
++++ b/research/jobs/POISSON/cubic-residue-defects/bottom-source-coupling/astra-ultra-wave-20260926/result.md
+@@ -0,0 +1,196 @@
++# Both native endpoint completions admit bracket-one solutions
++
++REPAIR / genuine source-adapter narrowing; author proof, fresh independent
++Luna review and controller promotion required. Consumer:
++`POISSON_CANDIDATE_ADMISSION`. No candidate admission or global mate is claimed.
++
++## Claim and scope
++
++Put
++
++\[
++B=\mathbb C[q,r,w]/(w^2-w-q^2r),\qquad T=w(w-1),
++\]
++
++with `{q,w}=q²`, `{q,r}=2w−1`, `{w,r}=2qr`. Let
++
++\[
++F=\lambda rw^2+q^3A^3+q^2A^2B_1+qAC+E,
++\quad A=w-v,\quad B_1=aw+b,
++\]
++
++where `deg C<=2`, `deg E<=3`, and `λvC(0) != 0`. There is a single
++`Ghat` in the native q-adic completion of B with `{F,Ghat}=1`. For every
++integer `N>=1` there is an actual finite `G_N in B` such that
++
++\[
++\{F,G_N\}-1\in q^N B.
++\]
++
++The choices can satisfy `G_(N+1)-G_N in q^(N+1)B`. Each finite lift obeys
++all literal negative-Laurent divisibility conditions at both endpoints.
++These facts do not imply a finite exact native mate or a global Laurent
++solution with polynomial w coefficients and bounded lower q support.
++
++TERMINAL LOCAL CLAIM: the preceding universal quantified statement.
++ESTABLISHED INPUT: only the stated ring, tensor, and cubic family.
++FIRST GLOBAL GAP: algebraizing this completion element into one finite native
++element; even rearrangement in a bounded-below global Laurent carrier is absent.
++FALSIFIER: a failed branch recurrence, CRT lift, continuity estimate, or native
++divisibility argument. FORBIDDEN INFERENCE: finite native jets imply a mate.
++CHECK: the proof below, plus a bounded native-ring oracle independent of the
++branch derivation formulas. No author no-go theorem is used in this proof.
++
++## Exact carrier and continuity
++
++The monic relation gives the free module
++`B=C[q,r] + w C[q,r]`. Consequently its completion is
++`R + wR`, where `R=C[r][[q]]`. Define
++
++\[
++s=(1+4q^2r)^{1/2},\qquad w_0=(1-s)/2,\qquad w_1=(1+s)/2.
++\]
++
++All coefficients belong to C[r], and `s` is a unit with constant term 1.
++Since `(w-w_0)(w-w_1)=w²-w-q²r`, evaluation is an isomorphism
++
++\[
++\widehat B\longrightarrow R\times R,\qquad
++U\longmapsto(U(q,r,w_0),U(q,r,w_1)).
++\]
++
++This retains both boundary components of the same native ring. For any
++`u_0,u_1 in R`, its inverse is the literal expression
++
++\[
++U=\frac{w_1u_0-w_0u_1}{s}
++       +w\frac{u_1-u_0}{s}.
++\]
++
++The derivation `D={F,-}` satisfies `D(q^k B) subset q^(k-1)B` for `k>=1`.
++Thus it extends continuously to the completion despite not preserving the
++individual ideals `(q^k)`. No derivation or Poisson bracket on `B/(q^k)`
++is asserted. On branch i it takes the form
++
++\[
++D_i=a_i\partial_r+b_i\partial_q,
++\quad a_i=(2w_i-1)\partial_q F_i,
++\quad b_i=-(2w_i-1)\partial_r F_i,
++\quad F_i=F(q,r,w_i).
++\]
++
++The partial derivatives here are taken after branch substitution. The
++formula follows from `{q,r}=2w_i-1` and the Leibniz rule. It agrees on w_i
++because implicit differentiation of its defining equation gives
++`(2w_i-1)dw_i=2qr dq+q² dr`.
++
++## Universal polynomial-coefficient recurrences
++
++At branch 0, `w_0=-q²r+O(q^4)` and therefore
++
++\[
++F_0=E(0)-vC(0)q+O(q^2),\qquad
++a_0=c+O(q),\quad c=vC(0)\ne0,\quad b_0=O(q^2).
++\]
++
++The last estimate is essential: the first two displayed coefficients of
++F_0 are independent of r, so `partial_r F_0=O(q²)`. Write the unknown as
++`u_0=sum_(n>=0) q^n g_n(r)`. Inductively let
++
++\[
++H_n=[q^n]D_0\left(\sum_{j<n}q^j g_j\right),\qquad
++g_n(r)=\int_0^r\frac{\delta_{n0}-H_n(t)}{c}\,dt.
++\]
++
++Here `H_n` is polynomial in r. The omitted unknown term contributes exactly
++`c g_n'` at order n; its b-term has order at least n+1. Thus induction
++proves `D_0 u_0=1` as an exact formal identity with all `g_n in C[r]`.
++In particular `g_0=r/(vC(0))`. Integrating polynomials is legitimate over
++characteristic zero. The zero integration constants are a chosen normalization.
++
++At branch 1, `w_1=1+q²r+O(q^4)` and
++
++\[
++F_1=\lambda r+E(1)+(1-v)C(1)q+O(q^2),\qquad
++b_1=-\lambda+O(q),\quad a_1=(1-v)C(1)+O(q).
++\]
++
++Choose any polynomial initial coefficient `h_0(r)`; choose zero here. Given
++`h_0,...,h_n`, set
++
++\[
++K_n=[q^n]D_1\left(\sum_{j=0}^n q^j h_j\right),\qquad
++h_{n+1}=\frac{\delta_{n0}-K_n}{-\lambda(n+1)}.
++\]
++
++The new term contributes `-λ(n+1)h_(n+1)` at order n, with all its other
++contributions of higher order. Hence every h_n is polynomial in r and
++`D_1 u_1=1` exactly; for the chosen initialization, `h_1=-1/λ`.
++This requires no restriction on v relative to 1, or on C(1).
++
++Applying the inverse CRT formula to these two solutions constructs the
++claimed single `Ghat`. There is no independent choice of global mate for
++the two endpoint components.
++
++## Common finite native lifts and literal Laurent membership
++
++Write `Ghat=alpha+w beta` in the free module above. Truncate alpha and beta
++through q-degree N to define `G_N`. It is a finite polynomial in q,r,w,
++and `Ghat-G_N in q^(N+1)Bhat`. Continuity gives
++`D G_N-1 in q^N Bhat`. Since the free-module description implies
++`B intersection q^N Bhat=q^N B`, this is the asserted native congruence.
++The same truncations give the stated compatible sequence.
++
++The embedding `B -> C[q,q^(-1),w]` sends `r` to `T/q²`. A monomial of the
++finite representative, `q^k r^d w^e` with k,d>=0 and e=0 or 1, becomes
++`q^(k-2d) T^d w^e`. For a negative Laurent exponent `j=k-2d`, one has
++`d>=ceil(-j/2)`. Every coefficient of q^j is therefore divisible by
++`T^ceil(-j/2)`, simultaneously at w=0 and w=1, after summing like exponents.
++Conversely any finite Laurent polynomial obeying those divisibilities is
++native: replace each `q^j T^d` by `q^(j+2d) r^d` with
++`d=max(0,ceil(-j/2))`. Thus the membership check is literal, not merely
++an endpoint heuristic.
++
++## First global gap and nonclaims
++
++The map `r -> T/q²` does not extend continuously from Bhat to
++`C[w]((q))`. Coefficients of higher q powers in C[r][[q]] can have increasing
++r degree; substitution can give unbounded negative q exponents or infinitely
++many summands in one Laurent coefficient. For example
++`sum_(n>=0) q^n r^n` would become `sum_(n>=0) q^(-n)T^n`, which has no
++bounded lower q exponent in that carrier. This example illustrates the
++carrier issue, rather than proving any particular growth for the constructed
++solution.
++
++The result proves that all finite native endpoint jets can pass, with one
++common representative at every order. It does not assert compatibility with
++specified cubic residue classes at q=infinity, their collapse, any finite
++Laurent/native exact mate, critical-freeness, rational-fiber exactness,
++decoder admission, or a statement about unrestricted JC2. Conditional on an
++independently proved global no-mate theorem, this completion solution must
++fail that theorem's global carrier/termination hypothesis; there is no conflict.
++
++NEXT DISTINCT ACTION: independently review the recurrences, order loss,
++and CRT-to-native lift; combine only as a scope warning with the separate
++global bottom-descent obstruction. Do not extend a finite jet cutoff.
++
++## Exact finite controls and provenance
++
++`certificate.py` uses QQ, variable order q,r,w, and the monic native relation,
++with no localization or saturation. It sets λ=1,v=2,B_1=w+1,C=w²+w+1,
++E=w³+2w. It constructs G_4 from the local recurrences, then checks its
++bracket using the original three-generator Poisson tensor and polynomial
++reduction, independently of the branch operator used to construct it.
++
++The native residual vanishes modulo q^4. The zero mate, added-r mutation,
++and reversed bracket sign are rejected. Omitting the extra q^4 coefficient
++leaves the nonzero residual
++`q³ w (4r^4-37r³+16r²-12)/2` modulo q^4, detecting the precise order loss.
++All actual Laurent rows j=-5,...,4 pass literal T-divisibility. These bounded
++controls support the algebra; the universal proof is the argument above.
++
++Run: `python3 research/jobs/POISSON/cubic-residue-defects/bottom-source-coupling/astra-ultra-wave-20260926/certificate.py`.
++Runtime was below one second; SymPy 1.14.0. Full finite witness and controls
++are in `certificate.json`. `freeze.json` records the exact base, input and
++output hashes, and an uncommitted worktree patch digest. No shared state,
++rules, staging, commits, pushes, or protected hosts were touched.
+diff --git a/research/jobs/POISSON/cubic-residue-defects/bottom-source-coupling/astra-ultra-wave-20260926/certificate.py b/research/jobs/POISSON/cubic-residue-defects/bottom-source-coupling/astra-ultra-wave-20260926/certificate.py
+new file mode 100644
+index 00000000..de4dcfa9
+--- /dev/null
++++ b/research/jobs/POISSON/cubic-residue-defects/bottom-source-coupling/astra-ultra-wave-20260926/certificate.py
+@@ -0,0 +1,123 @@
++#!/usr/bin/env python3
++"""Exact bounded controls for the independent universal completion proof.
++
++Field QQ; variables q,r,w; relation w²-w-q²r. No localization or saturation.
++Named target: one common native lift, Poisson residual, and literal membership.
++The native Poisson tensor is the independent oracle for the local recurrences.
++"""
++import hashlib
++import json
++from pathlib import Path
++import sympy as S
++
++q, r, w = S.symbols("q r w")
++N = 4  # Verify bracket modulo q**N; retain the common native lift through q**N.
++M = N + 3
++T = w * (w - 1)
++relation = w**2 - w - q**2 * r
++
++
++def trunc(poly, order):
++    return S.Add(*(c * q**k[0] for k, c in S.Poly(S.expand(poly), q).terms()
++                   if k[0] < order))
++
++
++def coeff(poly, degree):
++    return S.expand(poly).coeff(q, degree)
++
++
++def native_nf(poly):
++    return S.expand(S.rem(poly, relation, w))
++
++
++def native_bracket(f, g):
++    return native_nf(
++        q**2 * (S.diff(f, q) * S.diff(g, w) - S.diff(f, w) * S.diff(g, q))
++        + (2*w-1) * (S.diff(f, q) * S.diff(g, r) - S.diff(f, r) * S.diff(g, q))
++        + 2*q*r * (S.diff(f, w) * S.diff(g, r) - S.diff(f, r) * S.diff(g, w)))
++
++
++# A genuinely independent E row, and all three positive layers, over QQ.
++lam, v = S.Integer(1), S.Integer(2)
++A, B, C, E = w-v, w+1, w**2+w+1, w**3+2*w
++F = lam*r*w**2 + q**3*A**3 + q**2*A**2*B + q*A*C + E
++s = sum(S.binomial(S.Rational(1, 2), k)*(4*q**2*r)**k for k in range(M))
++sinv = sum(S.binomial(S.Rational(-1, 2), k)*(4*q**2*r)**k for k in range(M))
++roots = [trunc((1-s)/2, M), trunc((1+s)/2, M)]
++branch_mates = []
++branch_leads = []
++for branch, root in enumerate(roots):
++    f = trunc(F.subs(w, root), M)
++    signed_s = trunc(2*root-1, M)
++    a = trunc(signed_s*S.diff(f, q), N+1)
++    b = trunc(-signed_s*S.diff(f, r), N+1)
++    a0, b0 = coeff(a, 0), coeff(b, 0)
++    branch_leads.append([str(a0), str(b0), str(coeff(b, 1))])
++    g = S.Integer(0)
++    if branch == 0:
++        assert a0 == v*C.subs(w, 0) and b0 == coeff(b, 1) == 0
++        for n in range(N+1):
++            known = coeff(a*S.diff(g, r)+b*S.diff(g, q), n)
++            rhs = (S.Integer(n == 0)-known)/a0
++            antiderivative = S.integrate(rhs, r)
++            gn = antiderivative-antiderivative.subs(r, 0)
++            g += q**n*gn
++    else:
++        assert b0 == -lam
++        for n in range(N):
++            known = coeff(a*S.diff(g, r)+b*S.diff(g, q), n)
++            gn1 = (S.Integer(n == 0)-known)/(b0*(n+1))
++            g += q**(n+1)*gn1
++    branch_mates.append(S.expand(g))
++
++g0, g1 = branch_mates
++w0, w1 = roots
++alpha = trunc(sinv*(w1*g0-w0*g1), N+1)
++beta = trunc(sinv*(g1-g0), N+1)
++G = S.expand(alpha+w*beta)
++
++# Check CRT evaluations independently, then the bracket in the original ring.
++crt_checks = [trunc(G.subs(w, root)-g, N+1) == 0
++              for root, g in zip(roots, branch_mates)]
++residual = native_bracket(F, G)-1
++positive = trunc(residual, N) == 0
++negative = trunc(native_bracket(F, S.Integer(0))-1, N) != 0
++mutated = trunc(native_bracket(F, G+r)-1, N) != 0
++opposite_sign = trunc(-native_bracket(F, G)-1, N) != 0
++short_G = trunc(G, N)
++short_residual = trunc(native_bracket(F, short_G)-1, N)
++
++# Every Laurent coefficient is tested literally after r=T/q² substitution.
++laurent = S.expand(G.subs(r, T/q**2))
++rows = {}
++for term in S.Add.make_args(laurent):
++    exponent = int(term.as_powers_dict().get(q, 0))
++    rows[exponent] = rows.get(exponent, 0)+term/q**exponent
++membership = {}
++for exponent, value in sorted(rows.items()):
++    divisor = T**max(0, (-exponent+1)//2)
++    membership[str(exponent)] = S.rem(S.expand(value), divisor, w) == 0
++
++assert all(crt_checks) and positive and negative and mutated and opposite_sign
++assert all(membership.values())
++assert short_residual != 0  # This specialization detects the lost order.
++out = {
++    "target": "Native lift for both endpoint formal mates, bracket modulo q^4",
++    "field": "QQ", "variables": ["q", "r", "w"],
++    "relation": str(relation), "F": str(F), "native_G": str(G),
++    "branch_leads_a0_b0_b1": branch_leads,
++    "branch_mates_through_q4": [str(g) for g in branch_mates],
++    "CRT_checks": crt_checks, "positive_bracket_control": positive,
++    "zero_mate_rejected": negative, "add_r_mutation_rejected": mutated,
++    "opposite_bracket_sign_rejected": opposite_sign,
++    "missing_extra_order_residual": str(S.factor(short_residual)),
++    "literal_Laurent_divisibility": membership,
++    "native_G_sha256": hashlib.sha256(str(G).encode()).hexdigest(),
++    "sympy_version": S.__version__,
++    "nonclaim": "Finite controls do not prove the universal recurrence or a finite exact mate."
++}
++Path(__file__).with_name("certificate.json").write_text(json.dumps(out, indent=2)+"\n")
++print(json.dumps({k: out[k] for k in (
++    "positive_bracket_control", "zero_mate_rejected", "add_r_mutation_rejected",
++    "opposite_bracket_sign_rejected", "missing_extra_order_residual",
++    "literal_Laurent_divisibility")}, indent=2))
+diff --git a/research/jobs/POISSON/cubic-residue-defects/bottom-source-coupling/astra-ultra-wave-20260926/certificate.json b/research/jobs/POISSON/cubic-residue-defects/bottom-source-coupling/astra-ultra-wave-20260926/certificate.json
+new file mode 100644
+index 00000000..ae2292ae
+--- /dev/null
++++ b/research/jobs/POISSON/cubic-residue-defects/bottom-source-coupling/astra-ultra-wave-20260926/certificate.json
+@@ -0,0 +1,52 @@
++{
++  "target": "Native lift for both endpoint formal mates, bracket modulo q^4",
++  "field": "QQ",
++  "variables": [
++    "q",
++    "r",
++    "w"
++  ],
++  "relation": "-q**2*r + w**2 - w",
++  "F": "q**3*(w - 2)**3 + q**2*(w - 2)**2*(w + 1) + q*(w - 2)*(w**2 + w + 1) + r*w**2 + w**3 + 2*w",
++  "native_G": "85*q**4*r**4*w/16 - 77*q**4*r**4/16 - 131*q**4*r**3*w/6 + 413*q**4*r**3/24 + 7*q**4*r**2*w/2 - 3*q**4*r**2/2 + 88*q**4*r*w - 88*q**4*r - 3*q**4*w/2 + q**3*r**4*w/4 - q**3*r**4/4 - 16*q**3*r**3*w/3 + 29*q**3*r**3/6 + 19*q**3*r**2*w/2 - 15*q**3*r**2/2 + 20*q**3*r*w - 17*q**3*r + 5*q**3*w/3 - q**2*r**3*w/2 + q**2*r**3/2 + 33*q**2*r**2*w/8 - 29*q**2*r**2/8 - 2*q**2*r*w + 2*q**2*r + q*r**2*w/2 - q*r**2/2 - 2*q*r*w + 2*q*r - q*w - r*w/2 + r/2",
++  "branch_leads_a0_b0_b1": [
++    [
++      "2",
++      "0",
++      "0"
++    ],
++    [
++      "-3",
++      "-1",
++      "0"
++    ]
++  ],
++  "branch_mates_through_q4": [
++    "-69*q**4*r**4/16 + 151*q**4*r**3/12 + q**4*r**2/2 - 88*q**4*r - q**3*r**4/4 + 13*q**3*r**3/3 - 11*q**3*r**2/2 - 16*q**3*r + q**2*r**3/2 - 25*q**2*r**2/8 + 2*q**2*r - q*r**2/2 + 2*q*r + r/2",
++    "-3*q**4/2 + 2*q**3*r + 5*q**3/3 - q"
++  ],
++  "CRT_checks": [
++    true,
++    true
++  ],
++  "positive_bracket_control": true,
++  "zero_mate_rejected": true,
++  "add_r_mutation_rejected": true,
++  "opposite_bracket_sign_rejected": true,
++  "missing_extra_order_residual": "q**3*w*(4*r**4 - 37*r**3 + 16*r**2 - 12)/2",
++  "literal_Laurent_divisibility": {
++    "-5": true,
++    "-4": true,
++    "-3": true,
++    "-2": true,
++    "-1": true,
++    "0": true,
++    "1": true,
++    "2": true,
++    "3": true,
++    "4": true
++  },
++  "native_G_sha256": "9bd63a11e58b060870dd84b58c39e676e7a3648fddb888a138a8e2146842cfa7",
++  "sympy_version": "1.14.0",
++  "nonclaim": "Finite controls do not prove the universal recurrence or a finite exact mate."
++}

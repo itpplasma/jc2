@@ -1,0 +1,571 @@
+diff --git a/research/jobs/COVERING_GLOBAL/central-gate/gate-reconstruction/astra-ultra-wave-20260926/result.md b/research/jobs/COVERING_GLOBAL/central-gate/gate-reconstruction/astra-ultra-wave-20260926/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/COVERING_GLOBAL/central-gate/gate-reconstruction/astra-ultra-wave-20260926/result.md
+@@ -0,0 +1,259 @@
++# Historical central gate: primitive fibre and residue-end correction
++
++26 September 2026. Worker author packet; fresh independent Luna review is
++required. Consumer `COVERING_ROW8C_GATE`; no graph status is promoted.
++Base commit `ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3`.
++All archived sources below mean exactly commit
++`c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7`.
++
++## Frozen frontier and result
++
++**Mode: REPAIR/FALSIFY. Result: historical reconstruction plus a conditional
++peripheral theorem and a precise higher-residue admission obstruction.**
++The terminal obligation is triviality of the actual central-fibre action
++on each piece required by the historical R6/R7 consumers. Its first gap is
++the actual-source adapter, including the primitive fibre, residue ends and
++complete markings. A lattice or a single end does not supply that adapter.
++
++The early noncoprime-end gap is already repaired in the later archive at
++the literal smooth, one-prime, residue-one scope. It must not be reported
++as still wholly missing. The new calculation here is the uniform peripheral
++formula retaining an arbitrary end index and an arbitrary primitive slope.
++It specializes the archived residue-cycle observation and makes the exact
++extra hypotheses for the central gate explicit.
++
++## 1. Exact historical obligations and consuming clauses
++
++In `w9r2-jsj-source-torus-compression/proof.md`, section 2, `o` is the
++common **orbit length**, not the number of orbits, of a central fibre on a
++connected lift of its Seifert piece. Centrality is in the piece group.
++For a residue-one missing torus, the archived lattice is
++`<e m,l+k m>` and the fibre is `l+beta m`. Thus the gate is
++
++```
++o=1  <=>  e divides k-beta.
++```
++
++The abbreviated `e divides k` uses a fibre-normalized frame `beta=0`.
++It cannot be read as divisibility of an arbitrary original corner exponent.
++It forces fibre order one also on the other boundary tori of that connected
++piece; retained torus degrees there are then one. It does not make every
++piece fibre into one global central element.
++
++The original `03-marked-collar-repair.md`, contract and Lemma A, assumes
++the unchanged Keller source, smooth normalization, one missing `A1`,
++residue one, coprime normalization pole degrees `r,s`, and SP4's fixed-sheet
++input. Its corner is `eta=u^k w^e`, `k=eb+r+s-1`. The actual marked
++isotopy makes the fibre one negative `u` turn at fixed `eta`. The original
++section 3 deduces `e|k` from the already admitted trivial fibre action;
++it is not an independent proof of that triviality outside SP4.
++
++For **R6 depth**, the later `recursive-end-descent/proof.md`, Theorem E,
++retains every characteristic exponent needed to make the end primitive.
++Writing `Q=u^-N`, `P=u^-M A(u)`, and `J` for the last characteristic
++exponent, the innermost fibre is `h_C=h_eta-Jm`.
++`recursive-end-descent/source_lift.md`, section 2, proves
++
++```
++o=e/gcd(e,k-J),   k=eb+M+N-1,
++B_g=M+N-1-J,     h_*=(B_g/gamma)m_M-(e/gamma)lambda,
++gamma=gcd(e,B_g).
++```
++
++`w9r1-r6a-recursive-descent-review/proof.md`, sections 2–3, independently
++passes these claims at their explicit SP1+SP3 scope. It also corrects the
++thin-tube condition to `k+em>J`. Therefore the noncoprime `(8,12)` corner
++gap stated in the earlier `w9r3-jsj-missing-slope-chart/proof.md` is repaired
++for this admitted source class. It remains unavailable without SP1/SP3.
++The depth consumer `bb1-r6-depth-descent-bypass/proof.md`, sections 0–3,
++keeps the actual iterated companion and its edge identifications; its
++`B_g=0` branch still needs the subtree inequality already at depth two,
++and its `B_g!=0` branch is unchecked. Neither formula closes R6.
++
++For **sole-active R7**, `w9r2-r7-sole-active-stein-trace/proof.md`,
++Steps 0–1, kills inactive meridians by their **normal closure**, factors
++the monodromy through the complement of the coprime active curve, and uses
++the actual end-to-complement surjection to obtain a global central action.
++Its first missing condition is invariance of the original plane open:
++inactive missing index-one primes may be sent to retained primes.
++Its Step 3 also fails if index-one missing caps are treated as trivial
++fillings. Their actual surgery slopes remain. Thus even `o=1` alone does
++not supply the full sole-active surgery consumer.
++
++## 2. General peripheral theorem, with all residue ends retained
++
++Fix one actual connected boundary torus cover, of an actual missing or
++retained prime, in one fixed connector frame. Let `(l,m)` be the target
++integral basis, with positive normal meridian `m`. Let `e>=1` be the normal
++index and `n>=1` the degree of this **end** over its target normalization
++end. A positive source meridian maps to `e m`. Choose a source longitude;
++its image is `n l+k m` for an integer `k`, defined modulo `e` by that
++choice. Thus the image lattice and degree are
++
++```
++Lambda=<n l+k m,e m>,              [Z^2:Lambda]=ne.
++```
++
++This is a conditional torus-cover statement: its use on a source requires
++this actual peripheral adapter. It does not assert a global monomial chart
++or smoothness of the normalization. The local index `n` is not in general
++the global residue degree `f`. On compact normalized curves the indices
++over each target end sum to `f`; a one-end polynomial `A1 -> A1` map has
++`n=f`. Every end is retained in that sum.
++
++**Theorem.** For any primitive target slope `h=a l+b m`, its action on this
++connected torus block has common orbit length
++
++```
++o=ne/gcd(ne,ae,ak-bn).                              (T)
++```
++
++Its action on the `n` meridian cycles is translation by `a` modulo `n`,
++with orbit length `n/gcd(n,a)`. In particular
++
++```
++o=1  <=>  n|a and e | (b-k*a/n).                    (G)
++```
++
++**Proof.** The torus action is translation on `Z^2/Lambda`. Its quotient
++by the meridian action is `Z/n`, giving the asserted permutation of normal
++inertia cycles. Put `g=gcd(n,a)`, `n'=n/g`, `a'=a/g`. A closed lift of
++`Lh` requires integers `x,y` with `ny=La` and `ky+ex=Lb`.
++The first condition forces `L=n'q`; substitution in the second gives
++`e|q(n'b-ka')`. Its least positive solution is
++`L=n'e/gcd(e,n'b-ka')`. Since `gcd(n',a')=1`,
++`gcd(ne,ae,ak-bn)=g*gcd(e,ka'-bn')`, proving (T).
++Taking `L=1` gives (G). All cosets have the same translation order. QED.
++
++Changing source longitude replaces `k` by `k+te`, without changing (T)
++or (G). The target fibre and longitude must change together under a target
++frame change. This prevents the apparent contradiction between `k` and
++`k-J` in the historical formulas.
++
++For the final end basis `l=-h_eta`, the innermost fibre has `(a,b)=(-1,-J)`.
++Consequently
++
++```
++o=ne/gcd(e,k-nJ),
++o=1  <=>  n=1 and e|(k-J).                          (I)
++```
++
++Equation (I) is the repaired residue-sensitive gate at this precise boundary.
++It does not apply an innermost fibre to an adjacent outer torus, where its
++longitudinal coefficient can have absolute value greater than one.
++
++## 3. Two failed extensions and their exact controls
++
++**Variant 1: erase characteristic terms and use primitive leading weights.**
++For the archived end `P(t)=t^8+t^6+t^5`, `Q(t)=t^12`, write `u=1/t`:
++`A(u)=1+u^2+u^3`. At fixed `Q`, root labels are `u'=zeta u`, `zeta^12=1`.
++The leading term distinguishes only the quotient by `mu_4`. The `u^2`
++term separates two of these four labels but still identifies `u` and `-u`;
++the `u^3` term separates the remaining pair. Erasing it collapses two
++distinct points, so the proposed deformation cannot be a labelled isotopy.
++Erasing both terms collapses all four labels in each leading cluster.
++
++The repair retains the chain `4 -> 2 -> 1` and `J=3`, precisely the
++reviewed Theorem E. At `b=0`, `k=19`: for `e=2`, the uncorrected corner
++formula gives order two but the actual innermost formula gives one; for
++`e=19`, the uncorrected formula gives one but the corrected one gives 19.
++These are exact lattice controls, not asserted Keller sources. The repaired
++end calculation survives; the unrestricted source and consumer do not follow.
++
++**Variant 2: correct the end twist but keep the residue-one formula.**
++Take `n=2,e=3,k=0,J=0`. The connected finite torus cover
++
++```
++(v,w) -> (t=v^2,eta=w^3),       (v,w) in (C*)^2,
++```
++
++has six labels. Its normal meridian has two 3-cycles. A target longitude
++swaps those two cycles and has order two. The false residue-one formula
++`e/gcd(e,k-nJ)` gives one. Formula (I) gives two. This is minimal with
++both nontrivial residue index and ramification index at least three;
++the absolute smallest such failure allowing index one is `n=2,e=1`.
++It is an actual connected torus cover, with no invented retained labels;
++it is not a plane Keller source and has no source cap or full support.
++
++Retaining `n` repairs the arithmetic, but then the desired `o=1` conclusion
++is impossible on this block for any `k,J`. This is a scoped no-go for an
++extension of the gate that silently admits higher-residue one-end blocks.
++The archive's `w8r3-r6a-cable-end-residue-one/proof.md`, Lemma F, already
++identifies `f` with the innermost fibre's orbit length on meridian cycles
++in its one-end scope. Its `A8` control shows that global centre arguments
++alone do not force the piece fibre to become global or force `f=1`.
++
++## 4. Consequence for the conditional actual `e=3,f=2` ledger
++
++Keep exactly one original source
++`R=C[P,Q] subset S=C[x,y]`, its fields `K subset L`, normalization
++`A`, `Y=Spec(A)`, plane open `X=Spec(S)`, and complete omitted divisor.
++The current `r4-residue/e3-f2-source/result.md` and its independent scoped
++review conditionally supply an actual component map `psi(t)=t^2`, including
++its unique infinity point of degree two. They do not supply a new source
++or the end/Seifert admission. Their C3 and boundary-budget inputs remain
++explicit premises.
++
++**Conditional narrowing.** If this same component's actual end admits the
++peripheral adapter of section 2, then its block has `n=2,e=3`. If the
++consumed fibre has longitudinal coefficient `a=+1` or `-1`, its order is
++necessarily two or six. In the innermost frame it is exactly
++
++```
++o=6/gcd(3,k-2J) in {2,6}.
++```
++
++Thus an admission that asserts `o=1` while retaining this component and this
++fibre is inconsistent. A successful whole-source argument could use that
++inconsistency after independently forcing `o=1`; the peripheral calculation
++does not force it. Alternatively the consumer must use a different actual
++slope or a direct bypass. Deleting one of the two meridian cycles changes
++the actual degree-six torus block and is not a residue-one reduction.
++
++All other missing and retained primes, all carrier factors, every analytic
++branch and infinity place, and the same based connectors remain in the
++source record. No finite marks from this component are substituted for
++marks elsewhere. Index-one fixed meridian labels are not designated as
++retained. Both `P` and `Q` are retained in the end reconstruction, and
++neither ordinary complement generation nor a global fibre follows from
++the peripheral group calculation.
++
++## 5. Evidence, first gap and surviving suffix
++
++`check_peripheral.py` independently builds the longitude and meridian as
++permutations of all `ne` labels and computes cycle decompositions, rather
++than calling the gcd expression to construct the action. Its exact finite
++box is `1<=n<=6`, `1<=e<=8`, `0<=k<e`, primitive `(a,b)` with each
++coordinate from `-5` through `5`: 17,280 checks pass. Positive and negative
++controls include a slope with `a=2,n=2` where the gate does hold, preventing
++an unjustified extension of `n|o` to arbitrary slopes. Two mutated formulas
++are rejected. Root separation uses exact orders of roots of unity, not
++floating point phases. `oracle-results.json` is the bounded certificate;
++the universal statement is proved in section 2.
++
++**First gap:** produce on the same actual complete source the required
++marked peripheral block, and then the global or per-piece mechanism that
++forces its fibre action to be trivial. For admitted residue-one deep
++sources, the end-recognition prefix is already available; the all-depth
++consumer remains open. For the higher-residue one-end block, no arithmetic
++repair makes the primitive longitudinal fibre trivial.
++
++**Surviving conditional suffix:** use the historical coprime slope theorem
++in its original scope; use the reviewed all-characteristic end and
++`k-J` lift on literal SP1/SP3 sources; use (T)/(G) once an actual general
++peripheral block is supplied. The separate global-centralizer marking
++result supplied by the sibling remains author evidence and is not used
++as a proved premise here.
++
++**Non-claims:** no new proof of the archived `f=1` slope formula, no new
++proof of Theorem E, no construction of a Keller pair, no universal central
++fibre, no trivialization of inactive caps, no transfer to the literal
++`m=7/m=9` chart, and no R4/R6/R7 or parent closure.
++
++**Next distinct test:** on the full source record containing the conditional
++index-three residue-two component, identify the actual innermost fibre and
++its inclusion into the full monodromy group. If it is a global centralizer
++element preserving every actual retained marking, the separate complete
++marking criterion would force order one and contradict its degree-two
++residue-end permutation. The missing item is that global/marking producer,
++not another enumeration of the peripheral lattice.
+diff --git a/research/jobs/COVERING_GLOBAL/central-gate/gate-reconstruction/astra-ultra-wave-20260926/check_peripheral.py b/research/jobs/COVERING_GLOBAL/central-gate/gate-reconstruction/astra-ultra-wave-20260926/check_peripheral.py
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/COVERING_GLOBAL/central-gate/gate-reconstruction/astra-ultra-wave-20260926/check_peripheral.py
+@@ -0,0 +1,109 @@
++#!/usr/bin/env python3
++"""Exact behavioral oracle: explicit peripheral permutations versus (T).
++
++Information target: test every primitive slope in the stated finite box,
++including negative coordinates, against the actual cycle decomposition of
++independently constructed longitude/meridian permutations. No source claim.
++"""
++from math import gcd, lcm
++import json
++
++
++def compose(p, q):
++    return tuple(p[q[i]] for i in range(len(p)))
++
++
++def power(p, exponent):
++    if exponent < 0:
++        inv = [0] * len(p)
++        for i, j in enumerate(p):
++            inv[j] = i
++        return power(tuple(inv), -exponent)
++    answer = tuple(range(len(p)))
++    for _ in range(exponent):
++        answer = compose(p, answer)
++    return answer
++
++
++def cycles(p):
++    unseen = set(range(len(p)))
++    sizes = []
++    while unseen:
++        i = min(unseen)
++        length = 0
++        while i in unseen:
++            unseen.remove(i)
++            length += 1
++            i = p[i]
++        sizes.append(length)
++    return sorted(sizes)
++
++
++def peripheral(n, e, k):
++    labels = [(i, j) for i in range(n) for j in range(e)]
++    index = {label: z for z, label in enumerate(labels)}
++    # n longitude steps equal -k meridian steps in the quotient.
++    longitude = tuple(index[((i + 1) % n, (j - k * (i == n - 1)) % e)]
++                      for i, j in labels)
++    meridian = tuple(index[(i, (j + 1) % e)] for i, j in labels)
++    return longitude, meridian
++
++
++def observed(n, e, k, a, b):
++    longitude, meridian = peripheral(n, e, k)
++    action = compose(power(longitude, a), power(meridian, b))
++    lengths = cycles(action)
++    assert len(set(lengths)) == 1
++    return lcm(*lengths), lengths
++
++
++checked = 0
++for n in range(1, 7):
++    for e in range(1, 9):
++        for k in range(e):
++            for a in range(-5, 6):
++                for b in range(-5, 6):
++                    if gcd(a, b) != 1:
++                        continue
++                    order, lengths = observed(n, e, k, a, b)
++                    prediction = n * e // gcd(n * e, a * e, a * k - b * n)
++                    assert order == prediction, (n, e, k, a, b, order, prediction)
++                    gate = (a % n == 0 and (b - k * (a // n)) % e == 0)
++                    assert (order == 1) == gate
++                    assert order % (n // gcd(n, a)) == 0
++                    checked += 1
++
++controls = []
++for name, n, e, k, a, b, expected in [
++    ("positive_residue_one_gate", 1, 2, 19, -1, -3, 1),
++    ("negative_deep_twist", 1, 19, 19, -1, -3, 19),
++    ("higher_residue_inertia_three", 2, 3, 0, -1, 0, 2),
++    ("fixed_meridians_still_move_longitudinally", 2, 1, 0, -1, 0, 2),
++    ("outer_slope_allows_residue_two", 2, 3, 1, 2, 1, 1),
++]:
++    order, lengths = observed(n, e, k, a, b)
++    assert order == expected
++    controls.append(dict(name=name, n=n, e=e, k=k, a=a, b=b,
++                         order=order, cycle_lengths=lengths))
++
++# Mutations encode the two rejected extensions, not the implementation.
++assert observed(1, 19, 19, -1, -3)[0] != 19 // gcd(19, 19)
++assert observed(2, 3, 0, -1, 0)[0] != 3 // gcd(3, 0)
++
++# Exact root-of-unity separation: q is the order of the root, hence
++# zeta**j=1 iff q divides j. Multiplicities are Euler phi(q).
++root_separation = []
++for q in (2, 3, 4, 6, 12):
++    exponent = 0 if 8 % q else next(j for j in (2, 3) if j % q)
++    root_separation.append(dict(root_order=q, first_difference=exponent,
++                                root_count=sum(gcd(i, q) == 1 for i in range(1, q + 1))))
++assert sum(row["root_count"] for row in root_separation) == 11
++assert next(r for r in root_separation if r["root_order"] == 2)["first_difference"] == 3
++
++print(json.dumps(dict(status="PASS", checked_slopes=checked,
++                     range=dict(n=[1, 6], e=[1, 8], k="0..e-1",
++                                a=[-5, 5], b=[-5, 5], primitive=True),
++                     rejected_mutations=2, controls=controls,
++                     root_separation=root_separation,
++                     nonclaims="No actual Keller source, cap, support, or global centrality is constructed."),
++                 indent=2))
+diff --git a/research/jobs/COVERING_GLOBAL/central-gate/gate-reconstruction/astra-ultra-wave-20260926/oracle-results.json b/research/jobs/COVERING_GLOBAL/central-gate/gate-reconstruction/astra-ultra-wave-20260926/oracle-results.json
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/COVERING_GLOBAL/central-gate/gate-reconstruction/astra-ultra-wave-20260926/oracle-results.json
+@@ -0,0 +1,123 @@
++{
++  "status": "PASS",
++  "checked_slopes": 17280,
++  "range": {
++    "n": [
++      1,
++      6
++    ],
++    "e": [
++      1,
++      8
++    ],
++    "k": "0..e-1",
++    "a": [
++      -5,
++      5
++    ],
++    "b": [
++      -5,
++      5
++    ],
++    "primitive": true
++  },
++  "rejected_mutations": 2,
++  "controls": [
++    {
++      "name": "positive_residue_one_gate",
++      "n": 1,
++      "e": 2,
++      "k": 19,
++      "a": -1,
++      "b": -3,
++      "order": 1,
++      "cycle_lengths": [
++        1,
++        1
++      ]
++    },
++    {
++      "name": "negative_deep_twist",
++      "n": 1,
++      "e": 19,
++      "k": 19,
++      "a": -1,
++      "b": -3,
++      "order": 19,
++      "cycle_lengths": [
++        19
++      ]
++    },
++    {
++      "name": "higher_residue_inertia_three",
++      "n": 2,
++      "e": 3,
++      "k": 0,
++      "a": -1,
++      "b": 0,
++      "order": 2,
++      "cycle_lengths": [
++        2,
++        2,
++        2
++      ]
++    },
++    {
++      "name": "fixed_meridians_still_move_longitudinally",
++      "n": 2,
++      "e": 1,
++      "k": 0,
++      "a": -1,
++      "b": 0,
++      "order": 2,
++      "cycle_lengths": [
++        2
++      ]
++    },
++    {
++      "name": "outer_slope_allows_residue_two",
++      "n": 2,
++      "e": 3,
++      "k": 1,
++      "a": 2,
++      "b": 1,
++      "order": 1,
++      "cycle_lengths": [
++        1,
++        1,
++        1,
++        1,
++        1,
++        1
++      ]
++    }
++  ],
++  "root_separation": [
++    {
++      "root_order": 2,
++      "first_difference": 3,
++      "root_count": 1
++    },
++    {
++      "root_order": 3,
++      "first_difference": 0,
++      "root_count": 2
++    },
++    {
++      "root_order": 4,
++      "first_difference": 2,
++      "root_count": 2
++    },
++    {
++      "root_order": 6,
++      "first_difference": 0,
++      "root_count": 2
++    },
++    {
++      "root_order": 12,
++      "first_difference": 0,
++      "root_count": 4
++    }
++  ],
++  "nonclaims": "No actual Keller source, cap, support, or global centrality is constructed."
++}
+diff --git a/research/jobs/COVERING_GLOBAL/central-gate/gate-reconstruction/astra-ultra-wave-20260926/source-manifest.json b/research/jobs/COVERING_GLOBAL/central-gate/gate-reconstruction/astra-ultra-wave-20260926/source-manifest.json
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/COVERING_GLOBAL/central-gate/gate-reconstruction/astra-ultra-wave-20260926/source-manifest.json
+@@ -0,0 +1,60 @@
++{
++  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
++  "sources": [
++    {
++      "path": "research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/03-marked-collar-repair.md",
++      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
++      "sha256": "90bee388ce6c7a95a3ffcd58817a8684f3647855c33e4059068765d9bc1b48aa"
++    },
++    {
++      "path": "research/coord-20260922/w9r2-jsj-source-torus-compression/proof.md",
++      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
++      "sha256": "555cbc35d986b99af6012cdfcf3ae7808507c4be2f5384e169b561ecf2383c92"
++    },
++    {
++      "path": "research/coord-20260922/w9r3-jsj-missing-slope-chart/proof.md",
++      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
++      "sha256": "291428e624a1052c756b49be728e400ac340fb1ec4206397229aa87036129522"
++    },
++    {
++      "path": "research/connector-20260923/recursive-end-descent/proof.md",
++      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
++      "sha256": "595965e92ccd2cd6c8e87a8e87903a5a53e08201fd592dff36f901150015a446"
++    },
++    {
++      "path": "research/connector-20260923/recursive-end-descent/source_lift.md",
++      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
++      "sha256": "9b8a9938e144d174bdcd61707d0d6408245819760ca0d3d118badb44d5ef66ae"
++    },
++    {
++      "path": "research/coord-20260922/w9r1-r6a-recursive-descent-review/proof.md",
++      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
++      "sha256": "1d419534e8f89bcf48f8a5bb0496363a501291995146322fefbb92bbaeaa8ece"
++    },
++    {
++      "path": "research/coord-20260922/bb1-r6-depth-descent-bypass/proof.md",
++      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
++      "sha256": "63db27fda612175e1cfea15a3e2310e465dd8b00f2fe456bdf76dae9e483bbcd"
++    },
++    {
++      "path": "research/coord-20260922/w9r2-r7-sole-active-stein-trace/proof.md",
++      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
++      "sha256": "164c1a898584c9b3c1017a6b04f30fa6130ba7e05f9d528f4b396d8c12befe8b"
++    },
++    {
++      "path": "research/coord-20260922/w8r3-r6a-cable-end-residue-one/proof.md",
++      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
++      "sha256": "d8f7379bb3be7f3346e2a7e460db77d2b877a8f4f52765c383c630bf8d13142f"
++    },
++    {
++      "path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/result.md",
++      "revision": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
++      "sha256": "b9cc60b7fc23748110b79930779de567ab8fc740fe920409b83e86c982ea94ee"
++    },
++    {
++      "path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/review-independent-luna-low/review.md",
++      "revision": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
++      "sha256": "29c53adfeafee6ed253e8f3d10f163dc61ebc8eed0847f0cf351b8faae03633c"
++    }
++  ]
++}

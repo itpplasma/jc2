@@ -1,0 +1,99 @@
+{
+  "H7": {
+    "actual_source": "C*_t",
+    "ambient_domain": "y != 0",
+    "composition": [
+      "t**5",
+      "-1/(5*t**5)"
+    ],
+    "cover": {
+      "degree": 5,
+      "derivative": "5*t**4",
+      "discriminant": "3125*s**4",
+      "irreducible_relation": "-s + t**5",
+      "ramification_index_infinity": 5,
+      "ramification_index_zero": 5
+    },
+    "jacobian": "1",
+    "normalization_map": "s=t^5",
+    "pole_order_at_removed_zero": 5,
+    "removed_finite_parameters": [
+      "0"
+    ],
+    "source_curve": "x=y^10",
+    "source_normalization": "A1_t",
+    "target_normalization": "C*_s, (U,V)=(s,-1/(5*s))"
+  },
+  "T": {
+    "actual_image": "s != 0",
+    "actual_source": "C*_t",
+    "ambient_domain": "x*y != 0",
+    "closed_target_normalization": "A1_s, (U,V)=(1,s)",
+    "composition": [
+      "1",
+      "t**11"
+    ],
+    "composition_extends_at_zero": true,
+    "cover": {
+      "degree": 11,
+      "derivative": "11*t**10",
+      "discriminant": "-285311670611*s**10",
+      "irreducible_relation": "-s + t**11",
+      "ramification_index_infinity": 11,
+      "ramification_index_zero": 11
+    },
+    "etale_ambient_extension_at_zero_possible": false,
+    "jacobian": "11",
+    "normalization_map": "s=t^11",
+    "removed_finite_parameters": [
+      "0"
+    ],
+    "source_curve": "y=x^10",
+    "source_normalization": "A1_t"
+  },
+  "coefficient_field": "Q; geometry over C, characteristic zero",
+  "deliberate_mutation": {
+    "constant_jacobian_admission": "rejected",
+    "jacobian": "11*x**10/y",
+    "map": [
+      "x**10/y",
+      "x*y"
+    ],
+    "same_curve_composition": true
+  },
+  "polynomial_negative": {
+    "cover": {
+      "degree": 2,
+      "derivative": "2*t",
+      "discriminant": "4*s",
+      "irreducible_relation": "-s + t**2",
+      "ramification_index_infinity": 2,
+      "ramification_index_zero": 2
+    },
+    "jacobian": "2*x",
+    "map": [
+      "x^2",
+      "y"
+    ],
+    "non_etale_curve_parameters": [
+      "0"
+    ],
+    "removed_finite_parameters": []
+  },
+  "polynomial_positive": {
+    "curve": "x=0",
+    "jacobian": "2*x*y + 1",
+    "map": [
+      "x",
+      "x*y**2 + y"
+    ],
+    "normalization_degree": 1
+  },
+  "status": "all exact algebraic assertions passed; no Keller-source promotion",
+  "variable_order": [
+    "x",
+    "y",
+    "t",
+    "s"
+  ]
+}

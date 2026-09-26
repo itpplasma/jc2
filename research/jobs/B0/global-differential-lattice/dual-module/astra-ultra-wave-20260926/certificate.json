@@ -1,0 +1,85 @@
+{
+  "coefficient_field": "Q(i), rational-function matrices over Q(p)",
+  "variables": [
+    "x",
+    "y",
+    "p",
+    "q",
+    "t"
+  ],
+  "localization": "xz inverted; never x\u00b2+2",
+  "checks": {
+    "full_J": true,
+    "volume_transport": true,
+    "source_inverse": true,
+    "complete_two_factor_equation": true,
+    "comaximal_difference": true,
+    "monic_normalizer_relation": true,
+    "companion_annihilated": true,
+    "full_trace_matrix": true,
+    "trace_discriminant": true,
+    "exact_dual_basis": true,
+    "first_failed_extension": true,
+    "mutated_different_loses_perfection": true,
+    "mutated_pair_not_perfect": true,
+    "fiber_P_zero": true,
+    "fiber_P_one": true,
+    "unramified_retained_fiber_coprime": true,
+    "h_P_parameter": true,
+    "h_Q_parameter": true,
+    "h_adjunction": true,
+    "g_P_parameter": true,
+    "g_Q_parameter": true,
+    "g_adjunction": true,
+    "recenter_complete_equation": true,
+    "recenter_discriminant": true,
+    "quartic_squarefree": true,
+    "four_cusps_retained": true,
+    "recenter_Q": true,
+    "recenter_normalization": true,
+    "recenter_eta": true,
+    "recenter_adjunction": true,
+    "all_six_finite_missing_defects_positive": true,
+    "genus_one_eta_degree_zero": true,
+    "complete_H_degree_zero": true,
+    "polynomial_triangular_calibration": true,
+    "calibration_cusp": true,
+    "deliberate_nonconstant_J_mutation": true,
+    "mutation_rejected": true
+  },
+  "trace_matrix": "Matrix([[4, 0, -4, 0], [0, -4, 0, 4*p + 4], [-4, 0, 4*p + 4, 0], [0, 4*p + 4, 0, -12*p - 4]])",
+  "dual_pairing": "Matrix([[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]])",
+  "failed_extension_trace": "1/(p*(p-1))",
+  "wrong_different_pairing_determinant": "1 - p",
+  "recentered_branches": [
+    {
+      "mark": "x=0",
+      "count": 2,
+      "eta": -3,
+      "H": -4,
+      "Delta": 1
+    },
+    {
+      "mark": "x=+i or -i",
+      "count": 4,
+      "eta": -1,
+      "H": -2,
+      "Delta": 1
+    },
+    {
+      "mark": "infinity",
+      "count": 2,
+      "eta": 9,
+      "H": 8,
+      "Delta": 1
+    },
+    {
+      "mark": "retained cusp",
+      "count": 4,
+      "eta": -2,
+      "H": 0,
+      "Delta": -2
+    }
+  ],
+  "scope": "Exact finite adapter identities; no computational universal-proof claim."
+}

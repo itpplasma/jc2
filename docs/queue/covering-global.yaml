@@ -242,20 +242,73 @@ packages:
   consumer: COVERING_ROW8C_GATE
   falsifier: The historical o=1 or divisibility statement is silently identified with a narrow literal chart theorem.
   jobs:
-    gate-reconstruction: Extract the precise central-fibre o=1 and e_j-divides-k_j claims and their original same-source
-      hypotheses.
-    literal-admission: Determine which required central-fibre configurations actually enter the full literal row8c
-      sector and prove each adapter.
-    distinct-admission: Determine the further hypotheses needed to enter distinct-image m7/m9 geometry rather than
-      the full literal sector.
-    central-divisibility: Attack the central divisibility condition directly using actual component multiplicities
-      and residue maps.
-    one-orbit: Seek a source-specific one-orbit theorem for the central fibre while preserving all marked sheets
-      and support.
-    central-countercontrol: Test the proposed historical-to-literal transfer on complete marked controls and identify
-      its first invalid map.
-    gate-bypass: Formulate an alternative condition sufficient for both recorded consumers that avoids proving an
-      unnecessarily strong universal central statement.
+    gate-reconstruction:
+      task: Extract the precise central-fibre o=1 and e_j-divides-k_j claims and their original same-source hypotheses.
+      state: narrowed
+      next_test: Review the exact all-end peripheral formula against the pinned historical repair. Do not revive the
+        obsolete noncoprime gap inside the reviewed SP1/SP3 scope; actual peripheral admission remains required.
+      result: research/jobs/COVERING_GLOBAL/central-gate/gate-reconstruction/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/COVERING_GLOBAL/central-gate/gate-reconstruction/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+    literal-admission:
+      task: Determine which required central-fibre configurations actually enter the full literal row8c sector and prove
+        each adapter.
+      state: narrowed
+      next_test: Review the complete prime-inventory and all-factor base-change obstruction. Supply the actual split
+        face with all projection hypotheses before any Row8c transfer.
+      result: research/jobs/COVERING_GLOBAL/central-gate/literal-admission/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/COVERING_GLOBAL/central-gate/literal-admission/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+    distinct-admission:
+      task: Determine the further hypotheses needed to enter distinct-image m7/m9 geometry rather than the full literal
+        sector.
+      state: narrowed
+      next_test: Review the exact cubic signature/contact theorem. Derive the four common coefficients from the same
+        source and retain the coincident-image branch before claiming m7/m9 entrance.
+      result: research/jobs/COVERING_GLOBAL/central-gate/distinct-admission/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/COVERING_GLOBAL/central-gate/distinct-admission/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+    central-divisibility:
+      task: Attack the central divisibility condition directly using actual component multiplicities and residue maps.
+      state: narrowed
+      next_test: Review the fully framed normal-coefficient control. Prove every valuation of the CORRECT target-fibre
+        class divisible by e on the complete actual curve; an unframed global divisor root is insufficient.
+      result: research/jobs/COVERING_GLOBAL/central-gate/central-divisibility/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/COVERING_GLOBAL/central-gate/central-divisibility/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+    one-orbit:
+      task: Seek a source-specific one-orbit theorem for the central fibre while preserving all marked sheets and support.
+      state: narrowed
+      next_test: Review the full-centralizer retained-marking stabilizer theorem. Then prove actual R7 retained-set
+        invariance or R6 global extension; centrality plus Euler characteristic one fails on the control.
+      result: research/jobs/COVERING_GLOBAL/central-gate/one-orbit/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/COVERING_GLOBAL/central-gate/one-orbit/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+    central-countercontrol:
+      task: Test the proposed historical-to-literal transfer on complete marked controls and identify its first invalid
+        map.
+      state: narrowed
+      next_test: Review marked eta^2 detection of k mod e. Produce the actual degree-e normal map and prescribed target-fibre
+        identification; unmarked formal fibres cannot supply the action.
+      result: research/jobs/COVERING_GLOBAL/central-gate/central-countercontrol/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/COVERING_GLOBAL/central-gate/central-countercontrol/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+    gate-bypass:
+      task: Formulate an alternative condition sufficient for both recorded consumers that avoids proving an unnecessarily
+        strong universal central statement.
+      state: narrowed
+      next_test: Review complete-stratum divisibility and singular retained-fibre defects. Prove control of every actual
+        branch-intersection retained set, not merely generic counts.
+      result: research/jobs/COVERING_GLOBAL/central-gate/gate-bypass/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/COVERING_GLOBAL/central-gate/gate-bypass/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
 - id: source-geometry-imports
   target: Test additional actual-source inputs against the remaining covering contracts.
   consumer: COVERING_CASE_ASSEMBLY

@@ -1,0 +1,35 @@
+{
+  "status": "unreviewed worker evidence; controller promotion only",
+  "base_commit": "fee96b67c543684cac7a329bba8dca8c3d714fb7",
+  "source_files": [
+    {
+      "path": "research/coord-20260926/replenishment/normalized-curves-proposal.md",
+      "sha256": "4b039cc4ae0f7f52e331ba9b447234ddb59ffa3fc3f20861ce8382ded0c6ed89",
+      "bytes": 17148,
+      "tracked": false
+    },
+    {
+      "path": "research/coord-20260926/replenishment/freeze.json",
+      "sha256": "ec5a049d583b814e777fa132dba7ff622c6d83656d9f110316ec9538b49df748",
+      "bytes": 541,
+      "tracked": false
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "bytes": 4381,
+      "tracked": true
+    }
+  ],
+  "tracked_evidence_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "complete_evidence_patch": "input-evidence.patch",
+  "complete_evidence_patch_sha256": "dce4ec16d2c9106dcdd98b1ff606882606ce2d6757a6119359018523b782eece",
+  "patch_scope": "exact three input paths; untracked inputs represented as new-file additions",
+  "reproduction": "At base_commit, apply input-evidence.patch to reproduce exact source bytes; source hashes independently identify every input.",
+  "archive_evidence": {
+    "git_object": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/keller-iteration-discrepancy-20260909.md",
+    "sha256": "53505c58e6a85589ca5f6501763e7e4455bcd64b2fc8f9aac751cc4823fbf897",
+    "read_scope": "final section: A bounded curve repair and its own endpoint",
+    "bytes": 9037
+  }
+}

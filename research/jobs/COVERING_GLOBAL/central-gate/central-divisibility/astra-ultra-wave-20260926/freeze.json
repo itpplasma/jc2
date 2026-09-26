@@ -1,0 +1,16 @@
+{
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "status": "AUTHOR; fresh independent Luna review required",
+  "consumer": "COVERING_ROW8C_GATE",
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "patch_sha256": "640e8e623f1b060cb7ca1e7802b0cba0ea92db15661a0a5441cf1e5f6c1a285a",
+  "patch": "candidate.patch",
+  "files": {
+    "result.md": "44776825d6771cffb9216adc5f72e85a350e628500b04c40e6316ec6b88ce4ad",
+    "check.py": "7831f182f64021426a02444873a5e1029e96ba6d34812ea0bc2a710dedf4f1e1",
+    "check-results.json": "288615485e6121fb3f33eb80971b3a5ef523f8b66a0084f79b8710c50efa1548",
+    "source-manifest.json": "592e6277ee569d3afe0a0eaab8457d96f3d477645cda865b19b9b995b035c981"
+  },
+  "verification": "python3 check.py: PASS, two exact localized controls",
+  "scope": "No shared edits, no promotion, no commit or push; actual source producer remains open."
+}

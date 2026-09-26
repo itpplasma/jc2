@@ -1,0 +1,16 @@
+{
+  "arithmetic": "exact symbolic rational functions over Q(parameters)",
+  "checks": {
+    "source_identity": true,
+    "time_adapter_chain_rule": true,
+    "only_projective_infinity": true,
+    "infinity_smooth": true,
+    "infinity_initial_term": true,
+    "homogeneous_chart_identity": true,
+    "three_distinct_q_infinity_points": true,
+    "positive_rational_mate_control": true,
+    "mutated_source_identity_rejected": true
+  },
+  "all_passed": true,
+  "scope": "finite algebraic identities; not a substitute for curve proof"
+}

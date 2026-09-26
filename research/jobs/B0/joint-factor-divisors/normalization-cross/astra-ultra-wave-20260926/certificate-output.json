@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "field": "Q(i)",
+  "rows": [
+    {
+      "point": "x0_plus",
+      "missing": true,
+      "ell": 2,
+      "eta": -5,
+      "a": -6,
+      "target_Delta": 1,
+      "conductor": 23
+    },
+    {
+      "point": "x0_minus",
+      "missing": true,
+      "ell": 2,
+      "eta": -5,
+      "a": -6,
+      "target_Delta": 1,
+      "conductor": 23
+    },
+    {
+      "point": "infinity_one",
+      "missing": true,
+      "ell": 4,
+      "eta": 6,
+      "a": 6,
+      "target_Delta": 0,
+      "conductor": 30
+    },
+    {
+      "point": "cusp_plus",
+      "missing": false,
+      "ell": 0,
+      "eta": -2,
+      "a": 0,
+      "target_Delta": -2,
+      "conductor": 2
+    },
+    {
+      "point": "cusp_minus",
+      "missing": false,
+      "ell": 0,
+      "eta": -2,
+      "a": 0,
+      "target_Delta": -2,
+      "conductor": 2
+    },
+    {
+      "point": "ordinary_retained",
+      "missing": false,
+      "ell": 0,
+      "eta": 0,
+      "a": 0,
+      "target_Delta": 0,
+      "conductor": 0
+    },
+    {
+      "point": "infinity_two",
+      "missing": true,
+      "ell": 4,
+      "eta": 6,
+      "a": 6,
+      "target_Delta": 0,
+      "conductor": 30
+    }
+  ],
+  "mutated_omitted_denominator": "REJECTED",
+  "positive_control": "identity Keller pair",
+  "scope": "One rational source; no original polynomial RNS sign theorem."
+}

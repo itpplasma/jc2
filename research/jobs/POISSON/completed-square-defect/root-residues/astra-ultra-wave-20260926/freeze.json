@@ -1,0 +1,12 @@
+{
+  "base": "fee96b67c543684cac7a329bba8dca8c3d714fb7",
+  "scope": "worker evidence: local arbitrary-odd-degree pole classification through first inhomogeneous row; not a mate",
+  "files": {
+    "research/coord-20260926/replenishment/poisson-proposal.md": "d209784b7d5745dd93eeb301cbf77397416de316ace4f27ed58a77b820cf9eab",
+    "research/coord-20260926/replenishment/freeze.json": "ec5a049d583b814e777fa132dba7ff622c6d83656d9f110316ec9538b49df748",
+    "research/coord-20260926/replenishment/review-luna-boundary-bottom/bottom-mirror.md": "4199a385a800204cc43813fccb4dcbedd9eb6d6d781bee19c6ceef1508d58f2e",
+    "research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md": "76ca9b075ccc2b0aab5b821751a339756b51ccf5aca3404445ab9ce4f60357fa",
+    "research/jobs/POISSON/completed-square-defect/root-residues/astra-ultra-wave-20260926/result.md": "ebdf452f75112e2cf1e41861083848d42078a84c42eb2660fc7044a1697d471d",
+    "research/jobs/POISSON/completed-square-defect/root-residues/astra-ultra-wave-20260926/check.py": "6f23be2cd8a6b0b9359918568479524879d7c9fa42451393051edde822bc07ed"
+  }
+}

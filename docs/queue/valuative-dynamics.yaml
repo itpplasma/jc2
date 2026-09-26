@@ -149,17 +149,66 @@ packages:
   falsifier: Normalization base change fails, a branch/contact term is lost, or the actual source supplies no collision
     forcing beyond the existing degree ledger.
   jobs:
-    normalization-basechange-proof: Independently prove or refute author lemma A for singular curves and reducible full
-      pullbacks, retaining every finite branch and verifying finite normalization maps and component selection.
-    rational-control-adapter: Compute exactly the removed finite parameters of the H7 and torus controls preventing lemma
-      A, and test a nonconstant-J polynomial map whose induced normalization has degree greater than one.
-    conductor-cocycle-proof: Independently derive the section B affine conductor increment from complete normalization
-      algebras, including cusp, node and multibranch contacts, and reject derivative-gcd-only substitutions.
-    periodic-source-curve: Prove the conditional periodic-curve conclusion from audited normalization and conductor statements,
-      including singular-curve isomorphy and the zero-or-one singular parameter cases; never assume periodicity.
-    escaping-orbit-collision-producer: For an actual nonproper-value component, prove or refute that field degree greater
-      than one forces its forward orbit to meet the off-diagonal fiber product; affine dimension counts alone are insufficient.
-    infinity-compensation-control: Derive exact finite and infinity delta recurrences for a cuspidal curve under a Henon
-      automorphism and test alleged conductor bounds without a numerical cutoff.
-    same-source-consumer: Combine only independently verified normalized-curve results and identify the weakest actual-source
-      collision or boundedness producer still needed; compare the archived normalization-degree product bound.
+    normalization-basechange-proof:
+      task: Independently prove or refute author lemma A for singular curves and reducible full pullbacks, retaining
+        every finite branch and verifying finite normalization maps and component selection.
+      state: narrowed
+      next_test: Fresh independent Luna review of the complete curve-local etale base-change argument. Do not infer
+        singular-curve injectivity from normalization isomorphism.
+      result: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/normalization-basechange-proof/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/normalization-basechange-proof/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+    rational-control-adapter:
+      task: Compute exactly the removed finite parameters of the H7 and torus controls preventing lemma A, and test
+        a nonconstant-J polynomial map whose induced normalization has degree greater than one.
+      state: done
+      next_test: Exact H7/T adapters identify the lost parameter and failure of whole-curve admission; do not redispatch
+        the same control.
+      result: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/rational-control-adapter/astra-ultra-wave-20260926/result.md
+    conductor-cocycle-proof:
+      task: Independently derive the section B affine conductor increment from complete normalization algebras, including
+        cusp, node and multibranch contacts, and reject derivative-gcd-only substitutions.
+      state: narrowed
+      next_test: Fresh independent Luna review of the complete algebra/contact cocycle and zero-increment equivalence;
+        preserve every newly identified branch.
+      result: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/conductor-cocycle-proof/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/conductor-cocycle-proof/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+    periodic-source-curve:
+      task: Prove the conditional periodic-curve conclusion from audited normalization and conductor statements, including
+        singular-curve isomorphy and the zero-or-one singular parameter cases; never assume periodicity.
+      state: narrowed
+      next_test: Review the conditional periodic-curve theorem and root-of-unity refinement. Periodicity of the actual
+        missing curve remains unproduced.
+      result: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/periodic-source-curve/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/periodic-source-curve/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+    escaping-orbit-collision-producer:
+      task: For an actual nonproper-value component, prove or refute that field degree greater than one forces its forward
+        orbit to meet the off-diagonal fiber product; affine dimension counts alone are insufficient.
+      state: blocked
+      next_test: Use global absence of ramification on the entire polynomial plane and the complete closed off-diagonal
+        correspondence to exclude an eventual isomorphic tail. Degree and orbit-local etaleness fail on the explicit
+        polynomial control.
+      result: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/escaping-orbit-collision-producer/astra-ultra-wave-20260926/result.md
+    infinity-compensation-control:
+      task: Derive exact finite and infinity delta recurrences for a cuspidal curve under a Henon automorphism and test
+        alleged conductor bounds without a numerical cutoff.
+      state: done
+      next_test: The exact Henon family permits stable affine delta with growing degree/infinity defect. A uniform bound
+        for the actual nonproper source is still absent.
+      result: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/infinity-compensation-control/astra-ultra-wave-20260926/result.md
+    same-source-consumer:
+      task: Combine only independently verified normalized-curve results and identify the weakest actual-source collision
+        or boundedness producer still needed; compare the archived normalization-degree product bound.
+      state: narrowed
+      next_test: Review bounded affine delta iff eventual curve-algebra stabilization. The producer requires a UNIFORM
+        budget and collisions arbitrarily late on the same actual source, or a theorem excluding a stable tail; one
+        collision and mu^n budgets do not suffice.
+      result: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/same-source-consumer/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/same-source-consumer/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.

@@ -1,0 +1,233 @@
+{
+  "scope": "Exact identities over Q(x,y); complete point valuations over Q(i); no universal sign proof",
+  "checks_passed": 70,
+  "all_passed": true,
+  "checks": {
+    "old_full_J": true,
+    "repair_full_J": true,
+    "same_surface_shear": true,
+    "shear_volume": true,
+    "original_volume_in_xQ": true,
+    "old_log_class_dx": true,
+    "old_log_class_dy": true,
+    "old_log_class_closed": true,
+    "repair_exact_dx": true,
+    "repair_exact_dy": true,
+    "repair_exact_closed": true,
+    "repair_shift_exact_dx": true,
+    "repair_shift_exact_dy": true,
+    "repair_shift_exact_closed": true,
+    "sheared_old_primitive": true,
+    "nonzero_log_residue": true,
+    "liouville_primitive_dx": true,
+    "liouville_primitive_dy": true,
+    "old_complete_factorization": true,
+    "old_comaximal_unit": true,
+    "old_0_graph": true,
+    "old_0_P": true,
+    "old_0_Q": true,
+    "old_0_eta": true,
+    "old_0_H": true,
+    "old_0_adjunction": true,
+    "old_0_all_defects": true,
+    "old_1_graph": true,
+    "old_1_P": true,
+    "old_1_Q": true,
+    "old_1_eta": true,
+    "old_1_H": true,
+    "old_1_adjunction": true,
+    "old_1_all_defects": true,
+    "repair_complete_factorization": true,
+    "repair_comaximal_unit": true,
+    "repair_0_graph": true,
+    "repair_0_P": true,
+    "repair_0_Q": true,
+    "repair_0_eta": true,
+    "repair_0_H": true,
+    "repair_0_adjunction": true,
+    "repair_0_all_defects": true,
+    "repair_1_graph": true,
+    "repair_1_P": true,
+    "repair_1_Q": true,
+    "repair_1_eta": true,
+    "repair_1_H": true,
+    "repair_1_adjunction": true,
+    "repair_1_all_defects": true,
+    "shift_complete_factorization": true,
+    "shift_discriminant": true,
+    "shift_squarefree_quartic": true,
+    "shift_four_cusps_retained": true,
+    "shift_normalization_equation": true,
+    "shift_normalization_U": true,
+    "shift_normalization_V": true,
+    "shift_prime_eta": true,
+    "shift_adjunction": true,
+    "shift_all_missing_orders": true,
+    "shift_eta_degree": true,
+    "shift_H_degree": true,
+    "polynomial_calibration_J": true,
+    "polynomial_calibration_exact_dx": true,
+    "polynomial_calibration_exact_dy": true,
+    "polynomial_calibration_exact_closed": true,
+    "calibration_complete_cusp": true,
+    "mutation_J_signature": true,
+    "mutation_nonclosed_signature": true,
+    "mutation_is_rejected": true
+  },
+  "complete_two_factor_data": {
+    "old": [
+      {
+        "prime": "x*y - 1",
+        "marks": [
+          "0",
+          "i",
+          "-i",
+          "infinity"
+        ],
+        "eta_H_orders": [
+          [
+            -1,
+            -2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -1,
+            -2
+          ]
+        ],
+        "defects": [
+          1,
+          -2,
+          -2,
+          1
+        ]
+      },
+      {
+        "prime": "8*x**2*(x**2 + 1)**4 + x*y - 1",
+        "marks": [
+          "0",
+          "i",
+          "-i",
+          "infinity"
+        ],
+        "eta_H_orders": [
+          [
+            -1,
+            -2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -1,
+            -2
+          ]
+        ],
+        "defects": [
+          1,
+          -2,
+          -2,
+          1
+        ]
+      }
+    ],
+    "repair": [
+      {
+        "prime": "y",
+        "marks": [
+          "0",
+          "i",
+          "-i",
+          "infinity"
+        ],
+        "eta_H_orders": [
+          [
+            0,
+            -1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -2,
+            -3
+          ]
+        ],
+        "defects": [
+          1,
+          -2,
+          -2,
+          1
+        ]
+      },
+      {
+        "prime": "8*x*(x**2 + 1)**4 + y",
+        "marks": [
+          "0",
+          "i",
+          "-i",
+          "infinity"
+        ],
+        "eta_H_orders": [
+          [
+            0,
+            -1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -2,
+            -3
+          ]
+        ],
+        "defects": [
+          1,
+          -2,
+          -2,
+          1
+        ]
+      }
+    ]
+  },
+  "shift_missing_orders": [
+    [
+      -1,
+      -2
+    ],
+    [
+      -1,
+      -2
+    ],
+    [
+      -1,
+      -2
+    ],
+    [
+      7,
+      6
+    ]
+  ]
+}

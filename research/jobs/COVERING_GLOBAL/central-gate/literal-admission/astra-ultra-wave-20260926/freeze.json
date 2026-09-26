@@ -1,0 +1,14 @@
+{
+  "status": "AUTHOR; independent review required",
+  "base_commit": "61046305cf555fe26de351849d0a4523a921f774",
+  "recovery_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "candidate_patch_sha256": "5e44fe4f24221b662a2e5a99f50256d18fd003fdaae2b89b450f0a7f2ae02489",
+  "files": {
+    "result.md": "af27e499d8a415dad74b20ca870629b6d2998ff07360415790a08764d50e43ea",
+    "check.py": "ef75d38db1328491943add8da15e12055954cb48bb08777cad563fe15f552e7e",
+    "check-results.json": "ccf1071c4b2cb68881f8c14b741cdc793d960edfd6636a95211e29edcc6f96fe",
+    "source-manifest.json": "0f03144dfb35c72c4625af4aa82d5c926a786cc764097dee8a3f008034d517cf"
+  },
+  "oracle": "54,900 local Kummer profiles; 4,100 single-e3 checks; two deliberate mutants rejected",
+  "nonclaims": "No global source realization, status promotion, commit, or push."
+}

@@ -1,0 +1,93 @@
+{
+  "result": "PASS",
+  "cases": 54900,
+  "ranges": {
+    "e": [
+      1,
+      30
+    ],
+    "d": [
+      1,
+      30
+    ],
+    "k": [
+      -30,
+      30
+    ]
+  },
+  "controls": [
+    {
+      "e,k,d": [
+        3,
+        3,
+        2
+      ],
+      "observed": [
+        {
+          "e": 3,
+          "f": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "e,k,d": [
+        3,
+        3,
+        3
+      ],
+      "observed": [
+        {
+          "e": 1,
+          "f": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "e,k,d": [
+        3,
+        4,
+        3
+      ],
+      "observed": [
+        {
+          "e": 1,
+          "f": 3,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "e,k,d": [
+        6,
+        6,
+        2
+      ],
+      "observed": [
+        {
+          "e": 3,
+          "f": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "e,k,d": [
+        6,
+        1,
+        2
+      ],
+      "observed": [
+        {
+          "e": 3,
+          "f": 2,
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "deliberate_mutants_rejected": 2,
+  "single_e3_checks": 4100,
+  "scope": "local Kummer chart only; no global source claim"
+}

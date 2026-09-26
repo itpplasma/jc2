@@ -1,0 +1,11 @@
+{
+  "base": "fee96b67c543684cac7a329bba8dca8c3d714fb7",
+  "archive": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "candidate_proposal_sha256": "d209784b7d5745dd93eeb301cbf77397416de316ace4f27ed58a77b820cf9eab",
+  "files": {
+    "result.md": "aa472a79e8bea1eb766f1c4238063f6a5e83e40f94add840fb0a5ff5a638284e",
+    "certificate.py": "9d3bd06a7d9bbf0cc24fc8d63352b0049f339be11466512ba8b4203ad8e8d0f1",
+    "certificate-output.json": "b2dd721d4a9fd57facbbdd76e4eaa7c9983f2907c70baa488682cba01b121a18"
+  },
+  "scope": "worker evidence only; no promotion; fresh independent review required"
+}

@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "coefficient_arithmetic": "exact integers and rationals",
+  "counts": {
+    "root_lift_cases": 300,
+    "substitution_cases": 2310,
+    "trace_pairing_cases": 88
+  },
+  "controls": [
+    {
+      "e": 3,
+      "k": 0,
+      "h": [
+        0,
+        1,
+        2
+      ],
+      "cycles": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "orbit_length": 1,
+      "all_nearby_ends": 6,
+      "central_missing_primes": 1,
+      "central_retained_primes": 0
+    },
+    {
+      "e": 3,
+      "k": 1,
+      "h": [
+        1,
+        2,
+        0
+      ],
+      "cycles": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "orbit_length": 3,
+      "all_nearby_ends": 2,
+      "central_missing_primes": 1,
+      "central_retained_primes": 0
+    },
+    {
+      "e": 3,
+      "k": 3,
+      "h": [
+        0,
+        1,
+        2
+      ],
+      "cycles": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "orbit_length": 1,
+      "all_nearby_ends": 6,
+      "central_missing_primes": 1,
+      "central_retained_primes": 0
+    },
+    {
+      "e": 1,
+      "k": 1,
+      "h": [
+        0
+      ],
+      "cycles": [
+        [
+          0
+        ]
+      ],
+      "orbit_length": 1,
+      "all_nearby_ends": 2,
+      "central_missing_primes": 1,
+      "central_retained_primes": 0
+    },
+    {
+      "e": 6,
+      "k": -2,
+      "h": [
+        4,
+        5,
+        0,
+        1,
+        2,
+        3
+      ],
+      "cycles": [
+        [
+          0,
+          4,
+          2
+        ],
+        [
+          1,
+          5,
+          3
+        ]
+      ],
+      "orbit_length": 3,
+      "all_nearby_ends": 4,
+      "central_missing_primes": 1,
+      "central_retained_primes": 0
+    }
+  ],
+  "mutants_rejected": {
+    "central_connected_implies_h_trivial": true,
+    "orbit_count_is_historical_o": true,
+    "all_unmarked_thickenings_determine_h": true,
+    "N1_detects_wrong_residue": true,
+    "N2_also_forgets_eta_marking": true,
+    "positive_u_and_negative_u_have_same_labelled_action": true
+  },
+  "nonclaim": "No finite bound or actual Keller-source realization is certified."
+}

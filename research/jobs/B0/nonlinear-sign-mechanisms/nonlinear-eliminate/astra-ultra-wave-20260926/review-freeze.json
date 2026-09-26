@@ -1,0 +1,12 @@
+{
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "patch_scope": "only four uncommitted files in this worker output directory; unrelated checkout edits excluded",
+  "patch_sha256": "08e68d6cd78e5ba2ed3bb2e0d8b761e204fa70ac42b673f8dd4f1dd745317f59",
+  "files": {
+    "result.md": "644872875892cd5809b37e66bba757148a60e6ab233c6132cc2e16c7187b5764",
+    "check_certificate.py": "e5fedfbb7370aca4f51da8fc276a32f1cd2e47e4d675777d3707fa384068a2be",
+    "receipt.json": "b3f7ac17a0d380950c57e494a76e0f297a8da6cd1df5fa4b05fdec6806a80666",
+    "provenance.json": "4dab258f65e765e6a4aa77fe0d35c16e6a79ef2525e1cbf1ebd5ad505ecef58b"
+  },
+  "review_status": "author proof, fresh independent Luna review required"
+}

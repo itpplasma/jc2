@@ -1,0 +1,67 @@
+{
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "archive_inputs": [
+    {
+      "path": "research/frontier-parallel-20260920/B0/25-translation-stable-rns-and-generic-equilibrium-fibre.md",
+      "sha256": "e38d9564c993919dbc953243960711072e9b8345185318503481520b632c4cd7",
+      "read_depth": "complete"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/42-global-cross-factor-adjunction.md",
+      "sha256": "64c8ac7bd66c5056dfe26553352bce66b219f78ee41ededb862db7d8055dd2dd",
+      "read_depth": "complete"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/43-independent-review-cross-factor-adjunction.md",
+      "sha256": "5b7c9a4a5bef60314471e7429992d73ee825e65a09d77259fd7fc95ef3835ae1",
+      "read_depth": "complete"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/49-luna-localized-adjunction-sign-control.md",
+      "sha256": "883590e8b3768af60732c160b1d9b1ce693f2990e99c4ffaef884f8ce8a935a7",
+      "read_depth": "complete"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/52-luna-review-adjunction-sign-strata.md",
+      "sha256": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec",
+      "read_depth": "complete"
+    }
+  ],
+  "local_inputs": [
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/jobs/B0/rns-polynomial-extension/whole-source-check/low-first-20260926/result.md",
+      "sha256": "38af7c027674a6e424c4227ab45991c42263a01876e295be6c1cd22bdbac71f0"
+    },
+    {
+      "path": "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/low-first-20260926/result.md",
+      "sha256": "21ed618703793747c0348287f8d2adfb490f79231ac91631fcabc7d910ad9742"
+    },
+    {
+      "path": "research/coord-20260926/idea-bank/B0.jsonl",
+      "sha256": "3bde45ac642edc223101c73b44d8cf35d787c51835a6eee170cd62a72be059c9"
+    },
+    {
+      "path": "/tmp/jc2-low-first-20260926/B0-archived-review.md",
+      "sha256": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec"
+    },
+    {
+      "path": "/Users/ert/.codex/skills/math-frontier/SKILL.md",
+      "sha256": "9c005138a2048f4abec734e03d4d4dab0dccc80ec44a927c82efaa2d08e734e6"
+    }
+  ],
+  "selected_unreviewed_idea": "B0-I133",
+  "coefficient_field": "C",
+  "exact_replay_field": "Q",
+  "variable_order": "y over C(x), with x finite-pole analysis",
+  "localization": "C[x] subset C(x); only temporary rational completion, then all finite poles restored",
+  "saturation": "none; no exceptional leading-coefficient branch discarded",
+  "scope": "deg_y(P)=2, deg_y(Q)=2n+1 for n>=1; arbitrary x degrees",
+  "authoritative_state_edited": false,
+  "initial_read_base": "fee96b67c543684cac7a329bba8dca8c3d714fb7",
+  "shared_checkout_advanced_during_work": true
+}

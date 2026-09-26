@@ -1,0 +1,36 @@
+{
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "source_archive": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "status": "author-proof-scoped-nogo-review-required",
+  "consumer": "COVERING_ROW8C_GATE",
+  "files": [
+    {
+      "path": "research/jobs/COVERING_GLOBAL/central-gate/gate-bypass/astra-ultra-wave-20260926/result.md",
+      "sha256": "ca84de5878eb0c48aad410b60eb8b3f0e7848730d75278b338298568baccb94b"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/central-gate/gate-bypass/astra-ultra-wave-20260926/certificate.py",
+      "sha256": "1781d695efbaec73713ad9af7bcfcd562ce7f50bbb36b50f88518940773ff35e"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/central-gate/gate-bypass/astra-ultra-wave-20260926/certificate-results.json",
+      "sha256": "d6ffdeb946c62c99c063710b36683241d692518b7f4ea4d074a7bcd815289946"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/central-gate/gate-bypass/astra-ultra-wave-20260926/source-manifest.json",
+      "sha256": "8f3d9cf960dd0378828e5561374e1dedc32b645672b68048bde02a6edfab344f"
+    }
+  ],
+  "candidate_patch_sha256": "51a5e8d36182256c878a6ebe7bfdc3b19f2b0cffcd638cfa3615237543fc58f7",
+  "source_manifest_sha256": "8f3d9cf960dd0378828e5561374e1dedc32b645672b68048bde02a6edfab344f",
+  "checks": {
+    "certificate": "PASS",
+    "oracle": "exact finite fibres and independent product Euler characteristic"
+  },
+  "nonclaims": [
+    "No promotion",
+    "No actual Keller counterexample",
+    "No R6/R7 closure",
+    "No per-side Euler budget"
+  ]
+}

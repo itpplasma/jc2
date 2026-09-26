@@ -1,0 +1,15 @@
+{
+  "status": "AUTHOR_NARROWING_REQUIRES_INDEPENDENT_LUNA",
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "head_at_freeze": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "patch_sha256": "323b421d04568ecd360321067d2d0b459972b05f28bc87122d66be45c5a92f65",
+  "patch_path": "review.patch",
+  "files": {
+    "result.md": "80fe6b6236ac34a91f2f1c85d0a9149ac06322bdf1f96a73bfc2b7cc7e1c4b8c",
+    "check_exact.py": "275f69a7d92794899b1b6f4eb3ae70f0afd1c50594ff699483c720c82dbe137e",
+    "certificate.json": "b2a128af74e261dfa980216ac1ae305b9c5285066595a0b3830a1c75ec9d7016",
+    "inputs.json": "80312f83874010ec337113b654bc7ffdb358351b7f699396894dc273c48d43d3"
+  },
+  "check": "python3 research/jobs/B0/nonlinear-sign-mechanisms/degree-tradeoff/astra-ultra-wave-20260926/check_exact.py",
+  "check_result": "PASS"
+}

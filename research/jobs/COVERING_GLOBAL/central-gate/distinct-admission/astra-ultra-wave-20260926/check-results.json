@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "coefficient_field": "Q; exact SymPy arithmetic",
+  "contact_oracle": "local formal implicit graphs through order 9",
+  "contacts": [
+    {
+      "label": "different leading square",
+      "local_graph_contact": 3
+    },
+    {
+      "label": "different quadratic shear",
+      "local_graph_contact": 4
+    },
+    {
+      "label": "different alpha",
+      "local_graph_contact": 5
+    },
+    {
+      "label": "different zeta",
+      "local_graph_contact": 6
+    },
+    {
+      "label": "glued finite intersection",
+      "local_graph_contact": 7
+    },
+    {
+      "label": "glued affine disjoint",
+      "local_graph_contact": 9
+    }
+  ],
+  "resultant_models": 96,
+  "resultant_equality_comparisons": 4656,
+  "controls": [
+    "node two branches",
+    "cusp",
+    "parameter sign reversal",
+    "wrong d sign rejected",
+    "injectivity mutant rejected",
+    "m9 affine-disjoint cubics",
+    "quartic shear",
+    "flat collision"
+  ],
+  "nonclaim": "No source realization, source exclusion or universal finite verification."
+}

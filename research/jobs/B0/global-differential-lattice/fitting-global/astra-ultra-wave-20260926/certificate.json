@@ -1,0 +1,140 @@
+{
+  "status": "PASS",
+  "sympy_version": "1.14.0",
+  "scope": "Exact finite controls; not a universal-proof oracle",
+  "checks": {
+    "full_common_J": true,
+    "complete_two_factor_T": true,
+    "comaximal_factor_difference": true,
+    "B_coordinate_inverse": true,
+    "constant_J_triangular": true,
+    "differential_frame_00": true,
+    "differential_frame_01": true,
+    "differential_frame_10": true,
+    "differential_frame_11": true,
+    "log_Fitt0": true,
+    "log_Fitt1_nonprincipal_cusp_ideal": true,
+    "curve_differential_Fitt1_cusp_thickening": true,
+    "triangular_proper_higher_ideal": true,
+    "factor_1_prime_parameter": true,
+    "factor_1_P": true,
+    "factor_1_Q": true,
+    "factor_1_eta": true,
+    "factor_1_adjunction": true,
+    "factor_-1_prime_parameter": true,
+    "factor_-1_P": true,
+    "factor_-1_Q": true,
+    "factor_-1_eta": true,
+    "factor_-1_adjunction": true,
+    "translated_quartic_squarefree_degree_four": true,
+    "all_four_cusp_points_retained": true,
+    "translated_Q_parameter": true,
+    "translated_complete_curve_parameter": true,
+    "translated_residue_by_original_y_derivative": true,
+    "translated_dt_relation": true,
+    "translated_adjunction_H_one": true,
+    "translated_eta_infinity": true,
+    "translated_infinity_equation": true,
+    "complete_translated_divisor_degree_zero": true,
+    "boundary_Fitt1_unit_global_product_frame": true,
+    "boundary_inverse_p_derivative": true,
+    "all_boundary_ramification_orders": true,
+    "negative_mutation_corank_two_detected": true,
+    "unit_inverse_P_in_localized_B": true
+  },
+  "original_complete_marks": [
+    {
+      "factor_sign": 1,
+      "all_marks": [
+        {
+          "point": "0",
+          "eta_order": -1,
+          "H_order": -2,
+          "defect": 1
+        },
+        {
+          "point": "I",
+          "eta_order": 0,
+          "H_order": 2,
+          "defect": -2
+        },
+        {
+          "point": "-I",
+          "eta_order": 0,
+          "H_order": 2,
+          "defect": -2
+        },
+        {
+          "point": "infinity",
+          "eta_order": -1,
+          "H_order": -2,
+          "defect": 1
+        }
+      ]
+    },
+    {
+      "factor_sign": -1,
+      "all_marks": [
+        {
+          "point": "0",
+          "eta_order": -1,
+          "H_order": -2,
+          "defect": 1
+        },
+        {
+          "point": "I",
+          "eta_order": 0,
+          "H_order": 2,
+          "defect": -2
+        },
+        {
+          "point": "-I",
+          "eta_order": 0,
+          "H_order": 2,
+          "defect": -2
+        },
+        {
+          "point": "infinity",
+          "eta_order": -1,
+          "H_order": -2,
+          "defect": 1
+        }
+      ]
+    }
+  ],
+  "translated_complete_marks": [
+    {
+      "x": "0",
+      "sheets": 2,
+      "t_squared": "-1",
+      "defect_each": 1
+    },
+    {
+      "x": "I",
+      "sheets": 2,
+      "t_squared": "-2",
+      "defect_each": 1
+    },
+    {
+      "x": "-I",
+      "sheets": 2,
+      "t_squared": "-2",
+      "defect_each": 1
+    },
+    {
+      "x": "infinity",
+      "sheets": 2,
+      "defect_each": 1
+    }
+  ],
+  "retained_translated_cusps": {
+    "count": 4,
+    "eta_order_each": -2
+  },
+  "boundary_ramification_multiplicities": {
+    "0": 1,
+    "I": 1,
+    "-I": 1,
+    "infinity": 3
+  }
+}

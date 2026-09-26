@@ -25,14 +25,29 @@ packages:
     pair at each order.
   jobs:
     source-polynomiality:
-      task: The all-layer Laurent coefficient convolution is exact J=1 written coefficientwise, while each finite chart approximation uses its own source-polynomial pair.
+      task: Constrain the finite support of the primitive eliminant with its exact source-endpoint equations and forced
+        constant-coefficient factor ell*g0^3*g1^3. Derive a universal incompatibility or d<d0+18 for the actual m=9
+        source, retaining the complete normalizer; finding degree<19 only in a chosen ansatz is insufficient. Keep the
+        unchanged plane Keller source, complete reduced nonproper divisor, all actual retained/missing primes and infinity
+        branches, exact nonzero Jacobian, one common target/source frame and complete finite P,Q support; m=9 constants
+        require a separate m=7 adapter.
       state: narrowed
-      result: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/all-layer-lift-test-20260925/result.md
-      freeze: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/all-layer-lift-test-20260925/freeze.json
-      review: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/all-layer-lift-test-20260925/review-independent-luna-low/review.md
-      evidence_refs: [ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY, ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL]
-      note: PASS at the exact scoped no-go level. The coefficient convolution is equivalent to J=1 for one fixed pair; the N-dependent finite lifts do not yield one exact pair or a common support cap. A separate shortlist-08 source-cone claim is not covered by this review and must use its own corrigendum.
-      next_test: Derive a same-source condition that eliminates solutions of the full coefficient system (or controls its support) using complete normalizer data; do not treat the coefficient expansion itself as a new obstruction.
+      result: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/astra-xhigh-20260926T013522Z/result.md
+      freeze: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/astra-xhigh-20260926T013522Z/freeze.json
+      evidence_refs:
+      - ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY
+      - ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL
+      note: PASS at the exact scoped no-go level. The coefficient convolution is equivalent to J=1 for one fixed pair;
+        the N-dependent finite lifts do not yield one exact pair or a common support cap. A separate shortlist-08 source-cone
+        claim is not covered by this review and must use its own corrigendum.
+      next_test: Constrain the finite support of the primitive eliminant with its exact source-endpoint equations and
+        forced constant-coefficient factor ell*g0^3*g1^3. Derive a universal incompatibility or d<d0+18 for the actual
+        m=9 source, retaining the complete normalizer; finding degree<19 only in a chosen ansatz is insufficient. Keep
+        the unchanged plane Keller source, complete reduced nonproper divisor, all actual retained/missing primes and
+        infinity branches, exact nonzero Jacobian, one common target/source frame and complete finite P,Q support; m=9
+        constants require a separate m=7 adapter.
+      evidence_scope: The primitive source-coordinate eliminant gives a full-source degree budget. Imported author/Astra
+        evidence; not fresh Luna certification.
     root-support:
       task: Every root has a retained index-three branch, but every numerical partition survives the known
         ledgers.
@@ -64,31 +79,66 @@ packages:
         Replenishment 2026-09-25: m9-factor-cofactor-exact-j owns the next factor/cofactor exact-J
         discriminator; this synthesis job resumes after its coefficient-table constraint job is done.
     nonlinear-rh:
-      task: The retained cofactor differential identity is source-valid but its degree is only Riemann-Hurwitz.
+      task: 'Intersect that endpoint theorem with the complete finite-support source-polynomial equations: force one
+        extreme coefficient of Q^2-P(P+1)^2 to contain two nonzero t terms, or produce a full candidate satisfying both
+        endpoints and all exact-J equations. Keep the same embedded t,D coordinates and every retained/missing/exceptional
+        contribution. Keep the unchanged plane Keller source, complete reduced nonproper divisor, all actual retained/missing
+        primes and infinity branches, exact nonzero Jacobian, one common target/source frame and complete finite P,Q
+        support; m=9 constants require a separate m=7 adapter.'
       state: narrowed
       evidence_refs:
       - ROW8C_M9_RETAINED_BRANCH_SUPPORT
-      next_test: Use the complete cofactor and plane-adjunction divisors to constrain ramification away from
-        the seven marks on the same retained factor. Retain the forced positive defects, both node fibres,
-        every unmarked intersection and all infinity orders; return a non-degree relation or a precise no-go.
+      next_test: 'Intersect that endpoint theorem with the complete finite-support source-polynomial equations: force
+        one extreme coefficient of Q^2-P(P+1)^2 to contain two nonzero t terms, or produce a full candidate satisfying
+        both endpoints and all exact-J equations. Keep the same embedded t,D coordinates and every retained/missing/exceptional
+        contribution. Keep the unchanged plane Keller source, complete reduced nonproper divisor, all actual retained/missing
+        primes and infinity branches, exact nonzero Jacobian, one common target/source frame and complete finite P,Q
+        support; m=9 constants require a separate m=7 adapter.'
+      result: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/astra-xhigh-20260926T013522Z/result.md
+      freeze: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/astra-xhigh-20260926T013522Z/freeze.json
+      evidence_scope: Finite torus projection forces both full Laurent endpoint coefficients to be monomials. Imported
+        author/Astra evidence; not fresh Luna certification.
     pencil-sections:
-      task: Missing-boundary rationality and Picard-zero do not transfer to retained curves.
+      task: Derive a joint exact-J factor/cofactor restriction on the actual pullback Q^2-P(P+1)^2 at every source-infinity
+        point. If a line factor is forced, prove its full cofactor restriction quadratic; otherwise prove the corresponding
+        actual nonlinear-factor condition. An aggregate genus budget cannot reject the sharp scalar family. Keep the
+        unchanged plane Keller source, complete reduced nonproper divisor, all actual retained/missing primes and infinity
+        branches, exact nonzero Jacobian, one common target/source frame and complete finite P,Q support; m=9 constants
+        require a separate m=7 adapter.
       state: narrowed
       evidence_refs:
       - ROW8C_M9_RETAINED_RH_TRANSFER_REFUTED
       - ROW8C_M9_RETAINED_PRIME_SOURCE_DEGREE
-      next_test: Derive a relation coupling retained normalization genus, residue degree and the actual source-plane
-        cusp/proximity divisor. Keep geometric and arithmetic genus distinct and subtract all singularity corrections;
-        a 4*delta pole total alone is not a bound.
+      next_test: Derive a joint exact-J factor/cofactor restriction on the actual pullback Q^2-P(P+1)^2 at every source-infinity
+        point. If a line factor is forced, prove its full cofactor restriction quadratic; otherwise prove the corresponding
+        actual nonlinear-factor condition. An aggregate genus budget cannot reject the sharp scalar family. Keep the
+        unchanged plane Keller source, complete reduced nonproper divisor, all actual retained/missing primes and infinity
+        branches, exact nonzero Jacobian, one common target/source frame and complete finite P,Q support; m=9 constants
+        require a separate m=7 adapter.
+      result: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/result.md
+      freeze: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/freeze.json
+      evidence_scope: The N-46 infinity remainder is sharp for arbitrary-degree scalar controls. Imported author/Astra
+        evidence; not fresh Luna certification.
     nodal-monodromy:
-      task: The complete marked target presentation admits a transitive degree-216 action for either retained-prime
-        grouping.
+      task: Construct the source filling subgroup from actual polynomial factors of the pullback of the complete nonproper
+        divisor, with common based paths. A nonzero quotient character after all allowed fixed meridians are killed
+        rejects a candidate; zero abelianization does not prove triviality. For exclusion, make the construction uniform
+        over all admitted actual actions. Keep the unchanged plane Keller source, complete reduced nonproper divisor,
+        all actual retained/missing primes and infinity branches, exact nonzero Jacobian, one common target/source frame
+        and complete finite P,Q support; m=9 constants require a separate m=7 adapter.
       state: narrowed
       evidence_refs:
       - ROW8C_M9_MARKED_TARGET_ACTION_COUNTERMODEL
-      next_test: Construct the actual source-complement inclusion, based residue-loop words and sheet action;
-        prove the required factorization or isolate its failure. Do not rerun the target-group census or claim
-        that abstract target relators already constrain the source action.
+      next_test: Construct the source filling subgroup from actual polynomial factors of the pullback of the complete
+        nonproper divisor, with common based paths. A nonzero quotient character after all allowed fixed meridians are
+        killed rejects a candidate; zero abelianization does not prove triviality. For exclusion, make the construction
+        uniform over all admitted actual actions. Keep the unchanged plane Keller source, complete reduced nonproper
+        divisor, all actual retained/missing primes and infinity branches, exact nonzero Jacobian, one common target/source
+        frame and complete finite P,Q support; m=9 constants require a separate m=7 adapter.
+      result: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/astra-xhigh-20260926T013522Z/result.md
+      freeze: research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/astra-xhigh-20260926T013522Z/freeze.json
+      evidence_scope: Connected full pencil fibres and full source filling are stronger than target-group census. Imported
+        author/Astra evidence; not fresh Luna certification.
     residue-mod-three:
       task: Apply a mod-three residue-degree argument only after a same-source theorem controls every branch
         and the complete infinity divisor.
@@ -488,33 +538,66 @@ packages:
     JC2 without an actual adapter.
   jobs:
     scalar-atypical-boundary:
-      task: Finite constant boundary maps of H are controlled, but source ends over target infinity and horizontal
-        maps can create additional atypical values.
+      task: For every component of the complete nonproper divisor compute h_i=g o nu_i and its critical values, plus
+        g(Sing D), to form Delta_D={0,kappa} union those sets. Test the complete source Euler/end-degree equations against
+        this set. Extra critical values require local inspection, not automatic atypicality; do not freely vary target-infinity
+        coefficients. Keep the unchanged plane Keller source, complete reduced nonproper divisor, all actual retained/missing
+        primes and infinity branches, exact nonzero Jacobian, one common target/source frame and complete finite P,Q
+        support; m=9 constants require a separate m=7 adapter.
       state: narrowed
       evidence_refs:
       - ROW8C_M9_SCALAR_ATYPICAL_FULL_BOUNDARY
-      next_test: Classify all same-source horizontal boundary maps and point strata where H=g(P,Q) has finite
-        value over target infinity. Derive their critical-value and omitted-place contributions before using
-        any two-level Euler argument; this job owns the overlap with end-degree.
+      next_test: For every component of the complete nonproper divisor compute h_i=g o nu_i and its critical values,
+        plus g(Sing D), to form Delta_D={0,kappa} union those sets. Test the complete source Euler/end-degree equations
+        against this set. Extra critical values require local inspection, not automatic atypicality; do not freely vary
+        target-infinity coefficients. Keep the unchanged plane Keller source, complete reduced nonproper divisor, all
+        actual retained/missing primes and infinity branches, exact nonzero Jacobian, one common target/source frame
+        and complete finite P,Q support; m=9 constants require a separate m=7 adapter.
+      result: research/jobs/ROW8C_GEOMETRY/geometry-scope/scalar-atypical-boundary/astra-xhigh-20260926T013522Z/result.md
+      freeze: research/jobs/ROW8C_GEOMETRY/geometry-scope/scalar-atypical-boundary/astra-xhigh-20260926T013522Z/freeze.json
+      evidence_scope: A finite discriminant contains all scalar atypical values; two nodal values alone are not exhaustive.
+        Imported author/Astra evidence; not fresh Luna certification.
     distinct-image:
-      task: Finite contact gives only source-conditional degree floors, while no finite crossing forces one
-        exact critical nodal cubic with all contact at infinity.
+      task: Compute actual normalization fibres over the own node, retain mu>=12+N0 and chi_c(H^-1(0))<=-6, and couple
+        survivors to all remaining boundary data and the other nodal level. Apply the elliptic/Heisenberg rational-infinity-end
+        pivot only at its family scope after review; do not assume the atypical set has two values. Keep the unchanged
+        plane Keller source, complete reduced nonproper divisor, all actual retained/missing primes and infinity branches,
+        exact nonzero Jacobian, one common target/source frame and complete finite P,Q support; m=9 constants require
+        a separate m=7 adapter.
       state: narrowed
       evidence_refs:
       - ROW8C_M9_NO_CROSSING_CRITICAL_LEVEL
       - ROW8C_M9_COINCIDENT_IMAGE_FINITE_CONTACT
-      next_test: Test connectedness and possible composition H=h(H0) in the exact d=0 critical-level profile,
-        using every retained/missing fibre multiplicity and the fixed source J=1. Produce a genuine source
-        restriction or a surviving factorization, not another target nodal classification.
+      next_test: Compute actual normalization fibres over the own node, retain mu>=12+N0 and chi_c(H^-1(0))<=-6, and
+        couple survivors to all remaining boundary data and the other nodal level. Apply the elliptic/Heisenberg rational-infinity-end
+        pivot only at its family scope after review; do not assume the atypical set has two values. Keep the unchanged
+        plane Keller source, complete reduced nonproper divisor, all actual retained/missing primes and infinity branches,
+        exact nonzero Jacobian, one common target/source frame and complete finite P,Q support; m=9 constants require
+        a separate m=7 adapter.
+      result: research/jobs/ROW8C_GEOMETRY/geometry-scope/distinct-image/astra-xhigh-20260926T013522Z/result.md
+      freeze: research/jobs/ROW8C_GEOMETRY/geometry-scope/distinct-image/astra-xhigh-20260926T013522Z/freeze.json
+      evidence_scope: Primitivity and own-node retained capacity are available; global coverage is still missing. Imported
+        author/Astra evidence; not fresh Luna certification.
     intersection-consumer:
-      task: The existing bounds do not contradict the complete residual; a stronger-than-needed degree ceiling
-        would be wasteful.
+      task: Use both complete P,Q arrays and exact J on an actual factor block to constrain its two signed valuations
+        and cofactor orders. Test each row of the paired inequality, not just their sum, and seek a negative infinity
+        remainder. Any stronger claim based only on polynomiality/seven germs must survive the degree-46 scalar control.
+        Keep the unchanged plane Keller source, complete reduced nonproper divisor, all actual retained/missing primes
+        and infinity branches, exact nonzero Jacobian, one common target/source frame and complete finite P,Q support;
+        m=9 constants require a separate m=7 adapter.
       state: narrowed
       evidence_refs:
       - ROW8C_M7_MARKED_CROSS_LEDGER_RESTRICTION
-      next_test: Derive the weakest mixed source inequality on marked incidence, cofactor defect and infinity
-        sufficient for either m7 or m9 contradiction. Check inequality directions and give its exact all-prime
-        hypotheses; do not re-count the known scalar ledger.
+      next_test: Use both complete P,Q arrays and exact J on an actual factor block to constrain its two signed valuations
+        and cofactor orders. Test each row of the paired inequality, not just their sum, and seek a negative infinity
+        remainder. Any stronger claim based only on polynomiality/seven germs must survive the degree-46 scalar control.
+        Keep the unchanged plane Keller source, complete reduced nonproper divisor, all actual retained/missing primes
+        and infinity branches, exact nonzero Jacobian, one common target/source frame and complete finite P,Q support;
+        m=9 constants require a separate m=7 adapter.
+      result: research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/astra-xhigh-20260926T013522Z/result.md
+      freeze: research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/astra-xhigh-20260926T013522Z/freeze.json
+      evidence_scope: The paired intersection inequality is sharp for polynomiality and the seven germs alone. Imported
+        author/Astra evidence; not fresh Luna certification.
     m7-m9-cover:
       task: The corrected literal m7/m9 carrier and CAP source index have been audited; consume their scope
         without claiming either endpoint excluded.

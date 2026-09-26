@@ -1,0 +1,27 @@
+{
+  "status": "AUTHOR-PROOF; fresh independent Luna review required",
+  "consumer": "COVERING_ROW8C_GATE",
+  "job": "COVERING_GLOBAL/central-gate/central-countercontrol",
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "patch_sha256": "e95b1e874d670fa9e8893d7ca5898a9072fb2bb4875247092330f84a39620375",
+  "patch_files": [
+    "result.md",
+    "certificate.py",
+    "certificate-results.json",
+    "source-manifest.json"
+  ],
+  "artifact_sha256": {
+    "result.md": "b3bac321d50ef48789e4f398919db9c6e691cfd7f203597ca836f372756f3eff",
+    "certificate.py": "6d3e0c6c9a1260c5115e48816c97be0251b576665050682cdfb14b610f9f5192",
+    "certificate-results.json": "09a9ac5d304398356b81c7721758617869ba279721bb13e1c8c37687d6f6b441",
+    "source-manifest.json": "26504773467db3221ac26f5387b96c6cb34df1130832ca9ad43335835f4b777a"
+  },
+  "certificate_command": "python3 research/jobs/COVERING_GLOBAL/central-gate/central-countercontrol/astra-ultra-wave-20260926/certificate.py",
+  "verification": "PASS: 300 root-lift cases, 2310 substitutions, 88 trace-pairing determinants, 6 mutants rejected",
+  "nonclaims": [
+    "No original plane Keller source realization",
+    "No gate discharge or shared-state promotion",
+    "No index/stage/commit/push changes"
+  ]
+}

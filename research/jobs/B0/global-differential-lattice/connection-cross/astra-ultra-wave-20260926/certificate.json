@@ -1,0 +1,174 @@
+{
+  "status": "PASS",
+  "coefficient_field": "Q(i)",
+  "sympy": "1.14.0",
+  "identities": [
+    "automorphism full J",
+    "automorphism DpP",
+    "automorphism DpQ",
+    "automorphism DqP",
+    "automorphism DqQ",
+    "automorphism normalization",
+    "localized full J",
+    "complete factorization",
+    "localized DpP",
+    "localized DpQ",
+    "localized DqP",
+    "localized DqQ",
+    "commutator on x",
+    "commutator on y",
+    "h source equation",
+    "h P normalization",
+    "h Q normalization",
+    "h complete adjunction",
+    "g source equation",
+    "g P normalization",
+    "g Q normalization",
+    "g complete adjunction",
+    "polynomial Euler logarithmic action",
+    "polynomial tangent action",
+    "polynomial fixed pole under Euler",
+    "polynomial fixed pole under tangent",
+    "localized Euler logarithmic action",
+    "localized tangent action",
+    "localized fixed pole under Euler",
+    "localized fixed pole under tangent"
+  ],
+  "positive_T_orders_n0_to4": [
+    -1,
+    -2,
+    -3,
+    -4,
+    -5
+  ],
+  "complete_factor_data": [
+    {
+      "factor": "h",
+      "punctures": [
+        [
+          "0",
+          -1,
+          -2,
+          1
+        ],
+        [
+          "+i",
+          0,
+          2,
+          -2
+        ],
+        [
+          "-i",
+          0,
+          2,
+          -2
+        ],
+        [
+          "infinity",
+          -1,
+          -2,
+          1
+        ]
+      ]
+    },
+    {
+      "factor": "g",
+      "punctures": [
+        [
+          "0",
+          -1,
+          -2,
+          1
+        ],
+        [
+          "+i",
+          0,
+          2,
+          -2
+        ],
+        [
+          "-i",
+          0,
+          2,
+          -2
+        ],
+        [
+          "infinity",
+          -1,
+          -2,
+          1
+        ]
+      ]
+    }
+  ],
+  "localized_Dp_orders_n0_to6": [
+    {
+      "n": 0,
+      "orders": [
+        -1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "n": 1,
+      "orders": [
+        -3,
+        -1,
+        -1,
+        5
+      ]
+    },
+    {
+      "n": 2,
+      "orders": [
+        -5,
+        -3,
+        -3,
+        9
+      ]
+    },
+    {
+      "n": 3,
+      "orders": [
+        -7,
+        -5,
+        -5,
+        13
+      ]
+    },
+    {
+      "n": 4,
+      "orders": [
+        -9,
+        -7,
+        -7,
+        17
+      ]
+    },
+    {
+      "n": 5,
+      "orders": [
+        -11,
+        -9,
+        -9,
+        21
+      ]
+    },
+    {
+      "n": 6,
+      "orders": [
+        -13,
+        -11,
+        -11,
+        25
+      ]
+    }
+  ],
+  "mutations_rejected": [
+    "omitted z in Dp coefficient fails Dp(P)=1",
+    "clamped n=1 pole bound fails at n=2"
+  ],
+  "scope": "Finite exact checks support formulas; all-n proofs are in result.md."
+}

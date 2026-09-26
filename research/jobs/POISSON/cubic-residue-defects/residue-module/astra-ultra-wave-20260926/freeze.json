@@ -1,0 +1,33 @@
+{
+  "base_commit": "fee96b67c543684cac7a329bba8dca8c3d714fb7",
+  "inputs_sha256": {
+    "research/coord-20260926/replenishment/poisson-proposal.md": "d209784b7d5745dd93eeb301cbf77397416de316ace4f27ed58a77b820cf9eab",
+    "research/coord-20260926/replenishment/freeze.json": "ec5a049d583b814e777fa132dba7ff622c6d83656d9f110316ec9538b49df748",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260926/idea-bank/POISSON.jsonl": "222d7fafb0fe4cc1ffd04688d01975a1d3a9d2b074cbe0b30c56f9e006a0c11d"
+  },
+  "skill_sha256": "9c005138a2048f4abec734e03d4d4dab0dccc80ec44a927c82efaa2d08e734e6",
+  "input_worktree_patch_sha256": "3de4d74549156f7fb13783cbabad42a30b099b8ee75e008f00b81116c4f5552b",
+  "outputs_sha256": {
+    "result.md": "6642ba2a4b63b42145d446efaacea4365aa6866909910cd48ef0445edd0ff2ee",
+    "check.py": "de6791b97f3163f4890f0269675b1b911a07bb8ac1679ea04f3769076db57f2b"
+  },
+  "output_bundle_sha256": "33a73bfb9b8cf7877e6d59f19295ad1661c081cf635364cb8a543704583433b8",
+  "oracle": {
+    "command": "python3 research/jobs/POISSON/cubic-residue-defects/residue-module/astra-ultra-wave-20260926/check.py",
+    "result": "PASS",
+    "jet_orders": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "residues": [
+      1,
+      2
+    ],
+    "arithmetic": "exact SymPy rational arithmetic",
+    "timeout_seconds": 120
+  },
+  "status": "AUTHOR; pending fresh independent Luna review; no promotion"
+}

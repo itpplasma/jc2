@@ -1,0 +1,44 @@
+{
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "observed_head_at_freeze": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "created_utc": "2026-09-26T02:16:46.670014+00:00",
+  "consumer": "B0_NEW_GLOBAL_INPUT",
+  "job": "B0/joint-factor-divisors/residue-cross",
+  "status": "worker evidence; fresh independent Luna review required; no promotion",
+  "coefficient_field": "Q(i)(a), a != 0; residues specialized exactly to a=1",
+  "candidate_patch_sha256": "fd2d6da53e864392e5c4d1b164879d10ac0d5fdc38fe96799bcd146f62c40e85",
+  "worktree_patch_scope": "new files listed in outputs; reconstructable atop exact base",
+  "candidate_patch_apply_check": "PASS in empty temporary directory; all output paths absent at base",
+  "ambient_tracked_diff_sha256_at_freeze": "d8dacb6bb38578c647d1cfa84c1c687d1223cb3f128760559963cc63aac7f871",
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "archive_inputs": {
+    "research/frontier-parallel-20260920/B0/08-canonical-potential-primitive-element.md": "5ebd85a1cfa38c5a551af27f30529a29384e9a5cd068302d97aae2018ce5b239",
+    "research/frontier-parallel-20260920/B0/09-luna-review-primitive-element.md": "8a81bb3056583472d224c93906dfd5371d91d06e8a4685a80724e9012be5366b",
+    "research/frontier-parallel-20260920/B0/51-luna-review-period-multiplace-classification.md": "db8abff2b84e74126693a2df9c801a263f5323936a570eb1325947dfc12272e1",
+    "research/frontier-parallel-20260920/B0/52-luna-review-adjunction-sign-strata.md": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec"
+  },
+  "working_inputs": {
+    "research/jobs/B0/joint-factor-divisors/source-cross/astra-ultra-wave-20260926/result.md": "16c5358ad1c005429723bfe0202a4658a4618a77e8924d3a8b6e49e768c1a0a7",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "research/coord-20260926/idea-bank/B0.jsonl": "3bde45ac642edc223101c73b44d8cf35d787c51835a6eee170cd62a72be059c9"
+  },
+  "outputs": {
+    "result.md": "79ab920943790b5e9f10919d9477f10abc73bf26e8bb6666e816d0bdcde487b4",
+    "certificate.py": "3aa4d1bc74cac7d0aceee50237b82fb2c32d01f979da17b85c20f67ed3bf141a",
+    "certificate-output.json": "8f93384cad8d578c502dc7799e71d8018fca44a3fb5a56206774e6f7397fa61d",
+    "input-source-cross.md": "16c5358ad1c005429723bfe0202a4658a4618a77e8924d3a8b6e49e768c1a0a7",
+    "job.yaml": "9d603dbc32bee7382ea293ea3db64e6453476bd615bf6639c19c6fb56f53522d"
+  },
+  "verification": {
+    "command": "python3 research/jobs/B0/joint-factor-divisors/residue-cross/astra-ultra-wave-20260926/certificate.py",
+    "exit_code": 0,
+    "check_groups": 44
+  },
+  "non_claims": [
+    "No polynomial Keller counterexample",
+    "No arbitrary independence theorem for actual marked jets",
+    "No B0 promotion or closure",
+    "Separate controls are never synthesized into one source"
+  ]
+}

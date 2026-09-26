@@ -1,0 +1,48 @@
+{
+  "source_identities": "pass",
+  "specializations": [
+    {
+      "case": "Q_degree_2",
+      "norm_degree": 25,
+      "Q_x_degree": 2,
+      "orders_0_v": [
+        6,
+        3
+      ],
+      "good_root_degree": 16
+    },
+    {
+      "case": "v1_native_endpoint",
+      "norm_degree": 25,
+      "Q_x_degree": 2,
+      "orders_0_v": [
+        6,
+        6
+      ],
+      "good_root_degree": 13
+    },
+    {
+      "case": "v1_endpoint_exception",
+      "norm_degree": 25,
+      "Q_x_degree": 3,
+      "orders_0_v": [
+        6,
+        9
+      ],
+      "good_root_degree": 10
+    },
+    {
+      "case": "Delta0_zero",
+      "norm_degree": 25,
+      "Q_x_degree": 2,
+      "orders_0_v": [
+        7,
+        3
+      ],
+      "good_root_degree": 15
+    }
+  ],
+  "explicit_native_critical_point": "pass",
+  "D0_positive_and_negative_controls": "pass",
+  "lambda_zero_mutation": "norm_is_zero_as_expected"
+}

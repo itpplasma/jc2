@@ -1,0 +1,109 @@
+{
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "job_context_sha256": "0347708b25762d252af962e2f7a71ff838e41b173a83bbaec32e114822047372",
+  "inputs": [
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "/Users/ert/.codex/skills/math-frontier/SKILL.md",
+      "sha256": "9c005138a2048f4abec734e03d4d4dab0dccc80ec44a927c82efaa2d08e734e6"
+    },
+    {
+      "path": "/tmp/jc2-low-first-20260926/B0-archived-review.md",
+      "sha256": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec"
+    },
+    {
+      "path": "research/jobs/B0/rns-polynomial-extension/affine-poles/low-first-20260926/result.md",
+      "sha256": "e8599db90cbda42c4a69c657fcd2a694bc628a3065f5d91c76c6a967ab2e3825"
+    },
+    {
+      "path": "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/low-first-20260926/result.md",
+      "sha256": "21ed618703793747c0348287f8d2adfb490f79231ac91631fcabc7d910ad9742"
+    },
+    {
+      "path": "research/jobs/B0/rns-polynomial-extension/intersection-ring/low-first-20260926/result.md",
+      "sha256": "b975d977e8de87f936ff7f7b1316e0f366c3d077f6423fa7effb0c39261a9c90"
+    },
+    {
+      "path": "research/jobs/B0/rns-polynomial-extension/normalizer-finite/low-first-20260926/result.md",
+      "sha256": "610eba3d4a9bdc857a12e78056a437d4acbed27c135e69c00a266fd947d645c3"
+    },
+    {
+      "path": "research/jobs/B0/rns-polynomial-extension/source-normal-form/low-first-20260926/result.md",
+      "sha256": "e52f917b5ad78c54684088a73eeb99bacc8be44bbd4fd29efd99c29223d68c7d"
+    },
+    {
+      "path": "research/jobs/B0/rns-polynomial-extension/transition-membership/low-first-20260926/result.md",
+      "sha256": "5c0ba50ccb976a90792c300cf10365a00df606be7fced1cd9a53fcb4107a4528"
+    },
+    {
+      "path": "research/jobs/B0/rns-polynomial-extension/whole-source-check/low-first-20260926/result.md",
+      "sha256": "38af7c027674a6e424c4227ab45991c42263a01876e295be6c1cd22bdbac71f0"
+    },
+    {
+      "path": "research/jobs/B0/rns-new-input-comparison/minimal-gate/low-first-20260926/result.md",
+      "sha256": "d4a015f61ea1a0f66b5d5911e1c1f418b67f6e378a68688e9dd6386f9e2811ba"
+    },
+    {
+      "path": "research/jobs/B0/rns-new-input-comparison/normalizer-compare/low-first-20260926/result.md",
+      "sha256": "c95dd94cfb2d72a5200ccd2d2b76b1fa9f7faafb068197a9463d62fc0c564e75"
+    },
+    {
+      "path": "research/jobs/B0/rns-new-input-comparison/source-change-compare/low-first-20260926/result.md",
+      "sha256": "89054b9aaf365eeca983195a8aafbf0466d51ec702e9a1cabc3abd944bcbbc3b"
+    },
+    {
+      "path": "research/jobs/B0/rns-new-input-comparison/topology-compare/low-first-20260926/result.md",
+      "sha256": "d0d9eacee903ce2a70e6d830ce0cfecf1a2418c6f533614547596aba658d5e6f"
+    },
+    {
+      "path": "research/jobs/B0/rns-new-input-comparison/ufc-compare/low-first-20260926/result.md",
+      "sha256": "bd8e168fe3964ed753d9f3e82e95bd7f891f504f29f55b5160ff8aebe51ecf4f"
+    },
+    {
+      "path": "research/jobs/B0/rns-new-input-comparison/valuation-compare/low-first-20260926/result.md",
+      "sha256": "532c9680fb662d5b6237f3ebaf6bdc6f82f519025debeae94bd00d1bac3a4108"
+    },
+    {
+      "path": "research/jobs/B0/rns-new-input-comparison/w16-compare/low-first-20260926/result.md",
+      "sha256": "2e8d5c0111a60f8dedc4bb363c43e98d2437ff068bb87c8316dd376ba236b2ed"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/42-global-cross-factor-adjunction.md",
+      "archive": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "64c8ac7bd66c5056dfe26553352bce66b219f78ee41ededb862db7d8055dd2dd"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/43-independent-review-cross-factor-adjunction.md",
+      "archive": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "5b7c9a4a5bef60314471e7429992d73ee825e65a09d77259fd7fc95ef3835ae1"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/49-luna-localized-adjunction-sign-control.md",
+      "archive": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "883590e8b3768af60732c160b1d9b1ce693f2990e99c4ffaef884f8ce8a935a7"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/49-arbitrary-jet-adjunction-sign-control.md",
+      "archive": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "7d6f92297f260e4f8f6684613577c4f40ba37a9234d3b25981c8762ff390c2b1"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/50-independent-review-arbitrary-jet-sign-control.md",
+      "archive": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "c72521bc037147938dc13873ccb64b10297d63944afa5c11a2eeba94a5402c1f"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/52-luna-review-adjunction-sign-strata.md",
+      "archive": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec"
+    }
+  ]
+}

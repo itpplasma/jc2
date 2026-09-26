@@ -1,0 +1,29 @@
+{
+  "base_commit": "fee96b67c543684cac7a329bba8dca8c3d714fb7",
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "archive_inputs_sha256": {
+    "research/frontier-parallel-20260920/B0/25-translation-stable-rns-and-generic-equilibrium-fibre.md": "e38d9564c993919dbc953243960711072e9b8345185318503481520b632c4cd7",
+    "research/frontier-parallel-20260920/B0/26-special-cancellation-gradient-ideal-and-cusp-algebra.md": "c51e4fa16f7c68e97effbd4d788b63fd190200d0faa93dff3020bbcf6379ae63",
+    "research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification.md": "beb847a77099ef7f1b03f844b5c1d10b9b6414be18461a09763b177a623f2625",
+    "research/frontier-parallel-20260920/B0/42-global-cross-factor-adjunction.md": "64c8ac7bd66c5056dfe26553352bce66b219f78ee41ededb862db7d8055dd2dd",
+    "research/frontier-parallel-20260920/B0/43-independent-review-cross-factor-adjunction.md": "5b7c9a4a5bef60314471e7429992d73ee825e65a09d77259fd7fc95ef3835ae1",
+    "research/frontier-parallel-20260920/B0/49-luna-localized-adjunction-sign-control.md": "883590e8b3768af60732c160b1d9b1ce693f2990e99c4ffaef884f8ce8a935a7",
+    "research/frontier-parallel-20260920/B0/49-arbitrary-jet-adjunction-sign-control.md": "7d6f92297f260e4f8f6684613577c4f40ba37a9234d3b25981c8762ff390c2b1",
+    "research/frontier-parallel-20260920/B0/52-luna-review-adjunction-sign-strata.md": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec"
+  },
+  "files_sha256": {
+    "result.md": "16c5358ad1c005429723bfe0202a4658a4618a77e8924d3a8b6e49e768c1a0a7",
+    "certificate.py": "22c762ac3015833c4c83fd37f7576c3cbfa30e11fd16d6cf25e77874746c7c54",
+    "certificate-output.json": "0db3398473cc81d44a05098a0248e318b81e4e7d44f314c829ba6a6da4a2c2a8"
+  },
+  "worktree_patch_sha256": "cec7b96b66ce5bdc9211eeb91cf4224ea2b8bea6822473ec92b60960bdc92729",
+  "patch_file": "candidate.patch",
+  "patch_definition": "Ordered git diff --no-index /dev/null for result.md, certificate.py, certificate-output.json; provenance.json and candidate.patch excluded from themselves.",
+  "verification": "certificate.py PASS; exact characteristic-zero rational function computations over Q(i).",
+  "external_premise": {
+    "url": "https://stacks.math.columbia.edu/tag/0A7A",
+    "read": "2026-09-26; Lemma 47.15.8 statement and proof",
+    "adapter": "finite normalization of a reduced plane Gorenstein curve; degree -1 identifies conductor times dualizing module with normalized regular differentials"
+  },
+  "promotion": "None; fresh independent Luna review required."
+}

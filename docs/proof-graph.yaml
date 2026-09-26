@@ -91,25 +91,66 @@ metadata:
     - [missing-prime count premise r>=2, admitted, 'W16_SCOPE_ASSEMBLY; boundary-prime-count; two-prime-coefficient-coupling was blocked at replenishment; 26 September scope correction releases its conditional r>=2 branch while singleton assembly stays open']
     probes: tests/test_replenishment_probes.py reproduces pencil/discriminant/norm checks. They are symbolic calibrations, not full Keller-source realizations.
   last_strategy_round:
-    date: '2026-09-25'
-    base: b0a75568590c51ad77e8bad553e75a6602b5c758
-    path: research/coord-20260925/strategy-round/synthesis.md
-    method: Admission card with four hostile controls and a five-part bar; three independent strategists (Astra Max via codex, Claude Fable seed A, Claude
-      Opus seed B); controller synthesis; fresh Astra Max falsification review of the shortlist.
-    outcome: Zero mechanisms survive B1-B4 as submitted. Astra A2 was subsumed by the reviewed inequality mu<=lambda (archived 9 September packet); Opus M1
-      fails on the two-knot degree-eleven rational end control; the controller Favre-Jonsson normal-form pilot reduces to ramification/discrepancy data and
-      repeats the archived infinitely singular computation; retained-meridian filling fails on H5. One executable falsifier admitted as job COVERING_GLOBAL/r4-carrier-inertia/infinity-link-end-enumeration.
-      Priors unchanged.
-    controls_added: ['H5 simply connected non-plane source: target-plane section of the three-variable counterexample', 'H6 two-knot degree-eleven rational
-        end control T=(x^10/y, y^2/x^9)', 'H7 rational centre control F=(y^5,(y^10-x-1/y)/(5y^4)) with mu=5', 'H8 volume-preserving divisorial germ G=(u^2
-        w, 2w)']
-    missing_external_inputs: [structure theorem for normal affine surfaces containing A^2 with reducible boundary (many-prime Borisov-Gabber-Vasiu 11.2),
-      realizability criterion for Keller-type representations on complements of curves with A^1-parametrized components, a restriction from the entire polynomial
-        endomorphism on point-centred escaping branches beyond the local volume identities]
-    corrections: In the divisorial eigenvaluation regime lambda is the transverse index e of the invariant prime, the residue degree is f=1, and A(nu*)=0
-      places the eigenvaluation at an end of V_1 (Favre-Jonsson Theorem 4.3 has no Keller case). The reviewed facts mu<=lambda, A(nu*)=0, lambda integer,
-      divisorial => lambda=mu are not registered as live nodes; they live at the archive commit.
+    date: '2026-09-26'
+    base: ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3
+    path: research/coord-20260926/replenishment/grand-strategy-ultra.md
+    method: Astra Ultra strategy and author wave; controller consumes exact independently reviewed scopes. Existing dispatch selects highest
+      current consumer leverage; priors retained.
+    outcome: Reviewed bottom and boundary gates retire both Poisson proposal families. Imported affine-positive-profile exclusion registered.
+      B0 and normalized-curve/central-action consumers still lack a global source producer. Raw idea-bank entries are hypotheses, not admitted
+      routes.
+    admission: A live tactic must name its exact terminal consumer, actual polynomial-source hypotheses, every relevant prime/branch, global
+      support or termination requirement, first missing implication and hostile falsifier. Local compatibility, a JC2-equivalent restatement,
+      or an idea count supplies no proof progress.
+    next: Consume incoming high-priority results and fresh review obligations before normal highest-priority dispatch. Seek a source-derived
+      all-order obstruction on the complete unchanged Keller pair; do not refill retired mechanisms to occupy capacity.
+    proof_status: JC2_RESOLUTION remains OPEN. Scoped no-gos do not promote a parent theorem.
 nodes:
+- id: POISSON_BOUNDARY_LINEAR_NO_MATE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For a native constant-nonzero-bracket pair F,G in B2, the restriction pair to L1={q=0,w=1} cannot be injective. In particular no
+    polynomial H(F|L1,G|L1) can be affine-linear with nonzero slope in r.
+  result: The polynomial decoder maps x=0 onto L1 and preserves the bracket up to factor two. The primary one-line theorem would make the decoded
+    Keller map an automorphism, contradicting the fixed decoder collision.
+  boundary: Excludes native pairs with the stated boundary restriction, including proposal families 4A/4B. It excludes neither every native pair
+    nor arbitrary plane mates; JC2 stays open.
+  review: research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md
+  primary_sources:
+  - GWOZDZIEWICZ93
+  files:
+  - research/coord-20260926/replenishment/review-luna-boundary-bottom/boundary-gate.md
+  - research/coord-20260926/replenishment/review-luna-boundary-bottom/freeze.json
+  - research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md
+  next_test: Require a concrete native candidate outside this boundary gate and every reviewed family exclusion before mate search; passing necessary
+    filters is not admission.
+- id: POISSON_BOTTOM_NONRESONANT_NO_MATE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: No finite Laurent polynomial F with polynomial-in-w coefficients and exact least q row q^(-2)*lambda*w^3*(w-1), lambda nonzero, has
+    a finite Laurent polynomial mate of nonzero constant bracket; all higher rows are arbitrary.
+  result: At minimum mate exponent below one, the simple root forces an even nonpositive exponent and coefficient cH^k. Subtracting cF^k increases
+    the minimum and terminates. The possible constant row at exponent one is divisible by w^2.
+  boundary: Polynomial-in-w coefficients and finite Laurent support are essential. This excludes native B2 mates for both resonant proposal families,
+    independently of their top rows. It does not exclude rational-in-w or nonnative plane mates.
+  review: research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md
+  files:
+  - research/coord-20260926/replenishment/review-luna-boundary-bottom/bottom-mirror.md
+  - research/coord-20260926/replenishment/review-luna-boundary-bottom/freeze.json
+  - research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md
+  next_test: Change the exact bottom hypothesis and check boundary admissibility; altering only the positive rows is retired.
+- id: POISSON_AFFINE_POSITIVE_PROFILE_CRITICAL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every F=r^2+r+q*(alpha*w+beta) in B2 with (alpha,beta) nonzero, F has a native critical point that lifts to the affine plane
+    under the exact polynomial decoder.
+  result: The universal parameter split produces a chart critical point with q nonzero and w outside {0,1}; the explicit decoder lift makes P=F
+    composed with Phi divided by two critical. Thus no polynomial plane Keller mate exists, including nonnative mates.
+  boundary: Only this exact all-parameter family is excluded. There is no unrestricted source admission, native no-pair theorem, or JC2 resolution.
+  review: research/coord-20260924/queue/poisson/review-luna-max/review.md
+  files:
+  - research/coord-20260924/queue/poisson/affine-positive-profile.md
+  - research/coord-20260924/queue/poisson/review-luna-max/freeze.json
+  - research/coord-20260924/queue/poisson/review-luna-max/review.md
+  - research/coord-20260926/low-first-integration/affine-profile/poisson-affine-completion-freeze.json
+  next_test: Any replacement must remove the proved critical points on the original plane; a different Laurent support alone is insufficient.
 - id: JC2_RESOLUTION
   status: OPEN
   statement: Resolve docs/target.md by the unrestricted polynomial inverse theorem or an exact verified counterexample.
@@ -139,7 +180,7 @@ nodes:
     Scope is limited to the frozen FA/12 record and named R6(a') review at the stated archive revision. It is not a complete current-source crosswalk, does not establish realization of any open row, does not close R4/R6/R7 or the Row8c transfer, and proves no JC2 conclusion.
   next_test: Obtain a source-derived record on one unchanged hypothetical Keller carrier with its full normalization, omitted divisor, residue maps, infinity data, depth, support and markings; keep all consumer applications conditional on that same carrier.
   review: research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/review-independent-luna-low/review.md
-  evidence_refs: [COVERING_CROSSWALK_HISTORY]
+  primary_sources: [COVERING_CROSSWALK_HISTORY]
   files:
   - research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/result.md
   - research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/freeze.json
@@ -209,7 +250,7 @@ nodes:
   boundary: This is a source-admission audit and does not establish or refute an actual source in any residual class. The abstract I=2 ledger is a control against a scalar forcing step, not a realized cover or Keller source. No R6 or JC2 conclusion follows.
   next_test: Prove SP1/SP3 or a direct obstruction for one same-source I>=2 or reducible deep carrier, and independently prove the all-depth consumer.
   review: research/jobs/COVERING_GLOBAL/r6-deep/sp3/review-independent-luna-low/review.md
-  evidence_refs: [COVERING_CROSSWALK_HISTORY]
+  primary_sources: [COVERING_CROSSWALK_HISTORY]
   files:
   - research/jobs/COVERING_GLOBAL/r6-deep/sp3/result.md
   - research/jobs/COVERING_GLOBAL/r6-deep/sp3/freeze.json
@@ -255,7 +296,7 @@ nodes:
   boundary: This is a source-derived marking and narrowing under the stated sole-active, one-cycle predicate, not an actual source witness or a complete R7 cover. No GI-face admission, based generation, Row8c transfer, R7 exclusion, or JC2 conclusion follows.
   next_test: Prove the GI-visible face for this exact source class or derive a full-complement based relation with every inactive component retained.
   review: research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/review-independent-luna-low/review.md
-  evidence_refs: [COVERING_CROSSWALK_HISTORY]
+  primary_sources: [COVERING_CROSSWALK_HISTORY]
   files:
   - research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/result.md
   - research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/freeze.json
@@ -1369,8 +1410,8 @@ nodes:
   wall: unknown
   statement: Construct an exact genuinely mixed bracket-one pair in the native surface ring and check the polynomial decoder.
   boundary: Excluding this fixed surface family is not a proof of unrestricted JC2.
-  evidence_refs: [POISSON_BRACKET_ONE, X2_SURFACE_DECODER]
-  next_test: 'Gate first: specify one exact mixed native ansatz outside the recorded two-layer/critical families and a decoder/membership checker. No blind degree enlargement.'
+  evidence_refs: [POISSON_BRACKET_ONE, X2_SURFACE_DECODER, POISSON_BOTTOM_NONRESONANT_NO_MATE, POISSON_BOUNDARY_LINEAR_NO_MATE, POISSON_AFFINE_POSITIVE_PROFILE_CRITICAL]
+  next_test: 'Gate first: a concrete mixed native candidate must escape the reviewed bottom, boundary-linear and affine-positive-profile exclusions and pass whole-plane critical-point and membership checks. No blind degree enlargement.'
   output: research/coord-20260924/queue/poisson
   start_requires: [POISSON_CANDIDATE_ADMISSION]
 - id: UFC_JOINT_GLUING
@@ -1925,7 +1966,7 @@ nodes:
   statement: Exclude finite native B2 mates with nonzero constant bracket for F=q^(-2)H+qK+q^3L, H=lambda*w^3*(w-1), K quadratic and L=c*(w-v)^2+d, with lambda*c nonzero.
   result: The highest Laurent row forces every positive mate exponent to be a multiple of three. Subtracting powers of F gives a finite descent. Negative highest exponents, including the exceptional constant row at minus four, and the final lower rows contradict a nonzero constant bracket by polynomial degree.
   boundary: This is an all-mate-degree exclusion of the displayed native B2 family. It does not exclude arbitrary plane mates outside B2, prove a universal no-pair theorem, or settle JC2. The proposed asymmetric family is rejected, not admitted.
-  next_test: Test genuinely resonant top root multiplicities and the corresponding approximate-root residue classes, with whole-plane membership and critical-point controls retained.
+  next_test: Superseded by POISSON_BOTTOM_NONRESONANT_NO_MATE for this fixed bottom row; changing only top multiplicities cannot reopen the family.
   review: research/jobs/POISSON/native-bracket-structure/normal-form-bracket/low-first-20260926/review-luna-top-no-go/review.md
   files:
   - research/jobs/POISSON/native-bracket-structure/normal-form-bracket/low-first-20260926/bracket-one-no-go.md
@@ -3598,6 +3639,7 @@ research_links:
   to: COVERING_SOURCE_COVERAGE
   reason: The local N=7..11 exclusions can be consumed after the conditional complete-diagram entrance is matched to an actual source class; no universal admission is asserted.
 
+
 routes:
   W16:
     goal: INVERSE_THEOREM
@@ -3692,3 +3734,8 @@ sources:
     path: README.md
     blob: fe4c9a5c9833f893b0584c838a071e1239a27b95
     scope: Read the source-changing/protected-chart pattern. No transfer of the Stafford theorem or external human review status is asserted.
+
+  GWOZDZIEWICZ93:
+    url: https://arxiv.org/abs/alg-geom/9305008v1
+    file: literature/gwozdziewicz-1993-injectivity-one-line-v1.pdf
+    scope: Theorem 1.1, a characteristic-zero polynomial plane map with nonzero constant Jacobian and injectivity on one actual affine line is an automorphism.

@@ -1,0 +1,46 @@
+{
+  "base_commit": "61046305cf555fe26de351849d0a4523a921f774",
+  "recovery_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "sources": [
+    {
+      "path": "research/autonomous-20260923/row8c-index-placement-max/application.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "97b0d5a1cd44ed1f49b8e9a5e5b3269c9516c217fa0a4458851af82f388e67fe"
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-index-placement-max/proof.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "6ff59b33f4e5d55d2f11903a922d7e0d495b11e8ec6a66d628937beed787ff88"
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "c205c13595965f79f01a1900b01d6bf2b8996348b98ad07d503527137a94d13d"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/result.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "884c550906c41d8bf4e43714bb81ef985469257588cf395498756dbe548e500f"
+    },
+    {
+      "path": "research/coord-20260922/w9r3-jsj-missing-slope-chart/proof.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "291428e624a1052c756b49be728e400ac340fb1ec4206397229aa87036129522"
+    }
+  ],
+  "working_tree_sources": [
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "8590b21b215bb89b45385a1c713203ae81ea3ab2ee34ab8effe9c72451316881"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    }
+  ]
+}

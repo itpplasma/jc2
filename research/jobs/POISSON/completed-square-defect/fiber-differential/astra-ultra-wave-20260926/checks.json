@@ -1,0 +1,24 @@
+{
+  "all_passed": true,
+  "checks": {
+    "correct_time_denominator": true,
+    "mutated_q_factor_rejected": true,
+    "weighted_compactification": true,
+    "weighted_Pw_derivative": true,
+    "time_form_infinity": true,
+    "Qz_independent_of_t": true,
+    "t_enters_at_order_six": true,
+    "cusp_weight_six": true,
+    "cusp_no_weight_seven": true,
+    "native_endpoint_one": true,
+    "decoder_surface_equation": true,
+    "decoder_bracket_factor_two": true,
+    "decoder_inverse_x": true,
+    "decoder_inverse_y": true,
+    "P1_unique_double_pole_can_be_exact": true,
+    "rational_cusp_can_have_exact_time": true,
+    "simple_rational_native_mate": true,
+    "bottom_only_rational_mate": true,
+    "mutated_time_form_has_nonzero_residue": true
+  }
+}

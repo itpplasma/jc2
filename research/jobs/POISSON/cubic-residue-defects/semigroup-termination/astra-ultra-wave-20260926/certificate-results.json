@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "oracle": "direct symbolic differentiation in C(q,w)",
+  "sympy_version": "1.14.0",
+  "canonical_minima": [
+    -4,
+    -2,
+    0
+  ],
+  "raised_top_control": {
+    "initial_max": 0,
+    "remainder_max": 6,
+    "cancellation_minima": [
+      -4
+    ]
+  },
+  "controls": [
+    "native square-H centralizer",
+    "linear-H Laurent mate",
+    "original-H rational-coefficient mate"
+  ],
+  "range": "one exact cubic specialization; degree-row cases e=0..6",
+  "nonclaim": "These finite checks do not prove the universal theorem."
+}

@@ -1,0 +1,17 @@
+{
+  "base": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "scope": "Unreviewed worker source-adapter evidence only; no promotion",
+  "files": {
+    "research/jobs/POISSON/cubic-residue-defects/depressed-form/astra-ultra-wave-20260926/result.md": "237c530771b2a4007b51c0779f394b63656048f1be090e0c78c5c45896861870",
+    "research/jobs/POISSON/cubic-residue-defects/depressed-form/astra-ultra-wave-20260926/check.py": "bab94072d619d8b7ac1cad23bf0f37898d9d79904969c0e965df732d03c5e361",
+    "research/jobs/POISSON/cubic-residue-defects/depressed-form/astra-ultra-wave-20260926/check-output.json": "a764ca4cccecc52743b9db318886289942780cb3abceb4cdf1d0ef216d2039d1"
+  },
+  "patch_sha256": "5ec66a3147c2a644a548f6f8538fbb89d3aaff7510f6c5461005b1faf666e586",
+  "inputs": {
+    "research/coord-20260926/replenishment/poisson-proposal.md": "d209784b7d5745dd93eeb301cbf77397416de316ace4f27ed58a77b820cf9eab",
+    "research/coord-20260926/replenishment/freeze.json": "ec5a049d583b814e777fa132dba7ff622c6d83656d9f110316ec9538b49df748",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee"
+  },
+  "oracle_seconds": 0.27
+}

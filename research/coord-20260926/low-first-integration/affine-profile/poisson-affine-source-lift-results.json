@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "symbolic_decoder_inverse": true,
+  "symbolic_source_gradient_transport": true,
+  "critical_equation_syzygy": true,
+  "cases": [
+    {
+      "branch": "beta_zero",
+      "critical_gradient": [
+        "0",
+        "0"
+      ],
+      "displaced_point_rejected": true
+    },
+    {
+      "branch": "beta_minus_alpha",
+      "critical_gradient": [
+        "0",
+        "0"
+      ],
+      "displaced_point_rejected": true
+    },
+    {
+      "branch": "alpha_zero",
+      "critical_gradient": [
+        "0",
+        "0"
+      ],
+      "displaced_point_rejected": true
+    },
+    {
+      "branch": "generic",
+      "critical_gradient": [
+        "0",
+        "0"
+      ],
+      "displaced_point_rejected": true
+    }
+  ],
+  "scope": "Exact identities plus four algebraic examples; universal root existence remains the reviewed complex-algebra proof."
+}

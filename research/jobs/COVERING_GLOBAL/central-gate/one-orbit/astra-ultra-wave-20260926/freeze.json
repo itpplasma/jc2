@@ -1,0 +1,76 @@
+{
+  "task": "COVERING_GLOBAL/central-gate/one-orbit",
+  "status": "AUTHOR-PROOF; independent review required",
+  "base_commit": "fee96b67c543684cac7a329bba8dca8c3d714fb7",
+  "archive": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "candidate_patch_sha256": "715740c3baed81eb8968a34344e003b73b96847062781a3267b9bd85981f54e6",
+  "artifacts": {
+    "result.md": {
+      "sha256": "09be1b68db9e6c850823d6801ece5c28155671ae14ce542c31aa2ecdab9e33fc",
+      "bytes": 15069
+    },
+    "certificate.py": {
+      "sha256": "ee438b609ef2ac6485ed816b31e2c6ce242f1db0e4eeb06ec227f8c7428f318d",
+      "bytes": 4618
+    },
+    "certificate-results.json": {
+      "sha256": "d9e5e3eef279132e3fa6683129f785ec47a768182845d8959554b46c1e571039",
+      "bytes": 695
+    }
+  },
+  "inputs": {
+    "research/final-assembly-20260921/12-coverage-refresh-20260923e.md": {
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "c872e4171e6db5baac0700d90bc935123fa0c810f203b5311ae2fb83abf978e4"
+    },
+    "research/coord-20260922/w9r2-jsj-source-torus-compression/proof.md": {
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "555cbc35d986b99af6012cdfcf3ae7808507c4be2f5384e169b561ecf2383c92"
+    },
+    "research/coord-20260922/w9r3-jsj-missing-slope-chart/proof.md": {
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "291428e624a1052c756b49be728e400ac340fb1ec4206397229aa87036129522"
+    },
+    "research/frontier-global-20260920/C/31-local-retention-and-source-euler.md": {
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "426f1de9af3536a9cdb5ea81b90515ef72b4646d1503dcea19cd3b425bc6e5f0"
+    },
+    "research/coord-20260922/w9r2-r7-sole-active-stein-trace/proof.md": {
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "164c1a898584c9b3c1017a6b04f30fa6130ba7e05f9d528f4b396d8c12befe8b"
+    },
+    "research/coord-20260922/w9r3-central-deck-campbell/proof.md": {
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "9d0870b5d0b6612f4ed08e62bc4ccad69fffb79bd5e4d45597de7d3e702dc2f4"
+    },
+    "research/connector-20260923/y-normalizer-constraints/central_fibre_residue.md": {
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "3e726c3dae81c2c82ed985dbd0ff54f4b2fd73ed1cfd062ce75d7a59ea9009b4"
+    },
+    "research/coord-20260922/bb1-r8c-graph-manifold-covers/proof.md": {
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "8a6e1464b841ea80723387488c18bf6c52111fe37d1544f8df640665e38f29d7"
+    },
+    "docs/target.md": {
+      "revision": "working-tree",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    "docs/agent/mathematical-contract.md": {
+      "revision": "working-tree",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    "research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/result.md": {
+      "revision": "working-tree",
+      "sha256": "51218ba2d43bab1b7309c40f1702ebde60c2f62952e013194f92cb7abca00394"
+    },
+    "research/jobs/COVERING_GLOBAL/r6-deep/sp3/result.md": {
+      "revision": "working-tree",
+      "sha256": "cf6e68652ae148e62b6b8fb239a673a4226269f2a1079da2b2bf535c5824ef56"
+    },
+    "research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/result.md": {
+      "revision": "working-tree",
+      "sha256": "3936c9b09e027e4f87798e8c421236aa321f070bd5714e6d17a124e7f798a584"
+    }
+  },
+  "review_scope": "Audit global centralizer marking-stabilizer theorem by normalization/free-action and local-retention/Euler proofs; exact period corollary; complete affine etale control and its non-Keller boundary; historical orbit-count versus orbit-length typing."
+}

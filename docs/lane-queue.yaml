@@ -15,6 +15,8 @@ output_prefix: research/jobs
 #     inertia types, five v-profiles) give exact finite Hurwitz/incidence tests in r4-carrier-inertia.
 #   All other priors retained: no new evidence for the untouched consumers; W16_INTEGRALITY keeps 5 because
 #     reviewed narrowings continue and the second-layer/content-fibre operators are its live lever.
+# Reassessed 2026-09-26: priors retained after the Astra strategy/wave; no new global
+# producer justifies raising parked consumers. See proof-graph metadata.last_strategy_round.
 leverage_prior:
   W16_INTEGRALITY: 5
   W16_SCOPE_ASSEMBLY: 4

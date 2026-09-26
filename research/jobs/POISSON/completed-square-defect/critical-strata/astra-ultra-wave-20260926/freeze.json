@@ -1,0 +1,12 @@
+{
+  "base": "fee96b67c543684cac7a329bba8dca8c3d714fb7",
+  "scope": "worker evidence only, exact critical-point criterion; independent Luna review required",
+  "files": {
+    "research/coord-20260926/replenishment/poisson-proposal.md": "d209784b7d5745dd93eeb301cbf77397416de316ace4f27ed58a77b820cf9eab",
+    "research/coord-20260926/replenishment/freeze.json": "ec5a049d583b814e777fa132dba7ff622c6d83656d9f110316ec9538b49df748",
+    "research/jobs/POISSON/native-bracket-structure/poisson-generators/low-first-20260926/result.md": "cebc8514990922646a049fa5887ff93f2650ff337f9e2def0152d8e908bb12d4",
+    "research/jobs/POISSON/native-candidate-admission/new-family-control/low-first-20260926/result.md": "c63857657186b772c08d1b8ce9c4be8c3ff0881642b1c89ef84b1649af43bb96",
+    "research/jobs/POISSON/completed-square-defect/critical-strata/astra-ultra-wave-20260926/result.md": "d7fc43b0f429f5077881d633352e7e21c1bdccd36c8a70c82d3a45be113e7a73",
+    "research/jobs/POISSON/completed-square-defect/critical-strata/astra-ultra-wave-20260926/check.py": "250d32ea344ba3b520b002048ce66c24d46cba2faba3b721072152c1ada808aa"
+  }
+}

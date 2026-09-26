@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "s3_centralizer_size": 1,
+  "smallest_two_piece_permutation_failure_degree": 3,
+  "square_map_degree": 4,
+  "generic_retained_counts": [
+    0,
+    0,
+    2,
+    2
+  ],
+  "node_retained_counts": [
+    0,
+    0,
+    0,
+    1
+  ],
+  "retained_node_fibre": [
+    [
+      -1,
+      -1
+    ]
+  ],
+  "source_euler_product": 1,
+  "source_euler_full_stratification": 1,
+  "mutated_omitted_node_euler": 0,
+  "smallest_even_intersection_failure_degree": 4,
+  "scope": "finite exact controls, not a Keller source or degree cutoff"
+}

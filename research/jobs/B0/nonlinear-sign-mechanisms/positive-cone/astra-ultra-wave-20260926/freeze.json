@@ -1,0 +1,24 @@
+{
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "scope": "research/jobs/B0/nonlinear-sign-mechanisms/positive-cone/astra-ultra-wave-20260926",
+  "artifact_patch_sha256": "ec8c520c2fe03e0fdff77529b57ad19d687c14fcda55f00c445dc4bb7fd15e88",
+  "patch_recipe": "Concatenate git diff --no-index -- /dev/null PATH for listed artifact names in lexical order. freeze.json excluded to avoid recursion.",
+  "artifacts": [
+    {
+      "path": "certificate.json",
+      "sha256": "f1d4b60634e6062cbf4d2bbad5e1b98a35e20b4ca82fa7e11bcb7263e49b0629"
+    },
+    {
+      "path": "check_cone.py",
+      "sha256": "02444ee3a84885233b4ec26cf3e247c25c1ef59c5ba367c14e559bf042af2f10"
+    },
+    {
+      "path": "inputs.json",
+      "sha256": "b2da768e4ca3b9cd1d43abdb707ba9221c88da542da37b57374fa989e2a794a9"
+    },
+    {
+      "path": "result.md",
+      "sha256": "c57dbf1646fcfdd0284f7befbc7fae90f797510e9711e706f24d3bcedb5cf339"
+    }
+  ]
+}

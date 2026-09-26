@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "controls": [
+    {
+      "e": 3,
+      "r": 2,
+      "s": 3,
+      "degree": 9,
+      "Jacobian_coefficient": -9,
+      "missing_prime": [
+        3,
+        1
+      ],
+      "retained_prime_count": 2,
+      "retained_residue_degree": 3,
+      "places_per_normalized_prime": 2,
+      "a_G_t_exponent": 2,
+      "a_eta_t_exponent": -4,
+      "target_frame_t_exponent": -6,
+      "measured_fibre_order": 3,
+      "a_G_is_eth_power_over_Ct": false,
+      "a_eta_is_eth_power_over_Ct": false
+    },
+    {
+      "e": 2,
+      "r": 3,
+      "s": 5,
+      "degree": 10,
+      "Jacobian_coefficient": -10,
+      "missing_prime": [
+        2,
+        1
+      ],
+      "retained_prime_count": 4,
+      "retained_residue_degree": 2,
+      "places_per_normalized_prime": 2,
+      "a_G_t_exponent": 8,
+      "a_eta_t_exponent": -7,
+      "target_frame_t_exponent": -15,
+      "measured_fibre_order": 2,
+      "a_G_is_eth_power_over_Ct": true,
+      "a_eta_is_eth_power_over_Ct": false
+    }
+  ],
+  "mutated_frame_inference": "REJECTED",
+  "scope": "Two exact localized finite maps and framed Kummer controls; not source admission."
+}

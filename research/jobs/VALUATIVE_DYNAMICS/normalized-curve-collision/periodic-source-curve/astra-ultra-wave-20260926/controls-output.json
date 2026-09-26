@@ -1,0 +1,152 @@
+{
+  "coefficient_fields": [
+    "Q",
+    "Q(a)",
+    "Q(n)"
+  ],
+  "interpretation": "Exact polynomial identities checking explicit controls; no finite-sample proof claim.",
+  "check_count": 28,
+  "all_passed": true,
+  "checks": {
+    "identity_jacobian": {
+      "actual": "1",
+      "expected": "1",
+      "pass": true
+    },
+    "identity_cusp_coordinate_0": {
+      "actual": "t**2",
+      "expected": "t**2",
+      "pass": true
+    },
+    "identity_cusp_coordinate_1": {
+      "actual": "t**3",
+      "expected": "t**3",
+      "pass": true
+    },
+    "cusp_diagonal_jacobian": {
+      "actual": "a**5",
+      "expected": "a**5",
+      "pass": true
+    },
+    "cusp_diagonal_normalization_0": {
+      "actual": "a**2*t**2",
+      "expected": "a**2*t**2",
+      "pass": true
+    },
+    "cusp_diagonal_normalization_1": {
+      "actual": "a**3*t**3",
+      "expected": "a**3*t**3",
+      "pass": true
+    },
+    "infinite_cusp_example_jacobian": {
+      "actual": "32",
+      "expected": "32",
+      "pass": true
+    },
+    "determinant_one_mutation_error": {
+      "actual": "31",
+      "expected": "31",
+      "pass": true
+    },
+    "cusp_unique_singular_parameter_gcd": {
+      "actual": "t**3",
+      "expected": "t**3",
+      "pass": true
+    },
+    "node_equation_on_normalization": {
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    "node_reflection_jacobian": {
+      "actual": "-1",
+      "expected": "-1",
+      "pass": true
+    },
+    "node_parameter_action_0": {
+      "actual": "(t - 1)*(t + 1)",
+      "expected": "(t - 1)*(t + 1)",
+      "pass": true
+    },
+    "node_parameter_action_1": {
+      "actual": "-t*(t - 1)*(t + 1)",
+      "expected": "-t*(t - 1)*(t + 1)",
+      "pass": true
+    },
+    "node_complete_singular_parameter_polynomial": {
+      "actual": "(t - 1)*(t + 1)",
+      "expected": "(t - 1)*(t + 1)",
+      "pass": true
+    },
+    "node_singular_image_-1_0": {
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    "node_singular_image_-1_1": {
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    "node_tangent_slope_-1": {
+      "actual": "-1",
+      "expected": "-1",
+      "pass": true
+    },
+    "node_singular_image_1_0": {
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    "node_singular_image_1_1": {
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    "node_tangent_slope_1": {
+      "actual": "1",
+      "expected": "1",
+      "pass": true
+    },
+    "line_translation_jacobian": {
+      "actual": "1",
+      "expected": "1",
+      "pass": true
+    },
+    "line_translation_parameter": {
+      "actual": "t + 1",
+      "expected": "t + 1",
+      "pass": true
+    },
+    "line_diagonal_det_one": {
+      "actual": "1",
+      "expected": "1",
+      "pass": true
+    },
+    "line_diagonal_parameter": {
+      "actual": "2*t",
+      "expected": "2*t",
+      "pass": true
+    },
+    "translated_cusp_orbit_equation": {
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    "translated_cusp_singular_x": {
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    "translated_cusp_singular_y": {
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    "translated_cusp_not_original_for_nonzero_n": {
+      "actual": "-n**3",
+      "expected": "-n**3",
+      "pass": true
+    }
+  }
+}

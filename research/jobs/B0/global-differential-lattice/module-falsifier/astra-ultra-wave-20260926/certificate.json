@@ -1,0 +1,129 @@
+{
+  "status": "all exact assertions passed",
+  "field": "Q(i)",
+  "variables": [
+    "x,y",
+    "t,u"
+  ],
+  "source_matrix": [
+    {
+      "prime": "x",
+      "orders": [
+        1,
+        -3,
+        -1
+      ],
+      "exponents": [
+        -3,
+        3
+      ]
+    },
+    {
+      "prime": "x - I",
+      "orders": [
+        1,
+        -2,
+        -1
+      ],
+      "exponents": [
+        -2,
+        2
+      ]
+    },
+    {
+      "prime": "x + I",
+      "orders": [
+        1,
+        -2,
+        -1
+      ],
+      "exponents": [
+        -2,
+        2
+      ]
+    }
+  ],
+  "complete_punctures": [
+    {
+      "factor": "h",
+      "orders": [
+        [
+          "0",
+          -1,
+          -2,
+          1
+        ],
+        [
+          "I",
+          0,
+          2,
+          -2
+        ],
+        [
+          "-I",
+          0,
+          2,
+          -2
+        ],
+        [
+          "infinity",
+          -1,
+          -2,
+          1
+        ]
+      ]
+    },
+    {
+      "factor": "g",
+      "orders": [
+        [
+          "0",
+          -1,
+          -2,
+          1
+        ],
+        [
+          "I",
+          0,
+          2,
+          -2
+        ],
+        [
+          "-I",
+          0,
+          2,
+          -2
+        ],
+        [
+          "infinity",
+          -1,
+          -2,
+          1
+        ]
+      ]
+    }
+  ],
+  "restored_divisors": [
+    {
+      "E": "t",
+      "P_value": 1,
+      "e": 2,
+      "J_order": 1
+    },
+    {
+      "E": "t - I",
+      "P_value": 0,
+      "e": 2,
+      "J_order": 1
+    },
+    {
+      "E": "t + I",
+      "P_value": 0,
+      "e": 2,
+      "J_order": 1
+    }
+  ],
+  "repair_J": "4*t*(t**2 + 1)",
+  "mutated_J": "4*x**3 + 4*x + 1",
+  "scope": "finite formula checks; universal admission and DVR obstruction proved in result.md"
+}

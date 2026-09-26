@@ -1,0 +1,49 @@
+{
+  "status": "worker evidence; fresh independent Luna review and controller promotion pending",
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "input_files_sha256": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260926/replenishment/normalized-curves-proposal.md": "4b039cc4ae0f7f52e331ba9b447234ddb59ffa3fc3f20861ce8382ded0c6ed89",
+    "research/coord-20260926/replenishment/freeze.json": "ec5a049d583b814e777fa132dba7ff622c6d83656d9f110316ec9538b49df748",
+    "literature/gwozdziewicz-1993-injectivity-one-line-v1.pdf": "4cce6a7334640ea47036b1fb8c676e28da7946dbd15d0a48868b30d94c68585a",
+    "research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/normalization-basechange-proof/astra-ultra-wave-20260926/result.md": "4081a1921f0f864ee658ff0f8798d629eacb7c09200156e0610f85e65d379414",
+    "research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/conductor-cocycle-proof/astra-ultra-wave-20260926/result.md": "e9812c7720404c041074c328df59210964979192fe35a062aa89cafe3aff6d86",
+    "research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/rational-control-adapter/astra-ultra-wave-20260926/result.md": "a52bc793a5a3aa61ae05dc3dfe3172315d84664bd04c45551de0d8f33c8bddd6",
+    "research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/periodic-source-curve/astra-ultra-wave-20260926/result.md": "cbb8bc4ab01e5e266c2e845fce035588ad2d76a7c8e089a5f67fa7f65144dc9d",
+    "research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/escaping-orbit-collision-producer/astra-ultra-wave-20260926/result.md": "965f18b254122c38d24d97a38f491b2e35c7ef10c635b07230b28bc522720127",
+    "research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/infinity-compensation-control/astra-ultra-wave-20260926/result.md": "04334eb6ba50092b82f237cd03c5d51d3e32d39611364e93d89a64dffe439970"
+  },
+  "input_patch": {
+    "path": "input-evidence.patch",
+    "sha256": "c6ea4cbf2553d70587325ec73073df637c63b9e87e09566729a2cb3d11036e26",
+    "scope": "All listed working-tree text/PDF inputs against exact base, including complete untracked additions."
+  },
+  "archive": {
+    "commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+    "path": "research/keller-iteration-discrepancy-20260909.md",
+    "full_file_sha256": "53505c58e6a85589ca5f6501763e7e4455bcd64b2fc8f9aac751cc4823fbf897",
+    "read_section": "A bounded curve repair and its own endpoint",
+    "read_section_sha256": "5a1916ff590ae9dd8824a8dfaeca3a694a7d17bde4093d3eae371fbec5ae3397"
+  },
+  "primary_source_read": {
+    "path": "literature/gwozdziewicz-1993-injectivity-one-line-v1.pdf",
+    "version": "arXiv:alg-geom/9305008v1, 19 May 1993",
+    "pages": "1-2; Theorem 1.1 and its proof",
+    "scope": "Exact affine-line hypothesis; no singular-curve extension"
+  },
+  "output_payload_sha256": {
+    "result.md": "1e1fab0b389f67b3c4f3447259e4ad46fe9c419926b7d6dfca6028e377eb9b2c",
+    "evidence-table.md": "edf51ce97a4bb4348d6bbfc716d9be55e8603f89f74c22cb3d7ce750a65b31ef"
+  },
+  "candidate_patch": {
+    "path": "candidate.patch",
+    "sha256": "f50869f02886d813260dc5224e6390d7e7076cebfd9808ffe764ac07dba39ba6",
+    "scope": "result.md and evidence-table.md, full new-file additions against frozen base; freeze and patch wrappers excluded to avoid self-reference"
+  },
+  "classification": "NARROWED: exact stabilization equivalence and conditional exclusion; source U/R adapters blocked",
+  "input_recheck": {
+    "changed_since_freeze": []
+  }
+}
