@@ -1,0 +1,16 @@
+{
+  "task": "bottom-pair-exceptional-gcd",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "scope": "W16_REFILL/c2-tail-intersection/bottom-pair-exceptional-gcd/worker-wave10-simple-root-20260926",
+  "worker": "/root/wave10_lead2_integrality/w10_bottom_gcd",
+  "inputs": {
+    "prior_bottom_gcd_result_sha256": "b3306aeca581a513e3cccca3fb7730de948f81603ee0497702bc0bf69fbe43a5",
+    "full_array_result_sha256": "d1f278476e73824f15987b382853577a054cab2d42b236c86b53a682afd57c45",
+    "common_root_result_sha256": "b3306aeca581a513e3cccca3fb7730de948f81603ee0497702bc0bf69fbe43a5"
+  },
+  "result_sha256": "e6c1327d104ccd381779bbf7b667a0b1be7a085e71ce934836a43aaa24e9e897",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "1c688f530fc00782ceceb8581d1c20653089fcbab019927de71b343bfc977c12",
+  "verification": "symbolic order argument from exact B_n identities; no executable verifier or independent review",
+  "status": "local residual-cell no-go; global common-root stratum unresolved"
+}

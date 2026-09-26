@@ -1,0 +1,16 @@
+{
+  "task": "marked-two-root-saturation",
+  "scope": "W16_REFILL/c2-tail-intersection/marked-two-root-saturation",
+  "worker": "/root/wave10_lead2_integrality/w10_marked_roots",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "provenance": "Working tree at base commit; new evidence confined to worker-wave10-20260926. Existing unrelated untracked capsules preserved.",
+  "inputs": {
+    "prior_result": "7191e3831b7c0b7d18af123527b7760acc46f198b24db3ed463bfaccd383beec",
+    "full_array_result": "d1f278476e73824f15987b382853577a054cab2d42b236c86b53a682afd57c45",
+    "support_control": "ff0333df9b561e35cf704a0f49020162ae0229ac1da4db7982736f011352cf2d"
+  },
+  "result_sha256": "9e83fa092f62449cd75cc3e421ecca0ded11e3d9d87313f91b2f7193af942668",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "878696a82a8c33156e7d3482ae506376ac7525236f620e0a685e7f123a2cee8d",
+  "status": "exact root-valuation analysis; scoped bridge block; no review or promotion"
+}

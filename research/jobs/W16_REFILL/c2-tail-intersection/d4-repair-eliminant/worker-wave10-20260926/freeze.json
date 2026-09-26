@@ -1,0 +1,14 @@
+{
+  "task": "d4-repair-eliminant-parameterized-rows",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "scope": "W16_REFILL/c2-tail-intersection/d4-repair-eliminant/worker-wave10-20260926",
+  "result_sha256": "879c4a2176872f6bee6ddd6651771b20b8dd172c0a2933a52ca004860abbe9f3",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "7a59c788612536b68c5565e16e13970088da84310be152c5c1756442530a3701",
+  "worker_artifacts": {
+    "check_parameterized_rows.py": "2f2c6d843c65c4dcf097a7c5d840c87d97f827c9f5191928754d0a8094e016f1",
+    "provenance.json": "92cfe604c8ec81814bcb5d14abc205b6ee6ab48bc4420d3a42f17d63fd1b83ad"
+  },
+  "verification": "passed generic determinant/Cramer assertions, n=7 degenerate-root divisibility, and n=8 fixed-control remainder/gcd checks",
+  "disposition": "parameterized two-row necessary/sufficient reduction; lower-array stratum open"
+}

@@ -1,0 +1,16 @@
+{
+  "task": "W16_REFILL/c2-tail-intersection/d4-repair-eliminant",
+  "worker": "/root/wave10_lead2_integrality/w10_d4_repair",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "input_evidence": [
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/result.md",
+    "research/jobs/W16_REFILL/c2-tail-intersection/d4-repair-eliminant/lead-wave7-20260926/result.md",
+    "research/jobs/W16_REFILL/c2-tail-intersection/d4-repair-eliminant/lead-wave8-20260926/result.md"
+  ],
+  "runtime_command": "/Users/ert/code/infra/.venv/bin/python research/jobs/W16_REFILL/c2-tail-intersection/d4-repair-eliminant/worker-wave10-20260926/check_parameterized_rows.py",
+  "runtime_result": "passed generic determinant/Cramer assertions, n=7 degenerate-root divisibility, and n=8 fixed-control remainder/gcd checks",
+  "artifacts": {
+    "result.md": "879c4a2176872f6bee6ddd6651771b20b8dd172c0a2933a52ca004860abbe9f3",
+    "check_parameterized_rows.py": "2f2c6d843c65c4dcf097a7c5d840c87d97f827c9f5191928754d0a8094e016f1"
+  }
+}

@@ -1,0 +1,176 @@
+diff --git a/research/jobs/W16_REFILL/c2-tail-intersection/d4-repair-eliminant/worker-wave10-20260926/result.md b/research/jobs/W16_REFILL/c2-tail-intersection/d4-repair-eliminant/worker-wave10-20260926/result.md
+new file mode 100644
+index 000000000..124c54ebe
+--- /dev/null
++++ b/research/jobs/W16_REFILL/c2-tail-intersection/d4-repair-eliminant/worker-wave10-20260926/result.md
+@@ -0,0 +1,57 @@
++# Parameterized d=4 support-row eliminant and the (r'=0) stratum
++
++**Disposition: exact two-row parameterized reduction; the lower-array elimination remains open.** This keeps every coefficient before the row being solved free. It identifies the exact divisibility conditions for the first two zero-support rows, and it retains the singular points of the Jacobian coefficient matrix. On the earlier fixed control, the second row fails those conditions even with both coefficients free. No uniform exclusion of the lower arrays follows.
++
++## Same-array equations
++
++Specialize to (d=4,h=2,k=3,p=8,q=12,w=6). Write
++
++```text
++P=sum a_i(s)t^i,   Q=sum b_i(s)t^i,
++L_n=[t^n](Q^2-P^3) with a_n=b_n=0,
++K_(n-1)=[t^(n-1)](P_s Q_t-P_t Q_s) with a_n=b_n=0,
++r'=2*b_0*b_0' - 3*a_0^2*a_0' = (b_0^2-a_0^3)'.
++```
++
++For `n=7,8`, the target power coefficients and nonconstant-Jacobian coefficients are zero. On the same arrays, their exact equations are
++
++```text
++2*b_0*b_n - 3*a_0^2*a_n + L_n = 0,
++n*(a_0'*b_n - b_0'*a_n) + K_(n-1) = 0.
++```
++
++This follows by coefficient extraction: the newest entries occur linearly, while all remaining monomials and derivative terms are retained in `L_n,K_(n-1)`. The coefficient matrix for `(a_n,b_n)` is
++
++```text
++[ -3*a_0^2       2*b_0 ]
++[ -n*b_0'        n*a_0' ]
++```
++
++and its determinant is exactly `n*r'`. Thus, on the endpoint branch where the prior result gives `r'` a nonzero polynomial, the necessary and sufficient polynomial-solvability conditions for this two-row subsystem are
++
++```text
++r' | (2*b_0*K_(n-1) - n*a_0'*L_n),
++r' | (3*a_0^2*K_(n-1) - n*b_0'*L_n).
++```
++
++When they hold, the unique entries are the two displayed numerators divided by `n*r'`. At every root of `r'`, both numerators must vanish; for a multiple root they must vanish to its full multiplicity. This is the retained Jacobian-degenerate stratum: the reduction never divides after specializing to a root. The separate case `r'` identically zero is outside this endpoint branch, whose cited degree split establishes `r' != 0`.
++
++At `n=7`, `L_7,K_6` depend on all earlier coefficients through index 6. At `n=8`, `L_8,K_7` also retain `a_7,b_7` and their derivatives. So this is a parameterized same-array elimination, not the previous fixed-prefix calculation. It does not eliminate the lower coefficients against one another, the full higher R/J rows, or the H membership rows.
++
++## Fixed-control check and boundary
++
++The exact runtime check verifies the determinant and Cramer identities for algebraically independent entries through each tested row. On the previously frozen `a_0=s,b_0=s+1` d=4 control, it first verifies that the `n=7` numerators are divisible by `r'=-3s^2+2s+2`, recovering the existing polynomial coefficients `a_7=U,b_7=V`. Thus the control passes the `t^7` row despite the matrix being singular at both roots of `r'`. It then reconstructs `L_8,K_7` and finds the same nonzero remainder for both `n=8` numerators modulo `r'`:
++
++```text
++118606336*s/1240029 - 346084736/3720087.
++```
++
++Its gcd with `r'` is 1, so it is nonzero at both roots `s=(1±sqrt(7))/3` where the matrix is singular. Hence there is no pointwise compatibility at either singular root, and no polynomial choice of either `a_8` or `b_8` can repair this fixed control. This agrees with the existing frozen-slice exclusion, while allowing both coefficients to vary.
++
++**Named runtime falsifier:** run `check_parameterized_rows.py` in a Python environment with SymPy. Any failure of its generic coefficient/determinant assertions falsifies the parameterized identities; any change from the two exact remainders or their gcd checks falsifies the stated fixed-control specialization. The recorded run passed.
++
++The unsolved stratum is the space of lower same-array coefficients satisfying the `n<=6` R/J rows and every H row, with `c2!=0`, `r'!=0`, plus the divisibility constraints above at `n=7,8`. No elimination of that parameter space has been obtained, so the full [3,1] branch and W16 remain open. The result is confined to the first two d=4 support rows.
++
++## Provenance
++
++Base commit: `ed9230009c89fd517192009ba057ac9b87f4ecdd` in the assigned worktree. This artifact adds only the parameterized row derivation and its finite exact checker under this worker namespace. The fixed control is taken from `research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/result.md`; older evidence was left untouched.
+diff --git a/research/jobs/W16_REFILL/c2-tail-intersection/d4-repair-eliminant/worker-wave10-20260926/check_parameterized_rows.py b/research/jobs/W16_REFILL/c2-tail-intersection/d4-repair-eliminant/worker-wave10-20260926/check_parameterized_rows.py
+new file mode 100644
+index 000000000..90c99845f
+--- /dev/null
++++ b/research/jobs/W16_REFILL/c2-tail-intersection/d4-repair-eliminant/worker-wave10-20260926/check_parameterized_rows.py
+@@ -0,0 +1,107 @@
++"""Exact generic t^7/t^8 elimination and fixed-control falsifier.
++
++Run with a Python environment containing SymPy. The generic section treats
++all coefficients through each tested order as algebraically independent.
++"""
++import sympy as sp
++
++s, t = sp.symbols("s t")
++
++
++def convolution_power(xs, degree, power):
++    """Coefficient of t^degree in (sum xs[i] t^i)^power."""
++    out = 0
++    def add_tuple(prefix, slots, remaining):
++        nonlocal out
++        if slots == 1:
++            if remaining >= 0:
++                out += sp.prod(xs[i] for i in prefix + [remaining])
++            return
++        for i in range(remaining + 1):
++            add_tuple(prefix + [i], slots - 1, remaining - i)
++    add_tuple([], power, degree)
++    return out
++
++
++def generic_rows(n):
++    a = sp.symbols(f"a0:{n+1}")
++    b = sp.symbols(f"b0:{n+1}")
++    da = sp.symbols(f"da0:{n+1}")
++    db = sp.symbols(f"db0:{n+1}")
++    g = convolution_power(b, n, 2) - convolution_power(a, n, 3)
++    jac = sum((n - i) * da[i] * b[n - i] - i * a[i] * db[n - i]
++              for i in range(n + 1))
++    lower_g = sp.expand(g - (2*b[0]*b[n] - 3*a[0]**2*a[n]))
++    lower_j = sp.expand(jac - n*(da[0]*b[n] - a[n]*db[0]))
++    rprime = 2*b[0]*db[0] - 3*a[0]**2*da[0]
++    matrix = sp.Matrix([[-3*a[0]**2, 2*b[0]],
++                        [-n*db[0], n*da[0]]])
++    det = matrix.det()
++    assert sp.expand(det - n*rprime) == 0
++
++    # Cramer's numerators for g=0 and J=0, with a_n,b_n as the unknowns.
++    anum = sp.expand(2*b[0]*lower_j - n*da[0]*lower_g)
++    bnum = sp.expand(3*a[0]**2*lower_j - n*db[0]*lower_g)
++    assert sp.expand(matrix * sp.Matrix([anum, bnum])
++                     - det*sp.Matrix([-lower_g, -lower_j])) == sp.zeros(2, 1)
++    return lower_g, lower_j, anum, bnum, rprime
++
++
++for order in (7, 8):
++    generic_rows(order)
++
++# Singular points are retained: if r'(s0)=0, compatibility at s0 requires
++# both Cramer numerators to vanish there. If r' is a nonzero polynomial,
++# polynomial solutions require exact divisibility by r', including all root
++# multiplicities. No division is performed at a root of r'.
++
++# Reconstruct the frozen d=4 control and verify its n=8 equations fail the
++# divisibility condition even when both a8 and b8 are free.
++u = sp.Rational(-10571456, 531441)
++v = sp.Rational(-45371264, 3720087)
++A = -s**13 + u*s + v
++c = -3*s**2 + 2*s + 2
++U = sp.cancel((-2*A + sp.Rational(2, 7)*(s + 1)*sp.diff(A, s))/c)
++V = sp.cancel(U - sp.diff(A, s)/7)
++rho = s**6*(s - 1)**2
++chi = s + s**3*t
++y = s**2*t
++L = sp.expand(chi*sum((-y)**j for j in range(6)))
++P = sp.expand(L + (A + s**13)*t**6 + U*t**7 + rho**2*t**8)
++Q0 = sp.expand(L + 1 + t + (A + s**13)*t**6 + V*t**7 + rho**3*t**12)
++
++def coeff(F, n):
++    return sp.Poly(sp.expand(F), t).coeff_monomial(t**n)
++
++# The same control passes the n=7 support cut. At n=7 its matrix is singular
++# at the roots of c; exact divisibility, rather than pointwise division,
++# supplies the polynomial coefficients U,V.
++P6 = sp.expand(L + (A + s**13)*t**6)
++Q6 = sp.expand(L + 1 + t + (A + s**13)*t**6)
++lower_g7 = coeff(Q6**2 - P6**3, 7)
++lower_j6 = coeff(sp.diff(P6, s)*sp.diff(Q6, t)
++                  - sp.diff(P6, t)*sp.diff(Q6, s), 6)
++a7_num = sp.expand(2*(s + 1)*lower_j6 - 7*lower_g7)
++b7_num = sp.expand(3*s**2*lower_j6 - 7*lower_g7)
++assert sp.rem(a7_num, c, domain=sp.QQ) == 0
++assert sp.rem(b7_num, c, domain=sp.QQ) == 0
++assert sp.cancel(a7_num/(7*c) - U) == 0
++assert sp.cancel(b7_num/(7*c) - V) == 0
++
++lower_g8 = coeff(Q0**2 - P**3, 8)
++lower_j7 = coeff(sp.diff(P, s)*sp.diff(Q0, t)
++                  - sp.diff(P, t)*sp.diff(Q0, s), 7)
++# Here a0=s, b0=s+1, so a0'=b0'=1 and r'=c.
++a8_num = sp.expand(2*(s + 1)*lower_j7 - 8*lower_g8)
++b8_num = sp.expand(3*s**2*lower_j7 - 8*lower_g8)
++rem_a = sp.rem(a8_num, c, domain=sp.QQ)
++rem_b = sp.rem(b8_num, c, domain=sp.QQ)
++assert rem_a != 0 and rem_b != 0
++assert sp.gcd(rem_a, c) == 1 and sp.gcd(rem_b, c) == 1
++
++print("generic t^7 and t^8 row determinants are n*r'")
++print("generic polynomial-solvability conditions are r' | a_n numerator and r' | b_n numerator")
++print("frozen-control n=7 numerators are divisible by r'; recovered degrees are", sp.degree(U, s), sp.degree(V, s))
++print("frozen-control n=8 remainder(a8 numerator, r') =", rem_a)
++print("frozen-control n=8 remainder(b8 numerator, r') =", rem_b)
++print("each fixed-control numerator is nonzero at both roots of r'")

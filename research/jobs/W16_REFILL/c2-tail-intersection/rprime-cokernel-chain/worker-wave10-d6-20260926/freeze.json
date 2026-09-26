@@ -1,0 +1,18 @@
+{
+  "task": "rprime-cokernel-chain-d6-first-cut",
+  "scope": "W16_REFILL/c2-tail-intersection/rprime-cokernel-chain",
+  "worker": "/root/wave10_lead2_integrality/w10_rprime_chain",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "inputs": {
+    "prior_result": "research/jobs/W16_REFILL/c2-tail-intersection/rprime-cokernel-chain/worker-wave7-luna-20260926/result.md",
+    "prior_result_sha256": "0b2d4ddeb62e21d6f6117bb307de9b270f294959533ebefb45984fdf157afc99",
+    "next_test": "transport same-array relation beyond d=4 through n=w+1, retaining support, exact J and reversed H"
+  },
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "6997fb888fbd066f747515b67b89998eca61c1393d2807f76eebbe20ad057358",
+  "artifacts": {
+    "check_d6.py": "83eac9c59b305df3495e23be535b8895763be753cb10631d2ccec4c120abdf31",
+    "result.md": "510e834474d4254802fa5ea1cfab99a3852f416e743b9730cb05821bcf2ad1b4"
+  },
+  "status": "scoped finite control; no independent review or promotion"
+}

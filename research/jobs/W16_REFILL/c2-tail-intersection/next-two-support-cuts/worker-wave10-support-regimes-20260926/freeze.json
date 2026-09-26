@@ -1,0 +1,17 @@
+{
+  "task": "W16_REFILL/c2-tail-intersection/next-two-support-cuts",
+  "date": "2026-09-26",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "scope": "research/jobs/W16_REFILL/c2-tail-intersection/next-two-support-cuts/worker-wave10-support-regimes-20260926",
+  "inputs": {
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/result.md": "d1f278476e73824f15987b382853577a054cab2d42b236c86b53a682afd57c45",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/result.md": "ff0333df9b561e35cf704a0f49020162ae0229ac1da4db7982736f011352cf2d",
+    "research/jobs/W16_REFILL/c2-tail-intersection/next-two-support-cuts/worker-wave7-luna-20260926/result.md": "87a2ac16b8236f2cd3dd369c2ff4ca7f726827a9f737b6469e296af00dc5a8d4"
+  },
+  "outputs": {
+    "result.md": "4fe1b8ac04d859f5b3e3510afd82d685685627a78a20ccb0508d224aaee3568e"
+  },
+  "candidate_patch_sha256": "023a182aff8b317fa4f06c20456997c1a32c3440c729380b1258b5746e6eff1c",
+  "reproduction": "For each exponent regime compare m2=dL+4 and m3=dL+5 with p=dh and q=dk. Substitute a_m=0 or b_m=0 into the exact cut equations. When both vanish, invert the 2x2 coefficient matrix, whose determinant is r'/m.",
+  "verification": "Hand algebraic derivation; no external solver or tests used."
+}

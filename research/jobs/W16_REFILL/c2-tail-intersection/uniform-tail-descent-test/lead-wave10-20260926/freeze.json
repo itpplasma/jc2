@@ -1,0 +1,18 @@
+{
+  "task": "uniform-tail-descent-test",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "scope": "W16_REFILL/c2-tail-intersection/uniform-tail-descent-test",
+  "worker": "/root/wave10_lead2_integrality/w10_uniform_tail",
+  "inputs": {
+    "job_interface": "python3 scripts/proof_context.py job W16_REFILL/c2-tail-intersection/uniform-tail-descent-test",
+    "prior_freeze": "research/jobs/W16_REFILL/c2-tail-intersection/uniform-tail-descent-test/lead-wave7-20260926/freeze.json",
+    "prior_freeze_sha256": "208c5e790f3691c28459a72ef458d1fe2b76b481c243b1778e6c876bd75fce5d",
+    "fixed_control_result": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/result.md",
+    "fixed_control_result_sha256": "ff0333df9b561e35cf704a0f49020162ae0229ac1da4db7982736f011352cf2d"
+  },
+  "result": "result.md",
+  "result_sha256": "ad84b36cafcccbe72b29d77d9537e7d5662cf1173762f58d64726cd18ce81d13",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "f2131d5313c837283dbd07da08dc54dc8e5b18ed13bd3c5d84f43921f60bc9ff",
+  "reproduction": "The exact coefficient identities and degree contradiction are derived in result.md. They rule out simultaneous W_8 and J[t^7] rows only for the frozen d=4 continuation with lower coefficients fixed; they do not establish a uniform invariant or source exclusion."
+}

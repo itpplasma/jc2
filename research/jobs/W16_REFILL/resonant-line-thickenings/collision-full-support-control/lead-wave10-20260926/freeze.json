@@ -1,0 +1,17 @@
+{
+  "task": "collision-full-support-control-order-six-lower-ideal-block",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "scope": "W16_REFILL/resonant-line-thickenings/collision-full-support-control/lead-wave10-20260926",
+  "inputs": {
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/result.md": "105675fba85dba316cb47610b6ab8a9bb1a573be689825fbc0c9c8166295916d",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/verify_repair.py": "b7b90f4f95552ec8cd584e15c371149b13a90e2001276de6ef06ef6db4c56288",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/order-six-stratification-20260926/result.md": "e319ac1420d3894756d0bf1076b23f45f67b5163c5409c4b1da276ced6eb78c4"
+  },
+  "outputs": {
+    "result.md": "3c58db997c42107ca6606484d9e41c7039f750a32f15e8a70da33cad0b0cd8bf",
+    "endpoint.py": "a9dc54c50a93bfe218ab66336fb3e999ed85a8db061fd34a778db3f34fd65d53"
+  },
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "383d13c5ef83fbcfcc85c516baaad710610653cb588f9279c127bfc6c6d32610",
+  "status": "fixed-fiber first-order endpoint reduction; all-lower-jet order-six ideal unresolved; no full-array conclusion"
+}
