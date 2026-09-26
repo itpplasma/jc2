@@ -1,0 +1,39 @@
+{
+  "reviewer": "independent Luna",
+  "review_checkout": {
+    "root": "/private/tmp/jc2-wave9-luna-lead6-20260926",
+    "branch": "codex/wave9-luna-lead6-20260926",
+    "head": "0d2b127a937d061703394fc972a0384e0a5c543a",
+    "clean_before_review_writes": true
+  },
+  "reviewed_packet": {
+    "job_id": "UFC/volume-discrepancy-profile/g10b-survivor-coupling",
+    "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+    "result_path": "research/jobs/UFC/volume-discrepancy-profile/g10b-survivor-coupling/result.md",
+    "result_sha256": "8c3b49c109720adb768f3c34b899912c28cfcc550e78f0eeb6226068d42bf576",
+    "candidate_patch_path": "research/jobs/UFC/volume-discrepancy-profile/g10b-survivor-coupling/candidate.patch",
+    "candidate_patch_sha256": "b3cedd92829ec1bc7634191de454e6416e60aef26996fab7a4b36fcbdd4ee863",
+    "freeze_path": "research/jobs/UFC/volume-discrepancy-profile/g10b-survivor-coupling/freeze.json",
+    "freeze_sha256": "087be6a7ea32ae9d69e8c0c2c0adc12d82d0956247915814f607dff7675e9e97"
+  },
+  "review_scope": "Entire frozen result, focusing on arithmetic/valuation coupling, unequal-pole endpoint refinement, and the appended affine gradient-coordinate claim. No UFC_SIGN or JC2 promotion.",
+  "input_sha256": {
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "09e887d21a8f4beabf3fc278734713830df152d0df7c9ccb2385ea7c75c51809",
+    "research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/result.md": "22be379e76a0c4d072625cd0c62411e20a535507aceb36812cb585a09db97e07",
+    "research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/review-luna/review.md": "a437201328efd12a67962f198e42b39e9ca39d88cc1adf671d248e1640102274",
+    "research/jobs/UFC/global-differentials/volume-poles/continuation-20260925/result.md": "46ed08fb12b13576e461a0d5cd2770ae23660fe1a8821a246ec543f074c1294f",
+    "research/coord-20260924/strategy-execution/G10-actual-source-polar-sign/result.md": "896cf132276a0ed7337c9440adac7d990bb9179a3ffe249423c6858c6b954319",
+    "research/coord-20260924/strategy-execution/G10-actual-source-polar-sign/review-luna/review.md": "5397e9e3a8745f5baaae93a8dce21154f17f544a3edd2b8af602d5fa04aeda20",
+    "research/coord-20260924/row8c-global-polar/proof.md": "2ee548021d714f326f828a88a391e680373a3b9dcdb0478cc8604ed984ca02d2",
+    "research/coord-20260924/row8c-global-polar/review-luna-low.md": "e8bd0c5e6a0d58ab2074c84e595974d08c5e62bc261722a79218ee4360856223",
+    "research/jobs/UFC/volume-discrepancy-profile/unequal-pole-gap/result.md": "d7e58c7bfc95958757c1c9a54a15bce3fd15d5e1cc2b6bcc484d300b34c14e5b",
+    "research/jobs/UFC/volume-discrepancy-profile/unequal-pole-gap/review-independent-luna/review.md": "a7f8a87df4e7d21f661648805d5edb1f0b5cc015996a1635327d36577528059f"
+  },
+  "review_path": "research/jobs/UFC/volume-discrepancy-profile/g10b-survivor-coupling/review-independent-luna-wave9/review.md",
+  "review_sha256": "0282649e59242392e9786ea0bb4c1720311d443ec5d3510c5607d75da617b913",
+  "candidate_patch_copy_path": "research/jobs/UFC/volume-discrepancy-profile/g10b-survivor-coupling/review-independent-luna-wave9/candidate.patch",
+  "candidate_patch_copy_sha256": "b3cedd92829ec1bc7634191de454e6416e60aef26996fab7a4b36fcbdd4ee863",
+  "verdict": "PASS WITH SCOPE",
+  "limitations": "Confirms the frozen necessary-condition arithmetic and linear-coordinate identities only. No construction or exclusion of the equal-pole strict-triangle source profile; no UFC_SIGN, UFC_CONSUMPTION, or JC2 conclusion."
+}
