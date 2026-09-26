@@ -1,0 +1,41 @@
+{
+  "read_base": "adfae802521817fec600ec55ae8caa38a5f9c7c3",
+  "publication_refresh": "ff9225678bedd3307bcffa14d5b8009f39948a1d",
+  "proof_commit": "970cab67e439d3aaf618a2a822b16ab5153baed6",
+  "checker_commit": "20c13a695692e404c4df6e2216cf45d477a94e4e",
+  "review_queue_commit": "aca6e61ebe32fa52120f2475d9902188408f75a1",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "status": "AUTHOR-PROOF-PENDING-INDEPENDENT-REVIEW",
+  "artifacts": {
+    "mixed-beta-coprime-poles-20260926.md": {
+      "sha256": "c4100eeccbcb53660c9fb296025f1b0b70c5a1db299cbd2cd398ace0332bf829",
+      "git_blob": "2c3d815fcf0e3c5169d8c8271bd752c9034b8802",
+      "bytes": 10787
+    },
+    "check_coprime_poles_and_phase_20260926.py": {
+      "sha256": "151855d2460113f2d9de0e0e3d3118d27d631b7742d4d60230ab92f2ad456913",
+      "git_blob": "295c4393e4644c06aec9ed4678b10a1d4f7589ab",
+      "bytes": 8321
+    },
+    "check_coprime_poles_and_phase_20260926.checks.json": {
+      "sha256": "1917b61e5c095234f0e9caebcae795a30358c6f1778c05d51aec9a72c50f6f23",
+      "git_blob": "9140539dfa6f68a3098343100d9fb31b615b5a0c",
+      "bytes": 8103
+    }
+  },
+  "verification": {
+    "status": "PASS",
+    "checks_passed": 225,
+    "sympy": "1.14.0",
+    "command": "python3 check_coprime_poles_and_phase_20260926.py",
+    "scope": "Exact finite corroboration, including normalized-resultant vs multiplication-matrix norm; not independent review.",
+    "published_blob_match": true
+  },
+  "concurrent_scalar_result": {
+    "canonical_path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/outer-face-scalar-synchronization-20260926.md",
+    "blob_read": "8fee8284c69b7724ba1afb3825812c321dbc9c45",
+    "duplicate_removed_commit": "ffdd815b42ddd405a88cab41d5e0a0c9edfd49e1",
+    "scope": "The separately reconstructed phase-lock proof duplicated a concurrent author result and was removed from HEAD; not counted as a second mathematical advance."
+  },
+  "boundary": "No source-wide entrance into these exclusion predicates, no noncoprime-pole exclusion, no no-positive-pole exclusion, no general higher-delay or terminal nondividing exclusion; W16 and JC2 remain OPEN."
+}
