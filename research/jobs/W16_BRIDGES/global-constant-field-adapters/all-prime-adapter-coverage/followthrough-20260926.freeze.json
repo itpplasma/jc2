@@ -1,0 +1,45 @@
+{
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "read_base": "e1f16a1a63a7928f02d73c31127039eb6d095cb0",
+  "concurrent_refresh": "8b7d57b71cd3b0aec1da9b85c85c730ce174933f",
+  "disposition": "AUTHOR PROOFS; independent mathematical review required",
+  "promotion": "none",
+  "proofs": [
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/outer-face-scalar-synchronization-20260926.md",
+      "commit": "7db8500481b22e250fe85f7a43afc855d90f42e4",
+      "git_blob": "8fee8284c69b7724ba1afb3825812c321dbc9c45",
+      "scope": "connected outer-face identities force one scalar; simultaneous nondividing power cancellation and exact two-ended remainder interval"
+    },
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/primitive-residue-exact-contact-20260926.md",
+      "commit": "adfae802521817fec600ec55ae8caa38a5f9c7c3",
+      "git_blob": "3ae892c4c91ce71056d5ebd5b44a2497db74d744",
+      "scope": "arbitrary finite beta: explicit decomposition/inertia, source-preserving primitive quotient, actual residue coordinate; exact same-prime generic contacts in the specified maximal-pole frame"
+    }
+  ],
+  "reviewed_inputs_read": [
+    "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/review-two-ended-descent-20260926/review.md",
+    "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/review-ramified-selector-20260926/review.md"
+  ],
+  "review_boundary": "These existing passes cover the e=1 base descent and ramified selector only; neither independently reviews the new scalar or primitive/contact proofs, nor the ramified pure-beta extension.",
+  "checker": {
+    "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/check_followthrough_20260926.py",
+    "commit": "b47feaec02c6e3dab07b5912a3e4b4a5f4e12d29",
+    "git_blob": "79acbfd9c831b59322ae0fa32c839d29b715e802",
+    "sha256": "36fc64a4050dab36f65b327483fef9e845c9e4a00d35d75483099e102559f349",
+    "sympy": "1.14.0",
+    "checks_passed": 1558,
+    "status": "PASS",
+    "published_blob_matches_executed_bytes": true,
+    "interpretation": "Exact finite identities, Galois-group arithmetic, independent resultant calculations and hostile controls. Not proof of the unbounded statements, independent review, or a full-repository test."
+  },
+  "remaining": [
+    "independent mathematical review of the new implications and their ramified inputs",
+    "terminal nondividing same-pair exclusion after synchronized scalar cancellation",
+    "general mixed-beta outer-face exclusion or exhaustive source-faithful reductions",
+    "an actual-source contradiction from the remaining other-prime and target-infinity contact sums",
+    "singleton multiplicative character producer or a different singleton contradiction"
+  ],
+  "not_claimed": ["W16 closure", "JC2 proof", "new independent review", "agents launched", "full-repository validation"]
+}
